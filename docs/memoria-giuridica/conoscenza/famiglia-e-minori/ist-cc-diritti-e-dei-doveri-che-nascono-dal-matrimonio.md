@@ -1,7 +1,7 @@
 # Diritti e doveri che nascono dal matrimonio
 
-- ID: `ist-cc-diritti-e-dei-doveri-che-nascono-dal-matrimonio` · materia: famiglia e minori · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-diritti-e-dei-doveri-che-nascono-dal-matrimonio` · materia: famiglia e minori · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 143 c.c., art. 143-bis c.c., art. 144 c.c., art. 145 c.c..
 
@@ -37,24 +37,21 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- Come già rimarcato da questa Corte, la legge non dà una definizione della responsabilità genitoriale, ma nell'art. 147 cod. civ. prevede i doveri dei coniugi verso i figli, individuandoli negli obblighi di mantenere, istruire, educare e assistere moralmente i figli, nel rispetto delle loro capacità, inclinazioni naturali e aspirazioni. — _Corte costituzionale, n. 68/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Canale, i cui proventi, in assenza diprova contraria, è corretto ritenere che siano destinati ai bisogni dellafamiglia e del coniuge in adempimento dei propri doveri ex art. 143 c.c.Non può del resto sostenersi … che il debito in esame trovi solo meraoccasione e che non sia eziologicamente fondato sull’esercizio (ancorchéaffermato come negligente) dell’attività professionale dello stesso postoche le obbligazioni, sia pure contratte involontariamente e derivantida inadempimento degli obblighi assunti al momento della accettazio — _Corte di Cassazione — civile, sez. 3, n. 29089/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 237313 - 01, che, alla luce diquanto stabilito dall'art. 143 cod. civ. in materia di diritti e doveri dei coniugi, haescluso sussista un diritto assoluto del coniuge al compimento di atti sessualicome mero sfogo dell'istinto sessuale anche contro la volontà dell'altro coniuge).3. — _Corte di Cassazione — penale, sez. 3, n. 38758/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Nel primo, poiché, ai sensi dell'art. 143 cod. civ., la coabitazione è oggetto di un obbligo primario derivante dal matrimonio, il distacco dei coniugi, non concordato e non giustificato da ragioni contingenti o lavorative, può costituire un indice sintomatico della disgregazione della loro comunione materiale e spirituale (sentenza n. — _Corte costituzionale, n. 134/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 151 (Riforma del diritto di famiglia), sostituendo l'art. 143 cod. civ. con la previsione che «[e]ntrambi i coniugi sono tenuti, ciascuno in relazione alle proprie sostanze e alla propria capacità di lavoro professionale o casalingo, a contribuire ai bisogni della famiglia», diede evidenza al fatto «di innegabile rilevanza sociale» che «il lavoro della donna coniugata, indipendentemente da ogni considerazione statisti — _Corte costituzionale, n. 91/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Non vi è ragionevole motivo per discriminare tali situazioni: non può, infatti, essere evocato l'obbligo di coabitazione stabilito per i coniugi dall'art. 143 del codice civile, dal momento che una determinazione consensuale o una giusta causa non impediscono loro, indiscussa l'affectio coniugalis, di stabilire residenze disgiunte (ex plurimis, Corte di cassazione, sezione sesta civile, ordinanza 28 gennaio 2021, n. — _Corte costituzionale, n. 209/2022_ (passaggio letto nel testo integrale della pronuncia)
-- Inoltre, esso ha una funzione focalizzata sul rapporto di coppia e non condiziona l'attribuzione del cognome ai figli, similmente alla disciplina, oramai peraltro desueta, dell'art. 143-bis cod. civ. operante nel rapporto tra coniugi. — _Corte costituzionale, n. 195/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Infatti, la disciplina del dissenso del coniuge non convivente dell’adottante, assunta dal giudicea quo quale tertium comparationis, si fonda su una ratio diversa da quella sottesa al rifiuto opposto dal figlio maggiorenne non convivente: nel primo caso, ai sensi dell’art. 143 cod. civ., la coabitazione è oggetto di un obbligo primario derivante dal matrimonio, e il distacco dei coniugi, non concordato e non giustificato da ragioni contingenti o lavorative, può costituire un indice sintomatico della disgregazione della loro comunione materiale e spirituale, a cui può seguire la cessazione dello stesso vincolo giuridico. — _Corte costituzionale, n. 134/2026_ (massima: fatti e motivazione della decisione non letti)
+- Come e' dimostrato anche dalla disposizione dell'art. 146, cod. civ., circa la prevista sospensione dell'"obbligazione del marito di provvedere al mantenimento della moglie", l'obbligo (posto dall'art. 145 a carico del marito) di somministrare tutto cio' che e' necessario ai bisogni della vita equivale ad obbligo di mantenimento. — _Corte costituzionale, n. 133/1970_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Termini, Prove e oneri, Documenti e dati da verificare.
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Corte costituzionale, n. 134/2026: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 133/1970: disponibile solo la massima; fatti e motivazione non letti.
-- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 24021/2026, Corte di Cassazione — civile, sez. 5, n. 25112/2026, Corte di Cassazione — civile, sez. 5, n. 25114/2026, Corte di Cassazione — civile, sez. 1, n. 13550/2026, Corte di Cassazione — civile, sez. 1, n. 26370/2025, Corte costituzionale, n. 229/1987.
+- 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29089/2026, Corte di Cassazione — penale, sez. 3, n. 38758/2026, Corte di Cassazione — penale, sez. 1, n. 24021/2026, Corte costituzionale, n. 91/2026, Corte costituzionale, n. 209/2022, Corte costituzionale, n. 195/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -68,13 +65,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 148 c.c. (I coniugi devono adempiere l'obbligo di cui all'articolo 147, secondo quanto previsto dall'articolo 316-bis) — testo vigente, aggiornamento archivio n.d., versione `9187fa7237db34e4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art148
 - art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
-- Corte costituzionale, n. 68/2025 (testo integrale) — versione `cc1:1607b35ba704` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/68
-- Corte di Cassazione — civile, sez. 3, n. 29089/2026 (testo integrale) — versione `c27d5dc7a36909b3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329089O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 38758/2026 (testo integrale) — versione `ff59833024372b1e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026338758S&rows=1&wt=json
 - Corte costituzionale, n. 134/2026 (testo integrale) — versione `cc1:9f2c39d7a013` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/134
-- Corte costituzionale, n. 91/2026 (testo integrale) — versione `cc1:edb451c35ab7` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/91
-- Corte costituzionale, n. 209/2022 (testo integrale) — versione `cc1:a34ef367577c` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/209
-- Corte costituzionale, n. 195/2026 (testo integrale) — versione `cc1:b55ac6b2765c` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/195
+- Corte costituzionale, n. 133/1970 (massima) — versione `2e42523210618725` — https://www.cortecostituzionale.it/scheda-pronuncia/1970/133
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -83,3 +75,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Diritti e dei doveri che nascono dal matrimonio» → «Diritti e doveri che nascono dal matrimonio»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|134/2026, pronuncia:Corte costituzionale|195/2026, pronuncia:Corte costituzionale|209/2022, pronuncia:Corte costituzionale|91/2026, pronuncia:Corte di Cassazione — civile|29089/2026, pronuncia:Corte di Cassazione — penale|38758/2026
+- r8 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|133/1970
+- r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|134/2026, pronuncia:Corte costituzionale|68/2025

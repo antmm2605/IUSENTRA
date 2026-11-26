@@ -1,7 +1,7 @@
 # Recesso del socio
 
-- ID: `ist-recesso-socio` · materia: società e impresa · revisione 10 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-recesso-socio` · materia: società e impresa · revisione 12 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di recesso nelle forme e nei termini di legge o di statuto.
 
@@ -42,21 +42,18 @@
 - partecipazione (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-- Si aggiunge, in proposito, come il contrasto con l'art.3 della Costituzione non potrebbe essere escluso dalla considerazione che la norma impugnata adotta un criterio analogo a quello fissato dall'art.2437 del codice civile per la determinazione della quota spettante al socio recedente. — _Corte costituzionale, n. 506/1988_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- luogo, il motivo è inammissibile anche alla luce delrilievo dell’applicabilità di giudicato esterno nella sentenza impugnata,senza che sul punto sia stata proposta specifica impugnazione.Afferma la Corte d’Appello: “Non può ritenersi sussistere, pertanto,alcuna modifica sostanziale dell'oggetto sociale che giustifichi il recesso aisensi di cui all'articolo 2437 c.c., specie se si considera che è passata ingiudicato la sentenza del Tribunale di Treviso numero. — _Corte di Cassazione — civile, sez. 1, n. 21939/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 12, per la quale l’atto con cui il socio dissenzienteesercita il diritto di recesso a norma dell'art. 2437 c.c. ha natura di attounilaterale recettizio; Cass. — _Corte di Cassazione — civile, sez. 1, n. 15087/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Nel comma 1-bis si precisa poi che il contenuto della suddetta clausola è individuato con decreto del Ministro del tesoro di concerto con altri due Ministri e, nel comma 2, si riconosce ai soci dissenzienti dalle deliberazioni che introducono i poteri speciali di cui al comma 1, lettera c), il diritto di recesso ai sensi dell'art. 2437 cod. civ; mentre il comma 3 dispone in ordine all'estensione della sfera di società cui si applicano le disposizioni dello stesso articolo. — _Corte costituzionale, n. 29/1997_ (passaggio letto nel testo integrale della pronuncia)
-- Non è, al riguardo, fuor di luogo rilevare che, in sostanza, quel sistema non è nuovo nella nostra legislazione in quanto risulta già adottato dall'art. 2437 del Codice civile del 1942, che, disciplinando l'esercizio del diritto di recesso da parte dei soci, contempla le due ipotesi di società con azioni quotate in borsa e società con azioni non quotate, disponendo, per questa seconda ipotesi, che al socio recedente compete il rimborso delle proprie azioni, in proporzione al patrimonio sociale risultante dal bilancio de — _Corte costituzionale, n. 115/1969_ (passaggio letto nel testo integrale della pronuncia)
-- la previsionedi durata indeterminata cui si correlava per il medesimo Mangano, socio diminoranza, la facoltà di recesso ad nutum; b) il dato oggettivo era stato espressoin forma continente, come riconosciuto dalla sentenza; c) l’informazione erafunzionale alla revoca della relativa delibera con sterilizzazione del recesso delMangano ai sensi dell’art. 2437-bis cod. civ.; d) conseguentemente dovevariconoscersi che l’affermazione costituiva una comunicazione di un dato tecnicooggettivo, privo di offensività.2.3. — _Corte di Cassazione — penale, sez. 5, n. 27946/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Non potendosi completare il procedimento di liquidazione del loro valore, esse sarebbero infatti liberate dal vincolo di indisponibilità ex art. 2437-bis, cod. civ. Inoltre, la trasformazione in società per azioni accrescerebbe la contendibilità dell'impresa e, con essa, il valore di scambio della partecipazione azionaria, incrementando, anziché diminuendo, le opportunità patrimoniali del socio. — _Corte costituzionale, n. 99/2018_ (passaggio letto nel testo integrale della pronuncia)
+- In primo luogo, la tesi per cui il recesso ha effetto immediato èradicata e risalente nella giurisprudenza di questa Corte (si vedano:Cass. 30 maggio 1953, n. 1643, la quale ha precisato che il recesso delsocio ai sensi dell'allora vigente art. 2285 c.c. è efficace in base allasola manifestazione di volontà del recedente, comunicata aldestinatario; Cass. 3 gennaio 1962, n. 2, in cui si è qualificato il recessodalla società di persone come «atto unilaterale recettizio», come taledestinato a produrre i suoi effetti nel momento in cui è portato aconoscenza della società; Cass. 6 febbraio 1965, n. 186, che è ilprecedente richiamato da Cass. 24 settembre 2009, n. 20544; Cass. 3gennaio 1998, n. 12, per la quale l’atto con cui il socio dissenzienteesercita il diritto di recesso a norma dell'art. 2437 c.c. ha natura di attounilaterale recettizio; Cass. 22 aprile 2016, n. 8233, nonché Cass. 7novembre 2020, n. 24247 e Cass. 6 novembre 2023, n. 30725, nonmassimate in CED; da ultimo, Cass. 16 aprile 2024, n. 10325, ove èribadito il principio per cui il recesso ─ da una società di persone ─ èperdita dello status socii e del diritto agli utili, a prescindere dallaliquidazione della quota). — _Corte di Cassazione — civile, sez. 1, n. 15087/2025_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Invero, va ribadito quanto già affermato in proposito da questa stessa Sezione ( Ordinanza n. 4481 del 19/02/2021), secondo cui la disciplina normativa inderogabile della forma scritta ad substantiam, prevista per l'atto costitutivo della r.g. n. 02712/2022 Cons. est. Paolo Fraulini società a responsabilità limitata, non è trasponibile all'atto di recesso, dal momento che l'art. 2473 cod.civ . stabilisce l'opposto principio della libera determinazione delle ipotesi di recesso e della libertà di forma, con il solo limite delle inderogabili ipotesi previste nel primo comma del citato articolo, fatte salve ulteriori ipotesi convenzionali e affidate a specifiche previsioni statutarie. — _Corte di Cassazione — civile, sez. 1, n. 5590/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - Regola di Lex «soc_recesso_socio»
 
 ## Limiti e lacune dichiarate
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 30133/2025, Corte di Cassazione — civile, sez. 1, n. 5951/2026, Corte di Cassazione — civile, sez. 1, n. 15087/2025, Corte di Cassazione — civile, sez. 1, n. 5590/2026, Corte di Cassazione — civile, sez. 2, n. 803/2026.
+- Sezioni senza fonte: Questioni interpretative.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 21939/2026, Corte di Cassazione — civile, sez. 1, n. 30133/2025, Corte costituzionale, n. 29/1997, Corte costituzionale, n. 506/1988, Corte costituzionale, n. 115/1969, Corte di Cassazione — penale, sez. 5, n. 27946/2026.
 
 ## Fonti con versione
 - art. 2437 c.c. (Diritto di recesso) — testo vigente, aggiornamento archivio n.d., versione `5e07c01661a64a3a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2437
@@ -66,13 +63,8 @@
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte costituzionale, n. 506/1988 (testo integrale) — versione `cc1:9d41373cb6d2` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/506
-- Corte di Cassazione — civile, sez. 1, n. 21939/2026 (testo integrale) — versione `052b498cb5462e4f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026121939O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 15087/2025 (testo integrale) — versione `edc325ddc6642b8b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025115087S&rows=1&wt=json
-- Corte costituzionale, n. 29/1997 (testo integrale) — versione `cc1:f96230b8e609` — https://www.cortecostituzionale.it/scheda-pronuncia/1997/29
-- Corte costituzionale, n. 115/1969 (testo integrale) — versione `cc1:efd16ca5b16e` — https://www.cortecostituzionale.it/scheda-pronuncia/1969/115
-- Corte di Cassazione — penale, sez. 5, n. 27946/2026 (testo integrale) — versione `8fc3f99a2aeb9cc4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026527946S&rows=1&wt=json
-- Corte costituzionale, n. 99/2018 (testo integrale) — versione `cc1:d88986687d01` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/99
+- Corte di Cassazione — civile, sez. 1, n. 5590/2026 (testo integrale) — versione `b69fbf62b1f1a108` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026105590O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -85,3 +77,5 @@
 - r8 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|99/2018, pronuncia:Corte di Cassazione — civile|30133/2025
 - r9 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|115/1969, pronuncia:Corte costituzionale|29/1997, pronuncia:Corte costituzionale|99/2018, pronuncia:Corte di Cassazione — civile|15087/2025, pronuncia:Corte di Cassazione — civile|21939/2026, pronuncia:Corte di Cassazione — penale|27946/2026
+- r12 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15087/2025, pronuncia:Corte di Cassazione — civile|5590/2026, pronuncia:Corte costituzionale|506/1988

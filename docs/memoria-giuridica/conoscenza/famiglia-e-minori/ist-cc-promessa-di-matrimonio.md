@@ -1,7 +1,7 @@
 # Promessa di matrimonio
 
-- ID: `ist-cc-promessa-di-matrimonio` · materia: famiglia e minori · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-promessa-di-matrimonio` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 79 c.c., art. 80 c.c., art. 81 c.c..
 
@@ -39,24 +39,21 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 673946); non appare,dunque, più sostenibile che il rifiuto del consenso, ora previsto come condizione della successiva trascrizione , possa considerarsi atto contra jus; resta il diverso problema se però la fattispecie possa essere ricondotta, sia pure in via estensiva o analogica, alla previsione di cui all’art. 81 cod. civ.(promessa di matrimonio); il precedente del 1977 lo escludeva, ma ciò faceva sul rilievo, fondato sulla precedente disciplina, che il matrimonio concordatario, lungi dal potersi considerare alla stregua di mera promessa di matrimonio, costituiva atto già di per sé idoneo a fondare il «diritto dell'altro coniuge al completamento di una fattispecie i — _Corte di Cassazione — civile, sez. 3, n. 24409/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Osserva ancora che la libertà di contrarre matrimonio deve essere tutelata, ma non a discapito della medesima libertà dell’altro coniuge di buona fede, e che il fatto che la rottura immotivata della promessa di legge stabilisce un risarcimento nei limiti di cui all’art. 81 c.c. dimostra la rilevanza delle circostanze della fase prenegoziale del matrimonio. — _Corte di Cassazione — civile, sez. 3, n. 28390/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 21609/2023, Corte di Cassazione — civile, sez. 1, n. 17721/2025, Corte di Cassazione — civile, sez. L, n. 20532/2022, Corte di Cassazione — civile, sez. 2, n. 14968/2022, Corte di Cassazione — civile, sez. 1, n. 17721/2025.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 21609/2023, Corte di Cassazione — civile, sez. 1, n. 17721/2025, Corte di Cassazione — civile, sez. L, n. 20532/2022, Corte di Cassazione — civile, sez. 2, n. 14968/2022, Corte di Cassazione — civile, sez. 3, n. 24409/2025, Corte di Cassazione — civile, sez. 1, n. 17721/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 79 c.c. (Effetti) — testo vigente, aggiornamento archivio n.d., versione `fc36a877afceb891` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art79
 - art. 80 c.c. (Restituzione dei doni) — testo vigente, aggiornamento archivio n.d., versione `2a7ad922e746134d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art80
 - art. 81 c.c. (Risarcimento dei danni) — testo vigente, aggiornamento archivio n.d., versione `20fd3096d36d4233` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art81
-- Corte di Cassazione — civile, sez. 3, n. 24409/2025 (testo integrale) — versione `873084af3ebdccb0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025324409O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28390/2024 (testo integrale) — versione `32408e5f6bfd5d9d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024328390O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -64,3 +61,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14968/2022
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:473bis
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24409/2025, pronuncia:Corte di Cassazione — civile|28390/2024
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

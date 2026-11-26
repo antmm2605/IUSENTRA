@@ -1,7 +1,7 @@
 # Delitti contro la personalità individuale
 
-- ID: `ist-cp-delitti-contro-la-personalita-individuale` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 32 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-la-personalita-individuale` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 27 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 600 c.p., art. 600-bis c.p., art. 600-ter c.p., art. 600-quater c.p..
 
@@ -46,12 +46,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- nell’attualeformulazione, costituisce fattispecie plurima e descrive due condottealternative: il fatto di colui che recluta, introduce nel territorio dello Stato,trasferisce anche al di fuori di esso, trasporta, cede l'autorità rispetto auna o più persone che si trovino nelle condizioni di cui all'articolo 600cod. pen. (riduzione o mantenimento in schiavitù o in servitù); il fatto dichi realizza le stesse condotte su una o più persone mediante inganno,violenza, minaccia, abuso di autorità o approfittamento di una situazionedi vulnerabilità, di inferiorità fisica, psichica o di necessità, o mediantepromessa o dazione di denaro o di altri vantaggi alla persona che — _Corte di Cassazione — penale, sez. 1, n. 19041/2026_ (passaggio letto nel testo integrale della pronuncia)
-- nell'attuale formulazione si presenta a fattispecie plurima e descrive due condotte alternative: - il fatto di colui che recluta, introduce nel territorio dello Stato, trasferisce anche al di fuori di esso, trasporta, cede l'autorità rispetto a una o più persone che si trovino nelle condizioni di cui all'art. 600 cod. pen. (riduzione o mantenimento in schiavitù o in servitù); - il fatto di chi realizza le stesse condotte su una o più persone mediante inganno, violenza, minaccia, abuso di autorità o approfittamento di una situazione di vulnerabilità, di inferiorità fisica, psichica o di necessità, o mediante promessa o dazione di denaro o di altri vantaggi alla perso — _Corte di Cassazione — penale, sez. 5, n. 20726/2024_ (passaggio letto nel testo integrale della pronuncia)
-- 286 (Testo unico delle disposizioni concernenti la disciplina dell'immigrazione e norme sulla condizione dello straniero), o di cui all'art. 600 cod. pen. e segg., ed animali, con riferimento alla normativa di tutela di particolari specie), nonché a condotte lato sensu negoziali ed intrinsecamente illecite (usura, corruzione), ma comunque evitando che essa si confonda con la mera nozione di delitto [...] da cui sia derivato una qualche forma di provento» (Cass., n. — _Corte costituzionale, n. 24/2019_ (passaggio letto nel testo integrale della pronuncia)
-- pen., alla pena di giustizia, assolvendola dall'imputazione ex art. 600 cod. pen. per non aver commesso il fatto. — _Corte costituzionale, n. 185/2015_ (passaggio letto nel testo integrale della pronuncia)
-- pen.); mentre per la riduzione in schiavitù – che implica la privazione globale degli attributi della personalità, con totale asservimento e mercificazione della persona – la pena è della reclusione da otto a venti anni (art. 600 cod. pen.); che con riguardo, poi, a fattispecie criminose che presenterebbero elementi tipici più prossimi ed in parte sovrapponibili a quelli del delitto di cui all'art. — _Corte costituzionale, n. 163/2007_ (passaggio letto nel testo integrale della pronuncia)
-- pen.), per il reato ex art. 600-bis cod. pen. per avere favorivo ed organizzato l'attività di meretricio della mi n or ~ N.E. — _Corte di Cassazione — penale, sez. 3, n. 13312/2023_ (passaggio letto nel testo integrale della pronuncia)
+- La giurisprudenza di legittimità ha, oltretutto, chiaritoche per l'integrazione del delitto di cui all'articolo 600, primo comma,seconda parte codice penale, non è necessaria un'integrale negazionedella l ibertà personale, essendo sufficiente una significativacompromissione della capacità di autodeterminazione della personaoffesa idonea a configurare lo stato di soggezione richiesto dalla normaincriminatrice, il che comporta che la soggezione continuativa non siaesclusa qualora si verifichi una qualche limitata autonomia della vittimache non intacchi il contenuto essenziale della posizione di supremaziadel soggetto attivo del reato (Sez. 5, n. 25048 del 5/11/2013, dep.2014,Rv. 260230; Sez. 5, n. 2775 del 18/11/2010, dep. 2011, Rv. 249257). — _Corte di Cassazione — penale, sez. 1, n. 19041/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -60,7 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - art. 603 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 96/1981); il testo va letto con le pronunce della Corte.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 19036/2026, Corte costituzionale, n. 185/2015, Corte costituzionale, n. 265/2010.
+- 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 20726/2024, Corte costituzionale, n. 24/2019, Corte costituzionale, n. 185/2015, Corte costituzionale, n. 163/2007, Corte di Cassazione — penale, sez. 1, n. 19036/2026, Corte di Cassazione — penale, sez. 3, n. 13312/2023.
 
 ## Fonti con versione
 - art. 600 c.p. (Riduzione o mantenimento in schiavitù o in servitù) — testo vigente, aggiornamento archivio n.d., versione `69e5eaa420a8726f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art600
@@ -90,11 +85,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - Corte di Cassazione — penale, sez. 1, n. 19041/2026 (testo integrale) — versione `54e5b14c5a5bfcac` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026119041S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 20726/2024 (testo integrale) — versione `e5cf90633099ff55` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024520726S&rows=1&wt=json
-- Corte costituzionale, n. 24/2019 (testo integrale) — versione `cc1:73e56983a932` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/24
-- Corte costituzionale, n. 185/2015 (testo integrale) — versione `cc1:604c763e3828` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/185
-- Corte costituzionale, n. 163/2007 (testo integrale) — versione `cc1:8b98a22eca1a` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/163
-- Corte di Cassazione — penale, sez. 3, n. 13312/2023 (testo integrale) — versione `be76523bed19f9ec` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2023313312S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -102,3 +92,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2941, norma:cc:2942, norma:cpc:22, norma:cpc:409, norma:cp:157, norma:cpp:4, norma:cpp:6
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|163/2007, pronuncia:Corte costituzionale|185/2015, pronuncia:Corte costituzionale|24/2019, pronuncia:Corte di Cassazione — penale|13312/2023, pronuncia:Corte di Cassazione — penale|19041/2026, pronuncia:Corte di Cassazione — penale|20726/2024
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|19041/2026

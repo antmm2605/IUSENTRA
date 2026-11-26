@@ -1,7 +1,7 @@
 # Delitti colposi di comune pericolo
 
-- ID: `ist-cp-delitti-colposi-di-comune-pericolo` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-colposi-di-comune-pericolo` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 449 c.p., art. 450 c.p., art. 451 c.p., art. 452 c.p..
 
@@ -40,12 +40,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- di cui al capo 1 in quello di disastro colposoinnominato di cui all’art. 449 cod. pen., era stata rideterminata in anni 2 di reclusione la penainflittagli in primo grado (con concessione della sospensione condizionale della pena).2. — _Corte di Cassazione — penale, sez. 3, n. 31513/2026_ (passaggio letto nel testo integrale della pronuncia)
-- È, pertanto, configurabile la fattispecieprevista dall'art. 449 cod. pen laddove l'incendio non sia in alcun modo volutoma sia stato causato da una condotta imprudente, negligente, contraria a leggi,regolamenti, ordini o discipline; ricorrono, invece, rispettivamente la fattispecieprevista dall'art. — _Corte di Cassazione — penale, sez. 1, n. 27154/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 12-bis del medesimo testo unico) e di naufragio colposo (art. 449 del codice penale, in relazione all'art. — _Corte costituzionale, n. 120/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen., in quanto «la non punibilità per particolare tenuità del fatto, preclusa per l'incendio boschivo, è invece applicabile a tutti i reati colposi di danno di comune pericolo (art. 449 cod. pen.), così come [...] a quelli colposi contro la salute pubblica (art. — _Corte costituzionale, n. 44/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Merita ancora sottolineare che la sospensione del procedimento con messa alla prova non è applicabile ai delitti colposi di danno di comune pericolo, per i quali l'art. 449 cod. pen. prevede pene detentive superiori nel massimo a quattro anni; né al delitto di disastro ambientale colposo, per il quale ai sensi dell'art. — _Corte costituzionale, n. 5/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La Corte di appello di Messina, con sentenza del 7 giugno 2024, ha confermato integralmente la decisione del Giudice monocratico del Tribunale di Patti che, il 13 ottobre 2023, aveva condannato Versaci Antonino alla pena di mesi 6 di reclusione, con il beneficio della sospensione condizionale, per il reato previsto dall'articolo 450 cod.pen. All'imputato, legale rappresentante della società INCO S.p.a., titolare di una cava in contrada Piano Gilli del Comune di Torrenova, era stato contestato di avere colposamente causato il pericolo di un'inondazione mediante la omissione di presidi volti a contenere lo scivolamento di materiale lapideo dalle pareti della cava verso il greto del sott — _Corte di Cassazione — penale, sez. 4, n. 3604/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Ebbene, questa corte ha più volte precisato che è configurabile il concorsomateriale tra il delitto di attività organizzate per il traffico illecito di rifiuti,previsto dall'art. 452-quaterdecies cod. pen. e quello di associazione perdelinquere, di cui all'art. 416 cod. pen., in quanto non sussiste rapporto dispecialità tra le fattispecie incriminatrici, diversi essendo i rispettivi elementicostitutivi e le rispettive oggettività giuridiche, posto che il delitto ambientalepuò essere commesso da un singolo soggetto agente o da due o più individui inconcorso tra loro ovvero in forma associata, non finalizzata al compimento anchedi altri delitti, mentre quello contro l'ordine pubblico si connota per l'esistenza diun'organizzazione, anche minima, di uomini e mezzi, funzionale alla realizzazionedi una serie indeterminata di delitti, sì da turbare l'ordine pubblico. — _Corte di Cassazione — penale, sez. 3, n. 16903/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -53,7 +48,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 34486/2024, Corte di Cassazione — penale, sez. 4, n. 4195/2026, Corte di Cassazione — penale, sez. 4, n. 28793/2023, Corte di Cassazione — penale, sez. 3, n. 16903/2026, Corte di Cassazione — penale, sez. 3, n. 10068/2026, Corte costituzionale, n. 220/2022.
+- 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 3, n. 31513/2026, Corte di Cassazione — penale, sez. 1, n. 27154/2026, Corte costituzionale, n. 120/2026, Corte costituzionale, n. 44/2026, Corte costituzionale, n. 5/2026, Corte di Cassazione — penale, sez. 4, n. 3604/2026.
 
 ## Fonti con versione
 - art. 449 c.p. (Delitti colposi di danno) — testo vigente, aggiornamento archivio n.d., versione `54ebb5b25e53c8df` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art449
@@ -63,12 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1669 c.c. (Rovina e difetti di cose immobili) — testo vigente, aggiornamento archivio 29/04/2026, versione `3ae095d70c721fea` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1669
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
-- Corte di Cassazione — penale, sez. 3, n. 31513/2026 (testo integrale) — versione `c749bb96ec153d93` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026331513S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 27154/2026 (testo integrale) — versione `2c1490d86569d8ff` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026127154S&rows=1&wt=json
-- Corte costituzionale, n. 120/2026 (testo integrale) — versione `cc1:537990e55adb` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/120
-- Corte costituzionale, n. 44/2026 (testo integrale) — versione `cc1:1566830fd2f1` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/44
-- Corte costituzionale, n. 5/2026 (testo integrale) — versione `cc1:42568ec492e2` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/5
-- Corte di Cassazione — penale, sez. 4, n. 3604/2026 (testo integrale) — versione `e3ee5c04e9d339e2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026403604S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 3, n. 16903/2026 (testo integrale) — versione `2e842d54df265938` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026316903S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -76,3 +66,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:1669, norma:cp:157, norma:cpp:4, norma:cpp:6
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|120/2026, pronuncia:Corte costituzionale|44/2026, pronuncia:Corte costituzionale|5/2026, pronuncia:Corte di Cassazione — penale|27154/2026, pronuncia:Corte di Cassazione — penale|31513/2026, pronuncia:Corte di Cassazione — penale|3604/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|16903/2026

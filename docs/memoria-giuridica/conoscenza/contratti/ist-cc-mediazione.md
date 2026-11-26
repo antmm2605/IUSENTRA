@@ -1,7 +1,7 @@
 # Mediazione (c.c., artt. 1754-1765)
 
-- ID: `ist-cc-mediazione` · materia: contratti · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-mediazione` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1754 c.c., art. 1755 c.c., art. 1756 c.c., art. 1757 c.c..
 
@@ -44,12 +44,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Infatti, ai sensi dell’art. 1754 cod. civ., si qualifica mediatore colui che mette in relazione due o più parti per la conclusione di un affare, mentre il diritto alla provvigione ex art. — _Corte di Cassazione — civile, sez. 2, n. 1238/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 12106 del 2003)”; b) “il codice qualifica come mediatore anche colui che ha ricevuto l'incarico di promuovere la conclusione dell'affare da una sola delle due parti (art. 1756 cod. civ.) ovvero colui che ha avuto l'incarico da una delle due parti di rappresentarla negli atti relativi all'esecuzione del contratto concluso con il suo intervento (art.1761 cod. — _Corte di Cassazione — civile, sez. 2, n. 27036/2025_ (passaggio letto nel testo integrale della pronuncia)
-- mediazione immobiliare stabiliva che “il compenso pattuito, salvo comunque l'integrale diritto al risarcimento del danno, vi sarà ugualmente dovuto nei seguenti casi:...b) nel caso che il sottoscritto, o altro soggetto avente diritti sull'immobile non accettasse la proposta di acquisto redatta conformemente all'incarico conferito (…) A norma dell'art. 1756 c.c. scaduto l'incarico, in caso di mancata vendita, nulla Vi sarà dovuto ad eccezione del rimborso delle spese, autorizzate e documentate da Voi sostenute per mio conto”. — _Corte di Cassazione — civile, sez. 2, n. 34487/2024_ (passaggio letto nel testo integrale della pronuncia)
-- imo, in quanto il secondo presta la sua attività nell’interesse di una parte con cui instaura un rapporto di collaborazione, raccogliendo proposte di contratto e trasmettendogliele, rimanendo comune la cornice della prestazione di un’intermediazione diretta a favorire la conclusione di un affare;in questa prospettiva, hanno posto in risalto come l’art. 1756 cod. civ. qualifichi mediatore anche colui che ha avuto l’incarico di promuovere la conclusione dell’affare da una sola delle due parti e come l’art. — _Corte di Cassazione — civile, sez. 2, n. 31228/2024_ (passaggio letto nel testo integrale della pronuncia)
-- 18779), derivando altrimenti dalla presenza di vizi tali da impedire la definitiva attuazione dell'affare la perdita ex art. 1757, terzo comma, cod. civ., del diritto al compenso (Cass., Sez. — _Corte di Cassazione — civile, sez. 2, n. 33208/2024_ (passaggio letto nel testo integrale della pronuncia)
-- 392), e quelle pronunce della Suprema Corte, che ai fini dell'applicazione dell'art.1758 cod. civ., danno rilievo per l'attribuzione del compenso a più mediatori, al concetto di concausalità ai fini della conclusione dell'affare, alle attività da ciascuno poste in essere ove il secondo mediatore riparta da posizioni già raggiunte nella trattativa dal primo mediatore (Cass. — _Corte di Cassazione — civile, sez. 2, n. 34633/2024_ (passaggio letto nel testo integrale della pronuncia)
+- Le Sezioni unite giungono al principio di diritto come sopra massimato dopo aver messo a confronto (pag. 13 e segg.) le due tesi contrapposte che avevano consigliato l’intervento nomofilattico: a) “mediazione e procacciamento d'affari (…) individuano due distinte figure negoziali — la prima tipica e la seconda atipica — che si differenziano per la posizione di imparzialità del mediatore rispetto al procacciatore, il quale, invece, agisce su incarico di una delle parti interessate, dalla quale soltanto può pretendere la provvigione, sicché il secondo non è soggetto all'applicazione della norma eccezionale di cui al citato art. 6 (Cass.n. 27729 del 2005; Cass. n. 1441 del 2005; Cass. n. 12106 del 2003)”; b) “il codice qualifica come mediatore anche colui che ha ricevuto l'incarico di promuovere la conclusione dell'affare da una sola delle due parti (art. 1756 cod. civ.) ovvero colui che ha avuto l'incarico da una delle due parti di rappresentarla negli atti relativi all'esecuzione del contratto concluso con il suo intervento (art.1761 cod. civ.). — _Corte di Cassazione — civile, sez. 2, n. 27036/2025_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -57,8 +52,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 28929/2026, Corte di Cassazione — civile, sez. U, n. 22465/2026, Corte di Cassazione — civile, sez. 2, n. 10500/2025, Corte di Cassazione — civile, sez. 2, n. 9433/2025, Corte di Cassazione — civile, sez. 1, n. 5556/2025, Corte di Cassazione — civile, sez. 3, n. 6438/2025.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 32264/2025.
+- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 1238/2026, Corte di Cassazione — civile, sez. U, n. 22465/2026, Corte di Cassazione — civile, sez. 2, n. 28929/2026, Corte di Cassazione — civile, sez. 2, n. 34487/2024, Corte di Cassazione — civile, sez. 2, n. 31228/2024, Corte di Cassazione — civile, sez. 2, n. 10500/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -75,12 +69,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1764 c.c. (Sanzioni) — testo vigente, aggiornamento archivio n.d., versione `c94e33f051cd6f70` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1764
 - art. 1765 c.c. (Leggi speciali) — testo vigente, aggiornamento archivio n.d., versione `4e0e13428f69d0c7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1765
 - art. 2950 c.c. (Prescrizione del diritto del mediatore) — testo vigente, aggiornamento archivio n.d., versione `051aaaca621eddf7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2950
-- Corte di Cassazione — civile, sez. 2, n. 1238/2026 (testo integrale) — versione `cf69d72843479f04` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026201238S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 27036/2025 (testo integrale) — versione `30440cd6fd6885d4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025227036O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 34487/2024 (testo integrale) — versione `4520bd24fbb3048f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024234487O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 31228/2024 (testo integrale) — versione `e4d377aad88d47c1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024231228S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 33208/2024 (testo integrale) — versione `d0fcf4558901fa30` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024233208O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 34633/2024 (testo integrale) — versione `15b94baf1cd71c60` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024234633O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -89,3 +78,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2950, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Mediazione» → «Mediazione (c.c., artt. 1754-1765)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|1238/2026, pronuncia:Corte di Cassazione — civile|27036/2025, pronuncia:Corte di Cassazione — civile|31228/2024, pronuncia:Corte di Cassazione — civile|33208/2024, pronuncia:Corte di Cassazione — civile|34487/2024, pronuncia:Corte di Cassazione — civile|34633/2024
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27036/2025

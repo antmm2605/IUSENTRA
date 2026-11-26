@@ -1,7 +1,7 @@
 # Tirocinio (c.c., artt. 2130-2134)
 
-- ID: `ist-cc-tirocinio` · materia: lavoro · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-tirocinio` · materia: lavoro · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2130 c.c., art. 2131 c.c., art. 2132 c.c., art. 2133 c.c..
 
@@ -38,8 +38,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 25 del 1955, come già dall'art. 2130 del codice civile, a tutela dell'apprendista, per evitare il protrarsi, oltre i limiti di ragione, di una situazione intermedia: salvo, verificandosi le condizioni di cui all'art. — _Corte costituzionale, n. 14/1970_ (passaggio letto nel testo integrale della pronuncia)
-- 14 del 1970 la Corte, pur sottolineando gli elementi che consentono di assimilare (che è concetto diverso dall'identificare) il rapporto di apprendistato all'ordinario rapporto di lavoro, non ha mancato di riconoscere la "specialità" del rapporto stesso, d'altronde già sottolineata dall'art. 2134 del codice civile. — _Corte costituzionale, n. 169/1973_ (passaggio letto nel testo integrale della pronuncia)
+- La formulazione dell'art. 10 della legge n. 604 del 1966, secondo cui l'indennita' di anzianita' prevista dall'art. 9 precedente va corrisposta "ai prestatori d'opera che rivestono la qualifica di impiegato o di operaio ai sensi dell'art. 2095 del c.c.", riguarda il rapporto di lavoro ordinario e non anche quello di apprendistato, considerato e definito "speciale" sia dall'art. 2134 c.c., sia dall'art. 2 della legge 19 gennaio 1955 n. 25. — _Corte costituzionale, n. 14/1970_ (massima: fatti e motivazione della decisione non letti)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -50,7 +49,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 10059/2025, Corte di Cassazione — civile, sez. U, n. 13143/2022, Corte di Cassazione — civile, sez. 5, n. 20730/2026, Corte costituzionale, n. 14/1970.
+- Corte costituzionale, n. 14/1970: disponibile solo la massima; fatti e motivazione non letti.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 10059/2025, Corte costituzionale, n. 14/1970, Corte di Cassazione — civile, sez. U, n. 13143/2022, Corte di Cassazione — civile, sez. 5, n. 20730/2026, Corte costituzionale, n. 169/1973.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -60,7 +60,6 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 2133 c.c. (Attestato di tirocinio) — testo vigente, aggiornamento archivio n.d., versione `6dcd952973d73f28` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2133
 - art. 2134 c.c. (Norme applicabili al tirocinio) — testo vigente, aggiornamento archivio n.d., versione `4ad0041d7d88d4e2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2134
 - Corte costituzionale, n. 14/1970 (testo integrale) — versione `cc1:0f8d81574929` — https://www.cortecostituzionale.it/scheda-pronuncia/1970/14
-- Corte costituzionale, n. 169/1973 (testo integrale) — versione `cc1:8d1ccb432fe2` — https://www.cortecostituzionale.it/scheda-pronuncia/1973/169
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -68,3 +67,5 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2948, norma:cpc:413
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Tirocinio» → «Tirocinio (c.c., artt. 2130-2134)»); ID invariato
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|14/1970, pronuncia:Corte costituzionale|169/1973
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|14/1970

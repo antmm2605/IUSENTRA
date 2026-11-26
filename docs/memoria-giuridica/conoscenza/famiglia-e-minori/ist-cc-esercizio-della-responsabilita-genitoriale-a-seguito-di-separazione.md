@@ -1,7 +1,7 @@
 # Esercizio della responsabilità genitoriale a seguito di separazione, scioglimento, cessazione degli effetti civili, annullamento, nullità del matrimonio ovvero all'esito di procedimenti relativi ai figli nati fuori del matrimonio
 
-- ID: `ist-cc-esercizio-della-responsabilita-genitoriale-a-seguito-di-separazione` · materia: famiglia e minori · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-esercizio-della-responsabilita-genitoriale-a-seguito-di-separazione` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 337-bis c.c., art. 337-ter c.c., art. 337-quater c.c., art. 337-quinquies c.c..
 
@@ -44,12 +44,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Il Tribunale di Firenze su ricorso ex art.337 bis c.c.presentato da * * * in merito alle condizioni diaffidamento e di mantenimento del figlio minore * nato il30/4/2015 dalla relazione more uxorio con * * all esitodell espletamento della CTU psicologica da parte del dott. — _Corte di Cassazione — civile, sez. 1, n. 25446/2023_ (passaggio letto nel testo integrale della pronuncia)
-- possono essere trattati dal tribunale ordinario se pendente un procedimento di separazione o divorzio, ex art. 337-bis cod. civ., ciò non potrebbe avvenire per i soli procedimenti di cui all'art. — _Corte costituzionale, n. 194/2015_ (passaggio letto nel testo integrale della pronuncia)
-- Occorre chiarire che il presente giudizio verte suprovvedimento provvisorio e urgente che si raccorda ad unapregressa ordinanza del giudice istruttore, di modifica deiprovvedimenti presidenziali in sede di prima comparizione deiconiugi e di altro provvedimento adottato in corso di causa, ai sensidell’art.337 ter c.c. (provvedimenti riguardo ai figli), genericamentedenominabile «de potestate», in quanto negativamente incidente14 di 20Oscuramento disposto sulla responsabilità genitoriale o ad essi strumentali o conseguenziali. — _Corte di Cassazione — civile, sez. 1, n. 34143/2025_ (passaggio letto nel testo integrale della pronuncia)
-- - per avere la Corte d’appelloderogato all’ordinario regime di affidamento condiviso del minore previstodall’art. 337 ter c.c. e assente, insufficiente, contraddittoria ed illogicamotivazione non avendo il giudice del merito effettuato alcuna valutazionecritica delle allegazioni della madre e della relazione dei Servizi Psico-Sociali.13. — _Corte di Cassazione — civile, sez. 1, n. 32587/2025_ (passaggio letto nel testo integrale della pronuncia)
-- civ.) e nel «diritto di mantenere un rapporto equilibrato e continuativo con ciascuno dei genitori, di ricevere cura, educazione, istruzione e assistenza morale da entrambi e di conservare rapporti significativi con gli ascendenti e con i parenti di ciascun ramo genitoriale» (art. 337-ter cod. civ.). — _Corte costituzionale, n. 68/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 154 del 2013 ha aggiunto, inoltre, l'art. 337-ter cod. civ. che prevede che entrambi i genitori, ancorché separati, restano titolari della responsabilità genitoriale, così ulteriormente valorizzando l'interesse del figlio a mantenere un rapporto equilibrato e continuativo con il padre e con la madre e a ricevere da loro cura, educazione, istruzione e assistenza morale. — _Corte costituzionale, n. 71/2024_ (passaggio letto nel testo integrale della pronuncia)
+- Riguardo a decisioni concernenti l’istruzione scolastica dei figliminori in caso di contrasto tra i genitori, non assunte, però,all’interno del giudizio di merito sul conflitto familiare, questa Corteha affermato (Cass. n. 6802 del 7/3/2023) che «In caso dicontrasto tra genitori separati in ordine a questioni di maggiore15 di 20Oscuramento disposto interesse per i figli minori, la relativa decisione è rimessa al giudice ai sensi dell'art. 337 ter, comma 3, c.c., il quale deve tenDeatra pcubobnlictaozio ne 26/12/2025esclusivamente del superiore interesse, morale e materiale, delminore coinvolto, la cui individuazione comporta la sua necessariaaudizione in tutti quei casi in cui il confronto con quest'ultimo puòoffrire elementi idonei per comprendere quali siano i provvedimentipiù opportuni da adottare nel suo interesse». — _Corte di Cassazione — civile, sez. 1, n. 34143/2025_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -57,7 +52,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 30767/2025, Corte di Cassazione — civile, sez. 1, n. 32211/2025, Corte di Cassazione — civile, sez. 1, n. 298/2026, Corte di Cassazione — civile, sez. 1, n. 14458/2025.
+- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 30767/2025, Corte di Cassazione — civile, sez. 1, n. 25446/2023, Corte costituzionale, n. 194/2015, Corte di Cassazione — civile, sez. 1, n. 32587/2025, Corte di Cassazione — civile, sez. 1, n. 32211/2025, Corte costituzionale, n. 68/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -71,15 +66,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 342 c.c. (IL D.LGS. LUOGOTENENZIALE 14 SETTEMBRE 1944, N. 287 HA CONFERMATO) — testo vigente, aggiornamento archivio n.d., versione `2d552d21cc58c03b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art342
 - art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
 - art. 28 c.p.c. (Foro stabilito per accordo delle parti) — testo vigente, aggiornamento archivio n.d., versione `f2ddaad82cceb193` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art28
-- Corte di Cassazione — civile, sez. 1, n. 25446/2023 (testo integrale) — versione `93722fb8fa8aabec` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023125446O&rows=1&wt=json
-- Corte costituzionale, n. 194/2015 (testo integrale) — versione `cc1:38e1e64ce331` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/194
 - Corte di Cassazione — civile, sez. 1, n. 34143/2025 (testo integrale) — versione `d90769a46a8da677` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025134143O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 32587/2025 (testo integrale) — versione `5447d48a447d3fc7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025132587O&rows=1&wt=json
-- Corte costituzionale, n. 68/2025 (testo integrale) — versione `cc1:1607b35ba704` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/68
-- Corte costituzionale, n. 71/2024 (testo integrale) — versione `cc1:813e6a29ffb7` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/71
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|68/2025, pronuncia:Corte costituzionale|71/2024, pronuncia:Corte di Cassazione — civile|30767/2025, pronuncia:Corte di Cassazione — civile|32211/2025
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:23, norma:cpc:28, norma:cpc:473bis
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|194/2015, pronuncia:Corte costituzionale|68/2025, pronuncia:Corte costituzionale|71/2024, pronuncia:Corte di Cassazione — civile|25446/2023, pronuncia:Corte di Cassazione — civile|32587/2025, pronuncia:Corte di Cassazione — civile|34143/2025
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|34143/2025
+- r7 · 26/11/2026 05:56 · contenuto delle regole cambiato con le stesse fonti

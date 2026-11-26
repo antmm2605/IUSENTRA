@@ -1,7 +1,7 @@
 # Sospensione, interruzione ed estinzione del processo
 
-- ID: `ist-dlgs546-sospensione-interruzione-ed-estinzione-del-processo` · materia: tributario · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 27 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs546-sospensione-interruzione-ed-estinzione-del-processo` · materia: tributario · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 39 d.lgs. 546/1992, art. 40 d.lgs. 546/1992, art. 41 d.lgs. 546/1992, art. 42 d.lgs. 546/1992.
 
@@ -53,12 +53,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- La devoluzione al giudice civile della querela di falso rappresenta, pertanto, una (unanimemente condivisa) opzione di sistema, non soltanto, come si è accennato, di risalente e costante tradizione - estesa poi al processo tributario (art. 39 del decreto legislativo 31 dicembre 1992, n. 546, recante «Disposizioni sul processo tributario in attuazione della delega al Governo contenuta nell'art. — _Corte costituzionale, n. 304/2011_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'articolo 39 del decreto legislativo 31 dicembre 1992, n. 546 (Disposizioni sul processo tributario in attuazione della delega al Governo contenuta nell'art. — _Corte costituzionale, n. 335/2010_ (passaggio letto nel testo integrale della pronuncia)
-- 4) c.p.c., trattandosi di error inprocedendo.Nel processo tributario l’interruzione è disciplinata dall’art. 40 d.lgs.546/1992, che così dispone: «1. — _Corte di Cassazione — civile, sez. 5, n. 18351/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 360 comma 1 n.4 c.p.c., per non aver la CTR dichiarato l’avvenuta interruzione del giudizio ai sensi dell’art. 40 D.lgs. 546/1992, benché a conoscenza della morte del difensore della parte appellata. — _Corte di Cassazione — civile, sez. 5, n. 4462/2026_ (passaggio letto nel testo integrale della pronuncia)
-- R.G., veniva dichiaratoestinto per inattività delle parti dal Presidente della Commissione, in baseal combinato disposto degli artt. 43, comma 1, e 45, comma 1, del d.lgs.n. 546 del 1992, con decreto n. — _Corte di Cassazione — civile, sez. 5, n. 28508/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La disposizione censurata, non prevedendo un obbligo, per l'agente della riscossione, di richiedere - in caso di mancato accoglimento della domanda di definizione agevolata, di mancata ammissione alla rateizzazione o di mancato pagamento - la prosecuzione del giudizio, ai sensi dell'art. 43 del decreto legislativo 31 dicembre 1992, n. 546 (Disposizioni sul processo tributario in attuazione della delega al Governo contenuta nell'art. — _Corte costituzionale, n. 141/2022_ (passaggio letto nel testo integrale della pronuncia)
+- Peraltro, in ordine a quanto ulteriormente prospettato in riferimento all'asserita violazione del principio di eguaglianza, basta solo rilevare le disomogeneita' fra l'ipotesi di rinuncia al ricorso e quella di cessazione della materia del contendere e, dunque, la non configurabilita' della dedotta disparita' di trattamento emergente dalla comparazione tra gli artt. 44 e 46 del decreto legislativo 31 dicembre 1992, n. 546. - Cfr., pure, S. nn. 182/1996 e 225/1996. red.: G. Leo — _Corte costituzionale, n. 368/1998_ (massima: fatti e motivazione della decisione non letti)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 - nza, è stato chiarito che il primo paragrafo dell’ articolo 7 della Convenzione arbitrale non può trovare applicazione in presenza di una decisione dell’autorità giudiziaria. Da quanto evidenziato emerge che la facoltà concessa alle parti di chiedere la sospensione del processo quando sia iniziata una proc edura amichevole – ai sensi del novellato art. 39, comma 1 -ter, del D.lgs. n. 546/1992 – non comporta modifiche sotto il profilo dei rapporti tra le predette procedure amichevoli e il contenzioso interno. — _Agenzia delle Entrate, circolare n. 12/E del 08/04/2016_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
@@ -75,8 +70,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - art. 46 d.lgs. 546/1992: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 274/2005); il testo va letto con le pronunce della Corte.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 29491/2026, Corte di Cassazione — civile, sez. 5, n. 29312/2026, Corte di Cassazione — civile, sez. 5, n. 26021/2026, Corte di Cassazione — civile, sez. 5, n. 28504/2026, Corte di Cassazione — civile, sez. 5, n. 25251/2026, Corte di Cassazione — civile, sez. 5, n. 22745/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 5, n. 29576/2026.
+- Corte costituzionale, n. 368/1998: disponibile solo la massima; fatti e motivazione non letti.
+- 14 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 29491/2026, Corte di Cassazione — civile, sez. 5, n. 29576/2026, Corte di Cassazione — civile, sez. 5, n. 29312/2026, Corte costituzionale, n. 304/2011, Corte costituzionale, n. 335/2010, Corte di Cassazione — civile, sez. 5, n. 26021/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -97,12 +92,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 93 d.lgs. 175/2024 (TU giustizia tributaria) (Estinzione del processo per rinuncia al ricorso) — testo vigente, aggiornamento archivio 24/11/2026, versione `4083d56acad68ab5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art93
 - art. 94 d.lgs. 175/2024 (TU giustizia tributaria) (Estinzione del processo per inattività delle parti) — testo vigente, aggiornamento archivio 24/11/2026, versione `a1394476942b6ba2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art94
 - art. 95 d.lgs. 175/2024 (TU giustizia tributaria) (Estinzione del giudizio per cessazione della materia del contendere) — testo vigente, aggiornamento archivio 24/11/2026, versione `7be00ac9b2272141` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art95
-- Corte costituzionale, n. 304/2011 (testo integrale) — versione `cc1:671da9208716` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/304
-- Corte costituzionale, n. 335/2010 (testo integrale) — versione `cc1:826607822fa3` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/335
-- Corte di Cassazione — civile, sez. 5, n. 18351/2026 (testo integrale) — versione `5966a7bf95c62704` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026518351O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 4462/2026 (testo integrale) — versione `df55e903a8f08398` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026504462O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 28508/2026 (testo integrale) — versione `1c9495c83c4789e8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528508O&rows=1&wt=json
-- Corte costituzionale, n. 141/2022 (testo integrale) — versione `cc1:a49e664050ee` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/141
+- Corte costituzionale, n. 368/1998 (testo integrale) — versione `cc1:fe3b16703e63` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/368
 - Agenzia delle Entrate, circolare n. 12/E del 08/04/2016 (documento di prassi) — versione `853595fab092df41` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2016/aprile-2016
 - Agenzia delle Entrate, circolare n. 8 del 07/04/2017 (documento di prassi) — versione `8ee149176ebbc815` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2017/aprile-2017
 - Agenzia delle Entrate, circolare n. 2/E del 08/03/2017 (documento di prassi) — versione `63f060fd25ebb324` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2017/marzo-2017
@@ -114,3 +104,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs546:19, norma:dlgs546:2
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|141/2022, pronuncia:Corte costituzionale|304/2011, pronuncia:Corte costituzionale|335/2010, pronuncia:Corte di Cassazione — civile|18351/2026, pronuncia:Corte di Cassazione — civile|28508/2026, pronuncia:Corte di Cassazione — civile|4462/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|368/1998

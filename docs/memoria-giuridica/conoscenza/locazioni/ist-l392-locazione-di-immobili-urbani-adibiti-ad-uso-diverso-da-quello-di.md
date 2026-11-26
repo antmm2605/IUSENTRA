@@ -1,7 +1,7 @@
 # Locazione di immobili urbani adibiti ad uso diverso da quello di abitazione
 
-- ID: `ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-diverso-da-quello-di` · materia: locazioni · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-diverso-da-quello-di` · materia: locazioni · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 27 l. 392/1978, art. 28 l. 392/1978, art. 29 l. 392/1978, art. 30 l. 392/1978.
 
@@ -50,26 +50,20 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- 2 del contratto – che facultava il locatorea disdettare senz’altro il contratto ad uso diverso alla prima scadenza con almeno12 mesi di preavviso – era da considerare nulla perché in contrasto con normaimperativa (art. 29 della legge n. 392/1978), che abilita a tanto il locatore soloin casi tassativi, non ricorrenti nella specie, peraltro concorrendo l’operativitàdella disposizione di cui all’art. — _Corte di Cassazione — civile, sez. 3, n. 25727/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 10 del 1977, nella parte in cui questa disposizione non prevede che il termine annuale possa essere prorogato quando fatti estranei alla volontà del concessionario abbiano impedito l'inizio dei lavori - ha sollevato d'ufficio questione di legittimità costituzionale dell'art. 29 della legge n. 392 del 1978, ritenendo che non le norme in materia urbanistica, bensì quelle che disciplinano le locazioni possano essere in contrasto con la Costituzione. — _Corte costituzionale, n. 348/1998_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Il contratto proseguì regolarmente,finché Sinergia, con raccomandata del 5.10.2022, comunicò di voler esercitareil diritto di recesso dal predetto contratto di locazione ai sensi dell’art. 27, comma8, della legge n. 392/1978, a far data dal 6.4.2023. — _Corte di Cassazione — civile, sez. 3, n. 25718/2026_ (passaggio letto nel testo integrale della pronuncia)
-- to, che consentiva allocatore di recedere alla prima scadenza.La decisione così adottata, infatti, è del tutto conforme alla giurisprudenza diquesta Corte e il mezzo non offre argomenti idonei a diversamente opinare.Risulta infatti evidente che la ridetta clausola – di portata chiaramentederogatoria rispetto alla disciplina vincolistica di cui all’art. 27 della legge n.392/1978 – sia stata correttamente considerata nulla dal giudice d’appello a N. — _Corte di Cassazione — civile, sez. 3, n. 25727/2026_ (passaggio letto nel testo integrale della pronuncia)
-- vate da Accademia/Castello e da BNPriguardanti: a) l'incompetenza arbitrale per non essere contenuta laclausola arbitrale nell'atto di transazione, b) l'improcedibilità, per mancatoesperimento del procedimento di mediazione, sollevata da BNP in relazionealla domanda svolta da K-Flex s.p.a., in via subordinata, riguardantel'esercizio del recesso ex art. 27 della legge n. 392/1978; ii) quanto almerito, invece: a) riconobbe l'inadempimento tanto di BNP quanto diAccademia/Castello ma, non ritenendolo grave, non accolse la domanda di risoluzione del contratto formulata da K-Flex s.p.a., limitandosi aric — _Corte di Cassazione — civile, sez. 1, n. 25448/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 11830 del 2013, per la quale, mentre alla prima scadenza contrattuale, per il mancato esercizio da parte del locatore della facoltà di diniego della rinnovazione stessa, ex artt. 28 e 29 della legge n. 392 del 1978, la rinnovazione tacita costituiva un effetto automatico, scaturente direttamente dalla legge, e non da una manifestazione di volontà negoziale, al contrario, alla successiva scadenza, la rinnovazione tacita doveva essere autorizzata dal giudice, ai sensi dell’art. — _Corte di Cassazione — civile, sez. 1, n. 4346/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 27, infatti, sopravvive a quella di disdetta, trattandosi di due poteri «ontologicamente diversi» per volontà del legislatore; e in concreto ciò significa che il diritto di recesso per gravi motivi continua a sussistere anche quando essi sono emersi «a ridosso del termine ultimo per disdettare, ai sensi dell’art. 28 della legge n. 392 del 1978, il contratto di locazione». — _Corte di Cassazione — civile, sez. 3, n. 20768/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - art. 29 l. 392/1978: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 348/1998); il testo va letto con le pronunce della Corte.
 - art. 34 l. 392/1978: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 542/1989); il testo va letto con le pronunce della Corte.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 294/1994, Corte costituzionale, n. 562/1989, Corte costituzionale, n. 259/1995, Corte costituzionale, n. 582/1987, Corte di Cassazione — civile, sez. 3, n. 28152/2026.
-- Voci di «orientamenti» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
+- 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 25718/2026, Corte di Cassazione — civile, sez. 3, n. 25727/2026, Corte di Cassazione — civile, sez. 1, n. 25448/2026, Corte costituzionale, n. 294/1994, Corte costituzionale, n. 562/1989, Corte di Cassazione — civile, sez. 1, n. 4346/2026.
 
 ## Fonti con versione
 - art. 27 l. 392/1978 (Durata della locazione non abitativa) — testo vigente, aggiornamento archivio n.d., versione `9c738325e9dc4a12` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art27
@@ -90,12 +84,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 42 l. 392/1978 (Destinazione degli immobili a particolari attività) — testo vigente, aggiornamento archivio 21/11/2026, versione `66058e22ad266550` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art42
 - art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 - art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
-- Corte di Cassazione — civile, sez. 3, n. 25727/2026 (testo integrale) — versione `b9ee8da77c469255` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325727O&rows=1&wt=json
-- Corte costituzionale, n. 348/1998 (testo integrale) — versione `cc1:4a971190337d` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/348
-- Corte di Cassazione — civile, sez. 3, n. 25718/2026 (testo integrale) — versione `7d4a555e2ea29d07` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325718O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 25448/2026 (testo integrale) — versione `ec1b13f490ef3e00` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026125448O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 4346/2026 (testo integrale) — versione `e0e9440b6d52a05a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026104346O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 20768/2025 (testo integrale) — versione `9bd65a6c93a9cb3c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025320768S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -104,3 +92,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:21, norma:cpc:25, norma:cpc:447bis, pronuncia:Corte di Cassazione — civile|24465/2025
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|108/1986, pronuncia:Corte di Cassazione — civile|20768/2025, pronuncia:Corte di Cassazione — civile|25448/2026, pronuncia:Corte di Cassazione — civile|25718/2026, pronuncia:Corte di Cassazione — civile|4346/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|108/1986, pronuncia:Corte costituzionale|348/1998, pronuncia:Corte di Cassazione — civile|25727/2026

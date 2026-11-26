@@ -1,7 +1,7 @@
 # Sequestro (c.p.c., artt. 670-687)
 
-- ID: `ist-cpc-sequestro` · materia: cautelare e urgenza · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-sequestro` · materia: cautelare e urgenza · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 670 c.p.c., art. 671 c.p.c., art. 675 c.p.c., art. 676 c.p.c..
 
@@ -41,23 +41,19 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- Soggezione, peraltro, che non incontra neppure i limiti previsti dal codice di procedura civile, dal momento che, secondo la giurisprudenza di questa Corte, il mancato rispetto del termine perentorio di giorni trenta per l'esecuzione del sequestro conservativo di cui all'art. 675 cod. proc. civ. non determina la decadenza del provvedimento emesso dal G.i.p., sia perché il richiamo alle "forme previste dal codice di procedura civile" contenuto nell'art. — _Corte di Cassazione — penale, sez. 5, n. 43389/2023_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- civ., il Tribunale di Parma, in composizionecollegiale, ha rigettato il reclamo proposto dalla Società Agricola Ulisseavverso il provvedimento con il quale il giudice designato del medesimoTribunale, in composizione monocratica, in accoglimento del ricorsocautelare ex art.670 cod. proc. civ., proposto dalla Società AgricolaMontauro s.r.l., aveva autorizzato quest’ultima a procedere alsequestro giudiziario del compendio costituente il ramo d’aziendaconcesso in affitto alla prima.Il Tribunale di Parma, confermando il giudizio del primo giudicecirca la sussistenza dei due presupposti dell’invocato provvedimentocautelare, ha reputato suss — _Corte di Cassazione — civile, sez. 3, n. 25967/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 23620 dell’11 novembre 2011 (in una controversia tributariariguardante la contabilizzazione o meno ai fini IRPEG/ILOR dei canonilocativi riscossi, invece, dal custode) al custode di immobile sottoposto asequestro giudiziario civile ex art.670 c.p.c., essendo un privato che inseguito al provvedimento del giudice viene incaricato di un pubblico ufficiotemporaneo, che deve esercitare, imparzialmente, come "longa manus"degli organi giudiziari, ancorché con una certa autonomia (si è ritenuto,respingendosi un ricorso dell’Agenzia delle Entrate, che, essendo i fruttidell'immobile, assoggettato a seq — _Corte di Cassazione — civile, sez. U, n. 11417/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il custode-amministratore assume(nell'ambito dei sequestri e in particolare di quello giudiziario civileex art. 670 c.p.c.) la figura giuridica di ausiliario di giustizia,essendo un privato che in seguito al provvedimento del giudiceviene occasionalmente incaricato di un pubblico ufficio temporaneo,che deve esercitare, imparzialmente, come "longa manus" degliorgani giudiziari, ancorché con una certa autonomia.Tale concezione va inquadrata in quella più vasta del titol — _Corte di Cassazione — civile, sez. 5, n. 8420/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ., che prevedono l'obbligo degli alimenti anche a carico degli ascendenti naturali; all'art. 671 cod. proc. civ., che regola il sequestro conservativo, mezzo di tutela della garanzia patrimoniale di portata generale, applicabile, ricorrendone le condizioni, anche nelle controversie tra genitori naturali per questioni concernenti il mantenimento dei figli. — _Corte costituzionale, n. 99/1997_ (passaggio letto nel testo integrale della pronuncia)
-- 3, 29, 30 e 31 della Costituzione, poiché il coniuge in difficoltà si troverebbe nella concreta impossibilità di ottenere il sequestro durante la fase istruttoria, non potendosi neppure applicare la norma generale di cui all'art. 671 cod. proc. civ., dal momento che il sequestro conservativo si fonda su presupposti del tutto differenti. — _Corte costituzionale, n. 258/1996_ (passaggio letto nel testo integrale della pronuncia)
-- 11345/1992) secondo cui il creditore non ha l'onere di far precedere l'esecuzione del sequestro conservativo dalla comunicazione, al debitore, del provvedimento che lo autorizza, non essendo tale comunicazione prescritta dall'art. 675 cod. proc. civ., che pone l'esigenza che il sequestro, a pena di inefficacia, sia eseguito nel termine di trenta giorni dalla data in cui il provvedimento è stato emesso o è stato depositato in cancelleria (a seconda che sia stato pronunciato con ordinanza o con decreto), e non da quella di una comunicazione non prevista, nénecessaria per l'esecuzione del sequest — _Corte di Cassazione — civile, sez. 1, n. 825/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Anche se le norme generali relative a tutti i procedimenti cautelari inserite dalla legge di riforma 26 novembre 1990, n. 353, nella sezione prima del Capo III del libro IV del codice di procedura civile si dichiarano (nell'art. 669-quaterdecies) applicabili anche ai provvedimenti contemplati nella Sezione seconda (relativa al sequestro), mentre solo per altri provvedimenti sono applicabili "in quanto compatibili", cio' non toglie che, per la disomogeneita' delle varie misure, nulla impedisca al legislatore di modulare diversamente alcuni aspetti dei vari procedimenti con speciali norme. red.: S.P. La disposizione dell'art. 675 cod. proc. civ. - lasciata immutata dalla riforma operata dalla legge 26 novembre 1990, n. 353 - secondo cui il termine perentorio (di trenta giorni) per eseguire il sequestro autorizzato fuori di udienza, decorre dalla data della pronuncia anziche' dalla comunicazione della stessa, non lede il principio di eguaglianza. — _Corte costituzionale, n. 237/1995_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 25/1992, Corte di Cassazione — civile, sez. 1, n. 8579/2026, Corte costituzionale, n. 154/2021, Corte costituzionale, n. 186/1998.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Corte costituzionale, n. 237/1995: disponibile solo la massima; fatti e motivazione non letti.
+- 20 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 11417/2026, Corte di Cassazione — civile, sez. 3, n. 25967/2026, Corte di Cassazione — civile, sez. 5, n. 8420/2026, Corte costituzionale, n. 25/1992, Corte di Cassazione — civile, sez. 1, n. 8579/2026, Corte costituzionale, n. 154/2021.
 
 ## Fonti con versione
 - art. 670 c.p.c. (Sequestro giudiziario) — testo vigente, aggiornamento archivio n.d., versione `7f8bdd808f93f988` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art670
@@ -75,13 +71,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 669-octies c.p.c. (Provvedimento di accoglimento) — testo vigente, aggiornamento archivio 05/03/2026, versione `ffd546d7e00fe088` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669octies
 - art. 669-terdecies c.p.c. (Reclamo contro i provvedimenti cautelari) — testo vigente, aggiornamento archivio n.d., versione `92eb7670efd7bec7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669terdecies
 - art. 669-bis c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `3a6217845747074c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669bis
-- Corte di Cassazione — penale, sez. 5, n. 43389/2023 (testo integrale) — versione `a3fcb999398085ec` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2023543389S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 25967/2026 (testo integrale) — versione `29eb80fada079c39` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325967O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. U, n. 11417/2026 (testo integrale) — versione `11a0e38af9317e02` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U11417S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 8420/2026 (testo integrale) — versione `baa487110ecec81d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026508420O&rows=1&wt=json
-- Corte costituzionale, n. 99/1997 (testo integrale) — versione `cc1:3d86221a81cc` — https://www.cortecostituzionale.it/scheda-pronuncia/1997/99
-- Corte costituzionale, n. 258/1996 (testo integrale) — versione `cc1:b060d4defd6b` — https://www.cortecostituzionale.it/scheda-pronuncia/1996/258
-- Corte di Cassazione — civile, sez. 1, n. 825/2025 (testo integrale) — versione `117877d7ce0f0a37` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025100825O&rows=1&wt=json
+- Corte costituzionale, n. 237/1995 (testo integrale) — versione `cc1:dee366940809` — https://www.cortecostituzionale.it/scheda-pronuncia/1995/237
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -90,3 +80,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:669bis, norma:cpc:669octies, norma:cpc:669terdecies, norma:cpc:323
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Sequestro» → «Sequestro (c.p.c., artt. 670-687)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|258/1996, pronuncia:Corte costituzionale|99/1997, pronuncia:Corte di Cassazione — civile|11417/2026, pronuncia:Corte di Cassazione — civile|25967/2026, pronuncia:Corte di Cassazione — civile|825/2025, pronuncia:Corte di Cassazione — civile|8420/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|237/1995, pronuncia:Corte di Cassazione — penale|43389/2023

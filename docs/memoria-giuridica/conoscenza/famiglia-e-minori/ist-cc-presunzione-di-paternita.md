@@ -1,7 +1,7 @@
 # Presunzione di paternità
 
-- ID: `ist-cc-presunzione-di-paternita` · materia: famiglia e minori · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-presunzione-di-paternita` · materia: famiglia e minori · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 231 c.c., art. 232 c.c., art. 234 c.c..
 
@@ -39,27 +39,26 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- In mancanza di matrimonio - non operando la presunzione di paternità di cui all'art. 231 cod. civ. - l'accertamento della filiazione avviene tramite un atto volontario (art. — _Corte costituzionale, n. 155/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Della nuova concezione della paternità il legislatore ordinario si è, peraltro, di recente dimostrato consapevole, modificando l'art. 231 del codice civile, il quale, nel testo novellato dall'art. — _Corte costituzionale, n. 162/2014_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 4/2011, Corte di Cassazione — civile, sez. 2, n. 10685/2026, Corte di Cassazione — civile, sez. 3, n. 13614/2024.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 155/2025, Corte costituzionale, n. 162/2014, Corte costituzionale, n. 4/2011, Corte di Cassazione — civile, sez. 2, n. 10685/2026, Corte di Cassazione — civile, sez. 3, n. 13614/2024.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 231 c.c. (Paternità del marito) — testo vigente, aggiornamento archivio n.d., versione `9e0411455f524eee` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art231
 - art. 232 c.c. () — testo vigente, aggiornamento archivio n.d., versione `f407840c52442dc4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art232
 - art. 234 c.c. () — testo vigente, aggiornamento archivio n.d., versione `c762cbf428a9f8c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art234
-- Corte costituzionale, n. 155/2025 (testo integrale) — versione `cc1:b5e4bf1e88c0` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/155
-- Corte costituzionale, n. 162/2014 (testo integrale) — versione `cc1:b3f8d7eea121` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/162
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|4/2011, pronuncia:Corte di Cassazione — civile|10685/2026, pronuncia:Corte di Cassazione — civile|13614/2024
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:473bis, norma:cpc:473bis12
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|155/2025, pronuncia:Corte costituzionale|162/2014
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Estorsione (c.p., art. 629)
 
-- ID: `ist-cp-estorsione` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-estorsione` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 629 c.p..
 
@@ -39,17 +39,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Lo stesso ragionamento può svilupparsi nel raffronto con il reato di estorsione di cui all'art. 629 cod. pen., per il quale, con la ricordata sentenza n. — _Corte costituzionale, n. 171/2025_ (passaggio letto nel testo integrale della pronuncia)
-- e dell'estorsione di cui all'art. 629 c.p.»: la pena minima prevista dall'art. — _Corte costituzionale, n. 113/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 40438/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 44/2026.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 40438/2026, Corte costituzionale, n. 44/2026, Corte costituzionale, n. 171/2025, Corte costituzionale, n. 113/2025.
 
 ## Fonti con versione
 - art. 629 c.p. (Estorsione) — testo vigente, aggiornamento archivio n.d., versione `9cadb0f9f5a3d9bf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art629
@@ -59,8 +57,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
 - art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
-- Corte costituzionale, n. 171/2025 (testo integrale) — versione `cc1:acd87e4de29d` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/171
-- Corte costituzionale, n. 113/2025 (testo integrale) — versione `cc1:a5bf8910b802` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/113
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -68,3 +64,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte costituzionale|113/2025
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Estorsione» → «Estorsione (c.p., art. 629)»); ID invariato
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|113/2025, pronuncia:Corte costituzionale|171/2025
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

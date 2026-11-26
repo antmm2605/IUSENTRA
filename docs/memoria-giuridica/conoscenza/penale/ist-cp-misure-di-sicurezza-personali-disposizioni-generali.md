@@ -1,7 +1,7 @@
 # Misure di sicurezza personali: disposizioni generali
 
-- ID: `ist-cp-misure-di-sicurezza-personali-disposizioni-generali` · materia: penale · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-misure-di-sicurezza-personali-disposizioni-generali` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 199 c.p., art. 200 c.p., art. 201 c.p., art. 202 c.p..
 
@@ -42,27 +42,21 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- 51 del 2024, «[d]ecisiva nella valutazione di questa Corte è stata [...] la circostanza che l'applicazione di una misura di sicurezza presuppone un accertamento individualizzato, da parte del giudice penale, della pericolosità sociale dell'interessato, e cioè (in base all'art. 203 cod. pen.) della probabilità che egli commetta nuovi reati; probabilità ritenuta ex se incompatibile con la speciale delicatezza dei compiti del personale della polizia, la cui funzione essenziale è proprio quella di prevenire e reprimere reati» (punto 3.2.2. — _Corte costituzionale, n. 153/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Decisiva nella valutazione di questa Corte è stata qui la circostanza che l'applicazione di una misura di sicurezza presuppone un accertamento individualizzato, da parte del giudice penale, della pericolosità sociale dell'interessato, e cioè (in base all'art. 203 cod. pen.) della probabilità che egli commetta nuovi reati; probabilità ritenuta ex se incompatibile con la speciale delicatezza dei compiti del personale della polizia, la cui funzione essenziale è proprio quella di prevenire e reprimere reati. — _Corte costituzionale, n. 51/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 37 va letto alla luce dell’art. 199 cod. pen. mil.di pace che, nel prevedere che le disposizioni dei capi terzo e quarto non siapplicano quando “alcuno dei fatti da esse preveduto è commesso per causeestranee al servizio e alla disciplina militare”, assume un significato di caratteregenerale e sistematico che consente di individuare una vera e propria linea didemarcazione, valevole ai fini de — _Corte di Cassazione — penale, sez. 1, n. 28621/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Rispetto a tale pronuncia si evidenziava che non assumeva rilievo decisiva la circostanza che la fattispecie in esame era stata commessa prima dell'entrata in vigore della norma che l'aveva introdotta, non essendo tale disposizione soggetta al principio di irretroattività della norma penale, ma alla disposizione di cui all'art. 200 cod. pen., alla quale faceva rinvio l'art. — _Corte di Cassazione — penale, sez. 1, n. 38636/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 21, è stato applicato al caso di specie, nonostante non fosse ancora in vigore alla data della pronuncia della sentenza di primo grado (14/02/2018), momento cui, per 2costante giurisprudenza, va ancorata l'individuazione della normativa applicabile ex art. 200 cod. pen., che distingue il momento "applicativo" (coincidente con la sentenza di primo grado) da quello "esecutivo". — _Corte di Cassazione — penale, sez. 6, n. 37536/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Perciò sarebbe loro applicabile l'art. 200 del codice penale, per il quale esse sono regolate dalla legge in vigore al tempo della loro applicazione. — _Corte costituzionale, n. 20/2026_ (passaggio letto nel testo integrale della pronuncia)
-- non presenta alcun profilo di automatica obbligatorietà, essendo rimessa –al pari delle altre misure di sicurezza, a cui afferisce il regime giuridico stabilitoin via generale dall’art. 202 cod. pen. – alla discrezionalità del giudice di merito,il quale la applica ogni volta che abbia verificato la sussistenza della pericolositàsociale.La natura in tal senso facoltativa della misura di sicurezza in discorso trovaconferma nella lettera della norma, all’evidenza differente da quella chedisciplina altri casi di espulsione, in particolare quello d — _Corte di Cassazione — penale, sez. 4, n. 35399/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 268303 – 01, in motivazione), tale misura non presenta alcun profilo di obbligatorietà, essendo rimessa, come le altre misure di sicurezza (il cui regime di applicabilità facoltativa è stabilito in via generale dall'art. 202 cod. pen.), alla discrezionalità del giudice: di conseguenza, la natura facoltativa della misura non comporta alcun onere di esplicitazione della valutazione negativa in ordine alla pericolosità sociale, che può considerarsi implicita ogni volta che la misura non venga applicata. — _Corte di Cassazione — penale, sez. 1, n. 38283/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Per comune consenso, consolidato attraverso la costante giurisprudenza di legittimità, l'area di applicazione dell'art. 226 cod. pen. mil. pace riguarda, anzitutto, i casi nei quali l'ingiuria, scambiata tra militari di grado diverso, avvenga per cause e in circostanze estranee al servizio e alla disciplina militare, come definite dall'art. 199 cod. pen. mil. pace. — _Corte costituzionale, n. 215/2017_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - art. 205 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 139/1982); il testo va letto con le pronunce della Corte.
 - art. 206 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 324/1998, Corte cost. n. 367/2004); il testo va letto con le pronunce della Corte.
 - art. 207 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 110/1974); il testo va letto con le pronunce della Corte.
-- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 215/2017, Corte costituzionale, n. 367/2001, Corte di Cassazione — penale, sez. 2, n. 40434/2026, Corte costituzionale, n. 178/2021, Corte costituzionale, n. 83/2017, Corte costituzionale, n. 66/2023.
+- 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 28621/2026, Corte costituzionale, n. 367/2001, Corte di Cassazione — penale, sez. 2, n. 40434/2026, Corte di Cassazione — penale, sez. 1, n. 38636/2026, Corte di Cassazione — penale, sez. 6, n. 37536/2026, Corte costituzionale, n. 20/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -85,14 +79,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
-- Corte costituzionale, n. 153/2025 (testo integrale) — versione `cc1:3025f32b5423` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/153
-- Corte costituzionale, n. 51/2024 (testo integrale) — versione `cc1:54968a3d6abb` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/51
-- Corte di Cassazione — penale, sez. 1, n. 28621/2026 (testo integrale) — versione `36529246ce42483e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026128621S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 38636/2026 (testo integrale) — versione `3959cbc8993ae433` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026138636S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 6, n. 37536/2026 (testo integrale) — versione `fc0357e4287f03c7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026637536S&rows=1&wt=json
-- Corte costituzionale, n. 20/2026 (testo integrale) — versione `cc1:c0a4362fde77` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/20
-- Corte di Cassazione — penale, sez. 4, n. 35399/2026 (testo integrale) — versione `3ed26fb2e0bb7167` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026435399S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 38283/2025 (testo integrale) — versione `00545b7a55d1fbbd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025138283S&rows=1&wt=json
+- Corte costituzionale, n. 215/2017 (testo integrale) — versione `cc1:6017a4ce8be9` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/215
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -101,3 +88,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:409, norma:cpc:473bis
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|20/2026, pronuncia:Corte di Cassazione — penale|28621/2026, pronuncia:Corte di Cassazione — penale|35399/2026, pronuncia:Corte di Cassazione — penale|37536/2026, pronuncia:Corte di Cassazione — penale|38283/2025, pronuncia:Corte di Cassazione — penale|38636/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|215/2017, pronuncia:Corte costituzionale|153/2025, pronuncia:Corte costituzionale|51/2024

@@ -1,7 +1,7 @@
 # Credito fondiario e alle opere pubbliche
 
-- ID: `ist-tub-credito-fondiario-e-alle-opere-pubbliche` · materia: bancario e finanziario · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-tub-credito-fondiario-e-alle-opere-pubbliche` · materia: bancario e finanziario · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 38 d.lgs. 385/1993 (TUB), art. 39 d.lgs. 385/1993 (TUB), art. 40 d.lgs. 385/1993 (TUB), art. 40-bis d.lgs. 385/1993 (TUB).
 
@@ -48,16 +48,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Quanto alla domanda di estinzione, il Tribunale vicentino rilevava come la “cancellazione” dell’ipoteca presupponga l’adempimento dell’obbligazione garantita, secondo quanto si evince dal testo dell’art. 40 - bis del d.lgs. n. 385 del 1993, che richiede il rilascio di quietanza.Esperito gravame dal Bellin, il giudice d’appello lo respingeva, ma con motivazione del tutto diversarispetto a quella del primo giudice. — _Corte di Cassazione — civile, sez. 3, n. 23404/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 175/2004, Corte costituzionale, n. 175/2004, Corte di Cassazione — civile, sez. 1, n. 12810/2026, Corte di Cassazione — civile, sez. 1, n. 9783/2026, Corte costituzionale, n. 95/2006.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 187/2006.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 175/2004, Corte costituzionale, n. 187/2006, Corte costituzionale, n. 175/2004, Corte di Cassazione — civile, sez. 1, n. 12810/2026, Corte di Cassazione — civile, sez. 3, n. 23404/2024, Corte di Cassazione — civile, sez. 1, n. 9783/2026.
 
 ## Fonti con versione
 - art. 38 d.lgs. 385/1993 (TUB) (Nozione di credito fondiario) — testo vigente, aggiornamento archivio n.d., versione `e7f32fdf2c61af56` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art38
@@ -66,7 +65,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 40-bis d.lgs. 385/1993 (TUB) (Cancellazione delle ipoteche) — testo vigente, aggiornamento archivio n.d., versione `78a622ba47a01840` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art40bis
 - art. 41 d.lgs. 385/1993 (TUB) (Procedimento esecutivo) — testo vigente, aggiornamento archivio n.d., versione `b2d23e938e9c0795` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art41
 - art. 42 d.lgs. 385/1993 (TUB) (Nozione di credito alle opere pubbliche) — testo vigente, aggiornamento archivio n.d., versione `102cccbe86abb8fa` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art42
-- Corte di Cassazione — civile, sez. 3, n. 23404/2024 (testo integrale) — versione `bfc464968ce10ad1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024323404O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -75,3 +73,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12810/2026
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23404/2024
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

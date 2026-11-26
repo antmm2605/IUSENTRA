@@ -1,7 +1,7 @@
 # Obblighi nascenti dall'usufrutto
 
-- ID: `ist-cc-obblighi-nascenti-dall-usufrutto` · materia: diritti reali e condominio · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-obblighi-nascenti-dall-usufrutto` · materia: diritti reali e condominio · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1001 c.c., art. 1002 c.c., art. 1003 c.c., art. 1004 c.c..
 
@@ -45,18 +45,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- non aveva alcuninteresse ad impugnare la delibera, data la possibilità di apporre il cancelloper ragioni di sicurezza e considerato che la sottrazione all’uso comune dicirca un metro quadro del pianerottolo senza che fosse impedito il passaggioo altro utilizzo da parte degli altri condomini rientrava nella facoltà concesseal singolo ai sensi dell’art. 1002 c.c., non venendo incisa la condominialitàdel bene, rimasto comune e al più gravato da un semplice diritto di uso infavore del singolo.Il motivo è fondato per le ragioni che seguono.Le modifiche alle parti comuni dell'edificio, contemplate dall'art. — _Corte di Cassazione — civile, sez. 2, n. 8012/2026_ (passaggio letto nel testo integrale della pronuncia)
-- prietario, ancorché abbia consentito a che l'usufruttuarioconsegua il possesso dei beni senza previa prestazione di idonea garanzia,può proporre domanda volta ad accertare l'obbligo di prestare garanzia e diredigere l’inventario che grava sul titolare del diritto limitato, il quale nonpuò altrimenti conseguire, a tale titolo, il possesso dei beni (art. 1003 c.c.),fermo che la mancata redazione dell’inventario non determina l’estinzionedel diritto ma ne impedisce solo l’esercizio. Neppure il consenso all’immissione in possesso – e a fortiori il possessoanteriormente acquisito ad altr — _Corte di Cassazione — civile, sez. 2, n. 16914/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3 della Costituzione, attesa la sussistenza, nel vigente sistema di diritto positivo, di non poche disposizioni di contenuto sostanzialmente analogo a quello delle norme impugnate, le quali, tuttavia, non mancano di assicurare agli interessati la più completa tutela giurisdizionale delle proprie ragioni: ad es., l'art. 1003 del codice civile, in relazione all'art. — _Corte costituzionale, n. 267/1974_ (passaggio letto nel testo integrale della pronuncia)
-- il pagamento di oneri condominialinon solo ordinari ma anche straordinari, al cui pagamento la predettasocietà era comunque tenuta ai sensi dell’art. 1005 c.c., in base al quale ilnudo proprietario deve provvedere alle riparazioni straordinarie.2. — _Corte di Cassazione — civile, sez. 2, n. 19011/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 8102/2022, Corte di Cassazione — civile, sez. 2, n. 16914/2026, Corte di Cassazione — civile, sez. 2, n. 15135/2026, Corte di Cassazione — penale, sez. 2, n. 11703/2025, Corte di Cassazione — civile, sez. 2, n. 4910/2026, Corte di Cassazione — civile, sez. 2, n. 1424/2024.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 8102/2022, Corte di Cassazione — civile, sez. 2, n. 16914/2026, Corte di Cassazione — civile, sez. 2, n. 15135/2026, Corte di Cassazione — civile, sez. 2, n. 8012/2026, Corte di Cassazione — civile, sez. 2, n. 16914/2026, Corte di Cassazione — penale, sez. 2, n. 11703/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -77,10 +74,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 61 d.lgs. 206/2005 (codice del consumo) (Consegna) — testo vigente, aggiornamento archivio n.d., versione `e556f04a38a39150` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art61
 - art. 20 c.p.c. (Foro facoltativo per le cause relative a diritti di obbligazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `a85515452e1b2416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art20
 - art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
-- Corte di Cassazione — civile, sez. 2, n. 8012/2026 (testo integrale) — versione `e29e6019791700dd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026208012O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 16914/2026 (testo integrale) — versione `edd6f6aa1bdd2a5e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026216914S&rows=1&wt=json
-- Corte costituzionale, n. 267/1974 (testo integrale) — versione `cc1:af0e64c562a3` — https://www.cortecostituzionale.it/scheda-pronuncia/1974/267
-- Corte di Cassazione — civile, sez. 2, n. 19011/2026 (testo integrale) — versione `af6d353f69c78f71` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026219011O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -88,3 +81,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|36379/2022, pronuncia:Corte di Cassazione — penale|11703/2025
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:20, norma:cpc:442, norma:dlgs206:61, norma:dlgs209:148, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|267/1974, pronuncia:Corte di Cassazione — civile|16914/2026, pronuncia:Corte di Cassazione — civile|19011/2026, pronuncia:Corte di Cassazione — civile|8012/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

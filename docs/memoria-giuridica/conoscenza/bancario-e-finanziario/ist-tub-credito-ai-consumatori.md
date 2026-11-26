@@ -1,7 +1,7 @@
 # Credito ai consumatori
 
-- ID: `ist-tub-credito-ai-consumatori` · materia: bancario e finanziario · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-tub-credito-ai-consumatori` · materia: bancario e finanziario · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 121 d.lgs. 385/1993 (TUB), art. 122 d.lgs. 385/1993 (TUB), art. 122-bis d.lgs. 385/1993 (TUB), art. 123 d.lgs. 385/1993 (TUB).
 
@@ -53,17 +53,16 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Michele Urgo e violato i principi di cui all’art. 124-bisd.lgs. n. 385 del 1993 in tema di verifica del merito creditizio». — _Corte di Cassazione — civile, sez. 1, n. 9543/2025_ (passaggio letto nel testo integrale della pronuncia)
-- unce della Cortedi giustizia dell’Unione europea, in caso di estinzioni anticipate deicontratti sottoscritti prima della data di entrata in vigore della legge diconversione del presente decreto continuano ad applicarsi, fatte salve ledisposizioni del codice civile in materia di indebito oggettivo e diarricchimento senza causa, le disposizioni dell’articolo 125 -sexies deltesto unico di cui al decreto legislativo 1° settembre 1993, n. 385, vigentialla data della sottoscrizione dei contratti; non sono comunque soggetti ariduzione le imposte e i costi sostenuti per la conclusione dei medesimicontratti. — _Corte di Cassazione — civile, sez. 1, n. 13328/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 106, «nelle parti in cui: - prevede che alle estinzioni anticipate dei contratti sottoscritti prima della data di entrata in vigore della legge di conversione del presente decreto continuano ad applicarsi le disposizioni dell'articolo 125-sexies del testo unico di cui al decreto legislativo n. 385 del 1993 e le norme secondarie contenute nelle disposizioni di trasparenza e di vigilanza della Banca d'Italia vigenti alla data della sottoscrizione dei contratti; [e] - limita ai contratti sottoscritti successivamente all'entrata in vigore della legge il principio, espresso nell'art. — _Corte costituzionale, n. 263/2022_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - art. 125-sexies d.lgs. 385/1993 (TUB): le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 263/2022); il testo va letto con le pronunce della Corte.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 9543/2025, Corte di Cassazione — civile, sez. 1, n. 13328/2026, Corte costituzionale, n. 263/2022.
 
 ## Fonti con versione
 - art. 121 d.lgs. 385/1993 (TUB) (Definizioni) — testo vigente, aggiornamento archivio n.d., versione `99eec2b7996caade` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art121
@@ -92,9 +91,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 126 d.lgs. 385/1993 (TUB) (Riservatezza delle informazioni) — testo vigente, aggiornamento archivio n.d., versione `1141bcedf0630ed2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art126
 - art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
 - art. 66-bis d.lgs. 206/2005 (codice del consumo) (Foro competente) — testo vigente, aggiornamento archivio 11/11/2026, versione `613f14b22deaf2a5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art66bis
-- Corte di Cassazione — civile, sez. 1, n. 9543/2025 (testo integrale) — versione `55256bcf16be0600` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025109543O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 13328/2026 (testo integrale) — versione `e38f759dd8f8559c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026113328O&rows=1&wt=json
-- Corte costituzionale, n. 263/2022 (testo integrale) — versione `cc1:b244529f1bc1` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/263
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -103,3 +99,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:22, norma:dlgs206:66bis, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|263/2022, pronuncia:Corte di Cassazione — civile|13328/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|9543/2025

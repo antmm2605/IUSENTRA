@@ -1,7 +1,7 @@
 # Regolamento di competenza
 
-- ID: `ist-regolamento-competenza` · materia: civile ordinario · revisione 10 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-regolamento-competenza` · materia: civile ordinario · revisione 12 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso alla Corte di cassazione per regolamento di competenza (in alternativa: riassunzione davanti al giudice indicato).
 
@@ -40,27 +40,20 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - tipo (incompetenza o sospensione) (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-- iluppate dalla difesa attorea, poiché il contrasto sulla ricostruzione dellavicenda stessa, giuridica e fattuale, appartiene al merito della vicenda e allafondatezza o meno della domanda proposta dalla RTI, ciò che non incidesulla giurisdizione, tanto meno può rilevare ai fini delle valutazioni riservatea questa Corte, investita del regolamento ex art. 41 c.p.c.1.2 -Ebbene, secondo la ricostruzione del rapporto negoziale intervenutotra le parti in causa, illustrato dall’attrice nell’atto introduttivo del giudizio aquo, emerge che: successivamente ad uno scambio di proposte eRGN 13101/2024 Data pubblicazione — _Corte di Cassazione — civile, sez. U, n. 28022/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Le Sezioni unite civili hanno, in proposito, confermato «la natura di giudicato che assume la pronuncia sulla giurisdizione resa dalle Sezioni Unite della Corte di Cassazione sul ricorso proposto ex art. 41 c.p.c.»; ma, al contempo, hanno ribadito - in linea con il precedente rappresentato dalla citata sentenza n. — _Corte costituzionale, n. 163/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Risulta ancora dagli atti che, successivamente alla rimessione della questione a questa Corte, con ricorso depositato il 25 novembre 2014 il Movimento Difesa del Cittadino ha presentato alla Corte di cassazione istanza di regolamento preventivo di giurisdizione, ai sensi dell'art. 41 del codice di procedura civile. — _Corte costituzionale, n. 236/2015_ (passaggio letto nel testo integrale della pronuncia)
-- 111 Cost., con contestuale richiesta di regolamento preventivo di giurisdizione ai sensi dell'art. 41 cod. proc. civ.; d) la Corte di cassazione, con sentenza resa a sezioni unite il 28 dicembre 2007, n. — _Corte costituzionale, n. 241/2010_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 4.2.- L'istituto in esame si colloca nel medesimo contesto normativo del regolamento di competenza a istanza di parte ex artt. 42 e 43 cod. proc. civ. e, al pari di questo, assolve la funzione tipica di devolvere immediatamente la questione di competenza alla Corte di cassazione, che - quale organo regolatore della giurisdizione e della competenza ai sensi dell'art. — _Corte costituzionale, n. 92/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3, 24, 25 e 111 Cost., nella parte in cui esclude l'applicabilità dell'art. 42 cod. proc. civ. in tema di regolamento necessario di competenza, avverso le sentenze del giudice di pace che pronuncino sulla competenza, anche ai sensi degli artt. — _Corte costituzionale, n. 449/2007_ (passaggio letto nel testo integrale della pronuncia)
-- 69, che ha sul punto modificato l'art. 43 cod. proc. civ., presupponecomunque un provvedimento decisorio sulla competenza, daemettersi a seguito della rimessione in decisione della causa a normadegli artt. — _Corte di Cassazione — civile, sez. 3, n. 29647/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 18 della legge fallimentare come «impugnazione in senso tecnico», ai fini, tra l'altro, del suo rapporto con il regolamento di competenza (art. 43 cod. proc. civ.), della appellabilità della sentenza che abbia sostituito il fallimento personale a quello dichiarato come socio, del principio della consumazione del mezzo di gravame. — _Corte costituzionale, n. 460/2005_ (passaggio letto nel testo integrale della pronuncia)
-- 9283) – non ricorre perciò la condizione preclusivaenunciata dall'art. 41 cod. proc. civ.1.1.Con il ricorso per regolamento di giurisdizione la Provincia di Teramoha chiesto di dichiarare il difetto di giurisdizione del giudice amministrativoa favore del giudice ordinario per tre ordini di motivi. — _Corte di Cassazione — civile, sez. U, n. 27426/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ttamente, il diritto alla certezza chequest’ultimo non sia un giudice creato a posteriori in relazione ad un fattogià verificatosi» - posto che la competenza così cristallizzata, «purpotendo divergere dai criteri di ripartizione delle controversie rationevaloris, trova pur sempre fondamento in una regola sulla competenzaquale è quella dettata dall’art. 44 cod. proc. civ. – avente i caratteri dellapredeterminazione e dell’astrattezza».4. — _Corte di Cassazione — civile, sez. 3, n. 19345/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Nemmeno è ravvisabile la lesione del principio di eguaglianza per disparità di trattamento, derivante dalla possibilità che casi identici siano trattati, da giudici egualmente muniti di potestas iudicandi, non sulla base di un criterio legale, ma a seconda della correttezza e buona fede della persona fisica designata come giudice naturale: nel caso in cui le parti non intendano reagire alla statuizione del primo giudice, infatti, si cristallizza una competenza che, pur potendo divergere dai criteri di ripartizione delle controversie, trova pur sempre fondamento in una regola – dettata dall’art. 44 cod. proc. civ. – avente i caratteri della predeterminazione e dell’astrattezza, così escludendosi anche una violazione della riserva di legge ex art. 111 Cost., mentre eventuali abusi applicativi si pongono quali elementi di mero fatto, sanzionabili alla stregua delle norme sulla responsabilità, anche disciplinare, del magistrato. — _Corte costituzionale, n. 92/2026_ (massima: fatti e motivazione della decisione non letti)
+- La giurisprudenza di legittimità ha individuato il fondamento dell'art. 45 cod. proc. civ. nella esigenza dell'ordinamento di garantire il rispetto del minimo irrinunciabile delle regole di riparto della competenza che attengono alla qualità della domanda, accettando, per converso, anche nell'ottica della ragionevole durata del processo, che una determinata controversia possa essere decisa da un giudice preposto a conoscerne altre di differente valore (Cass., sez. un. civ., n. 1202 del 2018). — _Corte costituzionale, n. 92/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - Regola di Lex «civ_regolamento_competenza»
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Prove e oneri.
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29647/2026, Corte di Cassazione — civile, sez. 3, n. 29649/2026, Corte di Cassazione — civile, sez. 5, n. 29491/2026, Corte costituzionale, n. 50/2010, Corte di Cassazione — civile, sez. 3, n. 28410/2026, Corte di Cassazione — civile, sez. 1, n. 27890/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 14324/2026.
+- Sezioni senza fonte: Prove e oneri, Questioni interpretative.
+- Corte costituzionale, n. 92/2026: disponibile solo la massima; fatti e motivazione non letti.
+- 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29647/2026, Corte di Cassazione — civile, sez. 3, n. 29649/2026, Corte di Cassazione — civile, sez. 5, n. 29491/2026, Corte costituzionale, n. 92/2026, Corte costituzionale, n. 50/2010, Corte costituzionale, n. 449/2007.
 
 ## Fonti con versione
 - art. 42 c.p.c. (Regolamento necessario di competenza) — testo vigente, aggiornamento archivio n.d., versione `4334630d2940b3cd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art42
@@ -77,16 +70,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - art. 49 c.p.c. (Ordinanza di regolamento di competenza) — testo vigente, aggiornamento archivio n.d., versione `928c8aef12c6addc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art49
 - art. 50 c.p.c. (Riassunzione della causa) — testo vigente, aggiornamento archivio n.d., versione `b63ef73d9c9747fe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art50
 - art. 1 l. 742/1969 (Sospensione dei termini nel periodo feriale) — testo vigente, aggiornamento archivio n.d., versione `d2f33fde36c6cab2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art1
-- Corte di Cassazione — civile, sez. U, n. 28022/2026 (testo integrale) — versione `d27f40628365060e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U28022O&rows=1&wt=json
-- Corte costituzionale, n. 163/2024 (testo integrale) — versione `cc1:a5a90d44cdaa` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/163
-- Corte costituzionale, n. 236/2015 (testo integrale) — versione `cc1:deef4f0ef1f8` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/236
-- Corte costituzionale, n. 241/2010 (testo integrale) — versione `cc1:7d4dc5335005` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/241
 - Corte costituzionale, n. 92/2026 (testo integrale) — versione `cc1:98897e67ceda` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/92
-- Corte costituzionale, n. 449/2007 (testo integrale) — versione `cc1:bd21794aa3d2` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/449
-- Corte di Cassazione — civile, sez. 3, n. 29647/2026 (testo integrale) — versione `cfecf6c9a49ebd6e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329647O&rows=1&wt=json
-- Corte costituzionale, n. 460/2005 (testo integrale) — versione `cc1:b3eaa63b1815` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/460
-- Corte di Cassazione — civile, sez. U, n. 27426/2026 (testo integrale) — versione `84e1a81ea2002de6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U27426O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 19345/2026 (testo integrale) — versione `b98d355088014841` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026319345O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -99,3 +83,5 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r8 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19345/2026, pronuncia:Corte di Cassazione — civile|27426/2026, pronuncia:Corte costituzionale|50/2010, pronuncia:Corte di Cassazione — civile|28410/2026
 - r9 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|460/2005, pronuncia:Corte costituzionale|92/2026, pronuncia:Corte di Cassazione — civile|19345/2026, pronuncia:Corte di Cassazione — civile|27426/2026, pronuncia:Corte di Cassazione — civile|29647/2026
+- r12 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|92/2026, pronuncia:Corte costituzionale|163/2024, pronuncia:Corte costituzionale|236/2015, pronuncia:Corte costituzionale|241/2010, pronuncia:Corte costituzionale|449/2007, pronuncia:Corte di Cassazione — civile|28022/2026

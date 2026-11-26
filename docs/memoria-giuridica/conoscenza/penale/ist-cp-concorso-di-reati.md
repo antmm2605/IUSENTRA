@@ -1,7 +1,7 @@
 # Concorso di reati
 
-- ID: `ist-cp-concorso-di-reati` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-concorso-di-reati` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 71 c.p., art. 72 c.p., art. 73 c.p., art. 74 c.p..
 
@@ -38,23 +38,23 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- difesa ha osservato come le doglianze non fossero incentrate nel sostenere che dovesse farsi luogo ad una duplicazione della diminuente, ma sul momento in cui applicare e rendere operativa la stessa diminuente; momento che deve essere successivo alla determinazione della pena in osservanza delle norme sul concorso di reati e di pene stabilite dall’art. 71 cod. pen. in applicazione del dictum delle Sezioni Unite Volpe (sent. — _Corte di Cassazione — penale, sez. 2, n. 11786/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- pen.,la disciplina del concorso di pene contenuta negli artt. 71 cod. pen. eseguenti, per effetto del rinvio ad esse operato dal successivo art. — _Corte di Cassazione — penale, sez. 1, n. 28298/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Vincenzo Arcieri propone, per il tramite dei difensori di fiducia, ricorso percassazione avverso l’ordinanza con cui la Corte di appello di Catanzaro, inaccoglimento dell'istanza avanzata dal Procuratore generale presso la Corte diappello, ha applicato ex art. 72 cod. pen. l’isolamento diurno, per la durata dianni uno, con riferimento alle condanne inflittegli con le sentenze di condannaemesse dalla Corte di assise di appello di Catanzaro:- in data 27 giugno 2018, alla pena anni 28 di reclusione;- in data 30 novembre 2018, alla pena di anni 30 di reclusione;- in data 23 giugno 2022, alla pena anni 30 di reclusione.2 — _Corte di Cassazione — penale, sez. 1, n. 37214/2026_ (passaggio letto nel testo integrale della pronuncia)
-- secondo il provvedimento di esecuzione di peneconcorrenti, il Cianciaruso risulta condannato alla pena dell'ergastolo, a cui sisono aggiunti il cumulo di pene per complessivi ventisei anni, due mesi e tregiorni di reclusione e la condanna indicata, a ventidue anni di reclusione, più lepene pecuniarie, per cui deve essere applicato il disposto dell'art. 72, secondocomma, cod. pen. Stante la rilevante inclinazione a delinquere del detenuto, cheha commesso molti gravi delitti appena un mese dopo avere commesso il delittodi omicidio volontario per il quale ha riportato la condanna all'ergastolo, haritenuto congrua la determinazione dell'isolamento diurno nella misura indicata.2. — _Corte di Cassazione — penale, sez. 1, n. 34752/2026_ (passaggio letto nel testo integrale della pronuncia)
-- breviato anche i processi relativi a reati puniti con la pena dell'ergastolo, prevedendone, in caso di condanna, la sostituzione con la pena di trenta anni di reclusione; che l'imputato era stato, quindi, rinviato a giudizio e condannato, tanto in primo che in secondo grado, alla pena dell'ergastolo con isolamento diurno (applicabile ai sensi dell'art. 72 cod. pen., stante il concorso di reati); che nelle more del giudizio di cassazione - conclusosi con sentenza del 23 aprile 2001, che, rigettando il ricorso, ha reso definitiva la condanna - era sopravvenuta la legge 16 dicembre 1999, n. — _Corte costituzionale, n. 235/2013_ (passaggio letto nel testo integrale della pronuncia)
-- che dispone che le pene della stessaspecie concorrenti a norma dell’art. 73 cod. pen. si considerano come“pena unica” ad ogni effetto giuridico, inclusi quindi, gli effettiprocessuali.L'art. — _Corte di Cassazione — penale, sez. 1, n. 28298/2026_ (passaggio letto nel testo integrale della pronuncia)
-- prevede, al comma 1, che, nel caso diconcorso di reati ex art. 73 cod. pen., la pena da applicare a normadello stesso articolo non può essere superiore al quintuplo della piùgrave fra le pene concorrenti. — _Corte di Cassazione — penale, sez. 1, n. 28332/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Per tale ragione questa Corte ha ritenuto che all'ergastolo determinato qualecumulo giuridico ai sensi dell'art. 73, comma 2, cod. pen. non sia applicabilel'isolamento diurno di cui all'art. 72, comma 2, cod. pen. in caso di ulteriorecumulo con pena detentiva superiore ad anni cinque (Sez. 1, n. 38052 del17/7/2017, Alfiero, Rv. 270978; Sez. 1, n. 24925 del 14/5/2014, Mal, Rv.262134).2. — _Corte di Cassazione — penale, sez. 1, n. 37214/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Ne' si puo' in contrario far richiamo alla sentenza n. 386/1989, con cui la Corte costituzionale, pur affermando il suddetto principio in relazione a un caso di cumulo di pene derivanti da piu' sentenze, ha tuttavia fatto riferimento in motivazione all'art. 76, primo comma, cod. pen., quale fonte del cumulo di pene inflitte con una, o piu', sentenze di condanna. — _Corte costituzionale, n. 509/1990_ (massima: fatti e motivazione della decisione non letti)
+- Il principio della "pena unica" dipendente dal concorso di pene della stessa specie, non e' inderogabile, sia per l'espressa salvezza di "ogni diversa disposizione di legge", contenuta nell'art. 76 cod. pen., sia per l'implicita osservanza che va data, comunque, ai principi costituzionali; esso non ha 'ex se' nulla d'irrazionale o di discriminatorio, ed eventuali violazioni del principio di eguaglianza o della funzione risocializzante della pena vanno riferite, semmai, all'eventuale assenza di disposizioni particolari per singole situazioni applicative. — _Corte costituzionale, n. 386/1989_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 29390/2026, Corte costituzionale, n. 118/2026, Corte costituzionale, n. 576/2000, Corte di Cassazione — penale, sez. 1, n. 37214/2026, Corte di Cassazione — penale, sez. 1, n. 40154/2026, Corte costituzionale, n. 386/1989.
+- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Corte costituzionale, n. 509/1990: disponibile solo la massima; fatti e motivazione non letti.
+- Corte costituzionale, n. 386/1989: disponibile solo la massima; fatti e motivazione non letti.
+- 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 28298/2026, Corte di Cassazione — penale, sez. 2, n. 11786/2025, Corte di Cassazione — penale, sez. 1, n. 29390/2026, Corte costituzionale, n. 118/2026, Corte costituzionale, n. 235/2013, Corte costituzionale, n. 576/2000.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte di Cassazione — penale, sez. 1, n. 34752/2026.
 
 ## Fonti con versione
 - art. 71 c.p. (Condanna per più reati con unica sentenza o decreto) — testo vigente, aggiornamento archivio n.d., versione `a916f965c013124c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art71
@@ -73,15 +73,14 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 84 c.p. (Reato complesso) — testo vigente, aggiornamento archivio n.d., versione `9ca56993af18d994` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art84
 - art. 44 d.lgs. 14/2019 (CCII) (Accesso con riserva) — testo vigente, aggiornamento archivio 21/11/2026, versione `727a5775e0c8bc8b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art44
 - art. 126 d.lgs. 206/2005 (codice del consumo) (Decadenza) — testo vigente, aggiornamento archivio n.d., versione `5687d47402d7b962` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art126
-- Corte di Cassazione — penale, sez. 2, n. 11786/2025 (testo integrale) — versione `88a69e842ca1319f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025211786S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 28298/2026 (testo integrale) — versione `7557d5916d5c3dd4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026128298S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 37214/2026 (testo integrale) — versione `aa81049e964fefb4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026137214S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 34752/2026 (testo integrale) — versione `7beba59da8a0d92c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026134752S&rows=1&wt=json
-- Corte costituzionale, n. 235/2013 (testo integrale) — versione `cc1:82735ebc38cb` — https://www.cortecostituzionale.it/scheda-pronuncia/2013/235
-- Corte di Cassazione — penale, sez. 1, n. 28332/2026 (testo integrale) — versione `5110e92d4368e545` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026128332S&rows=1&wt=json
+- Corte costituzionale, n. 509/1990 (testo integrale) — versione `cc1:2f3089b3dfe1` — https://www.cortecostituzionale.it/scheda-pronuncia/1990/509
+- Corte costituzionale, n. 386/1989 (testo integrale) — versione `cc1:25f082f84ecf` — https://www.cortecostituzionale.it/scheda-pronuncia/1989/386
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|28332/2026, pronuncia:Corte costituzionale|118/2026, pronuncia:Corte di Cassazione — penale|29390/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:44, norma:dlgs206:126
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|235/2013, pronuncia:Corte di Cassazione — penale|28298/2026, pronuncia:Corte di Cassazione — penale|28332/2026, pronuncia:Corte di Cassazione — penale|34752/2026, pronuncia:Corte di Cassazione — penale|37214/2026
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|386/1989, pronuncia:Corte costituzionale|509/1990, pronuncia:Corte di Cassazione — penale|37214/2026, pronuncia:Corte di Cassazione — penale|11786/2025

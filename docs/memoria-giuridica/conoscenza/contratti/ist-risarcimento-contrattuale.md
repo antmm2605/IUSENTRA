@@ -1,7 +1,7 @@
 # Risarcimento del danno da inadempimento
 
-- ID: `ist-risarcimento-contrattuale` · materia: contratti · revisione 11 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-risarcimento-contrattuale` · materia: contratti · revisione 13 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di risarcimento del danno contrattuale.
 
@@ -49,23 +49,20 @@
 - condotta del creditore (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-- della motivazione),l'atto di costituzione in mora, come delineato dall'art. 1219 cod. civ., consistenella manifestazione di volontà del creditore rivolta al debitore di pretenderesubito l'adempimento o, più in generale, di non voler tollerare ulteriore ritardoo indugio da parte dell'obbligato.In questo senso, la qui condivisa giurisprudenza di questa Corte haaffermato che, sebbene non sia necessaria una particolare formula solenne,affin — _Corte di Cassazione — civile, sez. 1, n. 27716/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- ulato un contratto di appalto diservizi, in virtù del quale era obbligato alla restituzione in favore della società Atafspa degli incassi dei parcometri, da lui gestiti, nei termini e alle condizioni previste.Il mancato adempimento e/o il ritardato adempimento della prestazione di daresono fonte di responsabilità civile ex contractu ai sensi degli artt. 1218 cod. civ. ess., cui è conseguito un danno patrimoniale, sotto il profilo del danno emergentee del lucro cessante.Vanno, dunque, confermate le statuizioni civili.3. — _Corte di Cassazione — penale, sez. 6, n. 40661/2026_ (passaggio letto nel testo integrale della pronuncia)
-- nella veste di datricedi lavoro, da valutarsi alla stregua dei principi civilisticisull'inadempimento delle obbligazioni (art. 1218 c.c.), inclusi iparametri della correttezza e della buona fede, sicché lacontroversia rimane devoluta alla giurisdizione del giudiceordinario, ai sensi dell'art. — _Corte di Cassazione — civile, sez. L, n. 29294/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3 (Testo unico delle disposizioni concernenti lo statuto degli impiegati civili dello Stato), che impone al danneggiante il risarcimento dei pregiudizi derivanti a terzi per effetto della propria condotta in forza di un illecito contrattuale (art. 1218 del codice civile) ovvero aquiliano (art. — _Corte costituzionale, n. 203/2022_ (passaggio letto nel testo integrale della pronuncia)
-- 6 della C.E.D.U.)», se interpretati nel senso di ritenere inapplicabile la disciplina della mora credendi «in favore dei dipendenti del cedente in un trasferimento di ramo d'azienda per il periodo successivo alla sentenza di merito che l'abbia dichiarato nullo, inefficace o inopponibile, persistendo solo un obbligo risarcitorio da inadempimento (art. 1218 c.c.)» oppure nel senso di limitare il contenuto precettivo di tale disciplina «al solo obbligo risarcitorio», sia per il periodo anteriore che per il periodo successivo «alla sentenza di merito che abbia dichiarato nullo, inefficace o inopponibile il trasferimento medesimo». — _Corte costituzionale, n. 29/2019_ (passaggio letto nel testo integrale della pronuncia)
-- 3, c.p.c.)violazione degli artt. 1223 c.c., 115 e 116 c.p.c., per avere lasentenza impugnata riconosciuto alla dr.ssa Falcomatà unrisarcimento dei danni per perdita di chance, pur non avendo lastessa provato che l’operato della Commissione di valutazionele avesse impedito di conseguire l’incarico dirigenziale e,soprattutto, in assenza di danno effettivo, in quanto comunqueinserita nella te — _Corte di Cassazione — civile, sez. L, n. 29101/2026_ (passaggio letto nel testo integrale della pronuncia)
-- È sempre necessaria la prova ulteriore dell'entità del danno, ossia la dimostrazione che la lesione ha prodotto una perdita di tipo analogo a quello indicato dall'art. 1223 cod. civ., costituita dalla diminuzione o privazione di un valore personale (non patrimoniale), alla quale il risarcimento deve essere (equitativamente) commisurato. — _Corte costituzionale, n. 372/1994_ (passaggio letto nel testo integrale della pronuncia)
+- D’altro canto anche in tema di procedure concorsuali ( alle quali,lo si ribadisce, non è assimilabile quella disposta ex art. 30del d.lgs. n. 165/2001) questa Corte ha affermato che conl'approvazione della graduatoria si esaurisce l'ambito riservatoal procedimento amministrativo ed all'attività autoritativa dellaP.A. e subentra una fase in cui i comportamentidell'amministrazione vanno ricondotti all'ambito privatistico,espressione del potere negoziale della P.A. nella veste di datricedi lavoro, da valutarsi alla stregua dei principi civilisticisull'inadempimento delle obbligazioni (art. 1218 c.c.), inclusi iparametri della correttezza e della buona fede, sicché lacontroversia rimane devoluta alla giurisdizione del giudiceordinario, ai sensi dell'art. 63, comma 1, del d.lgs. n. 165 del2001, anche nell'ipotesi in cui la graduatoria del concorso siastata annullata in via di autotutela dopo l'instaurazione delrapporto (Cass S.U. n. 27197/2017). — _Corte di Cassazione — civile, sez. L, n. 29294/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Nell'ambito della liquidazione del sinistro in materia di assicurazione obbligatoria per i danni derivanti dalla circolazione dei veicoli, la richiesta di risarcimento da parte del danneggiato, quale presupposto indefettibile dell'obbligo di offerta di una somma risarcitoria congrua da parte dell'impresa assicuratrice, deve ritenersi necessaria anche per l'ipotesi di illecito amministrativo prevista dal nono comma dell'art. 3 decreto-legge 23 dicembre 1976, n. 857, conv. nella legge 26 febbraio 1977, n. 39, concernente il caso di notevole sproporzione, per dolo o colpa grave dell'impresa assicuratrice, tra l'offerta dell'impresa e la somma liquidata al danneggiato; tale interpretazione si argomenta, oltre che dalle connessioni sistematiche con le altre ipotesi di cui ai precedenti commi con i quali il nono forma un sistema unitario, anche dai principi generali (v., in relazione all'art. 18 della legge 24 dicembre 1969, n. 990, l'art. 1219 cod. civ.) . — _Corte costituzionale, n. 427/1993_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - Regola di Lex «con_risarcimento_inadempimento»
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29540/2026, Corte costituzionale, n. 96/2024, Corte di Cassazione — civile, sez. 3, n. 28992/2026, Corte costituzionale, n. 29/2019, Corte costituzionale, n. 222/2023, Corte costituzionale, n. 591/2000.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 29169/2026.
+- Sezioni senza fonte: Questioni interpretative.
+- Corte costituzionale, n. 427/1993: disponibile solo la massima; fatti e motivazione non letti.
+- 31 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 40661/2026, Corte di Cassazione — civile, sez. 3, n. 29540/2026, Corte costituzionale, n. 96/2024, Corte costituzionale, n. 203/2022, Corte costituzionale, n. 29/2019, Corte di Cassazione — civile, sez. 2, n. 29169/2026.
 
 ## Fonti con versione
 - art. 1218 c.c. (Responsabilità del debitore) — testo vigente, aggiornamento archivio n.d., versione `c49340df4521815e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1218
@@ -95,13 +92,8 @@
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte di Cassazione — civile, sez. 1, n. 27716/2026 (testo integrale) — versione `cdd81cf2c684663a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127716O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 6, n. 40661/2026 (testo integrale) — versione `592356ec4753aa1f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640661S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 29294/2026 (testo integrale) — versione `0cd99a5d6e2e4a62` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29294O&rows=1&wt=json
-- Corte costituzionale, n. 203/2022 (testo integrale) — versione `cc1:12d0b9d6d104` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/203
-- Corte costituzionale, n. 29/2019 (testo integrale) — versione `cc1:411c446a7074` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/29
-- Corte di Cassazione — civile, sez. L, n. 29101/2026 (testo integrale) — versione `70d4a97202a11fba` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29101I&rows=1&wt=json
-- Corte costituzionale, n. 372/1994 (testo integrale) — versione `cc1:ab36ec8f3b82` — https://www.cortecostituzionale.it/scheda-pronuncia/1994/372
+- Corte costituzionale, n. 427/1993 (testo integrale) — versione `cc1:83029b0a83c7` — https://www.cortecostituzionale.it/scheda-pronuncia/1993/427
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -115,3 +107,5 @@
 - r9 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|372/1994, pronuncia:Corte di Cassazione — civile|29101/2026, pronuncia:Corte costituzionale|96/2024, pronuncia:Corte di Cassazione — civile|29540/2026
 - r10 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|203/2022, pronuncia:Corte costituzionale|29/2019, pronuncia:Corte costituzionale|372/1994, pronuncia:Corte di Cassazione — civile|29101/2026, pronuncia:Corte di Cassazione — civile|29294/2026, pronuncia:Corte di Cassazione — penale|40661/2026
+- r13 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|427/1993, pronuncia:Corte di Cassazione — civile|29294/2026, pronuncia:Corte di Cassazione — civile|27716/2026

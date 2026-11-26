@@ -36,6 +36,12 @@ def _pronuncia(numero: str, testo: str, tipo: str = "testo integrale") -> dict:
             "citazione_norma": "art. 14 d.l. 669/1996", "passaggio": testo, "tipo_testo": tipo, "versione": "v" + numero}
 
 
+@pytest.fixture(autouse=True)
+def _archivio_completo(monkeypatch):
+    """Le prove leggono l'archivio intero (revisione interna); il rilascio graduale ha la sua prova dedicata."""
+    monkeypatch.setenv("IUSENTRA_CONOSCENZA_RILASCIO", "completo")
+
+
 # ------------------------------------------------------------------------------------------------ generazione
 def test_scheda_esecuzione_contro_pa_dalle_regole_con_fonti_versionate(monkeypatch):
     _passaggi(monkeypatch, {})
@@ -104,7 +110,7 @@ def test_ancora_inventata_esclusa_dal_controllore(monkeypatch):
 def test_solo_massima_limite_dichiarato_e_orientamenti_difformi_senza_prevalenza(monkeypatch):
     _passaggi(monkeypatch, {"dl669:14": [
         _pronuncia("100", "L'art. 14 d.l. 669/1996 non si applica agli enti pubblici economici.", "massima"),
-        _pronuncia("200", "Ai sensi dell'art. 14 d.l. 669/1996 il termine vale anche per gli enti pubblici economici."),
+        _pronuncia("200", "In tema di esecuzione, ai sensi dell'art. 14 d.l. 669/1996 il termine vale anche per gli enti pubblici economici."),
     ]})
     s = generatore.genera_scheda(_istituto("esecuzione_contro_pa"))
     voci = s["sezioni"]["orientamenti"]["voci"]
@@ -394,10 +400,69 @@ def test_questioni_solo_dalla_motivazione_non_dalle_difese(monkeypatch):
     s = generatore.genera_scheda(_istituto("esecuzione_contro_pa"))
     q = [v for v in s["sezioni"]["questioni"]["voci"] if v.get("etichetta")]
     o = s["sezioni"]["orientamenti"]["voci"]
-    assert [v["fonti"][0]["citazione"].split("n. ")[1] for v in q] == ["400/2025"]
-    # Il solo racconto dei motivi della parte non è un orientamento: resta fuori e lo si dichiara fra le lacune.
-    assert o == [] and any("riferiscono solo i motivi delle parti" in x and "500/2025" in x for x in s["lacune"])
-    assert all("nessuna prevalenza" in v["orientamento"] for v in q)
+    # Il principio affermato dalla Corte è un orientamento; il solo racconto dei motivi della parte resta fuori e lo si
+    # dichiara fra le lacune. Fra le questioni va solo il principio su un punto controverso.
+    assert [v["fonti"][0]["citazione"].split("n. ")[1] for v in o] == ["400/2025"] and q == []
+    assert any("motivi delle parti" in x and "500/2025" in x for x in s["lacune"])
+    assert all("nessuna prevalenza" in v["orientamento"] for v in o)
+
+
+def test_giurisprudenza_solo_principi_di_diritto_legati_all_atto(monkeypatch):
+    """Revisione giuridica, punto 4: frase intera con il principio, sull'articolo del SUO atto; niente fatti né frammenti."""
+    from lex.conoscenza import principi
+    from lex.conoscenza.citazioni import modello_citazione
+
+    rx = modello_citazione("art. 14 d.l. 669/1996")
+    testo = ("Con il primo motivo il ricorrente deduce la violazione dell'art. 14 d.l. 669/1996. Il motivo è fondato. "
+             "Questa Corte ha già chiarito che il termine di centoventi giorni dell'art. 14 d.l. 669/1996 è condizione di "
+             "efficacia del titolo esecutivo nei confronti delle amministrazioni. La società Alfa s.r.l. aveva notificato "
+             "il precetto per euro 12.000 prima del termine dell'art. 14 d.l. 669/1996.")
+    p = principi.principio(testo, rx)
+    assert p.startswith("Questa Corte ha già chiarito") and p.endswith("amministrazioni.")
+    # Stesso numero di articolo di un altro atto: non è la norma dell'istituto.
+    assert principi.principio("Secondo il costante orientamento di questa Corte l'art. 14 del d.lgs. n. 150 del 2011 "
+                              "regola le controversie sulla liquidazione degli onorari di avvocato.", rx) == ""
+    # Racconto dei fatti, tesi riferita al condizionale, intestazione, frase senza formula di principio: fuori.
+    for no in ("Il Tribunale ha rigettato l'opposizione ritenendo che, secondo la giurisprudenza di questa Corte, l'art. 14 d.l. 669/1996 non operasse.",
+               "Secondo il rimettente l'art. 14 d.l. 669/1996 violerebbe il costante orientamento di questa Corte sul giusto processo.",
+               "L'art. 14 d.l. 669/1996 è stato richiamato dalla difesa nella memoria depositata prima dell'udienza pubblica."):
+        assert principi.principio(no, rx) == "", no
+    # Ritaglio troncato (comincia a metà frase): non è un principio leggibile.
+    assert principi.principio("orte ha già chiarito che il termine dell'art. 14 d.l. 669/1996 è condizione di efficacia del "
+                              "titolo esecutivo nei confronti", rx, intero=False) == ""
+    assert principi.e_controversa("Le Sezioni Unite hanno composto il contrasto sull'art. 14 d.l. 669/1996.")
+    # Nella scheda: prima le Sezioni Unite e le più recenti; il campo «principio» letto nel testo intero prevale sul ritaglio.
+    vecchia = _pronuncia("700", "ritaglio", ) | {"anno": "2019", "principio": "Va ribadito che il termine dell'art. 14 d.l. 669/1996 per l'esecuzione forzata contro le amministrazioni è dilatorio."}
+    unite = _pronuncia("800", "ritaglio") | {"sezione": "U", "anno": "2021", "principio": "Le Sezioni Unite hanno composto il contrasto: va affermato che l'art. 14 d.l. 669/1996 si applica all'esecuzione forzata contro gli enti pubblici non economici."}
+    senza = _pronuncia("900", "Il ricorrente espone i fatti e cita l'art. 14 d.l. 669/1996.") | {"principio": ""}
+    _passaggi(monkeypatch, {"dl669:14": [vecchia, senza, unite]})
+    s = generatore.genera_scheda(_istituto("esecuzione_contro_pa"))
+    o, q = s["sezioni"]["orientamenti"]["voci"], s["sezioni"]["questioni"]["voci"]
+    assert [v["testo"][:11] for v in o] == ["Va ribadito"] and [v["fonti"][0]["citazione"][-8:] for v in q] == ["800/2025"]
+    assert all("ritaglio" not in v["testo"] for v in o + q)
+    assert any("900/2025" in x and "principio di diritto" in x for x in s["lacune"])
+
+
+def test_rilascio_graduale_solo_schede_indicate_con_dicitura(monkeypatch):
+    """Revisione giuridica, punto 5: all'avvocato e a Lex solo le schede del primo rilascio, con la dicitura."""
+    monkeypatch.setenv("IUSENTRA_CONOSCENZA_RILASCIO", "graduale")
+    elenco = consultazione.rilascio()["schede"]
+    visibili = consultazione.visibili()
+    assert visibili and {s["id"] for s in visibili} <= set(elenco)
+    assert all(s["rilascio"]["dicitura"] == "Da verificare da parte dell'avvocato" for s in visibili)
+    # Solo istituti veri, costruiti su regole di Lex, con voto da 4 in su nella revisione, nelle materie dello studio.
+    assert all(s.get("tipo") != "pagina_di_norma" and s["regole"] for s in visibili)
+    assert all(v["voto"] >= 4 for v in elenco.values())
+    assert {s["materia"] for s in visibili} <= {"pubblico impiego", "lavoro", "previdenza", "esecuzione contro la PA", "locazioni"}
+    assert consultazione.scheda_visibile("ist-esecuzione-contro-pa")["rilascio"]["dicitura"]
+    fuori = next(s["id"] for s in consultazione.schede() if s["id"] not in elenco)
+    assert consultazione.scheda(fuori) and consultazione.scheda_visibile(fuori) is None
+    catalogo = consultazione.catalogo()
+    assert catalogo["totale"] == len(visibili) and catalogo["rilascio"]["schede_in_archivio"] > catalogo["totale"]
+    assert all(r["id"] in elenco for r in consultazione.cerca("ricorso"))
+    assert consultazione.scheda_per_regola("pen_abbreviato") is None   # Lex non consulta schede fuori dal rilascio
+    monkeypatch.setenv("IUSENTRA_CONOSCENZA_RILASCIO", "completo")       # revisione interna: tutte
+    assert len(consultazione.visibili()) == len(consultazione.schede()) and consultazione.catalogo()["rilascio"] is None
 
 
 def test_campione_pubblico_impiego_lavoro_locazioni():

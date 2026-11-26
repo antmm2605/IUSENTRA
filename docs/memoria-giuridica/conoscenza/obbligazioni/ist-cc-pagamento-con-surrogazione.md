@@ -1,7 +1,7 @@
 # Pagamento con surrogazione
 
-- ID: `ist-cc-pagamento-con-surrogazione` · materia: obbligazioni · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-pagamento-con-surrogazione` · materia: obbligazioni · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1201 c.c., art. 1202 c.c., art. 1203 c.c., art. 1204 c.c..
 
@@ -40,20 +40,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- civ., né quella per volontà del debitore, prevista dall’art. 1202 cod. civ., né quella legale di cui all’art. — _Corte di Cassazione — civile, sez. 3, n. 5522/2026_ (passaggio letto nel testo integrale della pronuncia)
-- (surrogazione per pagamento); (vi) quanto, più in particolare,all’art. 1202 c.c., la fattispecie richiedeva infattila sussistenza di una serie di presupposti specifici (tra cui l’esistenza di un contratto che avessedata certa e nel quale fosse “indicata espressamente” la specifica destinazione della somma mutuata), i quali non sussistevanonella fattispecie in esame. — _Corte di Cassazione — civile, sez. 1, n. 18591/2025_ (passaggio letto nel testo integrale della pronuncia)
-- inadempienti per le somme da esso pagate in surrogalegale, ex art. 1203 cod. civ. (cfr. — _Corte di Cassazione — civile, sez. 1, n. 29176/2026_ (passaggio letto nel testo integrale della pronuncia)
-- non possa applicarsi al credito per rivalsa qui in esame, non essendo configurabile in capo al titolare dell'impresa di stoccaggio dei rifiuti il diritto di surrogazione legale ai sensi dell'art. 1203 cod. civ. Piuttosto, argomenta l'interveniente, la violazione dell'art. — _Corte costituzionale, n. 101/2022_ (passaggio letto nel testo integrale della pronuncia)
-- Non conduce ad una diversa soluzione la disciplina della surro- gazione parziale di cui all’art. 1205 c.c., secondo cui «se il pagamento è parziale, il terzo surrogato e il creditore concorrono nei confronti del debi- tore in proporzione di quanto è loro dovuto, salvo patto contrario». — _Corte di Cassazione — civile, sez. 3, n. 8892/2025_ (passaggio letto nel testo integrale della pronuncia)
-- (che trova applicazione non solo all’azione di regresso, specificamente contemplata dalla norma, ma anche, in deroga all’art. 1205 c.c., a quella di surrogazione, posto che, ai fini dell’ammissibilità tanto della surrogazione, quanto del regresso, ciò che rileva non è la circostanza che, attraverso il pagamento,il coobbligato abbia totalmente assolto la propria obbligazione ma che l’adempimento risulti integrale ex parte creditoris, ossia idoneo ad estinguere la pretesa che il cre — _Corte di Cassazione — civile, sez. 1, n. 5964/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 19892/2026, Corte di Cassazione — civile, sez. 2, n. 7105/2026, Corte di Cassazione — civile, sez. 1, n. 25083/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 19892/2026, Corte di Cassazione — civile, sez. 2, n. 7105/2026, Corte di Cassazione — civile, sez. 3, n. 5522/2026, Corte di Cassazione — civile, sez. 1, n. 18591/2025, Corte di Cassazione — civile, sez. 1, n. 29176/2026, Corte di Cassazione — civile, sez. 1, n. 25083/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -63,15 +58,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1204 c.c. (Terzi garanti) — testo vigente, aggiornamento archivio n.d., versione `2ee9320569f42d75` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1204
 - art. 1205 c.c. (Surrogazione parziale) — testo vigente, aggiornamento archivio n.d., versione `1b6b7b6858e9474f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1205
 - art. 120-quater d.lgs. 385/1993 (TUB) (Surrogazione nei contratti di finanziamento. Portabilità) — testo vigente, aggiornamento archivio n.d., versione `e1b2d15f5dd950db` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art120quater
-- Corte di Cassazione — civile, sez. 3, n. 5522/2026 (testo integrale) — versione `04d331c8a9219cb6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026305522O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 18591/2025 (testo integrale) — versione `9fbcaa44d132965a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025118591O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 29176/2026 (testo integrale) — versione `e398bf3b1507b81e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129176O&rows=1&wt=json
-- Corte costituzionale, n. 101/2022 (testo integrale) — versione `cc1:0954c156d91f` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/101
-- Corte di Cassazione — civile, sez. 3, n. 8892/2025 (testo integrale) — versione `32c665c65fdfdb85` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025308892S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 5964/2025 (testo integrale) — versione `9110ef3fd5bb0cb2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025105964S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|101/2022, pronuncia:Corte di Cassazione — civile|5964/2025, pronuncia:Corte di Cassazione — civile|8892/2025, pronuncia:Corte di Cassazione — civile|19892/2026, pronuncia:Corte di Cassazione — civile|25083/2026, pronuncia:Corte di Cassazione — civile|7105/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:tub:120quater, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|101/2022, pronuncia:Corte di Cassazione — civile|18591/2025, pronuncia:Corte di Cassazione — civile|29176/2026, pronuncia:Corte di Cassazione — civile|5522/2026, pronuncia:Corte di Cassazione — civile|5964/2025, pronuncia:Corte di Cassazione — civile|8892/2025
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

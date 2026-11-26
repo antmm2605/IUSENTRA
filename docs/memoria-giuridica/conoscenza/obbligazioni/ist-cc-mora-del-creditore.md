@@ -1,7 +1,7 @@
 # Mora del creditore
 
-- ID: `ist-cc-mora-del-creditore` · materia: obbligazioni · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-mora-del-creditore` · materia: obbligazioni · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1206 c.c., art. 1207 c.c., art. 1208 c.c., art. 1209 c.c..
 
@@ -42,21 +42,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Si èaggiunto che l'Istituto, ove la domanda sia accolta, forniràl'ordinaria cooperazione creditoria (art. 1206 c.c.) nel riceverei pagamenti, con salvezza di opporre eventuali ragioni ostativea tale ricezione, non pregiudicata dalla sentenza in quanto resinter alios acta, senza che tale mera eventualità rendaaddirittura necessaria la sua partecipazione al giudizio.L'assicurato ha, dal canto suo, la possibilità di rimuovere ogniincertezza convenendo in giudizio — _Corte di Cassazione — civile, sez. L, n. 28751/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Da un lato, invero, questa norma costituzionale riguarda le garanzie processuali e non quelle sostanziali; dall'altro, il creditore non incorre nella mora quando non riceve il pagamento per un motivo legittimo (art. 1206 cod. civ.). — _Corte costituzionale, n. 379/2000_ (passaggio letto nel testo integrale della pronuncia)
-- (costituita dall'intimazione al creditoredi ricevere la cosa nelle forme stabilite per gli atti giudiziari) rappresenta l'unicomezzo per la costituzione in mora del creditore per provocarne i relativi effetti(art. 1207 cod. civ.), l'adozione da parte del conduttore di altre modalità aventiPag. — _Corte di Cassazione — civile, sez. 3, n. 17802/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ, che consegue alrifiuto dell'offerta; inoltre è agli atti il verbale dell'offerta reale effettuatadall'ufficiale giudiziario UNEP del Tribunale di Napoli Nord presso il domicilio dellaparte offesa in data 30 luglio 2024, nel rispetto delle forme previste dall'art.1208 cod. civ..3. — _Corte di Cassazione — penale, sez. 3, n. 31894/2026_ (passaggio letto nel testo integrale della pronuncia)
-- nismo di deflazioneprocessuale, destinato ad operare nei soli casi in cui la persona offesa non aderiscaspontaneamente a un accordo transattivo.Ciò posto, centrale risulta il ruolo attribuito al giudice, il quale, sentite leparti, è chiamato a verificare la congruità della somma offerta dall’imputato, anchenelle forme dell’offerta reale di cui all’art. 1208 cod. civ., svolgendo una funzionedi composizione tra le contrapposte posizioni dell’imputato e della persona offesa(Sez. — _Corte di Cassazione — penale, sez. 2, n. 21089/2026_ (passaggio letto nel testo integrale della pronuncia)
-- È indiscusso, infatti, che l'offerta sia stata formulata, che però sia stata rifiutata, perché ritenuta inadeguata, e che l'imputato non abbia proceduto ad offerta reale, nelle forme dell'art. 1208, cod. civ., così come prevede l'art. — _Corte di Cassazione — penale, sez. 7, n. 20841/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 22651/2026, Corte costituzionale, n. 29/2019, Corte costituzionale, n. 29/2019, Corte di Cassazione — civile, sez. 2, n. 10109/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 19923/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 28751/2026, Corte di Cassazione — civile, sez. L, n. 28752/2026, Corte di Cassazione — civile, sez. L, n. 22651/2026, Corte costituzionale, n. 29/2019, Corte costituzionale, n. 379/2000, Corte di Cassazione — civile, sez. 3, n. 17802/2026.
 
 ## Fonti con versione
 - art. 1206 c.c. (Condizioni) — testo vigente, aggiornamento archivio n.d., versione `81e7877e05aed4e5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1206
@@ -75,12 +69,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2949 c.c. (Prescrizione in materia di società) — testo vigente, aggiornamento archivio n.d., versione `4ce0de036e914aa4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2949
 - art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
-- Corte di Cassazione — civile, sez. L, n. 28751/2026 (testo integrale) — versione `5032e0c2aab88b72` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28751S&rows=1&wt=json
-- Corte costituzionale, n. 379/2000 (testo integrale) — versione `cc1:c886bddcc770` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/379
-- Corte di Cassazione — civile, sez. 3, n. 17802/2026 (testo integrale) — versione `f6962e297f9c9e7c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026317802S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 31894/2026 (testo integrale) — versione `4526c038005403d2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026331894S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 2, n. 21089/2026 (testo integrale) — versione `3f6d84b155bcb942` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026221089S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 7, n. 20841/2026 (testo integrale) — versione `3c8730a847f2c67b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026720841O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -88,3 +76,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2939, norma:cc:2949, norma:cpc:22, norma:dlgs206:33, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|379/2000, pronuncia:Corte di Cassazione — civile|17802/2026, pronuncia:Corte di Cassazione — civile|28751/2026, pronuncia:Corte di Cassazione — penale|20841/2026, pronuncia:Corte di Cassazione — penale|21089/2026, pronuncia:Corte di Cassazione — penale|31894/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

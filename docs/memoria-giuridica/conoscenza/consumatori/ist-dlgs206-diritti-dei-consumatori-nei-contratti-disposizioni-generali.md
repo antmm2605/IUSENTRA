@@ -1,7 +1,7 @@
 # Diritti dei consumatori nei contratti: disposizioni generali
 
-- ID: `ist-dlgs206-diritti-dei-consumatori-nei-contratti-disposizioni-generali` · materia: consumatori · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs206-diritti-dei-consumatori-nei-contratti-disposizioni-generali` · materia: consumatori · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 65-ter d.lgs. 206/2005 (codice del consumo), art. 66 d.lgs. 206/2005 (codice del consumo), art. 66-bis d.lgs. 206/2005 (codice del consumo), art. 66-ter d.lgs. 206/2005 (codice del consumo).
 
@@ -43,15 +43,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- foro del consumatore, in presenza di un legittimointeresse del medesimo.Occorre, peraltro, distinguere i casi in cui si pone solo questione diapplicazione della norma del codice del consumo che fissa in quello diresidenza/domicilio del consumatore il foro competente per territorio (art.66-bis d.lgs. n. 206/2005, già art. — _Corte di Cassazione — civile, sez. 1, n. 27718/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 28023/2026, Corte di Cassazione — civile, sez. 2, n. 21164/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 28023/2026, Corte di Cassazione — civile, sez. 1, n. 27718/2026, Corte di Cassazione — civile, sez. 2, n. 21164/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -64,7 +64,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 67 d.lgs. 206/2005 (codice del consumo) (Tutela in base ad altre disposizioni) — testo vigente, aggiornamento archivio n.d., versione `5a716581a3308f46` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art67
 - art. 134 d.lgs. 206/2005 (codice del consumo) (Diritto di regresso) — testo vigente, aggiornamento archivio 11/11/2026, versione `c01023f1b0332ecb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art134
 - art. 133 d.lgs. 206/2005 (codice del consumo) (Termini) — testo vigente, aggiornamento archivio 11/11/2026, versione `6f6c72b871a2e608` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art133
-- Corte di Cassazione — civile, sez. 1, n. 27718/2026 (testo integrale) — versione `e6178c0a228e6d6c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127718O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -72,3 +71,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21164/2026, pronuncia:Corte di Cassazione — civile|28023/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:133, norma:dlgs206:134, norma:cc:2934, norma:cc:2946
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27718/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Operazioni e servizi bancari e finanziari
 
-- ID: `ist-tub-operazioni-e-servizi-bancari-e-finanziari` · materia: bancario e finanziario · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-tub-operazioni-e-servizi-bancari-e-finanziari` · materia: bancario e finanziario · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 115 d.lgs. 385/1993 (TUB), art. 116 d.lgs. 385/1993 (TUB), art. 116-bis d.lgs. 385/1993 (TUB), art. 117 d.lgs. 385/1993 (TUB).
 
@@ -52,12 +52,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 446/1997, sia da ricomprendersi la Commissione diIstruttoria Veloce (CIV), prevista dall’art. 117bis, d.lgs. n. 385/1993(TUB) - introdotto dall’art. — _Corte di Cassazione — civile, sez. 5, n. 18741/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 118, comma 1, del d.lgs. 1 settembre 1993, n. 385 (Testo unico delle leggi in materia bancaria e creditizia), promosso con ordinanza emessa il 17 luglio 1998 dalla Corte d'appello di Torino nel procedimento civile vertente tra Failla s.n.c. — _Corte costituzionale, n. 256/1999_ (passaggio letto nel testo integrale della pronuncia)
-- L'art. 119 del decreto legislativo 1° settembre 1993, n. 385 (Testo unico delle leggi in materia bancaria e creditizia) stabilisce, al comma 1, che «[n]ei contratti di durata i soggetti indicati nell'art. — _Corte costituzionale, n. 170/2023_ (passaggio letto nel testo integrale della pronuncia)
-- 33336); “Ai fini dell'applicazione dell'anatocismo bancarioai contratti stipulati prima dell'entrata in vigore della delibera CICR del 9febbraio 2000, adottata in attuazione dell'art. 120, comma 2, del d. lgs. n.385 del 1993, così come modificato dall'art. — _Corte di Cassazione — civile, sez. 1, n. 29225/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 385, recante il testo unico delle leggi in materia bancaria e creditizia), aggiuntivo del comma 2 all'art. 120 del decreto legislativo 1° settembre 1993, n. 385 (Testo unico delle leggi in materia bancaria e creditizia), promosso con ordinanza del 9 agosto 2005 dal Tribunale ordinario di Catania nel procedimento civile vertente tra Garufi Carmelo e la Unicredit Banca S.p.A., iscritta al n. — _Corte costituzionale, n. 341/2007_ (passaggio letto nel testo integrale della pronuncia)
-- 385, recante il testo unico delle leggi in materia bancaria e creditizia), in vigore dal 19 ottobre 1999 [erroneamente indicato come "terzo comma dell'art. 120 del decreto legislativo n. 385 del 1993, introdotto dall'art. — _Corte costituzionale, n. 23/2002_ (passaggio letto nel testo integrale della pronuncia)
+- Alessandro Pepe, inrappresentanza della Procura generale, ha chiesto alla Corte dienunciare il principio di diritto secondo il quale “nella base imponibileIRAP per gli intermediari finanziari, di cui all’art. 6 d.lgs. n.446/1997, va ricompresa la Commissione di Istruttoria Veloce (CIV),prevista dall’art. 117-bis del d.lgs. 385/1993”. — _Corte di Cassazione — civile, sez. 5, n. 18741/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -65,7 +60,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 28503/2026, Corte di Cassazione — civile, sez. 1, n. 28897/2026.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 256/1999, Corte di Cassazione — civile, sez. 1, n. 28503/2026, Corte costituzionale, n. 170/2023, Corte di Cassazione — civile, sez. 1, n. 29225/2026, Corte di Cassazione — civile, sez. 1, n. 28897/2026, Corte costituzionale, n. 341/2007.
 
 ## Fonti con versione
 - art. 115 d.lgs. 385/1993 (TUB) (Ambito di applicazione) — testo vigente, aggiornamento archivio n.d., versione `c1a5dd7ce21fde4c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art115
@@ -82,11 +77,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 120-quater d.lgs. 385/1993 (TUB) (Surrogazione nei contratti di finanziamento. Portabilità) — testo vigente, aggiornamento archivio n.d., versione `e1b2d15f5dd950db` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art120quater
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
 - Corte di Cassazione — civile, sez. 5, n. 18741/2026 (testo integrale) — versione `20c8f006961f5b43` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026518741I&rows=1&wt=json
-- Corte costituzionale, n. 256/1999 (testo integrale) — versione `cc1:98f23320d42d` — https://www.cortecostituzionale.it/scheda-pronuncia/1999/256
-- Corte costituzionale, n. 170/2023 (testo integrale) — versione `cc1:be5674b9c9cd` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/170
-- Corte di Cassazione — civile, sez. 1, n. 29225/2026 (testo integrale) — versione `550c5fc0a20053c2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129225O&rows=1&wt=json
-- Corte costituzionale, n. 341/2007 (testo integrale) — versione `cc1:ac2a179cb316` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/341
-- Corte costituzionale, n. 23/2002 (testo integrale) — versione `cc1:cab71c693972` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/23
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -94,3 +84,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|170/2023, pronuncia:Corte costituzionale|23/2002, pronuncia:Corte di Cassazione — civile|28503/2026, pronuncia:Corte di Cassazione — civile|28897/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|170/2023, pronuncia:Corte costituzionale|23/2002, pronuncia:Corte costituzionale|256/1999, pronuncia:Corte costituzionale|341/2007, pronuncia:Corte di Cassazione — civile|18741/2026, pronuncia:Corte di Cassazione — civile|29225/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|18741/2026

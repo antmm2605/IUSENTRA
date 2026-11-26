@@ -1,6 +1,6 @@
 # Vendita di cose mobili: disposizioni generali
 
-- ID: `ist-cc-vendita-di-cose-mobili-disposizioni-generali` · materia: contratti · revisione 5 · ultimo controllo 25/11/2026 13:31
+- ID: `ist-cc-vendita-di-cose-mobili-disposizioni-generali` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 05:59
 - Stato: verificata · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1510 c.c., art. 1511 c.c., art. 1512 c.c., art. 1513 c.c..
@@ -49,8 +49,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- civ., non già sulla garanzia di buon funzionamento ex art. 1512 cod. civ., sebbene abbia impropriamente utilizzato questa espressione in taluni passaggi argomentativi (v. — _Corte di Cassazione — civile, sez. 2, n. 23775/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Se il debitore non si oppone entro cinque giorni, o se l’opposizione è rigettata, il creditore può incaricare un ufficiale giudiziario della vendita all’incanto (o al prezzo corrente di mercato) della cosa (secondo uno schema analogo a quella previsto per la esecuzione coattiva del contratto di vendita di beni mobili: art.1515 c.c.), sempre che le parti non abbiano concordato forme diverse di vendita. — _Corte di Cassazione — civile, sez. 3, n. 3000/2024_ (passaggio letto nel testo integrale della pronuncia)
+- La regola stabilita, riguardo al contratto di vendita con trasporto, dall'art. 1510, secondo comma, cod. civ., del trasferimento del rischio, in mancanza di uso contrario o di diversa pattuizione tra le parti, dal venditore al compratore con la consegna della merce al vettore, risulta coerente con la piu' generale disposizione (artt. 1510, primo comma, e 1182, secondo comma, cod. civ.), secondo la quale la consegna della cosa deve avvenire nel luogo ove questa si trovava al momento della vendita ovvero presso il domicilio del venditore, e risponde altresi' a un principio delle Convenzioni in materia di vendita internazionale ratificate con le leggi 21 giugno 1971, n. 816, e 11 dicembre 1985, n. 765. — _Corte costituzionale, n. 465/1992_ (massima: fatti e motivazione della decisione non letti)
+- Inconferente risulta, pertanto, l’orientamento di questa Corte citato in ricorso (p. 15, 3° e 4° capoverso; p. 18, 4° capoverso), relativo alla garanzia di buon funzionamento ex art. 1512 cod. civ., rispetto alla quale le pronunce menzionate ritengono evidentemente insufficiente la dichiarazione del venditore, volta ad ingenerare un particolare affidamento del compratore e a garantire la qualità del bene mobile per un tempo determinato. 9.2. — _Corte di Cassazione — civile, sez. 2, n. 23775/2025_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -58,7 +58,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 24013/2026, Corte di Cassazione — civile, sez. 1, n. 18165/2026, Corte costituzionale, n. 465/1992, Corte di Cassazione — civile, sez. 2, n. 5156/2024, Corte di Cassazione — civile, sez. 2, n. 18198/2026, Corte di Cassazione — civile, sez. 2, n. 31720/2025.
+- Corte costituzionale, n. 465/1992: disponibile solo la massima; fatti e motivazione non letti.
+- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 24013/2026, Corte di Cassazione — civile, sez. 1, n. 18165/2026, Corte di Cassazione — civile, sez. 2, n. 5156/2024, Corte di Cassazione — civile, sez. 2, n. 18198/2026, Corte di Cassazione — civile, sez. 2, n. 31720/2025, Corte di Cassazione — civile, sez. 1, n. 27765/2025.
 
 ## Fonti con versione
 - art. 1510 c.c. (Luogo della consegna) — testo vigente, aggiornamento archivio n.d., versione `2f959caed2925343` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1510
@@ -72,8 +73,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1518 c.c. (Normale determinazione del risarcimento) — testo vigente, aggiornamento archivio n.d., versione `3532fb99f32295ad` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1518
 - art. 1519 c.c. (Restituzione di cose non pagate) — testo vigente, aggiornamento archivio n.d., versione `08240be2f46d1fcd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1519
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
+- Corte costituzionale, n. 465/1992 (testo integrale) — versione `cc1:f6fffa5183d1` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/465
 - Corte di Cassazione — civile, sez. 2, n. 23775/2025 (testo integrale) — versione `204e805d2781ce55` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025223775O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 3000/2024 (testo integrale) — versione `4e2837046ebfb2e4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024303000O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -81,3 +82,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|37/1973, pronuncia:Corte di Cassazione — civile|23379/2023, pronuncia:Corte di Cassazione — civile|31720/2025
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23775/2025, pronuncia:Corte di Cassazione — civile|3000/2024
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|465/1992, pronuncia:Corte di Cassazione — civile|23775/2025

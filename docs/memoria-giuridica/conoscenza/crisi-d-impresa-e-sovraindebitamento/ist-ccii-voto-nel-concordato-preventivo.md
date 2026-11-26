@@ -1,7 +1,7 @@
 # Voto nel concordato preventivo
 
-- ID: `ist-ccii-voto-nel-concordato-preventivo` · materia: crisi d'impresa e sovraindebitamento · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-ccii-voto-nel-concordato-preventivo` · materia: crisi d'impresa e sovraindebitamento · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 107 d.lgs. 14/2019 (CCII), art. 108 d.lgs. 14/2019 (CCII), art. 109 d.lgs. 14/2019 (CCII), art. 110 d.lgs. 14/2019 (CCII).
 
@@ -45,7 +45,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- pressa dell’Agenzia delle Entrate, omologò il concordato preventivo in continuità proposto da Betonimpianti S.r.l.,nonostante la sua mancata approvazione da parte di tutte leclassi in cui i creditori erano stati suddivisi (art. 109, comma 5,d.lgs. n. 14 del 2019, Codice della crisi d’impresa edell’insolvenza).L’omologazione fu accordata dal tribunale ritenendo laproposta «approvata dalla maggioranza delle classi» (art. — _Corte di Cassazione — civile, sez. 1, n. 19790/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -55,7 +55,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 19790/2026.
 
 ## Fonti con versione
 - art. 107 d.lgs. 14/2019 (CCII) (Voto dei creditori) — testo vigente, aggiornamento archivio 21/11/2026, versione `615d3da3d4cb1e3d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art107
@@ -63,10 +64,11 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 109 d.lgs. 14/2019 (CCII) (Maggioranza per l'approvazione del concordato) — testo vigente, aggiornamento archivio 21/11/2026, versione `bde0efb032f64879` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art109
 - art. 110 d.lgs. 14/2019 (CCII) (Adesioni alla proposta di concordato) — testo vigente, aggiornamento archivio 21/11/2026, versione `05064f0369abf034` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art110
 - art. 111 d.lgs. 14/2019 (CCII) (Mancata approvazione del concordato) — testo vigente, aggiornamento archivio 21/11/2026, versione `4127244e20d0faf7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art111
-- Corte di Cassazione — civile, sez. 1, n. 19790/2026 (testo integrale) — versione `018928bea9a5a655` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026119790O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19790/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19790/2026
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

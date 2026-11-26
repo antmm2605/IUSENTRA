@@ -1,7 +1,7 @@
 # Aggiornamento ISTAT del canone
 
-- ID: `ist-aggiornamento-canone` · materia: locazioni · revisione 11 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-aggiornamento-canone` · materia: locazioni · revisione 13 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta scritta del locatore; contestazione delle somme non dovute.
 
@@ -46,15 +46,14 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- enuto rilascio del bene, osservava che la clausolaconvenzionale prevedente la determinazione del canone in misuradifferenziata e crescente per successive frazioni di tempo, ovvero recantela previsione di un aumento in relazione a eventi oggettivi predeterminatidel tutto indipendenti dalle variazioni annuali del potere di acquisto, eraconforme agli artt. 32 e 79 l. 392/1978. — _Corte di Cassazione — civile, sez. 3, n. 19369/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Precisamente, con il primo dei commi ora detti sono disciplinate diversamente le modalità di revisione del canone, in sostituzione di quelle previste dall'art. 32 della l. n. 392 del 1978, mentre con gli altri due il legislatore ha inteso eliminare le incertezze ermeneutiche relative al criterio discriminatore, in tema di attività alberghiera, tra locazione di immobile, al quale si applica la ricordata l. — _Corte costituzionale, n. 108/1986_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «loc_aggiornamento_istat»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Giudice e rito, Questioni interpretative.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 28152/2026, Corte di Cassazione — civile, sez. 3, n. 19550/2026, Corte costituzionale, n. 420/2007.
+- Sezioni senza fonte: Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28152/2026, Corte di Cassazione — civile, sez. 3, n. 19550/2026, Corte di Cassazione — civile, sez. 3, n. 19369/2026, Corte costituzionale, n. 420/2007, Corte costituzionale, n. 108/1986.
 
 ## Fonti con versione
 - art. 32 l. 392/1978 (Aggiornamento del canone) — testo vigente, aggiornamento archivio 21/11/2026, versione `ab827dc08d8e30f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art32
@@ -72,8 +71,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte di Cassazione — civile, sez. 3, n. 19369/2026 (testo integrale) — versione `14b8b1827f816a2a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026319369O&rows=1&wt=json
-- Corte costituzionale, n. 108/1986 (testo integrale) — versione `cc1:a8f6d845cc3b` — https://www.cortecostituzionale.it/scheda-pronuncia/1986/108
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -87,3 +84,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19550/2026
 - r10 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28152/2026
 - r11 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:272, norma:cpc:447bis
+- r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19369/2026
+- r13 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|108/1986

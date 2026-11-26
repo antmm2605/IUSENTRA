@@ -1,7 +1,7 @@
 # Cessione dei crediti
 
-- ID: `ist-cc-cessione-dei-crediti` · materia: obbligazioni · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-cessione-dei-crediti` · materia: obbligazioni · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1260 c.c., art. 1261 c.c., art. 1262 c.c., art. 1263 c.c..
 
@@ -44,12 +44,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- - poiché ha ritenuto che il divieto dicessione che era stato pattuito tra la cedente (Onda Communication) e ildebitore ceduto (Fastweb), dovesse ritenersi opponibile al cessionario aisensi dell’art. 1260 c.c. in forza della sua conoscibilità, giacché al tempodella cessione esistevano elementi idonei e sufficienti a tale effetto stantela qualità della banca cessionaria, operatore qualificato, tenuto ad agiresecondo la diligenza richiesta dall’attività professionale svolta.2. — _Corte di Cassazione — civile, sez. 1, n. 27037/2026_ (passaggio letto nel testo integrale della pronuncia)
-- n.2240 del 1923, si applica solamente ai rapporti di durata come l'appalto ela somministrazione (o fornitura), rispetto ai quali il legislatore haravvisato, in deroga al principio generale della cedibilità anche senza ilconsenso del debitore (art. 1260 c.c.), l'esigenza di garantire la regolareesecuzione della prestazione contrattuale, evitando che durante lamedesima possano venir meno le risorse finanziarie del soggetto obbligatoverso l’Amministrazione e possa, così, risultare compromessa la regolareprosecuzione del rapporto; ne consegue che la cessione di un credito — _Corte di Cassazione — civile, sez. 3, n. 24482/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 4626) e di accertare di volta in volta se il conferimento del TFR sottenda la cessione di un credito futuro (art. 1260 del codice civile) o una delegazione di pagamento (art. — _Corte costituzionale, n. 154/2021_ (passaggio letto nel testo integrale della pronuncia)
-- Egli richiama la regula iuris di carattere generale di cui all'art. 1260 del codice civile, ai sensi del quale «Il creditore può trasferire a titolo oneroso o gratuito il suo credito, anche senza il consenso del debitore, purché il credito non abbia carattere strettamente personale o il trasferimento non sia vietato dalla legge». — _Corte costituzionale, n. 131/2013_ (passaggio letto nel testo integrale della pronuncia)
-- ell’accordo del 23.11.2018 erastata comunicata per scritto allo stesso nel febbraio 2019 e confermataanche con il consenso delle figlie in data 19.2.2019 (deposizione testeBianchini), quando il dipinto era stato venduto non era più res litigiosa, conla conseguenza che anche la cessione del credito ad incassarne il prezzonon violava il divieto dell’art. 1261 c.c.;- era corretta l’interpretazione data dal tribunale al secondo mandato del6.5.2014 ritenendo che sulla base dello stesso fosse dovuto il palmario sul“risparmiato” pattuito in occasione del primo mandato del 12.9.2013,emergendo proprio dalla piana interpretazione del testo che le parti avevanopattuito le medesime condizioni economiche del mandato o — _Corte di Cassazione — civile, sez. 2, n. 20214/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 248/2006, secondo cui era soltanto necessarioche il patto di quota lite, non più vietato, risultasse da accordo in formascritta e non violasse l’art. 1261 cod. civ.; ha rilevato, quindi, che nellaspecie non era stata pattuita alcuna cessione di crediti litigiosi; haaggiunto, poi, che la violazione del principio di proporzionalità deicompensi pattuiti rispetto all’attività effettivamente svolta, riscontratain primo grado, costituiva un profilo rilevante a livello disciplinare,secondo la previsione dell’art. — _Corte di Cassazione — civile, sez. 2, n. 15450/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Inoltre, questa Corte ha precisato che il divieto di cessione dei creditiverso la P.A. senza l'adesione di quest'ultima, sancito dall'art. 70 r.d. n.2240 del 1923, si applica solamente ai rapporti di durata come l'appalto ela somministrazione (o fornitura), rispetto ai quali il legislatore haravvisato, in deroga al principio generale della cedibilità anche senza ilconsenso del debitore (art. 1260 c.c.), l'esigenza di garantire la regolareesecuzione della prestazione contrattuale, evitando che durante lamedesima possano venir meno le risorse finanziarie del soggetto obbligatoverso l’Amministrazione e possa, così, risultare compromessa la regolareprosecuzione del rapporto; ne consegue che la cessione di un credito derivante da altri contratti soggiace in tutto e per tutto all'ordinariadisciplina codicistica (cfr. Cass. Sez. 6 - 1, Ordinanza n. 24758 del15/09/2021; Cass., Sez. 3, Sentenza n. 18339 del 27/08/2014).5.1.5. — _Corte di Cassazione — civile, sez. 3, n. 24482/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -57,7 +52,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Rimedi e forme, Documenti e dati da verificare, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 95/2006, Corte di Cassazione — civile, sez. 2, n. 16976/2026, Corte di Cassazione — civile, sez. 2, n. 9700/2026, Corte di Cassazione — civile, sez. 3, n. 3361/2026, Corte di Cassazione — civile, sez. 3, n. 29033/2026.
+- 18 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 27037/2026, Corte costituzionale, n. 154/2021, Corte costituzionale, n. 131/2013, Corte costituzionale, n. 95/2006, Corte di Cassazione — civile, sez. 2, n. 20214/2026, Corte di Cassazione — civile, sez. 2, n. 16976/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -73,15 +68,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2949 c.c. (Prescrizione in materia di società) — testo vigente, aggiornamento archivio n.d., versione `4ce0de036e914aa4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2949
 - art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
-- Corte di Cassazione — civile, sez. 1, n. 27037/2026 (testo integrale) — versione `9cc99c83f06dc918` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127037O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 24482/2026 (testo integrale) — versione `00bf98a2df9ac1fb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026324482I&rows=1&wt=json
-- Corte costituzionale, n. 154/2021 (testo integrale) — versione `cc1:3d8b45552679` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/154
-- Corte costituzionale, n. 131/2013 (testo integrale) — versione `cc1:09f47ed257d0` — https://www.cortecostituzionale.it/scheda-pronuncia/2013/131
-- Corte di Cassazione — civile, sez. 2, n. 20214/2026 (testo integrale) — versione `8dca44161c671b8d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026220214S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 15450/2026 (testo integrale) — versione `649d79ae0c6c8362` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026215450O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15450/2026, pronuncia:Corte costituzionale|95/2006
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2939, norma:cc:2949, norma:cpc:22, norma:dlgs206:33, norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|131/2013, pronuncia:Corte costituzionale|154/2021, pronuncia:Corte di Cassazione — civile|15450/2026, pronuncia:Corte di Cassazione — civile|20214/2026, pronuncia:Corte di Cassazione — civile|27037/2026
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

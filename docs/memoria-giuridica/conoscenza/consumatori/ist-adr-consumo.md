@@ -1,6 +1,6 @@
 # Risoluzione alternativa delle controversie di consumo (ADR, Corecom)
 
-- ID: `ist-adr-consumo` · materia: consumatori · revisione 5 · ultimo controllo 25/11/2026 13:31
+- ID: `ist-adr-consumo` · materia: consumatori · revisione 6 · ultimo controllo 26/11/2026 05:59
 - Stato: verificata · fonti dirette: 2 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda all'organismo ADR del settore (Corecom/ConciliaWeb per le comunicazioni, Servizio conciliazione ARERA per energia).
@@ -41,7 +41,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «cons_adr»
@@ -59,3 +59,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r3 · 25/11/2026 12:33 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

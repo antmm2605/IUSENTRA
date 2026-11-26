@@ -1,7 +1,7 @@
 # Procedimento per decreto
 
-- ID: `ist-cpp-procedimento-per-decreto` · materia: procedura penale · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-procedimento-per-decreto` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 459 c.p.p., art. 460 c.p.p., art. 461 c.p.p., art. 462 c.p.p..
 
@@ -52,12 +52,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 290075 – 01 secondo cui “in tema di decreto penale dicondanna, l'istanza di sostituzione della pena detentiva con il lavoro di pubblicautilità può essere avanzata, ai sensi dell'art. 459, comma 1-ter, cod. proc. pen.,come novellato dall'art. — _Corte di Cassazione — penale, sez. 4, n. 39713/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pposto che il nome della persona alla quale il reato è attribuitonel presente procedimento è stato iscritto nel registro di notizie di reato il25/5/2024, mentre la richiesta di emissione di decreto penale di condanna è statapresentata dal pubblico ministero al giudice per le indagini preliminari in data 9marzo 2026, ben oltre il termine di cui all’art. 459, comma 1, cod. proc. pen.2. — _Corte di Cassazione — penale, sez. 3, n. 28842/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Deve, pertanto, ritenersi che, anchein tali ipotesi, il giudice dell’esecuzione, una volta riconosciuta la continuazione,sia tenuto ad applicare, con riferimento ai reati oggetto di decreto penale dicondanna, la riduzione di pena prevista dall’art. 459, comma 2, cod. proc. pen.Anche rispetto al procedimento per decreto ricorre, infatti, la medesima ratiosottesa alla disciplina degli altri riti alternativi, consistente, da un lato, nel favorper l’accesso all’istituto della continuazione, ispirato a esigenze di un trattamentosanzionatorio più favorevole al condannato; e, dall’altro, nell’esigenza diincentivare il ricorso a — _Corte di Cassazione — penale, sez. 5, n. 26847/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nei giudizi di legittimità costituzionale dell'art. 459, comma 1-bis, del codice di procedura penale, introdotto dall'art. — _Corte costituzionale, n. 155/2019_ (passaggio letto nel testo integrale della pronuncia)
-- evede che, qualora la sostituzione della pena inflitta con i lavori di pubblica utilità sia disposta contestualmente all'emissione del decreto penale di condanna, i parametri sulla cui base effettuare il ragguaglio della sanzione irrogata con quella sostitutiva, quanto alla porzione di pena imputabile a quella detentiva rideterminata ai sensi dell'art. 459 comma 1 bis c.p.p., siano individuati sulla scorta dei medesimi indici utilizzati dal giudice per effettuare la conversione»; che le questioni di legittimità costituzionale sono sollevate nell'ambito di un procedimento penale nel quale il pubblico ministero ha chiesto al giudice per le indagini preliminari l'emissione di un decreto penale di condanna, a carico di un — _Corte costituzionale, n. 59/2019_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 459, comma 1, del codice di procedura penale, promosso dal Giudice per le indagini preliminari del Tribunale ordinario di Avezzano nel procedimento penale a carico di D.G.A., con ordinanza del 7 agosto 2013, iscritta al n. — _Corte costituzionale, n. 23/2015_ (passaggio letto nel testo integrale della pronuncia)
+- Deve, pertanto, essere affermato il seguente principio di diritto: «In caso diapplicazione della continuazione in sede esecutiva tra un reato giudicato con ritoordinario e un reato oggetto di decreto penale di condanna, il giudice, neldeterminare la pena unica, deve applicare, con riferimento a quest’ultimo, lariduzione prevista dall’art. 459 cod. proc. pen., dando conto in motivazione diaverne tenuto conto nella determinazione del trattamento sanzionatorio».3. — _Corte di Cassazione — penale, sez. 5, n. 26847/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Tale arresto si pone nel solco della consolidata giurisprudenza di questa Corte, secondo la quale il principio di tassatività delle impugnazioni comporta l'inoppugnabilità del provvedimento che dispone la revoca del decreto penale di condanna ai sensi dell'art. 460 cod. proc. pen., tranne che nei casi di abnormità, per i quali è prevista la ricorribilità in sede di legittimità (Sez. 4, n. 12350/2020, cit.; Sez. 3, n. 16786 del 28/02/2013, Berenbruch, Rv. 255093 - 01). — _Corte di Cassazione — penale, sez. 4, n. 38564/2025_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- In particolare, poi, nessun pregiudizio agli interessi civili della persona offesa può derivare dall'eventuale accoglimento dell'istanza di revisione, in quanto, così come il decreto penale di condanna non ha effetto di giudicato nel giudizio civile o amministrativo (art. 460 cod. proc. pen.), allo stesso modo, ai sensi dell'art. 652 cod. proc. pen., l'eventuale sentenza di proscioglimento a seguito di accoglimento della richiesta di revisione non produce effetti nei giudizi civili o amministrativi eventualmente instaurati dalla persona offesa dal reato, non essendo stata quest'ultima posta nelle condizioni di costituirsi parte civile. — _Corte costituzionale, n. 254/2011_ (massima: fatti e motivazione della decisione non letti)
+- Come stabilito dalla Cassazione, sulla linea della propria precedente giurisprudenza che assimila la opposizione a decreto penale ai mezzi di impugnazione, l'art. 461, primo comma, cod. proc. pen., secondo cui l'opposizione a decreto penale si propone "mediante dichiarazione ricevuta nella cancelleria", non e' incompatibile con la norma contenuta nel successivo art. 583, il quale prevede in via generale che l'impugnazione puo' essere proposta "mediante telegramma ovvero con atto da trasmettersi a mezzo raccomandata". — _Corte costituzionale, n. 225/1993_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -65,8 +63,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 4, n. 36537/2026, Corte di Cassazione — penale, sez. 4, n. 36540/2026, Corte costituzionale, n. 127/2001, Corte costituzionale, n. 225/1993, Corte di Cassazione — penale, sez. 3, n. 14594/2023, Corte di Cassazione — penale, sez. 5, n. 17793/2022.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 4, n. 38564/2025.
+- Corte costituzionale, n. 254/2011: disponibile solo la massima; fatti e motivazione non letti.
+- Corte costituzionale, n. 225/1993: disponibile solo la massima; fatti e motivazione non letti.
+- 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 4, n. 39713/2026, Corte di Cassazione — penale, sez. 3, n. 28842/2026, Corte costituzionale, n. 155/2019, Corte costituzionale, n. 59/2019, Corte costituzionale, n. 23/2015, Corte di Cassazione — penale, sez. 1, n. 15048/2026.
 
 ## Fonti con versione
 - art. 459 c.p.p. (Casi di procedimento per decreto) — testo vigente, aggiornamento archivio n.d., versione `027cc7a73648d2c1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art459
@@ -77,12 +76,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 464 c.p.p. (Giudizio conseguente all'opposizione) — testo vigente, aggiornamento archivio n.d., versione `af6de9386d011e55` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art464
 - art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
 - art. 3 d.lgs. 168/2003 (Competenza per materia delle sezioni specializzate) — testo vigente, aggiornamento archivio n.d., versione `e8dffe114b3924f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-27;168~art3
-- Corte di Cassazione — penale, sez. 4, n. 39713/2026 (testo integrale) — versione `e3d6115aef67e96d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026439713S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 28842/2026 (testo integrale) — versione `756be65987cc41b1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026328842S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 26847/2026 (testo integrale) — versione `0cd70cbf93d3f20d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026526847S&rows=1&wt=json
-- Corte costituzionale, n. 155/2019 (testo integrale) — versione `cc1:5077b51290e5` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/155
-- Corte costituzionale, n. 59/2019 (testo integrale) — versione `cc1:cb1624b3c728` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/59
-- Corte costituzionale, n. 23/2015 (testo integrale) — versione `cc1:95f7345f4ab3` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/23
+- Corte di Cassazione — penale, sez. 4, n. 38564/2025 (testo integrale) — versione `3225fbaebb8246db` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025438564S&rows=1&wt=json
+- Corte costituzionale, n. 254/2011 (testo integrale) — versione `cc1:59288439f20a` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/254
+- Corte costituzionale, n. 225/1993 (testo integrale) — versione `cc1:dab49b2a4d83` — https://www.cortecostituzionale.it/scheda-pronuncia/1993/225
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -91,3 +88,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:413, norma:dlgs168:3, norma:cpp:4
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|155/2019, pronuncia:Corte costituzionale|23/2015, pronuncia:Corte costituzionale|59/2019, pronuncia:Corte di Cassazione — penale|26847/2026, pronuncia:Corte di Cassazione — penale|28842/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|225/1993, pronuncia:Corte costituzionale|254/2011, pronuncia:Corte costituzionale|3/2019, pronuncia:Corte di Cassazione — penale|26847/2026, pronuncia:Corte di Cassazione — penale|38564/2025, pronuncia:Corte di Cassazione — penale|39713/2026
+- r9 · 26/11/2026 05:56 · fonti cambiate: pronuncia:Corte costituzionale|3/2019

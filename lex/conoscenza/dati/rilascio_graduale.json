@@ -1,0 +1,37 @@
+{
+ "criterio": "schede costruite su regole di Lex, voto pari o superiore a 4 nella revisione giuridica indipendente del 25/11/2026, senza errori pericolosi, nelle materie dello studio (pubblico impiego, lavoro, previdenza, esecuzione contro la PA, locazioni)",
+ "dicitura": "Da verificare da parte dell'avvocato",
+ "revisione": "2026-11-25",
+ "schede": {
+  "ist-esecuzione-contro-pa": {
+   "voto": 4
+  },
+  "ist-licenziamento": {
+   "voto": 4
+  },
+  "ist-ricorso-414": {
+   "voto": 4
+  },
+  "ist-sfratto-finita-locazione": {
+   "voto": 4
+  },
+  "ist-ricorso-442": {
+   "voto": 4
+  },
+  "ist-carta-docente": {
+   "voto": 4
+  },
+  "ist-ricorso-dipendente-pubblico": {
+   "voto": 4
+  },
+  "ist-differenze-retributive": {
+   "voto": 4
+  },
+  "ist-di-retribuzioni": {
+   "voto": 4
+  },
+  "ist-procedibilita-locazione": {
+   "voto": 4
+  }
+ }
+}

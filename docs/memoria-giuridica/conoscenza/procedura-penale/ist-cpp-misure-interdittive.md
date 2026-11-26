@@ -1,7 +1,7 @@
 # Misure interdittive
 
-- ID: `ist-cpp-misure-interdittive` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-misure-interdittive` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 287 c.p.p., art. 288 c.p.p., art. 289 c.p.p., art. 289-bis c.p.p..
 
@@ -42,11 +42,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- esso il Tribunale di Roma avversol’ordinanza di rigetto emessa dal Giudice per le indagini preliminari del TribunaleRoma e ha applicato ad Antonio Palmisano, Luigi Ianovale, Valerio Carollo eRocco Quaranta, in ordine ai reati di falso a loro rispettivamente ascritti, lamisura cautelare interdittiva della sospensione dal pubblico ufficio di cui all’art.289 cod. proc. pen. per la durata di mesi otto.2. — _Corte di Cassazione — penale, sez. 5, n. 31469/2026_ (passaggio letto nel testo integrale della pronuncia)
-- autelari di natura tutt'affatto diversa rispetto a quelle che costituiscono il fondamento delle misure adottabili dal giudice nel corso del procedimento penale, ancorché il contenuto della misura possa per avventura coincidere (è il caso della misura interdittiva della sospensione dall'esercizio di un pubblico ufficio o servizio, disciplinata dall'art. 289 cod. proc. pen.). — _Corte costituzionale, n. 206/1999_ (passaggio letto nel testo integrale della pronuncia)
-- 646/1982, in sostituzione della misura degli arresti domiciliari, la misura interdittiva del divieto di contrattare con la pubblica amministrazione per la durata di mesi dieci a norma dell'art. 289 bis cod.proc.pen. 2. — _Corte di Cassazione — penale, sez. 2, n. 8994/2024_ (passaggio letto nel testo integrale della pronuncia)
-- pen., e del divieto temporaneo di contrattare con la Pubblica Amministrazione di cui all'art. 289-bis, cod. proc. pen. per la durata di anni uno, si sia resa assolutamente necessaria alla luce dell'articolato quadro indiziario, che delinea una molteplicità di reati particolarmente gravi, denotanti una notevole capacità criminale in capo agli imputati. — _Corte di Cassazione — penale, sez. 3, n. 42250/2023_ (passaggio letto nel testo integrale della pronuncia)
-- dell’Agenzia delle Entrate e la risposta del M.E.F.ad interrogazioni parlamentari, con cui veniva chiarita la corretta interpretazionedelle norme amministrative e tributarie.Inoltre, costituirebbero fatti sopravvenuti sia la sostituzione della misuracautelare personale degli arresti domiciliari applicata al Colla con quellainterdittiva di cui all’art. 290 cod. proc. pen., che la nomina di un amministratoregiudiziario; ulteriore elemento nuovo sarebbe costituito, poi, dalla rielaborazionecontabile della difesa, non oggetto di valutazione nel procedimento di riesame.2.2. — _Corte di Cassazione — penale, sez. 2, n. 38347/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Al riguardo, premesso che l’art. 289 cod. proc. pen. non prevede chel’ordinanza che disponga la sospensione dall’esercizio di un pubblico ufficio oservizio debba indicare un termine di efficacia, in tema di doveri motivazionalil’indirizzo di questa Corte è nel senso che «la flessibilità della disciplina relativa altermine di durata prevista dall’art. 308, comma 2, cod. proc. pen., comenovellato dalla legge 16 aprile 2015, n. 47, impone al giudice della cautela unonere di motivazione in merito al termine indicato nell'ordinanza, a maggiorragione là dove questo coincida con quello massimo legale» (da ultimo, Sez. 5,n. 36843 del 07/07/2023, M., Rv. 285769-01; conf. — _Corte di Cassazione — penale, sez. 1, n. 33122/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -54,8 +50,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 406/2002, Corte costituzionale, n. 229/2000, Corte di Cassazione — penale, sez. 2, n. 16998/2024, Corte di Cassazione — penale, sez. 2, n. 40437/2026, Corte di Cassazione — penale, sez. 6, n. 27573/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 1, n. 33122/2026.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 31469/2026, Corte costituzionale, n. 406/2002, Corte costituzionale, n. 229/2000, Corte costituzionale, n. 206/1999, Corte di Cassazione — penale, sez. 2, n. 16998/2024, Corte di Cassazione — penale, sez. 2, n. 8994/2024.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -66,11 +61,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 290 c.p.p. (Divieto temporaneo di esercitare determinate attività professionali o imprenditoriali) — testo vigente, aggiornamento archivio n.d., versione `3505a934c1fe24f2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art290
 - art. 2942 c.c. (Sospensione per la condizione del titolare) — testo vigente, aggiornamento archivio n.d., versione `09d95478c4c03f24` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2942
 - art. 110 d.lgs. 206/2005 (codice del consumo) (Sistema di allarme rapido "Safety Gate") — testo vigente, aggiornamento archivio n.d., versione `2f4264af0e035bee` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art110
-- Corte di Cassazione — penale, sez. 5, n. 31469/2026 (testo integrale) — versione `a8c37418f568a170` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026531469S&rows=1&wt=json
-- Corte costituzionale, n. 206/1999 (testo integrale) — versione `cc1:58afbfd167f5` — https://www.cortecostituzionale.it/scheda-pronuncia/1999/206
-- Corte di Cassazione — penale, sez. 2, n. 8994/2024 (testo integrale) — versione `10a8626699bcd901` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024208994S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 42250/2023 (testo integrale) — versione `8b0c9e557de13f23` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2023342250S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 2, n. 38347/2026 (testo integrale) — versione `c769d093bafa8573` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026238347S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 1, n. 33122/2026 (testo integrale) — versione `f245c9c0d5daad22` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026133122S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -78,3 +69,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|16998/2024
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2942, norma:dlgs206:110, norma:cpp:173, norma:cpp:4, norma:cpp:568
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|206/1999, pronuncia:Corte di Cassazione — penale|31469/2026, pronuncia:Corte di Cassazione — penale|38347/2026, pronuncia:Corte di Cassazione — penale|42250/2023, pronuncia:Corte di Cassazione — penale|8994/2024
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|33122/2026

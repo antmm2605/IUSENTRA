@@ -1,7 +1,7 @@
 # Sospensiva e misure cautelari al TAR
 
-- ID: `ist-sospensiva` · materia: amministrativo · revisione 10 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-sospensiva` · materia: amministrativo · revisione 12 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda cautelare collegiale nel ricorso o con atto separato; in estrema urgenza istanza di decreto monocratico.
 
@@ -46,12 +46,7 @@
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Con l’esercizio dell’azione di annullamento quest’ultimo è quindi posto nelle condizioni di conoscere la possibile illegittimità del provvedimento a sé favorevole, per giunta entro il ristretto arco temporale dato dal termine di decadenza entro cui, ai sensi dell’art. 29 cod. proc. amm., l’azione deve essere proposta, e di difenderlo. — _Corte di Cassazione — civile, sez. 3, n. 3656/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 4.2.- Il difetto di proporzione tra il mezzo e il fine è reso evidente dall'effetto combinato che sull'esercizio del diritto di azione producono, da un lato, la denunciata limitazione alla rinnovazione della notifica e, dall'altro, la decadenza dall'impugnazione degli atti amministrativi allo spirare del termine di sessanta giorni di cui all'art. 29 cod. proc. amm. (ma anche dalla proposizione delle altre azioni per le quali è previsto un termine decadenziale). — _Corte costituzionale, n. 148/2021_ (passaggio letto nel testo integrale della pronuncia)
-- olte richiamato, ha ritenuto che non potessero essere accolte le doglianze proposte dall’interessato, dovendosene estendere l’applicazione anche nel caso di specie; - d’altronde era stato possibile appurare che: “ non ha impugnato il ruolo di anzianità e i provvedimenti di nomina dei sovraintendenti da cui è stato scavalcato nei termini di cui all’art. 29 c.p.a., decorrenti dalla loro «notificazione, pubblicazione o piena conoscenza», ai sensi dell’art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 6842/2026_ (passaggio letto nel testo integrale della pronuncia)
-- -OMISSIS- non ha impugnato il ruolo di anzianità e i provvedimenti di nomina dei sovraintendenti da cui è stato scavalcato nei termini di cui all’art. 29 c.p.a., decorrenti dalla loro notificazione, pubblicazione o piena conoscenza, ai sensi dell’art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 6174/2026_ (passaggio letto nel testo integrale della pronuncia)
-- anche in rapporto all’art.41 del d.lgs n.104/2010 -codice del processo amministrativo (art. — _Corte di Cassazione — civile, sez. L, n. 5839/2026_ (passaggio letto nel testo integrale della pronuncia)
-- la Corte costituzionale. Proprio il contenuto delle note ha consentito di ritenere infondate, come da sentenza parziale, le censure di incompetenza del Direttore generale della Direzione competente del Ministero delle infrastrutture. Il Ministero dell’economia e delle finanze risulta estraneo rispetto all’atto impugnato in quanto non lo ha emesso (art. 41 c.p.a.), né lo ha concertato. Nondimeno, le note impugnate, per quanto riguardanti uno specifico profilo procedurale, si inseriscono in un procedimento amministrativo nel quale il Ministero dell’economia è coinvolto come codecisore. Tuttavia, lo specifico contenuto della nota e la motivazione della stessa, riguardante un particolare profilo procedurale, — _CdS GIURISDIZIONALE - ROMA, sentenza n. 4368/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «ricorso_tar»
@@ -61,9 +56,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Questioni interpretative.
-- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. U, n. 20981/2026, Corte di Cassazione — penale, sez. 1, n. 7566/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6269/2026, Corte costituzionale, n. 192/2024, CdS GIURISDIZIONALE - ROMA, sentenza n. 4432/2026, Corte di Cassazione — civile, sez. 1, n. 24118/2025.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. L, n. 24507/2025.
+- Sezioni senza fonte: Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 22 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 20981/2026, Corte di Cassazione — penale, sez. 1, n. 7566/2026, Corte di Cassazione — civile, sez. 3, n. 3656/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6842/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6269/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6174/2026.
 
 ## Fonti con versione
 - art. 55 c.p.a. (Misure cautelari collegiali) — testo vigente, aggiornamento archivio 23/11/2026, versione `e3838346afdf798e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art55
@@ -75,12 +69,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1 l. 742/1969 (Sospensione dei termini nel periodo feriale) — testo vigente, aggiornamento archivio n.d., versione `d2f33fde36c6cab2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art1
 - art. 29 c.p.a. (Azione di annullamento) — testo vigente, aggiornamento archivio 12/12/2025, versione `fc8a6ac96a40c784` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art29
 - art. 41 c.p.a. (Notificazione del ricorso e suoi destinatari) — testo vigente, aggiornamento archivio 12/12/2025, versione `1f125f48b5d2bf6b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art41
-- Corte di Cassazione — civile, sez. 3, n. 3656/2026 (testo integrale) — versione `c1373a95166c50b7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026303656O&rows=1&wt=json
-- Corte costituzionale, n. 148/2021 (testo integrale) — versione `cc1:bc5ec9a1f503` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/148
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 6842/2026 (testo integrale) — versione `bbd11164ee53da93` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202507544&nomeFile=202606842_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 6174/2026 (testo integrale) — versione `0a96619e3196480a` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202507619&nomeFile=202606174_11.html&subDir=Provvedimenti
-- Corte di Cassazione — civile, sez. L, n. 5839/2026 (testo integrale) — versione `459bc748397c0cb7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L05839O&rows=1&wt=json
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 4368/2026 (testo integrale) — versione `c08bb2aa826ddeb3` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202101213&nomeFile=202604368_11.html&subDir=Provvedimenti
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -93,3 +81,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202604368/2026, pronuncia:Corte di Cassazione — penale|7566/2026
 - r9 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202604368/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606174/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606842/2026, pronuncia:Corte costituzionale|148/2021, pronuncia:Corte di Cassazione — civile|3656/2026, pronuncia:Corte di Cassazione — civile|5839/2026
+- r12 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

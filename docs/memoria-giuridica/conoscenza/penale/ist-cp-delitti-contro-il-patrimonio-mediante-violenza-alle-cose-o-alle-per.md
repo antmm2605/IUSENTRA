@@ -1,7 +1,7 @@
 # Delitti contro il patrimonio mediante violenza alle cose o alle persone
 
-- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-violenza-alle-cose-o-alle-per` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 37 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-violenza-alle-cose-o-alle-per` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 32 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 624 c.p., art. 624-bis c.p., art. 625 c.p., art. 625-bis c.p..
 
@@ -48,12 +48,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- ione (pur considerate le intercorse sospensioni), in ragionedella ritenuta contestazione di due aggravanti speciali, e l’irrilevanza dell’assenzadi querela, in quanto non prevista quale condizione di procedibilità per il furto seaggravato, tra le varie ipotesi, dall’essere il bene destinato a pubblico servizio(anche dopo le modifiche apportate all’art. 624, terzo comma, cod. pen. dall’art.2, comma 1, lett. — _Corte di Cassazione — penale, sez. 4, n. 40630/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il Tribunale varesino concentra le proprie argomentazioni sul raffronto con i reati di cui agli artt. 624 e 625, ultimo comma, cod. pen. (disciplinanti, rispettivamente, il furto e il furto pluriaggravato), che, se commessi in danno del coniuge legalmente separato, sono procedibili d'ufficio ex art. — _Corte costituzionale, n. 96/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2.2.- Se, infatti, la ratio della norma incriminatrice è punire, con sanzioni più gravi di quelle previste per il furto semplice ex art. 624 cod. pen., la condotta di chi si introduce nell'altrui «privata dimora» - avuto riguardo alla dimensione personalistica dei beni che tale luogo coinvolge, in quanto vi si esplicano atti della vita privata - vi sarebbe, tuttavia, un'evidente differenza tra le pertinenze delle proprietà individuali (garage, magazzino degli attrezzi, locale lavanderia) e gli s — _Corte costituzionale, n. 193/2025_ (passaggio letto nel testo integrale della pronuncia)
-- pen., rispettivamente al numero 1) («se il colpevole, per commettere il fatto, si introduce o si trattiene in un edificio o in un altro luogo destinato ad abitazione») e al numero 4) («se il fatto è commesso [...] strappando la cosa di mano o di dosso alla persona»), come semplici aggravanti speciali del furto, punito, allora, nella forma base ex art. 624 cod. pen., con la pena della reclusione fino a tre anni e, dunque, con la pena minima di quindici giorni di reclusione. — _Corte costituzionale, n. 171/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Con la sentenza di cui in epigrafe, la Corte d’appello di Trieste haconfermato la responsabilità di Cristian Barbuto e di Giovanni Novaca per i reatidi cui agli artt. 624-bis (l’unico commesso in concorso tra loro) e 497-bis,comma 2, cod. pen., ritenuti in continuazione tra loro, nonché la condanna diMario Manco per un diverso reato di cui al citato art. — _Corte di Cassazione — penale, sez. 4, n. 40632/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 134, recante delega al Governo per l'efficienza del processo penale, nonché in materia di giustizia riparativa e disposizioni per la celere definizione dei procedimenti giudiziari), nonché dell'art. 624-bis del codice penale, promosso dal Tribunale ordinario di Brescia, sezione prima penale, in composizione monocratica, nel procedimento penale a carico di M. — _Corte costituzionale, n. 130/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Giova rammentare, in ogni caso, che, secondo consolidato orientamento diquesta Corte, integra il reato previsto dall'art. 624-bis cod. pen. la condotta dichi, introducendosi nel cortile di un edificio, si impossessa di pluviali di ramescardinandoli dai supporti infissi nel muro esterno dell'abitazione, trattandosi dibeni pertinenziali posti a servizio di una privata dimora (Sez. 5, n. 36017 del09/10/2020, Rv. 280007 — 01), e integra il reato di furto in abitazione lasottrazione di una cosa mobile altrui all'interno di un cortile condominiale, checostituisca pertinenza di una privata dimora (Sez. 7, n. 3959 del 02/10/2012,dep. 2013, Rv. 255100).4. — _Corte di Cassazione — penale, sez. 4, n. 40636/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -61,8 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 17 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 40376/2026, Corte di Cassazione — penale, sez. 4, n. 40636/2026, Corte di Cassazione — penale, sez. 7, n. 40255/2026, Corte costituzionale, n. 72/2026, Corte di Cassazione — penale, sez. 7, n. 39778/2026, Corte di Cassazione — penale, sez. 4, n. 40220/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 44/2026.
+- 37 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 4, n. 40630/2026, Corte di Cassazione — penale, sez. 7, n. 40376/2026, Corte costituzionale, n. 96/2026, Corte costituzionale, n. 193/2025, Corte costituzionale, n. 171/2025, Corte di Cassazione — penale, sez. 4, n. 40632/2026.
 
 ## Fonti con versione
 - art. 624 c.p. (Furto) — testo vigente, aggiornamento archivio n.d., versione `751cab3c376fc2d9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art624
@@ -96,12 +90,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 157 c.p. (Prescrizione. Tempo necessario a prescrivere) — testo vigente, aggiornamento archivio n.d., versione `7566893a65bf3146` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art157
 - art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
 - art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
-- Corte di Cassazione — penale, sez. 4, n. 40630/2026 (testo integrale) — versione `73427a47bcf2f8a6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026440630S&rows=1&wt=json
-- Corte costituzionale, n. 96/2026 (testo integrale) — versione `cc1:3008cd5a7cc9` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/96
-- Corte costituzionale, n. 193/2025 (testo integrale) — versione `cc1:928da4e083c1` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/193
-- Corte costituzionale, n. 171/2025 (testo integrale) — versione `cc1:acd87e4de29d` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/171
-- Corte di Cassazione — penale, sez. 4, n. 40632/2026 (testo integrale) — versione `29d0addd651c4a80` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026440632S&rows=1&wt=json
-- Corte costituzionale, n. 130/2026 (testo integrale) — versione `cc1:9f93d75b8626` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/130
+- Corte di Cassazione — penale, sez. 4, n. 40636/2026 (testo integrale) — versione `3878eb49e21986aa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026440636S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -109,3 +98,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|130/2026, pronuncia:Corte costituzionale|171/2025, pronuncia:Corte costituzionale|193/2025, pronuncia:Corte costituzionale|96/2026, pronuncia:Corte di Cassazione — penale|40630/2026, pronuncia:Corte di Cassazione — penale|40632/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40636/2026

@@ -1,7 +1,7 @@
 # Espropriazione di beni oggetto di vincoli di indisponibilità o di alienazioni a titolo gratuito
 
-- ID: `ist-cc-espropriazione-di-beni-oggetto-di-vincoli-di-indisponibilita-o-di-a` · materia: esecuzione · revisione 3 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-espropriazione-di-beni-oggetto-di-vincoli-di-indisponibilita-o-di-a` · materia: esecuzione · revisione 5 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2929-bis c.c..
 
@@ -37,28 +37,27 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- tenti l’eventus damni e l’interesse ad agire delle banche attricinonostante la presenza di ipoteche di grado anteriore sui beni oggetto dell’atto dispositivo e l’avvenuto esperimento dell’azione esecutivaspeciale di cui all’art. 2929-bis c.c.Questa Corte ha precisato che la valutazione del pregiudizio richiestodall’art. — _Corte di Cassazione — civile, sez. 3, n. 15138/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- (semmai anche nella forma di cui all’art. 2929-bis c.c.) odell’azione di simulazione ex art. — _Corte di Cassazione — civile, sez. 3, n. 28677/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 74 del 2000 in caso di atti dismissivi compiuti a titolo gratuito aventi ad oggetto beni immobili ovvero beni mobili registrati sebbene suscettibili di espropriazione forzata presso terzi ai sensi dell'art. 2929-bis cod. civ.; infatti il predetto trasferimento, sebbene non rende il bene immune dalla procedura esecutiva civile per espropriazione, rende indubbiamente più difficoltosa l'eventuale azione recuperatoria della Amministrazione tributaria, potendo il terzo cessionario del bene contestare la sussistenza dei presupposti di applicazione della suddetta disposizione — _Corte di Cassazione — penale, sez. 3, n. 15468/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28677/2026, Corte di Cassazione — civile, sez. 3, n. 15138/2026, Corte di Cassazione — penale, sez. 3, n. 15468/2026.
 
 ## Fonti con versione
 - art. 2929-bis c.c. (Espropriazione di beni oggetto di vincoli di indisponibilità o di alienazioni a titolo gratuito) — testo vigente, aggiornamento archivio n.d., versione `1f7f38967e8a503d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2929bis
 - art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
-- Corte di Cassazione — civile, sez. 3, n. 15138/2026 (testo integrale) — versione `544c4c5adb6026a8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026315138O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28677/2026 (testo integrale) — versione `ef159868a5b68b10` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328677O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 15468/2026 (testo integrale) — versione `7d4a650553904f1c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026315468S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:25, norma:dlgs206:33, norma:cpc:26
+- r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28677/2026, pronuncia:Corte di Cassazione — penale|15468/2026
+- r5 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15138/2026

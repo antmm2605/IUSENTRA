@@ -1,6 +1,6 @@
 # Arbitro per le Controversie Finanziarie (ACF)
 
-- ID: `ist-acf` · materia: bancario e finanziario · revisione 7 · ultimo controllo 25/11/2026 13:31
+- ID: `ist-acf` · materia: bancario e finanziario · revisione 8 · ultimo controllo 26/11/2026 05:59
 - Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** reclamo all'intermediario e ricorso all'ACF presso la Consob.
@@ -41,7 +41,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «ban_acf»
@@ -65,3 +65,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2941, norma:cc:2942, norma:cpc:22, norma:cpc:409, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

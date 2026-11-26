@@ -1,7 +1,7 @@
 # Appello (impugnazioni)
 
-- ID: `ist-cpp-appello-impugnazioni` · materia: procedura penale · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-appello-impugnazioni` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 593 c.p.p., art. 593-bis c.p.p., art. 595 c.p.p., art. 596 c.p.p..
 
@@ -58,12 +58,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- a alla penadi mesi due di arresto ed euro 2.300,00 di ammenda per il reato previstodall’art.116, commi 15 e 17, Codice della strada.Va premesso che, essendo stata pronunciata una condanna congiunta apena detentiva e a pena pecuniaria, non si verte nell'ambito dei casi diinappellabilità della sentenza da parte dell'imputato, così come delineatedall’art.593 cod.proc.pen.; si verte, pertanto, in una fattispecie di ricorso direttoper Cassazione ai sensi dell’art.569 cod.proc.pen..Tanto premesso, i due motivi di ricorso sono inammissibili in quanto riferitialle ipotesi di cui all’art.606, comma 1, lett.d) ed e), cod.proc.pen., nondeducibili in sede di ricorso immediato ai sensi dell’art.569. — _Corte di Cassazione — penale, sez. 7, n. 40378/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Delega al Governo in materia di competenza penale del giudice di pace e modifica dell'articolo 593 del codice di procedura penale), l'art. — _Corte costituzionale, n. 45/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Delega al Governo in materia di competenza penale del giudice di pace e modifica dell'articolo 593 del codice di procedura penale), aveva fissato, in modo preciso ed esauriente, il principio e criterio direttivo in presenza di malattia, con determinazione per relationem (sono menzionate le sentenze n. — _Corte costituzionale, n. 166/2023_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 593 del codice di procedura penale, come sostituito dall'art. — _Corte costituzionale, n. 34/2020_ (passaggio letto nel testo integrale della pronuncia)
-- pen., è impugnabile con appello dalProcuratore della Repubblica e dal Procuratore generale nei casi previsti dall'art.593-bis, comma 2, cod. proc. pen., e poi da quest'utimo ricorribile percassazione ai sensi dell'art. — _Corte di Cassazione — penale, sez. 4, n. 38321/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen.,la sentenza di non luogo a procedere è appellabile dal procuratore dellaRepubblica e, nei limiti di cui all’art. 593 bis cod. proc. pen., dal procuratoregenerale presso la corte d’appello. — _Corte di Cassazione — penale, sez. 4, n. 36879/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Più recentemente, si è posta in linea con la pronunzia delle Sezioni Uniteappena richiamata anche altra decisione di questa Corte di legittimità, da cui èstato estratto il principio di diritto secondo cui «Non viola il divieto di “reformatioin peius” di cui all’art. 597 cod. proc. pen. il giudice dell’impugnazione che, nelmodificare la struttura del reato continuato diversamente qualificando lafattispecie più grave ed esplicitando l’aumento di pena per il reato satellite, nonindicato dal primo giudice, irroghi una pena complessivamente non superiore aquella inflitta in primo grado» (in tal senso: Sez. 2, n. 6100 del 15/01/2026, C.,Rv. 289281-01). — _Corte di Cassazione — penale, sez. 4, n. 40491/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -72,7 +67,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
 - art. 593 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 26/2007); il testo va letto con le pronunce della Corte.
-- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 4, n. 39902/2026, Corte di Cassazione — penale, sez. 2, n. 39669/2026, Corte di Cassazione — penale, sez. 3, n. 26085/2026, Corte di Cassazione — penale, sez. 7, n. 18472/2026, Corte di Cassazione — penale, sez. 5, n. 13777/2026, Corte costituzionale, n. 296/2005.
+- 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 40378/2026, Corte di Cassazione — penale, sez. 4, n. 39902/2026, Corte di Cassazione — penale, sez. 2, n. 39669/2026, Corte costituzionale, n. 45/2024, Corte costituzionale, n. 166/2023, Corte costituzionale, n. 34/2020.
 
 ## Fonti con versione
 - art. 593 c.p.p. (Casi di appello) — testo vigente, aggiornamento archivio n.d., versione `3092542ba73ababf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art593
@@ -91,12 +86,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 603 c.p.p. (Rinnovazione dell'istruzione dibattimentale) — testo vigente, aggiornamento archivio n.d., versione `3c81ed8611857c74` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art603
 - art. 604 c.p.p. (Questioni di nullità) — testo vigente, aggiornamento archivio n.d., versione `b8b7e8f459051a99` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art604
 - art. 605 c.p.p. (Sentenza) — testo vigente, aggiornamento archivio n.d., versione `b78cc2945986df00` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art605
-- Corte di Cassazione — penale, sez. 7, n. 40378/2026 (testo integrale) — versione `f2e3d34fd4a0e2b6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026740378O&rows=1&wt=json
-- Corte costituzionale, n. 45/2024 (testo integrale) — versione `cc1:092c3bb68d76` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/45
-- Corte costituzionale, n. 166/2023 (testo integrale) — versione `cc1:367e1699eee8` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/166
-- Corte costituzionale, n. 34/2020 (testo integrale) — versione `cc1:2d9620cf916b` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/34
-- Corte di Cassazione — penale, sez. 4, n. 38321/2026 (testo integrale) — versione `4e7a66865e138a4e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026438321S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 4, n. 36879/2026 (testo integrale) — versione `96bae7724965f31d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026436879S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 4, n. 40491/2026 (testo integrale) — versione `8551278f7d443ac6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026440491S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -105,3 +95,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|166/2023, pronuncia:Corte costituzionale|34/2020, pronuncia:Corte costituzionale|45/2024, pronuncia:Corte di Cassazione — penale|36879/2026, pronuncia:Corte di Cassazione — penale|38321/2026, pronuncia:Corte di Cassazione — penale|40378/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40491/2026

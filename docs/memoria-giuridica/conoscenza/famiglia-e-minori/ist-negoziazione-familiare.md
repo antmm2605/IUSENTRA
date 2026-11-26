@@ -1,7 +1,7 @@
 # Negoziazione assistita familiare
 
-- ID: `ist-negoziazione-familiare` · materia: famiglia e minori · revisione 9 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-negoziazione-familiare` · materia: famiglia e minori · revisione 11 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 1 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** convenzione di negoziazione assistita da almeno un avvocato per parte e trasmissione dell'accordo al pubblico ministero.
 
@@ -45,8 +45,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 111 della Costituzione per la violazione dell’art. 6 D.L. n. 132/2014 “Convezione di negoziazione assistita da uno o più avvocati per le soluzioni consensuali di separazione personale, di cessazione degli effetti civili o di scioglimento del matrimonio, di modifica delle condizioni di separazione o di divorzio”. — _Corte di Cassazione — civile, sez. 2, n. 23851/2023_ (passaggio letto nel testo integrale della pronuncia)
-- Era stato sottolineato come l’art. 6 della legge n. 162/2014 di conversione del d.l. n. 132/2014 attribuisca all’accordo raggiunto in sede di negoziazione i medesimi effetti dei provvedimenti giudiziali di definizione della crisi coniugale, dovendosi quindi reputare che il procedimento de quo abbia natura di condizione di procedibilità. — _Corte di Cassazione — civile, sez. 2, n. 3888/2023_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «negoziazione_familiare»
@@ -54,13 +53,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Procedura guidata: Separazione consensuale — `/legal-skills/percorsi?percorso=separazione_consensuale`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 23851/2023, Corte di Cassazione — civile, sez. 2, n. 3888/2023.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 6 d.l. 132/2014 (Convenzione di negoziazione assistita per la separazione e il divorzio) — testo vigente, aggiornamento archivio n.d., versione `f93d860729b2dafa` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2014-09-12;132~art6
-- Corte di Cassazione — civile, sez. 2, n. 23851/2023 (testo integrale) — versione `95581b39f3d5898e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023223851S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 3888/2023 (testo integrale) — versione `d66e64cb18c2ca95` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023203888O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -72,3 +70,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23851/2023, pronuncia:Corte di Cassazione — civile|3888/2023
+- r11 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Impugnazioni in generale
 
-- ID: `ist-cpc-impugnazioni-in-generale` · materia: impugnazioni civili · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 25 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-impugnazioni-in-generale` · materia: impugnazioni civili · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 323 c.p.c., art. 324 c.p.c., art. 325 c.p.c., art. 326 c.p.c..
 
@@ -46,12 +46,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 3816), secondo il quale hanno natura di sentenze, soggette agli ordinari mezzi di impugnazione (art. 323 cod. proc. civ.) e suscettibili, in mancanza, di passare in giudicato, i provvedimenti che, ai sensi dell'art. — _Corte costituzionale, n. 89/2021_ (passaggio letto nel testo integrale della pronuncia)
-- 29429) ha sottolineato la differenza tra un giudizio (quello ordinario) che può concludersi con la formazione della cosa giudicata formale (art. 324 cod. proc. civ.) e un giudizio (quello cautelare anticipatorio del merito) che si conclude invece con un provvedimento non pienamente stabile, la cui autorità non è invocabile in un diverso procedimento (art. — _Corte costituzionale, n. 212/2020_ (passaggio letto nel testo integrale della pronuncia)
-- B) si evidenzia anche il mancato rispetto del termine dicui agli artt. 325, 326 e 327 c.p.c.Infatti, ove anche si voglia sostenere che sia applicabile il terminelungo di cui all’art. — _Corte di Cassazione — civile, sez. 2, n. 28413/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ata di pubblicazione della sentenzae quella della notificazione del ricorso per cassazione (qualeemerge dalla relata di notificazione dello stesso) assicuracomunque lo scopo, cui tende la norma citata, di consentire algiudice dell’impugnazione, sin dal momento del deposito delricorso, di accertarne la tempestività in relazione al termine di cuiall’art. 325, comma 2°, c.p.c. (Cass. — _Corte di Cassazione — civile, sez. 1, n. 28268/2026_ (passaggio letto nel testo integrale della pronuncia)
-- che la sentenza impugnata è stata notificata, ma non ha prodotto lacopia della stessa munita delle relazioni di notificazione, in tal modoimpedendo alla Corte la verifica della tempestività dell’impugnazione.Il termine di 60 giorni previsto dall’art. 325 c.p.c., in tale ipotesi, vaconteggiato a decorrere dalla data di pubblicazione della decisioneimpugnata, che nella specie è avvenuta il 26.2.2024. — _Corte di Cassazione — civile, sez. 2, n. 28276/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 24 e 111 Cost., in quanto, nel caso di notifica effettuata a mezzo PEC, la previsione di un limite irragionevole alle notifiche, l'ultimo giorno utile per proporre appello, comporterebbe una grave limitazione del diritto di difesa del notificante giacché, «trovandosi a notificare l'ultimo giorno utile (ex art. 325 cod. proc. civ.) è costretto a farlo entro i limiti di cui all'art. — _Corte costituzionale, n. 75/2019_ (passaggio letto nel testo integrale della pronuncia)
+- In proposito, questa Corte ha statuito che la sospensionestraordinaria dei termini di impugnazione, prevista dall'art. 6, comma 11,del d.l. n. 119/2018 (conv., con modif., dalla legge n. 136/2018),comporta il cumulo del termine di cui all'art. 327 c.p.c. - ove lo stessoscada, computata anche la sospensione feriale prevista dall'art. 1 dellalegge n. 742/1969, nel periodo compreso tra il 24/10/2018 e il31/07/2019 - con l'ulteriore termine di nove mesi stabilito dalla citatadisposizione, non ricorrendo in tal caso una sovrapposizione cronologicadei rispettivi periodi di sospensione (Cass. 13/02/2026, n. 3210). — _Corte di Cassazione — civile, sez. 5, n. 29351/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Posto che l'esercizio del ministero del difensore costituito, in giudizi nei quali il ministero medesimo e' necessario, non contribuisce alla difesa del cliente in misura minore della attivita' della parte stessa cui e' inibito difendersi di persona, e' da ritenersi costituzionalmente illegittimo - per violazione del diritto di difesa garantito dall'art. 24, comma secondo, Cost. - l'art. 328 cod. proc. civ., nella parte in cui non prevede tra i motivi di interruzione dei termini previsti dal'art. 325 per la proposizione delle varie impugnazioni, oltre agli eventi che colpiscono la parte o il suo legale rappresentante, anche la morte, la radiazione e la sospensione dall'albo del procuratore costituito, sopravvenuta nel corso dei termini stessi. — _Corte costituzionale, n. 41/1986_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -59,8 +55,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 29392/2026, Corte costituzionale, n. 230/2010, Corte costituzionale, n. 93/2018, Corte costituzionale, n. 74/2005, Corte di Cassazione — civile, sez. 2, n. 29551/2026, Corte di Cassazione — civile, sez. 5, n. 29351/2026.
-- 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 406/1998, Corte di Cassazione — civile, sez. 2, n. 22032/2026.
+- Corte costituzionale, n. 41/1986: disponibile solo la massima; fatti e motivazione non letti.
+- 21 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 89/2021, Corte di Cassazione — civile, sez. L, n. 29392/2026, Corte costituzionale, n. 212/2020, Corte costituzionale, n. 230/2010, Corte costituzionale, n. 406/1998, Corte di Cassazione — civile, sez. 2, n. 28413/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -86,12 +82,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 360 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `b70919a477b4f68f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art360!vig=2022-10-17
 - art. 360 c.p.c. (Sentenze impugnabili e motivi di ricorso) — testo vigente, aggiornamento archivio n.d., versione `cbf080d9733b408b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art360
 - art. 398 c.p.c. (Proposizione della domanda di revocazione) — testo vigente, aggiornamento archivio n.d., versione `da8d3862ee038f7d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art398
-- Corte costituzionale, n. 89/2021 (testo integrale) — versione `cc1:ac0a455d3533` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/89
-- Corte costituzionale, n. 212/2020 (testo integrale) — versione `cc1:646cd827e06c` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/212
-- Corte di Cassazione — civile, sez. 2, n. 28413/2026 (testo integrale) — versione `def30439bbd8966a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228413O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 28268/2026 (testo integrale) — versione `3538f83c3f829d64` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128268O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 28276/2026 (testo integrale) — versione `557bf2017798c6d0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228276O&rows=1&wt=json
-- Corte costituzionale, n. 75/2019 (testo integrale) — versione `cc1:53780ec3a1d4` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/75
+- Corte di Cassazione — civile, sez. 5, n. 29351/2026 (testo integrale) — versione `dbe2cd2b5ced5ba8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529351O&rows=1&wt=json
+- Corte costituzionale, n. 41/1986 (testo integrale) — versione `cc1:cdbf306f3035` — https://www.cortecostituzionale.it/scheda-pronuncia/1986/41
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -100,3 +92,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:341, norma:cpc:360, norma:cpc:398, norma:cpc:9
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|212/2020, pronuncia:Corte costituzionale|75/2019, pronuncia:Corte costituzionale|89/2021, pronuncia:Corte di Cassazione — civile|28268/2026, pronuncia:Corte di Cassazione — civile|28276/2026, pronuncia:Corte di Cassazione — civile|28413/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|41/1986, pronuncia:Corte di Cassazione — civile|29351/2026

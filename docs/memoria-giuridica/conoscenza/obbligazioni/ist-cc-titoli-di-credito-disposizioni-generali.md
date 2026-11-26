@@ -1,7 +1,7 @@
 # Titoli di credito: disposizioni generali
 
-- ID: `ist-cc-titoli-di-credito-disposizioni-generali` · materia: obbligazioni · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-titoli-di-credito-disposizioni-generali` · materia: obbligazioni · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1992 c.c., art. 1993 c.c., art. 1994 c.c., art. 1995 c.c..
 
@@ -43,12 +43,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Questo significa, in particolare, che aiche ai buoni postali restano estranei i principi di autonomia causale, di incorporazione e di letteralità (con quel che ne discende sul piano delle eccezioni opponibili dall’avente diritto, regolamentate, per i titoli di credito, dall’art. 1993 c.c.): tant’è che è operante, rispetto ai buoni, il meccanismo di integrazione contrattuale previsto dall’art. — _Corte di Cassazione — civile, sez. 1, n. 5578/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 21969 del 03/09/2019).Al contempo, l’art. 1994 c.c., in ragione del principio dell’autonomia deltitolo di credito, sancisce che la buona fede dell’“accipiens” può essereesclusa nelle ipotesi in cui l’acquisto del titolo a non domino siaintervenuto nel ragionevole dubbio o sospetto sulla regolare provenienzadel titolo stesso. — _Corte di Cassazione — civile, sez. 3, n. 18602/2026_ (passaggio letto nel testo integrale della pronuncia)
-- , nel primo comma, designa le condizioni che devono ricorrere per l’esercizio del diritto da parte del possessore (cosiddetta legittimazione attiva, cioè del possessore ad esigere la prestazione) e, in questa prospettiva, fa riferimento alle «forme di legittimazione», che corrispondono a quelle che, con altra terminologia, l’art. 1994 c.c. indica come le norme sulla «circolazione» dei titoli di credito (artt. — _Corte di Cassazione — civile, sez. 3, n. 20710/2025_ (passaggio letto nel testo integrale della pronuncia)
-- In materia di titoli di credito, la regola generale, prevista dall’art.1153 c.c., è ribadita dall’art. 1994 c.c., con la sola differenza che: per l’applicazione dell’art. — _Corte di Cassazione — civile, sez. 3, n. 8426/2025_ (passaggio letto nel testo integrale della pronuncia)
-- c.c.), ai titoli rappresentativi dimerci (nei quali il valore creditorio è riferito alle merci rappresentate,ex art. 1996 c.c.), ai valori mobiliari o prodotti finanziari checonferiscono al titolare un credito nei confronti di un emittenteautorizzato (come i titoli del debito pubblico, ovvero le obbligazioni dispa e sapa), ai titoli attributivi della qualità di socio in spa o sapa(appunto denominati "titoli azionari" o "strumenti finanziaripartecipativi", e suscettibili d — _Corte di Cassazione — civile, sez. 5, n. 9151/2026_ (passaggio letto nel testo integrale della pronuncia)
-- cod.civ.), i titoli rappresentativi di merci (nei quali il valore creditorio è riferito alle merci rappresentate, ex art.1996 cod.civ.), i valori mobiliari o prodotti finanziari che conferiscono al titolare un credito nei confronti di un emittente autorizzato (come i titoli del debito pubblico, ovvero le obbligazioni di spa e sapa), i titoli attributivi della qualità di socio in spa o sapa (appunto denominati titoli azionari o strumenti finanziari partecipativi, e suscettibili di — _Corte di Cassazione — civile, sez. 5, n. 12742/2024_ (passaggio letto nel testo integrale della pronuncia)
+- In materia di titoli di credito, la regola generale, prevista dall’art.1153 c.c., è ribadita dall’art. 1994 c.c., con la sola differenza che: per l’applicazione dell’art. 1153 c.c. deve sussistere un titolo idoneo all’acquisto della proprietà, mentre per l’applicazione dell’art. 1994 c.c. occorre aver acquistato il possesso del documento in conformità delle norme che ne disciplinano la circolazione (cioè dell’art. 2003 comma 1 per i titoli al portatore, dell’art. 2011 per i titoli all’ordine, come per l’appunto l’assegno; e degli artt. 2022 e 2023 per i titoli nominativi). — _Corte di Cassazione — civile, sez. 3, n. 8426/2025_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -56,7 +51,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 27051/2026, Corte di Cassazione — civile, sez. 3, n. 18602/2026.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 27051/2026, Corte di Cassazione — civile, sez. 3, n. 18602/2026, Corte di Cassazione — civile, sez. 1, n. 5578/2026, Corte di Cassazione — civile, sez. 3, n. 18602/2026, Corte di Cassazione — civile, sez. 3, n. 20710/2025, Corte di Cassazione — civile, sez. 5, n. 9151/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -76,12 +71,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
 - art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
-- Corte di Cassazione — civile, sez. 1, n. 5578/2026 (testo integrale) — versione `6a8f4e1d81ee0a67` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026105578O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 18602/2026 (testo integrale) — versione `023ac088b865d7f4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026318602O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 20710/2025 (testo integrale) — versione `53b73c0baece4b2e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025320710O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 8426/2025 (testo integrale) — versione `b5a874fbbf407772` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025308426S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 9151/2026 (testo integrale) — versione `c1024f1727605fcd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026509151S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 12742/2024 (testo integrale) — versione `27aec7ba99e2a0e1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024512742S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -89,3 +79,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12742/2024
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2939, norma:cc:2948, norma:cpc:22, norma:cpc:473bis, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12742/2024, pronuncia:Corte di Cassazione — civile|18602/2026, pronuncia:Corte di Cassazione — civile|20710/2025, pronuncia:Corte di Cassazione — civile|5578/2026, pronuncia:Corte di Cassazione — civile|8426/2025, pronuncia:Corte di Cassazione — civile|9151/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|8426/2025

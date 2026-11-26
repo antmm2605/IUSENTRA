@@ -1,7 +1,7 @@
 # False dichiarazioni sulla identità o su qualità personali proprie o di altri
 
-- ID: `ist-cp-false-dichiarazioni-sulla-identita-o-su-qualita-personali-proprie-o` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-false-dichiarazioni-sulla-identita-o-su-qualita-personali-proprie-o` · materia: penale · revisione 5 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 496 c.p..
 
@@ -38,15 +38,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- pen.) e di false dichiarazioni sulla propria identità (art. 496 cod. pen.), entrambi aggravati a norma dell'art. — _Corte costituzionale, n. 66/2010_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 37466/2026, Corte di Cassazione — penale, sez. 7, n. 35247/2026, Corte costituzionale, n. 48/2001, Corte costituzionale, n. 148/1984.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 37466/2026, Corte di Cassazione — penale, sez. 7, n. 35247/2026, Corte costituzionale, n. 66/2010, Corte costituzionale, n. 48/2001, Corte costituzionale, n. 148/1984.
 
 ## Fonti con versione
 - art. 496 c.p. (False dichiarazioni sulla identità o su qualità personali proprie o di altri) — testo vigente, aggiornamento archivio n.d., versione `224381fe4c3af6b2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art496
@@ -57,9 +57,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
-- Corte costituzionale, n. 66/2010 (testo integrale) — versione `cc1:e5b6c5c9d55b` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/66
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|148/1984, pronuncia:Corte costituzionale|48/2001, pronuncia:Corte di Cassazione — penale|35247/2026, pronuncia:Corte di Cassazione — penale|37466/2026
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2941, norma:cc:2943, norma:cpc:409, norma:cpc:473bis, norma:cp:157, norma:cpp:4, norma:cpp:6
+- r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|66/2010
+- r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

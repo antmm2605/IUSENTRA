@@ -1,7 +1,7 @@
 # Finalità e contenuti del concordato preventivo
 
-- ID: `ist-ccii-finalita-e-contenuti-del-concordato-preventivo` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-ccii-finalita-e-contenuti-del-concordato-preventivo` · materia: crisi d'impresa e sovraindebitamento · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 84 d.lgs. 14/2019 (CCII), art. 85 d.lgs. 14/2019 (CCII), art. 86 d.lgs. 14/2019 (CCII), art. 87 d.lgs. 14/2019 (CCII).
 
@@ -47,7 +47,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- egiati dilazionati andrà calcolato sulla base del differenziale tra il valore del loro credito al momento della presentazione della domanda di concordato e quello calcolato al termine della moratoria, dovendo i criteri per tale determinazione essere contenuti nel piano concordatario a pena di inammissibilità della proposta, come si desume sia dall'art. 86 del d.lgs. n. 14 del 2019 che dall'art. — _Corte di Cassazione — civile, sez. 1, n. 19648/2023_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -57,8 +57,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 5, n. 33944/2026, Corte di Cassazione — civile, sez. 1, n. 19790/2026.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 33944/2026, Corte di Cassazione — civile, sez. 1, n. 19648/2023, Corte di Cassazione — civile, sez. 1, n. 19790/2026.
 
 ## Fonti con versione
 - art. 84 d.lgs. 14/2019 (CCII) (Finalità del concordato preventivo) — testo vigente, aggiornamento archivio 21/11/2026, versione `dcbd2f74ba183b51` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art84
@@ -69,7 +69,6 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 89 d.lgs. 14/2019 (CCII) (Riduzione o perdita del capitale della società in crisi) — testo vigente, aggiornamento archivio 21/11/2026, versione `b22b93559f7953e5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art89
 - art. 90 d.lgs. 14/2019 (CCII) (Proposte concorrenti) — testo vigente, aggiornamento archivio 21/11/2026, versione `1262fde2c92074b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art90
 - art. 91 d.lgs. 14/2019 (CCII) (Offerte concorrenti) — testo vigente, aggiornamento archivio 21/11/2026, versione `7adc36233b9bc4df` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art91
-- Corte di Cassazione — civile, sez. 1, n. 19648/2023 (testo integrale) — versione `3b112f56dee5b453` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023119648O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -77,3 +76,5 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19790/2026, pronuncia:Corte di Cassazione — penale|33944/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19648/2023
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

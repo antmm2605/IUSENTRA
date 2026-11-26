@@ -1,7 +1,7 @@
 # Contratti in generale: disposizioni preliminari
 
-- ID: `ist-cc-contratti-in-generale-disposizioni-preliminari` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-contratti-in-generale-disposizioni-preliminari` · materia: contratti · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1321 c.c., art. 1322 c.c., art. 1323 c.c., art. 1324 c.c..
 
@@ -36,21 +36,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- Il motivo è inammissibile.Ai sensi dell'art. 1324 c.c., le disposizioni dettate in materia diinterpretazione del contratto si applicano, in quanto compatibili, anche agli2023).Secondo il consolidato orientamento di questa Corte, l'interpretazionedegli atti negoziali e delle dichiarazioni unilaterali costituisce attivitàriservata al giudice di merito e può essere censurata in sede di legittimitàNumero — _Corte di Cassazione — civile, sez. 3, n. 25899/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Da ciò discenderebbe l'«ormai consolidato principio della "indisponibilità della qualificazione contrattuale ai fini fiscali"», per effetto del quale, pur nel rispetto della libertà contrattuale dei privati (art. 1322 del codice civile), l'attuazione del canone della capacità contributiva non potrebbe che «prescindere da qualsivoglia dichiarazione negoziale, richiedendo esclusivamente la misurazione del reale movimento di ricchezza». — _Corte costituzionale, n. 39/2021_ (passaggio letto nel testo integrale della pronuncia)
-- Infine, l'interveniente rileva che nella specie si tratterebbe pacificamente di un ente pubblico economico, che assumerebbe il personale secondo le regole del diritto privato, secondo quanto stabilito da una costante giurisprudenza, sicché l'imposizione legislativa di altro personale invaderebbe l'autonomia contrattuale ai sensi dell'art. 1322 del codice civile dei soggetti, che operano secondo il diritto privato nell'ambito dei rapporti col personale degli enti economici. — _Corte costituzionale, n. 202/2014_ (passaggio letto nel testo integrale della pronuncia)
-- Tale contratto è soggetto alla disciplina7 di 9 dettata, oltre che dai patti negoziali, dalle norme generali contenute neltitolo II del libro IV del codice civile (art. 1323 c.c.), nonché, per quantonon previsto dal titolo, dalle norme sulla locazione, tra cui quelle dettatedagli artt. — _Corte di Cassazione — civile, sez. 2, n. 14482/2026_ (passaggio letto nel testo integrale della pronuncia)
-- c.,applicabili anche agli atti pre-negoziali del privato e dell’amministrazione inragione dell’art. 1324 c.c. (art. — _Corte di Cassazione — civile, sez. 1, n. 27955/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 26300/2026, Corte di Cassazione — civile, sez. 1, n. 26102/2026, Corte di Cassazione — civile, sez. 2, n. 25696/2026, Corte di Cassazione — civile, sez. 2, n. 29297/2026, Corte costituzionale, n. 225/2022, Corte di Cassazione — civile, sez. 2, n. 18007/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 26300/2026, Corte di Cassazione — civile, sez. 1, n. 26102/2026, Corte di Cassazione — civile, sez. 2, n. 25696/2026, Corte di Cassazione — civile, sez. 2, n. 29297/2026, Corte costituzionale, n. 225/2022, Corte costituzionale, n. 39/2021.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -58,14 +55,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 1322 c.c. (Autonomia contrattuale) — testo vigente, aggiornamento archivio n.d., versione `8d127c26e04fd5ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1322
 - art. 1323 c.c. (Norme regolatrici dei contratti) — testo vigente, aggiornamento archivio n.d., versione `f97352322c88ff88` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1323
 - art. 1324 c.c. (Norme applicabili agli atti unilaterali) — testo vigente, aggiornamento archivio n.d., versione `da907cb91006c11c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1324
-- Corte di Cassazione — civile, sez. 3, n. 25899/2026 (testo integrale) — versione `241b158e4d09b115` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325899O&rows=1&wt=json
-- Corte costituzionale, n. 39/2021 (testo integrale) — versione `cc1:52f875ac87fd` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/39
-- Corte costituzionale, n. 202/2014 (testo integrale) — versione `cc1:1607ce480a55` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/202
-- Corte di Cassazione — civile, sez. 2, n. 14482/2026 (testo integrale) — versione `0099f6beb2509310` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026214482O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 27955/2026 (testo integrale) — versione `98c6cd32898e3a68` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127955O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|202/2014, pronuncia:Corte di Cassazione — civile|14482/2026, pronuncia:Corte di Cassazione — civile|27955/2026, pronuncia:Corte costituzionale|225/2022, pronuncia:Corte di Cassazione — civile|25696/2026, pronuncia:Corte di Cassazione — civile|26102/2026, pronuncia:Corte di Cassazione — civile|26300/2026, pronuncia:Corte di Cassazione — civile|29297/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|202/2014, pronuncia:Corte costituzionale|39/2021, pronuncia:Corte di Cassazione — civile|14482/2026, pronuncia:Corte di Cassazione — civile|27955/2026
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25899/2026

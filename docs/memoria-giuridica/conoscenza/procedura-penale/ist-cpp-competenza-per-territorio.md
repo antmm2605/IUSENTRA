@@ -1,7 +1,7 @@
 # Competenza per territorio
 
-- ID: `ist-cpp-competenza-per-territorio` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-competenza-per-territorio` · materia: procedura penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 8 c.p.p., art. 9 c.p.p., art. 10 c.p.p., art. 11 c.p.p..
 
@@ -44,11 +44,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Con sentenza emessa in data 22 ottobre 2024, il Giudice dell'udienza preliminare del Tribunale di Perugia ha, infatti, riconosciuto la competenza funzionale del Giudice dell'udienza preliminare del Tribunale di Firenze in applicazione del criterio di cui all'art. 11 cod. proc. pen., in quanto Emilia Fargnoli, 4persona offesa nell'ambito del presente procedimento, medio tempore aveva assunto le funzioni di Presidente del Tribunale di Terni. — _Corte di Cassazione — penale, sez. 6, n. 35702/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il passaggio da funzioni giudicanti a funzioni requirenti, e viceversa, non è consentito all'interno dello stesso distretto, né all'interno di altri distretti della stessa regione, né con riferimento al capoluogo del distretto di corte di appello determinato ai sensi dell'articolo 11 del codice di procedura penale in relazione al distretto nel quale il magistrato presta servizio all'atto del mutamento di funzioni. — _Corte costituzionale, n. 58/2022_ (passaggio letto nel testo integrale della pronuncia)
-- 6 CEDU, con riferimento all’erroneaapplicazione degli artt. 11-bis e 11, comma 3, cod. proc. pen. La difesa avevadedotto in appello che, poiché il procedimento coinvolgeva magistrati addetti allaDirezione Nazionale Antimafia (in qualità di persone offese o comunque in rapportofunzionale con i fatti per cui è processo), doveva applicarsi l’art. — _Corte di Cassazione — penale, sez. 5, n. 14851/2026_ (passaggio letto nel testo integrale della pronuncia)
-- capitolino evidenziava che tra gli indagati vi era il magistrato Giovanni Pio Luciano Melillo, che lo stesso ricopriva l'ufficio di Procuratore nazionale antimafia e antiterrorismo e che, pertanto, doveva essere applicata la speciale regola attributiva della competenza prevista dall'art. 11 bis cod. proc. pen. con estensione anche ai fatti connessi ai sensi dell'articolo 12 cod. — _Corte di Cassazione — penale, sez. 1, n. 33972/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 287100 – 01 ) , che l a regola determinativa della competenzaprevista d all’art. 11 - bis cod. proc. pen. , attraverso il richiamo all’art. — _Corte di Cassazione — penale, sez. 1, n. 33750/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Osserva il Giudice perugino che, contrariamente a quanto sostenuto dal giudice confliggente ed in conformità a quanto di recente statuito dalla giurisprudenza di legittimità in un caso sovrapponibile (Sez. 1, n. 43866 del 23/10/2024, Corte, Rv. 287100 - 01), la regola determinativa della competenza prevista dall'art. 11-bis cod. proc. pen., attraverso il richiamo all'art. 11 cod. proc. pen non si applica ai magistrati della Direzione nazionale antimafia che sono chiamati a svolgere funzioni in ambito nazionale, senza limiti territoriali prefissati. — _Corte di Cassazione — penale, sez. 1, n. 33972/2025_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Osservail Giudice perugino, in conformità a quanto di recente statuito dalla giurisprudenza di legittimità in un caso sovrapponibile (Sez. 1, n. 43866 del 23/10/2024, Corte, Rv. 287100 – 01 ) , che l a regola determinativa della competenzaprevista d all’art. 11 - bis cod. proc. pen. , attraverso il richiamo all’art. 11cod. proc. pen non si applica ai m agistrati della D irezione nazionale antimafia che sonochiamati a svolgere funzioni in ambito nazionale , senza limiti territoriali prefissati. — _Corte di Cassazione — penale, sez. 1, n. 33750/2025_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -56,7 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 39097/2026, Corte costituzionale, n. 66/2025, Corte di Cassazione — penale, sez. 6, n. 36696/2026, Corte costituzionale, n. 103/2023, Corte costituzionale, n. 91/2014.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 39097/2026, Corte costituzionale, n. 66/2025, Corte di Cassazione — penale, sez. 6, n. 36696/2026, Corte di Cassazione — penale, sez. 6, n. 35702/2026, Corte costituzionale, n. 103/2023, Corte costituzionale, n. 58/2022.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -67,9 +64,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 11-bis c.p.p. (Competenza per i procedimenti riguardanti i magistrati della Direzione nazionale antimafia) — testo vigente, aggiornamento archivio n.d., versione `feb6d86a6554921b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art11bis
 - art. 2957 c.c. (Decorrenza delle prescrizioni presuntive) — testo vigente, aggiornamento archivio n.d., versione `ed3a4fca070cdf57` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2957
 - art. 17 d.lgs. 14/2019 (CCII) (Accesso alla composizione negoziata) — testo vigente, aggiornamento archivio 21/11/2026, versione `629a3f42865a3e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art17
-- Corte di Cassazione — penale, sez. 6, n. 35702/2026 (testo integrale) — versione `ac7f52f81e2b22c6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026635702O&rows=1&wt=json
-- Corte costituzionale, n. 58/2022 (testo integrale) — versione `cc1:7579dbde0c9c` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/58
-- Corte di Cassazione — penale, sez. 5, n. 14851/2026 (testo integrale) — versione `70f6cbacd41c8001` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026514851S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 33972/2025 (testo integrale) — versione `5704427b202adb36` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025133972S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 33750/2025 (testo integrale) — versione `fb2453099e19ad9d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025133750S&rows=1&wt=json
 
@@ -78,3 +72,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|14851/2026, pronuncia:Corte di Cassazione — penale|33750/2025, pronuncia:Corte di Cassazione — penale|33972/2025, pronuncia:Corte costituzionale|103/2023, pronuncia:Corte costituzionale|66/2025, pronuncia:Corte di Cassazione — penale|36696/2026, pronuncia:Corte di Cassazione — penale|39097/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2957, norma:ccii:17, norma:cpp:173
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|58/2022, pronuncia:Corte di Cassazione — penale|14851/2026, pronuncia:Corte di Cassazione — penale|33750/2025, pronuncia:Corte di Cassazione — penale|33972/2025, pronuncia:Corte di Cassazione — penale|35702/2026
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|33750/2025, pronuncia:Corte di Cassazione — penale|33972/2025

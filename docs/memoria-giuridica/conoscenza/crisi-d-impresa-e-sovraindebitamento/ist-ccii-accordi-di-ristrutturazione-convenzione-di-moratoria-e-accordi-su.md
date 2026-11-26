@@ -1,6 +1,6 @@
 # Accordi di ristrutturazione, convenzione di moratoria e accordi su crediti tributari e contributivi
 
-- ID: `ist-ccii-accordi-di-ristrutturazione-convenzione-di-moratoria-e-accordi-su` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 25/11/2026 13:31
+- ID: `ist-ccii-accordi-di-ristrutturazione-convenzione-di-moratoria-e-accordi-su` · materia: crisi d'impresa e sovraindebitamento · revisione 6 · ultimo controllo 26/11/2026 05:59
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 57 d.lgs. 14/2019 (CCII), art. 58 d.lgs. 14/2019 (CCII), art. 59 d.lgs. 14/2019 (CCII), art. 60 d.lgs. 14/2019 (CCII).
@@ -52,7 +52,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -81,3 +81,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|6662/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

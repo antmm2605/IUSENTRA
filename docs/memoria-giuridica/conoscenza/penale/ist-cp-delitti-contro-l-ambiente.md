@@ -1,7 +1,7 @@
 # Delitti contro l'ambiente
 
-- ID: `ist-cp-delitti-contro-l-ambiente` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 28 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-l-ambiente` · materia: penale · revisione 5 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 452-bis c.p., art. 452-bis.1 c.p., art. 452-ter c.p., art. 452-quater c.p..
 
@@ -44,12 +44,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- coop.Agricola), da sostanze prive di tracciabilità, contenenti, fra l’altro, residui (solidi)dell’attività di frantoio.All’indagato è altresì contestato l’articolo 452-bis cod. pen., ossia il delitto diinquinamento ambientale, commesso – nella prospettazione dell’organoinquirente - mediante sversamento terreno e nei corsi d’acqua (fosso Pratacci efiume Esino, di cui il primo è affluente) del digestato, in quantità e con modalitàtali da cagionare un deterioramento significativo e misurabile delle matriciambientali, consistente — _Corte di Cassazione — penale, sez. 3, n. 38764/2026_ (passaggio letto nel testo integrale della pronuncia)
-- All’indagato è altresì contestato l’articolo 452-bis cod. pen., ossia ildelitto di inquinamento ambientale, commesso – nella prospettazione dell’organoinquirente - mediante sversamento sul terreno e nei corsi d’acqua (fosso Prataccie fiume Esino, di cui il primo è affluente) del digestato, in quantità e conmodalità tali da cagionare un deterioramento significativo e misurabile dellematrici ambientali, consist — _Corte di Cassazione — penale, sez. 3, n. 38765/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Tra le plurime imputazioni contestate figurano il delitto di disastro ambientale aggravato previsto dall'art. 452-quater c.p. e gli illeciti amministrativi ai sensi del d.lgs. — _Corte di Cassazione — penale, sez. 3, n. 22855/2026_ (passaggio letto nel testo integrale della pronuncia)
-- decadimento dello stato o della qualità degli stessi, in 4misura tale da diminuirne in modo apprezzabile il valore, chiarendo, peraltro, che non assume rilievo l'eventuale reversibilità del fenomeno inquinante, se non come uno degli elementi di distinzione tra il delitto in esame e quello, più severamente punito, del disastro ambientale di cui all'art. 452-quater cod. pen. (Sez. — _Corte di Cassazione — penale, sez. 3, n. 17576/2026_ (passaggio letto nel testo integrale della pronuncia)
-- lterazione dell'equilibrio di un ecosistema la cui eliminazione risulti particolarmente onerosa e conseguibile solo con provvedimenti eccezionali; 3) l'offesa alla pubblica incolumità in ragione della rilevanza del fatto per l'estensione della compromissione o dei suoi effetti lesivi ovvero per il numero delle persone offese o esposte a pericolo» (art. 452-quater cod. pen.). — _Corte costituzionale, n. 5/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 300») e relativo a plurime ipotesi di reato, tra cui il delitto di disastro ambientale aggravato previsto dall'art. 452-quater del codice penale; - che il 5 gennaio 2023 è stato emanato il d.l. — _Corte costituzionale, n. 38/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Detta esclusione appare tanto più incongrua in relazione al delitto di disastro ambientale colposo (art. 452-quinquies, primo comma, cod. pen.), che presenta un grado di offensività assai più elevato rispetto all’incendio boschivo colposo. — _Corte costituzionale, n. 5/2026_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -57,7 +52,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 120/2026, Corte di Cassazione — penale, sez. 3, n. 25902/2025, Corte costituzionale, n. 113/2024.
+- Corte costituzionale, n. 5/2026: disponibile solo la massima; fatti e motivazione non letti.
+- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 3, n. 38764/2026, Corte di Cassazione — penale, sez. 3, n. 38765/2026, Corte di Cassazione — penale, sez. 3, n. 38767/2026, Corte costituzionale, n. 120/2026, Corte di Cassazione — penale, sez. 3, n. 22855/2026, Corte di Cassazione — penale, sez. 3, n. 17576/2026.
 
 ## Fonti con versione
 - art. 452-bis c.p. (Inquinamento ambientale) — testo vigente, aggiornamento archivio n.d., versione `e8f9ec6d12bf58ee` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art452bis
@@ -82,14 +78,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
 - art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
-- Corte di Cassazione — penale, sez. 3, n. 38764/2026 (testo integrale) — versione `6918cd7c45686b49` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026338764S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 38765/2026 (testo integrale) — versione `cd912d734bda26af` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026338765S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 22855/2026 (testo integrale) — versione `ddef3fca2eafbaa9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026322855S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 17576/2026 (testo integrale) — versione `b0af8c00fde3e60b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026317576S&rows=1&wt=json
 - Corte costituzionale, n. 5/2026 (testo integrale) — versione `cc1:42568ec492e2` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/5
-- Corte costituzionale, n. 38/2025 (testo integrale) — versione `cc1:1ee84822c94c` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/38
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|38/2025, pronuncia:Corte costituzionale|120/2026
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
+- r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|38/2025, pronuncia:Corte costituzionale|5/2026, pronuncia:Corte di Cassazione — penale|17576/2026, pronuncia:Corte di Cassazione — penale|22855/2026, pronuncia:Corte di Cassazione — penale|38764/2026, pronuncia:Corte di Cassazione — penale|38765/2026
+- r5 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|5/2026

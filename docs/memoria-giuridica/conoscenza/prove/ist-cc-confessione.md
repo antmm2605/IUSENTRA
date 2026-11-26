@@ -1,7 +1,7 @@
 # Confessione (c.c., artt. 2730-2735)
 
-- ID: `ist-cc-confessione` · materia: prove · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-confessione` · materia: prove · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2730 c.c., art. 2731 c.c., art. 2732 c.c., art. 2733 c.c..
 
@@ -39,19 +39,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Invecela confessione può essere resa dalla persona capace di disporre deldiritto (art. 2731 Cod. Civ.) e il complesso delle norme del R.D. — _Corte di Cassazione — civile, sez. 1, n. 23778/2026_ (passaggio letto nel testo integrale della pronuncia)
-- della Corte di merito, ancorata al tenoretestuale della dichiarazione e al contesto in cui si colloca, e reputatamquam non esset il riferimento, per contro dirimente ai fini dellavincolatività della confessione, alla capacità di disporre del diritto.La Corte di merito, invero, pone in risalto la titolarità del credito incapo all’INPS e richiama l’art. 2731 cod. civ., che subordina l’efficaciadella confessione alla provenienza da «persona capace di disporre deldiritto, a cui i fatti confessati si riferiscono», sancendo vincoli rigorosiper la confessione resa dal rappresentante.A tal proposito, non sono state mosse contestazioni idonee ainfirmare la premessa argomentativa della decisione d’appello.5.3.– Contro — _Corte di Cassazione — civile, sez. L, n. 21435/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2702 c.c., non avendo capacità dispositivadel diritto ex art. 2731 c.c.; invero, la valutazione degli effettidella confessione stragiudiziale è diversamente orientata ex art. c.c. — _Corte di Cassazione — civile, sez. L, n. 21267/2026_ (passaggio letto nel testo integrale della pronuncia)
-- L’estratto di ruoloazzerato, in particolare, corrisponderebbe a una quietanza.Inoltre, la dichiarazione di saldo, resa in udienza il 27 novembre2012 dal legale rappresentante di Equitalia Nord s.p.a., siconfigurerebbe come confessione giudiziale e potrebbe essereinvalidata solo per errore di fatto o violenza (art. 2732 cod. civ.),- 3 - fattispecie, queste ultime, che nell’odierno giudizio non sarebbero statededotte.2.– Con la seconda critica (art. — _Corte di Cassazione — civile, sez. L, n. 21435/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3), c.p.c., la violazione e falsa- 3 -Numero registro generaalep 1p3l5i8c9a/2z02i1one dell’art. 2733 c.c., per avere la NCoumrteer od ’dai prapceclloolt ad gi enerale 28277/2026 Brescia omesso di valutare il contenuto confessorio degli scrittidifensivi di controparte, nei quali la difesa dell’Inail avevainquadrato l’istanza del 25 novembre 2016, di rettificadell'inquadramento, nella fattispecie di — _Corte di Cassazione — civile, sez. L, n. 28277/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Termini, Rimedi e forme, Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
-- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 28200/2026, Corte di Cassazione — civile, sez. 1, n. 26569/2026, Corte di Cassazione — civile, sez. 1, n. 26571/2026, Corte di Cassazione — civile, sez. 2, n. 22508/2026, Corte costituzionale, n. 158/1991, Corte di Cassazione — civile, sez. 1, n. 29237/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Rimedi e forme, Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 28200/2026, Corte di Cassazione — civile, sez. 1, n. 26569/2026, Corte di Cassazione — civile, sez. 1, n. 26571/2026, Corte di Cassazione — civile, sez. 1, n. 23778/2026, Corte di Cassazione — civile, sez. L, n. 21435/2026, Corte di Cassazione — civile, sez. L, n. 21267/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -61,10 +57,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2733 c.c. (Confessione giudiziale) — testo vigente, aggiornamento archivio n.d., versione `37af390abfdd1452` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2733
 - art. 2734 c.c. (Dichiarazioni aggiunte alla confessione) — testo vigente, aggiornamento archivio n.d., versione `0819223462737086` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2734
 - art. 2735 c.c. (Confessione stragiudiziale) — testo vigente, aggiornamento archivio n.d., versione `1bf50708983a2977` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2735
-- Corte di Cassazione — civile, sez. 1, n. 23778/2026 (testo integrale) — versione `cfd38cd2f1eb7f72` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026123778O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 21435/2026 (testo integrale) — versione `55c50639bc667fd7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L21435O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 21267/2026 (testo integrale) — versione `9b5b14325a22bf60` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L21267O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 28277/2026 (testo integrale) — versione `c827472ae5bcdb43` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28277O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -73,3 +65,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:152, norma:cpc:323, norma:cpc:9
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Confessione» → «Confessione (c.c., artt. 2730-2735)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21267/2026, pronuncia:Corte di Cassazione — civile|21435/2026, pronuncia:Corte di Cassazione — civile|23778/2026, pronuncia:Corte di Cassazione — civile|28277/2026
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

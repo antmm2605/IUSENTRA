@@ -1,7 +1,7 @@
 # Disposizioni sull'integrazione sociale, sulle discriminazioni e istituzione del fondo per le politiche migratorie
 
-- ID: `ist-dlgs286-disposizioni-sull-integrazione-sociale-sulle-discriminazioni-e` · materia: immigrazione · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs286-disposizioni-sull-integrazione-sociale-sulle-discriminazioni-e` · materia: immigrazione · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 42 d.lgs. 286/1998, art. 42-bis d.lgs. 286/1998, art. 43 d.lgs. 286/1998, art. 44 d.lgs. 286/1998.
 
@@ -41,19 +41,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Del resto, lo stesso legislatore statale ha attribuito alle Regioni il compito di adottare misure di «integrazione sociale» nell'ambito «delle proprie competenze» secondo quanto previsto dall'art. 42 del decreto legislativo 25 luglio 1998, n. 286, recante «Testo unico delle disposizioni concernenti la disciplina dell'immigrazione e norme sulla condizione dello straniero». — _Corte costituzionale, n. 50/2008_ (passaggio letto nel testo integrale della pronuncia)
-- Osserva, inoltre, che l'art. 43 del d.lgs. 286 del 1998 prevede, per quanto qui interessa, che «Ai fini del presente capo, costituisce discriminazione ogni comportamento che, direttamente o indirettamente, comporti una distinzione, esclusione, restrizione o preferenza basata su [...] l'origine nazionale, e che abbia [...] l'effetto di [...] compromettere il riconoscimento, il godimento o l'esercizio, i — _Corte costituzionale, n. 309/2013_ (passaggio letto nel testo integrale della pronuncia)
-- E., cittadina della Nigeria, per l'accertamento del carattere discriminatorio (ai sensi dell'art. 44 del decreto legislativo 25 luglio 1998, n. 286, recante «Testo unico delle disposizioni concernenti la disciplina dell'immigrazione e norme sulla condizione dello straniero») del provvedimento dell'Istituto nazionale della previdenza sociale (INPS) di diniego dell'assegno temporaneo per i figli minori, previsto dall'art. — _Corte costituzionale, n. 40/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 69), dell'art. 44 del decreto legislativo 25 luglio 1998, n. 286 (Testo unico delle disposizioni concernenti la disciplina dell'immigrazione e norme sulla condizione dello straniero) e dell'art. — _Corte costituzionale, n. 186/2020_ (passaggio letto nel testo integrale della pronuncia)
-- Ha, invece, dichiarato inammissibile il ricorso nella parte in cui ha denunciato la violazione del divieto di discriminazione, ritenendo tale domanda avere ad oggetto un diritto soggettivo (il diritto a non essere discriminati) e ricadere, ai sensi dell’art. 44 del d.lgs. n. 286 del 1998, nella giurisdizione del giudice ordinario, che con eventuale disapplicazione può garantire la tutela relativamente ai provvedimenti amministrativi adottati in violazione del divieto di discriminazione (nella sentenza si legge “il Collegio ritiene in conclusione di dover declinare in parte qua la giurisdizione in favore dell’autorità giurisdiziona — _CdS GIURISDIZIONALE - ROMA, sentenza n. 9602/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 300/2005, Corte di Cassazione — civile, sez. L, n. 12971/2025, Corte di Cassazione — civile, sez. 3, n. 24686/2023, Corte costituzionale, n. 186/2020, Corte di Cassazione — civile, sez. L, n. 23818/2026, Corte di Cassazione — civile, sez. L, n. 2072/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 50/2008, Corte costituzionale, n. 300/2005, Corte di Cassazione — civile, sez. L, n. 12971/2025, Corte di Cassazione — civile, sez. 3, n. 24686/2023, Corte costituzionale, n. 186/2020, Corte costituzionale, n. 309/2013.
 
 ## Fonti con versione
 - art. 42 d.lgs. 286/1998 (Misure di integrazione sociale) — testo vigente, aggiornamento archivio n.d., versione `8abeed2e85970205` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art42
@@ -62,11 +58,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 44 d.lgs. 286/1998 (Azione civile contro la discriminazione (Legge 6 marzo 1998, n. 40, art. 42) — testo vigente, aggiornamento archivio n.d., versione `088d0742da86b0f7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art44
 - art. 45 d.lgs. 286/1998 (Fondo nazionale per le politiche migratorie) — testo vigente, aggiornamento archivio n.d., versione `22240a97a20b16e4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art45
 - art. 46 d.lgs. 286/1998 (Commissione per le politiche di integrazione) — testo vigente, aggiornamento archivio n.d., versione `f4dc74cc94b2cbeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art46
-- Corte costituzionale, n. 50/2008 (testo integrale) — versione `cc1:4014800a9b6e` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/50
-- Corte costituzionale, n. 309/2013 (testo integrale) — versione `cc1:2cd6f0161f10` — https://www.cortecostituzionale.it/scheda-pronuncia/2013/309
-- Corte costituzionale, n. 40/2025 (testo integrale) — versione `cc1:41b1f06472f4` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/40
-- Corte costituzionale, n. 186/2020 (testo integrale) — versione `cc1:0acddb3cddbb` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/186
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 9602/2025 (testo integrale) — versione `5d7714e5b62860b0` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202505182&nomeFile=202509602_11.html&subDir=Provvedimenti
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -74,3 +65,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23818/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202509602/2025, pronuncia:Corte costituzionale|186/2020, pronuncia:Corte costituzionale|309/2013, pronuncia:Corte costituzionale|40/2025, pronuncia:Corte costituzionale|50/2008
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

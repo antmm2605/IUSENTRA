@@ -1,7 +1,7 @@
 # Transazione
 
-- ID: `ist-transazione` · materia: stragiudiziale · revisione 7 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-transazione` · materia: stragiudiziale · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** contratto di transazione per iscritto.
 
@@ -42,16 +42,14 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- ra i quali, la non obbligatorietà, volontarietà, gratuità, imparzialità, celerità e riservatezza del procedimento conciliativo (lettere a, b, c, e, g ed i), la non vincolatività della decisione della Commissione (lettera d) e la definizione della conciliazione, in caso di accordo fra le parti, con un atto negoziale di diritto privato ai sensi dell'art. 1965 del codice civile (lettera h). — _Corte costituzionale, n. 178/2010_ (passaggio letto nel testo integrale della pronuncia)
-- – più ampia,si è assunto, rispetto all’àmbito della disponibilità ex art. 1966 cod. civ.– si estende, così come è stato suggerito in dottrina, ai rapporti giuridici a contenuto patrimoniale, in relazione ai quali è riconosciuta valenzaall’autonomia privata (del resto, “la legge n. — _Corte di Cassazione — civile, sez. U, n. 29587/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Premesso che la norma denunciata configura un regime di "annullabilità " del negozio transattivo avente ad oggetto diritti del prestatore di lavoro derivanti da disposizioni inderogabili di legge, il pretore scorge una disparità di trattamento tra l'ipotesi in esame e quella generale (art. 1966 cod. civ.) in cui si commina la nullità di analoghe transazioni relative a diritti sottratti alla disponibilità delle parti, ovvero contrarie a norme imperative di legge (art. — _Corte costituzionale, n. 51/1977_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «str_transazione»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Giudice e rito, Questioni interpretative.
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 29186/2026, Corte di Cassazione — civile, sez. 1, n. 115/2022.
+- Sezioni senza fonte: Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 29186/2026, Corte costituzionale, n. 178/2010, Corte di Cassazione — civile, sez. U, n. 29587/2026, Corte costituzionale, n. 51/1977, Corte di Cassazione — civile, sez. 1, n. 115/2022.
 
 ## Fonti con versione
 - art. 1965 c.c. (Nozione della transazione) — testo vigente, aggiornamento archivio 29/04/2026, versione `05d0a906e6bbe9c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1965
@@ -59,9 +57,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1975 c.c. (Annullabilità per scoperta di documenti) — testo vigente, aggiornamento archivio n.d., versione `a7cb09ba69e78679` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1975
 - art. 63 d.lgs. 14/2019 (CCII) (Transazione su crediti tributari e contributivi) — testo vigente, aggiornamento archivio 21/11/2026, versione `ae0b7e5dde7d36c5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art63
 - art. 207 d.lgs. 14/2019 (CCII) (Procedimento) — testo vigente, aggiornamento archivio 21/11/2026, versione `df8642da19615077` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art207
-- Corte costituzionale, n. 178/2010 (testo integrale) — versione `cc1:92e1311541a0` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/178
-- Corte di Cassazione — civile, sez. U, n. 29587/2026 (testo integrale) — versione `5e47a77e34aa1fdf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U29587O&rows=1&wt=json
-- Corte costituzionale, n. 51/1977 (testo integrale) — versione `cc1:8287fb355672` — https://www.cortecostituzionale.it/scheda-pronuncia/1977/51
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -71,3 +66,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|115/2022, pronuncia:Corte di Cassazione — civile|29186/2026
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:207, norma:ccii:63, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|178/2010, pronuncia:Corte costituzionale|51/1977, pronuncia:Corte di Cassazione — civile|29587/2026
+- r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

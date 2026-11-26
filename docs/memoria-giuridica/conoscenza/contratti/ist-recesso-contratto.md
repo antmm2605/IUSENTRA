@@ -1,7 +1,7 @@
 # Recesso dal contratto
 
-- ID: `ist-recesso-contratto` · materia: contratti · revisione 10 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-recesso-contratto` · materia: contratti · revisione 12 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di recesso alla controparte, nei limiti pattuiti.
 
@@ -41,17 +41,15 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- in unoall’articolo 1373 C.C. – Violazione degli articoli 1175 e 1375 c.c.»,deducendosi la facoltà di recesso, anche da parte del cliente, nonchéquella di modificare l’assetto contrattuale. — _Corte di Cassazione — civile, sez. 1, n. 27922/2026_ (passaggio letto nel testo integrale della pronuncia)
-- la caparra confirmatoria. Nessun ricorso incidentale è stato spiegato dall’odiernacontroricorrente avverso le statuizioni con cui la Corte d’appelloha: A) escluso che vi fossero le condizioni per esercitare ilrecesso ex art. 1385 c.c., a cura dell’avente causa delpromissario acquirente (recte l’inadempimento grave imputabilea colpa del promittente alienante: Cass. — _Corte di Cassazione — civile, sez. 2, n. 29148/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il promissario acquirente versò unacaparra confirmatoria di euro 5.000,00 e, in seguito, due acconti percomplessivi euro 15.000,00; con lettera del 22 maggio 2013 esercitò ilrecesso ai sensi dell’art. 1385 c.c.Con ricorso ex art. — _Corte di Cassazione — civile, sez. 2, n. 27237/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «recesso_contratto»
 - Regola di Lex «con_recesso»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 27915/2026, Corte di Cassazione — penale, sez. 5, n. 40367/2026, Corte costituzionale, n. 109/2026, Corte costituzionale, n. 77/2014, Corte costituzionale, n. 248/2013.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 27915/2026, Corte di Cassazione — civile, sez. 1, n. 27922/2026, Corte di Cassazione — penale, sez. 5, n. 40367/2026, Corte di Cassazione — civile, sez. 2, n. 29148/2026, Corte di Cassazione — civile, sez. 2, n. 27237/2026, Corte costituzionale, n. 109/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -59,9 +57,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1385 c.c. (Caparra confirmatoria) — testo vigente, aggiornamento archivio 29/04/2026, versione `3e763c13b54d075f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1385
 - art. 53 d.lgs. 206/2005 (codice del consumo) (Non adempimento dell'obbligo d'informazione sul diritto di recesso) — testo vigente, aggiornamento archivio n.d., versione `aa18658707c3e327` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art53
 - art. 73 d.lgs. 206/2005 (codice del consumo) (Diritto di recesso) — testo vigente, aggiornamento archivio n.d., versione `c6fa67b5c447d9ab` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art73
-- Corte di Cassazione — civile, sez. 1, n. 27922/2026 (testo integrale) — versione `5ff72aeabcdc558a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127922O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 29148/2026 (testo integrale) — versione `ca593440a87857e7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229148O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 27237/2026 (testo integrale) — versione `a6f22713cf9e86ae` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227237O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -74,3 +69,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|109/2026, pronuncia:Corte di Cassazione — civile|27915/2026, pronuncia:Corte di Cassazione — penale|40367/2026
 - r9 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:53, norma:dlgs206:73, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r11 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27237/2026, pronuncia:Corte di Cassazione — civile|27922/2026, pronuncia:Corte di Cassazione — civile|29148/2026
+- r12 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

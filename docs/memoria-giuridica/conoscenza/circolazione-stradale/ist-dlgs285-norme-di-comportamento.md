@@ -1,7 +1,7 @@
 # Norme di comportamento
 
-- ID: `ist-dlgs285-norme-di-comportamento` · materia: circolazione stradale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 36 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs285-norme-di-comportamento` · materia: circolazione stradale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 30 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 140 d.lgs. 285/1992 (codice della strada), art. 141 d.lgs. 285/1992 (codice della strada), art. 142 d.lgs. 285/1992 (codice della strada), art. 143 d.lgs. 285/1992 (codice della strada).
 
@@ -50,20 +50,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- DW516FG, condotto dal Reda, il quale, anziché effettuare un'utile manovra di emergenza e in violazione dell'art.140 del d.lgs. 30 aprile 1992, n.285, aveva attuato una manovra di deviazione a sinistra che non aveva evitato la collisione ed era risultata determinante ai fini dell'impatto, a causa del quale era stato cagionato il decesso del Carbone, trasportato quale passeggero della suddetta autovettura condotta dal Chilelli. — _Corte di Cassazione — penale, sez. 4, n. 35424/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 55 destinata al pedaggio tramite telepass, per colpa consistita in imprudenza, negligenza, imperizia e, in particolare, nel costituire pericolo e intralcio per la circolazione in violazione dell’art. 140 d. lgs. 30 aprile 1992, n.285 nonché nell’omettere di regolare la velocità dell’autocarro (di dimensioni di m. — _Corte di Cassazione — penale, sez. 4, n. 15209/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Il giudice di primo grado riteneva l'imputata responsabile del reato ascrittole per aver tenuto una condotta di guida in violazione dell'art. 140, comma 1, d.lgs. 30 aprile 1992 n. 285 tanto da aver cagionato il decesso di un pedone e le lesioni all'altro ritenendo la circostanza attenuante speciale di cui all'art. — _Corte di Cassazione — penale, sez. 4, n. 1733/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Nei confronti dell'imputato, quali addebiti di colpa, sono stati individuati la negligenza, l'imprudenza e l'imperizia e la violazione dell'art. 141 d.lgs 30 aprile 1992 n. 285. — _Corte di Cassazione — penale, sez. 4, n. 24910/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Che lavelocità tenuta dal veicolo (circa 45 km/h), se era inferiore al limite previsto per icentri urbani, coerentemente con l’editto accusatorio doveva ritenersi eccessiva inrelazione alle condizioni ambientali, di traffico, di presenza di un passaggio pedonalee dell’ora notturna in una strada fiancheggiata da edifici (art.141 comma 3 D.Lgs.285/1992). — _Corte di Cassazione — penale, sez. 4, n. 14412/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 141, comma 3, del decreto legislativo 30 aprile 1992, n. 285 (Nuovo codice della strada), promosso con ordinanza del 14 maggio 2004 dal Giudice di pace di Isernia nel procedimento civile vertente tra Valvona Pasquale contro la Prefettura di Isernia, iscritta al n. — _Corte costituzionale, n. 218/2005_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 4, n. 16347/2026, Corte costituzionale, n. 113/2015, Corte di Cassazione — penale, sez. 4, n. 1945/2024.
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 4, n. 35424/2025, Corte di Cassazione — penale, sez. 4, n. 15209/2025, Corte di Cassazione — penale, sez. 4, n. 1733/2024, Corte di Cassazione — penale, sez. 4, n. 24910/2026, Corte di Cassazione — penale, sez. 4, n. 16347/2026, Corte di Cassazione — penale, sez. 4, n. 14412/2026.
 - Voci di «presupposti» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 
 ## Fonti con versione
@@ -97,15 +92,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 167 d.lgs. 285/1992 (codice della strada) (Trasporti di cose su veicoli a motore e sui rimorchi) — testo vigente, aggiornamento archivio 21/11/2026, versione `570ab330590e005a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art167
 - art. 168 d.lgs. 285/1992 (codice della strada) (Disciplina del trasporto su strada dei materiali pericolosi) — testo vigente, aggiornamento archivio 21/11/2026, versione `a5d65f170823cd4f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art168
 - art. 169 d.lgs. 285/1992 (codice della strada) (Trasporto di persone, animali e oggetti sui veicoli a motore) — testo vigente, aggiornamento archivio 21/11/2026, versione `b03a5455621a7699` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art169
-- Corte di Cassazione — penale, sez. 4, n. 35424/2025 (testo integrale) — versione `3c6b171d9d7e7dd1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025435424S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 4, n. 15209/2025 (testo integrale) — versione `25e294befc7a316f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025415209S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 4, n. 1733/2024 (testo integrale) — versione `8ca13c251204153d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024401733S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 4, n. 24910/2026 (testo integrale) — versione `18ba979bf6c3f6e6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026424910S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 4, n. 14412/2026 (testo integrale) — versione `adf16a26e90c7453` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026414412S&rows=1&wt=json
-- Corte costituzionale, n. 218/2005 (testo integrale) — versione `cc1:ee501363409e` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/218
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|15209/2025, pronuncia:Corte di Cassazione — penale|1733/2024, pronuncia:Corte di Cassazione — penale|24910/2026, pronuncia:Corte di Cassazione — penale|35424/2025, pronuncia:Corte costituzionale|113/2015, pronuncia:Corte costituzionale|223/2010, pronuncia:Corte costituzionale|264/2007, pronuncia:Corte di Cassazione — civile|14285/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs285:204bis
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|218/2005, pronuncia:Corte di Cassazione — penale|14412/2026, pronuncia:Corte di Cassazione — penale|15209/2025, pronuncia:Corte di Cassazione — penale|1733/2024, pronuncia:Corte di Cassazione — penale|24910/2026, pronuncia:Corte di Cassazione — penale|35424/2025
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|113/2015
+- r7 · 26/11/2026 05:55 · fonti cambiate: pronuncia:Corte costituzionale|113/2015

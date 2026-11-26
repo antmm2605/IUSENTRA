@@ -1,7 +1,7 @@
 # Contratto per persona da nominare
 
-- ID: `ist-cc-contratto-per-persona-da-nominare` · materia: contratti · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-contratto-per-persona-da-nominare` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1401 c.c., art. 1402 c.c., art. 1403 c.c., art. 1404 c.c..
 
@@ -37,23 +37,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- La riconduzione del contratto per persona da nominaread ipotesi di rappresentanza volontaria, che trova avallo testualenell’art. 1402 cod. civ. recante l’espresso riferimento alla“procura”, è stata affermata anche da questa Corte.Si è al riguardo posto in rilievo che la fattispecie di cui agliarticoli da 1401 a 1405 cod. — _Corte di Cassazione — civile, sez. 3, n. 10171/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- to che essa è stata sostenutaeconomicamente in parte dei soci ed in parte attraverso l’apertura diuna linea di credito presso la Cassa di Risparmio di Firenze; quanto allamancata partecipazione al contratto di acquisto da parte della societàCorso 26 Immobiliare s.r.l., risulta che quest’ultima è subentrata nelcontratto dopo la nomina ai sensi dell’art. 1401 c.c. da parte dellaRachish s.r.l. — _Corte di Cassazione — civile, sez. 5, n. 24073/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 10 bis dellalegge 212/2000, non deponendo, di per sé, la conclusione delcontratto per persona da nominare di cui all’art. 1401 c.c. stipulatodalla Rackish s.r.l., la successiva nomina della società Corso 26Immobiliare S.r.l. — _Corte di Cassazione — civile, sez. 5, n. 24077/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Italy srl ha, appunto, designato ai sensi del combinato disposto degli artt. 1401 del codice civile e 27-bis del cennato contratto di affitto, l'odierna interveniente, ArcelorMittal Italia spa, quale società designata per l'affitto definitivo con obbligo di acquisto del ramo d'azienda della concedente; che, di conseguenza, in data 31 ottobre 2018, con scrittura autenticata per notaio Carlo Marchetti in Milano (rep. — _Corte costituzionale, n. 204/2019_ (passaggio letto nel testo integrale della pronuncia)
-- e il risarcimento del danno.Costituitasi in giudizio, Francesca Sivo eccepì preliminarmente l'invalidità einefficacia della dichiarazione di nomina del terzo acquirente GennaroAdamo, in quanto effettuata dal promissario acquirente tardivamente aisensi dell’art. 1402 c.c.; dedusse la nullità dal contratto preliminare siaper la violazione, da parte del commercialista Luigi Vitale, del disposto dicui all’art. — _Corte di Cassazione — civile, sez. 2, n. 17508/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3, c.p.c., della violazione e falsa applicazione dell’art. 1403 c.c., per avere la Corte del gravame evidenziato che il promissario acquirente non si era presentato personalmente innanzi al notaio per la data del 25 maggio 2007 e non aveva nominato per iscritto un acquirente alternativo (posto che il contratto preliminare prevedeva la possibilità che il definitivo potesse essere concluso da persona da nominare). — _Corte di Cassazione — civile, sez. 2, n. 236/2025_ (passaggio letto nel testo integrale della pronuncia)
-- mediante dichiarazione di nomina ex art. 1404 c.c.resa il 3 settembre 2010. — _Corte di Cassazione — civile, sez. 3, n. 29412/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29412/2026, Corte di Cassazione — civile, sez. 3, n. 17087/2026, Corte di Cassazione — civile, sez. 2, n. 24226/2026.
+- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29412/2026, Corte di Cassazione — civile, sez. 5, n. 24073/2026, Corte di Cassazione — civile, sez. 5, n. 24077/2026, Corte costituzionale, n. 204/2019, Corte di Cassazione — civile, sez. 2, n. 17508/2026, Corte di Cassazione — civile, sez. 3, n. 17087/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -62,13 +57,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 1403 c.c. (Forme e pubblicità) — testo vigente, aggiornamento archivio n.d., versione `110c44af6040bd97` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1403
 - art. 1404 c.c. (Effetti della dichiarazione di nomina) — testo vigente, aggiornamento archivio n.d., versione `3bbd0e01a6f25471` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1404
 - art. 1405 c.c. (Effetti della mancata dichiarazione di nomina) — testo vigente, aggiornamento archivio n.d., versione `d886f6e86c97eacf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1405
-- Corte di Cassazione — civile, sez. 3, n. 10171/2026 (testo integrale) — versione `535db57cfbb30272` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026310171O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 24073/2026 (testo integrale) — versione `3f89a63248296448` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026524073O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 24077/2026 (testo integrale) — versione `26ea8204169bd92e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026524077O&rows=1&wt=json
-- Corte costituzionale, n. 204/2019 (testo integrale) — versione `cc1:6783abdd9c40` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/204
-- Corte di Cassazione — civile, sez. 2, n. 17508/2026 (testo integrale) — versione `81896e59f652ddbf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026217508O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 236/2025 (testo integrale) — versione `4d7324f15fb4a3d0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025200236O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29412/2026 (testo integrale) — versione `e680e0fb197b4d69` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329412O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -77,3 +65,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29412/2026
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cc:1218, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|204/2019, pronuncia:Corte di Cassazione — civile|17508/2026, pronuncia:Corte di Cassazione — civile|236/2025, pronuncia:Corte di Cassazione — civile|24073/2026, pronuncia:Corte di Cassazione — civile|24077/2026, pronuncia:Corte di Cassazione — civile|29412/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10171/2026

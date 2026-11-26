@@ -1,7 +1,7 @@
 # Responsabilità delle parti per le spese e per i danni processuali
 
-- ID: `ist-cpc-responsabilita-delle-parti-per-le-spese-e-per-i-danni-processuali` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-responsabilita-delle-parti-per-le-spese-e-per-i-danni-processuali` · materia: civile ordinario · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 91 c.p.c., art. 92 c.p.c., art. 93 c.p.c., art. 94 c.p.c..
 
@@ -42,24 +42,20 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- E su questa linea viene in rilievo la consolidata giurisprudenza di legittimità e di merito, relativa all'art. 96 del codice di procedura civile (sulla responsabilità processuale aggravata) ritenuto applicabile, ed applicato, anche nei procedimenti che si concludono con ordinanza, come i procedimenti cautelari, benché quella norma (al pari dell'art. — _Corte costituzionale, n. 271/2017_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 3 e 4 c.p.c.), per averela corte territoriale erroneamente condannato gli odierni istanti allarifusione delle spese di lite di primo e di secondo grado senza illustrarealcun ragionamento in forza del quale, pur vertendosi su temicomplessi con diverse soluzioni e margini di opinabilità, si è ritenuto didisporre la condanna alle spese di lite ex art. 91 c.p.c. anziché lacompensazione ex art. — _Corte di Cassazione — civile, sez. 3, n. 29585/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Né, d'altro canto, una siffatta scelta potrebbe essere giustificata in quanto preordinata al suddetto obiettivo e, in particolare, allo scopo di «allineare» la disciplina del beneficio de quo a quella della condanna al pagamento delle spese di lite di cui all'art. 91 del codice di procedura civile, la cui «funzione (indennitaria)» sarebbe stata, anzi, snaturata. — _Corte costituzionale, n. 64/2024_ (passaggio letto nel testo integrale della pronuncia)
-- civ.) - che è quindi titolare del diritto di credito al relativo pagamento nei confronti della controparte soccombente - e non, salvo il caso di distrazione ex art. 93 cod. proc. civ., del suo difensore. — _Corte costituzionale, n. 128/2022_ (passaggio letto nel testo integrale della pronuncia)
-- 132: non il richiamo dell'art. 93 c.p.c. perché la distrazione delle spese a favore del difensore munito di procura basa sul presupposto della condanna della parte avversaria del cliente del distrattario, che la stipulata transazione (pur intesa nel senso atecnico fatto proprio dalla Cassazione) preclude, né la revoca e la rinuncia al mandato privano il difensore del diritto a compenso p — _Corte costituzionale, n. 130/1985_ (passaggio letto nel testo integrale della pronuncia)
-- La relativa somma costituisce un apporto patrimoniale che di regola gli spetta di fatto, perché la parte che la riscuote è obbligata a versargliela; ma può spettargli anche di diritto nel caso che egli, ai sensi dell'art. 93 c.p.c., abbia chiesto la distrazione delle spese in suo favore. — _Corte costituzionale, n. 132/1974_ (passaggio letto nel testo integrale della pronuncia)
-- tanza di fallimento, le doglianze erano infondate inquanto i titoli giudiziali - recanti i crediti in forza dei quali il Condominio avevaformulato l’istanza di fallimento - erano stati tutti emessi in favore delCondominio; (iii) il reclamo era dunque infondato ed anche l’amministratoredoveva essere condannato alle spese del giudizio, ai sensi dell’art. 94 c.p.c.6. — _Corte di Cassazione — civile, sez. 1, n. 23789/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Invero, la condanna del legale rappresentante, prevista dall'art. 94 c.p.c.,non è conseguenza automatica della mera soccombenza ma postula laricorrenza di "gravi motivi", che devono essere enunciati in modo specificodal giudice. — _Corte di Cassazione — civile, sez. 1, n. 23723/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Tale nuova disposizione (art. 96, terzo comma, cod. proc. civ.) è stata inizialmente riprodotta - in termini analoghi, anche se non identici - nell'art. 26, secondo comma, dell'Allegato 1 al decreto legislativo 2 luglio 2010, n. 104 (Attuazione dell'articolo 44 della legge 18 giugno 2009, n. 69, recante delega al governo per il riordino del processo amministrativo) che ha parimenti previsto, nei giudizi innanzi al giudice amministrativo, la possibilità per il giudice, nel pronunciare sulle spese, di condannare, anche d'ufficio, la parte soccombente al pagamento in favore dell'altra parte di una somma di denaro equitativamente determinata, quando la decisione è fondata su ragioni manifeste o orientamenti giurisprudenziali consolidati. — _Corte costituzionale, n. 139/2019_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
-- 17 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 29517/2026, Corte costituzionale, n. 87/2021, Corte costituzionale, n. 268/2020, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte costituzionale, n. 41/2020, Corte costituzionale, n. 77/2018.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 17736/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29585/2026, Corte di Cassazione — civile, sez. L, n. 29517/2026, Corte costituzionale, n. 64/2024, Corte costituzionale, n. 87/2021, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte costituzionale, n. 41/2020.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 268/2020.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -77,13 +73,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
 - art. 3 d.lgs. 168/2003 (Competenza per materia delle sezioni specializzate) — testo vigente, aggiornamento archivio n.d., versione `e8dffe114b3924f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-27;168~art3
-- Corte costituzionale, n. 271/2017 (testo integrale) — versione `cc1:e819d591d487` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/271
-- Corte di Cassazione — civile, sez. 3, n. 29585/2026 (testo integrale) — versione `3c272a8404b02dd6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329585O&rows=1&wt=json
-- Corte costituzionale, n. 64/2024 (testo integrale) — versione `cc1:5e1ed29fb9d5` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/64
-- Corte costituzionale, n. 128/2022 (testo integrale) — versione `cc1:c2c6e5fdd852` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/128
-- Corte costituzionale, n. 130/1985 (testo integrale) — versione `cc1:9f4152e64502` — https://www.cortecostituzionale.it/scheda-pronuncia/1985/130
-- Corte costituzionale, n. 132/1974 (testo integrale) — versione `cc1:c4cdb78a22c1` — https://www.cortecostituzionale.it/scheda-pronuncia/1974/132
-- Corte di Cassazione — civile, sez. 1, n. 23789/2026 (testo integrale) — versione `64485d773274b4f0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026123789O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 23723/2026 (testo integrale) — versione `8e446608ba4a7f1e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026123723O&rows=1&wt=json
+- Corte costituzionale, n. 139/2019 (testo integrale) — versione `cc1:6cbb3e5a87ca` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/139
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -91,3 +82,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|130/1985, pronuncia:Corte costituzionale|132/1974, pronuncia:Corte di Cassazione — civile|23789/2026, pronuncia:Corte di Cassazione — civile|29177/2026, pronuncia:Corte di Cassazione — civile|29440/2026, pronuncia:Corte di Cassazione — civile|29536/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2941, norma:cc:2945, norma:cpc:473bis, norma:dlgs168:3, norma:cpc:152, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|128/2022, pronuncia:Corte costituzionale|130/1985, pronuncia:Corte costituzionale|132/1974, pronuncia:Corte costituzionale|64/2024, pronuncia:Corte di Cassazione — civile|23789/2026, pronuncia:Corte di Cassazione — civile|29585/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|139/2019, pronuncia:Corte costituzionale|64/2024, pronuncia:Corte di Cassazione — civile|23723/2026, pronuncia:Corte costituzionale|271/2017
+- r8 · 26/11/2026 05:56 · fonti cambiate: pronuncia:Corte costituzionale|64/2024

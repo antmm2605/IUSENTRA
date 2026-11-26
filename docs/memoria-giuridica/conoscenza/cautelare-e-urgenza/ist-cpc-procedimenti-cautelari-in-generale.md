@@ -1,7 +1,7 @@
 # Procedimenti cautelari in generale
 
-- ID: `ist-cpc-procedimenti-cautelari-in-generale` · materia: cautelare e urgenza · revisione 7 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-procedimenti-cautelari-in-generale` · materia: cautelare e urgenza · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 669-bis c.p.c., art. 669-ter c.p.c., art. 669-quater c.p.c., art. 669-quinquies c.p.c..
 
@@ -50,12 +50,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Con ricorso ex art. 669-bis cod. proc. civ. e 688 cod. — _Corte di Cassazione — civile, sez. 2, n. 15129/2026_ (passaggio letto nel testo integrale della pronuncia)
-- , che lo avevano acquistatosuccessivamente insieme a Santo Cummaudo, estraneo alla pattuizione,mentre la confermò con riguardo al risarcimento dei danni.Successivamente al passaggio in giudicato della suddetta pronuncia, KatiaMarchini chiese, in data 22/01/2007, e ottenne in sede di reclamo ex art.669-terdecies c.p.c., il sequestro conservativo ex art. 669-ter c.p.c., deibeni di Tindaro Molica e Filippo Nastasi fino alla concorrenza di lire714.000.000, e, successivamente, in data 18/06/2007, citò in giudizio imedesimi davanti al Tribunale di Siracusa, sezione distaccata di Augusta,perché, previa risoluzione del preliminare del 19/10/1979 per loro fatto e — _Corte di Cassazione — civile, sez. 2, n. 17523/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ.”, chi edendo nelle conclusioni di “dichiarare la nullità ovvero l’annullamento” didue ordinanze e di un decreto emessi dal Giudice del lavoro del Tribunale di Catanzaro nonché di “accoglier e tutte le questioni addotte con il ricorso introduttivo ex art. 669-ter c.p.c.”, successivamente elencate, concludendo con la richiesta che “a seguito del presente ricorso, dichiari le competenze del Tribunale di Cosenza ovvero del Tribunale di Salerno”. — _Corte di Cassazione — civile, sez. L, n. 6152/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale degli artt. 669-ter e 669-quater del codice di procedura civile, promosso con ordinanza emessa il 13 marzo 1997 dal giudice di pace di Aversa sul ricorso proposto da Belluomo Saverio ed altri contro il Condominio "Parco Vassallo" di Aversa, iscritta al n. — _Corte costituzionale, n. 44/1998_ (passaggio letto nel testo integrale della pronuncia)
-- In tesi, la pronuncia del Tribunale non avrebbe tenuto conto del fatto che la decadenza dall'azione di illegittimità del licenziamento poteva essere rilevata d'ufficio; che l'avvocataSerra non ha patrocinato la fase decisoria del giudizio di nullità del licenziamento, avendo ella incardinato un giudizio diverso dal ricorso ex art. 669 - quater cod. proc. civ.; che tale ultimo giudizio era stato incardinato da un diverso difensore, subentrato all'avvocataSerra, il quale ha avuto esito negativo in sede di reclamo proposto dal datore di lavoro del Volpe; che le somme corrisposte al Volpe nel giudizio incardinato dall'avvocata Serra non sono state imputate al risarcimento del danno da illegittimo licenziam — _Corte di Cassazione — civile, sez. 2, n. 31666/2025_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 669-quater del codice di procedura civile, promosso dal Tribunale ordinario di Siena, in funzione di giudice del lavoro, nel procedimento vertente tra la Banca Monte dei Paschi di Siena spa e L. — _Corte costituzionale, n. 54/2023_ (passaggio letto nel testo integrale della pronuncia)
+- Infatti, la ratio diretta ad evitare che la durata del processo ordinario si risolva in un pregiudizio per la parte che intende far valere le proprie ragioni, comune ai provvedimenti di cui agli artt. 669- bis e seguenti ed all'art. 696 cod. proc. civ., il carattere provvisorio e strumentale dei detti provvedimenti rispetto al giudizio a cognizione piena, del pari comune, nonché l'assenza di argomenti idonei a giustificare la diversità di disciplina normativa, con riguardo all'arbitrato, tra il provvedimento di cui al citato art. 696 e gli altri provvedimenti cautelari, i quali possono essere ottenuti ricorrendo al giudice, anche se la controversia, nel merito, è devoluta ad arbitri (art. 669- quinquies cod. proc. civ.), rendono del tutto irragionevole la detta esclusione. — _Corte costituzionale, n. 26/2010_ (massima: fatti e motivazione della decisione non letti)
+- D'altro canto, risulta difficilmente ipotizzabile che sulla quaestio iuris qui in esame si delinei un indirizzo interpretativo dell'organo della nomofilachia connotato dai caratteri della costanza e della ripetizione, posto che, secondo l'impostazione da tempo accolta dalla giurisprudenza di legittimità, l'ordinanza di incompetenza cautelare ai sensi dell'art. 669-septies, primo comma, cod. proc. civ. non è impugnabile mediante regolamento preventivo di giurisdizione (ex aliis, Corte di cassazione, sezioni unite civili, ordinanze 24 maggio 2022, n. 16764 e 28 febbraio 2019, n. 6039), né mediante regolamento di competenza (Corte di cassazione, sezioni unite civili, ordinanze 29 luglio 2013, n. 18189 e 9 luglio 2009, n. 16091; sezione sesta civile, ordinanza 20 gennaio 2017, n. 1613). — _Corte costituzionale, n. 54/2023_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -63,8 +59,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
-- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 25624/2024, Corte costituzionale, n. 44/1998, Corte costituzionale, n. 26/2010, Corte di Cassazione — civile, sez. 3, n. 12064/2023, Corte costituzionale, n. 212/2020, Corte costituzionale, n. 363/2010.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 87/2021.
+- Corte costituzionale, n. 26/2010: disponibile solo la massima; fatti e motivazione non letti.
+- 25 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 15129/2026, Corte di Cassazione — civile, sez. 2, n. 17523/2026, Corte di Cassazione — civile, sez. L, n. 6152/2026, Corte costituzionale, n. 44/1998, Corte di Cassazione — civile, sez. 2, n. 31666/2025, Corte di Cassazione — civile, sez. 2, n. 25624/2024.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -85,11 +81,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 669-duodecies c.p.c. (Attuazione) — testo vigente, aggiornamento archivio n.d., versione `444fc1ed8a72e83b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669duodecies
 - art. 669-terdecies c.p.c. (Reclamo contro i provvedimenti cautelari) — testo vigente, aggiornamento archivio n.d., versione `92eb7670efd7bec7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669terdecies
 - art. 669-quaterdecies c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio n.d., versione `504a4a4f19ac9891` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669quaterdecies
-- Corte di Cassazione — civile, sez. 2, n. 15129/2026 (testo integrale) — versione `cbdcc6eabe291ed6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026215129O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 17523/2026 (testo integrale) — versione `621252b5f0ff491f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026217523O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 6152/2026 (testo integrale) — versione `0e21c227ec2a4c90` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L06152O&rows=1&wt=json
-- Corte costituzionale, n. 44/1998 (testo integrale) — versione `cc1:c2c723c91736` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/44
-- Corte di Cassazione — civile, sez. 2, n. 31666/2025 (testo integrale) — versione `af553e9d38175386` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025231666S&rows=1&wt=json
+- Corte costituzionale, n. 26/2010 (testo integrale) — versione `cc1:17f645b09e48` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/26
 - Corte costituzionale, n. 54/2023 (testo integrale) — versione `cc1:fd09adf50e46` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/54
 
 ## Cronologia delle revisioni
@@ -100,3 +92,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15129/2026, pronuncia:Corte costituzionale|424/1998
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|44/1998, pronuncia:Corte costituzionale|54/2023, pronuncia:Corte di Cassazione — civile|15129/2026, pronuncia:Corte di Cassazione — civile|17523/2026, pronuncia:Corte di Cassazione — civile|31666/2025, pronuncia:Corte di Cassazione — civile|6152/2026
+- r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|26/2010, pronuncia:Corte costituzionale|54/2023

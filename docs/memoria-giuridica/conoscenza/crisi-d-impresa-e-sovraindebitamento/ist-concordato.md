@@ -1,7 +1,7 @@
 # Concordato preventivo
 
-- ID: `ist-concordato` · materia: crisi d'impresa e sovraindebitamento · revisione 8 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-concordato` · materia: crisi d'impresa e sovraindebitamento · revisione 10 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per concordato preventivo (anche con riserva) al tribunale del centro degli interessi principali.
 
@@ -45,7 +45,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- [TAG S.p.A.] presentò domanda perla concessione di un termine ai sensi dell’art. 44 c.c.i.i. (Codicedella crisi d’impresa e dell’insolvenza: d.lgs. n. 14 del 2019) epoi, alla scadenza del termine prorogato, la proposta e il pianoper l’ammissione al concordato preventivo, che ottenne parerecontrario del commissario giudiziale. — _Corte di Cassazione — civile, sez. 1, n. 27604/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -54,13 +54,13 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - Regola di Lex «crisi_concordato_preventivo»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Prove e oneri, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- Sezioni senza fonte: Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 27604/2026.
 
 ## Fonti con versione
 - art. 84 d.lgs. 14/2019 (CCII) (Finalità del concordato preventivo) — testo vigente, aggiornamento archivio 21/11/2026, versione `dcbd2f74ba183b51` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art84
 - art. 87 d.lgs. 14/2019 (CCII) (Contenuto del piano di concordato) — testo vigente, aggiornamento archivio 21/11/2026, versione `5fd095a72d44ce99` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art87
 - art. 44 d.lgs. 14/2019 (CCII) (Accesso con riserva) — testo vigente, aggiornamento archivio 21/11/2026, versione `727a5775e0c8bc8b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art44
-- Corte di Cassazione — civile, sez. 1, n. 27604/2026 (testo integrale) — versione `b6bb712560bc9c4e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127604O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -71,3 +71,5 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27604/2026, pronuncia:Corte di Cassazione — civile|27801/2026
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27604/2026
+- r10 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

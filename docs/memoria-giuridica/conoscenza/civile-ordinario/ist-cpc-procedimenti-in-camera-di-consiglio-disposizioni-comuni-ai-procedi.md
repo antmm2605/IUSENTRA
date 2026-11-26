@@ -1,7 +1,7 @@
 # Procedimenti in camera di consiglio: disposizioni comuni ai procedimenti in camera di consiglio
 
-- ID: `ist-cpc-procedimenti-in-camera-di-consiglio-disposizioni-comuni-ai-procedi` · materia: civile ordinario · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-procedimenti-in-camera-di-consiglio-disposizioni-comuni-ai-procedi` · materia: civile ordinario · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 737 c.p.c., art. 738 c.p.c., art. 739 c.p.c., art. 740 c.p.c..
 
@@ -35,24 +35,20 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- Il principio, certamente estensibile anche al caso dispecie, come indicato già nella proposta di decisione, segue peraltroprecedenti statuizioni di questa Corte, con le quali si è affermato che“E’ legittima la condanna alle spese giudiziali nel procedimentopromosso in sede di reclamo, ex art. 739 c.p.c., avversoprovvedimento reso in camera di consiglio, atteso che ivi si profilacomunque un conflitto tra parte impugnante e parte destinataria delreclamo, la cui soluzione implica una soccombenza che resta sottopostaalle regole dettate dagli artt. — _Corte di Cassazione — civile, sez. 2, n. 28293/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- pen., siccome idoneo sia a garantire il rispetto delprincipio del contraddittorio, sia ad assicurare le esigenze di celerità funzionalialla tutela della libertà personale, dovendosi invece escludere che possacontinuare ad applicarsi il rito civile di cui all'art. 737 cod. proc. civ.”.Nello stesso senso si è pronunciata, più di recente, Sez. — _Corte di Cassazione — penale, sez. 1, n. 27379/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 182bis L.F., può eventualmente depositare un ricorso modulato ex art. 737c.p.c. che instaura un procedimento di natura contenziosa, caratterizzatoda celerità e semplicità di forme, nel quale è affidato al giudice il compitodi regolare l’intero svolgimento del processo nel modo che egli ritiene piùopportuno, purché sia tutelato il diritto di difesa e realizzato il principio delcontraddittorio (vedi Cass. — _Corte di Cassazione — civile, sez. 1, n. 22936/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 286 del 1998 - che, come accennato, si applica «per quanto compatibile», anche ai procedimenti di convalida dei richiedenti protezione internazionale -, nella versione originaria, nell'individuare nel rito camerale il modello procedurale di riferimento, faceva espresso riferimento all'art. 737 cod. proc. civ. Nonostante tale richiamo normativo sia stato, poi, eliminato dall'art. — _Corte costituzionale, n. 205/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 12, al comma 3, imponeva al questore la trasmissione degli atti al pretore, senza ritardo e comunque entro le quarantotto ore dall'adozione del provvedimento, precisando, al comma 4, che il medesimo pretore, ove avesse ritenuto sussistenti i presupposti della misura coercitiva, avrebbe dovuto convalidare il trattenimento «nei modi di cui agli articoli 737 e seguenti del Codice di procedura civile, sentito l'interessato». — _Corte costituzionale, n. 39/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 154 del 2013), una designazione effettuata a seguito di una procedura camerale, ai sensi dell'art. 737 del codice di procedura civile, assumendo sommarie informazioni ed acquisendo anche il parere del pubblico ministero, che deve verificare se l'impugnazione corrisponda all'interesse del minore. — _Corte costituzionale, n. 133/2021_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 738 del codice di procedura civile, promosso con ordinanza emessa il 25 maggio 1989 dal Giudice relatore del Tribunale di Firenze nel procedimento di volontaria giurisdizione promosso con ricorso del notaio Mengacci dott.ssa Maria per la S.r.l. — _Corte costituzionale, n. 59/1990_ (passaggio letto nel testo integrale della pronuncia)
+- Nei procedimenti camerali il giudice relatore, nominato dal Presidente del collegio ai sensi dell'art. 738 c.p.c., non essendo titolare di propri, autonomi, poteri decisori, non e' legittimato a sollevare questioni di legittimita' costituzionale. — _Corte costituzionale, n. 157/1989_ (massima: fatti e motivazione della decisione non letti)
+- In proposito questa Corte ha già ripetutamente affermato che inmateria di autorizzazione all ingresso o permanenza nel territorio italiano delfamiliare di un minore di nazionalità straniera in deroga alle disposizioni deld.lgs. 25 luglio 1998 n. 286 ai sensi dell art. 31 comma 3 controparteprocessuale è il Pubblico Ministero e dunque «... il contraddittorio èritualmente instaurato nei confronti del solo Procuratore Generale presso lacorte di appello atteso che per un verso il Pubblico Ministero devepartecipare al giudizio anche nelle fasi di merito art. 38 comma 3 disp. att.c.c. e art. 70 comma 1 n. 5 c.p.c. ed è titolare di autonomo potere diimpugnazione art. 740 c.p.c. e per altro verso non è individuabilealcun altra parte pubblica... chiamata a contraddire» cfr. * n. 17194 del2003 * n. 280 del 2020 * n. 24093 del 2021 .* d Ufficio 1.1.1. — _Corte di Cassazione — civile, sez. 1, n. 22027/2023_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 4925/2026, Corte costituzionale, n. 157/1989, Corte costituzionale, n. 138/2010, Corte costituzionale, n. 223/1976, Corte di Cassazione — civile, sez. 1, n. 19607/2025, Corte di Cassazione — civile, sez. 2, n. 32637/2023.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 126/2012.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Corte costituzionale, n. 157/1989: disponibile solo la massima; fatti e motivazione non letti.
+- 22 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 27379/2026, Corte di Cassazione — civile, sez. 1, n. 22936/2026, Corte costituzionale, n. 205/2025, Corte costituzionale, n. 39/2025, Corte costituzionale, n. 133/2021, Corte di Cassazione — civile, sez. 2, n. 4925/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -64,13 +60,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 741 c.p.c. (Efficacia dei provvedimenti) — testo vigente, aggiornamento archivio n.d., versione `03bffa349ec8790c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art741
 - art. 742 c.p.c. (Revocabilità dei provvedimenti) — testo vigente, aggiornamento archivio n.d., versione `4fdcfdb49a17a343` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art742
 - art. 742-bis c.p.c. (Ambito di applicazione degli articoli precedenti) — testo vigente, aggiornamento archivio n.d., versione `800a7952f7a0c673` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art742bis
-- Corte di Cassazione — civile, sez. 2, n. 28293/2026 (testo integrale) — versione `85ffbbc0a0efb741` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228293O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 27379/2026 (testo integrale) — versione `79a6b7735838ade0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026127379S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 22936/2026 (testo integrale) — versione `0bcfc9a9391ed42e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026122936O&rows=1&wt=json
-- Corte costituzionale, n. 205/2025 (testo integrale) — versione `cc1:e89310fd205a` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/205
-- Corte costituzionale, n. 39/2025 (testo integrale) — versione `cc1:a78a2749e5e0` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/39
-- Corte costituzionale, n. 133/2021 (testo integrale) — versione `cc1:4c969c5f3fba` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/133
-- Corte costituzionale, n. 59/1990 (testo integrale) — versione `cc1:e00b661734a4` — https://www.cortecostituzionale.it/scheda-pronuncia/1990/59
+- Corte costituzionale, n. 157/1989 (testo integrale) — versione `cc1:b5722104f302` — https://www.cortecostituzionale.it/scheda-pronuncia/1989/157
+- Corte di Cassazione — civile, sez. 1, n. 22027/2023 (testo integrale) — versione `466b1800e7a675f2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023122027O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -79,3 +70,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|133/2021, pronuncia:Corte costituzionale|205/2025, pronuncia:Corte costituzionale|39/2025, pronuncia:Corte costituzionale|59/1990, pronuncia:Corte di Cassazione — civile|22936/2026, pronuncia:Corte di Cassazione — penale|27379/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|157/1989, pronuncia:Corte di Cassazione — civile|22027/2023, pronuncia:Corte di Cassazione — civile|28293/2026

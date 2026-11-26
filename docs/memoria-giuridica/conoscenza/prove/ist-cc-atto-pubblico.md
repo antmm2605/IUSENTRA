@@ -1,7 +1,7 @@
 # Atto pubblico
 
-- ID: `ist-cc-atto-pubblico` · materia: prove · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-atto-pubblico` · materia: prove · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2699 c.c., art. 2700 c.c., art. 2701 c.c..
 
@@ -38,16 +38,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- È pertanto da escludere che il cancelliere, nell'espletamento di tale attività preposto alla tutela della fede pubblica (art. 2699 cod. civ.), possa attestare che la sentenza, già pubblicata per effetto dell'art. — _Corte costituzionale, n. 3/2015_ (passaggio letto nel testo integrale della pronuncia)
-- Tale sperequazione si rivelerebbe del tutto irragionevole: giacché se, per un verso, l'autenticazione delle sottoscrizioni di liste di elettori o di candidati costituisce indubbiamente atto pubblico ai sensi dell'art. 2699 del codice civile, in quanto destinata a far prova, fino a querela di falso, di quanto in essa attestato; per un altro verso, dovrebbe con tutta evidenza escludersi che l'attinenza alla materia elettorale possa attenuare il disvalore della falsità. — _Corte costituzionale, n. 394/2006_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Documenti e dati da verificare, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 28151/2026, Corte di Cassazione — civile, sez. 5, n. 29677/2026, Corte costituzionale, n. 304/2011, Corte costituzionale, n. 307/2006, Corte costituzionale, n. 85/2004.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 28151/2026, Corte costituzionale, n. 3/2015, Corte costituzionale, n. 394/2006, Corte di Cassazione — civile, sez. 5, n. 29677/2026, Corte costituzionale, n. 304/2011, Corte costituzionale, n. 307/2006.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -58,11 +57,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 141 d.lgs. 206/2005 (codice del consumo) (Risoluzione extragiudiziale delle controversie) — testo vigente, aggiornamento archivio n.d., versione `dd16a321402a92c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art141
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
-- Corte costituzionale, n. 3/2015 (testo integrale) — versione `cc1:ac8e4a42ed6e` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/3
-- Corte costituzionale, n. 394/2006 (testo integrale) — versione `cc1:8d984f0c5eb9` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/394
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|304/2011, pronuncia:Corte costituzionale|307/2006, pronuncia:Corte di Cassazione — civile|28151/2026, pronuncia:Corte di Cassazione — civile|29677/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2951, norma:cpc:409, norma:cpc:413, norma:dlgs206:141, norma:cpc:152, norma:cpc:323, norma:cpc:9
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|3/2015, pronuncia:Corte costituzionale|394/2006
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

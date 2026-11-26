@@ -1,7 +1,7 @@
 # Disposizioni generali. Cooperative a mutualità prevalente
 
-- ID: `ist-cc-disposizioni-generali-cooperative-a-mutualita-prevalente` · materia: società e impresa · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-disposizioni-generali-cooperative-a-mutualita-prevalente` · materia: società e impresa · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2511 c.c., art. 2512 c.c., art. 2513 c.c., art. 2514 c.c..
 
@@ -37,23 +37,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- 6.1.- La giurisprudenza di legittimità ha ripetutamente affermato che la mutualità cooperativistica può avere gradazioni diverse, che vanno dalla mutualità "pura", caratterizzata dall'assenza di qualsiasi scopo di lucro, propria delle società cooperative a mutualità prevalente di cui all'art. 2512 cod. civ., alla mutualità "spuria", orientata a una maggiore dinamicità operativa anche nei confronti di terzi non soci, riferibile alle società cooperative "diverse"; e questo perché il fine mutualistico è conciliabile con il lucro "oggettivo", vale a dire con l'economicità della gestione, quale tendenziale proporzionalità tra costi e ricavi, mentre è inco — _Corte costituzionale, n. 93/2022_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 5 c.p.c.) e la violazione falsa applicazione delle norme di diritto di cui agli artt. 2511 c.c., 27 e 27 bis del d.lgt. — _Corte di Cassazione — civile, sez. 5, n. 34631/2025_ (passaggio letto nel testo integrale della pronuncia)
-- civ.), sia quello della mutualità (art. 2511 cod. civ.). — _Corte costituzionale, n. 116/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Ai fini di tale legge regionale, e «in assenza di norme nazionali che le riconoscano, sono considerate "cooperative di comunità" le società cooperative, costituite ai sensi degli articoli 2511 e seguenti del codice civile ed iscritte all'Albo delle cooperative di cui all'articolo 2512 del codice civile e all'articolo 223-sexiesdecies delle disposizioni per l'attuazione del codice civile, le quali, anche al fine di contrastare fenomeni di spopolamento, declino economico, degrado sociale urbanistico, perseguono l'interesse generale della comunità in cui operano, prom — _Corte costituzionale, n. 131/2020_ (passaggio letto nel testo integrale della pronuncia)
-- e dell’art.2512 c.c. in punto di criteri distintivi del rapporto di lavoro delsocio di cooperativa nell’ambito del rapporto mutualistico, peravere la decisione impugnata violato l’impianto normativo dellalegge 142/01 essendo state disattese tutte le peculiarità dellavoro in cooperativa come ivi disciplinate,- con il dodicesimo motivo (rubricato con lett. — _Corte di Cassazione — civile, sez. L, n. 10926/2026_ (passaggio letto nel testo integrale della pronuncia)
-- prova sulla contestatafatturazione “soggettivamente” inesistente si osserva che i militaridella GdF e l’Ufficio, successivamente, hanno fornito plurimi econvergenti elementi per delineare il quadro fraudolento delleoperazioni poste in essere da Alma mediante lo schermo dellecooperative di produzione e lavoro [a] “mutualità prevalente” ai sensidell’art. 2512 c.c. alle affidava, dopo aver acquisito in virtù dei prezziillecitamente concorrenziali le commesse da parte di società leader nelcomparto della grande distribuzione tra le quali Esselunga, Conadcome, peraltro, già illustrato con dovizia di particolari dai giudici diprimo grado con considerazioni che qui si condividono pienamente.»Il giudice di seconde — _Corte di Cassazione — civile, sez. 5, n. 8113/2026_ (passaggio letto nel testo integrale della pronuncia)
-- cod.civ., e dell’art. 2512 cod. civ., per avere il giudice del gravame annullato ilrilievo relativo al disconoscimento del reddito esente, perché il controllodella sussistenza del carattere di mutualità prevalente della società avevasortito esito negativo.4.1. — _Corte di Cassazione — civile, sez. 5, n. 7002/2026_ (passaggio letto nel testo integrale della pronuncia)
+- La giurisprudenza di legittimità ha ripetutamente affermato che la mutualità cooperativistica può avere gradazioni diverse, che vanno dalla mutualità "pura", caratterizzata dall'assenza di qualsiasi scopo di lucro, propria delle società cooperative a mutualità prevalente di cui all'art. 2512 cod. civ., alla mutualità "spuria", orientata a una maggiore dinamicità operativa anche nei confronti di terzi non soci, riferibile alle società cooperative "diverse"; e questo perché il fine mutualistico è conciliabile con il lucro "oggettivo", vale a dire con l'economicità della gestione, quale tendenziale proporzionalità tra costi e ricavi, mentre è incompatibile con obiettivi di lucro "soggettivo" (ex plurimis, Corte di cassazione, sezione prima civile, sentenza 24 marzo 2014, n. 6835, e ordinanza 10 ottobre 2019, n. 25478). — _Corte costituzionale, n. 93/2022_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Termini, Rimedi e forme, Prove e oneri, Documenti e dati da verificare.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 6927/2026, Corte di Cassazione — civile, sez. 1, n. 27771/2025, Corte di Cassazione — civile, sez. 1, n. 14722/2026, Corte di Cassazione — civile, sez. 1, n. 21882/2025.
+- Sezioni senza fonte: Termini, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 19 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 6927/2026, Corte di Cassazione — civile, sez. 5, n. 34631/2025, Corte di Cassazione — civile, sez. 1, n. 27771/2025, Corte costituzionale, n. 116/2025, Corte costituzionale, n. 131/2020, Corte di Cassazione — civile, sez. L, n. 10926/2026.
 
 ## Fonti con versione
 - art. 2511 c.c. (Società cooperative) — testo vigente, aggiornamento archivio n.d., versione `b1a0f1413d0d1795` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2511
@@ -68,12 +63,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 2520 c.c. (Leggi speciali) — testo vigente, aggiornamento archivio n.d., versione `c08df4245eb6a15c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2520
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - Corte costituzionale, n. 93/2022 (testo integrale) — versione `cc1:91c39f7a4723` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/93
-- Corte di Cassazione — civile, sez. 5, n. 34631/2025 (testo integrale) — versione `25e601c879619874` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025534631O&rows=1&wt=json
-- Corte costituzionale, n. 116/2025 (testo integrale) — versione `cc1:5cd2c6648df3` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/116
-- Corte costituzionale, n. 131/2020 (testo integrale) — versione `cc1:61443de05c4e` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/131
-- Corte di Cassazione — civile, sez. L, n. 10926/2026 (testo integrale) — versione `8f008bff77df3243` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L10926O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 8113/2026 (testo integrale) — versione `7c52ba6a02b0237c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026508113O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 7002/2026 (testo integrale) — versione `eef83a2eef774f61` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026507002O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -82,3 +71,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte costituzionale|116/2025
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:409, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cc:2949, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|116/2025, pronuncia:Corte costituzionale|131/2020, pronuncia:Corte di Cassazione — civile|10926/2026, pronuncia:Corte di Cassazione — civile|34631/2025, pronuncia:Corte di Cassazione — civile|7002/2026, pronuncia:Corte di Cassazione — civile|8113/2026
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

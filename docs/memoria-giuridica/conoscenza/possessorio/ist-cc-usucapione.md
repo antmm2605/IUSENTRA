@@ -1,7 +1,7 @@
 # Usucapione (c.c., artt. 1158-1167)
 
-- ID: `ist-cc-usucapione` · materia: possessorio · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-usucapione` · materia: possessorio · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1158 c.c., art. 1159 c.c., art. 1159-bis c.c., art. 1160 c.c..
 
@@ -45,12 +45,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- La sorte dei diritti reali minori dipende - nella fattispecie acquisitiva dell'usucapione ordinaria - dalle caratteristiche concrete del possesso e dal suo essere incompatibile o meno con la permanenza di diritti reali minori (si pensi a ipoteche o a servitù), nonostante l'estinzione del pregresso diritto dominicale (art. 1158 del codice civile). — _Corte costituzionale, n. 160/2024_ (passaggio letto nel testo integrale della pronuncia)
-- inaria necessaria per ottenere le variazioni catastali, il legislatore ha voluto instaurare una procedura breve, di facile attuazione, e poco costosa, che - affiancata da agevolazioni fiscali - consente di ottenere in breve tempo il riconoscimento del diritto di proprietà, acquistato in forza di un titolo idoneo, oppure per usucapione a sensi dell'art. 1158 del Codice civile. — _Corte costituzionale, n. 103/1969_ (passaggio letto nel testo integrale della pronuncia)
-- 771 c.c., poiché il divieto didonazione dei beni futuri ricomprende tutti gli atti perfezionati primache il loro oggetto entri a comporre il patrimonio del donante; taledonazione, tuttavia, è idonea ai fini dell'usucapione decennale previstadall'art. 1159 c.c., poiché il requisito, richiesto da questa norma,dell'esistenza di un titolo che legittimi l'acquisto della proprietà o dialtro diritto reale di godimento, che sia stato debitamente trascritto,deve essere inteso nel senso che il titolo, tenuto conto della sostanzae della forma del negozio, deve essere suscettibile in astratto, e non inconcreto, di — _Corte di Cassazione — civile, sez. 2, n. 24684/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Analogamente, nell'usucapione abbreviata, il destino dei diritti reali minori è condizionato da quanto si evince dal titolo astrattamente idoneo al trasferimento, che può far salvi diritti reali minori, benché venga meno il precedente titolo dominicale (art. 1159 cod. civ.). — _Corte costituzionale, n. 160/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Un., n.20867/2020).Considerazioni non dissimili valgono per quanto concerne la normativa intema di usucapione - e ciò anche prescindendosi da quanto osservato daicontroricorrenti in ordine alla mancata riproposizione, in sede di gravame,della domanda di cui all’art. 1159-bis c.c. - avendo la Corte d’appello richiamato e applicato i seguenti principi di diritto più volte affermati, inmateria, in sede di legittimità:- chi agisce in giudizio per essere dichiarato proprietario di un bene,affermando di — _Corte di Cassazione — civile, sez. 2, n. 26073/2026_ (passaggio letto nel testo integrale della pronuncia)
-- uesta Corte hanno affermato, sia pure ai fini della disciplina del possesso, che l'azienda, quale complesso dei beni organizzati per l'esercizio dell'impresa, deve essere considerata come «un bene distinto dai singoli componenti», suscettibile di essere unitariamente posseduto e, nel concorso degli altri elementi indicati dalla legge, usucapito ex art. 1160 c.c. (Cass., Sez. — _Corte di Cassazione — civile, sez. 5, n. 33969/2021_ (passaggio letto nel testo integrale della pronuncia)
+- Ciò che rileva, in questa sede, è che, proprio con riguardo ad una farmacia, le Sezioni Unite di questa Corte hanno affermato, sia pure ai fini della disciplina del possesso, che l'azienda, quale complesso dei beni organizzati per l'esercizio dell'impresa, deve essere considerata come «un bene distinto dai singoli componenti», suscettibile di essere unitariamente posseduto e, nel concorso degli altri elementi indicati dalla legge, usucapito ex art. 1160 c.c. (Cass., Sez. U, n. 5087 del 05/03/2014). — _Corte di Cassazione — civile, sez. 5, n. 33969/2021_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -58,7 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 28284/2026, Corte di Cassazione — penale, sez. 2, n. 34560/2026, Corte di Cassazione — civile, sez. 2, n. 22038/2026, Corte di Cassazione — civile, sez. 2, n. 16959/2026, Corte di Cassazione — civile, sez. 2, n. 31397/2025.
+- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 28284/2026, Corte costituzionale, n. 160/2024, Corte costituzionale, n. 103/1969, Corte di Cassazione — penale, sez. 2, n. 34560/2026, Corte di Cassazione — civile, sez. 2, n. 24684/2026, Corte costituzionale, n. 160/2024.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -73,10 +68,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1165 c.c. (Applicazione di norme sulla prescrizione) — testo vigente, aggiornamento archivio n.d., versione `0e5b49d9ac744425` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1165
 - art. 1166 c.c. (Inefficacia delle cause d'impedimento e di sospensione rispetto al terzo possessore) — testo vigente, aggiornamento archivio n.d., versione `5bb727b4dda29e6c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1166
 - art. 1167 c.c. (Interruzione dell'usucapione per perdita di possesso) — testo vigente, aggiornamento archivio n.d., versione `b498b0e88bb77ae6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1167
-- Corte costituzionale, n. 160/2024 (testo integrale) — versione `cc1:6977d3a5dae7` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/160
-- Corte costituzionale, n. 103/1969 (testo integrale) — versione `cc1:65fd04f46b8c` — https://www.cortecostituzionale.it/scheda-pronuncia/1969/103
-- Corte di Cassazione — civile, sez. 2, n. 24684/2026 (testo integrale) — versione `63c5d4dfafee1f83` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224684S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 26073/2026 (testo integrale) — versione `25bfe18b1af19fde` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026226073O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 33969/2021 (testo integrale) — versione `f4291cb81173e9a5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2021533969O&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -86,3 +77,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Usucapione» → «Usucapione (c.c., artt. 1158-1167)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|103/1969, pronuncia:Corte costituzionale|160/2024, pronuncia:Corte di Cassazione — civile|24684/2026, pronuncia:Corte di Cassazione — civile|26073/2026, pronuncia:Corte di Cassazione — civile|33969/2021
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|33969/2021

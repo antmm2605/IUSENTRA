@@ -1,7 +1,7 @@
 # Regime di separazione dei beni
 
-- ID: `ist-cc-regime-di-separazione-dei-beni` · materia: famiglia e minori · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-regime-di-separazione-dei-beni` · materia: famiglia e minori · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 215 c.c., art. 217 c.c., art. 218 c.c., art. 219 c.c..
 
@@ -41,18 +41,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Né in proposito rilevava, secondo tale orientamento, il disposto dell'art. 218 cod. civ., secondo il quale "Il coniuge che gode dei beni dell'altro coniuge è soggetto a tutte le obbligazioni dell'usufruttuario", in quanto la norma, dettata in tema di regime di separazione dei beni dei coniugi, andava intesa solo come previsione integrativa del precedente art. — _Corte di Cassazione — civile, sez. 5, n. 6545/2023_ (passaggio letto nel testo integrale della pronuncia)
-- Né in proposito rileva, secondo tale orientamento, il disposto dell'art. 218 cod. civ., secondo il quale "Il coniuge che gode dei beni dell'altro coniuge è soggetto a tutte le obbligazioni dell'usufruttuario", in quanto la norma, dettata in tema di regime di separazione dei beni dei coniugi, va intesa solo come previsione integrativa del precedente art. — _Corte di Cassazione — civile, sez. 5, n. 6544/2023_ (passaggio letto nel testo integrale della pronuncia)
-- Non era applicabile il secondo comma dell’art. 219 c.c. mancando il suo presupposto relativo alla mancanza di prova della proprietà esclusiva di un bene in quanto la Giussani poteva dimostrare la proprietà esclusiva dell’immobile di via Debussy 10 in forza di regolare contratto di compravendita stipulato in data 23 ottobre 2003. — _Corte di Cassazione — civile, sez. 2, n. 33925/2024_ (passaggio letto nel testo integrale della pronuncia)
-- i presumono due situazioni normalmente verificabili: a) per un verso, quanto osserva l'ordinanza di rimessione circa la "normale ricorrenza dell'effettività degli acquisti personali" con denaro proprio; b) per altro verso, che - in mancanza della prova della proprietà esclusiva - anche in regime di separazione dei beni, questi si intendono comuni (art. 219 del codice civile, come novellato dalla legge del 1975). — _Corte costituzionale, n. 286/1995_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 187/1974, Corte di Cassazione — civile, sez. 3, n. 17898/2025.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 187/1974, Corte di Cassazione — civile, sez. 5, n. 6545/2023, Corte di Cassazione — civile, sez. 5, n. 6544/2023, Corte di Cassazione — civile, sez. 3, n. 17898/2025, Corte di Cassazione — civile, sez. 2, n. 33925/2024, Corte costituzionale, n. 286/1995.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -63,13 +60,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 73 d.lgs. 206/2005 (codice del consumo) (Diritto di recesso) — testo vigente, aggiornamento archivio n.d., versione `c6fa67b5c447d9ab` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art73
 - art. 40 d.lgs. 14/2019 (CCII) (Domanda di accesso agli strumenti di regolazione della crisi e dell'insolvenza e alla liquidazione giudiziale) — testo vigente, aggiornamento archivio 21/11/2026, versione `52527e09ace4cb33` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art40
 - art. 3 d.lgs. 168/2003 (Competenza per materia delle sezioni specializzate) — testo vigente, aggiornamento archivio n.d., versione `e8dffe114b3924f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-27;168~art3
-- Corte di Cassazione — civile, sez. 5, n. 6545/2023 (testo integrale) — versione `c423043b476dbcfa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023506545O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 6544/2023 (testo integrale) — versione `1d04ff6085a2ecdc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023506544O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 33925/2024 (testo integrale) — versione `63160fb69b6e8287` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024233925O&rows=1&wt=json
-- Corte costituzionale, n. 286/1995 (testo integrale) — versione `cc1:c6c9a44cc9b2` — https://www.cortecostituzionale.it/scheda-pronuncia/1995/286
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|187/1974, pronuncia:Corte di Cassazione — civile|17898/2025
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:40, norma:dlgs168:3, norma:dlgs206:73, norma:cc:2934, norma:cpc:473bis
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|286/1995, pronuncia:Corte di Cassazione — civile|33925/2024
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|6544/2023, pronuncia:Corte di Cassazione — civile|6545/2023

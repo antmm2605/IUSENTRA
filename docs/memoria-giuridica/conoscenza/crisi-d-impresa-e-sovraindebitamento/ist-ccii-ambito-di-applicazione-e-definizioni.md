@@ -1,7 +1,7 @@
 # Ambito di applicazione e definizioni
 
-- ID: `ist-ccii-ambito-di-applicazione-e-definizioni` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-ccii-ambito-di-applicazione-e-definizioni` · materia: crisi d'impresa e sovraindebitamento · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 d.lgs. 14/2019 (CCII), art. 2 d.lgs. 14/2019 (CCII).
 
@@ -40,8 +40,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 14), in antitesi alla tradizionale regola della sottrazione degli enti pubblici da tali procedure, ribadita da ultimo dall'art. 1 del decreto legislativo 12 gennaio 2019, n. 14 (Codice della crisi d'impresa e dell'insolvenza in attuazione della legge 19 ottobre 2017, n. — _Corte costituzionale, n. 103/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 80»; più di recente, art. 2 del decreto legislativo 12 gennaio 2019, n. 14, recante «Codice della crisi d'impresa e dell'insolvenza in attuazione della legge 19 ottobre 2017, n. — _Corte costituzionale, n. 118/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 - 147 del 2020 reca “ Disposizioni integrative e correttive a norma dell’articolo 1, comma 1, della legge 8 marzo 2019, n. 20, al decreto legislativo 12 gennaio 2019, n. 14, recante codice della crisi d'impresa e dell'insolvenza in attuazione della legge 19 ottobre 2017, n. — _Agenzia delle Entrate, circolare n. 5 del 16/07/2026_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
@@ -51,7 +50,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 103/2026, Corte costituzionale, n. 118/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -61,8 +61,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2945 c.c. (Effetti e durata dell'interruzione) — testo vigente, aggiornamento archivio n.d., versione `811094f229a8917e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2945
 - art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
 - art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
-- Corte costituzionale, n. 103/2026 (testo integrale) — versione `cc1:880707e767eb` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/103
-- Corte costituzionale, n. 118/2025 (testo integrale) — versione `cc1:b5f02a395f83` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/118
 - Agenzia delle Entrate, circolare n. 5 del 16/07/2026 (documento di prassi) — versione `9126768cb8961fe0` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari
 
 ## Cronologia delle revisioni
@@ -71,3 +69,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: prassi:Agenzia delle Entrate|Circolare 5/2026, pronuncia:Corte costituzionale|103/2026, pronuncia:Corte costituzionale|118/2025, pronuncia:Corte costituzionale|133/2020
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2941, norma:cc:2945, norma:cpc:23, norma:cpc:413, norma:ccii:27, norma:ccii:51
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|103/2026, pronuncia:Corte costituzionale|118/2025
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

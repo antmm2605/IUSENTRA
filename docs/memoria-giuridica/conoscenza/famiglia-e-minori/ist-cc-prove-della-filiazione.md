@@ -1,7 +1,7 @@
 # Prove della filiazione
 
-- ID: `ist-cc-prove-della-filiazione` · materia: famiglia e minori · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-prove-della-filiazione` · materia: famiglia e minori · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 236 c.c., art. 237 c.c., art. 238 c.c., art. 239 c.c..
 
@@ -42,20 +42,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Si richiamano, in proposito, l'art. 237, secondo comma, cod. civ, che pone tra gli elementi costitutivi del possesso di stato l'avere portato sempre il cognome del padre che si pretende di avere; l'art. — _Corte costituzionale, n. 61/2006_ (passaggio letto nel testo integrale della pronuncia)
-- Specularmente, con riferimento all'altra azione di accertamento positivo dello status - quella di reclamo dello stato di figlio nato nel matrimonio - l'art. 239 cod. civ. prevede il suo possibile esercizio o quando lo stato di figlio non sussiste (secondo comma) o in ulteriori ipotesi che richiedono, come poi specificato al quarto comma, che il precedente status risulti «comunque rimosso». — _Corte costituzionale, n. 177/2022_ (passaggio letto nel testo integrale della pronuncia)
-- e seguenti) o sulla contestazione dello stato di figlio (art. 240 cod. civ.) o sull'impugnazione del riconoscimento (artt. — _Corte costituzionale, n. 177/2022_ (passaggio letto nel testo integrale della pronuncia)
-- rticolare, nell'ordinanza si rileva che, «[s]tante il combinato disposto degli articoli 269, comma 1 e 253 del codice civile, la dichiarazione di filiazione fuori del matrimonio presuppone l'assenza di uno stato di figlio il quale, se presente, andrà previamente rimosso - a seconda dei casi - per mezzo delle azioni di disconoscimento di paternità (art. 243-bis del codice civile), di impugnazione del riconoscimento (articoli 263 e seguenti del codice civile) ovvero di contestazione dello stato di figlio (art. — _Corte costituzionale, n. 177/2022_ (passaggio letto nel testo integrale della pronuncia)
-- civ., sostituito dalla semplice previsione dell'art. 243-bis, secondo comma, cod. civ., secondo cui «chi esercita l'azione è ammesso a provare che non sussiste rapporto di filiazione tra il figlio e il presunto padre». — _Corte costituzionale, n. 133/2021_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Termini, Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 127/2020.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 162/2014.
+- Sezioni senza fonte: Termini, Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 127/2020, Corte costituzionale, n. 61/2006, Corte costituzionale, n. 177/2022, Corte costituzionale, n. 177/2022, Corte costituzionale, n. 177/2022, Corte costituzionale, n. 133/2021.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -66,12 +61,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 240 c.c. (Contestazione dello stato di figlio) — testo vigente, aggiornamento archivio n.d., versione `ac9278bad46e3591` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art240
 - art. 241 c.c. (Prova in giudizio) — testo vigente, aggiornamento archivio n.d., versione `586da711a5e39f27` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art241
 - art. 243-bis c.c. (Disconoscimento di paternità) — testo vigente, aggiornamento archivio 29/04/2026, versione `723d49d6d0cea8fe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art243bis
-- Corte costituzionale, n. 61/2006 (testo integrale) — versione `cc1:23e551ed654a` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/61
-- Corte costituzionale, n. 177/2022 (testo integrale) — versione `cc1:6a61ad4f3639` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/177
-- Corte costituzionale, n. 133/2021 (testo integrale) — versione `cc1:4c969c5f3fba` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/133
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|127/2020
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934, norma:cpc:473bis
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|133/2021, pronuncia:Corte costituzionale|177/2022, pronuncia:Corte costituzionale|61/2006
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

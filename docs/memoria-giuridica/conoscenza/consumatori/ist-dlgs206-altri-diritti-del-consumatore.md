@@ -1,7 +1,7 @@
 # Altri diritti del consumatore
 
-- ID: `ist-dlgs206-altri-diritti-del-consumatore` · materia: consumatori · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs206-altri-diritti-del-consumatore` · materia: consumatori · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 60 d.lgs. 206/2005 (codice del consumo), art. 61 d.lgs. 206/2005 (codice del consumo), art. 62 d.lgs. 206/2005 (codice del consumo), art. 63 d.lgs. 206/2005 (codice del consumo).
 
@@ -46,15 +46,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- la tesi del giudice di primo grado dell'intervenuta conclusione di uncontratto a favore di terzo, al quale il Gattamelata avrebbe aderito,sarebbe stato applicabile il foro del consumatore.Il secondo motivo è in parte inammissibile ed in parte infondato.I giudici di primo e di secondo grado hanno ritenuto non invocabile il forodel consumatore dell'art. 63 del D. Lgs. n. 206/2005, che radica la competenza territoriale esclusiva presso il giudice del luogo di residenza, odel domicilio elettivo del consumatore, per mancanza di un contrattoconcluso dalle parti, anche se il giudice di primo grado ha ipo — _Corte di Cassazione — civile, sez. 2, n. 19017/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 12852/2026.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 19017/2026, Corte di Cassazione — civile, sez. 1, n. 12852/2026.
 
 ## Fonti con versione
 - art. 60 d.lgs. 206/2005 (codice del consumo) (Ambito di applicazione) — testo vigente, aggiornamento archivio n.d., versione `1e8665549fd9b7f1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art60
@@ -66,10 +66,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 65-bis d.lgs. 206/2005 (codice del consumo) (Contratti di servizi a tacito rinnovo) — testo vigente, aggiornamento archivio n.d., versione `50e2566c840145cb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art65bis
 - art. 66-bis d.lgs. 206/2005 (codice del consumo) (Foro competente) — testo vigente, aggiornamento archivio 11/11/2026, versione `613f14b22deaf2a5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art66bis
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
-- Corte di Cassazione — civile, sez. 2, n. 19017/2026 (testo integrale) — versione `9caa2c182a623854` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026219017O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12852/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:33, norma:dlgs206:66bis, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19017/2026
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Rappresentanza (disposizioni particolari per le imprese commerciali)
 
-- ID: `ist-cc-rappresentanza-disposizioni-particolari-per-le-imprese-commerciali` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-rappresentanza-disposizioni-particolari-per-le-imprese-commerciali` · materia: società e impresa · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2203 c.c., art. 2204 c.c., art. 2205 c.c., art. 2206 c.c..
 
@@ -48,20 +48,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- mass n 105114).4.2 I giudici di merito affermando che l’imputato ha operato quale gestore difatto dell’impresa individuale di Francesco Ciambrone, titolare della ditta OmarGestione Appalti e dichiarato fallito, hanno in sostanza attribuito allo stesso laqualità di institore del fallito, ai sensi dell’art. 2203 cod. civ.4.2.1 La responsabilità dell'institore per i reati fallimentari è previstaespressamente dall'art. — _Corte di Cassazione — penale, sez. 5, n. 28869/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 227 l.fall., che prevede l’estensione all’institore, figura a sua volta disciplinata dall’art.2203 cod. civ., della responsabilità per taluni reati fallimentari (peraltro senza ne-cessità, a tal fine, di una formale estensione della dichiarazione di fallimento: v.,al riguardo, la pronuncia di questa Sezione n. — _Corte di Cassazione — penale, sez. 5, n. 26328/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Sosteneva, infine, che nessun argomento a favore della tesi difensiva poteva essere tratto dall’intervenuta nomina di un institore ai sensi dell’art. 2203 cod. civ., poiché tale prerogativa, in conseguenza del sequestro preventivo delle quote, era stata trasferita all’amministratore giudiziario. — _Corte di Cassazione — civile, sez. 1, n. 20190/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Trattasi di responsabilità per fatto proprio,giacché l'institore può, ex art. 2204 c.c., compiere tutti gli atti pertinentiall'esercizio dell'impresa a cui è preposto, salve le limitazioni stabilite nellaprocura; ed è responsabile, insieme all'imprenditore, dell'osservanza della tenutadelle scritture contabili (art. — _Corte di Cassazione — penale, sez. 5, n. 28869/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2204 c.c., compiere tutti gli atti pertinentiall'esercizio dell'impresa a cui è preposto, salve le limitazioni stabilite nellaprocura; ed è responsabile, insieme all'imprenditore, dell'osservanza della tenutadelle scritture contabili (art. 2205 c.c.). — _Corte di Cassazione — penale, sez. 5, n. 28869/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Ai sensi dell'art. 2205 cod. civ. l'institore, per le imprese o le sedi secondarie alle quali è preposto, è tenuto, insieme all'imprenditore, all'osservanza delle disposizioni riguardanti la tenuta delle scritture contabili. — _Corte di Cassazione — penale, sez. 5, n. 2908/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 68/1988.
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 28869/2026, Corte di Cassazione — penale, sez. 5, n. 26328/2026, Corte di Cassazione — civile, sez. 1, n. 20190/2025, Corte di Cassazione — penale, sez. 5, n. 28869/2026, Corte di Cassazione — penale, sez. 5, n. 28869/2026, Corte di Cassazione — penale, sez. 5, n. 2908/2024.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -80,13 +75,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 141-quater d.lgs. 206/2005 (codice del consumo) (Trasparenza, efficacia, equità e libertà) — testo vigente, aggiornamento archivio n.d., versione `1fcd20d5af3eb5b3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art141quater
 - art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
-- Corte di Cassazione — penale, sez. 5, n. 28869/2026 (testo integrale) — versione `f1d911236961470b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026528869S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 26328/2026 (testo integrale) — versione `816f505bf59a144b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026526328S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 20190/2025 (testo integrale) — versione `14e1af2b467f537b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025120190O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 2908/2024 (testo integrale) — versione `e40a4b5dd5aa3db9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024502908S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2942, norma:cpc:25, norma:cpc:409, norma:dlgs206:141quater, norma:cc:2934, norma:cc:2946, norma:cc:2949, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20190/2025, pronuncia:Corte di Cassazione — penale|26328/2026, pronuncia:Corte di Cassazione — penale|28869/2026, pronuncia:Corte di Cassazione — penale|2908/2024
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

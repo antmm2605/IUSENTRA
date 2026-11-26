@@ -1,7 +1,7 @@
 # Presunzioni (c.c., artt. 2727-2729)
 
-- ID: `ist-cc-presunzioni` · materia: prove · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-presunzioni` · materia: prove · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2727 c.c., art. 2728 c.c., art. 2729 c.c..
 
@@ -39,12 +39,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Aveva, quindi, censurato le argomentazioni dei giudici diappello nei seguenti termini: «Dopodiché, discostandosi dalle regole intema di presunzioni (art. 2727, cod. civ.), la C.T.R. — _Corte di Cassazione — civile, sez. 5, n. 29484/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La presunzione, del resto, altro non è che la conseguenza che la legge (e poi il giudice) trae da un fatto noto per risalire a un fatto ignoto (art. 2727 cod. civ.). — _Corte costituzionale, n. 55/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3, c.p.c., in relazioneall’anno 2006, i contribuenti censurano la violazione e falsa applicazionedell’art. 2728 c.c., per avere il giudice di primo grado mal valutato laprova in materia di presunzioni semplici, e non legali.11. — _Corte di Cassazione — civile, sez. 5, n. 29496/2026_ (passaggio letto nel testo integrale della pronuncia)
-- per errata attribuzione dell’onere della prova in capo alcontribuente; violazione e/o falsa applicazione dell’art. 2728 c.c. e dell’art.21 comma 2 DPR n.663/1972, assenza di una presunzione legale di noninerenza del costo ; violazione e/o falsa applicazione dell’ art. — _Corte di Cassazione — civile, sez. 5, n. 25253/2026_ (passaggio letto nel testo integrale della pronuncia)
-- - Posto che le presunzioni legali sono stabilite, secondo l'art. 2728 cod. civ., sulla base di una situazione che, per il suo frequente verificarsi, è considerata premessa tipica legale di conseguenze presunte fino a prova contraria, non è irrazionale l'art. — _Corte costituzionale, n. 93/1976_ (passaggio letto nel testo integrale della pronuncia)
-- Tale presunzione risponde ad esigenze di pratica effettività degli atti esecutivi e, come di regola per le presunzioni del genere, consente la prova contraria soltanto nei limiti autorizzati dalla legge (art. 2728 cod. civ.). — _Corte costituzionale, n. 112/1970_ (passaggio letto nel testo integrale della pronuncia)
+- Le presunzioni legali sono stabilite, secondo l'art. 2728 c.c., sulla base di una situazione che, per il suo frequente verificarsi, e' considerata premessa tipica legale di conseguenze presunte fino a prova contraria. — _Corte costituzionale, n. 93/1976_ (massima: fatti e motivazione della decisione non letti)
+- La possibilità della prova contraria da parte del contribuente - estesa a ogni presunzione semplice ai sensi dell'art. 2729 cod. civ. e integrata dalla deducibilità del fatto notorio ai sensi dell'art. 115, secondo comma, cod. proc. civ. - assicura la non arbitrarietà della presunzione legale in favore del fisco, fondata su dati di esperienza generalizzati secondo l' id quod plerumque accidit , nonché il rispetto della capacità contributiva. ( Precedenti: S. 188/2018 - mass. 40295; S. 269/2017; S. 228/2014 - mass. 38120; S. 139/2010 - mass. 34603; S. 225/2005 - mass. 29442; S. 346/1999 - mass. 24842; O. 260/2000 - mass. 25479 ). — _Corte costituzionale, n. 10/2023_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -52,21 +48,21 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Termini, Rimedi e forme, Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 28472/2026, Corte di Cassazione — civile, sez. 2, n. 29523/2026, Corte costituzionale, n. 55/2026.
+- Corte costituzionale, n. 93/1976: disponibile solo la massima; fatti e motivazione non letti.
+- Corte costituzionale, n. 10/2023: disponibile solo la massima; fatti e motivazione non letti.
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 29484/2026, Corte di Cassazione — civile, sez. 5, n. 28472/2026, Corte costituzionale, n. 55/2026, Corte di Cassazione — civile, sez. 5, n. 29496/2026, Corte di Cassazione — civile, sez. 5, n. 25253/2026, Corte costituzionale, n. 112/1970.
 
 ## Fonti con versione
 - art. 2727 c.c. (Nozione) — testo vigente, aggiornamento archivio n.d., versione `a483e0b58ea8784d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2727
 - art. 2728 c.c. (Prova contro le presunzioni legali) — testo vigente, aggiornamento archivio n.d., versione `ef94869e9b599557` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2728
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
-- Corte di Cassazione — civile, sez. 5, n. 29484/2026 (testo integrale) — versione `ba34309a245e9a1f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529484O&rows=1&wt=json
-- Corte costituzionale, n. 55/2026 (testo integrale) — versione `cc1:654a136bcd2e` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/55
-- Corte di Cassazione — civile, sez. 5, n. 29496/2026 (testo integrale) — versione `578efd37208213d7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529496S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 25253/2026 (testo integrale) — versione `2638032554d730ab` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026525253O&rows=1&wt=json
 - Corte costituzionale, n. 93/1976 (testo integrale) — versione `cc1:01b525bc7edf` — https://www.cortecostituzionale.it/scheda-pronuncia/1976/93
-- Corte costituzionale, n. 112/1970 (testo integrale) — versione `cc1:30a812565a38` — https://www.cortecostituzionale.it/scheda-pronuncia/1970/112
+- Corte costituzionale, n. 10/2023 (testo integrale) — versione `cc1:e015fa4d2cdd` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/10
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|112/1970, pronuncia:Corte di Cassazione — civile|28472/2026
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:152, norma:cpc:323, norma:cpc:9
 - r4 · 25/11/2026 13:31 · titolo o materia cambiati («Presunzioni» → «Presunzioni (c.c., artt. 2727-2729)»); ID invariato
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|112/1970, pronuncia:Corte costituzionale|55/2026, pronuncia:Corte costituzionale|93/1976, pronuncia:Corte di Cassazione — civile|25253/2026, pronuncia:Corte di Cassazione — civile|29484/2026, pronuncia:Corte di Cassazione — civile|29496/2026
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|10/2023, pronuncia:Corte costituzionale|93/1976

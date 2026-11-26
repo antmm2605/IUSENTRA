@@ -1,7 +1,7 @@
 # Accordo delle parti
 
-- ID: `ist-cc-accordo-delle-parti` · materia: contratti · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-accordo-delle-parti` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1326 c.c., art. 1327 c.c., art. 1328 c.c., art. 1329 c.c..
 
@@ -49,12 +49,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- in data 6 dicembre 2006 eche il contratto si sia perfezionato a Milano - come risulta dallalettera di assunzione versata in atti, datata Milano 6 dicembre2006 - e dalla applicazione della regola generale di cui all'art.1326 c.c., secondo cui il contratto si conclude nel luogo e nelmomento in cui il proponente ha conoscenza dell'accettazione.Il successivo trasferimento del rapporto alle dipendenze diSupermercati Fama S.r.l., in forza di affitto di ramo d'azienda,Numero registro genernaleo 7n47 5h/2a02 6determinato l'instaurazione di un nNuuomvoe ror adpi praocrctool tad gi — _Corte di Cassazione — civile, sez. L, n. 28745/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Ai sensi dell’art. 1328 c.c. la proposta può essere revocata,finché il contratto non sia concluso, così come l’accettazione puòessere revocata, purché la revoca giunga conoscenza del proponenteprima dell’accettazione. — _Corte di Cassazione — civile, sez. 1, n. 27834/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Nella specie, invece e in ogni caso, la revocadell’adesione è giunta a conoscenza del proponente dopol’intervenuta accettazione.Tra l’altro, ai sensi dell’art. 1329 c.c., la proposta può essereirrevocabile, se il proponente sia obbligato a mantenere ferma laproposta per un certo tempo, sicché in tal caso la revoca è senzaeffetto. — _Corte di Cassazione — civile, sez. 1, n. 27834/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ., si conclude al momento in cui il proponente a conoscenza dell'accettazione dell'altra parte, indipendentemente dall'eventuale incapacità sopravvenuta del proponente, mentre, ai sensi dell'art.1330 cod. civ., il contratto concluso dal rappresentante produce i suoi effetti nei confronti del rappresentato, il quale può in ogni caso ratificare il contratto concluso dal rappresentante senza poteri, con l'ulteriore specificazione, fondata sull'art. — _Corte di Cassazione — penale, sez. 1, n. 37078/2023_ (passaggio letto nel testo integrale della pronuncia)
-- Non trovava nemmeno applicazione l’art.1330 c.c., in quanto non risultava la qualifica di imprenditore del Muscianisi, né l’art.1333 c.c., che prevede l’ irrevocabilità della proposta in caso di obbligazioni del solo proponente, perché entrambe le parti erano tenute all’adempimento di distinte obbligazioni e, in particolare, la SNAM s.p.a. — _Corte di Cassazione — civile, sez. 2, n. 25715/2023_ (passaggio letto nel testo integrale della pronuncia)
-- una scrittura privata con la quale, a norma dell’art. 1331 c.c., si obbligava a cedere il contratto di locazione finanziaria alla citata Alpe, la quale, a sua volta, si riservava la facoltà di acquistarlo entro il 31/12/2008, con possibilità di prorogare il termine di esercizio del diritto di opzione al 31/12/2009. — _Corte di Cassazione — civile, sez. 5, n. 30706/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Le censure che lo compongono, assertivamente egenericamente proposte, trascurano di considerare che la Corted’appello ha accertato che, alla pagina 4 delle condizioni generali delcontratto di leasing, i singoli articoli erano richiamati mediantel’indicazione delle rispettive rubriche, esemplificative del loro contenuto,e specificamente approvati dall’utilizzatrice mediante l’apposizione deltimbro e della firma del legale rappresentante, ed ha quindi motivatonella corretta applicazione del consolidato principio di diritto che l’approvazione specifica prevista dall’art. 1341, secondo comma, c.c. èvalida anche in presenza di un richiamo cumulativo a clausole onerose enon onerose, purché accompagnato da un’indicazione, anche sommaria,del contenuto delle clausole vessatorie, idonea a richiamare su di essel’attenzione del contraente (Cass. n. 4126/2024; Cass. n. 17939/2018).8. — _Corte di Cassazione — civile, sez. 3, n. 28286/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -62,8 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 28331/2026, Corte di Cassazione — civile, sez. U, n. 28022/2026, Corte di Cassazione — civile, sez. 5, n. 29549/2026, Corte di Cassazione — civile, sez. 1, n. 27876/2026, Corte di Cassazione — civile, sez. 3, n. 9235/2026, Corte di Cassazione — civile, sez. 2, n. 428/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 1, n. 23051/2026.
+- 20 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 28022/2026, Corte di Cassazione — civile, sez. L, n. 28745/2026, Corte di Cassazione — civile, sez. L, n. 28331/2026, Corte di Cassazione — civile, sez. 5, n. 29549/2026, Corte di Cassazione — civile, sez. 1, n. 27876/2026, Corte di Cassazione — civile, sez. 1, n. 23051/2026.
 
 ## Fonti con versione
 - art. 1326 c.c. (Conclusione del contratto) — testo vigente, aggiornamento archivio n.d., versione `37b48aad1a5784ab` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1326
@@ -87,11 +81,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 141-quinquies d.lgs. 206/2005 (codice del consumo) (Effetti della procedura ADR sui termini di prescrizione e decadenza) — testo vigente, aggiornamento archivio n.d., versione `b39f6a63a95c07f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art141quinquies
 - art. 28 c.p.c. (Foro stabilito per accordo delle parti) — testo vigente, aggiornamento archivio n.d., versione `f2ddaad82cceb193` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art28
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
-- Corte di Cassazione — civile, sez. L, n. 28745/2026 (testo integrale) — versione `9060d3cb4b531dc7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28745O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 27834/2026 (testo integrale) — versione `2c2ff28b739abd6b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127834O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 37078/2023 (testo integrale) — versione `6aa2e59ed6e187a1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2023137078S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 25715/2023 (testo integrale) — versione `cce75068232699f8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023225715O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 30706/2025 (testo integrale) — versione `863a1e7f8816c44a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025530706O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 28286/2026 (testo integrale) — versione `d557c9f9bfcb2157` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328286O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -99,3 +89,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:44, norma:cpc:28, norma:cpc:409, norma:dlgs206:141quinquies, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25715/2023, pronuncia:Corte di Cassazione — civile|27834/2026, pronuncia:Corte di Cassazione — civile|28745/2026, pronuncia:Corte di Cassazione — civile|30706/2025, pronuncia:Corte di Cassazione — penale|37078/2023
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28286/2026

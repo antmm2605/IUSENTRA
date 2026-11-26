@@ -1,7 +1,7 @@
 # Accertamento tecnico preventivo obbligatorio (art. 445-bis)
 
-- ID: `ist-atpo-445bis` · materia: previdenza · revisione 8 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-atpo-445bis` · materia: previdenza · revisione 10 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per accertamento tecnico preventivo obbligatorio al tribunale (giudice del lavoro) del luogo di residenza.
 
@@ -43,8 +43,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- ha intrapreso un procedimento per accertamento tecnico preventivo obbligatorio ex art. 445-bis cod. proc. civ., onde far verificare la sussistenza delle condizioni sanitarie legittimanti il suo diritto all'indennità di accompagnamento, ai sensi dell'art. — _Corte costituzionale, n. 168/2023_ (passaggio letto nel testo integrale della pronuncia)
-- L'art. 445-bis cod. proc. civ. stabilisce che, nelle controversie in materia di invalidità civile, cecità civile, sordità civile, handicap e disabilità, nonché di pensione di inabilità e di assegno di invalidità, chi intende proporre in giudizio domanda per il riconoscimento dei propri diritti deve presentare al tribunale istanza di accertamento tecnico per la verifica preventi — _Corte costituzionale, n. 87/2021_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 - 98/2011, che, all’articolo 38, ha previsto l’accertamento tecnico preventivo obbligatorio con l’introduzione dell’articolo 445-bis del codice di procedura civile. Inoltre, oltre ai citati interventi legislativi succedutisi nel tempo, sul procedimento inizialmente delineato con la citata circolare n. — _INPS, circolare n. 42 del 17/02/2025_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
@@ -56,16 +55,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 22818/2026, Corte di Cassazione — civile, sez. L, n. 12837/2026, Corte costituzionale, n. 241/2017.
-- Voci di «orientamenti» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 28720/2026, Corte di Cassazione — civile, sez. L, n. 22818/2026, Corte di Cassazione — civile, sez. L, n. 12837/2026, Corte costituzionale, n. 168/2023, Corte costituzionale, n. 87/2021, Corte costituzionale, n. 241/2017.
 
 ## Fonti con versione
 - art. 445-bis c.p.c. (Accertamento tecnico preventivo obbligatorio) — testo vigente, aggiornamento archivio n.d., versione `b1dcd22daa582e19` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art445bis
 - art. 3 l. 742/1969 (Esclusioni) — testo vigente, aggiornamento archivio n.d., versione `261cf56a55f7c3a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art3
 - art. 42 d.l. 269/2003 (Disposizioni in materia di invalidità civile) — testo vigente, aggiornamento archivio n.d., versione `5975b7723b719b15` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2003-09-30;269~art42
-- Corte costituzionale, n. 168/2023 (testo integrale) — versione `cc1:e37726899f17` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/168
-- Corte costituzionale, n. 87/2021 (testo integrale) — versione `cc1:1de4cc9c93c0` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/87
 - INPS, circolare n. 42 del 17/02/2025 (documento di prassi) — versione `76ee5dda022d420e` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2025.02.circolare-numero-42-del-17-02-2025_14832.html
 - INPS, messaggio n. 4490 del 30/12/2024 (documento di prassi) — versione `93e0cf5763ca6a86` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2024.12.messaggio-numero-4490-del-30-12-2024_14758.html
 - INPS, circolare n. 25 del 06/03/2023 (documento di prassi) — versione `b477e0d3813d886b` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2023.03.circolare-numero-25-del-06-03-2023_14096.html
@@ -79,3 +75,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12837/2026
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 13:20 · fonti cambiate: norma:dl269:42, pronuncia:Corte di Cassazione — civile|28720/2026
+- r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|168/2023, pronuncia:Corte costituzionale|87/2021
+- r10 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

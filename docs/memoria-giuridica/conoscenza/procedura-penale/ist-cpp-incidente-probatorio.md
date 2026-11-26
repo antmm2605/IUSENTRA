@@ -1,7 +1,7 @@
 # Incidente probatorio
 
-- ID: `ist-cpp-incidente-probatorio` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-incidente-probatorio` · materia: procedura penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 392 c.p.p., art. 393 c.p.p., art. 394 c.p.p., art. 395 c.p.p..
 
@@ -48,23 +48,18 @@
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- Nel richiamare la giurisprudenza di questa Corte in tema di abnormità, la difesa evidenzia che il rigetto di una richiesta di incidente probatorio "speciale" non è previsto da alcuna norma se non quella di cui all'art.394 cod. proc. pen. che riguarda tuttavia l'incidente probatorio ordinario. — _Corte di Cassazione — penale, sez. 5, n. 17826/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 392, comma 1-bis, del codice di procedura penale, promosso dal Giudice per le indagini preliminari del Tribunale ordinario di Macerata nel procedimento penale a carico di M. — _Corte costituzionale, n. 14/2021_ (passaggio letto nel testo integrale della pronuncia)
-- pen., le risultanze dell'incidente probatorio di cui all'art. 392 cod. proc. pen., nonché le prove acquisite in altro procedimento, ai sensi dell'art. — _Corte costituzionale, n. 132/2019_ (passaggio letto nel testo integrale della pronuncia)
-- 622 c.p.p., limitato a quelle che, in base all’ultimo comma dell’art. 394 c.p.p., siano imposte dalla sentenza di cassazione, ma si estende a quelle richieste da un processo che è divenuto, con il rinvio, un giudizio imperniato sulle regole del diritto civile. — _Corte di Cassazione — civile, sez. 3, n. 1618/2024_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 395 del codice di procedura penale, promosso con ordinanza emessa il 18 luglio 1990 dal Giudice per le indagini preliminari presso il Tribunale di Milano nel procedimento penale a carico di Agliardi Roberto, iscritta la n. — _Corte costituzionale, n. 153/1991_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 396 del codice di procedura penale, promosso con ordinanza emessa il 17 maggio 1990 dal Giudice per le indagini preliminari presso il Tribunale di Sondrio nel procedimento penale a carico di Rivera Luigi, iscritta al n. — _Corte costituzionale, n. 565/1990_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare.
-- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 31844/2026, Corte costituzionale, n. 218/2020, Corte di Cassazione — penale, sez. 6, n. 31844/2026, Corte costituzionale, n. 106/2009, Corte costituzionale, n. 249/2003, Corte costituzionale, n. 429/1999.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 2, n. 24725/2026.
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 31844/2026, Corte costituzionale, n. 14/2021, Corte costituzionale, n. 218/2020, Corte costituzionale, n. 132/2019, Corte di Cassazione — penale, sez. 6, n. 31844/2026, Corte di Cassazione — penale, sez. 2, n. 24725/2026.
 
 ## Fonti con versione
 - art. 392 c.p.p. (Casi) — testo vigente, aggiornamento archivio n.d., versione `41cfd57b5c268f65` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art392
@@ -80,15 +75,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 402 c.p.p. (Estensione dell'incidente probatorio) — testo vigente, aggiornamento archivio n.d., versione `d86b03dcc7d51d4b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art402
 - art. 403 c.p.p. (Utilizzabilità nel dibattimento delle prove assunte con incidente probatorio) — testo vigente, aggiornamento archivio n.d., versione `de6871fde53dabbd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art403
 - art. 404 c.p.p. (Efficacia dell'incidente probatorio nei confronti della parte civile) — testo vigente, aggiornamento archivio n.d., versione `094103de25c3c456` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art404
-- Corte di Cassazione — penale, sez. 5, n. 17826/2025 (testo integrale) — versione `278f54a421b3f5af` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025517826S&rows=1&wt=json
-- Corte costituzionale, n. 14/2021 (testo integrale) — versione `cc1:cfd4e4a73d79` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/14
-- Corte costituzionale, n. 132/2019 (testo integrale) — versione `cc1:bd282ea63a8a` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/132
-- Corte di Cassazione — civile, sez. 3, n. 1618/2024 (testo integrale) — versione `7de5162e7f0f7cf9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024301618O&rows=1&wt=json
-- Corte costituzionale, n. 153/1991 (testo integrale) — versione `cc1:0a7178938c39` — https://www.cortecostituzionale.it/scheda-pronuncia/1991/153
-- Corte costituzionale, n. 565/1990 (testo integrale) — versione `cc1:03794cbf6cec` — https://www.cortecostituzionale.it/scheda-pronuncia/1990/565
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|153/1991, pronuncia:Corte costituzionale|565/1990, pronuncia:Corte di Cassazione — civile|1618/2024, pronuncia:Corte costituzionale|106/2009, pronuncia:Corte costituzionale|218/2020, pronuncia:Corte di Cassazione — penale|31844/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|132/2019, pronuncia:Corte costituzionale|14/2021, pronuncia:Corte costituzionale|153/1991, pronuncia:Corte costituzionale|565/1990, pronuncia:Corte di Cassazione — civile|1618/2024
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|17826/2025

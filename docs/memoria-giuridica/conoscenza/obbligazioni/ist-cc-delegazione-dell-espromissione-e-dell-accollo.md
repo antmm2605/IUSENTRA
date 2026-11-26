@@ -1,7 +1,7 @@
 # Delegazione, espromissione e accollo
 
-- ID: `ist-cc-delegazione-dell-espromissione-e-dell-accollo` · materia: obbligazioni · revisione 7 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-delegazione-dell-espromissione-e-dell-accollo` · materia: obbligazioni · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1268 c.c., art. 1269 c.c., art. 1270 c.c., art. 1271 c.c..
 
@@ -43,20 +43,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 7945 del 20/04/2020 ha condivisibilmenteaffermato che nella delegatio promittendi ex art. 1268 c.c., il delegato èdirettamente obbligato verso il delegatario e questi può agire direttamenteverso il delegato, mentre nella delegatio solvendi ex art. — _Corte di Cassazione — civile, sez. 2, n. 28666/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3 c.p.c., violazione o falsa applicazione dell’art.1268 c.c., in quanto la Corte territoriale non avrebbe tenuto conto deiprecedenti giurisprudenziali in tema di delegazione cumulativa dipagamento ed avrebbe violato così l’art. — _Corte di Cassazione — civile, sez. 3, n. 26176/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1260 del codice civile) o una delegazione di pagamento (art. 1268 cod. civ.). — _Corte costituzionale, n. 154/2021_ (passaggio letto nel testo integrale della pronuncia)
-- o diritto vivente, tale da rendere del tutto implausibile, in un nuovo caso, l'adozione di una interpretazione diversa; che, invero, l'ordine all'assicuratore di pagare direttamente al terzo danneggiato potrebbe essere configurato non come una mera forma di adempimento dell'obbligazione dell'assicuratore, bensì come una vera delegazione di debito (art. 1268 cod. civ.); e, allo stesso modo, il pagamento diretto spontaneamente deciso dall'assicuratore potrebbe essere qualificato come espromissione (art. — _Corte costituzionale, n. 59/2010_ (passaggio letto nel testo integrale della pronuncia)
-- di prestazioniprevidenziali da parte del Fondo di garanzia dell’I.N.P.S.,ritenendo “inapplicabile alla delegazione di pagamento ex art.1269 cod. civ. l’estensione al trattamento pensionistico previstaesclusivamente nel caso di cessione di quota di stipendiodall’art. — _Corte di Cassazione — civile, sez. L, n. 28329/2026_ (passaggio letto nel testo integrale della pronuncia)
-- è delegata, ai sensi dell'articolo 1269 del codice civile, alla esecuzione dei pagamenti, dovuti per l'esercizio del servizio sanitario, e dei debiti, regolarmente accertati, delle Aziende sanitarie locali e delle Aziende ospedaliere individuate con deliberazione di Giunta regionale e costituisce, per tali aziende, centrale unica di pagamento. — _Corte costituzionale, n. 141/2014_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 15835/2026, Corte di Cassazione — civile, sez. 2, n. 29167/2026, Corte di Cassazione — civile, sez. 2, n. 28666/2026, Corte di Cassazione — civile, sez. U, n. 27038/2026, Corte di Cassazione — civile, sez. 2, n. 24096/2026, Corte costituzionale, n. 59/2010.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 19 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 28666/2026, Corte di Cassazione — civile, sez. 3, n. 26176/2026, Corte di Cassazione — civile, sez. 3, n. 15835/2026, Corte costituzionale, n. 154/2021, Corte costituzionale, n. 59/2010, Corte di Cassazione — civile, sez. 2, n. 29167/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -71,12 +66,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1276 c.c. (Invalidità della nuova obbligazione) — testo vigente, aggiornamento archivio n.d., versione `f4cf35439d42cac2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1276
 - art. 25-undecies d.lgs. 14/2019 (CCII) (Istituzione di programma informatico di verifica della sostenibilità del debito e per l'elaborazione di piani di rateizzazione automatici) — testo vigente, aggiornamento archivio 21/11/2026, versione `e4f112dc66bb8dd8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art25undecies
 - art. 35 d.lgs. 14/2019 (CCII) (Morte del debitore) — testo vigente, aggiornamento archivio 21/11/2026, versione `eeefc2b92f204a80` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art35
-- Corte di Cassazione — civile, sez. 2, n. 28666/2026 (testo integrale) — versione `bfce108fdc733905` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228666O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 26176/2026 (testo integrale) — versione `3c3aac0b10f68895` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026326176O&rows=1&wt=json
-- Corte costituzionale, n. 154/2021 (testo integrale) — versione `cc1:3d8b45552679` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/154
-- Corte costituzionale, n. 59/2010 (testo integrale) — versione `cc1:e9bbe5ca2598` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/59
-- Corte di Cassazione — civile, sez. L, n. 28329/2026 (testo integrale) — versione `e3242121b265428b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28329O&rows=1&wt=json
-- Corte costituzionale, n. 141/2014 (testo integrale) — versione `cc1:3f6eac346b19` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/141
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -86,3 +75,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:17, norma:dlgs206:119, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r7 · 25/11/2026 13:31 · fonti cambiate: norma:ccii:25undecies, norma:ccii:35, norma:ccii:17, norma:dlgs206:119
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|141/2014, pronuncia:Corte costituzionale|154/2021, pronuncia:Corte costituzionale|59/2010, pronuncia:Corte di Cassazione — civile|28329/2026, pronuncia:Corte di Cassazione — civile|28666/2026
+- r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26176/2026

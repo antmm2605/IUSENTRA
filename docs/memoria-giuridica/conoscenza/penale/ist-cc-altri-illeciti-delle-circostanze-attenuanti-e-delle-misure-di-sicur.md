@@ -1,7 +1,7 @@
 # Altri illeciti, circostanze attenuanti e misure di sicurezza patrimoniali
 
-- ID: `ist-cc-altri-illeciti-delle-circostanze-attenuanti-e-delle-misure-di-sicur` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-altri-illeciti-delle-circostanze-attenuanti-e-delle-misure-di-sicur` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2632 c.c., art. 2633 c.c., art. 2634 c.c., art. 2635 c.c..
 
@@ -44,18 +44,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- (capo A) e di cui all'art. 2633 cod. civ. (capo B), per avere, nella qualità di legale rappresentante e di liquidatore della R.B. — _Corte di Cassazione — penale, sez. 5, n. 32282/2023_ (passaggio letto nel testo integrale della pronuncia)
-- 1, con l'esclusione dell'ipotesi in cui il fatto è commesso col pretesto di far esonerare taluno dal servizio militare, 640 bis, 644, 648, esclusa la fattispecie di cui al secondo comma, 648 bis, 648 ter e 648 ter 1, dall'articolo 2635 del codice civile, o per taluno dei delitti commessi per finalità di terrorismo, anche internazionale, o di eversione dell'ordine costituzionale, è sempre disposta la confisca del denaro, dei beni o delle altre utilità di cui il condannato non può giustificare la provenienza e di cui, anche per interposta persona fisica o giuridica, risulta essere titolare o avere — _Corte di Cassazione — penale, sez. 1, n. 38636/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Tali quote erano state sottopostea sequestro per equivalente perché ritenute nella disponibilità all’indagato RaffaeleMincione e identificate come il profitto del reato a lui provvisoriamente addebitatodi cui all’art. 2635 cod. civ., profitto confiscabile ─ e quindi sequestrabile ─ ex art.2641 cod. — _Corte di Cassazione — penale, sez. 5, n. 31061/2026_ (passaggio letto nel testo integrale della pronuncia)
-- anche per il delitto di corruzione propria; - la richiesta di archiviazione, quanto a quest'ultima ipotesi delittuosa, è motivata dal pubblico ministero in ragione della collocazione temporale delle dazioni che non consentirebbe di raggiungere la prova dell'accordo corruttivo e che escluderebbe anche la meno grave fattispecie delittuosa di cui all'art. 2635 del codice civile; - in relazione al delitto di cui all'art. — _Corte costituzionale, n. 129/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 5, n. 33942/2026, Corte di Cassazione — penale, sez. 7, n. 21310/2026, Corte di Cassazione — penale, sez. 5, n. 19120/2026, Corte di Cassazione — penale, sez. 5, n. 38856/2026, Corte costituzionale, n. 437/2006, Corte costituzionale, n. 364/2004.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 33942/2026, Corte di Cassazione — penale, sez. 7, n. 21310/2026, Corte di Cassazione — penale, sez. 5, n. 19120/2026, Corte di Cassazione — penale, sez. 5, n. 32282/2023, Corte di Cassazione — penale, sez. 5, n. 38856/2026, Corte costituzionale, n. 437/2006.
 
 ## Fonti con versione
 - art. 2632 c.c. (Formazione fittizia del capitale) — testo vigente, aggiornamento archivio n.d., versione `425ab915fcc41077` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2632
@@ -76,10 +73,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 17 d.lgs. 14/2019 (CCII) (Accesso alla composizione negoziata) — testo vigente, aggiornamento archivio 21/11/2026, versione `629a3f42865a3e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art17
 - art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 - art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
-- Corte di Cassazione — penale, sez. 5, n. 32282/2023 (testo integrale) — versione `8f9cd65f5c129f37` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2023532282S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 38636/2026 (testo integrale) — versione `3959cbc8993ae433` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026138636S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 31061/2026 (testo integrale) — versione `8d39cfd098cc7583` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026531061S&rows=1&wt=json
-- Corte costituzionale, n. 129/2026 (testo integrale) — versione `cc1:905baa3599a2` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/129
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -87,3 +80,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2947, norma:ccii:17, norma:cpc:21, norma:cpc:413, norma:cp:124, norma:cp:157, norma:cpp:4, norma:cpp:6
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Altri illeciti, delle circostanze attenuanti e delle misure di sicurezza patrimoniali» → «Altri illeciti, circostanze attenuanti e misure di sicurezza patrimoniali»); ID invariato
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|129/2026, pronuncia:Corte di Cassazione — penale|31061/2026, pronuncia:Corte di Cassazione — penale|32282/2023, pronuncia:Corte di Cassazione — penale|38636/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

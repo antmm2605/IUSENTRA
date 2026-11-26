@@ -1,7 +1,7 @@
 # Foro del consumatore e competenza
 
-- ID: `ist-foro-consumatore` · materia: consumatori · revisione 11 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-foro-consumatore` · materia: consumatori · revisione 13 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** eccezione di incompetenza per territorio se la causa è proposta fuori dal foro del consumatore; Giudice di pace.
 
@@ -43,10 +43,7 @@
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 3,c.p.c., violazione e falsa applicazione dell’art. 33, secondo comma, d.lgs.n. 206/2005 per il mancato riconoscimento della qualità di consumatore incapo a Gabriele Vicari, con conseguente nullità della clausola n. — _Corte di Cassazione — civile, sez. 3, n. 27601/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 6/09/2023, n.25977: «È nulla la clausola contrattuale che escluda il rimborso dei costisostenuti in caso di estinzione anticipata del contratto di finanziamento,perché determina a carico del consumatore un significativo squilibrio deidiritti e degli obblighi derivanti dal contratto, ai sensi dell'art. 33 del d.lgs.n. 206 del 2005»; Cass. — _Corte di Cassazione — civile, sez. 1, n. 27040/2026_ (passaggio letto nel testo integrale della pronuncia)
-- foro del consumatore, in presenza di un legittimointeresse del medesimo.Occorre, peraltro, distinguere i casi in cui si pone solo questione diapplicazione della norma del codice del consumo che fissa in quello diresidenza/domicilio del consumatore il foro competente per territorio (art.66-bis d.lgs. n. 206/2005, già art. — _Corte di Cassazione — civile, sez. 1, n. 27718/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 84 e dell'art. 5, comma 4, lettera a), del citato d.lgs. n. 28 del 2010, promossi dal Tribunale ordinario di Verona con ordinanze del 30 gennaio e del 23 febbraio 2018, iscritte, rispettivamente, ai numeri 62 e 98 del registro ordinanze 2018 e pubblicate nella Gazzetta Ufficiale della Repubblica numeri 16 e 27, prima serie speciale, dell'anno 2018. — _Corte costituzionale, n. 97/2019_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «consumatore»
@@ -55,9 +52,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Contributo unificato e spese — `/strumenti-legali/`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Questioni interpretative.
-- 23 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29616/2026, Corte di Cassazione — civile, sez. 3, n. 29671/2026, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte costituzionale, n. 104/2020, Corte costituzionale, n. 78/2016, Corte costituzionale, n. 164/2010.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28758/2026.
+- Sezioni senza fonte: Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 31 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29616/2026, Corte di Cassazione — civile, sez. 3, n. 29671/2026, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte costituzionale, n. 104/2020, Corte costituzionale, n. 78/2016, Corte costituzionale, n. 164/2010.
 - Voci tolte da «rimedi» dopo la revisione giuridica (revisione n. 27): non pertinenti o errate.
 - Voci tolte da «giudice_rito» dopo la revisione giuridica (revisione n. 27): non pertinenti o errate.
 
@@ -72,10 +68,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
 - art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
-- Corte di Cassazione — civile, sez. 3, n. 27601/2026 (testo integrale) — versione `10b56e95feeee7de` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327601O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 27040/2026 (testo integrale) — versione `bc511087f423aa17` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127040O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 27718/2026 (testo integrale) — versione `e6178c0a228e6d6c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127718O&rows=1&wt=json
-- Corte costituzionale, n. 97/2019 (testo integrale) — versione `cc1:bb2a0eab2b56` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/97
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -89,3 +81,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27040/2026, pronuncia:Corte di Cassazione — civile|27601/2026, pronuncia:Corte di Cassazione — civile|27718/2026, pronuncia:Corte di Cassazione — civile|27880/2026, pronuncia:Corte costituzionale|104/2020, pronuncia:Corte costituzionale|78/2016, pronuncia:Corte di Cassazione — civile|29671/2026, pronuncia:Corte di Cassazione — civile|29672/2026
 - r10 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|97/2019, pronuncia:Corte costituzionale|164/2010, pronuncia:Corte di Cassazione — civile|27880/2026, pronuncia:Corte di Cassazione — civile|29616/2026
 - r11 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2957, norma:cpc:9, norma:dlgs206:134, norma:cc:2934, norma:cc:2946, norma:dpr115:13, norma:dpr115:30
+- r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|97/2019, pronuncia:Corte di Cassazione — civile|27040/2026, pronuncia:Corte di Cassazione — civile|27601/2026, pronuncia:Corte di Cassazione — civile|27718/2026
+- r13 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

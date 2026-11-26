@@ -1,7 +1,7 @@
 # Pronunce giurisdizionali
 
-- ID: `ist-cpa-pronunce-giurisdizionali` · materia: amministrativo · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpa-pronunce-giurisdizionali` · materia: amministrativo · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 33 c.p.a., art. 34 c.p.a., art. 35 c.p.a., art. 36 c.p.a..
 
@@ -42,12 +42,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- pposto fattuale e giuridico irretrattabile, sottratto a ogni ulteriorescrutinio giurisdizionale.Ma analogamente – e in senso contrario a quanto opinato dal GSE conla memoria illustrativa - è dato ragionare allorquando, sulla scorta di unprevio accertamento della decadenza dagli incentivi con efficacia esecutivaderivante da sentenza di primo grado (art. 33 c.p.a.), si faccia valere in ungiudizio separato e distinto, come nella specie, unicamente taleaccertamento che ivi non può essere messo in discussione, salvo venireventualmente meno all’esito del distinto giudizio d’impugnazione dellasentenza di primo grado ovvero, diversamente, consolidarsi definitivamente(come è poi avvenuto nel caso in esame), con ef — _Corte di Cassazione — civile, sez. U, n. 24701/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2025 Ma analogamente – e in senso contrario a quanto opinato dal GSE conla memoria illustrativa - è dato ragionare allorquando, sulla scorta di unprevio accertamento della decadenza dagli incentivi con efficacia esecutivaderivante da sentenza di primo grado (art. 33 c.p.a.), si faccia valere in ungiudizio separato e distinto, come nella specie, unicamente taleaccertamento che ivi non può essere messo in discussione, salvo venireventualmente meno all’esito del distinto giudizio d’impugnazione dellasentenza di primo grado ovvero, diversamente, consolidarsi definitivamente(come è poi avvenuto nel caso in esame), con ef — _Corte di Cassazione — civile, sez. U, n. 23512/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Pronuncia ultra petitum, violazione art. 34 c.p.a. e art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 7070/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Nel giudizio amministrativo, la sussistenza dell’interesse a ricorrere dicui all’art. 35 c.p.a. è rilevabile d'ufficio dal giudice in qualunque stato delprocesso, costituendo una condizione dell'azione che deve persistere pertutto il giudizio dal momento introduttivo a quello della sua decisione(Cons. — _Corte di Cassazione — civile, sez. U, n. 27426/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1, c.p.c., e 110 c.p.a., in relazione all’art. 35 c.p.a., per avere il Consiglio di Stato esercitato un sindacato giurisdizionale di merito precluso dall’accertamento della improcedibilità del ricorso. — _Corte di Cassazione — civile, sez. U, n. 28962/2025_ (passaggio letto nel testo integrale della pronuncia)
-- a pronuncia » rilevando come il Tar avrebbe deciso in carenza di potere giurisdizionale avendo basato la propria decisione sull’insussistente presupposto che con provvedimento del 19 febbraio 2014 fosse stata respinta l’istanza di condono nonostante fosse documentato che il diniego interveniva solo nel 2020; « Violazione e falsa applicazione degli artt. 35 e 43 c.p.a.. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 6943/2026_ (passaggio letto nel testo integrale della pronuncia)
+- La mancata valutazione dell'applicabilità al caso di specie dell'art. 37 cod. proc. amm., che consente la rimessione in termini per errore scusabile, non pregiudica la rilevanza della questione, poiché il dubbio sulla legittimità costituzionale di una norma impositiva di un onere processuale precede la questione della applicabilità di un rimedio eventualmente offerto dall'ordinamento (anche) per il caso di inosservanza di tale norma. — _Corte costituzionale, n. 119/2021_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -55,7 +50,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. U, n. 12328/2026, Corte di Cassazione — civile, sez. 1, n. 27686/2024, CdS GIURISDIZIONALE - ROMA, sentenza n. 7079/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6897/2026, Corte di Cassazione — civile, sez. U, n. 16615/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 6893/2026.
+- Corte costituzionale, n. 119/2021: disponibile solo la massima; fatti e motivazione non letti.
+- 23 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 24701/2026, Corte di Cassazione — civile, sez. U, n. 23512/2026, Corte di Cassazione — civile, sez. U, n. 23513/2026, Corte di Cassazione — civile, sez. U, n. 12328/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 7079/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 7070/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -64,12 +60,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 35 c.p.a. (Pronunce di rito) — testo vigente, aggiornamento archivio 23/11/2026, versione `2df199cab3a76788` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art35
 - art. 36 c.p.a. (Pronunce interlocutorie) — testo vigente, aggiornamento archivio 23/11/2026, versione `55db723961716de2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art36
 - art. 37 c.p.a. (Errore scusabile) — testo vigente, aggiornamento archivio 23/11/2026, versione `78e5ec783320f738` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art37
-- Corte di Cassazione — civile, sez. U, n. 24701/2026 (testo integrale) — versione `c6be0bd8f2748e03` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U24701O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. U, n. 23512/2026 (testo integrale) — versione `c0dd4465e2595581` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U23512O&rows=1&wt=json
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 7070/2026 (testo integrale) — versione `392993e25aa5cacf` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202406724&nomeFile=202607070_11.html&subDir=Provvedimenti
-- Corte di Cassazione — civile, sez. U, n. 27426/2026 (testo integrale) — versione `84e1a81ea2002de6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U27426O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. U, n. 28962/2025 (testo integrale) — versione `c0a5297d7e262f96` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025U28962O&rows=1&wt=json
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 6943/2026 (testo integrale) — versione `2fb4a082797c4911` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202100945&nomeFile=202606943_11.html&subDir=Provvedimenti
+- Corte costituzionale, n. 119/2021 (testo integrale) — versione `cc1:238ada805907` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/119
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -78,3 +69,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202607070/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202408448/2024
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202604576/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606943/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607070/2026, pronuncia:Corte di Cassazione — civile|23512/2026, pronuncia:Corte di Cassazione — civile|24701/2026, pronuncia:Corte di Cassazione — civile|27426/2026, pronuncia:Corte di Cassazione — civile|28962/2025
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|119/2021, pronuncia:CdS GIURISDIZIONALE - ROMA|202604576/2026

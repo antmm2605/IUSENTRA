@@ -1,7 +1,7 @@
 # Sequestro preventivo
 
-- ID: `ist-cpp-sequestro-preventivo` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-sequestro-preventivo` · materia: procedura penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 321 c.p.p., art. 321-bis c.p.p., art. 322 c.p.p., art. 322-bis c.p.p..
 
@@ -44,23 +44,19 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- Ciò detto, va rilevato che questa Corte ha più volte evidenziatoche l'art. 321 cod. proc. pen. non menziona gli indizi di colpevolezza fra lecondizioni di applicabilità del sequestro, né può ritenersi applicabile l'art. — _Corte di Cassazione — penale, sez. 2, n. 40429/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Benché nell'agosto 2013 fosse stato disposto un sequestro preventivo dell'immobile ex art. 321 del codice di procedura penale da parte del giudice per le indagini preliminari, lo stesso sequestro non aveva avuto esecuzione per ragioni di ordine pubblico. — _Corte costituzionale, n. 60/2024_ (passaggio letto nel testo integrale della pronuncia)
-- del Tribunale di Bologna,che aveva rigettato l’istanza di reintegrazione del possesso avanzata dal pubblicoministero, ai sensi dell’art. 321-bis cod. proc. pen., in relazione al reato di cuiall’art. — _Corte di Cassazione — penale, sez. 2, n. 26350/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con ordinanza del 03/05/2024, il Tribunale di Caltanissetta rigettava l'appello ex art. 321-bis cod.proc.pen. proposto nell'interesse di Marchese Rosario avverso l'ordinanza del 05.042024, con la quale il Tribunale di Gela aveva rigettato l'istanza di dissequestro per la revoca del sequestro preventivo disposto sui beni del Marchese con decreto del 19.03.2019 in relazione ai reati di cui agli artt. — _Corte di Cassazione — penale, sez. 3, n. 41434/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Con ordinanza del 25/05/2023 il Tribunale di Isernia ha rigettato l'appello proposto ai sensi dell'art. 321-bis cod. proc. pen. nell'interesse della Arianna Immobiliare s.r.l. — _Corte di Cassazione — penale, sez. 2, n. 12652/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Con l’impugnata ordinanza, il Tribunale di Savona, costituito ai sensidell’art. 322 cod. proc. pen., ha rigettato il riesame proposto nell’interesse diZhaoyong Zhang e di Hao Zhang, personalmente e nella rispettiva qualità dilegale rappresentante e di amministratore di fatto della ECO s.r.l., avverso ildecreto di sequestro preventivo finalizzato alla confisca emesso dal G.i.p. — _Corte di Cassazione — penale, sez. 3, n. 40604/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 7.6.6.- Una simile distonia appare vieppiù evidente ove si confronti la disciplina censurata con il regime delle impugnazioni dei sequestri preventivi nell'ambito del procedimento penale: regime che prevede tanto il rimedio del riesame contro il provvedimento genetico (art. 322 cod. proc. pen.), quanto l'ulteriore rimedio dell'appello (art. — _Corte costituzionale, n. 158/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Né può ritenersi che tale previsione, anziché determinare lo spostamento di competenza censurato, abbia introdotto un nuovo rimedio contro il provvedimento del giudice che abbia disposto l’interruzione dell’attività dello stabilimento o dell’impianto, perché contro il provvedimento di un giudice che escluda o revochi l’autorizzazione alla prosecuzione dell’attività di qualunque impresa destinataria del sequestro, o che all’opposto autorizzi la prosecuzione dell’attività stessa, non può non ammettersi, in via generale, la possibilità di proporre appello ai sensi dell’art. 322-bis cod. proc. pen. — _Corte costituzionale, n. 38/2025_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 40644/2026, Corte costituzionale, n. 38/2025, Corte costituzionale, n. 105/2024, Corte di Cassazione — penale, sez. 5, n. 40351/2026, Corte di Cassazione — penale, sez. 2, n. 39481/2026, Corte costituzionale, n. 498/1989.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Corte costituzionale, n. 38/2025: disponibile solo la massima; fatti e motivazione non letti.
+- 22 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 40644/2026, Corte di Cassazione — penale, sez. 2, n. 40429/2026, Corte costituzionale, n. 38/2025, Corte costituzionale, n. 105/2024, Corte costituzionale, n. 60/2024, Corte di Cassazione — penale, sez. 2, n. 26350/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -69,16 +65,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 322 c.p.p. (Riesame del decreto di sequestro preventivo) — testo vigente, aggiornamento archivio n.d., versione `c1a0909d97715613` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art322
 - art. 322-bis c.p.p. (Appello) — testo vigente, aggiornamento archivio n.d., versione `2b61b23be70cedec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art322bis
 - art. 323 c.p.p. (Perdita di efficacia del sequestro preventivo) — testo vigente, aggiornamento archivio n.d., versione `455bdf21d2d09ad7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art323
-- Corte di Cassazione — penale, sez. 2, n. 40429/2026 (testo integrale) — versione `4650a63f4010e684` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026240429S&rows=1&wt=json
-- Corte costituzionale, n. 60/2024 (testo integrale) — versione `cc1:f9c6687f3532` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/60
-- Corte di Cassazione — penale, sez. 2, n. 26350/2026 (testo integrale) — versione `4c1bfd011cb76f6f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026226350S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 41434/2024 (testo integrale) — versione `3a4ccf5c9a468f44` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024341434S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 2, n. 12652/2024 (testo integrale) — versione `531ccb4b3957f9d0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024212652S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 40604/2026 (testo integrale) — versione `d8cbbe66e7f0e24f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026340604S&rows=1&wt=json
-- Corte costituzionale, n. 158/2026 (testo integrale) — versione `cc1:458b27aef661` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/158
+- Corte costituzionale, n. 38/2025 (testo integrale) — versione `cc1:1ee84822c94c` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/38
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|158/2026, pronuncia:Corte di Cassazione — penale|12652/2024, pronuncia:Corte di Cassazione — penale|40604/2026, pronuncia:Corte costituzionale|105/2024, pronuncia:Corte costituzionale|38/2025, pronuncia:Corte di Cassazione — penale|40644/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|158/2026, pronuncia:Corte costituzionale|60/2024, pronuncia:Corte di Cassazione — penale|12652/2024, pronuncia:Corte di Cassazione — penale|26350/2026, pronuncia:Corte di Cassazione — penale|40604/2026, pronuncia:Corte di Cassazione — penale|41434/2024
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|38/2025, pronuncia:Corte di Cassazione — penale|40429/2026

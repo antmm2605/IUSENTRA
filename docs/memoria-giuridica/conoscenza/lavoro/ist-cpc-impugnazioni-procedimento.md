@@ -1,7 +1,7 @@
 # Impugnazioni (procedimento)
 
-- ID: `ist-cpc-impugnazioni-procedimento` · materia: lavoro · revisione 7 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-impugnazioni-procedimento` · materia: lavoro · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 433 c.p.c., art. 434 c.p.c., art. 435 c.p.c., art. 436 c.p.c..
 
@@ -45,12 +45,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 150/2011, quando l’appello è proposto con atto di citazione anzichécon ricorso, come previsto dall’art. 433 c.p.c., deve aversi riguardo, ai fini delrispetto del termine per appellare , non al momento in cui l’atto è notificato maa quello in cui è depositato ( Cass. — _Corte di Cassazione — civile, sez. L, n. 20065/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La Corte di Appello, per quanto ancora rileva, disattesal’eccezione di inammissibilità del gravame proposto dalMinistero ex art. 434 c.p.c., lo accoglieva nel merito, rilevandoin sintesi, che il D.M. — _Corte di Cassazione — civile, sez. L, n. 29273/2026_ (passaggio letto nel testo integrale della pronuncia)
-- - Nel corso del procedimento di opposizione al decreto 7 settembre 1972 - con il quale il pretore di Arona aveva ingiunto a Paride Lucchini di pagare a Ermenegildo Matli la somma di lire 750.000, importo di retribuzioni non corrisposte nel corso del rapporto di lavoro - l'opposto sollevò la questione di legittimità costituzionale, prima, dell'art. 434 cod. proc. civ. e, poi, dell'art. — _Corte costituzionale, n. 171/1975_ (passaggio letto nel testo integrale della pronuncia)
-- Aleo, svolta nei confronti dell’INPS eavente ad oggetto il pagamento delle ultime tre mensilitàe del TFR a carico del Fondo di garanzia istituito pressol’ente, stante il sopravvenuto fallimento del datore dilavoro.La Corte d’appello rigettava l’eccezione preliminare diimprocedibilità del gravame per mancato rispetto deltermine dilatorio di cui all’art.435 c.p.c. e, nel merito,riteneva maturata la decadenza annuale ex art.47, co.3,d.P.R. — _Corte di Cassazione — civile, sez. L, n. 28347/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nei giudizi di legittimità costituzionale dell'art. 435, secondo comma, del codice di procedura civile promossi dalla Corte d'appello di Genova - sezione per le controversie in materia di lavoro, con sei ordinanze del 3 marzo 2009 iscritte ai nn. — _Corte costituzionale, n. 60/2010_ (passaggio letto nel testo integrale della pronuncia)
-- 348 bis c.p.c., richiamato per il rito del lavorodall’art. 436 bis c.p.c.. — _Corte di Cassazione — civile, sez. L, n. 17921/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Al riguardo, ha osservato che il d.lgs. n. 150/2011, artt. 1, 2, 6 e 7,assoggettava le opposizioni a sanzioni amministrative al rito del lavoro,senza disciplinare la competenza in appello, ed escludeva l’applicazionedell’art. 433 c.p.c.; che il foro erariale non era applicabile, poiché, nelleopposizioni a sanzioni amministrative, permaneva l’esigenza di prossimitàterritoriale, confermata dalla disciplina speciale e dalla giurisprudenza dilegittimità, come confermato da varie pronunce di questa Corte (Cass.,S.U., n. 23285/2010, Cass. n. 4426/2018, n. 5249/2018, n. 10677/2020,n. 5077/2022 e n. 16355/2025), dalle quali emergeva la competenza deltribunale del luogo in cui aveva sede il Giudice di pace che avevapronunciato la sentenza appellata; e che l’art. 341 c.p.c. configurava unacompetenza funzionale e inderogabile, rilevabile d’ufficio, anche alla lucedi Cass. n. 4875/1999 e S.U. n. 23594/2010. — _Corte di Cassazione — civile, sez. 2, n. 28409/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -61,8 +56,7 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 18708/2026, Corte di Cassazione — civile, sez. L, n. 25529/2026, Corte di Cassazione — civile, sez. L, n. 24278/2026, Corte di Cassazione — civile, sez. L, n. 28334/2026, Corte di Cassazione — civile, sez. L, n. 29418/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 28409/2026.
+- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 20065/2026, Corte di Cassazione — civile, sez. 3, n. 18708/2026, Corte di Cassazione — civile, sez. L, n. 29273/2026, Corte costituzionale, n. 171/1975, Corte di Cassazione — civile, sez. L, n. 28347/2026, Corte di Cassazione — civile, sez. L, n. 25529/2026.
 
 ## Fonti con versione
 - art. 433 c.p.c. (Giudice d'appello) — testo vigente, aggiornamento archivio n.d., versione `21e5669851a68d51` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art433
@@ -79,12 +73,7 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 439 c.p.c. (Cambiamento del rito in appello) — testo vigente, aggiornamento archivio n.d., versione `2fc9f076fba6853f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art439
 - art. 440 c.p.c. (Appellabilità delle sentenze) — testo vigente, aggiornamento archivio n.d., versione `b57278c1c7911412` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art440
 - art. 441 c.p.c. (Consulente tecnico in appello) — testo vigente, aggiornamento archivio n.d., versione `7ce1e6853537cbd2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art441
-- Corte di Cassazione — civile, sez. L, n. 20065/2026 (testo integrale) — versione `f9fa0aacb8c030ab` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L20065O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 29273/2026 (testo integrale) — versione `9833d38299b9736a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29273O&rows=1&wt=json
-- Corte costituzionale, n. 171/1975 (testo integrale) — versione `cc1:a15eb2a2148c` — https://www.cortecostituzionale.it/scheda-pronuncia/1975/171
-- Corte di Cassazione — civile, sez. L, n. 28347/2026 (testo integrale) — versione `6eed91b53d7abe98` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28347O&rows=1&wt=json
-- Corte costituzionale, n. 60/2010 (testo integrale) — versione `cc1:bdeebc1a2fff` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/60
-- Corte di Cassazione — civile, sez. L, n. 17921/2026 (testo integrale) — versione `30fbb49aaeeba6a7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L17921O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 28409/2026 (testo integrale) — versione `c090ef102e7f2a47` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228409O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -94,3 +83,5 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r5 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17921/2026, pronuncia:Corte costituzionale|82/1988
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|171/1975, pronuncia:Corte costituzionale|60/2010, pronuncia:Corte di Cassazione — civile|17921/2026, pronuncia:Corte di Cassazione — civile|20065/2026, pronuncia:Corte di Cassazione — civile|28347/2026, pronuncia:Corte di Cassazione — civile|29273/2026
+- r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28409/2026

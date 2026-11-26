@@ -1,7 +1,7 @@
 # Diffamazione: risarcimento civile
 
-- ID: `ist-diffamazione-civile` · materia: responsabilità civile · revisione 11 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-diffamazione-civile` · materia: responsabilità civile · revisione 13 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** citazione per risarcimento del danno (mediazione obbligatoria se a mezzo stampa o altro mezzo di pubblicità).
 
@@ -49,12 +49,7 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Il giudicedell’impugnazione penale, nel decidere sulla domanda risarcitoria, anzichéverificare se si sia integrata la fattispecie penale tipica contemplata dalla normaincriminatrice, deve accertare se sia integrata la fattispecie civilistica dell’illecitoaquiliano (art. 2043 cod. civ.); inoltre, dichiarata l’estinzione del reato perprescrizione o amnistia, il giudice penale, chiamato a decidere ai soli effetti delledisposizioni e dei capi della sentenza concernenti gli interessi civili ex art. — _Corte di Cassazione — penale, sez. 6, n. 40661/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1588 e/o dell’art. 2043 c.c., e la condanna delconvenuto al risarcimento dei danni causati all’appartamentodall’incendio.3. — _Corte di Cassazione — civile, sez. 3, n. 29682/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Non occorre alcunaspecifica finalità ulteriore.E’ solo il caso, infine, di precisare che la condotta di indebita introduzione opermanenza nell'altrui domicilio indipendentemente dalla sua rilevanza penaleintegra sul piano civilistico un fatto illecito ai sensi dell'art. 2043 cod. civ., in quantolesivo del diritto inviolabile al domicilio tutelato dall'art. — _Corte di Cassazione — penale, sez. 5, n. 40573/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e l'interpretazione conforme agli indicati parametri interposti, per cui il giudice dell'impugnazione penale, nel decidere sulla domanda risarcitoria, anziché verificare se sia integrata la fattispecie penale tipica contemplata dalla norma incriminatrice, deve accertare se sia integrata la fattispecie civilistica dell'illecito aquiliano di cui all'art. 2043 del codice civile. — _Corte costituzionale, n. 2/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e l'azione risarcitoria ex art. 2043 del codice civile, concludendo con un pressante invito alle autorità italiane a che il quadro legale di riferimento sia applicato nel pieno e rigoroso rispetto delle garanzie convenzionali. — _Corte costituzionale, n. 96/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 14 Cost.; dalla lesionepossono conseguire tanto danni patrimoniali quanto, ricorrendone i relativipresupposti, danni non patrimoniali risarcibili ai sensi dell'art. 2059 cod. civ., avutoriguardo al rango costituzionale dell'interesse inciso.6. — _Corte di Cassazione — penale, sez. 5, n. 40573/2026_ (passaggio letto nel testo integrale della pronuncia)
+- In tale pronuncia, dopo aver ribadito che «la diversità di disciplina tra ordinamento penale comune e militare può rilevare in termini di violazione del principio di eguaglianza solo ove sia dato riscontrare una assoluta identità tra il reato comune e quello militare, sul terreno sia della condotta tipica, sia dell'oggettività giuridica del reato (si vedano, ex plurimis, le sentenze n. 272 del 1997 e n. 448 del 1991) e che i reati militari sono connotati, quale loro peculiare ed intrinseca caratteristica, da "un'offesa alla disciplina e al servizio" cui corrisponde l'interesse generale di garantire l'efficienza e la coesione delle forze armate», questa Corte ha affermato: «Nell'esaminare la presente questione deve rilevarsi che, salvo per l'aspetto, sopra evidenziato, dell'immanenza in tutti i reati militari della tutela "di un interesse eminentemente pubblico" quale quello della disciplina e del servizio, le due fattispecie poste a raffronto, diffamazione militare (art. 227 cod. pen. mil. pace) e diffamazione "comune" (art. 595 cod. pen.), presentano una piena equivalenza sul terreno sia della condotta tipica, sia dell'oggettività giuridica del reato. — _Corte costituzionale, n. 181/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - Regola di Lex «rc_diffamazione»
@@ -62,7 +57,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Giudice e rito, Questioni interpretative.
-- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 63/2025, Corte di Cassazione — civile, sez. 3, n. 28542/2026, Corte costituzionale, n. 205/2022, Corte di Cassazione — penale, sez. 7, n. 39419/2026, Corte di Cassazione — penale, sez. 5, n. 38953/2026, Corte costituzionale, n. 181/2026.
+- 21 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 40661/2026, Corte di Cassazione — civile, sez. 3, n. 29682/2026, Corte di Cassazione — penale, sez. 5, n. 40573/2026, Corte costituzionale, n. 2/2026, Corte costituzionale, n. 63/2025, Corte di Cassazione — penale, sez. 5, n. 40573/2026.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 96/2025.
 
 ## Fonti con versione
 - art. 2043 c.c. (Risarcimento per fatto illecito) — testo vigente, aggiornamento archivio n.d., versione `d103379584946b25` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2043
@@ -83,11 +79,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte di Cassazione — penale, sez. 6, n. 40661/2026 (testo integrale) — versione `592356ec4753aa1f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640661S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29682/2026 (testo integrale) — versione `13be316b274fc96e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329682O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 40573/2026 (testo integrale) — versione `a1b64dfe092a7536` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540573S&rows=1&wt=json
-- Corte costituzionale, n. 2/2026 (testo integrale) — versione `cc1:f23def639c79` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/2
-- Corte costituzionale, n. 96/2025 (testo integrale) — versione `cc1:27b4b8b8558b` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/96
+- Corte costituzionale, n. 181/2026 (testo integrale) — versione `cc1:757ee0395540` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/181
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -101,3 +93,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|63/2025
 - r11 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|2/2026, pronuncia:Corte costituzionale|96/2025, pronuncia:Corte di Cassazione — civile|29682/2026, pronuncia:Corte di Cassazione — penale|40573/2026, pronuncia:Corte di Cassazione — penale|40661/2026
+- r13 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|181/2026

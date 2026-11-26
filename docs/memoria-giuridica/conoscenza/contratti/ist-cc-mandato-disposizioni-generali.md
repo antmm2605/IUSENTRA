@@ -1,7 +1,7 @@
 # Mandato: disposizioni generali (c.c., artt. 1703-1709)
 
-- ID: `ist-cc-mandato-disposizioni-generali` · materia: contratti · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-mandato-disposizioni-generali` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1703 c.c., art. 1704 c.c., art. 1705 c.c., art. 1706 c.c..
 
@@ -40,20 +40,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 1703 c.c., che definisce ilmandato come il contratto mediante il quale il mandatario siobbliga a compiere atti giuridici per conto del mandante,distinguendo tra mandato con rappresentanza (art. 1704 c.c.) emandato senza rappresentanza (art. — _Corte di Cassazione — civile, sez. 5, n. 22287/2026_ (passaggio letto nel testo integrale della pronuncia)
-- aveva agitoquale mandataria senza rappresentanza del cliente, con la conseguenza cheil mandatario, ai sensi del primo comma, dell’art. 1705 c.c., “acquista idiritti” e assume gli obblighi derivanti dagli atti compiuti con i terzi, i quali,come previsto al secondo comma dello stesso art. — _Corte di Cassazione — civile, sez. 3, n. 28768/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ.) e puòrivendicare le cose mobili acquistate per suo conto dal mandatario che ha agito in nomeproprio (art. 1706, primo comma, cod. civ.). — _Corte di Cassazione — penale, sez. 2, n. 39659/2026_ (passaggio letto nel testo integrale della pronuncia)
-- si dellariconducibilità dell'operazione alla fattispecie del mandato senzarappresentanza.La tesi in questione, tuttavia – e si passa al secondo limite delmotivo di ricorso – si viene a basare su un postulato che non apparecondivisibile, e cioè quello della piana applicabilità al contratto diintermediazione finanziaria del meccanismo delineato dall’art. 1706c.c.Questo postulato, infatti, non tiene conto delle specificità checaratterizzano il contratto di intermediazione finanziaria, il quale, purpresentando i caratteri del mandato, presenta, quanto alle operazionidi acquisizione dei titoli, profili di specificità che lo collocano al di fuoridel più elementare meccanismo di cui all’art. — _Corte di Cassazione — civile, sez. 1, n. 26545/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1706, comma 1, c.c.) e che « I creditori del mandatario non possono far valere le loro ragioni sui beni che, in esecuzione del mandato, il mandatario ha acquistati in nome proprio, purché, trattandosi di beni mobili o di crediti, il mandato risulti da scrittura avente data certa anteriore al pignoramento» (art. 1707 c.c.). — _Corte di Cassazione — civile, sez. 1, n. 13098/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Ciò consente di ritenere che ilConsorzio di bonifica legittimamente abbia agito, pur senza l’espressaesternazione del potere rappresentativo, nella indicata qualità dimandatario senza rappresentanza, in nome proprio e nell’ambito dellosvolgimento delle attività gestionali, non risultando superati i limiticonsentiti dall'art. 1708 cod. civ.4.6. — _Corte di Cassazione — civile, sez. 5, n. 27268/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
-- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. U, n. 26356/2026, Corte di Cassazione — civile, sez. 3, n. 26029/2026, Corte di Cassazione — civile, sez. 5, n. 29615/2026, Corte di Cassazione — civile, sez. 5, n. 29041/2026, Corte di Cassazione — civile, sez. 3, n. 22629/2026, Corte di Cassazione — civile, sez. 1, n. 28500/2026.
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 26356/2026, Corte di Cassazione — civile, sez. 3, n. 26029/2026, Corte di Cassazione — civile, sez. 5, n. 22287/2026, Corte di Cassazione — civile, sez. 5, n. 29615/2026, Corte di Cassazione — civile, sez. 5, n. 29041/2026, Corte di Cassazione — civile, sez. 3, n. 28768/2026.
 
 ## Fonti con versione
 - art. 1703 c.c. (Nozione) — testo vigente, aggiornamento archivio n.d., versione `77a4a0b5bae71b68` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1703
@@ -64,12 +59,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1708 c.c. (Contenuto del mandato) — testo vigente, aggiornamento archivio n.d., versione `070539585aab3934` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1708
 - art. 1709 c.c. (Presunzione di onerosità) — testo vigente, aggiornamento archivio n.d., versione `fb333c0954560377` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1709
 - art. 2957 c.c. (Decorrenza delle prescrizioni presuntive) — testo vigente, aggiornamento archivio n.d., versione `ed3a4fca070cdf57` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2957
-- Corte di Cassazione — civile, sez. 5, n. 22287/2026 (testo integrale) — versione `757a175af58dfeaf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026522287O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28768/2026 (testo integrale) — versione `7a37cda58eec230b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328768O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 2, n. 39659/2026 (testo integrale) — versione `a91318ca05a77bb1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026239659S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 26545/2026 (testo integrale) — versione `d1a4463c8da2e286` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026126545O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 13098/2025 (testo integrale) — versione `83a3288c24e2a416` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025113098O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 27268/2026 (testo integrale) — versione `958c0d032605cf4e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026527268O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -77,3 +66,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2957, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Mandato: disposizioni generali» → «Mandato: disposizioni generali (c.c., artt. 1703-1709)»); ID invariato
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|13098/2025, pronuncia:Corte di Cassazione — civile|22287/2026, pronuncia:Corte di Cassazione — civile|26545/2026, pronuncia:Corte di Cassazione — civile|27268/2026, pronuncia:Corte di Cassazione — civile|28768/2026, pronuncia:Corte di Cassazione — penale|39659/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

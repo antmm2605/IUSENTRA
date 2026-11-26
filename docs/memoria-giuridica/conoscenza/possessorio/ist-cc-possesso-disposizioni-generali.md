@@ -1,7 +1,7 @@
 # Possesso: disposizioni generali (c.c., artt. 1140-1147)
 
-- ID: `ist-cc-possesso-disposizioni-generali` · materia: possessorio · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-possesso-disposizioni-generali` · materia: possessorio · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1140 c.c., art. 1141 c.c., art. 1142 c.c., art. 1143 c.c..
 
@@ -45,20 +45,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 282366 – 01).La «disponibilità» coincide quindi «con la signoria di fatto sulla resindipendentemente dalle categorie delineate dal diritto privato, riguardo al qualeil richiamo più appropriato sembra essere quello riferito al possesso nelledefinizioni che ne dà l'art. 1140 cod. civ.» (Sez. — _Corte di Cassazione — penale, sez. 3, n. 39568/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Ne consegue che tale «possesso» non va inteso nel senso civilistico (art. 1140 del codice civile), ma esclusivamente nel peculiare senso di titolarità, da parte del soggetto passivo dell'imposta, delle suddette situazioni giuridiche soggettive sul fabbricato. — _Corte costituzionale, n. 102/2008_ (passaggio letto nel testo integrale della pronuncia)
-- 1140 c.c., avendo negato natura possessoria ad attivitàcorrispondenti all’esercizio della proprietà (in particolare:dissodamento del terreno e recinzione); l’art. 1141 c.c., per non avereapplicato la presunzione di possesso derivante dall’esercizio del poteredi fatto; l’art. — _Corte di Cassazione — civile, sez. 2, n. 27608/2026_ (passaggio letto nel testo integrale della pronuncia)
-- mità, latraditio del mappale non può qualificarsi come immissione nel possessodel bene atteso che il possesso costituisce una situazione di fatto, nontrasmissibile, di per se, con atto negoziale separatamente daltrasferimento del diritto corrispondente al suo esercizio, sicché non operala presunzione del possesso utile ad usucapionem previsto dall’art. 1141c.c. quando la relazione con il bene derivi da un atto o da un fatto delproprietario non corrispondente al trasferimento del diritto (Cass. — _Corte di Cassazione — civile, sez. 2, n. 24253/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La CTR ha accolto il motivo di gravame, ritenendo che fosse onere dell’Amministrazione provare il possesso degli apparecchi sin dal 1.1.2008 a fronte di un sequestro eseguito soltanto il 13.12.2008, anche considerato che, ai sensi dell’art. 1143 c.c., il possesso attuale non fa presumere quello anteriore. — _Corte di Cassazione — civile, sez. 5, n. 18990/2024_ (passaggio letto nel testo integrale della pronuncia)
-- 1141, primo comma, c.c., per errato riparto dell'onereprobatorio in punto di dimostrazione della tolleranza ex art. 1144 c.c. edella prova contraria alla presunzione ex art. — _Corte di Cassazione — civile, sez. 2, n. 27778/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 27778/2026, Corte di Cassazione — civile, sez. 2, n. 27608/2026, Corte di Cassazione — civile, sez. 2, n. 26136/2026, Corte di Cassazione — civile, sez. 2, n. 15131/2026, Corte di Cassazione — civile, sez. 2, n. 20930/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 3, n. 39568/2026, Corte di Cassazione — civile, sez. 2, n. 27778/2026, Corte di Cassazione — civile, sez. 2, n. 27608/2026, Corte costituzionale, n. 102/2008, Corte di Cassazione — civile, sez. 2, n. 27608/2026, Corte di Cassazione — civile, sez. 2, n. 26136/2026.
 
 ## Fonti con versione
 - art. 1140 c.c. (Possesso) — testo vigente, aggiornamento archivio n.d., versione `4b532be6ead6ddaa` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1140
@@ -72,12 +67,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 17 d.lgs. 14/2019 (CCII) (Accesso alla composizione negoziata) — testo vigente, aggiornamento archivio 21/11/2026, versione `629a3f42865a3e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art17
 - art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 - art. 28 c.p.c. (Foro stabilito per accordo delle parti) — testo vigente, aggiornamento archivio n.d., versione `f2ddaad82cceb193` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art28
-- Corte di Cassazione — penale, sez. 3, n. 39568/2026 (testo integrale) — versione `813ac27942fcd474` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026339568S&rows=1&wt=json
-- Corte costituzionale, n. 102/2008 (testo integrale) — versione `cc1:df4db60cda56` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/102
-- Corte di Cassazione — civile, sez. 2, n. 27608/2026 (testo integrale) — versione `27caf03482e8c040` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227608O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 24253/2026 (testo integrale) — versione `8e887e2d5a06bd1c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224253O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 18990/2024 (testo integrale) — versione `23f36f5dcb338445` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024518990O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 27778/2026 (testo integrale) — versione `d6cbb043bcdb07fd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227778O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -86,3 +75,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:17, norma:cpc:21, norma:cpc:28, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Possesso: disposizioni generali» → «Possesso: disposizioni generali (c.c., artt. 1140-1147)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|18990/2024, pronuncia:Corte di Cassazione — civile|24253/2026, pronuncia:Corte di Cassazione — civile|27608/2026, pronuncia:Corte di Cassazione — civile|27778/2026, pronuncia:Corte di Cassazione — penale|39568/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|102/2008

@@ -1,7 +1,7 @@
 # Separazione dei beni del defunto da quelli dell'erede
 
-- ID: `ist-cc-separazione-dei-beni-del-defunto-da-quelli-dell-erede` · materia: successioni · revisione 3 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-separazione-dei-beni-del-defunto-da-quelli-dell-erede` · materia: successioni · revisione 5 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 512 c.c., art. 513 c.c., art. 514 c.c., art. 515 c.c..
 
@@ -41,14 +41,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 1015 c.c., conforme all'art. 516 c.c. 1865, prevede tre distinte ipotesi in presenza delle quali l'usufruttuario può essere dichiarato decaduto dall'usufrutto; tali ipotesi ricorrono quando l'usufruttuario alieni i beni o li deteriori o li lasci andare in perimento per mancanza di ordinarie riparazioni; la decadenza, peraltro, non può riguardare che i casi più gravi, in quanto, per gl — _Corte di Cassazione — civile, sez. 6, n. 7031/2022_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 6, n. 7031/2022.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -59,9 +60,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 516 c.c. (Termine per l'esercizio del diritto alla separazione) — testo vigente, aggiornamento archivio n.d., versione `203b30e24fb7fa16` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art516
 - art. 517 c.c. (Separazione riguardo ai mobili) — testo vigente, aggiornamento archivio n.d., versione `3602bec271099af7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art517
 - art. 518 c.c. (Separazione riguardo agli immobili) — testo vigente, aggiornamento archivio n.d., versione `738e91b7119c130d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art518
-- Corte di Cassazione — civile, sez. 6, n. 7031/2022 (testo integrale) — versione `a6fe028d99898c0c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022607031O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|7031/2022
+- r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

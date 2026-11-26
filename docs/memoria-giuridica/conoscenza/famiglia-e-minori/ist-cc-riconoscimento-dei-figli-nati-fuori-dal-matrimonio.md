@@ -1,7 +1,7 @@
 # Riconoscimento dei figli nati fuori dal matrimonio
 
-- ID: `ist-cc-riconoscimento-dei-figli-nati-fuori-dal-matrimonio` · materia: famiglia e minori · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-riconoscimento-dei-figli-nati-fuori-dal-matrimonio` · materia: famiglia e minori · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 250 c.c., art. 251 c.c., art. 252 c.c., art. 253 c.c..
 
@@ -48,23 +48,22 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- Con la stessa sentenza veniva dichiarata inefficace la disposizione del testamento olografo di Delmedico Domenico del 18.4.2007 con la quale intendeva riconoscere Loconsole Fabrizio come suo figlio naturale in contrasto con lo status del medesimo di figlio legittimo di altro soggetto ai sensi dell'art. 253 cod. civ., escludendo quindi il Loconsole dal novero degli eredi legittimi e legittimari di Delmedico Domenico, veniva rigettata la domanda di inefficacia dello stesso testamento per mancata designazione di erede, interpretando l'espressione “convivente testamentaria” contenuta in tale testamento come espressiva della volontà di istituire quale sua unica er — _Corte di Cassazione — civile, sez. 2, n. 22093/2023_ (passaggio letto nel testo integrale della pronuncia)
-- 269, primo comma, del codice civile, nella parte in cui consente la dichiarazione giudiziale di paternità o maternità soltanto alle condizioni richieste per il riconoscimento, che non è ammesso «in contrasto con lo stato di figlio in cui la persona si trova» (art. 253 cod. civ.). — _Corte costituzionale, n. 177/2022_ (passaggio letto nel testo integrale della pronuncia)
-- Un riconoscimento in contrasto con lo status di figlio legittimato è oggi precluso dallo art. 253 del codice civile (nel testo modificato dalla legge 19 maggio 1975, n. — _Corte costituzionale, n. 625/1987_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Nei sei motivi di ricorso la * * * halamentato5.1 nel primo la violazione e la falsa applicazione di norma dilegge in relazione agli artt. 250 ss c.c. nonché ai principi in materiadi riconoscimento dei figli naturali in quanto la Corte di Appello nonha considerato che la decisione relativa al riconoscimento del padrenaturale di dubbia moralità e con il quale il figlio non ha rapportipossa compromettere lo sviluppo del minore a fortiori che lostesso non è stato sentito a tutela dei suoi interessi — _Corte di Cassazione — civile, sez. 1, n. 8762/2023_ (passaggio letto nel testo integrale della pronuncia)
-- L'art. 252 del codice civile del 1942 ha introdotto il riconoscimento dei figli allora denominati «adulterini», ma solo da parte del genitore che, all'epoca del concepimento, fosse libero da vincoli matrimoniali. — _Corte costituzionale, n. 494/2002_ (passaggio letto nel testo integrale della pronuncia)
+- E' costituzionalmente illegittimo l'art. 278, primo comma, del codice civile, nella parte in cui esclude la dichiarazione giudiziale della paternità e della maternità naturali e le relative indagini, nei casi in cui, a norma dell'art. 251, primo comma, del codice civile, il riconoscimento dei figli incestuosi è vietato. — _Corte costituzionale, n. 494/2002_ (massima: fatti e motivazione della decisione non letti)
+- Il primo, l'art. 253 c.c., e` ispirato al 'favor' per la stabilita` della famiglia legittima ed entro di essa dello stato di figlio legittimo o legittimato; l'altro, l'art. 263 c.c., al 'favor' per l'accertamento della verita` biologica del rapporto di filiazione. — _Corte costituzionale, n. 625/1987_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - art. 262 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 286/2016); il testo va letto con le pronunce della Corte.
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 155/2025, Corte costituzionale, n. 68/2025, Corte costituzionale, n. 32/2021, Corte costituzionale, n. 494/2002, Corte di Cassazione — civile, sez. L, n. 18966/2025, Corte costituzionale, n. 335/2009.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 79/2022.
+- Corte costituzionale, n. 494/2002: disponibile solo la massima; fatti e motivazione non letti.
+- Corte costituzionale, n. 625/1987: disponibile solo la massima; fatti e motivazione non letti.
+- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 155/2025, Corte costituzionale, n. 68/2025, Corte di Cassazione — civile, sez. 1, n. 8762/2023, Corte costituzionale, n. 32/2021, Corte di Cassazione — civile, sez. L, n. 18966/2025, Corte costituzionale, n. 335/2009.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -85,11 +84,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 266 c.c. (Impugnazione del riconoscimento per effetto di interdizione giudiziale) — testo vigente, aggiornamento archivio n.d., versione `3f1bcc09e363a095` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art266
 - art. 267 c.c. (Trasmissibilità dell'azione) — testo vigente, aggiornamento archivio n.d., versione `cb00ac8f4318f3a6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art267
 - art. 268 c.c. (Provvedimenti in pendenza del giudizio) — testo vigente, aggiornamento archivio n.d., versione `804ce9037479a266` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art268
-- Corte di Cassazione — civile, sez. 2, n. 22093/2023 (testo integrale) — versione `20deca479c454a98` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023222093O&rows=1&wt=json
-- Corte costituzionale, n. 177/2022 (testo integrale) — versione `cc1:6a61ad4f3639` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/177
-- Corte costituzionale, n. 625/1987 (testo integrale) — versione `cc1:655227909028` — https://www.cortecostituzionale.it/scheda-pronuncia/1987/625
-- Corte di Cassazione — civile, sez. 1, n. 8762/2023 (testo integrale) — versione `edd09aad6090be54` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023108762O&rows=1&wt=json
 - Corte costituzionale, n. 494/2002 (testo integrale) — versione `cc1:a508c4e9f8bb` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/494
+- Corte costituzionale, n. 625/1987 (testo integrale) — versione `cc1:655227909028` — https://www.cortecostituzionale.it/scheda-pronuncia/1987/625
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -98,3 +94,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|494/2002, pronuncia:Corte di Cassazione — civile|8762/2023
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|494/2002, pronuncia:Corte costituzionale|177/2022, pronuncia:Corte di Cassazione — civile|22093/2023

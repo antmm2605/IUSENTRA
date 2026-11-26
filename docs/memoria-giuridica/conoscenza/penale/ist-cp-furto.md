@@ -1,7 +1,7 @@
 # Furto (c.p., art. 624)
 
-- ID: `ist-cp-furto` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-furto` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 624 c.p..
 
@@ -39,16 +39,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 2.2.- Se, infatti, la ratio della norma incriminatrice è punire, con sanzioni più gravi di quelle previste per il furto semplice ex art. 624 cod. pen., la condotta di chi si introduce nell'altrui «privata dimora» - avuto riguardo alla dimensione personalistica dei beni che tale luogo coinvolge, in quanto vi si esplicano atti della vita privata - vi sarebbe, tuttavia, un'evidente differenza tra le pertinenze delle proprietà individuali (garage, magazzino degli attrezzi, locale lavanderia) e gli s — _Corte costituzionale, n. 193/2025_ (passaggio letto nel testo integrale della pronuncia)
-- pen., rispettivamente al numero 1) («se il colpevole, per commettere il fatto, si introduce o si trattiene in un edificio o in un altro luogo destinato ad abitazione») e al numero 4) («se il fatto è commesso [...] strappando la cosa di mano o di dosso alla persona»), come semplici aggravanti speciali del furto, punito, allora, nella forma base ex art. 624 cod. pen., con la pena della reclusione fino a tre anni e, dunque, con la pena minima di quindici giorni di reclusione. — _Corte costituzionale, n. 171/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 4, n. 40630/2026, Corte di Cassazione — penale, sez. 7, n. 40376/2026, Corte costituzionale, n. 96/2026.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 4, n. 40630/2026, Corte di Cassazione — penale, sez. 7, n. 40376/2026, Corte costituzionale, n. 96/2026, Corte costituzionale, n. 193/2025, Corte costituzionale, n. 171/2025.
 
 ## Fonti con versione
 - art. 624 c.p. (Furto) — testo vigente, aggiornamento archivio n.d., versione `751cab3c376fc2d9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art624
@@ -58,11 +57,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
 - art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
 - art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
-- Corte costituzionale, n. 193/2025 (testo integrale) — versione `cc1:928da4e083c1` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/193
-- Corte costituzionale, n. 171/2025 (testo integrale) — versione `cc1:acd87e4de29d` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/171
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|96/2026, pronuncia:Corte di Cassazione — penale|40376/2026, pronuncia:Corte di Cassazione — penale|40630/2026
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6
 - r4 · 25/11/2026 13:31 · titolo o materia cambiati («Furto» → «Furto (c.p., art. 624)»); ID invariato
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|171/2025, pronuncia:Corte costituzionale|193/2025
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Delitti contro l'attività giudiziaria
 
-- ID: `ist-cp-delitti-contro-l-attivita-giudiziaria` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 43 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-l-attivita-giudiziaria` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 37 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 361 c.p., art. 362 c.p., art. 363 c.p., art. 364 c.p..
 
@@ -44,24 +44,19 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- evidenzialeoggetto del presente giudizio.Ne consegue che, al fine di consentire a questa Corte diverificare se effettivamente vi è stata omessa pronunzia daparte del giudice del gravame sul diritto a fruire dei beneficicontributivi revocati, Agri Bell avrebbe dovuto allegare ed offrireprova, nel rispetto del principio di autosufficienza di cui all’art.366 c.p., di aver proposto la domanda nel ricorso ex art. — _Corte di Cassazione — civile, sez. L, n. 16581/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Sussite, infatti, un simile onere quando il privato sia cittadino italiano ed abbia avuto notizia di un delitto contro la personalità dello Stato per il quale sia prevista la pena dell'ergastolo (art. 364 cod. pen.); quando egli abbia ricevuto cose provenienti da delitto (art. — _Corte di Cassazione — penale, sez. 4, n. 33999/2022_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 365, primo e secondo comma, del codice penale militare di pace, promosso con ordinanza emessa il 14 dicembre 1993 dal Tribunale militare di Cagliari, nel procedimento penale a carico di Ciriaco Pirrolu, iscritta al n. — _Corte costituzionale, n. 301/1994_ (passaggio letto nel testo integrale della pronuncia)
-- Con sentenza in data 22/07/2024 Tribunale di Tempio Pausania ha ritenutola penale responsabilità dell'imputato per il delitto di cui all'art. 366 cod. pen. ,contestualmente assolvendolo dal delitto di cui all'art. — _Corte di Cassazione — penale, sez. 6, n. 25575/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Può semmai ulteriormente notarsi che l'incarico in questione non solo dà luogo a responsabilità civile e penale, come prima ricordato, ma può anche essere imposto, e l'eventuale rifiuto di assumerne le funzioni dà luogo alle sanzioni previste dall'art. 366 c.p.; il che rende maggiormente irragionevole la rilevata disparità di trattamento. — _Corte costituzionale, n. 230/1989_ (passaggio letto nel testo integrale della pronuncia)
-- emessa dal Tribunale di Como il 10 gennaio 2019,confermata dalla Corte di appello di Milano con sentenza del 19 giugno 2020 edivenuta irrevocabile in data 28 gennaio 2021.Con la sentenza menzionata è stata affermata la penale responsabilità delPapale in relazione al reato di calunnia ai sensi dell’art. 368 cod. pen. ai danni diGiovanni Cranchi ritenuto dai Giudici di merito ingiustamente incolpato del reatodi appropriazione indebita di un’imbarcazione affidatagli per il rimessaggio.2. — _Corte di Cassazione — penale, sez. 2, n. 39559/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Sul versante del diritto penale sostanziale, d'altra parte, né il silenzio né le false informazioni rese dalla persona sottoposta alle indagini o dall'imputato in sede di interrogatorio danno luogo di per sé a responsabilità penale, fatte salve le ipotesi - in particolare - in cui essi accusino falsamente altri di avere commesso il reato (art. 368 cod. pen.) ovvero affermino falsamente essere avvenuto un reato in realtà mai realizzato (art. — _Corte costituzionale, n. 111/2023_ (passaggio letto nel testo integrale della pronuncia)
+- Pertanto, l'obbligo della sua presenza non puo' che essere ristretto nei limiti di questa irrinunciabile esigenza. - S. nn. 9/1982, 11/1978. red.: F.S. rev.: S.P. Nel processo penale avanti ai tribunali militari, il previsto obbligo di comparizione personale dell'imputato all'udienza ai sensi dell'art. 365 cod. pen. mil. di pace, secondo cui egli in nessun caso puo' chiedere o consentire che il dibattimento avvenga in sua assenza, non puo' trovare piu' giustificazione nella originaria connotazione di quel processo, volto ad esprimere la 'giustizia dei capi' in un contesto di autonomia dell'ordinamento militare rispetto all'ordinamento statuale, ovvero nella 'esemplarita'' del processo stesso, poiche' tale impostazione e' ormai superata dalla Costituzione, che definitivamente impedisce di considerare la giurisdizione penale militare come continuazione della 'giustizia disciplinare' dei capi militari tesa a garantire e rafforzare l'ordine e la gerarchia contro le violazioni 'piu' gravi'. — _Corte costituzionale, n. 301/1994_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
-- 17 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 5, n. 37778/2026, Corte di Cassazione — penale, sez. 4, n. 33543/2026, Corte di Cassazione — penale, sez. 3, n. 29212/2026, Corte costituzionale, n. 247/2011, Corte costituzionale, n. 280/2009, Corte di Cassazione — penale, sez. 6, n. 23474/2025.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 217/2019.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Corte costituzionale, n. 301/1994: disponibile solo la massima; fatti e motivazione non letti.
+- 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 37778/2026, Corte di Cassazione — penale, sez. 4, n. 33543/2026, Corte di Cassazione — penale, sez. 3, n. 29212/2026, Corte costituzionale, n. 247/2011, Corte costituzionale, n. 280/2009, Corte di Cassazione — penale, sez. 6, n. 23474/2025.
 
 ## Fonti con versione
 - art. 361 c.p. (Omessa denuncia di reato da parte del pubblico ufficiale) — testo vigente, aggiornamento archivio n.d., versione `3eb9b6100581bcbb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art361
@@ -101,13 +96,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
 - art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
 - art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
-- Corte di Cassazione — civile, sez. L, n. 16581/2026 (testo integrale) — versione `fcbcb028c19db04c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L16581O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 4, n. 33999/2022 (testo integrale) — versione `21f620312b40edef` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2022433999S&rows=1&wt=json
 - Corte costituzionale, n. 301/1994 (testo integrale) — versione `cc1:d3a8ca2ecd76` — https://www.cortecostituzionale.it/scheda-pronuncia/1994/301
-- Corte di Cassazione — penale, sez. 6, n. 25575/2026 (testo integrale) — versione `6647af1bfc7d13d9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026625575S&rows=1&wt=json
-- Corte costituzionale, n. 230/1989 (testo integrale) — versione `cc1:8bd70ddad9df` — https://www.cortecostituzionale.it/scheda-pronuncia/1989/230
-- Corte di Cassazione — penale, sez. 2, n. 39559/2026 (testo integrale) — versione `74a4134e1d1330b9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026239559S&rows=1&wt=json
-- Corte costituzionale, n. 111/2023 (testo integrale) — versione `cc1:fbb0ed2c766e` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/111
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -115,3 +104,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|230/1989, pronuncia:Corte costituzionale|301/1994, pronuncia:Corte di Cassazione — penale|25575/2026, pronuncia:Corte di Cassazione — penale|33999/2022, pronuncia:Corte di Cassazione — penale|38631/2026, pronuncia:Corte di Cassazione — penale|39559/2026, pronuncia:Corte costituzionale|247/2011, pronuncia:Corte costituzionale|280/2009, pronuncia:Corte di Cassazione — 
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|111/2023, pronuncia:Corte di Cassazione — penale|38631/2026
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|111/2023, pronuncia:Corte costituzionale|230/1989, pronuncia:Corte costituzionale|301/1994, pronuncia:Corte di Cassazione — penale|25575/2026, pronuncia:Corte di Cassazione — penale|33999/2022, pronuncia:Corte di Cassazione — penale|39559/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|301/1994, pronuncia:Corte di Cassazione — civile|16581/2026

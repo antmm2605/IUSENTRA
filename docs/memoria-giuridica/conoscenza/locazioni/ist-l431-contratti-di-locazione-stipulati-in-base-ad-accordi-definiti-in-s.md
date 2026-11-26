@@ -1,7 +1,7 @@
 # Contratti di locazione stipulati in base ad accordi definiti in sede locale
 
-- ID: `ist-l431-contratti-di-locazione-stipulati-in-base-ad-accordi-definiti-in-s` · materia: locazioni · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-l431-contratti-di-locazione-stipulati-in-base-ad-accordi-definiti-in-s` · materia: locazioni · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 4 l. 431/1998, art. 4-bis l. 431/1998, art. 5 l. 431/1998.
 
@@ -40,19 +40,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 112, ha stabilito che "sono conferite alle regioni e agli enti locali tutte le funzioni amministrative (...) e, in particolare, quelle relative: (...) e) alla fissazione dei criteri per l'assegnazione degli alloggi di edilizia residenziale destinati all'assistenza abitativa, nonché alla determinazione dei relativi canoni"; che, inoltre, l'art. 4, comma 4, della legge 9 dicembre 1998, n. 431, nel disciplinare il canone di locazione degli alloggi di edilizia residenziale pubblica, ha confermato il conferimento delle funzioni alle regioni attuato con l'art. — _Corte costituzionale, n. 374/1999_ (passaggio letto nel testo integrale della pronuncia)
-- Per le locazioni non abitative, la nozione di locazione di natura transitoria sarebbe dunque del tutto diversa da quella previstain ordine alle locazioni ad uso abitativo dall’art. 5, comma 1, della leggen. 431 del 1998: mentre quest’ultima disposizione , modificando la disciplina dettata dalla legge sull’equo canone, rapporterebbela transitorietà alle particolari esigenze delle parti ( escludendo la rilevanza di una sfera predeterminata di interessi, allo scopo di rendere conveniente da parte dei locatori immettere nel mercato locatizio i propri immobili, senza — _Corte di Cassazione — civile, sez. 3, n. 23655/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Gamberini avesse provato che tra la Sig.ra Cursio e la Sig.ra Portolano era stato concluso un autonomo contratto di locazione a decorrere dal febbraio 2004, avrebbe trovato applicazione l'art. 5 della l. 431 del 1998; iv) tale prova avrebbe potuto agevolmente essere fornita se fosse stato ammesso il capitolo di prova formulato nell'atto di costituzione e risposta, il quale così recitava: «vero che la signora Cursio Mariassunta ha preso possesso dell'immobile posto in via Ermete Zacconi n. — _Corte di Cassazione — civile, sez. 3, n. 21045/2024_ (passaggio letto nel testo integrale della pronuncia)
-- –norma espressamente derogata per le locazioni abitative in virtù del disposto di cui all’art. 5 legge n. 431 del 1998 –pur individuando una presunzione di incasso dei canoni di locazioniad uso diverso, va applicato sino a prova contraria. — _Corte di Cassazione — civile, sez. 5, n. 746/2024_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 5, comma 1, della legge 9 dicembre 1998, n. 431 (Disciplina delle locazioni e del rilascio degli immobili adibiti ad uso abitativo), promosso con ordinanza del 12 febbraio 2003 dal Tribunale di Brescia nel procedimento civile vertente tra Fogliarini Fiorenzo ed altra e Somenzi Elvina, iscritta al n. — _Corte costituzionale, n. 373/2003_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 24182/2026, Corte di Cassazione — civile, sez. 3, n. 32696/2024, Corte di Cassazione — civile, sez. 3, n. 21051/2024.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 24182/2026, Corte di Cassazione — civile, sez. 3, n. 32696/2024, Corte di Cassazione — civile, sez. 3, n. 21051/2024, Corte costituzionale, n. 374/1999, Corte di Cassazione — civile, sez. 3, n. 23655/2025, Corte di Cassazione — civile, sez. 3, n. 21045/2024.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -61,11 +57,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 5 l. 431/1998 (Contratti di locazione di natura transitoria) — testo vigente, aggiornamento archivio n.d., versione `f4b78d91d6855fc8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art5
 - art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 - art. 28 c.p.c. (Foro stabilito per accordo delle parti) — testo vigente, aggiornamento archivio n.d., versione `f2ddaad82cceb193` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art28
-- Corte costituzionale, n. 374/1999 (testo integrale) — versione `cc1:bfd73a637325` — https://www.cortecostituzionale.it/scheda-pronuncia/1999/374
-- Corte di Cassazione — civile, sez. 3, n. 23655/2025 (testo integrale) — versione `1bc684186c4d6d9a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025323655S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 21045/2024 (testo integrale) — versione `74f0966ba2be9ce1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024321045O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 746/2024 (testo integrale) — versione `778e1895b6e88b28` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024500746O&rows=1&wt=json
-- Corte costituzionale, n. 373/2003 (testo integrale) — versione `cc1:1aac085c896d` — https://www.cortecostituzionale.it/scheda-pronuncia/2003/373
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -73,3 +64,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|32696/2024
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:21, norma:cpc:28, norma:cc:2907, norma:cpc:447bis
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|373/2003, pronuncia:Corte costituzionale|374/1999, pronuncia:Corte di Cassazione — civile|21045/2024, pronuncia:Corte di Cassazione — civile|23655/2025, pronuncia:Corte di Cassazione — civile|746/2024
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

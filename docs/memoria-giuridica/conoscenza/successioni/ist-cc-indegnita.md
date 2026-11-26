@@ -1,7 +1,7 @@
 # Indegnità (c.c., artt. 463-466)
 
-- ID: `ist-cc-indegnita` · materia: successioni · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-indegnita` · materia: successioni · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 463 c.c., art. 463-bis c.c., art. 464 c.c., art. 465 c.c..
 
@@ -40,17 +40,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Il n.6 dell'art. 463 c.c., infatti, commina l'indegnità di chi abbia formato un testamento falso o ne abbia fatto scientemente uso. — _Corte di Cassazione — civile, sez. 2, n. 1443/2022_ (passaggio letto nel testo integrale della pronuncia)
-- E' del tutto priva di rilevanza la questione di legittimità costituzionale posta nel ricorso di Francesca ed Eugenio Sorgini con riguardo all'art. 463 c.c. (nella parte in cui tale disposizione non prevede, tra i casi di indegnità a succedere, anche le ipotesi di "grave ingratitudine"), atteso che non investe una norma dalla cui applicazione dipende la definizione del presente giudizio di legittimità. — _Corte di Cassazione — civile, sez. 2, n. 41491/2021_ (passaggio letto nel testo integrale della pronuncia)
-- 15 del ricorso), sostenendo che, ai sensi dell’art. 465 c.c., la successione si F i r m a t o D a : G I A C O M O M A R I A S T A L L A E m e s s o D a : T R U S T P R O Q U A L I F I E D C A 1 S e r i a l # : 7 6 7 d 5 6 d f c 6 2 f b 4 a f apre al momento della morte e che l’accettazione dell’eredità è Dat — _Corte di Cassazione — civile, sez. 5, n. 20653/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 178 c.p.) e in quella civile (art. 466 c.c.), sia nella riabilitazione dei pubblici impiegati (art. — _Corte costituzionale, n. 289/1992_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 1443/2022, Corte di Cassazione — civile, sez. 2, n. 41491/2021, Corte di Cassazione — civile, sez. 5, n. 20653/2025, Corte costituzionale, n. 289/1992.
 
 ## Fonti con versione
 - art. 463 c.c. (Casi d'indegnità) — testo vigente, aggiornamento archivio n.d., versione `af4ed62db2feca53` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art463
@@ -58,13 +56,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 464 c.c. (Restituzione dei frutti) — testo vigente, aggiornamento archivio n.d., versione `6d7f9768ceb4b3a8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art464
 - art. 465 c.c. (Indegnità del genitore) — testo vigente, aggiornamento archivio n.d., versione `fb2a3aa7d5220561` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art465
 - art. 466 c.c. (Riabilitazione dell'indegno) — testo vigente, aggiornamento archivio n.d., versione `17c9d1f13371eabe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art466
-- Corte di Cassazione — civile, sez. 2, n. 1443/2022 (testo integrale) — versione `d2dde8b0e64a7f30` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022201443S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 41491/2021 (testo integrale) — versione `d6e29c984f265992` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2021241491O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 20653/2025 (testo integrale) — versione `19d88da5b7e8f846` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025520653O&rows=1&wt=json
-- Corte costituzionale, n. 289/1992 (testo integrale) — versione `cc1:ec5ef6e73be2` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/289
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r4 · 25/11/2026 13:31 · titolo o materia cambiati («Indegnità» → «Indegnità (c.c., artt. 463-466)»); ID invariato
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|289/1992, pronuncia:Corte di Cassazione — civile|1443/2022, pronuncia:Corte di Cassazione — civile|20653/2025, pronuncia:Corte di Cassazione — civile|41491/2021
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

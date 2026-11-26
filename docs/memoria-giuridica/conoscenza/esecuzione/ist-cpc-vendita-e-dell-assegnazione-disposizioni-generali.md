@@ -1,7 +1,7 @@
 # Vendita e assegnazione: disposizioni generali
 
-- ID: `ist-cpc-vendita-e-dell-assegnazione-disposizioni-generali` · materia: esecuzione · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-vendita-e-dell-assegnazione-disposizioni-generali` · materia: esecuzione · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 567 c.p.c., art. 568 c.p.c., art. 568-bis c.p.c., art. 569 c.p.c..
 
@@ -48,20 +48,16 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- civ.; inefficacia del pignoramento ai sensidell’art. 567 cod. proc. civ.; mancata comparizione all’udienza successivadi cui all’art. — _Corte di Cassazione — civile, sez. 3, n. 17397/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 567, secondo comma e quarto comma, del codice di procedura civile promosso con ordinanza del 28 giugno 2004 dal Tribunale di Caltanissetta sull'esecuzione proposta dal Banco di Credito Siciliano s.p.a. — _Corte costituzionale, n. 379/2005_ (passaggio letto nel testo integrale della pronuncia)
-- L'art. 568 del codice di procedura civile imporrebbe all'esperto di elaborare la stima in base al valore di mercato, e «non già al presumibile valore di realizzo del bene». — _Corte costituzionale, n. 90/2019_ (passaggio letto nel testo integrale della pronuncia)
-- Peraltro, è evidente che, essendo la destinazione urbanistica del terreno (censito al catasto terreni o, se costituente pertinenza di un edificio censito nel nuovo catasto edilizio urbano, di superficie superiore a cinquemila metri quadri) rilevante ai fini della determinazione del valore dell'immobile (art. 568 cod. proc. civ.), non può l'esperto nominato dal giudice dell'esecuzione (né il giudice stesso) prescindere dall'acquisire autonomamente conoscenza di tale destinazione. — _Corte costituzionale, n. 379/2005_ (passaggio letto nel testo integrale della pronuncia)
-- e infine ceduto ad Aragorn).Anche in questa nota di iscrizione originaria, l’immobile era descrittocon i medesimi dati: Foglio 6, Mappale 497, Subalterno 2.Nel corso del procedimento esecutivo, all’udienza del 8 maggio2018 ex art. 569 c.p.c.: il Custode e Delegato alla vendita segnalavache la descrizione catastale era parzialmente inesatta: il subalternocorretto del bene non era il “sub. — _Corte di Cassazione — civile, sez. 3, n. 25306/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ., «sia nella parte in cui prevede che il compenso dell'esperto stimatore nominato ex art. 569 c.p.c. venga liquidato sulla scorta del ricavato della vendita, anzich[é] in base al valore di stima (come previsto dall'art. — _Corte costituzionale, n. 90/2019_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 26764/2026, Corte di Cassazione — civile, sez. 3, n. 12964/2026, Corte costituzionale, n. 191/2016, Corte costituzionale, n. 16/2001, Corte di Cassazione — civile, sez. 2, n. 5358/2026, Corte di Cassazione — civile, sez. 3, n. 2191/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 26764/2026, Corte di Cassazione — civile, sez. 3, n. 17397/2026, Corte di Cassazione — civile, sez. 3, n. 12964/2026, Corte costituzionale, n. 191/2016, Corte costituzionale, n. 16/2001, Corte di Cassazione — civile, sez. 2, n. 5358/2026.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 379/2005.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -73,10 +69,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 569 c.p.c. (Provvedimento per l'autorizzazione della vendita) — testo vigente, aggiornamento archivio n.d., versione `c71275c99d9142dc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art569
 - art. 569-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 569-bis c.p.c. (Modalità della vendita diretta) — testo vigente, aggiornamento archivio n.d., versione `3696999b1fad0343` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art569bis
-- Corte di Cassazione — civile, sez. 3, n. 17397/2026 (testo integrale) — versione `9d712c518254e403` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026317397O&rows=1&wt=json
-- Corte costituzionale, n. 379/2005 (testo integrale) — versione `cc1:800f5da855dc` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/379
-- Corte costituzionale, n. 90/2019 (testo integrale) — versione `cc1:ce7354e2f317` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/90
-- Corte di Cassazione — civile, sez. 3, n. 25306/2026 (testo integrale) — versione `1c74a1ceb0788966` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325306O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -85,3 +77,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Vendita e dell'assegnazione: disposizioni generali» → «Vendita e assegnazione: disposizioni generali»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|379/2005, pronuncia:Corte costituzionale|90/2019, pronuncia:Corte di Cassazione — civile|17397/2026, pronuncia:Corte di Cassazione — civile|25306/2026
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

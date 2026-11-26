@@ -1,7 +1,7 @@
 # Fusione delle società
 
-- ID: `ist-cc-fusione-delle-societa` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 30 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-fusione-delle-societa` · materia: società e impresa · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 27 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2501 c.c., art. 2501-bis c.c., art. 2501-ter c.c., art. 2501-quater c.c..
 
@@ -52,17 +52,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- iconosciuta e la sua confluenza con altra o in altra associazione non riconosciuta non dà infatti luogo ad una successione a titolo universale dell'organismo nato dall'unificazione, o di quello di confluenza, nei rapporti dell'associazione estinta, non configurandosi tale operazione come una fusione o un'incorporazione nel senso tecnico di cui all'art. 2501 c.c., in quanto l'estraneità di tali enti al regime di pubblicità nel registro delle imprese esclude la possibilità di dar corso agli adempimenti inderogabilmente prescritti dalla predetta disposizione ai fini della salvaguardia delle ragioni dei terzi. — _Corte di Cassazione — civile, sez. 5, n. 2033/2026_ (passaggio letto nel testo integrale della pronuncia)
-- leveraged buy out (da ora in poi indicata con l’acronimo LBO),vale a dire di acquisizione tramite indebitamento, che nell’ordinamento italianotrova la sua disciplina nell’art. 2501 bis cod. civ, ad opera della società anonimadi diritto lussemburghese Tech Int System SA, con sede in Lussemburgo, costituitail 19.4.2005, i cui soci erano, in origine, due società anonime con sede nelle IsoleVergini britanniche.Come ben spiegato dal giudice di appello l’espressione leveraged buy out “è unalocuzione utilizzata nel mondo della finanza per rifer — _Corte di Cassazione — penale, sez. 5, n. 27942/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 6043, per mezzo del quale haincorporato, previa redazione e stipulazione di un progetto di fu-sione, ai sensi e per gli effetti dell’art. 2501 ter cod. civ., DEPO-Bank - Banca Depositaria Italiana- S.p.A. — _Corte di Cassazione — civile, sez. 1, n. 18451/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 1239/2025, Corte di Cassazione — civile, sez. 1, n. 14414/2024, Corte di Cassazione — civile, sez. 1, n. 22585/2026, Corte di Cassazione — civile, sez. 5, n. 15106/2026, Corte di Cassazione — penale, sez. 5, n. 28131/2025, Corte di Cassazione — civile, sez. 5, n. 5419/2026.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 2033/2026, Corte di Cassazione — civile, sez. 5, n. 1239/2025, Corte di Cassazione — civile, sez. 1, n. 14414/2024, Corte di Cassazione — penale, sez. 5, n. 27942/2026, Corte di Cassazione — civile, sez. 1, n. 22585/2026, Corte di Cassazione — civile, sez. 5, n. 15106/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -93,12 +91,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2505-quater c.c. (Fusioni cui non partecipano società con capitale rappresentato da azioni) — testo vigente, aggiornamento archivio n.d., versione `2d77a8dcd095d046` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2505quater
 - art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
 - art. 3 d.lgs. 168/2003 (Competenza per materia delle sezioni specializzate) — testo vigente, aggiornamento archivio n.d., versione `e8dffe114b3924f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-27;168~art3
-- Corte di Cassazione — civile, sez. 5, n. 2033/2026 (testo integrale) — versione `019006231166c9c8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026502033I&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 27942/2026 (testo integrale) — versione `38b5bd2e09b48e12` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026527942S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 18451/2026 (testo integrale) — versione `56a478e1cb2baf3e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026118451D&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|18451/2026, pronuncia:Corte di Cassazione — civile|1239/2025, pronuncia:Corte di Cassazione — civile|14414/2024, pronuncia:Corte di Cassazione — civile|15106/2026, pronuncia:Corte di Cassazione — civile|22585/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:23, norma:dlgs168:3, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|18451/2026, pronuncia:Corte di Cassazione — civile|2033/2026, pronuncia:Corte di Cassazione — penale|27942/2026
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

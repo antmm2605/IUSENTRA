@@ -1,7 +1,7 @@
 # Responsabilità per danno da prodotti difettosi
 
-- ID: `ist-dlgs206-responsabilita-per-danno-da-prodotti-difettosi` · materia: consumatori · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs206-responsabilita-per-danno-da-prodotti-difettosi` · materia: consumatori · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 114 d.lgs. 206/2005 (codice del consumo), art. 115 d.lgs. 206/2005 (codice del consumo), art. 116 d.lgs. 206/2005 (codice del consumo), art. 117 d.lgs. 206/2005 (codice del consumo).
 
@@ -51,15 +51,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Quindi, bisogna considerare che l’art. 117 co.1 d.lgs. 206/2005 definisce il prodotto difettoso “quando non offre la sicurezza che ci si può legittimamente attendere” e che i l successivo art. — _Corte di Cassazione — civile, sez. 2, n. 3716/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 10100/2026, Corte di Cassazione — civile, sez. 3, n. 9001/2026.
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 10100/2026, Corte di Cassazione — civile, sez. 3, n. 9001/2026, Corte di Cassazione — civile, sez. 2, n. 3716/2024.
 
 ## Fonti con versione
 - art. 114 d.lgs. 206/2005 (codice del consumo) (Responsabilità del produttore) — testo vigente, aggiornamento archivio n.d., versione `38893e6deca2b4a6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art114
@@ -78,10 +78,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 127 d.lgs. 206/2005 (codice del consumo) (Responsabilità secondo altre disposizioni di legge) — testo vigente, aggiornamento archivio n.d., versione `e4f6e5804973ab04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art127
 - art. 3 d.lgs. 168/2003 (Competenza per materia delle sezioni specializzate) — testo vigente, aggiornamento archivio n.d., versione `e8dffe114b3924f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-27;168~art3
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
-- Corte di Cassazione — civile, sez. 2, n. 3716/2024 (testo integrale) — versione `3637418d4cd04f02` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024203716S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10100/2026, pronuncia:Corte di Cassazione — civile|9001/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs168:3, norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|3716/2024
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

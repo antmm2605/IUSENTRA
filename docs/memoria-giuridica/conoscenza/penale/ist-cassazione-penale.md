@@ -1,7 +1,7 @@
 # Ricorso per cassazione penale
 
-- ID: `ist-cassazione-penale` · materia: penale · revisione 9 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cassazione-penale` · materia: penale · revisione 11 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per cassazione sottoscritto da difensore iscritto nell'albo speciale.
 
@@ -43,25 +43,17 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 
 ## Questioni interpretative
 - Per il difensore dell'imputato giudicato in assenza i termini sono aumentati di quindici giorni: verifica il caso concreto sul testo dell'art. 585 c.p.p. — _art. 585 c.p.p._ (norme citate esistenti nel testo vigente; affermazione non ancorata parola per parola)
-- La Corte di legittimità ha precisato con i citati arresti che il ricorso per cassazione è proponibile solo per lamentare l'abnormità dell'atto gravato e non anche per far valere i vizi elencati nell'art. 606 cod. proc. pen. Al riguardo, va ricordato che costituisce espressione di un consolidato orientamento di questa Corte il principio secondo il quale è affetto da abnormità non solo il provvedimento che, per la singolarità e stranezza del contenuto, risulti 3 ______~.-avulso dall'intero ordinamento processuale, ma anche quello che, pur essendo in astratto manifestaz — _Corte di Cassazione — penale, sez. 6, n. 40560/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Qualificato l’atto di appello come ricorso per cassazione, il ricorso deveessere dichiarato inammissibile.Ed invero, ai sensi dell'art. 613 cod. proc. pen., l'atto di ricorso, le memoriee i motivi nuovi devono essere sottoscritti, a pena di inammissibilità, da difensoriiscritti nell'albo speciale della Corte di cassazione, cosicché il ricorso, sottoscrittoda difensore non abilitato, è inammissibile.Secondo la consolidata giurisprudenza di legittimità, inoltre, è inammissibileil ricorso per cassazione — _Corte di Cassazione — penale, sez. 7, n. 40705/2026_ (passaggio letto nel testo integrale della pronuncia)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Escludeva, inoltre, l'applicabilità della proroga di quindici giorni prevista dall'art. 585, comma 1-bis, cod. proc. pen., riservata all'imputato dichiarato assente e mai comparso nel corso dell'intero giudizio di primo grado. — _Corte di Cassazione — penale, sez. 6, n. 40014/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 585, comma 1-bis, del codice di procedura penale, promosso dalla Corte d'appello di Roma, sezione seconda penale, nel procedimento penale a carico di S. — _Corte costituzionale, n. 136/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La parte civile ha quindi spiegato ricorso per cassazione contro l'ordinanza della Corte d'appello di Trieste, denunciando, ai sensi dell'art. 606, lettera c), cod. proc. pen., la violazione dell'art. — _Corte costituzionale, n. 206/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2967) ‒ il legislatore ha attribuito alle sezioni penali della Corte d'appello la competenza in materia di convalida dei trattenimenti dei richiedenti protezione internazionale, oltre che alle sezioni penali della Corte di legittimità la competenza sui ricorsi, ai sensi dell'art. 606 del codice di procedura penale, avverso i provvedimenti della Corte d'appello. — _Corte costituzionale, n. 193/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 14 attualmente recita: «[c]ontro i decreti di convalida e di proroga di cui al comma 5 è proponibile ricorso per cassazione, entro cinque giorni dalla comunicazione, solo per i motivi di cui alle lettere a), b) e c) del comma 1 dell'articolo 606 del codice di procedura penale. — _Corte costituzionale, n. 205/2025_ (passaggio letto nel testo integrale della pronuncia)
-- pen., aveva assolto l’imputato dal reatoa lui ascritto perché il fatto non sussiste.Il ricorso per cassazione, secondo la disciplina generale del codice di rito, èrimedio sperimentabile esclusivamente dall’imputato (art. 607 cod. proc. pen.) edal pubblico ministero (art. — _Corte di Cassazione — penale, sez. 3, n. 26775/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «impugnazione_penale»
 - Regola di Lex «pen_cassazione»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri.
-- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 40606/2026, Corte di Cassazione — penale, sez. 7, n. 39848/2026, Corte costituzionale, n. 113/2020, Corte costituzionale, n. 88/2010, Corte di Cassazione — penale, sez. 3, n. 40506/2026, Corte di Cassazione — penale, sez. 5, n. 39132/2026.
-- 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 2, n. 40578/2026, Corte di Cassazione — penale, sez. 6, n. 40553/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 40606/2026, Corte di Cassazione — penale, sez. 6, n. 40014/2026, Corte di Cassazione — penale, sez. 7, n. 39848/2026, Corte costituzionale, n. 136/2026, Corte costituzionale, n. 113/2020, Corte costituzionale, n. 88/2010.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -71,14 +63,6 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - art. 607 c.p.p. (Ricorso dell'imputato e del pubblico ministero) — testo vigente, aggiornamento archivio n.d., versione `4f7e3153b655730c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art607
 - art. 569 c.p.p. (Ricorso immediato per cassazione) — testo vigente, aggiornamento archivio n.d., versione `49b46e48d247d97c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art569
 - art. 613 c.p.p. (Difensori) — testo vigente, aggiornamento archivio n.d., versione `b65f43449940f086` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art613
-- Corte di Cassazione — penale, sez. 6, n. 40560/2026 (testo integrale) — versione `242ea5b009958b1a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640560S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 7, n. 40705/2026 (testo integrale) — versione `b65524efd492632b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026740705O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 6, n. 40014/2026 (testo integrale) — versione `d4f89e95e76f2bfc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640014S&rows=1&wt=json
-- Corte costituzionale, n. 136/2026 (testo integrale) — versione `cc1:b4ad9af34f86` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/136
-- Corte costituzionale, n. 206/2026 (testo integrale) — versione `cc1:9cd00442dabc` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/206
-- Corte costituzionale, n. 193/2026 (testo integrale) — versione `cc1:925021fab26d` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/193
-- Corte costituzionale, n. 205/2025 (testo integrale) — versione `cc1:e89310fd205a` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/205
-- Corte di Cassazione — penale, sez. 3, n. 26775/2026 (testo integrale) — versione `074d6a3c0a536f94` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026326775S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -90,3 +74,5 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r7 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|26775/2026, pronuncia:Corte di Cassazione — penale|40606/2026
 - r8 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|136/2026, pronuncia:Corte costituzionale|193/2026, pronuncia:Corte costituzionale|205/2025, pronuncia:Corte costituzionale|206/2026, pronuncia:Corte di Cassazione — penale|26775/2026, pronuncia:Corte di Cassazione — penale|40014/2026
+- r11 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40560/2026, pronuncia:Corte di Cassazione — penale|40705/2026

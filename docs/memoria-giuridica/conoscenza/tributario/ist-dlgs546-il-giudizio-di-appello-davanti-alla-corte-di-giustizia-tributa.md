@@ -1,7 +1,7 @@
 # Il giudizio di appello davanti alla corte di giustizia tributaria di secondo grado
 
-- ID: `ist-dlgs546-il-giudizio-di-appello-davanti-alla-corte-di-giustizia-tributa` · materia: tributario · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 31 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs546-il-giudizio-di-appello-davanti-alla-corte-di-giustizia-tributa` · materia: tributario · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 52 d.lgs. 546/1992, art. 53 d.lgs. 546/1992, art. 54 d.lgs. 546/1992, art. 55 d.lgs. 546/1992.
 
@@ -53,12 +53,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 4, c.p.c., la violazione e la falsa applicazione dell’art. 52 d.lgs.n. 546 del 1992 poiché la sentenza impugnata ha erroneamente ritenutoche il motivo d’appello concernente la violazione del contraddittoriopreventivo andasse disatteso per la genericità delle censure ad essosottese, inidonee ad individuare uno specifico vizio della sentenzaappellata.4. — _Corte di Cassazione — civile, sez. 5, n. 29043/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 24 Cost., perché «il potere di determinare la proroga dei [termini] processuali fa capo ad un soggetto che ha come proprio compito istituzionale esser parte del processo», cioè, per quanto attiene alla vicenda in esame, la «competente direzione regionale» del Lazio, ossia il soggetto che «ha provveduto ad autorizzare l'appello ai sensi dell'art. 52 del d.lgs. n. 546/1992». — _Corte costituzionale, n. 56/2009_ (passaggio letto nel testo integrale della pronuncia)
-- 14908) la specificità dei motivi di appello, prescritta dall’art. 53 deld.lgs. n. 546 del 1992, non era esclusa dalla riproposizione delle ragioni edelle argomentazioni già poste a fondamento del ricorso introduttivo delgiudizio quando queste ex se esprimevano le ragioni di critica dellapronuncia appellata nel suo intero contenuto.3. — _Corte di Cassazione — civile, sez. 5, n. 29145/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 53, comma 2, secondo periodo, del decreto legislativo 31 dicembre 1992, n. 546 (Disposizioni sul processo tributario in attuazione della delega al Governo contenuta nell'art. — _Corte costituzionale, n. 121/2016_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nei giudizi di legittimità costituzionale dell'articolo 53, comma 2, secondo periodo, del decreto legislativo 31 dicembre 1992, n. 546, (Disposizioni sul processo tributario in attuazione della delega al Governo contenuta nell'articolo 30 della legge 30 dicembre 1991, n. — _Corte costituzionale, n. 141/2011_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'articolo 53, comma 2, secondo periodo, del decreto legislativo 31 dicembre 1992, n. 546 (Disposizioni sul processo tributario in attuazione della delega al Governo contenuta nell'articolo 30 della legge 30 dicembre 1991, n. — _Corte costituzionale, n. 17/2011_ (passaggio letto nel testo integrale della pronuncia)
+- La giurisprudenza di legittimità aveva interpretato quest'ultima previsione con particolare ampiezza, indicando come unico limite alla producibilità di nuovi documenti nel giudizio di secondo grado l'essere gli stessi diretti a dimostrare la fondatezza delle domande e delle eccezioni precluse dall'art. 57 del d.lgs. n. 546 del 1992 (Corte di cassazione, sezione quinta civile, sentenze 26 giugno 2024, n. 17638 e 10 aprile 2024, n. 9635; ordinanze 25 ottobre 2024, n. 27741, 24 luglio 2024, n. 20550, 22 aprile 2024, n. 10788 e 27 febbraio 2024, n. 5199). — _Corte costituzionale, n. 36/2025_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 - 602 del 1973. In particolare, il danno grave ed irreparabile va v alutato in relazione all’ammontare ed alla scadenza delle rate in cui può essere dilazionato il debito. 9.6 Autorizzazione all’appello D: L’art. 52 comma 2 del D.Lgs. n. 546 del 1992 preved e che gli uffici devono essere previamente autorizzati alla proposizione dell’appe llo principale dal responsabile del servizio del contenzioso della competente Direzione regionale. Talvolta gli uffici citano gli estremi dell’autoriz zazione ma omettono di allegarla. — _Agenzia delle Entrate, circolare n. 12 del 12/03/2010_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
@@ -72,8 +67,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Rimedi e forme, Documenti e dati da verificare, Questioni interpretative.
-- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 20167/2026, Corte di Cassazione — civile, sez. 5, n. 17980/2026, Corte di Cassazione — civile, sez. 5, n. 29348/2026, Corte di Cassazione — civile, sez. 5, n. 28862/2026, Corte di Cassazione — civile, sez. 5, n. 24571/2026, Corte di Cassazione — civile, sez. 5, n. 29022/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 36/2025.
+- 19 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 29043/2026, Corte di Cassazione — civile, sez. 5, n. 20167/2026, Corte di Cassazione — civile, sez. 5, n. 17980/2026, Corte costituzionale, n. 56/2009, Corte di Cassazione — civile, sez. 5, n. 29348/2026, Corte di Cassazione — civile, sez. 5, n. 29145/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -98,12 +92,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 113 d.lgs. 175/2024 (TU giustizia tributaria) (Rimessione alla corte di giustizia tributaria di primo grado) — testo vigente, aggiornamento archivio 24/11/2026, versione `9a1245c4f3ab704c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art113
 - art. 114 d.lgs. 175/2024 (TU giustizia tributaria) (Non riproponibilità dell'appello dichiarato inammissibile) — testo vigente, aggiornamento archivio 24/11/2026, versione `e4f64290fa406e53` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art114
 - art. 115 d.lgs. 175/2024 (TU giustizia tributaria) (Norme applicabili) — testo vigente, aggiornamento archivio 24/11/2026, versione `2bf828954ce3d58a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art115
-- Corte di Cassazione — civile, sez. 5, n. 29043/2026 (testo integrale) — versione `c1e8666917a666c7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529043O&rows=1&wt=json
-- Corte costituzionale, n. 56/2009 (testo integrale) — versione `cc1:5f91e96d9f39` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/56
-- Corte di Cassazione — civile, sez. 5, n. 29145/2026 (testo integrale) — versione `b5c494aed4140c57` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529145O&rows=1&wt=json
-- Corte costituzionale, n. 121/2016 (testo integrale) — versione `cc1:4962cbe02cdb` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/121
-- Corte costituzionale, n. 141/2011 (testo integrale) — versione `cc1:bc5d8e810f01` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/141
-- Corte costituzionale, n. 17/2011 (testo integrale) — versione `cc1:cb526932620e` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/17
+- Corte costituzionale, n. 36/2025 (testo integrale) — versione `cc1:c5e60de417bc` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/36
 - Agenzia delle Entrate, circolare n. 12 del 12/03/2010 (documento di prassi) — versione `33547163eeda5a92` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2010/marzo-2010
 - Agenzia delle Entrate, circolare n. 56 del 24/09/2008 (documento di prassi) — versione `6e9932d04f1761ce` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2008/settembre-2008
 - Agenzia delle Entrate, circolare n. 45 del 13/06/2008 (documento di prassi) — versione `8e99e8eff6cd8208` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2008/giugno-2008
@@ -115,3 +104,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs546:19
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|121/2016, pronuncia:Corte costituzionale|141/2011, pronuncia:Corte costituzionale|17/2011, pronuncia:Corte costituzionale|56/2009, pronuncia:Corte di Cassazione — civile|29043/2026, pronuncia:Corte di Cassazione — civile|29145/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|36/2025

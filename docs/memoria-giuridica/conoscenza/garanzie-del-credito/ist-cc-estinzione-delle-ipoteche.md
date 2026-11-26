@@ -1,7 +1,7 @@
 # Estinzione delle ipoteche
 
-- ID: `ist-cc-estinzione-delle-ipoteche` · materia: garanzie del credito · revisione 3 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-estinzione-delle-ipoteche` · materia: garanzie del credito · revisione 5 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2878 c.c., art. 2879 c.c., art. 2880 c.c., art. 2881 c.c..
 
@@ -37,19 +37,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- In sostanza, superando la condivisa opinione della giurisprudenza civile e penale sulla natura derivativa del titolo di acquisto del bene immobile da parte dello Stato a seguito della confisca, il legislatore ha inteso ricomprendere questa misura nel solco delle cause di estinzione dell'ipoteca disciplinate dall'art. 2878 cod. civ.»; 3) i soggetti legittimati all'azione sono individuati nei creditori ipotecari, pignoranti od intervenuti nell'esecuzione (comma 198), ai quali, a seguito della sentenza additiva della Corte costituzionale n. — _Corte di Cassazione — penale, sez. 1, n. 5044/2025_ (passaggio letto nel testo integrale della pronuncia)
-- La confisca viene, in sostanza, assimilata, «quoad effecta, al "perimento del bene", vicenda della quale l'art. 2878 c.c. predica, come conseguenza, l'estinzione del diritto reale di garanzia» (Cass., n. — _Corte costituzionale, n. 160/2024_ (passaggio letto nel testo integrale della pronuncia)
-- 5 c.c., tra le cause legali diestinzione dell’ipoteca è prevista la rinuncia del creditore.L’art. 2879 c.c. prevede, in proposito, che «la rinunzia del cre-ditore all’ipoteca deve essere espressa e deve risultare da attoscritto, sotto pena di nullità» (comma 1) e che «la rinunzia nonha effetto di fronte ai terzi che anteriormente alla cancellazionedell’ipoteca abbiano acquistato il diritto all’ipoteca medesima edeseguito la relativa annotazione a termin — _Corte di Cassazione — civile, sez. 3, n. 27787/2026_ (passaggio letto nel testo integrale della pronuncia)
-- rinnovazione della trascrizione del pignoramento del2010, sul dedotto presupposto che fosse parziale e non conformeall’originaria trascrizione; b) poi la questione della estinzione(anticipata, anomala o atipica) dell’intera procedura esecutiva e dellaconseguente prescrizione del credito; ed infine, c) la questione dellaprescrizione dell’ipoteca ex art. 2880 c.c. in favore del terzo acquirente(usucapio libertatis). In sintesi, il giudice dell’opposizione:a) quanto all’estinzione dell’intera procedura, ha osservato che ilpignoramento, che colpisce una pluralità di beni distinti, non — _Corte di Cassazione — civile, sez. 3, n. 14250/2026_ (passaggio letto nel testo integrale della pronuncia)
-- rma di Banca MPS del luglio 2021: secondo entrambi i giudici dimerito detta documentazione permetteva di individuare con certezzache i mutui fondiari in esame rientravano nell’operazione dicartolarizzazione; b) ai sensi dell’art. 2880 c.c., il diritto del creditore ipotecario diagire nei confronti del terzo acquirente del bene ipotecato si estingueper prescrizione con il decorso di venti anni dalla trascrizione del titolodi acquisto. — _Corte di Cassazione — civile, sez. 3, n. 7504/2026_ (passaggio letto nel testo integrale della pronuncia)
-- TUB) per la qualifica fondiaria del credito erogato dall’istituto di credito, la successiva iscrizione ipotecaria, intervenuta ai sensi dell’art. 2881 c.c., da parte del creditore in relazione al medesimo credito già erogato dall’istituto di credito, non muta la natura fondiaria del credito, qualora non sia intervenuta sul bene immobile oggetto di garanzia altra iscrizione ipotecaria di primo grado, dovendosi ritenere che, ai sensi del sopra richiamato art. — _Corte di Cassazione — civile, sez. 3, n. 15235/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 5044/2025, Corte costituzionale, n. 160/2024, Corte di Cassazione — civile, sez. 3, n. 27787/2026, Corte di Cassazione — civile, sez. 3, n. 14250/2026, Corte di Cassazione — civile, sez. 3, n. 7504/2026, Corte di Cassazione — civile, sez. 3, n. 15235/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -57,14 +53,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2879 c.c. (Rinunzia all'ipoteca) — testo vigente, aggiornamento archivio n.d., versione `c96cbbc25acfd5c5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2879
 - art. 2880 c.c. (Prescrizione rispetto a beni acquistati da terzi) — testo vigente, aggiornamento archivio n.d., versione `1ab1d234b4417d8d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2880
 - art. 2881 c.c. (Nuova iscrizione dell'ipoteca) — testo vigente, aggiornamento archivio n.d., versione `f8832c8491e023a8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2881
-- Corte di Cassazione — penale, sez. 1, n. 5044/2025 (testo integrale) — versione `c3765c54e686fddf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025105044S&rows=1&wt=json
-- Corte costituzionale, n. 160/2024 (testo integrale) — versione `cc1:6977d3a5dae7` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/160
-- Corte di Cassazione — civile, sez. 3, n. 27787/2026 (testo integrale) — versione `629fb0e3f66ac840` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327787S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 14250/2026 (testo integrale) — versione `46f77c5af46608ae` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026314250S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 7504/2026 (testo integrale) — versione `bb71e775f7e4f250` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026307504O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 15235/2025 (testo integrale) — versione `cd203ea200cd7f0d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025315235O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|160/2024, pronuncia:Corte di Cassazione — civile|14250/2026, pronuncia:Corte di Cassazione — civile|15235/2025, pronuncia:Corte di Cassazione — civile|27787/2026, pronuncia:Corte di Cassazione — civile|7504/2026, pronuncia:Corte di Cassazione — penale|5044/2025
+- r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

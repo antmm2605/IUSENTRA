@@ -1,7 +1,7 @@
 # Somministrazione (c.c., artt. 1559-1570)
 
-- ID: `ist-cc-somministrazione` · materia: contratti · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-somministrazione` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1559 c.c., art. 1560 c.c., art. 1561 c.c., art. 1562 c.c..
 
@@ -43,20 +43,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- fabbricazione o produzione di beni edaveva dato istruzioni per la corretta esecuzione, in tal modo utilizzando, l’appaltatrice, materiale di fatto provenienteN umero sezionale 184/2026 dall’impresa ordinante; 4) è un rapporto di durata ai senDsait a pubblicazione 04/06/2026dell’art. 1559 c.c. a tempo indetermianto, con fornitura acadenza periodica delle singole prestazioni, nel quale gliintervalli temporali costituiscono espressione della cadenzaperiodica delle singole prestazioni oggetto di contratto; e, aisensi dell’art. — _Corte di Cassazione — civile, sez. L, n. 17880/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1.9 Si è anche puntualizzato che l’obbligo di compilazione della scheda non sussiste nell’ipotesi in cui la fornitura del carburante avvenga nell’àmbito di un contratto di «netting» , fattispecie negoziale riconducibile alla somministrazione di beni di cui all’art.1559 c.c. (cfr. — _Corte di Cassazione — civile, sez. 5, n. 30511/2025_ (passaggio letto nel testo integrale della pronuncia)
-- , che non prevede particolari rigorismi di forma, lasciando alla volontà delle parti ampia libertàe il contratto in esame , è caratterizzato in base alla periodicità e continuità delle prestazioni in funzione del fabbisogno del somministrato, elementi presenti nel rapporto contrattuale intercorso tra le parti,e che l’art. 1560 c.c. secondo cui in ipotesi di mancata pattuizione sull’entità della somministrazione, questa si intende corrispondente al fabbisogno della parte avente diritto; contesta che la Corte d’appello abbia negato la riconducibilità del rapporto in esame a quel tipo contrattuale per non esservi stata la prova della predeterminazione del fabbisogno del sommini — _Corte di Cassazione — civile, sez. 3, n. 33412/2024_ (passaggio letto nel testo integrale della pronuncia)
-- l’eventuale indeterminatezza della clausola che prevedeva la tariffa agevolata potrebbe rilevare in teoria ai fini della nullità dell’oggetto per indeterminatezza, ma non sul piano del petitum sostanziale ai fini della giurisdizione; -) sia perché all’eventuale indeterminatezza della tariffa dovuta al somministrante sopperiscono le previsioni dell’art. 1561 c.c.. — _Corte di Cassazione — civile, sez. U, n. 24343/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 360, comma 1 n.3 c.p.c.” la“violazione e/o falsa applicazione degli artt. 1561, 1564- 1565, 1567, 1568 e 1569 c.c., 1175 e 1375 c.c.”;in particolare, la corte territoriale non avrebbe tenuto conto del fatto che la predeterminazione e quantificazione del prezzo sarebbe elemento assolutamente anodino e non significativo ; difatti, l’art. — _Corte di Cassazione — civile, sez. 3, n. 33412/2024_ (passaggio letto nel testo integrale della pronuncia)
-- In mancanza di accordo sul prezzo dei contratti di fornitura periodica, l’art. 1561 cod. civ. richiama l’art. — _Corte di Cassazione — civile, sez. 2, n. 4524/2022_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 12272/2026, Corte costituzionale, n. 262/2006, Corte di Cassazione — civile, sez. 3, n. 25865/2026, Corte di Cassazione — civile, sez. 1, n. 22961/2025, Corte di Cassazione — civile, sez. 3, n. 20187/2025.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 17880/2026, Corte di Cassazione — civile, sez. 3, n. 12272/2026, Corte di Cassazione — civile, sez. 5, n. 30511/2025, Corte costituzionale, n. 262/2006, Corte di Cassazione — civile, sez. 3, n. 25865/2026, Corte di Cassazione — civile, sez. 1, n. 22961/2025.
 
 ## Fonti con versione
 - art. 1559 c.c. (Nozione) — testo vigente, aggiornamento archivio n.d., versione `a8c79ff2df2fee35` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1559
@@ -71,11 +66,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1568 c.c. (Esclusiva a favore dell'avente diritto alla somministrazione) — testo vigente, aggiornamento archivio n.d., versione `1dabd1c567af810d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1568
 - art. 1569 c.c. (Contratto a tempo indeterminato) — testo vigente, aggiornamento archivio n.d., versione `62e2cc51cf8ccc43` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1569
 - art. 1570 c.c. (Rinvio) — testo vigente, aggiornamento archivio n.d., versione `35c4cec50b5dd00c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1570
-- Corte di Cassazione — civile, sez. L, n. 17880/2026 (testo integrale) — versione `f8f15a80a30fc32f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L17880O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 30511/2025 (testo integrale) — versione `86de0703ea11f841` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025530511O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 33412/2024 (testo integrale) — versione `2ae4740c9c8511c7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024333412O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. U, n. 24343/2025 (testo integrale) — versione `57b3a25a093070d3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025U24343O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 4524/2022 (testo integrale) — versione `89584f64f2f29dd5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022204524O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -83,3 +73,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Somministrazione» → «Somministrazione (c.c., artt. 1559-1570)»); ID invariato
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17880/2026, pronuncia:Corte di Cassazione — civile|24343/2025, pronuncia:Corte di Cassazione — civile|30511/2025, pronuncia:Corte di Cassazione — civile|33412/2024, pronuncia:Corte di Cassazione — civile|4524/2022
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

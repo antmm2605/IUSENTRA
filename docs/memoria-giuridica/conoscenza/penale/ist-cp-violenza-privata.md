@@ -1,7 +1,7 @@
 # Violenza privata
 
-- ID: `ist-cp-violenza-privata` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-violenza-privata` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 610 c.p..
 
@@ -40,17 +40,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- pen., che resterebbe assorbito in quello diestorsione;2)il secondo, con cui sono dedotti il vizio di violazione di legge e il vizio diomessa motivazione in ordine alla sussistenza degli elementi costitutividel delitto di estorsione, e con il quale si contesta l’omessariqualificazione del fatto come violenza privata, ai sensi dell’art. 610,cod. pen.sono - entrambi - non consentiti perché meramente reiterativi didoglianze già dedotte in appello (Sez. — _Corte di Cassazione — penale, sez. 7, n. 38456/2026_ (passaggio letto nel testo integrale della pronuncia)
-- M., per i delitti di violenza privata (art. 610 del codice penale) e di danneggiamento (art. — _Corte costituzionale, n. 151/2023_ (passaggio letto nel testo integrale della pronuncia)
-- in relazione al delitto di violenza privata (art. 610 cod. pen.), per avere posizionato la propria autovettura in prossimità dell'ingresso dell'abitazione delle persone offese, impedendo a queste ultime l'accesso e l'uscita dall'abitazione stessa. — _Corte costituzionale, n. 28/2022_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 5, n. 40374/2026, Corte costituzionale, n. 248/2020.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 40374/2026, Corte di Cassazione — penale, sez. 7, n. 38456/2026, Corte costituzionale, n. 151/2023, Corte costituzionale, n. 28/2022, Corte costituzionale, n. 248/2020.
 
 ## Fonti con versione
 - art. 610 c.p. (Violenza privata) — testo vigente, aggiornamento archivio n.d., versione `9b374dc4481bcd36` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art610
@@ -60,12 +58,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
 - art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
 - art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
-- Corte di Cassazione — penale, sez. 7, n. 38456/2026 (testo integrale) — versione `96610624b88d1bef` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026738456O&rows=1&wt=json
-- Corte costituzionale, n. 151/2023 (testo integrale) — versione `cc1:d2fd5b80773a` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/151
-- Corte costituzionale, n. 28/2022 (testo integrale) — versione `cc1:b70642fa4e59` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/28
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|248/2020, pronuncia:Corte di Cassazione — penale|40374/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|151/2023, pronuncia:Corte costituzionale|28/2022, pronuncia:Corte di Cassazione — penale|38456/2026
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

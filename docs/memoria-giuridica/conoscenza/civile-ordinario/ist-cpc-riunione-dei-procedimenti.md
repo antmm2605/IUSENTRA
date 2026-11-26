@@ -1,7 +1,7 @@
 # Riunione dei procedimenti
 
-- ID: `ist-cpc-riunione-dei-procedimenti` · materia: civile ordinario · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-riunione-dei-procedimenti` · materia: civile ordinario · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 273 c.p.c., art. 274 c.p.c..
 
@@ -38,19 +38,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 15 l.fall., in quantodirette a regolare la medesima situazione di crisi, sono inrapporto di continenza; - tali domande, se pendenti innanzi allostesso tribunale, devono essere, di conseguenza, riunite anorma dell’art. 273 c.p.c., onde assicurare il “coordinamento trai due procedimenti, pacificamente indispensabile per l’identitàdella crisi da regolare”; - la pendenza di una domanda diconcordato preventivo, sia esso ordinario o con riserva, ai sensidell’art. — _Corte di Cassazione — civile, sez. 1, n. 22772/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 26450/2020a quello in esame, ai sensi dell’art. 273 c.p.c., o di una loro trattazionecongiunta, in quanto non più pendenti ma definiti rispettivamente consentenza n. — _Corte di Cassazione — civile, sez. 5, n. 21695/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 30405/2023, disponeva preliminarmente lariunione dei due procedimenti ex art. 274 c.p.c. per connessionesoggettiva ed oggettiva impropria, precisando che «i motivi diricorso, identici nei due ricorsi (attinenti alle ordinanze “gemelle”del Tribunale di Bari nn. — _Corte di Cassazione — civile, sez. 2, n. 28729/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ.) o la loro riunione per connessione (art. 274 cod. proc. civ.), si tratta di facoltà non sempre esperibili: nello specifico, la riunione dipende dallo stadio di avanzamento dei due giudizi. — _Corte costituzionale, n. 177/2022_ (passaggio letto nel testo integrale della pronuncia)
-- In particolare, se la causa pregiudicata e quella pregiudicante pendono dinanzi a giudici diversi all'interno dello stesso ufficio giudiziario, il coordinamento si realizza con la riunione ai sensi dell'art. 274 cod. proc. civ., che viene disposta - con provvedimento discrezionale e quindi insindacabile in sede di legittimità (Corte di cassazione, sezione sesta civile, sottosezione terza, ordinanza 17 maggio 2017, n. — _Corte costituzionale, n. 253/2020_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 23617/2026, Corte costituzionale, n. 26/2006, Corte costituzionale, n. 361/2002, Corte costituzionale, n. 230/2010.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 23617/2026, Corte di Cassazione — civile, sez. 1, n. 22772/2026, Corte di Cassazione — civile, sez. 5, n. 21695/2026, Corte costituzionale, n. 26/2006, Corte costituzionale, n. 361/2002, Corte di Cassazione — civile, sez. 2, n. 28729/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -58,14 +54,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 274 c.p.c. (Riunione di procedimenti relativi a cause connesse) — testo vigente, aggiornamento archivio n.d., versione `154c5425fc4f09c7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art274
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
 - art. 17 d.lgs. 14/2019 (CCII) (Accesso alla composizione negoziata) — testo vigente, aggiornamento archivio 21/11/2026, versione `629a3f42865a3e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art17
-- Corte di Cassazione — civile, sez. 1, n. 22772/2026 (testo integrale) — versione `b49e8674f49994f3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026122772S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 21695/2026 (testo integrale) — versione `691ec85079cd17e0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026521695O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 28729/2026 (testo integrale) — versione `2a2bc779577108f6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228729O&rows=1&wt=json
-- Corte costituzionale, n. 177/2022 (testo integrale) — versione `cc1:6a61ad4f3639` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/177
-- Corte costituzionale, n. 253/2020 (testo integrale) — versione `cc1:114f87d10e04` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/253
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|177/2022, pronuncia:Corte costituzionale|253/2020, pronuncia:Corte costituzionale|26/2006, pronuncia:Corte costituzionale|361/2002, pronuncia:Corte di Cassazione — civile|23617/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2943, norma:ccii:17, norma:cpc:152, norma:cpc:323
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|177/2022, pronuncia:Corte costituzionale|253/2020, pronuncia:Corte di Cassazione — civile|21695/2026, pronuncia:Corte di Cassazione — civile|22772/2026, pronuncia:Corte di Cassazione — civile|28729/2026
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

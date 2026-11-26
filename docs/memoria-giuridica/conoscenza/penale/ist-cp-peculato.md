@@ -1,7 +1,7 @@
 # Peculato (c.p., art. 314)
 
-- ID: `ist-cp-peculato` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-peculato` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 314 c.p..
 
@@ -38,19 +38,16 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 2.1 Con il primo denunzia la violazione di legge e il vizio di motivazione in relazione all'art. 314 cod. pen., con riferimento ai capi 1), 2), 5), 7) e 10), per non avere esaminato la tesi difensiva secondo la quale non erano state acquisite prove dimostrative che Piccoli avesse prelevato arbitrariamente e consapevolmente le somme di denaro relative ai ruoli esattoriali per utilizzarle a fini "palesemente personali". — _Corte di Cassazione — penale, sez. 6, n. 40020/2026_ (passaggio letto nel testo integrale della pronuncia)
-- In via preliminare, si osserva come, nel caso di specie, non possa porsialcun problema in punto di prevedibilità e attuazione del contraddittorio, attesoche, da un lato, la contestazione originaria indicava gli elementi costitutivi anchedella distinta figura delittuosa di cui all’art. 314 cod. pen. e, dall’altro, la diversaqualificazione giuridica è stata sollecitata dal Pubblico Ministero con i motivi diimpugnazione e così eliminando alla radice il rischio di compressione olimitazione del diritto al contraddittorio, anche alla luce del principio affermato daCorte EDU 11 dicembre 2007, Drassich c. — _Corte di Cassazione — penale, sez. 2, n. 39530/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen.), per avere concordato l'emissione del decreto di espulsione di Osama Almasri ed il successivo trasferimento in Libia mediante un volo della Compagnia Aeronautica Italiana (CAI) spa; nonché - con riferimento ai soli Ministro Piantedosi e sottosegretario Mantovano - peculato (art. 314 cod. pen.), per la distrazione dell'aereo dall'utilizzo cui era destinato e l'appropriazione del carburante necessario per il volo di rimpatrio di Osama Almasri; - che il 5 agosto 2025 il Collegio ha formulato alla Camera dei deputati richiesta di autorizzazione a procedere nei confronti delle persone sottoposte a indagine ai sensi dell'art. — _Corte costituzionale, n. 190/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen.), per avere concordato l'emissione del decreto di espulsione di Osama Almasri ed il successivo trasferimento in Libia mediante un volo della Compagnia Aeronautica Italiana spa; e di peculato (art. 314 cod. pen.), per la distrazione dell'aereo dall'utilizzo cui era destinato e l'appropriazione del carburante necessario per il volo di rimpatrio di Osama Almasri; che il 5 agosto 2025 il Collegio per i reati ministeriali ha richiesto alla Camera dei deputati l'autorizzazione a procedere, ai sensi dell'art. — _Corte costituzionale, n. 122/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - art. 314 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 175/1971); il testo va letto con le pronunce della Corte.
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 230/2021.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 40020/2026, Corte di Cassazione — penale, sez. 2, n. 39530/2026, Corte costituzionale, n. 190/2026, Corte costituzionale, n. 122/2026, Corte costituzionale, n. 230/2021.
 
 ## Fonti con versione
 - art. 314 c.p. (Peculato) — testo vigente, aggiornamento archivio n.d., versione `05313a0275a68aec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art314
@@ -59,10 +56,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 33-bis c.p.p. (Attribuzioni del tribunale in composizione collegiale) — testo vigente, aggiornamento archivio n.d., versione `04b875a9eb484889` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33bis
-- Corte di Cassazione — penale, sez. 6, n. 40020/2026 (testo integrale) — versione `8091a0cd28916c77` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640020S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 2, n. 39530/2026 (testo integrale) — versione `2188640f0fa3175b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026239530S&rows=1&wt=json
-- Corte costituzionale, n. 190/2026 (testo integrale) — versione `cc1:b6b03eccd47c` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/190
-- Corte costituzionale, n. 122/2026 (testo integrale) — versione `cc1:60deb089a9a4` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/122
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -70,3 +63,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33bis, norma:cpp:50, norma:cpp:4, norma:cpp:6
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Peculato» → «Peculato (c.p., art. 314)»); ID invariato
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|122/2026, pronuncia:Corte costituzionale|190/2026, pronuncia:Corte di Cassazione — penale|39530/2026, pronuncia:Corte di Cassazione — penale|40020/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

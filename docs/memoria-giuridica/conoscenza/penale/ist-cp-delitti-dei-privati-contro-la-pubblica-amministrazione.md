@@ -1,7 +1,7 @@
 # Delitti dei privati contro la pubblica Amministrazione
 
-- ID: `ist-cp-delitti-dei-privati-contro-la-pubblica-amministrazione` · materia: penale · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 33 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-dei-privati-contro-la-pubblica-amministrazione` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 27 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 336 c.p., art. 337 c.p., art. 337-bis c.p., art. 338 c.p..
 
@@ -42,21 +42,16 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- CONSIDERATO IN FATTO E IN DIRITTO Visti gli atti, la sentenza impugnata (condanna per il delitto di cui all'art. 336 c.p.); Esaminati i motivi del ricorso proposto da Gangi Cristian, relativi alla mancata esclusione della recidiva, al mancato riconoscimento delle circostanze attenuanti, alla dosimetria della pena; Ritenuto il motivo inammissibile perché del tutto generico, non essendo stato dedotto alcunchè; Ritenuto, pertanto, che il ricorso deve essere dichiarato i — _Corte di Cassazione — penale, sez. 7, n. 40081/2026_ (passaggio letto nel testo integrale della pronuncia)
-- enza e convergente con quello del Tribunale in merito all'idoneità dell'opposizione all'attività di ufficio, essendo evidentemente irrilevante se il pubblico ufficiale minacciato non avesse il potere di assecondare la richiesta illegittima dell'imputato, in quanto è la contrarietà alla legge dell'atto richiesto che qualifica la condotta di cui all'art. 336 c.p.; Da quanto precede deriva la inammissibilità del ricorso dalla quale consegue ex art. — _Corte di Cassazione — penale, sez. 7, n. 39813/2026_ (passaggio letto nel testo integrale della pronuncia)
-- essa alla prova è consentita per il reato di ricettazione, punito con la reclusione da due a otto anni e posto a tutela di beni giuridici di rilievo «almeno pari» a quelli protetti dalle fattispecie oggetto del giudizio, nonché per alcuni delitti contro la pubblica amministrazione, quali la violenza o minaccia e la resistenza a pubblico ufficiale (artt. 336 e 337 cod. pen.), entrambi puniti con la reclusione sino a cinque anni, e l'oltraggio a pubblico ufficiale (art. — _Corte costituzionale, n. 180/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen.) e di violenza o minaccia a un pubblico ufficiale (art. 336 cod. pen.). — _Corte costituzionale, n. 111/2026_ (passaggio letto nel testo integrale della pronuncia)
-- In particolare, il Tribunale ha osservato che le parti avevano determinato la pena base per il delitto previsto dall'art. 337 cod. pen. in diciotto mesi di reclusione, aumentandola di sei mesi per il riconoscimento della circostanza aggravante di cui al secondo comma della medesima disposizione. — _Corte di Cassazione — penale, sez. 6, n. 40641/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con la sentenza impugnata, la Corte di appello di Bologna ha confermatola sentenza di condanna pronunciata, all’esito del giudizio abbreviato, dal Giudicedell’udienza preliminare del Tribunale di Modena il 15 luglio 2025, con la qualePuca Giuseppe era stato ritenuto responsabile dei reati di cui all'art. 337 cod.pen. (capo 1), agli artt. — _Corte di Cassazione — penale, sez. 4, n. 40636/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - art. 338 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 175/1971); il testo va letto con le pronunce della Corte.
-- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 39176/2026, Corte costituzionale, n. 172/2025, Corte di Cassazione — penale, sez. 6, n. 40553/2026, Corte di Cassazione — penale, sez. 7, n. 10986/2024, Corte di Cassazione — penale, sez. 7, n. 31120/2022, Corte di Cassazione — penale, sez. 6, n. 37740/2026.
+- 35 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 40081/2026, Corte di Cassazione — penale, sez. 7, n. 39813/2026, Corte di Cassazione — penale, sez. 7, n. 39176/2026, Corte costituzionale, n. 180/2026, Corte costituzionale, n. 111/2026, Corte costituzionale, n. 172/2025.
 
 ## Fonti con versione
 - art. 336 c.p. (Violenza o minaccia a un pubblico ufficiale) — testo vigente, aggiornamento archivio n.d., versione `1e7bcaea13395827` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art336
@@ -86,12 +81,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 50 c.p.p. (Azione penale) — testo vigente, aggiornamento archivio n.d., versione `f0198cb7b99de4fe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art50
 - art. 157 c.p. (Prescrizione. Tempo necessario a prescrivere) — testo vigente, aggiornamento archivio n.d., versione `7566893a65bf3146` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art157
 - art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
-- Corte di Cassazione — penale, sez. 7, n. 40081/2026 (testo integrale) — versione `4288944660f04849` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026740081O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 7, n. 39813/2026 (testo integrale) — versione `79f1fe5cf0cf8572` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026739813O&rows=1&wt=json
-- Corte costituzionale, n. 180/2026 (testo integrale) — versione `cc1:e803d4522cbf` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/180
-- Corte costituzionale, n. 111/2026 (testo integrale) — versione `cc1:70b6296c72c8` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/111
-- Corte di Cassazione — penale, sez. 6, n. 40641/2026 (testo integrale) — versione `3faf83f96fcf1f3d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640641S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 4, n. 40636/2026 (testo integrale) — versione `3878eb49e21986aa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026440636S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -100,3 +89,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte costituzionale|111/2026
 - r5 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:4, norma:cpp:6
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|111/2026, pronuncia:Corte costituzionale|180/2026, pronuncia:Corte di Cassazione — penale|39813/2026, pronuncia:Corte di Cassazione — penale|40081/2026, pronuncia:Corte di Cassazione — penale|40636/2026, pronuncia:Corte di Cassazione — penale|40641/2026
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

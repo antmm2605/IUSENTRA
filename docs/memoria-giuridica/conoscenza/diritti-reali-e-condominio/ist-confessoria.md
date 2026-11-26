@@ -1,7 +1,7 @@
 # Azione confessoria (servitù)
 
-- ID: `ist-confessoria` · materia: diritti reali e condominio · revisione 11 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-confessoria` · materia: diritti reali e condominio · revisione 13 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** citazione per l'accertamento della servitù, la cessazione degli impedimenti e la rimessione in pristino.
 
@@ -43,14 +43,14 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Si tratterebbe, dunque, di un'azione rientrante nell'art. 1079 cod. civ., in relazione alla quale, a sensi dell'art. — _Corte costituzionale, n. 272/2012_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «dr_confessoria»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Termini, Giudice e rito, Questioni interpretative.
-- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 27621/2026, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 3, n. 29096/2026, Corte di Cassazione — civile, sez. 3, n. 28205/2026, Corte costituzionale, n. 97/2019, Corte costituzionale, n. 98/2014.
+- Sezioni senza fonte: Termini, Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 27621/2026, Corte costituzionale, n. 272/2012, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 3, n. 29096/2026, Corte di Cassazione — civile, sez. 3, n. 28205/2026, Corte costituzionale, n. 97/2019.
 
 ## Fonti con versione
 - art. 1079 c.c. (Accertamento della servitù) — testo vigente, aggiornamento archivio n.d., versione `339e31814b96e190` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1079
@@ -65,7 +65,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte costituzionale, n. 272/2012 (testo integrale) — versione `cc1:4ee1e1b7a1aa` — https://www.cortecostituzionale.it/scheda-pronuncia/2012/272
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -79,3 +78,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|97/2019, pronuncia:Corte di Cassazione — civile|28205/2026, pronuncia:Corte di Cassazione — civile|29096/2026, pronuncia:Corte di Cassazione — civile|29672/2026
 - r10 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27621/2026
 - r11 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|272/2012
+- r13 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

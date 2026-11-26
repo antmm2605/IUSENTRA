@@ -1,7 +1,7 @@
 # Locazione di fondi urbani
 
-- ID: `ist-cc-locazione-di-fondi-urbani` · materia: locazioni · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-locazione-di-fondi-urbani` · materia: locazioni · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1607 c.c., art. 1608 c.c., art. 1609 c.c., art. 1610 c.c..
 
@@ -40,16 +40,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 288 prevedeva, per quelli per i quali eraprevista la corresponsione di un canone di locazione sul modello delladisciplina dell’ “equo canone”, ulteriori esborsi per gli utilizzatori, cui siapplicava l’art. 1609 c.c., oltre al pagamento delle spese di gestione efunzionamento delle parti comuni, analoghe alle spese condominiali.2. — _Corte di Cassazione — civile, sez. 5, n. 27998/2026_ (passaggio letto nel testo integrale della pronuncia)
-- o al creditore da parte di un terzo, in via generale, trova, infatti , la propria ratio nell’esigenza di garantire a quest’ultimo il recupero dell’esborso effettuato e attribuisce al solvens il diritto di credito, con tutte le azioni, garanzie ed accessori, inclusi iprivilegi che spettavano al creditore originario nei confronti del debitore; - l ’ art. 1612 del codice civile cileno stabilisce che il trasferimento del diritto di Ric. — _Corte di Cassazione — civile, sez. 1, n. 7830/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Documenti e dati da verificare, Questioni interpretative.
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 87/1984.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 27998/2026, Corte costituzionale, n. 87/1984, Corte di Cassazione — civile, sez. 1, n. 7830/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -62,11 +61,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1613 c.c. (Facoltà di recesso degli impiegati pubblici) — testo vigente, aggiornamento archivio n.d., versione `c81e47f9834e2c37` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1613
 - art. 1614 c.c. (Morte dell'inquilino) — testo vigente, aggiornamento archivio n.d., versione `049ef628f6945883` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1614
 - art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
-- Corte di Cassazione — civile, sez. 5, n. 27998/2026 (testo integrale) — versione `817d63a5146ab05b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026527998O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 7830/2025 (testo integrale) — versione `a7787865e917bf80` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025107830O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|87/1984
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:21, norma:cc:2907, norma:cpc:447bis
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27998/2026, pronuncia:Corte di Cassazione — civile|7830/2025
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

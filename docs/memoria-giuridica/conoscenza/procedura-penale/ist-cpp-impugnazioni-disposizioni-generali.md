@@ -1,7 +1,7 @@
 # Impugnazioni: disposizioni generali (c.p.p., artt. 568-592)
 
-- ID: `ist-cpp-impugnazioni-disposizioni-generali` · materia: procedura penale · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 33 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-impugnazioni-disposizioni-generali` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 27 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 568 c.p.p., art. 569 c.p.p., art. 570 c.p.p., art. 571 c.p.p..
 
@@ -51,25 +51,19 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- di rinunciarvi.Va, quindi riaffermato, in linea con il principio delle Sezioni Unite, chel’imputato non ha il potere di rinunciare all’applicazione del beneficio dellasospensione condizionale della pena, che costituisce esercizio del potere riservatoal giudice, e che, ai fini della configurabilità dell’interesse all’impugnazione - che,a norma dell’art. 568 cod. proc. pen. deve essere sempre concreto e attuale poichél'impugnazione deve risultare idonea a rimuovere un provvedimentopregiudizievole e a procurare all'impugnante una situazione pratica e giuridica piùvantaggiosa - non assume rilevanza la mera opportunità di riservare il beneficioper eventuali condanne, diversamente dai casi in cui, come avveniva per ilben — _Corte di Cassazione — penale, sez. 6, n. 39081/2026_ (passaggio letto nel testo integrale della pronuncia)
-- o e nei cui confronti non è stato instaurato il contraddittorio in grado di appello; che la giurisprudenza di legittimità è, in effetti, consolidata nel senso che le ordinanze dibattimentali di esclusione della parte civile non sono suscettibili né di impugnazione immediata ed autonoma, stante il principio di tassatività dei mezzi di impugnazione (art. 568 cod. proc. pen.), né di impugnazione differita unitamente alla sentenza, ai sensi dell'art. — _Corte costituzionale, n. 114/2016_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Violazione dell’art. 568 cod. proc. pen., non potendosi ritenersiemendabile con la procedura di correzione dell’errore materiale l’omissione dellacondanna solidale, suscettibile di modifica solo mediante impugnazione dellasentenza.2.3. — _Corte di Cassazione — penale, sez. 2, n. 38181/2026_ (passaggio letto nel testo integrale della pronuncia)
-- antimafia, risultando quest'ultima preclusa dal principio di tassatività dei mezzi di impugnazione di cui all'art. 568 cod. proc. pen. (è citata, ex aliis, Corte di cassazione, sezione prima penale, sentenza 14 gennaio-4 maggio 2022, n. — _Corte costituzionale, n. 158/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen.); che, in punto di rilevanza, il giudice dell'appello precisa che, in applicazione della disposizione censurata, l'impugnazione dovrebbe essere convertita in ricorso per cassazione alla luce della regola generale di cui all'art. 568 cod. proc. pen. con conseguente trasmissione degli atti alla Corte di cassazione; che, quanto alla non manifesta infondatezza, il Tribunale di Pordenone evidenzia che l'art. — _Corte costituzionale, n. 258/2010_ (passaggio letto nel testo integrale della pronuncia)
-- 7, Codice della strada.Va premesso che, essendo stata pronunciata una condanna congiunta apena detentiva e a pena pecuniaria, non si verte nell'ambito dei casi diinappellabilità della sentenza da parte dell'imputato, così come delineatedall’art.593 cod.proc.pen.; si verte, pertanto, in una fattispecie di ricorso direttoper Cassazione ai sensi dell’art.569 cod.proc.pen..Tanto premesso, i due motivi di ricorso sono inammissibili in quanto riferitialle ipotesi di cui all’art.606, comma 1, lett.d) ed e), cod.proc.pen., nondeducibili in sede di ricorso immediato ai sensi dell’art.569. — _Corte di Cassazione — penale, sez. 7, n. 40378/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 569, comma 4, del codice di procedura penale, promosso dalla Corte d'appello di Torino nel procedimento penale a carico di G.A., con ordinanza del 13 novembre 2012, iscritta al n. — _Corte costituzionale, n. 306/2013_ (passaggio letto nel testo integrale della pronuncia)
-- Di qui, peraltro, l'applicabilità anche dell'art. 569, comma 3, del codice di procedura penale, che prevede la conversione del ricorso «per saltum» in appello, qualora venga con esso dedotto un vizio di motivazione o l'omessa assunzione di una prova decisiva (art. — _Corte costituzionale, n. 298/2008_ (passaggio letto nel testo integrale della pronuncia)
+- In questa prospettiva interpretativa, recente giurisprudenza di legittimitàha chiarito che il giudice penale, ai fini dell’accertamento della responsabilità civileconseguente alla impugnazione della parte civile ai sensi dell’art. 576 cod. proc.pen., non deve valutare i presupposti della pronuncia assolutoria, che è divenutaintangibile, ma è tenuto a pronunciarsi sul riconoscimento del fatto come illecitocivile (Sez. 5, n. 31281 del 15/07/2025, P., Rv. 288601 – 01, fattispecie in cui hatrovato applicazione, ratione temporis, la disciplina di cui all’art. 573 cod. proc.pen. nel testo anteriore alla riforma recata dal d.lgs. 10 ottobre 2022, n. 150).2.8. — _Corte di Cassazione — penale, sez. 6, n. 40661/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- La giurisprudenza di legittimità,in questa prospettiva interpretativa, ha, peraltro, chiarito che nel giudizio diappello avverso la sentenza di assoluzione dell’imputato perché il fatto nonsussiste, ove la pronuncia assolutoria sia divenuta definitiva limitatamente aglieffetti penali a causa della mancata impugnazione o della rinuncia alla stessa daparte del pubblico ministero e dell’imputato, il giudice penale, ai finidell’accertamento della responsabilità civile conseguente alla impugnazione dellaparte civile ai sensi dell’art. 576 cod. proc. pen., non deve valutare i presuppostidella pronuncia assolutoria, che è divenuta intangibile, ma è tenuto apronunciarsi sul riconoscimento del fatto come illecito civile (Sez. 6, n. 4518 del28/01/2026, Rv. 289331 - 01; Sez. 5, n. 31281 del 15/07/2025, P., Rv. 288601– 01, fattispecie in cui ha trovato applicazione, ratione temporis, la disciplina dicui all’art. 573 cod. proc. pen. nel testo anteriore alla riforma recata dal d.lgs. 10ottobre 2022, n. 150). — _Corte di Cassazione — penale, sez. 3, n. 33614/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
-- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 40581/2026, Corte di Cassazione — penale, sez. 5, n. 39132/2026, Corte costituzionale, n. 219/2008, Corte di Cassazione — penale, sez. 1, n. 29754/2026, Corte di Cassazione — penale, sez. 6, n. 40661/2026, Corte di Cassazione — penale, sez. 3, n. 40211/2026.
-- 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 6, n. 40553/2026, Corte di Cassazione — penale, sez. 1, n. 39797/2026.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 39 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 40581/2026, Corte di Cassazione — penale, sez. 6, n. 39081/2026, Corte di Cassazione — penale, sez. 2, n. 38181/2026, Corte costituzionale, n. 158/2026, Corte costituzionale, n. 114/2016, Corte costituzionale, n. 258/2010.
 
 ## Fonti con versione
 - art. 568 c.p.p. (Regole generali) — testo vigente, aggiornamento archivio n.d., versione `72d3484b28515b94` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art568
@@ -97,14 +91,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 590 c.p.p. (Trasmissione di atti in seguito all'impugnazione) — testo vigente, aggiornamento archivio n.d., versione `8fdb782aef147e40` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art590
 - art. 591 c.p.p. (Inammissibilità dell'impugnazione) — testo vigente, aggiornamento archivio n.d., versione `452bde2114e5b4eb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art591
 - art. 592 c.p.p. (Condanna alle spese nei giudizi di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `f30347b401804234` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art592
-- Corte di Cassazione — penale, sez. 6, n. 39081/2026 (testo integrale) — versione `1e6e136734f51b40` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026639081S&rows=1&wt=json
-- Corte costituzionale, n. 114/2016 (testo integrale) — versione `cc1:9af3ea247520` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/114
-- Corte di Cassazione — penale, sez. 2, n. 38181/2026 (testo integrale) — versione `a4d9d4c507701097` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026238181S&rows=1&wt=json
-- Corte costituzionale, n. 158/2026 (testo integrale) — versione `cc1:458b27aef661` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/158
-- Corte costituzionale, n. 258/2010 (testo integrale) — versione `cc1:3c8f11715c66` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/258
-- Corte di Cassazione — penale, sez. 7, n. 40378/2026 (testo integrale) — versione `f2e3d34fd4a0e2b6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026740378O&rows=1&wt=json
-- Corte costituzionale, n. 306/2013 (testo integrale) — versione `cc1:449344bc7f82` — https://www.cortecostituzionale.it/scheda-pronuncia/2013/306
-- Corte costituzionale, n. 298/2008 (testo integrale) — versione `cc1:01a7354661ed` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/298
+- Corte di Cassazione — penale, sez. 6, n. 40661/2026 (testo integrale) — versione `592356ec4753aa1f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640661S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 3, n. 33614/2026 (testo integrale) — versione `cba1b4cedc7baaa8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026333614S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -113,3 +101,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Impugnazioni: disposizioni generali» → «Impugnazioni: disposizioni generali (c.p.p., artt. 568-592)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|158/2026, pronuncia:Corte costituzionale|258/2010, pronuncia:Corte costituzionale|298/2008, pronuncia:Corte costituzionale|306/2013, pronuncia:Corte di Cassazione — penale|38181/2026, pronuncia:Corte di Cassazione — penale|40378/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|33614/2026, pronuncia:Corte di Cassazione — penale|40661/2026, pronuncia:Corte costituzionale|114/2016, pronuncia:Corte di Cassazione — penale|39081/2026

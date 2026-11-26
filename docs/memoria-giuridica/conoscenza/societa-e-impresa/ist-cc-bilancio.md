@@ -1,7 +1,7 @@
 # Bilancio (c.c., artt. 2423-2435-ter)
 
-- ID: `ist-cc-bilancio` · materia: società e impresa · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-bilancio` · materia: società e impresa · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2423 c.c., art. 2423-bis c.c., art. 2423-ter c.c., art. 2424 c.c..
 
@@ -47,12 +47,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Giorgianni ha stigmatizzato come contrario ai criteri di cui all'art. 2423c.c. il postumo inserimento di tali asserite passività».3. — _Corte di Cassazione — civile, sez. 1, n. 27997/2026_ (passaggio letto nel testo integrale della pronuncia)
-- in relazione all’art. 2423 c.c., all’art.3 del DPR n. — _Corte di Cassazione — civile, sez. L, n. 26013/2026_ (passaggio letto nel testo integrale della pronuncia)
-- in relazioneall’art. 2423 c.c., all’art. — _Corte di Cassazione — civile, sez. L, n. 26014/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 14 DPR600/73, l’art. 2423 bis c.c., il principio contabile OIC29 e l’art.R.G. — _Corte di Cassazione — civile, sez. 5, n. 16865/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pravvenienza passiva e non di una perdita su crediti, non ha rilevanza ai fini dellacompetenza il momento in cui ricorrano gli elementi certi e precisi aifini della deducibilità ma unicamente il dato di bilancio, prevedendol’art. 2423-bis c.c. che nella redazione del bilancio si deve tener contodelle perdite di competenza dell’esercizio, anche se conosciute dopo lachiusura di questo. — _Corte di Cassazione — civile, sez. 5, n. 16099/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Ciò dimostra che l’attività ha avuto una breve durata (da gennaioa settembre 2017) e che dopo pochi mesi versava già in stato di insolvenza.A norma dell’art. 2424 c.c., il patrimonio netto è formato dal capitale sociale,dalle riserve, dagli utili o perdite portate a nuovo e dagli utili o perditadell’esercizio. — _Corte di Cassazione — civile, sez. 1, n. 28005/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Il ricorso dell’Agenzia delle Entrate deve quindi essere accolto,con la formulazione del seguente principio di diritto: «ildifferenziale negativo di un contratto finanziario swap, anche seconcluso con finalità di copertura, non rileva ai fini delladeterminazione della base imponibile dell’IRAP, trattandosi, inogni caso, di onere finanziario rientrante nella lett. C) dell’art.2425 c.c., e quindi escluso dal calcolo del valore dellaproduzione ai sensi dell’art. 5, comma 1, d.lgs. n. 446/1997». — _Corte di Cassazione — civile, sez. 5, n. 18954/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -60,8 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Rimedi e forme, Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 18653/2026, Corte di Cassazione — civile, sez. 1, n. 28502/2026, Corte di Cassazione — civile, sez. 5, n. 22520/2026, Corte di Cassazione — civile, sez. 5, n. 26676/2026, Corte di Cassazione — civile, sez. 1, n. 22390/2026, Corte di Cassazione — civile, sez. 5, n. 18954/2026.
-- 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 5, n. 26293/2026, Corte costituzionale, n. 328/2005.
+- 19 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 27997/2026, Corte di Cassazione — civile, sez. L, n. 26013/2026, Corte di Cassazione — civile, sez. L, n. 26014/2026, Corte di Cassazione — penale, sez. 5, n. 26293/2026, Corte di Cassazione — civile, sez. 5, n. 16865/2026, Corte di Cassazione — civile, sez. 5, n. 16099/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -88,12 +82,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2435 c.c. (Pubblicazione del bilancio e dell'elenco dei soci e dei titolari di diritti su azioni) — testo vigente, aggiornamento archivio n.d., versione `0bffa66d7fee2498` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2435
 - art. 2435-bis c.c. (Bilancio in forma abbreviata) — testo vigente, aggiornamento archivio n.d., versione `976e0df7581b4c66` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2435bis
 - art. 2435-ter c.c. (Bilancio delle micro-imprese) — testo vigente, aggiornamento archivio n.d., versione `f81484aa3c0834fb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2435ter
-- Corte di Cassazione — civile, sez. 1, n. 27997/2026 (testo integrale) — versione `db44e35494be34eb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127997O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 26013/2026 (testo integrale) — versione `8595bfa543bb34d4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L26013O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 26014/2026 (testo integrale) — versione `9286ffcf3bcde344` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L26014O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 16865/2026 (testo integrale) — versione `2f21d59e4cd4643a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026516865O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 16099/2026 (testo integrale) — versione `20249374eed1307f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026516099O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 28005/2026 (testo integrale) — versione `1ff0a86f338afb77` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128005O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 18954/2026 (testo integrale) — versione `602287a1d9ff63eb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026518954S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -102,3 +91,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Bilancio» → «Bilancio (c.c., artt. 2423-2435-ter)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|16099/2026, pronuncia:Corte di Cassazione — civile|16865/2026, pronuncia:Corte di Cassazione — civile|26013/2026, pronuncia:Corte di Cassazione — civile|26014/2026, pronuncia:Corte di Cassazione — civile|27997/2026, pronuncia:Corte di Cassazione — civile|28005/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|18954/2026

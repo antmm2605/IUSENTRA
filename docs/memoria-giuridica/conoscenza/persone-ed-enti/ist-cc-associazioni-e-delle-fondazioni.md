@@ -1,7 +1,7 @@
 # Associazioni e fondazioni
 
-- ID: `ist-cc-associazioni-e-delle-fondazioni` · materia: persone ed enti · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-associazioni-e-delle-fondazioni` · materia: persone ed enti · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 14 c.c., art. 15 c.c., art. 16 c.c., art. 18 c.c..
 
@@ -45,15 +45,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Nel 2019 il commissario liquidatore aveva esercitato un'azione di responsabilità nei confronti del richiamato amministratore, ai sensi dell'art. 18 cod. civ., contestando condotte distrattive poste in essere tra il 1° gennaio 2004 e il 19 novembre 2014. — _Corte costituzionale, n. 86/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 19690/2026, Corte di Cassazione — civile, sez. L, n. 21657/2026, Corte di Cassazione — civile, sez. L, n. 21658/2026, Corte di Cassazione — civile, sez. L, n. 21475/2026, Corte di Cassazione — civile, sez. 1, n. 9372/2026, Corte di Cassazione — civile, sez. 3, n. 24181/2026.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 19690/2026, Corte di Cassazione — civile, sez. L, n. 21657/2026, Corte di Cassazione — civile, sez. L, n. 21658/2026, Corte di Cassazione — civile, sez. L, n. 21475/2026, Corte di Cassazione — civile, sez. 1, n. 9372/2026, Corte costituzionale, n. 86/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -76,7 +76,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 31 c.c. (Devoluzione dei beni) — testo vigente, aggiornamento archivio n.d., versione `fd0ed957a80aef08` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art31
 - art. 32 c.c. (Devoluzione dei beni con destinazione particolare) — testo vigente, aggiornamento archivio n.d., versione `6790c8fc887e24ba` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art32
 - art. 35 c.c. (Disposizione penale) — testo vigente, aggiornamento archivio n.d., versione `4991cc257dcaa8c8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art35
-- Corte costituzionale, n. 86/2025 (testo integrale) — versione `cc1:0a2114f049a6` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/86
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -84,3 +83,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Associazioni e delle fondazioni» → «Associazioni e fondazioni»); ID invariato
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|86/2025
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

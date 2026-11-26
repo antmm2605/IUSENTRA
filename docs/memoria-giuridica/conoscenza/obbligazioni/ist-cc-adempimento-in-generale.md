@@ -1,7 +1,7 @@
 # Adempimento in generale
 
-- ID: `ist-cc-adempimento-in-generale` · materia: obbligazioni · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 34 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-adempimento-in-generale` · materia: obbligazioni · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1176 c.c., art. 1177 c.c., art. 1178 c.c., art. 1179 c.c..
 
@@ -47,12 +47,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- i naturacontrattuale) va individuata non già nel momento in cui la condotta delprofessionista determina l'evento dannoso, bensì da quello in cui laproduzione del danno si manifesta all'esterno, divenendo oggettivamentepercepibile e riconoscibile da chi ha interesse a farlo valere, alla streguadella diligenza da quest'ultimo esigibile ai sensi dell'art. 1176 cod. civ.,secondo standards obiettivi e in relazione alla specifica attività delprofessionista, in base ad un accertamento di fatto rimesso al giudice delmerito.Invero, nell'ambito della responsabilità contrattuale - cui, come detto, varicondotta quella professionale per l'inadempimento della prestazioned'opera intellettuale (e, dunque, anche quella del not — _Corte di Cassazione — civile, sez. 3, n. 28759/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Trattasi di una mera difficultas, ma sempre di una fattispecie non rappresentativa di una causa di forza maggiore e si richiede che l'imprenditore abbia osservato la normale diligenza (art. 1176 cod. civ.) ed i canoni della correttezza (art. — _Corte costituzionale, n. 439/1991_ (passaggio letto nel testo integrale della pronuncia)
-- morosi, una disparità di trattamento non sorretta da una diversità obiettiva di situazione e priva di una ragionevole giustificazione; che, infatti, qualora paghi le pigioni scadute prima dell'emissione del provvedimento di rilascio, il conduttore, pur ponendo in essere una maggiore diligenza "valutabile a suo favore, sotto il riflesso soggettivo (art. 1176 c.c.), tuttavia viene a trovarsi in uno stato di inferiorità e di minor favore" rispetto al conduttore che effettui lo stesso pagamento entro il termine assegnatogli in base al citato art. — _Corte costituzionale, n. 150/1973_ (passaggio letto nel testo integrale della pronuncia)
-- 20867/2020, che il mezzo non rispetta.Sotto altro profilo, vale la pena qui ribadire che l’obbligo di consegnare una cosaha per effetto naturale quello di custodirla (art. 1177 c.c.). — _Corte di Cassazione — civile, sez. 3, n. 15878/2026_ (passaggio letto nel testo integrale della pronuncia)
-- c.c., in punto di garanzia per i vizi e mancanza di qualità e aliud pro alio, in relazione all’art. 1177 c.c., in ordine all’obbligo di custodia, per avere la Corte di secondo grado, all’esito della qualificazione del contratto come appalto, inferito la verifica e l’accettazione dell’opera, a cura della committente, in virtù del pagamento della fattura n. — _Corte di Cassazione — civile, sez. 2, n. 34536/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 8 costituisca una mera applicazione della regola sancita dall'art. 1177 cod. civ. (per il quale l'obbligazione di consegnare una cosa determinata include quella di custodirla fino alla consegna). — _Corte costituzionale, n. 290/1987_ (passaggio letto nel testo integrale della pronuncia)
+- La giurisprudenza di questa Corteè, infatti, consolidata (v. tra le più recenti Cass. n. 29140 del 12/11/2024,Rv. 672853-01, Cass. n. 6947 del 14/03/2024, Rv. 670437-01; Cass. n.29859 del 27/10/2023, Rv. 669328-01; Cass. n. 16631 del 12/06/2023,Rv. 668120-01; Cass. n. 22059 del 22/09/2017, Rv. 646018-01; Cass. n.18606 del 22/09/2016, Rv. 642099-01; Cass. n. 6747 del 07/04/2016, Rv.639640 – 01; Cass. n. 3176 del 18/02/2016, Rv. 639073-01) nel senso di Numero sezion ale 2913/2026 ritenere che la decorrenza iniziale del termine di prescrizione del diritto alrisarcimento del danno da responsabilità professionale (che è di naturacontrattuale) va individuata non già nel momento in cui la condotta delprofessionista determina l'evento dannoso, bensì da quello in cui laproduzione del danno si manifesta all'esterno, divenendo oggettivamentepercepibile e riconoscibile da chi ha interesse a farlo valere, alla streguadella diligenza da quest'ultimo esigibile ai sensi dell'art. 1176 cod. civ.,secondo standards obiettivi e in relazione alla specifica attività delprofessionista, in base ad un accertamento di fatto rimesso al giudice delmerito. — _Corte di Cassazione — civile, sez. 3, n. 28759/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -60,7 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
-- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 29169/2026, Corte di Cassazione — civile, sez. 5, n. 33190/2024, Corte di Cassazione — civile, sez. L, n. 26370/2026, Corte costituzionale, n. 329/1992, Corte di Cassazione — civile, sez. 3, n. 29647/2026, Corte costituzionale, n. 50/2010.
+- 30 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 29169/2026, Corte costituzionale, n. 439/1991, Corte costituzionale, n. 150/1973, Corte di Cassazione — civile, sez. 3, n. 15878/2026, Corte di Cassazione — civile, sez. 2, n. 34536/2025, Corte costituzionale, n. 290/1987.
 
 ## Fonti con versione
 - art. 1176 c.c. (Diligenza nell'adempimento) — testo vigente, aggiornamento archivio n.d., versione `1b801c31c9831652` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1176
@@ -92,11 +87,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 250 d.lgs. 14/2019 (CCII) (Risoluzione del concordato nella liquidazione giudiziale) — testo vigente, aggiornamento archivio 21/11/2026, versione `68c26fdc7823cf7d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art250
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
 - Corte di Cassazione — civile, sez. 3, n. 28759/2026 (testo integrale) — versione `e9964698c1a4caec` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328759O&rows=1&wt=json
-- Corte costituzionale, n. 439/1991 (testo integrale) — versione `cc1:f28c6c832f4c` — https://www.cortecostituzionale.it/scheda-pronuncia/1991/439
-- Corte costituzionale, n. 150/1973 (testo integrale) — versione `cc1:46c5a8a446a3` — https://www.cortecostituzionale.it/scheda-pronuncia/1973/150
-- Corte di Cassazione — civile, sez. 3, n. 15878/2026 (testo integrale) — versione `ddd745f86e353194` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026315878O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 34536/2025 (testo integrale) — versione `37b366ce19f598bf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025234536S&rows=1&wt=json
-- Corte costituzionale, n. 290/1987 (testo integrale) — versione `cc1:ce5cf5288c4f` — https://www.cortecostituzionale.it/scheda-pronuncia/1987/290
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -104,3 +94,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:119, norma:ccii:250, norma:dlgs206:33, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27741/2026, pronuncia:Corte costituzionale|150/1973, pronuncia:Corte costituzionale|290/1987, pronuncia:Corte costituzionale|439/1991, pronuncia:Corte di Cassazione — civile|15878/2026, pronuncia:Corte di Cassazione — civile|28759/2026, pronuncia:Corte di Cassazione — civile|34536/2025
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28759/2026, pronuncia:Corte di Cassazione — civile|27741/2026

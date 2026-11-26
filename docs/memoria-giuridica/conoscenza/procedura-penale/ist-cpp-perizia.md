@@ -1,7 +1,7 @@
 # Perizia (c.p.p., artt. 220-233)
 
-- ID: `ist-cpp-perizia` · materia: procedura penale · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-perizia` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 220 c.p.p., art. 221 c.p.p., art. 222 c.p.p., art. 223 c.p.p..
 
@@ -46,23 +46,22 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- A tale proposito va ricordato che questa Corte ha chiarito che «l'espletamento di una perizia dichiarata nulla non costituisce causa di incompatibilità del perito ai fini del conferimento di un nuovo incarico nel medesimo procedimento penale, in quanto al perito si applicano i casi di incompatibilità previsti dall'art. 222 cod. proc. pen. e non le cause di incompatibilità previste per il giudice dall'art. — _Corte di Cassazione — penale, sez. 4, n. 312/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- L'art. 220 cod. proc. pen. circoscrive, infatti, l'ammissione della perizia ai casi in cui occorra svolgere indagini o acquisire dati o valutazioni che richiedano specifiche competenze tecniche, scientifiche o artistiche; la medesima logica governa la consulenza tecnica di parte, anche fuori dei casi di perizia, poiché essa è destinata a introdurre nel processo un sapere sp — _Corte di Cassazione — penale, sez. 6, n. 36100/2026_ (passaggio letto nel testo integrale della pronuncia)
-- In tema di valutazione delle risultanze peritali, posto che la perizia viene disposta, come previsto dall'art. 220 cod. proc. pen., "quando occorre svolgere indagini o acquisire dati o valutazioni che richiedono specifiche competenze tecniche, scientifiche o artistiche" (competenze che, pertanto, debbono ritenersi, per definizione, escluse dalle cognizioni del giudice e, in genere dalle nozioni di comune esperienza), ne deriva che sarebbe contraddittorio pretendere dal giudic — _Corte di Cassazione — penale, sez. 3, n. 35628/2026_ (passaggio letto nel testo integrale della pronuncia)
-- oncentrata sulla credibilità intrinseca ed estrinseca del narrato della personaoffesa senza effettuare alcun un approfondimento preventivo sulla capacità ditestimoniare, omettendo apoditticamente di confrontarsi con i dati oggettivirisultanti da riscontri documentali che imponevano in via preliminarel'accertamento tecnico sollecitato ai sensi dell'art. 220 cod. proc. pen..2.2. — _Corte di Cassazione — penale, sez. 3, n. 33612/2026_ (passaggio letto nel testo integrale della pronuncia)
-- dente la loro attività come aspetto essenziale dell'esercizio del diritto di difesa in relazione alle ipotesi in cui la decisione sulla responsabilità penale dell'imputato comporti lo svolgimento di indagini o l'acquisizione di dati o valutazioni che richiedono specifiche competenze tecniche, scientifiche o artistiche, secondo la formulazione dell'art. 220 del codice di procedura penale. — _Corte costituzionale, n. 33/1999_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nei giudizi riuniti di legittimità costituzionale dell'art. 220, secondo comma, del codice di procedura penale e degli artt. — _Corte costituzionale, n. 122/1971_ (passaggio letto nel testo integrale della pronuncia)
-- pen.in relazione agli artt. 221 cod. proc. pen. e67 e 73 disp. — _Corte di Cassazione — penale, sez. 7, n. 37149/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Il codice vigente, infatti, prevede la possibilità per le parti del processo penale di nominare consulenti tecnici anche nel caso in cui non sia stata disposta alcuna perizia (art. 233). E si tratta di previsione che, essendo consentito al giudice, come riconosce la giurisprudenza di legittimità, trarre elementi di prova dall'esame dei consulenti tecnici, la cui posizione viene assimilata a quella dei testimoni, vale a qualificare in modo ancor più evidente la loro attività come aspetto essenziale dell'esercizio del diritto di difesa in relazione alle ipotesi in cui la decisione sulla responsabilità penale dell'imputato comporti lo svolgimento di indagini o l'acquisizione di dati o valutazioni che richiedono specifiche competenze tecniche, scientifiche o artistiche, secondo la formulazione dell'art. 220 del codice di procedura penale. — _Corte costituzionale, n. 33/1999_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- L'accentramento nel Procuratore generale del distretto della titolarità della prestazione del consenso agli allontanamenti dalla sede, disposto dall'art. 220 c.p.p., deve ritenersi anch'esso esplicazione della discrezionalità voluta conferire dall'art. 109 circa i modi di regolamentazione del rapporto fra organo inquirente e polizia da esso stabilita. — _Corte costituzionale, n. 122/1971_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- D'altro canto i loro compiti - diretti alla prevenzione ed al trattamento della delinquenza minorile nonche' alla raccolta di notizie utili al giudice ai fini della conoscenza del minore - esulano dalle attribuzioni della polizia giudiziaria specificate nell'art. 219 c.p.p., ne' i funzionari medesimi rientrano nell'elencazione e nelle norme di qualificazione dell'art. 221 c.p.p.. — _Corte costituzionale, n. 190/1974_ (massima: fatti e motivazione della decisione non letti)
+- Il doppio ruolo svolto dal consulente del pubblico ministero che, dopo aver svoltofunzioni di consulente della procura della repubblica, accettò di svolgere anche attività dipsicoterapeuta su incarico della madre della persona offesa, non incide sulla utilizzabilitàdelle dichiarazioni rese dalla minore, essendo la giurisprudenza di legittimità ferma nelritenere (Sez. 3, n. 39512 del 26/04/2017, N., Rv. 271421; Sez. 3, n. 21939 del 19/04/2016,B., Rv. 267471) che l'incarico di esperto con funzione di sostegno in favore del minorevittima di abusi sessuali non è incompatibile con quello di consulente nominato dal pubblicoministero, nè la sovrapposizione delle figure professionali di esperto e consulente rende diper sè inutilizzabili le dichiarazioni rese dal minore in audizione protetta all'esperto in ausilio,non trovando applicazione, neppure in via analogica, nei confronti dei consulenti tecnici delPubblico Ministero, le ipotesi di incapacità ed incompatibilità dei periti previste dall'art. 225,comma 3, cod. proc. pen., né sussiste alcuna inutilizzabilità degli accertamentieventualmente compiuti dai consulenti tecnici che si trovino in una delle situazioni di cuiall'art. 222 cod. proc. pen. — _Corte di Cassazione — penale, sez. 3, n. 663/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare.
-- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 190/1974, Corte di Cassazione — penale, sez. 3, n. 8789/2026, Corte costituzionale, n. 69/2021, Corte costituzionale, n. 217/1974, Corte costituzionale, n. 91/1975, Corte di Cassazione — penale, sez. 6, n. 29131/2026.
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
+- Corte costituzionale, n. 190/1974: disponibile solo la massima; fatti e motivazione non letti.
+- 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 36100/2026, Corte di Cassazione — penale, sez. 3, n. 35628/2026, Corte di Cassazione — penale, sez. 3, n. 33612/2026, Corte di Cassazione — penale, sez. 7, n. 37149/2025, Corte costituzionale, n. 65/1974, Corte di Cassazione — penale, sez. 3, n. 8789/2026.
 
 ## Fonti con versione
 - art. 220 c.p.p. (Oggetto della perizia) — testo vigente, aggiornamento archivio n.d., versione `179dcf7f97cc867e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art220
@@ -80,13 +79,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 231 c.p.p. (Sostituzione del perito) — testo vigente, aggiornamento archivio n.d., versione `81abb1ecd754edd2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art231
 - art. 232 c.p.p. (Liquidazione del compenso al perito) — testo vigente, aggiornamento archivio n.d., versione `9fad7d3f905ed33b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art232
 - art. 233 c.p.p. (Consulenza tecnica fuori dei casi di perizia) — testo vigente, aggiornamento archivio n.d., versione `fe820175d9866125` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art233
-- Corte di Cassazione — penale, sez. 4, n. 312/2026 (testo integrale) — versione `09be9153793e5caa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026400312S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 6, n. 36100/2026 (testo integrale) — versione `8919570185e64229` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026636100S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 35628/2026 (testo integrale) — versione `f4d68ecb4937c72f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026335628S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 33612/2026 (testo integrale) — versione `a4ffff233c578755` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026333612S&rows=1&wt=json
 - Corte costituzionale, n. 33/1999 (testo integrale) — versione `cc1:07c228ae0f9e` — https://www.cortecostituzionale.it/scheda-pronuncia/1999/33
 - Corte costituzionale, n. 122/1971 (testo integrale) — versione `cc1:eb332d86e2a2` — https://www.cortecostituzionale.it/scheda-pronuncia/1971/122
-- Corte di Cassazione — penale, sez. 7, n. 37149/2025 (testo integrale) — versione `ee48878d704428e4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025737149O&rows=1&wt=json
+- Corte costituzionale, n. 190/1974 (testo integrale) — versione `cc1:705e90a300de` — https://www.cortecostituzionale.it/scheda-pronuncia/1974/190
+- Corte di Cassazione — penale, sez. 3, n. 663/2026 (testo integrale) — versione `28eefafdcd85e9f4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026300663S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -95,3 +91,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Perizia» → «Perizia (c.p.p., artt. 220-233)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|260/1986, pronuncia:Corte costituzionale|122/1971, pronuncia:Corte costituzionale|33/1999, pronuncia:Corte di Cassazione — penale|33612/2026, pronuncia:Corte di Cassazione — penale|36100/2026, pronuncia:Corte di Cassazione — penale|37149/2025
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|122/1971, pronuncia:Corte costituzionale|190/1974, pronuncia:Corte costituzionale|33/1999, pronuncia:Corte di Cassazione — penale|663/2026, pronuncia:Corte costituzionale|260/1986, pronuncia:Corte di Cassazione — penale|312/2026, pronuncia:Corte di Cassazione — penale|35628/2026

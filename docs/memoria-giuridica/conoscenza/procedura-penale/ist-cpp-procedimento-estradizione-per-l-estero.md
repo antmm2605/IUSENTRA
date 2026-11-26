@@ -1,7 +1,7 @@
 # Procedimento (estradizione per l'estero)
 
-- ID: `ist-cpp-procedimento-estradizione-per-l-estero` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-procedimento-estradizione-per-l-estero` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 697 c.p.p., art. 698 c.p.p., art. 699 c.p.p., art. 700 c.p.p..
 
@@ -53,12 +53,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 2013, n.1576).Simmetricamente, il comma 1-ter dell'art. 697 cod. proc. pen.espressamente prevede che una valutazione delle condizioni soggettive dellapersona il Ministro debba operare in caso di estradizione del cittadino.Ancora, la sentenza sopra richiamata, Manci, ha puntualizzato che se, inpresenza di gravi patologie ostative, è addirittura legalmente vietatal'estradizione (art. — _Corte di Cassazione — penale, sez. 6, n. 36023/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La fase “politico-amministrativa” è regolamentata dagli artt. 697-700cod. proc. pen. Stando al dettato dell’art. — _Corte di Cassazione — penale, sez. 6, n. 11761/2026_ (passaggio letto nel testo integrale della pronuncia)
-- L'art. 697 del codice di procedura penale stabilisce che la consegna d'una persona a uno Stato estero può aver luogo soltanto mediante estradizione; e l'art. — _Corte costituzionale, n. 223/1996_ (passaggio letto nel testo integrale della pronuncia)
-- icorso è fondato con riferimento alla sola questione dedotta in merito all'omessa verifica del motivo di rifiuto relativo al rischio di essere sottoposto a pene o maltrattamenti che in ogni modo siano considerati come violazione dei diritti fondamentali e che trova fondamento anche nella disposizione processuale di carattere generale prevista dall'art. 698 cod. proc. pen. in tema di tutela dei diritti fondamentali della persona. — _Corte di Cassazione — penale, sez. 6, n. 26195/2025_ (passaggio letto nel testo integrale della pronuncia)
-- L'estradato non ha rinunciato all'applicazione del principio di specialità, sicchè sarebbe stata necessaria la procedura di estradizione suppletiva ex art. 699 cod. proc. pen. per poter procedere in relazione al delitto di furto oggetto della condanna. — _Corte di Cassazione — penale, sez. 5, n. 29834/2025_ (passaggio letto nel testo integrale della pronuncia)
-- La garanzia della specialità si applica "sempre" in ogni procedura estradizionale passiva, come recita l'art. 699 cod. proc. pen., e non solo nei limiti dell'art. — _Corte di Cassazione — penale, sez. 6, n. 8931/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Si richiama la giurisprudenza della Corte di cassazione che ha affermato il principio secondo cui il diritto della rappresentanza estera alla partecipazione va riconosciuto anche senza un difensore atteso che la facoltà di intervento dello Stato richiedente nella forma espressamente prevista dall'art. 702 cod. proc. pen. è solo eventuale e non preclude affatto la possibilità di partecipazione ad un suo rappresentante, al quale, proprio a tal fine, va notificato, a pena di nullità ai sensi dell'art. 704, comma 1, cod. proc. pen., il decreto di fissazione dell'udienza per la decisione, una volta scaduto il temine previsto dall'art. 703, comma 5, cod. proc. pen., come affermato dalla giurisprudenza di legittimità nel precedente della Sez. 6, n 58239 del 09/11/2018, Sartini, Rv. 275641. — _Corte di Cassazione — penale, sez. 6, n. 9195/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -67,8 +62,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - art. 698 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 223/1996); il testo va letto con le pronunce della Corte.
-- Corte costituzionale, n. 183/1983: disponibile solo la massima; fatti e motivazione non letti.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 19481/2025, Corte di Cassazione — penale, sez. 6, n. 3901/2025, Corte di Cassazione — penale, sez. 5, n. 24285/2026, Corte di Cassazione — penale, sez. 6, n. 36836/2026, Corte di Cassazione — penale, sez. 6, n. 34698/2026, Corte di Cassazione — penale, sez. 6, n. 7797/2025.
+- 18 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 36023/2026, Corte di Cassazione — penale, sez. 6, n. 11761/2026, Corte costituzionale, n. 223/1996, Corte di Cassazione — penale, sez. 6, n. 26195/2025, Corte di Cassazione — penale, sez. 6, n. 19481/2025, Corte di Cassazione — penale, sez. 6, n. 3901/2025.
 
 ## Fonti con versione
 - art. 697 c.p.p. (Estradizione e poteri del Ministro della giustizia) — testo vigente, aggiornamento archivio n.d., versione `1157157617be0170` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art697
@@ -88,12 +82,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 711 c.p.p. (Riestradizione) — testo vigente, aggiornamento archivio n.d., versione `c4fefd0cb6b1aaa9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art711
 - art. 712 c.p.p. (Transito) — testo vigente, aggiornamento archivio n.d., versione `74880546504162b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art712
 - art. 713 c.p.p. (Misure di sicurezza applicate all'estradato) — testo vigente, aggiornamento archivio n.d., versione `6a7271839f879e6c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art713
-- Corte di Cassazione — penale, sez. 6, n. 36023/2026 (testo integrale) — versione `f683657793293061` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026636023S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 6, n. 11761/2026 (testo integrale) — versione `84e5aeda640eb89e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026611761S&rows=1&wt=json
-- Corte costituzionale, n. 223/1996 (testo integrale) — versione `cc1:4e4892f289b3` — https://www.cortecostituzionale.it/scheda-pronuncia/1996/223
-- Corte di Cassazione — penale, sez. 6, n. 26195/2025 (testo integrale) — versione `06b5e945b25163b8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025626195S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 29834/2025 (testo integrale) — versione `6dc7f00be3ffdbd6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025529834S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 6, n. 8931/2025 (testo integrale) — versione `90dcc265b92f5bdd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025608931S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 6, n. 9195/2026 (testo integrale) — versione `84f7e29c49ec5a20` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026609195S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -101,3 +90,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|223/1996, pronuncia:Corte di Cassazione — penale|11761/2026, pronuncia:Corte di Cassazione — penale|29834/2025, pronuncia:Corte di Cassazione — penale|36023/2026, pronuncia:Corte di Cassazione — penale|8931/2025
+- r7 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|183/1983
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|9195/2026, pronuncia:Corte costituzionale|183/1983, pronuncia:Corte di Cassazione — penale|26195/2025

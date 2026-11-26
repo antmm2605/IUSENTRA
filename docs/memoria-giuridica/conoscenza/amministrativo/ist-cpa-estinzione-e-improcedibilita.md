@@ -1,7 +1,7 @@
 # Estinzione e improcedibilità
 
-- ID: `ist-cpa-estinzione-e-improcedibilita` · materia: amministrativo · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpa-estinzione-e-improcedibilita` · materia: amministrativo · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 81 c.p.a., art. 82 c.p.a., art. 83 c.p.a., art. 84 c.p.a..
 
@@ -43,20 +43,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 124/2025, rilevato che l’atto introduttivo del procedimento risultava depositato il giorno 15 gennaio 2024 e che nel termine previsto dall’art. 81, comma 1, del codice del processo amministrativo non è stata presentata istanza di fissazione di udienza, è stato dichiarato estinto l’appello per perenzione. 3. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 7285/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 1555/2013, dichiarato estinto per perenzione, ex art. 81 Cod. Proc. Amm., giusta decreto presidenziale n. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 7186/2024_ (passaggio letto nel testo integrale della pronuncia)
-- a strutturale, inoltre, l'estinzione del giudizio amministrativo per perenzione del ricorso ultra-quinquennale (ovvero, che pende da 5 anni, senza che sia stata avanzata nuova istanza di fissazione di udienza) non può essere rilevata, se non a seguito di avviso alle parti costituite dalla segreteria del Tribunale, per permettere loro di attivarsi (art. 82 cod. proc. amm., preceduto dall'analogo art. — _Corte costituzionale, n. 119/2021_ (passaggio letto nel testo integrale della pronuncia)
-- 9006). La perenzione è conseguenza processuale dell’omessa presentazione dell’istanza di fissazione d’udienza nel termine perentorio di un anno dalla cancellazione della causa dal ruolo. L’effetto perentivo, inoltre, come sancisce l’articolo 83 c.p.a., opera di diritto e può essere rilevato d’ufficio pertanto, interviene automaticamente nel giudizio e produce i suoi effetti ex lege al compimento del termine annuale normativamente previsto. 11. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 7285/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Non ha rilievo l’allegata ignoranza dell’appellato circa la perenzione: l’istituto in parola, infatti, opera di diritto (art. 83 c.p.a.). Per altro verso, in data 8 giugno 2021 consta essere stato inviato, da parte della Segreteria del T.a.r., il rituale avviso di cui all’art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 7404/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Sebbene, infatti , la norma richiam asse esplicitamente la sola rinuncia al ricorso di cui all'art. 84 del codice del processo amministrativo, per consolida ta giurisprudenza doveva applicarsi anche all'ipotesi di definizione del giudizio presupposto con declaratoria di sopravvenuta carenza di interesse. — _Corte di Cassazione — civile, sez. 2, n. 688/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
-- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: CdS GIURISDIZIONALE - ROMA, sentenza n. 3892/2025, Corte di Cassazione — civile, sez. 2, n. 11450/2025, Corte di Cassazione — civile, sez. U, n. 9952/2024, Corte di Cassazione — civile, sez. U, n. 9953/2024, CdS GIURISDIZIONALE - ROMA, sentenza n. 7285/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 7248/2025.
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 22 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): CdS GIURISDIZIONALE - ROMA, sentenza n. 7285/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 3892/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 7186/2024, Corte di Cassazione — civile, sez. U, n. 9952/2024, Corte di Cassazione — civile, sez. U, n. 9953/2024, Corte di Cassazione — civile, sez. 2, n. 11450/2025.
 
 ## Fonti con versione
 - art. 81 c.p.a. (Perenzione) — testo vigente, aggiornamento archivio 23/11/2026, versione `28cce1bb7d5b04fb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art81
@@ -64,11 +59,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 83 c.p.a. (Effetti della perenzione) — testo vigente, aggiornamento archivio 23/11/2026, versione `a07162e332b4c0ca` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art83
 - art. 84 c.p.a. (Rinuncia) — testo vigente, aggiornamento archivio 23/11/2026, versione `41c9afeff270d629` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art84
 - art. 85 c.p.a. (Forma e rito per l'estinzione e per l'improcedibilità) — testo vigente, aggiornamento archivio 23/11/2026, versione `360578a23957f496` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art85
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 7285/2025 (testo integrale) — versione `3374a1e539f39ce8` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202400354&nomeFile=202507285_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 7186/2024 (testo integrale) — versione `a34ff5afcac31ddb` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202109592&nomeFile=202407186_11.html&subDir=Provvedimenti
-- Corte costituzionale, n. 119/2021 (testo integrale) — versione `cc1:238ada805907` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/119
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 7404/2024 (testo integrale) — versione `9763fd2e40d53ae3` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202001042&nomeFile=202407404_11.html&subDir=Provvedimenti
-- Corte di Cassazione — civile, sez. 2, n. 688/2025 (testo integrale) — versione `16e945d9dcd0178f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025200688O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -76,3 +66,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202407404/2024, pronuncia:Corte di Cassazione — civile|688/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202507248/2025, pronuncia:Corte di Cassazione — civile|11450/2025, pronuncia:Corte di Cassazione — civile|9952/2024
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpa:7
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202407186/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202407404/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202507285/2025, pronuncia:Corte costituzionale|119/2021, pronuncia:Corte di Cassazione — civile|688/2025
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

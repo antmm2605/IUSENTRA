@@ -1,7 +1,7 @@
 # Omicidio (c.p., artt. 575-576)
 
-- ID: `ist-cp-omicidio` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-omicidio` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 575 c.p., art. 576 c.p..
 
@@ -38,16 +38,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 28 «non si applicano ai delitti previsti dall'articolo 575 del codice penale, limitatamente alle ipotesi aggravate ai sensi dell'articolo 576, dagli articoli 609-bis e 609-octies del codice penale, limitatamente alle ipotesi aggravate ai sensi dell'articolo 609-ter, e dall'articolo 628, terzo comma, numeri 2), 3) e 3-quinquies), del codice penale». — _Corte costituzionale, n. 203/2025_ (passaggio letto nel testo integrale della pronuncia)
-- prevede la reclusione da venticinque a trenta anni, sicché il minimo della pena risulta essere «addirittura più elevato - e non di poco - di quello previsto per l'omicidio volontario (punito, nel minimo, con ventuno anni di reclusione: art. 575 cod. pen.)», mentre, nel massimo, la pena è stata fissata «al limite estremo» ammesso per quella detentiva (art. — _Corte costituzionale, n. 151/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 120/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 120/2026, Corte costituzionale, n. 203/2025, Corte costituzionale, n. 151/2025, Corte costituzionale, n. 203/2025.
 
 ## Fonti con versione
 - art. 575 c.p. (Omicidio) — testo vigente, aggiornamento archivio n.d., versione `8dba4b54098ed004` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art575
@@ -57,11 +56,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 5 c.p.p. (Competenza della corte di assise) — testo vigente, aggiornamento archivio n.d., versione `ff911e9c8c323d1e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art5
-- Corte costituzionale, n. 203/2025 (testo integrale) — versione `cc1:a7905c304a81` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/203
-- Corte costituzionale, n. 151/2025 (testo integrale) — versione `cc1:7fd2cbb559c4` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/151
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|120/2026
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:5, norma:cpp:50, norma:cpp:4, norma:cpp:6
 - r4 · 25/11/2026 13:31 · titolo o materia cambiati («Omicidio» → «Omicidio (c.p., artt. 575-576)»); ID invariato
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|151/2025, pronuncia:Corte costituzionale|203/2025
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

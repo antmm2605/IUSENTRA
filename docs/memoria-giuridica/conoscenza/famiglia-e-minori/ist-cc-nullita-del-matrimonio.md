@@ -1,7 +1,7 @@
 # Nullità del matrimonio
 
-- ID: `ist-cc-nullita-del-matrimonio` · materia: famiglia e minori · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-nullita-del-matrimonio` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 117 c.c., art. 119 c.c., art. 120 c.c., art. 122 c.c..
 
@@ -47,20 +47,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- La Banca ha l’obbligo di consegnare al cliente il contratto, ex art.117 c.c., e pi, periodicamente, gli estratti conto, ai sensi dei primi due commi dell’art. — _Corte di Cassazione — civile, sez. 1, n. 4794/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 4)- che , nel quadro dell’art. 117 c.c.i.i., i creditori della “Residence Vampolieri” avrebbero conservato impregiudicati i diritti nei confronti dellasocietà “President” di nuova costituzione; che invero la proposta di concordato in nessun modo contemplava la rinuncia alla responsabilità solidale ovvero la limitazione della responsabilità solidale della società di nuova costituzione pr — _Corte di Cassazione — civile, sez. 1, n. 3659/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 84 codice civile, la Marella dovrebbe proseguire la procedura per ottenere il relativo decreto, in tal modo premunendosi anche contro una eventuale impugnativa (possibile senza preclusione temporale da parte del coniuge ex art. 117 codice civile) della trascrizione. — _Corte costituzionale, n. 16/1982_ (passaggio letto nel testo integrale della pronuncia)
-- civ., per i negozi unilaterali e i contratti; art. 120 cod. civ., per il matrimonio; art. — _Corte costituzionale, n. 111/2025_ (passaggio letto nel testo integrale della pronuncia)
-- civ., fatte salve le specifiche previsioni dettate per particolari tipologie di negozi (art. 120 cod. civ., per il matrimonio; art. — _Corte costituzionale, n. 168/2023_ (passaggio letto nel testo integrale della pronuncia)
-- Se, infatti, sul piano formale la dichiarazione di nullità civile e quella canonica fanno entrambe venir meno il vincolo coniugale e se il vizio accertato nella specie dall'autorità canonica richiama quello disciplinato dall'art. 120 c.c., tuttavia i relativi giudizi si basano su "situazioni profondamente differenti" potendo la dichiarazione di nullità canonica essere pronunciata a notevole distanza di tempo dalla celebrazione del matrimonio, e anche dopo l'instaurazione fra i coniugi del consortium totius vitae e la nascita di figli. — _Corte costituzionale, n. 329/2001_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 12968/2025, Corte di Cassazione — civile, sez. L, n. 28955/2025, Corte di Cassazione — civile, sez. 1, n. 6831/2025, Corte di Cassazione — civile, sez. 3, n. 15273/2023, Corte di Cassazione — civile, sez. 1, n. 16453/2026.
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 18 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 4794/2026, Corte di Cassazione — civile, sez. 2, n. 12968/2025, Corte di Cassazione — civile, sez. 1, n. 3659/2025, Corte costituzionale, n. 16/1982, Corte di Cassazione — civile, sez. L, n. 28955/2025, Corte costituzionale, n. 111/2025.
 
 ## Fonti con versione
 - art. 117 c.c. (Matrimonio contratto con violazione degli articoli 84, 86, 87 e 88) — testo vigente, aggiornamento archivio n.d., versione `cb76034f4a430708` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art117
@@ -75,12 +70,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 128 c.c. (Matrimonio putativo) — testo vigente, aggiornamento archivio n.d., versione `ccc23f61d9ca2651` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art128
 - art. 129 c.c. (Diritti dei coniugi in buona fede) — testo vigente, aggiornamento archivio n.d., versione `8cd28a8de4d4b4dc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art129
 - art. 129-bis c.c. (Responsabilità del coniuge in mala fede e del terzo) — testo vigente, aggiornamento archivio n.d., versione `cc1483505c89e7cc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art129bis
-- Corte di Cassazione — civile, sez. 1, n. 4794/2026 (testo integrale) — versione `28a09d37fcb31334` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026104794O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 3659/2025 (testo integrale) — versione `14037efe7f085f78` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025103659O&rows=1&wt=json
-- Corte costituzionale, n. 16/1982 (testo integrale) — versione `cc1:07de8a331b0c` — https://www.cortecostituzionale.it/scheda-pronuncia/1982/16
-- Corte costituzionale, n. 111/2025 (testo integrale) — versione `cc1:4989ff09f777` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/111
-- Corte costituzionale, n. 168/2023 (testo integrale) — versione `cc1:e37726899f17` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/168
-- Corte costituzionale, n. 329/2001 (testo integrale) — versione `cc1:71cbdf67b6b6` — https://www.cortecostituzionale.it/scheda-pronuncia/2001/329
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -88,3 +77,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|111/2025, pronuncia:Corte costituzionale|16/1982, pronuncia:Corte costituzionale|168/2023, pronuncia:Corte costituzionale|329/2001, pronuncia:Corte di Cassazione — civile|3659/2025, pronuncia:Corte di Cassazione — civile|4794/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

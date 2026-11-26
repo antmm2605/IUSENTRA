@@ -1,7 +1,7 @@
 # Dibattimento (c.p.p., artt. 559-567)
 
-- ID: `ist-cpp-dibattimento` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-dibattimento` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 559 c.p.p., art. 560 c.p.p., art. 561 c.p.p., art. 562 c.p.p..
 
@@ -36,17 +36,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 438 e 440 del codice di procedura penale, col giudizio abbreviato il processo è definito all'udienza preliminare - nel procedimento pretorile, all'udienza prevista dall'art. 561 cod. proc. pen. -, sulla base della richiesta dell'imputato e con il consenso del pubblico ministero, qualora il giudice ritenga possibile definire il giudizio "allo stato degli atti". — _Corte costituzionale, n. 155/1996_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 561, commi 1 e 2, del codice di procedura penale, promosso con ordinanza emessa il 9 dicembre 1992 dal giudice per le indagini preliminari presso la Pretura di Imperia nel procedimento penale a carico di Abbo Dino ed altro, iscritta al n. — _Corte costituzionale, n. 305/1994_ (passaggio letto nel testo integrale della pronuncia)
-- 1993; Udito nella camera di consiglio del 25 gennaio 1994 il Giudice relatore Vincenzo Caianiello; Ritenuto che nel corso di un giudizio penale, nel quale l'imputato aveva richiesto il giudizio abbreviato, entro il previsto termine di quindici giorni dalla notifica del decreto di citazione, e si era quindi svolta l'udienza per il detto giudizio ex art. 561 del codice di procedura penale, ma il giudice per le indagini preliminari aveva ritenuto di non poter decidere allo stato degli atti disponendo pertanto la trasformazione del rito ai sensi dell'art. — _Corte costituzionale, n. 101/1994_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 7651/2026, Corte di Cassazione — penale, sez. 7, n. 38344/2025, Corte costituzionale, n. 118/2000, Corte costituzionale, n. 265/1994, Corte costituzionale, n. 101/1994, Corte costituzionale, n. 353/1990.
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 7651/2026, Corte di Cassazione — penale, sez. 7, n. 38344/2025, Corte costituzionale, n. 118/2000, Corte costituzionale, n. 265/1994, Corte costituzionale, n. 155/1996, Corte costituzionale, n. 305/1994.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -59,9 +57,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 565 c.p.p. (LA L. 16 DICEMBRE 1999, N. 479 HA DISPOSTO LA SOSTITUZIONE DEL LIBRO VIII COMPRENDENTE GLI ARTICOLI DA 549 A 559) — testo vigente, aggiornamento archivio n.d., versione `ef5f605e5cc39bfc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art565
 - art. 566 c.p.p. (LA L. 16 DICEMBRE 1999, N. 479 HA DISPOSTO LA SOSTITUZIONE DEL LIBRO VIII COMPRENDENTE GLI ARTICOLI DA 549 A 559) — testo vigente, aggiornamento archivio n.d., versione `3d8c163707104e48` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art566
 - art. 567 c.p.p. (LA L. 16 DICEMBRE 1999, N. 479 HA DISPOSTO LA SOSTITUZIONE DEL LIBRO VIII COMPRENDENTE GLI ARTICOLI DA 549 A 559) — testo vigente, aggiornamento archivio n.d., versione `8092fb1ee200072c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art567
-- Corte costituzionale, n. 155/1996 (testo integrale) — versione `cc1:6dac732754a7` — https://www.cortecostituzionale.it/scheda-pronuncia/1996/155
-- Corte costituzionale, n. 305/1994 (testo integrale) — versione `cc1:f889f69a696f` — https://www.cortecostituzionale.it/scheda-pronuncia/1994/305
-- Corte costituzionale, n. 101/1994 (testo integrale) — versione `cc1:68063308f4a6` — https://www.cortecostituzionale.it/scheda-pronuncia/1994/101
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -69,3 +64,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:173, norma:cpp:4, norma:cpp:568
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Dibattimento» → «Dibattimento (c.p.p., artt. 559-567)»); ID invariato
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|101/1994, pronuncia:Corte costituzionale|155/1996, pronuncia:Corte costituzionale|305/1994
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

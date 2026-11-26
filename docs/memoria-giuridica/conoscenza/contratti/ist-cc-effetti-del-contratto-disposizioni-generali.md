@@ -1,7 +1,7 @@
 # Effetti del contratto: disposizioni generali
 
-- ID: `ist-cc-effetti-del-contratto-disposizioni-generali` · materia: contratti · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-effetti-del-contratto-disposizioni-generali` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1372 c.c., art. 1373 c.c., art. 1374 c.c., art. 1375 c.c..
 
@@ -41,20 +41,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- L'accordo aziendale - come in generale il contratto - «ha forza di legge tra le parti» e la sua efficacia può essere estesa a terzi solo nei «casi previsti dalla legge» (art. 1372 del codice civile). — _Corte costituzionale, n. 52/2023_ (passaggio letto nel testo integrale della pronuncia)
-- È bene in proposito ricordare che, pur non potendosi escludere che il principio per cui il contratto ha forza di legge tra le parti (art. 1372 del codice civile) possa subire limitazioni da fonte esterna, e quindi non necessariamente consensuali, non è consentito che la fonte normativa sopravvenuta incida irragionevolmente su un diritto acquisito attraverso un contratto regolarmente stipulato secondo la disciplina al momento vigente. — _Corte costituzionale, n. 108/2016_ (passaggio letto nel testo integrale della pronuncia)
-- in unoall’articolo 1373 C.C. – Violazione degli articoli 1175 e 1375 c.c.»,deducendosi la facoltà di recesso, anche da parte del cliente, nonchéquella di modificare l’assetto contrattuale. — _Corte di Cassazione — civile, sez. 1, n. 27922/2026_ (passaggio letto nel testo integrale della pronuncia)
-- contratti pubblici integrerebbe il contratto d'appalto ai sensi dell'art. 1374 cod. civ. e, da un altro lato, l'insorgenza di sopravvenienze tali da stravolgere l'intima essenza del contratto potrebbe in ogni caso condurre all'attivazione degli ordinari rimedi civilistici a tutela dell'appaltatore. — _Corte costituzionale, n. 109/2021_ (passaggio letto nel testo integrale della pronuncia)
-- L'art. 1374 cod. civ. individuerebbe del resto, in via generale, l'equità come fonte integrativa del contratto. — _Corte costituzionale, n. 70/2000_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 57/2017, Corte di Cassazione — civile, sez. 1, n. 27915/2026, Corte costituzionale, n. 109/2026, Corte di Cassazione — civile, sez. 3, n. 2791/2025.
-- Voci di «orientamenti» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
+- Sezioni senza fonte: Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 14 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29649/2026, Corte costituzionale, n. 52/2023, Corte costituzionale, n. 57/2017, Corte costituzionale, n. 108/2016, Corte di Cassazione — civile, sez. 1, n. 27915/2026, Corte di Cassazione — civile, sez. 1, n. 27922/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -68,11 +63,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1379 c.c. (Divieto di alienazione) — testo vigente, aggiornamento archivio n.d., versione `1671d4404866107f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1379
 - art. 1380 c.c. (Conflitto tra più diritti personali di godimento) — testo vigente, aggiornamento archivio n.d., versione `3c15d6fbe21c12b1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1380
 - art. 1381 c.c. (Promessa dell'obbligazione o del fatto del terzo) — testo vigente, aggiornamento archivio n.d., versione `c9622be648163165` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1381
-- Corte costituzionale, n. 52/2023 (testo integrale) — versione `cc1:972752255f87` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/52
-- Corte costituzionale, n. 108/2016 (testo integrale) — versione `cc1:06682d33a01d` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/108
-- Corte di Cassazione — civile, sez. 1, n. 27922/2026 (testo integrale) — versione `5ff72aeabcdc558a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127922O&rows=1&wt=json
-- Corte costituzionale, n. 109/2021 (testo integrale) — versione `cc1:b07a53fc6d07` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/109
-- Corte costituzionale, n. 70/2000 (testo integrale) — versione `cc1:aef63646e91c` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/70
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -80,3 +70,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|70/2000, pronuncia:Corte costituzionale|57/2017
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|29649/2026
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|108/2016, pronuncia:Corte costituzionale|109/2021, pronuncia:Corte costituzionale|52/2023, pronuncia:Corte costituzionale|70/2000, pronuncia:Corte di Cassazione — civile|27922/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

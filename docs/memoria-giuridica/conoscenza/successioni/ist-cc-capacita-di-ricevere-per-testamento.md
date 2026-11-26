@@ -1,7 +1,7 @@
 # Capacità di ricevere per testamento
 
-- ID: `ist-cc-capacita-di-ricevere-per-testamento` · materia: successioni · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-capacita-di-ricevere-per-testamento` · materia: successioni · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 592 c.c., art. 594 c.c., art. 596 c.c., art. 597 c.c..
 
@@ -44,17 +44,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 3192, in un caso in cui, nella redazione di un testamento pubblico contenente disposizioni in favore di una società, erano intervenuti come testimoni i soci della stessa, pur riconoscendone l'interesse, benché mediato e indiretto, all'atto, escluse la nullità ritenendo operante l'art.597 c.c., in rapporto all'art. — _Corte di Cassazione — civile, sez. 2, n. 2033/2023_ (passaggio letto nel testo integrale della pronuncia)
-- 1 della legge notarile, per la violazione dell'art. 597 c.c., per avere inserito in un testamento dal medesimo rogato una disposizione in proprio favore, nonché la violazione dell'art. — _Corte di Cassazione — civile, sez. 2, n. 1174/2023_ (passaggio letto nel testo integrale della pronuncia)
-- o ed immediato l’oggetto della controversia, ed avessero rilevanza funzionale rispetto alle argomentazioni difensive poste a sostegno delle tesi prospettate; la sentenza aggiunge altresì che,in relazione ad offese contenute in scritti o discorsi pronunciati dinanzi alle autorità giudiziarie ed ai fini dell’applicabilità dell’esimente prevista dall’art. 598 c.c., è sufficiente che le offese provengano dalle parti o dai loro patrocinatori e che concernano l’oggetto della causa a nulla rilevando che esse siano dirette a persone diverse dalle controparti o dai loro patrocinatori purchéesse concernano l’oggetto della causa dal momento che la ratio legis è quella di consentire la massima libertà nell’esplicazi — _Corte di Cassazione — civile, sez. 3, n. 24593/2023_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 153/1979, Corte di Cassazione — civile, sez. 3, n. 638/2024, Corte di Cassazione — civile, sez. 2, n. 5978/2024, Corte di Cassazione — civile, sez. 2, n. 9476/2022, Corte costituzionale, n. 153/1979.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 153/1979, Corte di Cassazione — civile, sez. 2, n. 2033/2023, Corte di Cassazione — civile, sez. 2, n. 1174/2023, Corte di Cassazione — civile, sez. 3, n. 638/2024, Corte di Cassazione — civile, sez. 3, n. 24593/2023, Corte di Cassazione — civile, sez. 2, n. 5978/2024.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -67,12 +65,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 53 d.lgs. 206/2005 (codice del consumo) (Non adempimento dell'obbligo d'informazione sul diritto di recesso) — testo vigente, aggiornamento archivio n.d., versione `aa18658707c3e327` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art53
 - art. 73 d.lgs. 206/2005 (codice del consumo) (Diritto di recesso) — testo vigente, aggiornamento archivio n.d., versione `c6fa67b5c447d9ab` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art73
 - art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
-- Corte di Cassazione — civile, sez. 2, n. 2033/2023 (testo integrale) — versione `8e894331514a274b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023202033S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 1174/2023 (testo integrale) — versione `ab8e751615de4b5a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023201174S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 24593/2023 (testo integrale) — versione `4ee862222087dd72` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023324593O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|153/1979, pronuncia:Corte di Cassazione — civile|5978/2024, pronuncia:Corte di Cassazione — civile|638/2024
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:22, norma:dlgs206:53, norma:dlgs206:73, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|1174/2023, pronuncia:Corte di Cassazione — civile|2033/2023, pronuncia:Corte di Cassazione — civile|24593/2023
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # L'esame preliminare del ricorso
 
-- ID: `ist-dlgs546-l-esame-preliminare-del-ricorso` · materia: tributario · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs546-l-esame-preliminare-del-ricorso` · materia: tributario · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 27 d.lgs. 546/1992, art. 28 d.lgs. 546/1992, art. 29 d.lgs. 546/1992.
 
@@ -43,11 +43,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- La contribuente proponeva allora reclamo ai sensi dell’art. 28 deld.lgs. n. 546 del 1992.6. — _Corte di Cassazione — civile, sez. 5, n. 28504/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Avverso tale decreto Elena Scarpa proponeva reclamo ai sensidell’art. 28 del d.lgs. n. 546 del 1992.5. — _Corte di Cassazione — civile, sez. 5, n. 28508/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ecuzione contro cui l’Agenzia delle entrate propose reclamo cui resiste tte la società a sua volta proponendo reclamo incidentale, reclami che la CTP, con ordinanza espressamente indicata come interlocutoria, dichia rò inammissibili, non essendo espressamente previsti dalle disposizioni in tema di giudizio di ottemperanza, né essendo applicabile l’art. 28 del d.lgs. n. 546 del 1992,né infine potendosi fare applicazione degli istituti propri del processo civile o amministrativo. — _Corte di Cassazione — civile, sez. 5, n. 2642/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e, in tutto o in parte, nei casi di definizione delle pendenze tributarie previsti dalla legge e in ogni altro caso di cessazione della materia del contendere e che «[l]a cessazione della materia del contendere è dichiarata con decreto del presidente o con sentenza della commissione», essendo il provvedimento presidenziale reclamabile a norma dell'art. 28 del d.lgs. n. 546 del 1992 (rubricato «Reclamo contro i provvedimenti presidenziali»). — _Corte costituzionale, n. 189/2024_ (passaggio letto nel testo integrale della pronuncia)
-- onale 4011/2026 alcuna connessione oggettiva e soggettiva tra gli originari ricorsi e gliappelli, in quanto affidati a motivi diversi e non riguardanti ilmedesimo atto di cessione d’azienda, poichè nel caso in esame non visarebbe alcuna cessione, con conseguente inapplicabilità dell’art. 29del d.lgs. n. 546/1992. — _Corte di Cassazione — civile, sez. 5, n. 24373/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 - Per i ricorsi per ca ssazione proposti dal contribuente il predetto termine è di 15 giorni (99%); /head2right acquisizione al sistema informativo delle decisioni 26 di CTP, CTR e CTC entro 30 giorni dalla data di ricevimento della com unicazione del dispositivo (99%); /head2right acquisizione al sistema informativo dei decreti di cui all’art. 27 del d.lgs. n. 546 del 1992 entro 20 giorni dalla data di ricevimento (99%); /head2right acquisizione al sistema informativo della data e de l numero di protocollo degli atti di acquiescenza 27 relativi a sentenze di CTP, CTR e CTC totalmente o parzialmente sfavorevoli all’Agenzia; tale adempimento va espletato entro 30 giorni dalla data di protocollaz ione dell’atto di acqu — _Agenzia delle Entrate, circolare n. 22 del 11/06/2012_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
@@ -59,8 +55,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 273/2019, Corte costituzionale, n. 435/2000, Corte di Cassazione — civile, sez. 5, n. 28181/2026, Corte di Cassazione — civile, sez. 5, n. 28185/2026.
+- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 273/2019, Corte costituzionale, n. 435/2000, Corte di Cassazione — civile, sez. 5, n. 28504/2026, Corte di Cassazione — civile, sez. 5, n. 28508/2026, Corte di Cassazione — civile, sez. 5, n. 2642/2026, Corte costituzionale, n. 189/2024.
 
 ## Fonti con versione
 - art. 27 d.lgs. 546/1992 (Esame preliminare del ricorso) — testo vigente, aggiornamento archivio 21/11/2026, versione `be95c326799adce4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art27
@@ -70,11 +66,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 75 d.lgs. 175/2024 (TU giustizia tributaria) (Esame preliminare del ricorso) — testo vigente, aggiornamento archivio 24/11/2026, versione `4f510c448f5bb810` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art75
 - art. 76 d.lgs. 175/2024 (TU giustizia tributaria) (Reclamo contro i provvedimenti presidenziali) — testo vigente, aggiornamento archivio 24/11/2026, versione `9f5f71d8f0ed22e7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art76
 - art. 77 d.lgs. 175/2024 (TU giustizia tributaria) (Riunione dei ricorsi) — testo vigente, aggiornamento archivio 24/11/2026, versione `0e1e9b985168829e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art77
-- Corte di Cassazione — civile, sez. 5, n. 28504/2026 (testo integrale) — versione `d4c306b39ce032c9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528504O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 28508/2026 (testo integrale) — versione `1c9495c83c4789e8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528508O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 2642/2026 (testo integrale) — versione `bb5da3036fc9faa0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026502642O&rows=1&wt=json
-- Corte costituzionale, n. 189/2024 (testo integrale) — versione `cc1:d58a0cd09913` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/189
-- Corte di Cassazione — civile, sez. 5, n. 24373/2026 (testo integrale) — versione `fc78e61ed6b0e07c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026524373O&rows=1&wt=json
 - Agenzia delle Entrate, circolare n. 22 del 11/06/2012 (documento di prassi) — versione `8da37633e2cc8cac` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2012/giugno-2012
 - Agenzia delle Entrate, circolare n. 26 del 20/05/2010 (documento di prassi) — versione `e8ce8b5bd8452a8f` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2010/maggio-2010
 - Agenzia delle Entrate, circolare n. 24 del 15/05/2009 (documento di prassi) — versione `4a80bb7154668d47` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2009/maggio-2009
@@ -84,3 +75,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24373/2026, pronuncia:Corte costituzionale|273/2019, pronuncia:Corte costituzionale|435/2000
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs546:19, norma:dlgs546:2
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|189/2024, pronuncia:Corte di Cassazione — civile|24373/2026, pronuncia:Corte di Cassazione — civile|28504/2026, pronuncia:Corte di Cassazione — civile|28508/2026
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|2642/2026

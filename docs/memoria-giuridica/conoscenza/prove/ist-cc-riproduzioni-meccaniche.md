@@ -1,7 +1,7 @@
 # Riproduzioni meccaniche
 
-- ID: `ist-cc-riproduzioni-meccaniche` · materia: prove · revisione 2 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-riproduzioni-meccaniche` · materia: prove · revisione 4 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2712 c.c..
 
@@ -36,8 +36,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- rocessuale (copia analogica e copia informatica didocumenti informatici), secondo un regime normativo sostanzialmenteallineato - rispettivamente - a quello delle riproduzioni meccaniche, che«formano piena prova dei fatti e delle cose rappresentate, se colui controil quale sono prodotte non ne disconosce la conformità ai fatti o alle cosemedesime» (art. 2712 cod. civ.) e alle riproduzioni fotografiche che«hanno la stessa efficacia delle autentiche, se la loro conformità conl’originale è attestata da pubblico ufficiale competente ovvero non èespressamente disconosciuta» (art. — _Corte di Cassazione — civile, sez. 1, n. 29596/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Ciò posto, risulta priva di pregio la doglianza articolatain connessione con il disconoscimento delle videoriprese inquanto in linea di principio ex art. 2712 c.c., la utilizzazione delladocumentazione costituita dalle video riprese non risultapreclusa dal disconoscimento, alla luce della giurisprudenza diquesta Corte secondo la quale tale disconoscimento non prevede lo stesso effe — _Corte di Cassazione — civile, sez. L, n. 29066/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Ciò posto, risulta priva di pregio la doglianza articolatain connessione con il disconoscimento delle videoriprese inquanto in linea di principio ex art. 2712 c.c., la utilizzazione delladocumentazione costituita dalle video riprese non risultapreclusa dal disconoscimento, alla luce della giurisprudenza diquesta Corte secondo la quale tale disconoscimento non prevede lo stesso effetto di quello previsto dall'art. 215, secondocomma, c.p.c., perché mentre questo, in mancanza di richiestadi verificazione e di esito positivo, preclude l'utilizzazione dellascrittura, il primo non impedisce che il giudice possa accertarela conformità all'originale anche attraverso altri mezzi di prova,comprese le presunzioni ( v. Cass. 13519/2022, Cass. n.3122/2015), come in concreto avvenuto.12. — _Corte di Cassazione — civile, sez. L, n. 29066/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -45,12 +44,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Termini, Rimedi e forme, Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 29596/2026.
 
 ## Fonti con versione
 - art. 2712 c.c. (Riproduzioni meccaniche) — testo vigente, aggiornamento archivio n.d., versione `916388860324a8cb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2712
-- Corte di Cassazione — civile, sez. 1, n. 29596/2026 (testo integrale) — versione `5307446dd0a14e5b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129596S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. L, n. 29066/2026 (testo integrale) — versione `a5146fcc1da738ed` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29066O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:152, norma:cpc:323, norma:cpc:9
+- r3 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29066/2026, pronuncia:Corte di Cassazione — civile|29596/2026
+- r4 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29066/2026

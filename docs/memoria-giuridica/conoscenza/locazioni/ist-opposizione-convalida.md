@@ -1,7 +1,7 @@
 # Opposizione alla convalida di sfratto e termine di grazia
 
-- ID: `ist-opposizione-convalida` · materia: locazioni · revisione 13 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 31 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-opposizione-convalida` · materia: locazioni · revisione 15 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** comparsa di costituzione e opposizione alla convalida (art. 665 c.p.c.), non l'istanza di termine di grazia dell'art. 55 l. 392/1978.
 
@@ -58,12 +58,7 @@
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- civ.), sia sollevare eccezioni, quali esse siano (ex art. 665 cod. proc. civ.), le quali, se fondate su prova scritta, precludono al giudice di pronunciare, su istanza del locatore, ordinanza non impugnabile di rilascio dell'immobile locato, immediatamente esecutiva. — _Corte costituzionale, n. 205/2021_ (passaggio letto nel testo integrale della pronuncia)
-- 551 del 1988, da un lato sospende l'esecuzione dei provvedimenti (sentenze, convalide di licenza o di sfratto, ordinanze di rilascio di cui all'art. 665 c.p.c.), indicati dall'art. — _Corte costituzionale, n. 142/1990_ (passaggio letto nel testo integrale della pronuncia)
-- 665 c.p.c., ilSomazzi chiese disporsi ex art. 667 c.p.c. il mutamento del rito per il prosieguodel giudizio di merito, onde ottenere declaratoria di risoluzione del contratto perinadempimento del conduttore, con sua condanna al pagamento dei canoni edelle somme accessorie, oltre accessori e spese.Si costituì Annunziata Farro, contestando l’intimato sfratto e deducendo chesussisteva grave inadempimento d — _Corte di Cassazione — civile, sez. 3, n. 23217/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 392/1978.Il Tribunale di Cassino, con ordinanza del 24.02.2022, non ha convalidatolo sfratto; ha disposto il mutamento del rito, ex art. 667 c.p.c. e haconcesso, alle parti, termine per il deposito di memorie integrative deirispettivi atti difensivi.Con sentenza del 3/5/2022 il Tribunale, ritenuta fondata l’intimazione disfratto per finita locazione e dichiarato cessato il contratto di locazionestipulato inter-partes alla sua iniziale, prevista scadenza biennale -condannava la Pastificio Dome — _Corte di Cassazione — civile, sez. 3, n. 11783/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con l’ottavo motivo viene denunciata “violazione dell’art. 667 c.p.c.e dei principi sul mutamento del rito – incompatibilità tra mediazione earbitrato”;viene censurata la statuizione con cui, rigettata la richiesta delprovvedimento interinale di rilascio, il giudice della fase sommaria, dopo averedisposto la prosecuzione della causa con rito locatizio, ha assegnato alle partiil termine per promuovere la mediazione o — _Corte di Cassazione — civile, sez. 3, n. 11406/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ.) - il mutamento di rito ai sensi dell'art. 667 cod. proc. civ. e il giudizio prosegue nelle forme ordinarie del processo locatizio. — _Corte costituzionale, n. 79/2020_ (passaggio letto nel testo integrale della pronuncia)
+- Quanto al primo motivo occorre osservare che per giurisprudenza consolidata (ex multis: Cass. n. 28725 del 2023; Cass. n. 14625 del 2017; Cass. n. 15230 del 2014; Cass. n. 12979 del 2010; Cass. n. 11380 del 2006; Cass. n. 1222 del 2006) l'ordinanza di convalida della licenza o dello sfratto ex art. 663 cod. proc. civ., pur impugnabile, in linea di principio, soltanto con l'opposizione tardiva ex art. 668 cod. proc. civ., è soggetta al normale rimedio dell'appelloove sia stata emanata nel difetto dei presupposti processuali prescritti dalla legge con riferimento al procedimento per convalida - costituiti dalla presenza del locatore all'udienza fissata in citazione e dalla mancanza di eccezioni o difese del conduttore ovvero dalla sua assenza e naturalmente per una situazione giuridica azionabile con il detto procedimento - e, quindi, al di fuori dello schema processuale speciale ad essa relativo, essendo, in tal caso, equiparabile, nella sostanza, ad una sentenza anche ai fini dell'impugnazione. 5.1. — _Corte di Cassazione — civile, sez. 3, n. 5328/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - Regola di Lex «opposizione_sfratto_commerciale»
@@ -74,7 +69,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative.
-- 25 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 25727/2026, Corte di Cassazione — civile, sez. 3, n. 23217/2026, Corte costituzionale, n. 79/2020, Corte costituzionale, n. 205/2021, Corte di Cassazione — civile, sez. 3, n. 28983/2026, Corte di Cassazione — civile, sez. 3, n. 23217/2026.
+- 49 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 25727/2026, Corte di Cassazione — civile, sez. 3, n. 23217/2026, Corte costituzionale, n. 205/2021, Corte costituzionale, n. 79/2020, Corte costituzionale, n. 142/1990, Corte di Cassazione — civile, sez. 3, n. 23217/2026.
 
 ## Fonti con versione
 - art. 665 c.p.c. (Opposizione e provvedimenti del giudice) — testo vigente, aggiornamento archivio 05/03/2026, versione `9fbf736ad8a2171f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art665
@@ -104,12 +99,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte costituzionale, n. 205/2021 (testo integrale) — versione `cc1:5651109f55f8` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/205
-- Corte costituzionale, n. 142/1990 (testo integrale) — versione `cc1:d859afabe4fd` — https://www.cortecostituzionale.it/scheda-pronuncia/1990/142
-- Corte di Cassazione — civile, sez. 3, n. 23217/2026 (testo integrale) — versione `6b9dffcd07047a29` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026323217O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 11783/2026 (testo integrale) — versione `fd9ef9b3a45ea526` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026311783O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 11406/2026 (testo integrale) — versione `8e574bc669a41d3f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026311406O&rows=1&wt=json
-- Corte costituzionale, n. 79/2020 (testo integrale) — versione `cc1:17b03ab6d9e5` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/79
+- Corte di Cassazione — civile, sez. 3, n. 5328/2026 (testo integrale) — versione `cf9fa4ded5593e60` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026305328O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -125,3 +115,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r11 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11406/2026, pronuncia:Corte di Cassazione — civile|11783/2026, pronuncia:Corte di Cassazione — civile|25727/2026
 - r13 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:28, norma:cpc:447bis
+- r14 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23658/2025, pronuncia:Corte costituzionale|142/1990, pronuncia:Corte costituzionale|205/2021, pronuncia:Corte costituzionale|79/2020, pronuncia:Corte di Cassazione — civile|11406/2026, pronuncia:Corte di Cassazione — civile|11783/2026, pronuncia:Corte di Cassazione — civile|23217/2026
+- r15 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|5328/2026, pronuncia:Corte di Cassazione — civile|23658/2025

@@ -1,7 +1,7 @@
 # Servitù acquistate per usucapione e per destinazione del padre di famiglia
 
-- ID: `ist-cc-servitu-acquistate-per-usucapione-e-per-destinazione-del-padre-di-f` · materia: diritti reali e condominio · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-servitu-acquistate-per-usucapione-e-per-destinazione-del-padre-di-f` · materia: diritti reali e condominio · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1061 c.c., art. 1062 c.c..
 
@@ -40,15 +40,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Ilgiudice d’appello aveva riconosciuto l’usucapione senza trattare il motivosull’inesistenza di opere visibili destinate all’esercizio della servitù, cosìviolando l’art. 1061 c.c.; l’accertamento dell’apparenza, che presupponevala considerazione dello stato dei luoghi e la valutazione di ogni elementoprobatorio relativo ai luoghi stessi, era rimesso al giudice del rinvio, cheavrebbe dovuto attenersi al principio per cui, in materia di passaggio, nonbasta un percorso idoneo allo scopo, occorrendo un quid pluris di operevisib — _Corte di Cassazione — civile, sez. 2, n. 27780/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 21769/2026, Corte di Cassazione — civile, sez. 2, n. 28230/2026, Corte di Cassazione — civile, sez. 2, n. 27557/2026, Corte di Cassazione — civile, sez. 2, n. 26137/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 27780/2026, Corte di Cassazione — civile, sez. 2, n. 21769/2026, Corte di Cassazione — civile, sez. 2, n. 28230/2026, Corte di Cassazione — civile, sez. 2, n. 27557/2026, Corte di Cassazione — civile, sez. 2, n. 26137/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -58,7 +58,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 47 d.lgs. 206/2005 (codice del consumo) (Esclusioni) — testo vigente, aggiornamento archivio n.d., versione `3164a061533bec35` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art47
 - art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
-- Corte di Cassazione — civile, sez. 2, n. 27780/2026 (testo integrale) — versione `8674e9302b7cdda7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227780O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -66,3 +65,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26137/2026, pronuncia:Corte di Cassazione — civile|27557/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:1669, norma:cpc:473bis, norma:dlgs206:47, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27780/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

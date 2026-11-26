@@ -1,7 +1,7 @@
 # Competenza (principi e organi della giurisdizione amministrativa)
 
-- ID: `ist-cpa-competenza-principi-e-organi-della-giurisdizione-amministrativa` · materia: amministrativo · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpa-competenza-principi-e-organi-della-giurisdizione-amministrativa` · materia: amministrativo · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 13 c.p.a., art. 14 c.p.a., art. 15 c.p.a., art. 16 c.p.a..
 
@@ -47,20 +47,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- La seconda parte dell’art. 13, comma 1, c.p.a. stabilisce che “ il tribunale amministrativo regionale è comunque inderogabilmente competente sulle controversie riguardanti provvedimenti, atti, accordi o comportamenti di pubbliche amministrazioni i cui effetti diretti sono limitati all’ambito territoriale della regione in cui il tribunale ha sede ”. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 5036/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 164 del 2013) questione di legittimità costituzionale degli artt. 14 e 135, comma 1, lettera p), del codice del processo amministrativo di cui al decreto legislativo 2 luglio 2010, n. — _Corte costituzionale, n. 159/2014_ (passaggio letto nel testo integrale della pronuncia)
-- 13, c.p.a.), sia quella funzionale (art. 14, c.p.a.); dall’altro lato, ha previsto l’obbligo per il giudice adito di decidere sulla competenza prima di provvedere sulla domanda cautelare (art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 9552/2024_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 15, commi 1, 2 e 3, dell'Allegato 1 (codice del processo amministrativo) al decreto legislativo 2 luglio 2010, n. — _Corte costituzionale, n. 81/2022_ (passaggio letto nel testo integrale della pronuncia)
-- 69) - cosiddetto «secondo correttivo» al codice del processo amministrativo -, la prevede espressamente «anche in ordine alle misure cautelari», peraltro esplicitando una regola già contenuta, sin dall'inizio, nel successivo art. 16 del codice del processo amministrativo. — _Corte costituzionale, n. 159/2014_ (passaggio letto nel testo integrale della pronuncia)
-- Diversamente opinando si determinerebbe, infatti, un’applicazione (analogica) dell’art. 16 c.p.a., palesemente incostituzionale, in quanto si consentirebbe al Consiglio di Stato di decidere una controversia della quale sia parte, in spregio al principio sancito dall’art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 4542/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 81/2022, Corte costituzionale, n. 159/2014, CdS GIURISDIZIONALE - ROMA, sentenza n. 4710/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 4488/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 8408/2024, Corte costituzionale, n. 119/2021.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): CdS GIURISDIZIONALE - ROMA, sentenza n. 5036/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 4710/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 4488/2025, Corte costituzionale, n. 81/2022, Corte costituzionale, n. 159/2014, CdS GIURISDIZIONALE - ROMA, sentenza n. 9552/2024.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -68,11 +63,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 14 c.p.a. (Competenza funzionale inderogabile) — testo vigente, aggiornamento archivio 23/11/2026, versione `f9851a8b27349e7a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art14
 - art. 15 c.p.a. (Rilievo dell'incompetenza) — testo vigente, aggiornamento archivio 23/11/2026, versione `e2f7152abaca34d8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art15
 - art. 16 c.p.a. (Regolamento di competenza) — testo vigente, aggiornamento archivio 23/11/2026, versione `de16b07e77ea7119` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art16
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 5036/2025 (testo integrale) — versione `09169b413b1f7de3` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202403669&nomeFile=202505036_11.html&subDir=Provvedimenti
-- Corte costituzionale, n. 159/2014 (testo integrale) — versione `cc1:4c3fc57bc3da` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/159
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 9552/2024 (testo integrale) — versione `f2b7b295489bb4be` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202307240&nomeFile=202409552_11.html&subDir=Provvedimenti
-- Corte costituzionale, n. 81/2022 (testo integrale) — versione `cc1:791243fd89b8` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/81
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 4542/2026 (testo integrale) — versione `3b2aab9763e0b9e7` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202508727&nomeFile=202604542_11.html&subDir=Provvedimenti
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -80,3 +70,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202604542/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202408408/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202504710/2025
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202409552/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202505036/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202604542/2026, pronuncia:Corte costituzionale|159/2014, pronuncia:Corte costituzionale|81/2022
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

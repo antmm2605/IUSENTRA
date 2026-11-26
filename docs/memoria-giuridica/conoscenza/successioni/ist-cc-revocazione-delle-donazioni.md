@@ -1,7 +1,7 @@
 # Revocazione delle donazioni
 
-- ID: `ist-cc-revocazione-delle-donazioni` · materia: successioni · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-revocazione-delle-donazioni` · materia: successioni · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 800 c.c., art. 801 c.c., art. 802 c.c., art. 803 c.c..
 
@@ -43,12 +43,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 553 e 556 c.c., inquanto è stato a priori escluso l'accertamento ai fini della ricomprensionenell'asse ereditario di donazioni effettuate dal de cuius verso soggetti terzinon eredi estranei al giudizio (terzo motivo); l’omesso esame di fattidecisivi per il giudizio e la violazione o falsa applicazione degli artt. 801 e802 c.c. in relazione alla domanda di revocazione delle donazioni propostada Bertocchi (quarto, quinto e sesto motivo).2. — _Corte di Cassazione — civile, sez. 2, n. 24913/2026_ (passaggio letto nel testo integrale della pronuncia)
-- endola ad2 di 8 allontanarsi in vestaglia da casa, per recarsi in ospedale, impedendole poiil rientro in casa, avendo nelle more sostituito la serratura dell’abitazione.Richiamata la nozione di ingiuria grave prevista dall’art. 801 c.c., reputavache l’alterco violento, sebbene non premeditato, con una donna anziana edin condizione di inferiorità numerica, essendo il figlio coadiuvato dallamoglie, con la commissione di atti di violenza fisica, era una condottacontraria al senso di riconoscenza che dovrebbe improntare l’atteggiamentodel donatario.3. — _Corte di Cassazione — civile, sez. 2, n. 16213/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Pertanto, una volta esclusa la riferibilità delle somme al padre, e dimostrato l’animus donandi, la sentenza disattendeva anche il motivo di appello che investiva la corretta interpretazione dell’art.803 c.c., non potendosi ritenere che la consapevolezza alla data della donazione dell’avvenuto concepimento di un figlio da parte del donante fosse preclusiva della possibilità di agire in revocazione. — _Corte di Cassazione — civile, sez. 2, n. 32672/2024_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 803, primo comma, del codice civile, promosso con ordinanza emessa il 29 marzo 1999 dal Tribunale di Roma nel procedimento civile vertente tra Grottola Leandro e Silva De Lima Maria Raquel, iscritta al n. — _Corte costituzionale, n. 250/2000_ (passaggio letto nel testo integrale della pronuncia)
-- Quindi ha concluso che, stante il configurarsi di una donazione remuneratoria, la domanda di revocazione per sopravvenienza di figli non poteva trovare accoglimento,a fronte del divieto di cui all’art. 805 cod. civ.1.2.1.Con questo contenuto la motivazione non è affetta da vizi tali da determinarne la nullità, dovendosi fare applicazione del principio secondo il qualel’attuale formulazione dell’art. — _Corte di Cassazione — civile, sez. 2, n. 32692/2024_ (passaggio letto nel testo integrale della pronuncia)
-- 770 cod.civ., e che tale tipo di donazione non è soggetta a revoca per ingratitudine (ex art. 805 cod.civ.), si deve rilevare come siano manifestamente infondati i primi due motivi di ricorso: il primo perché sussistono tutti gli elementi costitutivi del reato di rapina, e cioè sia l'impossessamento con violenza di un bene altrui, sia l'elemento psicologico costituito dal fine di profitto, che può essere costituito da una qualsiasi utilità che il reo s — _Corte di Cassazione — penale, sez. 2, n. 7301/2023_ (passaggio letto nel testo integrale della pronuncia)
+- E' costituzionalmente illegittimo l'art. 803, primo comma, del codice civile, nella parte in cui prevede che - in caso di sopravvenienza di un figlio naturale - la donazione possa essere revocata solo se il riconoscimento del figlio sia intervenuto entro due anni dalla donazione, in quanto detta norma, espressione del tradizionale disfavore verso la filiazione naturale, appare incompatibile con il principio dettato dall'art. 30, terzo comma, della Costituzione, che vuole assicurata ai figli nati fuori del matrimonio ogni tutela giuridica e sociale, compatibile con i diritti dei membri della famiglia legittima, e viola nel contempo anche l'art. 3 della Costituzione sotto i due concorrenti profili, della disparita' di trattamento rispetto alla possibilita' di revocazione della donazione concessa senza limiti al genitore legittimo (ed anche all'adottante) in seguito alla sopravvenienza di figli legittimi, e della palese irragionevolezza. — _Corte costituzionale, n. 250/2000_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -56,8 +51,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 24534/2026, Corte di Cassazione — civile, sez. 2, n. 24913/2026, Corte di Cassazione — civile, sez. 2, n. 9332/2026, Corte di Cassazione — civile, sez. 2, n. 10635/2025, Corte di Cassazione — civile, sez. 2, n. 32692/2024, Corte di Cassazione — civile, sez. 2, n. 27477/2024.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 18192/2026.
+- Corte costituzionale, n. 250/2000: disponibile solo la massima; fatti e motivazione non letti.
+- 14 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 24913/2026, Corte di Cassazione — civile, sez. 2, n. 24534/2026, Corte di Cassazione — civile, sez. 2, n. 16213/2026, Corte di Cassazione — civile, sez. 2, n. 24913/2026, Corte di Cassazione — civile, sez. 2, n. 9332/2026, Corte di Cassazione — civile, sez. 2, n. 10635/2025.
 
 ## Fonti con versione
 - art. 800 c.c. (Cause di revocazione) — testo vigente, aggiornamento archivio n.d., versione `b21af0d4260b62b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art800
@@ -70,12 +65,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 807 c.c. (Effetti della revocazione) — testo vigente, aggiornamento archivio n.d., versione `8c900fee4c843b76` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art807
 - art. 808 c.c. (Effetti nei riguardi dei terzi) — testo vigente, aggiornamento archivio n.d., versione `a1ec8301e692b8ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art808
 - art. 809 c.c. (Norme sulle donazioni applicabili ad altri atti di liberalità) — testo vigente, aggiornamento archivio n.d., versione `c7c14378f7669c5d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art809
-- Corte di Cassazione — civile, sez. 2, n. 24913/2026 (testo integrale) — versione `671b1e09da122565` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224913O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 16213/2026 (testo integrale) — versione `caf441d4c61f32a1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026216213O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 32672/2024 (testo integrale) — versione `94e381528f3d5d75` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024232672O&rows=1&wt=json
 - Corte costituzionale, n. 250/2000 (testo integrale) — versione `cc1:ad721368d6a2` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/250
-- Corte di Cassazione — civile, sez. 2, n. 32692/2024 (testo integrale) — versione `e5a24f0a810450de` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024232692O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 2, n. 7301/2023 (testo integrale) — versione `cebc80ee979deed5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2023207301S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -83,3 +73,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|7301/2023, pronuncia:Corte di Cassazione — civile|24534/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|250/2000, pronuncia:Corte di Cassazione — civile|16213/2026, pronuncia:Corte di Cassazione — civile|24913/2026, pronuncia:Corte di Cassazione — civile|32672/2024, pronuncia:Corte di Cassazione — civile|32692/2024, pronuncia:Corte di Cassazione — penale|7301/2023
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|250/2000

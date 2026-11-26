@@ -1,7 +1,7 @@
 # Beneficio d'inventario
 
-- ID: `ist-cc-beneficio-d-inventario` · materia: successioni · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 33 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-beneficio-d-inventario` · materia: successioni · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 484 c.c., art. 485 c.c., art. 486 c.c., art. 487 c.c..
 
@@ -49,12 +49,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 4, c.p.c., la parte può incaricare un notaio di tale incombente,considerando anche che l’accettazione ex art. 484 c.c. può, a suavolta, precedere o seguire detto inventario.Il Collegio ha rilevato, inoltre, che con atto depositato il14/9/2017, in ossequio al disposto dell’art. — _Corte di Cassazione — civile, sez. 2, n. 22239/2026_ (passaggio letto nel testo integrale della pronuncia)
-- l’erronea applicazione dei principi in materia di accettazionedell’eredità con beneficio di inventario ex artt. 484 ss c.c. e in tema diliquidazione dei beni ereditari, oltre che l’erronea applicazione dei principiin materia di corretta ripartizione dell’onere della prova.2.2. — _Corte di Cassazione — civile, sez. 5, n. 20852/2026_ (passaggio letto nel testo integrale della pronuncia)
-- può, a suavolta, precedere o seguire detto inventario.Il Collegio ha rilevato, inoltre, che con atto depositato il14/9/2017, in ossequio al disposto dell’art. 485 c.c., per cuil’eventuale proroga del termine va richiesta al Tribunale, DeniBuffoli avanzò formale istanza al Tribunale di proroga del termineper la redazione dell’inventario; con tale atto la Buffoli riconobbe,a parere del giudice di secondo grado, espressamente di averiniziato la redazione dell’inventario dei beni del marito, ma di nonaverlo ultimato — _Corte di Cassazione — civile, sez. 2, n. 22239/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Civ.», deducendo l’erroneità della sentenza impugnataladdove ha valorizzato la mancata esibizione dell’inventarioereditario inerente alla delazione di Gianni Hoepli, nonavvedendosi che, a norma dell’art. 485 cod. civ., per il caso dierede nel possesso dei beni ereditari, e dell’art. — _Corte di Cassazione — civile, sez. 1, n. 21931/2026_ (passaggio letto nel testo integrale della pronuncia)
-- n.12987/2020).In tal senso anche la meno recente Cass.n.22870/2015 ha chiarito chenell'ipotesi di interruzione del processo per morte di una delle parti incorso di giudizio, la relativa "legitimatio ad causam" si trasmette all'erede,ma il ricorso per riassunzione notificato individualmente nei confronti deichiamati all'eredità ex art. 486 c.c. è idoneo ad instaurare un validorapporto processuale tra notificante e destinatario della notifica, se questiriveste la qualità di successore universale della parte deceduta ex art. — _Corte di Cassazione — civile, sez. 3, n. 9900/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Come tale, a differenza del chiamato che non abbia ancora accettato, ilquale a norma dell'art. 486 c.c., sta in giudizio in rappresentanza dell'eredità, l'erede beneficiato è legittimato in proprio a resistere e a contraddire, tant'è che l'eventuale pronuncia di condanna al pagamento dell'intero debito ereditario va emessa nei suoi confronti, salvo che, in concreto, la responsabilità andrà contenuta intra vires hereditatis nel caso in cui egli abbia — _Corte di Cassazione — civile, sez. 1, n. 17382/2024_ (passaggio letto nel testo integrale della pronuncia)
+- Come tale, a differenza del chiamato che non abbia ancora accettato, ilquale a norma dell'art. 486 c.c., sta in giudizio in rappresentanza dell'eredità, l'erede beneficiato è legittimato in proprio a resistere e a contraddire, tant'è che l'eventuale pronuncia di condanna al pagamento dell'intero debito ereditario va emessa nei suoi confronti, salvo che, in concreto, la responsabilità andrà contenuta intra vires hereditatis nel caso in cui egli abbia fatto valere il beneficio, proponendo la relativa eccezione (Cass. civ. 19 marzo 2007, n. 6488; Cass. civ. 14 marzo 2003, n. 3791)»; iii ) secondo la consolidata giurisprudenza di questa Corte, il soggetto che proponga impugnazione oppure vi resista nell'asserita qualità di successore, a titolo universale o particolare, di coluiche era stato parte nel precedente grado o fase di giudizio, deve non soltanto allegare la propria legitimatio ad causam per essere subentrato nella medesima posizione del proprio dante causa, ma altresì fornire la prova –la cui mancanza, attenendo alla regolare instaurazione del contraddittorio nella fase della impugnazione, è rilevabile d'ufficio - delle circostanze costituenti ipresupposti di legittimazione alla sua successione nel processo ex artt. 110 e 111 cod. proc. civ. ( cfr . — _Corte di Cassazione — civile, sez. 1, n. 17382/2024_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -62,7 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 21468/2026, Corte di Cassazione — civile, sez. 2, n. 34852/2023, Corte di Cassazione — civile, sez. 2, n. 15573/2022.
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 22239/2026, Corte di Cassazione — civile, sez. 5, n. 20852/2026, Corte di Cassazione — civile, sez. 2, n. 22239/2026, Corte di Cassazione — civile, sez. 1, n. 21931/2026, Corte di Cassazione — civile, sez. 2, n. 21468/2026, Corte di Cassazione — civile, sez. 3, n. 9900/2026.
 
 ## Fonti con versione
 - art. 484 c.c. (Accettazione col beneficio d'inventario) — testo vigente, aggiornamento archivio n.d., versione `a7feb73017c418ba` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art484
@@ -93,10 +88,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 509 c.c. (Liquidazione proseguita su istanza dei creditori o legatari) — testo vigente, aggiornamento archivio n.d., versione `d65efe1c9bf53f3e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art509
 - art. 510 c.c. (Accettazione o inventario fatti da uno dei chiamati) — testo vigente, aggiornamento archivio n.d., versione `6652ab53794f1ef6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art510
 - art. 511 c.c. (Spese) — testo vigente, aggiornamento archivio n.d., versione `d9fab218e73bd630` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art511
-- Corte di Cassazione — civile, sez. 2, n. 22239/2026 (testo integrale) — versione `09f871902d6e88ca` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026222239O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 20852/2026 (testo integrale) — versione `ae94e332b0e265cd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026520852S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 21931/2026 (testo integrale) — versione `b8d4fd997097356d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026121931O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 9900/2026 (testo integrale) — versione `2a04f2de64b2840e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026309900O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 17382/2024 (testo integrale) — versione `6e91bfab77d67c66` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024117382I&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -105,3 +96,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17382/2024, pronuncia:Corte di Cassazione — civile|20852/2026, pronuncia:Corte di Cassazione — civile|21931/2026, pronuncia:Corte di Cassazione — civile|22239/2026, pronuncia:Corte di Cassazione — civile|9900/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17382/2024

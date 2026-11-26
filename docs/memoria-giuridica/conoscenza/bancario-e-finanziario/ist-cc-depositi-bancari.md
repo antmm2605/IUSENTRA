@@ -1,7 +1,7 @@
 # Depositi bancari
 
-- ID: `ist-cc-depositi-bancari` · materia: bancario e finanziario · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-depositi-bancari` · materia: bancario e finanziario · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1834 c.c., art. 1835 c.c., art. 1836 c.c., art. 1838 c.c..
 
@@ -42,11 +42,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- abbia la proprietà delle sommedepositate dai clienti, ai sensi dell'art. 1834 cod. civ., il cassiere non ha alcunadisponibilità autonoma, neanche provvisoria, della provvista dei libretti postali e,pertanto, deve limitarsi ad eseguire l'operazione richiesta dal titolare del librettoche rimane in ogni momento possessore e dominus della gestione del suoconto).Più specificamente, si è osservato che risponde del reato di furto aggravato, — _Corte di Cassazione — penale, sez. 5, n. 22675/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Infatti, secondo la disciplina all'epoca vigente, nell'interpretazione assurta a "diritto vivente", le somme erogate a titolo di pensione o altri emolumenti pensionistici o assistenziali, e, dunque, confluite nel patrimonio del percettore, allorché depositate presso istituti di credito e quindi disciplinate dall'art. 1834 del codice civile, erano pienamente assoggettabili a espropriazione forzata. — _Corte costituzionale, n. 12/2019_ (passaggio letto nel testo integrale della pronuncia)
-- ssazione «nessuna preclusione o limitazione sussiste, in ordine alla sequestrabilità e pignorabilità di tali somme, ormai definitivamente acquisite dal dipendente e confluite nel suo patrimonio, sia che esse si trovino nel suo diretto possesso, sia che esse risultino depositate a suo nome presso banche ed assoggettate, quindi, alla disciplina dell'art. 1834 cod. civ.» (da ultimo, Corte di cassazione, sezione lavoro, sentenza 9 ottobre 2012, n. — _Corte costituzionale, n. 85/2015_ (passaggio letto nel testo integrale della pronuncia)
-- Ministero Economia e Finanze del 6 ottobre 2004, che le annotazioni effettuate sui libretti di risparmio postale sono in tutto equiparate a quelle previste per i libretti di deposito a risparmio dall'art. 1835 cod. civ., ed hanno forza dimostrativa limitata, in quanto destinate a soccombere se discordanti con le registrazioni nelle scritture contabili. — _Corte di Cassazione — penale, sez. U, n. 34036/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Veltri i titoli di sua proprietà, si è resa inadempiente agli obblighi a essa imposti dal combinato disposto degli artt. 1838 e 1771 cod. civ. e agli obblighi di diligenza, correttezza, professionalità e comportamento imposti dall’art. — _Corte di Cassazione — civile, sez. 1, n. 32631/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Infatti, secondo la disciplina all'epoca vigente, nell'interpretazione assurta a "diritto vivente", le somme erogate a titolo di pensione o altri emolumenti pensionistici o assistenziali, e, dunque, confluite nel patrimonio del percettore, allorché depositate presso istituti di credito e quindi disciplinate dall'art. 1834 del codice civile, erano pienamente assoggettabili a espropriazione forzata. — _Corte costituzionale, n. 12/2019_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Secondo il consolidato orientamento della Corte di cassazione «nessuna preclusione o limitazione sussiste, in ordine alla sequestrabilità e pignorabilità di tali somme, ormai definitivamente acquisite dal dipendente e confluite nel suo patrimonio, sia che esse si trovino nel suo diretto possesso, sia che esse risultino depositate a suo nome presso banche ed assoggettate, quindi, alla disciplina dell'art. 1834 cod. civ.» (da ultimo, Corte di cassazione, sezione lavoro, sentenza 9 ottobre 2012, n. 17178). — _Corte costituzionale, n. 85/2015_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -54,7 +51,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 21334/2026, Corte di Cassazione — civile, sez. 1, n. 18691/2026, Corte di Cassazione — civile, sez. 1, n. 21334/2026, Corte di Cassazione — penale, sez. 6, n. 31605/2024, Corte di Cassazione — civile, sez. 3, n. 24801/2023, Corte di Cassazione — civile, sez. 1, n. 15665/2025.
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 21334/2026, Corte di Cassazione — penale, sez. 5, n. 22675/2026, Corte di Cassazione — civile, sez. 1, n. 18691/2026, Corte di Cassazione — penale, sez. U, n. 34036/2025, Corte di Cassazione — civile, sez. 1, n. 21334/2026, Corte di Cassazione — penale, sez. 6, n. 31605/2024.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -65,11 +62,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 17 d.lgs. 14/2019 (CCII) (Accesso alla composizione negoziata) — testo vigente, aggiornamento archivio 21/11/2026, versione `629a3f42865a3e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art17
 - art. 44 d.lgs. 14/2019 (CCII) (Accesso con riserva) — testo vigente, aggiornamento archivio 21/11/2026, versione `727a5775e0c8bc8b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art44
 - art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
-- Corte di Cassazione — penale, sez. 5, n. 22675/2026 (testo integrale) — versione `790592e67a6ade21` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026522675S&rows=1&wt=json
 - Corte costituzionale, n. 12/2019 (testo integrale) — versione `cc1:0a75af18927c` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/12
 - Corte costituzionale, n. 85/2015 (testo integrale) — versione `cc1:a7487770b21b` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/85
-- Corte di Cassazione — penale, sez. U, n. 34036/2025 (testo integrale) — versione `e21b6b684e874498` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025U34036S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 32631/2025 (testo integrale) — versione `32632e2a2b4885e8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025132631O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -77,3 +71,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21334/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:17, norma:ccii:44, norma:cpc:447bis, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|12/2019, pronuncia:Corte costituzionale|85/2015, pronuncia:Corte di Cassazione — civile|32631/2025, pronuncia:Corte di Cassazione — penale|22675/2026, pronuncia:Corte di Cassazione — penale|34036/2025
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|12/2019, pronuncia:Corte costituzionale|85/2015

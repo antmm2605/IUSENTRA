@@ -1,7 +1,7 @@
 # Tutela giurisdizionale
 
-- ID: `ist-privacy-tutela-giurisdizionale` · materia: privacy · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-privacy-tutela-giurisdizionale` · materia: privacy · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 152 d.lgs. 196/2003.
 
@@ -36,9 +36,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- il Tribunale, disattesa l’eccezione preliminare della Banca d’Italia di inammissibilità del ricorso per violazione dell’art. 152 d. lgs. n. 196/2003 e dell’art. — _Corte di Cassazione — civile, sez. L, n. 23566/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 2016/679/UE, la cui verifica è affidata, nell'ordinamento italiano, al giudice ordinario, ai sensi dell'art. 152 del decreto legislativo 30 giugno 2003, n. 196 (Codice in materia di protezione dei dati personali recante disposizioni per l'adeguamento dell'ordinamento nazionale al regolamento (UE) n. — _Corte costituzionale, n. 164/2022_ (passaggio letto nel testo integrale della pronuncia)
-- 689 (Modifiche al sistema penale), l'art. 152 del decreto legislativo 30 giugno 2003, n. 196 (Codice in materia di protezione dei dati personali), come recepiti nel decreto legislativo 1º settembre 2011, n. — _Corte costituzionale, n. 266/2014_ (passaggio letto nel testo integrale della pronuncia)
+- Non si ravvisa l'esercizio, da parte del Garante, di un potere radicalmente diverso da quello attribuito dalla legge, bensì il puntuale esercizio di un potere specificamente attribuito allo stesso da un atto dell'Unione europea, direttamente applicabile nell'ordinamento italiano, la cui verifica è affidata al giudice ordinario, ai sensi dell'art. 152 del d.lgs. n. 196 del 2003. — _Corte costituzionale, n. 164/2022_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -46,7 +44,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 13531/2026, Corte di Cassazione — civile, sez. 2, n. 14385/2024, Corte costituzionale, n. 20/2019.
+- Corte costituzionale, n. 164/2022: disponibile solo la massima; fatti e motivazione non letti.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 13531/2026, Corte di Cassazione — civile, sez. L, n. 23566/2025, Corte di Cassazione — civile, sez. 2, n. 14385/2024, Corte costituzionale, n. 20/2019, Corte costituzionale, n. 266/2014.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -55,9 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 385 d.lgs. 14/2019 (CCII) (Modifiche all'articolo 3 del decreto legislativo n. 122 del 2005) — testo vigente, aggiornamento archivio 21/11/2026, versione `4a97c803ab51da13` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art385
 - art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
-- Corte di Cassazione — civile, sez. L, n. 23566/2025 (testo integrale) — versione `ef5d9908c73b0a6e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025L23566O&rows=1&wt=json
 - Corte costituzionale, n. 164/2022 (testo integrale) — versione `cc1:3fa7fe33f116` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/164
-- Corte costituzionale, n. 266/2014 (testo integrale) — versione `cc1:c14d23597acb` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/266
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -65,3 +62,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|164/2022, pronuncia:Corte costituzionale|266/2014, pronuncia:Corte di Cassazione — civile|13531/2026, pronuncia:Corte di Cassazione — civile|14385/2024
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2941, norma:ccii:385, norma:cpc:473bis, norma:cc:2934, norma:cc:2946, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|164/2022, pronuncia:Corte costituzionale|266/2014, pronuncia:Corte di Cassazione — civile|23566/2025
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|164/2022

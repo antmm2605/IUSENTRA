@@ -1,7 +1,7 @@
 # Compensazione (c.c., artt. 1241-1252)
 
-- ID: `ist-cc-compensazione` · materia: obbligazioni · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-compensazione` · materia: obbligazioni · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1241 c.c., art. 1242 c.c., art. 1243 c.c., art. 1244 c.c..
 
@@ -37,22 +37,19 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- Poiché però l'art. 1246 del codice civile non ammette che possa operarsi compensazione nei confronti di un "credito dichiarato impignorabile", deve ritenersi che il credito per indennità infortuni non possa essere suscettivo di compensazione nei limiti, e solo in quelli, in cui l'anzidetto credito, alla stregua dei citati artt. — _Corte costituzionale, n. 55/1973_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- ianticipazione ed il mandato all’incasso con patto dicompensazione previsto all’interno del contratto di contocorrente, comporta, in definitiva, che, in tale ipotesi, i rispettividebiti e crediti delle parti traggono origine da un unico rapportonegoziale, con la conseguenza che trova applicazione non lacompensazione in senso stretto prevista dagli artt. 1241 c.c. e56 l.fall. — _Corte di Cassazione — civile, sez. 1, n. 28278/2026_ (passaggio letto nel testo integrale della pronuncia)
-- o all’eccezione di compensazione ex art.1242 c.c.), ovvero quando la parte faccia valere un diritto potestativodi impugnativa o di risoluzione che altera il titolo. — _Corte di Cassazione — civile, sez. 3, n. 26698/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Risultato che, evidentemente, il legislatore non ha inteso perseguire - come invece auspicato da più parti - per rispetto del generale principio sancito nell'art. 1242 cod. civ. La differenza di trattamento fra crediti scaduti prima del fallimento e crediti non ancora scaduti trova plausibile spiegazione nel fatto che solo con riguardo ai primi l'effetto estintivo proprio della compensazione (la quale si produce, ai sensi del citato art. — _Corte costituzionale, n. 431/2000_ (passaggio letto nel testo integrale della pronuncia)
-- civ., nonché delle norme basilari e, specificamente, dell’art. 1244 cod. civ., nonché degli usi e delle consuetudini riguardanti i pagamenti, le dilazioni e gli acconti, specialmente rispetto ai professionisti, in relazione agli artt. — _Corte di Cassazione — civile, sez. 2, n. 25430/2025_ (passaggio letto nel testo integrale della pronuncia)
-- he icontrapposti debiti e crediti scaturiscano dal medesimo titolo postulerebbeimplicitamente l'esigenza che le obbligazioni, per essere compensabili, sitrovino in relazione di corrispettività, ma tale evenienza è disarmonica conla previsione che la compensazione (in qualunque forma) si verificaqualunque sia il titolo dell'uno o dell'altro debito (art. 1246 c.c., comma 1);che la questione della impignorabilità del credito degli operatori agricoli aicontributi PAC (ai sensi del d.l. — _Corte di Cassazione — civile, sez. 2, n. 20874/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Con particolare riferimento, poi, all’asserita assenza di corrispettività,tale da rendere inapplicabile la compensazione impropria, la medesimapronuncia (n. 24352 del 2020) ha precisato che la necessità che icontrapposti debiti e crediti scaturiscano dal medesimo titolo postulerebbeimplicitamente l'esigenza che le obbligazioni, per essere compensabili, sitrovino in relazione di corrispettività, ma tale evenienza è disarmonica conla previsione che la compensazione (in qualunque forma) si verificaqualunque sia il titolo dell'uno o dell'altro debito (art. 1246 c.c., comma 1);che la questione della impignorabilità del credito degli operatori agricoli aicontributi PAC (ai sensi del d.l. n. 182 del 2005, art. 3, comma 5 duodecies,come convertito in legge n. 231 del 2005) e, quindi, della sua noncompensabilità, va risolta osservando che l'art. 1246 c.c. non può operare,alla luce della consolidata giurisprudenza di legittimità (Cass. Sez. L, n.21646 del 26/10/2016; Cass. Sez. L, n. 5024 del 02/03/2009; Cass. Sez.3, n. 18498 del 25/08/2006), con riferimento al fenomeno dellacompensazione impropria, alla quale il meccanismo di cui qui si discute, perla sua specifica connotazione, è più esattamente riconducibile. — _Corte di Cassazione — civile, sez. 2, n. 20874/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Poiché però l'art. 1246 del codice civile non ammette che possa operarsi compensazione nei confronti di un "credito dichiarato impignorabile", deve ritenersi che il credito per indennità infortuni non possa essere suscettivo di compensazione nei limiti, e solo in quelli, in cui l'anzidetto credito, alla stregua dei citati artt. 45 e, ora, 110 della legge speciale, è dichiarato non soggetto a pignoramento. — _Corte costituzionale, n. 55/1973_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
-- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 5, n. 37969/2026, Corte di Cassazione — penale, sez. 5, n. 36674/2026, Corte di Cassazione — penale, sez. 5, n. 37199/2026, Corte di Cassazione — civile, sez. 2, n. 29183/2026, Corte di Cassazione — civile, sez. 1, n. 28847/2026, Corte costituzionale, n. 259/2006.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 28278/2026, Corte di Cassazione — penale, sez. 5, n. 37969/2026, Corte di Cassazione — penale, sez. 5, n. 36674/2026, Corte di Cassazione — penale, sez. 5, n. 37199/2026, Corte di Cassazione — civile, sez. 3, n. 26698/2026, Corte costituzionale, n. 431/2000.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -69,12 +66,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 1251 c.c. (Garanzie annesse al credito) — testo vigente, aggiornamento archivio n.d., versione `e70e0d0346189258` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1251
 - art. 1252 c.c. (Compensazione volontaria) — testo vigente, aggiornamento archivio n.d., versione `6425430b18c6975e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1252
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
-- Corte costituzionale, n. 55/1973 (testo integrale) — versione `cc1:e73e2cac9560` — https://www.cortecostituzionale.it/scheda-pronuncia/1973/55
-- Corte di Cassazione — civile, sez. 1, n. 28278/2026 (testo integrale) — versione `502b2924866a4807` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128278O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 26698/2026 (testo integrale) — versione `fd511bef3b3161c3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026326698O&rows=1&wt=json
-- Corte costituzionale, n. 431/2000 (testo integrale) — versione `cc1:c581924763b8` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/431
-- Corte di Cassazione — civile, sez. 2, n. 25430/2025 (testo integrale) — versione `4da92a9bc4c7e699` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025225430O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 20874/2026 (testo integrale) — versione `89a90675539f2088` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026220874S&rows=1&wt=json
+- Corte costituzionale, n. 55/1973 (testo integrale) — versione `cc1:e73e2cac9560` — https://www.cortecostituzionale.it/scheda-pronuncia/1973/55
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -83,3 +76,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Compensazione» → «Compensazione (c.c., artt. 1241-1252)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|431/2000, pronuncia:Corte di Cassazione — civile|20874/2026, pronuncia:Corte di Cassazione — civile|25430/2025, pronuncia:Corte di Cassazione — civile|26698/2026, pronuncia:Corte di Cassazione — civile|28278/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20874/2026

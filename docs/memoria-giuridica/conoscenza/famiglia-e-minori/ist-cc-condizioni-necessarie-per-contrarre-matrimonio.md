@@ -1,7 +1,7 @@
 # Condizioni necessarie per contrarre matrimonio
 
-- ID: `ist-cc-condizioni-necessarie-per-contrarre-matrimonio` · materia: famiglia e minori · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-condizioni-necessarie-per-contrarre-matrimonio` · materia: famiglia e minori · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 84 c.c., art. 85 c.c., art. 86 c.c., art. 87 c.c..
 
@@ -40,22 +40,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- Come ha già rilevato questa Corte, "il legislatore italiano, che nel codice civile si era limitato alla regola romana, nella legge del 1983, stabilendo la distanza minima di età, che coincide oggi con gli anni della maggiore età, si adegua alla Convenzione europea: infatti ex art. 84 del codice civile, la capacità matrimoniale si acquista con la maggiore età, cioè a 18 anni. — _Corte costituzionale, n. 44/1990_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 76 del 2016), e per il matrimonio il compimento dei sedici anni, previa autorizzazione del Tribunale per i minorenni (art. 84 cod. civ.), che in quella di cessazione del rapporto, in relazione alla quale è escluso che l'unione civile debba essere preceduta da una fase di separazione personale delle parti, invece stabilita per i coniugi, esclude, come chiarito, la percorribilità della strada della interpretazione costituzionalmente orientata. — _Corte costituzionale, n. 66/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Il legislatore italiano, che nel codice civile si era limitato alla regola romana, nella legge del 1983, stabilendo la distanza minima di età, che coincide oggi con gli anni della maggiore età, si adegua alla Convenzione europea: infatti, ex art. 84 del codice civile, la capacità matrimoniale si acquista con la maggiore età, cioè a 18 anni. — _Corte costituzionale, n. 183/1988_ (passaggio letto nel testo integrale della pronuncia)
-- È significativo ricordare che l'applicazione di tale orientamento ha recentemente condotto la Corte di cassazione a ritenere che al beneficiario di amministrazione di sostegno non si estende il divieto di contrarre matrimonio (atto personalissimo, al pari della donazione che qui rileva), previsto per l'interdetto dall'art. 85 cod. civ., salvo che il giudice tutelare non lo disponga esplicitamente con apposita clausola, ai sensi dell'art. — _Corte costituzionale, n. 114/2019_ (passaggio letto nel testo integrale della pronuncia)
-- 76 del 2016 sia dall'art. 86 cod. civ. La prima disposizione stabilisce che rientra fra le «cause impeditive per la costituzione dell'unione civile tra persone dello stesso sesso: a) la sussistenza, per una delle parti, di un vincolo matrimoniale o di un'unione civile tra persone dello stesso sesso». — _Corte costituzionale, n. 195/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La dichiarazione non può esser fatta da persone «vincolate da rapporti di parentela, affinità o adozione, da matrimonio o da un'unione civile», così come gli stessi rapporti sono di impedimento a contrarre matrimonio (artt. 86 e 87 cod. civ.). — _Corte costituzionale, n. 148/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
-- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 22246/2026, Corte di Cassazione — civile, sez. 1, n. 13992/2026, Corte di Cassazione — civile, sez. 1, n. 3659/2025, Corte di Cassazione — civile, sez. L, n. 19922/2025, Corte di Cassazione — civile, sez. 1, n. 3659/2025, Corte di Cassazione — civile, sez. 1, n. 3659/2025.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 18 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 22246/2026, Corte di Cassazione — civile, sez. 1, n. 13992/2026, Corte di Cassazione — civile, sez. 1, n. 3659/2025, Corte costituzionale, n. 66/2024, Corte costituzionale, n. 44/1990, Corte costituzionale, n. 183/1988.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -68,15 +64,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 90 c.c. (Assistenza del minore) — testo vigente, aggiornamento archivio n.d., versione `abde4bca0c199a25` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art90
 - art. 91 c.c. (IL D.LGS. LUOGOTENENZIALE 14 SETTEMBRE 1944, N. 287 HA CONFERMATO L'ABROGAZIONE DEL PRESENTE ARTICOLO) — testo vigente, aggiornamento archivio n.d., versione `52a60e44985d2318` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art91
 - art. 92 c.c. (Matrimonio del Re Imperatore e dei Principi Reali) — testo vigente, aggiornamento archivio n.d., versione `22cae82a292895cc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art92
-- Corte costituzionale, n. 44/1990 (testo integrale) — versione `cc1:07f99df7f351` — https://www.cortecostituzionale.it/scheda-pronuncia/1990/44
-- Corte costituzionale, n. 66/2024 (testo integrale) — versione `cc1:a4dfadd584df` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/66
-- Corte costituzionale, n. 183/1988 (testo integrale) — versione `cc1:064b514b5cee` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/183
-- Corte costituzionale, n. 114/2019 (testo integrale) — versione `cc1:c62a7084b780` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/114
-- Corte costituzionale, n. 195/2026 (testo integrale) — versione `cc1:b55ac6b2765c` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/195
-- Corte costituzionale, n. 148/2024 (testo integrale) — versione `cc1:a58a39f3bb30` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/148
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|114/2019, pronuncia:Corte costituzionale|148/2024, pronuncia:Corte costituzionale|195/2026, pronuncia:Corte di Cassazione — civile|13992/2026, pronuncia:Corte di Cassazione — civile|19922/2025, pronuncia:Corte di Cassazione — civile|22246/2026, pronuncia:Corte di Cassazione — civile|3659/2025
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|114/2019, pronuncia:Corte costituzionale|148/2024, pronuncia:Corte costituzionale|183/1988, pronuncia:Corte costituzionale|195/2026, pronuncia:Corte costituzionale|66/2024
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|44/1990

@@ -1,7 +1,7 @@
 # Patti parasociali
 
-- ID: `ist-cc-patti-parasociali` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-patti-parasociali` · materia: società e impresa · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2341-bis c.c., art. 2341-ter c.c..
 
@@ -37,26 +37,25 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 17498).Si osserva che, pertanto (premesso che in tema di società di capitali, “ipatti parasociali, anche a seguito della tipizzazione operata dall'art. 2341-bis c.c., possono avere un contenuto diverso da quello previsto dalla citatanorma, quale espressione della libertà contrattuale riconosciuta ai soci”,Cass. — _Corte di Cassazione — civile, sez. 1, n. 18272/2026_ (passaggio letto nel testo integrale della pronuncia)
-- tivamente dei creditori sociali e dei possessori di obbligazioni sociali alle operazioni di fusione o scissione della società); b) relativi al trasferimento delle partecipazioni sociali o ad ogni altro negozio avente ad oggetto le partecipazioni sociali o i diritti inerenti; c) in materia di patti parasociali, anche diversi da quelli regolati dall'articolo 2341 bis c.c.; d) aventi ad oggetto azioni di responsabilità promosse dai creditori delle società controllate contro le società che le controllano; e) relativi a rapporti di cui all'art. — _Corte di Cassazione — civile, sez. 1, n. 11494/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 27283/2024, Corte costituzionale, n. 320/2011.
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 18272/2026, Corte di Cassazione — civile, sez. 1, n. 11494/2025, Corte di Cassazione — civile, sez. 1, n. 27283/2024, Corte costituzionale, n. 320/2011.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 2341-bis c.c. (Patti parasociali) — testo vigente, aggiornamento archivio n.d., versione `30e704cf41df3c67` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2341bis
 - art. 2341-ter c.c. (Pubblicità dei patti parasociali) — testo vigente, aggiornamento archivio n.d., versione `361aaebb33f6cc10` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2341ter
-- Corte di Cassazione — civile, sez. 1, n. 18272/2026 (testo integrale) — versione `27d679e190f02cc7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026118272O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 11494/2025 (testo integrale) — versione `4d00e1cd76865495` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025111494O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|320/2011, pronuncia:Corte di Cassazione — civile|27283/2024
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cc:2949, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11494/2025
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|18272/2026

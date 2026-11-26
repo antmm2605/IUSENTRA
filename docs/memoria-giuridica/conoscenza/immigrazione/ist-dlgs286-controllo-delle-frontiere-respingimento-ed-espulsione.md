@@ -1,7 +1,7 @@
 # Controllo delle frontiere, respingimento ed espulsione
 
-- ID: `ist-dlgs286-controllo-delle-frontiere-respingimento-ed-espulsione` · materia: immigrazione · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs286-controllo-delle-frontiere-respingimento-ed-espulsione` · materia: immigrazione · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 10 d.lgs. 286/1998, art. 10-bis d.lgs. 286/1998, art. 10-ter d.lgs. 286/1998, art. 10-quater d.lgs. 286/1998.
 
@@ -50,25 +50,20 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- 189/2002, che istituisce presso il Dipartimento della Pubblica Sicurezza la Direzione Centrale dell’Immigrazione e della Polizia delle Frontiere; - art. 12 del d.lgs. n. 286/1998, concernente le funzioni di impulso e coordinamento delle attività di contrasto dell’immigrazione illegale via mare e delle attività, demandate alle Autorità di Pubblica Sicurezza, in materia di ingresso e soggiorno degli stranieri; - d.lgs. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 1615/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 286 del 1998, ossia quando lo straniero: a) è entrato nel territorio dello Stato sottraendosi ai controlli di frontiera e non è stato respinto ai sensi dell'art. 10 del d.lgs. n. 286 del 1998; b) si è trattenuto nel territorio dello Stato in assenza della comunicazione di cui al successivo art. — _Corte costituzionale, n. 270/2019_ (passaggio letto nel testo integrale della pronuncia)
-- Con sentenza del 30 ottobre 2025 il giudice di pace di Palmi hacondannato Zakaria El Hachimi El Idrissi alla pena di 3.800 euro di ammenda peril reato di cui all’art. 10-bis d.lgs. 25 luglio 1998 n. 286.L’imputato ha presentato appello contro la decisione.Con ordinanza del 2 marzo 2026 il Tribunale di Palmi ha dichiaratoinammissibile l’appello, perché la sentenza del giudice di pace di condanna apena pecuniaria non è appellabile e l’impugnazione conteneva motivi di meritoche impedivano di qualificarla come ricorso per cassazione.2. — _Corte di Cassazione — penale, sez. 1, n. 34098/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 67), «nella parte in cui non prevede l'abrogazione, trasformandolo in illecito amministrativo», del reato di ingresso e soggiorno illegale nel territorio dello Stato di cui all'art. 10-bis del decreto legislativo 25 luglio 1998, n. 286 (Testo unico delle disposizioni concernenti la disciplina dell'immigrazione e norme sulla condizione dello straniero). — _Corte costituzionale, n. 81/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 67), «nella parte in cui non prevede l'abrogazione, trasformandolo in illecito amministrativo», del reato di cui all'art. 10-bis del citato d.lgs. n. 286 del 1998. — _Corte costituzionale, n. 88/2024_ (passaggio letto nel testo integrale della pronuncia)
-- chiedente, tralasciando di considerare le ragioni del rilascio delsuddetto permesso, la cui specificità è costituita dall’esistenza di un conflitto conil paese di origine, evocando genericamente la circostanza che tali documentierano fondati su dati riferiti dallo stesso imputato, sminuendo la rilevanza deirilievi dattiloscopici, che, a norma dell'art. 10 ter d.lgs. 25 luglio 1998 n. 286,sono strettamente funzionali all'accertamento dell'identità personale in difetto diidonea documentazione e all'avvio del procedimento di protezione internazionale(nel caso in esame pacificamente avviato), omettendo, così, di spiegare su qualielementi specifici basasse la propria valutazione di incertezza.La carenza del profilo argomentativo dell’o — _Corte di Cassazione — penale, sez. 4, n. 21276/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La previsione che dispone che allo stranierosia assicurata l'informazione sulla procedura di protezione internazionale,sul programma di ricollocazione in altri Stati membri dell'Unione europea esulla possibilità di ricorso al rimpatrio volontario assistito contenutanell’art. 10 ter, comma 1 del d.lgs. 286/1998 si applica nell’ambito delleoperazioni di l'identificazione del cittadino straniero rintracciato inoccasione dell'attraversamento irregolare della frontiera interna o esternaovvero giunto nel territorio nazionale a seguito di operazioni di salvataggioin mare, non nel caso di successiva adozione di provvedimento diespulsione amministrativa ai sensi — _Corte di Cassazione — civile, sez. 1, n. 10457/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - art. 13 d.lgs. 286/1998: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 222/2004, Corte cost. n. 466/2005, Corte cost. n. 278/2008); il testo va letto con le pronunce della Corte.
 - art. 14 d.lgs. 286/1998: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 223/2004, Corte cost. n. 359/2010); il testo va letto con le pronunce della Corte.
-- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: CdS GIURISDIZIONALE - ROMA, sentenza n. 4346/2025, Corte di Cassazione — penale, sez. 1, n. 31503/2026, Corte costituzionale, n. 64/2019, Corte di Cassazione — penale, sez. 1, n. 21510/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 1615/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 332/2025.
+- 30 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): CdS GIURISDIZIONALE - ROMA, sentenza n. 4346/2025, Corte costituzionale, n. 270/2019, Corte di Cassazione — penale, sez. 1, n. 34098/2026, Corte di Cassazione — penale, sez. 1, n. 31503/2026, Corte costituzionale, n. 81/2025, Corte costituzionale, n. 88/2024.
 
 ## Fonti con versione
 - art. 10 d.lgs. 286/1998 (Respingimento (Legge 6 marzo 1998, n. 40, art. 8) — testo vigente, aggiornamento archivio n.d., versione `f93af3d8085b4422` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art10
@@ -88,13 +83,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 17 d.lgs. 286/1998 (Diritto di difesa (Legge 6 marzo 1998, n. 40, art. 15) — testo vigente, aggiornamento archivio n.d., versione `66385cbea46513f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art17
 - art. 18 d.lgs. 150/2011 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `31acaeec5d8e14bf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2011-09-01;150~art18!vig=2022-10-17
 - art. 18 d.lgs. 150/2011 (Controversie in materia di espulsione) — testo vigente, aggiornamento archivio n.d., versione `da4289ea27b2c9cc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2011-09-01;150~art18
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 1615/2025 (testo integrale) — versione `cbd7abf395e1afe7` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202400408&nomeFile=202501615_11.html&subDir=Provvedimenti
-- Corte costituzionale, n. 270/2019 (testo integrale) — versione `cc1:fc1843edfd18` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/270
-- Corte di Cassazione — penale, sez. 1, n. 34098/2026 (testo integrale) — versione `291b8aefdcf6dfb9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026134098S&rows=1&wt=json
-- Corte costituzionale, n. 81/2025 (testo integrale) — versione `cc1:848f8c0dac57` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/81
-- Corte costituzionale, n. 88/2024 (testo integrale) — versione `cc1:26eba708433d` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/88
-- Corte di Cassazione — penale, sez. 4, n. 21276/2026 (testo integrale) — versione `1fbca565367cd99b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026421276S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 10457/2026 (testo integrale) — versione `e89274e2a424a7fe` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026110457O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -103,3 +91,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs150:18
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|270/2019, pronuncia:Corte costituzionale|81/2025, pronuncia:Corte costituzionale|88/2024, pronuncia:Corte di Cassazione — civile|10457/2026, pronuncia:Corte di Cassazione — penale|21276/2026, pronuncia:Corte di Cassazione — penale|34098/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202501615/2025

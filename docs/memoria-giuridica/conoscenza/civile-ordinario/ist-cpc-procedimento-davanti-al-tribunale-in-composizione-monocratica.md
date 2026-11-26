@@ -1,7 +1,7 @@
 # Procedimento davanti al tribunale in composizione monocratica
 
-- ID: `ist-cpc-procedimento-davanti-al-tribunale-in-composizione-monocratica` · materia: civile ordinario · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-procedimento-davanti-al-tribunale-in-composizione-monocratica` · materia: civile ordinario · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 281-bis c.p.c., art. 281-ter c.p.c., art. 281-quater c.p.c., art. 281-quinquies c.p.c..
 
@@ -42,20 +42,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- della forma dell'ordinanza per la decisione soltanto sulla competenza, anche le decisioni di tal genere del giudice di pace, in forza dell'applicabilità di tale norma — per effetto dell'art. 281 - bis cod.proc.civ . — _Corte di Cassazione — civile, sez. 3, n. 28660/2025_ (passaggio letto nel testo integrale della pronuncia)
-- - a norma del quale “il giudice può disporre d'ufficio la prova testimoniale formulandone i capitoli, quando le parti nella esposizione dei fatti si sono riferite a persone che appaiono in grado di conoscere la verità” - è applicabile soltanto nel procedimento davanti al tribunale in composizione monocratica (art. 281-bis cod. proc. civ.), mentre, nella specie, trattandosi di una causa di responsabilità contro un amministratore di società, la decisione, ai sensi dell'art. — _Corte costituzionale, n. 69/2003_ (passaggio letto nel testo integrale della pronuncia)
-- iso la valutazione del Tribunale in punto inammissibilità della prova testimoniale in quanto raccolta sul punto da testimoni indicati dall’opposto tardivamente, quando, cioè, era già maturato il termine della preclusione istruttoria, senza che a tale carenza dell’allegazione difensiva potesse supplire il potere officioso del giudice monocratico ex art. 281 ter c.p.c., attribuito solo in via sussidiaria, ovvero per ampliare gli elementi già articolati e dedotti dalle parti. — _Corte di Cassazione — civile, sez. 1, n. 18151/2024_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 281-ter del codice di procedura civile promosso con ordinanza del 18 dicembre 2001 dal Giudice istruttore del Tribunale di Grosseto nel procedimento civile vertente tra la Curatela del Fallimento Parco dei Faggi s.r.l. — _Corte costituzionale, n. 69/2003_ (passaggio letto nel testo integrale della pronuncia)
-- art. 281 quater cod. proc. civ.) al medesimo giudice che esplica funzioni istruttorie, resta, comunque, rigorosamente correlata alla specifica fase di relativo esclusivo esercizio, cui (in forza del rinvio al combinato disposto dagli artt. — _Corte di Cassazione — civile, sez. 2, n. 24325/2024_ (passaggio letto nel testo integrale della pronuncia)
-- in relazione all'art. 281-quinquies cod. proc. civ. per il procedimento di decisione del giudice monocratico), preceduta dall ' invito a preci- sare le conclusioni. — _Corte di Cassazione — civile, sez. 1, n. 22140/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 35018/2022, Corte costituzionale, n. 275/1998, Corte di Cassazione — civile, sez. 3, n. 29266/2026, Corte di Cassazione — civile, sez. 3, n. 28247/2026, Corte costituzionale, n. 78/2012.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28660/2025, Corte costituzionale, n. 69/2003, Corte di Cassazione — civile, sez. 1, n. 18151/2024, Corte di Cassazione — civile, sez. 3, n. 35018/2022, Corte costituzionale, n. 69/2003, Corte di Cassazione — civile, sez. 2, n. 24325/2024.
 
 ## Fonti con versione
 - art. 281-bis c.p.c. (Norme applicabili) — testo vigente, aggiornamento archivio n.d., versione `04609ea5c914acc7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art281bis
@@ -65,11 +60,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 281-quinquies c.p.c. (Decisione a seguito di trattazione scritta o mista) — testo vigente, aggiornamento archivio n.d., versione `a458513f3696a154` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art281quinquies
 - art. 281-sexies c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `7f48abd9ea8726f7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art281sexies!vig=2022-10-17
 - art. 281-sexies c.p.c. (Decisione a seguito di trattazione orale) — testo vigente, aggiornamento archivio n.d., versione `616a98f5c7b83b15` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art281sexies
-- Corte di Cassazione — civile, sez. 3, n. 28660/2025 (testo integrale) — versione `91f475379c0d7d7a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025328660O&rows=1&wt=json
-- Corte costituzionale, n. 69/2003 (testo integrale) — versione `cc1:5724adf91d8d` — https://www.cortecostituzionale.it/scheda-pronuncia/2003/69
-- Corte di Cassazione — civile, sez. 1, n. 18151/2024 (testo integrale) — versione `b467454be078cb0a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024118151O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 24325/2024 (testo integrale) — versione `d0d600fee55e506e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024224325O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 22140/2025 (testo integrale) — versione `62106a2b9bc04baa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025122140O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -78,3 +68,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:323, norma:cpc:9
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|69/2003, pronuncia:Corte di Cassazione — civile|18151/2024, pronuncia:Corte di Cassazione — civile|22140/2025, pronuncia:Corte di Cassazione — civile|24325/2024, pronuncia:Corte di Cassazione — civile|28660/2025
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

@@ -27,7 +27,8 @@ from typing import Any
 from lex.harness.modello import Punto, Rif
 
 from .istituti import DATI, Istituto
-from .trasversali import e_motivazione, pertinente, questioni_per, termini_istituto, voci_per
+from . import principi
+from .trasversali import questioni_per, termini_istituto, voci_per
 
 PIPELINE = "schede-istituto/1"
 RADICE = Path(__file__).resolve().parents[2]
@@ -491,48 +492,48 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
     termini, scartate = termini_istituto(ist.nome, tuple(r for r in ist.regole if r == ist.id or _istituti_della_regola().get(r, 0) == 1)), []
     termini_orient = termini | _radici_descrizione(ist, riferimento)
     scartate_orient: list[str] = []
-    # Orientamenti: solo pronunce con il passaggio letto che cita la norma; prima le norme della conclusione.
+    # Giurisprudenza: solo il principio di diritto della pronuncia (frase intera che afferma una regola sull'articolo
+    # con il suo atto: lex/conoscenza/principi.py) e solo se parla dell'istituto. Prima le Sezioni Unite, poi le più
+    # recenti; prima le norme della conclusione. Il principio su una questione controversa va fra le questioni.
     for chiave in list(dict.fromkeys([f["chiave"] for v in sez["rimedi"] + sez["presupposti"] for f in v["fonti"]]
                                      + [f["chiave"] for f in riferimento])):
-        for p in pronunce_per_norma(chiave):
+        for p in sorted(pronunce_per_norma(chiave), key=lambda p: (str(p.get("sezione", "")).upper() not in ("U", "UN", "SU"),
+                                                                  -int(str(p.get("anno") or 0)[:4] or 0))):
             if not p.get("passaggio"):
                 continue
-            voce = {"testo": p["passaggio"], "provenienza": f"pronuncia che cita {p.get('citazione_norma') or chiave}",
-                    "verifica": ("massima: fatti e motivazione della decisione non letti" if p.get("tipo_testo") == "massima"
-                                 else "passaggio letto nel testo integrale della pronuncia"),
+            testo, massima = principio_della_pronuncia(p)
+            if not testo:
+                scartate_orient.append(p["estremi"])
+                continue
+            if not any(w.startswith(r) for w in re.findall(r"[a-z]+", principi.piano(testo)) for r in termini_orient):
+                scartate.append(p["estremi"])
+                continue
+            voce = {"testo": testo, "provenienza": f"principio di diritto di una pronuncia che applica {p.get('citazione_norma') or chiave}",
+                    "verifica": ("massima: fatti e motivazione della decisione non letti" if massima
+                                 else "passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto"),
                     "orientamento": "non classificato (lo valuta l'avvocato; nessuna prevalenza automatica)",
                     "fonti": [{"tipo": "pronuncia", "chiave": f"{p['organo']}|{p['numero']}/{p['anno']}",
                                "citazione": p["estremi"], "url": p.get("url", ""), "tipo_testo": p.get("tipo_testo", ""),
                                "data": p.get("data", ""), "versione": p.get("versione", ""), "norma": chiave}]}
-            if p.get("tipo_testo") != "massima" and e_motivazione(p["passaggio"]):
-                # Passaggio della motivazione della Corte: questione interpretativa affrontata dalla pronuncia, solo se
-                # nella stessa finestra ci sono la norma e un termine dell'istituto; altrimenti si scarta e si conta.
-                if not pertinente(p["passaggio"], p.get("citazione_norma") or "", termini):
-                    scartate.append(p["estremi"])
-                    continue
+            if not massima and principi.e_controversa(testo):
                 if len(sez["questioni"]) < 6:
-                    voce["provenienza"] = f"motivazione di una pronuncia che applica {p.get('citazione_norma') or chiave}"
                     voce["etichetta"] = "Questione affrontata dalla pronuncia"
                     _aggiungi(sez["questioni"], voce)
                 continue
-            # Orientamenti: il passaggio deve parlare dell'istituto (un termine dell'istituto, dei sinonimi o della rubrica
-            # della norma) e non essere il solo racconto dei motivi o dei fatti delle parti.
-            if not _orientamento_utile(p["passaggio"], termini_orient):
-                scartate_orient.append(p["estremi"])
-                continue
             if len(sez["orientamenti"]) < 6:
                 _aggiungi(sez["orientamenti"], voce)
-            if p.get("tipo_testo") == "massima":
-                lacune.append(f"{p['estremi']}: disponibile solo la massima; fatti e motivazione non letti.")
+                if massima:
+                    lacune.append(f"{p['estremi']}: disponibile solo la massima; fatti e motivazione non letti.")
         if len(sez["orientamenti"]) >= 6 and len(sez["questioni"]) >= 6:
             break
 
     if scartate_orient:
-        lacune.append(f"{len(scartate_orient)} passaggi delle pronunce non riportati fra gli orientamenti perché non parlano "
-                      f"dell'istituto o riferiscono solo i motivi delle parti: {', '.join(scartate_orient[:6])}.")
+        lacune.append(f"{len(scartate_orient)} passaggi delle pronunce non riportati fra gli orientamenti perché non contengono "
+                      f"un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è "
+                      f"troncata): {', '.join(scartate_orient[:6])}.")
     if scartate:
-        lacune.append(f"{len(scartate)} passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema "
-                      f"(nella stessa finestra mancano la norma o un termine dell'istituto): {', '.join(scartate[:6])}.")
+        lacune.append(f"{len(scartate)} passaggi con la motivazione della Corte scartati perché fuori tema "
+                      f"(il principio cita la norma ma non parla dell'istituto): {', '.join(scartate[:6])}.")
     # Prove, oneri ed eccezioni dalle norme generali e speciali (lex/conoscenza/trasversali.py), ancorate al testo
     # vigente con il controllore di Lex: entrano solo negli istituti indicati per materia e rito.
     from lex.harness.controllo import _verifica_punto
@@ -671,9 +672,10 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
     for q in questioni_per(ist.id):
         trovate = 0
         for p in pronunce_per_norma(q.norma):
-            if not p.get("passaggio") or not re.search(q.tema, p["passaggio"], re.I) or not e_motivazione(p["passaggio"]):
+            testo = principio_della_pronuncia(p)[0] if p.get("passaggio") else ""
+            if not testo or not re.search(q.tema, testo, re.I):
                 continue
-            voce = {"testo": p["passaggio"], "etichetta": q.titolo,
+            voce = {"testo": testo, "etichetta": q.titolo,
                     "provenienza": f"motivazione di una pronuncia sull'{p.get('citazione_norma') or q.norma}",
                     "verifica": "passaggio letto nel testo integrale della pronuncia",
                     "orientamento": "non classificato (lo valuta l'avvocato; nessuna prevalenza automatica)",
@@ -682,6 +684,8 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
                                "data": p.get("data", ""), "versione": p.get("versione", ""), "norma": q.norma}]}
             _aggiungi(sez["questioni"], voce)
             trovate += 1
+            if trovate >= 6:
+                break
         if not trovate:
             lacune.append(f"Nessuna pronuncia letta con la motivazione su: {q.titolo}.")
 
@@ -709,7 +713,7 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
         "prove_oneri": "nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto",
         "documenti": "nessun dato da raccogliere indicato dalle regole",
         "questioni": "nessuna questione interpretativa con norma citata verificata",
-        "orientamenti": "nessuna pronuncia con il passaggio letto che cita le norme dell'istituto",
+        "orientamenti": "nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto",
         "prassi": "nessun documento di prassi letto che cita le norme dell'istituto",
     }
     sezioni = {k: _sezione(sez[k], motivi[k]) for k, _ in SEZIONI}
@@ -787,24 +791,22 @@ def _radici_descrizione(ist: Istituto, riferimento: list[dict[str, Any]]) -> fro
 
 
 # Racconto dello svolgimento del processo (chi ha convenuto chi, che cosa ha chiesto la parte): non è un orientamento.
-_RACCONTO = re.compile(r"\b(?:espon\w+|convenn\w+|conveniva|chiedendo|chiedeva|propos\w+ (?:ricorso|appello|domanda)|"
-                       r"(?:contro)?ricorrent\w+|appellant\w+|attor\w+|attric\w+|convenut\w+|resistent\w+|si duole|"
-                       r"lamentav\w+|deducev\w+|motivo di ricorso|con il (?:primo|secondo|terzo) motivo)\b", re.I)
 _PAROLE_GENERICHE = frozenset("disposizioni generali articolo articoli codice decreto legislativo norme comma commi".split())
 
 
-def _orientamento_utile(passaggio: str, termini: frozenset[str]) -> bool:
-    from lex.harness.norme import piano
+def principio_della_pronuncia(p: dict[str, Any]) -> tuple[str, bool]:
+    """(principio di diritto, è una massima). Il principio è letto nel testo intero della pronuncia da
+    scripts/conoscenza_passaggi_pronunce.py (campo ``principio``); per le fonti che hanno solo il passaggio ritagliato
+    (giustizia amministrativa, ricerche mirate) vale solo se il ritaglio contiene la frase intera."""
+    from .citazioni import modello_citazione
 
-    from .trasversali import NARRAZIONE
-
-    t = piano(passaggio)
-    if len(t) < 40:
-        return False
-    if (NARRAZIONE.search(t) or _RACCONTO.search(t)) and not e_motivazione(passaggio):
-        return False
-    parole = re.findall(r"[a-z]+", t)
-    return any(w.startswith(r) for w in parole for r in termini)
+    modello = modello_citazione(p.get("citazione_norma") or "")
+    if "principio" in p:
+        # Riletto con le regole di oggi: una regola che si stringe vale subito, senza rileggere gli archivi.
+        massima = p.get("principio_da") == "massima"
+        return (principi.principio(p["principio"], modello, massima=massima) if p["principio"] else ""), massima
+    massima = p.get("tipo_testo") == "massima"
+    return principi.principio(p.get("passaggio") or "", modello, massima=massima, intero=massima), massima
 
 
 def _sintesi(ist: Istituto, rimedi: list[str], giudici: list[str], riferimento: list[dict[str, Any]]) -> str:

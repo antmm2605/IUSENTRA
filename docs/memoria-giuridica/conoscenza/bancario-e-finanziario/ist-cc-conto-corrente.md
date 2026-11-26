@@ -1,7 +1,7 @@
 # Conto corrente
 
-- ID: `ist-cc-conto-corrente` · materia: bancario e finanziario · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-conto-corrente` · materia: bancario e finanziario · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1823 c.c., art. 1824 c.c., art. 1825 c.c., art. 1826 c.c..
 
@@ -41,22 +41,18 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- Il terzo motivo è infondato, essendo corretta la sentenza impugnata inquanto conforme all’orientamento, affermato più volte da questa Corte- alquale il collegio intende dare continuità- a tenore del quale, a norma dell’art.1832 cc, la mancata tempestiva contestazione dell'estratto conto da partedel correntista nel termine previsto dall'art. 1832 cod. civ.rendeinoppugnabili gli accrediti e gli addebiti solo sotto il profilo meramentecontabile, e non preclude pertanto la contestazione della validità edell'efficacia dei rapporti obbligatori da cui essi derivino (Cass., n.6514/2007; n. — _Corte di Cassazione — civile, sez. 1, n. 28803/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 70, comma 3, leggefall., soltanto quei rapporti che, pur se al di fuori dell’ambitobancario, sono regolati e unificati, a monte, da un rapporto diconto corrente (art. 1823 c.c.) o da un analogo legame, in forzadel quale gli atti estintivi di «posizioni passive» confluiscono inun unico contesto giuridico, da cui origina una sorta di linea dicredito commerciale, nell’ambito della quale le «rimesse» delsoggetto poi fallito avrebbero potuto anche essere ripristinatoriedi una provvista disponibile per ulteriori acquisti.La se — _Corte di Cassazione — civile, sez. 1, n. 26558/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Pur essendo inapplicabile la norma dell’art. 1823 c.c.(che prevede l’annotamento delle reciproche «rimesse»), nonrichiamata dall’art. — _Corte di Cassazione — civile, sez. 1, n. 26003/2026_ (passaggio letto nel testo integrale della pronuncia)
-- tamente le singole rimesse da revocaree di provare la consistenza e la durevolezza quali fatti costitutivi delladomanda.5.1.2 Questa interpretazione non può essere condivisa.In senso contrario risulta rilevante, in primo luogo, l’utilizzo della locuzione«rimesse effettuate su un conto corrente bancario».La locuzione richiama il concetto di cui all’art. 1823 cod. civ., proprio delconto corrente ordinario, che, per il conto corrente bancario, è fonte di uncredito esigibile (Cass. — _Corte di Cassazione — civile, sez. 1, n. 13988/2026_ (passaggio letto nel testo integrale della pronuncia)
-- regolamentazione legale oconvenzionale dello stesso: di talché, se tale regolamentazione comprende l’accredito di interessi al correntista in caso di saldi attivi, tali interessi vanno senz’altro conteggiati ; essi , in presenza di chiusure periodiche a credito per il cliente,sonoriconosciuti senza necessità che quest’ultimo li richieda, giusta l’art. 1825 c.c.. — _Corte di Cassazione — civile, sez. 1, n. 861/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2, comma 61, potrebbe essere inteso con riferimento al disposto dell'art. 1827 cod. civ. e, dunque, al diritto del correntista di fare espellere dal conto l'annotazione di crediti della banca basati su titoli dichiarati nulli, annullati, rescissi o risoluti (Tribunale di Milano, sentenza del 7 aprile 2011). — _Corte costituzionale, n. 78/2012_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Documenti e dati da verificare.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 11709/2024, Corte di Cassazione — civile, sez. 1, n. 5440/2024, Corte di Cassazione — civile, sez. 1, n. 31751/2025, Corte di Cassazione — civile, sez. 1, n. 28990/2025, Corte di Cassazione — civile, sez. 3, n. 24277/2026, Corte costituzionale, n. 78/2012.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 26558/2026, Corte di Cassazione — civile, sez. 1, n. 26003/2026, Corte di Cassazione — civile, sez. 1, n. 13988/2026, Corte di Cassazione — civile, sez. 1, n. 861/2026, Corte di Cassazione — civile, sez. 1, n. 11709/2024, Corte di Cassazione — civile, sez. 1, n. 5440/2024.
 
 ## Fonti con versione
 - art. 1823 c.c. (Nozione) — testo vigente, aggiornamento archivio n.d., versione `4b7704c01dacf0fd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1823
@@ -70,15 +66,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 1831 c.c. (Chiusura del conto) — testo vigente, aggiornamento archivio n.d., versione `fc6473005fb0faa3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1831
 - art. 1832 c.c. (Approvazione del conto) — testo vigente, aggiornamento archivio n.d., versione `d9ea681eada7ba8d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1832
 - art. 1833 c.c. (Recesso dal contratto) — testo vigente, aggiornamento archivio n.d., versione `8ddd5b84e2ff1533` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1833
-- Corte di Cassazione — civile, sez. 1, n. 28803/2026 (testo integrale) — versione `f8eb62dca3ff4fbd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128803O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 26558/2026 (testo integrale) — versione `5f7cc61bb2940076` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026126558S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 26003/2026 (testo integrale) — versione `fd9be9ef114a80ec` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026126003O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 13988/2026 (testo integrale) — versione `cddbb76cf4269b25` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026113988O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 861/2026 (testo integrale) — versione `2bf02588400a7f1a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026100861O&rows=1&wt=json
-- Corte costituzionale, n. 78/2012 (testo integrale) — versione `cc1:546f2629ef64` — https://www.cortecostituzionale.it/scheda-pronuncia/2012/78
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|78/2012, pronuncia:Corte di Cassazione — civile|11709/2024, pronuncia:Corte di Cassazione — civile|5440/2024
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|78/2012, pronuncia:Corte di Cassazione — civile|13988/2026, pronuncia:Corte di Cassazione — civile|26003/2026, pronuncia:Corte di Cassazione — civile|26558/2026, pronuncia:Corte di Cassazione — civile|861/2026
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28803/2026

@@ -30,7 +30,7 @@ export type Scheda = {
   descrizione?: { natura: string; sinonimi: string[]; situazioni: string[] }
 }
 export type VoceIndice = { id: string; titolo: string; materia: string; sintesi: string; tipo?: string; rilascio?: { dicitura: string }; fonti_dirette: number; stato: string; sezioni_compilate: number; sezioni_mancanti: string[]; revisione: number; ultimo_controllo: string; frammento?: string }
-export type Catalogo = { materie: { materia: string; schede: VoceIndice[]; conteggi: Record<string, number> }[]; totale: number; conteggi: Record<string, number>; aggiornato_il: string; puo_annotare: boolean }
+export type Catalogo = { materie: { materia: string; schede: VoceIndice[]; conteggi: Record<string, number> }[]; totale: number; conteggi: Record<string, number>; aggiornato_il: string; puo_annotare: boolean; rilascio?: { dicitura: string; criterio: string; schede_in_archivio: number } | null }
 export type StatoAttuale = { stato: string; motivi: string[] }
 export type Annotazione = { id: string; sezione: string; voce: string; testo: string; esito: string; attore: string; creato_il: string; revisione_scheda: number; voce_presente: boolean; scheda_cambiata_dopo: boolean }
 export type Evento = { evento_id: string; ts: string; operazione: string; scheda: string; titolo: string; materia: string; esito: string; revisione?: number; revisione_precedente?: number; motivo?: string; generate?: number; aggiornate?: number; invariate?: number; rinominate?: number; ritirate?: number }

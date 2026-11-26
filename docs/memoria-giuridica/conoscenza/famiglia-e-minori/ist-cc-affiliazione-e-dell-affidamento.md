@@ -1,7 +1,7 @@
 # Affiliazione e affidamento
 
-- ID: `ist-cc-affiliazione-e-dell-affidamento` · materia: famiglia e minori · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-affiliazione-e-dell-affidamento` · materia: famiglia e minori · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 400 c.c., art. 401 c.c., art. 402 c.c., art. 403 c.c..
 
@@ -42,16 +42,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Il provvedimento erastato assunto ai sensi dell’art. 403 cod. civ. dal sindaco del Comunedi Lg_2 I servizi sociali di quel Comune erano intervenuti a seguitodi una chiamata che, il 6 marzo 2021, la minore aveva effettuato al“Telefono azzurro”, nel corso della quale ella aveva manifestato ilsuo forte disagio dovuto al comportamento anaffettivo e trascurantedi entrambi i genitori, che non avevano saputo cogliere i — _Corte di Cassazione — civile, sez. 1, n. 32004/2025_ (passaggio letto nel testo integrale della pronuncia)
-- allontanamento da casa della madre disposto a causa del disagio aggressività comportamenti sessualizzanti manifestato dalbambino e del ritenuto rischio per la sua integrità psicofisica.La Corte d appello ha respinto il gravame ritenendo infondata latesi difensiva della madre e cioè che non ricorressero le condizioniper disporre l allontanamento ex art. 403 c.c. per il fatto che fossependente il procedimento che aveva disposto l affidamento delminore ai Servizi sociali per questo secondo la tesi dellareclamante i Servizi sociali avrebbero dovuto rivolgersi ai Tribunaleper i minorenni che era l unica autorità competente ad assumerequalsiasi decisione e che in ogni caso mancava il presuppostodell urgenza pe — _Corte di Cassazione — civile, sez. 1, n. 31036/2023_ (passaggio letto nel testo integrale della pronuncia)
-- Neppure sarebbe determinante il richiamo all'art. 403 cod. civ., nella parte in cui prevede l'intervento dell'autorità amministrativa a tutela del minore «moralmente o materialmente abbandonato». — _Corte costituzionale, n. 179/2009_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 32004/2025, Corte di Cassazione — civile, sez. 1, n. 31036/2023, Corte costituzionale, n. 179/2009.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -59,12 +58,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 401 c.c. (Limiti di applicazione delle norme) — testo vigente, aggiornamento archivio n.d., versione `34020860368f876b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art401
 - art. 402 c.c. (Poteri tutelali spettanti agli istituti di assistenza) — testo vigente, aggiornamento archivio n.d., versione `6644843af3ba2de9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art402
 - art. 403 c.c. (Intervento della pubblica autorità a favore dei minori) — testo vigente, aggiornamento archivio n.d., versione `dc5afead3f7505be` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art403
-- Corte di Cassazione — civile, sez. 1, n. 32004/2025 (testo integrale) — versione `33232906106e0560` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025132004S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 31036/2023 (testo integrale) — versione `df975b6b799c722d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023131036O&rows=1&wt=json
-- Corte costituzionale, n. 179/2009 (testo integrale) — versione `cc1:e52ccca496b3` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/179
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:473bis, norma:cpc:473bis12
 - r4 · 25/11/2026 13:31 · titolo o materia cambiati («Affiliazione e dell'affidamento» → «Affiliazione e affidamento»); ID invariato
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|179/2009, pronuncia:Corte di Cassazione — civile|31036/2023, pronuncia:Corte di Cassazione — civile|32004/2025
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

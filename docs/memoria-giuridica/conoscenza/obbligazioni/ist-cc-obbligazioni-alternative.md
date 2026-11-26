@@ -1,7 +1,7 @@
 # Obbligazioni alternative
 
-- ID: `ist-cc-obbligazioni-alternative` · materia: obbligazioni · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-obbligazioni-alternative` · materia: obbligazioni · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1285 c.c., art. 1286 c.c., art. 1287 c.c., art. 1288 c.c..
 
@@ -43,18 +43,16 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- L’art. 1287 cod. civ. (e l’operatività del meccanismoin esso previsto) presuppone, infatti , la pariteticità delle obbligazioni, non riscontrabile invece nell’ambito della collazione, rispetto alla quale, come è stato autorevolmente sostenuto in dottrina, si può al più parlare di “obbligazione con facoltà alternative”, dove l’obbligazione principale è quella costituita — _Corte di Cassazione — civile, sez. 2, n. 19072/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Ulteriormente assumono che sia stato violato l'art.1288 cod. civ., in quanto essendo impossibile il trasferimento delle due unità immobiliari del primo piano separate, senza il completamento della pratica di condono edilizio e di frazionamento, per tale obbligazione non poteva essere neppure preteso il pagamento, e l'unica obbligazione era quella del trasferimento dell'intera unità del primo piano. — _Corte di Cassazione — civile, sez. 2, n. 19680/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Diversamente, se la prestazione è divenuta impossibile prima della concentrazione, giusta l’art. 1288 cod. civ., l'obbligazione alternativa torna semplice, sicché dovrà eseguirsi la prestazione rimasta. — _Corte di Cassazione — civile, sez. 1, n. 33778/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 22582/2026, Corte di Cassazione — civile, sez. 1, n. 27861/2026, Corte di Cassazione — civile, sez. 1, n. 22582/2026, Corte di Cassazione — civile, sez. 5, n. 33973/2021, Corte di Cassazione — penale, sez. 3, n. 17894/2025, Corte di Cassazione — penale, sez. 2, n. 14483/2025.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 28788/2026.
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 22582/2026, Corte di Cassazione — civile, sez. 1, n. 27861/2026, Corte di Cassazione — civile, sez. 1, n. 22582/2026, Corte di Cassazione — civile, sez. 2, n. 19072/2024, Corte di Cassazione — civile, sez. 5, n. 33973/2021, Corte di Cassazione — civile, sez. 2, n. 28788/2026.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte di Cassazione — penale, sez. 3, n. 17894/2025.
 
 ## Fonti con versione
 - art. 1285 c.c. (Obbligazione alternativa) — testo vigente, aggiornamento archivio n.d., versione `7cd1268a5cc9cd26` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1285
@@ -64,12 +62,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1289 c.c. (Impossibilità colposa di una delle prestazioni) — testo vigente, aggiornamento archivio n.d., versione `59c9983c9d7b228e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1289
 - art. 1290 c.c. (Impossibilità sopravvenuta di entrambe le prestazioni) — testo vigente, aggiornamento archivio n.d., versione `2d59867e6ed27c48` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1290
 - art. 1291 c.c. (Obbligazione con alternativa multipla) — testo vigente, aggiornamento archivio n.d., versione `8ec93fb3c8993b60` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1291
-- Corte di Cassazione — civile, sez. 2, n. 19072/2024 (testo integrale) — versione `d26412f839582d15` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024219072O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 19680/2025 (testo integrale) — versione `f1a3416a34187bd5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025219680O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 33778/2024 (testo integrale) — versione `a1dd2abfed35b145` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024133778O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|33778/2024, pronuncia:Corte di Cassazione — civile|22582/2026, pronuncia:Corte di Cassazione — civile|27861/2026, pronuncia:Corte di Cassazione — civile|33973/2021
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19072/2024, pronuncia:Corte di Cassazione — civile|19680/2025, pronuncia:Corte di Cassazione — civile|33778/2024
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

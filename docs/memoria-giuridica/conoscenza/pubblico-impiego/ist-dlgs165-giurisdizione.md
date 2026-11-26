@@ -1,7 +1,7 @@
 # Giurisdizione (d.lgs. 165/2001, artt. 63-66)
 
-- ID: `ist-dlgs165-giurisdizione` · materia: pubblico impiego · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs165-giurisdizione` · materia: pubblico impiego · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 63 d.lgs. 165/2001, art. 63-bis d.lgs. 165/2001, art. 64 d.lgs. 165/2001.
 
@@ -48,15 +48,10 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- Considerato che tale domanda rientra nella giurisdizione del Giudice amministrativo ex art. 63, comma 4, del D.Lgs. n. 165/2001, non potendosi limitare tale giurisdizione alle sole contestazioni relative agli esiti delle prove, atteso che la giurisdizione del Giudice amministrativo «riguarda le procedure concorsuali tout court» (Cassazione civile, Sezioni unite, 8 luglio 2024, n. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 5490/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 360 c.p.c., violazione/falsa applicazione dell’art.37 c.p.c., e dell’art. 63, comma 4, del d.lgs. n.165/2001.La statuizione in punto di giurisdizione è censurata nel merito inquanto basata sull’erroneo presupposto dell’intervenutaapprovazione della graduatoria, poggiato su un apparatoargomentativo «confuso, apparente ed insufficiente».Si insiste, inoltre, sull’assunto, mutuato da Cass. — _Corte di Cassazione — civile, sez. L, n. 29294/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Rispetto al tema del contratto collettivo applicabile, varicordato che l’art. 63 del d.lgs. n. 165 del 2001 consente didenunciare direttamente nel giudizio di cassazione laNum ero registro generale 23336/2022 v9/i2o02l6azione o la falsa applicazione dei contratti cDoaltlae tptuivbib licazione 10/11/2026nazionali del pubblico impiego privatizzato, il che implica chela Corte possa conoscere le ques — _Corte di Cassazione — civile, sez. L, n. 28818/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 23 e ripresa nell’art. 63, comma 2,d.lgs. n. 165 del 2001, modificato dal d.lgs. — _Corte di Cassazione — civile, sez. L, n. 28820/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 63, comma 2, secondo periodo (recte: terzo periodo), del decreto legislativo 30 marzo 2001, n. 165 (Norme generali sull'ordinamento del lavoro alle dipendenze delle amministrazioni pubbliche), come modificato dall'art. — _Corte costituzionale, n. 144/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Nel caso in esame - avuto riguardo a quanto previsto dall'art. 63, comma 1, del d.lgs. n. 165 del 2001, che assegna alla cognizione del giudice ordinario le controversie aventi ad oggetto il conferimento e la revoca dell'incarico dirigenziale - non può ritenersi implausibile la motivazione con cui il giudice ordinario ha ritenuto la sua giurisdizione anche in relazione alle controversie risarcitorie connesse all'accertamento della illegittimità del — _Corte costituzionale, n. 81/2010_ (passaggio letto nel testo integrale della pronuncia)
-- L'art. 64, comma 5, del d.lgs. n. 165 del 2001 offrirebbe un argomento a favore dell'ammissibilità dell'intervento, in quanto accorderebbe alle organizzazioni sindacali firmatarie dei contratti collettivi la facoltà di intervenire nel giudizio anche oltre il termine previsto dall'art. — _Corte costituzionale, n. 178/2015_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -66,22 +61,14 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
-- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: CdS GIURISDIZIONALE - ROMA, sentenza n. 3418/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 1831/2026, Corte di Cassazione — civile, sez. L, n. 9543/2026, Corte di Cassazione — civile, sez. L, n. 9545/2026, Corte di Cassazione — civile, sez. L, n. 9547/2026, Corte costituzionale, n. 195/2016.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 318/2013.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 29294/2026, Corte di Cassazione — civile, sez. L, n. 28818/2026, Corte di Cassazione — civile, sez. L, n. 28820/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 5490/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 3418/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 1831/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 63 d.lgs. 165/2001 (Controversie relative ai rapporti di lavoro) — testo vigente, aggiornamento archivio 11/11/2026, versione `de186351b585f541` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art63
 - art. 63-bis d.lgs. 165/2001 (Intervento dell'ARAN nelle controversie relative ai rapporti di lavoro) — testo vigente, aggiornamento archivio 21/11/2026, versione `cb258de69c0da9db` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art63bis
 - art. 64 d.lgs. 165/2001 (Accertamento pregiudiziale sull'efficacia, validità ed interpretazione dei contratto collettivi (Art. 68-bis del d.lgs n.29 del 1993, aggiunto dall'art.30 del d.lgs n.80 del 1998 e successivamente modificato dall'art.19, commi 1 e 2 del d.lgs n.387 del 1998) — testo vigente, aggiornamento archivio 21/11/2026, versione `0bbe5376ed781af5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art64
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 5490/2026 (testo integrale) — versione `1286c0dc8e800c64` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202509945&nomeFile=202605490_11.html&subDir=Provvedimenti
-- Corte di Cassazione — civile, sez. L, n. 29294/2026 (testo integrale) — versione `0cd99a5d6e2e4a62` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29294O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 28818/2026 (testo integrale) — versione `2e0b4fcc45b066af` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28818S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 28820/2026 (testo integrale) — versione `b47884f968bc2a89` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28820S&rows=1&wt=json
-- Corte costituzionale, n. 144/2025 (testo integrale) — versione `cc1:815d58e197fe` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/144
-- Corte costituzionale, n. 81/2010 (testo integrale) — versione `cc1:bee9b5f108b9` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/81
-- Corte costituzionale, n. 178/2015 (testo integrale) — versione `cc1:f39fb10df220` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/178
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -90,3 +77,6 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Giurisdizione» → «Giurisdizione (d.lgs. 165/2001, artt. 63-66)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|144/2025, pronuncia:Corte costituzionale|178/2015, pronuncia:Corte costituzionale|81/2010, pronuncia:Corte di Cassazione — civile|28818/2026, pronuncia:Corte di Cassazione — civile|28820/2026, pronuncia:Corte di Cassazione — civile|29294/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|81/2010, pronuncia:CdS GIURISDIZIONALE - ROMA|202605490/2026
+- r9 · 26/11/2026 05:55 · fonti cambiate: pronuncia:Corte costituzionale|81/2010

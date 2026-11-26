@@ -1,7 +1,7 @@
 # Parte civile, responsabile civile e civilmente obbligato per la pena pecuniaria
 
-- ID: `ist-cpp-parte-civile-responsabile-civile-e-civilmente-obbligato-per-la-pen` · materia: procedura penale · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-parte-civile-responsabile-civile-e-civilmente-obbligato-per-la-pen` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 74 c.p.p., art. 75 c.p.p., art. 76 c.p.p., art. 77 c.p.p..
 
@@ -52,12 +52,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- È infondato anche il secondo motivo, relativo al dedotto difetto digiurisdizione sulle statuizioni civili.Una volta ritenuta la giurisdizione penale del giudice italiano, la domandarisarcitoria proposta dalla parte civile trova titolo nell’art. 74 cod. proc. pen., checonsente al soggetto al quale il reato ha recato danno di esercitare nel processopenale l’azione civile per le restituzioni e il risarcimento del danno di cui all’art. — _Corte di Cassazione — penale, sez. 5, n. 36695/2026_ (passaggio letto nel testo integrale della pronuncia)
-- fall.titolato «Disposizioni di procedura» - eccezionale, in quanto in deroga alla generaledisciplina prevista dall’art. 74 cod. proc. pen., della stessa deve esser data unainterpretazione non estensiva, cosicché i relativi limiti alla costituzione riguardanooggettivamente i delitti ivi indicati – comprensivi della bancarotta preferenziale(cfr. — _Corte di Cassazione — penale, sez. 5, n. 35590/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 90 del codice di procedura penale, e il soggetto al quale il reato ha recato danno, contemplato dall'art. 74 cod. proc. pen. ai fini della legittimazione all'azione civile, non sono immancabilmente coincidenti. — _Corte costituzionale, n. 249/2020_ (passaggio letto nel testo integrale della pronuncia)
-- 117, secondo comma, lettera l), Cost., contrastando, in particolare, con l'art. 74 del codice di procedura penale che stabilisce per il titolare dell'azione civile non già un obbligo, ma la mera facoltà di costituirsi parte civile nel processo penale. — _Corte costituzionale, n. 41/2019_ (passaggio letto nel testo integrale della pronuncia)
-- 111, secondo comma, Cost.), stante l'irragionevole discriminazione operata nei confronti del danneggiato dal reato – al quale pure è concesso di esercitare l'azione civile nel processo penale (artt. 74 cod. proc. pen. e 185 cod. — _Corte costituzionale, n. 302/2008_ (passaggio letto nel testo integrale della pronuncia)
-- 1192/2025, con laquale è stata disposta, ai sensi dell'art. 75, terzo comma, c.p.p., lasospensione del processo civile sino alla definizione, con sentenza pas-sata in giudicato, del procedimento penale n. — _Corte di Cassazione — civile, sez. 1, n. 29361/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Va, in definitiva, ribadito che la parte civile costituita, che non partecipi algiudizio di appello personalmente e non presenti conclusioni scritte ai sensi dell'art.523 cod. proc. pen., deve ritenersi comunque presente nel processo e le sueconclusioni, pur rassegnate in primo grado, restano valide in ogni stato e grado invirtù del principio di immanenza previsto dall'art. 76 cod. proc. pen. — _Corte di Cassazione — penale, sez. 5, n. 20677/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -67,7 +62,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - art. 75 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 354/1996); il testo va letto con le pronunce della Corte.
 - art. 83 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 112/1998); il testo va letto con le pronunce della Corte.
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 29361/2026, Corte di Cassazione — civile, sez. L, n. 29446/2026, Corte di Cassazione — civile, sez. 3, n. 28870/2026, Corte di Cassazione — penale, sez. 5, n. 20677/2026, Corte di Cassazione — penale, sez. 3, n. 17088/2026, Corte costituzionale, n. 371/2006.
+- 32 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 29361/2026, Corte di Cassazione — penale, sez. 5, n. 36695/2026, Corte di Cassazione — penale, sez. 5, n. 35590/2026, Corte costituzionale, n. 249/2020, Corte costituzionale, n. 41/2019, Corte costituzionale, n. 302/2008.
 
 ## Fonti con versione
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
@@ -88,12 +83,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 89 c.p.p. (Citazione del civilmente obbligato per la pena pecuniaria) — testo vigente, aggiornamento archivio n.d., versione `be8b1650e16603fb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art89
 - art. 20 c.p.c. (Foro facoltativo per le cause relative a diritti di obbligazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `a85515452e1b2416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art20
 - art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
-- Corte di Cassazione — penale, sez. 5, n. 36695/2026 (testo integrale) — versione `ab90c965fc27ac37` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026536695S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 35590/2026 (testo integrale) — versione `8fc2130e925a31af` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026535590S&rows=1&wt=json
-- Corte costituzionale, n. 249/2020 (testo integrale) — versione `cc1:72234554c206` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/249
-- Corte costituzionale, n. 41/2019 (testo integrale) — versione `cc1:1c94e063929d` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/41
-- Corte costituzionale, n. 302/2008 (testo integrale) — versione `cc1:94b561f51be5` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/302
-- Corte di Cassazione — civile, sez. 1, n. 29361/2026 (testo integrale) — versione `abf8ff2a19d43c5e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129361O&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 5, n. 20677/2026 (testo integrale) — versione `4ea538030923678b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026520677S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -102,3 +92,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:20, norma:cpc:442, norma:cpp:4
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|283/1997, pronuncia:Corte costituzionale|249/2020, pronuncia:Corte costituzionale|302/2008, pronuncia:Corte costituzionale|41/2019, pronuncia:Corte di Cassazione — civile|29361/2026, pronuncia:Corte di Cassazione — penale|35590/2026, pronuncia:Corte di Cassazione — penale|36695/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|20677/2026, pronuncia:Corte costituzionale|283/1997

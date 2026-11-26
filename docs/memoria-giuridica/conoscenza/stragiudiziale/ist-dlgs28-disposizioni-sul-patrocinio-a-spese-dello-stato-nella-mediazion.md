@@ -1,6 +1,6 @@
 # Disposizioni sul patrocinio a spese dello Stato nella mediazione civile e commerciale
 
-- ID: `ist-dlgs28-disposizioni-sul-patrocinio-a-spese-dello-stato-nella-mediazion` · materia: stragiudiziale · revisione 5 · ultimo controllo 25/11/2026 13:31
+- ID: `ist-dlgs28-disposizioni-sul-patrocinio-a-spese-dello-stato-nella-mediazion` · materia: stragiudiziale · revisione 7 · ultimo controllo 26/11/2026 05:59
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 15-bis d.lgs. 28/2010, art. 15-ter d.lgs. 28/2010, art. 15-quater d.lgs. 28/2010, art. 15-quinquies d.lgs. 28/2010.
@@ -48,7 +48,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
@@ -56,7 +56,7 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 29115/2026, Corte costituzionale, n. 28/2026.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 29115/2026, Corte costituzionale, n. 28/2026.
 
 ## Fonti con versione
 - art. 15-bis d.lgs. 28/2010 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
@@ -86,3 +86,5 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|28/2026, pronuncia:Corte di Cassazione — civile|29115/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:40 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

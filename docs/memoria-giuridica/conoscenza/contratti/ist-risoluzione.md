@@ -1,7 +1,7 @@
 # Risoluzione per inadempimento
 
-- ID: `ist-risoluzione` · materia: contratti · revisione 14 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-risoluzione` · materia: contratti · revisione 16 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda giudiziale di risoluzione per inadempimento con risarcimento del danno (o diffida ad adempiere prima).
 
@@ -51,23 +51,20 @@
 - danni (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-- 1453, ultimo comma, del codice civile (secondo cui dalla data della domanda di risoluzione l'inadempiente non può più adempiere la propria obbligazione), se entro il termine il conduttore non ha provveduto a sanare la mora, al giudice non è concessa la possibilità di valutare la gravità o meno dell'inadempimento, a norma dell'art. 1455 cod. civ. 9.- Nel merito la questione di legittimità costituzionale sollevata dal Tribunale ordinario di Roma non è fondata. — _Corte costituzionale, n. 192/2014_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- il rigetto della domanda espiegando domanda riconvenzionale per ottenere, a sua volta, larisoluzione del contratto per inadempimento del Calabrò.Il Tribunale respinse entrambe le domande; tuttavia, poiché lascelta risolutoria di entrambi i contraenti rendeva impossibile dareesecuzione al contratto, ne pronunziò comunque la risoluzione aisensi dell’art. 1453, secondo comma, c.c.Condannò quindi Francesco Mudanò a restituire al promissarioacquirente la somma ricevuta a titolo di caparra e a rimborsargli unaparte della somma che questi aveva anticipato per l’acquisto e laposa in opera di materiali.2. — _Corte di Cassazione — civile, sez. 2, n. 29536/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Tuttavia, poiché la legge lo prevede anche per fatti suscettibili di evidenziare inadempimenti della stazione appaltante e questi ultimi, ove di non scarsa importanza, giustificherebbero comunque pretese anche risarcitorie, ex art. 1453 del codice civile, a prescindere dall'apposizione di riserve (ex multis, Corte di cassazione, terza sezione civile, ordinanza 6 maggio 2020, n. — _Corte costituzionale, n. 109/2021_ (passaggio letto nel testo integrale della pronuncia)
-- 148/1931, ma non lalesione dell’interesse del datore di lavoro ad avere collaboratoridi cui fidarsi, lesione che può integrare un grave inadempimentoai sensi dell’art. 1455 c.c. e giustificare così il recesso per giustacausa ex art. — _Corte di Cassazione — civile, sez. L, n. 29435/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 46 del 2024), e che trova un riscontro positivo anche nella disciplina civilistica dell'inadempimento, il quale, per essere rilevante al fine della risoluzione del rapporto, non deve essere di scarsa importanza, come previsto in generale dall'art. 1455 cod. civ. Nella fattispecie in esame, non è in discussione l'applicazione di tale principio, né è dubbio che la sua violazione comporti che la causa del recesso datoriale non sia "giusta" (art. — _Corte costituzionale, n. 129/2024_ (passaggio letto nel testo integrale della pronuncia)
-- All'interno del generale sistema delineato dal codice civile, la parte adempiente può ottenere la risoluzione del contratto solo ove l'inadempimento dell'altra parte sia grave, ossia non abbia scarsa importanza, secondo quanto disposto dall'art. 1455 cod. civ. L'azione, infatti, può essere accolta dal giudice con la pronuncia (di natura costitutiva, non dichiarativa) di risoluzione del contratto, sempre che l'inadempimento non abbia «scarsa importanza, avuto riguardo all'interesse dell'altra». — _Corte costituzionale, n. 79/2020_ (passaggio letto nel testo integrale della pronuncia)
+- Infatti, per orientamento uniforme del diritto vivente, sono indifferenti all'istituto dell'iscrizione di riserve e, dunque, sono sempre ammissibili le azioni risolutorie e quelle ad esse correlate, a partire dal risarcimento del danno di cui all'art. 1453 cod. civ. — _Corte costituzionale, n. 109/2021_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Tale proporzione è una proiezione del più generale principio di proporzionalità: costituisce un acquis del diritto vivente non più in discussione, pervade il diritto punitivo, penale e non, e trova un riscontro positivo anche nella disciplina civilistica dell’inadempimento, il quale, per essere rilevante al fine della risoluzione del rapporto, non deve essere di scarsa importanza, come previsto in generale dall’art. 1455 cod. civ. — _Corte costituzionale, n. 129/2024_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - Regola di Lex «con_risoluzione»
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 29413/2026, Corte di Cassazione — civile, sez. 1, n. 29257/2026, Corte costituzionale, n. 29/2019, Corte costituzionale, n. 281/2004, Corte di Cassazione — civile, sez. 2, n. 29413/2026, Corte di Cassazione — civile, sez. 1, n. 29311/2026.
-- 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 77/2014, Corte costituzionale, n. 248/2013.
-- Voci di «orientamenti» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
+- Sezioni senza fonte: Questioni interpretative.
+- Corte costituzionale, n. 129/2024: disponibile solo la massima; fatti e motivazione non letti.
+- 31 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 29536/2026, Corte di Cassazione — civile, sez. 2, n. 29413/2026, Corte di Cassazione — civile, sez. 1, n. 29257/2026, Corte costituzionale, n. 29/2019, Corte costituzionale, n. 281/2004, Corte di Cassazione — civile, sez. 2, n. 29413/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -96,12 +93,8 @@
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte costituzionale, n. 192/2014 (testo integrale) — versione `cc1:fa0f9bc6d576` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/192
-- Corte di Cassazione — civile, sez. 2, n. 29536/2026 (testo integrale) — versione `08fbbe15bd85f305` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229536O&rows=1&wt=json
 - Corte costituzionale, n. 109/2021 (testo integrale) — versione `cc1:b07a53fc6d07` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/109
-- Corte di Cassazione — civile, sez. L, n. 29435/2026 (testo integrale) — versione `dbe2eb1730d4436f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29435O&rows=1&wt=json
 - Corte costituzionale, n. 129/2024 (testo integrale) — versione `cc1:69168f5f05f8` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/129
-- Corte costituzionale, n. 79/2020 (testo integrale) — versione `cc1:17b03ab6d9e5` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/79
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -118,3 +111,5 @@
 - r12 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|79/2020, pronuncia:Corte di Cassazione — civile|29257/2026
 - r13 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|28983/2026
+- r15 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|109/2021, pronuncia:Corte costituzionale|129/2024, pronuncia:Corte costituzionale|79/2020, pronuncia:Corte di Cassazione — civile|29435/2026, pronuncia:Corte di Cassazione — civile|29536/2026
+- r16 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|109/2021, pronuncia:Corte costituzionale|129/2024, pronuncia:Corte costituzionale|192/2014

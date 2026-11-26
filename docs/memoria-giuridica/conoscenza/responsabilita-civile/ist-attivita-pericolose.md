@@ -1,7 +1,7 @@
 # Danno da attività pericolose (art. 2050 c.c.)
 
-- ID: `ist-attivita-pericolose` · materia: responsabilità civile · revisione 9 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-attivita-pericolose` · materia: responsabilità civile · revisione 11 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di risarcimento contro chi esercita l'attività, con la presunzione di responsabilità dell'art. 2050 c.c.
 
@@ -50,12 +50,7 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- a caso fortuito o forza maggiore; che il testo della disposizione appare chiaramente rivolto a disciplinare i casi in cui la condotta del conducente abbia prodotto ad altri un danno ingiusto, obbligando colui il quale ha cagionato il danno a risarcirlo, a meno che egli fornisca la prova di avere fatto tutto il possibile per evitarlo; che lo stesso art. 2050 cod. civ. fa testuale riferimento a «chiunque cagioni danno ad altri»; che la circostanza che l’art. — _Corte costituzionale, n. 23/2010_ (passaggio letto nel testo integrale della pronuncia)
-- ova liberatoria di avere adottato tutte misure idonee ad evitare ildanno.Orbene, se, per un verso, non vi è dubbio che questa affermazionesia erronea in diritto (in quanto, alla stregua dei principi affermati dallarichiamata pronuncia di legittimità, anche il mero esercente l’attività disomministrazione di energia, quale potenziale responsabile ex art.2051 cod. civ., è onerato di fornire positivamente, in funzioneliberatoria, la prova richiesta dalla norma codicistica), per altro verso,non può però non evidenziarsi che il precedente di legittimità inquestione è rimasto isolato di fronte al(l’invece) consolidatoorientamento secondo cui le società che svolgono le funzioni di merotrader dell’energia elettrica (e — _Corte di Cassazione — civile, sez. 3, n. 28246/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ., in quanto prevede che l'inerzia colposa della pubblica amministrazione, atta a creare o a non rimuovere situazioni di pericolo, sia causa di responsabilità della stessa, solo in presenza di una situazione di pericolo insidioso; b) dell'art. 2051 cod. civ., in quanto non applicabile anche alla pubblica amministrazione per i beni demaniali soggetti ad uso ordinario, generale e diretto da parte dei cittadini; c) dell'art. — _Corte costituzionale, n. 156/1999_ (passaggio letto nel testo integrale della pronuncia)
-- Il giudicedell’impugnazione penale, nel decidere sulla domanda risarcitoria, anzichéverificare se si sia integrata la fattispecie penale tipica contemplata dalla normaincriminatrice, deve accertare se sia integrata la fattispecie civilistica dell’illecitoaquiliano (art. 2043 cod. civ.); inoltre, dichiarata l’estinzione del reato perprescrizione o amnistia, il giudice penale, chiamato a decidere ai soli effetti delledisposizioni e dei capi della sentenza concernenti gli interessi civili ex art. — _Corte di Cassazione — penale, sez. 6, n. 40661/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1588 e/o dell’art. 2043 c.c., e la condanna delconvenuto al risarcimento dei danni causati all’appartamentodall’incendio.3. — _Corte di Cassazione — civile, sez. 3, n. 29682/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Non occorre alcunaspecifica finalità ulteriore.E’ solo il caso, infine, di precisare che la condotta di indebita introduzione opermanenza nell'altrui domicilio indipendentemente dalla sua rilevanza penaleintegra sul piano civilistico un fatto illecito ai sensi dell'art. 2043 cod. civ., in quantolesivo del diritto inviolabile al domicilio tutelato dall'art. — _Corte di Cassazione — penale, sez. 5, n. 40573/2026_ (passaggio letto nel testo integrale della pronuncia)
+- In tale prospettiva, l'interpretazione che il diritto vivente ha dato dell'art. 2947 cod. civ., in raccordo con l'art. 2935 cod. civ. - con riguardo a talune vicende risarcitorie, che hanno tratto la loro origine soprattutto dai danni alla persona lungolatenti (ex plurimis, Corte di cassazione, sezione terza civile, ordinanza 29 gennaio 2024, n. 2725; sentenza 17 febbraio 2023, n. 5119; sentenza 2 settembre 2022, n. 25887), ma che hanno toccato anche altri ambiti (per un'estensione agli illeciti anticoncorrenziali, Corte di cassazione, sezione prima civile, ordinanza 19 ottobre 2022, n. 30783; sentenza 3 aprile 2020, n. 7677; per l'allargamento alla responsabilità contrattuale, Corte di cassazione, sezione seconda civile, n. 5504 del 2012, sezione terza civile, sentenze 5 dicembre 2011, n. 26020 e n. 10493 del 2006, sezione prima civile, sentenza 29 agosto 1995, n. 9060) - deriva proprio dall'esigenza di potenziare, in quei contesti, la tutela del danneggiato. — _Corte costituzionale, n. 115/2024_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - Regola di Lex «rc_attivita_pericolose»
@@ -63,7 +58,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Giudice e rito, Questioni interpretative.
-- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 28246/2026, Corte di Cassazione — civile, sez. 3, n. 26825/2026, Corte di Cassazione — civile, sez. 5, n. 25670/2026, Corte costituzionale, n. 423/2000, Corte costituzionale, n. 79/1992, Corte di Cassazione — civile, sez. 3, n. 28768/2026.
+- 19 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28246/2026, Corte di Cassazione — civile, sez. 3, n. 26825/2026, Corte costituzionale, n. 23/2010, Corte costituzionale, n. 423/2000, Corte costituzionale, n. 79/1992, Corte di Cassazione — civile, sez. 3, n. 28768/2026.
+- 2 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte di Cassazione — civile, sez. 5, n. 25670/2026, Corte costituzionale, n. 96/2025.
 
 ## Fonti con versione
 - art. 2050 c.c. (Responsabilità per l'esercizio di attività pericolose) — testo vigente, aggiornamento archivio n.d., versione `8c9a88bb01ed4377` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2050
@@ -82,12 +78,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte costituzionale, n. 23/2010 (testo integrale) — versione `cc1:9d3bd7d67f14` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/23
-- Corte di Cassazione — civile, sez. 3, n. 28246/2026 (testo integrale) — versione `79d5aea1e2193487` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328246O&rows=1&wt=json
-- Corte costituzionale, n. 156/1999 (testo integrale) — versione `cc1:bc0b56736ed1` — https://www.cortecostituzionale.it/scheda-pronuncia/1999/156
-- Corte di Cassazione — penale, sez. 6, n. 40661/2026 (testo integrale) — versione `592356ec4753aa1f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640661S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29682/2026 (testo integrale) — versione `13be316b274fc96e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329682O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 40573/2026 (testo integrale) — versione `a1b64dfe092a7536` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540573S&rows=1&wt=json
+- Corte costituzionale, n. 115/2024 (testo integrale) — versione `cc1:076141043cdf` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/115
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 04:24 · prima generazione
@@ -99,3 +90,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|156/1999, pronuncia:Corte costituzionale|178/2022, pronuncia:Corte di Cassazione — civile|28542/2026, pronuncia:Corte costituzionale|423/2000, pronuncia:Corte costituzionale|79/1992, pronuncia:Corte di Cassazione — civile|25670/2026, pronuncia:Corte di Cassazione — civile|26825/2026
 - r8 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29682/2026, pronuncia:Corte di Cassazione — penale|40573/2026, pronuncia:Corte di Cassazione — penale|40661/2026, pronuncia:Corte costituzionale|178/2022, pronuncia:Corte di Cassazione — civile|28542/2026
 - r9 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|156/1999, pronuncia:Corte costituzionale|23/2010, pronuncia:Corte di Cassazione — civile|28246/2026, pronuncia:Corte di Cassazione — civile|29682/2026, pronuncia:Corte di Cassazione — penale|40573/2026, pronuncia:Corte di Cassazione — penale|40661/2026
+- r11 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|115/2024

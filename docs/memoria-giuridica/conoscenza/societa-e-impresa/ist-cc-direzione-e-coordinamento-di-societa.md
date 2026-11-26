@@ -1,7 +1,7 @@
 # Direzione e coordinamento di società
 
-- ID: `ist-cc-direzione-e-coordinamento-di-societa` · materia: società e impresa · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-direzione-e-coordinamento-di-societa` · materia: società e impresa · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2497 c.c., art. 2497-bis c.c., art. 2497-ter c.c., art. 2497-quater c.c..
 
@@ -44,20 +44,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Invero, era mancataqualsiasi analisi di loro solvibilità; le società predette erano già in difficoltà; ifinanziamenti non avevano rispettato i principi di corretta gestione societariaex art. 2497 cod. civ. ed avevano determinato un grave depauperamentopatrimoniale. — _Corte di Cassazione — civile, sez. 1, n. 28117/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Per garantire la trasparenza del fenomeno, l’art. 2497-bis c.c.impone poi precisi obblighi di pubblicità e informazione. — _Corte di Cassazione — civile, sez. 5, n. 9906/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Per garantire la trasparenza del fenomeno, l’art. 2497-bis c.c. imponepoi precisi obblighi di pubblicità e informazione. — _Corte di Cassazione — civile, sez. 5, n. 9907/2026_ (passaggio letto nel testo integrale della pronuncia)
-- cui effettiva erogazione era stata data prova a mezzo della quietanza allegata al contratto di finanziamento; (f) il Consiglio di Amministrazione di Ittierre spa, in ordine al rilascio delle garanzie nell’interesse della controllante e della consociata, aveva approvato il rilascio delle stesse, in forza dispecifiche motivazioni, rese ai sensi dell’art. 2497 ter c.c., secondo cui l’operazione di finanziamento costituiva un presupposto essenziale per la fisiologica prosecuzione dell’attività del Gruppo di cui anche Ittierre faceva parte, con la conseguenza che essa stessa aveva un interesse indiscutibile a che la controllante ed il Gruppo di appartenenza avessero una solida e serena struttura finanziaria econ l — _Corte di Cassazione — civile, sez. 1, n. 2256/2024_ (passaggio letto nel testo integrale della pronuncia)
-- opera rinvio alle disposizioni dettate in tema di recesso per le società soggette all’attività di direzione e coordinamento, ossia all’art. 2497-quater c.c., che attribuisce la facoltà di recesso al socio della società eterodiretta in talune evenienze (società capogruppo che si trasformi mutando lo scopo sociale, modifica dell’oggetto sociale alterando in modo sensibile e diretto le condizioni economiche e patrimoniali della eterodiretta; disposta condanna giudiziale ex art. — _Corte di Cassazione — civile, sez. 1, n. 2629/2024_ (passaggio letto nel testo integrale della pronuncia)
-- civ., dettata nell'ambito della disciplinarelativa alle società a responsabilità limitata, ma applicabile a qualunque tipo disocietà, a norma dell'art. 2497-quinquies cod. civ., un finanziamento effettuatodal socio in presenza di un eccessivo squilibro finanziario della società in quanto,indipendentemente dalla forma giuridica rivestita, lo stesso va equiparato ad unconferimento destinato al capitale sociale, la cui restituzione va postergata rispettoal pagamento degli altri creditori (Sez. — _Corte di Cassazione — penale, sez. 5, n. 38161/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 28140/2026, Corte costituzionale, n. 71/2008, Corte di Cassazione — civile, sez. 1, n. 6922/2025, Corte di Cassazione — civile, sez. 1, n. 21628/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 28117/2026, Corte di Cassazione — civile, sez. 3, n. 28140/2026, Corte costituzionale, n. 71/2008, Corte di Cassazione — civile, sez. 5, n. 9906/2026, Corte di Cassazione — civile, sez. 5, n. 9907/2026, Corte di Cassazione — civile, sez. 5, n. 9909/2026.
 
 ## Fonti con versione
 - art. 2497 c.c. (Responsabilità) — testo vigente, aggiornamento archivio n.d., versione `2db8a4fc24824584` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2497
@@ -71,12 +66,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2378 c.c. (Procedimento d'impugnazione) — testo vigente, aggiornamento archivio n.d., versione `ee47e868079fdfd8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2378
 - art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
-- Corte di Cassazione — civile, sez. 1, n. 28117/2026 (testo integrale) — versione `f6497f20967722eb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128117O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 9906/2026 (testo integrale) — versione `482a4bb3c2c02243` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026509906S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 9907/2026 (testo integrale) — versione `9ad44d6f754272bd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026509907S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 2256/2024 (testo integrale) — versione `fec13aa7df42a3de` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024102256O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 2629/2024 (testo integrale) — versione `794944a316c5c21f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024102629S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 38161/2026 (testo integrale) — versione `d7e9315db97b1930` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026538161S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -84,3 +73,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|2629/2024, pronuncia:Corte di Cassazione — penale|38161/2026, pronuncia:Corte costituzionale|71/2008, pronuncia:Corte di Cassazione — civile|28140/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2378, norma:cpc:23, norma:cpc:409, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|2256/2024, pronuncia:Corte di Cassazione — civile|28117/2026, pronuncia:Corte di Cassazione — civile|9906/2026, pronuncia:Corte di Cassazione — civile|9907/2026, pronuncia:Corte di Cassazione — penale|38161/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|2629/2024

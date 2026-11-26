@@ -1,6 +1,6 @@
 # Competenza: disposizione generale (c.p.p., art. 4)
 
-- ID: `ist-cpp-competenza-disposizione-generale` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:31
+- ID: `ist-cpp-competenza-disposizione-generale` · materia: procedura penale · revisione 5 · ultimo controllo 26/11/2026 05:59
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 4 c.p.p..
@@ -37,7 +37,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
@@ -59,3 +59,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2957, norma:ccii:17, norma:cpc:20, norma:cpc:21, norma:cpp:173, norma:cpp:568
 - r4 · 25/11/2026 13:31 · titolo o materia cambiati («Competenza: disposizione generale» → «Competenza: disposizione generale (c.p.p., art. 4)»); ID invariato
+- r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Esecuzione per rilascio dell'immobile
 
-- ID: `ist-rilascio` · materia: locazioni · revisione 12 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-rilascio` · materia: locazioni · revisione 14 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** precetto per rilascio, poi avviso di sloggio dell'ufficiale giudiziario almeno dieci giorni prima dell'accesso.
 
@@ -43,12 +43,7 @@
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- dichiarato risolti i contratti di affitto agrario e condannato l’intimato alrilascio in favore delle proprietarie del fondo, Maria Rizzo e Ilda D’Aquino,quest’ultima indicata come dante causa delle precettanti;- successivamente, il 20 ottobre 2016, Anna D’Aquino e DomenicaD’Aquino iniziavano l’esecuzione forzata notificando preavviso di rilascioex art. 608 c.p.c.;- Francesco Schiariti proponeva opposizione ex art. — _Corte di Cassazione — civile, sez. 3, n. 19568/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2908 e 2909 cod.civ., la violazione e falsa applicazione dell’art. 608 cod.proc.civ., l’omesso esame circa un fatto decisivo per il giudizio che è stato oggetto di discussione tra le parti, in relazione all’art. — _Corte di Cassazione — civile, sez. 2, n. 28734/2025_ (passaggio letto nel testo integrale della pronuncia)
-- o del 27 marzo 2015; in data 5 settembre 2017, in mancanza di co mparizione e di opposizione dell’intimato, il Tribunale emise l’ordinanza di convalida dello sfratto e ordinò il rilascio dell’immobile; in data 11 novembre 2017, iniziò l’esecuzione forzata con la notifica all’intimato, da parte dell’ ufficiale giudiziario , del preavviso di cui all’art. 608 cod. proc. civ.; in data 22 novembre 2017 Robert Dariusz Gondro propose, avverso l’ordinanza di convalida, opposizione “ successiva ”, ai sensi dell’art. — _Corte di Cassazione — civile, sez. 3, n. 27852/2025_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 608 del codice di procedura civile, promosso con ordinanza emessa il 16 novembre 1987 dal Pretore di Finale Ligure nel procedimento civile vertente tra Imassi Sergio e Franco Pier Giuseppe, iscritta al n. — _Corte costituzionale, n. 793/1988_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 608 del codice di procedura civile, promosso con ordinanza emessa il 2 ottobre 1987 dal Pretore di Finale Ligure sul ricorso proposto da Piovano Domenico contro Pisano Fiammetta, iscritta al n. — _Corte costituzionale, n. 607/1988_ (passaggio letto nel testo integrale della pronuncia)
-- 602/1973, la notificazione dellacartella di pagamento assolve alla funzione riservata dall’art. 479 c.p.c.alla notificazione del titolo esecutivo e contemporaneamente allafunzione riservata dall’art. — _Corte di Cassazione — civile, sez. 3, n. 27670/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «rilascio»
@@ -56,8 +51,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Regola di Lex «loc_mobili_rilascio»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Questioni interpretative.
-- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 18832/2026, Corte costituzionale, n. 213/2021, Corte costituzionale, n. 95/2006, Corte di Cassazione — civile, sez. 3, n. 27788/2026, Corte di Cassazione — civile, sez. 3, n. 19568/2026, Corte di Cassazione — civile, sez. 3, n. 14158/2025.
+- Sezioni senza fonte: Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 22 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 18832/2026, Corte di Cassazione — civile, sez. 3, n. 19568/2026, Corte di Cassazione — civile, sez. 2, n. 28734/2025, Corte di Cassazione — civile, sez. 3, n. 27852/2025, Corte costituzionale, n. 213/2021, Corte costituzionale, n. 793/1988.
 
 ## Fonti con versione
 - art. 605 c.p.c. (Precetto per consegna o rilascio) — testo vigente, aggiornamento archivio 05/03/2026, versione `87c7d12a33697385` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art605
@@ -72,12 +67,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 479 c.p.c. (Notificazione del titolo esecutivo e del precetto) — testo vigente, aggiornamento archivio 05/03/2026, versione `1cac0925f6c5ae80` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art479
 - art. 480 c.p.c. (Forma del precetto) — testo vigente, aggiornamento archivio 05/03/2026, versione `8d05fb17defb2bf1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art480
 - art. 1590 c.c. (art. 1590 c.c.) — testo vigente, aggiornamento archivio n.d., versione `29b0130a75f2adb5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1590
-- Corte di Cassazione — civile, sez. 3, n. 19568/2026 (testo integrale) — versione `016bb201038762f0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026319568O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 28734/2025 (testo integrale) — versione `b89e11a0286cc1f3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025228734O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 27852/2025 (testo integrale) — versione `2acf7291cc221f92` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025327852O&rows=1&wt=json
-- Corte costituzionale, n. 793/1988 (testo integrale) — versione `cc1:e27a7b0c1e0a` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/793
-- Corte costituzionale, n. 607/1988 (testo integrale) — versione `cc1:56ed74f8ce97` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/607
-- Corte di Cassazione — civile, sez. 3, n. 27670/2026 (testo integrale) — versione `ebe0e5a9f4f3b125` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327670O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -92,3 +81,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|607/1988, pronuncia:Corte costituzionale|793/1988, pronuncia:Corte di Cassazione — civile|19568/2026, pronuncia:Corte di Cassazione — civile|27670/2026, pronuncia:Corte di Cassazione — civile|27852/2025, pronuncia:Corte di Cassazione — civile|28734/2025
+- r14 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

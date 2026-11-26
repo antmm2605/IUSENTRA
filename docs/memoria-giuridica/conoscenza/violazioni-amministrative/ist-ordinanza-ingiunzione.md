@@ -1,7 +1,7 @@
 # Opposizione all'ordinanza-ingiunzione (l. 689/1981, art. 6 d.lgs. 150/2011)
 
-- ID: `ist-ordinanza-ingiunzione` · materia: violazioni amministrative · revisione 7 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ordinanza-ingiunzione` · materia: violazioni amministrative · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso in opposizione all'ordinanza-ingiunzione (art. 22 l. 689/1981, art. 6 d.lgs. 150/2011) entro trenta giorni dalla notificazione; non è un'opposizione a decreto ingiuntivo.
 
@@ -37,35 +37,23 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - materia della violazione e importo della sanzione (decidono giudice di pace o tribunale) (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-- Risulterebbe, infatti, infondato il motivo di appello incidentale formulato dalla società e dalla sua amministratrice, avendo le sezioni unite della Corte di cassazione escluso che - contrariamente a quanto sostenuto dalle appellanti incidentali - il procedimento per l'applicazione di una sanzione amministrativa pecuniaria, di cui all'art. 18 della legge n. 689 del 1981, si debba concludere necessariamente nel termine di trenta (indi novanta) giorni, previsto in via generale per la conclusione del procedimento amministrativo dall'art. — _Corte costituzionale, n. 173/2020_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- “recuperatoria” a sanzione ammini-strativa, ai sensi dell’art. 22 della legge n. 689 del 1981 (pertutte, cfr.: Cass., Sez. — _Corte di Cassazione — civile, sez. 3, n. 27788/2026_ (passaggio letto nel testo integrale della pronuncia)
-- In particolare: - 1)La controversia ha ad oggetto una sanzione amministrativa pecuniariairrogata che rientra nella giurisdizione ordinaria, come pacificamenteprevisto dall’art. 22 della legge n. 689/1981, non ricadendosi nella speciein un’ipotesi di giurisdizione esclusiva del giudice amministrativo:evidenzia, specificamente, che, ai sensi dell’art. — _Corte di Cassazione — civile, sez. U, n. 27426/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il Tribunale di Spoleto, in parziale accoglimentodell'opposizione ex art. 22 L. 689/1981 proposta da Proiettiavverso l'ordinanza-ingiunzione ITL n. — _Corte di Cassazione — civile, sez. L, n. 26111/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Infine, l'ordinanza non darebbe conto «del vaglio preliminare in ordine alla tempestività dell'opposizione» ai sensi dell'art. 22 della legge n. 689 del 1981, «né della delibazione del fondamento dei motivi di impugnazione, che in tale tipo di giudizio circoscrivono la res in iudicio deducta». — _Corte costituzionale, n. 95/2022_ (passaggio letto nel testo integrale della pronuncia)
-- 2.- Adito con altro reclamo, avverso ordinanza di diniego della sospensione dell'efficacia esecutiva di ingiunzione di pagamento, in questo caso, di una sanzione pecuniaria irrogata dall'Agenzia delle dogane e dei monopoli, ai sensi dell'art. 22 della legge 24 novembre 1981, n. 689 (Modifiche al sistema penale), la stessa sezione del Tribunale ordinario di Napoli, in composizione collegiale, con successiva ordinanza (r.o. — _Corte costituzionale, n. 189/2018_ (passaggio letto nel testo integrale della pronuncia)
-- “Violazione o falsa applicazione dell’art.18 L. 689 del 1981 avendo il provvedimento impugnatodisconosciuto la lesione del diritto di difesa per denegatoaccesso agli accertamenti ispettivi prodromici a ordinanzaNum ero registro generale 14764/2023 i0n/2g02i6unzione e verbale di accertamento dell’ITL entrambDia ctaa rpeunbtbil icazione 02/10/2026di mo — _Corte di Cassazione — civile, sez. L, n. 26119/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «ordinanza_ingiunzione»
 - Opposizione a verbale di violazione del codice della strada — `/template-atti?scheda=GDP_004`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Prove e oneri.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 266/2022, Corte di Cassazione — civile, sez. 5, n. 25890/2026, Corte di Cassazione — civile, sez. 5, n. 25893/2026.
+- Sezioni senza fonte: Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 27426/2026, Corte di Cassazione — civile, sez. 3, n. 27788/2026, Corte di Cassazione — civile, sez. L, n. 26111/2026, Corte costituzionale, n. 266/2022, Corte costituzionale, n. 95/2022, Corte costituzionale, n. 189/2018.
 
 ## Fonti con versione
 - art. 18 l. 689/1981 (Ordinanza-ingiunzione) — testo vigente, aggiornamento archivio n.d., versione `4c5daac30f42de32` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1981-11-24;689~art18
 - art. 22 l. 689/1981 (Opposizione all'ordinanza-ingiunzione) — testo vigente, aggiornamento archivio n.d., versione `172ca5106492bfd4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1981-11-24;689~art22
 - art. 6 d.lgs. 150/2011 (Dell'opposizione ad ordinanza-ingiunzione) — testo vigente, aggiornamento archivio n.d., versione `fc231fca9d811581` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2011-09-01;150~art6
-- Corte costituzionale, n. 173/2020 (testo integrale) — versione `cc1:9cbc6579f7ea` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/173
-- Corte di Cassazione — civile, sez. 3, n. 27788/2026 (testo integrale) — versione `29d5fac98c9704a9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327788O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. U, n. 27426/2026 (testo integrale) — versione `84e1a81ea2002de6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U27426O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 26111/2026 (testo integrale) — versione `df648fe36cc59c25` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L26111O&rows=1&wt=json
-- Corte costituzionale, n. 95/2022 (testo integrale) — versione `cc1:83db1a88018a` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/95
-- Corte costituzionale, n. 189/2018 (testo integrale) — versione `cc1:211f5a26a353` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/189
-- Corte di Cassazione — civile, sez. L, n. 26119/2026 (testo integrale) — versione `2374dc832df9ccda` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L26119O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -75,3 +63,5 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r5 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|189/2018, pronuncia:Corte costituzionale|95/2022, pronuncia:Corte di Cassazione — civile|26111/2026, pronuncia:Corte di Cassazione — civile|26119/2026, pronuncia:Corte di Cassazione — civile|27426/2026, pronuncia:Corte di Cassazione — civile|27788/2026
+- r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|173/2020

@@ -1,6 +1,6 @@
 # Informazioni precontrattuali per il consumatore e diritto di recesso nei contratti a distanza e nei contratti negoziati fuori dei locali commerciali
 
-- ID: `ist-dlgs206-informazioni-precontrattuali-per-il-consumatore-e-diritto-di-r` · materia: consumatori · revisione 4 · ultimo controllo 25/11/2026 13:31
+- ID: `ist-dlgs206-informazioni-precontrattuali-per-il-consumatore-e-diritto-di-r` · materia: consumatori · revisione 5 · ultimo controllo 26/11/2026 05:59
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 49 d.lgs. 206/2005 (codice del consumo), art. 49-bis d.lgs. 206/2005 (codice del consumo), art. 50 d.lgs. 206/2005 (codice del consumo), art. 51 d.lgs. 206/2005 (codice del consumo).
@@ -55,7 +55,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
@@ -86,3 +86,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|2431/2022
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:21, norma:cpc:409, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

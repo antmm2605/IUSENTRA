@@ -1,7 +1,7 @@
 # Anatocismo e ripetizione di indebito bancario
 
-- ID: `ist-anatocismo` · materia: bancario e finanziario · revisione 11 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-anatocismo` · materia: bancario e finanziario · revisione 13 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** mediazione e poi citazione per accertamento del saldo e ripetizione dell'indebito.
 
@@ -47,24 +47,19 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 - perizia contabile (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-- Le società avevano quindi agito dinanzi al giudice civile, ai sensi dell'art. 2033 del codice civile, per ottenere la condanna della convenuta alla restituzione dell'importo corrisposto, mancando un valido titolo legale poiché la disposizione censurata si sarebbe posta in contrasto con l'art. — _Corte costituzionale, n. 43/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 33336); “Ai fini dell'applicazione dell'anatocismo bancarioai contratti stipulati prima dell'entrata in vigore della delibera CICR del 9febbraio 2000, adottata in attuazione dell'art. 120, comma 2, del d. lgs. n.385 del 1993, così come modificato dall'art. — _Corte di Cassazione — civile, sez. 1, n. 29225/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 385, recante il testo unico delle leggi in materia bancaria e creditizia), aggiuntivo del comma 2 all'art. 120 del decreto legislativo 1° settembre 1993, n. 385 (Testo unico delle leggi in materia bancaria e creditizia), promosso con ordinanza del 9 agosto 2005 dal Tribunale ordinario di Catania nel procedimento civile vertente tra Garufi Carmelo e la Unicredit Banca S.p.A., iscritta al n. — _Corte costituzionale, n. 341/2007_ (passaggio letto nel testo integrale della pronuncia)
-- 385, recante il testo unico delle leggi in materia bancaria e creditizia), in vigore dal 19 ottobre 1999 [erroneamente indicato come "terzo comma dell'art. 120 del decreto legislativo n. 385 del 1993, introdotto dall'art. — _Corte costituzionale, n. 23/2002_ (passaggio letto nel testo integrale della pronuncia)
-- 385, recante il testo unico delle leggi in materia bancaria e creditizia) [erroneamente indicato come "comma 3 dell'art. 120 del decreto legislativo 1 settembre 1993, n. 385 (T.U. — _Corte costituzionale, n. 129/2001_ (passaggio letto nel testo integrale della pronuncia)
-- 335 del 2008, chiese pertanto l’accertamentodell’indebito pagamento e la restituzione, ai sensi dell’art. 2033 c.c., dellesomme versate a tale titolo, oltre interessi e rivalutazione.Si costituirono ABC e il Comune di Napoli, contestando la domanda. — _Corte di Cassazione — civile, sez. 3, n. 29666/2026_ (passaggio letto nel testo integrale della pronuncia)
-- L'art. 2033 c.c. infatti, pur essendoformulato con riferimento all'ipotesi del pagamento ab origineindebito, è applicabile per analogia anche alle ipotesi di indebitooggettivo sopravvenuto per essere venuta meno, in dipendenza diqualsiasi ragione, in un momento successivo al pagamento, la causadebendi (Cass., Sez. — _Corte di Cassazione — civile, sez. 2, n. 29413/2026_ (passaggio letto nel testo integrale della pronuncia)
+- La norma, in base alla quale, con provvedimento del Comitato interministeriale per il credito e il risparmio, sono stabiliti modalità e criteri per la produzione di interessi sugli interessi maturati nelle operazioni poste in essere nell'esercizio dell'attività bancaria, introduce una deroga al regime ordinario di cui all'art. 1283 cod. civ., che trova la sua giustificazione nell'esigenza di uniformare questo aspetto della legislazione interna a quella vigente nei principali Stati che allora costituivano la UE, per i quali la disciplina prevista in materia di anatocismo per il sistema bancario era diversa da quella prevista per i rapporti di diritto civile. — _Corte costituzionale, n. 254/2008_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - Regola di Lex «ban_anatocismo»
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Giudice e rito.
-- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 28897/2026, Corte di Cassazione — civile, sez. 2, n. 29574/2026, Corte costituzionale, n. 109/2026, Corte costituzionale, n. 29/2026, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 3, n. 29096/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 1, n. 29225/2026.
+- Sezioni senza fonte: Giudice e rito, Questioni interpretative.
+- Corte costituzionale, n. 254/2008: disponibile solo la massima; fatti e motivazione non letti.
+- 22 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 29225/2026, Corte di Cassazione — civile, sez. 1, n. 28897/2026, Corte costituzionale, n. 341/2007, Corte costituzionale, n. 23/2002, Corte costituzionale, n. 129/2001, Corte di Cassazione — civile, sez. 3, n. 29666/2026.
 
 ## Fonti con versione
 - art. 120 d.lgs. 385/1993 (TUB) (Decorrenza delle valute e calcolo degli interessi) — testo vigente, aggiornamento archivio n.d., versione `a0cd7e5c334f1f6c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art120
@@ -85,13 +80,7 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte costituzionale, n. 43/2025 (testo integrale) — versione `cc1:69c443338c55` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/43
-- Corte di Cassazione — civile, sez. 1, n. 29225/2026 (testo integrale) — versione `550c5fc0a20053c2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129225O&rows=1&wt=json
-- Corte costituzionale, n. 341/2007 (testo integrale) — versione `cc1:ac2a179cb316` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/341
-- Corte costituzionale, n. 23/2002 (testo integrale) — versione `cc1:cab71c693972` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/23
-- Corte costituzionale, n. 129/2001 (testo integrale) — versione `cc1:65497e7f4128` — https://www.cortecostituzionale.it/scheda-pronuncia/2001/129
-- Corte di Cassazione — civile, sez. 3, n. 29666/2026 (testo integrale) — versione `534fa2494048fa83` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329666O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 29413/2026 (testo integrale) — versione `d9155ed5cc156f6d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229413O&rows=1&wt=json
+- Corte costituzionale, n. 254/2008 (testo integrale) — versione `cc1:c8f59bd33dc6` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/254
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -105,3 +94,5 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 - r9 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|129/2001, pronuncia:Corte di Cassazione — civile|29413/2026, pronuncia:Corte di Cassazione — civile|28897/2026, pronuncia:Corte di Cassazione — civile|29574/2026
 - r11 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|129/2001, pronuncia:Corte costituzionale|23/2002, pronuncia:Corte costituzionale|341/2007, pronuncia:Corte di Cassazione — civile|29225/2026, pronuncia:Corte di Cassazione — civile|29413/2026, pronuncia:Corte di Cassazione — civile|29666/2026
+- r13 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|254/2008, pronuncia:Corte costituzionale|43/2025

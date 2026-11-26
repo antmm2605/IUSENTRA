@@ -1,7 +1,7 @@
 # Assegni circolari e decreto ingiuntivo
 
-- ID: `ist-tub-assegni-circolari-e-decreto-ingiuntivo` · materia: bancario e finanziario · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-tub-assegni-circolari-e-decreto-ingiuntivo` · materia: bancario e finanziario · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 49 d.lgs. 385/1993 (TUB), art. 50 d.lgs. 385/1993 (TUB).
 
@@ -37,15 +37,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- atto di leasing).MPS si costituì in giudizio insistendo per la sua pretesa.Il Tribunale di Siena, con sentenza in data 26 febbraio 2020, respintal’eccezione di incompetenza territoriale, affermò che l’opposta avevaprovato il proprio credito, avendo prodotto, già nella fase monitoria,i contratti di leasing, gli estratti conto e la certificazione ex art. 50T.U.B (D.lgs. n. 385/1993); per contro, parte opponente avevaprodotto in copia solo due estratti conto al preteso scopo di C4/C20 2360 settembre 2026 Ric. — _Corte di Cassazione — civile, sez. 3, n. 29009/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Ambrosiprovato il proprio credito, avendo prodotto già nella fase monitoria icontratti di leasing, gli estratti conto e la certificazione ex art. 50T.U.B (D.lgs. n. 385/1993). — _Corte di Cassazione — civile, sez. 3, n. 28744/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29009/2026, Corte di Cassazione — civile, sez. 3, n. 28744/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -55,11 +55,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2378 c.c. (Procedimento d'impugnazione) — testo vigente, aggiornamento archivio n.d., versione `ee47e868079fdfd8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2378
 - art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
 - art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
-- Corte di Cassazione — civile, sez. 3, n. 29009/2026 (testo integrale) — versione `e6c5875c8d1d7ff4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329009I&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28744/2026 (testo integrale) — versione `d33ae9d00038bc21` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328744O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28744/2026, pronuncia:Corte di Cassazione — civile|29009/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2378, norma:cc:2947, norma:cpc:413, norma:cpc:442, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28744/2026, pronuncia:Corte di Cassazione — civile|29009/2026
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

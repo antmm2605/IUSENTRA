@@ -1,7 +1,7 @@
 # Estinzione del processo (sospensione, interruzione ed estinzione del processo)
 
-- ID: `ist-cpc-estinzione-del-processo-sospensione-interruzione-ed-estinzione-del` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-estinzione-del-processo-sospensione-interruzione-ed-estinzione-del` · materia: civile ordinario · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 306 c.p.c., art. 307 c.p.c., art. 308 c.p.c., art. 309 c.p.c..
 
@@ -39,24 +39,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- Inoltre, mentre l'art. 310 del codice di procedura civile conserva efficacia alle sentenze di merito pronunciate nel corso del processo, la norma impugnata, sottoposta all'esame di questa Corte, al contrario, sancisce la inefficacia di tutti i provvedimenti non ancora passati in giudicato. — _Corte costituzionale, n. 123/1987_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 896/2017, ex art. 306 cod. proc.civ., atteso che Augusto Citti aveva rinunciato agli atti del proprio giudizio diappello a spese compensate ed il Fallimento aveva accettato tale rinuncia.Infine, dopo una ulteriore integrazione della c.t.u. — _Corte di Cassazione — civile, sez. 1, n. 28117/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Ciò esposto, preliminare e assorbente è il rilievo per cui in data18/06/2026 è intervenuta rinuncia al ricorso.La rinuncia al gravame riveste un inequivoco significato di sopravvenutacarenza di interesse alla decisione in origine invocata ed è produttiva deisuoi effetti, poiché nel giudizio di cassazione (diversamente da quantoprevisto dall'art. 306 c.p.c.) non è richiesta l’accettazione delle altre parti.5.1. — _Corte di Cassazione — civile, sez. L, n. 27000/2026_ (passaggio letto nel testo integrale della pronuncia)
-- la rinuncia non risulta accettata, ma tale circostanza, nonapplicandosi l'art. 306 c.p.c. al giudizio di cassazione, non rilevaai fini dell'estinzione del processo; la rinunzia al ricorso percassazione, infatti, non ha carattere cosiddetto accettizio (cherichiede, cioè, l'accettazione della controparte per essereproduttivo di effetti processuali);3. — _Corte di Cassazione — civile, sez. L, n. 25596/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 181 codice di procedura civile nella versione applicabile ratione temporis, la dichiarazione di estinzione non poteva ritenersi avvenuta contestualmente alla cancellazione dal ruolo, ma solo all'esito del decorso del termine stabilito dall'art. 307 cod. proc. civ. per l'eventuale riassunzione. — _Corte costituzionale, n. 88/2018_ (passaggio letto nel testo integrale della pronuncia)
-- disciplina il solo caso della mancata costituzione dell'opponente e non quello della tardiva costituzione; che una sanzione d'improcedibilità deteriore rispetto ai consueti meccanismi applicabili alla tardiva iscrizione della causa a ruolo del processo di prime cure, qual è pur sempre il giudizio di opposizione a decreto ingiuntivo (art. 307 cod. proc. civ.), appare incompatibile con i principi del «giusto processo regolato dalla legge», poiché tale sanzione, a differenza delle suddette regole in materia d'impugnazioni, non è espressamente sancita dalle norme processuali e, in difetto di ciò, non può essere desunta in via interpretativa; che, alla luce del combinato disposto degli artt. — _Corte costituzionale, n. 163/2010_ (passaggio letto nel testo integrale della pronuncia)
-- disciplina il solo caso della mancata costituzione dell'opponente e non quello della tardiva costituzione; che una sanzione d'improcedibilità deteriore rispetto ai consueti meccanismi applicabili alla tardiva iscrizione della causa a ruolo del processo di prime cure, qual è pur sempre il giudizio di opposizione a decreto ingiuntivo (art. 307 cod. proc. civ.), appare incompatibile con i principi del «giusto processo regolato dalla legge», poiché tale sanzione, a differenza delle suddette regole in materia d'impugnazioni, non è espressamente sancita dalle norme processuali e, in difetto di ciò, non può essere desunta in via interpretativa; che le precedenti pronunce della Corte costituzionale che si so — _Corte costituzionale, n. 230/2009_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
-- Corte costituzionale, n. 88/1977: disponibile solo la massima; fatti e motivazione non letti.
-- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 325/2009, Corte costituzionale, n. 214/2009, Corte costituzionale, n. 211/2002, Corte di Cassazione — civile, sez. L, n. 29428/2026, Corte di Cassazione — civile, sez. 5, n. 28504/2026, Corte di Cassazione — civile, sez. 1, n. 12709/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 25 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 28117/2026, Corte di Cassazione — civile, sez. L, n. 27000/2026, Corte di Cassazione — civile, sez. L, n. 25596/2026, Corte costituzionale, n. 325/2009, Corte costituzionale, n. 214/2009, Corte costituzionale, n. 211/2002.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -65,13 +59,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 308 c.p.c. (Comunicazione e impugnabilità dell'ordinanza) — testo vigente, aggiornamento archivio n.d., versione `ddf8f33695bb02a3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art308
 - art. 309 c.p.c. (Mancata comparizione all'udienza) — testo vigente, aggiornamento archivio n.d., versione `d59b3968bcc9586b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art309
 - art. 310 c.p.c. (Effetti dell'estinzione del processo) — testo vigente, aggiornamento archivio n.d., versione `6456c7be604f64ad` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art310
-- Corte costituzionale, n. 123/1987 (testo integrale) — versione `cc1:54c89b585b41` — https://www.cortecostituzionale.it/scheda-pronuncia/1987/123
-- Corte di Cassazione — civile, sez. 1, n. 28117/2026 (testo integrale) — versione `f6497f20967722eb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128117O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 27000/2026 (testo integrale) — versione `45dba297e8b7cffe` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L27000O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 25596/2026 (testo integrale) — versione `d44c69ad5810ed6a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L25596O&rows=1&wt=json
-- Corte costituzionale, n. 88/2018 (testo integrale) — versione `cc1:31f0df539930` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/88
-- Corte costituzionale, n. 163/2010 (testo integrale) — versione `cc1:c1ee8854c853` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/163
-- Corte costituzionale, n. 230/2009 (testo integrale) — versione `cc1:45021bb8dd84` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/230
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -79,3 +66,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|163/2010, pronuncia:Corte costituzionale|230/2009, pronuncia:Corte costituzionale|214/2009, pronuncia:Corte costituzionale|325/2009
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|163/2010, pronuncia:Corte costituzionale|230/2009, pronuncia:Corte costituzionale|88/2018, pronuncia:Corte di Cassazione — civile|25596/2026, pronuncia:Corte di Cassazione — civile|27000/2026, pronuncia:Corte di Cassazione — civile|28117/2026
+- r7 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|88/1977
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|123/1987, pronuncia:Corte costituzionale|88/1977

@@ -1,7 +1,7 @@
 # Interruzione del processo
 
-- ID: `ist-cpc-interruzione-del-processo` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-interruzione-del-processo` · materia: civile ordinario · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 299 c.p.c., art. 300 c.p.c., art. 301 c.p.c., art. 302 c.p.c..
 
@@ -39,15 +39,11 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- – Il motivo è infondato.È fermo principio della giurisprudenza di questa Corte che ladichiarazione, da parte del difensore, di uno degli eventi che, a normadell’art. 300 c.p.c., comportano l’interruzione del processo, deve esserefinalizzata al conseguimento di tale effetto (ex multis, Cass. — _Corte di Cassazione — civile, sez. 5, n. 27163/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Le Sezioni Unite di questa Corte superando il precedente diversoorientamento hanno affermato che "la morte o la perdita di capacità dellaparte costituita a mezzo di procuratore, dallo stesso non dichiarate in udienza o notificate alle altre parti, comportano, giusta la regoladell'ultrattività del mandato alla lite, che: a) la notificazione della sentenzafatta a detto procuratore; ex art. 285 c.p.c., è idonea a far decorrere iltermine per l'impugnazione nei confronti della parte deceduta o delrappresentante legale di quella divenuta incapace; b) il medesimoprocuratore, qualora originariamente munito di procura alla lite valida pergli ulteriori gradi del processo, è legittimato a proporre impugnazione -adeccezione del ricorso per cassazione, per cui è richiesta la procuraspeciale- in rappresentanza della parte che, deceduta o divenuta incapace,va considerata, nell'ambito del processo, tuttora esistente come tale ecapace; c) è ammissibile la notificazione dell'impugnazione presso di lui, aisensi dell'art. 330 c.p.c., comma 1, senza che rilevi la conoscenza"aliunde" di uno degli eventi previsti dall'art. 299 c.p.c., da parte delnotificante" (così Cass., Sez. Un., 4 luglio 2014, n. 15295). — _Corte di Cassazione — civile, sez. 1, n. 26102/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- do, il creditore fallisca pendente l'appello e lacuratela ceda il credito ad un terzo, che intervenga volontariamente nelgiudizio medesimo, non rientrando il cessionario tra coloro cui spetta di proseguire il processo ex art. 299 c.p.c.; il mancato rilievo della causa diinterruzione implica la nullità degli atti processuali successivamente compiutie, di riflesso, la nullità della sentenza” (Cass. — _Corte di Cassazione — civile, sez. 1, n. 28143/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Considerato che le norme disciplinanti l'interruzione del processo prevedono l'automatismo dell'effetto interruttivo solo in conseguenza del verificarsi di un evento che colpisca la parte prima della sua costituzione (art. 299 cod. proc. civ.), la parte costituita personalmente (art. — _Corte costituzionale, n. 151/2000_ (passaggio letto nel testo integrale della pronuncia)
-- 267 del1942 e successive modifiche e dell’art. 300 cod. proc. civ. e conseguentenullità della sentenza impugnata stante il fallimento di Incoming Italia S.p.A.intervenuto in una fase processuale nella quale la Corte d’Appello avrebbepotuto (e dovuto) dichiarare l’interruzione del giudizio;(ii) la violazione o falsa applicazione dell’art. — _Corte di Cassazione — civile, sez. 1, n. 28143/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 5/2006) prevede che l’apertura del fallimento determini, ipso iure,l’interruzione del giudizio in corso, rendendo irrilevante, ai fini dellaproduzione dell’effetto interruttivo, gli atti e i fatti di cui all’art. 300 c.p.c..2.2. — _Corte di Cassazione — civile, sez. 1, n. 28147/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 206 del 1995) o nel suo raccordo con l'art. 300 cod. proc. civ., nella parte in cui non prevede l'interruzione del processo (così nella già citata sentenza n. — _Corte costituzionale, n. 168/2023_ (passaggio letto nel testo integrale della pronuncia)
-- 4), c.p.c., la nullità della sentenza per violazione dell’art. 301 c.p.c.,essendo intervenuta la interruzione del processo per cancellazione dall’Albodegli Avvocati di Teramo del suo difensore (Avv. — _Corte di Cassazione — civile, sez. 2, n. 25636/2026_ (passaggio letto nel testo integrale della pronuncia)
+- È stato anche precisato sempre dalla giurisprudenza di questa Corte che “nelgiudizio avente ad oggetto l'accertamento di un credito controverso (nellaspecie, ex art. 549 c.p.c.), l’art. 43 l.fall., come modificato dall’art. 41 del d.lgs.n. 5 del 2006, trova applicazione anche laddove, proposta impugnazioneavverso la sentenza di primo grado, il creditore fallisca pendente l'appello e lacuratela ceda il credito ad un terzo, che intervenga volontariamente nelgiudizio medesimo, non rientrando il cessionario tra coloro cui spetta di proseguire il processo ex art. 299 c.p.c.; il mancato rilievo della causa diinterruzione implica la nullità degli atti processuali successivamente compiutie, di riflesso, la nullità della sentenza” (Cass. Sez. 2, 07/04/2017, n. 9124). — _Corte di Cassazione — civile, sez. 1, n. 28143/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- È fermo principio della giurisprudenza di questa Corte che ladichiarazione, da parte del difensore, di uno degli eventi che, a normadell’art. 300 c.p.c., comportano l’interruzione del processo, deve esserefinalizzata al conseguimento di tale effetto (ex multis, Cass. n.19139/2015; Cass. n. 20809/2018), assumendo il valore di una vera epropria dichiarazione negoziale diretta esplicitamente a provocarel’interruzione (così Cass. n. 2707/2005). — _Corte di Cassazione — civile, sez. 5, n. 27163/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -55,8 +51,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
-- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 26102/2026, Corte di Cassazione — civile, sez. 1, n. 23839/2026, Corte costituzionale, n. 198/2013, Corte costituzionale, n. 261/2010, Corte costituzionale, n. 17/2010, Corte di Cassazione — civile, sez. 2, n. 21580/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 241/2007.
+- 22 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 23839/2026, Corte costituzionale, n. 198/2013, Corte costituzionale, n. 241/2007, Corte costituzionale, n. 151/2000, Corte di Cassazione — civile, sez. 1, n. 28143/2026, Corte di Cassazione — civile, sez. 1, n. 28147/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -67,12 +62,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 303 c.p.c. (Riassunzione del processo) — testo vigente, aggiornamento archivio n.d., versione `a9d978a75ca4e4ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art303
 - art. 304 c.p.c. (Effetti dell'interruzione) — testo vigente, aggiornamento archivio n.d., versione `b37bf8c4994bbea8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art304
 - art. 305 c.p.c. (Mancata prosecuzione o riassunzione) — testo vigente, aggiornamento archivio n.d., versione `4891ef1ff8339fa2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art305
-- Corte di Cassazione — civile, sez. 5, n. 27163/2026 (testo integrale) — versione `9130a6c45c46f93a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026527163O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 26102/2026 (testo integrale) — versione `eb91ca05fc90ba49` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026126102O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 28143/2026 (testo integrale) — versione `fca375f5340f3c91` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128143O&rows=1&wt=json
-- Corte costituzionale, n. 151/2000 (testo integrale) — versione `cc1:8a4f8d639d2b` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/151
-- Corte di Cassazione — civile, sez. 1, n. 28147/2026 (testo integrale) — versione `f330cd046d6f8076` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128147O&rows=1&wt=json
-- Corte costituzionale, n. 168/2023 (testo integrale) — versione `cc1:e37726899f17` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/168
-- Corte di Cassazione — civile, sez. 2, n. 25636/2026 (testo integrale) — versione `ff12d0faf9253097` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026225636O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 27163/2026 (testo integrale) — versione `9130a6c45c46f93a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026527163O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -80,3 +72,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|151/2000, pronuncia:Corte costituzionale|168/2023, pronuncia:Corte di Cassazione — civile|25636/2026, pronuncia:Corte di Cassazione — civile|28143/2026, pronuncia:Corte di Cassazione — civile|28147/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26102/2026, pronuncia:Corte di Cassazione — civile|28143/2026
+- r8 · 26/11/2026 05:56 · contenuto delle regole cambiato con le stesse fonti

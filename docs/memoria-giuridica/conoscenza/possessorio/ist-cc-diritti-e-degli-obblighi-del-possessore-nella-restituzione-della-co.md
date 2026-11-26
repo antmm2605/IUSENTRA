@@ -1,7 +1,7 @@
 # Diritti e obblighi del possessore nella restituzione della cosa
 
-- ID: `ist-cc-diritti-e-degli-obblighi-del-possessore-nella-restituzione-della-co` · materia: possessorio · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-diritti-e-degli-obblighi-del-possessore-nella-restituzione-della-co` · materia: possessorio · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1148 c.c., art. 1149 c.c., art. 1150 c.c., art. 1151 c.c..
 
@@ -42,18 +42,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- civ., la violazione e falsa applicazione dell’art.1148 cod. civ., per avere il giudice del rinvio ritenuto che l’assenza dellaconsapevolezza della Curatela di occupare il bene di Airon RE in assenza diun valido titolo giuridico escludesse il diritto all’indennizzo sino alla data dipronuncia della nullità del contratto di locazione. — _Corte di Cassazione — civile, sez. 1, n. 16982/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il giudice di rinvio,interpretata la domanda degli acquirenti, ne verificherà i presupposti e lamisura alla stregua dell'art. 1150 c.c., avuto riguardo all'aumento di valoreconseguito dal bene per effetto dei miglioramenti che sussistano al tempodella restituzione, all'epoca della loro esecuzione rispetto alla notificazionedella domanda di risoluzione.6. — _Corte di Cassazione — civile, sez. 2, n. 29164/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Affermò che il diritto all’indennità per imiglioramenti, previsto dall’art. 1150 c.c. presuppone un incrementorestituzione. — _Corte di Cassazione — civile, sez. 2, n. 27606/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2059 c.c., tra l'art. 1151 dell'abrogato codice civile e la riparazione pecuniaria, di cui ai già citati artt. — _Corte costituzionale, n. 184/1986_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 18605/2026, Corte di Cassazione — civile, sez. 1, n. 5495/2022, Corte di Cassazione — civile, sez. 2, n. 26044/2026, Corte di Cassazione — civile, sez. 2, n. 23078/2022, Corte di Cassazione — civile, sez. 3, n. 11135/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 18605/2026, Corte di Cassazione — civile, sez. 1, n. 16982/2026, Corte di Cassazione — civile, sez. 1, n. 5495/2022, Corte di Cassazione — civile, sez. 2, n. 29164/2026, Corte di Cassazione — civile, sez. 2, n. 27606/2026, Corte di Cassazione — civile, sez. 2, n. 26044/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -66,10 +63,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 17 d.lgs. 14/2019 (CCII) (Accesso alla composizione negoziata) — testo vigente, aggiornamento archivio 21/11/2026, versione `629a3f42865a3e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art17
 - art. 20 c.p.c. (Foro facoltativo per le cause relative a diritti di obbligazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `a85515452e1b2416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art20
 - art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
-- Corte di Cassazione — civile, sez. 1, n. 16982/2026 (testo integrale) — versione `cf508794c24779a2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026116982O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 29164/2026 (testo integrale) — versione `b67ce941d7036468` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229164O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 27606/2026 (testo integrale) — versione `24ce4fc4554c0750` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227606O&rows=1&wt=json
-- Corte costituzionale, n. 184/1986 (testo integrale) — versione `cc1:ca5a58d00716` — https://www.cortecostituzionale.it/scheda-pronuncia/1986/184
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -78,3 +71,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:17, norma:cpc:20, norma:cpc:21, norma:dlgs209:148, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Diritti e degli obblighi del possessore nella restituzione della cosa» → «Diritti e obblighi del possessore nella restituzione della cosa»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|184/1986, pronuncia:Corte di Cassazione — civile|16982/2026, pronuncia:Corte di Cassazione — civile|27606/2026, pronuncia:Corte di Cassazione — civile|29164/2026
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

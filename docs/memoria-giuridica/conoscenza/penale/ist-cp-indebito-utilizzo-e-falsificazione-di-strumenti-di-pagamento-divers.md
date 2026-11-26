@@ -1,7 +1,7 @@
 # Indebito utilizzo e falsificazione di strumenti di pagamento diversi dai contanti
 
-- ID: `ist-cp-indebito-utilizzo-e-falsificazione-di-strumenti-di-pagamento-divers` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-indebito-utilizzo-e-falsificazione-di-strumenti-di-pagamento-divers` · materia: penale · revisione 5 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 493-ter c.p..
 
@@ -38,16 +38,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- e di indebito utilizzo di strumenti di pagamento di cui all'art. 493-ter cod. pen.., alla pena di due anni .e quattro mesi di reclusione ed euro 600 di Multa, nonché la condanna di Villani Dylan, per il reato di cui all'art. — _Corte di Cassazione — penale, sez. 7, n. 40281/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen.), per essersi impossessati, con violenze e minacce e sottraendoli alla persona offesa, del telefono cellulare e di una carta di pagamento "postepay"; (d) indebito utilizzo di strumenti di pagamento diversi dai contanti (art. 493-ter cod. pen.), per aver utilizzato, al fine di trarne profitto e non essendone titolari, la carta "postepay" di proprietà della persona offesa. — _Corte costituzionale, n. 151/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 40240/2026, Corte di Cassazione — penale, sez. 7, n. 40397/2026, Corte costituzionale, n. 117/2025.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 40240/2026, Corte di Cassazione — penale, sez. 7, n. 40281/2026, Corte di Cassazione — penale, sez. 7, n. 40397/2026, Corte costituzionale, n. 151/2025, Corte costituzionale, n. 117/2025.
 
 ## Fonti con versione
 - art. 493-ter c.p. (Indebito utilizzo e falsificazione di strumenti di pagamento diversi dai contanti) — testo vigente, aggiornamento archivio n.d., versione `be8815aecf2064e8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art493ter
@@ -57,10 +56,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
 - art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
-- Corte di Cassazione — penale, sez. 7, n. 40281/2026 (testo integrale) — versione `42b9783f2182a0b6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026740281O&rows=1&wt=json
-- Corte costituzionale, n. 151/2025 (testo integrale) — versione `cc1:7fd2cbb559c4` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/151
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|117/2025, pronuncia:Corte di Cassazione — penale|40240/2026, pronuncia:Corte di Cassazione — penale|40397/2026
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
+- r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|151/2025, pronuncia:Corte di Cassazione — penale|40281/2026
+- r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

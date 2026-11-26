@@ -1,7 +1,7 @@
 # Ricorso per cassazione: disposizioni generali
 
-- ID: `ist-cpp-ricorso-per-cassazione-disposizioni-generali` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-ricorso-per-cassazione-disposizioni-generali` · materia: procedura penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 606 c.p.p., art. 607 c.p.p., art. 608 c.p.p., art. 609 c.p.p..
 
@@ -36,24 +36,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- La Corte di legittimità ha precisato con i citati arresti che il ricorso per cassazione è proponibile solo per lamentare l'abnormità dell'atto gravato e non anche per far valere i vizi elencati nell'art. 606 cod. proc. pen. Al riguardo, va ricordato che costituisce espressione di un consolidato orientamento di questa Corte il principio secondo il quale è affetto da abnormità non solo il provvedimento che, per la singolarità e stranezza del contenuto, risulti 3 ______~.-avulso dall'intero ordinamento processuale, ma anche quello che, pur essendo in astratto manifestaz — _Corte di Cassazione — penale, sez. 6, n. 40560/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- pen., ove la misura sia stata oggetto dell'accordo tra le parti, diversamente essendo ricorribile per vizio di motivazione ai sensi della disciplina generale prevista dall'art. 606 cod. proc. pen. (Sez. — _Corte di Cassazione — penale, sez. 3, n. 40506/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La parte civile ha quindi spiegato ricorso per cassazione contro l'ordinanza della Corte d'appello di Trieste, denunciando, ai sensi dell'art. 606, lettera c), cod. proc. pen., la violazione dell'art. — _Corte costituzionale, n. 206/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2967) ‒ il legislatore ha attribuito alle sezioni penali della Corte d'appello la competenza in materia di convalida dei trattenimenti dei richiedenti protezione internazionale, oltre che alle sezioni penali della Corte di legittimità la competenza sui ricorsi, ai sensi dell'art. 606 del codice di procedura penale, avverso i provvedimenti della Corte d'appello. — _Corte costituzionale, n. 193/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 14 attualmente recita: «[c]ontro i decreti di convalida e di proroga di cui al comma 5 è proponibile ricorso per cassazione, entro cinque giorni dalla comunicazione, solo per i motivi di cui alle lettere a), b) e c) del comma 1 dell'articolo 606 del codice di procedura penale. — _Corte costituzionale, n. 205/2025_ (passaggio letto nel testo integrale della pronuncia)
-- pen., aveva assolto l’imputato dal reatoa lui ascritto perché il fatto non sussiste.Il ricorso per cassazione, secondo la disciplina generale del codice di rito, èrimedio sperimentabile esclusivamente dall’imputato (art. 607 cod. proc. pen.) edal pubblico ministero (art. — _Corte di Cassazione — penale, sez. 3, n. 26775/2026_ (passaggio letto nel testo integrale della pronuncia)
-- deve essere sottoscritto, a pena di inammissibilità, dadifensori iscritti nell'albo speciale della Corte di cassazione» non esclude la legittimazionedell’imputato stesso a proporre il ricorso ma incide sulle sole modalità di proposizionedell’impugnazione.Ciò in quanto la prima attiene alla titolarità sostanziale del diritto all'impugnazione, chel’art. 607 cod. proc. pen. espressamente attribuisce all’imputato, mentre la seconda regola ilsuo concreto esercizio, per il quale si richiede la necessaria rappresentanza tecnica deldifensore.Sul punto, infine, si deve evidenziare che il precedente citato nel provvedimentoimpugnato non è conferente.Il caso oggetto della sentenza Sez. — _Corte di Cassazione — penale, sez. 1, n. 22890/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 5, n. 39132/2026.
-- 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 2, n. 40578/2026, Corte di Cassazione — penale, sez. 2, n. 36736/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 14 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 40560/2026, Corte di Cassazione — penale, sez. 2, n. 40578/2026, Corte di Cassazione — penale, sez. 3, n. 40506/2026, Corte costituzionale, n. 206/2026, Corte costituzionale, n. 193/2026, Corte costituzionale, n. 205/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -61,16 +55,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 607 c.p.p. (Ricorso dell'imputato e del pubblico ministero) — testo vigente, aggiornamento archivio n.d., versione `4f7e3153b655730c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art607
 - art. 608 c.p.p. (Ricorso del pubblico ministero) — testo vigente, aggiornamento archivio n.d., versione `f89e72718464b5c4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art608
 - art. 609 c.p.p. (Cognizione della corte di cassazione) — testo vigente, aggiornamento archivio n.d., versione `ea3d362ba3e1b269` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art609
-- Corte di Cassazione — penale, sez. 6, n. 40560/2026 (testo integrale) — versione `242ea5b009958b1a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640560S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 40506/2026 (testo integrale) — versione `3a071090a372fe72` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026340506S&rows=1&wt=json
-- Corte costituzionale, n. 206/2026 (testo integrale) — versione `cc1:9cd00442dabc` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/206
-- Corte costituzionale, n. 193/2026 (testo integrale) — versione `cc1:925021fab26d` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/193
-- Corte costituzionale, n. 205/2025 (testo integrale) — versione `cc1:e89310fd205a` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/205
-- Corte di Cassazione — penale, sez. 3, n. 26775/2026 (testo integrale) — versione `074d6a3c0a536f94` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026326775S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 22890/2026 (testo integrale) — versione `5cf1fb8620651928` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026122890S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|193/2026, pronuncia:Corte costituzionale|205/2025, pronuncia:Corte costituzionale|206/2026, pronuncia:Corte di Cassazione — penale|22890/2026, pronuncia:Corte di Cassazione — penale|26775/2026, pronuncia:Corte di Cassazione — penale|40506/2026
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40560/2026

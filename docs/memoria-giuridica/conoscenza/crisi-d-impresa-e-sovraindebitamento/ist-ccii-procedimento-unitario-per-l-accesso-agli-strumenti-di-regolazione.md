@@ -1,7 +1,7 @@
 # Procedimento unitario per l'accesso agli strumenti di regolazione della crisi e insolvenza e alla liquidazione giudiziale
 
-- ID: `ist-ccii-procedimento-unitario-per-l-accesso-agli-strumenti-di-regolazione` · materia: crisi d'impresa e sovraindebitamento · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-ccii-procedimento-unitario-per-l-accesso-agli-strumenti-di-regolazione` · materia: crisi d'impresa e sovraindebitamento · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 40 d.lgs. 14/2019 (CCII), art. 41 d.lgs. 14/2019 (CCII), art. 42 d.lgs. 14/2019 (CCII), art. 43 d.lgs. 14/2019 (CCII).
 
@@ -54,10 +54,10 @@
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- 136 del 2024- il principio già stabilito da questa Corte per cui, in tema di accesso a uno strumento alternativo di regolazione della crisi edell'insolvenza, il termine di presentazione della relativa domanda,che l'art. 40, comma 10, del d.lgs. n. 14 del 2019 individua a penadi decadenza nella "prima udienza", va inteso, anche nel testoprevigente rispetto alle modificazioni introdotte dall'art. — _Corte di Cassazione — civile, sez. 1, n. 26893/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- [TAG S.p.A.] presentò domanda perla concessione di un termine ai sensi dell’art. 44 c.c.i.i. (Codicedella crisi d’impresa e dell’insolvenza: d.lgs. n. 14 del 2019) epoi, alla scadenza del termine prorogato, la proposta e il pianoper l’ammissione al concordato preventivo, che ottenne parerecontrario del commissario giudiziale. — _Corte di Cassazione — civile, sez. 1, n. 27604/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -67,8 +67,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 26893/2026.
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 26893/2026, Corte di Cassazione — civile, sez. 1, n. 26893/2026, Corte di Cassazione — civile, sez. 1, n. 27604/2026.
 
 ## Fonti con versione
 - art. 40 d.lgs. 14/2019 (CCII) (Domanda di accesso agli strumenti di regolazione della crisi e dell'insolvenza e alla liquidazione giudiziale) — testo vigente, aggiornamento archivio 21/11/2026, versione `52527e09ace4cb33` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art40
@@ -85,8 +85,6 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 51 d.lgs. 14/2019 (CCII) (Impugnazioni) — testo vigente, aggiornamento archivio 21/11/2026, versione `876a860eb201f928` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art51
 - art. 52 d.lgs. 14/2019 (CCII) (Sospensione della liquidazione, dell'esecuzione del piano o degli accordi) — testo vigente, aggiornamento archivio 21/11/2026, versione `0893c414999b98a7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art52
 - art. 53 d.lgs. 14/2019 (CCII) (Effetti della revoca della liquidazione giudiziale, dell'omologazione del concordato e degli accordi di ristrutturazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `38fb211437638ae5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art53
-- Corte di Cassazione — civile, sez. 1, n. 26893/2026 (testo integrale) — versione `1bb456a94776ae97` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026126893O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 27604/2026 (testo integrale) — versione `b6bb712560bc9c4e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127604O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -95,3 +93,5 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Procedimento unitario per l'accesso agli strumenti di regolazione della crisi e dell'insolvenza e alla liquidazione giudiziale» → «Procedimento unitario per l'accesso agli strumenti di regolazione della crisi e insolvenza e alla liquidazione giudiziale»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27604/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26893/2026

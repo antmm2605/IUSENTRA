@@ -1,7 +1,7 @@
 # Fatti illeciti
 
-- ID: `ist-cc-fatti-illeciti` · materia: responsabilità civile · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-fatti-illeciti` · materia: responsabilità civile · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2043 c.c., art. 2044 c.c., art. 2045 c.c., art. 2046 c.c..
 
@@ -49,12 +49,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Il giudicedell’impugnazione penale, nel decidere sulla domanda risarcitoria, anzichéverificare se si sia integrata la fattispecie penale tipica contemplata dalla normaincriminatrice, deve accertare se sia integrata la fattispecie civilistica dell’illecitoaquiliano (art. 2043 cod. civ.); inoltre, dichiarata l’estinzione del reato perprescrizione o amnistia, il giudice penale, chiamato a decidere ai soli effetti delledisposizioni e dei capi della sentenza concernenti gli interessi civili ex art. — _Corte di Cassazione — penale, sez. 6, n. 40661/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1588 e/o dell’art. 2043 c.c., e la condanna delconvenuto al risarcimento dei danni causati all’appartamentodall’incendio.3. — _Corte di Cassazione — civile, sez. 3, n. 29682/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Non occorre alcunaspecifica finalità ulteriore.E’ solo il caso, infine, di precisare che la condotta di indebita introduzione opermanenza nell'altrui domicilio indipendentemente dalla sua rilevanza penaleintegra sul piano civilistico un fatto illecito ai sensi dell'art. 2043 cod. civ., in quantolesivo del diritto inviolabile al domicilio tutelato dall'art. — _Corte di Cassazione — penale, sez. 5, n. 40573/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e l'interpretazione conforme agli indicati parametri interposti, per cui il giudice dell'impugnazione penale, nel decidere sulla domanda risarcitoria, anziché verificare se sia integrata la fattispecie penale tipica contemplata dalla norma incriminatrice, deve accertare se sia integrata la fattispecie civilistica dell'illecito aquiliano di cui all'art. 2043 del codice civile. — _Corte costituzionale, n. 2/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e l'azione risarcitoria ex art. 2043 del codice civile, concludendo con un pressante invito alle autorità italiane a che il quadro legale di riferimento sia applicato nel pieno e rigoroso rispetto delle garanzie convenzionali. — _Corte costituzionale, n. 96/2025_ (passaggio letto nel testo integrale della pronuncia)
-- le o inferma, non autonoma nel provvedere ai propri interessi, se non interdetta o dichiarata incapace legale, è l'unico soggetto legittimato a proporre querela e non può difendersi contro l'abuso commesso ai suoi danni dal congiunto (coniuge o discendente)», e ciò «anche in considerazione della circostanza che la residuale tutela civilistica dell'art. 2043 c.c. consente soltanto di ottenere la dichiarazione di nullità del contratto ma non il c.d. — _Corte costituzionale, n. 63/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Se è vero che la mancata definizione dei «modi» del trattenimento determina la mancata definizione di una disciplina volta ad approntare una tutela specifica delle posizioni soggettive dei soggetti trattenuti nei CPR, in presenza di condotte dell’amministrazione lesive della libertà personale può, in ogni caso, operare, oltre alla tutela prevalentemente riparatoria e compensativa offerta dal principio del neminem laedere ex art. 2043 cod. civ., il rimedio dei provvedimenti d’urgenza ex art. 700 cod. proc. civ. — _Corte costituzionale, n. 96/2025_ (massima: fatti e motivazione della decisione non letti)
+- Solo in via sussidiaria - allorché non risulti possibile ottenere il risarcimento in tal modo - il danneggiato sarà abilitato a pretendere dall'incapace, non già il risarcimento, ma la corresponsione di un'«equa indennità», rimessa, peraltro, sia nell'an che nel quantum, all'apprezzamento discrezionale del giudice, sulla base di una comparazione delle condizioni economiche delle parti (art. 2047, secondo comma, cod. civ.). A fronte di ciò, la scelta legislativa di trattare diversamente le due ipotesi, escludendo che nella seconda il giudice penale debba pronunciarsi sulle tematiche civilistiche, non può, dunque, ritenersi manifestamente irragionevole e arbitraria: questo essendo il parametro di riferimento in materia, tenuto conto che si discute di istituti processuali, nella cui conformazione - per costante giurisprudenza di questa Corte (ex plurimis, sentenze n. 64 del 2014 e n. 216 del 2013) - il legislatore fruisce di ampia discrezionalità (in senso analogo, con riguardo ai limiti di operatività della citata disposizione dell'art. 12, primo comma, della legge n. 405 del 1978, sentenza n. 68 del 1983). — _Corte costituzionale, n. 12/2016_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- La giurisprudenza di legittimitàsopra citata ha evidenziato che la tariffa del servizio idrico integratoconfigura ormai il corrispettivo di una prestazione commerciale complessa,che trova fonte non in un atto autoritativo direttamente incidente nelpatrimonio dell'utente, bensì nel contratto di utenza (Cass., n. 12763/14;Cass., n. 12769/14), confermando l'ispirazione della relativa gestione acriteri di efficienza, efficacia ed economicità, in coerenza con il requisitoteleologico minimo per l'assunzione della qualifica imprenditoriale (art.2050 cod. civ.). — _Corte di Cassazione — civile, sez. 5, n. 25670/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -62,7 +59,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
-- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 21289/2026, Corte di Cassazione — civile, sez. L, n. 8149/2025, Corte costituzionale, n. 12/2016, Corte di Cassazione — civile, sez. 3, n. 28246/2026, Corte di Cassazione — civile, sez. 3, n. 26825/2026, Corte di Cassazione — civile, sez. 5, n. 25670/2026.
+- Corte costituzionale, n. 96/2025: disponibile solo la massima; fatti e motivazione non letti.
+- 39 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 40661/2026, Corte di Cassazione — civile, sez. 3, n. 29682/2026, Corte di Cassazione — penale, sez. 5, n. 40573/2026, Corte costituzionale, n. 2/2026, Corte costituzionale, n. 63/2025, Corte di Cassazione — civile, sez. 3, n. 27833/2026.
 
 ## Fonti con versione
 - art. 2043 c.c. (Risarcimento per fatto illecito) — testo vigente, aggiornamento archivio n.d., versione `d103379584946b25` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2043
@@ -83,12 +81,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2058 c.c. (Risarcimento in forma specifica) — testo vigente, aggiornamento archivio n.d., versione `7f33f2c4301a5544` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2058
 - art. 2059 c.c. (Danni non patrimoniali) — testo vigente, aggiornamento archivio n.d., versione `b3d9fb11df277a73` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2059
 - art. 2947 c.c. (Prescrizione del diritto al risarcimento del danno) — testo vigente, aggiornamento archivio 29/04/2026, versione `f792d4d582c83466` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2947
-- Corte di Cassazione — penale, sez. 6, n. 40661/2026 (testo integrale) — versione `592356ec4753aa1f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640661S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29682/2026 (testo integrale) — versione `13be316b274fc96e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329682O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 40573/2026 (testo integrale) — versione `a1b64dfe092a7536` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540573S&rows=1&wt=json
-- Corte costituzionale, n. 2/2026 (testo integrale) — versione `cc1:f23def639c79` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/2
 - Corte costituzionale, n. 96/2025 (testo integrale) — versione `cc1:27b4b8b8558b` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/96
-- Corte costituzionale, n. 63/2025 (testo integrale) — versione `cc1:b2e347cf09ce` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/63
+- Corte costituzionale, n. 12/2016 (testo integrale) — versione `cc1:70ac83531d90` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/12
+- Corte di Cassazione — civile, sez. 5, n. 25670/2026 (testo integrale) — versione `526a8822bdd2f7b8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026525670O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -96,3 +91,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|2/2026, pronuncia:Corte costituzionale|63/2025, pronuncia:Corte costituzionale|96/2025, pronuncia:Corte di Cassazione — civile|29682/2026, pronuncia:Corte di Cassazione — penale|40573/2026, pronuncia:Corte di Cassazione — penale|40661/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|12/2016, pronuncia:Corte costituzionale|96/2025, pronuncia:Corte di Cassazione — civile|25670/2026

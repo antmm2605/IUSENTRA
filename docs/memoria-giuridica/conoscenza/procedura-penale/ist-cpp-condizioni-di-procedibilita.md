@@ -1,7 +1,7 @@
 # Condizioni di procedibilità
 
-- ID: `ist-cpp-condizioni-di-procedibilita` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-condizioni-di-procedibilita` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 336 c.p.p., art. 337 c.p.p., art. 338 c.p.p., art. 339 c.p.p..
 
@@ -51,12 +51,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Inosservanza ed erronea applicazione della legge penale in relazione agli artt. 336 cod. proc. pen. e 157 cod. — _Corte di Cassazione — penale, sez. 7, n. 40274/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Violazione dell'art. 336 cod. proc. pen. e vizio di motivazione in ordine aldedotto difetto della condizione di procedibilità in relazione al reato contestato al capoE della rubrica, sul rilievo che la querela non proveniva dal proprietario ma era statapresentata da Mario Anchora, il quale precisava di avere ricevuto espressa delega scrittadalla moglie, proprietaria del veicolo. — _Corte di Cassazione — penale, sez. 4, n. 38104/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Violazione dell'art. 337 cod. proc. pen. e vizio di motivazione in ordine allacondizione di procedibilità del reato contestato al capo C della imputazione, perchériferita a persona giuridica senza verifica dei poteri rappresentativi del querelante.Il ciclomotore oggetto del reato contestato al capo C dell'imputazione è di proprietàdella Golden trader srl. — _Corte di Cassazione — penale, sez. 4, n. 38104/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e di polizia giudiziaria — possa «sanare» le conseguenze del fatto che l'atto di querela era stato presentato in copia fotostatica, anche quanto alla sottoscrizione; in tal modo trascurando, tra l'altro, sia il principio del favor quaerelae, sia la possibilità — prevista dalla legge processuale — che la querela venga proposta anche in forma orale (art. 337, comma 2, cod. proc. pen.), a prescindere dal nomen attribuito all'atto. — _Corte costituzionale, n. 161/2004_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 337 del codice di procedura penale, promosso, nell'ambito di un procedimento penale, dal Tribunale di Monza con ordinanza in data 8 novembre 2002, iscritta al n. — _Corte costituzionale, n. 115/2004_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale del combinato disposto degli artt. 337, comma 1, e 409 del codice di procedura penale e 39 del decreto legislativo 28 luglio 1989, n. — _Corte costituzionale, n. 287/1995_ (passaggio letto nel testo integrale della pronuncia)
+- Orbene, il primo comma dell'art. 337 del codice di procedura penale consentirebbe di far recapitare da un incaricato o di inoltrare per posta la querela con sottoscrizione "autentica"; qualificazione, quest'ultima, interpretata dalla giurisprudenza di legittimità nel senso di "autenticata". — _Corte costituzionale, n. 287/1995_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -64,7 +59,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 120/1975, Corte di Cassazione — penale, sez. 2, n. 37178/2026, Corte di Cassazione — penale, sez. 2, n. 32110/2026, Corte di Cassazione — penale, sez. 4, n. 21489/2026, Corte di Cassazione — penale, sez. 4, n. 5347/2026.
+- 18 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 40274/2026, Corte di Cassazione — penale, sez. 4, n. 38104/2026, Corte di Cassazione — penale, sez. 4, n. 38104/2026, Corte costituzionale, n. 161/2004, Corte costituzionale, n. 115/2004, Corte di Cassazione — penale, sez. 2, n. 38625/2023.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 98/1976.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -80,10 +76,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 344-bis c.p.p. (Improcedibilità per superamento dei termini di durata massima del giudizio di impugnazione) — testo vigente, aggiornamento archivio n.d., versione `49e945ab52af82e4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art344bis
 - art. 345 c.p.p. (Difetto di una condizione di procedibilità Riproponibilità dell'azione penale) — testo vigente, aggiornamento archivio n.d., versione `f9e6faeff1647f59` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art345
 - art. 346 c.p.p. (Atti compiuti in mancanza di una condizione di procedibilità) — testo vigente, aggiornamento archivio n.d., versione `90cb11c655efeb51` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art346
-- Corte di Cassazione — penale, sez. 7, n. 40274/2026 (testo integrale) — versione `fcbf34ed7b387968` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026740274O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 4, n. 38104/2026 (testo integrale) — versione `ea26823a595e55ee` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026438104S&rows=1&wt=json
-- Corte costituzionale, n. 161/2004 (testo integrale) — versione `cc1:bfe2971b7e58` — https://www.cortecostituzionale.it/scheda-pronuncia/2004/161
-- Corte costituzionale, n. 115/2004 (testo integrale) — versione `cc1:4dd4deb02a19` — https://www.cortecostituzionale.it/scheda-pronuncia/2004/115
 - Corte costituzionale, n. 287/1995 (testo integrale) — versione `cc1:69458c84ba40` — https://www.cortecostituzionale.it/scheda-pronuncia/1995/287
 
 ## Cronologia delle revisioni
@@ -92,3 +84,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|115/2004, pronuncia:Corte costituzionale|161/2004, pronuncia:Corte costituzionale|287/1995, pronuncia:Corte di Cassazione — penale|38104/2026, pronuncia:Corte di Cassazione — penale|40274/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|287/1995

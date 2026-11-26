@@ -1,7 +1,7 @@
 # Prescrizioni brevi
 
-- ID: `ist-cc-prescrizioni-brevi` · materia: prescrizione e decadenza · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-prescrizioni-brevi` · materia: prescrizione e decadenza · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2947 c.c., art. 2948 c.c., art. 2949 c.c., art. 2950 c.c..
 
@@ -43,12 +43,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 297); che, pertanto, essendo vigente il regime di prescrizione quinquennale di diritto comune (art. 2947 cod. civ.) al momento della proposizione dell'azione risarcitoria di che trattasi, è a quel regime - e non alla sopravvenuta disciplina di cui al censurato art. — _Corte costituzionale, n. 57/2015_ (passaggio letto nel testo integrale della pronuncia)
-- in caso di rigetto delle questioni sollevate, sarebbe preclusa la costituzione di parte civile nel procedimento penale divenendo automatica l'archiviazione del medesimo e sarebbe, altresì, preclusa l'azione civile in ossequio ai principi giurisprudenziali di legittimità elaborati in materia di prescrizione dell'azione civile nel giudizio civile ex art. 2947 codice civile. — _Corte costituzionale, n. 324/2008_ (passaggio letto nel testo integrale della pronuncia)
-- 28Cost.».Una volta escluso che la pronuncia di parziale incostituzionalitàdell’art. 2948 cod. civ. possa estendersi anche al rapporto alledipendenze di enti pubblici, torna ad espandersi il principio dicarattere generale secondo cui, in assenza di cause di sospensione, il termine di prescrizione decorre dal momento inc — _Corte di Cassazione — civile, sez. L, n. 29573/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3, c.p.c., la violazione e la falsa applicazionedell’art. 2948 c.c., per non avere la Corte territoriale ritenuto prescritti idiritti vantati dalla lavoratrice.5.1. — _Corte di Cassazione — civile, sez. L, n. 28834/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Ciò, in quanto sarebbe «pacifico che la prescrizione in tema di tributi locali è di 5 anni» e «sul punto la giurisprudenza ritiene applicabile la norma di cui all'art. 2948 cod. civ. per tutti quei tributi che devono "pagarsi periodicamente ad anno" [...]» e, dunque, poiché la TARSU sarebbe stata relativa all'anno 2011, in assenza di atti interruttivi notificati, «la relativa pretesa dovrebbe essere dichiarata prescritta». — _Corte costituzionale, n. 190/2023_ (passaggio letto nel testo integrale della pronuncia)
-- nav., per il decorso del termine biennale, sia ai sensi dell'art. 2948, numero 4), del codice civile, per il decorso del termine quinquennale. — _Corte costituzionale, n. 143/2023_ (passaggio letto nel testo integrale della pronuncia)
+- In tale prospettiva, l'interpretazione che il diritto vivente ha dato dell'art. 2947 cod. civ., in raccordo con l'art. 2935 cod. civ. - con riguardo a talune vicende risarcitorie, che hanno tratto la loro origine soprattutto dai danni alla persona lungolatenti (ex plurimis, Corte di cassazione, sezione terza civile, ordinanza 29 gennaio 2024, n. 2725; sentenza 17 febbraio 2023, n. 5119; sentenza 2 settembre 2022, n. 25887), ma che hanno toccato anche altri ambiti (per un'estensione agli illeciti anticoncorrenziali, Corte di cassazione, sezione prima civile, ordinanza 19 ottobre 2022, n. 30783; sentenza 3 aprile 2020, n. 7677; per l'allargamento alla responsabilità contrattuale, Corte di cassazione, sezione seconda civile, n. 5504 del 2012, sezione terza civile, sentenze 5 dicembre 2011, n. 26020 e n. 10493 del 2006, sezione prima civile, sentenza 29 agosto 1995, n. 9060) - deriva proprio dall'esigenza di potenziare, in quei contesti, la tutela del danneggiato. — _Corte costituzionale, n. 115/2024_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Peraltro, l'irrilevanza del carattere di parasubordinazione ai fini del termine di prescrizione, e' indirettamente confermata dall'art. 2, comma 1, del d.l. 29 marzo 1993, n. 82 (convertito nella legge 27 maggio 1993, n. 162) che, in deroga all'art. 2951 cod. civ., ha esteso la prescrizione quinquennale ai diritti derivanti dai contratti di autotrasporto di cose per conto terzi stipulati successivamente alla data di entrata in vigore del decreto, quando siano soggetti al sistema di tariffe a forcella istituito dalla legge 6 giugno 1974, n. 298, senza alcuna distinzione tra i contratti aventi per oggetto un'unica prestazione e i contratti ad esecuzione continuata o periodica aventi per oggetto una pluralita' di prestazioni ripartite nel tempo, e nel secondo caso indipendentemente dalla presenza nel rapporto degli altri elementi connotanti la parasubordinazione. — _Corte costituzionale, n. 365/1995_ (massima: fatti e motivazione della decisione non letti)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 - della prestazione, su richiesta del datore di lavoro, il Fondo di Tesoreria provvede all’erogazione diretta ai lavoratori della quota di TFR di sua competenza. Il diritto al TFR matura anno per anno, ma è esigibile solo al termine del rapporto di lavoro[31]. In via generale, il diritto al TFR è assoggettato al termine di prescrizione quinquennale (art. 2948 c.c.) che decorre dalla data di cessazione del rapporto di lavoro; quando è riconosciuto da provvedimento giurisdizionale passato in giudicato, invece, si prescrive in dieci anni (art 2953 c.c.). Quanto ai crediti di lavoro, si rinvia al successivo paragrafo 9 per l’individuazione delle retribuzioni che possono essere corrisposte dal Fondo di garanzia. — _INPS, circolare n. 70 del 26/07/2023_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
@@ -60,7 +56,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - art. 2948 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 63/1966); il testo va letto con le pronunce della Corte.
-- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 29413/2026, Corte di Cassazione — civile, sez. 3, n. 28140/2026, Corte costituzionale, n. 115/2024, Corte di Cassazione — civile, sez. 3, n. 28694/2026, Corte di Cassazione — civile, sez. 1, n. 22595/2026, Corte di Cassazione — civile, sez. 2, n. 29578/2026.
+- Corte costituzionale, n. 365/1995: disponibile solo la massima; fatti e motivazione non letti.
+- 26 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 29413/2026, Corte di Cassazione — civile, sez. 3, n. 28140/2026, Corte costituzionale, n. 57/2015, Corte costituzionale, n. 324/2008, Corte di Cassazione — civile, sez. L, n. 29573/2026, Corte di Cassazione — civile, sez. L, n. 28834/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -71,12 +68,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2951 c.c. (Prescrizione in materia di spedizione e di trasporto) — testo vigente, aggiornamento archivio n.d., versione `184e4863846cf2eb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2951
 - art. 2952 c.c. (Prescrizione in materia di assicurazione) — testo vigente, aggiornamento archivio n.d., versione `79a6f968628af3ac` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2952
 - art. 2953 c.c. (Effetti del giudicato sulle prescrizioni brevi) — testo vigente, aggiornamento archivio n.d., versione `bbeb8e927ad9d2e2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2953
-- Corte costituzionale, n. 57/2015 (testo integrale) — versione `cc1:84a0b848f878` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/57
-- Corte costituzionale, n. 324/2008 (testo integrale) — versione `cc1:7dd5f33ff0ce` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/324
-- Corte di Cassazione — civile, sez. L, n. 29573/2026 (testo integrale) — versione `1189fb28987f5d99` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29573O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 28834/2026 (testo integrale) — versione `6a80e178d55a2e73` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28834S&rows=1&wt=json
-- Corte costituzionale, n. 190/2023 (testo integrale) — versione `cc1:ee9c2e252255` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/190
-- Corte costituzionale, n. 143/2023 (testo integrale) — versione `cc1:c783bd8d5722` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/143
+- Corte costituzionale, n. 115/2024 (testo integrale) — versione `cc1:076141043cdf` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/115
+- Corte costituzionale, n. 365/1995 (testo integrale) — versione `cc1:9920a99c45aa` — https://www.cortecostituzionale.it/scheda-pronuncia/1995/365
 - INPS, circolare n. 70 del 26/07/2023 (documento di prassi) — versione `fa1b6efe16d11a4c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2023.07.circolare-numero-70-del-26-07-2023_14230.html
 
 ## Cronologia delle revisioni
@@ -86,3 +79,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|143/2023, pronuncia:Corte costituzionale|324/2008, pronuncia:Corte costituzionale|57/2015, pronuncia:Corte di Cassazione — civile|28834/2026, pronuncia:Corte di Cassazione — civile|29573/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|115/2024, pronuncia:Corte costituzionale|365/1995, pronuncia:Corte costituzionale|190/2023

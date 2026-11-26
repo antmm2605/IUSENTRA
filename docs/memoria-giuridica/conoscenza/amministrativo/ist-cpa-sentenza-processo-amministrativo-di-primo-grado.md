@@ -1,7 +1,7 @@
 # Sentenza (processo amministrativo di primo grado)
 
-- ID: `ist-cpa-sentenza-processo-amministrativo-di-primo-grado` · materia: amministrativo · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpa-sentenza-processo-amministrativo-di-primo-grado` · materia: amministrativo · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 88 c.p.a., art. 89 c.p.a., art. 90 c.p.a..
 
@@ -39,29 +39,26 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Sulla “tecnica di redazione” delle sentenze in generale, il legislatore consente sia l’utilizzo della forma per così dire “classica”, della quale fornisce indicazioni afferenti al contenuto “minimo” e “massimo” (art. 88 c.p.a.; art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 7006/2026_ (passaggio letto nel testo integrale della pronuncia)
-- r il giorno 16 giugno 2023, con “ avviso di udienza smaltimento merito straordinario ” del 7 marzo 2023; (iii) non vi è stata lettura del dispositivo da parte del primo giudice; (iv) la causa è stata trattenuta in decisione in data 16 giugno 2023 e la sentenza è stata pubblicata il 26 luglio 2023, dunque entro il termine di 45 giorni previsto dall’art. 89 c.p.a. per i giudizi ordinari; (v) la misura del contributo unificato, sia per il ricorso che per i motivi aggiunti, è stata pari all’importo prescritto per i ricorsi ordinari. 11. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 9307/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Urga avesse ricevuto taluni attestati di stima i quali implicherebbero “ che il danno all’immagine è già stato riparato e che, non essendo stata richiesta di pubblicità della sentenza ex art. 90 c.p.a. la circostanza assumerebbe rilievo ai sensi dell’art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 10478/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. U, n. 29317/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 5714/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 2872/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 5357/2025.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 29317/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 7006/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 5714/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 2872/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 9307/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 5357/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 88 c.p.a. (Contenuto della sentenza) — testo vigente, aggiornamento archivio 23/11/2026, versione `9ee7a7f7a819dc16` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art88
 - art. 89 c.p.a. (Pubblicazione e comunicazione della sentenza) — testo vigente, aggiornamento archivio 23/11/2026, versione `4bf761d789d8201d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art89
 - art. 90 c.p.a. (Pubblicità della sentenza) — testo vigente, aggiornamento archivio 23/11/2026, versione `036310a6d12090d3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art90
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 7006/2026 (testo integrale) — versione `a2e178ac472b5fa0` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202508502&nomeFile=202607006_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 9307/2025 (testo integrale) — versione `2a3636c21e3cf38e` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202401800&nomeFile=202509307_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 10478/2024 (testo integrale) — versione `92c02457318b51b9` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202401928&nomeFile=202410478_11.html&subDir=Provvedimenti
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202410478/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202505357/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202602872/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605714/2026, pronuncia:Corte di Cassazione — civile|29317/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpa:29, norma:cpa:7
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202410478/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202509307/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202607006/2026
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

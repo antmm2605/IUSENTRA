@@ -1,7 +1,7 @@
 # Lesione personale
 
-- ID: `ist-cp-lesione-personale` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-lesione-personale` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 582 c.p., art. 583 c.p..
 
@@ -39,16 +39,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Il giudice di primo grado, all’esito di rito abbreviato, con sentenza del 24gennaio 2025 dichiarava Broglio Roberto responsabile dei reati a lui ascritti aicapi 1) e 3) (porto d’arma in luogo pubblico e detenzione stupefacenti), previaesclusione dell’aggravante di cui all’art. 583 cod.pen., 4) e 5) e per l’effetto,riconosciuto il vincolo della continuazione, ritenuto più grave il reato di cui all’art.73, comma 1, d.p.r. — _Corte di Cassazione — penale, sez. 4, n. 26659/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 8.1.- Un ulteriore elemento di omogeneità, che connota l'intera gamma dei comportamenti ai quali consegue la pena di tre anni di reclusione, è ravvisabile nella necessità che gli esiti definitivi dell'incidente sulla incolumità personale assumano almeno la consistenza di lesioni gravi, qualificazione che, ai sensi dell'art. 583 cod. pen., di regola è integrata da una malattia o da una incapacità di attendere alle ordinarie occupazioni della persona per più di quaranta giorni. — _Corte costituzionale, n. 195/2023_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 40553/2026, Corte costituzionale, n. 23/2024, Corte costituzionale, n. 224/2021, Corte di Cassazione — penale, sez. 1, n. 24785/2026, Corte di Cassazione — penale, sez. 5, n. 17294/2026, Corte costituzionale, n. 83/2025.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 40553/2026, Corte costituzionale, n. 23/2024, Corte costituzionale, n. 224/2021, Corte di Cassazione — penale, sez. 4, n. 26659/2026, Corte di Cassazione — penale, sez. 1, n. 24785/2026, Corte di Cassazione — penale, sez. 5, n. 17294/2026.
 
 ## Fonti con versione
 - art. 582 c.p. (Lesione personale) — testo vigente, aggiornamento archivio n.d., versione `13bd2a53d5caa7e5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art582
@@ -59,11 +58,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
 - art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
 - art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
-- Corte di Cassazione — penale, sez. 4, n. 26659/2026 (testo integrale) — versione `7d3fc6f56b8b1119` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026426659S&rows=1&wt=json
-- Corte costituzionale, n. 195/2023 (testo integrale) — versione `cc1:ca9ab32e64ea` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/195
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|195/2023, pronuncia:Corte costituzionale|224/2021, pronuncia:Corte costituzionale|23/2024, pronuncia:Corte di Cassazione — penale|17294/2026, pronuncia:Corte di Cassazione — penale|24785/2026, pronuncia:Corte di Cassazione — penale|40553/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|195/2023, pronuncia:Corte di Cassazione — penale|26659/2026
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

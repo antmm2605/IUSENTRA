@@ -1,7 +1,7 @@
 # Motivi aggiunti
 
-- ID: `ist-motivi-aggiunti` · materia: amministrativo · revisione 7 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-motivi-aggiunti` · materia: amministrativo · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 2 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** motivi aggiunti nel giudizio pendente, notificati alle parti costituite, nel termine del ricorso.
 
@@ -34,25 +34,23 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - data di notificazione, comunicazione o conoscenza dell'atto (da essa decorre il termine) (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-- Sulla scorta del pronunciamento del Giudice Unionale si èconsolidato l’orientamento di questa Corte, a cui il Collegio intende darecontinuità, nel senso che “In tema di contributo unificato sul ricorsoamministrativo contenente motivi aggiunti ex art. 43 c.p.a., la distinzionetra motivi aggiunti propri, che consentono al ricorrente principale edincidentale di introdurre nuove ragioni a sostegno delle domande giàproposte, ed impropri, volti all'impugnazione di uno o più provvedimenticonnessi a quello già impugnato, non è rilevante ai fini della ricorrenza delpresupposto impositivo, poiché, conformemente a — _Corte di Cassazione — civile, sez. 5, n. 22924/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Eccesso di potere per difetto di motivazione”, con cui la parte ha sostanzialmente reiterato i rilievi già svolti con la seconda impugnativa ex art. 43 c.p.a.; (v) “Violazione sotto ulteriore profilo dell’art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 6403/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «motivi_aggiunti»
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 15264/2026, Corte di Cassazione — civile, sez. 5, n. 24253/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 7025/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6538/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 22924/2026, Corte di Cassazione — civile, sez. 5, n. 15264/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 7025/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6538/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6403/2026, Corte di Cassazione — civile, sez. 5, n. 24253/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 43 c.p.a. (Motivi aggiunti) — testo vigente, aggiornamento archivio 12/12/2025, versione `d074568e43097442` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art43
 - art. 29 c.p.a. (Azione di annullamento) — testo vigente, aggiornamento archivio 12/12/2025, versione `fc8a6ac96a40c784` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art29
-- Corte di Cassazione — civile, sez. 5, n. 22924/2026 (testo integrale) — versione `bc6a8049fe82f33c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026522924O&rows=1&wt=json
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 6403/2026 (testo integrale) — versione `3b1853a4c3462715` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202504113&nomeFile=202606403_11.html&subDir=Provvedimenti
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -62,3 +60,5 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r5 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15264/2026
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202606403/2026
+- r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|22924/2026

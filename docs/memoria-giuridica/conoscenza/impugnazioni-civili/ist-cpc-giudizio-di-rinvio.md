@@ -1,7 +1,7 @@
 # Giudizio di rinvio
 
-- ID: `ist-cpc-giudizio-di-rinvio` · materia: impugnazioni civili · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-giudizio-di-rinvio` · materia: impugnazioni civili · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 392 c.p.c., art. 393 c.p.c., art. 394 c.p.c..
 
@@ -33,35 +33,29 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- Secondo l’orientamento della Corte, al quale va datacontinuità, la mancata riassunzione del giudizio di rinvio determina, aisensi dell'art. 393 c.p.c., l'estinzione dell'intero processo, conconseguente caducazione di tutte le sentenze emesse nel corso dellostesso, eccettuati i capi passati in giudicato, non essendo applicabile algiudizio di rinvio l'art. — _Corte di Cassazione — civile, sez. 5, n. 28434/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Conclusione che con maggior vigore va attinta nella specie in cui vennero in considerazione i limiti delle pronunce di rigetto e della autorità preclusiva del principio di diritto enunciato dalla Cassazione e i limiti obiettivi del giudizio di rinvio segnati dall'art. 394 c.p.c. per questi motivi LA CORTE COSTITUZIONALE Dichiara l'inammissibilità della questione d'illegittimità costituzionale sollevata, in riferimento agli artt. — _Corte costituzionale, n. 299/1987_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- del 21/2/204 la Corte di Appello,pronunciando sul ricorso in riassunzione ex art. 392 c.p.c. del reclamoproposto avverso l’ordinanza pronunciata dal Tribunale di Macerata, ha cosìstatuito: - “la manifestazione di dissenso dalla proposta di concordato èespressione di una valutazione discrezionale sulla convenienza della propostadi concordato”, costituendo “sostanzialmente un atto dispositivo del dirittodel creditore”, e presuppone pertanto — _Corte di Cassazione — civile, sez. 1, n. 28500/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 6206 del22/6/2018, dichiarò estinto il giudizio ai sensi dell'art. 393 c.p.c..Il giudizio di legittimità avverso quest’ultima sentenza, interposto daNunzia Polise e Antonietta, Concetta e Salvatore Maruzzella si conclusecon l’ordinanza n. — _Corte di Cassazione — civile, sez. 2, n. 24678/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ord.giud., alla sospensione dei termini processualinel periodo feriale; - doveva essere, pertanto, dichiarata, anorma dell’art. 393 c.p.c., l’estinzione del procedimento.2.4. — _Corte di Cassazione — civile, sez. 1, n. 23732/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 28550/2026, Corte di Cassazione — civile, sez. 3, n. 28539/2026, Corte di Cassazione — civile, sez. L, n. 29067/2026.
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28550/2026, Corte di Cassazione — civile, sez. 3, n. 28539/2026, Corte di Cassazione — civile, sez. 1, n. 28500/2026, Corte di Cassazione — civile, sez. 5, n. 28434/2026, Corte di Cassazione — civile, sez. 2, n. 24678/2026, Corte di Cassazione — civile, sez. 1, n. 23732/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 392 c.p.c. (Riassunzione della causa) — testo vigente, aggiornamento archivio n.d., versione `935e0692a8b4ebfd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art392
 - art. 393 c.p.c. (Estinzione del processo) — testo vigente, aggiornamento archivio n.d., versione `f9e190aac24e3c56` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art393
 - art. 394 c.p.c. (Procedimento in sede di rinvio) — testo vigente, aggiornamento archivio n.d., versione `745acf055eeeaa22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art394
-- Corte di Cassazione — civile, sez. 5, n. 28434/2026 (testo integrale) — versione `33637636b4438dd0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528434O&rows=1&wt=json
-- Corte costituzionale, n. 299/1987 (testo integrale) — versione `cc1:81c1495a8ef8` — https://www.cortecostituzionale.it/scheda-pronuncia/1987/299
-- Corte di Cassazione — civile, sez. 1, n. 28500/2026 (testo integrale) — versione `8fff1e781fb8b00d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128500I&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 24678/2026 (testo integrale) — versione `86f6a11eac8af4fe` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224678S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 23732/2026 (testo integrale) — versione `7f571020d33c988f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026123732O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28539/2026, pronuncia:Corte di Cassazione — civile|28550/2026, pronuncia:Corte di Cassazione — civile|29067/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:323
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23732/2026, pronuncia:Corte di Cassazione — civile|24678/2026, pronuncia:Corte di Cassazione — civile|28500/2026
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|299/1987, pronuncia:Corte di Cassazione — civile|28434/2026

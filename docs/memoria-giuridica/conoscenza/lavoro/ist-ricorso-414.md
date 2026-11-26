@@ -1,7 +1,7 @@
 # Ricorso nel rito del lavoro (art. 414)
 
-- ID: `ist-ricorso-414` · materia: lavoro · revisione 13 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ricorso-414` · materia: lavoro · revisione 15 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** impugnazione stragiudiziale scritta (se non già fatta) e ricorso ex art. 414 c.p.c. al tribunale in funzione di giudice del lavoro del luogo di lavoro; Tribunale in funzione di giudice del lavoro.
 
@@ -62,12 +62,7 @@
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- secondo cui il provvedimento che ammette o nega la chiamata del terzo costituisceesercizio di potere discrezionale del giudice di merito e non è sindacabile in sededi impugnazione.Infine, è stata respinta l'eccezione di decadenza probatoria ex art. 414 c.p.c.,ritenendosi che la documentazione fosse stata adeguatamente indicata nel ricorsointroduttivo e già depositata presso la cancelleria nell'ambito del precedenteprocedimento cautelare tra le stesse parti; in ogni caso, la Corte ha osservato cheil giudice del lavoro avrebbe potuto acquisirla mediante esercizio dei poteriistruttori officiosi di cui agl — _Corte di Cassazione — civile, sez. L, n. 29446/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Irrilevante, in particolare, è la richiesta dellavoratore, mediante ricorso giudiziale a norma dell'art. 414 c.p.c., dicostituire il rapporto di lavoro alle dipendenze del soggetto che ne hautilizzato la prestazione.4.3.In particolare, ne è conseguita l’enunciazione del seguente principio didiritto: “In tema di divieto d'intermediazione di manodopera, in caso disomministrazione irregolare, schermata da un contratto di appalto diservizi, va escluso il diritto al — _Corte di Cassazione — civile, sez. 5, n. 29147/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e dell'art. 414 c.p.c., sul rilievo che la lavoratrice non avrebbefornito prova dell'effettiva assistenza prestata alla madre disabilenei giorni oggetto della contestazione disciplinare.9. — _Corte di Cassazione — civile, sez. L, n. 29047/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pubblica di discussione nel processo del lavoro (e, dunque, nel reputaresacrificabile, entro certi limiti, nell’ambito di questo rito, il principiodell’oralità) – hanno precisato che la predetta trattazione scritta «nonderoga all’essenzialità del deposito del dispositivo (e della sentenzacontestuale, salvo diverso avviso del giudice) ai sensi dell’art. 429 cod.proc. civ., ciò essendo ora garantito dalla pubblicazione automatica»(Cass., Sez. — _Corte di Cassazione — civile, sez. 3, n. 27991/2026_ (passaggio letto nel testo integrale della pronuncia)
-- nella misura di dodici mensilità dell'ultima retribuzione globale di fatto, maggiorato il dovuto di rivalutazione monetaria e interessi legali ex art. 429 c.p.c. dall'apparente cessazione dei rapporti di lavoro al saldo. — _Corte costituzionale, n. 155/2024_ (passaggio letto nel testo integrale della pronuncia)
-- civ., sia stato riservato sin dalla sua introduzione, esclusivamente al procedimento davanti al tribunale in composizione monocratica; che, tuttavia, in tempi recenti, il legislatore ha ritenuto necessario ed opportuno estendere detta disciplina al rito del lavoro, dapprima mediante una modifica dell'art. 429 cod. proc. civ., introdotta per effetto dell'art. — _Corte costituzionale, n. 266/2014_ (passaggio letto nel testo integrale della pronuncia)
+- Tanto premesso in linea generale, va ribadito il principio,consolidato nella giurisprudenza di legittimità, secondo cui intema di competenza territoriale derogabile – per la qualesussistano più criteri concorrenti, quali quelli indicati nell'art.413, comma 2, c.p.c. – grava sul convenuto che eccepiscal'incompetenza del giudice adito (trattandosi di eccezione insenso proprio) l'onere di contestare specificamentel'applicabilità di ciascuno dei suddetti criteri e di fornire la provadelle circostanze di fatto dedotte a sostegno di talecontestazione. — _Corte di Cassazione — civile, sez. L, n. 28745/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -83,7 +78,7 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
-- 20 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 200/2023, Corte costituzionale, n. 186/2023, Corte costituzionale, n. 54/2023, CdS GIURISDIZIONALE - ROMA, sentenza n. 1211/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 810/2025, Corte di Cassazione — civile, sez. L, n. 28745/2026.
+- 40 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 29446/2026, Corte di Cassazione — civile, sez. 5, n. 29147/2026, Corte di Cassazione — civile, sez. L, n. 29047/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 1211/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 810/2025, Corte costituzionale, n. 200/2023.
 
 ## Fonti con versione
 - art. 414 c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `0e10ab5081c2b964` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art414
@@ -108,12 +103,7 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
 - art. 421 c.p.c. (Poteri istruttori del giudice) — testo vigente, aggiornamento archivio n.d., versione `c77b5ae539337563` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art421
-- Corte di Cassazione — civile, sez. L, n. 29446/2026 (testo integrale) — versione `4ee179018b5f65fc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29446O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 29147/2026 (testo integrale) — versione `a3317a02460159dc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529147O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 29047/2026 (testo integrale) — versione `fead8d45396a9a67` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29047O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 27991/2026 (testo integrale) — versione `019041502f9b7c7f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327991I&rows=1&wt=json
-- Corte costituzionale, n. 155/2024 (testo integrale) — versione `cc1:71676a5147c2` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/155
-- Corte costituzionale, n. 266/2014 (testo integrale) — versione `cc1:c14d23597acb` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/266
+- Corte di Cassazione — civile, sez. L, n. 28745/2026 (testo integrale) — versione `9060d3cb4b531dc7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28745O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -129,3 +119,5 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r11 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|155/2024, pronuncia:Corte costituzionale|266/2014, pronuncia:CdS GIURISDIZIONALE - ROMA|202500810/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202501211/2025
 - r12 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|155/2024, pronuncia:Corte costituzionale|266/2014, pronuncia:Corte di Cassazione — civile|27991/2026, pronuncia:Corte di Cassazione — civile|29047/2026, pronuncia:Corte di Cassazione — civile|29446/2026
+- r15 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28745/2026, pronuncia:Corte di Cassazione — civile|29147/2026

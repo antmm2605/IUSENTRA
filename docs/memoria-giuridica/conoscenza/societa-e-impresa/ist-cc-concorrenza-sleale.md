@@ -1,7 +1,7 @@
 # Concorrenza sleale
 
-- ID: `ist-cc-concorrenza-sleale` · materia: società e impresa · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-concorrenza-sleale` · materia: società e impresa · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2598 c.c., art. 2599 c.c., art. 2600 c.c., art. 2601 c.c..
 
@@ -36,23 +36,19 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- ― Ora, il dolo, come la colpa, non è elemento costitutivo della fattispecie di cui all’art. 2599 c.c.: secondo la giurisprudenza risalente di questa Corte, non ènecessario il concorso del dolo o della colpa perchépossa ritenersi la sussistenza di atti di concorrenza sleale e perchépossa essere inibita la continuazione di essi a norma degli artt.2598 e 2599 c.c.:una condotta dolosa o colposa e invece richiesta dal primo comma dell'art. — _Corte di Cassazione — civile, sez. 1, n. 14944/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- rileva che a precludere comportamenti arbitrari contribuisce la natura pubblica dell'ente, la quale comporta, oltre alla vigilanza governativa, un ampliamento dei doveri di correttezza apprezzabili alla stregua della clausola generale della correttezza professionale (art. 2598 cod. civ.) anche per la diretta rilevanza, nei rapporti interprivati, dal principio dell'utilità sociale di cui all'art. — _Corte costituzionale, n. 241/1990_ (passaggio letto nel testo integrale della pronuncia)
-- Inoltre,se è vero che, ai sensi dell’art. 2600 c.c., l'accertamento di concretifatti materiali di concorrenza sleale comporta una presunzione dicolpa che onera l'autore degli stessi della dimostrazionedell'assenza dell'elemento soggettivo ai fini dell'esclusione della sua Data pubblicazione 17/11/202 — _Corte di Cassazione — civile, sez. L, n. 29426/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3, c.p.c., laddove ha ritenutonecessario, da parte dell’imprenditore, nell’operare lo storno di dipendentistrategici, l’animus nocendi, inteso come scopo di danneggiare l’altruiimpresa, applicando tuttavia una regola propria del diverso settore degliconcorrenziale, illecito di mero pericolo a colpa presunta ex art. 2600 c.c.e consistente non nella determinazione di danneggiare, ma di ricavare unvantaggio, della quale il pericolo di danno dell’azienda spogliata costituiscesolo un riflesso. — _Corte di Cassazione — civile, sez. 1, n. 22603/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 126, comma 1, c.p.i., costituisce una misura discrezionale non collegataall'accertamento del danno, trattandosi di una sanzione autonoma, diretta aportare a conoscenza del pubblico la reintegrazione del diritto offeso,analogamente a quanto previsto dall'art. 2600 c.c. in materia di concorrenzasleale, con la conseguenza che la mancata adozione del relativo ordine da partedel giudice di merito non è sindacabile in sede di legittimità (Cass. — _Corte di Cassazione — civile, sez. 1, n. 22439/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Alla tutela risarcitoria specificamente prevista al riguardo dall'art. 2600 cod. civ. potrebbe poi accompagnarsi quella generale apprestata dall'art. — _Corte costituzionale, n. 241/1990_ (passaggio letto nel testo integrale della pronuncia)
-- 142, né la possibilità di predisporre e promuovere contratti tra imprese, loro associazioni e associazioni di tutela degli interessi dei consumatori e degli utenti, né quella di promuovere forme di controllo sulla presenza di clausole inique nei contratti e di esercitare l'azione per la repressione della concorrenza sleale ai sensi dell'art. 2601 cod. civ; c) l'art. — _Corte costituzionale, n. 477/2000_ (passaggio letto nel testo integrale della pronuncia)
+- L'azione ex art. 2601 cod.civ. e` intesa a tutelare l'interesse delle categorie professionali alla correttezza dei rapporti economici di mercato, sicche` nessun confronto e` ipotizzabile tra le corrispondenti associazioni imprenditoriali e gli enti o associazioni che perseguano finalita` diverse, quali la tutela del consumatore, per la cui salvaguardia compete al legislatore - e non gia` alla Corte costituzionale - apprestare adeguati strumenti. — _Corte costituzionale, n. 59/1988_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Documenti e dati da verificare.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. U, n. 22567/2026, Corte di Cassazione — civile, sez. 1, n. 21781/2026, Corte costituzionale, n. 59/1988, Corte di Cassazione — civile, sez. 1, n. 18268/2026, Corte di Cassazione — civile, sez. 1, n. 9205/2026, Corte costituzionale, n. 59/1988.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
+- Corte costituzionale, n. 59/1988: disponibile solo la massima; fatti e motivazione non letti.
+- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 22567/2026, Corte di Cassazione — civile, sez. 1, n. 21781/2026, Corte costituzionale, n. 241/1990, Corte costituzionale, n. 59/1988, Corte di Cassazione — civile, sez. 1, n. 18268/2026, Corte di Cassazione — civile, sez. 1, n. 9205/2026.
 
 ## Fonti con versione
 - art. 2598 c.c. (Atti di concorrenza sleale) — testo vigente, aggiornamento archivio n.d., versione `71b630ad2914b086` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2598
@@ -61,12 +57,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 2601 c.c. (Azione delle associazioni professionali) — testo vigente, aggiornamento archivio n.d., versione `d10171511773d358` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2601
 - art. 44 d.lgs. 14/2019 (CCII) (Accesso con riserva) — testo vigente, aggiornamento archivio 21/11/2026, versione `727a5775e0c8bc8b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art44
 - art. 126 d.lgs. 206/2005 (codice del consumo) (Decadenza) — testo vigente, aggiornamento archivio n.d., versione `5687d47402d7b962` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art126
-- Corte di Cassazione — civile, sez. 1, n. 14944/2024 (testo integrale) — versione `52c2e163d25c3953` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024114944O&rows=1&wt=json
-- Corte costituzionale, n. 241/1990 (testo integrale) — versione `cc1:f88775a2a3fa` — https://www.cortecostituzionale.it/scheda-pronuncia/1990/241
-- Corte di Cassazione — civile, sez. L, n. 29426/2026 (testo integrale) — versione `ac8d707dde409e04` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29426O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 22603/2026 (testo integrale) — versione `0c5cc0bf68b22fa7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026122603O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 22439/2026 (testo integrale) — versione `5811b39b8ed3300d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026122439O&rows=1&wt=json
-- Corte costituzionale, n. 477/2000 (testo integrale) — versione `cc1:fe64ede368d5` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/477
+- Corte costituzionale, n. 59/1988 (testo integrale) — versione `cc1:9c96aaf482b0` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/59
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -74,3 +65,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|477/2000, pronuncia:Corte costituzionale|59/1988, pronuncia:Corte di Cassazione — civile|9205/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:44, norma:dlgs206:126, norma:cc:2934, norma:cc:2946, norma:cc:2949, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|241/1990, pronuncia:Corte costituzionale|477/2000, pronuncia:Corte di Cassazione — civile|22439/2026, pronuncia:Corte di Cassazione — civile|22603/2026, pronuncia:Corte di Cassazione — civile|29426/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|59/1988, pronuncia:Corte di Cassazione — civile|14944/2024

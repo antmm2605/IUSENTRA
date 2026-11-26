@@ -1,7 +1,7 @@
 # Permuta (c.c., artt. 1552-1555)
 
-- ID: `ist-cc-permuta` · materia: contratti · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-permuta` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1552 c.c., art. 1553 c.c., art. 1554 c.c., art. 1555 c.c..
 
@@ -38,27 +38,21 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Mentre l’art. 1552 cod. civ.individua la funzione economico-sociale della permuta nello scambio diuna cosa contro cosa o diritti disponibili, ai fini IVA sono ricompresenell’ambito della permuta anche le cessioni di beni e le prestazioni diservizi effettuate in corrispettivo di altre cessioni di beni o prestazionidi servizi (v. — _Corte di Cassazione — civile, sez. 5, n. 18544/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3765/4/2024,accoglieva parzialmente il gravame del contribuente ritenendo chel’accollo integrasse una permuta ai sensi dell’art. 1552 c.c., e cioè ilcontratto che ha ad oggetto il reciproco trasferimento della proprietàdi cose o di altri diritti da un contraente all’altro, e che sullacomponente di prezzo pagata con la permuta l’Agenzia non si potessepretendere l’assoggettamento all’imposta di plusvalenza. Numero di raccolta gen — _Corte di Cassazione — civile, sez. 5, n. 14343/2026_ (passaggio letto nel testo integrale della pronuncia)
-- come parzialepagamento del prezzo della compravendita del terreno la costruzione delvillino sulla loro proprietà avrebbe comportato infatti la stipula, attraversoi due richiamati negozi collegati, di un negozio giuridico rientrante nello schema legale tipico della permuta di bene presente con benefuturo, con conseguente applicazione, attraverso l’art. 1555 c.c., dell’art.1472 c.c., secondo il quale l’acquisto della costruzione erigenda viene averificarsi, senza necessità di altre dichiarazioni di volontà, non appena lacosa viene ad esistenza. — _Corte di Cassazione — civile, sez. 2, n. 6960/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 7091/2026.
-- Voci di «orientamenti» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 18544/2026, Corte di Cassazione — civile, sez. 5, n. 14343/2026, Corte di Cassazione — civile, sez. 1, n. 26589/2024, Corte di Cassazione — civile, sez. 5, n. 7091/2026, Corte di Cassazione — civile, sez. 2, n. 6960/2026.
 
 ## Fonti con versione
 - art. 1552 c.c. (Nozione) — testo vigente, aggiornamento archivio n.d., versione `b2657f3c9cde09ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1552
 - art. 1553 c.c. (Evizione) — testo vigente, aggiornamento archivio n.d., versione `c2637941cf0c9a41` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1553
 - art. 1554 c.c. (Spese della permuta) — testo vigente, aggiornamento archivio n.d., versione `af953e877d580f06` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1554
 - art. 1555 c.c. (Applicabilità delle norme sulla vendita) — testo vigente, aggiornamento archivio n.d., versione `5575ce629b941716` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1555
-- Corte di Cassazione — civile, sez. 5, n. 18544/2026 (testo integrale) — versione `4288061441e4bdb9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026518544O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 14343/2026 (testo integrale) — versione `5291316c63a71b2f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026514343O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 6960/2026 (testo integrale) — versione `53035257a25e368f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026206960S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -66,3 +60,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|26589/2024
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Permuta» → «Permuta (c.c., artt. 1552-1555)»); ID invariato
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14343/2026, pronuncia:Corte di Cassazione — civile|18544/2026, pronuncia:Corte di Cassazione — civile|6960/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

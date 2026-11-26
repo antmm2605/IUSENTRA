@@ -1,7 +1,7 @@
 # Azione negatoria
 
-- ID: `ist-negatoria` · materia: diritti reali e condominio · revisione 10 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-negatoria` · materia: diritti reali e condominio · revisione 12 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** citazione per accertamento dell'inesistenza del diritto e cessazione delle molestie.
 
@@ -43,15 +43,14 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- di causa, in forza del decreto di trasferimento n.238/2012 del Tribunale di Aosta, emesso nell'ambito della proceduraesecutiva a carico del precedente proprietario, Antonio Gallo, marito dellaconvenuta Amalia Molinaro, proprietaria della residua metà del fabbricato,condannando la Molinaro all’immediata cessazione delle turbative e dellemolestie ex art. 949 c.c., alla rimozione a sue spese di tutti i beni mobili(vasi di fiori, oggetti di plastica, blocchetti di cemento) illecitamenteposizionati all’interno del terrazzino, al risarcimento del dannoprovocatogli, ritenuto in re ipsa e quantificato equitativamente in euro1.000,00, ed al pagamento delle spese processuali.Avverso la predetta sentenza interponev — _Corte di Cassazione — civile, sez. 2, n. 27620/2026_ (passaggio letto nel testo integrale della pronuncia)
-- All'infuori dei casi e dei limiti predetti tutte le altre immissioni sono ritenute illegittime e suscettibili di venire represse con l'azione negatoria (art. 949 c.c.) oltre che mediante le azioni personali esperibili per ottenere il risarcimento dei danni eventualmente subiti. — _Corte costituzionale, n. 247/1974_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «dr_negatoria»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Termini, Giudice e rito, Questioni interpretative.
-- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 26801/2026, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 3, n. 29096/2026, Corte di Cassazione — civile, sez. 3, n. 28205/2026, Corte costituzionale, n. 97/2019, Corte costituzionale, n. 98/2014.
+- Sezioni senza fonte: Termini, Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 27620/2026, Corte di Cassazione — civile, sez. 2, n. 26801/2026, Corte costituzionale, n. 247/1974, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 3, n. 29096/2026, Corte di Cassazione — civile, sez. 3, n. 28205/2026.
 
 ## Fonti con versione
 - art. 949 c.c. (Azione negatoria) — testo vigente, aggiornamento archivio n.d., versione `13b8fcbdc83e3806` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art949
@@ -64,8 +63,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte di Cassazione — civile, sez. 2, n. 27620/2026 (testo integrale) — versione `1491d1039b41ac3a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227620O&rows=1&wt=json
-- Corte costituzionale, n. 247/1974 (testo integrale) — versione `cc1:700bb53b8e36` — https://www.cortecostituzionale.it/scheda-pronuncia/1974/247
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -78,3 +75,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26801/2026, pronuncia:Corte di Cassazione — civile|28205/2026, pronuncia:Corte di Cassazione — civile|29096/2026, pronuncia:Corte di Cassazione — civile|29672/2026
 - r10 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r11 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|247/1974, pronuncia:Corte di Cassazione — civile|27620/2026
+- r12 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

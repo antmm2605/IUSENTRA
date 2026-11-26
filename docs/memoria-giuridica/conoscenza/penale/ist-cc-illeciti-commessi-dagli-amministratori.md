@@ -1,7 +1,7 @@
 # Illeciti commessi dagli amministratori
 
-- ID: `ist-cc-illeciti-commessi-dagli-amministratori` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-illeciti-commessi-dagli-amministratori` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2626 c.c., art. 2627 c.c., art. 2628 c.c., art. 2629 c.c..
 
@@ -43,17 +43,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- s.r.l., configuranti il reato di appropriazione indebita nonché quello di cui all’art. 2626 cod. civ., qualora si ritenga che le disposizioni patrimoniali dissimulassero la restituzione di conferimenti ai soci ovvero di ricettazione. — _Corte di Cassazione — penale, sez. 5, n. 30020/2025_ (passaggio letto nel testo integrale della pronuncia)
-- ovvero fino al suo scioglimento, in spregio al divieto di restituzione dei conferimenti ai soci di cui all’art. 2626 cod. civ.; (ii) di distribuire dividendi in violazione della disciplina stabilita dall’art. — _Corte di Cassazione — civile, sez. 1, n. 10573/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 61 del 2002) - ossia l'aggiotaggio societario (art.2628 cod. civ.), l'aggiotaggio finanziario (art. — _Corte di Cassazione — penale, sez. 5, n. 27569/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 12602/2025, Corte di Cassazione — civile, sez. 5, n. 3566/2026, Corte costituzionale, n. 205/1983.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 30020/2025, Corte di Cassazione — civile, sez. 1, n. 12602/2025, Corte di Cassazione — civile, sez. 1, n. 10573/2025, Corte di Cassazione — civile, sez. 5, n. 3566/2026, Corte costituzionale, n. 205/1983, Corte di Cassazione — penale, sez. 5, n. 27569/2025.
 
 ## Fonti con versione
 - art. 2626 c.c. (Indebita restituzione dei conferimenti) — testo vigente, aggiornamento archivio n.d., versione `f0a0d05ccbb134b1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2626
@@ -64,9 +62,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2947 c.c. (Prescrizione del diritto al risarcimento del danno) — testo vigente, aggiornamento archivio 29/04/2026, versione `f792d4d582c83466` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2947
 - art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
 - art. 3 d.lgs. 168/2003 (Competenza per materia delle sezioni specializzate) — testo vigente, aggiornamento archivio n.d., versione `e8dffe114b3924f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-27;168~art3
-- Corte di Cassazione — penale, sez. 5, n. 30020/2025 (testo integrale) — versione `e14c321d2c22241b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025530020S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 10573/2025 (testo integrale) — versione `706f6afdbd9aace9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025110573O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 27569/2025 (testo integrale) — versione `5ceabff23820d9d1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025527569S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -74,3 +69,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12602/2025
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2941, norma:cc:2947, norma:cpc:413, norma:dlgs168:3, norma:cp:124, norma:cp:157, norma:cpp:4, norma:cpp:6
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10573/2025, pronuncia:Corte di Cassazione — penale|27569/2025, pronuncia:Corte di Cassazione — penale|30020/2025
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

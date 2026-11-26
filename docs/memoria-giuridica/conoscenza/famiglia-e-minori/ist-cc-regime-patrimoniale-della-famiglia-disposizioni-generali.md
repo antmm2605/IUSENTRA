@@ -1,7 +1,7 @@
 # Regime patrimoniale della famiglia: disposizioni generali
 
-- ID: `ist-cc-regime-patrimoniale-della-famiglia-disposizioni-generali` · materia: famiglia e minori · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-regime-patrimoniale-della-famiglia-disposizioni-generali` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 159 c.c., art. 160 c.c., art. 161 c.c., art. 162 c.c..
 
@@ -39,23 +39,24 @@
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- non avrebbe né allegato, né dimostrato che il fondo patrimoniale era effettivamente di pregiudizio alle ragioni creditorie anche sulla base degli elementi di fatto previsti dall’art. 162 cod. civ. Al riguardo, la sentenza impugnata non si discosta dal consolidato orientamento di questa Corte. — _Corte di Cassazione — civile, sez. 3, n. 9355/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 2729 del codice civile - da cui dovrebbe desumersi una simile presunzione, se si esclude il riferimento all'esistenza nell'ordinamento di un'asserita "scelta di presumere la comunione come regime ordinario, statuendo la necessità dell'espressa volontà contraria" probabilmente desunta dall'art. 159 cod. civ.. — _Corte costituzionale, n. 436/2001_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale del combinato disposto degli artt. 159 del codice civile e 246 del codice di procedura civile promosso con ordinanza emessa il 2 giugno 1994 dal Pretore di Torino nel procedimento civile vertente tra Addotta Agostino e Albanesi Ottorino ed altra, iscritta al n. — _Corte costituzionale, n. 62/1995_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale del combinato disposto dell'art. 159 del codice civile e dell'art. — _Corte costituzionale, n. 464/1989_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale del combinato disposto degli artt. 162, ultimo comma, 2647 e 2915 del codice civile promosso con ordinanza emessa il 20 luglio 1994 dal Tribunale di Genova nel procedimento civile vertente tra De Maestri Roberto ed altra e la Banca Carige s.p.a., iscritta al n. — _Corte costituzionale, n. 111/1995_ (passaggio letto nel testo integrale della pronuncia)
-- Il giudice remittente specifica inoltre di "avere accertato, previa acquisizione di certificato anagrafico, che il matrimonio era avvenuto circa ventuno anni prima, che i coniugi non avevano operato la scelta ex art. 162 c.c., per cui eventuali attribuzioni patrimoniali, relative al risarcimento del danno, oggetto del giudizio, avrebbero inciso sul patrimonio comune ex lege"; aggiungendo che l'autovettura era stata acquistata circa cinque anni addietro. — _Corte costituzionale, n. 62/1995_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 162, terzo comma, del codice civile, nel testo vigente prima della legge 10 aprile 1981, n. — _Corte costituzionale, n. 385/1988_ (passaggio letto nel testo integrale della pronuncia)
+- Al riguardo, l’art. 159, cod. civ., esprime soltanto la volontà legislativa, in difetto di contraria manifestazione dell’autonomia privata dei coniugi, di assoggettare il loro regime patrimoniale alla comunione legale e non implica, alla stregua del fenomeno descritto dall’art. 2729 cod. civ., l’esistenza di una tale presunzione; del resto, l’art. 219, secondo comma, cod. civ., il quale prevede una presunzione di appartenenza ai coniugi dei beni in comunione indivisa, opera, secondo l’interpretazione giurisprudenziale, nei soli rapporti fra coniugi e non anche in quelli fra essi (o uno di essi) ed i terzi. — _Corte costituzionale, n. 436/2001_ (massima: fatti e motivazione della decisione non letti)
+- È orientamentofermo della giurisprudenza di legittimità, ribadito anche dalle Sezioni Unite(Cass., Sez. Un., 13 ottobre 2009 n. 21658), che la costituzione del fondopatrimoniale, quale convenzione matrimoniale, è soggetta alla disciplinadell’art. 162, quarto comma, c.c., che ne condiziona l’opponibilità ai terzi all’annotazione del relativo atto a margine dell’atto di matrimonio, mentrela trascrizione del vincolo sui registri immobiliari ai sensi dell’art. 2647 c.c.assolve a una funzione di mera pubblicità-notizia, priva di efficaciacostitutiva o surrogatoria dell’annotazione nello stato civile. — _Corte di Cassazione — civile, sez. 3, n. 14562/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Secondo l'orientamento interpretativo della Cassazione, la costituzione del fondo patrimoniale su beni immobili a mezzo di convenzione matrimoniale e' opponibile ai terzi creditori a condizione che sia stata annotata a margine dell'atto di matrimonio (art. 162, ultimo comma, cod. civ.), non valendo a tal fine - dopo la riforma del diritto di famiglia -la trascrizione sui registri immobiliari ('ex' artt. 2647 e 2915 cod. civ.), che deve considerarsi una semplice pubblicita'- notizia. — _Corte costituzionale, n. 111/1995_ (massima: fatti e motivazione della decisione non letti)
+- L'art. 164 del codice civile, ponendo un divieto assoluto, nei confronti dei terzi, di provare la simulazione delle convenzioni matrimoniali, nonostante che da queste abbiano risentito un danno, pone una deroga al principio generale sancito dall'art. 1414 c.c.. — _Corte costituzionale, n. 188/1970_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 15273/2026, Corte di Cassazione — civile, sez. 2, n. 10010/2026, Corte di Cassazione — civile, sez. L, n. 1898/2026, Corte di Cassazione — civile, sez. 3, n. 14562/2026, Corte di Cassazione — civile, sez. 3, n. 29488/2024.
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- Corte costituzionale, n. 436/2001: disponibile solo la massima; fatti e motivazione non letti.
+- Corte costituzionale, n. 111/1995: disponibile solo la massima; fatti e motivazione non letti.
+- Corte costituzionale, n. 188/1970: disponibile solo la massima; fatti e motivazione non letti.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 15273/2026, Corte di Cassazione — civile, sez. 2, n. 10010/2026, Corte costituzionale, n. 62/1995, Corte costituzionale, n. 464/1989, Corte di Cassazione — civile, sez. L, n. 1898/2026, Corte di Cassazione — civile, sez. 3, n. 9355/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -73,12 +74,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
 - art. 3 d.lgs. 168/2003 (Competenza per materia delle sezioni specializzate) — testo vigente, aggiornamento archivio n.d., versione `e8dffe114b3924f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-27;168~art3
-- Corte di Cassazione — civile, sez. 3, n. 9355/2025 (testo integrale) — versione `5825fc52707fcad1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025309355O&rows=1&wt=json
 - Corte costituzionale, n. 436/2001 (testo integrale) — versione `cc1:fc6fd1aa319c` — https://www.cortecostituzionale.it/scheda-pronuncia/2001/436
-- Corte costituzionale, n. 62/1995 (testo integrale) — versione `cc1:854d5895d4a4` — https://www.cortecostituzionale.it/scheda-pronuncia/1995/62
-- Corte costituzionale, n. 464/1989 (testo integrale) — versione `cc1:060d6d387609` — https://www.cortecostituzionale.it/scheda-pronuncia/1989/464
+- Corte di Cassazione — civile, sez. 3, n. 14562/2026 (testo integrale) — versione `3c16669cc732bb55` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026314562O&rows=1&wt=json
 - Corte costituzionale, n. 111/1995 (testo integrale) — versione `cc1:246f8e03cde5` — https://www.cortecostituzionale.it/scheda-pronuncia/1995/111
-- Corte costituzionale, n. 385/1988 (testo integrale) — versione `cc1:bc96e293daa4` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/385
+- Corte costituzionale, n. 188/1970 (testo integrale) — versione `cc1:508955476991` — https://www.cortecostituzionale.it/scheda-pronuncia/1970/188
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -86,3 +85,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|385/1988, pronuncia:Corte di Cassazione — civile|10010/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:44, norma:dlgs168:3, norma:dlgs206:47, norma:cc:2934
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|111/1995, pronuncia:Corte costituzionale|385/1988, pronuncia:Corte costituzionale|436/2001, pronuncia:Corte costituzionale|464/1989, pronuncia:Corte costituzionale|62/1995
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|111/1995, pronuncia:Corte costituzionale|188/1970, pronuncia:Corte costituzionale|436/2001, pronuncia:Corte di Cassazione — civile|14562/2026, pronuncia:Corte di Cassazione — civile|9355/2025

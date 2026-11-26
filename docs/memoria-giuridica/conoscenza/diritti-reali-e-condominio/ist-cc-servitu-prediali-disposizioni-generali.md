@@ -1,7 +1,7 @@
 # Servitù prediali: disposizioni generali
 
-- ID: `ist-cc-servitu-prediali-disposizioni-generali` · materia: diritti reali e condominio · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-servitu-prediali-disposizioni-generali` · materia: diritti reali e condominio · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1027 c.c., art. 1028 c.c., art. 1029 c.c., art. 1030 c.c..
 
@@ -37,20 +37,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- 28268/2024)3.4.Come affermato da questa Corte, se si impone sulle cose comuniun peso a beneficio di una o più unità immobiliari, ovvero siassoggetta la parte comune a fornire una utilità ulteriore e diversacomune a favore di una proprietà esclusiva, si dà luogo al sorgere diuna servitù ex art. 1027 c.c., che andrebbe costituita col consenso ditutti i partecipanti (Cass. — _Corte di Cassazione — civile, sez. 2, n. 29455/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Nell’affermare ciòha richiamato e utilizzato i principi propri delle servitù prediali (art.1027 c.c.), senza considerare, tuttavia, che la servitù ad uso pubblico è sostanzialmente diversa ed è, infatti, assoggettata al regime propriodei beni demaniali (artt. — _Corte di Cassazione — civile, sez. 2, n. 16825/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3, perché nell'introdurre due nuove figure di servitù, del tutto peculiari, modellerebbero lo statuto della proprietà privata in modo difforme dalla previsione contenuta nell'art. 1027 del codice civile; l'art. — _Corte costituzionale, n. 310/1997_ (passaggio letto nel testo integrale della pronuncia)
-- Uno sguardo alle ipotesi di obbligazioni reali normalmente ravvisate nel Codice, quali ad esempio le prestazioni positive a carico del titolaredel fondo servente (art. 1030 cod. civ.) o la contribuzione dei comproprietari alle spese necessarie per la conservazione ed il godimento della cosa comune (artt. — _Corte di Cassazione — civile, sez. 3, n. 29199/2024_ (passaggio letto nel testo integrale della pronuncia)
+- Vi osta principalmente il fatto che, come detto sopra, non si tratta di obbligazioni, mancando il requisito dell’agere necesse nel soddisfacimento d’un corrispondente interesse creditorio, che connota invece l’obbligazione anche se avente ad oggetto un non facere (cfr. n. 21024/16); che, inoltre, le obligationes propter rem possono avere per oggetto unicamente un dare o un facere ; e che esse sono sottratte alla libera autonomia delle parti, nel senso che quest’ultima può prevederle solo nell’ambito di una consentanea previsione legislativa (v. ad es. l’art. 1030 c.c.). E dunque, nei pur pochi casi in cui si è affermato o almeno ipotizzato che le limitazioni in oggetto potessero ricondursi alla figura dell’obligatio propter rem, la giurisprudenza di legittimità ha finito per contraddire sé stessa, visto che tali limitazioni non sono espressamente ammesse né il loro contenuto è in alcun modo previsto dalla legge. — _Corte di Cassazione — civile, sez. 2, n. 24526/2022_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 18007/2026, Corte di Cassazione — civile, sez. 2, n. 34407/2024, Corte di Cassazione — civile, sez. 2, n. 16622/2026, Corte di Cassazione — civile, sez. 2, n. 5227/2026, Corte di Cassazione — civile, sez. 2, n. 24526/2022, Corte di Cassazione — civile, sez. 2, n. 28235/2026.
+- Sezioni senza fonte: Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 29455/2026, Corte di Cassazione — civile, sez. 2, n. 18007/2026, Corte di Cassazione — civile, sez. 2, n. 16825/2026, Corte costituzionale, n. 310/1997, Corte di Cassazione — civile, sez. 2, n. 34407/2024, Corte di Cassazione — civile, sez. 2, n. 16622/2026.
 
 ## Fonti con versione
 - art. 1027 c.c. (Contenuto del diritto) — testo vigente, aggiornamento archivio n.d., versione `60d1d08ca7eea1a0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1027
@@ -58,10 +56,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 1029 c.c. (Servitù per vantaggio futuro) — testo vigente, aggiornamento archivio n.d., versione `f34239da286e3190` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1029
 - art. 1030 c.c. (Prestazioni accessorie) — testo vigente, aggiornamento archivio n.d., versione `ba27ed852b7bcd52` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1030
 - art. 1031 c.c. (Costituzione delle servitù) — testo vigente, aggiornamento archivio n.d., versione `4d1f091da06ed733` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1031
-- Corte di Cassazione — civile, sez. 2, n. 29455/2026 (testo integrale) — versione `9969eb438cd8af01` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229455O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 16825/2026 (testo integrale) — versione `b929714be8727212` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026216825O&rows=1&wt=json
-- Corte costituzionale, n. 310/1997 (testo integrale) — versione `cc1:cfc7db9ef591` — https://www.cortecostituzionale.it/scheda-pronuncia/1997/310
-- Corte di Cassazione — civile, sez. 3, n. 29199/2024 (testo integrale) — versione `6ba6e487f3783bb3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024329199S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 24526/2022 (testo integrale) — versione `61ee68f3d5a7f925` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022224526S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -69,3 +64,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|16622/2026, pronuncia:Corte di Cassazione — civile|34407/2024, pronuncia:Corte di Cassazione — civile|5227/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|310/1997, pronuncia:Corte di Cassazione — civile|16825/2026, pronuncia:Corte di Cassazione — civile|29199/2024
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24526/2022, pronuncia:Corte di Cassazione — civile|29455/2026

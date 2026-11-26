@@ -1,7 +1,7 @@
 # Società in accomandita semplice
 
-- ID: `ist-cc-societa-in-accomandita-semplice` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-societa-in-accomandita-semplice` · materia: società e impresa · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2313 c.c., art. 2314 c.c., art. 2315 c.c., art. 2316 c.c..
 
@@ -41,23 +41,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- Il contrasto con il principio di eguaglianza appare stridente, in particolare, nella comparazione tra la società in nome collettivo e la società in accomandita semplice, assoggettata alle disposizioni della società in nome collettivo compatibili con il tipo sociale (art. 2315 cod. civ.). — _Corte costituzionale, n. 262/2015_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- civ., la violazione e falsa applicazione degli artt.2313, 2315, 2290 e 2697 cod. civ., nonché dell’art. — _Corte di Cassazione — civile, sez. 5, n. 28176/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 112 c.p.c., avendo la CTR mancato di pronunciare nel merito e dirideterminare l’obbligazione tributaria gravante sulla socia accomandantenei limiti della quota sociale, come previsto dall’art. 2313 c.c.3.1. — _Corte di Cassazione — civile, sez. 5, n. 27558/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ita, non autorizza i creditorisociali, incluso l’erario, ad agire direttamente nei confrontidell’accomandante; essa si limita a fissare la responsabilitàdell’accomandante nei confronti della società, a regolare cioè i rapportiinterni alla compagine sociale.Tale interpretazione è confermata dalle deroghe a tale regola che pureil codice contempla: l’art. 2314 c.c., che prevede la responsabilità illimitatadi fronte ai terzi del socio accomandante che consenta all’inserimento delproprio nome nella ragione sociale; l’art. — _Corte di Cassazione — civile, sez. 5, n. 16844/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2313, esplicitate dal Codice: l'art. 2314 c.c., che prevede la responsabilità illimitata di fronte ai terzi del socio accomandante che consenta all'inserimento del proprio nome nella ragione sociale; l'art. — _Corte di Cassazione — civile, sez. 5, n. 30875/2024_ (passaggio letto nel testo integrale della pronuncia)
-- civ., dal disposto dell’art. 2317 cod. civ. in tema di società in accomandita irregolare. — _Corte di Cassazione — civile, sez. 1, n. 28650/2024_ (passaggio letto nel testo integrale della pronuncia)
-- attribuire la qualifica diamministratore di fatto di una società in accomandita semplice a un3 di 7 soggetto che non riveste la posizione di accomandatario e che il fatto che tale soggetto ricopra la carica, in spregio all’art. 2318 c.c., noncomporta automaticamente che egli possa considerarsi un socioaccomandatario. — _Corte di Cassazione — civile, sez. 5, n. 11190/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 25623/2026.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 28176/2026, Corte di Cassazione — civile, sez. 5, n. 27558/2026, Corte di Cassazione — civile, sez. 5, n. 25623/2026, Corte di Cassazione — civile, sez. 5, n. 16844/2026, Corte di Cassazione — civile, sez. 5, n. 30875/2024, Corte costituzionale, n. 262/2015.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -75,16 +70,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 2324 c.c. (Diritti dei creditori sociali dopo la liquidazione) — testo vigente, aggiornamento archivio n.d., versione `c8f08e234a31618c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2324
 - art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
 - art. 3 d.lgs. 168/2003 (Competenza per materia delle sezioni specializzate) — testo vigente, aggiornamento archivio n.d., versione `e8dffe114b3924f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-27;168~art3
-- Corte costituzionale, n. 262/2015 (testo integrale) — versione `cc1:ab0ccad87ea6` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/262
-- Corte di Cassazione — civile, sez. 5, n. 28176/2026 (testo integrale) — versione `5fea6ab4420c2b2f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528176O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 27558/2026 (testo integrale) — versione `3d2ab898d6894ddd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026527558O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 16844/2026 (testo integrale) — versione `c209af4842d8c527` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026516844O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 30875/2024 (testo integrale) — versione `01293f297e3bd33b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024530875O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 28650/2024 (testo integrale) — versione `33f8d8e633100d20` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024128650O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 11190/2026 (testo integrale) — versione `472e8e5ab54b82f0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026511190O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11190/2026, pronuncia:Corte di Cassazione — civile|25623/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:23, norma:dlgs168:3, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11190/2026, pronuncia:Corte di Cassazione — civile|16844/2026, pronuncia:Corte di Cassazione — civile|27558/2026, pronuncia:Corte di Cassazione — civile|28176/2026, pronuncia:Corte di Cassazione — civile|30875/2024
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|262/2015, pronuncia:Corte di Cassazione — civile|28650/2024

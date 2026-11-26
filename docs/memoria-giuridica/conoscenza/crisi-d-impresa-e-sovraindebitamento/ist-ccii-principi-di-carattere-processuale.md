@@ -1,7 +1,7 @@
 # Principi di carattere processuale
 
-- ID: `ist-ccii-principi-di-carattere-processuale` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-ccii-principi-di-carattere-processuale` · materia: crisi d'impresa e sovraindebitamento · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 7 d.lgs. 14/2019 (CCII), art. 8 d.lgs. 14/2019 (CCII), art. 9 d.lgs. 14/2019 (CCII), art. 10 d.lgs. 14/2019 (CCII).
 
@@ -42,7 +42,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 742 del 1969,come ora stabilisce esplicitamente anche l’art. 9, comma 1, d.lgs. n. 14/2019,a norma del quale la sospensione dei termini processuali nel periodo feriale«non si applica ai procedimenti disciplinati dal presente codice, salvo che essonon disponga diversamente», come appunto non fa l’art. — _Corte di Cassazione — civile, sez. 1, n. 23874/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -52,7 +52,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 23874/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -62,7 +63,6 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 10 d.lgs. 14/2019 (CCII) (Comunicazioni telematiche) — testo vigente, aggiornamento archivio 21/11/2026, versione `f9b6c15874393ec5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art10
 - art. 2945 c.c. (Effetti e durata dell'interruzione) — testo vigente, aggiornamento archivio n.d., versione `811094f229a8917e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2945
 - art. 126 d.lgs. 206/2005 (codice del consumo) (Decadenza) — testo vigente, aggiornamento archivio n.d., versione `5687d47402d7b962` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art126
-- Corte di Cassazione — civile, sez. 1, n. 23874/2026 (testo integrale) — versione `c145a1deba9d3ef7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026123874O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -70,3 +70,5 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|177/2020, pronuncia:Corte costituzionale|235/2020, pronuncia:Corte di Cassazione — penale|33564/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2945, norma:dlgs206:126, norma:ccii:51
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23874/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

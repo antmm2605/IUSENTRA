@@ -1,7 +1,7 @@
 # Intervento dei creditori (espropriazione immobiliare)
 
-- ID: `ist-cpc-intervento-dei-creditori-espropriazione-immobiliare` · materia: esecuzione · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-intervento-dei-creditori-espropriazione-immobiliare` · materia: esecuzione · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 564 c.p.c., art. 565 c.p.c., art. 566 c.p.c..
 
@@ -39,18 +39,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- civ.) - il pignoramento successivo sul medesimo bene ha gli effetti di un intervento[…]; detto intervento deve quindi considerarsi tempestivo o tardivo a seconda che esso sia stato spiegato (con riguardo all’espropriazione immobiliare) prima o dopo che sia stata effettivamente disposta la vendita, ex art.564 cod. proc. civ.[..]. — _Corte di Cassazione — civile, sez. 3, n. 17195/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 0 e 561 c.p.c., rispettivamente per l’espropriazione mobiliare, per l ’ espropriazione presso terzi e per l’espropriazione immobiliare); detto intervento deve quindi considerarsi tempestivo o tardivo a seconda che esso sia stato spiegato (con riguardo all’espropriazione immobiliare ) prima o dopo che sia stata effettivamentedisposta la vendita, ex art. 564 c.p.c. ( tra le altre, si veda, sul tema, Cass. — _Corte di Cassazione — civile, sez. 3, n. 11698/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Ne consegue, pertanto, che l’intervento di AMCO deve considerarsitardivo, ai sensi dell’articolo 565 cod. proc. civ. Orbene, la sentenza impugnata, pur partendo da un giusto presupposto, ovvero che “con la messa in liquidazione coatta amministrativa la Spa Banca Popolare di Vicenza non venne meno come soggetto giuridico”, non ne trae le dovute logiche conseguenze. — _Corte di Cassazione — civile, sez. 3, n. 23766/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Pertanto, l’intervento di Purple SPV - spie gato in data 24.6.2020 - non può che essere considerato tardivo a mente dell’art. 566 c.p.c.,che appunto segna il terminefinale per la proponibilità dell’intervento del creditore privilegiato nel momento di inizio dell’udienza per l’approvazione del progetto di distribuzione(v. — _Corte di Cassazione — civile, sez. 3, n. 17647/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 6, n. 23457/2022, Corte di Cassazione — civile, sez. 6, n. 13550/2022.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 17195/2025, Corte di Cassazione — civile, sez. 3, n. 11698/2024, Corte di Cassazione — civile, sez. 3, n. 23766/2025, Corte di Cassazione — civile, sez. 6, n. 23457/2022, Corte di Cassazione — civile, sez. 6, n. 13550/2022, Corte di Cassazione — civile, sez. 3, n. 17647/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -61,13 +58,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2947 c.c. (Prescrizione del diritto al risarcimento del danno) — testo vigente, aggiornamento archivio 29/04/2026, versione `f792d4d582c83466` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2947
 - art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
-- Corte di Cassazione — civile, sez. 3, n. 17195/2025 (testo integrale) — versione `061733aa8c4a5d59` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025317195S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 11698/2024 (testo integrale) — versione `33f4cfbd598ce424` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024311698S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 23766/2025 (testo integrale) — versione `ab0c5e6c27808626` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025323766O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 17647/2025 (testo integrale) — versione `b6eee869b8ae04ab` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025317647S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|13550/2022, pronuncia:Corte di Cassazione — civile|23457/2022
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2939, norma:cc:2947, norma:cpc:22, norma:dlgs206:33, norma:cpc:152, norma:cpc:26, norma:cpc:615
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11698/2024, pronuncia:Corte di Cassazione — civile|17195/2025, pronuncia:Corte di Cassazione — civile|17647/2025, pronuncia:Corte di Cassazione — civile|23766/2025
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

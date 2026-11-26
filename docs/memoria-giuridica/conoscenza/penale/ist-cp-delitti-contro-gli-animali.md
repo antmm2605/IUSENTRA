@@ -1,7 +1,7 @@
 # Delitti contro gli animali
 
-- ID: `ist-cp-delitti-contro-gli-animali` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-gli-animali` · materia: penale · revisione 5 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 544-bis c.p., art. 544-ter c.p., art. 544-quater c.p., art. 544-quinquies c.p..
 
@@ -42,19 +42,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- bbraio 2026 la Corte di appello di Catania, in parziale riforma della decisione emessa dal Tribunale di Catania il 7 aprile 2023, ha riconosciuto a Furnari Rosario le circostanze attenuanti generiche e ha rideterminato la pena in mesi tre e giorni dieci di reclusione, confermando nel resto l'affermazione di responsabilità per il delitto di cui all'art. 544- bis cod. pen., contestato per avere, senza necessità e sparando con una carabina ad aria compressa, cagionato la morte del gatto di proprietà di Cannavò Venera Daniela, in Calatabiano il 13 marzo 2020. — _Corte di Cassazione — penale, sez. 7, n. 37473/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1RITENUTO IN FATTO Dopo che il Tribunale di Barcellona Pozzo di Gotto aveva dichiarato, con sentenza pronunziata in data 27 novembre 2024, la penale responsabilità di Truscello Giuseppe in ordine al reato di cui all'art. 544-bis cod. pen. per avere "per crudeltà ovvero senza necessita" ucciso, in data 6 giugno 2019, con due colpi di fucile da caccia due cani di proprietà di tale Mondello Salvatore e lo aveva condannato, escluse le circostanze attenuanti generiche, alla pena ritenuta di giustizia, la Corte di appello di Messina, con sentenza pronunziata a sua volta in data 13 marzo — _Corte di Cassazione — penale, sez. 3, n. 33957/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La Corte di appello ha, invero, osservato che la nonnecessità dell’uccisione dei cani, che qualifica il fatto ai sensi dell’art. 544-bis cod.pen., discende dall’inattualità del pericolo dei cani della persona offesa edall’esperibilità di soluzioni meno lesive, di mero contenimento degli animali.Ritiene, dunque, il Collegio che i Giudici abbiano ben governato il principio per ilquale in tema di uccisione o maltrattamento di animali, la crudeltà si identifica conl'inflizione all'animale di gr — _Corte di Cassazione — penale, sez. 3, n. 29766/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con sentenza emessa in data 08/05/2024, la Corte di appello di Messina confermava la sentenza emessa dal GUP del Tribunale di Messina 21/11/2023, che aveva condannato Andrea Borgia per i delitti di cui all'articolo 544-quinquies e 340 cod. pen. alla pena di anni 1 e mesi 4 di reclusione ed C 52.000 di multa. — _Corte di Cassazione — penale, sez. 3, n. 39492/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Avendo, come detto, la Coco presentato appello avverso il provvedimento del 10 febbraio 2025, il Tribunale, quale giudice dell'appello cautelare, ha rilevato, quanto alla istanza volta alla restituzione alla Coco dei capi di bestiame, che, sebbene l'art. 544 -sexies cod. pen. preveda quale deroga alla confisca obbligatoria dei capi di bestiame in caso di condanna per il reato ex art. — _Corte di Cassazione — penale, sez. 3, n. 10849/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 37478/2026, Corte di Cassazione — penale, sez. 3, n. 32889/2026, Corte costituzionale, n. 121/2023, Corte di Cassazione — penale, sez. 3, n. 50493/2023, Corte di Cassazione — penale, sez. 3, n. 32184/2025, Corte di Cassazione — penale, sez. 3, n. 29434/2025.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 37473/2026, Corte di Cassazione — penale, sez. 3, n. 33957/2026, Corte di Cassazione — penale, sez. 3, n. 29766/2026, Corte di Cassazione — penale, sez. 7, n. 37478/2026, Corte di Cassazione — penale, sez. 3, n. 32889/2026, Corte costituzionale, n. 121/2023.
 
 ## Fonti con versione
 - art. 544-bis c.p. (Uccisione di animali) — testo vigente, aggiornamento archivio n.d., versione `1d6b5def951f61eb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art544bis
@@ -69,13 +65,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
 - art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
-- Corte di Cassazione — penale, sez. 7, n. 37473/2026 (testo integrale) — versione `3d4a8144eea019cc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026737473O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 33957/2026 (testo integrale) — versione `d8ad279c03a66b04` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026333957S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 29766/2026 (testo integrale) — versione `0f6661deb6f05b4c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026329766S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 39492/2024 (testo integrale) — versione `0c6b60e1e56b79d9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024339492S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 10849/2026 (testo integrale) — versione `e075f0153579ca2b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026310849S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|10849/2026, pronuncia:Corte di Cassazione — penale|39492/2024, pronuncia:Corte costituzionale|121/2023, pronuncia:Corte di Cassazione — penale|32889/2026, pronuncia:Corte di Cassazione — penale|37478/2026
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
+- r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — penale|10849/2026, pronuncia:Corte di Cassazione — penale|33957/2026, pronuncia:Corte di Cassazione — penale|37473/2026, pronuncia:Corte di Cassazione — penale|39492/2024
+- r5 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|29766/2026

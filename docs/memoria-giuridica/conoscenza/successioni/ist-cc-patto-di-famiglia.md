@@ -1,7 +1,7 @@
 # Patto di famiglia
 
-- ID: `ist-cc-patto-di-famiglia` · materia: successioni · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-patto-di-famiglia` · materia: successioni · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 768-bis c.c., art. 768-ter c.c., art. 768-quater c.c., art. 768-quinquies c.c..
 
@@ -42,20 +42,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 1, comma 78, applicabile nel casoin esame ratione temporis (denunzia di successione nel 2011 –notificazione avviso di liquidazione dell’imposta nel 2014), dispone che "Itrasferimenti, effettuati anche tramite i patti di famiglia di cui agli artt.768-bis c.c. e ss., a favore dei discendenti e del coniuge, di aziende orami di esse, di quote sociali e di azioni non sono soggetti all'imposta. — _Corte di Cassazione — civile, sez. 5, n. 7965/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ., le società di capitali, il patto di famiglia ex art. 768-bis cod. civ. Come pure rilevato da Cass.8222/2020, sono diversi i presupposti integrativi di ciascuna fattispecie e non compete al giudicante sostituire i fatti allegati da una parte come costitutivi di una disposizione normativa con i fatti che meglio si adattino a rappresentare gli elementi integrativi di una fattispecie diversa.Nella fattispecie nel giudizi — _Corte di Cassazione — civile, sez. 2, n. 29036/2025_ (passaggio letto nel testo integrale della pronuncia)
-- La disposizione censurata, nella formulazione applicabile ratione temporis nel giudizio principale, prevedeva che: a) «[i] trasferimenti, effettuati anche tramite i patti di famiglia di cui agli articoli 768-bis e seguenti del codice civile a favore dei discendenti, di aziende o rami di esse, di quote sociali e di azioni non sono soggetti all'imposta» (primo periodo); b) «[i]n caso di quote sociali e azioni di soggetti di cui all'articolo 73, comma 1, lettera a), del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. — _Corte costituzionale, n. 120/2020_ (passaggio letto nel testo integrale della pronuncia)
-- definisce patto di famiglia il contratto, che deve esser concluso con atto pubblico a pena di nullità (art. 768 ter c.c.) con cui, compatibilmente con le disposizioni in materia di impresa familiare e nel rispetto delle differenti tipologie societarie, l'imprenditore trasferisce, intutto o in parte, l'azienda, e il titolare di partecipazioni societarie trasferisce, in tutto o in parte, le proprie quote, ad uno o più discendenti. — _Corte di Cassazione — civile, sez. 2, n. 12268/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Con riguardo alla contestata tassazione con imposta di registro, in misura fissa, della rinuncia alla quota di legittima espressa dal coniuge del disponente, va altresì evidenziato che l a rinuncia del legittimario non assegnatario alla «liquidazione» spettantegli ai sensi dell’art. 768-quater, comma 2, c.c., vaqualificata, come evidenziato anche da attenta dottrina, più come un’omissio adquirendiche come la dismissione di un diritto che già appartenga al suo patrimonio. — _Corte di Cassazione — civile, sez. 5, n. 6612/2026_ (passaggio letto nel testo integrale della pronuncia)
-- anche Paolo Fantoni (e i partecipanti al suo patto di famiglia) e Alessandra De Antoni, i quali, in quanto soci della Samma di Alessandra De Antoni S.a.S., avevano acconsentito alle modifiche della compagine sociale e dei patti parasociali, oltre a Maria Grazia Leone, la quale, non essendo beneficiaria di alcuna disposizione, aveva rinunciato – ex art. 768 - quater cod. civ. – al pagamento delle somme corrispondenti al valore della sua quota previsto dagli artt. — _Corte di Cassazione — civile, sez. 3, n. 10536/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 12268/2025, Corte di Cassazione — civile, sez. 2, n. 4376/2026, Corte di Cassazione — civile, sez. 2, n. 21796/2024.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 7965/2026, Corte di Cassazione — civile, sez. 2, n. 29036/2025, Corte di Cassazione — civile, sez. 2, n. 12268/2025, Corte costituzionale, n. 120/2020, Corte di Cassazione — civile, sez. 2, n. 4376/2026, Corte di Cassazione — civile, sez. 2, n. 12268/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -68,12 +63,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 768-octies c.c. (Controversie) — testo vigente, aggiornamento archivio n.d., versione `4072d36cdc4bd95e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art768octies
 - art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
-- Corte di Cassazione — civile, sez. 5, n. 7965/2026 (testo integrale) — versione `d418276ceaba75f5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026507965O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 29036/2025 (testo integrale) — versione `2099ad682bcf6361` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025229036S&rows=1&wt=json
-- Corte costituzionale, n. 120/2020 (testo integrale) — versione `cc1:9d4edfb8d45c` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/120
-- Corte di Cassazione — civile, sez. 2, n. 12268/2025 (testo integrale) — versione `5b7fb8f2834d8ad0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025212268S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 6612/2026 (testo integrale) — versione `c565d9147634f9ac` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026506612O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 10536/2025 (testo integrale) — versione `3949d16c08812ef6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025310536O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -81,3 +70,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10536/2025, pronuncia:Corte di Cassazione — civile|6612/2026, pronuncia:Corte di Cassazione — civile|21796/2024, pronuncia:Corte di Cassazione — civile|4376/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:473bis, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|120/2020, pronuncia:Corte di Cassazione — civile|10536/2025, pronuncia:Corte di Cassazione — civile|12268/2025, pronuncia:Corte di Cassazione — civile|29036/2025, pronuncia:Corte di Cassazione — civile|6612/2026, pronuncia:Corte di Cassazione — civile|7965/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

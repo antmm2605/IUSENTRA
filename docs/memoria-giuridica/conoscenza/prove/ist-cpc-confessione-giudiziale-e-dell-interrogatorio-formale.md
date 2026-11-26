@@ -1,7 +1,7 @@
 # Confessione giudiziale e interrogatorio formale
 
-- ID: `ist-cpc-confessione-giudiziale-e-dell-interrogatorio-formale` · materia: prove · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-confessione-giudiziale-e-dell-interrogatorio-formale` · materia: prove · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 228 c.p.c., art. 229 c.p.c., art. 230 c.p.c., art. 231 c.p.c..
 
@@ -40,21 +40,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- uesti non può esercitarla senza adeguata motivazione, e nel caso dispecie in presenza di elementi probatori che deponevano nel sensoevidente della contestazione specifica delle allegazioni avversarieaddirittura a mezzo di una puntuale perizia tecnica la sentenza ha ritenutodi dover ammettere i fatti dedotti nell’interrogatorio formale ai sensidell’art. 231 c.p.c.5.1 – Il motivo è chiaramente inammissibile.Come affermato dalle Sezioni Unite nella nota sentenza n 8052/2014(confermata da innumerevoli pronunce) «il vizio logico della motivazione,la lacuna o l'aporia che si assumono inficiarla sino al punto di renderneapparente il supporto argomentativo, devono essere desumibili dallostesso tessuto argomentativ — _Corte di Cassazione — civile, sez. 1, n. 8376/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- «che è stato oggetto di discussione tra le parti» e, dall’altro,la «violazione e/o mancata applicazione dell’art. 228 c.p.c.».1.2. — _Corte di Cassazione — civile, sez. 1, n. 24711/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La decisione della Corteterritoriale è peraltro intrinsecamente corretta, dal momento chel’interrogatorio formale non può essere reso a mezzo di procuratorespeciale, atteso che il soggetto cui è deferito deve rispondere ad essopersonalmente ed oralmente in base all'art. 231 c.p.c. (per tutte: Cass.17 luglio 2024, n. — _Corte di Cassazione — civile, sez. 1, n. 12129/2026_ (passaggio letto nel testo integrale della pronuncia)
-- o d'imputazione; che il giudice civile non ha poteri di approfondire le indagini, essendo vincolato alle allegazioni di parte e dovendo decidere in base alle presunzioni, ben diverse dagli indizi univoci e concordanti rilevanti nel diritto penale; che l'eventuale rifiuto di rispondere all'interrogatorio nel processo civile è valutato ai sensi dell'art. 232 cod. proc. civ., mentre nel giudizio penale l'imputato può avvalersi della facoltà di non rispondere; che nell'eventualità di un'assoluzione sussisterebbe un insanabile conflitto di giudicati, non risolvibile neppure con la revocazione, senza contare le conseguenze morali non più risarcibili, e che, infine, allo scopo è inidoneo l'istituto della sospensione regol — _Corte costituzionale, n. 182/2004_ (passaggio letto nel testo integrale della pronuncia)
-- c.p.c., la notificazione di tale ordinanza al contumace non consente a quest'ultimo di avere notizia completa ed esauriente del provvedimento stesso e, soprattutto, dei fatti dei quali si sollecita la sua confessione, o dai quali, in caso di mancata risposta, derivano le conseguenze ammissive previste dall'art. 232 c.p.c.". — _Corte costituzionale, n. 41/1983_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 27681/2026, Corte di Cassazione — civile, sez. 3, n. 26585/2026, Corte di Cassazione — civile, sez. 3, n. 5681/2026.
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 24711/2026, Corte di Cassazione — civile, sez. 3, n. 27681/2026, Corte di Cassazione — civile, sez. 3, n. 26585/2026, Corte di Cassazione — civile, sez. 3, n. 5681/2026, Corte di Cassazione — civile, sez. 1, n. 12129/2026, Corte di Cassazione — civile, sez. 1, n. 8376/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -67,11 +64,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 2944 c.c. (Interruzione per effetto di riconoscimento) — testo vigente, aggiornamento archivio n.d., versione `5d8dcfb7aa0d0cc7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2944
 - art. 20 c.p.c. (Foro facoltativo per le cause relative a diritti di obbligazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `a85515452e1b2416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art20
 - art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
-- Corte di Cassazione — civile, sez. 1, n. 8376/2026 (testo integrale) — versione `be4d21dd2388e49c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026108376O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 24711/2026 (testo integrale) — versione `8467f283a1756c06` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026124711O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 12129/2026 (testo integrale) — versione `182e27445ee92092` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026112129O&rows=1&wt=json
-- Corte costituzionale, n. 182/2004 (testo integrale) — versione `cc1:acb17489d153` — https://www.cortecostituzionale.it/scheda-pronuncia/2004/182
-- Corte costituzionale, n. 41/1983 (testo integrale) — versione `cc1:bf65f3fa8245` — https://www.cortecostituzionale.it/scheda-pronuncia/1983/41
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -79,3 +71,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2942, norma:cc:2943, norma:cpc:20, norma:cpc:21, norma:cpc:152, norma:cpc:323, norma:cpc:9
 - r5 · 25/11/2026 13:31 · fonti cambiate: norma:cc:2944, norma:cc:2942
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|182/2004, pronuncia:Corte costituzionale|41/1983, pronuncia:Corte di Cassazione — civile|12129/2026, pronuncia:Corte di Cassazione — civile|24711/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|8376/2026

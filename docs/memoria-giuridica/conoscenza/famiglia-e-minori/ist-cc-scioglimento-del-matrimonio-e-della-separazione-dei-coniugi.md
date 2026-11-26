@@ -1,7 +1,7 @@
 # Scioglimento del matrimonio e separazione dei coniugi
 
-- ID: `ist-cc-scioglimento-del-matrimonio-e-della-separazione-dei-coniugi` · materia: famiglia e minori · revisione 7 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-scioglimento-del-matrimonio-e-della-separazione-dei-coniugi` · materia: famiglia e minori · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 149 c.c., art. 150 c.c., art. 151 c.c., art. 154 c.c..
 
@@ -41,25 +41,19 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- Premesso che pure l'ipotesi della separazione pronunziata per colpa di entrambi i coniugi deve ritenersi compresa nella previsione della norma denunciata, il giudice remittente osserva che la separazione giudiziale, così come disciplinata dal novellato art. 151 cod.civ., ha perduto la funzione sanzionatoria che precedentemente la caratterizzava, essendo ora collegata non più al presupposto soggettivo della colpa di uno o di entrambi i coniugi, bensì oggettivamente a fatti tali da rendere intollerabile la prosecuzione della convivenza o da recare grave pregiudizio alla educazione della prole. — _Corte costituzionale, n. 1009/1988_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- , è ammissibile l’appello della parte superstite, al fine di ottenere una pronuncia di cessazione della materia del contendere nella causa di divorzio, ormai priva di oggetto, essendo gli effetti civili del matrimonio già venuti meno, per la morte di uno dei coniugi, ai sensi dell'art. 149 c.c.; nel giudizio d’impugnazione, gli eredi della parte deceduta sono legittimati processuali ex art. — _Corte di Cassazione — civile, sez. 2, n. 16747/2022_ (passaggio letto nel testo integrale della pronuncia)
-- L'art. 149 cod. civ., rubricato «Scioglimento del matrimonio» nella sua originaria dizione prevedeva che il matrimonio si sciogliesse «con la morte di uno dei coniugi». — _Corte costituzionale, n. 107/2024_ (passaggio letto nel testo integrale della pronuncia)
-- può riconoscersi, una volta che la legge penale dia rilievo giuridico, ai fini del regime di procedibilità di un'intera categoria di reati, alla relazione in atto che intercorre tra agente e parte offesa, giacché in un caso - la separazione personale - permane il vincolo matrimoniale, nell'altro - il divorzio - il vincolo matrimoniale è "sciolto" (art. 149 cod. civ; art. — _Corte costituzionale, n. 299/1998_ (passaggio letto nel testo integrale della pronuncia)
-- 7 della Costituzione - ben può variare, con legge ordinaria, gli effetti del matrimonio civile, fissandone i casi di scioglimento anche oltre quello previsto dall'art. 149 del codice civile, gli stessi effetti saranno applicabili anche al matrimonio concordatario, senza che l'art. — _Corte costituzionale, n. 169/1971_ (passaggio letto nel testo integrale della pronuncia)
-- Contestualmente infatti il Tribunale aveva pronunciato la separazione personale ai sensi del primo comma dell'art.151 del codice civile, avendo le parti rinunciato alla domanda tendente ad accertare l'addebito della separazione stessa, come consente la Novella del 1975. — _Corte costituzionale, n. 6/1987_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 154 cod. civ., nel testo risultante dalle modifiche apportate dall'art. — _Corte costituzionale, n. 104/1983_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare.
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - art. 151 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 127/1968); il testo va letto con le pronunce della Corte.
-- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 13550/2026, Corte di Cassazione — civile, sez. 5, n. 34281/2025, Corte di Cassazione — civile, sez. 3, n. 32521/2025, Corte costituzionale, n. 62/1995, Corte di Cassazione — civile, sez. 1, n. 27890/2026, Corte costituzionale, n. 266/2014.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 1, n. 16280/2025.
+- 25 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 107/2024, Corte di Cassazione — civile, sez. 2, n. 16747/2022, Corte costituzionale, n. 299/1998, Corte costituzionale, n. 169/1971, Corte di Cassazione — civile, sez. 1, n. 13550/2026, Corte di Cassazione — civile, sez. 5, n. 34281/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -79,13 +73,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
 - art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
-- Corte costituzionale, n. 1009/1988 (testo integrale) — versione `cc1:d5612a73a93f` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/1009
-- Corte di Cassazione — civile, sez. 2, n. 16747/2022 (testo integrale) — versione `bb821da7f774be9a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022216747O&rows=1&wt=json
-- Corte costituzionale, n. 107/2024 (testo integrale) — versione `cc1:23d1485bc769` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/107
-- Corte costituzionale, n. 299/1998 (testo integrale) — versione `cc1:482a44f48a81` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/299
-- Corte costituzionale, n. 169/1971 (testo integrale) — versione `cc1:0866f4e03aba` — https://www.cortecostituzionale.it/scheda-pronuncia/1971/169
-- Corte costituzionale, n. 6/1987 (testo integrale) — versione `cc1:819105b4bbff` — https://www.cortecostituzionale.it/scheda-pronuncia/1987/6
-- Corte costituzionale, n. 104/1983 (testo integrale) — versione `cc1:90dcc53894b7` — https://www.cortecostituzionale.it/scheda-pronuncia/1983/104
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -95,3 +82,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2941, norma:cpc:23, norma:dlgs206:73, norma:cc:2934, norma:cpc:473bis12
 - r7 · 25/11/2026 13:31 · titolo o materia cambiati («Scioglimento del matrimonio e della separazione dei coniugi» → «Scioglimento del matrimonio e separazione dei coniugi»); ID invariato
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|104/1983, pronuncia:Corte costituzionale|107/2024, pronuncia:Corte costituzionale|169/1971, pronuncia:Corte costituzionale|299/1998, pronuncia:Corte costituzionale|6/1987, pronuncia:Corte di Cassazione — civile|16747/2022
+- r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|1009/1988

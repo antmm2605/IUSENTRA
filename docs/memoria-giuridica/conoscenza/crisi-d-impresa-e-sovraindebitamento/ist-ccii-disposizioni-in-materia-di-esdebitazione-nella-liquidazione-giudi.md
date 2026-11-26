@@ -1,7 +1,7 @@
 # Disposizioni in materia di esdebitazione nella liquidazione giudiziale
 
-- ID: `ist-ccii-disposizioni-in-materia-di-esdebitazione-nella-liquidazione-giudi` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-ccii-disposizioni-in-materia-di-esdebitazione-nella-liquidazione-giudi` · materia: crisi d'impresa e sovraindebitamento · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 280 d.lgs. 14/2019 (CCII), art. 281 d.lgs. 14/2019 (CCII).
 
@@ -39,7 +39,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 281, comma 1, del decreto legislativo 12 gennaio 2019, n. 14 (Codice della crisi d'impresa e dell'insolvenza in attuazione della legge 19 ottobre 2017, n. — _Corte costituzionale, n. 74/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -49,14 +49,13 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 22926/2026.
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 22926/2026, Corte costituzionale, n. 74/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 280 d.lgs. 14/2019 (CCII) (Condizioni per l'esdebitazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `7f5dd5b8eb385d99` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art280
 - art. 281 d.lgs. 14/2019 (CCII) (Procedimento) — testo vigente, aggiornamento archivio 21/11/2026, versione `245591071534ff7f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art281
-- Corte costituzionale, n. 74/2026 (testo integrale) — versione `cc1:d0dafb2deabb` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/74
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -64,3 +63,5 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|22926/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:51
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|74/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

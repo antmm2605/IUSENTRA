@@ -1,7 +1,7 @@
 # Esecutori testamentari
 
-- ID: `ist-cc-esecutori-testamentari` · materia: successioni · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-esecutori-testamentari` · materia: successioni · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 700 c.c., art. 701 c.c., art. 702 c.c., art. 703 c.c..
 
@@ -47,20 +47,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- che, in via esclusiva, prevede che il processo prosegua "dal successore universale o in suo confronto", a prescindere dalla circostanza che costui sia tale ex lege o in forza di atto di ultima volontà del defunto e - quindi - senza alcuna deroga per l'ipotesi vi sia stata la nomina di un esecutore testamentario, ex art. 700 c.c. Va, altresì, disattesa l’eccezione di inammissibilità del ricorso per mancanza di prova, da parte di Sedda Giuseppe, della sua qualità di erede in quanto dal testamento olografo di Sedda Carlo pubblicato il 26.10.2011 risulta inequivocabilmente la sua nomina di erede. — _Corte di Cassazione — civile, sez. 2, n. 21803/2024_ (passaggio letto nel testo integrale della pronuncia)
-- L'esecutore testamentario è autorizzato, ai sensi dell'art. 700 c.c., a sostituire altri a sé stesso nel caso in cui non possa continuare nell'ufficio." In particolare, al notaio Privitera era contestata la violazione dell'art. — _Corte di Cassazione — civile, sez. 2, n. 1174/2023_ (passaggio letto nel testo integrale della pronuncia)
-- Egli, dunque, agisce come vero e proprio garante della volontà del defunto, ma può, ai sensi dell’art. 701 cod. civ., essere anche erede o legatario, ben potendo il testatore attribuire al medesimo il suo patrimonio o una quota di esso, oppure un bene determinato, ciò non ostando all’incarico di dare attuazione alla volontà espressa dal de cuius. — _Corte di Cassazione — civile, sez. 5, n. 16429/2025_ (passaggio letto nel testo integrale della pronuncia)
-- L’art. 703 cod. civ. attribuisce all’esecutore testamentario l’obbligo di “curare che siano esattamente eseguite le disposizioni di ultima volontà del defunto”. — _Corte di Cassazione — civile, sez. 5, n. 16429/2025_ (passaggio letto nel testo integrale della pronuncia)
-- cuius ha designato un esecutoretestamentario, il quale è titolare iure proprio delle azioni relativeche trovano il loro fondamento e il loro presupposto sostanzialenel suo incarico di custode e di detentore dei beni ereditariovvero nella gestione, con o senza amministrazione, della massaereditaria, risultando in tal modo legittimato processuale ex art.704 c.c. per quanto riguarda le azioni relative all’eredità; tra taliazioni vi rientrano anche quelle riguardanti diritti e obblighi chenon acquista o assume per sé in quanto ricadenti direttamentenel patrimonio ereditario.La Corte territoriale riteneva di confermare la condanna allarestituzione alla luce del fatto che compito dell’esecutoretestamentario è — _Corte di Cassazione — civile, sez. 2, n. 15272/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Come argomentato dalla giurisprudenza citata, l'art. 704 c.c. fa riferimento a "nuove" azioni proposte "nei confronti dell'eredità", e non a giudizi di cui era, in precedenza, parte il defunto nonché alla facoltà, per l'esecutore, di intervenire "nei giudizi promossi” e, quindi, non in quelli proseguiti dall'erede. — _Corte di Cassazione — civile, sez. 2, n. 21803/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 8215/2023, Corte costituzionale, n. 256/1982, Corte di Cassazione — civile, sez. 2, n. 16974/2026, Corte di Cassazione — civile, sez. 2, n. 17712/2023, Corte costituzionale, n. 199/2002, Corte di Cassazione — civile, sez. 2, n. 9540/2023.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 21803/2024, Corte di Cassazione — civile, sez. 2, n. 8215/2023, Corte di Cassazione — civile, sez. 2, n. 1174/2023, Corte costituzionale, n. 256/1982, Corte di Cassazione — civile, sez. 5, n. 16429/2025, Corte di Cassazione — civile, sez. 2, n. 16974/2026.
 
 ## Fonti con versione
 - art. 700 c.c. (Facoltà di nomina e di sostituzione) — testo vigente, aggiornamento archivio n.d., versione `3f9059e40061b239` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art700
@@ -78,10 +73,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 712 c.c. (Spese) — testo vigente, aggiornamento archivio n.d., versione `a9f464e9ec013e64` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art712
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
 - art. 130 d.lgs. 14/2019 (CCII) (Relazioni e rapporti riepilogativi del curatore) — testo vigente, aggiornamento archivio 21/11/2026, versione `d6f13dc7f7b454ff` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art130
-- Corte di Cassazione — civile, sez. 2, n. 21803/2024 (testo integrale) — versione `1713527f6d2087c7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024221803O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 1174/2023 (testo integrale) — versione `ab8e751615de4b5a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023201174S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 16429/2025 (testo integrale) — versione `3db6dc90384fb4aa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025516429S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 15272/2026 (testo integrale) — versione `d651180387376a2e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026215272I&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -89,3 +80,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17712/2023
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2943, norma:ccii:130, norma:cc:2934, norma:cc:2946
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|1174/2023, pronuncia:Corte di Cassazione — civile|15272/2026, pronuncia:Corte di Cassazione — civile|16429/2025, pronuncia:Corte di Cassazione — civile|21803/2024
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

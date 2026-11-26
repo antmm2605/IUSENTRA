@@ -1,7 +1,7 @@
 # Esecuzione dei provvedimenti di rilascio degli immobili adibiti ad uso abitativo
 
-- ID: `ist-l431-esecuzione-dei-provvedimenti-di-rilascio-degli-immobili-adibiti-a` · materia: locazioni · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-l431-esecuzione-dei-provvedimenti-di-rilascio-degli-immobili-adibiti-a` · materia: locazioni · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 6 l. 431/1998, art. 7 l. 431/1998.
 
@@ -37,18 +37,16 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 333 del 2001 aveva ad oggetto il dubbio di legittimità costituzionale dell’art. 7 della legge 9 dicembre 1998, n. 431 (Disciplina delle locazioni e del rilascio degli immobili adibiti ad uso abitativo), là dove esso poneva quale condizione per la messa in esecuzione del provvedimento di rilascio dell’immobile locato, adibito ad uso abitativo, la dimostrazione, da parte del locatore, della regolarità della propria posizione fiscale quanto al pagamento dell’imposta — _Corte di Cassazione — civile, sez. 3, n. 32227/2025_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nei giudizi di legittimità costituzionale dell'art. 7 della legge 9 dicembre 1998, n. 431 (Disciplina delle locazioni e del rilascio degli immobili adibiti ad uso abitativo), promossi con ordinanze emesse il 13 gennaio 2000 dal tribunale di Firenze nel procedimento civile vertente tra Mohammed Bouf Tah e Banchi Carlo, iscritta al n. — _Corte costituzionale, n. 333/2001_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - art. 6 l. 431/1998: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 482/2000); il testo va letto con le pronunce della Corte.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 13154/2024, Corte costituzionale, n. 155/2004, Corte costituzionale, n. 62/2004, Corte costituzionale, n. 133/2004.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 25/2005.
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 13154/2024, Corte costituzionale, n. 25/2005, Corte costituzionale, n. 155/2004, Corte costituzionale, n. 62/2004, Corte di Cassazione — civile, sez. 3, n. 32227/2025, Corte di Cassazione — civile, sez. 3, n. 32232/2025.
 
 ## Fonti con versione
 - art. 6 l. 431/1998 (Rilascio degli immobili) — testo vigente, aggiornamento archivio n.d., versione `43e56ee88e044644` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art6
@@ -57,11 +55,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1669 c.c. (Rovina e difetti di cose immobili) — testo vigente, aggiornamento archivio 29/04/2026, versione `3ae095d70c721fea` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1669
 - art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 - art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
-- Corte di Cassazione — civile, sez. 3, n. 32227/2025 (testo integrale) — versione `0ac61c46ebebea10` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025332227I&rows=1&wt=json
-- Corte costituzionale, n. 333/2001 (testo integrale) — versione `cc1:fe176a88a5f5` — https://www.cortecostituzionale.it/scheda-pronuncia/2001/333
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|32227/2025, pronuncia:Corte costituzionale|155/2004, pronuncia:Corte costituzionale|62/2004, pronuncia:Corte di Cassazione — civile|13154/2024, pronuncia:Corte di Cassazione — civile|21485/2022
 - r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:1669, norma:cc:2941, norma:cpc:21, norma:cpc:25, norma:cc:2907, norma:cc:2948, norma:cpc:447bis
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|333/2001, pronuncia:Corte di Cassazione — civile|32227/2025
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Procedimento semplificato di cognizione (art. 281-decies)
 
-- ID: `ist-rito-semplificato` · materia: civile ordinario · revisione 11 · ultimo controllo 25/11/2026 13:31
+- ID: `ist-rito-semplificato` · materia: civile ordinario · revisione 12 · ultimo controllo 26/11/2026 05:59
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 281-decies c.p.c., art. 281-undecies c.p.c., art. 281-duodecies c.p.c., art. 281-terdecies c.p.c..
@@ -42,7 +42,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «rito_semplificato»
@@ -76,3 +76,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r9 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

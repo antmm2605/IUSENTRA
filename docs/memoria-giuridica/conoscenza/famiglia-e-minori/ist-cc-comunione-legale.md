@@ -1,7 +1,7 @@
 # Comunione legale
 
-- ID: `ist-cc-comunione-legale` · materia: famiglia e minori · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-comunione-legale` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 25 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 177 c.c., art. 178 c.c., art. 179 c.c., art. 180 c.c..
 
@@ -43,24 +43,19 @@
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- I1 denunciato sistema fiscale, inoltre, appare in contrasto con l'attuale regime civilistico dei rapporti patrimoniali fra i coniugi, ispirato, dopo la recente riforma del diritto di famiglia, al principio della comunione legale (art. 177 cod. civ.), secondo il quale la casa di abitazione della famiglia, acquistata in epoca successiva al matrimonio, dovrebbe far parte dei beni oggetto della comunione, e la deduzione degli oneri, di conseguenza, ragionevolmente consentita dal reddito di entrambi i coniugi. — _Corte costituzionale, n. 76/1983_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- ia non si erasciolta per via negoziale; ulteriore elemento a sostegno della ricostruzionepredetta era rappresentato dalla previsione nel contratto di acquisto del1989 di un prezzo versato dall’acquirente Benoni Pietro ai venditori, oltrealla mancata previsione in tale contratto di una clausola volta ad evitarela produzione degli effetti di cui all’art. 177 c.c. a beneficio della mogliedel predetto. — _Corte di Cassazione — civile, sez. 2, n. 24232/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ., Pierpaolo Trapin ha lamentato laviolazione e falsa applicazione degli artt. 177, 178, 179 e 934 cod. civ.,per avere la Corte incluso nella comunione legale de residuo la porzionedi edificio ottenuta dalla ristrutturazione del preesistente rustico efienile adibita a sede della sua azienda Agritur, laddove invece taleporzione costituirebbe suo bene personale ai sensi dell’art. — _Corte di Cassazione — civile, sez. 2, n. 21412/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 618 sub 1 quale bene in comunionelegale de residuo ex art. 178 cod. civ. invece che bene personale exart. — _Corte di Cassazione — civile, sez. 2, n. 21412/2026_ (passaggio letto nel testo integrale della pronuncia)
-- In tema di comunione legale, l'art. 178 c.c. disciplina laparticolare condizione dei beni acquistati dal coniuge per essere destinatiall'impresa da lui gestita e costituita dopo il matrimonio, i quali sonosoggetti al regime della comunione legale de residuo, ossia ristretta ai solibeni sussistenti al momento dello scioglimento della comunione, sicchénon opera per tali acquisti il meccanismo — _Corte di Cassazione — civile, sez. 5, n. 15246/2026_ (passaggio letto nel testo integrale della pronuncia)
-- della norma impugnata comporterebbe l'applicazione della legge italiana la quale, con riferimento ai rapporti patrimoniali tra i coniugi, prevede, in linea generale, il regime della comunione dei beni, regime al quale sarebbe sottoposto l'immobile oggetto della controversia, non potendosi questo ricondurre nell'ambito dei beni personali di cui all'art. 179 del codice civile. — _Corte costituzionale, n. 254/2006_ (passaggio letto nel testo integrale della pronuncia)
-- In particolare, ha ritenuto la corte territoriale non legittimato il lavoratore ma al più il coniuge ad impugnare la capitalizzazione richiesta per far valere il difetto di consenso del coniuge quale atto di straordinaria amministrazione ex articolo 180 codice civile. — _Corte di Cassazione — civile, sez. L, n. 29302/2024_ (passaggio letto nel testo integrale della pronuncia)
+- Per giurisprudenzaormai consolidata di questa Corte, infatti, il principio generaledell'accessione posto dall'art. 934 cod. civ., in base al quale ilRic. 2019 n. 22741 sez. 2 - ud. 5-6-2025 -8- proprietario del suolo acquista ipso iure al momento dell'incorporazionela proprietà della costruzione su di esso edificata, non trova deroganella disciplina della comunione legale tra coniugi, in quanto l'acquistodella proprietà per accessione avviene a titolo originario senza lanecessità di un'apposita manifestazione di volontà, mentre gli acquistiai quali è applicabile l'art. 177, comma 1 cod. civ. hanno caratterederivativo, essendone espressamente prevista una genesi di naturanegoziale, con la conseguenza che la costruzione realizzata in costanzadi matrimonio ed in regime di comunione legale da entrambi i coniugisul terreno di proprietà personale esclusiva di uno di essi è a sua voltaproprietà personale ed esclusiva di quest'ultimo, mentre al coniuge nonproprietario, che abbia contribuito all'onere della costruzione spetta,previo assolvimento dell'onere della prova di avere fornito il propriosostegno economico, il diritto di ripetere nei confronti dell'altro coniugele somme spese a tal fine (in ultimo, Cass. Sez. 1, n. 28258 del04/11/2019; Cass. Sez. 2, n. 27412 del 29/10/2018; Cass., Sez. Un.,n. 651 del 27/01/1996).3.2. — _Corte di Cassazione — civile, sez. 2, n. 21412/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- La giurisprudenza di legittimità, nel corso degli anni, hacompiutamente illustrato le modalità attraverso le quali, a normadell’art. 179 c.c., il coniuge acquista “beni personali”. — _Corte di Cassazione — civile, sez. 2, n. 11599/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare.
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 4, n. 26678/2026, Corte costituzionale, n. 795/1988, Corte di Cassazione — civile, sez. 2, n. 34323/2025, Corte di Cassazione — civile, sez. 2, n. 21412/2026, Corte di Cassazione — civile, sez. 2, n. 13857/2026, Corte di Cassazione — civile, sez. 2, n. 11599/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 73/1958.
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 24232/2026, Corte di Cassazione — penale, sez. 4, n. 26678/2026, Corte costituzionale, n. 795/1988, Corte costituzionale, n. 76/1983, Corte di Cassazione — civile, sez. 2, n. 21412/2026, Corte di Cassazione — civile, sez. 5, n. 15246/2026.
 
 ## Fonti con versione
 - art. 177 c.c. (Oggetto della comunione) — testo vigente, aggiornamento archivio n.d., versione `02ccdb648981daa6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art177
@@ -87,12 +82,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
 - art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
-- Corte costituzionale, n. 76/1983 (testo integrale) — versione `cc1:424e53ce476e` — https://www.cortecostituzionale.it/scheda-pronuncia/1983/76
-- Corte di Cassazione — civile, sez. 2, n. 24232/2026 (testo integrale) — versione `5b2ec901c92b4556` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224232O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 21412/2026 (testo integrale) — versione `0f2a372ef3088fa8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026221412S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 15246/2026 (testo integrale) — versione `079d667396b6e424` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026515246O&rows=1&wt=json
-- Corte costituzionale, n. 254/2006 (testo integrale) — versione `cc1:84b9758b43e7` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/254
-- Corte di Cassazione — civile, sez. L, n. 29302/2024 (testo integrale) — versione `530b875582e92d81` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024L29302O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 11599/2026 (testo integrale) — versione `8a59f1df2d4d63b0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026211599S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -100,3 +91,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|254/2006, pronuncia:Corte di Cassazione — civile|29302/2024, pronuncia:Corte di Cassazione — civile|34323/2025
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:23
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|254/2006, pronuncia:Corte di Cassazione — civile|21412/2026, pronuncia:Corte di Cassazione — civile|24232/2026, pronuncia:Corte di Cassazione — civile|29302/2024
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11599/2026, pronuncia:Corte di Cassazione — civile|21412/2026, pronuncia:Corte costituzionale|76/1983, pronuncia:Corte di Cassazione — civile|15246/2026

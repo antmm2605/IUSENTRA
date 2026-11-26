@@ -1,7 +1,7 @@
 # Pene accessorie, in particolare
 
-- ID: `ist-cp-pene-accessorie-in-particolare` · materia: penale · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-pene-accessorie-in-particolare` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 28 c.p., art. 29 c.p., art. 30 c.p., art. 31 c.p..
 
@@ -49,12 +49,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- a, in relazione alla qualecon l’incidente di esecuzione nulla era stato chiesto.Ne costituisce riprova il fatto che detto Giudice distingua tra “interdizione legale daipubblici uffici” perpetua o temporanea e sottolinei come quest’ultima possa avere una duratanon inferiore a un anno né superiore a cinque, come previsto appunto dal quinto commadell’art. 28 cod. pen..Diversamente, alla condanna di anni quattro e mesi due di reclusione inflitta dallasentenza del Tribunale di Agrigento e confermata dalla Corte di appello di Palermo conpronuncia irrevocabile in data 20 settembre 2025, ai sensi dell’art. — _Corte di Cassazione — penale, sez. 1, n. 22786/2026_ (passaggio letto nel testo integrale della pronuncia)
-- guenti domande risarcitorie einibitorie.Gruppo Tessile Incatasciato ha eccepito il preuso dei suoi marchicontenenti il termine Bugatti, la convalidazione delle sue due registrazioni(marchio nazionale “B Bugatti Station” depositato il 4 marzo 1998, n°1335501, e marchio nazionale di difesa “Bugatti Station” depositato il 28aprile 2008 n° 1335464) ex art. 28 c.p.i., e l’assenza, comunque, dirischio di confusione fra i propri marchi e le registrazioni di marchioavversarie, nonché l’insussistenza della concorrenza sleale.Il Tribunale di Roma, con sentenza pubblicata il 18/12/2018, haritenuto convalidate ex art. — _Corte di Cassazione — civile, sez. 1, n. 9216/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Alla luce dell'art. 28 del codice penale, secondo cui la legge determina i casi in cui l'interdizione dai pubblici uffici è limitata ad alcuni di essi, la norma censurata potrebbe essere intesa nel senso di sancire, in via esaustiva, una pena accessoria limitata alla sola ineleggibilità ivi disposta. — _Corte costituzionale, n. 132/2001_ (passaggio letto nel testo integrale della pronuncia)
-- ne con cui il legislatore, non travalicando dalla sua discrezionalità, ha ritenuto che la mancanza di determinate condanne penali costituisca presupposto di idoneità per la prosecuzione nell'attività (autorizzata) di esercizio della farmacia (e non è superfluo ricordare che in generale l'interdizione dai pubblici uffici già priva il condannato, ex art. 28 c.p., di ogni pubblico ufficio, di ogni incarico non obbligatorio di pubblico servizio, e della qualità ad essi inerente di pubblico ufficiale o di incaricato di pubblico servizio). — _Corte costituzionale, n. 297/1993_ (passaggio letto nel testo integrale della pronuncia)
-- e art. 29 cod.pen. per illegittimaapplicazione dell’interdizione dai pubblici uffici in assenza di impugnazione daparte del P.M. — _Corte di Cassazione — penale, sez. 7, n. 40731/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La premessa secondo cui l’interdizione dai pubblici uffici sarebbeobbligatoria soltanto in presenza di una pena detentiva non inferiore a cinque anniconfonde i distinti presupposti dell’interdizione perpetua e di quella temporanea:l’art. 29 cod. pen. collega la prima alla condanna alla reclusione per un tempo noninferiore a cinque anni e la seconda, per la durata di cinque anni, alla condannaalla reclusione per un tempo non inferiore a tre anni.5.2. — _Corte di Cassazione — penale, sez. 5, n. 39342/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Nella citata pronuncia, questa Corte a Sezioni Unite ha precisato che il grado diimpegno motivazionale richiesto in ordine ai singoli aumenti di pena è correlato all'entitàdegli stessi e tale da consentire di verificare che sia stato rispettato il rapporto diproporzione tra le pene, anche in relazione agli altri illeciti accertati, che risultino rispettati ilimiti previsti dall'art. 31 cod. pen. e che non si sia operato surrettiziamente un cumulomateriale di pene (in tal senso già Sez. U, n. 7930 del 1995, Rv. 201549-01; Sez. 1, n.52531 del 19/09/2018, Rv. 274548 - 01).1.2. — _Corte di Cassazione — penale, sez. 1, n. 20410/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -63,8 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - art. 28 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 3/1966, Corte cost. n. 113/1968); il testo va letto con le pronunce della Corte.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 232/2021, Corte di Cassazione — penale, sez. 5, n. 40364/2026, Corte costituzionale, n. 232/2021, Corte di Cassazione — penale, sez. 7, n. 10670/2026, Corte costituzionale, n. 137/1981, Corte di Cassazione — penale, sez. 1, n. 38711/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 1, n. 20410/2026.
+- 26 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 22786/2026, Corte di Cassazione — civile, sez. 1, n. 9216/2026, Corte costituzionale, n. 232/2021, Corte costituzionale, n. 132/2001, Corte costituzionale, n. 297/1993, Corte di Cassazione — penale, sez. 7, n. 40731/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -84,12 +78,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 36 c.p. (Pubblicazione della sentenza penale di condanna) — testo vigente, aggiornamento archivio n.d., versione `e86bdae5dd810d14` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art36
 - art. 37 c.p. (Pene accessorie temporanee: durata) — testo vigente, aggiornamento archivio n.d., versione `8660629591bb44bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art37
 - art. 38 c.p. (Condizione giuridica del condannato alla pena di morte) — testo vigente, aggiornamento archivio n.d., versione `61b28cc759bac814` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art38
-- Corte di Cassazione — penale, sez. 1, n. 22786/2026 (testo integrale) — versione `1a791a0f57eb6d2e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026122786S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 9216/2026 (testo integrale) — versione `0f1c9296837735cf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026109216O&rows=1&wt=json
-- Corte costituzionale, n. 132/2001 (testo integrale) — versione `cc1:04cef05f332f` — https://www.cortecostituzionale.it/scheda-pronuncia/2001/132
-- Corte costituzionale, n. 297/1993 (testo integrale) — versione `cc1:0cae30999d4a` — https://www.cortecostituzionale.it/scheda-pronuncia/1993/297
-- Corte di Cassazione — penale, sez. 7, n. 40731/2026 (testo integrale) — versione `f89c28f61d661b80` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026740731O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 39342/2026 (testo integrale) — versione `1948f8f0a42c2be0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026539342O&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 1, n. 20410/2026 (testo integrale) — versione `b0a6ab5985e77f62` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026120410S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -98,3 +87,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|132/2001, pronuncia:Corte costituzionale|297/1993, pronuncia:Corte di Cassazione — civile|9216/2026, pronuncia:Corte di Cassazione — penale|22786/2026, pronuncia:Corte di Cassazione — penale|39342/2026, pronuncia:Corte di Cassazione — penale|40731/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|20410/2026

@@ -1,7 +1,7 @@
 # Revisione (c.p.p., artt. 629-647)
 
-- ID: `ist-cpp-revisione` · materia: procedura penale · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-revisione` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 629 c.p.p., art. 629-bis c.p.p., art. 630 c.p.p., art. 631 c.p.p..
 
@@ -49,21 +49,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Deve premettersi che l'art. 629 cod. proc. pen. riserva la revisioneunicamente al "condannato"; nel caso in esame, la dichiarazione di prescrizionedel reato, è un'affermazione di responsabilità e la condanna, pur pronunciata aisoli effetti civili, presuppone, sia pur incidentalmente, l'accertamento diresponsabilità, non essendovi distinzione tra la condanna riportata agli effettipenali e quella — _Corte di Cassazione — penale, sez. 6, n. 37755/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Diversamente dalla revisione delle sentenze di condanna, che ai sensi dell'art. 629 cod. proc. pen. è ammessa "in ogni tempo", l'istanza di revocazione della confisca è soggetta, pertanto, alla previsione di un termine di decadenza individuato nel decorso di un semestre dalla verificazione di una delle cause espressamente indicate nell'art. — _Corte di Cassazione — penale, sez. 1, n. 33037/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Quanto, invece, alla revisione, è direttamente intervenuto il legislatore, il quale, modificando l’art. 629 del codice di procedura penale, attraverso l’art. — _Corte costituzionale, n. 336/2009_ (passaggio letto nel testo integrale della pronuncia)
-- datata 30 ottobre 2025 e decisa con l'impugnata ordinanza, l'IGWE aveva presentato in data 18 gennaio 2024 istanza di rescissione del giudicato ex art. 629-bis cod. proc. pen. essenzialmente impenata sull'assunto della mancata conoscenza da parte dell'imputato del processo R.G. — _Corte di Cassazione — penale, sez. 1, n. 39797/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Furio Faranda - di fiduciain seno a ricorso per cassazione avverso l’ordinanza in data 24/9/2026 dellaCorte di appello di Roma che ha dichiarato inammissibile l’istanza di rescissionedel giudicato ex art. 629-bis cod. proc. pen.visti gli atti, il provvedimento impugnato e la richiesta trattata con la procedurade plano ai sensi dell’art. — _Corte di Cassazione — penale, sez. 2, n. 39108/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il presupposto e l'effetto della rescissione del giudicato sono rimasti analoghi anche quando, in un più ampio contesto riformatore, l'istituto è stato riformulato nell'art. 629-bis cod. proc. pen. (ex art. — _Corte costituzionale, n. 192/2023_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 113/2011, Corte costituzionale, n. 121/1995, Corte di Cassazione — penale, sez. 2, n. 39143/2026, Corte costituzionale, n. 102/2019, Corte di Cassazione — penale, sez. 2, n. 39559/2026, Corte di Cassazione — penale, sez. 5, n. 16125/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 4, n. 12002/2026.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 30 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 37755/2026, Corte di Cassazione — penale, sez. 1, n. 33037/2026, Corte costituzionale, n. 113/2011, Corte costituzionale, n. 336/2009, Corte costituzionale, n. 121/1995, Corte di Cassazione — penale, sez. 1, n. 39797/2026.
 
 ## Fonti con versione
 - art. 629 c.p.p. (Condanne soggette a revisione) — testo vigente, aggiornamento archivio n.d., versione `9ab8ba2babeab0b7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art629
@@ -86,12 +80,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 645 c.p.p. (Domanda di riparazione) — testo vigente, aggiornamento archivio n.d., versione `0a955e2c59595ca7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art645
 - art. 646 c.p.p. (Procedimento e decisione) — testo vigente, aggiornamento archivio n.d., versione `f0cdbe85b033ec36` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art646
 - art. 647 c.p.p. (Risarcimento del danno e riparazione) — testo vigente, aggiornamento archivio n.d., versione `ca57c6de116ed8bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art647
-- Corte di Cassazione — penale, sez. 6, n. 37755/2026 (testo integrale) — versione `4929e6f8a83e90e8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026637755S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 33037/2026 (testo integrale) — versione `1782a4320d90ddcf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026133037S&rows=1&wt=json
-- Corte costituzionale, n. 336/2009 (testo integrale) — versione `cc1:8b6c00e2f713` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/336
-- Corte di Cassazione — penale, sez. 1, n. 39797/2026 (testo integrale) — versione `46551dea37956538` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026139797S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 2, n. 39108/2026 (testo integrale) — versione `3c7b1fde92932524` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026239108O&rows=1&wt=json
-- Corte costituzionale, n. 192/2023 (testo integrale) — versione `cc1:be03a0c4b01f` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/192
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -100,3 +88,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Revisione» → «Revisione (c.p.p., artt. 629-647)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|192/2023, pronuncia:Corte costituzionale|336/2009, pronuncia:Corte di Cassazione — penale|33037/2026, pronuncia:Corte di Cassazione — penale|37755/2026, pronuncia:Corte di Cassazione — penale|39108/2026, pronuncia:Corte di Cassazione — penale|39797/2026
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Rapporti tra i soci
 
-- ID: `ist-cc-rapporti-tra-i-soci` · materia: società e impresa · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-rapporti-tra-i-soci` · materia: società e impresa · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2253 c.c., art. 2254 c.c., art. 2255 c.c., art. 2256 c.c..
 
@@ -48,17 +48,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- viene fondata su elementi probatori tesi a dimostrare ilcomune intento sociale perseguito in conformità all’interesse dei soci della società di fatto e delle società rientranti nel suo perimetro, con assoluta funzionalità e complementarietà delle due società, integrale omogeneità degli assetti gestori e proprietari, in presenza di conferiment i ex art. 2253 c.c. atti a formare un unico patrimonio, a conferma dell’affectio societatis rinveniente nell’unica attività di impresa. — _Corte di Cassazione — civile, sez. 1, n. 7105/2025_ (passaggio letto nel testo integrale della pronuncia)
-- za di una società occulta, ma ciò non toglie chesi richieda pur sempre la partecipazione di tutti i soci all'eserciziodell'attività societaria in vista di un risultato unitario, secondo le regoledell'ordinamento interno, e che i conferimenti siano diretti a costituire unpatrimonio "comune", sottratto alla libera disponibilità dei singoli partecipi(art. 2256 c.c.) ed alle azioni esecutive dei loro creditori personali (art.2270 e 2305 c.c.), Cass. — _Corte di Cassazione — civile, sez. 5, n. 8779/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a titolo di canoni scaduti,riservandosi di agire per la risoluzione del contratto, ma con pec del 24 marzo2020, Andrea Cecchi, in qualità di socio e amministratore di “Villa Cerna” e “Villa Cerna e Rosa”, si era opposto ex art. 2257 cod. civ.; v) il dissidioinsanabile tra i soci emergeva anche dalla precedente assemblea dei soci del5 febbraio 2020, con richiesta di Cesare Cecchi di sostituire anche ilcommercialista della Società, dott. — _Corte di Cassazione — civile, sez. 1, n. 15479/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 4454/2026, Corte di Cassazione — civile, sez. 1, n. 10480/2026, Corte di Cassazione — penale, sez. 5, n. 35866/2025.
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 7105/2025, Corte di Cassazione — civile, sez. 2, n. 4454/2026, Corte di Cassazione — civile, sez. 1, n. 10480/2026, Corte di Cassazione — civile, sez. 5, n. 8779/2026, Corte di Cassazione — civile, sez. 5, n. 8782/2026, Corte di Cassazione — civile, sez. 1, n. 15479/2026.
 
 ## Fonti con versione
 - art. 2253 c.c. (Conferimenti) — testo vigente, aggiornamento archivio n.d., versione `8f8f664451d28c53` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2253
@@ -74,9 +72,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2263 c.c. (Ripartizione dei guadagni e delle perdite) — testo vigente, aggiornamento archivio n.d., versione `6260e8a68f610069` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2263
 - art. 2264 c.c. (Partecipazione ai guadagni e alle perdite rimessa alla determinazione di un terzo) — testo vigente, aggiornamento archivio n.d., versione `849171ba5a352dce` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2264
 - art. 2265 c.c. (Patto leonino) — testo vigente, aggiornamento archivio n.d., versione `a9d2905c18e9c63b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2265
-- Corte di Cassazione — civile, sez. 1, n. 7105/2025 (testo integrale) — versione `345f644ff9ffd94b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025107105O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 8779/2026 (testo integrale) — versione `59912b1556b2139e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026508779S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 15479/2026 (testo integrale) — versione `f634d9e1a244c067` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026115479I&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -84,3 +79,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10480/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15479/2026, pronuncia:Corte di Cassazione — civile|7105/2025, pronuncia:Corte di Cassazione — civile|8779/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

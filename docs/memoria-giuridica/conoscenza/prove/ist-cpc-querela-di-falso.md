@@ -1,7 +1,7 @@
 # Querela di falso
 
-- ID: `ist-cpc-querela-di-falso` · materia: prove · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-querela-di-falso` · materia: prove · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 221 c.p.c., art. 222 c.p.c., art. 223 c.p.c., art. 224 c.p.c..
 
@@ -40,20 +40,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Passando all’esame dei motivi del ricorso, il primo di essi è rubricatocome segue: nullità della sentenza per violazione dell’art. 221 c.p.c. inrelazione all’art. — _Corte di Cassazione — civile, sez. 2, n. 25658/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Proprio per tale ragione ilgiudice ha il potere di non autorizzare la presentazione della querela, appuntoper difetto di rilevanza del documento, ai sensi dell’art. 222 c.p.c. sullaquerela di falso, norma con cui il legislatore dispone: “Quando è propostaquerela di falso in corso di causa, il giudice istruttore interpella la parte cheha prodotto il documento se intende valersene in giudizio. — _Corte di Cassazione — civile, sez. L, n. 20134/2026_ (passaggio letto nel testo integrale della pronuncia)
-- dall'interpello della parteche ha prodotto il documento impugnato di falso per sapere se dellostesso intenda, o meno avvalersi, ai fini delle determinazioniconseguenziali del giudice contemplate nella seconda parte di tale articoloe dell'eventuale successiva redazione del verbale di deposito deldocumento impugnato di falso dell'art. 223 c.p.c.;che quando nel giudizio di legittimità è stata disposta la trattazione incamera di consiglio ai sensi dell'art. — _Corte di Cassazione — civile, sez. 2, n. 12254/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3”.In particolare, viene sottolineato che: -) l’art. 225 cod. proc. civ.,nella sua formulazione applicabile ratione temporis (antecedente allariforma del processo civile di cui al d. — _Corte di Cassazione — civile, sez. 3, n. 10428/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ioni non imputabili al notificante, questi, appreso dell’esito negativo, per conservare gli effetti ricollegati alla richiesta originaria deve riattivare il processo notificatorio con immediatezza e di svolgere con tempestività gli atti necessari al suo completamento, ossia senza superare il limite di tempo pari alla metà dei termini indicati dall’art. 225 c.p.c., salvo circostanze eccezionali di cui sia data prova rigorosa”. — _Corte di Cassazione — civile, sez. U, n. 6474/2026_ (passaggio letto nel testo integrale della pronuncia)
-- lla sottoscrizione apparentemente riconducibile a CACCIATOREGIANLUIGI apposta in calce all’avviso di ricevimento dell’atto spedito conraccomandata il 26/9/2011 relativa all’avviso di ricevimento n.TF9010405997/2008 dell’Agenzia delle Entrate, Direzione Provinciale diSalerno, depositata in originale nel presente giudizio, con gli effetti di cuiagli articoli 226 c.p.c. e 537 c.p.p.». — _Corte di Cassazione — civile, sez. 5, n. 12614/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 29502/2026, Corte di Cassazione — civile, sez. 5, n. 24745/2026, Corte di Cassazione — civile, sez. 2, n. 11837/2026, Corte di Cassazione — civile, sez. 1, n. 25713/2025.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 25658/2026, Corte di Cassazione — civile, sez. 5, n. 29502/2026, Corte di Cassazione — civile, sez. 5, n. 24745/2026, Corte di Cassazione — civile, sez. L, n. 20134/2026, Corte di Cassazione — civile, sez. 2, n. 12254/2026, Corte di Cassazione — civile, sez. U, n. 6474/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -67,12 +62,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 226 c.p.c. (Contenuto della sentenza) — testo vigente, aggiornamento archivio n.d., versione `9dd55fb5d5a62a3f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art226
 - art. 227 c.p.c. (Esecuzione della sentenza che ha pronunciato sulla querela) — testo vigente, aggiornamento archivio n.d., versione `4de98b6d2ee8b47f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art227
 - art. 148 d.lgs. 209/2005 (Procedura di risarcimento) — testo vigente, aggiornamento archivio 11/11/2026, versione `c72de03ee03be23a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-07;209~art148
-- Corte di Cassazione — civile, sez. 2, n. 25658/2026 (testo integrale) — versione `8937838e8f44ec72` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026225658O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 20134/2026 (testo integrale) — versione `48380ec4e50d41cf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L20134O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 12254/2026 (testo integrale) — versione `159d8519dc7fd8d3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026212254I&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 10428/2026 (testo integrale) — versione `0a1bf4d0c62e08be` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026310428O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. U, n. 6474/2026 (testo integrale) — versione `ed6da7e99b266e0b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U06474S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 12614/2026 (testo integrale) — versione `13d73acef9fd6d51` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026512614O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -81,3 +70,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12614/2026, pronuncia:Corte di Cassazione — civile|24745/2026
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs209:148, norma:cpc:152
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10428/2026, pronuncia:Corte di Cassazione — civile|12254/2026, pronuncia:Corte di Cassazione — civile|12614/2026, pronuncia:Corte di Cassazione — civile|20134/2026, pronuncia:Corte di Cassazione — civile|25658/2026, pronuncia:Corte di Cassazione — civile|6474/2026
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

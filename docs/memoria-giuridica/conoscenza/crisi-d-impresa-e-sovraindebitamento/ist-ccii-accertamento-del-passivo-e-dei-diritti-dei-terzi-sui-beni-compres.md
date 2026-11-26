@@ -1,7 +1,7 @@
 # Accertamento del passivo e diritti dei terzi sui beni compresi nella liquidazione giudiziale
 
-- ID: `ist-ccii-accertamento-del-passivo-e-dei-diritti-dei-terzi-sui-beni-compres` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-ccii-accertamento-del-passivo-e-dei-diritti-dei-terzi-sui-beni-compres` · materia: crisi d'impresa e sovraindebitamento · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 200 d.lgs. 14/2019 (CCII), art. 201 d.lgs. 14/2019 (CCII), art. 202 d.lgs. 14/2019 (CCII), art. 203 d.lgs. 14/2019 (CCII).
 
@@ -54,7 +54,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- era stata accertata con provvedimento giudiziale reso aisensi dell’art. 204 d.lgs 14/2019, nell’ambito del procedimento di liquidazionegiudiziale apertosi con la sentenza n. — _Corte di Cassazione — civile, sez. 1, n. 22421/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -64,7 +64,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 22421/2026.
 
 ## Fonti con versione
 - art. 200 d.lgs. 14/2019 (CCII) (Avviso ai creditori e agli altri interessati) — testo vigente, aggiornamento archivio 21/11/2026, versione `4f088e0ea085d7b7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art200
@@ -78,7 +79,6 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 208 d.lgs. 14/2019 (CCII) (Domande tardive) — testo vigente, aggiornamento archivio 21/11/2026, versione `09b9e5711deb22cd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art208
 - art. 209 d.lgs. 14/2019 (CCII) (Previsione di insufficiente realizzo) — testo vigente, aggiornamento archivio 21/11/2026, versione `6f84eb04c84dcf03` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art209
 - art. 210 d.lgs. 14/2019 (CCII) (Procedimenti relativi a domande di rivendica e restituzione) — testo vigente, aggiornamento archivio 21/11/2026, versione `c298c98228e9a373` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art210
-- Corte di Cassazione — civile, sez. 1, n. 22421/2026 (testo integrale) — versione `e7233aab6921f419` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026122421O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -86,3 +86,5 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Accertamento del passivo e dei diritti dei terzi sui beni compresi nella liquidazione giudiziale» → «Accertamento del passivo e diritti dei terzi sui beni compresi nella liquidazione giudiziale»); ID invariato
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|22421/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

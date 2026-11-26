@@ -1,7 +1,7 @@
 # Giudicato (c.p.p., artt. 648-654)
 
-- ID: `ist-cpp-giudicato` · materia: procedura penale · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-giudicato` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 648 c.p.p., art. 649 c.p.p., art. 650 c.p.p., art. 651 c.p.p..
 
@@ -47,23 +47,18 @@
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- pen., — non è idonea ad acquistare efficacia di giudicato, come si desume dall'art. 651-bis cod. proc. pen. Con memoria del 12/04/2026 ha insistito per l'annullamento della sentenza impugnata, in ogni caso senza rinvio, in applicazione del principio di diritto per il quale «Il giudice che, all'esito dell'udienza predibattimentale di cui all'art. — _Corte di Cassazione — penale, sez. 6, n. 27100/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Ne consegue — si legge nel ricorso — che il titolo esecutivo non era ancora completo e che, pertanto, non era maturata l'irrevocabilità formale ex art. 648 cod. proc. pen. che presuppone sia l'accertamento di responsabilità che la determinazione della pena. — _Corte di Cassazione — penale, sez. 5, n. 38861/2026_ (passaggio letto nel testo integrale della pronuncia)
-- lata al divieto di bis inidem, copre esclusivamente "il dedotto" e non anche "il deducibile", ossia lequestioni proponibili, ma non dedotte o non valutate nemmeno implicitamente.Si tratta di principi operanti anche in tema di decisioni adottate dalTribunale di sorveglianza rispetto alle quali il principio generale dell'ordinamento,esplicitato dall'art. 649 cod. proc. pen. per il giudizio di cognizione, trovaapplicazione, in forza dell'art. — _Corte di Cassazione — penale, sez. 1, n. 40619/2026_ (passaggio letto nel testo integrale della pronuncia)
-- diinammissibilità» fosse rimesso alla competente sezione penale per la discussionee la decisione nel merito;ritenuto che i motivi di ricorso sono manifestamente infondati;ritenuto, anzitutto, che la Corte territoriale ha correttamente escluso laricorrenza del ne bis in idem, poiché – nei reati di falso – l’identità del fattorilevante ai fini dell’art. 649 cod. proc. pen. va necessariamente riferita al singolodocumento oggetto di falsificazione;considerato, in tale prospettiva, che il «fatto» non coincide con la meracondotta unitaria o contestuale dell’agente, bensì con la specifica attività dicontraffazione o alterazione riferita a ciascun documento, il quale costituisce, perla sua individualità materiale e funzio — _Corte di Cassazione — penale, sez. 7, n. 39936/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 649 del codice di procedura penale e dell'art. — _Corte costituzionale, n. 118/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La disposizione è finalizzata a garantire, anche nella fase esecutiva, l'applicazione del principio generale del ne bis in idem, che trova diretta espressione nell'art. 649, comma 1, cod. proc. pen., a mente del quale «[l]'imputato prosciolto o condannato con sentenza o decreto penale divenuti irrevocabili non può essere di nuovo sottoposto a procedimento penale per il medesimo fatto, neppure se questo viene diversamente considerato per il titolo, per il grado o per le circostanze [...]». — _Corte costituzionale, n. 27/2026_ (passaggio letto nel testo integrale della pronuncia)
-- domandavano che venisse sollevata questione di legittimità costituzionale dell'art. 649 cod. proc. pen. In secondo luogo, sempre le istanti adducevano che l'ordine di demolizione fosse incompatibile con successivi provvedimenti adottati dal Comune interessato. — _Corte costituzionale, n. 7/2023_ (passaggio letto nel testo integrale della pronuncia)
+- Questa decisione ha annoverato questo tipo di pronuncia tra le sentenze di proscioglimento, valorizzando la sistematica del codice di rito, ricordando la chiara rubrica dell'art. 651-bis cod. proc. pen. e richiamando i princìpi espressi dalla giurisprudenza costituzionale e di legittimità; piano ermeneutico condiviso da ulteriori pronunce (si cita pure Sez. 6, n. 1035 del 02/12/2025 - dep. 2026, 8 Y(P., non mass. successiva alla deliberazione dell'ordinanza di rimessione). 1.4.2. — _Corte di Cassazione — penale, sez. U, n. 28647/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare.
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 37205/2026, Corte di Cassazione — penale, sez. 1, n. 36014/2026, Corte costituzionale, n. 432/1990, Corte di Cassazione — penale, sez. 1, n. 39123/2026, Corte di Cassazione — civile, sez. 1, n. 22605/2026, Corte di Cassazione — civile, sez. 3, n. 19337/2026.
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- 25 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 38861/2026, Corte di Cassazione — penale, sez. 1, n. 37205/2026, Corte di Cassazione — penale, sez. 1, n. 36014/2026, Corte costituzionale, n. 432/1990, Corte di Cassazione — penale, sez. 1, n. 40619/2026, Corte di Cassazione — penale, sez. 7, n. 39936/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -79,13 +74,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 2941 c.c. (Sospensione per rapporti tra le parti) — testo vigente, aggiornamento archivio n.d., versione `c9c5b220bda92dae` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2941
 - art. 20 c.p.c. (Foro facoltativo per le cause relative a diritti di obbligazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `a85515452e1b2416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art20
 - art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
-- Corte di Cassazione — penale, sez. 6, n. 27100/2026 (testo integrale) — versione `a90cd4b662e937b3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026627100S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 38861/2026 (testo integrale) — versione `7addf6a1d3ec0092` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026538861S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 40619/2026 (testo integrale) — versione `b1a4af1d50d9b980` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140619S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 7, n. 39936/2026 (testo integrale) — versione `c09a077555c0c055` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026739936O&rows=1&wt=json
-- Corte costituzionale, n. 118/2026 (testo integrale) — versione `cc1:e45dc786f287` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/118
-- Corte costituzionale, n. 27/2026 (testo integrale) — versione `cc1:cc1a22e5da99` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/27
-- Corte costituzionale, n. 7/2023 (testo integrale) — versione `cc1:3d80db5493f9` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/7
+- Corte di Cassazione — penale, sez. U, n. 28647/2026 (testo integrale) — versione `04291211152b7a5f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026U28647O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -94,3 +83,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2938, norma:cc:2941, norma:cpc:20, norma:cpc:21, norma:cpp:173, norma:cpp:4
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Giudicato» → «Giudicato (c.p.p., artt. 648-654)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|118/2026, pronuncia:Corte costituzionale|27/2026, pronuncia:Corte costituzionale|7/2023, pronuncia:Corte di Cassazione — penale|38861/2026, pronuncia:Corte di Cassazione — penale|39936/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|28647/2026, pronuncia:Corte di Cassazione — penale|27100/2026, pronuncia:Corte di Cassazione — penale|40619/2026

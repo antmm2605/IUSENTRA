@@ -1,7 +1,7 @@
 # Società per azioni: disposizioni generali
 
-- ID: `ist-cc-societa-per-azioni-disposizioni-generali` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-societa-per-azioni-disposizioni-generali` · materia: società e impresa · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2325 c.c., art. 2325-bis c.c., art. 2325-ter c.c., art. 2326 c.c..
 
@@ -38,23 +38,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- 2447, collocato nella Sezione X, dedicata alle "Modificazioni dello statuto" delle società, del Titolo V, del Libro V, del Codice civile, che impone, tra gli altri, agli amministratori, nel caso in cui per la perdita di oltre un terzo del capitale sociale questo si riduca al di sotto del minimo stabilito dall'art. 2327 cod. civ., il dovere di convocare l'assemblea dei soci per procedere alla ricapitalizzazione della società o alla sua trasformazione Invero, come sottolineato dal consolidato orientamento della giurisprudenza di legittimità, l'amministratore, in caso di perdite che comportino la riduzione del capitale sociale al di sotto del limite legale, deve provvedere " — _Corte di Cassazione — penale, sez. 5, n. 20000/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- era titolaredi un proprio rapporto fiscale consolidato con l’Erario, nonchéautonomo centro di imputazione di interessi con personalità giuridica,ai sensi dell’art. 2325 c.c., con capitale sociale di euro 500.000,00, inbonis nell’anno 2012, dotata di collegio sindacale e titolare di rapportidi lavoro subordinato con propria sede legale ed operativa ed ancheunità locali; non poteva, dunque, ritenersi società fittizia.3.1. — _Corte di Cassazione — civile, sez. 5, n. 28416/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 197 del 2022, ma qui comunque applicabile ratione temporis) prevede, al comma 1, che "gli atti costitutivi delle società, ad eccezione di quelle che fanno ricorso al mercato del capitale di rischio a norma dell'articolo 2325-bis del codice civile, possono, mediante clausole compromissorie, prevedere la devoluzione ad arbitri di alcune ovvero di tutte le controversie insorgenti tra i soci ovvero tra i soci e la società che abbiano ad oggetto diritti disponibili relativi al rapporto sociale". — _Corte di Cassazione — civile, sez. 1, n. 9434/2023_ (passaggio letto nel testo integrale della pronuncia)
-- 5 del 2003 prevede che "gli atti costitutivi delle società, ad eccezione di quelle che fanno ricorso al mercato del capitale di rischio a norma dell'articolo 2325-bis del codice civile, possono, mediante clausole compromissorie, prevedere la devoluzione ad arbitri di alcune ovvero di tutte le controversie insorgenti tra i soci ovvero tra i soci e la società che abbiano ad oggetto diritti disponibili relativi al rapporto sociale"; ii) il tenore letterale della clausola compromissoria di cui all’art. — _Corte di Cassazione — civile, sez. 6, n. 5420/2022_ (passaggio letto nel testo integrale della pronuncia)
-- 2447", si interpreta nel senso che tale evento: si verifica solo quando la perdita di esercizio di consistenza superiore al terzo del capitale determina la riduzione di questo al disotto del minimo stabilito dalla legge (art. 2327 cod. civ., per la società per azioni; art. — _Corte di Cassazione — civile, sez. 1, n. 4347/2022_ (passaggio letto nel testo integrale della pronuncia)
-- D'altro canto, l'oggetto sociale ex art. 2328 cod. civ. consiste nel tipo di attività economica che la società di propone di svolgere ed in ragione della quale è stata costituita. — _Corte di Cassazione — penale, sez. 5, n. 13299/2025_ (passaggio letto nel testo integrale della pronuncia)
-- he il presidente della società finanziaria regolata dalla legge impugnata è nominato dalla Regione Siciliana e, al terzo comma, che il predetto presidente provvederà all'assunzione del direttore generale (la cui carica è prevista durare sino all'approvazione dello Statuto), contrasterebbe con la disciplina del codice civile, e in particolare con l'art. 2328 cod. civ., che nega la possibilità di procedere alle suddette nomine prima della costituzione della società. — _Corte costituzionale, n. 35/1992_ (passaggio letto nel testo integrale della pronuncia)
+- Peraltro, identica disposizione è contenuta nell'art. 2447, collocato nella Sezione X, dedicata alle "Modificazioni dello statuto" delle società, del Titolo V, del Libro V, del Codice civile, che impone, tra gli altri, agli amministratori, nel caso in cui per la perdita di oltre un terzo del capitale sociale questo si riduca al di sotto del minimo stabilito dall'art. 2327 cod. civ., il dovere di convocare l'assemblea dei soci per procedere alla ricapitalizzazione della società o alla sua trasformazione Invero, come sottolineato dal consolidato orientamento della giurisprudenza di legittimità, l'amministratore, in caso di perdite che comportino la riduzione del capitale sociale al di sotto del limite legale, deve provvedere "senza indugio" alla convocazione dell'assemblea perché deliberi la ricapitalizzazione o la trasformazione o lo scioglimento della società (cfr., ex plurimis, Sez. 5, n. 7816 del 09/01/2025, Rv. 287635 — 01). — _Corte di Cassazione — penale, sez. 5, n. 20000/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare.
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 27689/2026, Corte di Cassazione — civile, sez. 5, n. 27690/2026.
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 28416/2026, Corte di Cassazione — civile, sez. 5, n. 27689/2026, Corte di Cassazione — civile, sez. 5, n. 27690/2026, Corte di Cassazione — civile, sez. 1, n. 9434/2023, Corte di Cassazione — civile, sez. 6, n. 5420/2022, Corte di Cassazione — civile, sez. 1, n. 4347/2022.
 
 ## Fonti con versione
 - art. 2325 c.c. (Responsabilità) — testo vigente, aggiornamento archivio n.d., versione `2af381e41687c02a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2325
@@ -70,15 +65,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
 - art. 3 d.lgs. 168/2003 (Competenza per materia delle sezioni specializzate) — testo vigente, aggiornamento archivio n.d., versione `e8dffe114b3924f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-27;168~art3
 - Corte di Cassazione — penale, sez. 5, n. 20000/2026 (testo integrale) — versione `1c2b1e5349927105` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026520000S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 28416/2026 (testo integrale) — versione `07fd17a561637173` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528416O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 9434/2023 (testo integrale) — versione `e0b55405296676c5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023109434O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 6, n. 5420/2022 (testo integrale) — versione `a1fb2a4fe376e1a4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022605420O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 4347/2022 (testo integrale) — versione `c5d52b4267715117` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022104347O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 13299/2025 (testo integrale) — versione `7a36390ab94c16b0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025513299S&rows=1&wt=json
-- Corte costituzionale, n. 35/1992 (testo integrale) — versione `cc1:b344324258d9` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/35
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|35/1992, pronuncia:Corte di Cassazione — civile|27689/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:23, norma:dlgs168:3, norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|35/1992, pronuncia:Corte di Cassazione — civile|28416/2026, pronuncia:Corte di Cassazione — civile|4347/2022, pronuncia:Corte di Cassazione — civile|5420/2022, pronuncia:Corte di Cassazione — civile|9434/2023, pronuncia:Corte di Cassazione — penale|13299/2025
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # La decisione della controversia
 
-- ID: `ist-dlgs546-la-decisione-della-controversia` · materia: tributario · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs546-la-decisione-della-controversia` · materia: tributario · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 36 d.lgs. 546/1992, art. 37 d.lgs. 546/1992, art. 38 d.lgs. 546/1992.
 
@@ -41,8 +41,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- (e nel caso di speciedell’art. 36, comma 2, d.lgs. n. 546 del 1992) e riconducibile all’ipotesi dinullità della sentenza ai sensi dell’art. — _Corte di Cassazione — civile, sez. 5, n. 29484/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 133 (Disposizioni in materia di perequazione, razionalizzazione e federalismo fiscale), nella parte in cui stabilisce l'interpretazione autentica dell'art. 38, comma 2, del d.lgs. 31 dicembre 1992, n. 546 (Disposizioni sul processo tributario in attuazione della delega al Governo contenuta nell'art. — _Corte costituzionale, n. 525/2000_ (passaggio letto nel testo integrale della pronuncia)
+- In tema di inidoneità della notificazione della sentenza in allegatoall’istanza di sgravio a provocare la decorrenza del termine breve diimpugnazione, si intende dare continuità all’orientamento richiamato, infunzione dell’esigenza di assicurare adeguata garanzia del diritto di difesaNumero registr o generale 2709/2018 della parte destinataria della notificazione in relazione agli effettidecadenziali derivanti dall’inosservanza del termine breve di impugnazioneed alla necessità di valutazione tecnica del comportamento processuale daassumere, resa ancor più stringente nel processo tributario dalle peculiarimodalità di notificazione diretta a mezzo posta o mediante consegna direttaall’ente impositore della sentenza di primo e secondo grado, previstedall’art. 38 d. lgs. n. 546 del 1992 attraverso il richiamo all’art. 16 d. lgs.n. 546 del 1992, che rendono allo scopo necessaria una notificazionefinalizzata, in modo univoco e percepibile dal destinatario, all’accelerazionedel termine del passaggio in giudicato.1.6. — _Corte di Cassazione — civile, sez. 5, n. 27904/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -54,7 +53,7 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
 - art. 38 d.lgs. 546/1992: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 525/2000); il testo va letto con le pronunce della Corte.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 29487/2026, Corte di Cassazione — civile, sez. 5, n. 29496/2026, Corte di Cassazione — civile, sez. 5, n. 27079/2026, Corte di Cassazione — civile, sez. 5, n. 29088/2026, Corte di Cassazione — civile, sez. 5, n. 27904/2026, Corte di Cassazione — civile, sez. 5, n. 27239/2026.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 29484/2026, Corte di Cassazione — civile, sez. 5, n. 29487/2026, Corte di Cassazione — civile, sez. 5, n. 29496/2026, Corte di Cassazione — civile, sez. 5, n. 27079/2026, Corte di Cassazione — civile, sez. 5, n. 29088/2026, Corte di Cassazione — civile, sez. 5, n. 27239/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -67,8 +66,7 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 87 d.lgs. 175/2024 (testo unico della giustizia tributaria) (Sospensione del processo) — testo vigente, aggiornamento archivio 24/11/2026, versione `f7b4e2f6ff391002` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art87
 - art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
-- Corte di Cassazione — civile, sez. 5, n. 29484/2026 (testo integrale) — versione `ba34309a245e9a1f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529484O&rows=1&wt=json
-- Corte costituzionale, n. 525/2000 (testo integrale) — versione `cc1:8191d7fc09e7` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/525
+- Corte di Cassazione — civile, sez. 5, n. 27904/2026 (testo integrale) — versione `8d9843d3ff36f5c3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026527904O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -77,3 +75,5 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:22, norma:cpc:409, norma:dlgs546:2
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|525/2000, pronuncia:Corte di Cassazione — civile|29484/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27904/2026

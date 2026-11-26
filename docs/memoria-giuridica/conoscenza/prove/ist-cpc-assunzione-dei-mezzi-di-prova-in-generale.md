@@ -1,7 +1,7 @@
 # Assunzione dei mezzi di prova in generale
 
-- ID: `ist-cpc-assunzione-dei-mezzi-di-prova-in-generale` · materia: prove · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-assunzione-dei-mezzi-di-prova-in-generale` · materia: prove · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 202 c.p.c., art. 203 c.p.c., art. 204 c.p.c., art. 205 c.p.c..
 
@@ -44,16 +44,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Infatti, le forme del procedimento di assunzione sono regolate dalla lex loci: l'art. 204 c.p.c. presuppone, infatti, la riconoscibilità all'attività istruttoria svolta dall'autorità giudiziaria estera secondo la legge processuale del proprio Stato di effetti identici a quelli che essa avrebbe se eseguita secondo le norme interne. — _Corte di Cassazione — civile, sez. 2, n. 3184/2024_ (passaggio letto nel testo integrale della pronuncia)
-- e si dovrebbe concludere nel senso che la delega per assumere testimoni o parti residenti può essere disposta solo se gli stessi vengano assunti da un collegio, in quanto il giudice delegato che interroga le parti o i testi svolge funzioni, se non decisorie, certamente valutative (basti pensare alla risoluzione degli incidenti relativi alla prova: art. 205 cod. proc. civ.); che analogamente funzioni valutative vengono svolte nella delega della consulenza tecnica d'ufficio (basti pensare alle questioni sorte durante le indagini del consulente: art. — _Corte costituzionale, n. 376/2007_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 23621/2026, Corte costituzionale, n. 376/2007, Corte di Cassazione — civile, sez. 1, n. 16662/2024, Corte di Cassazione — civile, sez. 3, n. 18007/2025, Corte di Cassazione — civile, sez. 3, n. 8540/2024.
+- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 23621/2026, Corte costituzionale, n. 376/2007, Corte di Cassazione — civile, sez. 1, n. 16662/2024, Corte di Cassazione — civile, sez. 2, n. 3184/2024, Corte costituzionale, n. 376/2007, Corte di Cassazione — civile, sez. 3, n. 18007/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -65,8 +64,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 207 c.p.c. (Processo verbale dell'assunzione) — testo vigente, aggiornamento archivio n.d., versione `eb69a031a88b955d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art207
 - art. 208 c.p.c. (Decadenza dall'assunzione) — testo vigente, aggiornamento archivio n.d., versione `68c7aa0a08d0dae5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art208
 - art. 209 c.p.c. (Chiusura dell'assunzione) — testo vigente, aggiornamento archivio n.d., versione `06c7acf912b37c40` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art209
-- Corte di Cassazione — civile, sez. 2, n. 3184/2024 (testo integrale) — versione `e52ccff8c0ee50ed` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024203184S&rows=1&wt=json
-- Corte costituzionale, n. 376/2007 (testo integrale) — versione `cc1:259f4ad0dd7b` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/376
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -74,3 +71,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23621/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|376/2007, pronuncia:Corte di Cassazione — civile|3184/2024
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Delitti contro il patrimonio: disposizioni comuni sulla procedibilità
 
-- ID: `ist-cp-delitti-contro-il-patrimonio-disposizioni-comuni-sulla-procedibilit` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-il-patrimonio-disposizioni-comuni-sulla-procedibilit` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 649-bis c.p..
 
@@ -35,20 +35,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- La modifica legislativa si sarebbe collocata nel contesto di un più ampio intervento di contrasto ai reati contro la pubblica amministrazione, nel quale si sono altresì estese (ai sensi del novellato art. 649-bis cod. pen.) le ipotesi di procedibilità d'ufficio delle condotte di cui all'art. — _Corte costituzionale, n. 46/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Ciò premesso, essendo il ricorso tempestivo ed essendo state acquisiteagli atti valide e rituali remissioni di querela e la contestuale accettazione dellestesse, i reati di triffa per cui si procede, procedibili a querela, a seguito dellamodifica apportata all'art. 649-bis cod. pen. dall'art. — _Corte di Cassazione — penale, sez. 2, n. 34105/2026_ (passaggio letto nel testo integrale della pronuncia)
-- con riferimento alla recidiva e all’operatività omeno della previsione di cui all’art. 649-bis cod. pen. in tema di delitti contro ilpatrimonio.6. — _Corte di Cassazione — penale, sez. 1, n. 25317/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 103», e dell'art. 649-bis del codice penale, promosso dal Tribunale ordinario di Firenze, sezione prima penale, nel procedimento a carico di I. — _Corte costituzionale, n. 4/2023_ (passaggio letto nel testo integrale della pronuncia)
+- Ragionamento questo che sarebbeconfermato dalla giurisprudenza di legittimità, anche in analogia con quantoindicato da Sez. U. n. 3585/2021 con riferimento alla recidiva e all’operatività omeno della previsione di cui all’art. 649-bis cod. pen. in tema di delitti contro ilpatrimonio.6. — _Corte di Cassazione — penale, sez. 1, n. 25317/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 26323/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 34105/2026, Corte di Cassazione — penale, sez. 2, n. 26323/2026, Corte costituzionale, n. 46/2024, Corte costituzionale, n. 4/2023.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -59,13 +57,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
-- Corte costituzionale, n. 46/2024 (testo integrale) — versione `cc1:2af59bba3d76` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/46
-- Corte di Cassazione — penale, sez. 2, n. 34105/2026 (testo integrale) — versione `c4ce988b2bb8d1cf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026234105S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 25317/2026 (testo integrale) — versione `d0393876cca9119b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026125317S&rows=1&wt=json
-- Corte costituzionale, n. 4/2023 (testo integrale) — versione `cc1:fe41a142bd15` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/4
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|26323/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2941, norma:cc:2942, norma:cpc:22, norma:cpc:409, norma:cp:157, norma:cpp:4, norma:cpp:6
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|4/2023, pronuncia:Corte di Cassazione — penale|34105/2026
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|46/2024

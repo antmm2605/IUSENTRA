@@ -1,7 +1,7 @@
 # Testimonianza (c.p.p., artt. 194-207)
 
-- ID: `ist-cpp-testimonianza` · materia: procedura penale · revisione 7 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-testimonianza` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 194 c.p.p., art. 195 c.p.p., art. 196 c.p.p., art. 197 c.p.p..
 
@@ -47,24 +47,24 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- difensore e l'ufficio del testimone trova la sua naturale collocazione tra leregole deontologiche, alle quali, per la loro stessa struttura e funzione, spetta diindividuare in quali casi il "munus" difensivo non possa conciliarsi con l'ufficio ditestimone)».Alla stregua di siffatte pronunce ed alla luce della considerazione che la normadi cui all'art. 197 cod. proc. pen. non è suscettibile di interpretazione analogica, inquanto norma eccezionale, deve ritenersi l’insussistenza di una situazione d’in-compatibilità tra l’ufficio di testimone e quello di difensore, con la conseguenza cheil difensore era legittimato a sottoscrivere il ricorso.Dal che deriva il rigetto dell’eccezione preliminare sollevata dalla società — _Corte di Cassazione — penale, sez. 2, n. 18557/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- pen.), ed è contemplata l'applicazione dell'art. 194 cod. proc. pen., relativo all'oggetto e ai limiti della testimonianza (art. — _Corte costituzionale, n. 361/1998_ (passaggio letto nel testo integrale della pronuncia)
-- nza di specifica autorizzazione, sulla base delle risultanze dibattimentali, evidenziando che il teste Panerai ha riferito di aver rinvenuto, in prossimità dell'isola ecologica, un ammasso di rifiuti contenenti una lavatrice e mobili vari, riconducibili allo svuotamento dell'appartamento della defunta madre della signora Verna la quale, sentita ex art. 195 cod.proc.pen., ha riferito di avere individuato il numero telefonico di tale Gianni, di averlo contattato e di averlo incaricato dello svuotamento dell'appartamento, di avere quindi riconosciuto nell'imputato la persona incaricata. — _Corte di Cassazione — penale, sez. 7, n. 39401/2026_ (passaggio letto nel testo integrale della pronuncia)
-- - non mostra apprezzabili diversità rispetto a quella che trova disciplina normativa nell'art. 195 cod. proc. pen. e, segnatamente, nelle regole di rito che attengono alla testimonianza indiretta degli ufficiali ed agenti di polizia giudiziaria: non senza considerare, inoltre, ai fini del concreto reperimento della regula iuris da applicare, che, nella specie, l'esame della fonte diretta risulta impossibile per la sopravvenuta morte della stessa; che, dunque, — _Corte costituzionale, n. 193/2006_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale degli artt. 195, comma 4, e 500 del codice di procedura penale, promosso, nell'ambito di un procedimento penale, dal Tribunale di Potenza con ordinanza del 12 giugno 2001, iscritta al n. — _Corte costituzionale, n. 258/2003_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nei giudizi di legittimità costituzionale dell'art. 195, comma 4, del codice di procedura penale, promossi, nell'ambito di diversi procedimenti penali, dal Tribunale di Milano con ordinanza del 15 gennaio 2002, dalla Corte di assise di Perugia con ordinanza in data 8 novembre 2001 e dal Tribunale di Varese con ordinanza del 13 novembre 2001, rispettivamente iscritte al n. — _Corte costituzionale, n. 489/2002_ (passaggio letto nel testo integrale della pronuncia)
-- 254537-01).Va inoltre aggiunto che, a norma dell'art. 196 cod. proc. pen., lacapacità a testimoniare è presunta, perché riconosciuta ad «[o]gni persona»(cfr. — _Corte di Cassazione — penale, sez. 3, n. 40683/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Ebbene, la risposta a detta doglianza passa attraverso larievocazione e la condivisione della giurisprudenza di questa Corte secondo cui ildivieto e le limitazioni all'utilizzazione della testimonianza indiretta previsti dalcomma 4 dell'art. 195 cod. proc. pen. non si applicano nei confronti degli ufficialio agenti della polizia giudiziaria sentiti a proposito degli esiti di indagini condottein un paese straniero da forze locali o internazionali di polizia, sempre chel'informazione sia riferita ad organismi di polizia qualificati e ben individuati (Sez.6, n. 4844 del 14/11/2018, dep. 2019, Ludovisi, Rv. 275046 – 02; Sez. 6, n. 14239del 15/12/2003, dep. 2005, Farina, Rv. 231457; Sez. F, n. 34180 del 18/08/2009,Er., Rv. 245375-01). — _Corte di Cassazione — penale, sez. 5, n. 39347/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Mentre l'art. 199-bis cod. proc. pen. concerne una impugnazione sempre e comunque attinente al rapporto processuale penale, l'art. 202, secondo comma, st. cod. riguarda le impugnazioni attinenti esclusivamente ai rapporti processuali civili inseriti nel processo penale, si' da trovare applicazione anche nei confronti del pubblico ministero, allorche' quest'ultimo abbia proposto la sola impugnazione prevista dall'art. 196 del codice di procedura penale (riguardo all'esercizio dell'azione civile da parte del pubblico ministero nell'interesse di incapaci); onde, il parallelo che si vorrebbe veder realizzato appieno, e quindi anche nei riguardi del termine per la notifica della dichiarazione di gravame, tra l'esercizio del diritto di impugnazione quale disciplinato nell'art. 202, secondo comma, e l'esercizio del diritto di impugnazione quale disciplinato nell'art. 199-bis, mette di fronte due situazioni non omogenee e di cui, percio', non puo' dirsi irrazionale una disciplina eventualmente differenziata. — _Corte costituzionale, n. 33/1986_ (massima: fatti e motivazione della decisione non letti)
+- Alla stregua di siffatte pronunce ed alla luce della considerazione che la normadi cui all'art. 197 cod. proc. pen. non è suscettibile di interpretazione analogica, inquanto norma eccezionale, deve ritenersi l’insussistenza di una situazione d’in-compatibilità tra l’ufficio di testimone e quello di difensore, con la conseguenza cheil difensore era legittimato a sottoscrivere il ricorso. — _Corte di Cassazione — penale, sez. 2, n. 18557/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- È dichiarato costituzionalmente illegittimo - in applicazione dell'art. 27 della legge n. 87 del 1953 - l'art. 197-bis, comma 3, cod. proc. pen., nella parte in cui prevede l'assistenza di un difensore anche per le dichiarazioni rese dalle persone, indicate al comma 1 del medesimo art. 197-bis, nei cui confronti sia stata pronunciata sentenza di assoluzione "perché il fatto non sussiste" divenuta irrevocabile. — _Corte costituzionale, n. 21/2017_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare.
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
 - art. 197-bis c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 381/2006); il testo va letto con le pronunce della Corte.
-- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 39667/2026, Corte di Cassazione — penale, sez. 6, n. 39447/2026, Corte di Cassazione — penale, sez. 7, n. 35316/2026, Corte di Cassazione — penale, sez. 5, n. 39347/2026, Corte di Cassazione — penale, sez. 3, n. 33612/2026, Corte costituzionale, n. 283/1997.
+- Corte costituzionale, n. 33/1986: disponibile solo la massima; fatti e motivazione non letti.
+- Corte costituzionale, n. 21/2017: disponibile solo la massima; fatti e motivazione non letti.
+- 26 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 39667/2026, Corte di Cassazione — penale, sez. 6, n. 39447/2026, Corte di Cassazione — penale, sez. 7, n. 35316/2026, Corte costituzionale, n. 361/1998, Corte di Cassazione — penale, sez. 7, n. 39401/2026, Corte costituzionale, n. 193/2006.
 
 ## Fonti con versione
 - art. 194 c.p.p. (Oggetto e limiti della testimonianza) — testo vigente, aggiornamento archivio n.d., versione `9ffdd6ad7c9b70bd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art194
@@ -83,13 +83,10 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 206 c.p.p. (Assunzione della testimonianza di agenti diplomatici) — testo vigente, aggiornamento archivio n.d., versione `3c600fff1595dfc7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art206
 - art. 206-bis c.p.p. (Assunzione della testimonianza di cardinali) — testo vigente, aggiornamento archivio n.d., versione `f4b9d32983b75808` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art206bis
 - art. 207 c.p.p. (Testimoni sospettati di falsità o reticenza Testimoni renitenti) — testo vigente, aggiornamento archivio n.d., versione `4a62f577f3a0457a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art207
+- Corte di Cassazione — penale, sez. 5, n. 39347/2026 (testo integrale) — versione `ef30e89432cfe43e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026539347S&rows=1&wt=json
+- Corte costituzionale, n. 33/1986 (testo integrale) — versione `cc1:6f4c4fdc6f1a` — https://www.cortecostituzionale.it/scheda-pronuncia/1986/33
 - Corte di Cassazione — penale, sez. 2, n. 18557/2026 (testo integrale) — versione `b7d9b5016628c7f6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026218557S&rows=1&wt=json
-- Corte costituzionale, n. 361/1998 (testo integrale) — versione `cc1:2764e204835c` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/361
-- Corte di Cassazione — penale, sez. 7, n. 39401/2026 (testo integrale) — versione `42ea502f4a07a687` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026739401O&rows=1&wt=json
-- Corte costituzionale, n. 193/2006 (testo integrale) — versione `cc1:c66d78818100` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/193
-- Corte costituzionale, n. 258/2003 (testo integrale) — versione `cc1:96a5994b6c3e` — https://www.cortecostituzionale.it/scheda-pronuncia/2003/258
-- Corte costituzionale, n. 489/2002 (testo integrale) — versione `cc1:5187acc5cf9b` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/489
-- Corte di Cassazione — penale, sez. 3, n. 40683/2026 (testo integrale) — versione `e30b8cc457497109` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026340683S&rows=1&wt=json
+- Corte costituzionale, n. 21/2017 (testo integrale) — versione `cc1:38959b2cdfa4` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/21
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -99,3 +96,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4
 - r7 · 25/11/2026 13:31 · titolo o materia cambiati («Testimonianza» → «Testimonianza (c.p.p., artt. 194-207)»); ID invariato
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|193/2006, pronuncia:Corte costituzionale|258/2003, pronuncia:Corte costituzionale|361/1998, pronuncia:Corte costituzionale|489/2002, pronuncia:Corte di Cassazione — penale|39401/2026, pronuncia:Corte di Cassazione — penale|40683/2026
+- r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|21/2017, pronuncia:Corte costituzionale|33/1986, pronuncia:Corte di Cassazione — penale|39347/2026

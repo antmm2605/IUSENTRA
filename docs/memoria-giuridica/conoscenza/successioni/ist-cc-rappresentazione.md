@@ -1,7 +1,7 @@
 # Rappresentazione (c.c., artt. 467-469)
 
-- ID: `ist-cc-rappresentazione` · materia: successioni · revisione 7 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-rappresentazione` · materia: successioni · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 467 c.c., art. 468 c.c., art. 469 c.c..
 
@@ -42,20 +42,17 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 18319).Si è chiarito che il discendente legittimo o naturale(rappresentante), nel subentrare nel luogo e nel gradodell’ascendente, rappresentato, che non possa o non voglia accettarel’eredità, ex art. 467 c.c., succede direttamente al de cuius; èpacifico che avendo la rinunzia all’eredità efficacia ex tunc,retroagisce alla data della apertura della successione, con laconseguenza che il rinunziante è considerato come se non vi fossemai stato chiamato (art. — _Corte di Cassazione — civile, sez. 1, n. 8579/2026_ (passaggio letto nel testo integrale della pronuncia)
-- D’altronde l’art. 468 c.c. esprime una scelta normativa intenzionale, con cui si è inteso superare il diverso disposto del codice civile del 1865 , p oiché mentre "il progetto preliminare aveva, nella successione testamentaria, ammesso la rappresentazione anche a favore dei discendenti dell'erede o legatario "istituito", non solo se fratello o sorella, ma anche se discenden — _Corte di Cassazione — civile, sez. 2, n. 8191/2024_ (passaggio letto nel testo integrale della pronuncia)
-- ichiesta con formazione di due grandi quote, pari ai venti quarantaduesimi per l’intero per la posizione di Nicola Froggio Francica e ai ventidue quarantaduesimi per la quota da attribuire a Raffaela Cipriani, Francesca Cipriani, Saverio Silvagni e Giuseppe Silvagni, nel cui ambito l’attribuzione ai comunisti sarebbe dovuta avvenire per stirpi, ex art.469 c.c., non essendo mai stata oggetto di contestazione la sussistenza dei presupposti di operatività della norma richiamata. — _Corte di Cassazione — civile, sez. 2, n. 5852/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Quando ricorrono i presupposti della rappresentazione, il diritto di accrescimento rimane subordinato al fatto che il rappresentante non voglia o non possa accettare, e sempre che non vi siano ulteriori discendenti: la rappresentazione opera in infinito (art. 469 c.c.). — _Corte di Cassazione — civile, sez. 2, n. 29146/2022_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - art. 467 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 79/1969); il testo va letto con le pronunce della Corte.
 - art. 468 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 79/1969); il testo va letto con le pronunce della Corte.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 15/2006, Corte costituzionale, n. 259/1993, Corte costituzionale, n. 71/1976, Corte costituzionale, n. 15/2006, Corte costituzionale, n. 377/1994.
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 8579/2026, Corte costituzionale, n. 15/2006, Corte costituzionale, n. 259/1993, Corte costituzionale, n. 71/1976, Corte di Cassazione — civile, sez. 2, n. 8191/2024, Corte costituzionale, n. 15/2006.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -66,10 +63,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 141-quater d.lgs. 206/2005 (codice del consumo) (Trasparenza, efficacia, equità e libertà) — testo vigente, aggiornamento archivio n.d., versione `1fcd20d5af3eb5b3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art141quater
 - art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
-- Corte di Cassazione — civile, sez. 1, n. 8579/2026 (testo integrale) — versione `22347cd7530e511d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026108579O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 8191/2024 (testo integrale) — versione `7391f5c2035434f1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024208191O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 5852/2025 (testo integrale) — versione `f05476d385050c15` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025205852O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 29146/2022 (testo integrale) — versione `89a9fdc331cbebca` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022229146S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -79,3 +72,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2942, norma:cpc:25, norma:cpc:409, norma:dlgs206:141quater, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r7 · 25/11/2026 13:31 · titolo o materia cambiati («Rappresentazione» → «Rappresentazione (c.c., artt. 467-469)»); ID invariato
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29146/2022, pronuncia:Corte di Cassazione — civile|5852/2025, pronuncia:Corte di Cassazione — civile|8191/2024, pronuncia:Corte di Cassazione — civile|8579/2026
+- r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

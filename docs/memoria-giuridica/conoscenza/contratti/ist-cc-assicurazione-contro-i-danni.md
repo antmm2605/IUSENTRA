@@ -1,7 +1,7 @@
 # Assicurazione contro i danni
 
-- ID: `ist-cc-assicurazione-contro-i-danni` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-assicurazione-contro-i-danni` · materia: contratti · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1904 c.c., art. 1905 c.c., art. 1906 c.c., art. 1907 c.c..
 
@@ -52,20 +52,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- izza percui è processo ascrive alla Pellegrino la qualità non già di contraente, ma diportatore del rischio oggetto del contratto (cioè di persona dalla cui esistenza invita - ovvero dal cui licenziamento - dipendeva l’insorgere del dirittoall’indennizzo); ad IBL Banca quella di contraente/beneficiaria (titolaredell’interesse esposto al rischio ex art. 1904 c.c.) e alla Compagnia quella – N. — _Corte di Cassazione — civile, sez. 3, n. 22135/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ualificazione delrapporto assicurativo dedotto in controversia.Il contenuto oggettivo del contratto in parola – per come accertatodal giudice di merito – consiste nella copertura dei danni causati (ancheda incendio) all’impianto di miscelazione concesso dalla contraenteIn un contratto del genere, la qualità di assicurato – individuata, amente dell’art. 1904 cod. civ., in base alla titolarità dell’interessecontrario all’avverarsi del rischio garantito – va senza dubbio attribuitaalla società di leasing: l’interesse esposto al rischio del perimento o deldanneggiamento dell’impianto è, infatti, soltanto quello del proprietariodel bene, mentre l’utilizzatore è portatore di un diverso interesse almantenimento dell’ — _Corte di Cassazione — civile, sez. 3, n. 18485/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Mentre la rendita INAIL costituisce «un trattamento economico che soddisfa la medesima perdita al cui ristoro è volta la disciplina del danno civilistico» - tanto che gli importi corrisposti a titolo di rendita, a favore del danneggiato, vanno detratti dal risarcimento complessivo dovuto dal terzo danneggiante, ai sensi dell'art. 1905 del codice civile, utilizzando lo «strumento del defalco» -, la pensione di reversibilità «trae il suo fondamento nel vincolo solidaristico e non nella necessità di rimuovere le conseguenze dannose prodotte dal fatto illecito del terzo». — _Corte costituzionale, n. 100/2022_ (passaggio letto nel testo integrale della pronuncia)
-- (b") avrebbe privato di ogni efficacia il contratto, dal momento che se per "scoppio" si fosse inteso solo quello causato da una pressione eccedente quella normale di esercizio, mai nessuno scoppio sarebbe stato indennizzabile: l'anomala pressione di esercizio, infatti, avrebbe costituito un vizio intrinseco della cosa assicurata, del quale già l'art. 1906 c.c. escludeva l'indennizzabilità. — _Corte di Cassazione — civile, sez. 3, n. 31345/2022_ (passaggio letto nel testo integrale della pronuncia)
-- 3 c.p.c., per violazione e ( o ) falsa applicazione delle norme e dei principi in tema di perizia contrattuale con riferimento agli asseriti limiti del mandato rispetto alla questione della sottoassicurazione ex art. 1907 c.c. Il motivo è incentrato sull’avere la Corte d’Appello ritenuto che costituirebbe “questione giuridica”, esclusa dal mandato ai periti R.g. — _Corte di Cassazione — civile, sez. 3, n. 3487/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Un’assicurazione contro i danni potrebbe essere indifferentemente stipulata a valore pieno o in sottoassicurazione (art. 1907 c.c.);e la seconda eventualità non sarebbe certo uno “squilibrio” del contratto, ma una libera pattuizione delle partiespressamente prevista e consentita dalla legge. — _Corte di Cassazione — civile, sez. 3, n. 33402/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 18458/2026, Corte di Cassazione — civile, sez. 3, n. 19282/2026, Corte di Cassazione — civile, sez. 3, n. 19283/2026.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 22135/2026, Corte di Cassazione — civile, sez. 3, n. 18458/2026, Corte di Cassazione — civile, sez. 3, n. 18485/2026, Corte di Cassazione — civile, sez. 3, n. 19282/2026, Corte costituzionale, n. 100/2022, Corte di Cassazione — civile, sez. 3, n. 31345/2022.
 
 ## Fonti con versione
 - art. 1904 c.c. (Interesse all'assicurazione) — testo vigente, aggiornamento archivio n.d., versione `55096c9927d4e783` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1904
@@ -85,15 +80,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1918 c.c. (Alienazione delle cose assicurate) — testo vigente, aggiornamento archivio n.d., versione `dd6d6142564405ca` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1918
 - art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
-- Corte di Cassazione — civile, sez. 3, n. 22135/2026 (testo integrale) — versione `b9c4e5b144297603` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026322135O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 18485/2026 (testo integrale) — versione `b0947975bb25f458` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026318485O&rows=1&wt=json
-- Corte costituzionale, n. 100/2022 (testo integrale) — versione `cc1:cb564b22beed` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/100
-- Corte di Cassazione — civile, sez. 3, n. 31345/2022 (testo integrale) — versione `37204d8566b0a1b2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022331345S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 3487/2025 (testo integrale) — versione `3040e4a6748164c0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025303487O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 33402/2024 (testo integrale) — versione `b5c1ca94d4c11522` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024333402S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|33402/2024, pronuncia:Corte di Cassazione — civile|3487/2025, pronuncia:Corte di Cassazione — civile|18458/2026, pronuncia:Corte di Cassazione — civile|19282/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:22, norma:cpc:409, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|100/2022, pronuncia:Corte di Cassazione — civile|18485/2026, pronuncia:Corte di Cassazione — civile|22135/2026, pronuncia:Corte di Cassazione — civile|31345/2022, pronuncia:Corte di Cassazione — civile|33402/2024
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|3487/2025

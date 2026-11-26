@@ -1,7 +1,7 @@
 # Misure di coercizione indiretta
 
-- ID: `ist-cpc-misure-di-coercizione-indiretta` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-misure-di-coercizione-indiretta` · materia: esecuzione · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 614-bis c.p.c..
 
@@ -36,9 +36,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- ettiva macchine 2006/42/CE, dichiararsi lanullità del contratto di leasing per illiceità dell’oggetto e condannarsi laconvenuta alla restituzione dei canoni versati, pari ad euro 451.478,70,oltre agli interessi, nonché al ritiro, a sua cura e spese, dell’impianto nonriscattato alla scadenza del rapporto, con applicazione di una penale aisensi dell’art. 614-bis c.p.c. per l’eventuale ritardo e della sanzioneprevista dall’art. — _Corte di Cassazione — civile, sez. 3, n. 29656/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Istruzioni operative e contabili: rinvio) e ogni altra comunicazione pertinente, dandone avviso al pubblico sul proprio sito istituzionale; d) di condannare l'INPS al pagamento, ai sensi dell'art. 614-bis codice di procedura civile, della somma di euro 100,00 per ogni giorno di ritardo nell'adempimento dell'obbligo, a decorrere dal novantesimo giorno successivo alla notificazione dell'emananda sentenza; e) di disporre la pubblicazione di quest'ultima sul sito istituzionale dell'INPS e/o su uno o più quotidiani a tiratura nazionale. — _Corte costituzionale, n. 159/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 0144 del 2016, ma senza acquiescenza e al solo fine di evitare il pagamento delle astreintes disposte dal giudice ex art. 614-bis del codice di procedura civile, la cui ordinanza è stata appellata. — _Corte costituzionale, n. 15/2024_ (passaggio letto nel testo integrale della pronuncia)
+- CDFUE, dell’art. 614-bis cod. proc. civ. che, nel testo anteriore alle modifiche apportate dall’art. 3, comma 44, del d.lgs. n. 149 del 2022, disciplina le misure di coercizione indirette a carattere pecuniario (astreinte) senza prevedere il potere del giudice dell’esecuzione di determinarne, su istanza di parte o d’ufficio, un limite massimo, quantitativo o temporale. — _Corte costituzionale, n. 109/2026_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -46,15 +44,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 25859/2026, Corte di Cassazione — civile, sez. L, n. 23818/2026, Corte costituzionale, n. 109/2026.
+- Corte costituzionale, n. 109/2026: disponibile solo la massima; fatti e motivazione non letti.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29656/2026, Corte di Cassazione — civile, sez. 3, n. 25859/2026, Corte di Cassazione — civile, sez. L, n. 23818/2026, Corte costituzionale, n. 159/2025, Corte costituzionale, n. 15/2024.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 614-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `e3f2b8f1c5a307bc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art614bis!vig=2022-10-17
 - art. 614-bis c.p.c. (Misure di coercizione indiretta) — testo vigente, aggiornamento archivio n.d., versione `542193a52b5c07f4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art614bis
-- Corte di Cassazione — civile, sez. 3, n. 29656/2026 (testo integrale) — versione `54ae3d16864561d5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329656I&rows=1&wt=json
-- Corte costituzionale, n. 159/2025 (testo integrale) — versione `cc1:542fb62bfa07` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/159
-- Corte costituzionale, n. 15/2024 (testo integrale) — versione `cc1:7c81c6ea2b04` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/15
+- Corte costituzionale, n. 109/2026 (testo integrale) — versione `cc1:99486f8d3c2e` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/109
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -62,3 +59,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25859/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:615
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|15/2024, pronuncia:Corte costituzionale|159/2025, pronuncia:Corte di Cassazione — civile|29656/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|109/2026

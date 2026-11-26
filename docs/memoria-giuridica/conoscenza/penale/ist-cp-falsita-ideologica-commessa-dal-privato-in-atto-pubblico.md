@@ -1,7 +1,7 @@
 # Falsità ideologica commessa dal privato in atto pubblico
 
-- ID: `ist-cp-falsita-ideologica-commessa-dal-privato-in-atto-pubblico` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-falsita-ideologica-commessa-dal-privato-in-atto-pubblico` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 483 c.p..
 
@@ -39,15 +39,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 445 del 2000, renderebbero applicabile alle condotte da esse contemplate l'art. 483 del codice penale, il quale punisce la falsità ideologica commessa dal privato in atto pubblico con la pena della reclusione fino a due anni; che, in secondo luogo, il Presidente del Consiglio dei ministri reputa gli impugnati artt. — _Corte costituzionale, n. 156/2017_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 5, n. 40339/2026, Corte di Cassazione — penale, sez. 5, n. 40364/2026, Corte costituzionale, n. 240/2015, Corte costituzionale, n. 115/2009.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 40339/2026, Corte di Cassazione — penale, sez. 5, n. 40364/2026, Corte costituzionale, n. 156/2017, Corte costituzionale, n. 240/2015, Corte costituzionale, n. 115/2009.
 
 ## Fonti con versione
 - art. 483 c.p. (Falsità ideologica commessa dal privato in atto pubblico) — testo vigente, aggiornamento archivio n.d., versione `f5ae752333696e85` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art483
@@ -57,10 +57,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
 - art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
-- Corte costituzionale, n. 156/2017 (testo integrale) — versione `cc1:5b9f7de6d2f0` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/156
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|115/2009, pronuncia:Corte costituzionale|240/2015, pronuncia:Corte di Cassazione — penale|40339/2026, pronuncia:Corte di Cassazione — penale|40364/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|156/2017
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

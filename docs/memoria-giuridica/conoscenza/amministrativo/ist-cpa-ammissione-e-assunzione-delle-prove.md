@@ -1,7 +1,7 @@
 # Ammissione e assunzione delle prove
 
-- ID: `ist-cpa-ammissione-e-assunzione-delle-prove` · materia: amministrativo · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpa-ammissione-e-assunzione-delle-prove` · materia: amministrativo · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 64 c.p.a., art. 65 c.p.a., art. 66 c.p.a., art. 67 c.p.a..
 
@@ -41,20 +41,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Questo contenzioso a sua volta costituisce il naturale oggetto del vaglio del giudice amministrativo, al quale è riconosciuta la possibilità «di spingersi "oltre" la rappresentazione dei fatti forniti dal procedimento (l'art. 64 del codice del processo amministrativo contiene una traccia, sia pure incompiuta, degli oneri di contestazione, di allegazione, di prova necessari ad ordinare in forma sequenziale un giudizio esteso al rapporto), in quanto al giudice compete l'accertamento del fatto senza essere vincolato a quanto rappresentato nel provvedimento (Consiglio di Stato, sentenza 25 febbraio 2019, n. — _Corte costituzionale, n. 116/2020_ (passaggio letto nel testo integrale della pronuncia)
-- 35) i motivi del ricorso principale e dei due motivi aggiunti non esaminati dal primo giudice; ha declinato, « in ossequio a quanto disposto dall’art. 64 c.p.a., sull’onere di fornire la prova a fondamento delle proprie domande […]» (v. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 6541/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Ma, nel processo amministrativo la verificazione di cui all’art. 66 cod. proc. amm. è diretta a far emergere «la realtà oggettiva delle cose, e si risolve essenzialmente in un accertamento diretto ad individuare, nella realtà delle cose, la sussistenza di determinati elementi, ovvero a conseguire la conoscenza dei fatti, la cui esistenza non sia accertabile o desumibile con certezza dalle risultanze documentali» (cfr. — _Corte di Cassazione — civile, sez. U, n. 7049/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Nel processo amministrativo la verificazione di cui all’art. 66 cod. proc. amm. è diretta a far emergere «la realtà oggettiva delle cose, e si risolve essenzialmente in un accertamento diretto ad individuare, nella realtà delle cose, la sussistenza di determinati elementi, ovvero a conseguire la conoscenza dei fatti, la cui esistenza non sia accertabile o desumibile con certezza dalle risultanze documentali» (cfr. — _Corte di Cassazione — civile, sez. U, n. 4800/2024_ (passaggio letto nel testo integrale della pronuncia)
-- ompatibile con il nuovo assetto idrogeologico e, successivamente, se comporti minori tempi, minori costi e un minore impatto sul territorio significa affidargli proprio la ricostruzione degli elementi sulla base dei quali dovrebbe essere operata la comparazione tra il progetto approvato e quello proposto dai privati. La verificazione prevista dall’art. 66 c.p.a. è invece funzionale all’accertamento e all’integrazione delle conoscenze relative ai fatti rilevanti per la decisione; non può essere trasformata in uno strumento mediante il quale ricostruire in sede giurisdizionale una diversa soluzione progettuale o effettuare una nuova ponderazione degli interessi coinvolti. In tal senso può trarsi decisivo ar — _CdS GIURISDIZIONALE - ROMA, sentenza n. 7085/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 5713/2025, è stata disposta, ai sensi dell’art. 66 c.p.a., una verificazione volta ad accertare se l'impianto di cui è causa sia ascrivibile alla categoria ad "acqua fluente" o in quella "a bacino/serbatoio". La verificazione è stata affidata al Segretario generale dell'Autorità di bacino delle Alpi orientali, o suo delegato. 9. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 6277/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Documenti e dati da verificare, Questioni interpretative.
-- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. U, n. 4101/2023, CdS GIURISDIZIONALE - ROMA, sentenza n. 6452/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6442/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 5946/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 4807/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 3710/2026.
+- Sezioni senza fonte: Rimedi e forme, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 21 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 4101/2023, CdS GIURISDIZIONALE - ROMA, sentenza n. 6541/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6452/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6442/2026, Corte costituzionale, n. 116/2020, CdS GIURISDIZIONALE - ROMA, sentenza n. 5946/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -64,12 +59,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 67 c.p.a. (Consulenza tecnica d'ufficio) — testo vigente, aggiornamento archivio 23/11/2026, versione `46799e6ec0cd7225` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art67
 - art. 68 c.p.a. (Termini e modalità dell'istruttoria) — testo vigente, aggiornamento archivio 23/11/2026, versione `65da299b9d37a241` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art68
 - art. 69 c.p.a. (Surrogazione del giudice delegato all'istruttoria) — testo vigente, aggiornamento archivio 23/11/2026, versione `a0cbaebdd75176db` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art69
-- Corte costituzionale, n. 116/2020 (testo integrale) — versione `cc1:206c0efd41e7` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/116
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 6541/2026 (testo integrale) — versione `9df43a17859f3b94` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202501392&nomeFile=202606541_11.html&subDir=Provvedimenti
-- Corte di Cassazione — civile, sez. U, n. 7049/2024 (testo integrale) — versione `84a26cc037a3c700` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024U07049O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. U, n. 4800/2024 (testo integrale) — versione `55ae4ce47a50bf6c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024U04800O&rows=1&wt=json
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 7085/2026 (testo integrale) — versione `8628672fc27a2e4f` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202602230&nomeFile=202607085_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 6277/2026 (testo integrale) — versione `8dda50e7afb8fec4` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202302824&nomeFile=202606277_11.html&subDir=Provvedimenti
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -77,3 +66,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202606277/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607085/2026, pronuncia:Corte di Cassazione — civile|4800/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202603710/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604807/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605946/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpa:29
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202606277/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606541/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607085/2026, pronuncia:Corte costituzionale|116/2020, pronuncia:Corte di Cassazione — civile|4800/2024, pronuncia:Corte di Cassazione — civile|7049/2024
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

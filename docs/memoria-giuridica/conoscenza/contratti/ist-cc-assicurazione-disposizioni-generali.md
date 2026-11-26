@@ -1,7 +1,7 @@
 # Assicurazione: disposizioni generali (c.c., artt. 1882-1903)
 
-- ID: `ist-cc-assicurazione-disposizioni-generali` · materia: contratti · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-assicurazione-disposizioni-generali` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1882 c.c., art. 1883 c.c., art. 1884 c.c., art. 1885 c.c..
 
@@ -48,20 +48,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- pende esclusivamente dall’andamento dei valori mobiliari in cui èinvestito il premio al momento in cui l’obbligazione diviene esigibile.Diversamente dalle fattispecie di assicurazione sulla vita ex art.1882 cod. civ. (nelle quali l’indennizzo è parametrato alle tavole dimortalità in base all’età dell’assicurato), nelle polizze unit linked purel’assenza del c.d. — _Corte di Cassazione — civile, sez. 3, n. 19287/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Vero è che l'art. 1882 cod. civ. dà una definizione ampia dell'assicurazione sulla vita, facendo riferimento al «contratto col quale l'assicuratore, verso pagamento di un premio, si obbliga [...] a pagare un capitale o una rendita al verificarsi di un evento attinente alla vita umana». — _Corte costituzionale, n. 32/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Così come, allo stesso modo, il divieto posto alle persone fisiche e giuridiche (ad eccezione delle sole società per azioni) di esercitare le assicurazioni (art. 1883 cod. civ.), costituendo un limite intrinseco alla particolare natura della attività, non viola la libertà di iniziativa economica. — _Corte costituzionale, n. 396/1988_ (passaggio letto nel testo integrale della pronuncia)
-- Al contratto di assicurazione – e quindi anche all’assicurazione sociale ex art.1886 c.c. – in luogo dell’art.1955 c.c., si applica l’art.1916, co.3 c.c. — _Corte di Cassazione — civile, sez. L, n. 29754/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 21, di chiedere la restituzione dei contributi nel caso di cessazione dell'iscrizione alla Cassa senza aver maturato i requisiti assicurativi per il diritto alla pensione, deve essere correlato con quanto previsto dall'art. 1886 del codice civile, secondo il quale i premi relativi al periodo di assicurazione sono acquisiti al fondo generale e, quindi, non sono ripetibili per il periodo di vigenza del contratto di assicurazione, nel corso del quale sono stati coperti i rischi assicurati. — _Corte costituzionale, n. 263/2009_ (passaggio letto nel testo integrale della pronuncia)
-- 138 del 1943, norma che, liberando l'ente assicurativo pubblico dalla prestazione previdenziale, implicitamente avrebbe inteso esonerare il datore di lavoro dall'obbligo contributivo, conformemente al principio generale, sancito dall'art. 1886 del codice civile, secondo il quale anche le assicurazioni sociali vanno inquadrate tra i rapporti sinallagmatici. — _Corte costituzionale, n. 47/2008_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 19282/2026, Corte di Cassazione — civile, sez. 3, n. 19293/2026, Corte di Cassazione — civile, sez. 3, n. 42076/2021.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 19282/2026, Corte di Cassazione — civile, sez. 3, n. 19287/2026, Corte di Cassazione — civile, sez. 3, n. 19293/2026, Corte costituzionale, n. 32/2024, Corte costituzionale, n. 396/1988, Corte di Cassazione — civile, sez. L, n. 29754/2025.
 
 ## Fonti con versione
 - art. 1882 c.c. (Nozione) — testo vigente, aggiornamento archivio n.d., versione `d9f149e3520f35b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1882
@@ -87,12 +82,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1902 c.c. (Fusione, concentrazione e liquidazione coatta amministrativa) — testo vigente, aggiornamento archivio n.d., versione `40c2528aa57c75a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1902
 - art. 1903 c.c. (Agenti di assicurazione) — testo vigente, aggiornamento archivio n.d., versione `3408a16d3c134eec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1903
 - art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
-- Corte di Cassazione — civile, sez. 3, n. 19287/2026 (testo integrale) — versione `d523fd0a58bd1f2d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026319287S&rows=1&wt=json
-- Corte costituzionale, n. 32/2024 (testo integrale) — versione `cc1:08ca6dab3591` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/32
-- Corte costituzionale, n. 396/1988 (testo integrale) — versione `cc1:2f0e0d335d5e` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/396
-- Corte di Cassazione — civile, sez. L, n. 29754/2025 (testo integrale) — versione `8b0ebc8f57f1a5a2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025L29754S&rows=1&wt=json
-- Corte costituzionale, n. 263/2009 (testo integrale) — versione `cc1:b5df10beecbe` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/263
-- Corte costituzionale, n. 47/2008 (testo integrale) — versione `cc1:3475d25d6735` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/47
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -101,3 +90,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:442, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Assicurazione: disposizioni generali» → «Assicurazione: disposizioni generali (c.c., artt. 1882-1903)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|263/2009, pronuncia:Corte costituzionale|32/2024, pronuncia:Corte costituzionale|396/1988, pronuncia:Corte costituzionale|47/2008, pronuncia:Corte di Cassazione — civile|19287/2026, pronuncia:Corte di Cassazione — civile|29754/2025
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

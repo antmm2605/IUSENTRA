@@ -1,7 +1,7 @@
 # Forma e effetti della donazione
 
-- ID: `ist-cc-forma-e-degli-effetti-della-donazione` · materia: successioni · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-forma-e-degli-effetti-della-donazione` · materia: successioni · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 782 c.c., art. 783 c.c., art. 784 c.c., art. 785 c.c..
 
@@ -41,22 +41,21 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- ffermatodal primo Giudice, l’elargizione della somma di £ 4.500.000 fueffettuata dal padre nel 1971 in occasione del suo matrimonio perl’acquisto della casa di Gioia Tauro (come si legge nella schedatestamentaria) e dunque non può non essere considerata, a tuttigli effetti, nei rapporti tra donante e donatario, una donazioneobnuziale ai sensi dell’art.785 c.c., non riconducibile alla liberalitàd’uso, anche per il suo tutt’altro che modesto importo … e soggetta acollazione come ogni altra donazione, nonché ai sensi dell’art.741c.c., posto che, in assenza di una qualsiasi obbligazione civile alriguardo, essa deve ritenersi sorretta dall’animus donandi,funzionandone il matrimonio ed il fine di sovvenire ai — _Corte di Cassazione — civile, sez. 2, n. 19114/2026_ (passaggio letto nel testo integrale della pronuncia)
-- riconoscimento del suo diritto alla revoca per sopravvenienza dei figli(salva l’opponibilità della decisione che non è questione oggetto di questo giudizio): la questione permane perché, a differenza del fondo patrimoniale, la donazione obnuziale, come precisato anche da questa Corte, non viene meno per sopravvenuto scioglimento del matrimonio; l'art. 785 secondo comma cod. civ., infatti, laddove prevede la caducazione delle donazioni obnuziali a seguito dell'annullamento del matrimonio, non trova applicazione per il caso del suo scioglimento, poiché questo non elide ilvincolo coniugale per vizi inerenti al suo momento genetico, ma ne presuppone la validità, limitandosi a rimuoverne gli effetti per vicende sopravvenute ed — _Corte di Cassazione — civile, sez. 2, n. 1950/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 76 della Costituzione: ciò in quanto detto decreto sarebbe stato viziato da eccesso di delega legislativa, per avere ecceduto i limiti di materia fissati dall'art.27 della legge delegante n.230 del 1950, in relazione alle donazioni valide ad evitare il provvedimento di esproprio, avendo ritenuto tali solo quelle prevedute dall'art. 785 del codice civile fatte in riguardo di un matrimonio "futuro e determinato", contrariamente al generico disposto del citato art. — _Corte costituzionale, n. 160/1975_ (passaggio letto nel testo integrale della pronuncia)
-- 20 della legge stralcio è conforme all'art. 785 Cod. civ. nel richiedere che le donazioni siano fatte in riguardo di un matrimonio determinato e futuro, secondo l'intento del legislatore di salvare la efficacia delle donazioni compiute per facilitare la formazione di nuove famiglie e non già di quelle compiute a favore di famiglie già costituite. — _Corte costituzionale, n. 31/1960_ (passaggio letto nel testo integrale della pronuncia)
-- 27 della legge delegante in relazione alle donazioni valide ad evitare il provvedimento di esproprio, per avere ritenuto tali solo quelle prevedute dall'art. 785 Cod. civ., e cioè fatte "in riguardo di un determinato futuro matrimonio"; 4) avrebbe ecceduto, sotto altro profilo, i limiti fissati dal detto art. — _Corte costituzionale, n. 73/1958_ (passaggio letto nel testo integrale della pronuncia)
-- In via subordinata, laMandini chiese fosse respinta la domanda di divisione, previoaccertamento che la compravendita costituiva un negotium mixtumcon donazione prevalente, nullo per difetto di forma, ovvero daannullare ex art. 787 c.c. per errore sul motivo, ovvero ancora, darevocare per ingratitudine ex art. — _Corte di Cassazione — civile, sez. 2, n. 24534/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Ai fini dell'accertamento della tipicita' ex art. 785 Cod. civ. di una donazione obnuziale e dei suoi caratteri distintivi, possono valere anche elementi probatori esteriori al "corpus" del rogito di donazione, ma ad esso riconducibili. — _Corte costituzionale, n. 160/1975_ (massima: fatti e motivazione della decisione non letti)
+- La esistenza, nel nostro ordinamento giuridico, di varie forme di liberta' a favore del matrimonio non vale ad escludere l'esistenza di una forma tipica di donazione obnuziale, che resta quella di cui all'art. 785 Cod. civ. per la compiuta definizione che la norma stessa ne da', sia come concetto che come disciplina. — _Corte costituzionale, n. 73/1958_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare.
-- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 20233/2026, Corte di Cassazione — civile, sez. 2, n. 18482/2026, Corte costituzionale, n. 52/2003, Corte di Cassazione — civile, sez. 3, n. 11486/2026, Corte di Cassazione — civile, sez. 2, n. 27732/2026, Corte di Cassazione — civile, sez. 2, n. 12407/2025.
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Corte costituzionale, n. 160/1975: disponibile solo la massima; fatti e motivazione non letti.
+- Corte costituzionale, n. 73/1958: disponibile solo la massima; fatti e motivazione non letti.
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 20233/2026, Corte di Cassazione — civile, sez. 2, n. 18482/2026, Corte costituzionale, n. 52/2003, Corte di Cassazione — civile, sez. 3, n. 11486/2026, Corte di Cassazione — civile, sez. 2, n. 27732/2026, Corte di Cassazione — civile, sez. 2, n. 12407/2025.
 
 ## Fonti con versione
 - art. 782 c.c. (Forma della donazione) — testo vigente, aggiornamento archivio n.d., versione `57c62ce1506e0430` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art782
@@ -76,12 +75,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 797 c.c. (Garanzia per evizione) — testo vigente, aggiornamento archivio n.d., versione `7aa64569a6a94b62` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art797
 - art. 798 c.c. (Responsabilità per vizi della cosa) — testo vigente, aggiornamento archivio n.d., versione `25a20efd188cd832` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art798
 - art. 799 c.c. (Conferma ed esecuzione volontaria di donazioni nulle) — testo vigente, aggiornamento archivio n.d., versione `74e805379924cf78` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art799
-- Corte di Cassazione — civile, sez. 2, n. 19114/2026 (testo integrale) — versione `4728d1a0c3ee81c8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026219114O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 1950/2026 (testo integrale) — versione `8d1a37c3e448b309` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026201950O&rows=1&wt=json
 - Corte costituzionale, n. 160/1975 (testo integrale) — versione `cc1:19fc8b5d1989` — https://www.cortecostituzionale.it/scheda-pronuncia/1975/160
-- Corte costituzionale, n. 31/1960 (testo integrale) — versione `cc1:4df8ec402beb` — https://www.cortecostituzionale.it/scheda-pronuncia/1960/31
 - Corte costituzionale, n. 73/1958 (testo integrale) — versione `cc1:e4b0dc58a9a3` — https://www.cortecostituzionale.it/scheda-pronuncia/1958/73
-- Corte di Cassazione — civile, sez. 2, n. 24534/2026 (testo integrale) — versione `91e781911da90ed9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224534O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -90,3 +85,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Forma e degli effetti della donazione» → «Forma e effetti della donazione»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|160/1975, pronuncia:Corte costituzionale|31/1960, pronuncia:Corte costituzionale|73/1958, pronuncia:Corte di Cassazione — civile|24534/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|160/1975, pronuncia:Corte costituzionale|73/1958, pronuncia:Corte di Cassazione — civile|19114/2026, pronuncia:Corte di Cassazione — civile|1950/2026

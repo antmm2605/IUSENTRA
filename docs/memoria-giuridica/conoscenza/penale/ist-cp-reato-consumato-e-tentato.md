@@ -1,7 +1,7 @@
 # Reato consumato e tentato
 
-- ID: `ist-cp-reato-consumato-e-tentato` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 32 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-reato-consumato-e-tentato` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 28 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 39 c.p., art. 40 c.p., art. 41 c.p., art. 42 c.p..
 
@@ -48,12 +48,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- on nel caso di manifesta criminositàdell’ordine medesimo.Quanto alla verifica della sussistenza dell’elemento soggettivo, la Corteperviene alla conclusione che la pretesa convinzione dell’imputato di poterlegittimamente disattendere gli ordini ricevuti non fosse idonea ad escluderne lacolpevolezza.Al riguardo, il giudice di seconde cure richiama l’art. 39 cod.pen.mil.pace,secondo cui «il militare non può invocare a propria scusa l’ignoranza dei doveriinerenti al suo stato militare», tenuto conto, peraltro, della pronuncia diincostituzionalità intervenuta con sentenza n. — _Corte di Cassazione — penale, sez. 1, n. 25798/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ll'elencare in maniera tassativa e vincolante per l'interprete le "specie" di pene principali che si applicano a seguito della commissione di un fatto-reato, da un lato, fornisce il criterio di tipo nominalistico per identificare l'illecito criminale rispetto agli altri tipi di illecito previsti dall'ordinamento e, al contempo, coordinandosi con l'art. 39 cod. pen., introduce il criterio formale di individuazione delle due fattispecie tipiche di reato, i delitti e le contravvenzioni. — _Corte di Cassazione — penale, sez. 6, n. 23041/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 36 del codice penale in Svizzera; paragrafo 19 StGB in Austria; art. 40 del codice penale in Belgio), appare anche coerente col diritto dell'Unione europea: al riguardo, l'art. — _Corte costituzionale, n. 54/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 267, non interrompono il nesso di causalità tra l'operazione dolosa e l'evento, costituito dal fallimento della società, né la preesistenza alla condotta di una causa in sé efficiente del dissesto, valendo la disciplina del concorso causale di cui all'art. 41 cod. pen., né il fatto che l'operazione dolosa in questione abbia cagionato anche solo l'aggravamento di un dissesto già in atto, poiché la nozione di fallimento, collegata al fatto storico della sentenza che lo dichiara, è ben distinta 8da quella di dissesto, la quale ha natura economica ed implica un fenomeno in sè reversibile (Sez. — _Corte di Cassazione — penale, sez. 5, n. 39361/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen., si determina una sensibile attenuazione della gravità concreta del reato, sia sul piano oggettivo che sul piano soggettivo: da un lato, infatti, l'attenuante in parola, in deroga al principio generale di cui all'art. 41 cod. pen., attribuisce rilievo al concorso di cause diverse dall'azione od omissione del colpevole, sicché il giudizio sulla gravità di tale condotta deve tenere conto del fatto che essa non è la causa esclusiva dell'evento (nella specie, ascrivibile solo in parte alla guida incauta dell'imputata, in quanto riconducibile anche al fatto illecito della vittim — _Corte costituzionale, n. 146/2023_ (passaggio letto nel testo integrale della pronuncia)
-- - un'inedita attenuante ad effetto speciale del tutto particolare perché attiene all'efficienza causale e che vale - in via eccezionale - a derogare al principio dell'equivalenza delle concause (art. 41 cod. pen.). — _Corte costituzionale, n. 88/2019_ (passaggio letto nel testo integrale della pronuncia)
+- CCNL deve essere inteso quale coscienza e volontà del fatto,secondo la nozione di dolo diretto desumibile dall’art. 43 c.p. edalla giurisprudenza di legittimità. — _Corte di Cassazione — civile, sez. L, n. 29436/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Il parallelismo fra la formula generica dell'art. 44 c.p., che punisce il commercio clandestino o fraudolento di sostanze stupefacenti non comprese negli elenchi predisposti dal Ministero della sanita', e la formula della legge speciale in materia (22 ottobre 1954, n. 1041) la quale, riconoscendo la perdurante validita' della prima, non fa che aggiungervi ulteriori elementi di certezza costituiti dalla predeterminazione, su scala internazionale, del risultato di accertamenti tecnici, esclude che agli elenchi previsti dalla legge speciale possa attribuirsi carattere di elementi costitutivi del reato. — _Corte costituzionale, n. 9/1972_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -62,8 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 9/1972: disponibile solo la massima; fatti e motivazione non letti.
-- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 21640/2026, Corte costituzionale, n. 322/2007, Corte costituzionale, n. 141/2001, Corte di Cassazione — civile, sez. 3, n. 29540/2026, Corte di Cassazione — penale, sez. 5, n. 40358/2026, Corte costituzionale, n. 17/1995.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. L, n. 29436/2026.
+- 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 25798/2026, Corte di Cassazione — penale, sez. 6, n. 23041/2026, Corte di Cassazione — penale, sez. 1, n. 21640/2026, Corte costituzionale, n. 322/2007, Corte costituzionale, n. 141/2001, Corte di Cassazione — civile, sez. 3, n. 29540/2026.
 
 ## Fonti con versione
 - art. 39 c.p. (Reato: distinzione fra delitti e contravvenzioni) — testo vigente, aggiornamento archivio n.d., versione `e488840ef40d9649` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art39
@@ -92,15 +87,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 133 d.lgs. 206/2005 (codice del consumo) (Termini) — testo vigente, aggiornamento archivio 11/11/2026, versione `6f6c72b871a2e608` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art133
 - art. 66-bis d.lgs. 206/2005 (codice del consumo) (Foro competente) — testo vigente, aggiornamento archivio 11/11/2026, versione `613f14b22deaf2a5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art66bis
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
-- Corte di Cassazione — penale, sez. 1, n. 25798/2026 (testo integrale) — versione `e1ae8ac520de9a93` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026125798S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 6, n. 23041/2026 (testo integrale) — versione `2af12876649a79ae` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026623041S&rows=1&wt=json
-- Corte costituzionale, n. 54/2026 (testo integrale) — versione `cc1:9dd7da9eaaf3` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/54
-- Corte di Cassazione — penale, sez. 5, n. 39361/2026 (testo integrale) — versione `30a5b264e93ceef5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026539361S&rows=1&wt=json
-- Corte costituzionale, n. 146/2023 (testo integrale) — versione `cc1:b067b20ddcf9` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/146
-- Corte costituzionale, n. 88/2019 (testo integrale) — versione `cc1:3246fd67ffd3` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/88
+- Corte di Cassazione — civile, sez. L, n. 29436/2026 (testo integrale) — versione `7d11122133c54785` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29436O&rows=1&wt=json
+- Corte costituzionale, n. 9/1972 (massima) — versione `17f4bc54d07d5750` — https://www.cortecostituzionale.it/scheda-pronuncia/1972/9
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|146/2023, pronuncia:Corte costituzionale|54/2026, pronuncia:Corte costituzionale|88/2019, pronuncia:Corte di Cassazione — penale|39361/2026, pronuncia:Corte costituzionale|141/2001, pronuncia:Corte costituzionale|322/2007, pronuncia:Corte di Cassazione — civile|29540/2026, pronuncia:Corte di Cassazione — penale|21640/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:133, norma:dlgs206:134, norma:dlgs206:33, norma:dlgs206:66bis
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|146/2023, pronuncia:Corte costituzionale|54/2026, pronuncia:Corte costituzionale|88/2019, pronuncia:Corte di Cassazione — penale|23041/2026, pronuncia:Corte di Cassazione — penale|25798/2026, pronuncia:Corte di Cassazione — penale|39361/2026
+- r6 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|9/1972
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29436/2026

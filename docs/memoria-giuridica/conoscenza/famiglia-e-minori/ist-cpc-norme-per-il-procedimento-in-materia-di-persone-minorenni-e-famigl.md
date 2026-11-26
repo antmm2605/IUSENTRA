@@ -1,7 +1,7 @@
 # Norme per il procedimento in materia di persone, minorenni e famiglie: disposizioni generali
 
-- ID: `ist-cpc-norme-per-il-procedimento-in-materia-di-persone-minorenni-e-famigl` · materia: famiglia e minori · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-norme-per-il-procedimento-in-materia-di-persone-minorenni-e-famigl` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis c.p.c., art. 473-bis.1 c.p.c., art. 473-bis.2 c.p.c., art. 473-bis.3 c.p.c..
 
@@ -42,18 +42,18 @@
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- DELLA DECISIONE1.- Va preliminarmente respinta l’eccezione di inammissibilità delricorso per cassazione formulata dalla resistente in quanto l’ordinanzaimpugnata «lungi dal determinare una variazione (in senso peggiorativoper il ricorrente) del regime di affidamento e collocazione dei minori», si èlimitata a confermare i provvedimenti assunti (ex art. 473 bis 22 c.p.c.)dal Giudice della separazione, a loro volta confermativi delle pronunce giàemesse sul tema dal Tribunale per i Minorenni di Bari: come affermatonella recente ordinanza di questa Corte n. — _Corte di Cassazione — civile, sez. 1, n. 32211/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Giurisprudenza che cita le norme (orientamenti da valutare).
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. U, n. 31403/2025.
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 31403/2025, Corte di Cassazione — civile, sez. 1, n. 32211/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -79,7 +79,6 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - art. 473-bis.9 c.p.c. (Disposizioni in favore dei figli maggiorenni portatori di handicap grave) — testo vigente, aggiornamento archivio n.d., versione `6710ea759b315394` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis9
 - art. 473-bis.10 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis.10 c.p.c. (Mediazione familiare) — testo vigente, aggiornamento archivio n.d., versione `5a5b91e4ab95786e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis10
-- Corte di Cassazione — civile, sez. 1, n. 32211/2025 (testo integrale) — versione `d455ce1c4a41fe31` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025132211O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -87,3 +86,5 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|31403/2025
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:40 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|32211/2025

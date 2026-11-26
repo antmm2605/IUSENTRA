@@ -1,7 +1,7 @@
 # Appalto (c.c., artt. 1655-1677-bis)
 
-- ID: `ist-cc-appalto` · materia: contratti · revisione 7 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 30 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-appalto` · materia: contratti · revisione 10 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1655 c.c., art. 1656 c.c., art. 1657 c.c., art. 1658 c.c..
 
@@ -49,12 +49,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 190/14), di quelle inmateria di appalto, e cioè, dell’art. 1655 c.c., dell’art. — _Corte di Cassazione — civile, sez. L, n. 28227/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il tipo contrattuale del subappalto - un subcontratto che si dirama dal modello dell'appalto - presenta, quali obbligazioni tipiche, il compimento «con organizzazione dei mezzi necessari e con gestione a proprio rischio» di un'opera o di un servizio «verso un corrispettivo in denaro» (art. 1655 del codice civile). — _Corte costituzionale, n. 91/2022_ (passaggio letto nel testo integrale della pronuncia)
-- Dottrina e giurisprudenza di merito sono tuttora divise sulla configurazione giuridica e sul più corretto inquadramento sistematico del contratto di subfornitura, in particolare, quanto al profilo della sua autonomia o meno rispetto al contratto di appalto di cui all'art. 1655 del codice civile. — _Corte costituzionale, n. 254/2017_ (passaggio letto nel testo integrale della pronuncia)
-- 40 della medesima legge, come "l'attività imprenditoriale per la prestazione di servizi di trasporto verso un determinato corrispettivo", definizione che mette in evidenza profili che sono comuni anche al contratto di appalto, vale a dire l'organizzazione imprenditoriale (art. 1655 cod.civ.) e la prestazione di servizi (art. — _Corte costituzionale, n. 386/1996_ (passaggio letto nel testo integrale della pronuncia)
-- 20825 del20/08/2018), il subappalto, pur avendo natura derivata dall’appalto-base, conserva la propria autonomia rispetto all’appalto principale,poiché instaura un rapporto obbligatorio tra appaltatore esubappaltatore cui l'originario committente, ancorché ne abbiaautorizzato la stipula ex art. 1656 c.c., rimane estraneo, nonacquistando diritti, né assumendo obblighi direttamente verso ilsubappaltatore (per tutte: Sez. — _Corte di Cassazione — civile, sez. 2, n. 17646/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con un secondo motivo di critica Michele Lasorsa e Maddalena MariaLecce si dolgono della violazione e (ovvero) falsa applicazione di normedi diritto ed, in particolare, dell’art. 1656 c.c., con riguardo al combinatodisposto degli artt. — _Corte di Cassazione — civile, sez. 2, n. 6960/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Infatti, mentre secondo la giurisprudenza diquesta Corte l’operazione di leasing finanziario realizza uncollegamento negoziale tra contratto di fornitura e contratto di leasingstante l’originaria unità economico-funzionale tra i due rapporti (Sez.U., n. 19785 del 05/10/2015; conf.: Sez. 6 - 3, n. 20825 del20/08/2018), il subappalto, pur avendo natura derivata dall’appalto-base, conserva la propria autonomia rispetto all’appalto principale,poiché instaura un rapporto obbligatorio tra appaltatore esubappaltatore cui l'originario committente, ancorché ne abbiaautorizzato la stipula ex art. 1656 c.c., rimane estraneo, nonacquistando diritti, né assumendo obblighi direttamente verso ilsubappaltatore (per tutte: Sez. 2, n. 240 del 07/01/2025). — _Corte di Cassazione — civile, sez. 2, n. 17646/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Questa Corte ha infatti precisato che: “In tema di contratto d'appalto,le disposizioni specifiche previste dagli artt. 1667 e 1668 c.c., applicabili nelcaso di opera completa ma affetta da vizi o difformità, integrano e nonescludono i principi generali in tema di inadempimento contrattuale, applicabili, questi ultimi, quando non ricorrono i presupposti delle normespeciali. — _Corte di Cassazione — civile, sez. 1, n. 27842/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -62,7 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
-- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 28225/2026, Corte di Cassazione — civile, sez. 2, n. 2752/2026, Corte di Cassazione — civile, sez. 2, n. 29184/2026, Corte di Cassazione — civile, sez. 2, n. 20401/2026, Corte di Cassazione — civile, sez. 2, n. 23810/2025, Corte di Cassazione — civile, sez. 1, n. 27842/2026.
+- 18 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 28225/2026, Corte di Cassazione — civile, sez. L, n. 28227/2026, Corte costituzionale, n. 91/2022, Corte costituzionale, n. 254/2017, Corte costituzionale, n. 386/1996, Corte di Cassazione — civile, sez. 2, n. 6960/2026.
 
 ## Fonti con versione
 - art. 1655 c.c. (Nozione dell'appalto) — testo vigente, aggiornamento archivio 29/04/2026, versione `db574c2d4aee85ca` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1655
@@ -89,12 +85,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1676 c.c. (Diritti degli ausiliari dell'appaltatore verso il committente) — testo vigente, aggiornamento archivio n.d., versione `765ef2818abff1dd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1676
 - art. 1677 c.c. (Prestazione continuativa o periodica di servizi) — testo vigente, aggiornamento archivio n.d., versione `f4412e6f7134ddf8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1677
 - art. 1677-bis c.c. (Prestazione di più servizi riguardanti il trasferimento di cose) — testo vigente, aggiornamento archivio n.d., versione `a2eca1f432ea7555` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1677bis
-- Corte di Cassazione — civile, sez. L, n. 28227/2026 (testo integrale) — versione `734973528cc8be5d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28227O&rows=1&wt=json
-- Corte costituzionale, n. 91/2022 (testo integrale) — versione `cc1:a7eafe39bbfb` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/91
-- Corte costituzionale, n. 254/2017 (testo integrale) — versione `cc1:f5bb59fba1cd` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/254
-- Corte costituzionale, n. 386/1996 (testo integrale) — versione `cc1:ad24d2f52a57` — https://www.cortecostituzionale.it/scheda-pronuncia/1996/386
 - Corte di Cassazione — civile, sez. 2, n. 17646/2026 (testo integrale) — versione `ac1c0e55ae2e2eed` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026217646O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 6960/2026 (testo integrale) — versione `53035257a25e368f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026206960S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 27842/2026 (testo integrale) — versione `6949e0e16f76f2a7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127842O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -104,3 +96,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r7 · 25/11/2026 13:31 · titolo o materia cambiati («Appalto» → «Appalto (c.c., artt. 1655-1677-bis)»); ID invariato
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|254/2017, pronuncia:Corte costituzionale|386/1996, pronuncia:Corte costituzionale|91/2022, pronuncia:Corte di Cassazione — civile|17646/2026, pronuncia:Corte di Cassazione — civile|28227/2026, pronuncia:Corte di Cassazione — civile|6960/2026
+- r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17646/2026, pronuncia:Corte di Cassazione — civile|27842/2026
+- r10 · 26/11/2026 05:56 · contenuto delle regole cambiato con le stesse fonti

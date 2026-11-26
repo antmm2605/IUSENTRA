@@ -1,6 +1,6 @@
 # Giornalismo, libertà di informazione e di espressione: profili generali
 
-- ID: `ist-privacy-giornalismo-liberta-di-informazione-e-di-espressione-profili-g` · materia: privacy · revisione 5 · ultimo controllo 25/11/2026 13:31
+- ID: `ist-privacy-giornalismo-liberta-di-informazione-e-di-espressione-profili-g` · materia: privacy · revisione 7 · ultimo controllo 26/11/2026 05:59
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 136 d.lgs. 196/2003, art. 137 d.lgs. 196/2003, art. 138 d.lgs. 196/2003.
@@ -39,7 +39,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
@@ -47,7 +47,7 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 19895/2026, Corte di Cassazione — civile, sez. 3, n. 2304/2023, Corte di Cassazione — civile, sez. 1, n. 19515/2022, Corte costituzionale, n. 66/2009.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 19895/2026, Corte di Cassazione — civile, sez. 3, n. 2304/2023, Corte di Cassazione — civile, sez. 1, n. 19515/2022, Corte costituzionale, n. 66/2009.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -65,3 +65,5 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|66/2009, pronuncia:Corte di Cassazione — civile|19515/2022, pronuncia:Corte di Cassazione — civile|19895/2026, pronuncia:Corte di Cassazione — civile|2304/2023
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:28, norma:cpc:447bis, norma:dlgs209:148, norma:tub:125, norma:cc:2934, norma:cc:2946, norma:cpc:9, norma:privacy:140bis, norma:privacy:152
+- r6 · 25/11/2026 13:40 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

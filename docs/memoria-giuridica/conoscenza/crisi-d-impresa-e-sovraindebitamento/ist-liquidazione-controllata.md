@@ -1,7 +1,7 @@
 # Liquidazione controllata del sovraindebitato
 
-- ID: `ist-liquidazione-controllata` · materia: crisi d'impresa e sovraindebitamento · revisione 8 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-liquidazione-controllata` · materia: crisi d'impresa e sovraindebitamento · revisione 10 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso al tribunale per l'apertura della liquidazione controllata, con la relazione dell'OCC.
 
@@ -41,7 +41,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 13226 del 07/05/2026, secondo cui “In tema diliquidazione controllata ex art. 268 e ss. del d.lgs. n. 14 del 2019 (CCII),non sussiste la legittimazione del debitore sovraindebitato a impugnare lostato passivo divenuto esecutivo, a termini degli artt. — _Corte di Cassazione — civile, sez. 1, n. 20965/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -50,15 +50,14 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - Regola di Lex «crisi_liquidazione_controllata»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 20178/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 20965/2026, Corte di Cassazione — civile, sez. 1, n. 20178/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 268 d.lgs. 14/2019 (CCII) (Liquidazione controllata) — testo vigente, aggiornamento archivio 21/11/2026, versione `5749dfedba26a261` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art268
 - art. 269 d.lgs. 14/2019 (CCII) (Domanda del debitore) — testo vigente, aggiornamento archivio 21/11/2026, versione `d8617cd829d1091b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art269
 - art. 282 d.lgs. 14/2019 (CCII) (Condizioni e procedimento di esdebitazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `7e33e95b1c6f6459` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art282
-- Corte di Cassazione — civile, sez. 1, n. 20965/2026 (testo integrale) — versione `f9e854494ad7a471` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026120965O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -69,3 +68,5 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20178/2026
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20965/2026
+- r10 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

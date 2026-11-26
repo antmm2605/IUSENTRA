@@ -1,7 +1,7 @@
 # Beni immobili e mobili
 
-- ID: `ist-cc-beni-immobili-e-mobili` · materia: diritti reali e condominio · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-beni-immobili-e-mobili` · materia: diritti reali e condominio · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 812 c.c., art. 813 c.c., art. 814 c.c., art. 815 c.c..
 
@@ -42,12 +42,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- La qualifica-zione di tali impianti quali immobili era inoltre coerente con la nozionefornita dall’art. 812 cod. civ. e dall’art. — _Corte di Cassazione — civile, sez. 5, n. 22189/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 827 del 1924, il quale prevede che diritti e azioni, a norma del codice civile, sono considerati come beni mobili (la categoria dei beni mobili è determinata dal terzo comma dell'art. 812 cod. civ. per esclusione, cosicché sono considerati mobili tutti i beni che non possono essere qualificati come immobili ai sensi dei primi due commi del medesimo articolo). — _Corte costituzionale, n. 59/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Occorrerebbe inoltre aver riguardo all'art. 812 del codice civile che, ponendo la distinzione fra beni immobili e mobili, evidentemente esclude che fra i primi possano comprendersi le cose mobili ancorché strutturalmente connesse al suolo. — _Corte costituzionale, n. 162/2008_ (passaggio letto nel testo integrale della pronuncia)
-- e viene pertanto ad integrare i generali principi codicistici; che in particolare, l'interpretazione riduttiva, che escludeva dai benefici della legislazione vincolistica gli immobili non riconducibili al concetto di costruzione, può considerarsi superata con il venir meno della contingente normativa di cui alle leggi speciali; che, a termini dell'art. 812 del codice civile, anche la porzione di terreno deve qualificarsi come immobile ed all'attività in essa svolta va raccordata la tutela predisposta dal titolo I, capo II, della citata legge n. — _Corte costituzionale, n. 596/1987_ (passaggio letto nel testo integrale della pronuncia)
-- Si è affermato che se un bene mobile, pur dovendosi iscrivere in pubblici registri, non è stato invece iscritto, ai sensi dell'art. 815 cod. civ. si applica l'art. — _Corte di Cassazione — civile, sez. 2, n. 4189/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Sul punto, la Corte territoriale ha anche opportunamente precisato che, pur dovendosi l’autoveicolo iscrivere nei pubblici registri, ove non sia stato ancora iscritto, ai sensi dell'art. 815 c.c., è oggetto di acquisto da parte del possessore di buona fede secondo le modalità di cui all'art. — _Corte di Cassazione — civile, sez. 2, n. 35013/2023_ (passaggio letto nel testo integrale della pronuncia)
+- Proprio l'art. 812, primo comma, cod. civ., secondo cui «sono beni immobili il suolo, le sorgenti e i corsi d'acqua, gli alberi, gli edifici e le altre costruzioni, anche se unite al suolo a scopo transitorio, e in genere tutto ciò che naturalmente o artificialmente è incorporato al suolo», prevede la possibilità di una connessione strutturale realizzata in via transitoria, ed introduce il concetto di bene immobile per incorporazione, non specificando l'esatto significato di tale ultimo termine; qualsiasi collegamento infatti è idoneo a classificare un bene quale bene immobile, essendo irrilevante la modalità di collegamento di un impianto con la struttura principale. E anzi, proprio alla luce della definizione di bene immobile contenuta nell'art. 812 cod. civ., si può concludere che la possibilità di separazione di un impianto dal suolo non esclude che esso mantenga la sua natura immobiliare; piuttosto il disposto codicistico è tale per cui tutto ciò che viene collegato al suolo in unità strutturale – qualunque sia la natura dello stabilimento – acquista natura immobiliare, come del resto affermato dalla giurisprudenza di legittimità. — _Corte costituzionale, n. 162/2008_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Pertanto anche la porzione di terreno (art. 812 c.c.) deve qualificarsi come immobile e alla attivita` in essa svolta va raccordata la tutela predisposta dalla legge n. 392/1978 (Titolo I capo II). — _Corte costituzionale, n. 596/1987_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -55,8 +51,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 27159/2026, Corte di Cassazione — civile, sez. 1, n. 23498/2023, Corte di Cassazione — civile, sez. 3, n. 27406/2024, Corte di Cassazione — civile, sez. 2, n. 38804/2021, Corte di Cassazione — civile, sez. 6, n. 33345/2021, Corte di Cassazione — civile, sez. 5, n. 27305/2026.
-- 3 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 11479/2026, Corte di Cassazione — civile, sez. 1, n. 23444/2025, Corte di Cassazione — civile, sez. 5, n. 26770/2026.
+- Corte costituzionale, n. 596/1987: disponibile solo la massima; fatti e motivazione non letti.
+- 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 27159/2026, Corte di Cassazione — civile, sez. 5, n. 22189/2026, Corte costituzionale, n. 59/2024, Corte di Cassazione — civile, sez. 1, n. 23498/2023, Corte di Cassazione — civile, sez. 3, n. 11479/2026, Corte di Cassazione — civile, sez. 1, n. 23444/2025.
 
 ## Fonti con versione
 - art. 812 c.c. (Distinzione dei beni) — testo vigente, aggiornamento archivio n.d., versione `66f476cde7e3a55b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art812
@@ -71,15 +67,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 385 d.lgs. 14/2019 (CCII) (Modifiche all'articolo 3 del decreto legislativo n. 122 del 2005) — testo vigente, aggiornamento archivio 21/11/2026, versione `4a97c803ab51da13` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art385
 - art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 - art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
-- Corte di Cassazione — civile, sez. 5, n. 22189/2026 (testo integrale) — versione `c87613503b3990c2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026522189O&rows=1&wt=json
-- Corte costituzionale, n. 59/2024 (testo integrale) — versione `cc1:df645d17f8a7` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/59
 - Corte costituzionale, n. 162/2008 (testo integrale) — versione `cc1:20da81680cee` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/162
 - Corte costituzionale, n. 596/1987 (testo integrale) — versione `cc1:c66bfe2f68a3` — https://www.cortecostituzionale.it/scheda-pronuncia/1987/596
-- Corte di Cassazione — civile, sez. 2, n. 4189/2024 (testo integrale) — versione `8a27449ce2c7644a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024204189O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 35013/2023 (testo integrale) — versione `ea37bca5cdced873` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023235013O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|35013/2023, pronuncia:Corte di Cassazione — civile|4189/2024, pronuncia:Corte di Cassazione — civile|23498/2023, pronuncia:Corte di Cassazione — civile|27159/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:1669, norma:ccii:385, norma:cpc:21, norma:cpc:25, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|162/2008, pronuncia:Corte costituzionale|59/2024, pronuncia:Corte costituzionale|596/1987, pronuncia:Corte di Cassazione — civile|22189/2026, pronuncia:Corte di Cassazione — civile|35013/2023, pronuncia:Corte di Cassazione — civile|4189/2024
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|162/2008, pronuncia:Corte costituzionale|596/1987

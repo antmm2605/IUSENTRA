@@ -1,7 +1,7 @@
 # Opposizione di terzo (impugnazioni)
 
-- ID: `ist-cpa-opposizione-di-terzo-impugnazioni` · materia: amministrativo · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpa-opposizione-di-terzo-impugnazioni` · materia: amministrativo · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 108 c.p.a., art. 109 c.p.a..
 
@@ -38,15 +38,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- (d’ora in poi: GIDA o Società) propone ricorso per opposizione di terzo, ai sensi dell’art. 108, comma 1, c.p.a., avverso le sentenze di questo Consiglio, Sez. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 8569/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: CdS GIURISDIZIONALE - ROMA, sentenza n. 4107/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 7376/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 9432/2024.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): CdS GIURISDIZIONALE - ROMA, sentenza n. 4107/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 8569/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 7376/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 9432/2024.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -54,10 +54,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 109 c.p.a. (Competenza) — testo vigente, aggiornamento archivio 23/11/2026, versione `15e8d28f90cdfcce` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art109
 - art. 48 d.lgs. 14/2019 (CCII) (Procedimento di omologazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `379a1a3c29fb19e5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art48
 - art. 58 d.lgs. 14/2019 (CCII) (Rinegoziazione degli accordi o modifiche del piano) — testo vigente, aggiornamento archivio 21/11/2026, versione `f943d3c0a571e9b1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art58
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 8569/2025 (testo integrale) — versione `d5f6041131d4fee9` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202501717&nomeFile=202508569_11.html&subDir=Provvedimenti
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202409432/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202507376/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202604107/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:48, norma:ccii:58, norma:cpa:29
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202508569/2025
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

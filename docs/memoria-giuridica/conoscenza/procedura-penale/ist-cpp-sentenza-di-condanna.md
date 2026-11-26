@@ -1,7 +1,7 @@
 # Sentenza di condanna
 
-- ID: `ist-cpp-sentenza-di-condanna` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-sentenza-di-condanna` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 533 c.p.p., art. 534 c.p.p., art. 535 c.p.p., art. 536 c.p.p..
 
@@ -37,23 +37,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- ricettazione è un telefono cellulare, il cui valore non deve essere considerato solo dal punto di vista economico ma anche con riferimento ai dati sensibili in esso contenuti e, dunque, alla possibile lesione della privacy subita dalla persona offesa; ritenuto che il secondo motivo di ricorso, con cui si contesta violazione di legge in ordine agli artt. 535 e 627 cod. proc. pen. in relazione alla condanna al pagamento delle spese processuali, è manifestamente infondato, in quanto la Corte territoriale, uniformandosi al principio di diritto enunciato dalla sentenza rescindente, si è limitata a colmare il vizio motivazionale rilevato da questa Corte in ordine al diniego della causa di non punibilità di cui all'art. — _Corte di Cassazione — penale, sez. 7, n. 37634/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- l'omessa comunicazione della nuova udienza, fissata dopo il rinvio per legittimo impedimento; con il secondo, la mancanza di motivazione in ordine all'omologazione, alla taratura e alle verifiche periodiche dell'etilometro, anche alla luce delle dichiarazioni dei testi sulla mancata assunzione di bevande alcoliche; con il terzo, la violazione dell'art. 533 cod. proc. pen., sul rilievo che il quadro probatorio non consentirebbe di affermare la responsabilità oltre ogni ragionevole dubbio; con il quarto, il vizio di motivazione circa l'idoneità dell'avviso previsto dall'art. — _Corte di Cassazione — penale, sez. 7, n. 40287/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La non ricorrenza di alcuna di tali ipotesi non comporta, però, l'assimilabilità alla situazione richiesta per la sentenza di condanna dall'art. 533 cod. proc. pen., a mente del quale la responsabilità penale deve essere accertata «al di là di ogni ragionevole dubbio». — _Corte costituzionale, n. 123/2023_ (passaggio letto nel testo integrale della pronuncia)
-- pen.), il giudice non deve provvedere sulla domanda civile; se invece pronuncia sentenza di condanna (art. 533 cod. proc. pen.), provvede altresì sulla domanda restitutoria o risarcitoria, accogliendola o rigettandola. — _Corte costituzionale, n. 182/2021_ (passaggio letto nel testo integrale della pronuncia)
-- Il regime cautelare, infatti, avrebbe di per sé carattere rebus sic stantibus, sarebbe contraddistinto da un contradditorio ridotto e si fonderebbe su un accertamento basato su criteri meno stringenti di quelli previsti dall'art. 533 cod. proc. pen. per giungere alla condanna, la quale, in ogni caso, è suscettibile di essere superata dalle decisioni assunte in sede di impugnazione, quanto meno fino al sopraggiungere del giudicato. — _Corte costituzionale, n. 126/2021_ (passaggio letto nel testo integrale della pronuncia)
-- Il Tribunale ha, inoltre, dichiarato la falsità del documento e ne ha dispostola confisca e la distruzione ai sensi dell’art. 537 cod. proc. pen.2. — _Corte di Cassazione — penale, sez. 5, n. 39132/2026_ (passaggio letto nel testo integrale della pronuncia)
-- nei confronti di Orazio e Claudio Strollo; avendo accertato lanon genuinità del testamento olografo oggetto del giudizio, il Tribunale ne avevaaltresì dichiarato la falsità ex art.537, comma 4, cod. proc. pen.2. — _Corte di Cassazione — penale, sez. 5, n. 38382/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 3/2019, Corte costituzionale, n. 451/1999, Corte di Cassazione — penale, sez. 7, n. 40731/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 40287/2026, Corte costituzionale, n. 123/2023, Corte costituzionale, n. 182/2021, Corte costituzionale, n. 126/2021, Corte di Cassazione — penale, sez. 7, n. 37634/2026, Corte costituzionale, n. 3/2019.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -65,16 +60,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 537 c.p.p. (Pronuncia sulla falsità di documenti) — testo vigente, aggiornamento archivio n.d., versione `2a8abc0824a4d1f2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art537
 - art. 537-bis c.p.p. (Indegnità a succedere) — testo vigente, aggiornamento archivio n.d., versione `fef3b290b28f9f0c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art537bis
 - art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
-- Corte di Cassazione — penale, sez. 7, n. 37634/2026 (testo integrale) — versione `adf1e305f246ac52` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026737634O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 7, n. 40287/2026 (testo integrale) — versione `c5c911f18b73b296` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026740287O&rows=1&wt=json
-- Corte costituzionale, n. 123/2023 (testo integrale) — versione `cc1:a40bacc22e51` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/123
-- Corte costituzionale, n. 182/2021 (testo integrale) — versione `cc1:c0c5b1994529` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/182
-- Corte costituzionale, n. 126/2021 (testo integrale) — versione `cc1:9a0f23979d8b` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/126
-- Corte di Cassazione — penale, sez. 5, n. 39132/2026 (testo integrale) — versione `bc760363e6d17408` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026539132S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 38382/2026 (testo integrale) — versione `7118c65996270326` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026538382S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|38382/2026, pronuncia:Corte di Cassazione — penale|39132/2026, pronuncia:Corte costituzionale|3/2019, pronuncia:Corte costituzionale|451/1999
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:447bis, norma:cpp:4, norma:cpp:568
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|123/2023, pronuncia:Corte costituzionale|126/2021, pronuncia:Corte costituzionale|182/2021, pronuncia:Corte di Cassazione — penale|38382/2026, pronuncia:Corte di Cassazione — penale|39132/2026, pronuncia:Corte di Cassazione — penale|40287/2026
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|3/2019, pronuncia:Corte di Cassazione — penale|37634/2026
+- r7 · 26/11/2026 05:56 · fonti cambiate: pronuncia:Corte costituzionale|3/2019

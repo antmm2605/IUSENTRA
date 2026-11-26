@@ -1,7 +1,7 @@
 # Azione di disconoscimento e azioni di contestazione e di reclamo dello stato di figlio
 
-- ID: `ist-cc-azione-di-disconoscimento-e-delle-azioni-di-contestazione-e-di-recl` · materia: famiglia e minori · revisione 7 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-azione-di-disconoscimento-e-delle-azioni-di-contestazione-e-di-recl` · materia: famiglia e minori · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 244 c.c., art. 245 c.c., art. 246 c.c., art. 247 c.c..
 
@@ -47,10 +47,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Il pubblico ministero avrebbe legittimazione ad agire nell'azione di disconoscimento di paternità, ai sensi dell'art. 244 cod. civ., ma non nell'impugnazione del riconoscimento per difetto di veridicità. — _Corte costituzionale, n. 133/2021_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'articolo 245 del codice civile, promosso dal Tribunale ordinario di Catania nel procedimento vertente tra P.O. — _Corte costituzionale, n. 322/2011_ (passaggio letto nel testo integrale della pronuncia)
-- le la nomina di un curatore nominato dal giudice se non in forza di un intervento legislativo ovvero di una pronunzia additiva della Corte costituzionale; che a favore di tale scelta interpretativa deporrebbe l'inequivoco dato letterale che riporta solo il termine «i suoi eredi» (a differenza di quanto espressamente previsto dall'ultimo comma dell'art. 247 cod. civ., che comprende tra i legittimati passivi anche il curatore nominato dal giudice), né potrebbe ritenersi che la norma dettata in materia di azione di disconoscimento sia connessa, sotto un profilo ermeneutico, a quella in materia di dichiarazione giudiziale della paternità e maternità naturale, che la questione sarebbe non manifestamente infondata — _Corte costituzionale, n. 379/2008_ (passaggio letto nel testo integrale della pronuncia)
-- 243-bis del codice civile), di impugnazione del riconoscimento (articoli 263 e seguenti del codice civile) ovvero di contestazione dello stato di figlio (art. 248 del codice civile)». — _Corte costituzionale, n. 177/2022_ (passaggio letto nel testo integrale della pronuncia)
+- Dichiarazione di illegittimità costituzionale dell'articolo 245 del codice civile, nella parte in cui non prevede che la decorrenza del termine indicato nell'art. 244 cod. civ. è sospesa anche nei confronti del soggetto che, sebbene non interdetto, versi in condizione di abituale grave infermità di mente, che lo renda incapace di provvedere ai propri interessi, sino a che duri tale stato di incapacità naturale. — _Corte costituzionale, n. 322/2011_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -59,7 +56,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - art. 244 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 134/1985); il testo va letto con le pronunce della Corte.
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 12245/2025, Corte costituzionale, n. 7/2012, Corte costituzionale, n. 322/2011, Corte di Cassazione — civile, sez. L, n. 17520/2024, Corte di Cassazione — civile, sez. 2, n. 37989/2022, Corte di Cassazione — civile, sez. 1, n. 545/2026.
+- Corte costituzionale, n. 322/2011: disponibile solo la massima; fatti e motivazione non letti.
+- Corte costituzionale, n. 322/2011: disponibile solo la massima; fatti e motivazione non letti.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 12245/2025, Corte costituzionale, n. 133/2021, Corte costituzionale, n. 7/2012, Corte di Cassazione — civile, sez. L, n. 17520/2024, Corte di Cassazione — civile, sez. 2, n. 37989/2022, Corte di Cassazione — civile, sez. 1, n. 545/2026.
 
 ## Fonti con versione
 - art. 244 c.c. (Termini dell'azione di disconoscimento) — testo vigente, aggiornamento archivio 29/04/2026, versione `f882396eede90c1b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art244
@@ -68,10 +67,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 247 c.c. (Legittimazione passiva) — testo vigente, aggiornamento archivio 29/04/2026, versione `5437008404b4cacb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art247
 - art. 248 c.c. (Legittimazione all'azione di contestazione dello stato di figlio. Imprescrittibilità) — testo vigente, aggiornamento archivio n.d., versione `705088fbb38e8178` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art248
 - art. 249 c.c. (Legittimazione all'azione di reclamo dello stato di figlio. Imprescrittibilità) — testo vigente, aggiornamento archivio n.d., versione `69ce3c6e826c8232` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art249
-- Corte costituzionale, n. 133/2021 (testo integrale) — versione `cc1:4c969c5f3fba` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/133
 - Corte costituzionale, n. 322/2011 (testo integrale) — versione `cc1:5ff778503614` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/322
-- Corte costituzionale, n. 379/2008 (testo integrale) — versione `cc1:888321ee5b6a` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/379
-- Corte costituzionale, n. 177/2022 (testo integrale) — versione `cc1:6a61ad4f3639` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/177
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -81,3 +77,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:473bis
 - r7 · 25/11/2026 13:31 · titolo o materia cambiati («Azione di disconoscimento e delle azioni di contestazione e di reclamo dello stato di figlio» → «Azione di disconoscimento e azioni di contestazione e di reclamo dello stato di figlio»); ID invariato
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|133/2021, pronuncia:Corte costituzionale|177/2022, pronuncia:Corte costituzionale|322/2011, pronuncia:Corte costituzionale|379/2008
+- r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|322/2011

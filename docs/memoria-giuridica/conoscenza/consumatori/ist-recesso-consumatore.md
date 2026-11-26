@@ -1,6 +1,6 @@
 # Diritto di recesso del consumatore
 
-- ID: `ist-recesso-consumatore` · materia: consumatori · revisione 7 · ultimo controllo 25/11/2026 13:31
+- ID: `ist-recesso-consumatore` · materia: consumatori · revisione 8 · ultimo controllo 26/11/2026 05:59
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione esplicita di recesso (anche con il modulo tipo) entro il termine.
@@ -44,7 +44,7 @@
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «cons_recesso»
@@ -69,3 +69,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r5 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:33, norma:dlgs206:66bis, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Interruzione della prescrizione
 
-- ID: `ist-cc-interruzione-della-prescrizione` · materia: prescrizione e decadenza · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-interruzione-della-prescrizione` · materia: prescrizione e decadenza · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2943 c.c., art. 2944 c.c., art. 2945 c.c..
 
@@ -40,31 +40,21 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Titolare di tale diritto è pertanto il suddettoistituto, e solo esso; correlativamente, gli atti idonei adinterrompere il corso della relativa prescrizione, ai sensidell’art. 2943 c.c., sono soltanto quelli, in tale norma indicati,che provengano dal titolare del diritto stesso, e cioè dall'istitutoprevidenziale. — _Corte di Cassazione — civile, sez. L, n. 28751/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e rilievo alla sostanziale inesigibilità di comportamenti interruttivi della prescrizione che si renderebbero necessari al fine di tutelare la pienezza dei diritti che un coniuge vanta nei confronti dell'altro; l'interruzione del termine, infatti, salva l'ipotesi del riconoscimento del debito, si avrebbe solo con atti aventi carattere contenzioso (art. 2943 c.c.) che, come tali, risultano certamente in conflitto con il normale svolgersi delle relazioni di convivenza familiare». — _Corte costituzionale, n. 7/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Questa, invero, può essere conseguita non solo attraverso la domanda giudiziale, ma anche, ai sensi dell'art. 2943 cod. civ., attraverso atti stragiudiziali idonei alla costituzione in mora, che, anche in materia previdenziale, sono utilmente sperimentabili dal creditore diligente e timoroso del fatto che lo spatium deliberandi concesso al giudice competente per la pronunzia del decreto suddetto si risolva in una sostanziale abbreviazione del termine di prescrizione del — _Corte costituzionale, n. 1021/1988_ (passaggio letto nel testo integrale della pronuncia)
-- 32030 del 2024, inmotiv.), tuttavia, ha anche affermato, proprio a tal ultimo fine,che: - il “riconoscimento dell’altrui diritto, al quale l’art. 2944cod. civ. ricollega l’effetto interruttivo della prescrizione, … nonha natura negoziale ma costituisce un atto giuridico in sensostretto, di carattere non recettizio, il quale non richiede, in chi locompie, una specifica intenzione ricognitiva, occorrendo solo checontenga, anche implicitamente, la manifestazione dellaconsapevolezza dell’esistenza del debito — _Corte di Cassazione — civile, sez. 1, n. 29187/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2211); iii) infine, l'art. 2944 cod. civ., che indica come causa di interruzione della prescrizione il riconoscimento del diritto «da parte di colui contro il quale il diritto stesso può essere fatto valere», senza prevedere che a tal fine si debbano rispettare specifiche forme. — _Corte costituzionale, n. 7/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 319 del 1975, la dichiarazione prevista nel primo comma, in quanto implica riconoscimento del diritto da parte del soggetto passivo ai sensi dell'art. 2944 cod.civ., ne avrebbe interrotto la prescrizione determinando l'inizio di un nuovo periodo a partire dal 29 giugno 1981. — _Corte costituzionale, n. 489/1989_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 29574/2026, Corte costituzionale, n. 260/2021.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 29574/2026, Corte di Cassazione — civile, sez. L, n. 28751/2026, Corte di Cassazione — civile, sez. L, n. 28752/2026, Corte costituzionale, n. 7/2026, Corte costituzionale, n. 260/2021, Corte costituzionale, n. 1021/1988.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
 - art. 2944 c.c. (Interruzione per effetto di riconoscimento) — testo vigente, aggiornamento archivio n.d., versione `5d8dcfb7aa0d0cc7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2944
 - art. 2945 c.c. (Effetti e durata dell'interruzione) — testo vigente, aggiornamento archivio n.d., versione `811094f229a8917e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2945
-- Corte di Cassazione — civile, sez. L, n. 28751/2026 (testo integrale) — versione `5032e0c2aab88b72` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28751S&rows=1&wt=json
-- Corte costituzionale, n. 7/2026 (testo integrale) — versione `cc1:01f8e20f1ac5` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/7
-- Corte costituzionale, n. 1021/1988 (testo integrale) — versione `cc1:91bcfe8292dc` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/1021
-- Corte di Cassazione — civile, sez. 1, n. 29187/2026 (testo integrale) — versione `7c85b1e1760ba5c7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129187O&rows=1&wt=json
-- Corte costituzionale, n. 489/1989 (testo integrale) — versione `cc1:45dec7bf445b` — https://www.cortecostituzionale.it/scheda-pronuncia/1989/489
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -72,3 +62,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|489/1989, pronuncia:Corte di Cassazione — civile|29574/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|196/2007, pronuncia:Corte costituzionale|1021/1988, pronuncia:Corte costituzionale|489/1989, pronuncia:Corte costituzionale|7/2026, pronuncia:Corte di Cassazione — civile|28751/2026, pronuncia:Corte di Cassazione — civile|29187/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|196/2007

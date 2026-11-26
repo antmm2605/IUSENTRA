@@ -1,7 +1,7 @@
 # Parentela e affinità
 
-- ID: `ist-cc-parentela-e-dell-affinita` · materia: famiglia e minori · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-parentela-e-dell-affinita` · materia: famiglia e minori · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 74 c.c., art. 75 c.c., art. 76 c.c., art. 77 c.c..
 
@@ -39,18 +39,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- one in casi particolari - non recide, per come attualmente regolato dal legislatore, l'originario vincolo di filiazione, e con esso i rapporti di parentela con la famiglia biologica, pur se genera una filiazione adottiva, che questa Corte ha ritenuto idonea, nell'interesse del minore e della sua identità, a far sorgere - in perfetta sintonia con l'art. 74 cod. civ. - anche ulteriori legami parentali, conseguenti al vincolo adottivo (sentenza n. — _Corte costituzionale, n. 183/2023_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- (anziché al terzo) del sindaco, quanto quella di estendere tale incompatibilità ai parenti e affini entro il medesimo grado del vicesindaco; fermo restando che, diversamente da quanto assunto nel ricorso, l'incompatibilità riguarderebbe anche ascendenti e discendenti, essendo entrambi compresi nel perimetro della parentela per come disegnata dall'art. 74 del codice civile, si tratterebbe, per un verso, di preservare il regolare ed efficace funzionamento degli organi locali, specie nei comuni con popolazione talmente esigua da rendere problematica l'individuazione di persone non legate da vincoli di parentela o affinità col sindaco e, per altro verso, di preservare l'imparzialità del funzionamento della macchina amm — _Corte costituzionale, n. 16/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare.
-- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 20477/2026, Corte di Cassazione — civile, sez. L, n. 8741/2026, Corte di Cassazione — civile, sez. 5, n. 31760/2025, Corte costituzionale, n. 68/2025, Corte di Cassazione — civile, sez. L, n. 8741/2026, Corte di Cassazione — civile, sez. L, n. 26963/2024.
+- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 20477/2026, Corte di Cassazione — civile, sez. L, n. 8741/2026, Corte costituzionale, n. 16/2026, Corte di Cassazione — civile, sez. 5, n. 31760/2025, Corte costituzionale, n. 68/2025, Corte costituzionale, n. 183/2023.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -61,8 +61,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 78 c.c. (Affinità) — testo vigente, aggiornamento archivio n.d., versione `fd9808b19d0037f8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art78
 - art. 31 l. 392/1978 (Sanzioni) — testo vigente, aggiornamento archivio 21/11/2026, versione `6e80d801ea9917c3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art31
 - art. 34 l. 392/1978 (Indennità per la perdita dell'avviamento) — testo vigente, aggiornamento archivio 21/11/2026, versione `2438a4d4b5abfeda` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art34
-- Corte costituzionale, n. 183/2023 (testo integrale) — versione `cc1:70abaf7053d4` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/183
-- Corte costituzionale, n. 16/2026 (testo integrale) — versione `cc1:fd9ba27d5208` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/16
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -71,3 +69,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:l392:31, norma:cc:2934, norma:cpc:473bis, norma:cpc:473bis12
 - r6 · 25/11/2026 13:31 · fonti cambiate: norma:l392:34
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|16/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|183/2023

@@ -1,7 +1,7 @@
 # Tutela contro l'inerzia della pubblica amministrazione
 
-- ID: `ist-cpa-tutela-contro-l-inerzia-della-pubblica-amministrazione` · materia: amministrativo · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpa-tutela-contro-l-inerzia-della-pubblica-amministrazione` · materia: amministrativo · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 117 c.p.a..
 
@@ -38,26 +38,21 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- – Il ricorso in primo grado della Tinaia s.n.c., proposto ai sensi dell’art. 117 cod. proc. amm., chiede, come premesso, l’annullamento del silenzio serbato dal Comune di Forio sull’istanza/diffida del 28 ottobre 2025, originato da pregresse domande, in data 23 giugno e 13 agosto 2025, finalizzate all’ostensione documentale relativa all’esercizio commerciale “Jack all’Epomeo” rimaste inevase, oltre che da un’istanza del luglio 2023 recante la — _CdS GIURISDIZIONALE - ROMA, sentenza n. 6774/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Né avrebbe potuto essere altrimenti, stante che l’avvenuta impugnativa dello stesso con motivi aggiunti ha inevitabilmente determinato la definizione del giudizio avverso il silenzio e la prosecuzione del nuovo giudizio instaurato con la proposizione di motivi aggiunti, ai sensi dell’art. 117, comma 5, c.p.a.,, ed attesa inoltre la constatata verifica di un evento impeditivo (il provvedimento espresso) che determina tipicamente il venir meno di una condizione dell’azione (l’interesse ad agire nel giudizio avverso il silenzio). 10. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 6541/2026_ (passaggio letto nel testo integrale della pronuncia)
-- “ Decorsi i termini per la conclusione del procedimento amministrativo e negli altri casi previsti dalla legge, chi vi ha interesse può chiedere l’accertamento dell’obbligo dell’amministrazione di provvedere ” (la disciplina del rito è contenuta nell’art. 117 c.p.a.). Tipicamente la posizione differenziata si acquisisce, nei procedimenti a istanza di parte, con la presentazione di quest’ultima da parte del soggetto indicato nella fattispecie legale, volta a ottenere l’adozione di un provvedimento amministrativo il cui rilascio rientra fra i poteri (e doveri) intestati dall’ordinamento al soggetto pubblico al — _CdS GIURISDIZIONALE - ROMA, sentenza n. 6205/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29421/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29421/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6774/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6541/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6205/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 117 c.p.a. (Ricorsi avverso il silenzio) — testo vigente, aggiornamento archivio 12/12/2025, versione `dc80bdd430b87b9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art117
 - art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 6774/2026 (testo integrale) — versione `5b2904f26c64349a` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202603434&nomeFile=202606774_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 6541/2026 (testo integrale) — versione `9df43a17859f3b94` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202501392&nomeFile=202606541_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 6205/2026 (testo integrale) — versione `1239bea2dda8ddad` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202603378&nomeFile=202606205_11.html&subDir=Provvedimenti
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -65,3 +60,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29421/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:22, norma:cpc:409, norma:cpa:7
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202606205/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606541/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606774/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

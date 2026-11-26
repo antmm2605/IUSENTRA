@@ -1,7 +1,7 @@
 # Riparazione per l'ingiusta detenzione
 
-- ID: `ist-cpp-riparazione-per-l-ingiusta-detenzione` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-riparazione-per-l-ingiusta-detenzione` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 314 c.p.p., art. 315 c.p.p..
 
@@ -38,9 +38,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- elemento soggettivodel reato, laddove invece il giudice della riparazione avrebbe dovuto “verificare, inprimo luogo se il pieno inserimento del CORSETTI nel sistema di ‘spacchettamento’delle commesse, con successiva stipula di numerosi appalti (fatto non escluso daigiudici della imputazione) possa o meno considerarsi condotta ostativa ai sensidell’art. 314 cod. proc. pen., tale da escludere il diritto alla riparazione o,comunque, se tale condotta possa o meno considerarsi caratterizzata da colpalieve, al fine di ridurre l’entità della pretesa” (cfr. — _Corte di Cassazione — penale, sez. 3, n. 40611/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il prosciolto aveva chiesto, quindi, la riparazione per l'ingiusta detenzione subita, a norma dell'art. 314 cod. proc. pen. La Corte d'appello di Catania, con ordinanza del 26 marzo 2010, aveva respinto la domanda, ravvisando la condizione ostativa rappresentata dall'avere l'istante tenuto «un comportamento [...] connotato da colpa grave tale da integrare condizione sinergica ai fini dell'emissione e del mantenimento dell'ordinanza cautelare». — _Corte costituzionale, n. 214/2013_ (passaggio letto nel testo integrale della pronuncia)
-- 630 del medesimo codice: declaratoria che lascerebbe, peraltro, «senza risposta» l'esigenza - suscettibile di scaturire dall'eventuale assoluzione dell'imputato all'esito di un nuovo processo - di riparare l'ingiusta detenzione (art. 314 cod. proc. pen.) o l'errore giudiziario (art. — _Corte costituzionale, n. 113/2011_ (passaggio letto nel testo integrale della pronuncia)
+- E' costituzionalmente illegittimo l'art. 315, comma 1, del cod. proc. pen., nella parte in cui prevede che il termine per proporre la domanda di riparazione decorre dalla pronuncia del provvedimento di archiviazione, anziche' dal giorno in cui, ricorrendo le condizioni previste dall'art. 314, comma 3, stesso codice, e' stata effettuata la notificazione del provvedimento di archiviazione alla persona nei cui confronti detto provvedimento e' stato pronunciato. — _Corte costituzionale, n. 446/1997_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -50,15 +48,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - art. 314 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 310/1996, Corte cost. n. 109/1999, Corte cost. n. 219/2008); il testo va letto con le pronunce della Corte.
 - art. 315 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 446/1997); il testo va letto con le pronunce della Corte.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 4, n. 40494/2026, Corte di Cassazione — penale, sez. 4, n. 40495/2026, Corte costituzionale, n. 119/2017, Corte di Cassazione — penale, sez. 4, n. 40216/2026, Corte costituzionale, n. 59/2005, Corte costituzionale, n. 446/1997.
+- Corte costituzionale, n. 446/1997: disponibile solo la massima; fatti e motivazione non letti.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 3, n. 40611/2026, Corte di Cassazione — penale, sez. 4, n. 40494/2026, Corte di Cassazione — penale, sez. 4, n. 40495/2026, Corte costituzionale, n. 119/2017, Corte costituzionale, n. 214/2013, Corte costituzionale, n. 113/2011.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 314 c.p.p. (Presupposti e modalità della decisione) — testo vigente, aggiornamento archivio n.d., versione `087e6dde1e7a010b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art314
 - art. 315 c.p.p. (Procedimento per la riparazione) — testo vigente, aggiornamento archivio n.d., versione `b988673d6256e059` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art315
-- Corte di Cassazione — penale, sez. 3, n. 40611/2026 (testo integrale) — versione `fe7125096977870f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026340611S&rows=1&wt=json
-- Corte costituzionale, n. 214/2013 (testo integrale) — versione `cc1:efe38094eb08` — https://www.cortecostituzionale.it/scheda-pronuncia/2013/214
-- Corte costituzionale, n. 113/2011 (testo integrale) — versione `cc1:f623ed1bccf6` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/113
+- Corte costituzionale, n. 446/1997 (testo integrale) — versione `cc1:cb65c0fb232a` — https://www.cortecostituzionale.it/scheda-pronuncia/1997/446
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -66,3 +63,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|113/2011, pronuncia:Corte costituzionale|214/2013, pronuncia:Corte di Cassazione — penale|40611/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|446/1997

@@ -1,7 +1,7 @@
 # Lavoro autonomo: disposizioni generali
 
-- ID: `ist-cc-lavoro-autonomo-disposizioni-generali` · materia: lavoro · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-lavoro-autonomo-disposizioni-generali` · materia: lavoro · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2222 c.c., art. 2223 c.c., art. 2224 c.c., art. 2225 c.c..
 
@@ -43,12 +43,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Quest'ultimo costituisce, infatti, un'area residuale del lavoro autonomo, riconducibile alla definizione contenuta nell'art. 2222 del codice civile. — _Corte costituzionale, n. 234/2022_ (passaggio letto nel testo integrale della pronuncia)
-- 1 del 2020 - ha esteso il privilegio al credito per rivalsa IVA a tutti i rapporti di lavoro autonomo rientranti nella nozione di cui all'art. 2222 cod. civ., escludendo irragionevolmente gli agenti di commercio, che pure sono lavoratori autonomi. — _Corte costituzionale, n. 167/2022_ (passaggio letto nel testo integrale della pronuncia)
-- che la disparità di trattamento che, quanto alla garanzia della retribuzione, si viene in tal modo a determinare tra prestatori d'opera intellettuale e non intellettuale, risulta «palesemente irragionevole, attesa l'omogeneità delle categorie di soggetti (e di crediti) messe a confronto e riconducibili allo stesso tipo contrattuale delineato dall'art. 2222 cod. civ.». — _Corte costituzionale, n. 101/2022_ (passaggio letto nel testo integrale della pronuncia)
-- […]»;d) «in ogni caso» non essendo previsto un termine per l’adempimentodell’obbligo assunto da Enel Green Power, il Comune avrebbe potuto, maricorre qui la figura dell’onere e dunque avrebbe dovuto, fissare un congruotermine per l’esecuzione ai sensi dell’art. 2224 c.c. trascorso il qualesarebbe stato possibile recedere dalla convenzione e chiedere ilrisarcimento;e) il Comune aveva, per la prima volta, sollecitato la consegna dellaprogettazione solo con lettera 24 maggio 2011;f) con lettera 27 settembre 2011 - successiva ad un incontro avvenutoil 6 settembre 2011 - la società, contestando la richiesta del Comune, — _Corte di Cassazione — civile, sez. 1, n. 14473/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Quand'anche poi si ritenesse possibile il ricorso al criterio generale di liquidazione dei compensi per prestazioni d'opera o servizi, fissato nell'art. 2225 del codice civile, la retribuzione resterebbe incompatibile col principio di uguaglianza, perché necessariamente ridotta di un terzo in applicazione dell'art. — _Corte costituzionale, n. 192/2015_ (passaggio letto nel testo integrale della pronuncia)
-- per non aver denunciato i difetti nel termine diun anno dalla loro scoperta, e comunque la prescrizione dell’azione, nonchédecaduto dall’azione contrattuale di inadempimento per non averdenunciato i vizi entro 8 giorni dalla scoperta ex art. 2226 c.c., azione daritenersi comunque prescritta per decorso dell’anno dal termine dellaprestazione.2. — _Corte di Cassazione — civile, sez. 2, n. 25638/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Esso costituisce, infatti, un'area residuale del lavoro autonomo, riconducibile alla definizione contenuta nell'art. 2222 cod. civ. — _Corte costituzionale, n. 234/2022_ (massima: fatti e motivazione della decisione non letti)
+- Tale condotta ha impedito alprestatore d’opera di completare i lavori pattuiti o di cor- reggere eventuali difformità, conformemente all’art. 2224 c.c. e alla costante giurisprudenza di legittimità e merito, che impone al com- mittente di attendere l’ultimazione dell’opera per avanzare contesta- zioni. — _Corte di Cassazione — civile, sez. 2, n. 33649/2024_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 - l titolare di APE sociale, il cui accesso al beneficio viene certificato nel 2024, decade dall’indennità ove: - svolga attività di lavoro dipendente o autonomo; - svolga lavoro autonomo occasionale da cui derivino redditi superiori al limite di 5.000 euro lordi annui. Si specifica, al riguardo, che il lavoratore autonomo occasionale, ai sensi dell’articolo 2222 del codice civile, è colui il quale si obbliga a compiere verso un corrispettivo un’opera o un servizio, con lavoro prevalentemente proprio, senza vincolo di subordinazione e senza alcun coordinamento con il committente; l’esercizio dell’attività, peraltro, deve essere del tutto occasionale, senza i requisiti dell’abitualità e della professionalità (cfr. — _INPS, circolare n. 35 del 20/02/2024_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
@@ -61,8 +57,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 29024/2026, Corte di Cassazione — civile, sez. 2, n. 27464/2026, Corte di Cassazione — civile, sez. L, n. 26864/2026, Corte di Cassazione — civile, sez. 2, n. 5878/2025, Corte di Cassazione — civile, sez. 2, n. 28415/2026, Corte di Cassazione — civile, sez. L, n. 19957/2026.
-- 3 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 4573/2026, Corte di Cassazione — civile, sez. 2, n. 4574/2026, Corte di Cassazione — civile, sez. 2, n. 33649/2024.
+- Corte costituzionale, n. 234/2022: disponibile solo la massima; fatti e motivazione non letti.
+- 21 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 29024/2026, Corte di Cassazione — civile, sez. 2, n. 27464/2026, Corte di Cassazione — civile, sez. L, n. 26864/2026, Corte costituzionale, n. 167/2022, Corte costituzionale, n. 101/2022, Corte di Cassazione — civile, sez. 2, n. 4573/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -76,11 +72,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
 - Corte costituzionale, n. 234/2022 (testo integrale) — versione `cc1:2100fe7eb3b2` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/234
-- Corte costituzionale, n. 167/2022 (testo integrale) — versione `cc1:fcac0129a5da` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/167
-- Corte costituzionale, n. 101/2022 (testo integrale) — versione `cc1:0954c156d91f` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/101
-- Corte di Cassazione — civile, sez. 1, n. 14473/2026 (testo integrale) — versione `2e54ff568820237f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026114473O&rows=1&wt=json
-- Corte costituzionale, n. 192/2015 (testo integrale) — versione `cc1:7e2e1d62e232` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/192
-- Corte di Cassazione — civile, sez. 2, n. 25638/2026 (testo integrale) — versione `111969711a75c259` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026225638O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 33649/2024 (testo integrale) — versione `5e914f34529f2d8a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024233649O&rows=1&wt=json
 - INPS, circolare n. 35 del 20/02/2024 (documento di prassi) — versione `b6076e83ca8c5246` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2024.02.circolare-numero-35-del-20-02-2024_14481.html
 - INPS, circolare n. 88 del 31/10/2023 (documento di prassi) — versione `c939ee66fa93dc2c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2023.10.circolare-numero-88-del-31-10-2023_14306.html
 - INPS, circolare n. 83 del 03/10/2023 (documento di prassi) — versione `4f94540b0da7089c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2023.10.circolare-numero-83-del-03-10-2023_14284.html
@@ -91,3 +83,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25638/2026, pronuncia:Corte di Cassazione — civile|27464/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:409
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|101/2022, pronuncia:Corte costituzionale|167/2022, pronuncia:Corte costituzionale|192/2015, pronuncia:Corte costituzionale|234/2022, pronuncia:Corte di Cassazione — civile|14473/2026, pronuncia:Corte di Cassazione — civile|25638/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|234/2022, pronuncia:Corte di Cassazione — civile|33649/2024
+- r8 · 26/11/2026 05:56 · contenuto delle regole cambiato con le stesse fonti

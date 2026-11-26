@@ -1,7 +1,7 @@
 # Sentenza (ricorso per cassazione)
 
-- ID: `ist-cpp-sentenza-ricorso-per-cassazione` · materia: procedura penale · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-sentenza-ricorso-per-cassazione` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 615 c.p.p., art. 616 c.p.p., art. 617 c.p.p., art. 618 c.p.p..
 
@@ -49,26 +49,20 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- o da un'espressione del diritto vivente, posto che la funzione nomofilattica che l'ordinamento assegna al giudice di legittimità presuppone e consente il costante aggiornamento dell'interpretazione del diritto in caso di contrasto con la Costituzione o con le norme della CEDU, stante anche la facoltà di rimettere la questione alle Sezioni unite ex art. 618 cod. proc. pen. La Corte di cassazione, obliterando la propria funzione nomofilattica, sottoporrebbe, dunque, al vaglio di questa Corte, peraltro in assenza di arresti delle Sezioni unite, un'interpretazione del diritto vivente ritenuta non costituzionalmente conforme. — _Corte costituzionale, n. 132/2026_ (passaggio letto nel testo integrale della pronuncia)
-- lla tutela degli interessi civili delle vittime del reato che sarebbe scaturita dalle soluzioni legislative inizialmente adottate, ripristinando il potere di appello della parte civile; che, a fronte di questa diversa opzione ermeneutica, altra sezione della stessa Corte di cassazione ha quindi rimesso la questione alle Sezioni Unite, a norma dell'art. 618 cod. proc. pen., onde dirimere il contrasto interpretativo insorto sul punto; che, pertanto, deve registrarsi l'assenza, allo stato, di un “diritto vivente”, conforme alla premessa interpretativa posta a base dei dubbi di legittimità costituzionale: risultando al riguardo formulata anche una diversa soluzione, che varrebbe a soddisfare il petitum della Corte d'ap — _Corte costituzionale, n. 32/2007_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Il ricorso, trattato con rito cartolare all'udienza del 26 novembre 2025, è stato definito all'udienza del 2 febbraio 2026 a seguito di differimento della deliberazione, ai sensi dell'art. 615 cod. proc. pen. CONSIDERATO IN DIRITTO 1. — _Corte di Cassazione — penale, sez. 6, n. 9425/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Ettore GRENCI, che ha concluso, nell'interesse di tutti gli imputati, per l'accoglimento dei rispettivi ricorsi; disposto il rinvio per la deliberazione, ai sensi dell'art. 615 cod. proc. pen., all'udienza del 12 dicembre 2024; RITENUTO IN FATTO 1. — _Corte di Cassazione — penale, sez. 1, n. 13795/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Conclusivamente, il ricorso deve essere rigettato.Alla decisione consegue, ex art. 616 cod. proc. pen., la condanna dellaricorrente al pagamento delle spese processuali. — _Corte di Cassazione — penale, sez. 1, n. 40674/2026_ (passaggio letto nel testo integrale della pronuncia)
-- In conclusione, all’inammissibilità del ricorso consegue la condanna delricorrente al pagamento delle spese processuali nonché della somma di eurotremila in favore della Cassa delle ammende, ex art. 616 cod. proc. pen., che siritiene equa, valutati i profili di colpa nella determinazione della causa diinammissibilità emergenti dal ricorso nei termini innanzi evidenziati (Corte cost.,sent. — _Corte di Cassazione — penale, sez. 4, n. 40629/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 186 del 2000, pur non sovrapponibile a quello ora in esame, che dichiarò costituzionalmente illegittimo l'art. 616 del codice di procedura penale, nella parte in cui non prevedeva che la Corte di cassazione, in caso di inammissibilità del ricorso, possa non pronunciare la condanna in favore della cassa delle ammende, a carico della parte privata che abbia proposto il ricorso senza versare in colpa nella determinazione della causa di inammissibilità. — _Corte costituzionale, n. 16/2018_ (passaggio letto nel testo integrale della pronuncia)
-- 186 del 2000, a dichiarare l'illegittimità costituzionale dell'art. 616 del codice di procedura penale nella parte in cui non prevedeva che la Corte di cassazione possa non pronunciare la condanna in favore della cassa delle ammende, nell'ipotesi del ricorso dichiarato inammissibile, a carico della parte privata che non versasse in colpa nella determinazione della causa di inammissibilità. — _Corte costituzionale, n. 78/2002_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - art. 616 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 186/2000); il testo va letto con le pronunce della Corte.
-- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 21317/2025, Corte di Cassazione — penale, sez. 3, n. 40683/2026, Corte costituzionale, n. 374/1995, Corte costituzionale, n. 7/1988, Corte costituzionale, n. 26/1973, Corte di Cassazione — penale, sez. 2, n. 39542/2026.
-- 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 6, n. 37166/2026, Corte costituzionale, n. 445/2007.
+- 25 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 9425/2026, Corte di Cassazione — penale, sez. 6, n. 21317/2025, Corte di Cassazione — penale, sez. 1, n. 13795/2025, Corte di Cassazione — penale, sez. 1, n. 40674/2026, Corte di Cassazione — penale, sez. 3, n. 40683/2026, Corte di Cassazione — penale, sez. 4, n. 40629/2026.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 7/1988.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -88,14 +82,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 626 c.p.p. (Effetti della sentenza sui provvedimenti di natura personale o reale) — testo vigente, aggiornamento archivio n.d., versione `d4a6c665fdbcdebd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art626
 - art. 627 c.p.p. (Giudizio di rinvio dopo annullamento) — testo vigente, aggiornamento archivio n.d., versione `0fd13bdafcae49ad` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art627
 - art. 628 c.p.p. (Impugnabilità della sentenza del giudice di rinvio) — testo vigente, aggiornamento archivio n.d., versione `aa6d750852bf6023` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art628
-- Corte costituzionale, n. 132/2026 (testo integrale) — versione `cc1:ef525cac4a68` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/132
-- Corte costituzionale, n. 32/2007 (testo integrale) — versione `cc1:5312bfc0db95` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/32
-- Corte di Cassazione — penale, sez. 6, n. 9425/2026 (testo integrale) — versione `536f163c63545c4d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026609425S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 13795/2025 (testo integrale) — versione `9b9109e11fbfbddf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025113795S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 40674/2026 (testo integrale) — versione `4b88866a43105aa0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140674S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 4, n. 40629/2026 (testo integrale) — versione `05c7436ea12a5d2e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026440629S&rows=1&wt=json
-- Corte costituzionale, n. 16/2018 (testo integrale) — versione `cc1:f677ad3fc746` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/16
-- Corte costituzionale, n. 78/2002 (testo integrale) — versione `cc1:89d56021eec7` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/78
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -104,3 +90,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|16/2018, pronuncia:Corte costituzionale|78/2002, pronuncia:Corte di Cassazione — penale|13795/2025, pronuncia:Corte di Cassazione — penale|40629/2026, pronuncia:Corte di Cassazione — penale|40674/2026, pronuncia:Corte di Cassazione — penale|9425/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|132/2026, pronuncia:Corte costituzionale|32/2007

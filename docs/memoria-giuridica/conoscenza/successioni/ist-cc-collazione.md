@@ -1,7 +1,7 @@
 # Collazione (c.c., artt. 737-751)
 
-- ID: `ist-cc-collazione` · materia: successioni · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-collazione` · materia: successioni · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 737 c.c., art. 738 c.c., art. 739 c.c., art. 740 c.c..
 
@@ -40,21 +40,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 28196 del 10/12/2020, mentre la riduzione sacrifica i donatarinei limiti di quanto occorra per reintegrare la legittima lesa ed è quindiimperniata sul rapporto fra legittima e disponibile, la collazione, nei rapportiindicati nell'art. 737 c.c., pone il bene donato, in proporzione della quotaereditaria di ciascuno, in comunione fra i coeredi che siano il coniuge odiscendenti del de cuius, donatario compreso, senza alcun riguardo alladistinzione fra legittima e disponibile. — _Corte di Cassazione — civile, sez. 2, n. 29575/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a domanda proposta da Renato Furlan volta a ottenere larestituzione di tutte le somme prelevate dal fratello Giorgio dai conticorrenti bancari, accogliendo soltanto quella relativa agli assegni emessi infavore di quest'ultimo, a firma propria o della madre, per un valorecomplessivo di euro 41.268,39 e assoggettando la relativa somma acollazione ex art. 737 c.c.; ripartì tra gli eredi pro quota le spese disuccessione sostenute da Giorgio Furlan; accertò il valore del compendiorelitto nella misura di euro 1.141.072,52, disponendo lo scioglimento dellacomunione ereditaria e assegnando le quote di immobili, la maggiore dellequali riconobbe in capo a Giorgio Furlan, e dei beni mobili; condannòRoberto, Maria R — _Corte di Cassazione — civile, sez. 2, n. 26306/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Sono, viceversa, soggette a collazione le donazioni di modico valore fatte da un genitore ad un figlio, non operando al riguardo l’eccezione delineata per il coniuge dall’art. 738 c.c. (Cass. — _Corte di Cassazione — civile, sez. 2, n. 18814/2023_ (passaggio letto nel testo integrale della pronuncia)
-- in relazione all’art. 739 c.c. sull’esclusione della somma ricavata dal disinvestimento dei titoli della Banca di Credito Cooperativo San Michele e qualificazione della stessa come donazione modale in virtù del testamento olografo: esclusione dalla collazione e dalla conseguente azione di riduzione. — _Corte di Cassazione — civile, sez. 2, n. 6386/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Per il diritto vigente l’erede è tenuto a conferire in collazione soltanto le donazioni personalmente ricevute, con esclusione di ogni altra liberalità fatta al di lui discendenti o al coniuge (art.739 c.c.). — _Corte di Cassazione — civile, sez. 2, n. 17409/2023_ (passaggio letto nel testo integrale della pronuncia)
-- 27-04-2023 -18- in cui agissero in riduzione (nonché a portarle in collazione ai sensi dell’art. 740 c.c.). — _Corte di Cassazione — civile, sez. 2, n. 12813/2023_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 6, n. 6231/2023, Corte di Cassazione — civile, sez. 6, n. 40038/2021, Corte di Cassazione — civile, sez. 1, n. 30669/2023, Corte di Cassazione — civile, sez. 1, n. 39527/2021, Corte di Cassazione — civile, sez. 2, n. 28221/2023.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 19114/2026.
+- Sezioni senza fonte: Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 29575/2026, Corte di Cassazione — civile, sez. 2, n. 26306/2026, Corte di Cassazione — civile, sez. 2, n. 18814/2023, Corte di Cassazione — civile, sez. 2, n. 6386/2024, Corte di Cassazione — civile, sez. 2, n. 17409/2023, Corte di Cassazione — civile, sez. 6, n. 6231/2023.
 
 ## Fonti con versione
 - art. 737 c.c. (Soggetti tenuti alla collazione) — testo vigente, aggiornamento archivio n.d., versione `93b3b59fdc1fb6b2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art737
@@ -72,12 +66,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 749 c.c. (Miglioramenti e deterioramenti dell'immobile alienato) — testo vigente, aggiornamento archivio n.d., versione `342535247f860429` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art749
 - art. 750 c.c. (Collazione di mobili) — testo vigente, aggiornamento archivio n.d., versione `f04ab2e20b85b1a7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art750
 - art. 751 c.c. (Collazione del danaro) — testo vigente, aggiornamento archivio n.d., versione `49c256e8d9ce173c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art751
-- Corte di Cassazione — civile, sez. 2, n. 29575/2026 (testo integrale) — versione `a1ac1072b1226ed2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229575S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 26306/2026 (testo integrale) — versione `222b739ffd3dfdbb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026226306O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 18814/2023 (testo integrale) — versione `929bf0442660cffd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023218814O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 6386/2024 (testo integrale) — versione `41b2c3809a053502` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024206386O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 17409/2023 (testo integrale) — versione `57408a32b6ec0e91` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023217409S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 12813/2023 (testo integrale) — versione `6e9a33ac490b513e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023212813S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -85,3 +73,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Collazione» → «Collazione (c.c., artt. 737-751)»); ID invariato
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12813/2023, pronuncia:Corte di Cassazione — civile|17409/2023, pronuncia:Corte di Cassazione — civile|18814/2023, pronuncia:Corte di Cassazione — civile|26306/2026, pronuncia:Corte di Cassazione — civile|29575/2026, pronuncia:Corte di Cassazione — civile|6386/2024
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

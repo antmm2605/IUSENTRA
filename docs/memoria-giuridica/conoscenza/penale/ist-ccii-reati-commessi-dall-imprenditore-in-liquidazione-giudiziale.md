@@ -1,7 +1,7 @@
 # Reati commessi dall'imprenditore in liquidazione giudiziale
 
-- ID: `ist-ccii-reati-commessi-dall-imprenditore-in-liquidazione-giudiziale` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-ccii-reati-commessi-dall-imprenditore-in-liquidazione-giudiziale` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 322 d.lgs. 14/2019 (CCII), art. 323 d.lgs. 14/2019 (CCII), art. 324 d.lgs. 14/2019 (CCII), art. 325 d.lgs. 14/2019 (CCII).
 
@@ -46,16 +46,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Con sentenza del 10.3.2025, la Corte di Appello di Genova, all’esito di trattazione scritta, ha dichiarato inammissibile l’appello proposto nell’interesse di Canepa Massimo avverso la pronuncia emessa in primo grado nei confronti del predetto, che l’aveva dichiarato colpevole del reato di cui all’art. 323, comma 2, d.lgs. n. 14/2019, così qualificata l’originaria imputazione di bancarotta fraudolenta documentale. — _Corte di Cassazione — penale, sez. 5, n. 28165/2025_ (passaggio letto nel testo integrale della pronuncia)
-- pen., la inosservanza o erronea applicazione dell'art. 323, comma 1, d.lgs. 12 gennaio 2019, n. 14 in luogo dell'art. — _Corte di Cassazione — penale, sez. 5, n. 5963/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 5, n. 35593/2026, Corte di Cassazione — penale, sez. 5, n. 27964/2026.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 35593/2026, Corte di Cassazione — penale, sez. 5, n. 27964/2026, Corte di Cassazione — penale, sez. 5, n. 28165/2025, Corte di Cassazione — penale, sez. 5, n. 5963/2024.
 
 ## Fonti con versione
 - art. 322 d.lgs. 14/2019 (CCII) (Bancarotta fraudolenta) — testo vigente, aggiornamento archivio 21/11/2026, versione `6738f949464ff862` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art322
@@ -71,11 +70,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 20 c.p.c. (Foro facoltativo per le cause relative a diritti di obbligazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `a85515452e1b2416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art20
 - art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
-- Corte di Cassazione — penale, sez. 5, n. 28165/2025 (testo integrale) — versione `39f5beca7f18b437` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025528165S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 5963/2024 (testo integrale) — versione `3f16138a81c91e1e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024505963S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — penale|27964/2026, pronuncia:Corte di Cassazione — penale|28165/2025
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|5963/2024, pronuncia:Corte di Cassazione — penale|27964/2026
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2943, norma:cc:2945, norma:cpc:20, norma:cpc:21, norma:cp:157, norma:cpp:4, norma:cpp:6
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — penale|28165/2025, pronuncia:Corte di Cassazione — penale|5963/2024
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

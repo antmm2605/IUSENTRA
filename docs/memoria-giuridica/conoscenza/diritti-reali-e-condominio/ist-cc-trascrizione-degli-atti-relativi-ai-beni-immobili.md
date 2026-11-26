@@ -1,7 +1,7 @@
 # Trascrizione degli atti relativi ai beni immobili
 
-- ID: `ist-cc-trascrizione-degli-atti-relativi-ai-beni-immobili` · materia: diritti reali e condominio · revisione 7 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 38 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-trascrizione-degli-atti-relativi-ai-beni-immobili` · materia: diritti reali e condominio · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 35 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2643 c.c., art. 2644 c.c., art. 2645 c.c., art. 2645-bis c.c..
 
@@ -50,23 +50,24 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- di appello ha ritenuto non provato concertezza che l’imputata avesse compreso la pronuncia del giudice civile, nella partein cui aveva escluso la trascrivibilità della (sola) sentenza, chiarendo, inmotivazione, che secondo la giurisprudenza di legittimità, "una volta ottenuta lasentenza che accerta l’autenticità delle sottoscrizioni, ai sensi dell'art. 2652 cod.civ., l’atto da trascrivere non è la sentenza, ma la scrittura privata le cuisottoscrizioni siano state accertate giudizialmente”.Proprio in ragione della peculiarità della fattispecie, la Corte di appello haconcluso che non si potesse escludere una erronea interpretazione del contenutodella sentenza da parte della denunciante, con conseguente insussis — _Corte di Cassazione — penale, sez. 6, n. 31870/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- lle tabellemillesimali in esso indicate per la mancata partecipazione alla sua formazione daparte degli aventi diritto o per il difetto di rappresentanza dei soggetti chel’avevano sottoscritto; l’inopponibilità alla Nano Bleu del Consorzio e del suoRegolamento e delle tabelle millesimali in esso indicate anche per mancatatrascrizione ai sensi dell’art. 2643 c.c.; in subordine, la nullità delle clausole delregolamento che limitavano la partecipazione alle assemblee delSupercondominio (o del Consorzio, se ritenuto esistente) dei proprietari deisingoli immobili al cui servizio era posta la Strada Sotterranea che avevanoinvece diritto di parteciparvi tutti (e, in particolare, la Nano Bleu); la nullità delrego — _Corte di Cassazione — civile, sez. 2, n. 28451/2026_ (passaggio letto nel testo integrale della pronuncia)
-- I crediti edilizi sono negoziabili e trasferibili tra i soggetti interessati, previa trascrizione ai sensi dell'art. 2643 del codice civile. — _Corte costituzionale, n. 50/2017_ (passaggio letto nel testo integrale della pronuncia)
-- Gli atti di asservimento in questione non sono inclusi nell’elenco di quelli soggetti a trascrizione, di cui agli artt. 2643 e 2645 del codice civile, mentre la legge 24 marzo 1989, n. — _Corte costituzionale, n. 318/2009_ (passaggio letto nel testo integrale della pronuncia)
-- 4, c.c., i contratti e iprovvedimenti che costituiscono o modificano il diritto di abitazionesono soggetti alla formalità della trascrizione nei Registri Immobiliari.La regola generale di risoluzione dei conflitti tra più acquirenti didiritti reali o tra titolari di diritti reali di godimento e creditoripignoranti è dettata dall’art. 2644 c.c., richiamato dall’art. — _Corte di Cassazione — civile, sez. 3, n. 28677/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Esclude, pertanto, che l'estinzione del diritto, derivante dall'espropriazione del bene, possa di per sé comportare la cancellazione della trascrizione dell'atto costitutivo, «dato che non vi è alcuna ragione di eliminare l'effetto delineato dall'art. 2644 c.c. connesso a tale trascrizione». — _Corte costituzionale, n. 151/2026_ (passaggio letto nel testo integrale della pronuncia)
-- L’art. 2644 cod. civ. disciplina gli effetti della trascrizione. — _Corte costituzionale, n. 318/2009_ (passaggio letto nel testo integrale della pronuncia)
+- Il vincolo gravante sulle aree a parcheggio è qualificato dalla giurisprudenza di legittimità come diritto reale d'uso, di natura pubblicistica, che la legge pone a favore dei condomini del fabbricato cui accede e limita il diritto di proprietà dell'area; ed é senz'altro assimilabile, quanto agli effetti che ne derivano, al «diritto di uso sopra beni immobili», il cui atto costitutivo o modificativo è soggetto a trascrizione, in quanto rientrante nel catalogo degli atti contemplati dall'art. 2643 cod. civ. — _Corte costituzionale, n. 318/2009_ (massima: fatti e motivazione della decisione non letti)
+- Avendo, infatti, l'art. 2645 cod. civ. adottato una formulazione aperta che ha comportato il superamento del principio, accolto sotto il vigore del precedente codice civile, del carattere tassativo dell'elenco degli atti da trascrivere, non può dubitarsi che, nell'ordinamento attuale, possano essere trascritti anche atti non espressamente contemplati dalla legge, purché producano gli stessi effetti degli atti previsti in modo esplicito. — _Corte costituzionale, n. 318/2009_ (massima: fatti e motivazione della decisione non letti)
+- Sul piano soggettivo, il Giudice di appello ha ritenuto non provato concertezza che l’imputata avesse compreso la pronuncia del giudice civile, nella partein cui aveva escluso la trascrivibilità della (sola) sentenza, chiarendo, inmotivazione, che secondo la giurisprudenza di legittimità, "una volta ottenuta lasentenza che accerta l’autenticità delle sottoscrizioni, ai sensi dell'art. 2652 cod.civ., l’atto da trascrivere non è la sentenza, ma la scrittura privata le cuisottoscrizioni siano state accertate giudizialmente”. — _Corte di Cassazione — penale, sez. 6, n. 31870/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Il microsistema di pubblicità dichiarativa realizzato dagli artt. 2652, 2653 e 2668 cod. civ., mediante la disciplina della trascrizione e della cancellazione delle domande giudiziali, porta a sintesi plurimi diritti individuali e interessi generali, tutti di rilievo costituzionale. — _Corte costituzionale, n. 143/2022_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 24774/2026, Corte costituzionale, n. 47/2011, Corte di Cassazione — civile, sez. 3, n. 28137/2026, Corte costituzionale, n. 318/2009, Corte di Cassazione — civile, sez. 1, n. 13632/2024.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Corte costituzionale, n. 318/2009: disponibile solo la massima; fatti e motivazione non letti.
+- Corte costituzionale, n. 318/2009: disponibile solo la massima; fatti e motivazione non letti.
+- Corte costituzionale, n. 143/2022: disponibile solo la massima; fatti e motivazione non letti.
+- 20 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 28451/2026, Corte di Cassazione — civile, sez. 2, n. 24774/2026, Corte costituzionale, n. 50/2017, Corte costituzionale, n. 47/2011, Corte di Cassazione — civile, sez. 3, n. 28677/2026, Corte costituzionale, n. 151/2026.
 
 ## Fonti con versione
 - art. 2643 c.c. (Atti soggetti a trascrizione) — testo vigente, aggiornamento archivio n.d., versione `6e418ad78b0354d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2643
@@ -103,12 +104,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 2668-bis c.c. (Durata dell'efficacia della trascrizione della domanda giudiziale) — testo vigente, aggiornamento archivio n.d., versione `6e57858a3a6d9127` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2668bis
 - art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 - art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
-- Corte di Cassazione — penale, sez. 6, n. 31870/2026 (testo integrale) — versione `e2875e35aa84b2e9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026631870S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 28451/2026 (testo integrale) — versione `65fc5fd445e928b8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228451O&rows=1&wt=json
-- Corte costituzionale, n. 50/2017 (testo integrale) — versione `cc1:c3902273b4d6` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/50
 - Corte costituzionale, n. 318/2009 (testo integrale) — versione `cc1:b7245bb1367d` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/318
-- Corte di Cassazione — civile, sez. 3, n. 28677/2026 (testo integrale) — versione `ef159868a5b68b10` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328677O&rows=1&wt=json
-- Corte costituzionale, n. 151/2026 (testo integrale) — versione `cc1:f28e57c96b31` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/151
+- Corte di Cassazione — penale, sez. 6, n. 31870/2026 (testo integrale) — versione `e2875e35aa84b2e9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026631870S&rows=1&wt=json
+- Corte costituzionale, n. 143/2022 (testo integrale) — versione `cc1:1a1a4a5e5c5a` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/143
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -118,3 +116,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r5 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte costituzionale|177/2005
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:21, norma:cpc:25, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|151/2026, pronuncia:Corte costituzionale|318/2009, pronuncia:Corte costituzionale|50/2017, pronuncia:Corte di Cassazione — civile|28451/2026, pronuncia:Corte di Cassazione — civile|28677/2026
+- r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|143/2022, pronuncia:Corte costituzionale|318/2009

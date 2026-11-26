@@ -1,6 +1,6 @@
 # Esecuzione in forma specifica dell'obbligo di concludere il contratto (art. 2932)
 
-- ID: `ist-esecuzione-2932` · materia: contratti · revisione 12 · ultimo controllo 25/11/2026 13:31
+- ID: `ist-esecuzione-2932` · materia: contratti · revisione 15 · ultimo controllo 26/11/2026 05:59
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** citazione ex art. 2932 c.c. con trascrizione della domanda (mediazione obbligatoria se diritti reali).
@@ -50,8 +50,8 @@
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale degli artt. 2652, 2653 e 2668 del codice civile, promosso dal Tribunale ordinario di Roma, in composizione monocratica, nel procedimento vertente tra REV Gestione Crediti spa e Italteco Costruzioni srl, con ordinanza del 7 aprile 2021, iscritta al n. — _Corte costituzionale, n. 143/2022_ (passaggio letto nel testo integrale della pronuncia)
-- - Per la declaratoria di illegittimità costituzionale dell'art. 5, comma 1, del d.lgs. n. 28 del 2010 che prevedeva l'obbligatorietà della mediazione per la conciliazione di alcune controversie civili e commerciali, v. — _Corte costituzionale, n. 98/2014_ (massima: fatti e motivazione della decisione non letti)
+- Sul piano soggettivo, il Giudice di appello ha ritenuto non provato concertezza che l’imputata avesse compreso la pronuncia del giudice civile, nella partein cui aveva escluso la trascrivibilità della (sola) sentenza, chiarendo, inmotivazione, che secondo la giurisprudenza di legittimità, "una volta ottenuta lasentenza che accerta l’autenticità delle sottoscrizioni, ai sensi dell'art. 2652 cod.civ., l’atto da trascrivere non è la sentenza, ma la scrittura privata le cuisottoscrizioni siano state accertate giudizialmente”. — _Corte di Cassazione — penale, sez. 6, n. 31870/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Il microsistema di pubblicità dichiarativa realizzato dagli artt. 2652, 2653 e 2668 cod. civ., mediante la disciplina della trascrizione e della cancellazione delle domande giudiziali, porta a sintesi plurimi diritti individuali e interessi generali, tutti di rilievo costituzionale. — _Corte costituzionale, n. 143/2022_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - Regola di Lex «caparra_confirmatoria»
@@ -62,9 +62,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative.
 - Questione della regola caparra_confirmatoria non riportata (senza norma citata): «Manca l'importo della caparra: senza di esso non si calcolano domanda, valore e procedibilità.»
-- Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
-- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 29297/2026, Corte di Cassazione — civile, sez. 2, n. 29165/2026, Corte di Cassazione — civile, sez. 2, n. 29037/2026, Corte costituzionale, n. 143/2022, Corte costituzionale, n. 156/2013, Corte costituzionale, n. 523/2002.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 6, n. 31870/2026.
+- Corte costituzionale, n. 143/2022: disponibile solo la massima; fatti e motivazione non letti.
+- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 29297/2026, Corte di Cassazione — civile, sez. 2, n. 29165/2026, Corte di Cassazione — civile, sez. 2, n. 29037/2026, Corte costituzionale, n. 143/2022, Corte costituzionale, n. 156/2013, Corte costituzionale, n. 523/2002.
 
 ## Fonti con versione
 - art. 2932 c.c. (Esecuzione specifica dell'obbligo di concludere un contratto) — testo vigente, aggiornamento archivio 29/04/2026, versione `63ffe47853417906` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2932
@@ -87,8 +86,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
+- Corte di Cassazione — penale, sez. 6, n. 31870/2026 (testo integrale) — versione `e2875e35aa84b2e9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026631870S&rows=1&wt=json
 - Corte costituzionale, n. 143/2022 (testo integrale) — versione `cc1:1a1a4a5e5c5a` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/143
-- Corte costituzionale, n. 98/2014 (massima) — versione `bed4a7e64926d8da` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/98
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -103,3 +102,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|98/2014, pronuncia:Corte costituzionale|156/2013
 - r11 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|523/2002, pronuncia:Corte di Cassazione — civile|29037/2026, pronuncia:Corte di Cassazione — civile|29165/2026, pronuncia:Corte di Cassazione — civile|29297/2026
 - r12 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:28, norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r13 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|143/2022, pronuncia:Corte costituzionale|98/2014
+- r14 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|98/2014
+- r15 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|143/2022, pronuncia:Corte di Cassazione — penale|31870/2026, pronuncia:Corte costituzionale|98/2014

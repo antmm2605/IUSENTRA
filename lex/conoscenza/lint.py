@@ -5,7 +5,9 @@ Categorie:
 - «norma_abrogata»: norma abrogata usata come norma di riferimento o in una voce che non dichiara l'abrogazione;
 - «collegamento_rotto»: regola di Lex, modello d'atto, procedura guidata, norma o pronuncia a cui la scheda rimanda
   e che il software non ha più, oppure pagina della vista Markdown mancante;
-- «riesame_scaduto»: scheda «da riesaminare» da più di 30 giorni.
+- «riesame_scaduto»: scheda «da riesaminare» da più di 30 giorni;
+- «giurisprudenza_senza_principio»: voce di orientamenti o questioni tratta da una pronuncia che non è una frase intera
+  con un principio di diritto (racconto dei fatti, motivi delle parti, frammento troncato: lex/conoscenza/principi.py).
 
 Ogni segnalazione ha un ID stabile (categoria, scheda, oggetto): la stessa segnalazione ripetuta nelle notti successive
 resta la stessa finché il problema persiste. Il rapporto entra nel registro della conoscenza come evento «lint».
@@ -18,10 +20,11 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Any
 
-from . import deposito
+from . import deposito, principi
 
 GIORNI_RIESAME = 30
-GRAVITA = {"senza_fonti": "alta", "norma_abrogata": "alta", "collegamento_rotto": "media", "riesame_scaduto": "media"}
+GRAVITA = {"senza_fonti": "alta", "norma_abrogata": "alta", "collegamento_rotto": "media", "riesame_scaduto": "media",
+           "giurisprudenza_senza_principio": "alta"}
 
 
 def _segnalazione(categoria: str, scheda: str, oggetto: str, descrizione: str, azione: str,
@@ -88,6 +91,14 @@ def controlla(*, archivio: Path | None = None, viste: Path | None = None, adesso
                 segnalazioni.append(_segnalazione("collegamento_rotto", sid, f"{f['tipo']}:{f['chiave']}",
                                                   f"{f['citazione']}: fonte non più presente negli archivi del software.",
                                                   "rigenerare la scheda o ripristinare la fonte"))
+        for nome in ("orientamenti", "questioni"):
+            for v in s["sezioni"].get(nome, {}).get("voci", []):
+                f = next((g for g in v.get("fonti", []) if g.get("tipo") == "pronuncia"), None)
+                if f and not principi.e_principio(v["testo"], massima=v.get("verifica", "").startswith("massima")):
+                    segnalazioni.append(_segnalazione(
+                        "giurisprudenza_senza_principio", sid, f"{nome}:{f['chiave']}",
+                        f"{f['citazione']}: la voce non è una frase intera con un principio di diritto.",
+                        "rigenerare la scheda (entra solo il principio di diritto della pronuncia)", [v["testo"][:160]]))
         if viste is not None and not (viste / deposito.slug(s["materia"]) / f"{sid}.md").is_file():
             segnalazioni.append(_segnalazione("collegamento_rotto", sid, "pagina", "La pagina della vista Markdown manca.",
                                               "rigenerare le viste (scripts/conoscenza_schede_istituto.py viste)"))

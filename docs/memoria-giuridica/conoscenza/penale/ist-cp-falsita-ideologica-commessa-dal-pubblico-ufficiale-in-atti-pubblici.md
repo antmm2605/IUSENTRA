@@ -1,7 +1,7 @@
 # Falsità ideologica commessa dal pubblico ufficiale in atti pubblici
 
-- ID: `ist-cp-falsita-ideologica-commessa-dal-pubblico-ufficiale-in-atti-pubblici` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-falsita-ideologica-commessa-dal-pubblico-ufficiale-in-atti-pubblici` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 479 c.p..
 
@@ -38,17 +38,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- (capi A, C, D, E, G, H, I, K, L) commessi in danno delle personeoffese, sopra indicate e costituitesi parti civili, che si erano rivolte agli ambulatoriove il predetto prestava servizio, nonché dei delitti di cui agli artt. 479 cod. pen.,per aver falsamente dichiarato che alcune di loro presentavano dolori e crampiaddominali, o in zona genitale (capi B, F e J), e lo aveva condannato, ritenuta lacontinuazione e applicata la diminuente per il rito abbreviato prescelto, alla penadi anni dieci di reclusione, oltre pene accessorie, risarcimento dei danni neiconfronti nei parti civilico — _Corte di Cassazione — penale, sez. 3, n. 40212/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 195, recante «Contributo dello Stato al finanziamento dei partiti politici»), falsità ideologica commessa dal pubblico ufficiale in atto pubblico (art. 479 cod. pen.) - attribuite tra gli altri a Renato Brunetta e riferite all'epoca (dal 13 febbraio 2021 al 22 ottobre 2022) in cui questi era Ministro per la pubblica amministrazione, oltre che deputato della Repubblica; che il Tribunale dei ministri, dopo avere udito l'interessato e avere svolto approfondimenti, avrebbe restituito gli atti alla Procura della Re — _Corte costituzionale, n. 80/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen.), falso in atto pubblico (art. 479 cod. pen.). — _Corte costituzionale, n. 223/2015_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 5, n. 40339/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 3, n. 40212/2026, Corte di Cassazione — penale, sez. 5, n. 40339/2026, Corte costituzionale, n. 80/2026, Corte costituzionale, n. 223/2015.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -59,9 +57,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
-- Corte di Cassazione — penale, sez. 3, n. 40212/2026 (testo integrale) — versione `112b846d31e4fb3d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026340212S&rows=1&wt=json
-- Corte costituzionale, n. 80/2026 (testo integrale) — versione `cc1:2422373c24c1` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/80
-- Corte costituzionale, n. 223/2015 (testo integrale) — versione `cc1:3f0ad408e290` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/223
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -69,3 +64,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte costituzionale|223/2015
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2951, norma:cc:2955, norma:cpc:409, norma:cpc:413, norma:cp:157, norma:cpp:4, norma:cpp:6
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|223/2015, pronuncia:Corte costituzionale|80/2026, pronuncia:Corte di Cassazione — penale|40212/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

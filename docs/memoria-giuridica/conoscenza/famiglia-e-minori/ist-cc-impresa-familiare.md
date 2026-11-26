@@ -1,7 +1,7 @@
 # Impresa familiare
 
-- ID: `ist-cc-impresa-familiare` · materia: famiglia e minori · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-impresa-familiare` · materia: famiglia e minori · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 230-bis c.c., art. 230-ter c.c..
 
@@ -37,23 +37,21 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- 148 del 2024, con la quale questa Corte - nel dichiarare l'illegittimità costituzionale dell'art. 230-ter del codice civile - ha riconosciuto il diritto di partecipare agli utili e agli incrementi dell'impresa familiare anche al convivente di fatto superstite del partner deceduto prima dell'entrata in vigore della legge n. — _Corte costituzionale, n. 91/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Stefano Netti, premesso che la defunta sorella AnnaSanta Netti aveva costituito in data 29.12.1988 un’impresafamiliare ex art. 230 bis c.c. con il coniuge Domenico LuigiPalazzo per la gestione della farmacia di cui quest’ultimo eratitolare, adiva il Giudice del lavoro per sentire accertare il suodiritto, quale erede, ad un terzo della quota di partecipazione,in totale pari al 49% della farmacia, detenuta dalla defuntasorella, dalla costituzione dell’impresa (il 29.12.2088) al suosciog — _Corte di Cassazione — civile, sez. L, n. 24478/2026_ (passaggio letto nel testo integrale della pronuncia)
-- deduzione di una porzione di tale reddito da quellocomplessivo non avrebbe senso, perché, sebbene l’imprenditore sia unico,i singoli componenti sono parte della gestione e tutti (compreso lo stessoimprenditore) evidentemente ottengono quell’utile anche lavorandonell’impresa: non si tratta, cioè, di reddito da capitale, come benevidenziato sia dall’art. 230 bis, primo comma, cod. civ., che dall’art. — _Corte di Cassazione — civile, sez. 3, n. 16891/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Nel ripercorrere la motivazione dell'indicato precedente, nell'ordinanza di rimessione si richiama la disciplina dell'impresa familiare di cui all'art. 230-bis del codice civile, nella parte in cui il lavoro reso all'interno della famiglia viene valutato alla stregua di quello prestato nell'impresa senza necessità di una convivenza «nella stessa abitazione dei familiari partecipanti all'impresa». — _Corte costituzionale, n. 202/2022_ (passaggio letto nel testo integrale della pronuncia)
-- , e,in via consequenziale, l’art. 230 ter c.c., nella parte in cui non prevede come familiare anche il «convivente di fatto» e come impresa familiare quella cui collabora anche il «convivente di fatto», ha precisato che i l matrimonio, inteso quale unione tra persone di sesso diverso, è riconducibile all’art. — _Corte di Cassazione — civile, sez. 1, n. 16079/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 230-bis (Impresa familiare), primo e terzo comma, del codice civile, nella parte in cui non include nel novero dei familiari il convivente more uxorio, e, «in via derivata», dell'art. 230-ter (Diritti del convivente) cod. civ., che «applica al convivente di fatto, che presti stabilmente la propria opera nell'impresa dell'altro convivente, una tutela inferiore rispetto a quella prevista per il familiare». — _Corte costituzionale, n. 148/2024_ (passaggio letto nel testo integrale della pronuncia)
+- All’esito di tale sforzoricostruttivo può dirsi ormai acquisito nella giurisprudenza dilegittimità che: a) l’impresa familiare è un’ impresa« individuale »: la qualità di imprenditore è assuntaesclusivamente dal familiare che la esercita nei rapporti esterni,mentre gli altri familiari si limitano a partecipare alla gestionesolo nei rapporti interni (v. Cass .n. 15810/2024 egiurisprudenza ivi richiamata); b) l'esercizio dell'impresafamiliare è incompatibile con la disciplina societaria attesa nonsolo l'assenza nell'art. 230 bis cod. civ. di ogni previsione in talsenso, ma, soprattutto, l'irriducibilità ad una qualsiasi tipologiasocietaria della specifica regolamentazione patrimoniale, iviprevista in ordine alla partecipazione del familiare agli utili ed aibeni acquistati con essi, nonché agli incrementi dell'azienda, chesono determinati in proporzione alla quantità ed alla qualità dellavoro prestato e non alla quota di partecipazione, ponendosialtresì il riconoscimento di diritti corporativi al familiare del socioin conflitto con le regole imperative del sistema societario (Cass.Sez. Un. n. 23676/2014, e v., in continuità, Cass. n. 20552 del2015). — _Corte di Cassazione — civile, sez. L, n. 24478/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Secondo il diritto vivente l'impresa familiare non costituisce una modalità di gestione collettiva dell'impresa, bensì una forma di collaborazione all'interno di essa e la norma di cui all'art. 230-bis cod. civ. disciplina unicamente il rapporto che si instaura tra soggetti - il familiare (o i familiari) e l'imprenditore - per effetto dello svolgimento della prestazione di lavoro, senza con ciò interferire sulla imputazione dell'attività d'impresa, di cui resta titolare l'imprenditore che è l'unico soggetto ad agire sul piano dei rapporti esterni, assumendo il rischio inerente all'esercizio dell'impresa; il diritto del singolo prestatore di lavoro non è condizionato dall'analogo diritto che spetta agli altri familiari, in quanto esso è commisurato alla qualità e quantità del lavoro prestato (Corte di cassazione, sezione lavoro, sentenza 18 gennaio 2005, n. 874). — _Corte costituzionale, n. 148/2024_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- È dichiarata, in via consequenziale, ai sensi dell’art. 27 della legge n. 87 del 1953, l’illegittimità costituzionale dell’art. 230-ter cod. civ., che disciplina i diritti e le tutele del convivente di fatto che presta in modo continuativo la sua attività di lavoro nella famiglia o nell’impresa familiare. — _Corte costituzionale, n. 148/2024_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 120/2020, Corte di Cassazione — penale, sez. U, n. 14860/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 148/2024.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Corte costituzionale, n. 148/2024: disponibile solo la massima; fatti e motivazione non letti.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 16891/2026, Corte costituzionale, n. 202/2022, Corte costituzionale, n. 120/2020, Corte di Cassazione — penale, sez. U, n. 14860/2026, Corte costituzionale, n. 91/2026, Corte di Cassazione — civile, sez. 1, n. 16079/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -63,11 +61,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 149 d.lgs. 209/2005 (Procedura di risarcimento diretto) — testo vigente, aggiornamento archivio 11/11/2026, versione `3987d6e02b73c205` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-07;209~art149
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
-- Corte costituzionale, n. 91/2026 (testo integrale) — versione `cc1:edb451c35ab7` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/91
 - Corte di Cassazione — civile, sez. L, n. 24478/2026 (testo integrale) — versione `465eb81bd90d13ff` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L24478S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 16891/2026 (testo integrale) — versione `fcb9fca1f4a89d97` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026316891O&rows=1&wt=json
-- Corte costituzionale, n. 202/2022 (testo integrale) — versione `cc1:564ede055cfa` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/202
-- Corte di Cassazione — civile, sez. 1, n. 16079/2025 (testo integrale) — versione `4419ff48336c5d93` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025116079O&rows=1&wt=json
 - Corte costituzionale, n. 148/2024 (testo integrale) — versione `cc1:a58a39f3bb30` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/148
 
 ## Cronologia delle revisioni
@@ -75,3 +69,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|148/2024, pronuncia:Corte costituzionale|120/2020, pronuncia:Corte di Cassazione — penale|14860/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2949, norma:cpc:409, norma:cpc:442, norma:dlgs209:149, norma:cc:2934, norma:cpc:473bis
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|148/2024, pronuncia:Corte costituzionale|202/2022, pronuncia:Corte di Cassazione — civile|16079/2025, pronuncia:Corte di Cassazione — civile|16891/2026, pronuncia:Corte di Cassazione — civile|24478/2026
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|148/2024, pronuncia:Corte di Cassazione — civile|24478/2026, pronuncia:Corte costituzionale|91/2026

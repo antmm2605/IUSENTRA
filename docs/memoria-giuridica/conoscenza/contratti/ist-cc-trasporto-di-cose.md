@@ -1,6 +1,6 @@
 # Trasporto di cose
 
-- ID: `ist-cc-trasporto-di-cose` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 13:31
+- ID: `ist-cc-trasporto-di-cose` · materia: contratti · revisione 6 · ultimo controllo 26/11/2026 05:59
 - Stato: lacune · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1683 c.c., art. 1684 c.c., art. 1685 c.c., art. 1686 c.c..
@@ -49,7 +49,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
@@ -57,7 +57,7 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 17107/2026, Corte di Cassazione — civile, sez. L, n. 13920/2026, Corte di Cassazione — civile, sez. 3, n. 25348/2025, Corte di Cassazione — civile, sez. 2, n. 29331/2024.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 17107/2026, Corte di Cassazione — civile, sez. L, n. 13920/2026, Corte di Cassazione — civile, sez. 3, n. 25348/2025, Corte di Cassazione — civile, sez. 2, n. 29331/2024.
 
 ## Fonti con versione
 - art. 1683 c.c. (Indicazioni e documenti che devono essere forniti al vettore) — testo vigente, aggiornamento archivio n.d., versione `da7e0536c22b3960` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1683
@@ -86,3 +86,5 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|13920/2026, pronuncia:Corte di Cassazione — civile|17107/2026, pronuncia:Corte di Cassazione — civile|25348/2025, pronuncia:Corte di Cassazione — civile|29331/2024
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 25/11/2026 13:40 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

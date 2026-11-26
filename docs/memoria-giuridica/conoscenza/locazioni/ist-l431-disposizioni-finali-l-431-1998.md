@@ -1,7 +1,7 @@
 # Disposizioni finali (l. 431/1998)
 
-- ID: `ist-l431-disposizioni-finali-l-431-1998` · materia: locazioni · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-l431-disposizioni-finali-l-431-1998` · materia: locazioni · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 12 l. 431/1998, art. 13 l. 431/1998, art. 14 l. 431/1998, art. 15 l. 431/1998.
 
@@ -47,33 +47,26 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 47 del 2014, che avevano (la prima) operato e (la seconda) prorogato «una sorta di convalida di un contratto "nullo" per difetto di registrazione, conformando [...] il sottostante rapporto giuridico quanto a durata e corrispettivo» - l'art. 13, comma 5, della legge n. 431 del 1998, come novellato dall'art. — _Corte costituzionale, n. 238/2017_ (passaggio letto nel testo integrale della pronuncia)
-- e ha richiamato la categoria della nullità del contratto, abbia operato proprio al fine di creare una figura di nullità a carattere assoluto, collegata ad una fattispecie esterna rispetto all'accordo negoziale; che neppure sarebbe possibile estendere alla suddetta materia l'interpretazione prospettata quanto ai patti contrari alla legge di cui all'art. 13, comma 1, legge 9 dicembre 1998, n. 431 (Disciplina delle locazioni e del rilascio degli immobili adibiti ad uso abitativo) dalla Corte di cassazione (Cass. — _Corte costituzionale, n. 110/2009_ (passaggio letto nel testo integrale della pronuncia)
-- Marco Dell’UtriNumero registro ge nerale 13178/2023 è vero che il rapporto è iniziato nel 2013, quando la legge sull’equocanone e, in particolare, le norme sul calcolo del canone in base alvalore locativo dell’immobile erano state abrogate (art. 14, comma 4,legge 9 dicembre 1998, n. 431);nel caso di specie, tuttavia, vale il richiamo contenuto nellaconvenzione, che non è un semplice rinvio alla legge comune tempoper tempo vigente sui contratti di locazione, ma un rimando a ‘quei’criteri di calcolo;in tale prospettiva (rinvio recettizio o materiale, non rinvio formaleo mobile), anche il rimando alle “eventuali successive modifiche — _Corte di Cassazione — civile, sez. 3, n. 29672/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 359, e poi in larga parte abrogata dall'art. 14 della legge 9 dicembre 1998, n. 431, per quanto riguarda le locazioni abitative - non si applica per forza propria, bensì, in Lombardia, solo in base al rinvio recettizio operato dall'art. — _Corte costituzionale, n. 526/2002_ (passaggio letto nel testo integrale della pronuncia)
-- Con la conseguenza che nella specie non troverebbe applicazione l’art. 15, comma quinto, della legge 431/1998, proprio perché tale previsione sarebbe coerente con la (sola) disciplina del contratto di locazione, connotato da una posizione di parità tra le parti e dalla possibilità di rinnovare o meno, anche tacitamente, il contratto sulla base di una determinazione volontaria. — _Corte di Cassazione — civile, sez. 3, n. 21082/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29671/2026, Corte di Cassazione — civile, sez. 3, n. 29674/2026, Corte di Cassazione — civile, sez. 3, n. 29675/2026, Corte costituzionale, n. 87/2017, Corte di Cassazione — civile, sez. 3, n. 9298/2026, Corte di Cassazione — civile, sez. 3, n. 5566/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29671/2026, Corte di Cassazione — civile, sez. 3, n. 29674/2026, Corte di Cassazione — civile, sez. 3, n. 29675/2026, Corte costituzionale, n. 238/2017, Corte costituzionale, n. 87/2017, Corte costituzionale, n. 110/2009.
 
 ## Fonti con versione
 - art. 12 l. 431/1998 (Osservatorio della condizione abitativa) — testo vigente, aggiornamento archivio n.d., versione `1a184682f115af2f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art12
 - art. 13 l. 431/1998 (Patti contrari alla legge) — testo vigente, aggiornamento archivio n.d., versione `c5a5ba9c17162e30` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art13
 - art. 14 l. 431/1998 (Disposizioni transitorie e abrogazione di norme) — testo vigente, aggiornamento archivio n.d., versione `8a9eb2808c5f7e01` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art14
 - art. 15 l. 431/1998 (Copertura finanziaria) — testo vigente, aggiornamento archivio n.d., versione `fff014eb22101838` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art15
-- Corte costituzionale, n. 238/2017 (testo integrale) — versione `cc1:2f64b9ec9e08` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/238
-- Corte costituzionale, n. 110/2009 (testo integrale) — versione `cc1:3d16a056753b` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/110
-- Corte di Cassazione — civile, sez. 3, n. 29672/2026 (testo integrale) — versione `78ea4ddd30a67567` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329672O&rows=1&wt=json
-- Corte costituzionale, n. 526/2002 (testo integrale) — versione `cc1:1bb68ac6916d` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/526
-- Corte di Cassazione — civile, sez. 3, n. 21082/2024 (testo integrale) — versione `7a69b06050127a7f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024321082O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|110/2009, pronuncia:Corte costituzionale|526/2002, pronuncia:Corte di Cassazione — civile|21082/2024, pronuncia:Corte di Cassazione — civile|29672/2026, pronuncia:Corte costituzionale|87/2017, pronuncia:Corte di Cassazione — civile|29671/2026, pronuncia:Corte di Cassazione — civile|29674/2026, pronuncia:Corte di Cassazione — civile|29675/2026, pronuncia:Corte di Cass
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:447bis
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|110/2009, pronuncia:Corte costituzionale|238/2017, pronuncia:Corte costituzionale|526/2002, pronuncia:Corte di Cassazione — civile|21082/2024, pronuncia:Corte di Cassazione — civile|29672/2026
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

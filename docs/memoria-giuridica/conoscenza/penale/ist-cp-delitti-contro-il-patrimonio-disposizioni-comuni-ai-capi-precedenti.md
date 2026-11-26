@@ -1,7 +1,7 @@
 # Delitti contro il patrimonio: disposizioni comuni ai capi precedenti
 
-- ID: `ist-cp-delitti-contro-il-patrimonio-disposizioni-comuni-ai-capi-precedenti` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-il-patrimonio-disposizioni-comuni-ai-capi-precedenti` · materia: penale · revisione 5 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 649 c.p..
 
@@ -40,16 +40,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- relazione alla mancata valutazione dell’atto diremissione della querela prodotto in sede di appello, atteso che talemanifestazione di volontà da parte della persona offesa non risulta produttiva dialcun effetto giuridico con riguardo al regime di procedibilità dei reati contestatiin rubrica all’imputato;considerato, invero, che il terzo comma dell’art. 649 cod. pen., secondo ilquale «le disposizioni di questo articolo non si applicano ai delitti preveduti dagliarticoli 628, 629 e 630 e ad ogni altro delitto contro il patrimonio che siacommesso con violenza alle persone», introduce una deroga alla causa dipunibilità ed al regime di procedibilità a querela di parte previsti dai primi duecommi del medesimo artic — _Corte di Cassazione — penale, sez. 7, n. 37591/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 120 del 2023) e per entrambe non trova applicazione la causa di non punibilità di cui all'art. 649 cod. pen. Per quanto attiene alla disciplina processuale, da un lato, è previsto l'arresto facoltativo in flagranza di reato per entrambi i reati (art. — _Corte costituzionale, n. 44/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 38059/2026, Corte di Cassazione — penale, sez. 6, n. 32864/2026, Corte costituzionale, n. 162/2026, Corte costituzionale, n. 63/2025.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 38059/2026, Corte di Cassazione — penale, sez. 7, n. 37591/2026, Corte di Cassazione — penale, sez. 6, n. 32864/2026, Corte costituzionale, n. 162/2026, Corte costituzionale, n. 44/2026, Corte costituzionale, n. 63/2025.
 
 ## Fonti con versione
 - art. 649 c.p. (Non punibilità e querela della persona offesa, per fatti commessi a danno di congiunti) — testo vigente, aggiornamento archivio n.d., versione `9f964e7aeeae9bf9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art649
@@ -60,10 +59,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
 - art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
-- Corte di Cassazione — penale, sez. 7, n. 37591/2026 (testo integrale) — versione `3221f27bc42005c5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026737591O&rows=1&wt=json
-- Corte costituzionale, n. 44/2026 (testo integrale) — versione `cc1:1566830fd2f1` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/44
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|162/2026, pronuncia:Corte costituzionale|63/2025, pronuncia:Corte di Cassazione — penale|32864/2026, pronuncia:Corte di Cassazione — penale|38059/2026
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2941, norma:cc:2942, norma:cpc:22, norma:cpc:409, norma:cp:124, norma:cp:157, norma:cpp:4, norma:cpp:6
+- r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|44/2026, pronuncia:Corte di Cassazione — penale|37591/2026
+- r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Delitti contro la pubblica amministrazione: disposizioni comuni ai capi precedenti
 
-- ID: `ist-cp-delitti-contro-la-pubblica-amministrazione-disposizioni-comuni-ai-c` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-la-pubblica-amministrazione-disposizioni-comuni-ai-c` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 357 c.p., art. 358 c.p., art. 359 c.p., art. 360 c.p..
 
@@ -41,20 +41,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- edell’art. 357 Cod. Pen. nella parte in cui il tribunale ha posto afondamento della propria decisione “un documento che nongode di alcuna fede privilegiata, non provenendo da pubbliciufficiali nell’esercizio di funzioni pubbliche ispettive”. — _Corte di Cassazione — civile, sez. 1, n. 29286/2026_ (passaggio letto nel testo integrale della pronuncia)
-- In merito alla natura dei rilievi svolti dal geometra incaricato dalComune, occorre chiarire che il professionista riveste la qualifica dipubblico ufficiale (art. 357 c.p.) o di incaricato di pubblico servizio (art.358 c.p.) a seconda delle mansioni svolte. — _Corte di Cassazione — civile, sez. 5, n. 27238/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Ai sensi dell'art. 357 cod. pen., infatti, sono pubblici ufficiali, «agli effetti della legge penale», «coloro i quali esercitano una pubblica funzione legislativa, giudiziaria o amministrativa» (comma 1); e la «pubblica funzione amministrativa» - ovvero il tipo di pubblica funzione richiamato dalla Procura della Repubblica di Milano nel caso in esame - è quella «disciplinata da — _Corte costituzionale, n. 129/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen.) nell'imputazione formulata dal pubblico ministero, non sarebbe a suo avviso inquadrabile in tale figura di reato perché, alla stregua della modifica dell'art. 357 cod. pen. introdotta con la legge 26 aprile 1990, n. — _Corte costituzionale, n. 47/1992_ (passaggio letto nel testo integrale della pronuncia)
-- pen.) e di incaricato di un pubblicoservizio (art. 358 cod. pen.) secondo una concezione oggettivo-funzionale, che hainteso superare il riferimento, presente nella disciplina previgente, al «rapporto didipendenza con la pubblica amministrazione», e che si incentra sul regimegiuridico dell’attività concretamente esercitata.Ne discende che, ai fini del riconoscimento della qualifica di pubblico ufficiale«agli eff — _Corte di Cassazione — penale, sez. 6, n. 32969/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen.) o di incaricato di pubblico servizio (art. 358 cod. pen.). — _Corte costituzionale, n. 129/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 382/1998, Corte di Cassazione — penale, sez. 6, n. 36931/2026, Corte di Cassazione — penale, sez. 3, n. 2620/2023, Corte di Cassazione — penale, sez. 6, n. 31239/2026, Corte di Cassazione — civile, sez. 5, n. 4382/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 29286/2026, Corte di Cassazione — civile, sez. 5, n. 27238/2026, Corte di Cassazione — civile, sez. 5, n. 27240/2026, Corte costituzionale, n. 129/2026, Corte costituzionale, n. 382/1998, Corte costituzionale, n. 47/1992.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -68,11 +63,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
-- Corte di Cassazione — civile, sez. 1, n. 29286/2026 (testo integrale) — versione `582e78391b07669d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129286O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 27238/2026 (testo integrale) — versione `06ec90161a0a385b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026527238O&rows=1&wt=json
-- Corte costituzionale, n. 129/2026 (testo integrale) — versione `cc1:905baa3599a2` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/129
-- Corte costituzionale, n. 47/1992 (testo integrale) — versione `cc1:ba2ca22df6e3` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/47
-- Corte di Cassazione — penale, sez. 6, n. 32969/2026 (testo integrale) — versione `f0d9d894926108a4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026632969S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -80,3 +70,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte costituzionale|417/1989
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2941, norma:cc:2942, norma:cpc:22, norma:cpc:409, norma:cp:157, norma:cpp:4, norma:cpp:6
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|129/2026, pronuncia:Corte costituzionale|47/1992, pronuncia:Corte di Cassazione — civile|27238/2026, pronuncia:Corte di Cassazione — civile|29286/2026, pronuncia:Corte di Cassazione — penale|32969/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

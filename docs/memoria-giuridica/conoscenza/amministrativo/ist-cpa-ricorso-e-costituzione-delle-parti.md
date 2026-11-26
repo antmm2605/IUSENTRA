@@ -1,7 +1,7 @@
 # Ricorso e costituzione delle parti
 
-- ID: `ist-cpa-ricorso-e-costituzione-delle-parti` · materia: amministrativo · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpa-ricorso-e-costituzione-delle-parti` · materia: amministrativo · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 40 c.p.a., art. 41 c.p.a., art. 42 c.p.a., art. 43 c.p.a..
 
@@ -54,21 +54,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Invero, nel processo amministrativo impugnatorio, il paradigma ordinario, coerentemente con il carattere soggettivo della tutela giurisdizionale delineato dall’art. 40 c.p.a., è quello dell’impugnazione di un singolo provvedimento da parte di un singolo soggetto. 13. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 5395/2026_ (passaggio letto nel testo integrale della pronuncia)
-- anche in rapporto all’art.41 del d.lgs n.104/2010 -codice del processo amministrativo (art. — _Corte di Cassazione — civile, sez. L, n. 5839/2026_ (passaggio letto nel testo integrale della pronuncia)
-- la Corte costituzionale. Proprio il contenuto delle note ha consentito di ritenere infondate, come da sentenza parziale, le censure di incompetenza del Direttore generale della Direzione competente del Ministero delle infrastrutture. Il Ministero dell’economia e delle finanze risulta estraneo rispetto all’atto impugnato in quanto non lo ha emesso (art. 41 c.p.a.), né lo ha concertato. Nondimeno, le note impugnate, per quanto riguardanti uno specifico profilo procedurale, si inseriscono in un procedimento amministrativo nel quale il Ministero dell’economia è coinvolto come codecisore. Tuttavia, lo specifico contenuto della nota e la motivazione della stessa, riguardante un particolare profilo procedurale, — _CdS GIURISDIZIONALE - ROMA, sentenza n. 4368/2026_ (passaggio letto nel testo integrale della pronuncia)
-- la Corte costituzionale. Proprio il contenuto della nota ha consentito di ritenere infondate, come da sentenza parziale, le censure di incompetenza del Direttore generale della Direzione competente del Ministero delle infrastrutture. Il Ministero dell’economia e delle finanze risulta estraneo rispetto all’atto impugnato in quanto non lo ha emesso (art. 41 c.p.a.), né lo ha concertato. Nondimeno, la nota gravata, per quanto riguardante uno specifico profilo procedurale, si inserisce in un procedimento amministrativo nel quale il Ministero dell’economia è coinvolto come codecisore. Tuttavia, lo specifico contenuto della nota e la motivazione della stessa, riguardante un particolare profilo procedurale, cioè — _CdS GIURISDIZIONALE - ROMA, sentenza n. 4366/2026_ (passaggio letto nel testo integrale della pronuncia)
-- – L’eccezione di compensazione sollevata dal Comune è fondata. Preliminarmente, giova precisare che tale eccezione di compensazione non va qualificata come domanda riconvenzionale (con conseguente esclusione della disciplina di cui all’art. 42 c.p.a.), bensì come mera eccezione riconvenzionale (cfr. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 1973/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1, c.p.a.) la cui disciplina è dettata nei commi dell’art. 42 c.p.a. successivi al primo, anche mediante rinvio alla disciplina del ricorso principale. La connessione tra il ricorso incidentale e il ricorso principale è dovuta all’unica condizione posta per proporre il ricorso incidentale: l’interesse per le domande che ne sono oggetto deve infatti sorgere “ in dipendenza della domanda proposta in via principale ” — _CdS GIURISDIZIONALE - ROMA, sentenza n. 7120/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
-- 19 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. U, n. 800/2023, Corte di Cassazione — civile, sez. U, n. 116/2023, Corte di Cassazione — civile, sez. U, n. 1454/2022, CdS GIURISDIZIONALE - ROMA, sentenza n. 7065/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 5914/2026, Corte costituzionale, n. 192/2024.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 5, n. 22924/2026.
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 41 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 800/2023, Corte di Cassazione — civile, sez. U, n. 116/2023, Corte di Cassazione — civile, sez. U, n. 1454/2022, CdS GIURISDIZIONALE - ROMA, sentenza n. 7065/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 5914/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 5395/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -84,12 +78,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 49 c.p.a. (Integrazione del contraddittorio) — testo vigente, aggiornamento archivio 23/11/2026, versione `d6ecff7d6ba8a681` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art49
 - art. 50 c.p.a. (Intervento volontario in causa) — testo vigente, aggiornamento archivio 23/11/2026, versione `a783257ef30c4508` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art50
 - art. 51 c.p.a. (Intervento per ordine del giudice) — testo vigente, aggiornamento archivio 23/11/2026, versione `826af8bff0a38759` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art51
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 5395/2026 (testo integrale) — versione `e316ab319d5639c3` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202405614&nomeFile=202605395_11.html&subDir=Provvedimenti
-- Corte di Cassazione — civile, sez. L, n. 5839/2026 (testo integrale) — versione `459bc748397c0cb7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L05839O&rows=1&wt=json
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 4368/2026 (testo integrale) — versione `c08bb2aa826ddeb3` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202101213&nomeFile=202604368_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 4366/2026 (testo integrale) — versione `f30d002dee4e7807` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202405656&nomeFile=202604366_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 1973/2026 (testo integrale) — versione `2076dd126121e72a` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202502058&nomeFile=202601973_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 7120/2025 (testo integrale) — versione `6e72e60d9643b8d3` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202500712&nomeFile=202507120_11.html&subDir=Provvedimenti
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -97,3 +85,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202507120/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202601973/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604366/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604432/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607065/2026, pronuncia:Corte di Cassazione — civile|116/2023
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202507120/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202601973/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604366/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604368/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605395/2026, pronuncia:Corte di Cassazione — civile|5839/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

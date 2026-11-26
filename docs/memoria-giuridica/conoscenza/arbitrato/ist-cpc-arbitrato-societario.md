@@ -1,7 +1,7 @@
 # Arbitrato societario
 
-- ID: `ist-cpc-arbitrato-societario` · materia: arbitrato · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-arbitrato-societario` · materia: arbitrato · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 838-bis c.p.c., art. 838-ter c.p.c., art. 838-quater c.p.c., art. 838-quinquies c.p.c..
 
@@ -37,16 +37,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- a ad oggettocontroversie promosse da amministratori, liquidatori e sindaci ovvero neiloro confronti e, in tale caso, essa, a seguito dell'accettazione dell'incarico,è vincolante per costoro. Il testo è ora riprodotto nell’art. 838-bis c.p.c., inserito dal d.lgs. — _Corte di Cassazione — civile, sez. 1, n. 27717/2026_ (passaggio letto nel testo integrale della pronuncia)
-- adesso l’art. 838-quater cod. proc. civ.), ma pur sempre implica che, per stabilire se l'impugnazione sia ammessa dalla legge, si abbia riguardo alla legge vigente al momento della stipulazione della convenzione di arbitrato (Cass. — _Corte di Cassazione — civile, sez. 1, n. 15668/2023_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. U, n. 28669/2026, Corte di Cassazione — civile, sez. 1, n. 27136/2024, Corte di Cassazione — civile, sez. 1, n. 17341/2026.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 27717/2026, Corte di Cassazione — civile, sez. U, n. 28669/2026, Corte di Cassazione — civile, sez. 1, n. 27136/2024, Corte di Cassazione — civile, sez. 1, n. 17341/2026, Corte di Cassazione — civile, sez. 1, n. 15668/2023.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -58,8 +57,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 838-quater c.p.c. (Decisione secondo diritto) — testo vigente, aggiornamento archivio n.d., versione `f2734109e25b3cb2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art838quater
 - art. 838-quinquies c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 838-quinquies c.p.c. (Risoluzione di contrasti sulla gestione di società) — testo vigente, aggiornamento archivio n.d., versione `2adfa3ef330cb5d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art838quinquies
-- Corte di Cassazione — civile, sez. 1, n. 27717/2026 (testo integrale) — versione `97bf2a37ba19296b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127717O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 15668/2023 (testo integrale) — versione `2c2c2ada0ef8f32c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023115668O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -68,3 +65,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17341/2026, pronuncia:Corte di Cassazione — civile|27136/2024
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15668/2023, pronuncia:Corte di Cassazione — civile|27717/2026
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

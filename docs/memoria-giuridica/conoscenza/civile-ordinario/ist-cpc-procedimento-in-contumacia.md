@@ -1,7 +1,7 @@
 # Procedimento in contumacia
 
-- ID: `ist-cpc-procedimento-in-contumacia` · materia: civile ordinario · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-procedimento-in-contumacia` · materia: civile ordinario · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 290 c.p.c., art. 291 c.p.c., art. 292 c.p.c., art. 293 c.p.c..
 
@@ -40,11 +40,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- civ.); h) la validità della notificazione della citazione originaria al fine della dichiarazione di contumacia (art. 291 cod. proc. civ.); i) la necessità di notificare alla parte contumace gli atti previsti dalla legge (art. — _Corte costituzionale, n. 96/2024_ (passaggio letto nel testo integrale della pronuncia)
-- La ratio decidendi della sentenza si rinviene, infatti, nella duplice affermazione che l'obbligatoria rinnovazione della notificazione della citazione nulla prevista dall'art. 291 cod. proc. civ. non è un principio generale del processo civile e che la stessa giurisprudenza del Consiglio di Stato precedente all'entrata in vigore del codice escludeva la rinnovazione in caso di nullità imputabile al notificante, valorizzando la peculiare struttura del processo amministrativo. — _Corte costituzionale, n. 132/2018_ (passaggio letto nel testo integrale della pronuncia)
-- 300, quarto comma, c.p.c., infatti, se l'evento riguarda laparte dichiarata contumace, il processo è interrotto dal momento in cui ilfatto interruttivo è documentato dall'altra parte, o è notificato ovvero ècertificato dall'ufficiale giudiziario nella relazione di notificazione di uno deiprovvedimenti di cui all'art. 292 c.p.c.Ne deriva che - in generale - è sicuramente ammissibile l'atto diimpugnazione notificato ai sensi dell'art. — _Corte di Cassazione — civile, sez. 1, n. 26102/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ.); i) la necessità di notificare alla parte contumace gli atti previsti dalla legge (art. 292 cod. proc. civ.). — _Corte costituzionale, n. 96/2024_ (passaggio letto nel testo integrale della pronuncia)
-- civ., la morte della parte contumace determina l'interruzione del processo dal momento in cui il fatto interruttivo è notificato, oppure è certificato dall'ufficiale giudiziario nella relata di notificazione di uno dei provvedimenti di cui all'art. 292 cod. proc. civ. Tale disposizione prevede, con elencazione tassativa secondo costante giurisprudenza, la notifica dell'ordinanza che ammette l'interrogatorio o il giuramento del contumace, nonché delle comparse contenenti domande nuove o riconvenzionali (cui si è aggiunto il verbale nel quale si dà atto della produzione di scrittura privata, per effetto di senten — _Corte costituzionale, n. 276/2009_ (passaggio letto nel testo integrale della pronuncia)
+- Questa Corte ha chiarito che, ai fini della rimessione in termini delcontumace ex art. 294 c.p.c., grava su quest'ultimo un dupliceonere: dimostrare la nullità della notificazione e provare che lamancata conoscenza del processo sia derivata da causa a lui nonimputabile, fornendo la prova di circostanze di fatto positive dallequali desumere il difetto di conoscenza (Cass., Sez. 2, Sentenza n.8 del 03/01/2019; Cass., Sez. 3, Ordinanza n. 36181 del12/12/2022). — _Corte di Cassazione — civile, sez. 2, n. 29526/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Non e` confrontabile la situazione regolata dall'art. 668 c.p.c. (seguendo l'opposizione tardiva ad un procedimento di convalida immediatamente esecutivo, che conclude il procedimento speciale) con l'istituto della rimessione in termini del contumace ex art. 294 c.p.c., risultando giustificato il maggior rigore della regolamentazione dell'opposizione tardiva in vista della peculiarita` della situazione. — _Corte costituzionale, n. 185/1980_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -52,8 +49,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Documenti e dati da verificare, Questioni interpretative.
-- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 353/1985, Corte di Cassazione — civile, sez. 1, n. 29600/2026, Corte di Cassazione — civile, sez. L, n. 29572/2026, Corte costituzionale, n. 148/2021, Corte di Cassazione — civile, sez. 2, n. 26977/2026, Corte costituzionale, n. 130/2002.
-- 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 130/2004, Corte di Cassazione — civile, sez. L, n. 29512/2026.
+- Corte costituzionale, n. 185/1980: disponibile solo la massima; fatti e motivazione non letti.
+- 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 130/2004, Corte costituzionale, n. 353/1985, Corte di Cassazione — civile, sez. 1, n. 29600/2026, Corte di Cassazione — civile, sez. L, n. 29512/2026, Corte di Cassazione — civile, sez. L, n. 29572/2026, Corte costituzionale, n. 96/2024.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 276/2009.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -63,10 +61,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 292 c.p.c. (Notificazione e comunicazione di atti al contumace) — testo vigente, aggiornamento archivio n.d., versione `8e5a9b7d4c3aba59` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art292
 - art. 293 c.p.c. (Costituzione del contumace) — testo vigente, aggiornamento archivio n.d., versione `18474a3a318b309d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art293
 - art. 294 c.p.c. (Rimessione in termini) — testo vigente, aggiornamento archivio n.d., versione `c795e8a508cecab7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art294
-- Corte costituzionale, n. 96/2024 (testo integrale) — versione `cc1:03e12edce9ff` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/96
-- Corte costituzionale, n. 132/2018 (testo integrale) — versione `cc1:ce0c261ed401` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/132
-- Corte di Cassazione — civile, sez. 1, n. 26102/2026 (testo integrale) — versione `eb91ca05fc90ba49` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026126102O&rows=1&wt=json
-- Corte costituzionale, n. 276/2009 (testo integrale) — versione `cc1:1248ae6b6dc4` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/276
+- Corte di Cassazione — civile, sez. 2, n. 29526/2026 (testo integrale) — versione `943bb8e43c6a3fee` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229526O&rows=1&wt=json
+- Corte costituzionale, n. 185/1980 (testo integrale) — versione `cc1:da3a58b2adcd` — https://www.cortecostituzionale.it/scheda-pronuncia/1980/185
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -75,3 +71,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|353/1985
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:323
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|132/2018, pronuncia:Corte costituzionale|276/2009, pronuncia:Corte costituzionale|96/2024, pronuncia:Corte di Cassazione — civile|26102/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|185/1980, pronuncia:Corte di Cassazione — civile|29526/2026

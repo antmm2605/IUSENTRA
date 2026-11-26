@@ -1,7 +1,7 @@
 # Provvisoria esecuzione del decreto (artt. 642 e 648)
 
-- ID: `ist-provvisoria-esecuzione` · materia: monitorio · revisione 14 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-provvisoria-esecuzione` · materia: monitorio · revisione 16 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di citazione in opposizione a decreto ingiuntivo (artt. 641 e 645 c.p.c.).
 
@@ -50,12 +50,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- o-loso» in quanto:− fin dalla prima formulazione della richiesta di pagamento della cau-zione, la Provincia era consapevole che le problematiche emerse nell'esecu-zione dell'appalto non erano riconducibili a un inadempimento dell'appalta-trice, ma a «difetti di progettazione dell'intervento»;− sia al momento del deposito del ricorso per decreto ex art. 633 c.p.c.che al momento della costituzione nel giudizio di opposizione a decreto in-giuntivo, la Provincia aveva taciuto il già avvenuto rinvio a giudizio del pro-gettista dell'opera e del direttore dei lavori (assolti, va ricordato, dal Tribu-nale di Camerino con sentenza 19 novembre 2012 n. — _Corte di Cassazione — civile, sez. 1, n. 29102/2026_ (passaggio letto nel testo integrale della pronuncia)
-- in quanto le situazioni poste a confronto sarebbero in tutto sovrapponibili, coincidendo l'oggetto della tutela (compensi professionali) e sussistendo, anche per il processo amministrativo, l'esigenza di dotare il professionista «di un efficiente strumento procedurale, aggiuntivo alla procedura finalizzata all'emissione di un decreto ingiuntivo ex art. 633 c.p.c., dato dalla via del ricorso al capo dell'ufficio giudiziario adito per il processo». — _Corte costituzionale, n. 96/2008_ (passaggio letto nel testo integrale della pronuncia)
-- civ., rispettivamente sul foro generale delle persone fisiche(concernente la residenza e il domicilio nonché, ove sconosciuti, la dimora delconvenuto) e sul foro facoltativo per le cause relative a diritti di obbligazione– e dopo aver evocato, sempre in linea generale, l’art.637 cod. proc. civ. (sulforo facoltativo per i crediti degli avvocati e dei notai), ha aggiunto che «nelcaso di specie, qualora si volesse prendere in considerazione il foro generaledelle persone fisiche, alla luce della residenza della sig.ra Virna Cecchini,sarebbe competente a decidere il Giudice di pace di Roma» (pag.2 dell’atto dicitazione in opposizione, cit.), — _Corte di Cassazione — civile, sez. 3, n. 19040/2026_ (passaggio letto nel testo integrale della pronuncia)
-- L’opponente sostenne, in particolare, che ilTribunale adito non fosse territorialmente competente, non essendoapplicabile alla specie il foro previsto dall’art. 637 c.p.c.; che fosseinesistente il titolo fatto valere, nulla la convenzione alla data delconferimento dell’incarico e inammissibile il ricorso per decreto ingiuntivo;che mancasse l’impegno di spesa e la copertura finanziaria ai sensidell’art. — _Corte di Cassazione — civile, sez. 2, n. 12660/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 150 del 2011,l’opposizione ex art. 645 cod. proc. civ. proposta con atto di citazioneè comunque da reputare utilmente esperita qualora la citazione siastata notificata entro il termine di quaranta giorni, di cui all’art. — _Corte di Cassazione — civile, sez. 3, n. 29281/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Paglione propose opposizione ex art. 645 c.p.c., previachiamata in causa delle altre banche finanziatrici e delle società debitrici,lamentando il pregiudizio derivante dal PAR (alla luce di - a suo dire -estenuanti trattative pluriennali esitate nell’accettazione di unfinanziamento ben inferiore a quanto necessario per il ripianamento deidebiti, con successivo fallimento delle società del grupp — _Corte di Cassazione — civile, sez. 1, n. 29098/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Altrettanto è a dirsi della emanazione dell’ordinanza con la quale ilgiudice dell’opposizione ha disatteso l’eccezione di carenza digiurisdizione e ha concesso la provvisoria esecutorietà del decretoingiuntivo, atteso che è insegnamento di questa Corte (Sez. U20/06/2012 n. 10132) che l’ordinanza con la quale il giudicedell'opposizione a decreto ingiuntivo concede la provvisoriaesecuzione, ai sensi dell'art. 648 cod. proc. civ., non ha caratteredefinitivo e decisorio, potendo essere modificata e revocata dalgiudice che l'ha emessa ed è, pertanto, inidonea a contenere unastatuizione sulla giurisdizione sulla quale possa formarsi il giudicato;ne consegue che l'emissione di tale ordinanza non preclude l'istanzadi regolamento preventivo di giurisdizione.3. — _Corte di Cassazione — civile, sez. U, n. 24031/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - Regola di Lex «decreto_ingiuntivo»
@@ -67,8 +62,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
-- 27 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 299/2003, Corte costituzionale, n. 65/1996, Corte costituzionale, n. 50/2010, Corte costituzionale, n. 410/2005, Corte costituzionale, n. 137/1975, Corte di Cassazione — civile, sez. 3, n. 29404/2026.
-- 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 78/2012, Corte di Cassazione — civile, sez. 3, n. 28758/2026.
+- 46 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 29102/2026, Corte costituzionale, n. 96/2008, Corte costituzionale, n. 299/2003, Corte costituzionale, n. 65/1996, Corte di Cassazione — civile, sez. 3, n. 19040/2026, Corte di Cassazione — civile, sez. 2, n. 12660/2026.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 137/1975.
 - Voci di «rimedi» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 
 ## Fonti con versione
@@ -84,12 +79,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 644 c.p.c. (Mancata notificazione del decreto) — testo vigente, aggiornamento archivio 05/03/2026, versione `5e162b8609e86369` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art644
 - art. 637 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `3798af16206abf88` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art637
 - art. 649 c.p.c. (Sospensione dell'esecuzione provvisoria) — testo vigente, aggiornamento archivio n.d., versione `b030b5e8f30a3e16` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art649
-- Corte di Cassazione — civile, sez. 1, n. 29102/2026 (testo integrale) — versione `e2a228abfdb5a872` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129102O&rows=1&wt=json
-- Corte costituzionale, n. 96/2008 (testo integrale) — versione `cc1:28b7f4a445f5` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/96
-- Corte di Cassazione — civile, sez. 3, n. 19040/2026 (testo integrale) — versione `fa27630e6a2bc93a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026319040O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 12660/2026 (testo integrale) — versione `22e41421ba5d5a99` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026212660O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29281/2026 (testo integrale) — versione `2030fed4c47b7d62` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329281S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 29098/2026 (testo integrale) — versione `b9922edacd2aacb1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129098O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. U, n. 24031/2026 (testo integrale) — versione `c814fd6235ccf4a7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U24031O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -106,3 +96,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r12 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte di Cassazione — civile|29281/2026, pronuncia:Corte costituzionale|299/2003, pronuncia:Corte costituzionale|65/1996
 - r13 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24031/2026, pronuncia:Corte costituzionale|96/2008, pronuncia:Corte di Cassazione — civile|12660/2026, pronuncia:Corte di Cassazione — civile|19040/2026, pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte di Cassazione — civile|29102/2026, pronuncia:Corte di Cassazione — civile|29281/2026
+- r16 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Abbreviazione, proroga e sospensione dei termini
 
-- ID: `ist-cpa-abbreviazione-proroga-e-sospensione-dei-termini` · materia: amministrativo · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpa-abbreviazione-proroga-e-sospensione-dei-termini` · materia: amministrativo · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 52 c.p.a., art. 53 c.p.a., art. 54 c.p.a..
 
@@ -38,28 +38,21 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- del potere interpretativo del giudicato in sede di ottemperanza; b) di sconfinamento nell’area di competenza esclusiva dell’amministrazione datrice di lavoro, interferendo inammissibilmente nei suoi poteri di organizzazione e di gestione dei rapporti di lavoro, tra i quali quello di adibire i propri dipendenti a mansioni equivalenti, ai sensi dell’art. 52 c.p.a., ferma la qualità del predetto, non già di dipendente, ma di vincitore di concorso titolare di un diritto soggettivo all’assunzione. — _Corte di Cassazione — civile, sez. U, n. 4637/2023_ (passaggio letto nel testo integrale della pronuncia)
-- ma 1, del codice del processo amministrativo e qualificato espressamente « perentorio » dal legislatore, cosicché il termine ultimo per proporre un tempestivo appello cadeva il giorno lunedì 10 aprile 2023 (considerato che il sessantesimo giorno coincideva con sabato 8 aprile 2023, con conseguente slittamento a lunedì ai sensi dei commi 3 e 5 dell’art. 52 c.p.a.). 12.1. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 5854/2025_ (passaggio letto nel testo integrale della pronuncia)
-- – In data 29 agosto 2025, il Ministero dell’Interno ha presentato istanza di anticipazione dell’udienza di celebrazione del merito, accompagnandola con una richiesta di abbreviazione dei termini ex art. 53 c.p.a., affinché essa potesse essere fissata nei tempi più celeri possibili, ritenendo sussistente “ l’esigenza, ineludibile per la sicurezza pubblica, che la decisione di merito intervenga in tempi più brevi rispetto a quelli già calendarizzati, atteso che la circolare oggetto di giudizio è foriera di rilevanti effetti nel corso dell’anno 2025, in consi — _CdS GIURISDIZIONALE - ROMA, sentenza n. 9101/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 53 del CPA ” – ha accolto l’istanza di anticipazione dell’udienza (fissandola in data 15 luglio 2025 in luogo della data in precedenza stabilita) e ha inoltre dimidiato i termini della fase di merito alle condizioni e con gli effetti dell’art. 53 c.p.a. 10. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 6284/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: CdS GIURISDIZIONALE - ROMA, sentenza n. 712/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 4235/2024, Corte di Cassazione — civile, sez. 2, n. 25844/2023, CdS GIURISDIZIONALE - ROMA, sentenza n. 1358/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 22/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 7119/2025.
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 4637/2023, CdS GIURISDIZIONALE - ROMA, sentenza n. 5854/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 712/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 9101/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 6284/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 4235/2024.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 52 c.p.a. (Termini e forme speciali di notificazione) — testo vigente, aggiornamento archivio 23/11/2026, versione `81f6565e8a5ec727` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art52
 - art. 53 c.p.a. (Abbreviazione dei termini) — testo vigente, aggiornamento archivio 23/11/2026, versione `b5a2131915583f2b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art53
 - art. 54 c.p.a. (Deposito tardivo di memorie e documenti e sospensione dei termini) — testo vigente, aggiornamento archivio 23/11/2026, versione `f33feb754f85abae` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art54
-- Corte di Cassazione — civile, sez. U, n. 4637/2023 (testo integrale) — versione `7eb467844deb3c46` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023U04637O&rows=1&wt=json
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 5854/2025 (testo integrale) — versione `73dec94f5c8c4216` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202303715&nomeFile=202505854_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 9101/2025 (testo integrale) — versione `9737a39583bde29a` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202505732&nomeFile=202509101_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 6284/2025 (testo integrale) — versione `54b70bb773d4f0f8` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202502752&nomeFile=202506284_11.html&subDir=Provvedimenti
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -68,3 +61,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202404235/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202601358/2026
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpa:29
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202505854/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202506284/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202509101/2025, pronuncia:Corte di Cassazione — civile|4637/2023
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

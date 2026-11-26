@@ -1,7 +1,7 @@
 # Impugnazione delle delibere societarie
 
-- ID: `ist-impugnazione-delibere-societarie` · materia: società e impresa · revisione 10 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-impugnazione-delibere-societarie` · materia: società e impresa · revisione 12 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di citazione davanti al tribunale delle imprese del luogo della sede, con eventuale istanza di sospensione.
 
@@ -49,19 +49,14 @@
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Di CristoforoEzio ha impugnato ex art. 2377 c.c. la delibera assunta dall’assemblea deisoci dell’Aca spa in House Providing (Azienda ComprensorialeAcquedottistica) di cui al verbale n. — _Corte di Cassazione — civile, sez. 1, n. 15159/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3.–– Nel corso di un giudizio civile, proposto per l'annullamento di una delibera di una società a responsabilità limitata ai sensi dell'art. 2377 cod. civ., il Tribunale di Avellino, in composizione collegiale, ha sollevato, in riferimento agli artt. — _Corte costituzionale, n. 321/2007_ (passaggio letto nel testo integrale della pronuncia)
-- 5, C.P.C.).», deducendo che laCorte territoriale avrebbe omesso di pronunciarsi sul motivo diappello con cui a sua volta denunciava l’omessa pronuncia daparte del Tribunale sulla domanda, formulata dalla società in viasubordinata, di assegnazione, ai sensi dell’art. 2479-ter, primocomma, cod. civ., di un termine non superiore a centottantagiorni per l’adozione di una nuova decisione idonea ad eliminarela causa di invalidità.Osserva la Corte che, effettivamente, sussiste l’omessapronuncia sul motivo di appello, ma, alla luce dei principi dieconomia processuale e della ragionevole durata del processo dicui all'art. — _Corte di Cassazione — civile, sez. 1, n. 17688/2026_ (passaggio letto nel testo integrale della pronuncia)
-- NAM COSTRUZIONI S.r.l., in qualità di creditrice di MDCOSTRUZIONI S.r.l., società successivamente estinta in data 4 febbraio2013, ha impugnato nel 2008 ex art. 2479-ter cod. civ. la delibera di approvazione del bilancio e il bilancio della predetta al 31 dicembre 2007,deducendone la nullità della delibera e del bilancio per violazione delprincipio di veridicità e per illiceità, non essendo stato ripo — _Corte di Cassazione — civile, sez. 1, n. 7162/2026_ (passaggio letto nel testo integrale della pronuncia)
-- aveva eccepito in via preliminare la decadenza della controparte dall'impugnazione della delibera assembleare per decorrenza del termine di novanta giorni stabilito dall'art. 2479-ter del codice civile. — _Corte costituzionale, n. 223/2013_ (passaggio letto nel testo integrale della pronuncia)
-- - Ed infatti, ove l'opposizione alla fusione sia stata proposta in sede giudiziaria - come in effetti ritengono che debba essere proposta sia la giurisprudenza della Corte di cassazione (che parifica tale opposizione alle impugnative delle delibere assembleari ex art. 2378 c.c.), sia una parte della dottrina -, non può dubitarsi che sarebbe il giudice dell'opposizione - in quanto chiamato a fare applicazione degli artt. — _Corte costituzionale, n. 409/1992_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «soc_impugnazione_delibere»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Questioni interpretative.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 27997/2026, Corte di Cassazione — civile, sez. 1, n. 14547/2026, Corte di Cassazione — civile, sez. 1, n. 29240/2026, Corte di Cassazione — civile, sez. 1, n. 32222/2025.
+- Sezioni senza fonte: Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 27997/2026, Corte di Cassazione — civile, sez. 1, n. 15159/2026, Corte di Cassazione — civile, sez. 1, n. 14547/2026, Corte costituzionale, n. 321/2007, Corte di Cassazione — civile, sez. 1, n. 29240/2026, Corte di Cassazione — civile, sez. 1, n. 17688/2026.
 
 ## Fonti con versione
 - art. 2377 c.c. (Annullabilità delle deliberazioni) — testo vigente, aggiornamento archivio n.d., versione `c5006773ec9ae024` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2377
@@ -72,12 +67,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte di Cassazione — civile, sez. 1, n. 15159/2026 (testo integrale) — versione `a2da2bbac7f50b1c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026115159O&rows=1&wt=json
-- Corte costituzionale, n. 321/2007 (testo integrale) — versione `cc1:ba2f9dbc201a` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/321
-- Corte di Cassazione — civile, sez. 1, n. 17688/2026 (testo integrale) — versione `174d8c21e54c050b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026117688O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 7162/2026 (testo integrale) — versione `eb720dd98f28c043` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026107162O&rows=1&wt=json
-- Corte costituzionale, n. 223/2013 (testo integrale) — versione `cc1:8c344138dd69` — https://www.cortecostituzionale.it/scheda-pronuncia/2013/223
-- Corte costituzionale, n. 409/1992 (testo integrale) — versione `cc1:2dee722d561d` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/409
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -90,3 +79,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|409/1992, pronuncia:Corte di Cassazione — civile|32222/2025
 - r9 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|223/2013, pronuncia:Corte costituzionale|321/2007, pronuncia:Corte costituzionale|409/1992, pronuncia:Corte di Cassazione — civile|15159/2026, pronuncia:Corte di Cassazione — civile|17688/2026, pronuncia:Corte di Cassazione — civile|7162/2026
+- r12 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

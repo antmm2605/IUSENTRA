@@ -1,7 +1,7 @@
 # Detenzione abusiva di armi
 
-- ID: `ist-cp-detenzione-abusiva-di-armi` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-detenzione-abusiva-di-armi` · materia: penale · revisione 5 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 697 c.p..
 
@@ -39,15 +39,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- che l'irragionevolezza del trattamento sanzionatorio censurato emergerebbe anche dalla circostanza che la detenzione di munizioni denunciate, da parte del collezionista di armi, risulta punita più gravemente sia rispetto alla detenzione di munizioni non denunciate da parte di qualsiasi altro soggetto, configurata come semplice contravvenzione dall'art. 697 cod. pen. (e ciò — in base al «diritto vivente» — anche qualora si tratti di munizioni relative ad arma clandestina); sia — e addirittura — rispetto alla detenzione di munizioni per armi da guerra, allorché ricorra l'ipotesi attenuata di cui all'art. — _Corte costituzionale, n. 158/2004_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 40555/2026, Corte costituzionale, n. 68/1997.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 40555/2026, Corte costituzionale, n. 158/2004, Corte costituzionale, n. 68/1997.
 
 ## Fonti con versione
 - art. 697 c.p. (Detenzione abusiva di armi) — testo vigente, aggiornamento archivio n.d., versione `000f51786ddf08bd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art697
@@ -57,9 +57,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
 - art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
-- Corte costituzionale, n. 158/2004 (testo integrale) — versione `cc1:502ed44207ae` — https://www.cortecostituzionale.it/scheda-pronuncia/2004/158
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|68/1997, pronuncia:Corte di Cassazione — penale|40555/2026
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
+- r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|158/2004
+- r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

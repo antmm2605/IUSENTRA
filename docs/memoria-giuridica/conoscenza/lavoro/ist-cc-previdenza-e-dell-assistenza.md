@@ -1,7 +1,7 @@
 # Previdenza e assistenza
 
-- ID: `ist-cc-previdenza-e-dell-assistenza` · materia: lavoro · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-previdenza-e-dell-assistenza` · materia: lavoro · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2114 c.c., art. 2115 c.c., art. 2116 c.c., art. 2117 c.c..
 
@@ -36,15 +36,10 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- Tale accertamento dovrà essere compiuto dal giudice di rinvio, tenendo conto del principio di diritto già affermato da questa Corte, secondo cui ifondi speciali per l'assistenza e la previdenza costituiti nell'ambito della previsione dell'art. 2117 c.c. con la contribuzione sia del datore di lavoro che dei lavoratori, ove non abbiano ottenuto il riconoscimento dellapersonalità giuridica, sono assoggettati alla disciplina comune dettata per le associazioni non riconosciute. — _Corte di Cassazione — civile, sez. L, n. 15821/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 2116, comma 1, c.c., le tutele previdenziali e assistenziali dicui all'art. 2114 c.c. «sono dovute al prestatore di lavoro, anche quandol'imprenditore non ha versato regolarmente i contributi dovuti alle istituzioni diprevidenza e di assistenza, salvo diverse disposizioni delle leggi speciali o dellenorme corporative». — _Corte di Cassazione — civile, sez. U, n. 26356/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ., per cui le prestazioni di cui all’art. 2114 cod. civ.sono dovute al prestatore anche quando l’imprenditore non haversato regolarmente i contributi dovuti, si applica anche ai rapporti di collaborazione coordinata e continuativa a progettoN, umero sezionale 2121/2026 poiché la posizione del collaboratore è identica a quella delData — _Corte di Cassazione — civile, sez. L, n. 21017/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 38 non essendo l'obbligo di versare contributi possibile oggetto di transazione, per effetto del disposto dell'art. 2115 codice civile. — _Corte costituzionale, n. 51/1977_ (passaggio letto nel testo integrale della pronuncia)
-- a favore della quale Rossi avevasvolto prestazioni in via coordinata e continuativa.Secondo la Corte d’appello, era applicabile il principio diautomaticità della contribuzione ex art. 2116 c.c. anchein favore dei lavoratori parasubordinati.Avverso la sentenza, l’INPS, in proprio e qualeprocuratore speciale della Società di Cartolarizzazionedei Crediti Inps (S.C.C.I.) s.p.a., ricorre per un motivo.Umberto Rossi resiste con controricorso, illustrato damemoria.All’odierna udienza camerale, il collegio riservava iltermine di 60 giorni per il — _Corte di Cassazione — civile, sez. L, n. 28349/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Nel merito, la difesa dell'ente previdenziale muove dalla premessa che il sistema di previdenza sociale garantisce ai lavoratori l'erogazione delle prestazioni previdenziali anche in caso di omesso versamento dei contributi (art. 2116 del codice civile). — _Corte costituzionale, n. 159/2025_ (passaggio letto nel testo integrale della pronuncia)
-- ra della contribuzione, correlata alle caratteristiche delle due tipologie di attività lavorativa: nel lavoro subordinato l'obbligo contributivo, col connesso versamento all'ente previdenziale, è riferito alla retribuzione, ed è distribuito tra datore di lavoro e lavoratore, con la conseguente applicazione del principio dell'automatismo di cui all'art. 2116 del codice civile, che tutela il lavoratore subordinato in caso di mancato versamento dei contributi da parte dell'obbligato; nel lavoro autonomo la contribuzione, correlata al reddito di impresa, è esclusivamente a carico del lavoratore interessato. — _Corte costituzionale, n. 173/2018_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 - l’art. 2115 c.c.), nelle tempistiche previste per il personale in servizio; ai fini delle prestazioni di fine servizio, gli obblighi di iscrizione e di contribuzione dipendono non solo dalla Cassa che ha erogato il trattamento di fine servizio (Fondo Enpas, per l’indennità di buonuscita, e Fondo Inadel, per l’indennità premio di servizio), ma anche dalla circostan — _INPS, circolare n. 30 del 30/01/2025_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
@@ -59,8 +54,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 27188/2026, Corte di Cassazione — civile, sez. L, n. 21631/2026, Corte di Cassazione — civile, sez. L, n. 15453/2026, Corte costituzionale, n. 33/2009, Corte di Cassazione — civile, sez. L, n. 28315/2026, Corte di Cassazione — civile, sez. L, n. 28325/2026.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 26356/2026, Corte di Cassazione — civile, sez. L, n. 27188/2026, Corte di Cassazione — civile, sez. L, n. 21017/2026, Corte di Cassazione — civile, sez. L, n. 21631/2026, Corte di Cassazione — civile, sez. L, n. 15453/2026, Corte costituzionale, n. 33/2009.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -71,13 +66,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 141 d.lgs. 206/2005 (codice del consumo) (Risoluzione extragiudiziale delle controversie) — testo vigente, aggiornamento archivio n.d., versione `dd16a321402a92c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art141
 - art. 47 d.lgs. 206/2005 (codice del consumo) (Esclusioni) — testo vigente, aggiornamento archivio n.d., versione `3164a061533bec35` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art47
 - art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
-- Corte di Cassazione — civile, sez. L, n. 15821/2025 (testo integrale) — versione `0d5e57ae040ac8f7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025L15821O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. U, n. 26356/2026 (testo integrale) — versione `77658eb45e06b335` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U26356S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 21017/2026 (testo integrale) — versione `57b9fcf5ce7811e0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L21017O&rows=1&wt=json
-- Corte costituzionale, n. 51/1977 (testo integrale) — versione `cc1:8287fb355672` — https://www.cortecostituzionale.it/scheda-pronuncia/1977/51
-- Corte di Cassazione — civile, sez. L, n. 28349/2026 (testo integrale) — versione `f4c45475233c5728` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28349O&rows=1&wt=json
-- Corte costituzionale, n. 159/2025 (testo integrale) — versione `cc1:542fb62bfa07` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/159
-- Corte costituzionale, n. 173/2018 (testo integrale) — versione `cc1:aa4a31f568e2` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/173
 - INPS, circolare n. 30 del 30/01/2025 (documento di prassi) — versione `69070d4b44cf6a3d` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2025.01.circolare-numero-30-del-30-01-2025_14810.html
 - INPS, circolare n. 7 del 14/01/2022 (documento di prassi) — versione `0a9f8f2e96bbdd76` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2022.01.circolare-numero-7-del-14-01-2022_13676.html
 - INPS, circolare n. 129 del 04/10/2019 (documento di prassi) — versione `f3c7869cdc7f34df` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2019.10.circolare-numero-129-del-04-10-2019_1244.html
@@ -92,3 +80,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:25novies, norma:ccii:63, norma:cpc:442, norma:cc:2948, norma:cpc:413
 - r6 · 25/11/2026 13:31 · fonti cambiate: norma:dlgs206:141, norma:dlgs206:47, norma:ccii:25novies, norma:ccii:63
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|159/2025, pronuncia:Corte costituzionale|173/2018, pronuncia:Corte costituzionale|51/1977, pronuncia:Corte di Cassazione — civile|21017/2026, pronuncia:Corte di Cassazione — civile|26356/2026, pronuncia:Corte di Cassazione — civile|28349/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15821/2025

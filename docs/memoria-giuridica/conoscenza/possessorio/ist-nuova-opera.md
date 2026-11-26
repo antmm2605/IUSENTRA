@@ -1,7 +1,7 @@
 # Denuncia di nuova opera e di danno temuto
 
-- ID: `ist-nuova-opera` · materia: possessorio · revisione 7 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-nuova-opera` · materia: possessorio · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per denuncia di nuova opera o di danno temuto al tribunale del luogo.
 
@@ -41,25 +41,20 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- a dinanzi al Tribunale di Campobasso i coniugi Silvana Di Pinto e Franco Lomma, chiedendone la condanna alrisarcimento dei danni subiti in conseguenza dell’iniziativa giudiziaria daloro separatamente intrapresa ai sensi dell’art. 1171 c.c., in forza dellaquale era stato concesso un provvedimento cautelare di sospensionedei lavori in corso, successivamente revocato, che aveva generatodanni per il fermo delle attività e i maggiori costi sostenuti dall’impresa.il Tribunale di Campobasso, con sentenza n. — _Corte di Cassazione — civile, sez. 3, n. 13532/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Tale eccezione sarebbe rilevabile d’ufficio, e comunque il giudice d’appello “non dà il giusto valore” all’ordinanza pronunciata ex articolo 669 terdecies c.p.c., la quale, correggendo il ricorso cautelare che era stato presentato come fondato sull’articolo 700 c.p.c., aveva qualificato l’azione come nunziatoria di danno temuto ai sensi dell’articolo 1172 c.c.(v. — _Corte di Cassazione — civile, sez. 3, n. 1683/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Al ricorso cautelare di Paolini, proposto ai sensi dell’art. 688 c.p.c., va quindi riconosciuta efficacia interruttiva della prescrizione dell’azione proposta dal medesimo condomino, volta, previo accertamento della illegittimità della sopraelevazione posta in essere da un altro condomino, alla conseguente condanna alla riduzione in pristino. — _Corte di Cassazione — civile, sez. 2, n. 29706/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «pos_nuova_opera_danno_temuto»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Termini, Prove e oneri, Questioni interpretative.
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 16887/2026, Corte costituzionale, n. 380/2005, Corte costituzionale, n. 81/1967, Corte di Cassazione — civile, sez. 2, n. 15129/2026, Corte di Cassazione — civile, sez. 2, n. 10534/2026, Corte di Cassazione — civile, sez. 3, n. 28542/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 16887/2026, Corte di Cassazione — civile, sez. 3, n. 13532/2026, Corte costituzionale, n. 380/2005, Corte costituzionale, n. 81/1967, Corte di Cassazione — civile, sez. 2, n. 15129/2026, Corte di Cassazione — civile, sez. 2, n. 10534/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 1171 c.c. (Denunzia di nuova opera) — testo vigente, aggiornamento archivio n.d., versione `985830b5714f2083` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1171
 - art. 1172 c.c. (Denunzia di danno temuto) — testo vigente, aggiornamento archivio n.d., versione `1428de81abc0b0b9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1172
 - art. 688 c.p.c. (Forma dell'istanza di denuncia) — testo vigente, aggiornamento archivio n.d., versione `319d88992b4f4549` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art688
-- Corte di Cassazione — civile, sez. 3, n. 13532/2026 (testo integrale) — versione `acc17d8ff81222eb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026313532O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 1683/2026 (testo integrale) — versione `a6602bb8cb07f2df` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026301683O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 29706/2025 (testo integrale) — versione `ec3f69077b885f8f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025229706S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -69,3 +64,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|1683/2026, pronuncia:Corte di Cassazione — civile|29706/2025, pronuncia:Corte costituzionale|380/2005, pronuncia:Corte costituzionale|81/1967, pronuncia:Corte di Cassazione — civile|10534/2026, pronuncia:Corte di Cassazione — civile|15129/2026, pronuncia:Corte di Cassazione — civile|16887/2026
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934, norma:cc:2946
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|13532/2026, pronuncia:Corte di Cassazione — civile|1683/2026, pronuncia:Corte di Cassazione — civile|29706/2025
+- r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

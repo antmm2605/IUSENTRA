@@ -1,6 +1,6 @@
 # Ordini di protezione contro gli abusi familiari
 
-- ID: `ist-ordini-protezione` · materia: famiglia e minori · revisione 9 · ultimo controllo 25/11/2026 13:31
+- ID: `ist-ordini-protezione` · materia: famiglia e minori · revisione 10 · ultimo controllo 26/11/2026 05:59
 - Stato: verificata · fonti dirette: 2 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per ordine di protezione contro gli abusi familiari (artt. 473-bis.69 e 473-bis.70 c.p.c.).
@@ -43,7 +43,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «ordini_protezione»
@@ -72,3 +72,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r7 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

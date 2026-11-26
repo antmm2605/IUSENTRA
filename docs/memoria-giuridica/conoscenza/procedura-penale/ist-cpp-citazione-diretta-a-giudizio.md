@@ -1,7 +1,7 @@
 # Citazione diretta a giudizio
 
-- ID: `ist-cpp-citazione-diretta-a-giudizio` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-citazione-diretta-a-giudizio` · materia: procedura penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 550 c.p.p., art. 551 c.p.p., art. 552 c.p.p., art. 553 c.p.p..
 
@@ -47,23 +47,20 @@
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- a, in quanto caratterizzato da un vaglio giudiziale aggiuntivo sull'esercizio dell'azione penale; che il carattere maggiormente “garantito” del rito con udienza preliminare non rappresenta, d'altro canto, solo un dato di evidenza irrefutabile, ma anche un principio che orienta la disciplina processuale positiva: basti considerare che in forza dell'art. 551 cod. proc. pen., nel caso di procedimenti connessi, se la citazione diretta è ammessa solo per alcuni di essi, il pubblico ministero deve presentare per tutti la richiesta di rinvio a giudizio (prevale, cioè, il rito con udienza preliminare); che questa Corte ha ritenuto, in tale ottica, costituzionalmente legittima, anche in riferimento all'art. — _Corte costituzionale, n. 183/2003_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 116, tutte riferite agli artt. 550 cod. proc. pen. e 624-bis cod.pen., in quanto il primo grado di giudizio veniva celebrato e la relativa sentenzapronunciata da un giudice onorario;- l’erronea applicazione dell’art. — _Corte di Cassazione — penale, sez. 4, n. 38771/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 15 settembre 2023, n.123), tale fattispecie non rientra più tra quelle per le quali è prevista la citazione diretta a giudizio, in base all'art. 550, comma 1, cod.proc.pen., il che renderebbe inapplicabile il disposto dell'art. — _Corte di Cassazione — penale, sez. 6, n. 37530/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il ricorso è stato presentato avverso sentenza di assoluzione, avente ad oggetto reato per il quale si procede con citazione diretta ai sensi dell'art. 550 cod. proc. pen. Deve tuttavia ritenersi che non sia applicabile l'art. — _Corte di Cassazione — penale, sez. 6, n. 36935/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 168-bis, primo comma, 346-bis e 353-bis del codice penale e dell'art. 550, comma 2, del codice di procedura penale, promosso dal Giudice dell'udienza preliminare del Tribunale ordinario di Pescara, nel procedimento penale nei confronti di G. — _Corte costituzionale, n. 180/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La messa alla prova può essere accordata nei «procedimenti per reati puniti con la sola pena edittale pecuniaria o con la pena edittale detentiva non superiore nel massimo a quattro anni, sola, congiunta o alternativa alla pena pecuniaria, nonché per i delitti indicati dal comma 2 dell'articolo 550 del codice di procedura penale» (art. — _Corte costituzionale, n. 30/2026_ (passaggio letto nel testo integrale della pronuncia)
-- on citazione diretta, in quanto caratterizzato da un vaglio aggiuntivo sull'esercizio dell'azione penale, sicché il "carattere maggiormente garantito del rito con udienza preliminare non rappresenta, d'altro canto, solo un dato di evidenza irrefutabile, ma anche un principio che orienta la disciplina processuale positiva", atteso che in forza dell'art. 551 cod. proc. pen. nel caso di procedimenti connessi se la citazione diretta è ammessa solo per alcuni di essi, il pubblico ministero deve presentare per tutti la richiesta di rinvio a giudizio, e dunque, prevale il rito dell'udienza preliminare. — _Corte di Cassazione — penale, sez. 2, n. 16762/2023_ (passaggio letto nel testo integrale della pronuncia)
+- Alla luce di tali considerazioni, deve affermarsi il principio secondo cui, in tema di impugnazione da parte del pubblico ministero, l'esclusione dell'appellabilità prevista in relazione ai reati per i quali si procede con citazione diretta non si applica a quei reati compresi nel catalogo di cui all'art. 550 cod.proc.pen. al momento dell'esercizio dell'azione penale, ma che ne siano stati esclusi in epoca precedente rispetto alla pronuncia della sentenza, in quanto il regime dell'impugnazione si determina sulla base delle regole valevoli al momento della decisione a nulla rilevando il diverso regime valevole in precedenza. — _Corte di Cassazione — penale, sez. 6, n. 37530/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Infine, con riferimento ai reati a citazione diretta come quello in questione, l’art. 554-bis cod. proc. pen. ha inserito l’udienza di comparizione predibattimentale per favorire il ricorso a strumenti di giustizia riparativa; deve dunque considerarsi che per questa tipologia di reato è possibile il ricorso al suddetto strumento, che consente di responsabilizzare l’autore dell’offesa e recuperare le relazioni interpersonali danneggiate dal reato, contribuendo a restituire un’immagine positiva all’azione della pubblica amministrazione. — _Corte costituzionale, n. 166/2024_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 48/2026, Corte costituzionale, n. 141/1997, Corte costituzionale, n. 179/2024, Corte costituzionale, n. 221/2017, Corte costituzionale, n. 77/2003, Corte costituzionale, n. 33/2026.
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- Corte costituzionale, n. 166/2024: disponibile solo la massima; fatti e motivazione non letti.
+- 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 4, n. 38771/2026, Corte di Cassazione — penale, sez. 6, n. 36935/2026, Corte costituzionale, n. 180/2026, Corte costituzionale, n. 48/2026, Corte costituzionale, n. 30/2026, Corte di Cassazione — penale, sez. 2, n. 16762/2023.
 
 ## Fonti con versione
 - art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
@@ -76,16 +73,13 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 554-quater c.p.p. (Impugnazione della sentenza di non luogo a procedere) — testo vigente, aggiornamento archivio n.d., versione `03bc61d395ae4711` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art554quater
 - art. 554-quinquies c.p.p. (Revoca della sentenza di non luogo a procedere) — testo vigente, aggiornamento archivio n.d., versione `006eb6f332a80dff` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art554quinquies
 - art. 555 c.p.p. (Udienza dibattimentale a seguito della citazione diretta) — testo vigente, aggiornamento archivio n.d., versione `f3b0aa5258a68a84` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art555
-- Corte costituzionale, n. 183/2003 (testo integrale) — versione `cc1:9f69e1aae7ee` — https://www.cortecostituzionale.it/scheda-pronuncia/2003/183
-- Corte di Cassazione — penale, sez. 4, n. 38771/2026 (testo integrale) — versione `4dddee14a691ab6e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026438771S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 6, n. 37530/2026 (testo integrale) — versione `8611c50f5ab489bf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026637530S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 6, n. 36935/2026 (testo integrale) — versione `6792afed2e331f53` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026636935O&rows=1&wt=json
-- Corte costituzionale, n. 180/2026 (testo integrale) — versione `cc1:e803d4522cbf` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/180
-- Corte costituzionale, n. 30/2026 (testo integrale) — versione `cc1:e32854779e13` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/30
-- Corte di Cassazione — penale, sez. 2, n. 16762/2023 (testo integrale) — versione `799a0b700a0b6310` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2023216762S&rows=1&wt=json
+- Corte costituzionale, n. 166/2024 (testo integrale) — versione `cc1:31c56dffdcb4` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/166
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|16762/2023, pronuncia:Corte costituzionale|48/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|180/2026, pronuncia:Corte costituzionale|30/2026, pronuncia:Corte di Cassazione — penale|16762/2023, pronuncia:Corte di Cassazione — penale|36935/2026, pronuncia:Corte di Cassazione — penale|37530/2026, pronuncia:Corte di Cassazione — penale|38771/2026
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|166/2024, pronuncia:Corte di Cassazione — penale|37530/2026, pronuncia:Corte costituzionale|183/2003

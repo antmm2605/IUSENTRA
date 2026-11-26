@@ -1,7 +1,7 @@
 # La revocazione
 
-- ID: `ist-dlgs546-la-revocazione` · materia: tributario · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs546-la-revocazione` · materia: tributario · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 64 d.lgs. 546/1992, art. 65 d.lgs. 546/1992, art. 66 d.lgs. 546/1992, art. 67 d.lgs. 546/1992.
 
@@ -41,11 +41,11 @@
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- 546 del 1992, che disciplina il giudizio di revocazione (art. 66 d.lgs. n. 546/1992); pertanto, analogamente a quanto è previsto per il * giudizio in appello, deve ritenersi che la segreteria debba acquisire d'ufficio il fascicolo della Commissione tributaria contenente la copia autentica della sentenza di cui si chiede la revocazione. — _Corte di Cassazione — civile, sez. 6, n. 32494/2021_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- È di seguito censurata l'introduzione di un nuovo «motivo speciale» di revocazione avverso il provvedimento di estinzione (decreto del presidente della sezione o ordinanza deliberata in camera di consiglio), che darebbe luogo ad un'ipotesi estranea sia all'art. 64 del d.lgs. n. 546 del 1992, in tema di revocazione delle sentenze pronunciate in grado d'appello o in unico grado dalle Corti di giustizia tributaria di primo e secondo grado, e relativi motivi, sia all'art. — _Corte costituzionale, n. 189/2024_ (passaggio letto nel testo integrale della pronuncia)
-- civ., il quale è richiamato nel pro- cesso tributario dall'art. 66 del d.lgs n. 546 del 1992 a mente del quale «davanti alla commissione tributaria adita per la revocazione si osser- vano le norme stabilite per il procedimento avanti ad essa, in quanto non derogate da quelle della presente sezione», dall'art.61 del decreto secondo cui «nel procedimento di appello si osservano in quanto appli- cabili le norme dettate per il procedimento di — _Corte di Cassazione — civile, sez. 5, n. 21169/2022_ (passaggio letto nel testo integrale della pronuncia)
+- Al riguardo, va ribadito che, nel processo tributario,l'impugnazione per revocazione per i motivi previsti dai nn. 4 e 5dell'art. 395 c.p.c. - anche nel regime anteriore all'entrata in vigoredell'art. 9, comma 1, lett. cc), del d.lgs. n. 156 del 2015, che hamodificato l'art. 64, comma 1, del d.lgs. n. 546 del 1992 - èammissibile nei confronti delle sentenze d'appello avverso le qualisia stato già proposto ricorso per cassazione o sia pendente iltermine per proporlo, poiché nel giudizio di cassazione non sonoammessi nuovi accertamenti di fatto, né rivalutazioni del giudiziosul fatto compiuto dal giudice d'appello (Cass. n. 14893/2022). — _Corte di Cassazione — civile, sez. 5, n. 28911/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- L'art. 66 dispone che davanti alla Commissione tributaria adita per la revocazione si osservano le norme stabilite per il procedimento davanti ad essa, salvo che non siano derogate dalle norme della Sezione IV dello stesso d.lgs. n. 546 del 1992, che disciplina il giudizio di revocazione (art. 66 d.lgs. n. 546/1992); pertanto, analogamente a quanto è previsto per il * giudizio in appello, deve ritenersi che la segreteria debba acquisire d'ufficio il fascicolo della Commissione tributaria contenente la copia autentica della sentenza di cui si chiede la revocazione. — _Corte di Cassazione — civile, sez. 6, n. 32494/2021_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -55,8 +55,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 29628/2026, Corte di Cassazione — civile, sez. 5, n. 29502/2026, Corte di Cassazione — civile, sez. 5, n. 28911/2026, Corte di Cassazione — civile, sez. 5, n. 19776/2026, Corte di Cassazione — civile, sez. 5, n. 1816/2026, Corte di Cassazione — civile, sez. 5, n. 27385/2026.
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 29628/2026, Corte di Cassazione — civile, sez. 5, n. 29502/2026, Corte costituzionale, n. 189/2024, Corte di Cassazione — civile, sez. 5, n. 19776/2026, Corte di Cassazione — civile, sez. 5, n. 1816/2026, Corte di Cassazione — civile, sez. 5, n. 21169/2022.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -70,12 +70,13 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 121 d.lgs. 175/2024 (TU giustizia tributaria) (Proposizione della impugnazione) — testo vigente, aggiornamento archivio 24/11/2026, versione `db409a4c25f1d21e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art121
 - art. 122 d.lgs. 175/2024 (TU giustizia tributaria) (Procedimento) — testo vigente, aggiornamento archivio 24/11/2026, versione `bfaca82fb65a62ef` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art122
 - art. 123 d.lgs. 175/2024 (TU giustizia tributaria) (Decisione) — testo vigente, aggiornamento archivio 24/11/2026, versione `86c18c00a983b62f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art123
+- Corte di Cassazione — civile, sez. 5, n. 28911/2026 (testo integrale) — versione `d38704db8f79d87b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528911O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 6, n. 32494/2021 (testo integrale) — versione `a6f2e04462d845e9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2021632494O&rows=1&wt=json
-- Corte costituzionale, n. 189/2024 (testo integrale) — versione `cc1:d58a0cd09913` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/189
-- Corte di Cassazione — civile, sez. 5, n. 21169/2022 (testo integrale) — versione `cbaa3cc734bd8c93` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022521169S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21169/2022, pronuncia:Corte di Cassazione — civile|1816/2026, pronuncia:Corte di Cassazione — civile|19776/2026, pronuncia:Corte di Cassazione — civile|28911/2026, pronuncia:Corte di Cassazione — civile|29502/2026, pronuncia:Corte di Cassazione — civile|29628/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21169/2022
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28911/2026, pronuncia:Corte costituzionale|189/2024

@@ -405,7 +405,7 @@ class Questione:
 
 QUESTIONI: tuple[Questione, ...] = (
     Questione("giudicato_implicito_giurisdizione", "Giudicato implicito sulla giurisdizione (art. 37 c.p.c.)", "cpc:37",
-              r"giudicato\s+(?:implicito|interno)", _PUBBLICO_IMPIEGO),
+              r"giudicato\s+(?:implicito|interno)", frozenset({"ricorso_dipendente_pubblico"})),
 )
 
 

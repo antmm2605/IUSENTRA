@@ -1,7 +1,7 @@
 # Pagamento dei debiti
 
-- ID: `ist-cc-pagamento-dei-debiti` · materia: successioni · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-pagamento-dei-debiti` · materia: successioni · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 752 c.c., art. 753 c.c., art. 754 c.c., art. 755 c.c..
 
@@ -41,17 +41,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 590233-01).La questione va, dunque, risolta alla luce dell'art. 752 cod. civ., secondo ilquale i debiti del de cuius, compresi quelli di natura risarcitoria, siripartiscono parziariamente fra i coeredi, senza vincolo di solidarietà, conconseguente scindibilità del rapporto e insussistenza di un litisconsorzionecessario, sia in primo grado che in appello (Cass. — _Corte di Cassazione — civile, sez. 3, n. 28759/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 24657/2007, e successiveconformi: “I crediti del "de cuius", a differenza dei debiti, non siripartiscono tra i coeredi in modo automatico in ragione delle rispettivequote, ma entrano a far parte della comunione ereditaria, essendo laregola della ripartizione automatica dell'art. 752 cod. civ. prevista soloper i debiti, mentre la diversa disciplina per i crediti risulta dalprecedente art. — _Corte di Cassazione — civile, sez. 3, n. 22206/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Soggiunge l’art. 755 c.c. che in caso di insolvenza diun coerede, la sua quota del debito ipotecario è ripartita inproporzione fra tutti gli altri coeredi. — _Corte di Cassazione — civile, sez. 2, n. 22500/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 27768/2026, Corte di Cassazione — civile, sez. 3, n. 29664/2026, Corte di Cassazione — civile, sez. 2, n. 17647/2026, Corte di Cassazione — civile, sez. 5, n. 16356/2025.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28759/2026, Corte di Cassazione — civile, sez. 5, n. 27768/2026, Corte di Cassazione — civile, sez. 3, n. 22206/2026, Corte di Cassazione — civile, sez. 3, n. 29664/2026, Corte di Cassazione — civile, sez. 2, n. 22500/2026, Corte di Cassazione — civile, sez. 2, n. 17647/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -62,9 +60,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 756 c.c. (Esenzione del legatario dal pagamento dei debiti) — testo vigente, aggiornamento archivio n.d., versione `069a40c99224c4d7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art756
 - art. 44 d.lgs. 14/2019 (CCII) (Accesso con riserva) — testo vigente, aggiornamento archivio 21/11/2026, versione `727a5775e0c8bc8b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art44
 - art. 278 d.lgs. 14/2019 (CCII) (Esdebitazione: oggetto) — testo vigente, aggiornamento archivio 21/11/2026, versione `5a763bc0f8d813c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art278
-- Corte di Cassazione — civile, sez. 3, n. 28759/2026 (testo integrale) — versione `e9964698c1a4caec` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328759O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 22206/2026 (testo integrale) — versione `14aa0f6fee9f46a9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026322206S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 22500/2026 (testo integrale) — versione `19ffb05a43b60e57` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026222500S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -72,3 +67,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|16356/2025
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:278, norma:ccii:44, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|22206/2026, pronuncia:Corte di Cassazione — civile|22500/2026, pronuncia:Corte di Cassazione — civile|28759/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

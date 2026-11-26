@@ -1,7 +1,7 @@
 # Truffa (c.p., art. 640)
 
-- ID: `ist-cp-truffa` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-truffa` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 640 c.p..
 
@@ -37,16 +37,16 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 3 Cost., si caratterizzerebbe per il «particolare rigore sanzionatorio manifestato dal legislatore» rispetto a fattispecie quali la truffa aggravata ai danni dello Stato di cui all'art. 640, secondo comma, numero 1), cod. pen. e l'abuso d'ufficio di cui all'art. — _Corte costituzionale, n. 184/2018_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - art. 640 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 272/1997); il testo va letto con le pronunce della Corte.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 40584/2026, Corte di Cassazione — penale, sez. 1, n. 40457/2026, Corte di Cassazione — penale, sez. 1, n. 40468/2026, Corte costituzionale, n. 4/2023, Corte costituzionale, n. 85/2011.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 40584/2026, Corte di Cassazione — penale, sez. 1, n. 40457/2026, Corte di Cassazione — penale, sez. 1, n. 40468/2026, Corte costituzionale, n. 4/2023, Corte costituzionale, n. 184/2018, Corte costituzionale, n. 85/2011.
 
 ## Fonti con versione
 - art. 640 c.p. (Truffa) — testo vigente, aggiornamento archivio n.d., versione `6b4dfd54d655629d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art640
@@ -55,7 +55,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
 - art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
-- Corte costituzionale, n. 184/2018 (testo integrale) — versione `cc1:a214ca23111c` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/184
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -63,3 +62,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cpp:4, norma:cpp:6
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Truffa» → «Truffa (c.p., art. 640)»); ID invariato
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|184/2018
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

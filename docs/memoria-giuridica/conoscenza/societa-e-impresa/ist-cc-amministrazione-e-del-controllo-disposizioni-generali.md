@@ -1,7 +1,7 @@
 # Amministrazione e controllo: disposizioni generali
 
-- ID: `ist-cc-amministrazione-e-del-controllo-disposizioni-generali` · materia: società e impresa · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 36 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-amministrazione-e-del-controllo-disposizioni-generali` · materia: società e impresa · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 31 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2380 c.c., art. 2380-bis c.c., art. 2381 c.c., art. 2381-bis c.c..
 
@@ -55,12 +55,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- in riferimento all'art. 2380 cod. civ. ( e alle previsioni dello statuto della società ), per essersi il soggetto che ha presentato la querela per la società di capitali qualificato amministratore delegato, ma non legale rappresentante della stessa, laddove il potere di presentare querela, invece, spetta al Presidente del Consiglio di amministrazione e non all'amministratore delegato, — _Corte di Cassazione — penale, sez. 5, n. 1133/2022_ (passaggio letto nel testo integrale della pronuncia)
-- 13, contempla fra gli organi societari il presidente laddove l'art. 2380, terzo comma, del codice civile prevede solo un presidente del consiglio di amministrazione da questo prescelto. — _Corte costituzionale, n. 441/1994_ (passaggio letto nel testo integrale della pronuncia)
-- imp.).4.8.- È decisivo osservare che, ai sensi dell’art.2298 c.c.,l'amministratore che ha la rappresentanza della società può compiere tuttigli atti che rientrano nell'oggetto sociale, salve le limitazioni che risultanodall'atto costitutivo o dalla procura; che, ai sensi dell’art.2380 bis c.c., lagestione dell'impresa si svolge nel rispetto della disposizione di cuiall'art.2086, secondo comma, c.c. — _Corte di Cassazione — civile, sez. 1, n. 15679/2026_ (passaggio letto nel testo integrale della pronuncia)
-- nel periodo intercorso dallaentrata in carica del primo come consigliere privo di deleghe ex art. 2381 cod.civ. (18.9.2009) fino alla messa in liquidazione della società (29.6.2019); finanziamenti il cui ammontare è stato fatto “matematicamente” coinciderecon l’insieme delle erogazioni risultanti dalla contabilità della società po — _Corte di Cassazione — civile, sez. 1, n. 28117/2026_ (passaggio letto nel testo integrale della pronuncia)
-- più sottoposti ad un generale obbligo di vigilanza, tale datrasmodare di fatto in una responsabilità oggettiva, per le condotte dannose deglialtri amministratori, ma rispondono solo quando non abbiano impedito fattipregiudizievoli di quest'ultimi in virtù della conoscenza - o della possibilità diconoscenza, per il loro dovere di agire informati ex art. 2381 c.c. - di elementi talida sollecitare il loro intervento alla stregua della diligenza richiesta dalla naturadell'incarico e dalle loro specifiche competenze ( Sez. — _Corte di Cassazione — penale, sez. 5, n. 37181/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ll'affermazione di responsabilità in ordine al reato di bancarotta patrimoniale sub 3), in considerazione dell'assenza dell'imputato all'assemblea del 19 giugno 2013 in cui siffatta operazione fu deliberata, rivelandosi irragionevole il divisamento della Corte d'appello secondo cui Ferrari avrebbe dovuto assumere, ex post, le iniziative di cui all'art. 2381 cod. civ. Nel resto, il motivo contesta la stessa natura distrattiva dell'operazione, ritenuta in via meramente retrospettiva. — _Corte di Cassazione — penale, sez. 5, n. 25393/2026_ (passaggio letto nel testo integrale della pronuncia)
+- La inclusione, in base al comma 1 dell'articolo, tra gli organi societari, in aggiunta a quelli individuati dal codice civile, del presidente, e' infatti in contrasto con l'art. 2380, terzo comma, cod. civ., che contempla solo un presidente del consiglio di amministrazione, da questo prescelto. A sua volta, il diretto riconoscimento alla Regione, nel comma 2, del potere di designare consiglieri e sindaci, pur essendo accompagnato da una clausola di salvaguardia degli artt. 2458, 2460 e 2386 cod. civ., non e' in regola con l'art. 2458, il quale dispone che quando lo Stato o altro ente pubblico partecipa ad una societa' per azioni, sia l'atto costitutivo della societa' - e non, dunque, la legge regionale - a conferire a tal soggetto la facolta' di nominare uno o piu' amministratori o sindaci. — _Corte costituzionale, n. 441/1994_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -68,7 +63,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 21098/2025, Corte di Cassazione — civile, sez. 5, n. 18080/2023, Corte di Cassazione — civile, sez. 3, n. 28140/2026, Corte di Cassazione — civile, sez. 1, n. 8374/2026, Corte costituzionale, n. 69/2003.
+- Corte costituzionale, n. 441/1994: disponibile solo la massima; fatti e motivazione non letti.
+- 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 21098/2025, Corte di Cassazione — civile, sez. 5, n. 18080/2023, Corte di Cassazione — penale, sez. 5, n. 1133/2022, Corte di Cassazione — civile, sez. 3, n. 28140/2026, Corte di Cassazione — civile, sez. 1, n. 15679/2026, Corte di Cassazione — civile, sez. 1, n. 8374/2026.
 
 ## Fonti con versione
 - art. 2380 c.c. (Sistemi di amministrazione e di controllo) — testo vigente, aggiornamento archivio n.d., versione `75f84b1e144e33c1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2380
@@ -101,12 +97,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2396-quinquies c.c. (Doveri dell'organo di controllo) — testo vigente, aggiornamento archivio n.d., versione `cff862a5393d6b91` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2396quinquies
 - art. 2396-sexies c.c. (Poteri dell'organo di controllo) — testo vigente, aggiornamento archivio n.d., versione `a82d2632a7604e57` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2396sexies
 - art. 2396-septies c.c. (Cause d'ineleggibilità e di decadenza) — testo vigente, aggiornamento archivio n.d., versione `ad3b7a9a3e862282` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2396septies
-- Corte di Cassazione — penale, sez. 5, n. 1133/2022 (testo integrale) — versione `60916d9fba6a1530` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2022501133S&rows=1&wt=json
 - Corte costituzionale, n. 441/1994 (testo integrale) — versione `cc1:60a6ef37d167` — https://www.cortecostituzionale.it/scheda-pronuncia/1994/441
-- Corte di Cassazione — civile, sez. 1, n. 15679/2026 (testo integrale) — versione `3aad85ad3b910fc2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026115679S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 28117/2026 (testo integrale) — versione `f6497f20967722eb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128117O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 37181/2026 (testo integrale) — versione `92e00596a89366ec` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026537181S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 25393/2026 (testo integrale) — versione `538cda87f0eadd23` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026525393S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -115,3 +106,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Amministrazione e del controllo: disposizioni generali» → «Amministrazione e controllo: disposizioni generali»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28196/2024, pronuncia:Corte costituzionale|441/1994, pronuncia:Corte di Cassazione — civile|15679/2026, pronuncia:Corte di Cassazione — civile|28117/2026, pronuncia:Corte di Cassazione — penale|1133/2022, pronuncia:Corte di Cassazione — penale|25393/2026, pronuncia:Corte di Cassazione — penale|37181/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|441/1994, pronuncia:Corte di Cassazione — civile|28196/2024

@@ -1,7 +1,7 @@
 # Persona offesa dal reato (reo e persona offesa dal reato)
 
-- ID: `ist-cp-persona-offesa-dal-reato-reo-e-della-persona-offesa-dal-reato` · materia: penale · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-persona-offesa-dal-reato-reo-e-della-persona-offesa-dal-reato` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 120 c.p., art. 121 c.p., art. 122 c.p., art. 123 c.p..
 
@@ -44,12 +44,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- avi o gravissime in conseguenza di un sinistro stradale, non porrebbe invece la vittima in condizione di «soggezione» all'autore del reato, sicché non si giustificherebbe la necessità di una tutela rafforzata della persona offesa, la quale, ove impossibilitata a sporgere personalmente querela, potrebbe farlo attraverso gli strumenti previsti dagli artt. 121 cod. pen. e 77 del codice di procedura penale. — _Corte costituzionale, n. 248/2020_ (passaggio letto nel testo integrale della pronuncia)
-- Le ulteriori disposizioni riguardanti gli infermi di mente o non si riferiscono all'imputato (art. 121 del codice penale che prevede l'esercizio del diritto di querela ad opera di un curatore speciale quando la persona offesa sia inferma di mente e non vi è chi ne abbia la rappresentanza o chi la esercita si trovi in conflitto di interesse con il rappresentato; art. — _Corte costituzionale, n. 137/1981_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 122 del codice penale militare di pace, promosso con ordinanza emessa il 4 ottobre 1991 dal Giudice per le indagini preliminari presso il Tribunale militare di Padova nel procedimento penale a carico di Palazzo Antonio ed altri, iscritta al n. — _Corte costituzionale, n. 299/1992_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art.122 c.p.m.p., promosso con ordinanza emessa il 15 luglio 1987 dalla Corte Militare di Appello di Roma nel procedimento penale a carico di Basile Vincenzo ed altro, iscritta al n.778 del registro ordinanze 1987 e pubblicata nella Gazzetta Ufficiale della Repubblica n. — _Corte costituzionale, n. 901/1988_ (passaggio letto nel testo integrale della pronuncia)
-- Il principio è conseguenziale a quello affermato dall'art. 123 cod. pen., secondo cui la querela si estende di diritto a tutti coloro che hanno commesso il reato, e ciò anche senza, ed eventualmente contro, la volontà del querelante (Sez. — _Corte di Cassazione — penale, sez. 5, n. 22535/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 0001383693, ossia del medesimo brevetto in contestazionenel presente procedimento;- ne consegue che un siffatto accertamento giudiziale ha acquisitoautorità di cosa giudicata;- orbene, ai sensi dell’art. 123 c.p.i. — _Corte di Cassazione — civile, sez. 1, n. 7224/2026_ (passaggio letto nel testo integrale della pronuncia)
+- La divaricazione fra un minimo di due ed un massimo di ventiquattro anni di reclusione militare, stabilita, per effetto di rinvio implicito alla durata massima della reclusione militare ai sensi della norma generale di cui all'art. 26 c.p.m.p., dall'art. 122 c.p.m.p. per il reato di violata consegna da parte di militare preposto a guardia di cosa determinata, non trova rispondenza nella variabilita', in termini di gravita' del reato, delle fattispecie concrete sussumibili nella norma incriminatrice giacche' la pena prevista e' comminata per il solo fatto della violata consegna ed e' quindi da commisurare solo alla gravita', oggettiva e soggettiva, della offesa recata allo specifico bene protetto, mentre la offesa al patrimonio e/o ad altri beni e' gia' comunque punita dalla sanzione prevista per lo specifico reato che ciascuna delle condotte previste necessariamente concretizza e che si pone in concorso formale con il reato di cui all'art. 122 c.p.m.p.. — _Corte costituzionale, n. 299/1992_ (massima: fatti e motivazione della decisione non letti)
+- Occorre, pertanto, dare continuità all’orientamento consolidato di questaCorte (Sez. 6, n. 24380 del 12 marzo 2015, Rv. 264165), pienamente condivisodal Collegio, secondo cui la proposizione della querela deve ritenersi tempestivaallorché il fatto si manifesti alla persona offesa in tutti i suoi elementi costitutivicerti, dovendo la decadenza di cui all’art. 124 cod. pen. essere accertata secondocriteri rigorosi e non sulla base di mere supposizioni prive di adeguato supportoprobatorio. — _Corte di Cassazione — penale, sez. 2, n. 39664/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -57,7 +53,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 17 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 39509/2026, Corte di Cassazione — penale, sez. 7, n. 37028/2026, Corte costituzionale, n. 263/2000, Corte di Cassazione — civile, sez. 1, n. 21230/2026, Corte di Cassazione — penale, sez. 7, n. 24378/2026, Corte di Cassazione — penale, sez. 2, n. 13579/2026.
+- Corte costituzionale, n. 299/1992: disponibile solo la massima; fatti e motivazione non letti.
+- 23 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 39509/2026, Corte di Cassazione — penale, sez. 7, n. 37028/2026, Corte di Cassazione — civile, sez. 1, n. 21230/2026, Corte costituzionale, n. 248/2020, Corte costituzionale, n. 137/1981, Corte di Cassazione — penale, sez. 7, n. 24378/2026.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 263/2000.
 
 ## Fonti con versione
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
@@ -72,12 +70,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 129 c.p. (Irrevocabilità ed estensione della richiesta) — testo vigente, aggiornamento archivio n.d., versione `cd707754f730397d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art129
 - art. 130 c.p. (Istanza della persona offesa) — testo vigente, aggiornamento archivio n.d., versione `04f717720e71978b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art130
 - art. 131 c.p. (Reato complesso. Procedibilità di ufficio) — testo vigente, aggiornamento archivio n.d., versione `1b8d65369826d764` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art131
-- Corte costituzionale, n. 248/2020 (testo integrale) — versione `cc1:48e10b4525e2` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/248
-- Corte costituzionale, n. 137/1981 (testo integrale) — versione `cc1:80cf7aebb3ae` — https://www.cortecostituzionale.it/scheda-pronuncia/1981/137
 - Corte costituzionale, n. 299/1992 (testo integrale) — versione `cc1:0506c7e19ab4` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/299
-- Corte costituzionale, n. 901/1988 (testo integrale) — versione `cc1:51d53d933226` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/901
-- Corte di Cassazione — penale, sez. 5, n. 22535/2026 (testo integrale) — versione `a20969cfda4e93ad` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026522535S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 7224/2026 (testo integrale) — versione `20b301029362c09a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026107224O&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 2, n. 39664/2026 (testo integrale) — versione `2a5820478a5672f8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026239664S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -86,3 +80,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Persona offesa dal reato (reo e della persona offesa dal reato)» → «Persona offesa dal reato (reo e persona offesa dal reato)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|137/1981, pronuncia:Corte costituzionale|248/2020, pronuncia:Corte costituzionale|299/1992, pronuncia:Corte costituzionale|901/1988, pronuncia:Corte di Cassazione — penale|22535/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|299/1992, pronuncia:Corte di Cassazione — penale|39664/2026, pronuncia:Corte di Cassazione — civile|7224/2026
+- r9 · 26/11/2026 05:55 · contenuto delle regole cambiato con le stesse fonti

@@ -103,6 +103,7 @@ export function ConoscenzaPage() {
         <header className="iu-li-section-head"><BookMarked size={20} aria-hidden="true" /><div>
           <h2>{catalogo.totale} schede in {catalogo.materie.length} materie</h2>
           <p>Ultima generazione dalle fonti: {dataOraIt(catalogo.aggiornato_il) || 'non ancora eseguita'}. Il numero di fonti non misura la correttezza giuridica.</p>
+          {catalogo.rilascio ? <p role="status"><strong>Primo rilascio graduale: {catalogo.totale} schede su {catalogo.rilascio.schede_in_archivio}. {catalogo.rilascio.dicitura}.</strong> Sono mostrate solo le {catalogo.rilascio.criterio}. Le altre restano in revisione e non sono usate da Lex.</p> : null}
         </div></header>
         <div className="iu-cn-badges">
           {Object.entries(STATI).map(([k, s]) => <Button key={k} tone="neutral" aria-pressed={stato === k} onClick={() => setStato(stato === k ? '' : k)}>{s.etichetta}: {c[k] || 0}</Button>)}

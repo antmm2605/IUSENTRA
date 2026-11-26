@@ -1,7 +1,7 @@
 # Ordine dei privilegi
 
-- ID: `ist-cc-ordine-dei-privilegi` · materia: garanzie del credito · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-ordine-dei-privilegi` · materia: garanzie del credito · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2777 c.c., art. 2778 c.c., art. 2779 c.c., art. 2780 c.c..
 
@@ -37,23 +37,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- 219070-01); − l a succitata sentenza delle Sezioni Unite osserva va , poi, che nella graduazione prevista dall’art. 2780 cod. civ. il privilegio exart. — _Corte di Cassazione — civile, sez. 3, n. 19314/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- la società, sebbene la predetta normapreveda che tale responsabilità, operante solo nel caso in cui il liquidatoreabbia esaurito le disponibilità della liquidazione senza aver soddisfatto idebiti tributari della società, sia commisurata al limite quantitativodell’importo dei crediti tributari che avrebbero trovato capienza in sede digraduazione ex art. 2777 c.c.Inoltre, la responsabilità in esame soggiace comunque al limitetemporale dei cinque anni dall’estinzione della società ex art. — _Corte di Cassazione — civile, sez. 5, n. 26364/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen., dalpagamento degli stipendi dei lavoratori dipendenti, posto che l’ordine di preferenzain tema di crediti prededucibili, che impone l’adempimento prioritario dei creditida lavoro dipendente (art. 2777 cod. civ.) rispetto ai crediti erariali (art. — _Corte di Cassazione — penale, sez. 3, n. 31243/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen., dal pagamento degli stipendi dei lavoratori dipendenti, posto che l'ordine di preferenza in tema di crediti prededucibili, che impone l'adempimento prioritario dei crediti da lavoro dipendente (art. 2777 cod. civ.) rispetto ai crediti erariali (art. — _Corte di Cassazione — penale, sez. 3, n. 28651/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2751-bis numero 3, del codice civile (e, per quanto occorra, dell'art. 2777, lettera b), cod. civ.) "nella parte in cui prevede che hanno privilegio sui mobili i crediti riguardanti le provvigioni derivanti dal rapporto di agenzia e non i crediti per provvigioni dovute all'agente". — _Corte costituzionale, n. 1/2000_ (passaggio letto nel testo integrale della pronuncia)
-- civ.) rispetto ai crediti erariali (art. 2778 cod.civ.), vige nel solo ambito delle procedure esecutive e fallimentari e non può essererichiamato in contesti diversi, ove non opera il principio della par condiciocreditorum, al fine di escludere l’elemento soggettivo del reato.Alla luce di tale premessa, devono escludersi le violazioni di legge e le lacuneargomentative dedotte dalla difesa, avendo la C — _Corte di Cassazione — penale, sez. 3, n. 31243/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ., ma anche a tutte le altre prelazioni di cui alla graduazione dell'art. 2778 cod. civ. 1. — _Corte costituzionale, n. 113/2004_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare.
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 345/2002, Corte costituzionale, n. 287/1991, Corte di Cassazione — civile, sez. 1, n. 24833/2026, Corte di Cassazione — civile, sez. 1, n. 3233/2025, Corte di Cassazione — penale, sez. 3, n. 34079/2025, Corte di Cassazione — civile, sez. 3, n. 22105/2025.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 26364/2026, Corte di Cassazione — penale, sez. 3, n. 31243/2026, Corte di Cassazione — penale, sez. 3, n. 28651/2026, Corte costituzionale, n. 345/2002, Corte costituzionale, n. 1/2000, Corte costituzionale, n. 287/1991.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -68,12 +63,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 2783-ter c.c. (Crediti dello Stato attinenti alle risorse proprie tradizionali di pertinenza del bilancio generale dell'Unione europea) — testo vigente, aggiornamento archivio n.d., versione `5b01ed923866f20b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2783ter
 - art. 64-bis d.lgs. 14/2019 (CCII) (Piano di ristrutturazione soggetto a omologazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `4b4aa7ac0bffa32f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art64bis
 - art. 130 d.lgs. 14/2019 (CCII) (Relazioni e rapporti riepilogativi del curatore) — testo vigente, aggiornamento archivio 21/11/2026, versione `d6f13dc7f7b454ff` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art130
-- Corte di Cassazione — civile, sez. 3, n. 19314/2024 (testo integrale) — versione `c66fa06376d515e3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024319314I&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 26364/2026 (testo integrale) — versione `a3f923ada91503f1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026526364I&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 31243/2026 (testo integrale) — versione `8379098cb1690654` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026331243S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 28651/2026 (testo integrale) — versione `38b92443a5fe6ace` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026328651S&rows=1&wt=json
-- Corte costituzionale, n. 1/2000 (testo integrale) — versione `cc1:cf9bf29cff12` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/1
-- Corte costituzionale, n. 113/2004 (testo integrale) — versione `cc1:71685d3f90f7` — https://www.cortecostituzionale.it/scheda-pronuncia/2004/113
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -81,3 +70,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:130, norma:ccii:64bis, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|1/2000, pronuncia:Corte costituzionale|113/2004, pronuncia:Corte di Cassazione — civile|26364/2026, pronuncia:Corte di Cassazione — penale|31243/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19314/2024, pronuncia:Corte di Cassazione — penale|28651/2026

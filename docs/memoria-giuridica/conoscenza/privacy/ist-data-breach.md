@@ -1,6 +1,6 @@
 # Violazione dei dati personali (data breach)
 
-- ID: `ist-data-breach` · materia: privacy · revisione 5 · ultimo controllo 25/11/2026 13:31
+- ID: `ist-data-breach` · materia: privacy · revisione 6 · ultimo controllo 26/11/2026 05:59
 - Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 4 Reg. UE 2016/679, art. 33 Reg. UE 2016/679, art. 34 Reg. UE 2016/679.
@@ -44,7 +44,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Procedura guidata: Data breach — violazione dei dati personali — `/legal-skills/percorsi?percorso=violazione_dati_personali`
@@ -67,3 +67,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r3 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:9, norma:privacy:152
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:409, norma:cpc:473bis, norma:cpc:9, norma:privacy:152
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

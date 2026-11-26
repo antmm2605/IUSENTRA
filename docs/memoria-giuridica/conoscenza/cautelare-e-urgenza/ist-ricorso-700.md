@@ -1,7 +1,7 @@
 # Provvedimento d'urgenza (art. 700 c.p.c.)
 
-- ID: `ist-ricorso-700` · materia: cautelare e urgenza · revisione 10 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ricorso-700` · materia: cautelare e urgenza · revisione 12 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 700 c.p.c. al giudice competente per il merito.
 
@@ -40,19 +40,15 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- civ.”, chi edendo nelle conclusioni di “dichiarare la nullità ovvero l’annullamento” didue ordinanze e di un decreto emessi dal Giudice del lavoro del Tribunale di Catanzaro nonché di “accoglier e tutte le questioni addotte con il ricorso introduttivo ex art. 669-ter c.p.c.”, successivamente elencate, concludendo con la richiesta che “a seguito del presente ricorso, dichiari le competenze del Tribunale di Cosenza ovvero del Tribunale di Salerno”. — _Corte di Cassazione — civile, sez. L, n. 6152/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale degli artt. 669-ter e 669-quater del codice di procedura civile, promosso con ordinanza emessa il 13 marzo 1997 dal giudice di pace di Aversa sul ricorso proposto da Belluomo Saverio ed altri contro il Condominio "Parco Vassallo" di Aversa, iscritta al n. — _Corte costituzionale, n. 44/1998_ (passaggio letto nel testo integrale della pronuncia)
-- Con ricorso ex art. 669-bis cod. proc. civ. e 688 cod. — _Corte di Cassazione — civile, sez. 2, n. 15129/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 669-quaterdeciesc.p.c., l’art. 669 octies c.p.c., con la conseguenza che ben poteva, nelcontesto del giudizio di merito instaurato, il detto provvedimento essererevocato.2.1. — _Corte di Cassazione — civile, sez. 2, n. 14259/2026_ (passaggio letto nel testo integrale della pronuncia)
-- è ravvisabile nel rilievo che quest’ultimo non richiede l’instaurazione entro un dato termine del giudizio ordinario, mentre nel procedimento uniforme, se la domanda sia stata proposta prima della causa di merito, l’ordinanza di accoglimento deve fissare un termine perentorio per l’inizio del giudizio stesso, ai sensi e con le modalità di cui all’art. 669-octies cod. proc. civ., anche nel caso in cui la controversia sia oggetto di compromesso o di clausola compromissoria (quinto comma della norma citata). — _Corte costituzionale, n. 26/2010_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «cau_700»
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Prove e oneri, Questioni interpretative.
-- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 28907/2026, Corte di Cassazione — civile, sez. 2, n. 28294/2026, Corte di Cassazione — civile, sez. 1, n. 27959/2026, Corte costituzionale, n. 101/2026, Corte costituzionale, n. 40/2026, Corte costituzionale, n. 132/2025.
+- Sezioni senza fonte: Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 28907/2026, Corte di Cassazione — civile, sez. 2, n. 28294/2026, Corte di Cassazione — civile, sez. 1, n. 27959/2026, Corte costituzionale, n. 101/2026, Corte costituzionale, n. 40/2026, Corte costituzionale, n. 132/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -62,11 +58,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 669-octies c.p.c. (Provvedimento di accoglimento) — testo vigente, aggiornamento archivio 05/03/2026, versione `ffd546d7e00fe088` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669octies
 - art. 669-terdecies c.p.c. (Reclamo contro i provvedimenti cautelari) — testo vigente, aggiornamento archivio n.d., versione `92eb7670efd7bec7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669terdecies
 - art. 669-ter c.p.c. (Competenza anteriore alla causa) — testo vigente, aggiornamento archivio 05/03/2026, versione `9b0478d3ab076db9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669ter
-- Corte di Cassazione — civile, sez. L, n. 6152/2026 (testo integrale) — versione `0e21c227ec2a4c90` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L06152O&rows=1&wt=json
-- Corte costituzionale, n. 44/1998 (testo integrale) — versione `cc1:c2c723c91736` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/44
-- Corte di Cassazione — civile, sez. 2, n. 15129/2026 (testo integrale) — versione `cbdcc6eabe291ed6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026215129O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 14259/2026 (testo integrale) — versione `331698b37eb9cb4c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026214259O&rows=1&wt=json
-- Corte costituzionale, n. 26/2010 (testo integrale) — versione `cc1:17f645b09e48` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/26
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -79,3 +70,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15129/2026
 - r9 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|26/2010, pronuncia:Corte costituzionale|44/1998, pronuncia:Corte di Cassazione — civile|14259/2026, pronuncia:Corte di Cassazione — civile|15129/2026, pronuncia:Corte di Cassazione — civile|6152/2026
+- r12 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

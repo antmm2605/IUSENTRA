@@ -1,7 +1,7 @@
 # Definizioni agevolate (rottamazione)
 
-- ID: `ist-definizioni-agevolate` · materia: tributario · revisione 9 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-definizioni-agevolate` · materia: tributario · revisione 11 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di adesione all'agente della riscossione e pagamento in unica soluzione o a rate.
 
@@ -42,9 +42,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 69 del 2013 che,modificando la disciplina delle somme iscritte a ruolo previstadall’art. 19 del d.P.R. n. 602 del 1973, aveva innalzato da due a ottoil numero delle rate, il cui mancato pagamento comporta ladecadenza dal beneficio della rateazione.3. — _Corte di Cassazione — civile, sez. 5, n. 28730/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Alla contribuente era stato notificato un avviso di accertamento pDear tal’ apnubnbol ic2a0zi0o7ne, 09/11/2026definito ai sensi dell’art. 15 del d.lgs. n. 218 del 1997, medianteopzione per il pagamento in otto rate trimestrali. — _Corte di Cassazione — civile, sez. 5, n. 28730/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Claudia Sabatini prestava acquiescenza, ai sensi dell’art. 15, comma1, del d.lgs. n. 218 del 1997, sia agli avvisi di accertamento emessi acarico della società sia a quelli emessi nei suoi confronti, provvedendo, entro sessanta giorni dalla notificazione, al pagamento delle sommecomplessivamente dovute.3. — _Corte di Cassazione — civile, sez. 5, n. 27678/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 - Si applicano, in quanto compatibili, le disposizioni di cui all’articolo 19 del decreto del Presidente della Repubblica 29 settembre 1973, n. 602. — _Agenzia delle Entrate, circolare n. 5 del 16/07/2026_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
@@ -59,17 +57,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 28044/2026.
-- Voci di «orientamenti» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 28730/2026, Corte di Cassazione — civile, sez. 5, n. 28044/2026, Corte di Cassazione — civile, sez. 5, n. 28730/2026, Corte di Cassazione — civile, sez. 5, n. 27678/2026, Corte di Cassazione — civile, sez. 5, n. 20157/2026.
 
 ## Fonti con versione
 - art. 19 d.P.R. 602/1973 (Dilazione del pagamento) — testo vigente, aggiornamento archivio 21/11/2026, versione `dcf1c1eea33ac8d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1973-09-29;602~art19
 - art. 15 d.lgs. 218/1997 (Sanzioni applicabili nel caso di omessa impugnazione) — testo vigente, aggiornamento archivio n.d., versione `ca0dc9082ddd50d5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1997-06-19;218~art15
 - art. 1 l. 199/2025 (Definizione agevolata dei carichi (commi 82-98)) — testo vigente, aggiornamento archivio 23/11/2026, versione `9ba12b0e851d9727` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-30;199~art1
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
-- Corte di Cassazione — civile, sez. 5, n. 28730/2026 (testo integrale) — versione `cfde157808415027` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528730O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 27678/2026 (testo integrale) — versione `3b9490caf36eebd9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026527678O&rows=1&wt=json
 - Agenzia delle Entrate, circolare n. 5 del 16/07/2026 (documento di prassi) — versione `9126768cb8961fe0` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari
 - Agenzia delle Entrate, circolare n. 2/E del 08/03/2017 (documento di prassi) — versione `63f060fd25ebb324` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2017/marzo-2017
 - Agenzia delle Entrate, circolare n. 13/E del 22/04/2016 (documento di prassi) — versione `60a50c7463c5a63e` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2016/aprile-2016
@@ -87,3 +82,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20157/2026, pronuncia:Corte di Cassazione — civile|28044/2026
 - r8 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:33, norma:dlgs546:2, pronuncia:Corte di Cassazione — civile|20157/2026
+- r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27678/2026, pronuncia:Corte di Cassazione — civile|28730/2026
+- r11 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

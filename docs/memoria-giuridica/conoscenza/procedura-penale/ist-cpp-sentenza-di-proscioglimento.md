@@ -1,7 +1,7 @@
 # Sentenza di proscioglimento
 
-- ID: `ist-cpp-sentenza-di-proscioglimento` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-sentenza-di-proscioglimento` · materia: procedura penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 529 c.p.p., art. 530 c.p.p., art. 531 c.p.p., art. 532 c.p.p..
 
@@ -41,17 +41,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Con la sentenza impugnata il Tribunale di Catania ha prosciolto, ai sensidell’art. 529 cod. proc. pen., nei confronti di Rosario Cariola, imputato del reato dicui all’art. — _Corte di Cassazione — penale, sez. 5, n. 34571/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen., che«dall'art. 530 cod. proc. pen., che disciplina il diverso esito assolutorio, nonsoltanto non emerge un criterio di giudizio analogo, ma ne affiora, nella sostanza,uno opposto», posto che «nel comma 2 di tale articolo [….] si prevede che il giudicedebba pronunciare assoluzione in tutti i casi in cui un dubbio sussiste e non puòessere superato» (così, in motivazione, al paragrafo — _Corte di Cassazione — penale, sez. 5, n. 40362/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ttente non avrebbe chiarito qual era stata la formula assolutoria della sentenza penale che avrebbe avuto effetto di giudicato nel giudizio in corso, essendosi limitato a riferire che l'assoluzione era stata pronunciata «perché il fatto non sussiste», senza, tuttavia, «precisare se [la stessa] sia stata resa ai sensi del primo o secondo comma dell'art. 530 [cod. proc. pen.]». — _Corte costituzionale, n. 50/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 48/2024, Corte costituzionale, n. 25/2015, Corte di Cassazione — penale, sez. 7, n. 39722/2026, Corte costituzionale, n. 21/2026, Corte costituzionale, n. 101/2025, Corte costituzionale, n. 151/2023.
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 34571/2026, Corte costituzionale, n. 48/2024, Corte costituzionale, n. 25/2015, Corte di Cassazione — penale, sez. 5, n. 40362/2026, Corte di Cassazione — penale, sez. 7, n. 39722/2026, Corte costituzionale, n. 50/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -59,12 +57,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 530 c.p.p. (Sentenza di assoluzione) — testo vigente, aggiornamento archivio n.d., versione `d2e827c27e234fbf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art530
 - art. 531 c.p.p. (Dichiarazione di estinzione del reato) — testo vigente, aggiornamento archivio n.d., versione `c150a16f9c6265e5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art531
 - art. 532 c.p.p. (Provvedimenti sulle misure cautelari personali) — testo vigente, aggiornamento archivio n.d., versione `3e776af505da4549` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art532
-- Corte di Cassazione — penale, sez. 5, n. 34571/2026 (testo integrale) — versione `1175f166a1cba8e9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026534571S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 40362/2026 (testo integrale) — versione `9bfaee96cf42953d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540362S&rows=1&wt=json
-- Corte costituzionale, n. 50/2026 (testo integrale) — versione `cc1:8ec4baf04337` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/50
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|25/2015, pronuncia:Corte costituzionale|48/2024, pronuncia:Corte di Cassazione — penale|39722/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:173, norma:cpp:4
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|50/2026, pronuncia:Corte di Cassazione — penale|34571/2026, pronuncia:Corte di Cassazione — penale|40362/2026
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

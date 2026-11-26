@@ -1,7 +1,7 @@
 # Provvedimenti impugnabili e ricorsi
 
-- ID: `ist-cpc-provvedimenti-impugnabili-e-dei-ricorsi` · materia: impugnazioni civili · revisione 8 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-provvedimenti-impugnabili-e-dei-ricorsi` · materia: impugnazioni civili · revisione 10 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 360 c.p.c., art. 360-bis c.p.c., art. 361 c.p.c., art. 362 c.p.c..
 
@@ -49,24 +49,23 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- ione documentale,assumendo che essa fosse funzionale a supportare un’eccezione di nullità,suscettibile di essere sollevata in ogni stato e grado del giudizio.Preliminarmente all'esame dei motivi di ricorso va esaminata la questionerelativa all’ammissibilità della procura.Come è noto, la procura per il ricorso in cassazione deve avere, ai sensidell'art. 365 cod. proc. civ., carattere speciale, dovendo riguardare ilparticolare giudizio di legittimità sulla base di una specifica valutazionedella sentenza da impugnare.Questa Corte ha affermato in ambito di processo telematico che l'ipotesi,ex art. — _Corte di Cassazione — civile, sez. 1, n. 28832/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- (disposizione che ha trovato continuità normativanel nuovo art. 360, quarto comma, cod. proc. civ., introdotto dal d.lgs.n.149 del 2022), ai sensi del quale, in presenza di una doppia decisioneconforme in fatto, il ricorso per cassazione può essere propostoesclusivamente per i motivi di cui ai numeri 1), 2), 3) e 4) del primocomma dell'art. — _Corte di Cassazione — civile, sez. 3, n. 29676/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 111,comma 7, Cost., e non il ricorso ordinario ex art. 360 c.p.c., conconseguente inammissibilità del ricorso per mancato rispetto dellaforma a critica vincolata propria del ricorso straordinario.1.1. — _Corte di Cassazione — civile, sez. 2, n. 29539/2026_ (passaggio letto nel testo integrale della pronuncia)
-- rio e dellagiurisprudenza della Corte EDU, offrendo una rappresentazione concisadell'intera vicenda giudiziaria, selezionando i profili di fatto e di diritto eponendo in luce le questioni giuridiche prospettate e non risolte, o risolte inmaniera non condivisa, ordinate per motivi distinti in base alle tipologie divizi, tassativamente previste dall'art. 360 c.p.c. Tuttavia, è inammissibilesolo il ricorso che non ponga la Corte in condizione di comprendere i punticriticati della pronuncia e gli aspetti delle questioni su cui poggiano lecensure, senza costringerla ad un inammissibile vaglio tra considerazionitra loro inestricabilmente frammiste o prolisse, o ad una ricostruzioneautonoma, non di sua competenza — _Corte di Cassazione — civile, sez. 2, n. 29575/2026_ (passaggio letto nel testo integrale della pronuncia)
-- rterebbe la reviviscenza del sistema previgente nel quale la competenza a decidere sulla convalida o sulla proroga del trattenimento del richiedente protezione internazionale era attribuita alle sezioni specializzate, istituite presso i tribunali distrettuali, e le decisioni di primo grado erano impugnabili con ricorso per cassazione ai sensi dell'art. 360 del codice di procedura civile; che, in punto di non manifesta infondatezza, i giudici rimettenti osservano che le disposizioni censurate determinerebbero rilevanti incertezze applicative e si esporrebbero a dubbi di irragionevolezza sotto più profili. — _Corte costituzionale, n. 200/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 14) e, per l'altro, ha previsto che contro il decreto che decide sulla convalida, sulla proroga o sul riesame del trattenimento o delle misure alternative, è proponibile ricorso per cassazione ai sensi dell'art. 360 cod. proc. civ., secondo le modalità indicate all'art. — _Corte costituzionale, n. 193/2026_ (passaggio letto nel testo integrale della pronuncia)
-- L'intervento considerato si porrebbe, d'altra parte, in frizione con la recente introduzione, da parte del legislatore, di «pronunce semplificate di inammissibilità» in rapporto alle impugnazioni ordinarie, quali quelle previste dagli artt. 360-bis e 375, primo comma, numeri 1) e 5), cod. proc. civ., riguardo al ricorso per cassazione, e dagli artt. — _Corte costituzionale, n. 164/2017_ (passaggio letto nel testo integrale della pronuncia)
+- Nella sentenza n. 119 del 2015, questa Corte ha ritenuto ammissibile l'incidente di legittimità costituzionale sollevato dal giudice della nomofilachia in funzione dell'enunciazione del principio di diritto nell'interesse della legge, a norma dell'art. 363, terzo comma, cod. proc. civ. — _Corte costituzionale, n. 126/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Le sezioni unite civili della Cassazione, con la sentenza n. 30220 del 2024, hanno ravvisato i presupposti per l'enunciazione del principio di diritto ai sensi dell'art. 363 cod. proc. civ. — _Corte costituzionale, n. 39/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Ha chiesto, dunque, il suo esame, ai sensi dell'art. 363 del codice di procedura civile, affinché venga pronunciato il seguente principio di diritto nell'interesse della legge: l'assolutezza del divieto contenuto nell'art. 27, terzo comma, della legge n. 184 del 1983 non esclude che, all'esito di un accurato accertamento giudiziale, il superiore interesse del minore possa giustificare la non interruzione della relazione socio-affettiva dell'adottato con uno o più componenti della famiglia d'origine. — _Corte costituzionale, n. 183/2023_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Va disposta la restituzione degli atti al Tribunale di Venezia. P.Q.MLe Sezioni Unite, pronunciando sul rinvio pregiudiziale disposto dal Tribunale diVenezia con ordinanza del 20 maggio 2025, ai sensi dell’art. 363-bis c.p.c.,enunciano il seguente principio di diritto:«Il sistema pubblicitario garantito dal Registro delle Imprese non ammette lapossibilità di iscrivere le domande giudiziali aventi ad oggetto il trasferimentodelle quote societarie». — _Corte di Cassazione — civile, sez. U, n. 28669/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Invero, ai sensi del medesimo art. 363-bis cod. proc. civ., la Corte di cassazione, enunciato il principio di diritto, restituisce gli atti al giudice che ha disposto il rinvio (quinto comma), il quale è vincolato dal principio stesso (sesto comma). — _Corte costituzionale, n. 126/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Anche nel procedimento ex art. 363-bis cod. proc. civ. il giudice di legittimità, ancorché - stavolta - in sede di rinvio pregiudiziale, esercita la funzione giurisdizionale e pure in questo caso lo fa enunciando un principio di diritto. — _Corte costituzionale, n. 125/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
-- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 206/2026, Corte di Cassazione — civile, sez. 3, n. 32175/2025, Corte di Cassazione — penale, sez. 3, n. 40363/2026, Corte di Cassazione — civile, sez. U, n. 28662/2026, Corte di Cassazione — civile, sez. U, n. 28663/2026, Corte costituzionale, n. 269/2015.
-- 10 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. L, n. 29553/2026, Corte di Cassazione — civile, sez. L, n. 29555/2026, Corte di Cassazione — civile, sez. L, n. 29556/2026, Corte di Cassazione — civile, sez. 1, n. 29170/2026, Corte di Cassazione — civile, sez. 1, n. 27612/2026, Corte costituzionale, n. 126/2026.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 33 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29676/2026, Corte di Cassazione — civile, sez. 2, n. 29539/2026, Corte di Cassazione — civile, sez. 2, n. 29575/2026, Corte costituzionale, n. 206/2026, Corte costituzionale, n. 200/2026, Corte costituzionale, n. 193/2026.
 
 ## Fonti con versione
 - art. 360 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `b70919a477b4f68f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art360!vig=2022-10-17
@@ -93,13 +92,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 372 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `fecee19c5c6c279a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art372!vig=2022-10-17
 - art. 372 c.p.c. (Produzione di altri documenti) — testo vigente, aggiornamento archivio n.d., versione `1f2ced3fe3040607` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art372
 - art. 373 c.p.c. (Sospensione dell'esecuzione) — testo vigente, aggiornamento archivio n.d., versione `d070dc952e6f7f97` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art373
-- Corte di Cassazione — civile, sez. 1, n. 28832/2026 (testo integrale) — versione `1276ffe12f6ce8cb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128832O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29676/2026 (testo integrale) — versione `a54bb8daad9bfb5f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329676O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 29539/2026 (testo integrale) — versione `a0003aeba9f28062` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229539O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 29575/2026 (testo integrale) — versione `a1ac1072b1226ed2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229575S&rows=1&wt=json
-- Corte costituzionale, n. 200/2026 (testo integrale) — versione `cc1:6866b43f7b1b` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/200
-- Corte costituzionale, n. 193/2026 (testo integrale) — versione `cc1:925021fab26d` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/193
-- Corte costituzionale, n. 164/2017 (testo integrale) — versione `cc1:9af0f4693cd2` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/164
+- Corte costituzionale, n. 126/2026 (testo integrale) — versione `cc1:c26174d6d43a` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/126
+- Corte costituzionale, n. 39/2026 (testo integrale) — versione `cc1:4bf0ed8b1475` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/39
+- Corte costituzionale, n. 183/2023 (testo integrale) — versione `cc1:70abaf7053d4` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/183
+- Corte di Cassazione — civile, sez. U, n. 28669/2026 (testo integrale) — versione `1bde2afc54d93ecc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U28669S&rows=1&wt=json
+- Corte costituzionale, n. 125/2026 (testo integrale) — versione `cc1:5d9eae7ca0b1` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/125
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -110,3 +107,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 13:31 · titolo o materia cambiati («Provvedimenti impugnabili e dei ricorsi» → «Provvedimenti impugnabili e ricorsi»); ID invariato
+- r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28669/2026, pronuncia:Corte costituzionale|164/2017, pronuncia:Corte costituzionale|193/2026, pronuncia:Corte costituzionale|200/2026, pronuncia:Corte di Cassazione — civile|29539/2026, pronuncia:Corte di Cassazione — civile|29575/2026, pronuncia:Corte di Cassazione — civile|29676/2026
+- r10 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|125/2026, pronuncia:Corte costituzionale|126/2026, pronuncia:Corte costituzionale|183/2023, pronuncia:Corte costituzionale|39/2026, pronuncia:Corte di Cassazione — civile|28832/2026

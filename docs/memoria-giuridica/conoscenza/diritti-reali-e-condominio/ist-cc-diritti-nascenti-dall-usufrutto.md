@@ -1,7 +1,7 @@
 # Diritti nascenti dall'usufrutto
 
-- ID: `ist-cc-diritti-nascenti-dall-usufrutto` · materia: diritti reali e condominio · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-diritti-nascenti-dall-usufrutto` · materia: diritti reali e condominio · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 981 c.c., art. 982 c.c., art. 983 c.c., art. 984 c.c..
 
@@ -45,18 +45,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- ex art. 981 c.c. , dettato per l'usufrutto ma applicabile anche al diritto d'uso, in forza del rinvio di cui all'art. — _Corte di Cassazione — civile, sez. 5, n. 28426/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Rientrano, altresì, tra le facoltà -come contenuto del diritto di usufrutto - quella di possedere la cosa (ad immagine di diritto reale minore), intesa come facoltà di conservare o pretendere il possesso (art. 982 cod. civ.). — _Corte di Cassazione — civile, sez. 2, n. 1314/2024_ (passaggio letto nel testo integrale della pronuncia)
-- 105, comma 2°, c.p.c., volto a sostenere le ragioni del nudo proprietario alla conservazione del suo immobile, anche quando le opere realizzate a distanza illegittima abbiano riguardato sopravvenute accessioni sulle quali si sia esteso il godimento spettante all'usufruttuario in conformità all'art. 983 c.c. (Cass. — _Corte di Cassazione — civile, sez. 2, n. 33108/2021_ (passaggio letto nel testo integrale della pronuncia)
-- 540, comma 2, “per omesso riconoscimento e computo del diritto di uso e di abitazione”, dell’art. 984 c.c. “per omessa esclusione del computo dei frutti sul bene gravato dai diritti di uso e abitazione”, dell’art. — _Corte di Cassazione — civile, sez. 2, n. 20635/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 33396/2025, Corte di Cassazione — civile, sez. 2, n. 9476/2022, Corte di Cassazione — civile, sez. 2, n. 31398/2025, Corte di Cassazione — civile, sez. 2, n. 31400/2025, Corte di Cassazione — civile, sez. 2, n. 31669/2025, Corte di Cassazione — civile, sez. 2, n. 28202/2023.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 33396/2025, Corte di Cassazione — civile, sez. 5, n. 28426/2025, Corte di Cassazione — civile, sez. 2, n. 1314/2024, Corte di Cassazione — civile, sez. 2, n. 9476/2022, Corte di Cassazione — civile, sez. 2, n. 31398/2025, Corte di Cassazione — civile, sez. 2, n. 31400/2025.
 
 ## Fonti con versione
 - art. 981 c.c. (Contenuto del diritto di usufrutto) — testo vigente, aggiornamento archivio n.d., versione `ce2ead66a00a548f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art981
@@ -79,10 +76,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 998 c.c. (Scorte vive e morte) — testo vigente, aggiornamento archivio n.d., versione `b67be104121ac9ab` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art998
 - art. 999 c.c. (Locazioni concluse dall'usufruttuario) — testo vigente, aggiornamento archivio n.d., versione `f531af4a1113a18a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art999
 - art. 1000 c.c. (Riscossione di capitali) — testo vigente, aggiornamento archivio n.d., versione `56947a3e83ae94bd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1000
-- Corte di Cassazione — civile, sez. 5, n. 28426/2025 (testo integrale) — versione `7ecf60aca41b3be5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025528426O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 1314/2024 (testo integrale) — versione `ee4533d8165aa475` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024201314O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 33108/2021 (testo integrale) — versione `b71c244ce35e46f2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2021233108O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 20635/2025 (testo integrale) — versione `635a8943537a4e5f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025220635O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -90,3 +83,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28202/2023
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|1314/2024, pronuncia:Corte di Cassazione — civile|20635/2025, pronuncia:Corte di Cassazione — civile|28426/2025, pronuncia:Corte di Cassazione — civile|33108/2021
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

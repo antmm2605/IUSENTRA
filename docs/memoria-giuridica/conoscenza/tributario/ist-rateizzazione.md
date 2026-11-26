@@ -1,7 +1,7 @@
 # Rateizzazione delle cartelle
 
-- ID: `ist-rateizzazione` · materia: tributario · revisione 7 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-rateizzazione` · materia: tributario · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di dilazione all'Agenzia delle entrate-Riscossione.
 
@@ -41,7 +41,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 69 del 2013 che,modificando la disciplina delle somme iscritte a ruolo previstadall’art. 19 del d.P.R. n. 602 del 1973, aveva innalzato da due a ottoil numero delle rate, il cui mancato pagamento comporta ladecadenza dal beneficio della rateazione.3. — _Corte di Cassazione — civile, sez. 5, n. 28730/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 - Si applicano, in quanto compatibili, le disposizioni di cui all’articolo 19 del decreto del Presidente della Repubblica 29 settembre 1973, n. 602. — _Agenzia delle Entrate, circolare n. 5 del 16/07/2026_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
@@ -52,12 +52,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Regola di Lex «trib_rateizzazione»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative.
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 28044/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 28730/2026, Corte di Cassazione — civile, sez. 5, n. 28044/2026.
 
 ## Fonti con versione
 - art. 19 d.P.R. 602/1973 (Dilazione del pagamento) — testo vigente, aggiornamento archivio 21/11/2026, versione `dcf1c1eea33ac8d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1973-09-29;602~art19
-- Corte di Cassazione — civile, sez. 5, n. 28730/2026 (testo integrale) — versione `cfde157808415027` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528730O&rows=1&wt=json
 - Agenzia delle Entrate, circolare n. 5 del 16/07/2026 (documento di prassi) — versione `9126768cb8961fe0` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari
 - Agenzia delle Entrate, circolare n. 2/E del 08/03/2017 (documento di prassi) — versione `63f060fd25ebb324` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2017/marzo-2017
 - Agenzia delle Entrate, circolare n. 13/E del 22/04/2016 (documento di prassi) — versione `60a50c7463c5a63e` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2016/aprile-2016
@@ -70,3 +69,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28044/2026
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs546:2
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28730/2026
+- r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

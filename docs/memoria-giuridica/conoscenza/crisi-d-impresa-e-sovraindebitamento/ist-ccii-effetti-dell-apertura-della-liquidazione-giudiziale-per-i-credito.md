@@ -1,7 +1,7 @@
 # Effetti dell'apertura della liquidazione giudiziale per i creditori
 
-- ID: `ist-ccii-effetti-dell-apertura-della-liquidazione-giudiziale-per-i-credito` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-ccii-effetti-dell-apertura-della-liquidazione-giudiziale-per-i-credito` · materia: crisi d'impresa e sovraindebitamento · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 150 d.lgs. 14/2019 (CCII), art. 151 d.lgs. 14/2019 (CCII), art. 152 d.lgs. 14/2019 (CCII), art. 153 d.lgs. 14/2019 (CCII).
 
@@ -46,8 +46,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 14 del 2019, recante ilCodice della Crisi d’Impresa e dell’Insolvenza); ii) giusta l’art. 151, comma 2,del d.lgs. n. 14 del 2019, “Ogni credito, anche se munito di diritto diprelazione o prededucibile, nonché ogni diritto reale o personale, mobiliare o immobiliare, deve essere accertato secondo le norme stabilite dal capo III deltitolo III del d.lgs — _Corte di Cassazione — civile, sez. 1, n. 19189/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La norma sull'inesigibilità solo temporanea degli accessori del credito per gli enti in dissesto, in quanto analoga alla normativa applicabile all'imprenditore insolvente (segnatamente, l'art. 154 del decreto legislativo 12 gennaio 2019, n. 14, recante «Codice della crisi d'impresa e dell'insolvenza in attuazione della legge 19 ottobre 2017, n. — _Corte costituzionale, n. 219/2022_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -57,8 +56,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 19189/2026, Corte costituzionale, n. 12/2024, Corte di Cassazione — civile, sez. 5, n. 26898/2024.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 19189/2026, Corte costituzionale, n. 12/2024, Corte di Cassazione — civile, sez. 1, n. 19189/2026, Corte di Cassazione — civile, sez. 5, n. 26898/2024, Corte costituzionale, n. 219/2022.
 
 ## Fonti con versione
 - art. 150 d.lgs. 14/2019 (CCII) (Divieto di azioni esecutive e cautelari individuali) — testo vigente, aggiornamento archivio 21/11/2026, versione `90c959e38d6c9e62` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art150
@@ -76,8 +75,6 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 162 d.lgs. 14/2019 (CCII) (Coobbligato o fideiussore con diritto di garanzia) — testo vigente, aggiornamento archivio 21/11/2026, versione `da849bcf5b8be575` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art162
 - art. 20 c.p.c. (Foro facoltativo per le cause relative a diritti di obbligazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `a85515452e1b2416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art20
 - art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
-- Corte di Cassazione — civile, sez. 1, n. 19189/2026 (testo integrale) — versione `286d1e351e192c30` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026119189O&rows=1&wt=json
-- Corte costituzionale, n. 219/2022 (testo integrale) — versione `cc1:545c50f7fc91` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/219
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -85,3 +82,5 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r3 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:20, norma:cpc:21, norma:ccii:27
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|219/2022, pronuncia:Corte di Cassazione — civile|19189/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

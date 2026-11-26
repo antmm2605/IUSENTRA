@@ -1,7 +1,7 @@
 # Società in nome collettivo
 
-- ID: `ist-cc-societa-in-nome-collettivo` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-societa-in-nome-collettivo` · materia: società e impresa · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2291 c.c., art. 2292 c.c., art. 2293 c.c., art. 2294 c.c..
 
@@ -51,19 +51,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- – L'Agente della riscossione notificava ad Attilio Schieppati,in data 25 marzo 2016, la cartella di pagamento n.0202013001439361 per l'importo complessivo di euro 18.446,76,in qualità di socio della società Immobiliare Silvia di PederzoliBarbara s.n.c., ritenuto responsabile ai sensi dell'art. 2291 c.c., inrelazione a crediti IVA riferiti agli anni d'imposta 1989, 1992, 1993e 1995. — _Corte di Cassazione — civile, sez. 5, n. 28912/2026_ (passaggio letto nel testo integrale della pronuncia)
-- le 3279/2026 società e gli attuali soci illimitatamente responsabili nonché in capo allaTerebinti stessa”, sostenendo che “nessuna rilevanza per l’opposta hanno irapporti tra condebitori, rilevando unicamente il fatto che per Enel Energiaspa tutti gli opponenti erano debitori in solido del debito contratto ai sensidell’art. 2291c.c.”.Adriana Terebinti ricorre in cassazione, avverso la suddetta sentenzad’appello, affidandosi a due motivi. — _Corte di Cassazione — civile, sez. 1, n. 27889/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2054 del codice civile; che siffatte considerazioni valgono parimenti con riguardo alla posizione del socio illimitatamente responsabile di una società priva di personalità giuridica; che infatti tale socio - a stregua del sistema d'imputazione congiunta (diretta e solidale, sebbene sussidiaria) delle obbligazioni sociali previsto dall'art. 2291 del codice civile - non si trova nella situazione di alterità rispetto all'ente assicurato, necessaria per fargli assumere la veste di soggetto terzo, cioè di estraneo al rapporto assicurativo, stante appunto la sostanziale coincidenza tra la posizione di danneggiante e quella di danneggiato; che dunque - esclusa anche con riguardo alla presente fattispecie qualsia — _Corte costituzionale, n. 125/1998_ (passaggio letto nel testo integrale della pronuncia)
-- civ., dettato in tema di società semplice,ma sicuramente applicabile anche alla società in nome collettivo in forzadel rinvio operato dall'art. 2293 cod. civ.Tale norma stabilisce, infatti, che, in caso di scioglimento del rapportosociale relativamente a un socio (ad esempio per morte, per recesso o peresclusione) “questo o i suoi eredi sono responsabili verso i terzi per leobbligazioni sociali fino al giorno in cui si verifica lo scioglimento”, conl’ovvia conseguenza che, invece, viene meno la responsa — _Corte di Cassazione — civile, sez. 3, n. 28759/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Quanto ai fatti concernenti la gestione della società o che si traducono nella manomissione del patrimonio sociale e a quelli che integrano il reato di bancarotta impropria, il singolo socio può esserne chiamato a rispondere solo qualora abbia assunto formalmente, ai sensi dell'art. 2295 c.c., o di fatto l'amministrazione della società ovvero qualora sia concorso nella consumazione del reato con colui che ricopre le suddette qualifiche gestorie. — _Corte di Cassazione — penale, sez. 5, n. 31690/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 27997/2026, Corte costituzionale, n. 86/2025.
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 28912/2026, Corte di Cassazione — civile, sez. 1, n. 27889/2026, Corte costituzionale, n. 125/1998, Corte di Cassazione — civile, sez. 3, n. 28759/2026, Corte di Cassazione — civile, sez. 1, n. 27997/2026, Corte costituzionale, n. 86/2025.
 
 ## Fonti con versione
 - art. 2291 c.c. (Nozione) — testo vigente, aggiornamento archivio n.d., versione `4f9341191f3206a8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2291
@@ -90,14 +86,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2312 c.c. (Cancellazione della società) — testo vigente, aggiornamento archivio n.d., versione `456b10ed41b0ab46` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2312
 - art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
 - art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
-- Corte di Cassazione — civile, sez. 5, n. 28912/2026 (testo integrale) — versione `9e7c1cce2ac5f472` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528912O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 27889/2026 (testo integrale) — versione `98a379849b9ac5a8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127889O&rows=1&wt=json
-- Corte costituzionale, n. 125/1998 (testo integrale) — versione `cc1:09516b9fab71` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/125
-- Corte di Cassazione — civile, sez. 3, n. 28759/2026 (testo integrale) — versione `e9964698c1a4caec` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328759O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 31690/2024 (testo integrale) — versione `5f65227343ddf2a0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024531690S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|31690/2024, pronuncia:Corte costituzionale|86/2025, pronuncia:Corte di Cassazione — civile|27997/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:23, norma:cpc:442, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|125/1998, pronuncia:Corte di Cassazione — civile|27889/2026, pronuncia:Corte di Cassazione — civile|28912/2026, pronuncia:Corte di Cassazione — penale|31690/2024
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28759/2026

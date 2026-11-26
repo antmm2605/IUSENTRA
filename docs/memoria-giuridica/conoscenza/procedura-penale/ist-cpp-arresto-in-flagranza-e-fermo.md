@@ -1,7 +1,7 @@
 # Arresto in flagranza e fermo
 
-- ID: `ist-cpp-arresto-in-flagranza-e-fermo` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-arresto-in-flagranza-e-fermo` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 379 c.p.p., art. 380 c.p.p., art. 381 c.p.p., art. 382 c.p.p..
 
@@ -46,24 +46,19 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- mento dei delitti per i quali è obbligatorio l’arresto in flagranza”); devonoapplicarsi i principi affermati dalla sentenza delle Sezioni Unite, "Cavallo", in temadi procedimenti diversi; non essendo previsto per i reati di ricettazione, inrelazione ai quali le intercettazioni sono state utilizzate, l’arresto obbligatorio inflagranza ai sensi dell’art. 380 cod. proc. pen., il giudice di appello, investito diuno specifico motivo d’impugnazione, era chiamato a stabilire, conseguentementeargomentando in modo compiuto, se i reati di ricettazione in questione risultasseroconnessi, ex art. — _Corte di Cassazione — penale, sez. 2, n. 16225/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Per potere stabilire se la pena sia o meno sotto la soglia prevista, soccorre il criterio stabilito dell'art. 379 cod. proc. pen. che, con precipuo riferimento all'arresto in flagranza- sia esso obbligatorio che facoltativo- e al fermo, rimanda alla regola prevista dall'art. — _Corte di Cassazione — penale, sez. 6, n. 23496/2025_ (passaggio letto nel testo integrale della pronuncia)
-- contenuto nell'art. 379 c.p.p., ai fini dell'applicazione delle norme sull'arresto in flagranza, si deve avere riguardo alla pena stabilita dalla legge per ciascun reato consumato o tentato. — _Corte di Cassazione — penale, sez. 2, n. 22670/2024_ (passaggio letto nel testo integrale della pronuncia)
-- 169, ultimo comma, del Codice penale) ed è destinato ad incidere sulla dignità personale, giacché presuppone un giudizio di sussistenza di elementi probatori che sarebbero sufficienti ad autorizzare il rinvio a giudizio dell'imputato (art. 379 del Codice di procedura penale). — _Corte costituzionale, n. 122/1966_ (passaggio letto nel testo integrale della pronuncia)
-- 309 del 1990 dalle ipotesi di arresto obbligatorio in flagranza di reato (art. 380, comma 2, lettera h, cod. proc. pen.). — _Corte costituzionale, n. 43/2024_ (passaggio letto nel testo integrale della pronuncia)
-- pen., per uno dei reati di cui all'art. 381 cod. proc. pen.Non sono, dunque, esclusi dai beneficiari della sanatoria e, per quantod'interesse in questa sede, dell'istituto processuale della sospensione delprocedimento penale, gli stranieri che, in presenza delle citate condizioni, dopol'ordine di allontanamento impartito loro dal Questore, siano rimasti nel territorionazionale, permanendovi per un lungo pe — _Corte di Cassazione — penale, sez. 1, n. 40695/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Nei casi di cui al presente comma sono applicabili le misure previste dagli articoli 281, 282, 283 e 284 del codice di procedura penale, anche al di fuori dei limiti previsti dall'articolo 280 del medesimo codice, ed è possibile procedere all'arresto, ai sensi dell'articolo 381 del codice di procedura penale, anche al di fuori dei limiti di pena ivi previsti». — _Corte costituzionale, n. 146/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - art. 380 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 54/1993); il testo va letto con le pronunce della Corte.
-- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 308/1992, Corte di Cassazione — penale, sez. 2, n. 36701/2026, Corte costituzionale, n. 24/2025, Corte costituzionale, n. 88/2023, Corte costituzionale, n. 43/2024, Corte costituzionale, n. 88/2023.
+- 28 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 23496/2025, Corte di Cassazione — penale, sez. 2, n. 22670/2024, Corte costituzionale, n. 308/1992, Corte costituzionale, n. 122/1966, Corte di Cassazione — penale, sez. 2, n. 36701/2026, Corte di Cassazione — penale, sez. 2, n. 16225/2026.
 
 ## Fonti con versione
 - art. 379 c.p.p. (Determinazione della pena) — testo vigente, aggiornamento archivio n.d., versione `876f1b19d83b8361` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art379
@@ -82,13 +77,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 389 c.p.p. (Casi di immediata liberazione dell'arrestato o del fermato) — testo vigente, aggiornamento archivio n.d., versione `034e17c71596eca2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art389
 - art. 390 c.p.p. (Richiesta di convalida dell'arresto o del fermo) — testo vigente, aggiornamento archivio n.d., versione `51baa485e36b499b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art390
 - art. 391 c.p.p. (Udienza di convalida) — testo vigente, aggiornamento archivio n.d., versione `07644315aa8c6e18` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art391
-- Corte di Cassazione — penale, sez. 2, n. 16225/2026 (testo integrale) — versione `5f707812aaf8b7cd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026216225S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 6, n. 23496/2025 (testo integrale) — versione `8bf851783766f645` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025623496S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 2, n. 22670/2024 (testo integrale) — versione `49dcaefc59430169` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024222670S&rows=1&wt=json
-- Corte costituzionale, n. 122/1966 (testo integrale) — versione `cc1:bd4a135c6b17` — https://www.cortecostituzionale.it/scheda-pronuncia/1966/122
-- Corte costituzionale, n. 43/2024 (testo integrale) — versione `cc1:f25f1373ff5f` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/43
-- Corte di Cassazione — penale, sez. 1, n. 40695/2026 (testo integrale) — versione `8d2bafedd494935d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140695S&rows=1&wt=json
-- Corte costituzionale, n. 146/2026 (testo integrale) — versione `cc1:dba04475bb6a` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/146
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -96,3 +84,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|122/1966, pronuncia:Corte costituzionale|146/2026, pronuncia:Corte costituzionale|43/2024, pronuncia:Corte di Cassazione — penale|22670/2024, pronuncia:Corte di Cassazione — penale|23496/2025, pronuncia:Corte di Cassazione — penale|40695/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|16225/2026

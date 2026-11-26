@@ -1,7 +1,7 @@
 # Controversie relative ai licenziamenti
 
-- ID: `ist-cpc-controversie-relative-ai-licenziamenti` · materia: lavoro · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-controversie-relative-ai-licenziamenti` · materia: lavoro · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 441-bis c.p.c., art. 441-ter c.p.c., art. 441-quater c.p.c..
 
@@ -38,8 +38,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 37 a tutti i procedimenti iniziati prima del 1° marzo 2023 (nel senso del momento dell’instaurazione iniziale della controversia giudiziaria); sulla coerenza del primo comma con la regola di decorrenza dei nuovi ricorsi ex art. 441 bis c.p.c. quale introdotto dall ’ art. — _Corte di Cassazione — civile, sez. L, n. 32563/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Per poter procedere all’applicazione del nuovo testo dell’art.441 bis c.p.c., occorre dunque far riferimento al momento di instaurazione della controversia, coincidente con la proposizione dell’azione dinanzi al giudice di primo grado: momento che, nel caso di specie, all’epoca del varo del d.lgs. — _Corte di Cassazione — civile, sez. L, n. 12277/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -49,8 +48,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 26958/2025.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 32563/2025, Corte di Cassazione — civile, sez. L, n. 12277/2025, Corte di Cassazione — civile, sez. L, n. 26958/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -62,8 +61,6 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 441-quater c.p.c. (Licenziamento discriminatorio) — testo vigente, aggiornamento archivio n.d., versione `a5971b897d7039db` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art441quater
 - art. 2941 c.c. (Sospensione per rapporti tra le parti) — testo vigente, aggiornamento archivio n.d., versione `c9c5b220bda92dae` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2941
 - art. 2942 c.c. (Sospensione per la condizione del titolare) — testo vigente, aggiornamento archivio n.d., versione `09d95478c4c03f24` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2942
-- Corte di Cassazione — civile, sez. L, n. 32563/2025 (testo integrale) — versione `e68db985273ff6cf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025L32563O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 12277/2025 (testo integrale) — versione `b1e564b2dca668ea` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025L12277S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -71,3 +68,5 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26958/2025
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2941, norma:cc:2942, norma:cc:2948
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12277/2025, pronuncia:Corte di Cassazione — civile|32563/2025
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Causa del contratto
 
-- ID: `ist-cc-causa-del-contratto` · materia: contratti · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-causa-del-contratto` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1343 c.c., art. 1344 c.c., art. 1345 c.c..
 
@@ -38,12 +38,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Significativo, in tal senso, è che il patto avente ad oggetto lo scambio tra prestazioni sessuali e utilità economica venga tradizionalmente configurato come contratto nullo per illiceità della causa, in quanto contrario ai boni mores (art. 1343 del codice civile), il cui unico effetto giuridicamente rilevante è la soluti retentio, vale a dire il diritto della persona che si prostituisce di trattenere le somme ricevute dal cliente (art. — _Corte costituzionale, n. 141/2019_ (passaggio letto nel testo integrale della pronuncia)
-- Deve trattarsi, cioè, dell'illiceità in senso forte (illiceità della causa) prevista dall'art. 1343 cod. civ., non semplicemente dell'illegalità che invalida il negozio o l'atto costitutivo del rapporto a norma dell'art. — _Corte costituzionale, n. 296/1990_ (passaggio letto nel testo integrale della pronuncia)
-- fall., dondela nullità per contrarietà e frode alla legge (art. 1344 c.c.).1.2. — _Corte di Cassazione — civile, sez. 1, n. 29098/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 20338945 dallapredetta direttamente stipulato, nonché il collegato contratto dicompravendita, fossero viziati da nullità ex art.1344 c.c., poiché inrealtà dissimulanti un finanziamento garantito dal trasferimentoimmediato della proprietà del bene all’ente mutuante in elusione deldivieto di patto commissorio posto dall’art.2744 c.c. — _Corte di Cassazione — civile, sez. 3, n. 28739/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ebbe stato motivato da condotte dellalavoratrice consistenti nella trasmissione al marito diinformazioni utilizzabili nell’attività svolta in favore dellaconcorrenza e che, pertanto, il motivo ritorsivo non avrebbeavuto efficacia determinante esclusiva.Il motivo è infondato.Il licenziamento ritorsivo è nullo quando il motivo illecito, aisensi dell’art. 1345 cod. civ., abbia costituito l’unica ragionedeterminante del recesso. — _Corte di Cassazione — civile, sez. L, n. 29131/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 16130), deve considerarsi, in via assorbente rispetto ad ogniulteriore considerazione, che tale motivo, per inficiare l’accordo, deveessere comune ad entrambe le parti e l’unico determinante per lastipulazione (art. 1345 c.c.). — _Corte di Cassazione — civile, sez. 1, n. 27884/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Deve trattarsi, cioe', dell'illiceita' in senso forte (illiceita' della causa) prevista dall'art. 1343 cod. civ., non semplicemente dell'illegalita' che invalida il negozio o l'atto costitutivo del rapporto a norma dell'art. 1418, primo comma, cod. civ.. — _Corte costituzionale, n. 296/1990_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -51,19 +46,15 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29675/2026, Corte di Cassazione — civile, sez. 1, n. 29098/2026, Corte di Cassazione — civile, sez. L, n. 28836/2026, Corte costituzionale, n. 112/1985.
+- Corte costituzionale, n. 296/1990: disponibile solo la massima; fatti e motivazione non letti.
+- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29675/2026, Corte di Cassazione — civile, sez. 1, n. 29098/2026, Corte di Cassazione — civile, sez. L, n. 28836/2026, Corte costituzionale, n. 141/2019, Corte di Cassazione — civile, sez. 1, n. 29098/2026, Corte di Cassazione — civile, sez. 3, n. 28739/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 1343 c.c. (Causa illecita) — testo vigente, aggiornamento archivio n.d., versione `0be01e0012922106` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1343
 - art. 1344 c.c. (Contratto in frode alla legge) — testo vigente, aggiornamento archivio n.d., versione `7b629df774cc9263` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1344
 - art. 1345 c.c. (Motivo illecito) — testo vigente, aggiornamento archivio n.d., versione `8bd15dfa4be0c689` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1345
-- Corte costituzionale, n. 141/2019 (testo integrale) — versione `cc1:fd53e030f047` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/141
 - Corte costituzionale, n. 296/1990 (testo integrale) — versione `cc1:a9936f1db12b` — https://www.cortecostituzionale.it/scheda-pronuncia/1990/296
-- Corte di Cassazione — civile, sez. 1, n. 29098/2026 (testo integrale) — versione `b9922edacd2aacb1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129098O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28739/2026 (testo integrale) — versione `ce68f5c7d5c2fe21` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328739O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 29131/2026 (testo integrale) — versione `5cebde0358730df8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29131O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 27884/2026 (testo integrale) — versione `69b7660e0b72c910` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127884O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -72,3 +63,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte di Cassazione — civile|27078/2026
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|141/2019, pronuncia:Corte costituzionale|296/1990, pronuncia:Corte di Cassazione — civile|27884/2026, pronuncia:Corte di Cassazione — civile|28739/2026, pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte di Cassazione — civile|29131/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|296/1990

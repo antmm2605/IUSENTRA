@@ -1,7 +1,7 @@
 # Procedimento cautelare
 
-- ID: `ist-cpa-procedimento-cautelare` · materia: amministrativo · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpa-procedimento-cautelare` · materia: amministrativo · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 55 c.p.a., art. 56 c.p.a., art. 57 c.p.a., art. 58 c.p.a..
 
@@ -57,12 +57,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 24, 103 e 113 Cost., può trovare invero una risposta nei caratteri di atipicità e ampiezza delle misure cautelari a disposizione di tale giudice - che in base all'art. 55 cod. proc. amm. può adottare le «misure cautelari [...] che appaiono, secondo le circostanze, più idonee ad assicurare interinalmente gli effetti della decisione sul ricorso» - e nella possibilità che in questo ambito vengano disposte anche ingiunzioni a pagare somme in via provvisoria. — _Corte costituzionale, n. 160/2019_ (passaggio letto nel testo integrale della pronuncia)
-- All’udienza del 13 maggio del 2025 il Collegio, in accoglimento della richiesta di parte, sospendeva l’esecuzione dell’ordinanza di demolizione impugnata, disponendo al contempo un approfondimento istruttorio ai sensi del comma 12 dell’art.55 c.p.a. consistente nell’acquisire chiarimenti da entrambe le parti, in relazione a quali fossero l’originaria consistenza e lo stato d’uso del fabbricato oggetto dell’ordine di ripristino, onerando entrambe le parti di trasmettere memorie ed eventuali allegati al riguardo. All’esito dell’esecuzione dell’incombente istruttorio, all’odierna udienza, la cau — _CdS GIURISDIZIONALE - ROMA, sentenza n. 737/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 413 e 416 del 25 giugno 2024 adottati dal Tar Puglia sono state accolte le richieste di misure urgenti ex art. 56 cod. proc. amm. formulate unitamente al ricorso e ai motivi aggiunti, stante la ritenuta sussistenza del requisito del periculum in mora ; sospensiva confermata dall’ordinanza collegiale n. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 4875/2026_ (passaggio letto nel testo integrale della pronuncia)
-- che ex art. 56 c.p.a., volte alla sospensione dell’esecuzione della sentenza. 6. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 4005/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 669-septies e 669-opties del codice di procedura civile e dall'art. 57 del codice del processo amministrativo. — _Corte costituzionale, n. 278/2016_ (passaggio letto nel testo integrale della pronuncia)
-- Le spese del presente giudizio di merito – ferme quelle relative alla fase cautelare ex art. 57 c.p.a. – regolamentate secondo l’ordinario criterio della soccombenza, sono liquidate in dispositivo tenuto conto dei parametri stabiliti dal regolamento 10 marzo 2014, n. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 6212/2026_ (passaggio letto nel testo integrale della pronuncia)
+- La Corte costituzionale, ai sensi dell'art. 60 cod. proc. amm., può, allo stato degli atti, decidere direttamente sull'ammissibilità del conflitto di attribuzione tra poteri dello Stato, anche se riunita per decidere sulla sola domanda di sospensione in via cautelare della norma oggetto del conflitto. ( Precedente: O. 225/2017 - mass. 39856 ). — _Corte costituzionale, n. 15/2022_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -70,8 +65,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
-- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 24118/2025, Corte di Cassazione — civile, sez. 3, n. 11615/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 3932/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 9757/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 6148/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 1701/2025.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. L, n. 24507/2025.
+- Corte costituzionale, n. 15/2022: disponibile solo la massima; fatti e motivazione non letti.
+- 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): CdS GIURISDIZIONALE - ROMA, sentenza n. 3932/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 737/2026, Corte di Cassazione — civile, sez. L, n. 24507/2025, Corte di Cassazione — civile, sez. 1, n. 24118/2025, Corte di Cassazione — civile, sez. 3, n. 11615/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 9757/2025.
 
 ## Fonti con versione
 - art. 55 c.p.a. (Misure cautelari collegiali) — testo vigente, aggiornamento archivio 23/11/2026, versione `e3838346afdf798e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art55
@@ -82,12 +77,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 60 c.p.a. (Definizione del giudizio in esito all'udienza cautelare) — testo vigente, aggiornamento archivio 23/11/2026, versione `8430c5fd9cb0be15` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art60
 - art. 61 c.p.a. (Misure cautelari anteriori alla causa) — testo vigente, aggiornamento archivio 23/11/2026, versione `4a99796bd19a84b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art61
 - art. 62 c.p.a. (Appello cautelare) — testo vigente, aggiornamento archivio 23/11/2026, versione `6cd503233b134b42` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art62
-- Corte costituzionale, n. 160/2019 (testo integrale) — versione `cc1:6ff8aa0802f1` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/160
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 737/2026 (testo integrale) — versione `ce1b30118d6b03dd` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202503167&nomeFile=202600737_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 4875/2026 (testo integrale) — versione `55bc99ec710520f3` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202504186&nomeFile=202604875_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 4005/2026 (testo integrale) — versione `cccb1fe824c6599c` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202407052&nomeFile=202604005_11.html&subDir=Provvedimenti
-- Corte costituzionale, n. 278/2016 (testo integrale) — versione `cc1:1bd01764c78d` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/278
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 6212/2026 (testo integrale) — versione `800c4c7e22955140` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202508593&nomeFile=202606212_11.html&subDir=Provvedimenti
+- Corte costituzionale, n. 15/2022 (testo integrale) — versione `cc1:8b6b60789213` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/15
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -96,3 +86,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202600737/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604005/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604875/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606212/2026, pronuncia:Corte costituzionale|160/2019, pronuncia:Corte costituzionale|278/2016
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|15/2022

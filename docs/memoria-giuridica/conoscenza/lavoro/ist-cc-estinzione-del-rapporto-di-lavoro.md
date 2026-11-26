@@ -1,7 +1,7 @@
 # Estinzione del rapporto di lavoro
 
-- ID: `ist-cc-estinzione-del-rapporto-di-lavoro` · materia: lavoro · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-estinzione-del-rapporto-di-lavoro` · materia: lavoro · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2118 c.c., art. 2119 c.c., art. 2120 c.c., art. 2121 c.c..
 
@@ -45,15 +45,12 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+- Il contrasto interpretativo è stato composto dalle Sezioni unite civili con la sentenza n. 7158 del 2010, la quale, aderendo al secondo degli orientamenti di cui si è dato conto, ha enunciato il principio di diritto secondo il quale l'art. 13 della legge n. 70 del 1975 di riordinamento degli enti pubblici non economici e del rapporto di lavoro del relativo personale detta una disciplina del trattamento di quiescenza o di fine rapporto - rimasta in vigore, pur dopo la contrattualizzazione dei rapporti di pubblico impiego, per i dipendenti in servizio alla data del 31 dicembre 1995 che non abbiano optato per il trattamento di fine rapporto di cui all'art. 2120 cod. civ. - non derogabile, neanche in senso più favorevole ai dipendenti, costituita dalla previsione di un'indennità di anzianità pari a tanti dodicesimi dello stipendio annuo in godimento quanti sono gli anni di servizio prestato. — _Corte costituzionale, n. 73/2024_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Il terzo motivo, subordinato rispetto al precedente,prospetta la «violazione dell’art. 2118 c.c. per avere il Tribunalenegato la domanda subordinata di riconoscimento al dott.Boncoraglio della indennità di mancato preavviso (art. — _Corte di Cassazione — civile, sez. 1, n. 24671/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e dell’indennità dimancato preavviso dalla retribuzione assorbibile in punto di conversione globale delrapporto, nonché vizio di motivazione e violazione dell’art. 2118 cod. civ. e 2120cod. — _Corte di Cassazione — civile, sez. L, n. 24668/2026_ (passaggio letto nel testo integrale della pronuncia)
-- di lavoro a tempo indeterminato bi-fasico, nel quale la primafase è contraddistinta da una causa mista (al normale scambio traprestazione di lavoro e retribuzione si aggiunge, con funzionespecializzante, lo scambio tra attività lavorativa e formazioneprofessionale) mentre la seconda fase soltanto eventuale, perchécondizionata al mancato recesso ex art. 2118 c.c.» (cfr. — _Corte di Cassazione — civile, sez. L, n. 24615/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Nel disciplinare l'ambito applicativo di tale istituto - si osserva nell'ordinanza di rimessione - la legge del 1966 «non menziona i dirigenti», in tal modo (come «unanimemente ritenuto») mantenendoli nel tradizionale regime del recesso ad nutum ai sensi dell'art. 2118 del codice civile. — _Corte costituzionale, n. 141/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 604 del 1966, ai fini dell'applicazione di una disciplina limitativa dei licenziamenti individuali ingiustificati (senza giusta causa o giustificato motivo) rispetto alla regola civilistica del recesso datoriale ad nutum ex art. 2118 del codice civile; non meno di quindici dipendenti nell'unità produttiva, o in più unità produttive nello stesso comune, per l'applicabilità della tutela reintegratoria ex art. — _Corte costituzionale, n. 44/2024_ (passaggio letto nel testo integrale della pronuncia)
-- in relazione all’art. 2119 c.c. per avere la sentenzaritenuto sussistente la giusta causa delle dimissioni rassegnatedal sig. — _Corte di Cassazione — civile, sez. L, n. 29439/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Nella costante giurisprudenza di questa Corte il contratto diapprendistato professionalizzante è sempre stato qualificato quale«rapporto di lavoro a tempo indeterminato bi-fasico, nel quale la primafase è contraddistinta da una causa mista (al normale scambio traprestazione di lavoro e retribuzione si aggiunge, con funzionespecializzante, lo scambio tra attività lavorativa e formazioneprofessionale) mentre la seconda fase soltanto eventuale, perchécondizionata al mancato recesso ex art. 2118 c.c.» (cfr. Cass. 28/11/2024n.30657).16. — _Corte di Cassazione — civile, sez. L, n. 24615/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Il licenziamento, salvo particolari e nominate ipotesi, non può essere acausale (ad nutum): per speciale prescrizione imperativa, esso deve fondarsi su una causa declinata come «giusta causa» (ex art. 2119 cod. civ.) oppure come «giustificato motivo» (ex art. 3 della legge n. 604 del 1966). — _Corte costituzionale, n. 128/2024_ (massima: fatti e motivazione della decisione non letti)
+- Gli emolumenti comunque riconosciuti al lavoratore alla fine del rapporto, e variamente denominati, nell’ambito del rapporto di lavoro privato, come in quello del pubblico impiego ed in quello del rapporto di lavoro con gli enti locali, hanno natura di retribuzione differita, “pur se legata ad una concorrente funzione previdenziale”: di conseguenza tali indennità, alla stregua del principio sempre affermato dalla Corte costituzionale dal 1972, debbono ritenersi già entrate a far parte del patrimonio del dipendente al momento della sua morte, analogamente a quanto disposto dall'articolo 2122 cod. civ., sicché, in mancanza dei soggetti legittimati individuati dalla legge, spettano agli eredi non iure proprio ma iure hereditario. — _Corte costituzionale, n. 458/2005_ (massima: fatti e motivazione della decisione non letti)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 - 23, ossia la possibile reintegra del lavoratore o la corresponsione di una indennità risarcitoria. Al termine del periodo di inserimento le parti possono recedere dal contratto, ai sensi dell’articolo 2118 del codice civile, con preavviso decorrente dal medesimo termine. — _INPS, circolare n. 115 del 02/08/2021_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
@@ -68,9 +65,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- Corte costituzionale, n. 99/2025: disponibile solo la massima; fatti e motivazione non letti.
-- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 194/2018, Corte di Cassazione — civile, sez. L, n. 29435/2026, Corte di Cassazione — civile, sez. L, n. 28280/2026, Corte costituzionale, n. 144/2025, Corte costituzionale, n. 73/2024, Corte costituzionale, n. 347/2007.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- Corte costituzionale, n. 128/2024: disponibile solo la massima; fatti e motivazione non letti.
+- Corte costituzionale, n. 458/2005: disponibile solo la massima; fatti e motivazione non letti.
+- 26 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 24671/2026, Corte di Cassazione — civile, sez. L, n. 24668/2026, Corte costituzionale, n. 141/2025, Corte costituzionale, n. 44/2024, Corte costituzionale, n. 194/2018, Corte di Cassazione — civile, sez. L, n. 29435/2026.
 
 ## Fonti con versione
 - art. 2118 c.c. (Recesso dal contratto a tempo indeterminato) — testo vigente, aggiornamento archivio n.d., versione `b2567e830be5c65d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2118
@@ -85,12 +83,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2948 c.c. (Prescrizione di cinque anni) — testo vigente, aggiornamento archivio 29/04/2026, versione `2a98b667c3d09a22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2948
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
-- Corte di Cassazione — civile, sez. 1, n. 24671/2026 (testo integrale) — versione `f705419e589b05e9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026124671O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 24668/2026 (testo integrale) — versione `11bda8750e9e8fa9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L24668O&rows=1&wt=json
+- Corte costituzionale, n. 73/2024 (testo integrale) — versione `cc1:1186957717b0` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/73
 - Corte di Cassazione — civile, sez. L, n. 24615/2026 (testo integrale) — versione `43bc2199bbf55ae4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L24615S&rows=1&wt=json
-- Corte costituzionale, n. 141/2025 (testo integrale) — versione `cc1:b03a60a7424b` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/141
-- Corte costituzionale, n. 44/2024 (testo integrale) — versione `cc1:c0aaabb2343c` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/44
-- Corte di Cassazione — civile, sez. L, n. 29439/2026 (testo integrale) — versione `efaed7481b58a45a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29439O&rows=1&wt=json
+- Corte costituzionale, n. 128/2024 (testo integrale) — versione `cc1:b639fcc2eb76` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/128
+- Corte costituzionale, n. 458/2005 (testo integrale) — versione `cc1:3dbc2a346c67` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/458
 - INPS, circolare n. 115 del 02/08/2021 (documento di prassi) — versione `0065904c650a32df` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2021.08.circolare-numero-115-del-02-08-2021_11830.html
 - INPS, circolare n. 87 del 18/06/2021 (documento di prassi) — versione `511421fac3b5ee25` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2021.06.circolare-numero-87-del-18-06-2021_11770.html
 - INPS, circolare n. 40 del 19/03/2020 (documento di prassi) — versione `5c678fb420d0bf5c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2020.03.circolare-numero-40-del-19-03-2020_11218.html
@@ -103,3 +99,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29439/2026, pronuncia:Corte costituzionale|194/2018
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2947, norma:cpc:409
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|141/2025, pronuncia:Corte costituzionale|44/2024, pronuncia:Corte di Cassazione — civile|24615/2026, pronuncia:Corte di Cassazione — civile|24668/2026, pronuncia:Corte di Cassazione — civile|24671/2026, pronuncia:Corte di Cassazione — civile|29439/2026
+- r6 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|99/2025
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|128/2024, pronuncia:Corte costituzionale|458/2005, pronuncia:Corte costituzionale|73/2024, pronuncia:Corte di Cassazione — civile|24615/2026, pronuncia:Corte costituzionale|99/2025

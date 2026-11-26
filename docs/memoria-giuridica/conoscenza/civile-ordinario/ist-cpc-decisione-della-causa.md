@@ -1,7 +1,7 @@
 # Decisione della causa
 
-- ID: `ist-cpc-decisione-della-causa` · materia: civile ordinario · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-decisione-della-causa` · materia: civile ordinario · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 275 c.p.c., art. 275-bis c.p.c., art. 276 c.p.c., art. 277 c.p.c..
 
@@ -41,24 +41,18 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- rito e ciòfa sorgere l’interesse che rende ammissibile il ricorso incidentale e ne giustifical’esame prioritario;e) il condizionamento apposto dalla parte non ha alcuna efficacia dal momentoche con lo stesso si finirebbe, per il rispetto di un preteso potere dispositivodelle parti, per sovvertire l’ordine logico delle questioni, in contrasto con l’art.276 c.p.c., applicabile alle decisioni della Suprema Corte in base al dispostodell’art. — _Corte di Cassazione — civile, sez. U, n. 28375/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Tuttavia, qualora una delle partiabbia chiesto, ex art. 275, secondo comma, cod. proc. civ., ladiscussione orale, il momento preclusivo risulta differito rispettoall'udienza di precisazione delle conclusioni e coincide con quello incui, all'udienza fissata dinanzi al collegio per la discussione orale,la discussione termina e il collegio si riserva la decisione (Cass.,Sez. — _Corte di Cassazione — civile, sez. U, n. 22567/2026_ (passaggio letto nel testo integrale della pronuncia)
-- In base alla disposizione abrogata, infatti, il tribunale doveva deliberare entro 40 giorni in camera di consiglio, anziché nelle forme ordinarie del giudizio di cognizione (che prevedono la possibile discussione in udienza pubblica, ai sensi dell'art. 275 cod. proc. civ.), dichiarando l'inammissibilità della domanda con decreto motivato (e non già con sentenza), impugnabile non nei modi ordinari, ma in quelli previsti dall'art. — _Corte costituzionale, n. 164/2017_ (passaggio letto nel testo integrale della pronuncia)
-- civ., e secondo il modello decisorio di cui agli artt. 275 e seguenti cod. proc. civ., con la conseguenza che il procedimento a decisione collegiale, esaurita l'istruttoria, può concludersi soltanto dopo la concessione dei termini di cui all'art. — _Corte costituzionale, n. 266/2014_ (passaggio letto nel testo integrale della pronuncia)
-- ha introdotto per le cause affidate alla decisione del giudice unico un sistema diverso da quello previsto dall'art. 275 cod. proc. civ. per le cause devolute alla competenza del collegio. — _Corte costituzionale, n. 275/1998_ (passaggio letto nel testo integrale della pronuncia)
-- Nelle cause in cui il tribunale giudica in composizione collegiale, ilgiudice istruttore quando ritiene che la causa può essere decisa a seguito di trattazione orale, rimette la causa al collegio a norma dell'articolo 275-bis del codice di procedura civile”. — _Corte di Cassazione — civile, sez. 2, n. 21876/2023_ (passaggio letto nel testo integrale della pronuncia)
-- Nelle cause in cui il tribunale giudica in composizione collegiale, il giudice istruttore quando ritiene che la causa può essere decisa a seguito di trattazione orale, rimette la causa al collegio a norma dell'articolo 275-bis del codice di procedura civile”. — _Corte di Cassazione — civile, sez. 2, n. 21874/2023_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 24767/2026, Corte di Cassazione — civile, sez. 5, n. 28389/2026, Corte costituzionale, n. 100/1993, Corte di Cassazione — civile, sez. 3, n. 27138/2026, Corte di Cassazione — civile, sez. 3, n. 27592/2026, Corte costituzionale, n. 77/2018.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 18/1989.
+- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 19 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 22567/2026, Corte di Cassazione — civile, sez. 2, n. 24767/2026, Corte costituzionale, n. 164/2017, Corte costituzionale, n. 266/2014, Corte costituzionale, n. 275/1998, Corte di Cassazione — civile, sez. 2, n. 21876/2023.
 
 ## Fonti con versione
 - art. 275 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `0f32d66174412a49` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art275!vig=2022-10-17
@@ -71,13 +65,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 279 c.p.c. (Forma dei provvedimenti del collegio) — testo vigente, aggiornamento archivio n.d., versione `671c2a932f41860b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art279
 - art. 280 c.p.c. (Contenuto e disciplina dell'ordinanza del collegio) — testo vigente, aggiornamento archivio n.d., versione `eb78a37f416abfd7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art280
 - art. 281 c.p.c. (Rinnovazione di prove davanti al collegio) — testo vigente, aggiornamento archivio n.d., versione `01054d7fe6b9666d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art281
-- Corte di Cassazione — civile, sez. U, n. 28375/2026 (testo integrale) — versione `e8444b9369eb36c8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U28375S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. U, n. 22567/2026 (testo integrale) — versione `9706eb03f70dd681` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U22567O&rows=1&wt=json
-- Corte costituzionale, n. 164/2017 (testo integrale) — versione `cc1:9af0f4693cd2` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/164
-- Corte costituzionale, n. 266/2014 (testo integrale) — versione `cc1:c14d23597acb` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/266
-- Corte costituzionale, n. 275/1998 (testo integrale) — versione `cc1:aabe32bdc90c` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/275
-- Corte di Cassazione — civile, sez. 2, n. 21876/2023 (testo integrale) — versione `de4e20de42d5ed9b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023221876S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 21874/2023 (testo integrale) — versione `6c5c2896cc1f9dda` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023221874S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -86,3 +73,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|164/2017, pronuncia:Corte costituzionale|266/2014, pronuncia:Corte costituzionale|275/1998, pronuncia:Corte di Cassazione — civile|21874/2023, pronuncia:Corte di Cassazione — civile|21876/2023, pronuncia:Corte di Cassazione — civile|22567/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28375/2026

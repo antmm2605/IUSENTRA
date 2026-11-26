@@ -1,7 +1,7 @@
 # Negoziazione assistita per sinistri stradali
 
-- ID: `ist-negoziazione-sinistri` · materia: responsabilità civile · revisione 14 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-negoziazione-sinistri` · materia: responsabilità civile · revisione 16 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di risarcimento all'assicurazione, attesa dei termini, poi invito alla negoziazione assistita tramite avvocato; giudice di pace competente per territorio (luogo del sinistro o residenza del convenuto).
 
@@ -51,15 +51,10 @@
 - risposta della compagnia (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-- Questa Corte ha già ripetutamente avuto modo di affermare che“In materia di assicurazione obbligatoria della responsabilità civile per lacircolazione dei veicoli, nella procedura di risarcimento diretto di cuiall'art. 149 del decreto legislativo 7 settembre 2005, n. 209, promossadal danneggiato nei confronti del proprio assicuratore, sussistelitisconsorzio necessario, analogamente a quanto previsto dall'art. — _Corte di Cassazione — civile, sez. 3, n. 24358/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 2, 3 e 24 della Costituzione - ed ha, per ciò, sollevato, con l'ordinanza in epigrafe - questione di legittimità costituzionale del suddetto art. 3, comma 1, del d.l. n. 132 del 2014, convertito, «relativamente alla parte in cui - disponendo "Chi intende esercitare in giudizio un'azione relativa a una controversia in materia di risarcimento del danno da circolazione di veicoli e natanti deve, tramite il suo avvocato, invitare l'altra parte a stipulare una convenzione di negoziazione assistita" - sottopone la procedibilità dell — _Corte costituzionale, n. 162/2016_ (passaggio letto nel testo integrale della pronuncia)
-- 647588-01 («In tema di assicurazione obbligatoria della responsabilità civile derivante dalla circolazione dei veicoli a motore, a norma dell’art. 145 del d.lgs. n. 209 del 2005, non può essere proposta azione risarcitoria dal danneggiato che, in violazione dei principi di correttezza (art. — _Corte di Cassazione — civile, sez. 3, n. 32152/2024_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'articolo 145, comma 1, del decreto legislativo 7 settembre 2005, n. 209 (Codice delle assicurazioni private), promosso dal Giudice di pace di Roma, nel procedimento civile vertente tra Castucci Renato e l'Axa Assicurazioni s.p.a. — _Corte costituzionale, n. 111/2012_ (passaggio letto nel testo integrale della pronuncia)
-- e all'art. 148 del d.lgs. n. 209 del 2005, e il vizio di motivazione, «con riferimento alla valutazione della missiva redatta dalla compagnia assicurativa in data 10.12.2018», asseritamente travisata, è manifestamente infondato, attesa la correttezza della tesi della Corte d'appello secondo cui, anche ad ammettere che la compagnia assicurativa, con la missiva del 10/12/2018, avesse attiva — _Corte di Cassazione — penale, sez. 7, n. 25009/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il termine di decadenza previsto per legge di cui si discute nulla ha a che vedere con il termine di trenta giorni previsto dall’art. 4 d.l. 132/2014 per la risposta all’invito a stipulare la convenzione di negoziazione assistita e decorrente dal momento della ricezione dell’invito» (cfr. — _Corte di Cassazione — civile, sez. 3, n. 2345/2026_ (passaggio letto nel testo integrale della pronuncia)
-- RISARCIMENTO DANNI DA CIRCOLAZIONE STRADALE –AZIONE EX ART. 149 D.LGS. N. 209 DEL 2005 – CESSIONARIO DEL CREDITO –ESPERIBILITA’ r.g. — _Corte di Cassazione — civile, sez. 3, n. 29113/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «sinistro_stradale»
@@ -69,9 +64,9 @@
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
+- Sezioni senza fonte: Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - la regola «negoziazione_obbligatoria» richiede fatti concreti (ValueError)
-- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 26412/2026, Corte di Cassazione — civile, sez. 3, n. 21935/2026, Corte costituzionale, n. 266/2019, Corte costituzionale, n. 157/2011, Corte di Cassazione — civile, sez. 3, n. 28562/2026, Corte di Cassazione — penale, sez. 2, n. 32120/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28758/2026.
+- 20 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28758/2026, Corte di Cassazione — civile, sez. 3, n. 26412/2026, Corte di Cassazione — civile, sez. 3, n. 21935/2026, Corte costituzionale, n. 266/2019, Corte costituzionale, n. 162/2016, Corte di Cassazione — civile, sez. 3, n. 32152/2024.
 - Voci di «giudice_rito» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 
 ## Fonti con versione
@@ -89,13 +84,6 @@
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
 - art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
 - art. 2054 c.c. (Circolazione di veicoli) — testo vigente, aggiornamento archivio n.d., versione `9bdfb41e3dc9636f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2054
-- Corte di Cassazione — civile, sez. 3, n. 24358/2026 (testo integrale) — versione `0f627bbca234fe15` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026324358O&rows=1&wt=json
-- Corte costituzionale, n. 162/2016 (testo integrale) — versione `cc1:92253397a247` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/162
-- Corte di Cassazione — civile, sez. 3, n. 32152/2024 (testo integrale) — versione `401a626fad4febf2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024332152O&rows=1&wt=json
-- Corte costituzionale, n. 111/2012 (testo integrale) — versione `cc1:1e4267ab55e3` — https://www.cortecostituzionale.it/scheda-pronuncia/2012/111
-- Corte di Cassazione — penale, sez. 7, n. 25009/2026 (testo integrale) — versione `325e45be3717825a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026725009O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 2345/2026 (testo integrale) — versione `e3491765214c5396` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026302345O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29113/2025 (testo integrale) — versione `6fe6484e700a1998` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025329113S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -112,3 +100,5 @@
 - r12 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|111/2012, pronuncia:Corte costituzionale|157/2011, pronuncia:Corte di Cassazione — civile|24358/2026, pronuncia:Corte di Cassazione — civile|28562/2026, pronuncia:Corte costituzionale|266/2019, pronuncia:Corte di Cassazione — civile|21935/2026, pronuncia:Corte di Cassazione — civile|26412/2026
 - r13 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|2345/2026, pronuncia:Corte di Cassazione — civile|29113/2025, pronuncia:Corte costituzionale|157/2011, pronuncia:Corte di Cassazione — civile|28562/2026
 - r14 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:442, norma:cpc:7
+- r15 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|111/2012, pronuncia:Corte costituzionale|162/2016, pronuncia:Corte di Cassazione — civile|2345/2026, pronuncia:Corte di Cassazione — civile|29113/2025, pronuncia:Corte di Cassazione — penale|25009/2026
+- r16 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24358/2026, pronuncia:Corte di Cassazione — civile|32152/2024

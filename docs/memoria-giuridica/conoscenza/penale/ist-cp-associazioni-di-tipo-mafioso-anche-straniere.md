@@ -1,7 +1,7 @@
 # Associazioni di tipo mafioso anche straniere
 
-- ID: `ist-cp-associazioni-di-tipo-mafioso-anche-straniere` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-associazioni-di-tipo-mafioso-anche-straniere` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 416-bis c.p., art. 416-bis.1 c.p..
 
@@ -40,16 +40,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Conl’aggravante di essere commesso il fatto da persona appartenente al gruppocriminale mafioso di cui al capo A) avente le caratteristiche indicate dall’art. 416-bis cod. pen., nonché con l’aggravante di cui all’art. — _Corte di Cassazione — penale, sez. 1, n. 40701/2026_ (passaggio letto nel testo integrale della pronuncia)
-- stupefacenti, parificandola a quella prevista dall'art. 416-bis cod. pen. In tale pronuncia, si è posta in evidenza proprio la natura "aperta" della figura criminosa in questione, che la rendeva nettamente eterogenea rispetto al sodalizio di stampo mafioso, al contrario ben connotato sul piano criminologico e sociologico. — _Corte costituzionale, n. 138/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 40692/2026, Corte di Cassazione — penale, sez. 1, n. 40694/2026, Corte costituzionale, n. 55/2026, Corte costituzionale, n. 173/2024.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 40692/2026, Corte di Cassazione — penale, sez. 1, n. 40694/2026, Corte di Cassazione — penale, sez. 1, n. 40701/2026, Corte costituzionale, n. 55/2026, Corte costituzionale, n. 173/2024, Corte costituzionale, n. 138/2024.
 
 ## Fonti con versione
 - art. 416-bis c.p. (Associazioni di tipo mafioso anche straniere) — testo vigente, aggiornamento archivio n.d., versione `026724df7c351fce` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art416bis
@@ -58,11 +57,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
-- Corte di Cassazione — penale, sez. 1, n. 40701/2026 (testo integrale) — versione `23b9d258c4e5210a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140701S&rows=1&wt=json
-- Corte costituzionale, n. 138/2024 (testo integrale) — versione `cc1:b3a448dc96c3` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/138
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|173/2024, pronuncia:Corte costituzionale|55/2026, pronuncia:Corte di Cassazione — penale|40692/2026, pronuncia:Corte di Cassazione — penale|40694/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:447bis, norma:l431:2, norma:cp:157, norma:cpp:4, norma:cpp:6
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|138/2024, pronuncia:Corte di Cassazione — penale|40701/2026
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

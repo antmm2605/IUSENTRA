@@ -1,7 +1,7 @@
 # Atto di appello civile
 
-- ID: `ist-appello-civile` · materia: civile ordinario · revisione 11 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-appello-civile` · materia: civile ordinario · revisione 13 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di citazione in appello con motivi specifici per capo.
 
@@ -41,23 +41,19 @@
 - rito (ordinario, lavoro, locazione) (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-- I due motivi possono essere esaminati congiuntamente, attesa la loroconnessione: e devono essere accolti.Questa Corte ha già affermato che:«L’appello proposto davanti a un giudice diverso, per territorio o grado, daquello indicato dall’art. 341 cod. proc. civ. non determina l’inammissibilitàdell’impugnazione, ma è idoneo a instaurare un valido rapportoprocessuale, suscettibile di proseguire dinanzi al giudice competente18121/2016). Tale decisione ha interpretato l’art. — _Corte di Cassazione — civile, sez. 3, n. 29405/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e diVenezia quale foro erariale.L’appellante aderì all’eccezione e il Tribunale di Padova dichiarò la propriaincompetenza, rimettendo la causa al Tribunale di Venezia.Quest’ultimo, reputandosi a sua volta incompetente, ha sollevato d’ufficioconflitto di competenza davanti a questa Corte, ritenendo che lacompetenza andasse individuata ai sensi dell’art. 341 c.p.c., a mente delquale l’appello era da attribuirsi al tribunale nella cui circoscrizione avevasede il giudice che aveva pronunciato la sentenza, e non ai sensi dell’art. — _Corte di Cassazione — civile, sez. 2, n. 28409/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- ò la propria competenza ratione lociin favore del Giudice di pace di Patti;avverso tale pronuncia dispiegò appello la compagnia assicuratrice,contestando, in via preliminare, la dichiarata competenza;la decisione in epigrafe ha dichiarato l’inammissibilità dell’appello;per quanto ancora d’interesse, il Tribunale di Patti, premesso cheai sensi dell’art. 339 cod. proc. civ. le sentenze del Giudice di pacepronunciate secondo equità sono appellabili solo «per violazione dellenorme sul procedimento, per violazione di norme costituzionali ocomunitarie ovvero dei princìpi regolatori della materia» ha ritenutoche «nessuno dei motivi di appello articolati dalla Zurich può essereinquadrato nelle ipotesi previste dalla dispos — _Corte di Cassazione — civile, sez. 3, n. 24562/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'articolo 339, terzo comma, del codice di procedura civile, promosso dal Tribunale ordinario di Napoli, in composizione monocratica, nel procedimento vertente tra C. — _Corte costituzionale, n. 304/2012_ (passaggio letto nel testo integrale della pronuncia)
-- della legge tutela i soggetti più deboli, la previsione di un grado in più di giudizio di merito non lede, di per sé, gli interessi di questi, i quali, ricorrendone le condizioni, possono avvalersi del gratuito patrocinio; che, inoltre, le sentenze del giudice di pace pronunciate secondo equità, per effetto della sostituzione del terzo comma dell'art. 339 cod. proc. civ. disposta dall'art. — _Corte costituzionale, n. 139/2008_ (passaggio letto nel testo integrale della pronuncia)
-- B) si evidenzia anche il mancato rispetto del termine dicui agli artt. 325, 326 e 327 c.p.c.Infatti, ove anche si voglia sostenere che sia applicabile il terminelungo di cui all’art. — _Corte di Cassazione — civile, sez. 2, n. 28413/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ata di pubblicazione della sentenzae quella della notificazione del ricorso per cassazione (qualeemerge dalla relata di notificazione dello stesso) assicuracomunque lo scopo, cui tende la norma citata, di consentire algiudice dell’impugnazione, sin dal momento del deposito delricorso, di accertarne la tempestività in relazione al termine di cuiall’art. 325, comma 2°, c.p.c. (Cass. — _Corte di Cassazione — civile, sez. 1, n. 28268/2026_ (passaggio letto nel testo integrale della pronuncia)
-- che la sentenza impugnata è stata notificata, ma non ha prodotto lacopia della stessa munita delle relazioni di notificazione, in tal modoimpedendo alla Corte la verifica della tempestività dell’impugnazione.Il termine di 60 giorni previsto dall’art. 325 c.p.c., in tale ipotesi, vaconteggiato a decorrere dalla data di pubblicazione della decisioneimpugnata, che nella specie è avvenuta il 26.2.2024. — _Corte di Cassazione — civile, sez. 2, n. 28276/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Al riguardo, ha osservato che il d.lgs. n. 150/2011, artt. 1, 2, 6 e 7,assoggettava le opposizioni a sanzioni amministrative al rito del lavoro,senza disciplinare la competenza in appello, ed escludeva l’applicazionedell’art. 433 c.p.c.; che il foro erariale non era applicabile, poiché, nelleopposizioni a sanzioni amministrative, permaneva l’esigenza di prossimitàterritoriale, confermata dalla disciplina speciale e dalla giurisprudenza dilegittimità, come confermato da varie pronunce di questa Corte (Cass.,S.U., n. 23285/2010, Cass. n. 4426/2018, n. 5249/2018, n. 10677/2020,n. 5077/2022 e n. 16355/2025), dalle quali emergeva la competenza deltribunale del luogo in cui aveva sede il Giudice di pace che avevapronunciato la sentenza appellata; e che l’art. 341 c.p.c. configurava unacompetenza funzionale e inderogabile, rilevabile d’ufficio, anche alla lucedi Cass. n. 4875/1999 e S.U. n. 23594/2010. — _Corte di Cassazione — civile, sez. 2, n. 28409/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- In proposito, questa Corte ha statuito che la sospensionestraordinaria dei termini di impugnazione, prevista dall'art. 6, comma 11,del d.l. n. 119/2018 (conv., con modif., dalla legge n. 136/2018),comporta il cumulo del termine di cui all'art. 327 c.p.c. - ove lo stessoscada, computata anche la sospensione feriale prevista dall'art. 1 dellalegge n. 742/1969, nel periodo compreso tra il 24/10/2018 e il31/07/2019 - con l'ulteriore termine di nove mesi stabilito dalla citatadisposizione, non ricorrendo in tal caso una sovrapposizione cronologicadei rispettivi periodi di sospensione (Cass. 13/02/2026, n. 3210). — _Corte di Cassazione — civile, sez. 5, n. 29351/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - Regola di Lex «civ_appello»
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29409/2026, Corte di Cassazione — civile, sez. L, n. 29270/2026, Corte di Cassazione — civile, sez. 2, n. 29542/2026, Corte di Cassazione — civile, sez. 3, n. 28046/2026, Corte costituzionale, n. 93/2018, Corte costituzionale, n. 74/2005.
+- Sezioni senza fonte: Questioni interpretative.
+- 21 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29409/2026, Corte di Cassazione — civile, sez. 3, n. 29405/2026, Corte di Cassazione — civile, sez. L, n. 29270/2026, Corte di Cassazione — civile, sez. 2, n. 29542/2026, Corte di Cassazione — civile, sez. 3, n. 28046/2026, Corte di Cassazione — civile, sez. 3, n. 24562/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -75,14 +71,8 @@
 - art. 326 c.p.c. (Decorrenza dei termini) — testo vigente, aggiornamento archivio n.d., versione `358eb8a805aa88ab` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art326
 - art. 1 l. 742/1969 (Sospensione dei termini nel periodo feriale) — testo vigente, aggiornamento archivio n.d., versione `d2f33fde36c6cab2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art1
 - art. 341 c.p.c. (Giudice dell'appello) — testo vigente, aggiornamento archivio n.d., versione `d3a70ba21106f7a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art341
-- Corte di Cassazione — civile, sez. 3, n. 29405/2026 (testo integrale) — versione `7ca0c6068636064d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329405O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 28409/2026 (testo integrale) — versione `c090ef102e7f2a47` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228409O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 24562/2026 (testo integrale) — versione `ee50fe2fef91c31b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026324562O&rows=1&wt=json
-- Corte costituzionale, n. 304/2012 (testo integrale) — versione `cc1:4c02f1e01a94` — https://www.cortecostituzionale.it/scheda-pronuncia/2012/304
-- Corte costituzionale, n. 139/2008 (testo integrale) — versione `cc1:326439f95523` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/139
-- Corte di Cassazione — civile, sez. 2, n. 28413/2026 (testo integrale) — versione `def30439bbd8966a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228413O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 28268/2026 (testo integrale) — versione `3538f83c3f829d64` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128268O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 28276/2026 (testo integrale) — versione `557bf2017798c6d0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228276O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 29351/2026 (testo integrale) — versione `dbe2cd2b5ced5ba8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529351O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -96,3 +86,5 @@
 - r9 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|139/2008, pronuncia:Corte costituzionale|304/2012, pronuncia:Corte di Cassazione — civile|24562/2026, pronuncia:Corte di Cassazione — civile|28268/2026, pronuncia:Corte di Cassazione — civile|28276/2026, pronuncia:Corte di Cassazione — civile|28413/2026
+- r13 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29351/2026, pronuncia:Corte di Cassazione — civile|29405/2026

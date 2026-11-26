@@ -1,7 +1,7 @@
 # Vendita e assegnazione
 
-- ID: `ist-cpc-vendita-e-dell-assegnazione` · materia: esecuzione · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-vendita-e-dell-assegnazione` · materia: esecuzione · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 501 c.p.c., art. 502 c.p.c., art. 503 c.p.c., art. 504 c.p.c..
 
@@ -42,12 +42,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 119 del 2016), che ha novellato l'art. 503 c.p.c., inserendovi il comma 2, recante secondo attenta dottrina una "norma a contenuto impossibilel, può anche convenirsi sulla natura processuale del termine in discorso, perché esso si innesta in una scansione sub-procedimentale tesa alla pro vocatio ad offerendum (che inizia con l'ordinanza di vendita con incanto, cui segue la pubblicazione dell'avvi — _Corte di Cassazione — civile, sez. 3, n. 18421/2022_ (passaggio letto nel testo integrale della pronuncia)
-- noramento – dallaItalfondiario S.p.A., quale mandataria della Castello Finance s.r.l.,cessionaria dei crediti vantati nei confronti dell’esecutato da diversiistituti di credito.Nel corso dell’espropriazione si svolsero, in contraddittorio tra ilPerlini e Italfondiario, alcuni subprocedimenti (per la cessazione dellavendita forzata fatta a lotti ex art. 504 cod. proc. civ. e per la riduzionedel pignoramento ex art. — _Corte di Cassazione — civile, sez. 3, n. 13090/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ., la cessazionedella vendita forzata effettuata in più lotti ex art. 504 cod. proc. civ.,la limitazione dell’espropriazione promossa dal creditore ipotecario exart. — _Corte di Cassazione — civile, sez. 3, n. 12985/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 8 della Tariffa,contemplando tra i provvedimenti giudiziari assoggettati ad imposta diregistro anche «i provvedimenti di aggiudicazione e quelli di assegnazione,equiparandoli ai provvedimenti di definizione del giudizio», ha intesoriferirsi specificamente all'istituto previsto dall'art. 505 c.p.c. e dagli artt.529, 539, 552 e ss. — _Corte di Cassazione — civile, sez. 5, n. 9195/2026_ (passaggio letto nel testo integrale della pronuncia)
-- to nella procedura esecutiva immobiliare che la società aveva intrapreso recuperando quell’immobile al patrimonio del proprio debitore, era quella di chiedere l’assegnazione del bene in proprietà ad un prezzo non inferiore alle spese di esecuzione e al valore dei crediti privilegiati anteriori a quello del pignorante, possibilità attribuitale dall’art. 506 c.p.c. L’articolo 506 c.p.c., relativo al valore minimo per l'assegnazione, prevede infattiche l'assegnazione può essere fatta solo per un valore non inferiore alle spese di esecuzione e ai crediti aventi diritto a prelazione anteriori a quello dell'offerente. — _Corte di Cassazione — civile, sez. 3, n. 25076/2024_ (passaggio letto nel testo integrale della pronuncia)
-- (quale procuratore speciale di Penelope SPV s.r.l.), ex art. 506 c.p.c. Con provvedimento del 18.3.2018, il giudice dell’esecuzione dichiarò l’istanza inammissibile, in quanto presentata oltre il termine di dieci giorni prima della vendita, fissato dall’art. — _Corte di Cassazione — civile, sez. 3, n. 21860/2024_ (passaggio letto nel testo integrale della pronuncia)
+- Questa Corte ha ripetutamente affermato che “l'art. 8 della Tariffa,contemplando tra i provvedimenti giudiziari assoggettati ad imposta diregistro anche «i provvedimenti di aggiudicazione e quelli di assegnazione,equiparandoli ai provvedimenti di definizione del giudizio», ha intesoriferirsi specificamente all'istituto previsto dall'art. 505 c.p.c. e dagli artt.529, 539, 552 e ss. e 588 c.p.c., dal momento che è da presumere chequando una norma di diritto tributario fa riferimento ad un istitutoprivatistico o processual civilistico, adotti anche la definizione che di talerapporto abbia dato la legge civile o processuale civile. — _Corte di Cassazione — civile, sez. 5, n. 9195/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -55,7 +50,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 21859/2024, Corte di Cassazione — civile, sez. 3, n. 4046/2023, Corte di Cassazione — civile, sez. 3, n. 35004/2022, Corte di Cassazione — civile, sez. 3, n. 21860/2024, Corte di Cassazione — civile, sez. 2, n. 9539/2026, Corte di Cassazione — civile, sez. 5, n. 9197/2026.
+- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 21859/2024, Corte di Cassazione — civile, sez. 3, n. 4046/2023, Corte di Cassazione — civile, sez. 3, n. 35004/2022, Corte di Cassazione — civile, sez. 3, n. 21860/2024, Corte di Cassazione — civile, sez. 3, n. 18421/2022, Corte di Cassazione — civile, sez. 3, n. 13090/2026.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte di Cassazione — civile, sez. 5, n. 9197/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -70,12 +66,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
 - art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
-- Corte di Cassazione — civile, sez. 3, n. 18421/2022 (testo integrale) — versione `2d1e2c4e53ec79b6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022318421S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 13090/2026 (testo integrale) — versione `cd98fc68382e1f79` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026313090O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 12985/2026 (testo integrale) — versione `7998b317960664b2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026312985O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 9195/2026 (testo integrale) — versione `2fb3b4e89fdca56f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026509195O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 25076/2024 (testo integrale) — versione `aa4bbdf55bb50e86` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024325076O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 21860/2024 (testo integrale) — versione `a07ae7dcfc87b5b6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024321860S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -84,3 +75,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:26
 - r6 · 25/11/2026 13:31 · fonti cambiate: norma:cpc:442, norma:cpc:473bis
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12985/2026, pronuncia:Corte di Cassazione — civile|13090/2026, pronuncia:Corte di Cassazione — civile|18421/2022, pronuncia:Corte di Cassazione — civile|21860/2024, pronuncia:Corte di Cassazione — civile|25076/2024, pronuncia:Corte di Cassazione — civile|9195/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|9195/2026

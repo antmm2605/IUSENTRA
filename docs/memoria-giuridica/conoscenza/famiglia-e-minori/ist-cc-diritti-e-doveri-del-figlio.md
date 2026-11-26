@@ -1,7 +1,7 @@
 # Diritti e doveri del figlio
 
-- ID: `ist-cc-diritti-e-doveri-del-figlio` · materia: famiglia e minori · revisione 7 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 30 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-diritti-e-doveri-del-figlio` · materia: famiglia e minori · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 27 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 315 c.c., art. 315-bis c.c., art. 316 c.c., art. 316-bis c.c..
 
@@ -49,12 +49,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 166); per il figlio nell'art.315 c.c., valorizzabile secondo tale orientata lettura (v. — _Corte di Cassazione — penale, sez. 4, n. 10648/2024_ (passaggio letto nel testo integrale della pronuncia)
-- 8.3.- In parallelo alla considerazione della centralità dell'interesse del minore, si è venuta delineando, strettamente correlata allo stesso, l'affermazione dell'unicità dello stato di figlio, quale principio ispiratore della riforma della filiazione, introdotta nel biennio 2012-2013, compendiato dal nuovo art. 315 cod. civ. per cui «[t]utti i figli hanno lo stesso stato giuridico». — _Corte costituzionale, n. 68/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 219»), si configura, infatti, un unico status filiationis (art. 315 cod. civ.), il che non rende più necessario correlare tale status alla coppia di genitori uniti in matrimonio per poter assicurare all'adottato la più ampia protezione giuridica (sentenza n. — _Corte costituzionale, n. 33/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 7.1.1.- «Tutti i figli hanno lo stesso stato giuridico», recita il nuovo art. 315 cod. civ., e lo stato giuridico di figlio è il fulcro da cui si diramano i legami familiari, accomunati dal medesimo stipite (art. — _Corte costituzionale, n. 79/2022_ (passaggio letto nel testo integrale della pronuncia)
-- sieme di diritti in capo al figlio, articolati dal legislatore, per l'appunto, nel «diritto di essere mantenuto, educato, istruito e assistito moralmente dai genitori, nel rispetto delle sue capacità, delle sue inclinazioni naturali e delle sue aspirazioni»; nel «diritto di crescere in famiglia e di mantenere rapporti significativi con i parenti» (art. 315-bis cod. civ.) e nel «diritto di mantenere un rapporto equilibrato e continuativo con ciascuno dei genitori, di ricevere cura, educazione, istruzione e assistenza morale da entrambi e di conservare rapporti significativi con gli ascendenti e con i parenti di ciascun ramo genitoriale» (art. — _Corte costituzionale, n. 68/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 1, comma 8, l'art. 315-bis cod. civ. che stabilisce il diritto del figlio di essere mantenuto, educato, istruito e assistito moralmente dai genitori, secondo le sue capacità e inclinazioni, e ciò anche in attuazione degli artt. — _Corte costituzionale, n. 71/2024_ (passaggio letto nel testo integrale della pronuncia)
+- Invero, questa Corte ha più volte affermato che la norma dell'art. 38disp. att. cod. civ., nell’estendere la competenza del Tribunale ordinarioalla domanda di adozione dei provvedimenti riguardanti il figlio natofuori del matrimonio, in precedenza ritenuta spettante alla competenzadel Tribunale per i minorenni, si limita ad escludere la competenza diquest'ultimo in ordine ai provvedimenti di cui agli artt. 330 e ss. cod.civ., in riferimento all'ipotesi in cui al momento della proposizione dellarelativa domanda sia già pendente un giudizio ex art. 316 cod. civ., manulla dispone in ordine all'ipotesi inversa, che resta pertanto soggettaalla disciplina generale (Cass., n. 16340/2021; n. 6229/2022; n.3777/2023). — _Corte di Cassazione — civile, sez. 1, n. 28901/2025_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Quanto alla disciplina necessaria a dirimere l'eventuale disaccordo, in mancanza di diversi criteri, che potrà il legislatore eventualmente prevedere, lo strumento che l'ordinamento giuridico già appronta per risolvere il contrasto fra i genitori su scelte di particolare rilevanza riguardanti i figli è quello del ricorso all'intervento del giudice, previsto, in forme semplificate, dall'art. 316, commi secondo e terzo, cod. civ., nonché - con riferimento alle situazioni di crisi della coppia - dagli artt. 337- ter , terzo comma, 337- quater , terzo comma, e 337- octies cod. civ. — _Corte costituzionale, n. 131/2022_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -62,8 +58,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 30767/2025, Corte di Cassazione — civile, sez. 1, n. 25421/2025, Corte di Cassazione — civile, sez. 1, n. 24719/2025, Corte di Cassazione — civile, sez. 3, n. 27111/2025, Corte di Cassazione — civile, sez. 1, n. 2881/2023.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 9066/2023.
+- Corte costituzionale, n. 131/2022: disponibile solo la massima; fatti e motivazione non letti.
+- 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 68/2025, Corte costituzionale, n. 33/2025, Corte di Cassazione — penale, sez. 4, n. 10648/2024, Corte di Cassazione — civile, sez. 2, n. 9066/2023, Corte costituzionale, n. 79/2022, Corte di Cassazione — civile, sez. 1, n. 30767/2025.
 
 ## Fonti con versione
 - art. 315 c.c. (Stato giuridico della filiazione) — testo vigente, aggiornamento archivio n.d., versione `a9f2ac668e3727b2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art315
@@ -96,11 +92,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 337 c.c. (Vigilanza del giudice tutelare) — testo vigente, aggiornamento archivio n.d., versione `a5ecf013cc274c93` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art337
 - art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
-- Corte di Cassazione — penale, sez. 4, n. 10648/2024 (testo integrale) — versione `a9daed3a0828e678` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024410648S&rows=1&wt=json
-- Corte costituzionale, n. 68/2025 (testo integrale) — versione `cc1:1607b35ba704` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/68
-- Corte costituzionale, n. 33/2025 (testo integrale) — versione `cc1:f4b00f8d6670` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/33
-- Corte costituzionale, n. 79/2022 (testo integrale) — versione `cc1:3416ac730222` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/79
-- Corte costituzionale, n. 71/2024 (testo integrale) — versione `cc1:813e6a29ffb7` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/71
+- Corte di Cassazione — civile, sez. 1, n. 28901/2025 (testo integrale) — versione `e8fda84ecc403382` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025128901O&rows=1&wt=json
+- Corte costituzionale, n. 131/2022 (testo integrale) — versione `cc1:40dd10bf482f` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/131
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -110,3 +103,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|33/2025, pronuncia:Corte costituzionale|68/2025, pronuncia:Corte costituzionale|71/2024, pronuncia:Corte costituzionale|79/2022, pronuncia:Corte di Cassazione — penale|10648/2024
+- r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|131/2022, pronuncia:Corte di Cassazione — civile|28901/2025

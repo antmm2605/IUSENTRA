@@ -1,7 +1,7 @@
 # Estinzione delle misure
 
-- ID: `ist-cpp-estinzione-delle-misure` · materia: procedura penale · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-estinzione-delle-misure` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 299 c.p.p., art. 300 c.p.p., art. 301 c.p.p., art. 302 c.p.p..
 
@@ -53,12 +53,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Con l'istanza ex art. 299 cod. proc. pen. proposta al Tribunale di Prato, la difesa aveva avanzato tre distinte richieste: la revoca della misura cautelare; in subordine, la sostituzione del divieto di dimora con l'obbligo di presentazione alla polizia giudiziaria; in ulteriore subordine, la riduzione dell'ambito territoriale del divieto di dimora al solo Comune di Prato. — _Corte di Cassazione — penale, sez. 6, n. 40563/2026_ (passaggio letto nel testo integrale della pronuncia)
-- egio ritiene che il provvedimento impugnato sicollochi oggettivamente al di fuori dell’ordinamento; ciò in quanto, mentre ilgiudice procedente ha sempre la possibilità, d’ufficio o su istanza di parte, dimodificare o revocare i provvedimenti cautelari emessi in forza di disposizioni chegli attribuiscono espressamente tale potere (vedi ad esempio l’art. 299 cod. proc.pen. per le misure personali e l’art. — _Corte di Cassazione — penale, sez. 2, n. 40577/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale degli artt. 299, comma 3-bis, 300, comma 2, del codice di procedura penale, e 222, primo comma, del codice penale, promosso dal Giudice dell'udienza preliminare del Tribunale ordinario di Cosenza nel procedimento penale a carico di T. — _Corte costituzionale, n. 69/2021_ (passaggio letto nel testo integrale della pronuncia)
-- 309 del 1990, in una prospettiva di tutela della salute, consenta alla persona tossicodipendente o alcooldipendente sottoposta a custodia cautelare in carcere - quando pure non vi sia un'attenuazione delle esigenze cautelari che giustifichi la sostituzione della misura, ai sensi dell'art. 299 del codice di procedura penale - di essere comunque ammessa agli arresti domiciliari presso una comunità terapeutica al fine di iniziare o proseguire un programma di recupero, con l'unico limite che non ricorrano esigenze cautelari di eccezionale rilevanza; che nel caso di specie, se, per un verso, non sussisterebbero - come detto - esigenze cautelari di eccezionale rilevanza, — _Corte costituzionale, n. 165/2015_ (passaggio letto nel testo integrale della pronuncia)
-- ll'emissione della prima misura, a nulla rilevando —diversamente da quanto opina il Collegio capitolino — la modifica dell'imputa-zione operata dal PM in sede di udienza preliminare, stante l'autonomia del procedimento incidentale de libertate rispetto a quello principale fino all'emanazione della sentenza di primo grado, che, invece, a norma dell'art. 300 cod. proc. pen„ esplica efficacia anche sul procedimento de libertate. — _Corte di Cassazione — penale, sez. 4, n. 31664/2026_ (passaggio letto nel testo integrale della pronuncia)
-- o all’emissione della prima misura, a nullarilevando —diversamente da quanto afferma il Collegio del riesame— la modificadell’imputazione operata dal PM in sede di udienza preliminare, stantel’autonomia del procedimento incidentale de libertate rispetto a quello principale,fino all’emanazione della sentenza di primo grado che, invece, a norma dell’art.300 cod. proc. pen. esplica efficacia anche sul procedimento de libertate.Tale verifica, pertanto, dovrà essere operata dal giudice della cautela, insede di rinvio, previa acquisizione degli atti del diverso procedimento, rispetto alquale occorre avere come riferimento l’imputazione cautelare che ha sorretto larichiesta di misura e che ha portato al rigetto della ste — _Corte di Cassazione — penale, sez. 4, n. 26087/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Quando invece l'indagato sia gia' assoggettato ad una misura cautelare, come nel caso disciplinato dall'art. 301 cod. proc. pen. - che riguarda la rinnovazione su richiesta del pubblico ministero del relativo provvedimento adottato per esigenze probatorie e prossimo alla scadenza - non sussistono ragioni valide per escludere l'esercizio del diritto di difesa mediante l'audizione del difensore da parte del giudice che deve adottare detto provvedimento di rinnovazione. — _Corte costituzionale, n. 219/1994_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -69,8 +64,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 302 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 77/1997, Corte cost. n. 95/2001); il testo va letto con le pronunce della Corte.
 - art. 303 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 299/2005, Corte cost. n. 140/2021); il testo va letto con le pronunce della Corte.
 - art. 308 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 140/2021); il testo va letto con le pronunce della Corte.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 74/2014, Corte di Cassazione — penale, sez. 3, n. 40598/2026, Corte di Cassazione — penale, sez. 4, n. 28491/2026, Corte costituzionale, n. 299/2005.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 434/1995.
+- Corte costituzionale, n. 219/1994: disponibile solo la massima; fatti e motivazione non letti.
+- 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 40563/2026, Corte di Cassazione — penale, sez. 2, n. 40577/2026, Corte costituzionale, n. 69/2021, Corte costituzionale, n. 165/2015, Corte costituzionale, n. 74/2014, Corte di Cassazione — penale, sez. 4, n. 31664/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -84,12 +79,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 306 c.p.p. (Provvedimenti conseguenti alla estinzione delle misure) — testo vigente, aggiornamento archivio n.d., versione `0b85d075e55af52f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art306
 - art. 307 c.p.p. (Provvedimenti in caso di scarcerazione per decorrenza dei termini) — testo vigente, aggiornamento archivio n.d., versione `e6d08a391445dc70` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art307
 - art. 308 c.p.p. (Termini di durata massima delle misure diverse dalla custodia cautelare) — testo vigente, aggiornamento archivio n.d., versione `954f98f966ae2402` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art308
-- Corte di Cassazione — penale, sez. 6, n. 40563/2026 (testo integrale) — versione `6f51212fb192a1e6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640563S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 2, n. 40577/2026 (testo integrale) — versione `50d3583ec9c96117` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026240577S&rows=1&wt=json
-- Corte costituzionale, n. 69/2021 (testo integrale) — versione `cc1:295df2ec83b4` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/69
-- Corte costituzionale, n. 165/2015 (testo integrale) — versione `cc1:4e29dfa2fa3b` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/165
-- Corte di Cassazione — penale, sez. 4, n. 31664/2026 (testo integrale) — versione `c3aeb208fc99b21f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026431664S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 4, n. 26087/2026 (testo integrale) — versione `6b5b547758ce175b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026426087S&rows=1&wt=json
+- Corte costituzionale, n. 219/1994 (testo integrale) — versione `cc1:21086c8f329a` — https://www.cortecostituzionale.it/scheda-pronuncia/1994/219
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -98,3 +88,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|165/2015, pronuncia:Corte costituzionale|69/2021, pronuncia:Corte di Cassazione — penale|26087/2026, pronuncia:Corte di Cassazione — penale|31664/2026, pronuncia:Corte di Cassazione — penale|40563/2026, pronuncia:Corte di Cassazione — penale|40577/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|219/1994

@@ -1,7 +1,7 @@
 # Esecuzione forzata contro la PA e ottemperanza del giudicato
 
-- ID: `ist-esecuzione-contro-pa` · materia: esecuzione contro la PA · revisione 9 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-esecuzione-contro-pa` · materia: esecuzione contro la PA · revisione 11 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** notificare il titolo, attendere 120 giorni, poi precetto e pignoramento presso terzi; in alternativa, passata in giudicato la sentenza, ricorso per ottemperanza al TAR; giudice dell'esecuzione (pignoramento presso terzi: foro dell'Avvocatura dello Stato del distretto del creditore) oppure TAR per l'ottemperanza del giudicato.
 
@@ -46,12 +46,7 @@
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- missibilità eimprocedibilità della procedura per mancato perfezionamento delpignoramento, per avere reso il terzo pignorato dichiarazione negativadi quantità la quale attestava la mancanza di disponibilità di sommelibere e pignorabili; l’illegittimità del procedimento esecutivo, perinosservanza del termine per l’adempimento spontaneo stabilitodall’art. 14, comma 1, del d.l. 31 dicembre 1996, n. 669, convertitodalla l. — _Corte di Cassazione — civile, sez. 3, n. 14206/2026_ (passaggio letto nel testo integrale della pronuncia)
-- responsione anche del residuoimporto pari al 50% delle somme chieste a rimborso, senza disporre, eventualmente, la nomina di un commissario ad acta che provvedesseall’esecuzione integrale del giudicato, anche ai sensi dell’art. 14, comma2, del d.l. n. 669/1996, in violazione dell’orientamento dellagiurisprudenza di legittimità secondo cui non è desumibile dalla normativadi riferimento, interpretata alla luce dei principi costituzionali econvenzionali, una falcidia dei diritti patrimoniali del contribuentegiudizialmente accertati con sentenza irrevocabile.1.1 Il motivo è fondato.1.2 Occorre preliminarmen — _Corte di Cassazione — civile, sez. 5, n. 13401/2026_ (passaggio letto nel testo integrale della pronuncia)
-- oposto opposizione in data13 agosto 2019, affermando di essere venuto a conoscenzaeffettiva dell’ordinanza di assegnazione e del precetto solo in data12 agosto 2019.2.- Il Tribunale di Bergamo, pur dichiarando la nullità dellanotifica del pignoramento presso terzi e di tutti gli atti delprocedimento esecutivo effettuata all’INPS in violazione dell’art.14, comma 1bis, del d.l. n. 669 del 1996 e la nullità della notificaeffettuata a mezzo pec all’INPS del verbale della proceduraesecutiva contenente il rinvio dell’udienza avanti al giudicedell’esecuzione per rendere la dichiarazione del terzo ai sensidell’art. — _Corte di Cassazione — civile, sez. L, n. 11181/2026_ (passaggio letto nel testo integrale della pronuncia)
-- L'asserita insufficienza del finanziamento si risolverebbe esclusivamente a danno del creditore, ossia a valle, in sede esecutiva, attesa la previsione dell'art. 14 del decreto-legge 31 dicembre 1996, n. 669 (Disposizioni urgenti in materia tributaria, finanziaria e contabile a completamento della manovra di finanza pubblica per l'anno 1997), convertito, con modificazioni, nella legge 28 febbraio 1997, n. — _Corte costituzionale, n. 121/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Carattere vincolato che non viene meno neanche nelle ipotesi in cui il commissario, constatato l'esaurimento dei pertinenti capitoli di bilancio, debba individuare aliunde le risorse necessarie per la soddisfazione dei crediti, utilizzando se del caso lo strumento contabile del «pagamento in conto sospeso», disciplinato dall'art. 14, comma 2, del decreto-legge 31 dicembre 1996, n. 669 (Disposizioni urgenti in materia tributaria, finanziaria e contabile a completamento della manovra di finanza pubblica per l'anno 1997), convertito, con modificazioni, nella legge 28 febbraio 1997, n. — _Corte costituzionale, n. 225/2018_ (passaggio letto nel testo integrale della pronuncia)
-- te nella misura ivi liquidata, a carico del terzo pignorato Comune di Sperlong a”, aggiungendo che “ l’ordinanza in parola, munita della formula esecutiva, è stata notificata al Comune di Sperlonga il 1° agosto 2013 ed al Consorzio degli Acquedotti riuniti degli Aurunci in liquidazione, debitore, il 24 ottobre 2013, ai sensi e per gli effetti dell’art. 14, comma 1, d.l. 31 dicembre 1996 n. 669, conv. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 4590/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Nei giudizi di ottemperanza ex lege n. 89 del 2001, il commissario ad acta esercita un'attività di carattere esecutivo, che si estrinseca in un pagamento, vincolata sia nell'an che nel quomodo, che non viene meno neanche nelle ipotesi in cui il commissario, constatato l'esaurimento dei pertinenti capitoli di bilancio, debba individuare aliunde le risorse necessarie per la soddisfazione dei crediti, utilizzando se del caso lo strumento contabile del "pagamento in conto sospeso", disciplinato dall'art. 14, comma 2, del d.l. n. 669 del 1996, consistente in un'anticipazione di tesoreria soggetta a successiva regolazione da parte della stessa amministrazione inadempiente. — _Corte costituzionale, n. 225/2018_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - Regola di Lex «pi_esecuzione_pa»
@@ -61,8 +56,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative.
-- 14 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 237/2021, CdS GIURISDIZIONALE - ROMA, sentenza n. 5560/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 4359/2026, Corte di Cassazione — civile, sez. 1, n. 16392/2026, Corte costituzionale, n. 173/2013, CdS GIURISDIZIONALE - ROMA, sentenza n. 7136/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 9242/2026.
+- Corte costituzionale, n. 225/2018: disponibile solo la massima; fatti e motivazione non letti.
+- 34 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 14206/2026, Corte di Cassazione — civile, sez. 5, n. 13401/2026, Corte di Cassazione — civile, sez. L, n. 11181/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 5560/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 4590/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 4359/2026.
 
 ## Fonti con versione
 - art. 14 d.l. 669/1996 (Esecuzione forzata nei confronti di pubbliche amministrazioni) — testo vigente, aggiornamento archivio n.d., versione `4888ad8a61063942` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:1996-12-31;669~art14
@@ -73,12 +68,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 115 c.p.a. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `7210512fa42f23bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art115!vig=2022-10-17
 - art. 115 c.p.a. (Iscrizione di ipoteca (44) (45)) — testo vigente, aggiornamento archivio 23/11/2026, versione `0441e927ae34a221` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art115
 - art. 26-bis c.p.c. (Foro relativo all'espropriazione forzata di crediti) — testo vigente, aggiornamento archivio n.d., versione `e7c563125f1ba732` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art26bis
-- Corte di Cassazione — civile, sez. 3, n. 14206/2026 (testo integrale) — versione `b86b21c567b9268a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026314206O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 13401/2026 (testo integrale) — versione `dce7a752edd1f8cb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026513401O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 11181/2026 (testo integrale) — versione `6dde8c467a5103fb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L11181O&rows=1&wt=json
-- Corte costituzionale, n. 121/2025 (testo integrale) — versione `cc1:3afd8c68fb0e` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/121
 - Corte costituzionale, n. 225/2018 (testo integrale) — versione `cc1:a7080c58980d` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/225
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 4590/2026 (testo integrale) — versione `e9e406f22b27d53f` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202600558&nomeFile=202604590_11.html&subDir=Provvedimenti
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -90,3 +80,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|225/2018, pronuncia:CdS GIURISDIZIONALE - ROMA|202605560/2026, pronuncia:Corte costituzionale|237/2021
 - r8 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202604590/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605560/2026
 - r9 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202604590/2026, pronuncia:Corte costituzionale|121/2025, pronuncia:Corte costituzionale|225/2018, pronuncia:Corte di Cassazione — civile|11181/2026, pronuncia:Corte di Cassazione — civile|13401/2026, pronuncia:Corte di Cassazione — civile|14206/2026
+- r11 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|225/2018

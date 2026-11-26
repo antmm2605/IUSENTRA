@@ -1,7 +1,7 @@
 # Ricorso per cassazione
 
-- ID: `ist-cpa-ricorso-per-cassazione` · materia: amministrativo · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpa-ricorso-per-cassazione` · materia: amministrativo · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 110 c.p.a., art. 111 c.p.a..
 
@@ -34,22 +34,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- 28474 del 5 novembre 2024 con cui le Sezioni Unite della Corte Suprema di Cassazione hanno respinto il ricorso ex art. 110 c.p.a. e dichiarato la giurisdizione del giudice ordinario nella vertenza de qua . — _CdS GIURISDIZIONALE - ROMA, sentenza n. 1199/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- e art. 110 c.p.a. dei limiti esterni dellagiurisdizione per eccesso di potere giurisdizionale e straripa-mento nel potere amministrativo. — _Corte di Cassazione — civile, sez. U, n. 28665/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1519, inpendenza dell’impugnazione per motivi di giurisdizione dinanzialla Corte Suprema di Cassazione (art. 111 cod. proc. amm.).Per cui, alla luce dell’orientamento della giurisprudenzaamministrativa sulla convalida dei provvedimentiamministrativi (art. — _Corte di Cassazione — civile, sez. 5, n. 14786/2026_ (passaggio letto nel testo integrale della pronuncia)
-- artt. 111 c.p.a. e 373 c.p.c.), mentre le sentenze di annullamento del giudice amministrativo, sia di primo sia di secondo grado, hanno (se non sospese) carattere esecutivo (C.d.S., Sez. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 5244/2024_ (passaggio letto nel testo integrale della pronuncia)
-- incolato da tale conclusione, a nulla rilevando che la sentenza de qua non fosse passata in giudicato in quanto soggetta a ricorso per Cassazione, trattandosi comunque di sentenza esecutiva resa tra le stesse parti che si è pronunciata sulla medesima questione e della quale non era stata neanche chiesta la sospensione dell’esecuzione ai sensi dell’articolo 111 c.p.a.. 4.3.- In ogni caso, la competenza di -OMISSIS-a svolgere le valutazioni sull’affidabilità di -OMISSIS-è stata affermata con estrema chiarezza in primo luogo dalla sentenza n. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 4109/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare.
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. U, n. 28663/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 9759/2025.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): CdS GIURISDIZIONALE - ROMA, sentenza n. 3527/2025.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 28665/2026, Corte di Cassazione — civile, sez. U, n. 28663/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 9759/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 3527/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 1199/2025, Corte di Cassazione — civile, sez. 5, n. 14786/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -57,11 +53,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 111 c.p.a. (Sospensione della sentenza) — testo vigente, aggiornamento archivio 23/11/2026, versione `894b29d84a55426c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art111
 - art. 25-sexies d.lgs. 14/2019 (CCII) (Concordato semplificato per la liquidazione del patrimonio) — testo vigente, aggiornamento archivio 21/11/2026, versione `14e28c6b5d0e4e18` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art25sexies
 - art. 247 d.lgs. 14/2019 (CCII) (Reclamo) — testo vigente, aggiornamento archivio 21/11/2026, versione `a3c8bdaca2fb9429` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art247
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 1199/2025 (testo integrale) — versione `a433d1cfe0469ad3` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202401028&nomeFile=202501199_11.html&subDir=Provvedimenti
-- Corte di Cassazione — civile, sez. U, n. 28665/2026 (testo integrale) — versione `2ac38c864c4dd468` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U28665O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 14786/2026 (testo integrale) — versione `844131db0bf29e38` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026514786O&rows=1&wt=json
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 5244/2024 (testo integrale) — versione `6fdd137923de1631` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202302399&nomeFile=202405244_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 4109/2024 (testo integrale) — versione `b3d0cccc553da51e` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202207330&nomeFile=202404109_11.html&subDir=Provvedimenti
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -69,3 +60,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202509759/2025, pronuncia:Corte di Cassazione — civile|28663/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:247, norma:ccii:25sexies, norma:cpa:29
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202404109/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202405244/2024, pronuncia:Corte di Cassazione — civile|14786/2026, pronuncia:Corte di Cassazione — civile|28665/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202501199/2025

@@ -1,7 +1,7 @@
 # Sospensione e interruzione del processo
 
-- ID: `ist-cpa-sospensione-e-interruzione-del-processo` · materia: amministrativo · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpa-sospensione-e-interruzione-del-processo` · materia: amministrativo · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 79 c.p.a., art. 80 c.p.a..
 
@@ -37,34 +37,25 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 159 del 2018, il TAR «[s]otto questo profilo [...] reputa opportuno sospendere il giudizio ai sensi dell'art. 79 c.p.a. in attesa della decisione» della Corte costituzionale, e quindi solleva soltanto la questione relativa all'art. — _Corte costituzionale, n. 254/2019_ (passaggio letto nel testo integrale della pronuncia)
-- 8886/2025 ha dato atto dell'interruzione del processo, ai sensi dell'art. 79, comma 2, c.p.a. e 301 c.p.c. 7. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 7093/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 295 c.p.c., disposizione applicabile al processo amministrativo in forza del rinvio esterno operato dall’art. 79, comma 1, c.p.a. La sospensione necessaria postula che il diverso giudizio abbia ad oggetto una questione che costituisce antecedente logico-giuridico indispensabile della decisione e che il relativo accertamento, destinato ad acquistare efficacia di giudicato, ne condizioni l’esito ( ex multis, Cons. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 6269/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 25-01-2022 -2- Ha osservato che era stata disposta la sospensione del giudizio amministrativo in attesa della risoluzione della controversia - pendente dinanzi al giudice ordinario - in ordine alla proprietà dei suoli oggetto di un contestato atto di proroga della convenzione urbanistica, e ha spiegato che l'art. 80, primo comma, del cod. proc. amm. non collega l'espletamento degli incombenti processuali alla acquisita definitività del giudizio. — _Corte di Cassazione — civile, sez. U, n. 13144/2022_ (passaggio letto nel testo integrale della pronuncia)
-- 710, assunto in data 18 novembre 2025, il Presidente ha dichiarato l’estinzione del giudizio in considerazione del fatto che nessuna delle parti costituite nel termine perentorio di cui all’art. 80 c.p.a. ha proseguito, né riassunto il giudizio. 8. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 5549/2026_ (passaggio letto nel testo integrale della pronuncia)
-- sospensione impropria, ha sancito i seguenti principi rilevanti ai fini della presente decisione: - l'art. 80 c.p.a. dispone che, in caso di sospensione del processo, per la sua prosecuzione deve essere presentata istanza di fissazione, senza fare distinzione tra i diversi casi di sospensione del processo e tra i casi di ordinanze che fisiologicamente non fissano l'udienza di prosecuzione e i casi di ordinanze che patologicamente non fissano la data della nuova — _CdS GIURISDIZIONALE - ROMA, sentenza n. 2647/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: CdS GIURISDIZIONALE - ROMA, sentenza n. 6263/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 268/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): CdS GIURISDIZIONALE - ROMA, sentenza n. 7093/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6269/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6263/2026, Corte costituzionale, n. 254/2019, Corte di Cassazione — civile, sez. U, n. 13144/2022, CdS GIURISDIZIONALE - ROMA, sentenza n. 5549/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 79 c.p.a. (Sospensione e interruzione del processo) — testo vigente, aggiornamento archivio 23/11/2026, versione `1de0217ace5a001a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art79
 - art. 80 c.p.a. (Prosecuzione o riassunzione del processo sospeso o interrotto) — testo vigente, aggiornamento archivio 23/11/2026, versione `aa6719579e23591a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art80
-- Corte costituzionale, n. 254/2019 (testo integrale) — versione `cc1:87c9e25305a0` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/254
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 7093/2026 (testo integrale) — versione `2bb77f836ba90144` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202307835&nomeFile=202607093_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 6269/2026 (testo integrale) — versione `b4180fe77c927480` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202506376&nomeFile=202606269_11.html&subDir=Provvedimenti
-- Corte di Cassazione — civile, sez. U, n. 13144/2022 (testo integrale) — versione `f1d35ae2ab97a0fb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022U13144O&rows=1&wt=json
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 5549/2026 (testo integrale) — versione `ad9bb308d3d87342` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202308048&nomeFile=202605549_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 2647/2026 (testo integrale) — versione `35f56bc05fc51a7e` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202005841&nomeFile=202602647_11.html&subDir=Provvedimenti
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202602647/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606263/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpa:29, norma:cpa:7
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202602647/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605549/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606269/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607093/2026, pronuncia:Corte costituzionale|254/2019, pronuncia:Corte di Cassazione — civile|13144/2022
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

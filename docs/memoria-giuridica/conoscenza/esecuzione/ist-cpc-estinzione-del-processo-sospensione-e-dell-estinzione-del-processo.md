@@ -1,7 +1,7 @@
 # Estinzione del processo (sospensione e estinzione del processo)
 
-- ID: `ist-cpc-estinzione-del-processo-sospensione-e-dell-estinzione-del-processo` · materia: esecuzione · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-estinzione-del-processo-sospensione-e-dell-estinzione-del-processo` · materia: esecuzione · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 629 c.p.c., art. 630 c.p.c., art. 631 c.p.c., art. 631-bis c.p.c..
 
@@ -41,12 +41,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Non fondato è il primo motivo.Va riaffermato il principio generale secondo cui, nel processoesecutivo, le parti hanno la piena disponibilità dell’an della procedura— potendo ad essa rinunciare o desistere ai sensi dell’art. 629 c.p.c. —, ma non dispongono del quomodo, ossia delle forme, dei ritmi e dellescansioni temporali del processo, la cui direzione è riservata in viaesclusiva al potere ordinatorio e di governo del giudice dell’esecuzione(artt. — _Corte di Cassazione — civile, sez. 3, n. 27675/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ., ove si versi in ipotesi diestinzione tipica, cioè espressamente preveduta dal legislatore, pur sottodenominazioni non sempre omogenee (estinzione per rinuncia ai sensidell’art. 629 cod. proc. civ.; per inattività delle parti ai sensi dell’art. — _Corte di Cassazione — civile, sez. 3, n. 17397/2026_ (passaggio letto nel testo integrale della pronuncia)
-- in relazioneagli artt. 629 e 630 cod. proc. civ. per avere, il giudice di secondogrado, ritenuto che il provvedimento di estinzione del giudicedell’esecuzione del Tribunale di Savona sia stato emesso ai sensidell’art. — _Corte di Cassazione — civile, sez. 3, n. 9319/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2294/2023, rigettò l’opposizione inpunto di legittimazione della procedente e la dichiarò inammissibilequanto alla reiezione dell’istanza di estinzione, reputato da esperire ilrimedio di cui all’art. 630 c.p.c., ponendo le spese di liteintegralmente a carico dell’opponente.3. — _Corte di Cassazione — civile, sez. 3, n. 28681/2026_ (passaggio letto nel testo integrale della pronuncia)
-- della Corte d’appello di Napoli, che avevarigettato l’appello proposto contro la sentenza del Tribunale di SantaMaria Capua Vetere resa sul reclamo ex art. 630 c.p.c. concernentel’estinzione della procedura esecutiva R.G.E. — _Corte di Cassazione — civile, sez. 3, n. 28021/2026_ (passaggio letto nel testo integrale della pronuncia)
-- (e, dunque, come sospensione giudiziale);— Augusto Garrè proponeva reclamo avverso il provvedimentoex art. 630 c.p.c. dinanzi al Tribunale di Lucca, reiterando la tesidell’applicabilità dell’art. — _Corte di Cassazione — civile, sez. 3, n. 27675/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Questa Corte, nel prendere atto del rilievo che il diritto vivente assegna ai citati indici ermeneutici, riscontra la natura lato sensu impugnatoria propria del reclamo di cui all'art. 630, terzo comma, cod. proc. civ., corroborata dalla identità di res iudicanda oggetto dei due pronunciamenti, i quali parimenti esaminano la ricorrenza o meno delle cause tipiche di estinzione del processo esecutivo. — _Corte costituzionale, n. 45/2023_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Percio' la lamentata inapplicabilita' alla suddetta ipotesi della sanzione della estinzione del processo prevista dall'art. 631, primo comma, cod. proc. civ. in caso di mancata comparizione delle parti per due udienze consecutive, non da' luogo a violazione ne' del principio di eguaglianza ne' dei doveri di solidarieta' sociale. — _Corte costituzionale, n. 481/1993_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -54,7 +50,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 195/1981, Corte costituzionale, n. 45/2023, Corte costituzionale, n. 55/2007, Corte di Cassazione — civile, sez. 2, n. 27406/2025, Corte di Cassazione — civile, sez. 3, n. 24264/2026.
+- Corte costituzionale, n. 481/1993: disponibile solo la massima; fatti e motivazione non letti.
+- 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 27675/2026, Corte di Cassazione — civile, sez. 3, n. 17397/2026, Corte di Cassazione — civile, sez. 3, n. 9319/2026, Corte costituzionale, n. 195/1981, Corte di Cassazione — civile, sez. 3, n. 28681/2026, Corte di Cassazione — civile, sez. 3, n. 28021/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -65,11 +62,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 632 c.p.c. (Effetti dell'estinzione del processo) — testo vigente, aggiornamento archivio n.d., versione `319980441931ab19` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art632
 - art. 2947 c.c. (Prescrizione del diritto al risarcimento del danno) — testo vigente, aggiornamento archivio 29/04/2026, versione `f792d4d582c83466` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2947
 - art. 43 d.lgs. 14/2019 (CCII) (Rinuncia alla domanda) — testo vigente, aggiornamento archivio 21/11/2026, versione `7de00c1bc2ca410f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art43
-- Corte di Cassazione — civile, sez. 3, n. 27675/2026 (testo integrale) — versione `b0c2d1b20cb2c25b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327675S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 17397/2026 (testo integrale) — versione `9d712c518254e403` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026317397O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 9319/2026 (testo integrale) — versione `8c24cb6005ce3f31` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026309319O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28681/2026 (testo integrale) — versione `85b15a40864e60cd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328681O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28021/2026 (testo integrale) — versione `1a0055631170477d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328021O&rows=1&wt=json
+- Corte costituzionale, n. 45/2023 (testo integrale) — versione `cc1:934bd7f19cb6` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/45
+- Corte costituzionale, n. 481/1993 (testo integrale) — versione `cc1:c45390e0df98` — https://www.cortecostituzionale.it/scheda-pronuncia/1993/481
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -78,3 +72,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2947, norma:ccii:43, norma:cpc:152, norma:cpc:615
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Estinzione del processo (sospensione e dell'estinzione del processo)» → «Estinzione del processo (sospensione e estinzione del processo)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17397/2026, pronuncia:Corte di Cassazione — civile|27675/2026, pronuncia:Corte di Cassazione — civile|28021/2026, pronuncia:Corte di Cassazione — civile|28681/2026, pronuncia:Corte di Cassazione — civile|9319/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|45/2023, pronuncia:Corte costituzionale|481/1993

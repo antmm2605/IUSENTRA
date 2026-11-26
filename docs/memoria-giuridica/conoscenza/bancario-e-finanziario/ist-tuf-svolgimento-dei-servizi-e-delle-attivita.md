@@ -1,7 +1,7 @@
 # Svolgimento dei servizi e attività
 
-- ID: `ist-tuf-svolgimento-dei-servizi-e-delle-attivita` · materia: bancario e finanziario · revisione 7 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-tuf-svolgimento-dei-servizi-e-delle-attivita` · materia: bancario e finanziario · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 21 d.lgs. 58/1998 (TUF), art. 21-bis d.lgs. 58/1998 (TUF), art. 22 d.lgs. 58/1998 (TUF), art. 23 d.lgs. 58/1998 (TUF).
 
@@ -50,18 +50,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 11522/1998.Sul punto la Corte ha osservato che la domanda propostadall’investitore era correttamente fondata sulla disciplina dettatadall’art. 21 del D. Lgs. n. 58/1998 e dalle disposizioni regolamentariconcernenti gli obblighi degli intermediari finanziari, rilevando chel’attività svolta da POSTE ITALIANE era consistita nell’intermediazionerelativa alla vendita delle quote del fondo immobiliare e che,pertanto, risultava inconferente il richiamo alla disciplina dettata dalRegolamento Consob n. — _Corte di Cassazione — civile, sez. 1, n. 26546/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 898).Rilevava infatti che “in tema d'intermediazione finanziaria, il requisitodella forma scritta del contratto-quadro, posto a pena di nullità (azionabiledal solo cliente) dall'art. 23 del d.lgs. n. 58 del 1998, andava inteso non insenso strutturale, ma funzionale, avuto riguardo alla finalità di protezionedell'investitore assunta dalla norma, sicché tale requisito doveva ritenersirispettato ove il contratto fosse redatto per iscritto e ne fosse consegnatauna copia al cliente, ed era sufficiente che vi fosse la sottoscrizione diquest'ultimo, e non anche — _Corte di Cassazione — civile, sez. 1, n. 26250/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il Tribunale di Lucca dichiarava, da un lato, la nullità del contratto originario, ritenendolo uno strumento finanziario che avrebbe richiesto la previa conclusione di un «contratto quadro» o «contratto generale di investimento», ai sensi dell'art. 23 del decreto legislativo 24 febbraio 1998, n. 58 (Testo unico delle disposizioni in materia di intermediazione finanziaria, ai sensi degli articoli 8 e 21 della legge 6 febbraio 1996, n. — _Corte costituzionale, n. 32/2024_ (passaggio letto nel testo integrale della pronuncia)
-- one al primo profilo, sono state stabilite puntuali regole di condotta che si sostanziano nella previsione di obblighi di informazione cui sono tenuti i «soggetti abilitati»; in relazione alla forma, è imposto, sempre per fini di protezione e a pena di nullità, che può essere fatta valere solo dal cliente, l'obbligo di rispettare la forma scritta (art. 23 del d.lgs. n. 58 del 1998); in relazione al contenuto è prevista la nullità di «ogni pattuizione di rinvio agli usi per la determinazione del corrispettivo dovuto dal cliente e di ogni altro onere a suo carico» (citato art. — _Corte costituzionale, n. 52/2010_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 225/2022, Corte di Cassazione — civile, sez. 1, n. 26477/2026.
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 26546/2026, Corte costituzionale, n. 225/2022, Corte di Cassazione — civile, sez. 1, n. 26477/2026, Corte di Cassazione — civile, sez. 1, n. 26250/2026, Corte costituzionale, n. 32/2024, Corte costituzionale, n. 52/2010.
 
 ## Fonti con versione
 - art. 21 d.lgs. 58/1998 (TUF) (Criteri generali) — testo vigente, aggiornamento archivio n.d., versione `e2849a8b57518fdf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-02-24;58~art21
@@ -77,10 +74,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2942 c.c. (Sospensione per la condizione del titolare) — testo vigente, aggiornamento archivio n.d., versione `09d95478c4c03f24` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2942
 - art. 2951 c.c. (Prescrizione in materia di spedizione e di trasporto) — testo vigente, aggiornamento archivio n.d., versione `184e4863846cf2eb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2951
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
-- Corte di Cassazione — civile, sez. 1, n. 26546/2026 (testo integrale) — versione `8efa541139dbd900` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026126546O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 26250/2026 (testo integrale) — versione `654ddb5a713a4a43` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026126250O&rows=1&wt=json
-- Corte costituzionale, n. 32/2024 (testo integrale) — versione `cc1:08ca6dab3591` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/32
-- Corte costituzionale, n. 52/2010 (testo integrale) — versione `cc1:adc5e34ae324` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/52
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -90,3 +83,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2942, norma:cc:2951, norma:dlgs206:33, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r7 · 25/11/2026 13:31 · titolo o materia cambiati («Svolgimento dei servizi e delle attività» → «Svolgimento dei servizi e attività»); ID invariato
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|32/2024, pronuncia:Corte costituzionale|52/2010, pronuncia:Corte di Cassazione — civile|26250/2026, pronuncia:Corte di Cassazione — civile|26546/2026
+- r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

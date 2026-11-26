@@ -1,7 +1,7 @@
 # Locazione di immobili adibiti ad uso abitativo
 
-- ID: `ist-l431-locazione-di-immobili-adibiti-ad-uso-abitativo` · materia: locazioni · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-l431-locazione-di-immobili-adibiti-ad-uso-abitativo` · materia: locazioni · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 l. 431/1998, art. 2 l. 431/1998, art. 3 l. 431/1998.
 
@@ -50,20 +50,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- e privato edapplicato la disciplina della locazione ordinaria; violazione e/o falsaapplicazione dell’art. 1, comma 2, lett. b) della Legge n. 431/1998 chetassativamente esclude l’applicabilità degli articoli 2, 3, 4, 4-bis, 7, 8 e13 della medesima legge agli alloggi di edilizia residenziale pubblica econseguente falsa applicazione dell’art. — _Corte di Cassazione — civile, sez. 3, n. 9749/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Nella disciplina statale, le locazioni turistiche compaiono, per la prima volta, nell'art. 1, comma 2, della legge 9 dicembre 1998, n. 431 (Disciplina delle locazioni e del rilascio degli immobili adibiti ad uso abitativo), ma la distinzione tra esse e le strutture ricettive "classificate" viene introdotta (dopo un fugace cenno nell'art. — _Corte costituzionale, n. 186/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 208, recante «Disposizioni per la formazione del bilancio annuale e pluriennale dello Stato (legge di stabilità 2016)», al comma 59 del suo art. 1 - sostituendo l'art. 13 della legge 9 dicembre 1998, n. 431 (Disciplina delle locazioni e del rilascio degli immobili adibiti ad uso abitativo) - testualmente prescrive (sub comma 5 del novellato art. — _Corte costituzionale, n. 87/2017_ (passaggio letto nel testo integrale della pronuncia)
-- Marco Dell’UtriNumero registro ge nerale 15907/2023 conduttori ovvero non siano stati definiti gli accordi di cui all’art. 2,comma 3 della legge 9 dicembre 1998, n. 431»;nel caso in esame è invece pacifico, poiché riferito nella stessasentenza impugnata, che l’accordo territoriale, stipulato nel 2003, erastato rivisto nel 2006 e, dunque, successivamente allo stesso decretodel 2004;non ricorreva, pertanto, il presupposto per l’aggiornamentoautomatico previsto dalla norma (ossia il riferimento a un comune incui « n — _Corte di Cassazione — civile, sez. 3, n. 29674/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 28, alla disciplina dei contratti acanone concordato di cui all’art. 2, comma 3, l. 431/1998, con conseguentecondanna alla ripetizione delle somme indebitamente corrisposte ineccedenza rispetto al canone risultante dall’accordo territoriale del2.12.1999 e riconduzione del rapporto alle condizioni previste da taleaccordo.Lo Spanu aveva addotto che il contratto prevedeva un canone annuodi euro 5.040, pari a euro 420 mensili, successivamente — _Corte di Cassazione — civile, sez. 3, n. 26029/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 11, comma 13, prevede, dunque, solo per gli «immigrati» una certa durata della residenza, tanto a livello nazionale quanto in territorio regionale; per i cittadini italiani ed europei tale requisito non è richiesto, mentre restano fermi i criteri di carattere economico e l'attestazione di un contratto di locazione registrato, come si desume dall'art. 2 della citata legge n. 431 del 1998. — _Corte costituzionale, n. 166/2018_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 28961/2026, Corte di Cassazione — civile, sez. 3, n. 10834/2026.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 9749/2026, Corte costituzionale, n. 186/2025, Corte costituzionale, n. 87/2017, Corte di Cassazione — civile, sez. 3, n. 29674/2026, Corte di Cassazione — civile, sez. 3, n. 28961/2026, Corte di Cassazione — civile, sez. 3, n. 26029/2026.
 
 ## Fonti con versione
 - art. 1 l. 431/1998 (Ambito di applicazione) — testo vigente, aggiornamento archivio n.d., versione `ba0c3f7ca5647850` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art1
@@ -71,12 +66,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 3 l. 431/1998 (Disdetta del contratto da parte del locatore e recesso del conduttore) — testo vigente, aggiornamento archivio n.d., versione `388fb1babc9cbc46` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art3
 - art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 - art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
-- Corte di Cassazione — civile, sez. 3, n. 9749/2026 (testo integrale) — versione `e733c4ed4fc0e253` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026309749O&rows=1&wt=json
-- Corte costituzionale, n. 186/2025 (testo integrale) — versione `cc1:2c7d7a312eaf` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/186
-- Corte costituzionale, n. 87/2017 (testo integrale) — versione `cc1:d03476b10f12` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/87
-- Corte di Cassazione — civile, sez. 3, n. 29674/2026 (testo integrale) — versione `eae93b47699e70f0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329674O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 26029/2026 (testo integrale) — versione `2c74797d7efaceb3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026326029O&rows=1&wt=json
-- Corte costituzionale, n. 166/2018 (testo integrale) — versione `cc1:d6d9a78ddf51` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/166
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -84,3 +73,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|166/2018, pronuncia:Corte di Cassazione — civile|28961/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:21, norma:cpc:25, norma:cpc:447bis
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|166/2018, pronuncia:Corte costituzionale|186/2025, pronuncia:Corte costituzionale|87/2017, pronuncia:Corte di Cassazione — civile|26029/2026, pronuncia:Corte di Cassazione — civile|29674/2026, pronuncia:Corte di Cassazione — civile|9749/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

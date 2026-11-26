@@ -1,7 +1,7 @@
 # Misure cautelari personali: disposizioni generali
 
-- ID: `ist-cpp-misure-cautelari-personali-disposizioni-generali` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-misure-cautelari-personali-disposizioni-generali` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 272 c.p.p., art. 273 c.p.p., art. 274 c.p.p., art. 275 c.p.p..
 
@@ -50,24 +50,19 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- Questa Corte non può tuttavia esimersi dal rilevare che difettano perentrambi i delitti le condizioni di applicabilità della misura di cui all’art. 273 cod.proc. pen. in quanto tali reati, allo stato degli atti, risulterebbero già prescritti almomento di adozione del provvedimento cautelare da parte del G.i.p.1.3. — _Corte di Cassazione — penale, sez. 2, n. 40429/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- L'art. 272 cod. proc. pen., collocato in apertura del libro quarto, esprime il principio di legalità cautelare e stabilisce che non solo la libertà personale ma tutte le libertà della persona possono essere limitate con misure cautelari soltanto nei casi e nei modi previsti dalla legge. — _Corte di Cassazione — penale, sez. 4, n. 34136/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La Corte - allora chiamata a pronunciarsi, tra l'altro, sulla legittimità costituzionale dell'art. 272 del codice di procedura penale del 1930, nella parte in cui limitava «l'operatività dei termini massimi della custodia preventiva alla sola fase istruttoria» e consentiva che, dopo la chiusura dell'istruzione, la custodia non fosse soggetta ad alcun limite - nell'accogliere la questione muove dalla constatazione che con l'art. — _Corte costituzionale, n. 299/2005_ (passaggio letto nel testo integrale della pronuncia)
-- Fungendo, pertanto, da meccanismo di "chiusura" della disciplina dei termini, la previsione di cui qui si tratta era e resta "autonoma" rispetto al corpo dell'articolo nel quale si trova inserita, al punto che la stessa - una volta che nel nuovo codice venivano scissi i vari contenuti del precedente articolo 272 c.p.p. in una pluralità di articoli - sarebbe stata meglio collocata in una disposizione a sé stante. — _Corte costituzionale, n. 292/1998_ (passaggio letto nel testo integrale della pronuncia)
-- pen., violazione degli artt. 273 cod. proc. pen. e vizio di motivazione inrelazione ai gravi indizi di colpevolezza per il reato di cui all'art. — _Corte di Cassazione — penale, sez. 2, n. 40578/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3.- La disposizione investita dalla richiesta di referendum abrogativo concorre a definire le esigenze cautelari che operano, congiuntamente ai «gravi indizi di colpevolezza» di cui all'art. 273 cod. proc. pen., quali condizioni generali di applicabilità delle misure cautelari personali di cui al Titolo I del Libro IV del codice di procedura penale. — _Corte costituzionale, n. 57/2022_ (passaggio letto nel testo integrale della pronuncia)
-- attribuiva al giudice chiamato a convalidare l'arresto il potere di applicare misure cautelari allorché sussistessero le condizioni previste dall'art. 273 cod. proc. pen. e taluna delle esigenze cautelari di cui all'art. — _Corte costituzionale, n. 137/2020_ (passaggio letto nel testo integrale della pronuncia)
+- Del resto – e tanto vale ad escludere il paventato vizio di omessa motivazioneriguardo l’applicazione di misure gradate – questa Corte ha affermato che ilgiudizio del tribunale del riesame sull'inadeguatezza degli arresti domiciliari acontenere il pericolo di reiterazione criminosa costituisce un'implicita pronunciasull'inidoneità dell'impiego di uno degli strumenti elettronici di controllo a distanzaprevisti dall'art. 275-bis cod. proc. pen. — _Corte di Cassazione — penale, sez. 2, n. 40163/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Va anzitutto ribadito che la condotta del detenuto agli arresti domiciliari,che – autorizzato ad allontanarsi dal luogo di esecuzione della misura cautelare,per svolgere attività lavorativa o per esigenze di altra natura – trasgredisce alleprescrizioni imposte durante il tragitto di ritorno a casa e nell'ambito della fasciaoraria assegnata per assentarsi dall'abitazione, è riconducibile all'ipotesi previstadall'art. 276, comma primo, cod. proc. pen. e non a quella di cui al comma primoter del medesimo articolo (Sez. 1, n. 46093 del 07/10/2014, Calculli, Rv. 261365– 01). — _Corte di Cassazione — penale, sez. 6, n. 38425/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
-- 14 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 38349/2026, Corte di Cassazione — penale, sez. 2, n. 22912/2026, Corte costituzionale, n. 333/1985, Corte di Cassazione — penale, sez. 2, n. 40576/2026, Corte costituzionale, n. 122/2020, Corte di Cassazione — penale, sez. 2, n. 40578/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 2, n. 40163/2026.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 33 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 38349/2026, Corte di Cassazione — penale, sez. 4, n. 34136/2026, Corte di Cassazione — penale, sez. 2, n. 22912/2026, Corte costituzionale, n. 299/2005, Corte costituzionale, n. 292/1998, Corte costituzionale, n. 333/1985.
 
 ## Fonti con versione
 - art. 272 c.p.p. (Limitazioni alle libertà della persona) — testo vigente, aggiornamento archivio n.d., versione `57dccb5dad7ad62f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art272
@@ -84,13 +79,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 2966 c.c. (Cause che impediscono la decadenza) — testo vigente, aggiornamento archivio 29/04/2026, versione `5b6423cb22a12a07` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2966
 - art. 28 c.p.c. (Foro stabilito per accordo delle parti) — testo vigente, aggiornamento archivio n.d., versione `f2ddaad82cceb193` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art28
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
-- Corte di Cassazione — penale, sez. 2, n. 40429/2026 (testo integrale) — versione `4650a63f4010e684` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026240429S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 4, n. 34136/2026 (testo integrale) — versione `dd18dc702795f9bb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026434136O&rows=1&wt=json
-- Corte costituzionale, n. 299/2005 (testo integrale) — versione `cc1:e27eaada497e` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/299
-- Corte costituzionale, n. 292/1998 (testo integrale) — versione `cc1:1f80a77239a8` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/292
-- Corte di Cassazione — penale, sez. 2, n. 40578/2026 (testo integrale) — versione `98f934e56f91c702` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026240578S&rows=1&wt=json
-- Corte costituzionale, n. 57/2022 (testo integrale) — versione `cc1:3ac04dc40ea7` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/57
-- Corte costituzionale, n. 137/2020 (testo integrale) — versione `cc1:06122f61bda5` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/137
+- Corte di Cassazione — penale, sez. 2, n. 40163/2026 (testo integrale) — versione `5449919d3ead612c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026240163S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 6, n. 38425/2026 (testo integrale) — versione `bad46341b764c39d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026638425S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -98,3 +88,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2941, norma:cc:2966, norma:cpc:28, norma:cpc:409, norma:cpp:173, norma:cpp:4
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|137/2020, pronuncia:Corte costituzionale|292/1998, pronuncia:Corte costituzionale|299/2005, pronuncia:Corte costituzionale|57/2022, pronuncia:Corte di Cassazione — penale|34136/2026, pronuncia:Corte di Cassazione — penale|40578/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|38425/2026, pronuncia:Corte di Cassazione — penale|40163/2026, pronuncia:Corte di Cassazione — penale|40429/2026

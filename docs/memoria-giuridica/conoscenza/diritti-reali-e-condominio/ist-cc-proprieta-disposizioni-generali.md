@@ -1,7 +1,7 @@
 # Proprietà: disposizioni generali (c.c., artt. 832-839)
 
-- ID: `ist-cc-proprieta-disposizioni-generali` · materia: diritti reali e condominio · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-proprieta-disposizioni-generali` · materia: diritti reali e condominio · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 832 c.c., art. 833 c.c., art. 834 c.c., art. 835 c.c..
 
@@ -44,12 +44,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Il contenuto del diritto di proprietà rientrerebbe «pacificamente» nella materia dell'ordinamento civile, alla luce dell'art. 832 del codice civile. — _Corte costituzionale, n. 218/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Il contenuto del diritto di proprietà rientrerebbe pacificamente nella materia dell'ordinamento civile, posto che l'art. 832 del codice civile stabilisce che «[i]l proprietario ha diritto di godere e disporre delle cose in modo pieno ed esclusivo, entro i limiti e con l'osservanza degli obblighi stabiliti dall'ordinamento giuridico». — _Corte costituzionale, n. 186/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 228 del 2016), la regolazione della titolarità e dell'esercizio del diritto, l'individuazione del suo contenuto, la disciplina delle facoltà di godimento e di disposizione in cui esso si estrinseca (art. 832 del codice civile) e quella della loro estensione e dei loro limiti. — _Corte costituzionale, n. 236/2022_ (passaggio letto nel testo integrale della pronuncia)
-- - Non può, infine, qualificarsi come “abuso del diritto”, ovverocome atto emulativo (vietato dall'art. 833 c.c.), la pretesa deicondomini volta a far valere in giudizio il rispetto di un divietocontrattuale di sopraelevazione, trattandosi di atto di esercizio deldiritto di proprietà che non è privo di utilità per chi lo compie, né èposto in essere al solo scopo di nuocere o di recare molestia ad altri,senza che rilevi che tale violazione non si sia tradotta — _Corte di Cassazione — civile, sez. 2, n. 11403/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Nel codice civile si tracciano i limiti del diritto di chiudere il fondo, che attengono, su un piano generale, al divieto di atti emulativi (art. 833 cod. civ.) e, più specificamente, all'obbligo di non pregiudicare i diritti di servitù spettanti a chi ha la necessità di passare per il fondo (art. — _Corte costituzionale, n. 175/2019_ (passaggio letto nel testo integrale della pronuncia)
-- plina sulle immissioni partecipa invece della logica della responsabilità civile, riguardando l'attività dinamica nell'uso della proprietà che può essere pregiudizievole al vicino quando superi la normale tollerabilità; così come ancora più attinente alla responsabilità è l'uso della proprietà che abbia come unico scopo quello di nuocere ad altri (art. 833 del codice civile). — _Corte costituzionale, n. 54/1994_ (passaggio letto nel testo integrale della pronuncia)
+- Il diritto all'indennizzo, radicato nell'art. 42, terzo comma, Cost. e sancito dall'art. 834 cod. civ., configura la principale tutela sostanziale spettante al titolare della proprietà che subisca, nell'interesse generale, il sacrificio più gravoso, costituito dall'ablazione della situazione giuridica soggettiva. — _Corte costituzionale, n. 120/2022_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -57,7 +52,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 25609/2026, Corte di Cassazione — civile, sez. 1, n. 22603/2026, Corte di Cassazione — civile, sez. 2, n. 19703/2026, Corte di Cassazione — civile, sez. 2, n. 21412/2026, Corte di Cassazione — civile, sez. 1, n. 5600/2026.
+- Corte costituzionale, n. 120/2022: disponibile solo la massima; fatti e motivazione non letti.
+- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 25609/2026, Corte costituzionale, n. 218/2025, Corte costituzionale, n. 186/2025, Corte costituzionale, n. 236/2022, Corte di Cassazione — civile, sez. 1, n. 22603/2026, Corte di Cassazione — civile, sez. 2, n. 19703/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -71,12 +67,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 839 c.c. (Beni d'interesse storico e artistico) — testo vigente, aggiornamento archivio n.d., versione `bdfc89eb784319dc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art839
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
 - art. 119 d.lgs. 385/1993 (TUB) (Comunicazioni periodiche alla clientela) — testo vigente, aggiornamento archivio n.d., versione `056a83c20da6a6a3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art119
-- Corte costituzionale, n. 218/2025 (testo integrale) — versione `cc1:dd90bc8abda6` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/218
-- Corte costituzionale, n. 186/2025 (testo integrale) — versione `cc1:2c7d7a312eaf` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/186
-- Corte costituzionale, n. 236/2022 (testo integrale) — versione `cc1:ccc26ac3e2dd` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/236
-- Corte di Cassazione — civile, sez. 2, n. 11403/2026 (testo integrale) — versione `cf439f122bbb0faf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026211403S&rows=1&wt=json
-- Corte costituzionale, n. 175/2019 (testo integrale) — versione `cc1:99a64e559b30` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/175
-- Corte costituzionale, n. 54/1994 (testo integrale) — versione `cc1:c30c2d0674f8` — https://www.cortecostituzionale.it/scheda-pronuncia/1994/54
+- Corte costituzionale, n. 120/2022 (testo integrale) — versione `cc1:43ea33a77880` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/120
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -85,3 +76,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2943, norma:tub:119, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Proprietà: disposizioni generali» → «Proprietà: disposizioni generali (c.c., artt. 832-839)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|175/2019, pronuncia:Corte costituzionale|186/2025, pronuncia:Corte costituzionale|218/2025, pronuncia:Corte costituzionale|236/2022, pronuncia:Corte costituzionale|54/1994, pronuncia:Corte di Cassazione — civile|11403/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|120/2022

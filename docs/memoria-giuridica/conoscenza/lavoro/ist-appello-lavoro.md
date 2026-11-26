@@ -1,7 +1,7 @@
 # Appello nel rito del lavoro (art. 434)
 
-- ID: `ist-appello-lavoro` · materia: lavoro · revisione 13 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-appello-lavoro` · materia: lavoro · revisione 15 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso in appello alla corte d'appello in funzione di giudice del lavoro.
 
@@ -41,11 +41,8 @@
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- La Corte di Appello, per quanto ancora rileva, disattesal’eccezione di inammissibilità del gravame proposto dalMinistero ex art. 434 c.p.c., lo accoglieva nel merito, rilevandoin sintesi, che il D.M. — _Corte di Cassazione — civile, sez. L, n. 29273/2026_ (passaggio letto nel testo integrale della pronuncia)
-- - Nel corso del procedimento di opposizione al decreto 7 settembre 1972 - con il quale il pretore di Arona aveva ingiunto a Paride Lucchini di pagare a Ermenegildo Matli la somma di lire 750.000, importo di retribuzioni non corrisposte nel corso del rapporto di lavoro - l'opposto sollevò la questione di legittimità costituzionale, prima, dell'art. 434 cod. proc. civ. e, poi, dell'art. — _Corte costituzionale, n. 171/1975_ (passaggio letto nel testo integrale della pronuncia)
-- 150/2011, quando l’appello è proposto con atto di citazione anzichécon ricorso, come previsto dall’art. 433 c.p.c., deve aversi riguardo, ai fini delrispetto del termine per appellare , non al momento in cui l’atto è notificato maa quello in cui è depositato ( Cass. — _Corte di Cassazione — civile, sez. L, n. 20065/2026_ (passaggio letto nel testo integrale della pronuncia)
-- carenza può essere superata solo se laricezione del plico sia certificata dall’agente postale come avvenuta entro iltermine di decadenza per l’impugnazione.La medesima giurisprudenza ha poi ripetutamente affermato che, nelgiudizio tributario, la prova del perfezionamento della notifica dell’atto diappello per il notificante nel termine di cui all’art. 327 cod. proc. civ. èvalidamente fornita anche dall’elenco o distinta delle raccomandaterecante il timbro datario dell’ufficio postale, non potendosi attribuire a taletimbro altro significato che quello di attestazione della consegna del plicoall’ufficio postale (Cass. — _Corte di Cassazione — civile, sez. 5, n. 29493/2026_ (passaggio letto nel testo integrale della pronuncia)
-- L'adita Corte d'appello aveva dichiarato la domanda di equa riparazione improponibile, pronuncia confermata dalla medesima Corte d'appello in sede di opposizione, atteso che la sentenza non risultava notificata e dunque occorreva attendere il decorso del termine "lungo" di cui all'art. 327 cod. proc. civ. perché passasse in giudicato, a nulla rilevando la transazione intervenuta con una delle controparti. — _Corte costituzionale, n. 88/2018_ (passaggio letto nel testo integrale della pronuncia)
+- Al riguardo, ha osservato che il d.lgs. n. 150/2011, artt. 1, 2, 6 e 7,assoggettava le opposizioni a sanzioni amministrative al rito del lavoro,senza disciplinare la competenza in appello, ed escludeva l’applicazionedell’art. 433 c.p.c.; che il foro erariale non era applicabile, poiché, nelleopposizioni a sanzioni amministrative, permaneva l’esigenza di prossimitàterritoriale, confermata dalla disciplina speciale e dalla giurisprudenza dilegittimità, come confermato da varie pronunce di questa Corte (Cass.,S.U., n. 23285/2010, Cass. n. 4426/2018, n. 5249/2018, n. 10677/2020,n. 5077/2022 e n. 16355/2025), dalle quali emergeva la competenza deltribunale del luogo in cui aveva sede il Giudice di pace che avevapronunciato la sentenza appellata; e che l’art. 341 c.p.c. configurava unacompetenza funzionale e inderogabile, rilevabile d’ufficio, anche alla lucedi Cass. n. 4875/1999 e S.U. n. 23594/2010. — _Corte di Cassazione — civile, sez. 2, n. 28409/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- In proposito, questa Corte ha statuito che la sospensionestraordinaria dei termini di impugnazione, prevista dall'art. 6, comma 11,del d.l. n. 119/2018 (conv., con modif., dalla legge n. 136/2018),comporta il cumulo del termine di cui all'art. 327 c.p.c. - ove lo stessoscada, computata anche la sospensione feriale prevista dall'art. 1 dellalegge n. 742/1969, nel periodo compreso tra il 24/10/2018 e il31/07/2019 - con l'ulteriore termine di nove mesi stabilito dalla citatadisposizione, non ricorrendo in tal caso una sovrapposizione cronologicadei rispettivi periodi di sospensione (Cass. 13/02/2026, n. 3210). — _Corte di Cassazione — civile, sez. 5, n. 29351/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -57,8 +54,7 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 18708/2026, Corte di Cassazione — civile, sez. 2, n. 29551/2026, Corte di Cassazione — civile, sez. 5, n. 29351/2026, Corte costituzionale, n. 42/2025.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 28409/2026.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 29273/2026, Corte costituzionale, n. 171/1975, Corte di Cassazione — civile, sez. L, n. 20065/2026, Corte di Cassazione — civile, sez. 3, n. 18708/2026, Corte di Cassazione — civile, sez. 2, n. 29551/2026, Corte di Cassazione — civile, sez. 5, n. 29493/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -69,11 +65,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 437 c.p.c. (Udienza di discussione) — testo vigente, aggiornamento archivio n.d., versione `2c3474f4c976689b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art437
 - art. 3 l. 742/1969 (Esclusioni) — testo vigente, aggiornamento archivio n.d., versione `261cf56a55f7c3a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art3
 - art. 327 c.p.c. (Decadenza dall'impugnazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `3e877539f1fa0e9a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art327
-- Corte di Cassazione — civile, sez. L, n. 29273/2026 (testo integrale) — versione `9833d38299b9736a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29273O&rows=1&wt=json
-- Corte costituzionale, n. 171/1975 (testo integrale) — versione `cc1:a15eb2a2148c` — https://www.cortecostituzionale.it/scheda-pronuncia/1975/171
-- Corte di Cassazione — civile, sez. L, n. 20065/2026 (testo integrale) — versione `f9fa0aacb8c030ab` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L20065O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 29493/2026 (testo integrale) — versione `d934edc9cf76115a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529493O&rows=1&wt=json
-- Corte costituzionale, n. 88/2018 (testo integrale) — versione `cc1:31f0df539930` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/88
+- Corte di Cassazione — civile, sez. 2, n. 28409/2026 (testo integrale) — versione `c090ef102e7f2a47` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228409O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 29351/2026 (testo integrale) — versione `dbe2cd2b5ced5ba8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529351O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -89,3 +82,5 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r11 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29551/2026
 - r12 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|171/1975, pronuncia:Corte costituzionale|88/2018, pronuncia:Corte di Cassazione — civile|20065/2026, pronuncia:Corte di Cassazione — civile|29273/2026, pronuncia:Corte di Cassazione — civile|29493/2026
+- r15 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28409/2026, pronuncia:Corte di Cassazione — civile|29351/2026

@@ -1,6 +1,6 @@
 # Parere legale scritto
 
-- ID: `ist-parere` · materia: stragiudiziale · revisione 7 · ultimo controllo 25/11/2026 13:31
+- ID: `ist-parere` · materia: stragiudiziale · revisione 9 · ultimo controllo 26/11/2026 05:59
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** parere scritto: quesito, fatti, norme e giurisprudenza, soluzione, rischi e alternative.
@@ -40,14 +40,14 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «str_parere»
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 11046/2026, Corte costituzionale, n. 138/2026.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 11046/2026, Corte costituzionale, n. 138/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -64,3 +64,5 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|138/2026, pronuncia:Corte di Cassazione — civile|11046/2026
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:447bis, norma:cpc:473bis, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r8 · 25/11/2026 13:40 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

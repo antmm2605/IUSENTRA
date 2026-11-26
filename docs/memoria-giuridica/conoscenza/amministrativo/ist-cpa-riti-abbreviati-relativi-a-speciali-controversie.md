@@ -1,7 +1,7 @@
 # Riti abbreviati relativi a speciali controversie
 
-- ID: `ist-cpa-riti-abbreviati-relativi-a-speciali-controversie` · materia: amministrativo · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpa-riti-abbreviati-relativi-a-speciali-controversie` · materia: amministrativo · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 119 c.p.a., art. 120 c.p.a., art. 121 c.p.a., art. 122 c.p.a..
 
@@ -49,20 +49,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 73, comma 1 e art.119 del codice del processo amministrativo. — _Corte di Cassazione — civile, sez. 2, n. 10218/2024_ (passaggio letto nel testo integrale della pronuncia)
-- A loro volta i soggetti intimati possono costituirsi nel termine di sessanta giorni (trenta nelle ipotesi previste dall'art. 119 cod. proc. amm.) decorrenti dal perfezionamento nei loro confronti della notifica del ricorso e nello stesso termine di sessanta giorni possono proporre ricorso incidentale (rispettivamente, artt. — _Corte costituzionale, n. 132/2018_ (passaggio letto nel testo integrale della pronuncia)
-- accoglieva tale eccezione, rilevando che non sussistevano ragioni ostative al deposito della documentazione nel rispetto dei termini processuali, peraltro dimezzati in ragione dell’applicazione del rito di cui all’art. 119 cod. proc. amm. Con la sentenza 21 luglio 2025, n. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 7084/2026_ (passaggio letto nel testo integrale della pronuncia)
-- l) dell’art. 119, c.p.a. che disciplina specificamente gli impianti di generazione di energia elettrica e che impone il rito ordinario per impianti di potenza inferiore alla soglia di 300 MW. Il legislatore, infatti, ha inteso assoggettare al rito abbreviato solo determinate categorie di impianti rilevanti, e non qualsiasi impianto FER per la sola presenza ex lege della p — _CdS GIURISDIZIONALE - ROMA, sentenza n. 4871/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 4631/2025, nella parte in cui questa Sezione, travisando gli atti prodotti in giudizio, ha ritenuto non applicabile alla vicenda processuale l’art. 119 comma 1 lettera f) del c.p.a. e il conseguente dimezzamento di tutti i termini processuali ordinari. Con riguardo alla fase rescissoria, chiede che venga respinto il ricorso in appello dai signori Elisabetta Chiappini, Elena Tirelli Vincini, Alessandro Vincini, Carlandrea Coronelli, Sara Genone e che venga confermata la statuizione di inammissibilità (rectius, irricevibilità) — _CdS GIURISDIZIONALE - ROMA, sentenza n. 3299/2026_ (passaggio letto nel testo integrale della pronuncia)
-- D’altro canto, la norma di esenzione, ovvero il comma 7 del novellato articolo 120 c.p.a., non distingue i motivi aggiunti cui l’esenzione stessa si applica in base al procedimento in cui essi sono presentati, ovvero non richiede, come requisito ulteriore, che essi si riferiscano a gare indette dopo la data di inizio di efficacia del nuovo codice appalti. — _Corte di Cassazione — civile, sez. 5, n. 30388/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 15402/2026, Corte di Cassazione — civile, sez. 1, n. 3776/2026, Corte di Cassazione — civile, sez. U, n. 29142/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 7899/2024, CdS GIURISDIZIONALE - ROMA, sentenza n. 6834/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6153/2026.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 34 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 15402/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 7084/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 4871/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 3299/2026, Corte di Cassazione — civile, sez. 2, n. 10218/2024, Corte costituzionale, n. 132/2018.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -73,12 +68,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 123 c.p.a. (Sanzioni alternative) — testo vigente, aggiornamento archivio 23/11/2026, versione `41b5678f403f1c20` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art123
 - art. 124 c.p.a. (Tutela in forma specifica e per equivalente) — testo vigente, aggiornamento archivio 23/11/2026, versione `2f60053f161ad978` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art124
 - art. 125 c.p.a. (Ulteriori disposizioni processuali per le controversie relative a infrastrutture strategiche) — testo vigente, aggiornamento archivio 23/11/2026, versione `00b0b94363a32278` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art125
-- Corte di Cassazione — civile, sez. 2, n. 10218/2024 (testo integrale) — versione `7b1c558d8e27ecee` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024210218I&rows=1&wt=json
-- Corte costituzionale, n. 132/2018 (testo integrale) — versione `cc1:ce0c261ed401` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/132
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 7084/2026 (testo integrale) — versione `5a197001da265460` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202601778&nomeFile=202607084_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 4871/2026 (testo integrale) — versione `2b4a63ce611714da` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202508481&nomeFile=202604871_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 3299/2026 (testo integrale) — versione `e1da477e07d58b92` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202507049&nomeFile=202603299_11.html&subDir=Provvedimenti
-- Corte di Cassazione — civile, sez. 5, n. 30388/2024 (testo integrale) — versione `4f27beff9ef47f8b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024530388O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -87,3 +76,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10218/2024, pronuncia:Corte costituzionale|204/2021
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202603299/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604871/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607084/2026, pronuncia:Corte costituzionale|132/2018, pronuncia:Corte di Cassazione — civile|10218/2024, pronuncia:Corte di Cassazione — civile|30388/2024
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

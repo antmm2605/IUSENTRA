@@ -1,7 +1,7 @@
 # Mobbing, straining e demansionamento
 
-- ID: `ist-mobbing` · materia: lavoro · revisione 10 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-mobbing` · materia: lavoro · revisione 12 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 414 c.p.c. per la reintegra nelle mansioni e il risarcimento del danno alla salute e alla professionalità; Tribunale in funzione di giudice del lavoro.
 
@@ -52,12 +52,8 @@
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 11574 del 2014).Oltre a tali sanzioni, la mancata e reiterata fruizione dei riposi è fonte diresponsabilità del datore di lavoro, ex art. 2087 cod. civ., del risarcimento deldanno cagionato alla salute (art. — _Corte di Cassazione — civile, sez. U, n. 28296/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 15 del 2023): tale misura è, infatti, coerente con l'obbligo di sicurezza imposto al datore di lavoro dall'art. 2087 del codice civile e dall'art. — _Corte costituzionale, n. 188/2024_ (passaggio letto nel testo integrale della pronuncia)
-- pen.), ma anche per la particolare pregnanza della colpa specifica e professionale, nella quale tipicamente incorrono gli agenti titolari di un obbligo di garanzia regolato a protezione di soggetti particolarmente esposti (tra questi il datore di lavoro nei confronti dei dipendenti, a norma dell'art. 2087 del codice civile). — _Corte costituzionale, n. 48/2024_ (passaggio letto nel testo integrale della pronuncia)
-- In tal senso, la sospensione del lavoratore non vaccinato, prevista dalla disposizione censurata, è in sintonia con l'obbligo di sicurezza imposto al datore di lavoro dall'art. 2087 del codice civile e dall'art. — _Corte costituzionale, n. 15/2023_ (passaggio letto nel testo integrale della pronuncia)
-- Secondo questo orientamento, l’inquadramento superiore ex art.2103 c.c. può concepirsi solo: a) quando i rapporti di lavoro si sianoinstaurati con aziende che hanno una loro autonoma soggettività, con unaorganizzazione distinta, separata dalla struttura pubblicistica e dotata diautonomia non solo contabile ma anche gestionale, finanziaria epatrimoniale, come ad esempio, per gli operai irriguo-forestali, l’ARIF,all’ind — _Corte di Cassazione — civile, sez. L, n. 29100/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Secondo questo orientamento,l’inquadramento superiore ex art. 2103 c.c. può concepirsisolo: a) quando i rapporti di lavoro si siano instaurati conaziende che hanno una loro autonoma soggettività, con unaorganizzazione distinta, separata dalla strutturapubblicistica e dotata di autonomia non solo contabile maanche gestionale, finanziaria e patrimoniale, come adesempio, per gli operai irriguo-forestali, l’ARIF, all’indo — _Corte di Cassazione — civile, sez. L, n. 29099/2026_ (passaggio letto nel testo integrale della pronuncia)
+- All'inosservanza dell'obbligo vaccinale, infatti, si attribuisce rilevanza meramente sinallagmatica, cioè solo sul piano degli obblighi e dei diritti nascenti dal contratto di lavoro, quale evento determinante la sopravvenuta e temporanea impossibilità per il dipendente di svolgere attività lavorative che comportassero il rischio di diffusione del contagio, in sintonia con l'obbligo di sicurezza imposto al datore di lavoro dall'art. 2087 cod. civ. e dall'art. 18 del d.lgs. n. 81 del 2008. — _Corte costituzionale, n. 15/2023_ (massima: fatti e motivazione della decisione non letti)
+- In effetti, la giurisprudenza di legittimità ha recentemente escluso l'applicabilità dell'art. 2103 cod. civ. ai fini del passaggio nei ruoli dirigenziali presso le Autorità portuali, in quanto l'immissione in tali ruoli, anche quando consegue ad una progressione verticale, è equiparabile al reclutamento esterno e attiene alla fase della costituzione del rapporto di lavoro, retta dai principi fissati dall'art. 97, quarto comma, Cost. — _Corte costituzionale, n. 133/2023_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 - L’art. 2087 del codice civile, come noto, infatti, impegna il datore di lavoro ad adottare tutte le misure necessarie a tutelare l’integrità fisica dei prestatori di lavoro e l’art. — _INPS, circolare n. 79 del 02/05/2017_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
@@ -72,7 +68,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 29131/2026, Corte di Cassazione — civile, sez. L, n. 28827/2026, Corte di Cassazione — civile, sez. L, n. 29439/2026, Corte costituzionale, n. 133/2023, Corte costituzionale, n. 188/2020.
+- Corte costituzionale, n. 15/2023: disponibile solo la massima; fatti e motivazione non letti.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 28296/2026, Corte di Cassazione — civile, sez. L, n. 29131/2026, Corte di Cassazione — civile, sez. L, n. 28827/2026, Corte costituzionale, n. 188/2024, Corte costituzionale, n. 48/2024, Corte di Cassazione — civile, sez. L, n. 29439/2026.
 
 ## Fonti con versione
 - art. 2087 c.c. (Tutela delle condizioni di lavoro) — testo vigente, aggiornamento archivio n.d., versione `53e6c4685d187cc3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2087
@@ -89,12 +86,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
 - art. 421 c.p.c. (Poteri istruttori del giudice) — testo vigente, aggiornamento archivio n.d., versione `c77b5ae539337563` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art421
-- Corte di Cassazione — civile, sez. U, n. 28296/2026 (testo integrale) — versione `42b7f18ea9d7c30d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U28296S&rows=1&wt=json
-- Corte costituzionale, n. 188/2024 (testo integrale) — versione `cc1:f6c94ae86fd0` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/188
-- Corte costituzionale, n. 48/2024 (testo integrale) — versione `cc1:ef39097a11a2` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/48
 - Corte costituzionale, n. 15/2023 (testo integrale) — versione `cc1:a46ec40e72a2` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/15
-- Corte di Cassazione — civile, sez. L, n. 29100/2026 (testo integrale) — versione `87579ed825c2d500` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29100O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 29099/2026 (testo integrale) — versione `faf603828c3dc83c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29099O&rows=1&wt=json
+- Corte costituzionale, n. 133/2023 (testo integrale) — versione `cc1:ae3edfe08bfe` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/133
 - INPS, circolare n. 79 del 02/05/2017 (documento di prassi) — versione `d7292729afdf37c1` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2017.05.circolare-numero-79-del-02-05-2017_7557.html
 - Agenzia delle Entrate, circolare n. 5 del 16/05/2025 (documento di prassi) — versione `5b32908c390c4b8b` — https://www.agenziaentrate.gov.it/portale/maggio-2025-circolari
 - INPS, circolare n. 8 del 25/01/2023 (documento di prassi) — versione `3ca72607b51b2c3c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2023.01.circolare-numero-8-del-25-01-2023_14184.html
@@ -111,3 +104,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29099/2026, pronuncia:Corte di Cassazione — civile|29100/2026, pronuncia:Corte di Cassazione — civile|28827/2026, pronuncia:Corte di Cassazione — civile|29131/2026
 - r9 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|15/2023, pronuncia:Corte costituzionale|188/2024, pronuncia:Corte costituzionale|48/2024, pronuncia:Corte di Cassazione — civile|28296/2026, pronuncia:Corte di Cassazione — civile|29099/2026, pronuncia:Corte di Cassazione — civile|29100/2026
+- r12 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|133/2023, pronuncia:Corte costituzionale|15/2023

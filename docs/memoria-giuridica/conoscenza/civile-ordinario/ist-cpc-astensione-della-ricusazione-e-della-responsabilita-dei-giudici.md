@@ -1,7 +1,7 @@
 # Astensione, ricusazione e responsabilità dei giudici
 
-- ID: `ist-cpc-astensione-della-ricusazione-e-della-responsabilita-dei-giudici` · materia: civile ordinario · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-astensione-della-ricusazione-e-della-responsabilita-dei-giudici` · materia: civile ordinario · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 51 c.p.c., art. 52 c.p.c., art. 53 c.p.c., art. 54 c.p.c..
 
@@ -35,23 +35,19 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- La Corte di cassazione, chiamata a pronunciarsi su alcune delle citate ipotesi, ha chiarito trattarsi di una specificazione di obblighi di astensione per il giudice, dai quali consegue la facoltà per le parti di far valere la ricusazione, ai sensi dell'art. 52 cod. proc. civ. (Corte di cassazione, sezioni unite civili, sentenza 20 gennaio 2017, n. — _Corte costituzionale, n. 45/2023_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Non fondato è il secondo motivo, concernente la mancataastensione del giudice ex art. 51 c.p.c.La dedotta violazione del dovere di astensione da parte delgiudicante non costituisce motivo di nullità della sentenza impugnabile con ricorso per cassazione. — _Corte di Cassazione — civile, sez. 3, n. 28678/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Né tale formale istanza può ritenersi equiparabile allarichiesta di revoca e sostituzione del consulente per motivi di opportunità,ancorché formulata, con generico richiamo all'art. 51 cod. proc. civ., nelcorso del giudizio.4.10. — _Corte di Cassazione — civile, sez. 5, n. 27336/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 8.- Si ha così che, mentre nel processo civile la garanzia è approntata dalla disciplina dell'astensione (art. 51 del codice di procedura civile) e della ricusazione (art. — _Corte costituzionale, n. 91/2023_ (passaggio letto nel testo integrale della pronuncia)
-- 51 del codice di procedura civile) e della ricusazione (art. 52 cod. proc. civ.), articolate in un catalogo di situazioni potenzialmente pregiudicanti, che obbligano il giudice ad astenersi e facoltizzano le parti a ricusarlo (da ultimo, sentenza n. — _Corte costituzionale, n. 91/2023_ (passaggio letto nel testo integrale della pronuncia)
-- civ.), sulla quale provvede, ove si tratti di uno dei componenti del tribunale, il collegio con ordinanza non impugnabile (art. 53 cod. proc. civ.). — _Corte costituzionale, n. 460/2005_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 53 del codice di procedura civile promosso con ordinanza emessa il 28 gennaio 1997 dal Tribunale di Lecce nel procedimento civile vertente tra Di Napoli Luigi ed altri e la Banca Popolare Pugliese iscritta al n. — _Corte costituzionale, n. 122/1998_ (passaggio letto nel testo integrale della pronuncia)
+- Nell'ipotesi in cui la legge prevede un'incompatibilità del giudice a partecipare al giudizio per aver conosciuto della causa in un altro grado del processo, sussiste l'obbligo per il giudice dell'esecuzione di astenersi e la facoltà per le parti di ricusarlo, ai sensi e nei termini stabiliti dall'art. 52 cod. proc. civ. ( Precedenti: S. 460/2005 - mass. 30033; S. 387/1999 - mass. 24918 ). — _Corte costituzionale, n. 45/2023_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare.
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 204/2024, Corte di Cassazione — civile, sez. 2, n. 29110/2026, Corte di Cassazione — civile, sez. 2, n. 29113/2026, Corte di Cassazione — civile, sez. 2, n. 30810/2025, Corte costituzionale, n. 78/2002, Corte di Cassazione — civile, sez. 1, n. 23717/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
+- Corte costituzionale, n. 45/2023: disponibile solo la massima; fatti e motivazione non letti.
+- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28678/2026, Corte di Cassazione — civile, sez. 5, n. 27336/2026, Corte di Cassazione — civile, sez. 5, n. 27337/2026, Corte costituzionale, n. 204/2024, Corte costituzionale, n. 91/2023, Corte di Cassazione — civile, sez. 2, n. 29110/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -62,11 +58,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 2938 c.c. (Non rilevabilità d'ufficio) — testo vigente, aggiornamento archivio n.d., versione `32b6891035863c22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2938
 - art. 2941 c.c. (Sospensione per rapporti tra le parti) — testo vigente, aggiornamento archivio n.d., versione `c9c5b220bda92dae` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2941
 - Corte costituzionale, n. 45/2023 (testo integrale) — versione `cc1:934bd7f19cb6` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/45
-- Corte di Cassazione — civile, sez. 3, n. 28678/2026 (testo integrale) — versione `0d56e555d32c9bf2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328678O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 27336/2026 (testo integrale) — versione `f837fed31567341f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026527336O&rows=1&wt=json
-- Corte costituzionale, n. 91/2023 (testo integrale) — versione `cc1:7f662a831e04` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/91
-- Corte costituzionale, n. 460/2005 (testo integrale) — versione `cc1:b3eaa63b1815` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/460
-- Corte costituzionale, n. 122/1998 (testo integrale) — versione `cc1:7c56dc5b1bc8` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/122
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -75,3 +66,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2938, norma:cc:2941, norma:cpc:152
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Astensione, della ricusazione e della responsabilità dei giudici» → «Astensione, ricusazione e responsabilità dei giudici»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|122/1998, pronuncia:Corte costituzionale|460/2005, pronuncia:Corte costituzionale|91/2023, pronuncia:Corte di Cassazione — civile|27336/2026, pronuncia:Corte di Cassazione — civile|28678/2026
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

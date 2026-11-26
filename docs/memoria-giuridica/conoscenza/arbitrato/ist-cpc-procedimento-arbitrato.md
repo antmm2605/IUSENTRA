@@ -1,7 +1,7 @@
 # Procedimento (arbitrato)
 
-- ID: `ist-cpc-procedimento-arbitrato` · materia: arbitrato · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-procedimento-arbitrato` · materia: arbitrato · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 816 c.p.c., art. 816-bis c.p.c., art. 816-bis.1 c.p.c., art. 816-ter c.p.c..
 
@@ -50,12 +50,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 829 c.p.c., con il soloeffetto dell’esclusione della deducibilità dell'"error in iudicando"), o laprevisione di esonero degli arbitri da "formalità di procedura" (previsionenon incompatibile con l'istituto dell’arbitrato rituale, giusto il dispostodell'art. 816 c.p.c.), dovendosi, per converso, valorizzare le espressioniutilizzate, congruenti con l'attività del "giudicare" e con il risultato di un"giudizio" in ordine a una "controversia" (Cass. — _Corte di Cassazione — civile, sez. 2, n. 20853/2026_ (passaggio letto nel testo integrale della pronuncia)
-- L’eccezionedi prescrizione: violazione e falsa applicazione degli articoli 2934,2935 e 2946 c.c., con riferimento all’art. 816-bis c.p.c.b) violazionedell’art. — _Corte di Cassazione — civile, sez. 1, n. 13015/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La Corte di appello ha risposto negativamente, osservando che la Marciante aveva potuto interloquire e dedurre in ordine alla documentazione acquisita e all'attività istruttoria espletata, non senza aggiungere che la richiesta di informazioni alla Pubblica amministrazione era espressamente autorizzata dall'art.816 ter cod.proc.civ. 6.3. — _Corte di Cassazione — civile, sez. 1, n. 31210/2022_ (passaggio letto nel testo integrale della pronuncia)
-- Il successivo lodo, comportante la condanna della Patierno in solido con gli altri condebitori, era opposto da questa facendone valere la nullità per aver gli arbitri disatteso la sollevata eccezione di incompetenza, per aver statuito malgrado il procedimento fosse improcedibile per inosservanza dell'art. 816-quater cod. proc. civ. e RG 19729/20 Patierno-EdiVille Est. — _Corte di Cassazione — civile, sez. 1, n. 163/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Occorreva disporre l’improcedibilità ex art. 816 quater c.p.c. Nel merito viene dedotto che i crediti azionati in compensazione da Conscoop sono di molti anni antecedenti la domanda di ammissione al concordato: si tratta di crediti concorsuali perché anteriori alla messa in concordatoe, pertanto, assoggettati al piano concorsuale. — _Corte di Cassazione — civile, sez. 1, n. 1867/2023_ (passaggio letto nel testo integrale della pronuncia)
-- 17).Più esattamente, devesi dar atto che nella specie si applicano senz'altro leprevisioni dell'art. 816 quinquies cod. proc. civ., rubricato “intervento di terzi esuccessione nel diritto controverso”. — _Corte di Cassazione — civile, sez. 1, n. 13542/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Da tempo questa Corte ha affermato che non possono essere ritenutidecisivi per sostenere la natura irrituale dell’arbitrato il conferimento agliarbitri della potestà di decidere secondo equità o in veste di amichevolicompositori (non essendo tale specificazione del criterio di definizione dellacontroversia incompatibile con l’arbitrato rituale, nel quale ben possono gliarbitri essere investiti dell'esercizio di poteri equitativi), la preventiva(ipotizzabile anche per l’arbitrato rituale, ex art. 829 c.p.c., con il soloeffetto dell’esclusione della deducibilità dell'"error in iudicando"), o laprevisione di esonero degli arbitri da "formalità di procedura" (previsionenon incompatibile con l'istituto dell’arbitrato rituale, giusto il dispostodell'art. 816 c.p.c.), dovendosi, per converso, valorizzare le espressioniutilizzate, congruenti con l'attività del "giudicare" e con il risultato di un"giudizio" in ordine a una "controversia" (Cass. n. 833/1999; Cass. n.7520/2001). — _Corte di Cassazione — civile, sez. 2, n. 20853/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -63,7 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 26107/2024, Corte di Cassazione — civile, sez. 1, n. 26110/2024, Corte di Cassazione — civile, sez. 1, n. 9719/2026, Corte di Cassazione — civile, sez. 1, n. 8767/2023, Corte costituzionale, n. 31/2011, Corte di Cassazione — civile, sez. 1, n. 29163/2026.
+- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 26107/2024, Corte di Cassazione — civile, sez. 1, n. 26110/2024, Corte di Cassazione — civile, sez. 1, n. 13015/2026, Corte di Cassazione — civile, sez. 1, n. 9719/2026, Corte di Cassazione — civile, sez. 1, n. 8767/2023, Corte di Cassazione — civile, sez. 1, n. 31210/2022.
 
 ## Fonti con versione
 - art. 816 c.p.c. (Sede dell'arbitrato) — testo vigente, aggiornamento archivio n.d., versione `657062fb435dd21f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art816
@@ -90,11 +85,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 819-quater c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 819-quater c.p.c. (Riassunzione della causa) — testo vigente, aggiornamento archivio n.d., versione `69afc94d4c92e82f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art819quater
 - Corte di Cassazione — civile, sez. 2, n. 20853/2026 (testo integrale) — versione `1ae1f02e958c2ed1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026220853O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 13015/2026 (testo integrale) — versione `5ea71b6093abed07` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026113015O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 31210/2022 (testo integrale) — versione `07ccc442e2c4acfb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022131210O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 163/2026 (testo integrale) — versione `61f4bd55f54fd061` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026100163O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 1867/2023 (testo integrale) — versione `13e0fe0ed7752137` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023101867O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 13542/2026 (testo integrale) — versione `55991807fad66a0f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026113542O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -103,3 +93,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|13542/2026, pronuncia:Corte di Cassazione — civile|29163/2026
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|13015/2026, pronuncia:Corte di Cassazione — civile|13542/2026, pronuncia:Corte di Cassazione — civile|163/2026, pronuncia:Corte di Cassazione — civile|1867/2023, pronuncia:Corte di Cassazione — civile|20853/2026, pronuncia:Corte di Cassazione — civile|31210/2022
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20853/2026

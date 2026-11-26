@@ -1,7 +1,7 @@
 # Disciplina del lavoro
 
-- ID: `ist-dlgs286-disciplina-del-lavoro` · materia: immigrazione · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs286-disciplina-del-lavoro` · materia: immigrazione · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 21 d.lgs. 286/1998, art. 22 d.lgs. 286/1998, art. 23 d.lgs. 286/1998, art. 24 d.lgs. 286/1998.
 
@@ -53,20 +53,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- La Corte di Appello di Salerno, con sentenza del 19 gennaio 2026, haconfermato la sentenza di condanna a mesi tre di reclusione pronunciata dalTribunale di Nocera Inferiore il 26 novembre 2024 nei confronti di Hajjaj Foudalin relazione al reato di cui agli all’art. 22, comma 12 d.lgs. 286 del 1998 peravere occupato alle proprie dipendenze una lavoratrice priva di permesso disoggiorno.2. — _Corte di Cassazione — penale, sez. 1, n. 28831/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con sentenza in data 30.5.2025, la Corte d’appello di Firenze ha confermato lasentenza del Tribunale di Prato in data 14.2.2022 di condanna di Caifeng Wu alla pena disette mesi di reclusione e 10.000 euro di multa in ordine al reato di cui all’art. 22, comma 12,d.lgs. n. 286 del 1998, per avere assunto alle proprie dipendenze due cittadini cinesi privi delpermesso di soggiorno.In particolare, la Corte territoriale, in riferimento al motivo d’appello relativo al diniegodelle attenuanti generiche, ha affermato che non fosse ravvisabile alcun motivo che nepoteva giustificare la concessione, non essendo sufficiente la sola incensu — _Corte di Cassazione — penale, sez. 1, n. 19948/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 354 del 1975, anche l'art. 22 del d.lgs. n. 286 del 1998, poiché lo svolgimento dell'attività lavorativa costituisce, a differenza di quanto avviene nel caso dell'affidamento, uno dei presupposti per l'ammissione al regime di semilibertà; per cui l'inderogabilità del divieto penale per il datore di lavoro che impieghi lo straniero irregolare in attività di lavoro subordinato, contenuta nel citato art. — _Corte costituzionale, n. 78/2007_ (passaggio letto nel testo integrale della pronuncia)
-- Osserva, anzitutto, il Collegio che l’art. 22, comma 6, del decreto legislativo 286 del 1998 dispone che: …” entro otto giorni dall’ingresso lo straniero si reca presso lo sportello unico per l’immigrazione che ha rilasciato il nulla osta per la firma del contratto di soggiorno”; l’art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 7892/2025_ (passaggio letto nel testo integrale della pronuncia)
-- imento del 20 giugno 2023 lo Sportello Unico per l’Immigrazione di Vibo Valentia, ha revocato il nulla osta all’ingresso rilasciato al signor -OMISSIS- su istanza del datore di lavoro signor -OMISSIS- perché, a seguito di controlli posteriori al rilascio del nulla osta, è emerso che l’istanza era originariamente priva dell’asseverazione di cui all’art. 24- bis , co. 2, del d.lgs. 25 luglio 1998, n. 286 e l’asseverazione successivamente depositata, a firma del dottore commercialista -OMISSIS-, non era valida, provenendo da soggetto non ancora iscritto all’albo dei consulenti del lavoro. 1.1. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 1572/2025_ (passaggio letto nel testo integrale della pronuncia)
-- mento del 20 giugno 2023 lo Sportello Unico per l’Immigrazione di Vibo Valentia, ha revocato il nulla osta all’ingresso rilasciato al signor -OMISSIS-, su istanza del datore di lavoro signor -OMISSIS- perché, a seguito di controlli posteriori al rilascio del nulla osta, è emerso che l’istanza era originariamente priva dell’asseverazione di cui all’art. 24- bis , co. 2, del d.lgs. 25 luglio 1998, n. 286 e l’asseverazione successivamente depositata, a firma del dottore commercialista -OMISSIS-, non era valida, provenendo da soggetto non ancora iscritto all’albo dei consulenti del lavoro. 1.1. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 1570/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 30112/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 880/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 454/2026, Corte di Cassazione — civile, sez. 1, n. 26755/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 8705/2025.
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 30112/2026, Corte di Cassazione — penale, sez. 1, n. 28831/2026, Corte di Cassazione — penale, sez. 1, n. 19948/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 880/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 454/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 7892/2025.
 
 ## Fonti con versione
 - art. 21 d.lgs. 286/1998 (Determinazione dei flussi di ingresso (Legge 6 marzo 1998, n. 40, art. 19; legge 30 dicembre 1986, n. 943, art. 9, comma 3, e art. 10; legge 8 agosto 1995, n. 335, art. 3, comma 13) — testo vigente, aggiornamento archivio n.d., versione `288677f946ea8b5c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art21
@@ -85,12 +80,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 27-sexies d.lgs. 286/1998 (Stranieri in possesso di permesso di soggiorno per trasferimento intra-societario ICT rilasciato da altro Stato membro) — testo vigente, aggiornamento archivio n.d., versione `3d736fb361a4c83e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art27sexies
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
-- Corte di Cassazione — penale, sez. 1, n. 28831/2026 (testo integrale) — versione `4ec7dc0828d24114` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026128831S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 19948/2026 (testo integrale) — versione `72b690cca345349d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026119948S&rows=1&wt=json
-- Corte costituzionale, n. 78/2007 (testo integrale) — versione `cc1:47e3be6f65e9` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/78
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 7892/2025 (testo integrale) — versione `85656320677b4fa5` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202503916&nomeFile=202507892_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 1572/2025 (testo integrale) — versione `a7a0113a0356e106` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202402090&nomeFile=202501572_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 1570/2025 (testo integrale) — versione `dc5e1cc26446891f` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202402089&nomeFile=202501570_11.html&subDir=Provvedimenti
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -98,3 +87,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202501570/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202508705/2025
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:409, norma:cpc:413, norma:dlgs286:13
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202501570/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202501572/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202507892/2025, pronuncia:Corte costituzionale|78/2007, pronuncia:Corte di Cassazione — penale|19948/2026, pronuncia:Corte di Cassazione — penale|28831/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

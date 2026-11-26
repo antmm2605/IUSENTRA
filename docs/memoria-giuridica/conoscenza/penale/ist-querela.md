@@ -1,7 +1,7 @@
 # Querela
 
-- ID: `ist-querela` · materia: penale · revisione 9 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-querela` · materia: penale · revisione 11 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** querela scritta o orale all'autorità giudiziaria o alla polizia giudiziaria entro tre mesi dalla notizia del fatto.
 
@@ -42,10 +42,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- nale, anche in assenza di istanza punitiva della persona offesa che sia stata integralmente risarcita dei danni patiti; che le vittime di un sinistro stradale che abbiano riportato lesioni gravi non verserebbero per ciò stesso in una condizione di incapacità che renda impossibile la presentazione della querela nel termine trimestrale previsto dall'art. 124 cod. pen.; che la previsione indiscriminata della procedibilità d'ufficio sia per le lesioni stradali gravi ex art. — _Corte costituzionale, n. 244/2021_ (passaggio letto nel testo integrale della pronuncia)
-- È quanto, ad esempio, è avvenuto allorché per alcune ipotesi criminose si è sostituita la punibilità d'ufficio con quella a querela e si è data, con una norma transitoria, la possibilità di presentare la richiesta di punizione entro un termine, diverso da quello ordinario (art. 124 cod. pen.), decorrente dal giorno dell'entrata in vigore della nuova legge o, se già pendeva il procedimento, dal giorno in cui il giudice aveva informato la persona offesa della facoltà di esercitare il diritto di querela (art. — _Corte costituzionale, n. 236/2011_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'articolo 124 del codice penale promosso dal Giudice di pace di Messina nel procedimento penale a carico di C. — _Corte costituzionale, n. 146/2010_ (passaggio letto nel testo integrale della pronuncia)
-- Violazione dell'art. 336 cod. proc. pen. e vizio di motivazione in ordine aldedotto difetto della condizione di procedibilità in relazione al reato contestato al capoE della rubrica, sul rilievo che la querela non proveniva dal proprietario ma era statapresentata da Mario Anchora, il quale precisava di avere ricevuto espressa delega scrittadalla moglie, proprietaria del veicolo. — _Corte di Cassazione — penale, sez. 4, n. 38104/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Occorre, pertanto, dare continuità all’orientamento consolidato di questaCorte (Sez. 6, n. 24380 del 12 marzo 2015, Rv. 264165), pienamente condivisodal Collegio, secondo cui la proposizione della querela deve ritenersi tempestivaallorché il fatto si manifesti alla persona offesa in tutti i suoi elementi costitutivicerti, dovendo la decadenza di cui all’art. 124 cod. pen. essere accertata secondocriteri rigorosi e non sulla base di mere supposizioni prive di adeguato supportoprobatorio. — _Corte di Cassazione — penale, sez. 2, n. 39664/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - Regola di Lex «termine_querela»
@@ -54,16 +51,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Giudice e rito, Prove e oneri, Questioni interpretative.
-- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 39664/2026, Corte di Cassazione — penale, sez. 2, n. 39483/2026, Corte di Cassazione — penale, sez. 2, n. 39535/2026, Corte di Cassazione — penale, sez. 2, n. 39509/2026, Corte di Cassazione — penale, sez. 7, n. 37028/2026, Corte costituzionale, n. 263/2000.
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 39483/2026, Corte di Cassazione — penale, sez. 2, n. 39535/2026, Corte costituzionale, n. 244/2021, Corte costituzionale, n. 236/2011, Corte costituzionale, n. 146/2010, Corte di Cassazione — penale, sez. 2, n. 39509/2026.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 263/2000.
 
 ## Fonti con versione
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
 - art. 124 c.p. (Termine per proporre la querela) — testo vigente, aggiornamento archivio 16/07/2026, versione `10c433c455251474` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art124
 - art. 336 c.p.p. (Querela) — testo vigente, aggiornamento archivio 11/11/2026, versione `6077f31820720cd1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1988-09-22;447~art336
-- Corte costituzionale, n. 244/2021 (testo integrale) — versione `cc1:ee083d28b684` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/244
-- Corte costituzionale, n. 236/2011 (testo integrale) — versione `cc1:ef08db54f092` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/236
-- Corte costituzionale, n. 146/2010 (testo integrale) — versione `cc1:dadbb0d18911` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/146
-- Corte di Cassazione — penale, sez. 4, n. 38104/2026 (testo integrale) — versione `ea26823a595e55ee` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026438104S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 2, n. 39664/2026 (testo integrale) — versione `2a5820478a5672f8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026239664S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -75,3 +70,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39509/2026
 - r8 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4, norma:cpp:6
+- r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|146/2010, pronuncia:Corte costituzionale|236/2011, pronuncia:Corte costituzionale|244/2021, pronuncia:Corte di Cassazione — penale|38104/2026
+- r11 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39664/2026

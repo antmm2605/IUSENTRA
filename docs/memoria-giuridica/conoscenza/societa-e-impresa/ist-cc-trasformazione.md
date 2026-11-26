@@ -1,7 +1,7 @@
 # Trasformazione (c.c., artt. 2498-2500-novies)
 
-- ID: `ist-cc-trasformazione` · materia: società e impresa · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-trasformazione` · materia: società e impresa · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2498 c.c., art. 2499 c.c., art. 2500 c.c., art. 2500-bis c.c..
 
@@ -44,20 +44,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- la ditta individuale.La giurisprudenza civile ha in più occasioni posto in evidenza che il recessodi uno dei due soci di una società in nome collettivo e la mancata ricostituzionedella pluralità della compagine sociale entro il termine di sei mesi comportano loscioglimento della società, ma non realizzano una trasformazione societaria aisensi dell’art. 2498 cod. civ.; giacché quando il socio superstite prosegual’attività come imprenditore individuale, si è in presenza di un fenomeno nonsovrapponibile alla continuità soggettiva dell’ente collettivo, con conseguentedistinzione tra la società di persone e l’impresa individuale successivamenteesercitata (sul punto, Sez. — _Corte di Cassazione — penale, sez. 5, n. 27586/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Si applical'articolo 2499 codice civile”;- poiché la fusione e la trasformazione costituiscono forme particolaridi estinzione della società, a seguito delle quali l’attività economica continua, l’espressa previsione della trasmissibilità delle sanzionitributarie — _Corte di Cassazione — civile, sez. 5, n. 14000/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Peraltro, la decisione del Trama di agire in giudizio nei confronti della società in accomandita semplice consentiva pacificamente di evincere o presumere – ai sensi e per gli effetti dell’art. 2499 cod. civ. nel testo applicabile ratione temporis – il suo consenso alla trasformazione, con conseguente liberazione dei soci della preesistente e trasformata società di fatto dalla responsabilità illimitata. — _Corte di Cassazione — civile, sez. 6, n. 32591/2022_ (passaggio letto nel testo integrale della pronuncia)
-- Ulteriore significativa diversità tra le due ipotesi sarebbe poi rappresentata dal fatto che, nel caso di trasformazione della società, il persistere della responsabilità illimitata dei soci non è automatico - come nel caso di cessazione del rapporto sociale - ma subordinato, ai sensi dell'art. 2499 cod. civ., alla mancata liberazione da parte dei creditori, alla quale dovrebbe dunque attribuirsi il valore di una manifestazione di volontà diretta a tener ferma la fallibilità dei soci senza limiti temporali. — _Corte costituzionale, n. 319/2000_ (passaggio letto nel testo integrale della pronuncia)
-- 4565) non è possibile l'applicazione cumulativa degli artt. 2499 e 2503 c.c. e che l'opposizione alla fusione costituisce l'unico strumento apprestato ai creditori sociali per impedire che in conseguenza della fusione stessa si verifichi la liberazione del socio illimitatamente responsabile - ritiene che la disposizione dell'art. — _Corte costituzionale, n. 47/1995_ (passaggio letto nel testo integrale della pronuncia)
-- 2503 c.c.; né può farsi applicazione analogica dell'art. 2499 c.c. che viceversa, in caso di trasformazione di società, prevede il venir meno di tale illimitata responsabilità patrimoniale solo in caso di mancato consenso (espresso o tacito) alla liberazione da parte dei creditori. — _Corte costituzionale, n. 409/1992_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 26776/2026, Corte di Cassazione — civile, sez. 5, n. 26777/2026, Corte di Cassazione — civile, sez. 3, n. 26485/2024, Corte di Cassazione — civile, sez. 1, n. 10325/2024.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 26776/2026, Corte di Cassazione — civile, sez. 5, n. 26777/2026, Corte di Cassazione — penale, sez. 5, n. 27586/2026, Corte di Cassazione — civile, sez. 5, n. 14000/2026, Corte di Cassazione — civile, sez. 3, n. 26485/2024, Corte di Cassazione — civile, sez. 6, n. 32591/2022.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -72,12 +67,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2500-septies c.c. (Trasformazione eterogenea da società di capitali) — testo vigente, aggiornamento archivio n.d., versione `4c50e8973474427e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2500septies
 - art. 2500-octies c.c. (Trasformazione eterogenea in società di capitali) — testo vigente, aggiornamento archivio n.d., versione `67a222715f2bc9f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2500octies
 - art. 2500-novies c.c. (Opposizione dei creditori) — testo vigente, aggiornamento archivio n.d., versione `68c8705a8b1956fe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2500novies
-- Corte di Cassazione — penale, sez. 5, n. 27586/2026 (testo integrale) — versione `d9d4efed206103ab` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026527586S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 14000/2026 (testo integrale) — versione `30dc952672cd6b4c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026514000O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 6, n. 32591/2022 (testo integrale) — versione `6da5802ef6a0d442` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022632591O&rows=1&wt=json
-- Corte costituzionale, n. 319/2000 (testo integrale) — versione `cc1:dbe63c7bb5ff` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/319
-- Corte costituzionale, n. 47/1995 (testo integrale) — versione `cc1:2efef4840560` — https://www.cortecostituzionale.it/scheda-pronuncia/1995/47
-- Corte costituzionale, n. 409/1992 (testo integrale) — versione `cc1:2dee722d561d` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/409
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -85,3 +74,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Trasformazione» → «Trasformazione (c.c., artt. 2498-2500-novies)»); ID invariato
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|319/2000, pronuncia:Corte costituzionale|409/1992, pronuncia:Corte costituzionale|47/1995, pronuncia:Corte di Cassazione — civile|14000/2026, pronuncia:Corte di Cassazione — civile|32591/2022, pronuncia:Corte di Cassazione — penale|27586/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

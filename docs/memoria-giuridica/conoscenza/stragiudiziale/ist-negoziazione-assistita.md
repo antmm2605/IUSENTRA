@@ -1,7 +1,7 @@
 # Negoziazione assistita (d.l. 132/2014)
 
-- ID: `ist-negoziazione-assistita` · materia: stragiudiziale · revisione 11 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-negoziazione-assistita` · materia: stragiudiziale · revisione 13 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** invito a stipulare la convenzione di negoziazione assistita firmato dall'avvocato.
 
@@ -42,21 +42,15 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 2, 3 e 24 della Costituzione - ed ha, per ciò, sollevato, con l'ordinanza in epigrafe - questione di legittimità costituzionale del suddetto art. 3, comma 1, del d.l. n. 132 del 2014, convertito, «relativamente alla parte in cui - disponendo "Chi intende esercitare in giudizio un'azione relativa a una controversia in materia di risarcimento del danno da circolazione di veicoli e natanti deve, tramite il suo avvocato, invitare l'altra parte a stipulare una convenzione di negoziazione assistita" - sottopone la procedibilità dell — _Corte costituzionale, n. 162/2016_ (passaggio letto nel testo integrale della pronuncia)
-- Il termine di decadenza previsto per legge di cui si discute nulla ha a che vedere con il termine di trenta giorni previsto dall’art. 4 d.l. 132/2014 per la risposta all’invito a stipulare la convenzione di negoziazione assistita e decorrente dal momento della ricezione dell’invito» (cfr. — _Corte di Cassazione — civile, sez. 3, n. 2345/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Né la moltiplicazione dei compiti affidati agli avvocati dello Stato (media-conciliazione ex art. 5 del decreto legislativo 4 marzo 2010, n. 28, recante l'«Attuazione dell'articolo 60 della legge 18 giugno 2009, n. — _Corte costituzionale, n. 133/2016_ (passaggio letto nel testo integrale della pronuncia)
-- Infatti, a mente dell’art. 2 d.l. 132/2014 la finalità della negoziazione assistita è “risolvere in via amichevole” una controversia, ma con la peculiarità che è stato approntato uno strumento preventivo volto ad evitare il successivo acc esso alla giustizia. — _Corte di Cassazione — civile, sez. 2, n. 3888/2023_ (passaggio letto nel testo integrale della pronuncia)
-- Diversa, invece, è la finalità (e differenti sono la natura e le modalità) della «negoziazione assistita» introdotta dall'art. 2 del d.l. n. 132 del 2014, che il successivo suo art. — _Corte costituzionale, n. 162/2016_ (passaggio letto nel testo integrale della pronuncia)
-- 162 del 2014; negoziazione assistita ex art. 2 del citato d.l. n. 132 del 2014) è riconducibile alle esigenze di «funzionalità degli uffici giudiziari» che hanno giustificato l'introduzione della disciplina transitoria derogatoria con riguardo ai magistrati (ulteriormente prorogata con riguardo a categorie specifiche). — _Corte costituzionale, n. 133/2016_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «negoziazione_obbligatoria»
 - Regola di Lex «str_negoziazione»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Prove e oneri, Questioni interpretative.
-- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 26412/2026, Corte di Cassazione — civile, sez. 3, n. 21935/2026, Corte costituzionale, n. 266/2019, Corte di Cassazione — civile, sez. 3, n. 3268/2026, Corte di Cassazione — civile, sez. 2, n. 12531/2023, Corte di Cassazione — civile, sez. 3, n. 29672/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28758/2026.
+- Sezioni senza fonte: Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 18 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28758/2026, Corte di Cassazione — civile, sez. 3, n. 26412/2026, Corte di Cassazione — civile, sez. 3, n. 21935/2026, Corte costituzionale, n. 266/2019, Corte costituzionale, n. 162/2016, Corte di Cassazione — civile, sez. 3, n. 3268/2026.
 - Voci di «rimedi» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 
 ## Fonti con versione
@@ -68,10 +62,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2-ter d.l. 132/2014 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 2-ter d.l. 132/2014 (Negoziazione assistita nelle controversie di lavoro) — testo vigente, aggiornamento archivio n.d., versione `7db2b670f7d4ff6f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2014-09-12;132~art2ter
 - art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
-- Corte costituzionale, n. 162/2016 (testo integrale) — versione `cc1:92253397a247` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/162
-- Corte di Cassazione — civile, sez. 3, n. 2345/2026 (testo integrale) — versione `e3491765214c5396` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026302345O&rows=1&wt=json
-- Corte costituzionale, n. 133/2016 (testo integrale) — versione `cc1:1f14282c367d` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/133
-- Corte di Cassazione — civile, sez. 2, n. 3888/2023 (testo integrale) — versione `d66e64cb18c2ca95` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023203888O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -85,3 +75,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|133/2016, pronuncia:Corte di Cassazione — civile|3888/2023, pronuncia:Corte costituzionale|266/2019, pronuncia:Corte di Cassazione — civile|21935/2026, pronuncia:Corte di Cassazione — civile|26412/2026
 - r10 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|3268/2026
 - r11 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:442, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|133/2016, pronuncia:Corte costituzionale|162/2016, pronuncia:Corte di Cassazione — civile|2345/2026, pronuncia:Corte di Cassazione — civile|3888/2023
+- r13 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

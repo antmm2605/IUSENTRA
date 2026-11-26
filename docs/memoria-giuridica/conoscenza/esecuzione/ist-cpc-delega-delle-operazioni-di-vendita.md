@@ -1,7 +1,7 @@
 # Delega delle operazioni di vendita
 
-- ID: `ist-cpc-delega-delle-operazioni-di-vendita` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-delega-delle-operazioni-di-vendita` · materia: esecuzione · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 591-bis c.p.c., art. 591-ter c.p.c..
 
@@ -43,23 +43,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- dell’esecuzione al compimento delle operazioni divendita dell’immobile staggito.Va al riguardo ribadito il principio di diritto, già enunciato da questaCorte, per cui, in tema di espropriazione immobiliare, il professionistadelegato, quale ausiliare del giudice, partecipa alla giurisdizione neilimiti di quanto previsto dall’ordinanza di delega ex art. 591-bis cod.proc. civ. ed è, pertanto, privo di legittimazione a contraddire o aprendere posizione sulla fondatezza o meno di una opposizione agli attiesecutivi, da chiunque proposta (Cass. — _Corte di Cassazione — civile, sez. 3, n. 22290/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 31423/2025, resa in tema di responsabilità del professionistadelegato ex art. 591-bis c.p.c.). N. — _Corte di Cassazione — civile, sez. 3, n. 25966/2026_ (passaggio letto nel testo integrale della pronuncia)
-- - avverso gli atti pronunciati dal giudice dell’esecuzione nel corso delle operazioni di vendita per espropriazione di immobili, delegate al professionista ex art. 591- bis cod. proc. civ., non ha natura né decisoria, né definitiva e, come tale, non è suscettibile di passare in giudicato, sicché non è impugnabile con ricorso per cassazione, né ordinario, né straordinario ai sensi dell’art. — _Corte di Cassazione — civile, sez. 3, n. 6554/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 30, comma 3), ma anche – e, ai fini qui in esame, soprattutto – la circostanza che l'art. 591-bis cod. proc. civ. prevede l'esigenza che l'avviso di vendita contenga l'indicazione (evidentemente, attuale) della destinazione urbanistica del terreno risultante dal certificato (comma quarto) e che al decreto di trasferimento sia «allegato il certificato di destinazione urbanistica […] che conserva validità per un anno dal suo rilascio o, in caso di scadenza, alt — _Corte costituzionale, n. 379/2005_ (passaggio letto nel testo integrale della pronuncia)
-- per euro 320.000,00.In reazione a tale aggiudicazione e all’iter d’asta, gli esecutatiproponevano:- ricorso ex art. 591-ter c.p.c. (datato 3 agosto 2022 edepositato il 9 agosto 2022), con cui chiedevano al Giudicedell’Esecuzione la revoca dell’aggiudicazione e la sospensione dellaprocedura;- ricorso per opposizione agli atti esecutivi ex art. — _Corte di Cassazione — civile, sez. 3, n. 29430/2026_ (passaggio letto nel testo integrale della pronuncia)
-- per errataqualificazione giuridica del ricorso Bisesi-Braidot con conseguenteammissibilità dell’azione con reclamo ex art. 591 ter cod. proc. civ. econseguente ammissibilità del ricorso ex art. — _Corte di Cassazione — civile, sez. 3, n. 27665/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ., l’atto impugnato erainequivocabilmente costituito dall’aggiudicazione disposta dal notaiodelegato.Orbene, com’è noto, gli atti emessi dal professionista delegato nell’ambitodelle operazioni di vendita possono essere esclusivamente reclamati aisensi dell’art. 591-ter cod. proc. civ.La norma in parola ha subìto nel tempo varie modifiche.Dall’inserimento della norma nel codice di rito (ad opera della l. — _Corte di Cassazione — civile, sez. 3, n. 27223/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Va al riguardo ribadito il principio di diritto, già enunciato da questaCorte, per cui, in tema di espropriazione immobiliare, il professionistadelegato, quale ausiliare del giudice, partecipa alla giurisdizione neilimiti di quanto previsto dall’ordinanza di delega ex art. 591-bis cod.proc. civ. ed è, pertanto, privo di legittimazione a contraddire o aprendere posizione sulla fondatezza o meno di una opposizione agli attiesecutivi, da chiunque proposta (Cass. 19/05/2022, n. 16219).2. — _Corte di Cassazione — civile, sez. 3, n. 22290/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 43/2022.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 25966/2026, Corte di Cassazione — civile, sez. 3, n. 6554/2026, Corte costituzionale, n. 379/2005, Corte di Cassazione — civile, sez. 3, n. 29430/2026, Corte di Cassazione — civile, sez. 3, n. 27665/2026, Corte di Cassazione — civile, sez. 3, n. 27223/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -68,12 +63,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 591-ter c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `ae868e6b4a7140a7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art591ter!vig=2022-10-17
 - art. 591-ter c.p.c. (Ricorso al giudice dell'esecuzione) — testo vigente, aggiornamento archivio n.d., versione `7a82ddd46376ec51` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art591ter
 - Corte di Cassazione — civile, sez. 3, n. 22290/2026 (testo integrale) — versione `aeb37ac57314adf4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026322290S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 25966/2026 (testo integrale) — versione `e469f86a28e96c87` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325966O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 6554/2026 (testo integrale) — versione `085b832d5396603c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026306554O&rows=1&wt=json
-- Corte costituzionale, n. 379/2005 (testo integrale) — versione `cc1:800f5da855dc` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/379
-- Corte di Cassazione — civile, sez. 3, n. 29430/2026 (testo integrale) — versione `0900438d294ebb5c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329430O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 27665/2026 (testo integrale) — versione `1d6e2233c1e524ac` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327665O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 27223/2026 (testo integrale) — versione `cae207c559f06994` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327223O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -81,3 +70,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|379/2005, pronuncia:Corte di Cassazione — civile|27223/2026, pronuncia:Corte di Cassazione — civile|27665/2026, pronuncia:Corte di Cassazione — civile|29430/2026, pronuncia:Corte di Cassazione — civile|6554/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25966/2026

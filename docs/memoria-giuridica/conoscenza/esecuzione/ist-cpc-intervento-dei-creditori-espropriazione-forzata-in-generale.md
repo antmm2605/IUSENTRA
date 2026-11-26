@@ -1,7 +1,7 @@
 # Intervento dei creditori (espropriazione forzata in generale)
 
-- ID: `ist-cpc-intervento-dei-creditori-espropriazione-forzata-in-generale` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-intervento-dei-creditori-espropriazione-forzata-in-generale` · materia: esecuzione · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 498 c.p.c., art. 499 c.p.c., art. 500 c.p.c..
 
@@ -44,31 +44,20 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- eseguita dopo l'iscrizione dell'ipoteca a garanzia del credito del creditore procedente o di un creditore intervenuto che ha chiesto di far subastare la cosa pignorata come libera da tale diritto d'uso e quando l'usuario ha ricevuto l'avviso della pendenza della procedura esecutiva con la notifica di un atto contenente le indicazioni previste dall'art. 498 c.p.c.». — _Corte costituzionale, n. 151/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il creditore fondiario, infatti, in quanto titolare del diritto di ipoteca, deve essere sempre avvisato dell'espropriazione del bene ipotecato, ai sensi dell'art. 498 del codice di procedura civile. — _Corte costituzionale, n. 211/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Fondati sono anche il secondo ed il terzo motivo, che, inquanto entrambi relativi alla denunciata indeterminatezza ed illiquiditàdel credito, sono qui trattati congiuntamente.Come è noto, ai fini di un valido intervento nella proceduraesecutiva ai sensi dell’art. 499 c.p.c., oltre al rispetto di forme ritualiben individuate da verificare anche d’ufficio, il credito deve possederei requisiti di certezza, liquidità ed esigibilità richiesti dall’art. — _Corte di Cassazione — civile, sez. 3, n. 18230/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ) e salva la necessità, per il creditore, di effettuare un intervento ex art. 499 c.p.c. nel caso di eventuale riforma in aumento rispetto allasentenza di primo grado. — _Corte di Cassazione — civile, sez. 3, n. 573/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 499, primo comma, del codice di procedura civile, promosso dal Giudice dell'esecuzione del Tribunale ordinario di Napoli - sezione distaccata di Pozzuoli, nel procedimento vertente tra Di Francia Camillo ed altri e il Comune di Pozzuoli ed altro, con ordinanza del 15 luglio 2010, iscritta al n. — _Corte costituzionale, n. 202/2011_ (passaggio letto nel testo integrale della pronuncia)
-- 586 c.p.c.); il che trova correlativo e significativo riscontro nella tradizionale distinzione tra azione espropriativa, riservata ai creditori titolati (che infatti possono compiere atti di espropriazione, ex art. 500 c.p.c.), e azione meramente satisfattiva, propria N. — _Corte di Cassazione — civile, sez. 3, n. 32143/2023_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 26764/2026, Corte di Cassazione — civile, sez. 3, n. 31620/2025, Corte di Cassazione — civile, sez. 3, n. 17647/2025, Corte di Cassazione — civile, sez. 3, n. 23756/2025.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 26764/2026, Corte costituzionale, n. 151/2026, Corte di Cassazione — civile, sez. 3, n. 31620/2025, Corte di Cassazione — civile, sez. 3, n. 17647/2025, Corte costituzionale, n. 211/2024, Corte di Cassazione — civile, sez. 3, n. 18230/2026.
 
 ## Fonti con versione
 - art. 498 c.p.c. (Avviso ai creditori iscritti) — testo vigente, aggiornamento archivio n.d., versione `06818e395240f1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art498
 - art. 499 c.p.c. (Intervento) — testo vigente, aggiornamento archivio n.d., versione `eca91e2cae42848b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art499
 - art. 500 c.p.c. (Effetti dell'intervento) — testo vigente, aggiornamento archivio n.d., versione `2f62ebe10ec626bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art500
-- Corte costituzionale, n. 151/2026 (testo integrale) — versione `cc1:f28e57c96b31` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/151
-- Corte costituzionale, n. 211/2024 (testo integrale) — versione `cc1:71ed7c4002b6` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/211
-- Corte di Cassazione — civile, sez. 3, n. 18230/2026 (testo integrale) — versione `3c4302ffa2b2c661` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026318230O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 573/2026 (testo integrale) — versione `9b2d667fe42806f0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026300573S&rows=1&wt=json
-- Corte costituzionale, n. 202/2011 (testo integrale) — versione `cc1:1321d18aaa78` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/202
-- Corte di Cassazione — civile, sez. 3, n. 32143/2023 (testo integrale) — versione `0e6a5a1af092506d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023332143S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -76,3 +65,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|32143/2023, pronuncia:Corte di Cassazione — civile|17647/2025
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|151/2026, pronuncia:Corte costituzionale|202/2011, pronuncia:Corte costituzionale|211/2024, pronuncia:Corte di Cassazione — civile|18230/2026, pronuncia:Corte di Cassazione — civile|32143/2023, pronuncia:Corte di Cassazione — civile|573/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

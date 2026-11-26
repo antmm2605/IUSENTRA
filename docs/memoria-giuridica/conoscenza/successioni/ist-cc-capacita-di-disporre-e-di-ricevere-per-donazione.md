@@ -1,7 +1,7 @@
 # Capacità di disporre e di ricevere per donazione
 
-- ID: `ist-cc-capacita-di-disporre-e-di-ricevere-per-donazione` · materia: successioni · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-capacita-di-disporre-e-di-ricevere-per-donazione` · materia: successioni · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 774 c.c., art. 775 c.c., art. 776 c.c., art. 777 c.c..
 
@@ -43,18 +43,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 114 del 2019, secondo la quale l'art. 774 cod. civ., che vieta ad alcuni soggetti la capacità di donare, non è applicabile nei confronti dei beneficiari di unamministratore di sostegno e che gli unici limiti possono essere posti dal giudice tutelare. — _Corte di Cassazione — penale, sez. 2, n. 18125/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ., per il testamento; art. 775 cod. civ., per la donazione). — _Corte costituzionale, n. 111/2025_ (passaggio letto nel testo integrale della pronuncia)
-- , nonché degli artt. 778 e 782 cod. civ. per aver la Corte dAppello ritenuto la nullità della procura a donare di cui al mandato redatto presso il Consolato generale di Italia a Londra del 27 aprile 1999. — _Corte di Cassazione — civile, sez. U, n. 22384/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 479489-01 con riferimento all’inapplicabilità dell’art. 778 cod. civ. sui limiti del mandato a donare in negotium mixtum cum donatione e d è ugualmente valido nella fattispecie,in quanto l’art. — _Corte di Cassazione — civile, sez. 2, n. 10979/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 114/2019, Corte di Cassazione — civile, sez. 3, n. 15880/2025, Corte costituzionale, n. 206/2008, Corte costituzionale, n. 114/2019, Corte di Cassazione — civile, sez. 3, n. 9810/2024.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 18125/2026, Corte costituzionale, n. 114/2019, Corte di Cassazione — civile, sez. 3, n. 15880/2025, Corte costituzionale, n. 111/2025, Corte costituzionale, n. 168/2023, Corte costituzionale, n. 206/2008.
 
 ## Fonti con versione
 - art. 774 c.c. (Capacità di donare) — testo vigente, aggiornamento archivio n.d., versione `f2be8c7c4672cf26` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art774
@@ -65,10 +62,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 779 c.c. (Donazione a favore del tutore o protutore) — testo vigente, aggiornamento archivio n.d., versione `23ab0b00b4f35580` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art779
 - art. 781 c.c. (Donazione tra coniugi) — testo vigente, aggiornamento archivio n.d., versione `61bcd755465c0298` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art781
 - art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
-- Corte di Cassazione — penale, sez. 2, n. 18125/2026 (testo integrale) — versione `b9d42a382bfc6af4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026218125S&rows=1&wt=json
-- Corte costituzionale, n. 111/2025 (testo integrale) — versione `cc1:4989ff09f777` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/111
-- Corte di Cassazione — civile, sez. U, n. 22384/2025 (testo integrale) — versione `7ed4d5c0fd3608e2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025U22384O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 10979/2024 (testo integrale) — versione `b7e30f679a4dc9f0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024210979O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -76,3 +69,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte costituzionale|111/2025
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:447bis, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|111/2025, pronuncia:Corte di Cassazione — civile|10979/2024, pronuncia:Corte di Cassazione — civile|22384/2025, pronuncia:Corte di Cassazione — penale|18125/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

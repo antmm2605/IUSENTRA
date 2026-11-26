@@ -1,7 +1,7 @@
 # Cessione dei beni ai creditori
 
-- ID: `ist-cc-cessione-dei-beni-ai-creditori` · materia: contratti · revisione 3 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-cessione-dei-beni-ai-creditori` · materia: contratti · revisione 5 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1977 c.c., art. 1978 c.c., art. 1979 c.c., art. 1980 c.c..
 
@@ -45,18 +45,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- zioni minime previste dalla legge fallimentare, senza che alcun rilievo assuma l'eventuale colpa del debitore che, in caso di consegna dei beni, ha esaurito la sua prestazione, ove non sia prevista la sua liberazione immediata ed invece operi il trasferimento in favore degli organi della procedura della legittimazione a disporre dei beni ceduti ex art. 1977 c.c.» (cfr. — _Corte di Cassazione — civile, sez. 1, n. 18833/2024_ (passaggio letto nel testo integrale della pronuncia)
-- civ.), trovando fondamento nell'amministrazionedel patrimonio del debitore, oggetto della garanzia patrimoniale generica,direttamente da parte dei creditori (art. 1979 cod. civ.), e nella relativaindisponibilità da parte del debitore cedente.12.10. — _Corte di Cassazione — civile, sez. 3, n. 20425/2026_ (passaggio letto nel testo integrale della pronuncia)
-- imbarcazione, con conseguente risoluzione del contratto di leasing, ha osservato che la polizza assicurativa era stata stipulata dal solo utilizzatore, senza previsione di vincolo in favore della proprietaria dell’imbarcazione, e che il contratto, concluso dall’utilizzatore e da Generali Italia s.p.a., era da ricondurre alla fattispecie di cui all’art. 1981 cod. civ. in favore di Hypo Bank, cosicché ‹‹ il contraente non a veva legittimazione a chiedere l’accertamento dell’obbligo indennitario “… a termini di polizza, in misura pari al danno complessivamente patito dall’imbarcazione” e la condanna dell’assicuratrice al pagamento dell’indennizzo a favore del soggetto cui spettava››; ha aggiunto che, ‹‹ …in assen — _Corte di Cassazione — civile, sez. 3, n. 7928/2024_ (passaggio letto nel testo integrale della pronuncia)
-- che obbliga la banca in caso di pegno irregolare a restituire la somma o la parte di merci eccedenti l’ammontare dei crediti garantiti, l’art. 1982 cod.civ., a mente del quale nella cessione dei beni ai creditori, il residuo, dopo la ripartizione tra i creditori delle somme ricavate in proporzione dei rispettivi crediti, spetta al debitore, l’art. — _Corte di Cassazione — civile, sez. 3, n. 4299/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Ha osservato in proposito la difesa che nei riguardi delle parti private è stata resa, in data 27 gennaio 1984, sentenza di omologazione del concordato oramai passata in cosa giudicata, in base alla quale nella liquidazione ci si doveva attenere all'art. 1982 del codice civile secondo cui il residuo spetta al debitore; l'eventuale accoglimento della questione, a parere della difesa, "mai potrebbe retroagire nella nostra fattispecie" essendo impeditiva la preclusione del giudicato rappresentato dalla citata sentenza di omologazione. — _Corte costituzionale, n. 471/1994_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 18833/2024, Corte di Cassazione — civile, sez. 3, n. 20425/2026, Corte di Cassazione — civile, sez. 3, n. 7928/2024, Corte di Cassazione — civile, sez. 3, n. 4299/2024, Corte costituzionale, n. 471/1994.
 
 ## Fonti con versione
 - art. 1977 c.c. (Nozione) — testo vigente, aggiornamento archivio n.d., versione `d8354340c2f9b552` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1977
@@ -73,13 +70,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2949 c.c. (Prescrizione in materia di società) — testo vigente, aggiornamento archivio n.d., versione `4ce0de036e914aa4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2949
 - art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
-- Corte di Cassazione — civile, sez. 1, n. 18833/2024 (testo integrale) — versione `6180086f52c46e5a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024118833O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 20425/2026 (testo integrale) — versione `087accb820e382cd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026320425O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 7928/2024 (testo integrale) — versione `872de110816d5f35` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024307928O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 4299/2024 (testo integrale) — versione `7b3b6e8b0036daa4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024304299O&rows=1&wt=json
-- Corte costituzionale, n. 471/1994 (testo integrale) — versione `cc1:8c1c5273aa69` — https://www.cortecostituzionale.it/scheda-pronuncia/1994/471
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2939, norma:cc:2949, norma:cpc:22, norma:dlgs206:33, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|471/1994, pronuncia:Corte di Cassazione — civile|18833/2024, pronuncia:Corte di Cassazione — civile|20425/2026, pronuncia:Corte di Cassazione — civile|4299/2024, pronuncia:Corte di Cassazione — civile|7928/2024
+- r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

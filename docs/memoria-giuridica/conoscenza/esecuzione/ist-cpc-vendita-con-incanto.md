@@ -1,7 +1,7 @@
 # Vendita con incanto
 
-- ID: `ist-cpc-vendita-con-incanto` · materia: esecuzione · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-vendita-con-incanto` · materia: esecuzione · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 576 c.p.c., art. 577 c.p.c., art. 578 c.p.c., art. 579 c.p.c..
 
@@ -45,20 +45,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 788 c.p.c., in uno con ladecisione di vendita dell’immobile, era soggetta alla disciplina di cui all’art.576 c.p.c.. — _Corte di Cassazione — civile, sez. 2, n. 24678/2026_ (passaggio letto nel testo integrale della pronuncia)
-- per procedere al trasferimento, non poteva incidere sull’antecedente termine perentorio per il pagamento del prezzo al cui rispetto era tenuta l’aggiudicatari a , onde non incorrere nelle conseguenze previste dall’ art.578 cod.proc.civ. 7-In conclusione, il ricorso va integralmente rigettato. — _Corte di Cassazione — civile, sez. 1, n. 30159/2023_ (passaggio letto nel testo integrale della pronuncia)
-- endita disposta dal commissario giudiziale andava assoggettata al codice di procedura civile (affermazione quantomeno discutibile, dato il tenore letterale del bando che richiedeva invece l'assoluta informalità della gara) e pur avendo ritenuto la vendita svolta con le modalità “senza incanto” e dunqueapplicabile il disposto normativo dettato dall’art. 579 cod. proc. civ. - aveva ritenuto illegittima la delega a presenziare alla gara rilasciata al Guarnaschelli, nonostante quest’ultimo avesse una procura speciale, come prescritto da quest’ultima norma,ed aveva al contrario richiesto il rilascio di una procura autenticata dal notaio. — _Corte di Cassazione — civile, sez. 1, n. 1466/2026_ (passaggio letto nel testo integrale della pronuncia)
-- vendosi, nella ricostruzione della fattispecie concreta, tenere conto che Marcello Carmine Tarantino non poteva acquistare in nome proprio gli immobili oggetto della procedura esecutiva pendente a suo carico dinanzi al T ribunale di Lecce , in quanto era, appunto, l’esecutatoe gli era, quindi, preclusa la partecipazione all ’ incanto, a norma dell’art. 579 cod. proc. civ. Giova ribadire che il fondamento dell’esperibilità dell’azione di ingiustificato arricchimento nel caso di rapporto a titolo gratuito tra l’arricchito e il terzo intermediario è stata correttamente individuata dalla sentenza impugnata anche sulla base della fattispecie tipica di cui all’art. — _Corte di Cassazione — civile, sez. 3, n. 32808/2025_ (passaggio letto nel testo integrale della pronuncia)
-- La cauzioneprevista dall'articolo 580 del codice di procedura civile è prestata alconcessionario ed è fissata, per ogni incanto, nella misura del dieci percento del prezzo base).8.4. — _Corte di Cassazione — civile, sez. 3, n. 21982/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Entro tale prospettiva si richiamano l'ipotesi dell'offerta già formulata o situazioni di fatto concretamente assimilabili (come, ad es., quella del soggetto già invitato ad una licitazione privata o che abbia già depositato cauzione ex art.580 cod. proc. civ. nella vendita all'incanto di immobili ecc.), quali inequivoci elementi indicativi della "serietà" dell'aspettativa coltivata, così da poter sicuramente ritenere integrati nei confronti di quei soggetti, in assenza di elementi patologici di evidente segno contrario (ad es., l'assenza dei requisiti di legge legittimanti l'offerta avanzata), i requis — _Corte di Cassazione — penale, sez. U, n. 30016/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 26427/2026, Corte di Cassazione — penale, sez. 7, n. 14004/2025, Corte di Cassazione — civile, sez. 3, n. 14194/2026, Corte costituzionale, n. 335/2004.
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 26427/2026, Corte di Cassazione — civile, sez. 2, n. 24678/2026, Corte di Cassazione — penale, sez. 7, n. 14004/2025, Corte di Cassazione — civile, sez. 1, n. 30159/2023, Corte di Cassazione — civile, sez. 3, n. 14194/2026, Corte di Cassazione — civile, sez. 1, n. 1466/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -81,12 +76,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 590 c.p.c. (Provvedimento di assegnazione) — testo vigente, aggiornamento archivio n.d., versione `7942e9dd25323168` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art590
 - art. 590-bis c.p.c. (Assegnazione a favore di un terzo) — testo vigente, aggiornamento archivio n.d., versione `fe5e0e3ed4d71dc8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art590bis
 - art. 591 c.p.c. (Provvedimento di amministrazione giudiziaria o di incanto) — testo vigente, aggiornamento archivio n.d., versione `3e8fedaa360694b7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art591
-- Corte di Cassazione — civile, sez. 2, n. 24678/2026 (testo integrale) — versione `86f6a11eac8af4fe` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224678S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 30159/2023 (testo integrale) — versione `ccb420a48889fc25` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023130159O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 1466/2026 (testo integrale) — versione `d5157f2b473c2f5f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026101466O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 32808/2025 (testo integrale) — versione `fe06313088c481e8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025332808S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 21982/2026 (testo integrale) — versione `2c8ae1cf6e0616d5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026321982O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. U, n. 30016/2024 (testo integrale) — versione `315f6550e1bcd956` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024U30016S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -95,3 +84,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|30016/2024, pronuncia:Corte di Cassazione — civile|26427/2026
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:615
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|1466/2026, pronuncia:Corte di Cassazione — civile|21982/2026, pronuncia:Corte di Cassazione — civile|24678/2026, pronuncia:Corte di Cassazione — civile|30159/2023, pronuncia:Corte di Cassazione — civile|32808/2025, pronuncia:Corte di Cassazione — penale|30016/2024
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

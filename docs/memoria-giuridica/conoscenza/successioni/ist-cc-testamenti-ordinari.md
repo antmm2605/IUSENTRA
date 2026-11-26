@@ -1,7 +1,7 @@
 # Testamenti ordinari
 
-- ID: `ist-cc-testamenti-ordinari` · materia: successioni · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-testamenti-ordinari` · materia: successioni · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 601 c.c., art. 602 c.c., art. 603 c.c., art. 604 c.c..
 
@@ -45,20 +45,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 581 c.c.Il Tribunale rilevava, sulla base delle risultanze della C.T.U.grafologica, che la scheda testamentaria recava una firma autografaapposta all’interno del corpo del testo (rigo 21), e non in calce alledisposizioni, in violazione dell’art. 602 c.c., mentre risultava nonautografa la sottoscrizione finale. — _Corte di Cassazione — civile, sez. 2, n. 12981/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Ha quindi operato un parallelismo con l’art. 603 c.c., osservando che la norma non dice come l’indicazione del luogo debba essere fatta; ha osservato ancora che l’indicazione è stabilita dalla legge notarile, che, nella formazione degli atti pubblici, richiede che sia indicato non solo il Comune, ma anche il locus loci. — _Corte di Cassazione — civile, sez. 2, n. 9763/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 7.4.2000 n.4344), in base all'art.603 cod. civ. richiede normalmente la presenza solo di due testimoni, ma secondo l'ultimo comma addirittura di quattro testimoni solo quando il non vedente sia anche muto, sordo, o sordomuto, il testamento olografo del non vedente è regolato dalla L. — _Corte di Cassazione — civile, sez. 2, n. 1431/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Ed allora, se resta controvertibile, agli effetti civili, la natura giuridica del testamento - ovvero se trattasi di testamento segreto ex art. 604 cod. civ., in presenza dei requisiti formali richiesti dalla legge - certo è che, secondo l'incensurabile incedere argomentativo dell'ordinanza impugnata, trattasi di atto di ultima volontà che risulta formato sin dal 2007, sottoscritto alla presenza del notaio dal testatore e dal notaio conservato in plico sigillato agli atti, sino alla pubblicazione attes — _Corte di Cassazione — penale, sez. 5, n. 38220/2022_ (passaggio letto nel testo integrale della pronuncia)
-- e non l’impugnazione ai sensi dell’art. 606 c.c. La Corte d’Appello, con sentenza del 2018, rigettò l’appello, ritenendo che non fosse necessaria l’impugnazione del testamento con querela di falso ma il disconoscimento ex art. — _Corte di Cassazione — civile, sez. 2, n. 24375/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Unica ipotesi in cui è riconosciuta in giurisprudenza la validità del testamento nel caso in cui il testatore si sia fatto guidare la mano riguarda l’ipotesi in cui abbia vergato la data della scheda con maggiore chiarezza ovvero un elemento la cui mancanza comporta solo l'annullabilità e non la nullità del testamento ex art. 606, commi 1 e 2, c.c.(v. — _Corte di Cassazione — civile, sez. 2, n. 9319/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 20524/2026, Corte di Cassazione — civile, sez. 2, n. 12793/2026, Corte di Cassazione — civile, sez. 2, n. 27585/2024, Corte costituzionale, n. 46/1973.
+- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 20524/2026, Corte di Cassazione — civile, sez. 2, n. 12981/2026, Corte di Cassazione — civile, sez. 2, n. 12793/2026, Corte di Cassazione — civile, sez. 2, n. 9763/2025, Corte di Cassazione — civile, sez. 2, n. 27585/2024, Corte di Cassazione — civile, sez. 2, n. 1431/2024.
 
 ## Fonti con versione
 - art. 601 c.c. (Forme) — testo vigente, aggiornamento archivio n.d., versione `d8c57cac816a2e36` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art601
@@ -71,12 +66,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 608 c.c. (Ritiro di testamento segreto od olografo) — testo vigente, aggiornamento archivio n.d., versione `aae8f744215e023d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art608
 - art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
 - art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
-- Corte di Cassazione — civile, sez. 2, n. 12981/2026 (testo integrale) — versione `f47d8159a57fa2da` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026212981O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 9763/2025 (testo integrale) — versione `2cd03239ed624fd2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025209763S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 1431/2024 (testo integrale) — versione `a68d78211a21eccc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024201431O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 38220/2022 (testo integrale) — versione `83159e76c60c5cb5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2022538220S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 24375/2025 (testo integrale) — versione `43eb61f15cb52768` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025224375O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 9319/2025 (testo integrale) — versione `542eb564b37379ab` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025209319O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -84,3 +73,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|9319/2025, pronuncia:Corte di Cassazione — civile|20524/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:22, norma:cpc:25, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12981/2026, pronuncia:Corte di Cassazione — civile|1431/2024, pronuncia:Corte di Cassazione — civile|24375/2025, pronuncia:Corte di Cassazione — civile|9319/2025, pronuncia:Corte di Cassazione — civile|9763/2025, pronuncia:Corte di Cassazione — penale|38220/2022
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Delitti contro l'autorità delle decisioni giudiziarie
 
-- ID: `ist-cp-delitti-contro-l-autorita-delle-decisioni-giudiziarie` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-l-autorita-delle-decisioni-giudiziarie` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 385 c.p., art. 386 c.p., art. 387 c.p., art. 387-bis c.p..
 
@@ -42,21 +42,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- prevede un generale divieto di concessione di benefici penitenziari al condannato che sia stato riconosciuto colpevole di condotte di evasione ai sensi dell'art. 385 del codice penale, mentre il successivo comma 2 estende l'applicazione di questo divieto anche al condannato nei cui confronti sia stata disposta la revoca delle misure alternative dell'affidamento in prova al servizio sociale (art. — _Corte costituzionale, n. 149/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 385, terzo comma, del codice penale, promosso dal Tribunale ordinario di Pisa, sezione penale, in composizione monocratica, nel procedimento penale a carico di H. — _Corte costituzionale, n. 107/2025_ (passaggio letto nel testo integrale della pronuncia)
-- (capo 1), e di procurata evasione,di cui all’art. 386 cod. pen. (capo 2).1.1. — _Corte di Cassazione — penale, sez. 5, n. 40186/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 024 della CORTE APPELLO di VENEZIAdato avviso alle parti; udita la relazione svolta dal Consigliere MARIELLA IANNICIELLO; 49/RG 21704 RITENUTO IN FATTO E CONSIDERATO IN DIRITTO letto il ricorso proposto nell'interesse di Matteo Carpignani avverso la sentenza in epigrafe con cui è stato dichiarato non doversi procedere in ordine al reato di cui all'art. 386 cod. pen. perché estinto per intervenuta prescrizione e sono state altresì confermate le statuizioni civili; esaminati gli atti e il provvedimento impugnato; ritenuto che il ricorso è inammissibile perché manifestamente infondato posto che - in virtù del principio di immanenza della costituzione di parte civile- ai fini della conferma delle statuizioni civi — _Corte di Cassazione — penale, sez. 7, n. 41327/2025_ (passaggio letto nel testo integrale della pronuncia)
-- pen., la quale reputa punibile a titolo di evasione il soggetto che, pur non ancora raggiunto da un provvedimento giudiziario, sia stato arrestato in flagranza dalla polizia giudiziaria, come pure dalla lettura di altre disposizioni operata dalla suprema Corte, quale, ad esempio, il successivo art. 386 cod. pen., costantemente interpretato nel senso di una sua applicazione anche all'ipotesi di procurata evasione dai domiciliari. — _Corte costituzionale, n. 107/2025_ (passaggio letto nel testo integrale della pronuncia)
-- lanormativa…allo scopo di approfondire la personalità del ristretto, non potendoallo stato formulare alcuna proposta trattamentale né in ordine all’istanza dimisure alternative»).Ha, altresì, rilevato, «in punto di pericolosità sociale», che l’XXXXX risultaindagato per reati di falso nonché deferito, nel gennaio 2020, per minaccia eviolazione dell’art. 387 cod. pen., fatti commessi anch’essi in danno dell’exmoglie, che uno dei figli è pluripregiudicato e recentemente sottoposto a misuracautelare custodiale e che il datore di lavoro del condannato risulta gravato daprecedenti di polizia.Alla luce di ciò, il Tribunale ha ritenuto «prematura» l’istanza voltaall’ottenimento del beneficio di cui all’art. — _Corte di Cassazione — penale, sez. 1, n. 39477/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 40442/2026, Corte di Cassazione — penale, sez. 6, n. 40015/2026, Corte di Cassazione — penale, sez. 7, n. 40035/2026, Corte costituzionale, n. 24/2025, Corte di Cassazione — penale, sez. 7, n. 3516/2026, Corte costituzionale, n. 85/2008.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 188/2023.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 25 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 40442/2026, Corte di Cassazione — penale, sez. 6, n. 40015/2026, Corte di Cassazione — penale, sez. 7, n. 40035/2026, Corte costituzionale, n. 149/2026, Corte costituzionale, n. 107/2025, Corte costituzionale, n. 24/2025.
 
 ## Fonti con versione
 - art. 385 c.p. (Evasione) — testo vigente, aggiornamento archivio n.d., versione `9ccb11d0ff8814d5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art385
@@ -76,11 +70,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
 - art. 20 c.p.c. (Foro facoltativo per le cause relative a diritti di obbligazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `a85515452e1b2416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art20
 - art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
-- Corte costituzionale, n. 149/2026 (testo integrale) — versione `cc1:2f482dffeb2a` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/149
-- Corte costituzionale, n. 107/2025 (testo integrale) — versione `cc1:009d3f132e7e` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/107
-- Corte di Cassazione — penale, sez. 5, n. 40186/2026 (testo integrale) — versione `0a194cc2f5ffa33a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540186S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 7, n. 41327/2025 (testo integrale) — versione `43059004e6449382` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025741327O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 39477/2026 (testo integrale) — versione `53b301696ca4dfbc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026139477S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -88,3 +77,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40186/2026, pronuncia:Corte costituzionale|116/1974
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:20, norma:cpc:21, norma:cpp:4, norma:cpp:6
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|107/2025, pronuncia:Corte costituzionale|149/2026, pronuncia:Corte di Cassazione — penale|39477/2026, pronuncia:Corte di Cassazione — penale|40186/2026, pronuncia:Corte di Cassazione — penale|41327/2025
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

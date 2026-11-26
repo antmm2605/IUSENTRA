@@ -1,7 +1,7 @@
 # Associazioni non riconosciute e comitati
 
-- ID: `ist-cc-associazioni-non-riconosciute-e-dei-comitati` · materia: persone ed enti · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-associazioni-non-riconosciute-e-dei-comitati` · materia: persone ed enti · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 36 c.c., art. 37 c.c., art. 38 c.c., art. 39 c.c..
 
@@ -38,23 +38,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- 291); che l'addizione, sollecitata a questa Corte, si colora di una valenza eminentemente creativa e non è "a rime costituzionalmente obbligate"; che, a fronte della multiforme realtà degli studi professionali, contraddistinta dalla coesistenza dei disparati assetti organizzativi, che l'accordo degli associati prefigura (art. 36 del codice civile), e dal vario atteggiarsi dei rapporti di lavoro, secondo i tratti dell'autonomia o di un coordinamento più incisivo delle prestazioni, la discrezionalità del legislatore può modulare l'obbligazione assicurativa secondo schemi molteplici, che individuino in maniera univoca e coerente, in questa variegata gamma di fattispecie, le situazioni meritev — _Corte costituzionale, n. 25/2016_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Gli enti e lesocietà di formazione che erogano prestazioni formative non possono,infatti, essere considerate, oggettivamente, come organismi aventi finalitàsimili a quelle di enti di diritto pubblico aventi scopo di istruzione,nonostante l’accesso a finanziamenti attraverso il fondo gestito danatura associativa ex art. 36 c.c. e dotato di personalità giuridica (art. — _Corte di Cassazione — civile, sez. 5, n. 21600/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Quest’ultimo costituisce, infatti, un soggetto giuridico di natura associativa ex art. 36 c.c.e dotato di personalità giuridica (art. — _Corte di Cassazione — civile, sez. 5, n. 21601/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Anche gli enti privi di personalità giuridica, fra cui le associazioni non riconosciute, sono autonomi centri di imputazione di situazioni giuridiche soggettive, in virtù di un principio di alterità che si fonda sulla loro struttura organizzativa (art. 36 cod. civ.), sull'elemento patrimoniale (art. — _Corte costituzionale, n. 86/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Per quanto interessa nella presente sede,l’accertamento era notificato anche al contribuente in epigrafe,Vicepresidente del Consiglio Direttivo e “mastro pizzaiolo”(professionalità pubblicizzata sul menù del ristorante) in qualità dicoobbligato solidale, ai sensi dell’art. 38 c.c., per avere avuto un ruolodi gestione dell’associazione.Quest’ultimo impugnò l’avviso dinanzi alla CTP di Caltanissetta, laquale, nel contraddittorio con l’Ufficio, accolse il ricorso, ritenendo chenon fosse stata provata l’ingerenza dello stesso nella gestionedell’associazione ai sensi e per gli effetti dell’art. — _Corte di Cassazione — civile, sez. 5, n. 28132/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La differenza delle associazioni non riconosciute rispetto a quelle dotate di personalità giuridica riguarda essenzialmente il piano dei rapporti esterni (art. 38 cod. civ.), in quanto proprio la mancanza del riconoscimento si frappone all'autonomia patrimoniale perfetta dell'ente. — _Corte costituzionale, n. 86/2025_ (passaggio letto nel testo integrale della pronuncia)
-- to di lavoro subordinato non assistito da stabilità e fatto valere solidalmente nei confronti di un datore di lavoro, costituito da un'associazione riconosciuta, e dei soggetti che abbiano agito in nome e per conto della stessa e che siano perciò responsabili - con un'asserita qualificazione di fideiussori ex lege dell'associazione - ai sensi dell'art. 38 del codice civile; che dall'ordinanza si apprende che la questione è stata sollevata nel giudizio promosso da un dipendente di un'associazione non riconosciuta, licenziato oralmente, per l'accertamento della nullità del licenziamento e la conseguente reintegrazione nel posto di lavoro, nonché per la condanna solidale, al pagamento di differenze salariali maturate n — _Corte costituzionale, n. 79/2000_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
-- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 29623/2026, Corte costituzionale, n. 153/2026, Corte di Cassazione — civile, sez. L, n. 24904/2026, Corte di Cassazione — civile, sez. 1, n. 23877/2026, Corte costituzionale, n. 86/2025, Corte di Cassazione — civile, sez. 5, n. 29140/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 23 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 29623/2026, Corte di Cassazione — civile, sez. 5, n. 21600/2026, Corte di Cassazione — civile, sez. 5, n. 21601/2026, Corte costituzionale, n. 153/2026, Corte costituzionale, n. 86/2025, Corte costituzionale, n. 25/2016.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -69,12 +64,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 2944 c.c. (Interruzione per effetto di riconoscimento) — testo vigente, aggiornamento archivio n.d., versione `5d8dcfb7aa0d0cc7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2944
 - art. 2966 c.c. (Cause che impediscono la decadenza) — testo vigente, aggiornamento archivio 29/04/2026, versione `5b6423cb22a12a07` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2966
 - art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
-- Corte costituzionale, n. 25/2016 (testo integrale) — versione `cc1:cb16f351cc3a` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/25
-- Corte di Cassazione — civile, sez. 5, n. 21600/2026 (testo integrale) — versione `67576988d7a6da69` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026521600O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 21601/2026 (testo integrale) — versione `7b8566eb4f622777` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026521601O&rows=1&wt=json
-- Corte costituzionale, n. 86/2025 (testo integrale) — versione `cc1:0a2114f049a6` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/86
-- Corte di Cassazione — civile, sez. 5, n. 28132/2026 (testo integrale) — versione `f2ee69bbc2971243` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528132O&rows=1&wt=json
-- Corte costituzionale, n. 79/2000 (testo integrale) — versione `cc1:8496c7bc254b` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/79
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -83,3 +72,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2944, norma:cc:2966, norma:cpc:447bis, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Associazioni non riconosciute e dei comitati» → «Associazioni non riconosciute e comitati»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|79/2000, pronuncia:Corte costituzionale|86/2025, pronuncia:Corte di Cassazione — civile|21600/2026, pronuncia:Corte di Cassazione — civile|21601/2026, pronuncia:Corte di Cassazione — civile|28132/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|25/2016

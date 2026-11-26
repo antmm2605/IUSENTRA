@@ -1,7 +1,7 @@
 # Prescrizioni presuntive
 
-- ID: `ist-cc-prescrizioni-presuntive` · materia: prescrizione e decadenza · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-prescrizioni-presuntive` · materia: prescrizione e decadenza · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2954 c.c., art. 2955 c.c., art. 2956 c.c., art. 2957 c.c..
 
@@ -41,11 +41,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Ma anche ove si fosse trattato di una prescrizion e presuntiv a , disciplinatadagli artt. 2954 c.c. e seguenti cod. — _Corte di Cassazione — civile, sez. 2, n. 28074/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Il Giudice di pace di Bari dichiarava inammissibile larichiesta di liquidazione, sostenendo che essa era tardiva sulla basedel rilievo d’ufficio della prescrizione presuntiva e della ritenutaapplicabilità dell’art. 2956 c.c. alla materia del gratuito patrocinio.3. — _Corte di Cassazione — civile, sez. 2, n. 28726/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2935 c.c., può farsi riferimento all’art. 2957 c.c., poiché entrambe le ipotesi di prescrizione (ordinaria e presuntiva) esigono l’accertamentodel momento a partire dal quale il diritto può esser fatto valere (Cass.2275/1974; Cass. — _Corte di Cassazione — civile, sez. 2, n. 16984/2026_ (passaggio letto nel testo integrale della pronuncia)
-- emesso dalTribunale di Bari, ritenendo che l’art. 2957 c.c., dettato in tema diprescrizione presuntiva triennale, non fosse applicabile anche allaprescrizione ordinaria decennale, vieppiù se si considerava che la ratiosottesa alla prima mal si attaglia ai contratti stipulati con enti pubblici; che,in ogni caso, in presenza di un “affare non terminato”, la decorrenza dellaprescrizione ordinaria doveva calco — _Corte di Cassazione — civile, sez. 2, n. 14563/2026_ (passaggio letto nel testo integrale della pronuncia)
-- è incompatibile conqualsiasi comportamento processuale del debitore che implichi,anche indirettamente, l'ammissione della mancata estinzionedell'obbligazione (art. 2959 c.c.). — _Corte di Cassazione — civile, sez. 2, n. 29530/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Per costante giurisprudenza di questa Corte, l'eccezione diprescrizione presuntiva ex art. 2956 n. 2 c.c. è incompatibile conqualsiasi comportamento processuale del debitore che implichi,anche indirettamente, l'ammissione della mancata estinzionedell'obbligazione (art. 2959 c.c.). — _Corte di Cassazione — civile, sez. 2, n. 29530/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -55,9 +51,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - art. 2955 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 63/1966); il testo va letto con le pronunce della Corte.
 - art. 2956 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 63/1966); il testo va letto con le pronunce della Corte.
-- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 34710/2024, Corte di Cassazione — civile, sez. L, n. 25530/2025, Corte di Cassazione — civile, sez. L, n. 19152/2025, Corte di Cassazione — penale, sez. 5, n. 33912/2026, Corte di Cassazione — civile, sez. L, n. 9973/2026, Corte di Cassazione — civile, sez. 2, n. 29113/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 2, n. 4960/2023.
-- Voci di «orientamenti» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
+- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 28074/2025, Corte di Cassazione — civile, sez. 3, n. 34710/2024, Corte di Cassazione — civile, sez. L, n. 25530/2025, Corte di Cassazione — civile, sez. L, n. 19152/2025, Corte di Cassazione — civile, sez. 2, n. 9766/2025, Corte di Cassazione — civile, sez. 2, n. 28726/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -69,10 +63,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2959 c.c. (Ammissioni di colui che oppone la prescrizione) — testo vigente, aggiornamento archivio n.d., versione `32fabccc905d7cd8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2959
 - art. 2960 c.c. (Delazione di giuramento) — testo vigente, aggiornamento archivio n.d., versione `8244ef293502b268` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2960
 - art. 2961 c.c. (Restituzione di documenti) — testo vigente, aggiornamento archivio n.d., versione `120a852f93059d50` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2961
-- Corte di Cassazione — civile, sez. 2, n. 28074/2025 (testo integrale) — versione `43d4ef59c35c667a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025228074O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 28726/2026 (testo integrale) — versione `2f557cb01555c9a5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228726O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 16984/2026 (testo integrale) — versione `185a71e3ec6a4708` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026216984O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 14563/2026 (testo integrale) — versione `b1bdff889cf17381` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026214563O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 29530/2026 (testo integrale) — versione `2c19edfc49731c99` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229530O&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -82,3 +72,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|9766/2025
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14563/2026, pronuncia:Corte di Cassazione — civile|16984/2026, pronuncia:Corte di Cassazione — civile|28074/2025, pronuncia:Corte di Cassazione — civile|28726/2026, pronuncia:Corte di Cassazione — civile|29530/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29530/2026

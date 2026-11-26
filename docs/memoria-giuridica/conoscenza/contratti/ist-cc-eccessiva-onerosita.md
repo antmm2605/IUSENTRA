@@ -1,7 +1,7 @@
 # Eccessiva onerosità
 
-- ID: `ist-cc-eccessiva-onerosita` · materia: contratti · revisione 2 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-eccessiva-onerosita` · materia: contratti · revisione 4 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1467 c.c., art. 1468 c.c., art. 1469 c.c..
 
@@ -40,11 +40,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- colloca su un piano distinto da quello dei rimedi previsti dalcodice civile nel caso di sopravvenienze incidenti sul sinallagmacontrattuale - si pensi, anzitutto, alla risoluzione per eccessiva onerosità sopravvenuta ex art. 1467 c.c. -, prevalentemente orientati allacaducazione del vincolo tra le parti, anziché alla conservazione o allarimodulazione del rapporto. — _Corte di Cassazione — civile, sez. 3, n. 28286/2026_ (passaggio letto nel testo integrale della pronuncia)
-- nche a disciplinare le conseguenze della disdetta. Pertanto, al singolo datore di lavoro non è consentito recedere unilateralmentedal contratto collettivo, neppure adducendo l'eccessiva onerosità dello stesso, aisensi dell'art. 1467 c.c., conseguente ad una propria situazione di difficoltàeconomica, salva l'ipotesi di contratti aziendali stipulati dal singolo datore di lavorocon sindacati locali dei lavoratori (Cass. — _Corte di Cassazione — civile, sez. L, n. 23782/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Discorso analogo potrebbe farsi per l'istituto generale dell'eccessiva onerosità sopravvenuta ex art. 1467 del codice civile. — _Corte costituzionale, n. 239/2021_ (passaggio letto nel testo integrale della pronuncia)
-- contratti pubblici, così come il concorrere di plurime sopravvenienze potrebbe legittimare un'azione di risoluzione del contratto riconducibile, previa dimostrazione dell'eccessiva onerosità sopravvenuta, all'art. 1467 cod. civ. (ex multis, Corte di cassazione, prima sezione civile, sentenze 26 gennaio 2018, n. — _Corte costituzionale, n. 109/2021_ (passaggio letto nel testo integrale della pronuncia)
-- civ.), un potere conservativo di riduzione ad equità della prestazione va riconosciuto alla parte eccessivamente onerata soltanto nell’ipotesi di contratto a titolo gratuito (art. 1468 cod. civ.), mentre, al di fuori di tale ipotesi, essa parte resta legittimata all’azione di risoluzione per eccesiva onerosità sopravvenuta, spettando in tal caso alla controparte che intenda evitare lo scioglimento del rapporto contrattuale un diritto potestativo di rettifica (da esercitarsi mediante negozio giuridico unilaterale e recettizio), analogo a q — _Corte di Cassazione — civile, sez. 3, n. 20781/2025_ (passaggio letto nel testo integrale della pronuncia)
+- L'art. 1467 cod. civ. e' applicabile esclusivamente nel campo dei diritti obbligatori e non certo in ordine all'esercizio di diritti reali, quale l'enfiteusi. — _Corte costituzionale, n. 2/1976_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -52,7 +48,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Presupposti, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 2/1976.
+- Corte costituzionale, n. 2/1976: disponibile solo la massima; fatti e motivazione non letti.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28286/2026, Corte di Cassazione — civile, sez. L, n. 23782/2026, Corte costituzionale, n. 239/2021, Corte costituzionale, n. 109/2021, Corte di Cassazione — civile, sez. 3, n. 20781/2025, Corte di Cassazione — civile, sez. 3, n. 20782/2025.
 
 ## Fonti con versione
 - art. 1467 c.c. (Contratto con prestazioni corrispettive) — testo vigente, aggiornamento archivio n.d., versione `cd7fb88452535c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1467
@@ -61,12 +58,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2965 c.c. (Decadenze stabilite contrattualmente) — testo vigente, aggiornamento archivio n.d., versione `46ec94ad9d6645b9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2965
 - art. 39 l. 392/1978 (Diritto di riscatto) — testo vigente, aggiornamento archivio 21/11/2026, versione `69003175fc71526b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art39
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
-- Corte di Cassazione — civile, sez. 3, n. 28286/2026 (testo integrale) — versione `d557c9f9bfcb2157` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328286O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 23782/2026 (testo integrale) — versione `281064b7efc26ab7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L23782S&rows=1&wt=json
-- Corte costituzionale, n. 239/2021 (testo integrale) — versione `cc1:318f90842771` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/239
-- Corte costituzionale, n. 109/2021 (testo integrale) — versione `cc1:b07a53fc6d07` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/109
-- Corte di Cassazione — civile, sez. 3, n. 20781/2025 (testo integrale) — versione `0cbd3b82c1ced19c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025320781O&rows=1&wt=json
+- Corte costituzionale, n. 2/1976 (testo integrale) — versione `cc1:cc4bdf59a4de` — https://www.cortecostituzionale.it/scheda-pronuncia/1976/2
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2965, norma:dlgs206:33, norma:l392:39, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r3 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|109/2021, pronuncia:Corte costituzionale|239/2021, pronuncia:Corte di Cassazione — civile|20781/2025, pronuncia:Corte di Cassazione — civile|23782/2026, pronuncia:Corte di Cassazione — civile|28286/2026
+- r4 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|2/1976

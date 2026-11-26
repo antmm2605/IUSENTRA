@@ -1,7 +1,7 @@
 # Società in accomandita per azioni
 
-- ID: `ist-cc-societa-in-accomandita-per-azioni` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-societa-in-accomandita-per-azioni` · materia: società e impresa · revisione 5 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2452 c.c., art. 2453 c.c., art. 2454 c.c., art. 2455 c.c..
 
@@ -43,12 +43,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 5069 del 2017); per i soci accomandatari di società in accomandita per azioni (art. 2452 cod. civ.). — _Corte di Cassazione — civile, sez. 1, n. 19072/2023_ (passaggio letto nel testo integrale della pronuncia)
-- era pacificamente ritenuta esperibile anche nelle società a responsabilità limitata; che analogo riferimento manca invece nella nuova disciplina, a differenza di quanto accade per le società in accomandita per azioni, in virtù del disposto dell'art. 2454 cod. civ.; che l'art. — _Corte costituzionale, n. 481/2005_ (passaggio letto nel testo integrale della pronuncia)
-- o alla società e doveva escludersi, anche con riferimento alle successive fasi d’impugnazione, che, intervenuta la cancellazione, il processo già iniziato dovess e proseguire nei confronti o su iniziativa delle persone fisiche che la rappresentavano in giudizio o dei soci.A decorrere dal 1° gennaio 2004, la norma di riferimento (già contenuta nell’articolo 2456 c.c.) è costituita dall’articolo 2495 c.c., che contiene la nuova disciplina in tema di cancellazione delle società (di capitali e cooperative) dal registro delle imprese. — _Corte di Cassazione — civile, sez. 1, n. 8647/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 6 del 2003, l’art. 2456 cod.civ. stabiliva che, dopo l’approvazione del bilancio finale di liquidazione, i liquidatori dovevano chiedere la cancellazione della società dal Registro delle Imprese (comma 1) e che «dopo la cancellazione i creditori sociali non soddisfatti possono far valere i loro crediti nei confronti dei soci, fino a concorrenza delle somme da questi riscosse in b — _Corte di Cassazione — civile, sez. 1, n. 2411/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Il Fisco poteva agire in via sussidiaria nei confronti dei soci pro quota, salvo quanto previsto dal vecchio art. 2456 cod. civ. e dal nuovo art. — _Corte di Cassazione — civile, sez. 5, n. 22251/2024_ (passaggio letto nel testo integrale della pronuncia)
-- 366 (Delega al Governo per la riforma del diritto societario) - l'attuazione di detta delega ha travalicato i limiti della ragionevolezza, atteso che in precedenza la risalente, costante e consolidata giurisprudenza aveva affermato, con riferimento all'omologa previsione di cui al modificato art. 2456 cod. civ., che, nonostante la cancellazione, il creditore potesse sempre agire in giudizio per far accertare il proprio credito, e che fosse consentito, senza limiti temporali, di chiedere il fallimento della società o la sua liquidazione coatta amministrativa; e che, pertanto, la cancellazione non determinava alcun effetto estintivo immediato della società — _Corte costituzionale, n. 53/2016_ (passaggio letto nel testo integrale della pronuncia)
+- In tema di società in accomandita per azioni all'art.2457 c.c., laddove, occupandosi della sostituzione degli amministratori da parte dell'assemblea, secondo le maggioranze ex lege previste, stabilisceche il «nuovo amministratore assume la qualità di socio accomandatario dal momento dell'accettazione della nomina». — _Corte di Cassazione — civile, sez. 1, n. 8559/2024_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- In tema di società in accomandita per azioni all'art. 2457 c.c., laddove, occupandosi della sostituzione degli amministratori da parte dell'assemblea, secondo le maggioranze ex lege previste, stabilisce che il «nuovo amministratore assume la qualità di socio accomandatario dal momento dell'accettazione della nomina». — _Corte di Cassazione — civile, sez. 1, n. 14592/2022_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -56,6 +52,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 19072/2023, Corte costituzionale, n. 481/2005, Corte di Cassazione — civile, sez. 1, n. 8647/2025, Corte di Cassazione — civile, sez. 1, n. 2411/2025, Corte di Cassazione — civile, sez. 5, n. 22251/2024, Corte costituzionale, n. 53/2016.
 
 ## Fonti con versione
 - art. 2452 c.c. (Responsabilità e partecipazioni) — testo vigente, aggiornamento archivio n.d., versione `74fa32aed53aafba` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2452
@@ -71,14 +68,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2461 c.c. (Responsabilità degli accomandatari verso i terzi) — testo vigente, aggiornamento archivio n.d., versione `b75e9f85dd647d08` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2461
 - art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
 - art. 3 d.lgs. 168/2003 (Competenza per materia delle sezioni specializzate) — testo vigente, aggiornamento archivio n.d., versione `e8dffe114b3924f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-27;168~art3
-- Corte di Cassazione — civile, sez. 1, n. 19072/2023 (testo integrale) — versione `371ae82ea15eb908` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023119072O&rows=1&wt=json
-- Corte costituzionale, n. 481/2005 (testo integrale) — versione `cc1:3ef9bee76e6e` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/481
-- Corte di Cassazione — civile, sez. 1, n. 8647/2025 (testo integrale) — versione `d7bc5841348eee2c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025108647O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 2411/2025 (testo integrale) — versione `14f7e71051265d35` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025102411O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 22251/2024 (testo integrale) — versione `4965d0baa9faf737` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024522251O&rows=1&wt=json
-- Corte costituzionale, n. 53/2016 (testo integrale) — versione `cc1:aa06b61b5762` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/53
+- Corte di Cassazione — civile, sez. 1, n. 8559/2024 (testo integrale) — versione `cb76d926be6cffe3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024108559O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 14592/2022 (testo integrale) — versione `c1dceea231c9dd81` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022114592O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:23, norma:dlgs168:3, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14592/2022, pronuncia:Corte di Cassazione — civile|8559/2024, pronuncia:Corte costituzionale|481/2005, pronuncia:Corte di Cassazione — civile|19072/2023, pronuncia:Corte di Cassazione — civile|22251/2024, pronuncia:Corte di Cassazione — civile|2411/2025
+- r5 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|53/2016, pronuncia:Corte di Cassazione — civile|8647/2025

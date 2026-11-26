@@ -1,7 +1,7 @@
 # Garanzia legale di conformità
 
-- ID: `ist-garanzia-conformita` · materia: consumatori · revisione 14 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-garanzia-conformita` · materia: consumatori · revisione 17 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta scritta al venditore di riparazione o sostituzione gratuita; in subordine riduzione del prezzo o risoluzione del contratto.
 
@@ -54,15 +54,10 @@
 - fattura di acquisto dal fornitore (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-- 20110 del 2/9/2013);la corte di merito, anche là dove afferma che si applica no con priorità le norme del Codice del Consumo, è conforme all’orientamento di questa Corte secondo cui “Nell'attuale assetto normativo della compravendita, ove ricorrano i presupposti individuati dall'art. 128 del D.lgs. n. 206 del 2005 e, dunque, si tratti di vendita di "beni di consumo" (intendendosi per tale "qualsiasi bene mobile") operata da un soggetto qualificabile in termini di "venditore" alla stregua di tale disciplina speciale (e, cioè, "qualsiasi persona fisica o giuridica pubblica o privata che, nell'esercizio della propria attività imprenditoriale o professionale, u — _Corte di Cassazione — civile, sez. 3, n. 14390/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- e dell’art. 133 del d.lgs. 6 settembre 2005, n. 206 (codice del consumo) in relazione a quanto previsto dagli artt. — _Corte di Cassazione — civile, sez. 3, n. 7911/2024_ (passaggio letto nel testo integrale della pronuncia)
-- In questa sede deve anche ribadirsi che nell'attuale assetto normativo della compravendita e dei contratti ad essa equiparati , ove ricorrano i presupposti individuati dall'art. 128 del d. lgs. n. 206 del 2005 e, dunque, si tratti di vendita di "beni di consumo" (intendendosi per tale "qualsiasi bene mobile") operata da un soggetto qualificabile in termini di "venditore" alla stregua di tale disciplina speciale (e, cioè, "qualsiasi persona fisica o giuridica pubblica o privata che, nell'esercizio della propria attività imprenditoriale o professionale, u — _Corte di Cassazione — civile, sez. 2, n. 19979/2024_ (passaggio letto nel testo integrale della pronuncia)
-- del codice del consumo, secondo le quali, rispettivamente: - il prodotto si considera conforme al contratto, se possiede le caratteristiche di cui all’art. 129, secondo comma, del D. Lgs. n. 206 del 2005; - il venditore è responsabile nei confronti del consumatore per qualsiasi difetto esistente al momento della consegna del bene (art. — _Corte di Cassazione — civile, sez. 6, n. 4948/2022_ (passaggio letto nel testo integrale della pronuncia)
-- Il diritto alla restituzione, infatti, sorge solocome conseguenza della sentenza costitutiva che accoglie la domanda direvoca.L’art. 3 D.L. n. 132/2014, nello stabilire l'obbligo per le domande dipagamento, stabilisce che tale obbligo vale «fuori dei casi previsti [...]dall’art. — _Corte di Cassazione — civile, sez. 3, n. 21935/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2, 3 e 24 della Costituzione - ed ha, per ciò, sollevato, con l'ordinanza in epigrafe - questione di legittimità costituzionale del suddetto art. 3, comma 1, del d.l. n. 132 del 2014, convertito, «relativamente alla parte in cui - disponendo "Chi intende esercitare in giudizio un'azione relativa a una controversia in materia di risarcimento del danno da circolazione di veicoli e natanti deve, tramite il suo avvocato, invitare l'altra parte a stipulare una convenzione di negoziazione assistita" - sottopone la procedibilità dell — _Corte costituzionale, n. 162/2016_ (passaggio letto nel testo integrale della pronuncia)
-- - Per la declaratoria di illegittimità costituzionale dell'art. 5, comma 1, del d.lgs. n. 28 del 2010 che prevedeva l'obbligatorietà della mediazione per la conciliazione di alcune controversie civili e commerciali, v. — _Corte costituzionale, n. 98/2014_ (massima: fatti e motivazione della decisione non letti)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «garanzia_conformita»
@@ -71,9 +66,8 @@
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
-- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 26202/2024, Corte di Cassazione — civile, sez. 2, n. 10445/2025, Corte di Cassazione — civile, sez. 3, n. 9352/2025, Corte di Cassazione — civile, sez. 3, n. 26412/2026, Corte costituzionale, n. 266/2019, Corte di Cassazione — civile, sez. 3, n. 29672/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28758/2026.
+- Sezioni senza fonte: Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 26202/2024, Corte di Cassazione — civile, sez. 3, n. 7911/2024, Corte di Cassazione — civile, sez. 2, n. 10445/2025, Corte di Cassazione — civile, sez. 2, n. 19979/2024, Corte di Cassazione — civile, sez. 3, n. 14390/2024, Corte di Cassazione — civile, sez. 3, n. 9352/2025.
 
 ## Fonti con versione
 - art. 128 d.lgs. 206/2005 (codice del consumo) ((( (Ambito di applicazione e definizioni). ))) — testo vigente, aggiornamento archivio n.d., versione `c9ec9ed01a293beb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art128
@@ -98,13 +92,6 @@
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte di Cassazione — civile, sez. 3, n. 14390/2024 (testo integrale) — versione `80f80be053d91bb1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024314390O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 7911/2024 (testo integrale) — versione `cd0679932362d957` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024307911O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 19979/2024 (testo integrale) — versione `593542b46bdd76da` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024219979O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 6, n. 4948/2022 (testo integrale) — versione `c128e491cf2ac289` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022604948O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 21935/2026 (testo integrale) — versione `f05c2d6c87ffe234` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026321935O&rows=1&wt=json
-- Corte costituzionale, n. 162/2016 (testo integrale) — versione `cc1:92253397a247` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/162
-- Corte costituzionale, n. 98/2014 (massima) — versione `bed4a7e64926d8da` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/98
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -121,3 +108,6 @@
 - r12 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|7911/2024, pronuncia:Corte di Cassazione — civile|10445/2025, pronuncia:Corte di Cassazione — civile|26202/2024, pronuncia:Corte di Cassazione — civile|26412/2026, pronuncia:Corte di Cassazione — civile|9352/2025
 - r13 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 25/11/2026 13:31 · fonti cambiate: norma:dlgs206:130, norma:dlgs206:131, norma:dlgs206:132, norma:dlgs206:135quinquies, norma:dlgs206:135septies, norma:dlgs206:135sexies, pronuncia:Corte costituzionale|162/2016, pronuncia:Corte di Cassazione — civile|21935/2026
+- r15 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|162/2016, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|19979/2024, pronuncia:Corte di Cassazione — civile|21935/2026, pronuncia:Corte di Cassazione — civile|4948/2022, pronuncia:Corte di Cassazione — civile|7911/2024
+- r16 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|98/2014
+- r17 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|14390/2024

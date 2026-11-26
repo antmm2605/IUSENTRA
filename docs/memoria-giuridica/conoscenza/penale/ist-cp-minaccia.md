@@ -1,7 +1,7 @@
 # Minaccia (c.p., art. 612)
 
-- ID: `ist-cp-minaccia` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-minaccia` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 612 c.p..
 
@@ -40,16 +40,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Il terzo motivo è inammissibile in quanto generico e reiterativo delle doglianzeintrodotte con atto di appello.La sentenza impugnata ha fatto applicazione del costante insegnamento di questa Cortesecondo cui, ai fini dell'integrazione del delitto di cui all'art. 612 cod. pen., che costituiscereato di pericolo, la minaccia va valutata con criterio medio ed in relazione alle concretecircostanze del fatto, non essendo necessario che la prospettazione di un male ingiustointimidisca effettivamente il soggetto passivo, essendo invece sufficiente che la condottaposta in essere dall'agente, in relazione alla situazione conting — _Corte di Cassazione — penale, sez. 5, n. 40374/2026_ (passaggio letto nel testo integrale della pronuncia)
-- - d'ufficio (se il fatto è commesso nei confronti di un minore o di una persona con disabilità nonché quando il fatto è connesso con altro delitto per il quale si deve procedere d'ufficio), a querela irrevocabile (se il fatto è stato commesso mediante minacce reiterate nei modi di cui all'art. 612, secondo comma, cod. pen.) e a querela revocabile in tutti gli altri casi - farebbe inoltre dubitare della ragionevolezza della disposizione che, anche nei casi in cui la procedibilità resta nella disponibilità della persona offesa, contempla la medesima esclusione dell'effetto estintivo del reato a seguito di condotte riparatorie. — _Corte costituzionale, n. 154/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 29249/2026, Corte di Cassazione — penale, sez. 5, n. 39935/2026, Corte costituzionale, n. 74/2025.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 29249/2026, Corte di Cassazione — penale, sez. 5, n. 40374/2026, Corte di Cassazione — penale, sez. 5, n. 39935/2026, Corte costituzionale, n. 154/2026, Corte costituzionale, n. 74/2025.
 
 ## Fonti con versione
 - art. 612 c.p. (Minaccia) — testo vigente, aggiornamento archivio n.d., versione `5b5ada1ecce376af` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art612
@@ -59,8 +58,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
 - art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
 - art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
-- Corte di Cassazione — penale, sez. 5, n. 40374/2026 (testo integrale) — versione `e9affd57846f1b04` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540374S&rows=1&wt=json
-- Corte costituzionale, n. 154/2026 (testo integrale) — versione `cc1:8a26ec4bccb4` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/154
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -68,3 +65,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Minaccia» → «Minaccia (c.p., art. 612)»); ID invariato
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|154/2026, pronuncia:Corte di Cassazione — penale|40374/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

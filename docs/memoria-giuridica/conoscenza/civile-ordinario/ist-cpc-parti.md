@@ -1,7 +1,7 @@
 # Parti (c.p.c., artt. 75-81)
 
-- ID: `ist-cpc-parti` · materia: civile ordinario · revisione 8 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-parti` · materia: civile ordinario · revisione 10 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 75 c.p.c., art. 76 c.p.c., art. 77 c.p.c., art. 78 c.p.c..
 
@@ -40,12 +40,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale degli artt. 75, commi primo e secondo, e 300 del codice di procedura civile, promosso dal Tribunale ordinario di Padova, in funzione di giudice del lavoro, nel procedimento vertente tra E. — _Corte costituzionale, n. 168/2023_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale degli artt. 75 e 300 del codice di procedura civile, promosso con ordinanza emessa il 18 dicembre 1991 dal Tribunale di Padova nel procedimento civile vertente tra Vivian Nadia, Pessarello Luigina ed altri, iscritta al n. — _Corte costituzionale, n. 468/1992_ (passaggio letto nel testo integrale della pronuncia)
-- so la casa comunale, senza alcuna cautela intesa ad evitarne l'ostensione del contenuto a terzi, determinerebbe, sotto il profilo della tutela del diritto alla riservatezza, una ingiustificata disparità di trattamento in danno della persona di cui non siano conosciuti la residenza, la dimora o il domicilio, in assenza del procuratore previsto dall'art. 77 cod. proc. civ.; che, per altro verso, l'art. — _Corte costituzionale, n. 310/2005_ (passaggio letto nel testo integrale della pronuncia)
-- Nominato ai sensi dell’art. 78 c.p.c. l’avv. — _Corte di Cassazione — civile, sez. 1, n. 27074/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 468 del 1992), talora riferite all'art. 78 cod. proc. civ., nella parte in cui non consente la nomina di un curatore speciale a difesa dell'incapace naturale (ordinanza n. — _Corte costituzionale, n. 168/2023_ (passaggio letto nel testo integrale della pronuncia)
-- civ., si desume, nelle procedure disciplinate da tale norma, il carattere di parti non soltanto di entrambi i genitori, ma anche del minore, con la necessità del contraddittorio nei suoi confronti, previa nomina, se del caso, di un curatore speciale, ai sensi dell'art. 78 del codice di procedura civile; che, in particolare, nella sentenza n. — _Corte costituzionale, n. 301/2011_ (passaggio letto nel testo integrale della pronuncia)
+- Di riflesso, l'art. 75, commi primo e secondo, cod. proc. civ. viene coerentemente interpretato dal diritto vivente nel senso di escludere che la mera incapacità naturale possa riverberarsi sulla capacità processuale (Corte di cassazione, sezione terza civile, ordinanza 1° giugno 2022, n. 17914; sezione seconda civile, sentenza 20 agosto 2019, n. 21507). — _Corte costituzionale, n. 168/2023_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Il che può avvenire su richiesta del pubblico ministero, o di qualunque parte che vi abbia interesse (art. 79 cod. proc. civ.), ma anche di ufficio, avuto riguardo allo specifico potere attribuito in proposito all'autorità giudiziaria dall'art. 9, primo comma, della citata Convenzione di Strasburgo. — _Corte costituzionale, n. 83/2011_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -53,7 +49,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Rimedi e forme, Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
-- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 29299/2026, Corte di Cassazione — civile, sez. L, n. 20890/2026, Corte costituzionale, n. 24/2004, Corte di Cassazione — civile, sez. 3, n. 26959/2026, Corte di Cassazione — civile, sez. U, n. 27039/2026, Corte di Cassazione — civile, sez. 5, n. 26489/2026.
+- Corte costituzionale, n. 83/2011: disponibile solo la massima; fatti e motivazione non letti.
+- 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 29299/2026, Corte di Cassazione — civile, sez. L, n. 20890/2026, Corte costituzionale, n. 468/1992, Corte di Cassazione — civile, sez. U, n. 27039/2026, Corte di Cassazione — civile, sez. 3, n. 26959/2026, Corte di Cassazione — civile, sez. 5, n. 26489/2026.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 24/2004.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -67,10 +65,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 80 c.p.c. (Provvedimento di nomina del curatore speciale) — testo vigente, aggiornamento archivio n.d., versione `3961edeaa6bacad7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art80
 - art. 81 c.p.c. (Sostituzione processuale) — testo vigente, aggiornamento archivio n.d., versione `9288a9690dc82ec5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art81
 - Corte costituzionale, n. 168/2023 (testo integrale) — versione `cc1:e37726899f17` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/168
-- Corte costituzionale, n. 468/1992 (testo integrale) — versione `cc1:3edcf099bbd7` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/468
-- Corte costituzionale, n. 310/2005 (testo integrale) — versione `cc1:73135ef9c54c` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/310
-- Corte di Cassazione — civile, sez. 1, n. 27074/2026 (testo integrale) — versione `ce9557f2ae550c49` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127074O&rows=1&wt=json
-- Corte costituzionale, n. 301/2011 (testo integrale) — versione `cc1:69936ac2ee29` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/301
+- Corte costituzionale, n. 83/2011 (testo integrale) — versione `cc1:e6503c849c8d` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/83
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -81,3 +76,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:152, norma:cpc:323, norma:cpc:9
 - r8 · 25/11/2026 13:31 · titolo o materia cambiati («Parti» → «Parti (c.p.c., artt. 75-81)»); ID invariato
+- r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|168/2023, pronuncia:Corte costituzionale|301/2011, pronuncia:Corte costituzionale|310/2005, pronuncia:Corte costituzionale|468/1992, pronuncia:Corte di Cassazione — civile|27074/2026
+- r10 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|168/2023, pronuncia:Corte costituzionale|83/2011

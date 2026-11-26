@@ -1,7 +1,7 @@
 # Disconoscimento di paternità
 
-- ID: `ist-disconoscimento` · materia: famiglia e minori · revisione 12 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-disconoscimento` · materia: famiglia e minori · revisione 14 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per disconoscimento di paternità; tribunale della residenza abituale del minore.
 
@@ -45,20 +45,17 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Il pubblico ministero avrebbe legittimazione ad agire nell'azione di disconoscimento di paternità, ai sensi dell'art. 244 cod. civ., ma non nell'impugnazione del riconoscimento per difetto di veridicità. — _Corte costituzionale, n. 133/2021_ (passaggio letto nel testo integrale della pronuncia)
-- rticolare, nell'ordinanza si rileva che, «[s]tante il combinato disposto degli articoli 269, comma 1 e 253 del codice civile, la dichiarazione di filiazione fuori del matrimonio presuppone l'assenza di uno stato di figlio il quale, se presente, andrà previamente rimosso - a seconda dei casi - per mezzo delle azioni di disconoscimento di paternità (art. 243-bis del codice civile), di impugnazione del riconoscimento (articoli 263 e seguenti del codice civile) ovvero di contestazione dello stato di figlio (art. — _Corte costituzionale, n. 177/2022_ (passaggio letto nel testo integrale della pronuncia)
-- civ., sostituito dalla semplice previsione dell'art. 243-bis, secondo comma, cod. civ., secondo cui «chi esercita l'azione è ammesso a provare che non sussiste rapporto di filiazione tra il figlio e il presunto padre». — _Corte costituzionale, n. 133/2021_ (passaggio letto nel testo integrale della pronuncia)
-- le la nomina di un curatore nominato dal giudice se non in forza di un intervento legislativo ovvero di una pronunzia additiva della Corte costituzionale; che a favore di tale scelta interpretativa deporrebbe l'inequivoco dato letterale che riporta solo il termine «i suoi eredi» (a differenza di quanto espressamente previsto dall'ultimo comma dell'art. 247 cod. civ., che comprende tra i legittimati passivi anche il curatore nominato dal giudice), né potrebbe ritenersi che la norma dettata in materia di azione di disconoscimento sia connessa, sotto un profilo ermeneutico, a quella in materia di dichiarazione giudiziale della paternità e maternità naturale, che la questione sarebbe non manifestamente infondata — _Corte costituzionale, n. 379/2008_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «disconoscimento_paternita»
 - Regola di Lex «fam_disconoscimento»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - art. 244 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 134/1985); il testo va letto con le pronunce della Corte.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 12245/2025, Corte costituzionale, n. 7/2012, Corte costituzionale, n. 322/2011, Corte di Cassazione — civile, sez. 1, n. 545/2026, Corte costituzionale, n. 450/2007, Corte costituzionale, n. 319/2007.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 162/2014.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 12245/2025, Corte costituzionale, n. 133/2021, Corte costituzionale, n. 7/2012, Corte costituzionale, n. 177/2022, Corte costituzionale, n. 133/2021, Corte costituzionale, n. 162/2014.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 322/2011.
 
 ## Fonti con versione
 - art. 243-bis c.c. (Disconoscimento di paternità) — testo vigente, aggiornamento archivio 29/04/2026, versione `723d49d6d0cea8fe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art243bis
@@ -68,9 +65,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 473-bis.12 c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `a434907c6fd0499d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis.12
 - art. 473-bis.11 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis.11 c.p.c. (Competenza per territorio) — testo vigente, aggiornamento archivio 05/03/2026, versione `b135ed38f56a250c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis.11
-- Corte costituzionale, n. 133/2021 (testo integrale) — versione `cc1:4c969c5f3fba` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/133
-- Corte costituzionale, n. 177/2022 (testo integrale) — versione `cc1:6a61ad4f3639` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/177
-- Corte costituzionale, n. 379/2008 (testo integrale) — versione `cc1:888321ee5b6a` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/379
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -85,3 +79,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|319/2007, pronuncia:Corte costituzionale|322/2011
 - r11 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|133/2021, pronuncia:Corte costituzionale|177/2022, pronuncia:Corte costituzionale|379/2008
+- r14 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

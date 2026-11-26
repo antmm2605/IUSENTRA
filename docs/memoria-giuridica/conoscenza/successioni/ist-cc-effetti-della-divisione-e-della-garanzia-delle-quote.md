@@ -1,7 +1,7 @@
 # Effetti della divisione e garanzia delle quote
 
-- ID: `ist-cc-effetti-della-divisione-e-della-garanzia-delle-quote` · materia: successioni · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-effetti-della-divisione-e-della-garanzia-delle-quote` · materia: successioni · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 757 c.c., art. 758 c.c., art. 759 c.c., art. 760 c.c..
 
@@ -39,21 +39,20 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- 1949, e neppure delle risultanze del lodo arbitrale che aveva fatto cessare la comunione ereditaria, e che, pur se reso esecutivo dopo la data predetta, tuttavia, traendo origine da una situazione giuridica posta in essere anteriormente, deve ritenersi idoneo a far retroagire i suoi effetti all'epoca dell'apertura della successione, ai sensi dell'art. 757 del Codice civile. — _Corte costituzionale, n. 24/1966_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- reditatis variconosciuto per intero all'erede istante, e non pro-quota, in osservanza delprincipio secondo cui i crediti del de cuius, a differenza dei debiti, non siripartiscono tra i coeredi in modo automatico, in ragione delle rispettivequote, ma entrano a far parte della comunione ereditaria, essendo la regoladella ripartizione automatica dell'art. 757 c.c. prevista solo per i debiti.3. — _Corte di Cassazione — civile, sez. 2, n. 14268/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Da un lato, infatti, i meccanismi costitutivi dell'assunzione e della divisione si realizzano nel presente ed è solo una fictio iuris la retroattività dettata dall'art. 757 cod. civ.; da un altro lato, e soprattutto, è nel presente che si svolge il suddetto giudizio che non può tollerare una differenziazione, ove questa nell'attualità dovesse palesarsi come discriminatoria. — _Corte costituzionale, n. 15/2021_ (passaggio letto nel testo integrale della pronuncia)
-- Non è dubbio d'altra parte il carattere dichiarativo della divisione ereditaria, i cui effetti risalgono al momento dell'apertura della successione, così come dispone l'art. 757 del Codice civile. — _Corte costituzionale, n. 82/1957_ (passaggio letto nel testo integrale della pronuncia)
-- 757 c.c., il quale, prevedendo che il coerede al quale siano stati assegnati tutti o l'unicocredito succede nel credito al momento dell'apertura della successione, rivela che icrediti ricadono nella comunione, ed è, inoltre, confermata dall'art. 760 c.c., che escludendo la garanzia per insolvenza del debitore di uncredito assegnato a un coerede, necessariamente presuppone che icrediti siano inclusi nella comunione; né, in contrario, può argomentarsi dagli artt. — _Corte di Cassazione — civile, sez. 2, n. 19318/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Pertanto, va ribadito il principio (Cass., Sez. 2, Sentenza n. 14858 del11/05/2022) secondo cui l'equo indennizzo liquidato iure hereditatis variconosciuto per intero all'erede istante, e non pro-quota, in osservanza delprincipio secondo cui i crediti del de cuius, a differenza dei debiti, non siripartiscono tra i coeredi in modo automatico, in ragione delle rispettivequote, ma entrano a far parte della comunione ereditaria, essendo la regoladella ripartizione automatica dell'art. 757 c.c. prevista solo per i debiti.3. — _Corte di Cassazione — civile, sez. 2, n. 14268/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Se non e' dubbio che, in via generale, sia da attribuire al lodo emesso per regolare una divisione lo stesso carattere dichiarativo proprio di ogni atto di divisione, e di conseguenza farne scaturire l'effetto previsto dall'articolo 757 del Codice civile, che e' stato invocato dall'ordinanza, non si puo' tuttavia ammettere l'estensibilita' di tale principio ai rapporti derivanti dalle procedure di esproprio espletate in attuazione delle leggi di riforma fondiaria. — _Corte costituzionale, n. 24/1966_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 20664/2026, Corte di Cassazione — civile, sez. 2, n. 18652/2026, Corte di Cassazione — civile, sez. 2, n. 12656/2023.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Corte costituzionale, n. 24/1966: disponibile solo la massima; fatti e motivazione non letti.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 20664/2026, Corte di Cassazione — civile, sez. 2, n. 18652/2026, Corte costituzionale, n. 15/2021, Corte costituzionale, n. 82/1957, Corte di Cassazione — civile, sez. 2, n. 12656/2023, Corte di Cassazione — civile, sez. 2, n. 19318/2025.
 
 ## Fonti con versione
 - art. 757 c.c. (Diritto dell'erede sulla propria quota) — testo vigente, aggiornamento archivio n.d., versione `8db5ec1387eb426d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art757
@@ -64,11 +63,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 1667 c.c. (Difformità e vizi dell'opera) — testo vigente, aggiornamento archivio 29/04/2026, versione `f4267ba8c75bbdca` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1667
 - art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
 - art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
-- Corte costituzionale, n. 24/1966 (testo integrale) — versione `cc1:0a4f25e58c4f` — https://www.cortecostituzionale.it/scheda-pronuncia/1966/24
 - Corte di Cassazione — civile, sez. 2, n. 14268/2026 (testo integrale) — versione `f7d11f27951eb78f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026214268O&rows=1&wt=json
-- Corte costituzionale, n. 15/2021 (testo integrale) — versione `cc1:0007e3d0e3c5` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/15
-- Corte costituzionale, n. 82/1957 (testo integrale) — versione `cc1:20b6bcfa4e2c` — https://www.cortecostituzionale.it/scheda-pronuncia/1957/82
-- Corte di Cassazione — civile, sez. 2, n. 19318/2025 (testo integrale) — versione `d4207e88fd80bd56` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025219318O&rows=1&wt=json
+- Corte costituzionale, n. 24/1966 (testo integrale) — versione `cc1:0a4f25e58c4f` — https://www.cortecostituzionale.it/scheda-pronuncia/1966/24
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -77,3 +73,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:1495, norma:cc:1667, norma:cpc:22, norma:cpc:23, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Effetti della divisione e della garanzia delle quote» → «Effetti della divisione e garanzia delle quote»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|15/2021, pronuncia:Corte costituzionale|82/1957, pronuncia:Corte di Cassazione — civile|14268/2026, pronuncia:Corte di Cassazione — civile|19318/2025
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14268/2026

@@ -1,7 +1,7 @@
 # Sequestri (c.p.p., artt. 253-265)
 
-- ID: `ist-cpp-sequestri` · materia: procedura penale · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-sequestri` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 253 c.p.p., art. 254 c.p.p., art. 254-bis c.p.p., art. 255 c.p.p..
 
@@ -45,23 +45,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- Tale considerazione renderebbe palese come non siano idonei a porre in discussione la ricostruzione dianzi prospettata gli argomenti addotti dalla giurisprudenza di legittimità al fine di ritenere inapplicabile l'art. 254 del codice di procedura penale al sequestro di posta elettronica e messaggistica di testo: argomenti con i quali essa sembrerebbe negare la natura di corrispondenza a quella elettronica, qualificandola come documento, ai sensi dell'art. — _Corte costituzionale, n. 170/2023_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- a del sequestro di corrispondenza, ma si occupa esclusivamente di quello che interviene quando la stessa è in transito dal mittente al destinatario, determinando così una interruzione del flusso informativo; laddove, invece, la corrispondenza già recapitata può formare oggetto di sequestro documentale presso il destinatario ai sensi del precedente art. 253 cod. proc. pen. Ciò, in perfetta analogia con la distinzione, dianzi ricordata, tra profilo dinamico e profilo statico della comunicazione. — _Corte costituzionale, n. 170/2023_ (passaggio letto nel testo integrale della pronuncia)
-- pen., che ha ad oggetto il sequestro presso i gestori di servizi postali o in luoghi accessori e che, rispetto alla normativa generale in tema di sequestri (art. 253 cod. proc. pen.), si atteggia quale disciplina speciale, in quanto incidente su aspetti presidiati dall'art. — _Corte costituzionale, n. 20/2017_ (passaggio letto nel testo integrale della pronuncia)
-- 15 Cost., e risultino del tutto assimilabili a lettere o biglietti chiusi, connotandosi di segretezza anche la corrispondenza già ricevuta dal destinatario; il loro sequestro richiederebbe un provvedimento motivato dell'Autorità Giudiziaria ai sensi dell'art. 254 cod. proc. pen., non potendosi ritenere sufficiente né il consenso del titolare né l'apprensione operata dalla sola Polizia giudiziaria in via d'urgenza. — _Corte di Cassazione — penale, sez. 1, n. 38933/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e 8 CEDU, che i messaggidi posta elettronica, i messaggi whatsapp e gli Sms custoditi nella memoria di undispositivo elettronico conservino natura giuridica di corrispondenza, anche dopola ricezione da parte del destinatario, sicché la loro acquisizione deve avveniresecondo le forme previste dall’art. 254 cod. proc. pen. per il sequestro dellacorrispondenza, salvo che, per il decorso del tempo o altra causa, essi nonperdano ogni carattere di attualità, in rapporto all’interesse alla riservatezza(Sez. — _Corte di Cassazione — penale, sez. 2, n. 37794/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Essa ha dichiarato inutilizzabili i dati estratti dall'apparecchio perché lacopia forense era stata acquisita in assenza di un decreto adeguatamente motivatoai sensi dell'art. 254 cod. proc. pen.; non ha invece accertato l'insussistenza delrapporto di pertinenza tra il dispositivo e i reati e non ha escluso, nel merito, laricorrenza delle esigenze probatorie.L'inutilizzabilità discende, quindi, dalla mancanza di motivazione dell'attoacquisitivo, e l'annullamento con rinvio ha investito l'ordinanza applicativa dellamisura, con l'incarico al — _Corte di Cassazione — penale, sez. 4, n. 36847/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 15 Cost.; che, secondo tale giurisprudenza, dunque, l'acquisizione di messaggi WhatsApp - e la stessa cosa non potrebbe che valere per le e-mail - postulerebbe sempre il sequestro, nelle forme previste dall'art. 254 cod. proc. pen., del cellulare o, comunque, del dispositivo elettronico dove sono stati memorizzati e, quindi, il necessario intervento del pubblico ministero (si cita la sentenza della Corte di cassazione, prima sezione penale, 17 ottobre-28 novembre 2024, n. — _Corte costituzionale, n. 94/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Infatti, l'acquisizione della copia della corrispondenza deve ritenersi vietata ove non avvenga con le modalità stabilite dall'ordinamento penitenziario per l'apposizione del visto di controllo, quanto alla corrispondenza dei detenuti, e con quelle del sequestro ex art. 254 cod. proc. pen. per la generalità della corrispondenza postale. — _Corte costituzionale, n. 20/2017_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
-- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 4, n. 40002/2026, Corte di Cassazione — penale, sez. 5, n. 37806/2026, Corte di Cassazione — penale, sez. 3, n. 31433/2026, Corte costituzionale, n. 209/1987, Corte di Cassazione — penale, sez. 3, n. 25366/2026, Corte di Cassazione — penale, sez. 5, n. 12265/2026.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 20 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 4, n. 40002/2026, Corte di Cassazione — penale, sez. 5, n. 37806/2026, Corte costituzionale, n. 170/2023, Corte costituzionale, n. 20/2017, Corte di Cassazione — penale, sez. 1, n. 38933/2026, Corte di Cassazione — penale, sez. 2, n. 37794/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -81,12 +76,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 262 c.p.p. (Durata del sequestro e restituzione delle cose sequestrate) — testo vigente, aggiornamento archivio n.d., versione `f9afaafaa31bfdcc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art262
 - art. 263 c.p.p. (Procedimento per la restituzione delle cose sequestrate) — testo vigente, aggiornamento archivio n.d., versione `8d7b99079ffcf8ad` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art263
 - art. 263-bis c.p.p. (Ordine di conservazione di dati) — testo vigente, aggiornamento archivio n.d., versione `bbe057a0e56cecf5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art263bis
-- Corte costituzionale, n. 170/2023 (testo integrale) — versione `cc1:be5674b9c9cd` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/170
 - Corte costituzionale, n. 20/2017 (testo integrale) — versione `cc1:5efccb7e069e` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/20
-- Corte di Cassazione — penale, sez. 1, n. 38933/2026 (testo integrale) — versione `8a72ab7835d7c7b8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026138933S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 2, n. 37794/2026 (testo integrale) — versione `b45089fd64cec58b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026237794S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 4, n. 36847/2026 (testo integrale) — versione `086bb3a52c468d3c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026436847S&rows=1&wt=json
-- Corte costituzionale, n. 94/2026 (testo integrale) — versione `cc1:12fbc1a20512` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/94
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -95,3 +85,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Sequestri» → «Sequestri (c.p.p., artt. 253-265)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — penale|12096/2025, pronuncia:Corte costituzionale|94/2026, pronuncia:Corte di Cassazione — penale|36847/2026, pronuncia:Corte di Cassazione — penale|37794/2026, pronuncia:Corte di Cassazione — penale|38933/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|170/2023, pronuncia:Corte di Cassazione — penale|12096/2025

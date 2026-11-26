@@ -1,6 +1,6 @@
 # Delitti contro il matrimonio
 
-- ID: `ist-cp-delitti-contro-il-matrimonio` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:31
+- ID: `ist-cp-delitti-contro-il-matrimonio` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 05:59
 - Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 556 c.p., art. 557 c.p., art. 558 c.p., art. 558-bis c.p..
@@ -43,7 +43,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- E prima ancora, nella "Relazione Solmi" al Progetto del nuovo codice civile, si abbandonava espressamente il termine «concubinato», che recava uno stigma, anche perché evocativo della sua (asimmetrica) criminalizzazione nel codice penale del 1930 (art. 560 cod. pen.), in favore dell'espressione «convivenza a modo di coniugi». — _Corte costituzionale, n. 148/2024_ (passaggio letto nel testo integrale della pronuncia)
+- Nel sistema dell'art. 559 del codice penale la relazione adulterina non e' prevista come circostanza aggravante o come particolare ipotesi di continuazione del reato di adulterio ma come delitto con propria, autonoma configurazione. — _Corte costituzionale, n. 147/1969_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -52,8 +52,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - art. 559 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 126/1968); il testo va letto con le pronunce della Corte.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 463/1987, Corte di Cassazione — penale, sez. 5, n. 32192/2024, Corte costituzionale, n. 147/1969, Corte costituzionale, n. 122/1969, Corte costituzionale, n. 59/1969.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 103/1970.
+- Corte costituzionale, n. 147/1969: disponibile solo la massima; fatti e motivazione non letti.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 463/1987, Corte di Cassazione — penale, sez. 5, n. 32192/2024, Corte costituzionale, n. 122/1969, Corte costituzionale, n. 59/1969, Corte costituzionale, n. 148/2024, Corte costituzionale, n. 103/1970.
 
 ## Fonti con versione
 - art. 556 c.p. (Bigamia) — testo vigente, aggiornamento archivio n.d., versione `90a17c589ead9257` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art556
@@ -70,7 +70,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
 - art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
-- Corte costituzionale, n. 148/2024 (testo integrale) — versione `cc1:a58a39f3bb30` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/148
+- Corte costituzionale, n. 147/1969 (testo integrale) — versione `cc1:92540a5d4918` — https://www.cortecostituzionale.it/scheda-pronuncia/1969/147
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -78,3 +78,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:22, norma:cpc:409, norma:cpp:4, norma:cpp:6
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|148/2024
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|147/1969

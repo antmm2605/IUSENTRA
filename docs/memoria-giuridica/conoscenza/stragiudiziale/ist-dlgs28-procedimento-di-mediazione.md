@@ -1,7 +1,7 @@
 # Procedimento di mediazione
 
-- ID: `ist-dlgs28-procedimento-di-mediazione` · materia: stragiudiziale · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 28 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs28-procedimento-di-mediazione` · materia: stragiudiziale · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 3 d.lgs. 28/2010, art. 4 d.lgs. 28/2010, art. 5 d.lgs. 28/2010, art. 5-bis d.lgs. 28/2010.
 
@@ -51,22 +51,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 4 c.p.c.”, per avere escluso il carattere effettivo del primo incontro di mediazione nel caso in esame; E) il quinto motivo contesta infine “violazione o falsa applicazione degli artt. 3 e 9 del d.lgs. 28/2010, nonché dell’art. — _Corte di Cassazione — civile, sez. 2, n. 20170/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Raffaele Rossi dell’art. 4 del d.lgs. n. 28/2010, l’invito alla mediazione è affetto daviolazione di legge e da considerarsi inesistente, nullo o inefficace».3.1. — _Corte di Cassazione — civile, sez. 3, n. 14378/2026_ (passaggio letto nel testo integrale della pronuncia)
-- in grado di assicurare.In secondo luogo, non avrebbe senso imporre lo svolgimento delprimo incontro tra i soli difensori e il mediatore in vista di unainformativa che i difensori, per definizione, già conoscono: su di essi,del resto, la legge pone l'obbligo di fornire al cliente, primadell'instaurazione del giudizio, l'informazione prescritta dall'art. 4,comma 3, del d.lgs. n. 28 del 2010, il che presuppone una pienaconsapevolezza della natura e delle finalità dell'istituto.In terzo luogo, e con argomento di carattere testuale esistematico, la lettura coordinata dell'art. — _Corte di Cassazione — civile, sez. 3, n. 9608/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a n), della legge delega, il quale prevede il dovere dell'avvocato di informare il cliente, prima dell'instaurazione del giudizio, della possibilità di avvalersi dell'istituto della conciliazione, nonché di ricorrere agli organismi di conciliazione; che, infatti, la possibilità sarebbe, ovviamente, cosa diversa dalla obbligatorietà e, del resto, l'art. 4 del d.lgs. n. 28 del 2010 differenzierebbe, al comma 3, l'ipotesi in cui l'avvocato omette di informare il cliente della "possibilità" di avvalersi della mediazione da quella in cui l'omissione informativa concerne i casi nei quali l'espletamento del procedimento di mediazione è condizione di procedibilità della domanda giudiziale; che, quanto all'art. — _Corte costituzionale, n. 156/2013_ (passaggio letto nel testo integrale della pronuncia)
-- a obbligatorietà e l'accentuazione di tale differenza non sarebbe superflua, vertendo nel campo della deontologia professionale, ovvero in un complesso di obblighi e doveri la cui inosservanza può determinare conseguenze pregiudizievoli in base all'ordinamento civile (risarcimento del danno), amministrativo (sanzioni disciplinari) e pubblicistico (art. 4, comma 4, del d.lgs. n. 28 del 2010), che richiedono l'esatta individuazione del precetto presidiato dalle sanzioni. — _Corte costituzionale, n. 272/2012_ (passaggio letto nel testo integrale della pronuncia)
-- 84 e dell'art. 5, comma 4, lettera a), del citato d.lgs. n. 28 del 2010, promossi dal Tribunale ordinario di Verona con ordinanze del 30 gennaio e del 23 febbraio 2018, iscritte, rispettivamente, ai numeri 62 e 98 del registro ordinanze 2018 e pubblicate nella Gazzetta Ufficiale della Repubblica numeri 16 e 27, prima serie speciale, dell'anno 2018. — _Corte costituzionale, n. 97/2019_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
-- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 97/2019, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 3, n. 29096/2026, Corte di Cassazione — civile, sez. 3, n. 28205/2026, Corte di Cassazione — civile, sez. 1, n. 26385/2024, Corte di Cassazione — civile, sez. 3, n. 29656/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 1, n. 28807/2026.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 22 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 20170/2025, Corte costituzionale, n. 97/2019, Corte di Cassazione — civile, sez. 1, n. 28807/2026, Corte di Cassazione — civile, sez. 3, n. 14378/2026, Corte di Cassazione — civile, sez. 3, n. 9608/2026, Corte costituzionale, n. 156/2013.
 
 ## Fonti con versione
 - art. 3 d.lgs. 28/2010 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `a56c792728a60c81` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art3!vig=2022-10-17
@@ -109,12 +102,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 14 d.lgs. 28/2010 (Obblighi del mediatore) — testo vigente, aggiornamento archivio n.d., versione `1118ca83054e7c4e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art14
 - art. 15 d.lgs. 28/2010 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `9c52c3895a4c5fe4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art15!vig=2022-10-17
 - art. 15 d.lgs. 28/2010 (Mediazione nell'azione di classe) — testo vigente, aggiornamento archivio n.d., versione `6768ab34ce6ac7f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art15
-- Corte di Cassazione — civile, sez. 2, n. 20170/2025 (testo integrale) — versione `20d6a1d87fde4fe2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025220170O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 14378/2026 (testo integrale) — versione `cfdbdb3054c5da98` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026314378O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 9608/2026 (testo integrale) — versione `cec0703c3665655e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026309608O&rows=1&wt=json
-- Corte costituzionale, n. 156/2013 (testo integrale) — versione `cc1:874d5781d400` — https://www.cortecostituzionale.it/scheda-pronuncia/2013/156
-- Corte costituzionale, n. 272/2012 (testo integrale) — versione `cc1:4ee1e1b7a1aa` — https://www.cortecostituzionale.it/scheda-pronuncia/2012/272
-- Corte costituzionale, n. 97/2019 (testo integrale) — versione `cc1:bb2a0eab2b56` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/97
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -123,3 +110,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|156/2013, pronuncia:Corte costituzionale|272/2012, pronuncia:Corte costituzionale|97/2019, pronuncia:Corte di Cassazione — civile|14378/2026, pronuncia:Corte di Cassazione — civile|20170/2025, pronuncia:Corte di Cassazione — civile|9608/2026
+- r8 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|98/2014
+- r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|98/2014

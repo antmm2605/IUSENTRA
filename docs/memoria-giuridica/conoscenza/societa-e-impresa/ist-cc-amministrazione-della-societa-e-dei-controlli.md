@@ -1,7 +1,7 @@
 # Amministrazione della società e controlli
 
-- ID: `ist-cc-amministrazione-della-societa-e-dei-controlli` · materia: società e impresa · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-amministrazione-della-societa-e-dei-controlli` · materia: società e impresa · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2475 c.c., art. 2475-bis c.c., art. 2475-ter c.c., art. 2476 c.c..
 
@@ -48,20 +48,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- sia amministrata da un amministratore unico, o in presenza di un’amministrazione disgiuntiva o congiuntiva ai sensi dell’art. 2475 c.c., purché non si sia in presenza di un consiglio di amministrazione, né di un procedimento collegiale che richieda l’espressione di un voto in senso tecnico, nel qual caso sarebbe applicabile il secondo comma, che contempla l’impugnabilità, entro tre mesi, delle decisioni adottate dall’organo di amministrazione della s.r.l assunte in conflitto di in — _Corte di Cassazione — civile, sez. 1, n. 5540/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Riguardo alle società alimitata, l’art.2475 bis c.c. espressamente stabilisce che gliamministratori hanno il potere di agire in nome e per conto dellasocietà verso i terzi.Il Tribunale ha invece considerato la fattispecie come se gli assegnifossero stati emessi da un delegato di traenza, che è un soggettoautorizzato ad operare su un conto di un terzo ben distinto dal legalerappresentante della socie — _Corte di Cassazione — civile, sez. 2, n. 21807/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 500.000,00 da parte della Red Fish”; - “ di fatto tale operazione si è dunque concretizzata nella concessione di un finanziamento alla Red Fish Cruise” e “appare certamente lesiva degli interessi della società oltre che del ceto creditorio”, oltre che “conclusa dall’amministratore … in palese conflitto di interessi, in violazione del disposto dell’art. 2475 ter c.c.”; - “ l ’ esercizio di attività turistica, e crocieristica in particolare, è”, infatti, “del tutto estranea all’oggetto sociale della fallita (come risulta all’evidenza dalle visure in atti) e in alcun modo ricollegabile in concreto all’attività svolta dalla stessa”; -“l’amministratore che ha concluso l’operazione era”, del resto,“socio unico dell — _Corte di Cassazione — civile, sez. 1, n. 1390/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ.; che l'art. 2476, comma terzo, cod. civ., prevede, sia pure su istanza del singolo socio e in via incidentale nell'ambito del giudizio di responsabilità, la possibilità della pronuncia di provvedimento cautelare di revoca dell'amministratore, in caso di gravi irregolarità nella gestione – mezzo in considerazione del quale la relazione accompagnatoria del decreto delegato ha espressamente — _Corte costituzionale, n. 481/2005_ (passaggio letto nel testo integrale della pronuncia)
-- ldistribuzione.Ciò sarebbe stato documentato attraverso la produzione degliassegni circolari emessi, sui conti della società, a favore di Eneldistribuzione.Successivamente SFC avrebbe rinunciato ai propri crediti dafinanziamento, ivi compresa la somma di euro 249.000,00, proprioper ripianare le perdite e ricostituire il capitale sociale sensi dell’art.2477 c.c.Allo stesso modo, gli altri pagamenti sarebbero stati destinati alrimborso agli amministratori di somme da essi anticipati persoddisfare i creditori della società, soprattutto i dipendenti.Né all’udienza di prima comparizione, né con la prima difesa utilesuccessiva, la curatela avrebbe contestato tali circostanze.Solo con la seconda memoria ex art. — _Corte di Cassazione — civile, sez. 1, n. 15798/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 35, ha modificato l'art. 2477 cod. civ., il cui quinto comma ora recita: «Nel caso di nomina di un organo di controllo, anche monocratico, si applicano le disposizioni sul collegio sindacale previste per le società per azioni»; che, perciò, si imporrebbe la restituzione degli atti per un riesame della rilevanza della questione, tenuto conto che l'interpretazione restrittiva circa l'appl — _Corte costituzionale, n. 116/2014_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 12159/2026, Corte di Cassazione — civile, sez. 1, n. 7117/2026, Corte di Cassazione — civile, sez. 3, n. 24244/2026, Corte di Cassazione — civile, sez. 5, n. 16782/2026, Corte di Cassazione — civile, sez. 1, n. 28117/2026, Corte costituzionale, n. 481/2005.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 14 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 5540/2025, Corte di Cassazione — civile, sez. 2, n. 21807/2026, Corte di Cassazione — civile, sez. 2, n. 12159/2026, Corte di Cassazione — civile, sez. 1, n. 7117/2026, Corte di Cassazione — civile, sez. 3, n. 24244/2026, Corte di Cassazione — civile, sez. 5, n. 16782/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -72,12 +67,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2477 c.c. (Sindaco e revisione legale dei conti) — testo vigente, aggiornamento archivio n.d., versione `3a6ca12cca1cc71c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2477
 - art. 2478 c.c. (Libri sociali obbligatori) — testo vigente, aggiornamento archivio n.d., versione `1f992216248163ef` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2478
 - art. 2478-bis c.c. (Bilancio e distribuzione degli utili ai soci) — testo vigente, aggiornamento archivio n.d., versione `2b14b262533ece61` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2478bis
-- Corte di Cassazione — civile, sez. 1, n. 5540/2025 (testo integrale) — versione `15829ad2ca34042c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025105540O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 21807/2026 (testo integrale) — versione `9d756b39644f19d4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026221807O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 1390/2026 (testo integrale) — versione `5da56e8d09624734` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026101390S&rows=1&wt=json
-- Corte costituzionale, n. 481/2005 (testo integrale) — versione `cc1:3ef9bee76e6e` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/481
-- Corte di Cassazione — civile, sez. 1, n. 15798/2026 (testo integrale) — versione `0465648f9b7b2f2e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026115798O&rows=1&wt=json
-- Corte costituzionale, n. 116/2014 (testo integrale) — versione `cc1:3a26622d5db9` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/116
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -86,3 +75,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Amministrazione della società e dei controlli» → «Amministrazione della società e controlli»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|116/2014, pronuncia:Corte costituzionale|481/2005, pronuncia:Corte di Cassazione — civile|1390/2026, pronuncia:Corte di Cassazione — civile|15798/2026, pronuncia:Corte di Cassazione — civile|21807/2026, pronuncia:Corte di Cassazione — civile|5540/2025
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

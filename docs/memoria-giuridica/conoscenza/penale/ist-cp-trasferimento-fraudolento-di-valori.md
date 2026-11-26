@@ -1,7 +1,7 @@
 # Trasferimento fraudolento di valori
 
-- ID: `ist-cp-trasferimento-fraudolento-di-valori` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-trasferimento-fraudolento-di-valori` · materia: penale · revisione 5 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 512-bis c.p..
 
@@ -38,15 +38,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 31553 del 17/05/2017, Paviglianiti, Rv.270628-01).Nel caso in esame, il Tribunale ha dato adeguatamente conto, conmotivazione priva di manifesta illogicità, degli elementi posti a fondamento deigravi indizi relativi al delitto di cui all’art. 512-bis cod. pen., individuandoli nellerilevanti movimentazioni sui conti riconducibili a Sergio Luca D’Alonzo e al padre,nei bonifici in favore di Roberto Martelli, dei suoi familiari e dei soggetti indicaticome prestanome, nell’inverosimiglianza delle causali, nella discrasia tral’intestazione formale e la gestione effettiva delle attività commerciali «PrezziPazz — _Corte di Cassazione — penale, sez. 2, n. 40348/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 40432/2026, Corte di Cassazione — penale, sez. 6, n. 40016/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 40432/2026, Corte di Cassazione — penale, sez. 2, n. 40348/2026, Corte di Cassazione — penale, sez. 6, n. 40016/2026.
 
 ## Fonti con versione
 - art. 512-bis c.p. (Trasferimento fraudolento di valori) — testo vigente, aggiornamento archivio n.d., versione `445fbf728ed3a9bc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art512bis
@@ -56,9 +56,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
-- Corte di Cassazione — penale, sez. 2, n. 40348/2026 (testo integrale) — versione `5981e466c8716c49` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026240348S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40016/2026, pronuncia:Corte di Cassazione — penale|40432/2026
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:413, norma:dlgs206:33, norma:l392:39, norma:tub:126quinquiesdecies, norma:cp:157, norma:cpp:4, norma:cpp:6
+- r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40348/2026
+- r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

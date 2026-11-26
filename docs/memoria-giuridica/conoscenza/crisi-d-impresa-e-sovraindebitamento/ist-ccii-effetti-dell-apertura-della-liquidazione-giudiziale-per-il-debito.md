@@ -1,7 +1,7 @@
 # Effetti dell'apertura della liquidazione giudiziale per il debitore
 
-- ID: `ist-ccii-effetti-dell-apertura-della-liquidazione-giudiziale-per-il-debito` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-ccii-effetti-dell-apertura-della-liquidazione-giudiziale-per-il-debito` · materia: crisi d'impresa e sovraindebitamento · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 142 d.lgs. 14/2019 (CCII), art. 143 d.lgs. 14/2019 (CCII), art. 144 d.lgs. 14/2019 (CCII), art. 145 d.lgs. 14/2019 (CCII).
 
@@ -40,8 +40,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- n.25234/2010).È evidente quindi che, per effetto della riforma intervenuta con d.lgs.5/2006 (la formulazione della norma nei termini riportati è stata poiconfermata nell’art. 143 d.lgs. 14/2019, che ha però chiarito che iltermine per la riassunzione decorre dalla dichiarazione dell’interruzione adopera del giudice), la dichiarazione di fallimento si sottrae alla disciplinaordinaria dell’interruzione per essere assoggettata ad un diverso regime.2.3 Occorre ricordare che la funzione dell’istituto dell’interruzione vienetradizionalmente ric — _Corte di Cassazione — civile, sez. 5, n. 26021/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ., produce suirapporti processuali pendenti gli effetti previsti dall’art.143,comma 3, del d.lgs. n. 14/2019, ed in particolare l’interruzionedel processo. — _Corte di Cassazione — civile, sez. L, n. 23224/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -51,8 +50,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 1, n. 19859/2026.
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 19859/2026, Corte di Cassazione — civile, sez. 5, n. 26021/2026, Corte di Cassazione — civile, sez. L, n. 23224/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -66,8 +65,6 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 149 d.lgs. 14/2019 (CCII) (Obblighi del debitore) — testo vigente, aggiornamento archivio 21/11/2026, versione `edec47bac4bec142` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art149
 - art. 20 c.p.c. (Foro facoltativo per le cause relative a diritti di obbligazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `a85515452e1b2416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art20
 - art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
-- Corte di Cassazione — civile, sez. 5, n. 26021/2026 (testo integrale) — versione `7cdd42d85254e36e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026526021S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 23224/2026 (testo integrale) — versione `3f781d35920b21d9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L23224O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -75,3 +72,5 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r3 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:20, norma:cpc:21, norma:ccii:27, norma:ccii:51
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23224/2026, pronuncia:Corte di Cassazione — civile|26021/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

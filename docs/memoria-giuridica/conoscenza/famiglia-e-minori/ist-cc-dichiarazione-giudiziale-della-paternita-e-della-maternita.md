@@ -1,7 +1,7 @@
 # Dichiarazione giudiziale della paternità e maternità
 
-- ID: `ist-cc-dichiarazione-giudiziale-della-paternita-e-della-maternita` · materia: famiglia e minori · revisione 8 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-dichiarazione-giudiziale-della-paternita-e-della-maternita` · materia: famiglia e minori · revisione 10 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 269 c.c., art. 270 c.c., art. 273 c.c., art. 274 c.c..
 
@@ -47,11 +47,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- e sulla situazione economico-patrimoniale e finanziaria dello stesso rappresenta un presupposto per l’ammissione alla procedura di liquidazione controllata, il cui accertamento, ai sensi dell’art.270 c.c.i.i., è riservato al giudice di merito e non è limitato al mero controllo formale in ordine all’esistenza della predetta relazione, ai sensi dell’art.269 c.c.i.i.”. — _Corte di Cassazione — civile, sez. 1, n. 28576/2025_ (passaggio letto nel testo integrale della pronuncia)
-- civ.) o, in difetto, attraverso un accertamento giudiziale (art. 269 cod. civ.). — _Corte costituzionale, n. 155/2025_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 269, primo comma, del codice civile promosso dalla Corte d'appello di Salerno, sezione civile, nel procedimento vertente tra D. — _Corte costituzionale, n. 177/2022_ (passaggio letto nel testo integrale della pronuncia)
-- 3 Cost., perché: a) lo status di figlio naturale è oramai da considerarsi parificato, salve alcune marginali differenziazioni di trattamento, a quello di figlio legittimo; b) l'art. 270 cod. civ. dispone che l'azione per ottenere che sia dichiarata giudizialmente la paternità o maternità naturale è imprescrittibile riguardo al figlio e dunque è apportato un gravissimo vulnus al principio di imprescrittibilità dell'azione nel momento in cui si ritiene l'azione improponibile per mancanza del presunto genitore o degli eredi di lui; c) il disp — _Corte costituzionale, n. 80/2009_ (passaggio letto nel testo integrale della pronuncia)
-- 24 Cost., in quanto pone limiti alla possibilità di far valere in giudizio il riconoscimento della paternità o maternità naturale, che è, per di più, azione imprescrittibile (art. 270, primo comma, cod.civ.); che la scelta del legislatore di non prevedere in linea di principio la possibilità della nomina di un curatore speciale per l'instaurazione del giudizio di riconoscimento di paternità naturale, con la possibilità dunque per il giudice competente di valutare le specificità della fattispecie, e di prevedere invece la medesima nomina per l'azione — _Corte costituzionale, n. 319/2007_ (passaggio letto nel testo integrale della pronuncia)
+- In detta pronuncia, questa Corte ha richiamato la giurisprudenza dilegittimità sugli effetti della declaratoria di incostituzionalitàdell'art. 274 c.c., (v. Cass. n. 15981/2006), secondo la quale lepronunce di accoglimento del giudice delle leggi, dichiarative diillegittimità costituzionale, eliminano la norma con effetto ex tunc,con la conseguenza che questa non è più applicabile, prescindendodalla circostanza che la fattispecie sia sorta in epoca anteriore osuccessiva alla pubblicazione della pronuncia, perché l'illegittimitàcostituzionale ha per presupposto l'invalidità originaria della legge -sia essa di natura sostanziale, procedimentale o processuale - percontrasto con il precetto costituzionale, e gli effettidell'incostituzionalità non si estendono solo ai rapporti ormaiesauriti in modo definitivo, per avvenuta formazione del giudicato oper essersi verificato altro evento cui l'ordinamento collega ilconsolidamento del rapporto medesimo, ovvero per essersiverificate preclusioni processuali o decadenze e prescrizioni nondirettamente investite, nei loro presupposti normativi, dallapronuncia d'incostituzionalità (tra le tante, Cass. n. 9329/2010, n.113/2004, n. 13839/2002). — _Corte di Cassazione — civile, sez. 1, n. 27341/2025_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- La competenza a dichiarare la paternita` o la maternita` naturale nei confronti di un minore non irragionevolmente e` stata attribuita al Tribunale per i minorenni, ove si valutino con essa anche gli altri, piu` particolari, poteri demandati allo stesso giudice e ben confacenti alla sua specializzazione - ai sensi dell'art. 102 Cost. - che non trovano riscontro in analoghi poteri (e previsioni) quando si tratti di maggiorenni (cosi`, in specie, quelli dell'art. 273, secondo comma, cod. civ., con riguardo alla verifica della validita` del consenso del minore per promuovere o proseguire l'azione; dell'art. 277, secondo comma, cod. civ., con riguardo ai provvedimenti concernenti l'istruzione e l'educazione o gli interessi patrimoniali del minore; dell'art. 11, ult. comma, della l. 4 maggio 1983, n. 184, con riguardo ad eventuali rapporti dell'azione per la dichiarazione giudiziale di paternita` o maternita` con le procedure di adozione). — _Corte costituzionale, n. 193/1987_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -60,9 +57,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
 - art. 274 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 50/2006); il testo va letto con le pronunce della Corte.
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 33766/2025, Corte costituzionale, n. 272/2017, Corte di Cassazione — civile, sez. 1, n. 13226/2026, Corte di Cassazione — civile, sez. 1, n. 3539/2026, Corte di Cassazione — civile, sez. 1, n. 27341/2025, Corte costituzionale, n. 379/2008.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 1, n. 28576/2025.
-- Voci tolte da «orientamenti» dopo la revisione giuridica (revisione n. 47): non pertinenti o errate.
+- Corte costituzionale, n. 193/1987: disponibile solo la massima; fatti e motivazione non letti.
+- 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 33766/2025, Corte di Cassazione — civile, sez. 1, n. 28576/2025, Corte costituzionale, n. 155/2025, Corte costituzionale, n. 177/2022, Corte costituzionale, n. 272/2017, Corte di Cassazione — civile, sez. 1, n. 3539/2026.
 
 ## Fonti con versione
 - art. 269 c.c. (Dichiarazione giudiziale di paternità e maternità) — testo vigente, aggiornamento archivio n.d., versione `429e00c9a3997a89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art269
@@ -75,11 +71,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 279 c.c. () — testo vigente, aggiornamento archivio n.d., versione `f7237b67985608af` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art279
 - art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
-- Corte di Cassazione — civile, sez. 1, n. 28576/2025 (testo integrale) — versione `0208a33b439edc32` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025128576O&rows=1&wt=json
-- Corte costituzionale, n. 155/2025 (testo integrale) — versione `cc1:b5e4bf1e88c0` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/155
-- Corte costituzionale, n. 177/2022 (testo integrale) — versione `cc1:6a61ad4f3639` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/177
-- Corte costituzionale, n. 80/2009 (testo integrale) — versione `cc1:d403cb8dadd9` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/80
-- Corte costituzionale, n. 319/2007 (testo integrale) — versione `cc1:a66946987589` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/319
+- Corte di Cassazione — civile, sez. 1, n. 27341/2025 (testo integrale) — versione `d0322c6c95d08a9b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025127341O&rows=1&wt=json
+- Corte costituzionale, n. 193/1987 (testo integrale) — versione `cc1:c458dead092b` — https://www.cortecostituzionale.it/scheda-pronuncia/1987/193
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -90,3 +83,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:20, norma:cpc:21, pronuncia:Corte di Cassazione — civile|3539/2026
 - r7 · 25/11/2026 13:22 · fonti cambiate: norma:cpc:473bis, norma:cpc:20, norma:cpc:21
 - r8 · 25/11/2026 13:31 · titolo o materia cambiati («Dichiarazione giudiziale della paternità e della maternità» → «Dichiarazione giudiziale della paternità e maternità»); ID invariato
+- r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|155/2025, pronuncia:Corte costituzionale|177/2022, pronuncia:Corte costituzionale|319/2007, pronuncia:Corte costituzionale|80/2009, pronuncia:Corte di Cassazione — civile|28576/2025
+- r10 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|193/1987, pronuncia:Corte di Cassazione — civile|27341/2025

@@ -1,7 +1,7 @@
 # Reclamo al Garante privacy
 
-- ID: `ist-reclamo-garante` · materia: privacy · revisione 7 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-reclamo-garante` · materia: privacy · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** reclamo al Garante (in alternativa al ricorso al giudice per lo stesso oggetto).
 
@@ -46,14 +46,14 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Il tribunale riteneva, in primo luogo, che nel caso di specie non si fosse verificata alcuna decadenza né estinzione per prescrizione del potere sanzionatorio attribuito dalla legge al Garante per la Protezione dei Dati Personali: l’interpretazione sistematica dell’art. 143, comma 3, d. lgs. 196/2003 imponeva, infatti, di ritenere che la norma fosse stata adottata esclusivamente a tutela del diritto del reclamante alla celere definizione del procedimento da lui instaurato, nel senso previsto dall’art. — _Corte di Cassazione — civile, sez. 1, n. 12124/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «priv_reclamo_garante»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Questioni interpretative.
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 984/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 984/2026, Corte di Cassazione — civile, sez. 1, n. 12124/2025.
 
 ## Fonti con versione
 - art. 77 Reg. UE 2016/679 (Diritto di proporre reclamo all'autorità di controllo) — testo vigente, aggiornamento archivio n.d., versione `0a909aa17489905f` — 
@@ -64,7 +64,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 144 d.lgs. 196/2003 (Segnalazioni) — testo vigente, aggiornamento archivio 21/11/2026, versione `14124a9357bd3689` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art144
 - art. 144-bis d.lgs. 196/2003 (Revenge porn) — testo vigente, aggiornamento archivio 21/11/2026, versione `db4eacfbf7384a1e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art144bis
 - art. 10 d.lgs. 150/2011 ((Delle controversie in materia di applicazione delle disposizioni in materia di protezione dei dati personali)) — testo vigente, aggiornamento archivio n.d., versione `8f7b677c2be2c8fd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2011-09-01;150~art10
-- Corte di Cassazione — civile, sez. 1, n. 12124/2025 (testo integrale) — versione `c91f5ca31625d2d5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025112124I&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -74,3 +73,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs150_11:10, norma:privacy:143, norma:cc:2934, norma:cc:2946
 - r7 · 25/11/2026 13:31 · fonti cambiate: norma:privacy:144, norma:privacy:144bis, pronuncia:Corte di Cassazione — civile|12124/2025
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12124/2025
+- r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

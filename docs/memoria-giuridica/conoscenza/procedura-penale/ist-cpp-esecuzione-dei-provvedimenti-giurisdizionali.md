@@ -1,7 +1,7 @@
 # Esecuzione dei provvedimenti giurisdizionali
 
-- ID: `ist-cpp-esecuzione-dei-provvedimenti-giurisdizionali` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-esecuzione-dei-provvedimenti-giurisdizionali` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 655 c.p.p., art. 656 c.p.p., art. 657 c.p.p., art. 657-bis c.p.p..
 
@@ -56,23 +56,20 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- non apre alcuna procedura davanti al giudice dell'esecuzione, e neanche impone al pubblico ministero l'iniziativa di cui all'art.658 cod. proc. pen., talché, in conformità ai principi generali sopra precisati, deve ritenersi che essa non sia idonea a radicare la competenza del giudice dell'esecuzione agli effetti di cui all'art. — _Corte di Cassazione — penale, sez. 1, n. 33049/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 40 del 1998), al contrario di quanto avviene per l'esecuzione della pena, che è promossa dal pubblico ministero (art. 655 del codice di procedura penale); che, inoltre, l'art. — _Corte costituzionale, n. 369/1999_ (passaggio letto nel testo integrale della pronuncia)
-- 651945).Ciò qualunque ne sia la fonte e, quindi, a prescindere dalla natura delcredito e anche se questo è la conseguenza della condanna al pagamento di unapena pecuniaria, essendo a tal fine sufficiente la produzione dell'ordine diesecuzione emesso dal pubblico ministero ai sensi dell'art. 656 cod. proc. pen.,trattandosi di mera entrata patrimoniale dello Stato, suscettibile di riscossionemediante ruolo (Sez. — _Corte di Cassazione — penale, sez. 1, n. 40625/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ne richiamata, il Procuratore generale non abbia sospeso l’ordine diesecuzione e trasmesso gli atti al magistrato di sorveglianza per ledeterminazioni in ordine all’esecuzione della pena presso il domicilio, dovendotale procedura attivarsi anche nel caso in cui il condannato, nei cui confronti siastata sospesa l’esecuzione della pena ai sensi dell’art. 656 cod. proc. pen., nonabbia richiesto alcuna misura alternativa.2.2Con il secondo motivo ha denunciato vizio di motivazione in relazione aldisconoscimento dei presupposti della continuazione.Ha censurato la decisione del Tribunale di Rovereto, dolendosi dell’omessoriscontro dell’anelato vincolo a dispetto dell’omogeneità e della contiguitàtemporale tra i reati, det — _Corte di Cassazione — penale, sez. 1, n. 40477/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 656, comma 4-bis, ultimo periodo, del codice di procedura penale, promosso dalla Corte di cassazione, prima sezione penale, nel procedimento penale a carico di S. — _Corte costituzionale, n. 203/2026_ (passaggio letto nel testo integrale della pronuncia)
-- R.G.E.) ha rigettato l'istanza di fungibilità proposta ex art. 657 cod. proc. pen. nell'interesse di Salvatore Papale°, vcrtta a La mezzovla quale i difensori dello stesso hanno richiesto il riconoscimento ed il computo di due anni di reclusione sofferti, sine titulo, dal Papaleo dal 22 settembre 2004 al 22 settembre 2006 a titolo di carcerazione preventiva nell'ambito del procedimento penale relativo alla cd. — _Corte di Cassazione — penale, sez. 1, n. 39802/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Pertanto, nel caso in cui la pena irrogata per il reato ostativo, in virtù dello scioglimento del cumulo e del computo del presofferto ai sensi dell'art. 657 cod. proc. pen., sia stata già integralmente espiata, non può essere preclusa la sospensione finalizzata a evitare l'ingresso in carcere del condannato in attesa dell'eventuale richiesta di misura alternativa e della relativa decisione del tribunale di sorveglianza. — _Corte costituzionale, n. 203/2026_ (passaggio letto nel testo integrale della pronuncia)
+- La giurisprudenza di legittimità appare dunque consolidata nell'affermare che, in tema di esecuzione delle pene (relativamente) brevi, dovendo trovare applicazione il principio della scindibilità del cumulo ogniqualvolta possano derivarne conseguenze favorevoli per il condannato, deve ritenersi che il divieto di sospensione dell'esecuzione sancito dal comma 9 dell'art. 656 cod. proc. pen. nel caso di condanna per taluno dei delitti di cui all'art. 4-bis ordin. penit. non trovi applicazione a fronte di un cumulo di pene, allorché la pena residua da espiare sia riferibile soltanto a un reato non compreso fra quelli ostativi. — _Corte costituzionale, n. 203/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Alla luce dei richiamati princìpi posti dalla giurisprudenza costituzionale in materia - che sono peraltro espressione del più generale orientamento di questa Corte a escludere rigidi automatismi in materia di benefici penitenziari (da ultimo, sentenza n. 24 del 2025) - deve ritenersi in contrasto con gli artt. 3 e 27, terzo comma, Cost. la scelta del legislatore di sottrarre i condannati per il delitto di atti sessuali con minorenne, pur quando sia stata riconosciuta la circostanza attenuante ad effetto speciale della minore gravità di cui all'art. 609-quater, sesto comma, cod. pen., alla regola generale della sospensione dell'ordine di esecuzione espressa dall'art. 656, comma 5, cod. proc. pen., prevedendo, inoltre, che per il primo anno di detenzione non possano neppure fare istanza di accesso alle misure alternative alla detenzione. — _Corte costituzionale, n. 68/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- In definitiva, la sentenza di proscioglimento per messa alla prova di cui all'art. 464-septies cod. proc. pen. non apre alcuna procedura davanti al giudice dell'esecuzione, e neanche impone al pubblico ministero l'iniziativa di cui all'art.658 cod. proc. pen., talché, in conformità ai principi generali sopra precisati, deve ritenersi che essa non sia idonea a radicare la competenza del giudice dell'esecuzione agli effetti di cui all'art. 665, comma 4, cod. proc. pen. — _Corte di Cassazione — penale, sez. 1, n. 33049/2024_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
-- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 3, n. 40363/2026, Corte di Cassazione — penale, sez. 1, n. 33974/2026, Corte di Cassazione — penale, sez. 3, n. 33623/2026, Corte costituzionale, n. 150/1972, Corte costituzionale, n. 187/2026, Corte costituzionale, n. 68/2026.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 21 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 3, n. 40363/2026, Corte di Cassazione — penale, sez. 1, n. 33974/2026, Corte di Cassazione — penale, sez. 3, n. 33623/2026, Corte costituzionale, n. 369/1999, Corte costituzionale, n. 150/1972, Corte di Cassazione — penale, sez. 1, n. 40625/2026.
 
 ## Fonti con versione
 - art. 655 c.p.p. (Funzioni del pubblico ministero) — testo vigente, aggiornamento archivio n.d., versione `d2d2ab77cdcc0bf5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art655
@@ -87,12 +84,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 662 c.p.p. (Esecuzione delle pene accessorie) — testo vigente, aggiornamento archivio n.d., versione `cd1ecdb6b41fa229` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art662
 - art. 663 c.p.p. (Esecuzione di pene concorrenti) — testo vigente, aggiornamento archivio n.d., versione `19a5c3e3faea1d3b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art663
 - art. 664 c.p.p. (Esecuzione di altre sanzioni pecuniarie) — testo vigente, aggiornamento archivio n.d., versione `4d822ba139e29a0e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art664
-- Corte di Cassazione — penale, sez. 1, n. 33049/2024 (testo integrale) — versione `8a45dd2c14f69cef` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024133049S&rows=1&wt=json
-- Corte costituzionale, n. 369/1999 (testo integrale) — versione `cc1:895917a7e52c` — https://www.cortecostituzionale.it/scheda-pronuncia/1999/369
-- Corte di Cassazione — penale, sez. 1, n. 40625/2026 (testo integrale) — versione `2a61c9d8bf6b7542` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140625S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 40477/2026 (testo integrale) — versione `5abea59bcdce2243` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140477S&rows=1&wt=json
 - Corte costituzionale, n. 203/2026 (testo integrale) — versione `cc1:9279343f318a` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/203
-- Corte di Cassazione — penale, sez. 1, n. 39802/2026 (testo integrale) — versione `528210674be6e08c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026139802S&rows=1&wt=json
+- Corte costituzionale, n. 68/2026 (testo integrale) — versione `cc1:dd5bc439a48d` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/68
+- Corte di Cassazione — penale, sez. 1, n. 33049/2024 (testo integrale) — versione `8a45dd2c14f69cef` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024133049S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -100,3 +94,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|33974/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|203/2026, pronuncia:Corte costituzionale|369/1999, pronuncia:Corte di Cassazione — penale|39802/2026, pronuncia:Corte di Cassazione — penale|40477/2026, pronuncia:Corte di Cassazione — penale|40625/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|203/2026, pronuncia:Corte costituzionale|68/2026
+- r8 · 26/11/2026 05:56 · contenuto delle regole cambiato con le stesse fonti

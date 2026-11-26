@@ -1,7 +1,7 @@
 # Giustizia riparativa
 
-- ID: `ist-giustizia-riparativa` · materia: penale · revisione 7 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-giustizia-riparativa` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta all'autorità giudiziaria di invio al Centro per la giustizia riparativa.
 
@@ -42,16 +42,14 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- a base di una ostatività astratta dei precedenti penali; ritenuto che la doglianza sulla mancata sospensione/differimento del processo di appello per consentire l'accesso ad un programma di giustizia riparativa e verificarne l'esito in funzione della sostituzione della pena detentiva è manifestamente infondato, essendo la sospensione prevista dall'art. 129-bis c.p.p. solo per i reati procedibili a querela, e potendo la richiesta essere avanzata comunque anche nella fase di esecuzione della pena; ritenuto che la memoria difensiva dell'avv. — _Corte di Cassazione — penale, sez. 7, n. 38879/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pello di Palermo, investita del gravame proposto dall'imputato, con la sentenza in epigrafe confermava la decisione di primo grado, ritenendo infondati i motivi di appello riguardanti la richiesta di applicazione di una pena sostitutiva in luogo della pena detentiva inflitta, nonché l'ammissione ad un programma di giustizia riparativa a norma dell'art. 129-bis cod. proc. pen. 2. — _Corte di Cassazione — penale, sez. 1, n. 37425/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a querela, il legislatore ha inteso valorizzare il ricorso alla sanzione penale come extrema ratio, così da perseguire finalità di natura deflativa, incentivando al contempo condotte di tipo riparatorio e risarcitorio, anch'esse idonee a produrre l'estinzione del reato per il fatto di integrare una delle ipotesi di remissione tacita della querela (art. 152 cod. pen.) e di estendere l'ambito di applicazione delle cause di estinzione già esistenti (come nel caso delle condotte riparatorie previste dall'art. — _Corte costituzionale, n. 151/2023_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «pen_giustizia_riparativa»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 40013/2026, Corte di Cassazione — penale, sez. 5, n. 40471/2026, Corte di Cassazione — penale, sez. 2, n. 39695/2026, Corte di Cassazione — penale, sez. 7, n. 38774/2026, Corte costituzionale, n. 164/2024, Corte costituzionale, n. 220/2018.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 40013/2026, Corte di Cassazione — penale, sez. 7, n. 38879/2026, Corte di Cassazione — penale, sez. 1, n. 37425/2026, Corte di Cassazione — penale, sez. 5, n. 40471/2026, Corte di Cassazione — penale, sez. 2, n. 39695/2026, Corte di Cassazione — penale, sez. 7, n. 38774/2026.
 
 ## Fonti con versione
 - art. 129-bis c.p.p. (Accesso ai programmi di giustizia riparativa) — testo vigente, aggiornamento archivio n.d., versione `8198946ae6eadfbb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art129bis
@@ -59,9 +57,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 44 d.lgs. 150/2022 (Principi sull'accesso) — testo vigente, aggiornamento archivio n.d., versione `db264f0e511a6727` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2022-10-10;150~art44
 - art. 152 c.p. (Remissione della querela) — testo vigente, aggiornamento archivio n.d., versione `e1776bcb6189d67a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art152
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
-- Corte di Cassazione — penale, sez. 7, n. 38879/2026 (testo integrale) — versione `bfc1c60852364cd4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026738879O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 37425/2026 (testo integrale) — versione `8597f03ce2a811e2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026137425S&rows=1&wt=json
-- Corte costituzionale, n. 151/2023 (testo integrale) — versione `cc1:d2fd5b80773a` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/151
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -71,3 +66,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|151/2023, pronuncia:Corte di Cassazione — penale|38774/2026, pronuncia:Corte di Cassazione — penale|39695/2026, pronuncia:Corte di Cassazione — penale|40013/2026, pronuncia:Corte di Cassazione — penale|40471/2026
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:33, norma:cpp:4, norma:cpp:6
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|151/2023, pronuncia:Corte di Cassazione — penale|37425/2026, pronuncia:Corte di Cassazione — penale|38879/2026
+- r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

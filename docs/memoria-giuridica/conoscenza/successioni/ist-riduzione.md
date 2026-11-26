@@ -1,7 +1,7 @@
 # Azione di riduzione (lesione di legittima)
 
-- ID: `ist-riduzione` · materia: successioni · revisione 11 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-riduzione` · materia: successioni · revisione 13 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** mediazione obbligatoria e citazione per riduzione delle disposizioni testamentarie e delle donazioni.
 
@@ -42,24 +42,19 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 - accettazione con beneficio d'inventario (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-- censuravano la decisione nella partein cui i giudici di merito avevano negato la qualità di coeredi deiconvenuti, mentre ha accolto il terzo, con il quale la sentenza fucensurata per avere ritenuto inammissibile la domanda di riduzione.Si legge testualmente nella pronunzia in esame: «Questa Corte ha giàmesso in evidenza che la chiara lettera dell'art. 564 c.c., comma 1 - chestatuisce che l'accettazione beneficiata, quale condizione di proponibilitàdell'azione di riduzione, non è necessaria allorquando la lesione dellalegittima sia determinata da disposizioni in favore di coeredi - è rispondentealla genesi storica dell'istituto, che riconosce nella redazione dell'inventario — _Corte di Cassazione — civile, sez. 2, n. 22986/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- affetta da cecità progressiva e non vedente dopo il 1990, Cervo Maria (deceduta a 95 anni il 22.6.2000) dell'1.2.1999; in subordine, per farlo annullare per incapacità di intendere e di volere ed in ulteriore subordine per fare dichiarare tale testamento inefficace nei limiti della lesione della sua quota di legittima, con conseguente riduzione ex art. 554 cod. civ. Con detto testamento, pubblicato dal notaio Carlo Defant di Trento il 12.7.2000, la Cervo, il cui patrimonio era costituito da un fabbricato in Trento, aveva letteralmente disposto: “Trento 1.2.99 lasio a mia nipote piera meta casa e lorto Cervo Maria”. — _Corte di Cassazione — civile, sez. 2, n. 1431/2024_ (passaggio letto nel testo integrale della pronuncia)
-- e art. 557 e 564 c.c. – nullità della sentenza e/o violazione di legge per difetto di motivazione in merito alla mancata determinazione della quota di legittima lesa oggetto dell’azione di riduzione. — _Corte di Cassazione — civile, sez. 2, n. 4949/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Avrebbedovuto infine imputare le liberalità fatte al legittimario, con conseguentediminuzione della quota ad esso spettante (art. 564 c.c.) in quanto lafondatezza o meno dell'azione di riduzione è legata necessariamente alladeterminazione della porzione disponibile ex art 556 c.c. — _Corte di Cassazione — civile, sez. 2, n. 24242/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nei giudizi riuniti di legittimità costituzionale dell'art. 564, comma primo, del codice civile, promossi con le seguenti ordinanze: 1) ordinanza emessa il 5 gennaio 1978 dal tribunale di Asti nel procedimento civile vertente fra Raviola Olga e Follis Ninfa ed altra iscritta al n. — _Corte costituzionale, n. 235/1985_ (passaggio letto nel testo integrale della pronuncia)
-- Ciò si ricava specialmente dall’art.553 c.c., in base al quale è vietata la riduzione delle donazioni (e deilegati) nella misura in cui i legittimari che la pretendono possonosoddisfare il loro diritto sui beni lasciati nella successione (Cass. — _Corte di Cassazione — civile, sez. 2, n. 22986/2026_ (passaggio letto nel testo integrale della pronuncia)
-- onio relitto della madre: «Con l'introduzione del giudizio RG 1478/19 avanti al Tribunale di Tempio Pausania la Sig.ra Penzo ha svolto una domanda di nullità e/o di annullamento del testamento del 19/04/18 col quale essa è stata integralmente pretermessa oltre ad aver chiesto, in ogni caso, la riduzione dello stesso ai sensi e per gli effetti dell'art. 555 c.c. nonché la riduzione ai sensi dell'art. — _Corte di Cassazione — civile, sez. 3, n. 33894/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «suc_riduzione»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Giudice e rito.
+- Sezioni senza fonte: Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - Avvertenza della regola suc_riduzione non riportata (senza norma citata): «Giurisprudenza letta — Cass., sez. II, n. 8517/2025 (dep. 01/04/2025): l'azione di riduzione si prescrive in dieci anni; se la qualità di le»
 - Questione della regola suc_riduzione non riportata (senza norma citata): «Da verificare: la decorrenza ordinaria della prescrizione (Cass. SU n. 20644/2004, citata da Cass. n. 17749/2023) non ha un testo ufficiale »
-- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 32592/2025, Corte di Cassazione — civile, sez. 3, n. 18058/2026, Corte di Cassazione — civile, sez. 2, n. 25955/2026, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 3, n. 29096/2026, Corte di Cassazione — civile, sez. 3, n. 28205/2026.
+- 21 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 32592/2025, Corte di Cassazione — civile, sez. 2, n. 1431/2024, Corte di Cassazione — civile, sez. 3, n. 18058/2026, Corte di Cassazione — civile, sez. 2, n. 4949/2026, Corte di Cassazione — civile, sez. 2, n. 25955/2026, Corte di Cassazione — civile, sez. 2, n. 24242/2026.
 
 ## Fonti con versione
 - art. 553 c.c. (art. 553 c.c.) — testo vigente, aggiornamento archivio n.d., versione `7deba5dba9c2d108` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art553
@@ -84,12 +79,6 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte di Cassazione — civile, sez. 2, n. 22986/2026 (testo integrale) — versione `5ca6f6de35ec3e0c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026222986S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 1431/2024 (testo integrale) — versione `a68d78211a21eccc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024201431O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 4949/2026 (testo integrale) — versione `ce04505cc9a2a781` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026204949O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 24242/2026 (testo integrale) — versione `f884f23c9d7a6953` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224242O&rows=1&wt=json
-- Corte costituzionale, n. 235/1985 (testo integrale) — versione `cc1:e3c00804c233` — https://www.cortecostituzionale.it/scheda-pronuncia/1985/235
-- Corte di Cassazione — civile, sez. 3, n. 33894/2025 (testo integrale) — versione `7ea5a98548f1ee73` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025333894O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -103,3 +92,5 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 - r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|235/1985, pronuncia:Corte di Cassazione — civile|18058/2026, pronuncia:Corte di Cassazione — civile|25955/2026
 - r10 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|33894/2025, pronuncia:Corte di Cassazione — civile|32592/2025
 - r11 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:135vicies, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|235/1985, pronuncia:Corte di Cassazione — civile|1431/2024, pronuncia:Corte di Cassazione — civile|24242/2026, pronuncia:Corte di Cassazione — civile|33894/2025, pronuncia:Corte di Cassazione — civile|4949/2026
+- r13 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|22986/2026

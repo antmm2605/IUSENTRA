@@ -1,7 +1,7 @@
 # Delitti contro l'ordine pubblico
 
-- ID: `ist-cp-delitti-contro-l-ordine-pubblico` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 27 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-l-ordine-pubblico` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 414 c.p., art. 414-bis c.p., art. 415 c.p., art. 415-bis c.p..
 
@@ -43,12 +43,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Con l’ordinanza in epigrafe il Tribunale del riesame di Brescia ha confermato il provvedimento del 25 agosto 2025, con cui il Giudice per le indagini preliminari dello stesso Tribunale ha disposto nei confronti di Saied Elnajar la misura cautelare della custodia in carcere, in quanto gravemente indiziato del delitto di cui all’art. 414, commi terzo e quarto, cod. pen. Disattese le eccezioni di nullità dell’ordinanza impugnata per difetto dell’autonoma valutazione e di violazione del principio del ne bis in idem rispetto ai fatti per cui era stata emessa nei confronti dell’indagato una precedente ordinanza cautelare in data 3 ottobre 2024, il Tribunale del riesame ha ritenuto la ricorrenza dei gravi indizi di co — _Corte di Cassazione — penale, sez. 1, n. 10541/2026_ (passaggio letto nel testo integrale della pronuncia)
-- dall'art. 414, primo e quarto comma cod. pen. perché, attraverso il profilo del social network TikTok "@ahmad.salem860", installato sullo smartphone a lui in uso, pubblicamente istigava a commettere reati con finalità terroristiche e crimini contro l'umanità. — _Corte di Cassazione — penale, sez. 1, n. 8188/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Mario Almerighi, all'epoca Presidente dell'Associazione nazionale magistrati, fossero ravvisabili gli estremi del delitto di cui all'art. 414 del codice penale. — _Corte costituzionale, n. 286/2006_ (passaggio letto nel testo integrale della pronuncia)
-- 65 del 1970, concernente la previsione del delitto di istigazione a delinquere, di cui all'art. 414 c.p.; n. — _Corte costituzionale, n. 126/1985_ (passaggio letto nel testo integrale della pronuncia)
-- per il reato di cui all'art. 414-bis cod. pen alla pena di un anno di reclusione, condizionalmente sospesa e subordinata alla prestazione di attività non 4 retribuita a favore della collettività per un tempo di sei mesi. — _Corte di Cassazione — penale, sez. 3, n. 14953/2024_ (passaggio letto nel testo integrale della pronuncia)
-- 1 06450 - 01, secondo il quale il concetto di ordine pubblico, ai fini della disposizione dell'art. 415 cod. pen., non coincide con quello, più ristretto, di sicurezza pubblica, propria delle leggi di polizia, bensì si estende ai principi fondamentali e di interesse generale, su cui poggia l'ordinamento giuridico dello Stato, inteso, questo, come diritto cogente, ossia da osservarsi inderogabilmente da tutti perché consta di norme imperative o proibitive sanz — _Corte di Cassazione — penale, sez. 5, n. 17203/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Secondo la consolidata giurisprudenza, per la configurabilità di un sodaliziorilevante ex art. 416 cod. pen. occorre la presenza di- un’organizzazione, anche minima, di uomini e mezzi (Sez. 3, n. 18806 del20/02/2025, Piattella, Rv. 287997-01; Sez. 2, n. 20451 del 03/04/2013,Ciaramitaro, Rv. 256054-01);- uno stabile vincolo associativo, trascendente la commissione dei singolireati-fine, con il susseguirsi, per un apprezzabile intervallo cronologico, dellecondotte integranti detti reati ad opera di soggetti stabilmente collegati (Sez. 2,n. 22906 del 08/03/2023, Bronzellino, Rv. 284724-01; Sez. 5, n. 1964 del07/12/2018, dep. 2019, Magnani, Rv. 274442-01; Sez. 2, n. 53000 del04/10/2016, Basso, Rv. 268540-01);- di un programma criminoso che preveda un numero indeterminato di delittida commettere, ben potendo l’associazione essere progettata per operare per untempo determinato (Sez. 3, n. 39478 del 25/06/2024, P., Rv. 287108-01; Sez.5, n. 41720 del 13/09/2019, Magliacano, Rv. 277531-01; Sez. 6, n. 38524 del11/07/2018, P., Rv. 274099-01). — _Corte di Cassazione — penale, sez. 2, n. 40435/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -57,8 +52,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - art. 419 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 175/1971); il testo va letto con le pronunce della Corte.
-- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 23876/2026, Corte costituzionale, n. 283/2003, Corte costituzionale, n. 28/1981, Corte costituzionale, n. 71/1978, Corte di Cassazione — penale, sez. 3, n. 29219/2026, Corte di Cassazione — penale, sez. 2, n. 40435/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 4, n. 18440/2026.
+- 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 23876/2026, Corte di Cassazione — penale, sez. 1, n. 10541/2026, Corte di Cassazione — penale, sez. 1, n. 8188/2026, Corte costituzionale, n. 286/2006, Corte costituzionale, n. 283/2003, Corte costituzionale, n. 126/1985.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte di Cassazione — penale, sez. 4, n. 18440/2026.
 
 ## Fonti con versione
 - art. 414 c.p. (Istigazione a delinquere) — testo vigente, aggiornamento archivio n.d., versione `7045eeb947de74ef` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art414
@@ -82,12 +77,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
 - art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
-- Corte di Cassazione — penale, sez. 1, n. 10541/2026 (testo integrale) — versione `cefc663acd825f9a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026110541S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 8188/2026 (testo integrale) — versione `cab5b7801dd5ec8c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026108188S&rows=1&wt=json
-- Corte costituzionale, n. 286/2006 (testo integrale) — versione `cc1:de6107ab805f` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/286
-- Corte costituzionale, n. 126/1985 (testo integrale) — versione `cc1:f07b192a4e7e` — https://www.cortecostituzionale.it/scheda-pronuncia/1985/126
-- Corte di Cassazione — penale, sez. 3, n. 14953/2024 (testo integrale) — versione `c45215eaf7390526` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024314953S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 17203/2025 (testo integrale) — versione `25a4f187542f8708` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025517203S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 2, n. 40435/2026 (testo integrale) — versione `728bdf6a7b0a43a7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026240435S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -95,3 +85,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|17203/2025, pronuncia:Corte costituzionale|283/2003
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|126/1985, pronuncia:Corte costituzionale|286/2006, pronuncia:Corte di Cassazione — penale|10541/2026, pronuncia:Corte di Cassazione — penale|14953/2024, pronuncia:Corte di Cassazione — penale|17203/2025, pronuncia:Corte di Cassazione — penale|8188/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40435/2026

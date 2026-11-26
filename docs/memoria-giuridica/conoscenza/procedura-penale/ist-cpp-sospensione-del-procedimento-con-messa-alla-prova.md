@@ -1,7 +1,7 @@
 # Sospensione del procedimento con messa alla prova
 
-- ID: `ist-cpp-sospensione-del-procedimento-con-messa-alla-prova` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-sospensione-del-procedimento-con-messa-alla-prova` · materia: procedura penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 464-bis c.p.p., art. 464-ter c.p.p., art. 464-ter.1 c.p.p., art. 464-quater c.p.p..
 
@@ -49,12 +49,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Il ricorso è fondato.2.L'art. 464 - bis, commi 2,3,4, cod. proc. pen.- per quanto di interesse inquesta sede - prevede che la richiesta di sospensione del procedimento con messaalla prova può essere proposta dall’imputato, personalmente o a mezzo diprocuratore speciale, fino alla dichiarazione di apertura del dibattimento e che allarichiesta deve essere allegato un programma di trattamento, elaborato d'intesacon l'u — _Corte di Cassazione — penale, sez. 6, n. 38057/2026_ (passaggio letto nel testo integrale della pronuncia)
-- prevede che ilgiudice, anche sulla base delle informazioni acquisite ai sensi del comma 5 dell’art.464-bis cod.proc.pen. (relativamente alle condizioni personali e familiaridell'imputato), nonché della prognosi prevista dal comma terzo dello stessoarticolo in relazione ai parametri dettati dall'articolo 133 cod.pen., possa apportareintegrazioni o modifiche al programma di trattamento, presupponenti perònecessariamente il consenso dell'imputato.Difatti, la base negoz — _Corte di Cassazione — penale, sez. 4, n. 37308/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 168-bis del codice penale), postula la richiesta specifica dell'imputato (art. 464-bis cod. proc. pen.) e, ove tale richiesta sia formulata nel corso delle indagini preliminari, il consenso del pubblico ministero (art. — _Corte costituzionale, n. 139/2020_ (passaggio letto nel testo integrale della pronuncia)
-- 464-octies stessocodice stabilisce che il procedimento riprende il suo corso solo quando quelladecisione di revoca sia divenuta definitiva), nulla è stabilito in ordine al rimedioimpugnatorio esperibile avverso l'ordinanza con la quale il giudice rigetta larichiesta dell'imputato di sospensione del procedimento ex art. 464-ter cod. proc.pen. com anche avverso l'ordinanza con cui il giudice, al termine del periodo diprova, ne accerta l'esito negativo e dispone che il processo riprenda il suo corso amente dell'art. — _Corte di Cassazione — penale, sez. 5, n. 12264/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il giudice della prova minorile deve perciò avere le competenze interdisciplinari necessarie alle valutazioni personologiche richieste dalla finalità educativa dell'istituto, e non è quindi irragionevole che, a differenza della prova dell'adulto, la quale può essere disposta anche in fase di indagini preliminari ex art. 464-ter cod. proc. pen., la prova del minore possa essere disposta solo più avanti, in udienza preliminare, laddove il giudice è un collegio integrato dagli educatori (sentenza n. — _Corte costituzionale, n. 23/2025_ (passaggio letto nel testo integrale della pronuncia)
-- pen.), postula la richiesta dell'imputato e, ove tale richiesta sia formulata nel corso delle indagini preliminari, il consenso del pubblico ministero (art. 464-ter cod. proc. pen.), con ciò rendendo evidente la sua natura negoziale e la sua finalità deflativa; nella messa alla prova minorile, al contrario, prevalgono nettamente la funzione officiosa del giudice (non avendo pari valore condizionante il consenso del minore imputato) e la finalità rieducativa. — _Corte costituzionale, n. 8/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Va, dunque, ribadito il principio di diritto espresso nel citato precedente, secondo cui, in tema di sospensione del procedimento con messa alla prova, l'ordinanza con la quale il giudice integri o modifichi, ai sensi dell'art. 464 -quater, comma 4, cod. proc. pen., il programma di trattamento elaborato dall'ufficio di esecuzione penale esterna deve essere adottato previo consenso, anche in forma tacita, dell'imputato, verificandosi, in mancanza, una nullità, di ordine generale a regime intermedio, per violazione di diritto di difesa (Sez. 5, n. 15159 del 25/02/2025, R. cit.). — _Corte di Cassazione — penale, sez. 6, n. 26038/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -62,7 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 40567/2026, Corte costituzionale, n. 139/2020, Corte costituzionale, n. 180/2026, Corte costituzionale, n. 48/2026, Corte costituzionale, n. 190/2025, Corte di Cassazione — penale, sez. 3, n. 31911/2026.
+- 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 40567/2026, Corte di Cassazione — penale, sez. 6, n. 38057/2026, Corte di Cassazione — penale, sez. 4, n. 37308/2026, Corte costituzionale, n. 139/2020, Corte di Cassazione — penale, sez. 5, n. 12264/2026, Corte costituzionale, n. 23/2025.
 
 ## Fonti con versione
 - art. 464-bis c.p.p. (Sospensione del procedimento con messa alla prova) — testo vigente, aggiornamento archivio n.d., versione `c012dd78236e9be4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art464bis
@@ -74,15 +69,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 464-septies c.p.p. (Esito della messa alla prova) — testo vigente, aggiornamento archivio n.d., versione `e2d53d7f3a69c0cf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art464septies
 - art. 464-octies c.p.p. (Revoca dell'ordinanza) — testo vigente, aggiornamento archivio n.d., versione `2678f7594ef167f4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art464octies
 - art. 464-novies c.p.p. (Divieto di riproposizione della richiesta di messa alla prova) — testo vigente, aggiornamento archivio n.d., versione `e20d0727a92ea5da` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art464novies
-- Corte di Cassazione — penale, sez. 6, n. 38057/2026 (testo integrale) — versione `43ac7de252592ba2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026638057S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 4, n. 37308/2026 (testo integrale) — versione `2620d77cb359fc3d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026437308S&rows=1&wt=json
-- Corte costituzionale, n. 139/2020 (testo integrale) — versione `cc1:343a3c7c552a` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/139
-- Corte di Cassazione — penale, sez. 5, n. 12264/2026 (testo integrale) — versione `beb56fae5a4d337c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026512264S&rows=1&wt=json
-- Corte costituzionale, n. 23/2025 (testo integrale) — versione `cc1:57b733cb068b` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/23
-- Corte costituzionale, n. 8/2025 (testo integrale) — versione `cc1:25c33c174ebe` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/8
+- Corte di Cassazione — penale, sez. 6, n. 26038/2026 (testo integrale) — versione `49b69bd938e2d18e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026626038S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|8/2025, pronuncia:Corte di Cassazione — penale|40567/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — penale|20171/2025, pronuncia:Corte costituzionale|139/2020, pronuncia:Corte costituzionale|23/2025, pronuncia:Corte costituzionale|8/2025, pronuncia:Corte di Cassazione — penale|12264/2026, pronuncia:Corte di Cassazione — penale|37308/2026, pronuncia:Corte di Cassazione — penale|38057/2026
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|26038/2026, pronuncia:Corte di Cassazione — penale|20171/2025

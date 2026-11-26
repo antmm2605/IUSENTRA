@@ -1,7 +1,7 @@
 # Diritto di autore sulle opere dell'ingegno letterarie e artistiche
 
-- ID: `ist-cc-diritto-di-autore-sulle-opere-dell-ingegno-letterarie-e-artistiche` · materia: società e impresa · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-diritto-di-autore-sulle-opere-dell-ingegno-letterarie-e-artistiche` · materia: società e impresa · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2575 c.c., art. 2576 c.c., art. 2577 c.c., art. 2578 c.c..
 
@@ -43,17 +43,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Tale opera si distingue da quelle collaterali o ausiliarie per la creatività, ossia per la presenza, nella manifestazione del pensiero -9 - finalizzata all’informazione, di un apporto soggettivo e inventivo, secondo i criteri desumibili anche dall’art. 2575 cod. civ. e dall’art. — _Corte di Cassazione — civile, sez. L, n. 24636/2023_ (passaggio letto nel testo integrale della pronuncia)
-- (nonché 182 e 4) l.a.», né, ai fini della protezione del diritto d’autore, è richiesta, dagli artt.2576 c.c. e 6 l.a., «la consapevolezza di porre in essere un’opera d’arte» ma comunque non era stato dimostrato che l’ideatore «Corradino D’Ascanio fosse privo di tale consapevolezza»; e) respinte le altre censure attinenti alla concorrenza sleale ed alle misure accessorie. — _Corte di Cassazione — civile, sez. 1, n. 33100/2023_ (passaggio letto nel testo integrale della pronuncia)
-- ed ex art. 2577, 2° comma, c.c., del proprio diritto al nome, tutelato ex art. — _Corte di Cassazione — civile, sez. 3, n. 32926/2022_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 21851/2025, Corte di Cassazione — civile, sez. 1, n. 11065/2025, Corte di Cassazione — civile, sez. 1, n. 1015/2023.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 21851/2025, Corte di Cassazione — civile, sez. 1, n. 11065/2025, Corte di Cassazione — civile, sez. L, n. 24636/2023, Corte di Cassazione — civile, sez. 1, n. 33100/2023, Corte di Cassazione — civile, sez. 1, n. 1015/2023, Corte di Cassazione — civile, sez. 3, n. 32926/2022.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -69,9 +67,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2942 c.c. (Sospensione per la condizione del titolare) — testo vigente, aggiornamento archivio n.d., versione `09d95478c4c03f24` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2942
 - art. 2945 c.c. (Effetti e durata dell'interruzione) — testo vigente, aggiornamento archivio n.d., versione `811094f229a8917e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2945
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
-- Corte di Cassazione — civile, sez. L, n. 24636/2023 (testo integrale) — versione `5a4c5303dea9c3ed` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023L24636S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 33100/2023 (testo integrale) — versione `2328bb489ad36440` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023133100S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 32926/2022 (testo integrale) — versione `b450c3e24359a67b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022332926O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -79,3 +74,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|32926/2022
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2942, norma:cc:2945, norma:dlgs206:33, norma:cc:2934, norma:cc:2946, norma:cc:2949, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24636/2023, pronuncia:Corte di Cassazione — civile|32926/2022, pronuncia:Corte di Cassazione — civile|33100/2023
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

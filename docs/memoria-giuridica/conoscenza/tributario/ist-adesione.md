@@ -1,7 +1,7 @@
 # Accertamento con adesione
 
-- ID: `ist-adesione` · materia: tributario · revisione 7 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-adesione` · materia: tributario · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza di accertamento con adesione prima dell'impugnazione.
 
@@ -41,11 +41,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 600 del1973; alla violazione dell’invito al contraddittorio di cui all’art. 6, comma4, del d.lgs. n. 218 del 1997; alla violazione del diritto di difesa delcontribuente garantito dall’art. — _Corte di Cassazione — civile, sez. 5, n. 27182/2026_ (passaggio letto nel testo integrale della pronuncia)
-- L’istituto dell’accertamento con adesione è disciplinato dall’art. 6del D.Lgs. 19 giugno 1997, n. 218 (riformulazione del vecchio art. — _Corte di Cassazione — civile, sez. 5, n. 24569/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 546/1992, risultavano sospesi dallatempestiva presentazione dell’istanza di adesione, disciplinata dall’art. 6,comma 4, d.lgs. n. 218/1997.Va rammentato che l’art. — _Corte di Cassazione — civile, sez. 5, n. 22574/2026_ (passaggio letto nel testo integrale della pronuncia)
-- atibile» con l'accertamento con adesione e a questo è applicabile la sospensione dei termini nel periodo feriale, può verificarsi che, nel caso in cui sia formulata istanza di accertamento con adesione, al periodo di novanta giorni di sospensione dei termini per l'impugnazione dell'atto davanti alla commissione tributaria provinciale previsto dall'art. 6 del d.lgs. 19 giugno 1997, n. 218 (Disposizioni in materia di accertamento con adesione e di conciliazione giudiziale), cui potrebbe sommarsi la sospensione di quarantacinque giorni nel periodo feriale, potrebbe aggiungersi il termine di sessanta giorni previsto dalla disposizione impugnata per la presentazione del reclamo e, «in caso di silenzio dell'A.F. — _Corte costituzionale, n. 98/2014_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 12, comma 2 [recte: 6, comma 3], del decreto legislativo 19 giugno 1997, n. 218 (Disposizioni in materia di accertamento con adesione e di conciliazione giudiziale), promosso con ordinanza del 24 maggio 2010 dalla Commissione tributaria provinciale di Milano nei cinque giudizi riuniti vertenti tra Diana Mortara, Stefania e Daniele Zevi, quali eredi di Giorgio Zevi, e l'Agenzia delle entrate, ufficio di Milano 3, iscritta al n — _Corte costituzionale, n. 140/2011_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 - In tale ipotesi i termini per impugnare l’avviso di accertamento si calcolano comunque in 150 giorni dalla data di notifica dell’accertamento? 9   Risposta La presentazione dell’istanza ai sensi dell’art. 6 del decreto legislativo n. 218 del 1997 produce, in via preliminare, la sospensione del termine di impugnazione per un periodo di 90 giorni. Il mancato perfezionamento della definizione ai sensi dell’art. — _Agenzia delle Entrate, circolare n. 1 del 15/02/2013_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
@@ -55,18 +51,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Regola di Lex «trib_adesione»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 140/2011, Corte di Cassazione — civile, sez. 5, n. 29076/2025, Corte di Cassazione — civile, sez. 5, n. 29078/2025.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 27182/2026, Corte di Cassazione — civile, sez. 5, n. 24569/2026, Corte di Cassazione — civile, sez. 5, n. 22574/2026, Corte costituzionale, n. 98/2014, Corte costituzionale, n. 140/2011, Corte di Cassazione — civile, sez. 5, n. 29076/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 6 d.lgs. 218/1997 (Istanza del contribuente) — testo vigente, aggiornamento archivio n.d., versione `b55ab17f7c5abc36` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1997-06-19;218~art6
 - art. 12 d.lgs. 218/1997 (Istanza del contribuente) — testo vigente, aggiornamento archivio n.d., versione `b416e009cfa18973` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1997-06-19;218~art12
-- Corte di Cassazione — civile, sez. 5, n. 27182/2026 (testo integrale) — versione `effad55c8b177412` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026527182O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 24569/2026 (testo integrale) — versione `c5dd2fb8a0c29ac0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026524569O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 22574/2026 (testo integrale) — versione `241cc7b0b5d64a8b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026522574O&rows=1&wt=json
-- Corte costituzionale, n. 98/2014 (testo integrale) — versione `cc1:650366e797c4` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/98
-- Corte costituzionale, n. 140/2011 (testo integrale) — versione `cc1:d3a291ef7cd9` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/140
 - Agenzia delle Entrate, circolare n. 1 del 15/02/2013 (documento di prassi) — versione `cbe452ac878b42cc` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2013/febbraio-2013
 - Agenzia delle Entrate, circolare n. 4 del 16/02/2009 (documento di prassi) — versione `1b464b0347a0e5e6` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2009/febbraio-2009
 
@@ -78,3 +69,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29076/2025
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|140/2011, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|22574/2026, pronuncia:Corte di Cassazione — civile|24569/2026, pronuncia:Corte di Cassazione — civile|27182/2026
+- r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

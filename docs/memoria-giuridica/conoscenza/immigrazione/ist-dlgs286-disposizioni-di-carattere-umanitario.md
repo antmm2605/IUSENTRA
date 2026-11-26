@@ -1,7 +1,7 @@
 # Disposizioni di carattere umanitario
 
-- ID: `ist-dlgs286-disposizioni-di-carattere-umanitario` · materia: immigrazione · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs286-disposizioni-di-carattere-umanitario` · materia: immigrazione · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 18 d.lgs. 286/1998, art. 18-bis d.lgs. 286/1998, art. 18-ter d.lgs. 286/1998, art. 19 d.lgs. 286/1998.
 
@@ -49,9 +49,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- per la Toscana, il decreto datato 12 giugno 2024, con il quale la Questura di Firenze ha dichiarato inammissibile la sua istanza di conversione del suddetto permesso in un titolo di soggiorno per lavoro subordinato, in applicazione dell’art. 19 c. 2 lett. d-bis del d.lgs. n. 286/1998, come modificato dalla legge n. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 2397/2026_ (passaggio letto nel testo integrale della pronuncia)
-- titolo di soggiorno (in permesso di soggiorno per motivi di lavoro,) se ne ricorrono i requisiti di legge.” In tal caso, il legislatore ha espressamente individuato la disciplina applicabile esclusivamente per i permessi di soggiorno per protezione speciale, attribuiti sulla base della disciplina pregressa e in presenza delle condizioni di cui all’art. 19, comma 1.1, del d.lgs. n. 286/1998. A tal fine, il legislatore ha consentito il rinnovo per una sola volta di tali permessi e mantenuto la facoltà di chiederne la conversione mediante una norma di salvezza che si è resa necessaria a fronte dell’abrogazione dell’art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 905/2026_ (passaggio letto nel testo integrale della pronuncia)
-- io questa la ratio che ha mosso il legislatore italiano dapprima alla creazione della fattispecie ulteriore rispetto alla “protezione internazionale” della “protezione umanitaria” e poi della corrispondente “protezione speciale”. Nell’ordinamento interno, questo principio è stato recepito in una specifica categoria di inespellibilità, sancita dall’art. 19 co. 1 d.lgs. 286/1998, che prevede che “In nessun caso può disporsi l'espulsione o il respingimento verso uno Stato in cui lo straniero possa essere oggetto di persecuzione per motivi di razza, di sesso, di orientamento sessuale, di identità di genere, di lingua, di cittadinanza, di religione, di opinioni politiche, di condizioni personali o sociali, ovvero possa risch — _CdS GIURISDIZIONALE - ROMA, sentenza n. 749/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Né costituisce idoneo tertium comparationis la disciplina dettata dall'art. 275, comma 4, cod. proc. pen. relativo alle misure cautelari, né è pertinente il richiamo all'art. 19 del d.lgs. 25 luglio 1998, n. 286 in tema di espulsione. — _Corte costituzionale, n. 260/2009_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -59,7 +57,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 36843/2026, Corte di Cassazione — civile, sez. 1, n. 24780/2026, Corte costituzionale, n. 88/2023, Corte costituzionale, n. 260/2009, Corte di Cassazione — civile, sez. 1, n. 22494/2023, Corte costituzionale, n. 149/2019.
+- Corte costituzionale, n. 260/2009: disponibile solo la massima; fatti e motivazione non letti.
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 36843/2026, Corte di Cassazione — civile, sez. 1, n. 24780/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 2397/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 905/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 749/2026, Corte costituzionale, n. 88/2023.
 
 ## Fonti con versione
 - art. 18 d.lgs. 286/1998 (Soggiorno per motivi di protezione sociale (Legge 6 marzo 1998, n. 40, art. 16) — testo vigente, aggiornamento archivio n.d., versione `fff2d22a5c2a2420` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art18
@@ -69,12 +68,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 20 d.lgs. 286/1998 (Misure straordinarie di accoglienza per eventi eccezionali) — testo vigente, aggiornamento archivio n.d., versione `3dd217a98f7da2f8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art20
 - art. 20-bis d.lgs. 286/1998 (Permesso di soggiorno per calamità) — testo vigente, aggiornamento archivio n.d., versione `7bb2f1af10949097` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art20bis
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 2397/2026 (testo integrale) — versione `26d044c937c6ef40` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202506436&nomeFile=202602397_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 905/2026 (testo integrale) — versione `8ee5423582322a63` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202504704&nomeFile=202600905_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 749/2026 (testo integrale) — versione `579879a196d99ef5` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202503928&nomeFile=202600749_11.html&subDir=Provvedimenti
+- Corte costituzionale, n. 260/2009 (testo integrale) — versione `cc1:848552a1b341` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/260
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202600749/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202600905/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202503392/2025, pronuncia:Corte costituzionale|88/2023, pronuncia:Corte di Cassazione — civile|24780/2026, pronuncia:Corte di Cassazione — penale|36843/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:409, norma:dlgs286:13
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202600749/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202600905/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202602397/2026
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|260/2009

@@ -1,7 +1,7 @@
 # Distribuzione della somma ricavata (espropriazione immobiliare)
 
-- ID: `ist-cpc-distribuzione-della-somma-ricavata-espropriazione-immobiliare` · materia: esecuzione · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-distribuzione-della-somma-ricavata-espropriazione-immobiliare` · materia: esecuzione · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 596 c.p.c., art. 597 c.p.c., art. 598 c.p.c..
 
@@ -41,18 +41,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- i) per la proposizione del reclamo avverso gli atti del professionista delegato; ha attribui to al professionista delegato non solo il potere di predisporre il progetto di distribuzione ma anche (almeno secondo una certa lettura) di approvarlo, previa audizione delle parti dinanzi allo stesso (e non dinanzi al giudice), così come già previsto dall’art. 596 c.p.c.; ha previsto un potere/dovere del giudice dell’esecuzione di «vigilare sul regolare e tempestivo svolgimento delle attività delegate e sull'operato del professionista delegato,al quale può in ogni momento richiedere informazioni sulleoperazioni di vendita», disponendo altresì che, «sentito l'interessato, il giudice dell'esecuzione provvede alla so — _Corte di Cassazione — civile, sez. 3, n. 31423/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Inoltre, e soprattutto, il principio di non contestazione è configurabile nella fase distributiva del processo di espropriazione forzata solo nel caso in cui non vengano poste questioni in ordine all’ammontare dei crediti o alla collocazione dei creditori nel riparto; in tal caso, il progetto viene approvato col consenso (anche tacito ex art.597 cod. proc. civ.) delle parti. — _Corte di Cassazione — civile, sez. 3, n. 15996/2022_ (passaggio letto nel testo integrale della pronuncia)
-- vanno avanzate all’udienza fissata per la discussione del piano di riparto ai sensi dell'art. 598 cod. proc. civ.», con la conseguenza che «se non proposte a detta udienza, le contestazioni avverso il progetto di distribuzione restano precluse»: ciò perché le facoltà attribuite alle parti dall’art. — _Corte di Cassazione — civile, sez. 3, n. 11481/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 37/2012, Corte costituzionale, n. 281/2011, Corte di Cassazione — civile, sez. 3, n. 31423/2025, Corte di Cassazione — civile, sez. 3, n. 23240/2024.
-- Voci di «orientamenti» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 31423/2025, Corte di Cassazione — civile, sez. 3, n. 22105/2025, Corte costituzionale, n. 37/2012, Corte costituzionale, n. 281/2011, Corte di Cassazione — civile, sez. 3, n. 15996/2022, Corte di Cassazione — civile, sez. 3, n. 31423/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -62,9 +59,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 597 c.p.c. (Mancata comparizione) — testo vigente, aggiornamento archivio n.d., versione `3110612966177fc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art597
 - art. 598 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d482021370d9b653` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art598!vig=2022-10-17
 - art. 598 c.p.c. (Approvazione del progetto) — testo vigente, aggiornamento archivio n.d., versione `4facf14429b3b39a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art598
-- Corte di Cassazione — civile, sez. 3, n. 31423/2025 (testo integrale) — versione `8496ec2a32712951` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025331423S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 15996/2022 (testo integrale) — versione `e3786f95219f471f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022315996S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 11481/2025 (testo integrale) — versione `1eb790b7ab194fd6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025311481S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -72,3 +66,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11481/2025, pronuncia:Corte costituzionale|281/2011, pronuncia:Corte costituzionale|37/2012
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:615, pronuncia:Corte di Cassazione — civile|22105/2025
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11481/2025, pronuncia:Corte di Cassazione — civile|15996/2022, pronuncia:Corte di Cassazione — civile|31423/2025
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

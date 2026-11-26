@@ -1,7 +1,7 @@
 # Delitti contro l'assistenza famigliare
 
-- ID: `ist-cp-delitti-contro-l-assistenza-famigliare` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-l-assistenza-famigliare` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 570 c.p., art. 570-bis c.p., art. 570-ter c.p., art. 571 c.p..
 
@@ -44,12 +44,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- za in data 29 ottobre 2025 la Sesta Sezione penale della Cortedi cassazione ha dichiarato inammissibile il ricorso proposto nell’interesse diXXXXXXXXXXXXXXXXXXXXXX avverso la sentenza in data 3 maggio 2024 dellaCorte di appello di Napoli con la quale era stata affermata la penaleresponsabilità del predetto imputato in relazione al reato di cui all’art. 570 cod.pen. ai danni della moglie XXXXXXXXXXXXXX, reato contestato come consumato“con condotta perdurante dall’agosto 2019 all’attualità”.La Corte di appello di Napoli aveva, a sua volta, confermato la sentenza dianalogo tenore emessa in data 8 marzo 2022 del Tribunale di Avellino.2. — _Corte di Cassazione — penale, sez. 2, n. 22961/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ainflitta la pena meno severa e revoca della altre (trattasi del reato di violazione degli obblighidi assistenza familiare, commesso dal novembre 2014 con condotta perdurante e giudicatocon sentenza del Tribunale di Napoli in composizione monocratica, di condanna alla pena dianni uno di reclusione ed euro ottocento di multa e del medesimo reato ex art. 570 cod.pen., posto in essere dal novembre del 2014 con condotta perdurante e giudicato consentenza del Tribunale di Napoli del 05/12/2023, di condanna alla pena di mesi cinque direclusione ed euro cinquecento di multa). — _Corte di Cassazione — penale, sez. 7, n. 13965/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Coerentemente, in ambito penalistico, il delitto di cui all'art. 570 del codice penale sanziona, al primo comma, la violazione degli obblighi di assistenza inerenti alla responsabilità genitoriale (oltre che alla tutela legale) e alla qualità di coniuge, mentre, al secondo comma, sanziona, tra l'altro, chi fa mancare i mezzi di sussistenza agli ascendenti. — _Corte costituzionale, n. 198/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3, primo comma, Cost., laddove stabilisce irragionevolmente il limite massimo della sanzione ivi prevista nell'importo di euro 5.000,00, in quanto di gran lunga superiore alla «sanzione pecuniaria» contemplata dall'art. 570 del codice penale per il reato di violazione degli obblighi di assistenza familiare. — _Corte costituzionale, n. 145/2020_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 570-bis del codice penale, promosso dal Tribunale ordinario di Varese, sezione penale, in composizione monocratica, nel procedimento penale a carico di L. — _Corte costituzionale, n. 96/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 269655-01: nell'affermare il principio indicato, la Corte haescluso la violazione del diritto al contraddittorio in una fattispecie in cui l'imputato era statocondannato in primo grado e in appello per il reato di cui all'art. 571 cod. pen., a frontedell'originaria contestazione di maltrattamenti; Sez. — _Corte di Cassazione — penale, sez. 1, n. 871/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Va ribadito il già consolidato principio secondo cui, in tema di violazione degli obblighidi assistenza familiare, l'incapacità economica dell'obbligato, intesa come impossibilità di farfronte agli adempimenti sanzionati dall'art. 570 cod. pen., deve essere assoluta e devealtresì integrare una situazione di persistente, oggettiva ed incolpevole indisponibilità diintroiti, che non può ritenersi dimostrata sulla base della mera documentazione dello statoformale di disoccupazione dell'obbligato. — _Corte di Cassazione — penale, sez. 6, n. 19922/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Il Tribunale di Firenze richiama, a riguardo, in primo luogo, la giurisprudenza di legittimità (Corte di cassazione, sezione sesta penale, sentenza 29 gennaio-22 maggio 2008, n. 20647), che ha equiparato i conviventi more uxorio ai membri della famiglia fondata sul matrimonio ai fini dell'applicabilità dell'art. 572 del codice penale (prima della modifica del testo in senso estensivo da parte dell'art. 4 della legge 1° ottobre 2012, n. 172, recante «Ratifica ed esecuzione della Convenzione del Consiglio d'Europa per la protezione dei minori contro lo sfruttamento e l'abuso sessuale, fatta a Lanzarote il 25 ottobre 2007, nonché norme di adeguamento dell'ordinamento interno»). — _Corte costituzionale, n. 7/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -57,8 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 96/2026, Corte di Cassazione — penale, sez. 1, n. 31738/2026, Corte di Cassazione — penale, sez. 1, n. 27565/2026, Corte di Cassazione — penale, sez. 6, n. 24723/2026, Corte costituzionale, n. 145/2020, Corte di Cassazione — penale, sez. 3, n. 30777/2025.
-- 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 6, n. 19922/2026, Corte costituzionale, n. 105/2022.
+- 21 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 22961/2026, Corte di Cassazione — penale, sez. 7, n. 13965/2026, Corte costituzionale, n. 198/2026, Corte costituzionale, n. 96/2026, Corte costituzionale, n. 145/2020, Corte di Cassazione — penale, sez. 1, n. 31738/2026.
 
 ## Fonti con versione
 - art. 570 c.p. (Violazione degli obblighi di assistenza famigliare) — testo vigente, aggiornamento archivio n.d., versione `96f34330a280c2c4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art570
@@ -77,15 +72,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
 - art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
 - art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
-- Corte di Cassazione — penale, sez. 2, n. 22961/2026 (testo integrale) — versione `0762505fdd3498c6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026222961S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 7, n. 13965/2026 (testo integrale) — versione `cb0c8f779a764534` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026713965O&rows=1&wt=json
-- Corte costituzionale, n. 198/2026 (testo integrale) — versione `cc1:4b4056388c8c` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/198
-- Corte costituzionale, n. 145/2020 (testo integrale) — versione `cc1:3479f47a1445` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/145
-- Corte costituzionale, n. 96/2026 (testo integrale) — versione `cc1:3008cd5a7cc9` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/96
-- Corte di Cassazione — penale, sez. 1, n. 871/2026 (testo integrale) — versione `ede0b9143a6ca2da` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026100871S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 6, n. 19922/2026 (testo integrale) — versione `482dbcd4caf889bd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026619922S&rows=1&wt=json
+- Corte costituzionale, n. 7/2026 (testo integrale) — versione `cc1:01f8e20f1ac5` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/7
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|871/2026, pronuncia:Corte di Cassazione — penale|31738/2026
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|145/2020, pronuncia:Corte costituzionale|198/2026, pronuncia:Corte costituzionale|96/2026, pronuncia:Corte di Cassazione — penale|13965/2026, pronuncia:Corte di Cassazione — penale|22961/2026, pronuncia:Corte di Cassazione — penale|871/2026
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|7/2026, pronuncia:Corte di Cassazione — penale|19922/2026

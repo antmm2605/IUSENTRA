@@ -1,7 +1,7 @@
 # Giudice tributario e suoi ausiliari
 
-- ID: `ist-dlgs546-giudice-tributario-e-suoi-ausiliari` · materia: tributario · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 31 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs546-giudice-tributario-e-suoi-ausiliari` · materia: tributario · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 d.lgs. 546/1992, art. 2 d.lgs. 546/1992, art. 3 d.lgs. 546/1992, art. 4 d.lgs. 546/1992.
 
@@ -57,12 +57,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- (normaapplicabile per analogia legis al processo tributario ex art. 1, comma 2,d.lgs. n. 546/1992: cfr. — _Corte di Cassazione — civile, sez. 5, n. 29352/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Occorre premettere che la giurisdizione tributaria, i cui confini sonodelineati nell'art. 2, comma 1, d.lgs. n. 546/1992 (“tutte le controversieaventi ad oggetto i tributi di ogni genere e specie comunque denominati…”), è una giurisdizione attribuita in via esclusiva e ratione materiae,indipendentemente dal contenuto della domanda e dalla tipologia di attiemessi dall'Amministrazione finanziaria, essendo necessario, ai fini dellasua sussistenza che alla controversia — _Corte di Cassazione — civile, sez. U, n. 29466/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 5.2.2.- Prima di proseguire nell'esame del merito, si deve escludere che la qualificazione del versamento nei sensi appena esposti abbia conseguenze in termini di inammissibilità delle questioni per difetto di giurisdizione dell'adito giudice tributario su una controversia non rientrante tra quelle indicate all'art. 2 del decreto legislativo 31 dicembre 1992, n. 546 (Disposizioni sul processo tributario in attuazione della delega al Governo contenuta nell'art. — _Corte costituzionale, n. 149/2021_ (passaggio letto nel testo integrale della pronuncia)
-- 3 Cost., per la disparità di trattamento tra contribuenti che viene a determinarsi a seconda che il debito riguardi, o no, tributi per i quali l'art. 2 del decreto legislativo 31 dicembre 1992, n. 546 (Disposizioni sul processo tributario in attuazione della delega al Governo contenuta nell'art. — _Corte costituzionale, n. 91/2019_ (passaggio letto nel testo integrale della pronuncia)
-- Dopo la modifica dell'art. 2 del decreto legislativo 31 dicembre 1992, n. 546 (Disposizioni sul processo tributario in attuazione della delega al Governo contenuta nell'art. — _Corte costituzionale, n. 188/2018_ (passaggio letto nel testo integrale della pronuncia)
-- ono inammissibili, per carente descrizione della fattispecie ovvero per difetto di qualsiasi motivazione sulla rilevanza, le questioni di legittimità costituzionale, in riferimento agli artt. 3, 24, 25 e 111 Cost., dell'art. 17- bis del d.lgs. 31 dicembre 1992, n. 546 (nel testo originario anteriore alle modificazioni apportate dalla legge n. — _Corte costituzionale, n. 98/2014_ (massima: fatti e motivazione della decisione non letti)
+- Va pertanto ribadito il seguente principio di diritto:«Nel processo tributario, qualora il contribuente impugni l'atto dellariscossione coattiva facendo valere - esclusivamente o anchecongiuntamente a vizi della cartella - vizi propri dell'atto presuppostoasseritamente non notificato in precedenza, ai sensi dell'art. 4, comma 1,D.Lgs. n. 546 del 1992 la competenza territoriale spetta alla CommissioneTributaria Provinciale (ovvero Corte di Giustizia Tributaria) nella cuicircoscrizione è ubicata la sede dell'agente della riscossione, pure se noncoincidente con quella dell'ufficio tributario che ha consegnato il ruolo, ameno che la riscossione riguardi tributi degli enti locali e la sededell'agente appartenga a una circoscrizione diversa da quella dell'entelocale impositore.» (cfr. Cass. n. 28064 del 31/10/2019)1.7. — _Corte di Cassazione — civile, sez. 5, n. 28475/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 - 130 , con la quale la Corte costituzionale ha dichiarato “l’illegittimità costituzionale dell ’art. 2, comma 1, del decreto legislativo 31 dicembre 1992, n. 546 …, nella parte in cui attribuisce alla giurisdizione tributaria le controversie relative alle sanzio ni comunque irrogate da uffici finanziari, anche laddove esse conseguano alla violazione di disposizioni non aventi natura tributaria ”. — _Agenzia delle Entrate, circolare n. 38/E del 29/12/2015_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
@@ -77,8 +72,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
 - art. 2 d.lgs. 546/1992: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 64/2008, Corte cost. n. 130/2008); il testo va letto con le pronunce della Corte.
-- Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 29488/2026, Corte costituzionale, n. 273/2019, Corte di Cassazione — civile, sez. 5, n. 28430/2026, Corte di Cassazione — civile, sez. 5, n. 28475/2026, Corte di Cassazione — civile, sez. 5, n. 29491/2026.
+- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 29488/2026, Corte di Cassazione — civile, sez. 5, n. 29352/2026, Corte costituzionale, n. 273/2019, Corte di Cassazione — civile, sez. U, n. 29466/2026, Corte di Cassazione — civile, sez. 5, n. 28430/2026, Corte costituzionale, n. 149/2021.
 
 ## Fonti con versione
 - art. 1 d.lgs. 546/1992 (Gli organi della giurisdizione tributaria) — testo vigente, aggiornamento archivio 21/11/2026, versione `7eac0b29680dc35b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art1
@@ -102,12 +96,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 52 d.lgs. 175/2024 (TU giustizia tributaria) (Poteri delle corti di giustizia tributaria di primo e secondo grado) — testo vigente, aggiornamento archivio 24/11/2026, versione `a2d7959a566caa1f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art52
 - art. 53 d.lgs. 175/2024 (TU giustizia tributaria) (Errore sulla norma tributaria) — testo vigente, aggiornamento archivio 24/11/2026, versione `4c2992d352921735` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art53
 - art. 54 d.lgs. 175/2024 (TU giustizia tributaria) (Organi di assistenza alle corti di giustizia tributaria di primo e secondo grado) — testo vigente, aggiornamento archivio 24/11/2026, versione `1c81182213c65ead` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art54
-- Corte di Cassazione — civile, sez. 5, n. 29352/2026 (testo integrale) — versione `fcdb8016f0fcf4c1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529352O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. U, n. 29466/2026 (testo integrale) — versione `6a2b9c893ef364d5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U29466O&rows=1&wt=json
-- Corte costituzionale, n. 149/2021 (testo integrale) — versione `cc1:8dec64859ee0` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/149
-- Corte costituzionale, n. 91/2019 (testo integrale) — versione `cc1:4dd77bb18f9f` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/91
-- Corte costituzionale, n. 188/2018 (testo integrale) — versione `cc1:0bc513e7c692` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/188
-- Corte costituzionale, n. 98/2014 (massima) — versione `bed4a7e64926d8da` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/98
+- Corte di Cassazione — civile, sez. 5, n. 28475/2026 (testo integrale) — versione `d2939036770fbdf1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528475O&rows=1&wt=json
 - Agenzia delle Entrate, circolare n. 38/E del 29/12/2015 (documento di prassi) — versione `5935be385284aa9d` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2015/dicembre-2015
 - Agenzia delle Entrate, circolare n. 7 del 03/03/2009 (documento di prassi) — versione `6302db4a682dd49f` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2009/marzo-2009
 - Agenzia delle Entrate, circolare n. 56 del 24/09/2008 (documento di prassi) — versione `6e9932d04f1761ce` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2008/settembre-2008
@@ -119,3 +108,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25632/2026, pronuncia:Corte costituzionale|149/2021, pronuncia:Corte costituzionale|188/2018, pronuncia:Corte costituzionale|91/2019, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|29352/2026, pronuncia:Corte di Cassazione — civile|29466/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28475/2026, pronuncia:Corte di Cassazione — civile|25632/2026

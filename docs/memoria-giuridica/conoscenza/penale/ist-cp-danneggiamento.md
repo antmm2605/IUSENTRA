@@ -1,6 +1,6 @@
 # Danneggiamento (c.p., art. 635)
 
-- ID: `ist-cp-danneggiamento` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:31
+- ID: `ist-cp-danneggiamento` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 05:59
 - Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 635 c.p..
@@ -42,7 +42,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
@@ -50,7 +50,7 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 196/2026, Corte costituzionale, n. 118/2026, Corte costituzionale, n. 207/2025.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 196/2026, Corte costituzionale, n. 118/2026, Corte costituzionale, n. 207/2025.
 
 ## Fonti con versione
 - art. 635 c.p. (Danneggiamento) — testo vigente, aggiornamento archivio n.d., versione `0e2a2a19d6ffb0f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art635
@@ -66,3 +66,5 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|118/2026, pronuncia:Corte costituzionale|196/2026, pronuncia:Corte costituzionale|207/2025
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6
 - r4 · 25/11/2026 13:31 · titolo o materia cambiati («Danneggiamento» → «Danneggiamento (c.p., art. 635)»); ID invariato
+- r5 · 25/11/2026 13:40 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

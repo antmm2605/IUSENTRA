@@ -1,7 +1,7 @@
 # Tutore e protutore
 
-- ID: `ist-cc-tutore-e-del-protutore` · materia: famiglia e minori · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-tutore-e-del-protutore` · materia: famiglia e minori · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 345 c.c., art. 346 c.c., art. 347 c.c., art. 348 c.c..
 
@@ -45,17 +45,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Alla luce di quantoinnanzi, non avrebbe potuto ritenersi che la domanda di restituzione fossestata fondata in grado di appello su un fatto nuovo.Il motivo è fondato.In proposito, deve premettersi che costituisce domanda nuova, nonproponibile per la prima volta in appello ai sensi dell'art. 345 c.c., quellache alteri anche uno soltanto dei presupposti della domanda iniziale,introducendo un "petitum" diverso e più ampio, oppure una diversa "causapetendi", fondata su situazioni giuridiche non prospettate in primo gradoed in particolare su un fatto giuridico costitutivo del diritto originariamentevantato, radicalmente diverso, sicché risulti ins — _Corte di Cassazione — civile, sez. 2, n. 24027/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 184 del 1983 è il tutore già nominato dal giudice tutelare a seguito dell'apertura della tutela ex art. 346 del codice civile o quello nominato dal Tribunale per i minorenni ex art. — _Corte costituzionale, n. 182/1988_ (passaggio letto nel testo integrale della pronuncia)
-- Originariamente la disposizione di legge era riferita soltanto al fallimento (e quindi alla liquidazione giudiziale, ai sensi dell’art.349 c.c.i.i.). — _Corte di Cassazione — civile, sez. 1, n. 28483/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 41751/2025, Corte di Cassazione — civile, sez. 2, n. 34532/2024, Corte di Cassazione — civile, sez. 3, n. 29006/2024, Corte di Cassazione — civile, sez. 3, n. 32521/2025, Corte di Cassazione — civile, sez. 2, n. 28284/2023.
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 24027/2026, Corte di Cassazione — penale, sez. 2, n. 41751/2025, Corte di Cassazione — civile, sez. 2, n. 34532/2024, Corte di Cassazione — civile, sez. 3, n. 29006/2024, Corte costituzionale, n. 182/1988, Corte di Cassazione — civile, sez. 3, n. 32521/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -72,9 +70,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 354 c.c. (Tutela affidata a enti di assistenza) — testo vigente, aggiornamento archivio n.d., versione `ac4ba87c781aac48` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art354
 - art. 355 c.c. (Protutore) — testo vigente, aggiornamento archivio n.d., versione `5925f235fdd2e676` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art355
 - art. 356 c.c. (Donazione o disposizione testamentaria a favore del minore) — testo vigente, aggiornamento archivio n.d., versione `ce3eaedfea81b014` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art356
-- Corte di Cassazione — civile, sez. 2, n. 24027/2026 (testo integrale) — versione `68a02042fd4ca445` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224027O&rows=1&wt=json
-- Corte costituzionale, n. 182/1988 (testo integrale) — versione `cc1:5a8a7a27020d` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/182
-- Corte di Cassazione — civile, sez. 1, n. 28483/2025 (testo integrale) — versione `3d7e9a22add3c32f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025128483O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -83,3 +78,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:473bis12
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Tutore e del protutore» → «Tutore e protutore»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|182/1988, pronuncia:Corte di Cassazione — civile|24027/2026, pronuncia:Corte di Cassazione — civile|28483/2025
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

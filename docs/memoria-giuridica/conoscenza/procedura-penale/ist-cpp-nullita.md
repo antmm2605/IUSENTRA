@@ -1,7 +1,7 @@
 # Nullità (c.p.p., artt. 177-186)
 
-- ID: `ist-cpp-nullita` · materia: procedura penale · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-nullita` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 177 c.p.p., art. 178 c.p.p., art. 179 c.p.p., art. 180 c.p.p..
 
@@ -45,24 +45,21 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- 24 e 111Cost., come dimostrato dal fatto di avere il ricorrente proposto tempestivoreclamo contro di esso.L'eccezione di nullità proposta dal difensore, inoltre, è manifestamenteinfondata perché in contrasto con il testo della norma e con il principio ditassatività delle nullità, stabilito dall'art. 177 cod. proc. pen. e costantementeribadito dalla giurisprudenza di legittimità (vedi, tra le molte, Sez. — _Corte di Cassazione — penale, sez. 1, n. 39893/2026_ (passaggio letto nel testo integrale della pronuncia)
-- engono alla capacità del giudice le disposizioni sull'assegnazione dei processi alle sezioni, impedirebbe di verificare se il procedimento sia stato assegnato in contrasto con il principio costituzionale di precostituzione del giudice e di sanzionare con la nullità, prevista per la violazione delle disposizioni concernenti la capacità del giudice (art. 178, comma 1, lettera a), cod. proc. pen.), anche l'inosservanza delle norme che debbono presiedere alla distribuzione dei processi tra le diverse sezioni di un medesimo ufficio giudiziario. — _Corte costituzionale, n. 419/1998_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 103, ed al numero chiusodelle nullità deducibili secondo la previsione dell'art. 177 cod. proc. pen. Lacategoria dell'abnormità è riferibile alle sole situazioni in cui l'ordinamento nonappresti altri rimedi idonei per rimuovere il provvedimento giudiziale, che sia fontedi un pregiudizio altrimenti insanabile per le situazioni soggettive delle parti: "la suaeccezionalità e residualità nel panorama delle forme di tutela accessibili impone didistin — _Corte di Cassazione — penale, sez. 5, n. 37820/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 103 del 2017), sia rispetto al numero chiuso delle nullità deducibili a termini dell'art. 177 cod. proc. pen., aggiungendo che la stessa risulta riferibile alle sole situazioni in cui l'ordinamento non abbia apprestato altri rimedi idonei per rimuovere il provvedimento giudiziale, fonte di un pregiudizio altrimenti insanabile per le situazioni soggettive delle parti. — _Corte di Cassazione — penale, sez. 4, n. 37112/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen.", ma che da essa non consegue "direttamente sanzione di nullità, ex art. 177 cod. proc. pen.", in assenza di "prevista sanzione specifica, e non potendo rientrare il caso nella previsione d'ordine generale di cui all'art. — _Corte costituzionale, n. 101/1997_ (passaggio letto nel testo integrale della pronuncia)
-- pen., nè la nullità del processo del grado successivo, non rientrando tra le nullità di cui all'art. 178 cod. proc. pen.; l'unico effetto dell'omissione è quello di non fare decorrere il termine per l'impugnazione incidentale della parte privata, ove consentita (Sez. — _Corte di Cassazione — penale, sez. 7, n. 38549/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La violazione del contraddittorio derivante dalla mancata fissazione diudienza si risolve in una nullità assoluta ed insanabile ai sensi dell’art. 179 cod.proc. pen.E’ stato infatti affermato che: «Quando è proposta opposizione control'ordinanza adottata senza formalità dal giudice dell'esecuzione ai sensi dell'art.667, comma quarto, cod. — _Corte di Cassazione — penale, sez. 1, n. 40451/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 39119), determinerebbe una «limitazione alla capacità del giudice», la cui violazione costituirebbe «causa di nullità assoluta ai sensi dell'art. 179 cod. proc. pen., in relazione all'art. — _Corte costituzionale, n. 67/2025_ (passaggio letto nel testo integrale della pronuncia)
+- L'eccezione di nullità proposta dal difensore, inoltre, è manifestamenteinfondata perché in contrasto con il testo della norma e con il principio ditassatività delle nullità, stabilito dall'art. 177 cod. proc. pen. e costantementeribadito dalla giurisprudenza di legittimità (vedi, tra le molte, Sez. 2, n. 45781del 05/112021, Rv.282442; Sez. 4, n. 22006 del 23/01/2018, Rv. 272743; Sez.U, n. 9 del 25/03/1998, D'Abramo, Rv. 210799).3. — _Corte di Cassazione — penale, sez. 1, n. 39893/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Solo in tale eccezionale eventualità si deve ritenere che l'irregolarità del fascicolo depositato equivalga ad omesso deposito, con la conseguenza della inutilizzabilità degli atti e dei documenti non trasmessi, secondo la prevalente giurisprudenza di legittimità, o addirittura della nullità ex art. 178, comma 1, lettera c), cod. proc. pen., ove si ritenesse, secondo altro orientamento interpretativo, che «l'attività difensiva è in concreto compromessa dalla mancata conoscenza degli elementi di indagine» (Cass. pen., sentenza n. 14588 del 1999). — _Corte costituzionale, n. 142/2009_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- La previsione di una nullità di carattere relativo non rende impossibile o eccessivamente difficoltoso l'esercizio del diritto di difesa della parte interessata poiché - intervenendo di regola la perquisizione nella fase delle indagini preliminari - essa è posta in grado di eccepire l'eventuale nullità della convalida fino alla chiusura della discussione nell'udienza preliminare o, se questa manchi, nella fase degli atti introduttivi del dibattimento, entro il termine previsto dall'art. 491, comma 1, cod. proc. pen. (art. 181, comma 2, cod. proc. pen.). — _Corte costituzionale, n. 247/2022_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare.
-- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 2/2022, Corte costituzionale, n. 149/2014, Corte di Cassazione — penale, sez. 1, n. 39116/2026, Corte costituzionale, n. 142/2009, Corte costituzionale, n. 256/2003, Corte costituzionale, n. 2/2022.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Corte costituzionale, n. 247/2022: disponibile solo la massima; fatti e motivazione non letti.
+- 22 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 37820/2026, Corte di Cassazione — penale, sez. 4, n. 37112/2026, Corte costituzionale, n. 2/2022, Corte costituzionale, n. 149/2014, Corte costituzionale, n. 101/1997, Corte di Cassazione — penale, sez. 1, n. 39116/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -77,13 +74,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 185 c.p.p. (Effetti della dichiarazione di nullità) — testo vigente, aggiornamento archivio n.d., versione `e0ce85449456ee60` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art185
 - art. 186 c.p.p. (Inosservanza di norme tributarie) — testo vigente, aggiornamento archivio n.d., versione `212887c72b08d66b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art186
 - Corte di Cassazione — penale, sez. 1, n. 39893/2026 (testo integrale) — versione `943420c2fec01270` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026139893S&rows=1&wt=json
-- Corte costituzionale, n. 419/1998 (testo integrale) — versione `cc1:d58ab2d2b656` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/419
-- Corte di Cassazione — penale, sez. 5, n. 37820/2026 (testo integrale) — versione `6b57f91fd667f8be` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026537820S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 4, n. 37112/2026 (testo integrale) — versione `a921fedcdf81db5e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026437112S&rows=1&wt=json
-- Corte costituzionale, n. 101/1997 (testo integrale) — versione `cc1:862b0a416102` — https://www.cortecostituzionale.it/scheda-pronuncia/1997/101
-- Corte di Cassazione — penale, sez. 7, n. 38549/2026 (testo integrale) — versione `09c8b3116be7a823` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026738549O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 40451/2026 (testo integrale) — versione `98d4a6fe63f506b6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026140451S&rows=1&wt=json
-- Corte costituzionale, n. 67/2025 (testo integrale) — versione `cc1:8e051d33984f` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/67
+- Corte costituzionale, n. 142/2009 (testo integrale) — versione `cc1:59eac04cfa3c` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/142
+- Corte costituzionale, n. 247/2022 (testo integrale) — versione `cc1:59459255ebad` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/247
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -92,3 +84,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Nullità» → «Nullità (c.p.p., artt. 177-186)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|101/1997, pronuncia:Corte costituzionale|67/2025, pronuncia:Corte di Cassazione — penale|37112/2026, pronuncia:Corte di Cassazione — penale|37820/2026, pronuncia:Corte di Cassazione — penale|38549/2026, pronuncia:Corte di Cassazione — penale|40451/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|142/2009, pronuncia:Corte costituzionale|247/2022, pronuncia:Corte costituzionale|419/1998
+- r9 · 26/11/2026 05:56 · contenuto delle regole cambiato con le stesse fonti

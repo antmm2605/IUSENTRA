@@ -1,7 +1,7 @@
 # TFR (trattamento di fine rapporto)
 
-- ID: `ist-tfr` · materia: lavoro · revisione 19 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 39 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-tfr` · materia: lavoro · revisione 21 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 34 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** diffida, poi decreto ingiuntivo o ricorso al giudice del lavoro; con datore insolvente domanda al Fondo di garanzia INPS; Tribunale in funzione di giudice del lavoro.
 
@@ -65,15 +65,10 @@
 - eventuale procedura concorsuale del datore (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+- Il contrasto interpretativo è stato composto dalle Sezioni unite civili con la sentenza n. 7158 del 2010, la quale, aderendo al secondo degli orientamenti di cui si è dato conto, ha enunciato il principio di diritto secondo il quale l'art. 13 della legge n. 70 del 1975 di riordinamento degli enti pubblici non economici e del rapporto di lavoro del relativo personale detta una disciplina del trattamento di quiescenza o di fine rapporto - rimasta in vigore, pur dopo la contrattualizzazione dei rapporti di pubblico impiego, per i dipendenti in servizio alla data del 31 dicembre 1995 che non abbiano optato per il trattamento di fine rapporto di cui all'art. 2120 cod. civ. - non derogabile, neanche in senso più favorevole ai dipendenti, costituita dalla previsione di un'indennità di anzianità pari a tanti dodicesimi dello stipendio annuo in godimento quanti sono gli anni di servizio prestato. — _Corte costituzionale, n. 73/2024_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- secondo cui il provvedimento che ammette o nega la chiamata del terzo costituisceesercizio di potere discrezionale del giudice di merito e non è sindacabile in sededi impugnazione.Infine, è stata respinta l'eccezione di decadenza probatoria ex art. 414 c.p.c.,ritenendosi che la documentazione fosse stata adeguatamente indicata nel ricorsointroduttivo e già depositata presso la cancelleria nell'ambito del precedenteprocedimento cautelare tra le stesse parti; in ogni caso, la Corte ha osservato cheil giudice del lavoro avrebbe potuto acquisirla mediante esercizio dei poteriistruttori officiosi di cui agl — _Corte di Cassazione — civile, sez. L, n. 29446/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Irrilevante, in particolare, è la richiesta dellavoratore, mediante ricorso giudiziale a norma dell'art. 414 c.p.c., dicostituire il rapporto di lavoro alle dipendenze del soggetto che ne hautilizzato la prestazione.4.3.In particolare, ne è conseguita l’enunciazione del seguente principio didiritto: “In tema di divieto d'intermediazione di manodopera, in caso disomministrazione irregolare, schermata da un contratto di appalto diservizi, va escluso il diritto al — _Corte di Cassazione — civile, sez. 5, n. 29147/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e dell'art. 414 c.p.c., sul rilievo che la lavoratrice non avrebbefornito prova dell'effettiva assistenza prestata alla madre disabilenei giorni oggetto della contestazione disciplinare.9. — _Corte di Cassazione — civile, sez. L, n. 29047/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pubblica di discussione nel processo del lavoro (e, dunque, nel reputaresacrificabile, entro certi limiti, nell’ambito di questo rito, il principiodell’oralità) – hanno precisato che la predetta trattazione scritta «nonderoga all’essenzialità del deposito del dispositivo (e della sentenzacontestuale, salvo diverso avviso del giudice) ai sensi dell’art. 429 cod.proc. civ., ciò essendo ora garantito dalla pubblicazione automatica»(Cass., Sez. — _Corte di Cassazione — civile, sez. 3, n. 27991/2026_ (passaggio letto nel testo integrale della pronuncia)
-- nella misura di dodici mensilità dell'ultima retribuzione globale di fatto, maggiorato il dovuto di rivalutazione monetaria e interessi legali ex art. 429 c.p.c. dall'apparente cessazione dei rapporti di lavoro al saldo. — _Corte costituzionale, n. 155/2024_ (passaggio letto nel testo integrale della pronuncia)
-- civ., sia stato riservato sin dalla sua introduzione, esclusivamente al procedimento davanti al tribunale in composizione monocratica; che, tuttavia, in tempi recenti, il legislatore ha ritenuto necessario ed opportuno estendere detta disciplina al rito del lavoro, dapprima mediante una modifica dell'art. 429 cod. proc. civ., introdotta per effetto dell'art. — _Corte costituzionale, n. 266/2014_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 - 252/2005, con particolare riferimento alla facoltà di rinunciare all'adesione automatica alla previdenza complementare, di individuare una diversa forma pensionistica complementare cui conferire il TFR maturando o di mantenere il TFR secondo il regime di cui all'articolo 2120 del codice civile, nonché di acquisire le dichiarazioni dei lavoratori non di prima assunzione in ordine alle pregresse scelte di previdenza complementare e all'eventuale individuazione della forma pensionistica complementare cui destinare il TFR maturando. Tale modulo costituisce inoltre lo strumento mediante il quale il datore di lavoro assolve gli obblighi infor — _INPS, messaggio n. 3021 del 29/09/2026_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
@@ -90,10 +85,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Questioni interpretative.
+- Sezioni senza fonte: Giurisprudenza che cita le norme (orientamenti da valutare).
 - art. 2948 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 63/1966); il testo va letto con le pronunce della Corte.
-- 41 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 200/2023, Corte costituzionale, n. 186/2023, Corte costituzionale, n. 54/2023, CdS GIURISDIZIONALE - ROMA, sentenza n. 1211/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 810/2025, Corte di Cassazione — civile, sez. 1, n. 29102/2026.
-- 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 78/2012, Corte di Cassazione — civile, sez. 3, n. 28758/2026.
+- 56 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 29446/2026, Corte di Cassazione — civile, sez. 5, n. 29147/2026, Corte di Cassazione — civile, sez. L, n. 29047/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 1211/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 810/2025, Corte costituzionale, n. 200/2023.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 137/1975.
 
 ## Fonti con versione
 - art. 2120 c.c. (Disciplina del trattamento di fine rapporto) — testo vigente, aggiornamento archivio 29/04/2026, versione `2f1c918000c14f0b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2120
@@ -126,19 +121,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
 - art. 421 c.p.c. (Poteri istruttori del giudice) — testo vigente, aggiornamento archivio n.d., versione `c77b5ae539337563` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art421
-- Corte di Cassazione — civile, sez. L, n. 29446/2026 (testo integrale) — versione `4ee179018b5f65fc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29446O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 29147/2026 (testo integrale) — versione `a3317a02460159dc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529147O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 29047/2026 (testo integrale) — versione `fead8d45396a9a67` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29047O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 27991/2026 (testo integrale) — versione `019041502f9b7c7f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327991I&rows=1&wt=json
-- Corte costituzionale, n. 155/2024 (testo integrale) — versione `cc1:71676a5147c2` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/155
-- Corte costituzionale, n. 266/2014 (testo integrale) — versione `cc1:c14d23597acb` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/266
+- Corte costituzionale, n. 73/2024 (testo integrale) — versione `cc1:1186957717b0` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/73
 - INPS, messaggio n. 3021 del 29/09/2026 (documento di prassi) — versione `95f85e5b9311db49` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.09.messaggio-numero-3021-del-29-09-2026_16380.html
 - INPS, circolare n. 82 del 29/07/2026 (documento di prassi) — versione `269edd407bb46729` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.07.circolare-numero-82-del-29-07-2026_15337.html
 - INPS, messaggio n. 2418 del 20/07/2026 (documento di prassi) — versione `950342d86766064d` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.07.messaggio-numero-2418-del-20-07-2026_15325.html
 - INPS, circolare n. 70 del 26/07/2023 (documento di prassi) — versione `fa1b6efe16d11a4c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2023.07.circolare-numero-70-del-26-07-2023_14230.html
 
 ## Cronologia delle revisioni
-- r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 24/11/2026 01:12 · fonti cambiate: norma:l742:3
 - r4 · 24/11/2026 04:04 · fonti cambiate: norma:cc:2113, norma:cc:2697, norma:cc:2935, norma:cc:2943, pronuncia:Corte costituzionale|78/2012, pronuncia:Corte di Cassazione — civile|27991/2026
@@ -157,3 +146,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r17 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|155/2024, pronuncia:Corte costituzionale|266/2014, pronuncia:CdS GIURISDIZIONALE - ROMA|202500810/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202501211/2025
 - r18 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r19 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r20 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|190/2023, pronuncia:Corte costituzionale|155/2024, pronuncia:Corte costituzionale|266/2014, pronuncia:Corte di Cassazione — civile|27991/2026, pronuncia:Corte di Cassazione — civile|29047/2026, pronuncia:Corte di Cassazione — civile|29446/2026
+- r21 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|73/2024, pronuncia:Corte costituzionale|190/2023, pronuncia:Corte di Cassazione — civile|29147/2026

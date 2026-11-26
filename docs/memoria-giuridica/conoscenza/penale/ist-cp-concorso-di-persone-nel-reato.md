@@ -1,7 +1,7 @@
 # Concorso di persone nel reato
 
-- ID: `ist-cp-concorso-di-persone-nel-reato` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-concorso-di-persone-nel-reato` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 110 c.p., art. 111 c.p., art. 112 c.p., art. 113 c.p..
 
@@ -43,22 +43,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- compiuto, in concorso con altra persona ai sensi dell'art. 110 cod. pen., il reato di cui all'art. — _Corte costituzionale, n. 177/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 5.11 terzo motivo è, in parte, generico e confutativo e, in altra parte, pone una questione nuova, relativa all'aggravante di cui all'art. 112 cod. pen., questione che, peraltro, non incidendo sui termini di fase, non appare sorretta da alcun interesse concreto. — _Corte di Cassazione — penale, sez. 6, n. 36940/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen., nella parte in cui esclude l'applicazione dell'attenuante ivi prevista ("minima partecipazione" in caso di concorso di persone nel reato) ove ricorra una della circostanze aggravanti di cui all'art. 112 cod. pen.; questione gia' dichiarata non fondata e riproposta senza che vengano addotti nuovi ed ulteriori profili. — _Corte costituzionale, n. 224/1985_ (massima: fatti e motivazione della decisione non letti)
-- esclude che la relativa circostanza attenuante, prevista nel primo comma, possa essere applicata nei casi indicati nell'art. 112 cod. pen. : ed il n. — _Corte costituzionale, n. 143/1984_ (passaggio letto nel testo integrale della pronuncia)
-- cativi le circostanze che l'imputato fosse espressione del gruppo di controllodella società, avesse rilevante competenza professionale, e avesse omesso,malgrado la situazione critica della società, ogni minimo controllo);- non è configurabile il concorso colposo nel delitto doloso in assenza di unaespressa previsione normativa non ravvisabile nell'art. 113 cod. pen. checontempla esclusivamente la cooperazione colposa nel delitto colposo; neconsegue che nei delitti la condotta colposa che accede al fatto principale doloso,è punibile solo in via autonoma, a condizione che integri una fattispecie colposaespressamente prevista dall'ordinamento. — _Corte di Cassazione — penale, sez. 5, n. 33912/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 286/1998, capo 1 della rubrica), naufragio colposo di imbarcazione adibita al trasporto di persone (art. 113 cod. pen., 449, comma primo e comma secondo, 428 cod. — _Corte di Cassazione — penale, sez. F, n. 33558/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- Corte costituzionale, n. 224/1985: disponibile solo la massima; fatti e motivazione non letti.
-- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 40639/2026, Corte costituzionale, n. 202/2025, Corte costituzionale, n. 106/2024, Corte di Cassazione — civile, sez. 5, n. 29452/2026, Corte di Cassazione — penale, sez. 3, n. 38200/2026, Corte costituzionale, n. 114/2021.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 1, n. 33862/2026.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 40639/2026, Corte costituzionale, n. 177/2026, Corte costituzionale, n. 202/2025, Corte costituzionale, n. 106/2024, Corte di Cassazione — civile, sez. 5, n. 29452/2026, Corte di Cassazione — penale, sez. 3, n. 38200/2026.
 
 ## Fonti con versione
 - art. 110 c.p. (Pena per coloro che concorrono nel reato) — testo vigente, aggiornamento archivio n.d., versione `6eb3155f47631c5d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art110
@@ -73,15 +66,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 119 c.p. (Valutazione delle circostanze di esclusione della pena) — testo vigente, aggiornamento archivio n.d., versione `0d3da9a5cb33979a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art119
 - art. 44 d.lgs. 14/2019 (CCII) (Accesso con riserva) — testo vigente, aggiornamento archivio 21/11/2026, versione `727a5775e0c8bc8b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art44
 - art. 126 d.lgs. 206/2005 (codice del consumo) (Decadenza) — testo vigente, aggiornamento archivio n.d., versione `5687d47402d7b962` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art126
-- Corte costituzionale, n. 177/2026 (testo integrale) — versione `cc1:6dbea405b5c8` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/177
-- Corte di Cassazione — penale, sez. 6, n. 36940/2026 (testo integrale) — versione `2efdc8a3704a76fc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026636940S&rows=1&wt=json
-- Corte costituzionale, n. 224/1985 (massima) — versione `ce911fd22e7f3c9b` — https://www.cortecostituzionale.it/scheda-pronuncia/1985/224
-- Corte costituzionale, n. 143/1984 (testo integrale) — versione `cc1:cc73ed387cd9` — https://www.cortecostituzionale.it/scheda-pronuncia/1984/143
-- Corte di Cassazione — penale, sez. 5, n. 33912/2026 (testo integrale) — versione `78259dc1cf425d21` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026533912S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. F, n. 33558/2026 (testo integrale) — versione `f047a8f4f4df2bca` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026F33558S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|143/1984, pronuncia:Corte costituzionale|224/1985, pronuncia:Corte di Cassazione — penale|33912/2026, pronuncia:Corte di Cassazione — penale|36940/2026, pronuncia:Corte costituzionale|106/2024, pronuncia:Corte costituzionale|202/2025, pronuncia:Corte di Cassazione — civile|29452/2026, pronuncia:Corte di Cassazione — penale|40639/2026
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|33558/2026, pronuncia:Corte di Cassazione — penale|38200/2026
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:44, norma:dlgs206:126
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|143/1984, pronuncia:Corte costituzionale|177/2026, pronuncia:Corte costituzionale|224/1985, pronuncia:Corte di Cassazione — penale|33558/2026, pronuncia:Corte di Cassazione — penale|33912/2026, pronuncia:Corte di Cassazione — penale|36940/2026
+- r6 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|224/1985
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|224/1985

@@ -1,7 +1,7 @@
 # Riciclaggio (c.p., art. 648-bis)
 
-- ID: `ist-cp-riciclaggio` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-riciclaggio` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 648-bis c.p..
 
@@ -39,17 +39,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- non vi è alcun rapporto di “presupposizione”, sicché nonopera la clausola di esclusione di cui all’art. 648-bis cod. pen., relativa a chiabbia concorso nel reato, con la conseguenza che il partecipe all’associazione perdelinquere risponde anche del delitto di riciclaggio dei beni acquisiti attraverso larealizzazione dei reati-fine del sodalizio criminoso (Sez. — _Corte di Cassazione — penale, sez. 2, n. 40435/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Accanto al condannato corrispondente «ad un modello di agente tipico [...] abbastanza delineato», assimilabile sostanzialmente all'autore del reato di cui all'art. 648-bis del codice penale (riciclaggio), rispetto al quale la presunzione legale di accumulo di ricchezza illecita manterrebbe un «certo fondamento», si porrebbe la «stragrande maggioranza» dei condannati per il delitto in questione, costituita da soggetti in rapporto ai quali la presunzione non avrebbe ragione di operare. — _Corte costituzionale, n. 33/2018_ (passaggio letto nel testo integrale della pronuncia)
-- pen.) e di riciclaggio (art. 648-bis cod. pen.); che inoltre – ai sensi degli artt. — _Corte costituzionale, n. 12/2010_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 103/2009.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 40435/2026, Corte costituzionale, n. 33/2018, Corte costituzionale, n. 12/2010, Corte costituzionale, n. 103/2009.
 
 ## Fonti con versione
 - art. 648-bis c.p. (Riciclaggio) — testo vigente, aggiornamento archivio n.d., versione `a1b9af4508719f7a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art648bis
@@ -59,12 +57,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
 - art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
-- Corte di Cassazione — penale, sez. 2, n. 40435/2026 (testo integrale) — versione `728bdf6a7b0a43a7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026240435S&rows=1&wt=json
-- Corte costituzionale, n. 33/2018 (testo integrale) — versione `cc1:03d1b472f890` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/33
-- Corte costituzionale, n. 12/2010 (testo integrale) — versione `cc1:3c13654b442b` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/12
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|103/2009
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
 - r4 · 25/11/2026 13:31 · titolo o materia cambiati («Riciclaggio» → «Riciclaggio (c.p., art. 648-bis)»); ID invariato
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|12/2010, pronuncia:Corte costituzionale|33/2018, pronuncia:Corte di Cassazione — penale|40435/2026
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

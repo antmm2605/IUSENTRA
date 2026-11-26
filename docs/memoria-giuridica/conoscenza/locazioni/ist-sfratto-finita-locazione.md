@@ -1,7 +1,7 @@
 # Licenza e sfratto per finita locazione
 
-- ID: `ist-sfratto-finita-locazione` · materia: locazioni · revisione 12 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-sfratto-finita-locazione` · materia: locazioni · revisione 15 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** intimazione di licenza (prima della scadenza) o di sfratto (dopo la scadenza) per finita locazione, con citazione per la convalida; Tribunale del luogo dell'immobile.
 
@@ -45,16 +45,10 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - data e modo della comunicazione (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-- 2 del contratto – che facultava il locatorea disdettare senz’altro il contratto ad uso diverso alla prima scadenza con almeno12 mesi di preavviso – era da considerare nulla perché in contrasto con normaimperativa (art. 29 della legge n. 392/1978), che abilita a tanto il locatore soloin casi tassativi, non ricorrenti nella specie, peraltro concorrendo l’operativitàdella disposizione di cui all’art. — _Corte di Cassazione — civile, sez. 3, n. 25727/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 10 del 1977, nella parte in cui questa disposizione non prevede che il termine annuale possa essere prorogato quando fatti estranei alla volontà del concessionario abbiano impedito l'inizio dei lavori - ha sollevato d'ufficio questione di legittimità costituzionale dell'art. 29 della legge n. 392 del 1978, ritenendo che non le norme in materia urbanistica, bensì quelle che disciplinano le locazioni possano essere in contrasto con la Costituzione. — _Corte costituzionale, n. 348/1998_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Udita la relazione svolta nella pubblica udienza del 4 nov embre 202 4 Oggetto Procedimenti sommari ─ Convalida di sfratto per morosità– Ambito di applicazione ─ Alla luce delle modifiche apportate all’art. 657, primo comma, c.p.c. dall’art. — _Corte di Cassazione — civile, sez. 3, n. 29253/2024_ (passaggio letto nel testo integrale della pronuncia)
-- di ablazione del vincolo negoziale agrario” (ovvero, il tentativo di conciliazione in sede agraria), “mentre dall’altro ha inteso rispettare l’iter procedurale sotteso a far cessare di validità ed efficacia di un classico contratto di locazione”, inviando dapprima lettera di disdetta e poi notificando intimazione di sfratto per finta locazione ex art. 657 cod. proc. civ. Orbene, tale “aporia” risulterebbe, nel caso di specie, “insuperabile”, e ciò poiché nella controversia giudiziale in esame “difetta l’accertamento, in via preliminare, dell’effettiva natura del contratto in parola”, da compiersi da parte della Sezione Specializzata Agraria. — _Corte di Cassazione — civile, sez. 3, n. 25286/2024_ (passaggio letto nel testo integrale della pronuncia)
-- 392 ("Disciplina delle locazioni di immobili urbani"), e dell'art. 657 del codice di procedura civile, promosso con ordinanza emessa il 18 febbraio 1988 dal Pretore di Cortina d'Ampezzo nel procedimento civile vertente tra l'Amministrazione provinciale di Venezia e Barbato Elia, iscritta al n. — _Corte costituzionale, n. 1080/1988_ (passaggio letto nel testo integrale della pronuncia)
-- In forza del rinnovo automatico per ulteriori 4 anni, previstodall’art. 3 del contratto e dall’art. 2 Legge 431/1998, la disdetta ha prodottoeffetti solo dal mese di febbraio dell’anno 2016, e da questa data gliappellanti erano tenuti a rilasciare l’immobile.”Orbene, la motivazione della Corte si fonda sulla interpretazione dell’art. — _Corte di Cassazione — civile, sez. 3, n. 10800/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ionata nella dichiarazione di riscatto, sia stata considerata comunque utilmente resa nota nel corso del processo, a decadenza maturata da oltre un anno, senza invece considerare che il titolo legale della prelazione (cioè l'invio della disdetta alla prima scadenza quadriennale, finalizzato al dichiarato scopo di vendere il bene libero, di cui all'art. 3, lett. g, della legge n. 431/1998), sarebbe stato portato a conoscenza delle parti tardivamente, e senza considerare che non si poteva fare riferimento alla richiesta di riscatto contenuta nell’atto di citazione, in quanto non specifica e non completa. — _Corte di Cassazione — civile, sez. 3, n. 2282/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 11830 del 2013, per la quale, mentre alla prima scadenza contrattuale, per il mancato esercizio da parte del locatore della facoltà di diniego della rinnovazione stessa, ex artt. 28 e 29 della legge n. 392 del 1978, la rinnovazione tacita costituiva un effetto automatico, scaturente direttamente dalla legge, e non da una manifestazione di volontà negoziale, al contrario, alla successiva scadenza, la rinnovazione tacita doveva essere autorizzata dal giudice, ai sensi dell’art. — _Corte di Cassazione — civile, sez. 1, n. 4346/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «sfratto_finita_locazione»
@@ -62,8 +56,8 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Regola di Lex «loc_disdetta»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli.
-- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 11406/2026, Corte costituzionale, n. 192/1995, Corte costituzionale, n. 286/1992, Corte di Cassazione — civile, sez. 3, n. 10834/2026, Corte costituzionale, n. 259/1995, Corte di Cassazione — civile, sez. 3, n. 29672/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 23 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 11406/2026, Corte di Cassazione — civile, sez. 3, n. 29253/2024, Corte di Cassazione — civile, sez. 3, n. 25286/2024, Corte costituzionale, n. 192/1995, Corte costituzionale, n. 286/1992, Corte costituzionale, n. 1080/1988.
 
 ## Fonti con versione
 - art. 657 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `16fe1e288baae6f2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art657!vig=2022-10-17
@@ -79,14 +73,6 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte di Cassazione — civile, sez. 3, n. 25727/2026 (testo integrale) — versione `b9ee8da77c469255` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325727O&rows=1&wt=json
-- Corte costituzionale, n. 348/1998 (testo integrale) — versione `cc1:4a971190337d` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/348
-- Corte di Cassazione — civile, sez. 3, n. 29253/2024 (testo integrale) — versione `84a43c2b77894d4c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024329253S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 25286/2024 (testo integrale) — versione `a9bfc3ae2af13df3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024325286O&rows=1&wt=json
-- Corte costituzionale, n. 1080/1988 (testo integrale) — versione `cc1:c374d1f89985` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/1080
-- Corte di Cassazione — civile, sez. 3, n. 10800/2026 (testo integrale) — versione `924016ab8d1867cb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026310800O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 2282/2026 (testo integrale) — versione `cfef9353c220d65e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026302282O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 4346/2026 (testo integrale) — versione `e0e9440b6d52a05a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026104346O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -101,3 +87,6 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - r10 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10800/2026, pronuncia:Corte di Cassazione — civile|10834/2026, pronuncia:Corte di Cassazione — civile|2282/2026, pronuncia:Corte costituzionale|192/1995, pronuncia:Corte costituzionale|286/1992, pronuncia:Corte di Cassazione — civile|11406/2026
 - r11 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|4346/2026, pronuncia:Corte di Cassazione — civile|10834/2026
 - r12 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|1080/1988, pronuncia:Corte di Cassazione — civile|10800/2026, pronuncia:Corte di Cassazione — civile|2282/2026, pronuncia:Corte di Cassazione — civile|25286/2024, pronuncia:Corte di Cassazione — civile|29253/2024, pronuncia:Corte di Cassazione — civile|4346/2026
+- r14 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29253/2024, pronuncia:Corte costituzionale|348/1998, pronuncia:Corte di Cassazione — civile|25727/2026
+- r15 · 26/11/2026 05:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29253/2024

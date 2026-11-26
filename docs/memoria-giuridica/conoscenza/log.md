@@ -35998,3 +35998,12343 @@ rinominate: 136
 invariate: 629
 ritirate: 5
 schede: 781
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Atto di citazione (rito ordinario di cognizione)
+event_id: ac460db7bfff6c9393bc
+scheda: ist-citazione
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: pronuncia:Corte costituzionale|97/2017, pronuncia:Corte di Cassazione — civile|23977/2026, pronuncia:Corte di Cassazione — civile|24297/2026, pronuncia:Corte di Cassazione — civile|25872/2026, pronuncia:Corte di Cassazione — civile|26018/2026, pronuncia:Corte di Cassazione — civile|28134/2026
+fonti_tolte: pronuncia:Corte costituzionale|97/2017, pronuncia:Corte di Cassazione — civile|23977/2026, pronuncia:Corte di Cassazione — civile|24297/2026, pronuncia:Corte di Cassazione — civile|25872/2026, pronuncia:Corte di Cassazione — civile|26018/2026, pronuncia:Corte di Cassazione — civile|28134/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Comparsa di costituzione e risposta
+event_id: 825155fa33d700fcb3c7
+scheda: ist-comparsa
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte costituzionale|134/2009, pronuncia:Corte costituzionale|57/2006, pronuncia:Corte costituzionale|96/2024, pronuncia:Corte di Cassazione — civile|25839/2026, pronuncia:Corte di Cassazione — civile|25841/2026
+fonti_tolte: pronuncia:Corte costituzionale|134/2009, pronuncia:Corte costituzionale|57/2006, pronuncia:Corte costituzionale|96/2024, pronuncia:Corte di Cassazione — civile|25839/2026, pronuncia:Corte di Cassazione — civile|25841/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Memorie integrative art. 171-ter c.p.c.
+event_id: 8e76334e31826c0d8acf
+scheda: ist-memorie-171ter
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte costituzionale|146/2025, pronuncia:Corte costituzionale|96/2024, pronuncia:Corte di Cassazione — civile|25841/2026, pronuncia:Corte di Cassazione — civile|28754/2026, pronuncia:Corte di Cassazione — civile|29281/2026
+fonti_tolte: pronuncia:Corte costituzionale|146/2025, pronuncia:Corte costituzionale|96/2024, pronuncia:Corte di Cassazione — civile|25841/2026, pronuncia:Corte di Cassazione — civile|28754/2026, pronuncia:Corte di Cassazione — civile|29281/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Atto di appello civile
+event_id: 759cad47961dbb522037
+scheda: ist-appello-civile
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|139/2008, pronuncia:Corte costituzionale|304/2012, pronuncia:Corte di Cassazione — civile|24562/2026, pronuncia:Corte di Cassazione — civile|28268/2026, pronuncia:Corte di Cassazione — civile|28276/2026, pronuncia:Corte di Cassazione — civile|28413/2026
+fonti_tolte: pronuncia:Corte costituzionale|139/2008, pronuncia:Corte costituzionale|304/2012, pronuncia:Corte di Cassazione — civile|24562/2026, pronuncia:Corte di Cassazione — civile|28268/2026, pronuncia:Corte di Cassazione — civile|28276/2026, pronuncia:Corte di Cassazione — civile|28413/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Ricorso per cassazione civile
+event_id: a15c9c7e6d16a9b9f325
+scheda: ist-cassazione-civile
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte costituzionale|193/2026, pronuncia:Corte costituzionale|200/2026, pronuncia:Corte di Cassazione — civile|29539/2026, pronuncia:Corte di Cassazione — civile|29575/2026, pronuncia:Corte di Cassazione — civile|29676/2026
+fonti_tolte: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte costituzionale|193/2026, pronuncia:Corte costituzionale|200/2026, pronuncia:Corte di Cassazione — civile|29539/2026, pronuncia:Corte di Cassazione — civile|29575/2026, pronuncia:Corte di Cassazione — civile|29676/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Revocazione della sentenza
+event_id: bae515ea1a4bc754d02e
+scheda: ist-revocazione
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|24516/2026, pronuncia:Corte di Cassazione — civile|27999/2026, pronuncia:Corte di Cassazione — civile|28650/2026, pronuncia:Corte di Cassazione — civile|29023/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|24516/2026, pronuncia:Corte di Cassazione — civile|27999/2026, pronuncia:Corte di Cassazione — civile|28650/2026, pronuncia:Corte di Cassazione — civile|29023/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Opposizione di terzo
+event_id: 6993ee24429105044fc9
+scheda: ist-opposizione-terzo
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|272/2012, pronuncia:Corte di Cassazione — civile|1757/2026, pronuncia:Corte di Cassazione — civile|22364/2026, pronuncia:Corte di Cassazione — civile|26952/2026, pronuncia:Corte di Cassazione — civile|29414/2026, pronuncia:Corte di Cassazione — civile|30256/2025
+fonti_tolte: pronuncia:Corte costituzionale|272/2012, pronuncia:Corte di Cassazione — civile|1757/2026, pronuncia:Corte di Cassazione — civile|22364/2026, pronuncia:Corte di Cassazione — civile|26952/2026, pronuncia:Corte di Cassazione — civile|29414/2026, pronuncia:Corte di Cassazione — civile|30256/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Regolamento di competenza
+event_id: d4706111e16598fcba40
+scheda: ist-regolamento-competenza
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte costituzionale|460/2005, pronuncia:Corte costituzionale|92/2026, pronuncia:Corte di Cassazione — civile|19345/2026, pronuncia:Corte di Cassazione — civile|27426/2026, pronuncia:Corte di Cassazione — civile|29647/2026
+fonti_tolte: pronuncia:Corte costituzionale|460/2005, pronuncia:Corte costituzionale|92/2026, pronuncia:Corte di Cassazione — civile|19345/2026, pronuncia:Corte di Cassazione — civile|27426/2026, pronuncia:Corte di Cassazione — civile|29647/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Provvedimento d'urgenza (art. 700 c.p.c.)
+event_id: d57e3746b88e8b03abf2
+scheda: ist-ricorso-700
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte costituzionale|26/2010, pronuncia:Corte costituzionale|44/1998, pronuncia:Corte di Cassazione — civile|14259/2026, pronuncia:Corte di Cassazione — civile|15129/2026, pronuncia:Corte di Cassazione — civile|6152/2026
+fonti_tolte: pronuncia:Corte costituzionale|26/2010, pronuncia:Corte costituzionale|44/1998, pronuncia:Corte di Cassazione — civile|14259/2026, pronuncia:Corte di Cassazione — civile|15129/2026, pronuncia:Corte di Cassazione — civile|6152/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Sequestro conservativo e giudiziario
+event_id: 185ddd33340fea049ebf
+scheda: ist-sequestro
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte costituzionale|258/1996, pronuncia:Corte costituzionale|99/1997, pronuncia:Corte di Cassazione — civile|11417/2026, pronuncia:Corte di Cassazione — civile|17523/2026, pronuncia:Corte di Cassazione — civile|25967/2026, pronuncia:Corte di Cassazione — civile|8420/2026
+fonti_tolte: pronuncia:Corte costituzionale|258/1996, pronuncia:Corte costituzionale|99/1997, pronuncia:Corte di Cassazione — civile|11417/2026, pronuncia:Corte di Cassazione — civile|17523/2026, pronuncia:Corte di Cassazione — civile|25967/2026, pronuncia:Corte di Cassazione — civile|8420/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Accertamento tecnico preventivo e consulenza tecnica preventiva (artt. 696 e 696-bis)
+event_id: 02cae0aeb5557d8c8b4f
+scheda: ist-atp
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|202/2023, pronuncia:Corte costituzionale|222/2023, pronuncia:Corte di Cassazione — civile|27464/2026, pronuncia:Corte di Cassazione — civile|27731/2026, pronuncia:Corte di Cassazione — civile|28988/2026
+fonti_tolte: pronuncia:Corte costituzionale|202/2023, pronuncia:Corte costituzionale|222/2023, pronuncia:Corte di Cassazione — civile|27464/2026, pronuncia:Corte di Cassazione — civile|27731/2026, pronuncia:Corte di Cassazione — civile|28988/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Istruzione preventiva (testimoni a futura memoria, art. 692)
+event_id: d8b48372f423b80f3720
+scheda: ist-istruzione-preventiva
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|144/2008, pronuncia:Corte costituzionale|18/1986, pronuncia:Corte costituzionale|26/2010, pronuncia:Corte di Cassazione — civile|28587/2025, pronuncia:Corte di Cassazione — civile|472/2025
+fonti_tolte: pronuncia:Corte costituzionale|144/2008, pronuncia:Corte costituzionale|18/1986, pronuncia:Corte costituzionale|26/2010, pronuncia:Corte di Cassazione — civile|28587/2025, pronuncia:Corte di Cassazione — civile|472/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Azione di reintegrazione (spoglio)
+event_id: cf6268cbfe0cba498af9
+scheda: ist-reintegrazione
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte costituzionale|190/2020, pronuncia:Corte costituzionale|202/2023, pronuncia:Corte di Cassazione — civile|22030/2026, pronuncia:Corte di Cassazione — civile|27292/2026, pronuncia:Corte di Cassazione — civile|34540/2023, pronuncia:Corte di Cassazione — penale|39542/2026
+fonti_tolte: pronuncia:Corte costituzionale|190/2020, pronuncia:Corte costituzionale|202/2023, pronuncia:Corte di Cassazione — civile|22030/2026, pronuncia:Corte di Cassazione — civile|27292/2026, pronuncia:Corte di Cassazione — civile|34540/2023, pronuncia:Corte di Cassazione — penale|39542/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Azione di manutenzione
+event_id: 510b4b5fb7b84f601b37
+scheda: ist-manutenzione
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte costituzionale|173/2011, pronuncia:Corte costituzionale|202/2023, pronuncia:Corte di Cassazione — civile|16622/2026, pronuncia:Corte di Cassazione — civile|22030/2026, pronuncia:Corte di Cassazione — civile|27292/2026, pronuncia:Corte di Cassazione — penale|25546/2026
+fonti_tolte: pronuncia:Corte costituzionale|173/2011, pronuncia:Corte costituzionale|202/2023, pronuncia:Corte di Cassazione — civile|16622/2026, pronuncia:Corte di Cassazione — civile|22030/2026, pronuncia:Corte di Cassazione — civile|27292/2026, pronuncia:Corte di Cassazione — penale|25546/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Denuncia di nuova opera e di danno temuto
+event_id: 454975ff882fed7e12fc
+scheda: ist-nuova-opera
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|13532/2026, pronuncia:Corte di Cassazione — civile|1683/2026, pronuncia:Corte di Cassazione — civile|29706/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|13532/2026, pronuncia:Corte di Cassazione — civile|1683/2026, pronuncia:Corte di Cassazione — civile|29706/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Ricorso per decreto ingiuntivo
+event_id: ae6565ad8b5152d4ca11
+scheda: ist-decreto-ingiuntivo
+status: completato
+revision: 17 -> 18
+motivo: fonti cambiate: pronuncia:Corte costituzionale|137/1975, pronuncia:Corte costituzionale|410/2005, pronuncia:Corte costituzionale|96/2008, pronuncia:Corte di Cassazione — civile|12660/2026, pronuncia:Corte di Cassazione — civile|19040/2026, pronuncia:Corte di Cassazione — civile|29102/2026
+fonti_tolte: pronuncia:Corte costituzionale|137/1975, pronuncia:Corte costituzionale|410/2005, pronuncia:Corte costituzionale|96/2008, pronuncia:Corte di Cassazione — civile|12660/2026, pronuncia:Corte di Cassazione — civile|19040/2026, pronuncia:Corte di Cassazione — civile|29102/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Provvisoria esecuzione del decreto (artt. 642 e 648)
+event_id: 37332a30f870d65c6693
+scheda: ist-provvisoria-esecuzione
+status: completato
+revision: 14 -> 15
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|24031/2026, pronuncia:Corte costituzionale|96/2008, pronuncia:Corte di Cassazione — civile|12660/2026, pronuncia:Corte di Cassazione — civile|19040/2026, pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte di Cassazione — civile|29102/2026, pronuncia:Corte di Cassazione — civile|29281/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|24031/2026
+fonti_tolte: pronuncia:Corte costituzionale|96/2008, pronuncia:Corte di Cassazione — civile|12660/2026, pronuncia:Corte di Cassazione — civile|19040/2026, pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte di Cassazione — civile|29102/2026, pronuncia:Corte di Cassazione — civile|29281/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Opposizione a decreto ingiuntivo
+event_id: e4b6b791bd07e0d1492e
+scheda: ist-opposizione-di
+status: completato
+revision: 15 -> 16
+motivo: fonti cambiate: pronuncia:Corte costituzionale|131/2013, pronuncia:Corte costituzionale|92/2014, pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte di Cassazione — civile|29281/2026, pronuncia:Corte di Cassazione — civile|29404/2026
+fonti_tolte: pronuncia:Corte costituzionale|131/2013, pronuncia:Corte costituzionale|92/2014, pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte di Cassazione — civile|29281/2026, pronuncia:Corte di Cassazione — civile|29404/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Opposizione tardiva a decreto ingiuntivo (art. 650)
+event_id: dde3912ba7cae6f69f23
+scheda: ist-opposizione-tardiva-di
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte costituzionale|153/2004, pronuncia:Corte di Cassazione — civile|27747/2026, pronuncia:Corte di Cassazione — civile|29583/2026
+fonti_tolte: pronuncia:Corte costituzionale|153/2004, pronuncia:Corte di Cassazione — civile|27747/2026, pronuncia:Corte di Cassazione — civile|29583/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Atto di precetto
+event_id: fd5ee54ba57f55448292
+scheda: ist-precetto
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|200/1996, pronuncia:Corte costituzionale|36/1988, pronuncia:Corte costituzionale|62/1985, pronuncia:Corte di Cassazione — civile|24518/2026, pronuncia:Corte di Cassazione — civile|27670/2026, pronuncia:Corte di Cassazione — civile|27788/2026
+fonti_tolte: pronuncia:Corte costituzionale|200/1996, pronuncia:Corte costituzionale|36/1988, pronuncia:Corte costituzionale|62/1985, pronuncia:Corte di Cassazione — civile|24518/2026, pronuncia:Corte di Cassazione — civile|27670/2026, pronuncia:Corte di Cassazione — civile|27788/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Pignoramento mobiliare presso il debitore
+event_id: 91c3c99cbc062672e89a
+scheda: ist-pignoramento-mobiliare
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|189/1994, pronuncia:Corte costituzionale|343/2006, pronuncia:Corte costituzionale|414/1997, pronuncia:Corte costituzionale|492/1990, pronuncia:Corte costituzionale|84/1973, pronuncia:Corte di Cassazione — civile|27069/2026
+fonti_tolte: pronuncia:Corte costituzionale|189/1994, pronuncia:Corte costituzionale|343/2006, pronuncia:Corte costituzionale|414/1997, pronuncia:Corte costituzionale|492/1990, pronuncia:Corte costituzionale|84/1973, pronuncia:Corte di Cassazione — civile|27069/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Pignoramento immobiliare
+event_id: 4c990322c417864d9f63
+scheda: ist-pignoramento-immobiliare
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte costituzionale|128/2021, pronuncia:Corte costituzionale|213/2021, pronuncia:Corte costituzionale|87/2022, pronuncia:Corte di Cassazione — civile|13093/2026, pronuncia:Corte di Cassazione — civile|28513/2025, pronuncia:Corte di Cassazione — civile|32817/2025
+fonti_tolte: pronuncia:Corte costituzionale|128/2021, pronuncia:Corte costituzionale|213/2021, pronuncia:Corte costituzionale|87/2022, pronuncia:Corte di Cassazione — civile|13093/2026, pronuncia:Corte di Cassazione — civile|28513/2025, pronuncia:Corte di Cassazione — civile|32817/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Pignoramento presso terzi
+event_id: 3a326080a6eb4c2d9eb8
+scheda: ist-pignoramento-terzi
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|12/2019, pronuncia:Corte costituzionale|126/2023, pronuncia:Corte di Cassazione — civile|26964/2026, pronuncia:Corte di Cassazione — civile|29414/2026, pronuncia:Corte di Cassazione — penale|38849/2026, pronuncia:Corte di Cassazione — penale|39075/2026
+fonti_tolte: pronuncia:Corte costituzionale|12/2019, pronuncia:Corte costituzionale|126/2023, pronuncia:Corte di Cassazione — civile|26964/2026, pronuncia:Corte di Cassazione — civile|29414/2026, pronuncia:Corte di Cassazione — penale|38849/2026, pronuncia:Corte di Cassazione — penale|39075/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Opposizione all'esecuzione (art. 615)
+event_id: 9393413016170ac86acb
+scheda: ist-opposizione-esecuzione
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: pronuncia:Corte costituzionale|84/1973, pronuncia:Corte di Cassazione — civile|14206/2026, pronuncia:Corte di Cassazione — civile|27292/2026, pronuncia:Corte di Cassazione — civile|27788/2026, pronuncia:Corte di Cassazione — civile|29404/2026, pronuncia:Corte di Cassazione — civile|29409/2026
+fonti_tolte: pronuncia:Corte costituzionale|84/1973, pronuncia:Corte di Cassazione — civile|14206/2026, pronuncia:Corte di Cassazione — civile|27292/2026, pronuncia:Corte di Cassazione — civile|27788/2026, pronuncia:Corte di Cassazione — civile|29404/2026, pronuncia:Corte di Cassazione — civile|29409/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Opposizione agli atti esecutivi (art. 617)
+event_id: 782c3bc09ecaed39f8a6
+scheda: ist-opposizione-atti-esecutivi
+status: completato
+revision: 14 -> 15
+motivo: fonti cambiate: pronuncia:Corte costituzionale|114/2024, pronuncia:Corte costituzionale|190/2021, pronuncia:Corte di Cassazione — civile|29404/2026, pronuncia:Corte di Cassazione — civile|29409/2026, pronuncia:Corte di Cassazione — civile|29520/2026
+fonti_tolte: pronuncia:Corte costituzionale|114/2024, pronuncia:Corte costituzionale|190/2021, pronuncia:Corte di Cassazione — civile|29404/2026, pronuncia:Corte di Cassazione — civile|29409/2026, pronuncia:Corte di Cassazione — civile|29520/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Opposizione di terzo all'esecuzione (art. 619)
+event_id: 6027f64736112b213485
+scheda: ist-opposizione-terzo-esecuzione
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|114/2018, pronuncia:Corte costituzionale|198/1993, pronuncia:Corte costituzionale|73/2019, pronuncia:Corte di Cassazione — civile|26785/2026, pronuncia:Corte di Cassazione — civile|28260/2026
+fonti_tolte: pronuncia:Corte costituzionale|114/2018, pronuncia:Corte costituzionale|198/1993, pronuncia:Corte costituzionale|73/2019, pronuncia:Corte di Cassazione — civile|26785/2026, pronuncia:Corte di Cassazione — civile|28260/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Conversione del pignoramento (art. 495)
+event_id: 18039221e5f82f216418
+scheda: ist-conversione-pignoramento
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|6603/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|6603/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Ricerca telematica dei beni (art. 492-bis)
+event_id: aa3e6218a80c4823ff98
+scheda: ist-ricerca-beni
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|21687/2026, pronuncia:Corte di Cassazione — civile|24518/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|21687/2026, pronuncia:Corte di Cassazione — civile|24518/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Esecuzione degli obblighi di fare e non fare; misure coercitive (artt. 612 e 614-bis)
+event_id: 614e5b613d9ef692a2e0
+scheda: ist-obblighi-fare
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte costituzionale|159/2025, pronuncia:Corte costituzionale|194/1992, pronuncia:Corte di Cassazione — civile|24856/2026, pronuncia:Corte di Cassazione — civile|28262/2026, pronuncia:Corte di Cassazione — civile|29656/2026
+fonti_tolte: pronuncia:Corte costituzionale|159/2025, pronuncia:Corte costituzionale|194/1992, pronuncia:Corte di Cassazione — civile|24856/2026, pronuncia:Corte di Cassazione — civile|28262/2026, pronuncia:Corte di Cassazione — civile|29656/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Separazione personale (giudiziale e consensuale)
+event_id: 6718794d2b8ef562a656
+scheda: ist-separazione
+status: completato
+revision: 14 -> 15
+motivo: fonti cambiate: pronuncia:Corte costituzionale|6/1987, pronuncia:Corte costituzionale|71/2024, pronuncia:Corte di Cassazione — civile|23851/2023, pronuncia:Corte di Cassazione — civile|34143/2025, pronuncia:Corte di Cassazione — civile|3888/2023
+fonti_tolte: pronuncia:Corte costituzionale|6/1987, pronuncia:Corte costituzionale|71/2024, pronuncia:Corte di Cassazione — civile|23851/2023, pronuncia:Corte di Cassazione — civile|34143/2025, pronuncia:Corte di Cassazione — civile|3888/2023
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Divorzio (scioglimento e cessazione degli effetti civili)
+event_id: b63edc31321311d9b8e2
+scheda: ist-divorzio
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|107/2024, pronuncia:Corte costituzionale|6/1987, pronuncia:Corte costituzionale|71/2024, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|28086/2026, pronuncia:Corte di Cassazione — civile|34143/2025
+fonti_tolte: pronuncia:Corte costituzionale|107/2024, pronuncia:Corte costituzionale|6/1987, pronuncia:Corte costituzionale|71/2024, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|28086/2026, pronuncia:Corte di Cassazione — civile|34143/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Modifica delle condizioni di separazione o divorzio
+event_id: 4de8a271518be5051b2e
+scheda: ist-modifica-condizioni
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|23851/2023, pronuncia:Corte di Cassazione — civile|3888/2023
+fonti_tolte: pronuncia:Corte di Cassazione — civile|23851/2023, pronuncia:Corte di Cassazione — civile|3888/2023
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Affidamento e collocamento dei figli (anche nati fuori dal matrimonio)
+event_id: fa11e3350b29c0f580b6
+scheda: ist-affidamento
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|68/2025, pronuncia:Corte costituzionale|71/2024, pronuncia:Corte costituzionale|79/2022, pronuncia:Corte di Cassazione — civile|32211/2025, pronuncia:Corte di Cassazione — civile|32587/2025, pronuncia:Corte di Cassazione — civile|34143/2025
+fonti_tolte: pronuncia:Corte costituzionale|68/2025, pronuncia:Corte costituzionale|71/2024, pronuncia:Corte costituzionale|79/2022, pronuncia:Corte di Cassazione — civile|32211/2025, pronuncia:Corte di Cassazione — civile|32587/2025, pronuncia:Corte di Cassazione — civile|34143/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Mantenimento dei figli e del coniuge
+event_id: 68fe3c58826d65aa6822
+scheda: ist-mantenimento
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|198/2026, pronuncia:Corte costituzionale|68/2025, pronuncia:Corte costituzionale|71/2024, pronuncia:Corte di Cassazione — civile|12121/2025, pronuncia:Corte di Cassazione — civile|33389/2025, pronuncia:Corte di Cassazione — civile|34143/2025
+fonti_tolte: pronuncia:Corte costituzionale|198/2026, pronuncia:Corte costituzionale|68/2025, pronuncia:Corte costituzionale|71/2024, pronuncia:Corte di Cassazione — civile|12121/2025, pronuncia:Corte di Cassazione — civile|33389/2025, pronuncia:Corte di Cassazione — civile|34143/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Negoziazione assistita familiare
+event_id: 6423ab44f1cdbfa72327
+scheda: ist-negoziazione-familiare
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|23851/2023, pronuncia:Corte di Cassazione — civile|3888/2023
+fonti_tolte: pronuncia:Corte di Cassazione — civile|23851/2023, pronuncia:Corte di Cassazione — civile|3888/2023
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Disconoscimento di paternità
+event_id: 9c657b45520a19ab1dd6
+scheda: ist-disconoscimento
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte costituzionale|133/2021, pronuncia:Corte costituzionale|177/2022, pronuncia:Corte costituzionale|379/2008
+fonti_tolte: pronuncia:Corte costituzionale|133/2021, pronuncia:Corte costituzionale|177/2022, pronuncia:Corte costituzionale|379/2008
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Accettazione con beneficio d'inventario
+event_id: 00414950b829d9a14ed1
+scheda: ist-beneficio-inventario
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|14287/2026, pronuncia:Corte di Cassazione — civile|20852/2026, pronuncia:Corte di Cassazione — civile|21931/2026, pronuncia:Corte di Cassazione — civile|22239/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|14287/2026, pronuncia:Corte di Cassazione — civile|20852/2026, pronuncia:Corte di Cassazione — civile|21931/2026, pronuncia:Corte di Cassazione — civile|22239/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Rinuncia all'eredità
+event_id: 09129e84e05a479d8d26
+scheda: ist-rinuncia-eredita
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|10832/2026, pronuncia:Corte di Cassazione — civile|17656/2026, pronuncia:Corte di Cassazione — civile|18000/2026, pronuncia:Corte di Cassazione — civile|18652/2026, pronuncia:Corte di Cassazione — civile|8579/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|10832/2026, pronuncia:Corte di Cassazione — civile|17656/2026, pronuncia:Corte di Cassazione — civile|18000/2026, pronuncia:Corte di Cassazione — civile|18652/2026, pronuncia:Corte di Cassazione — civile|8579/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Petizione di eredità
+event_id: e47084f72263a559433e
+scheda: ist-petizione-eredita
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte costituzionale|505/1988, pronuncia:Corte di Cassazione — civile|21376/2026, pronuncia:Corte di Cassazione — civile|9763/2025
+fonti_tolte: pronuncia:Corte costituzionale|505/1988, pronuncia:Corte di Cassazione — civile|21376/2026, pronuncia:Corte di Cassazione — civile|9763/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Divisione ereditaria (e scioglimento della comunione)
+event_id: dae1310a774930e88485
+scheda: ist-divisione
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|103/1985, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|24842/2026, pronuncia:Corte di Cassazione — civile|25955/2026, pronuncia:Corte di Cassazione — civile|26885/2026
+fonti_tolte: pronuncia:Corte costituzionale|103/1985, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|24842/2026, pronuncia:Corte di Cassazione — civile|25955/2026, pronuncia:Corte di Cassazione — civile|26885/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Azione di riduzione (lesione di legittima)
+event_id: c9214baad125d2a92fff
+scheda: ist-riduzione
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|235/1985, pronuncia:Corte di Cassazione — civile|1431/2024, pronuncia:Corte di Cassazione — civile|24242/2026, pronuncia:Corte di Cassazione — civile|33894/2025, pronuncia:Corte di Cassazione — civile|4949/2026
+fonti_tolte: pronuncia:Corte costituzionale|235/1985, pronuncia:Corte di Cassazione — civile|1431/2024, pronuncia:Corte di Cassazione — civile|24242/2026, pronuncia:Corte di Cassazione — civile|33894/2025, pronuncia:Corte di Cassazione — civile|4949/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Impugnazione della delibera condominiale (art. 1137)
+event_id: ceed2e39636b91e20597
+scheda: ist-delibera-condominio
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|52/2014, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|28135/2026, pronuncia:Corte di Cassazione — civile|28136/2026
+fonti_tolte: pronuncia:Corte costituzionale|52/2014, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|28135/2026, pronuncia:Corte di Cassazione — civile|28136/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Revoca giudiziale dell'amministratore di condominio
+event_id: 5c3c2e2be8bb35af1496
+scheda: ist-revoca-amministratore
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|267/1974, pronuncia:Corte di Cassazione — civile|22005/2026
+fonti_tolte: pronuncia:Corte costituzionale|267/1974, pronuncia:Corte di Cassazione — civile|22005/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Danni da parti comuni e liti condominiali
+event_id: b0e121a0916983127008
+scheda: ist-lite-condominio
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte costituzionale|97/2019, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|28246/2026, pronuncia:Corte di Cassazione — civile|28451/2026, pronuncia:Corte di Cassazione — civile|29579/2026, pronuncia:Corte di Cassazione — civile|29580/2026
+fonti_tolte: pronuncia:Corte costituzionale|97/2019, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|28246/2026, pronuncia:Corte di Cassazione — civile|28451/2026, pronuncia:Corte di Cassazione — civile|29579/2026, pronuncia:Corte di Cassazione — civile|29580/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Azione negatoria
+event_id: 1e50a3db5f1911849a39
+scheda: ist-negatoria
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte costituzionale|247/1974, pronuncia:Corte di Cassazione — civile|27620/2026
+fonti_tolte: pronuncia:Corte costituzionale|247/1974, pronuncia:Corte di Cassazione — civile|27620/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Azione confessoria (servitù)
+event_id: 88302daddc4e8e4d19c3
+scheda: ist-confessoria
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|272/2012
+fonti_tolte: pronuncia:Corte costituzionale|272/2012
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Usucapione
+event_id: a0cb0da1250d0ff86e90
+scheda: ist-usucapione
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|103/1969, pronuncia:Corte costituzionale|160/2024, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|24684/2026
+fonti_tolte: pronuncia:Corte costituzionale|103/1969, pronuncia:Corte costituzionale|160/2024, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|24684/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Regolamento di confini
+event_id: 84071174f13a761922e9
+scheda: ist-regolamento-confini
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|21/2018, pronuncia:Corte costituzionale|370/2008, pronuncia:Corte di Cassazione — civile|27619/2026
+fonti_tolte: pronuncia:Corte costituzionale|21/2018, pronuncia:Corte costituzionale|370/2008, pronuncia:Corte di Cassazione — civile|27619/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Risoluzione per inadempimento
+event_id: edbca224b991a8b3f5f9
+scheda: ist-risoluzione
+status: completato
+revision: 14 -> 15
+motivo: fonti cambiate: pronuncia:Corte costituzionale|109/2021, pronuncia:Corte costituzionale|129/2024, pronuncia:Corte costituzionale|79/2020, pronuncia:Corte di Cassazione — civile|29435/2026, pronuncia:Corte di Cassazione — civile|29536/2026
+fonti_tolte: pronuncia:Corte costituzionale|109/2021, pronuncia:Corte costituzionale|129/2024, pronuncia:Corte costituzionale|79/2020, pronuncia:Corte di Cassazione — civile|29435/2026, pronuncia:Corte di Cassazione — civile|29536/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Caparra confirmatoria e preliminare
+event_id: 000e8a11c8f9530f8773
+scheda: ist-caparra
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|20435/2025, pronuncia:Corte di Cassazione — civile|27237/2026, pronuncia:Corte di Cassazione — civile|29148/2026, pronuncia:Corte di Cassazione — civile|29183/2026, pronuncia:Corte di Cassazione — civile|29190/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|20435/2025, pronuncia:Corte di Cassazione — civile|27237/2026, pronuncia:Corte di Cassazione — civile|29148/2026, pronuncia:Corte di Cassazione — civile|29183/2026, pronuncia:Corte di Cassazione — civile|29190/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Rescissione del contratto
+event_id: 0d83d6cc9c9657bcb665
+scheda: ist-rescissione
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|90/2024, pronuncia:Corte di Cassazione — civile|15231/2026, pronuncia:Corte di Cassazione — civile|16113/2025, pronuncia:Corte di Cassazione — civile|18666/2025, pronuncia:Corte di Cassazione — civile|6311/2024, pronuncia:Corte di Cassazione — penale|38856/2026
+fonti_tolte: pronuncia:Corte costituzionale|90/2024, pronuncia:Corte di Cassazione — civile|15231/2026, pronuncia:Corte di Cassazione — civile|16113/2025, pronuncia:Corte di Cassazione — civile|18666/2025, pronuncia:Corte di Cassazione — civile|6311/2024, pronuncia:Corte di Cassazione — penale|38856/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Annullamento del contratto (vizi del consenso, incapacità)
+event_id: b9b49501b8b21d9722d5
+scheda: ist-annullamento
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|111/2025, pronuncia:Corte costituzionale|212/2020, pronuncia:Corte di Cassazione — civile|24380/2026, pronuncia:Corte di Cassazione — civile|25047/2026, pronuncia:Corte di Cassazione — civile|26183/2026, pronuncia:Corte di Cassazione — penale|21108/2026
+fonti_tolte: pronuncia:Corte costituzionale|111/2025, pronuncia:Corte costituzionale|212/2020, pronuncia:Corte di Cassazione — civile|24380/2026, pronuncia:Corte di Cassazione — civile|25047/2026, pronuncia:Corte di Cassazione — civile|26183/2026, pronuncia:Corte di Cassazione — penale|21108/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Nullità del contratto
+event_id: b2e0f9cae7d8ec64eaa6
+scheda: ist-nullita
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|128/2024, pronuncia:Corte costituzionale|212/2020, pronuncia:Corte di Cassazione — civile|27894/2026, pronuncia:Corte di Cassazione — civile|28125/2026, pronuncia:Corte di Cassazione — civile|29066/2026, pronuncia:Corte di Cassazione — civile|29656/2026
+fonti_tolte: pronuncia:Corte costituzionale|128/2024, pronuncia:Corte costituzionale|212/2020, pronuncia:Corte di Cassazione — civile|27894/2026, pronuncia:Corte di Cassazione — civile|28125/2026, pronuncia:Corte di Cassazione — civile|29066/2026, pronuncia:Corte di Cassazione — civile|29656/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Esecuzione in forma specifica dell'obbligo di concludere il contratto (art. 2932)
+event_id: 617243debf67dad5ac6f
+scheda: ist-esecuzione-2932
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte costituzionale|143/2022, pronuncia:Corte costituzionale|98/2014
+fonti_tolte: pronuncia:Corte costituzionale|143/2022, pronuncia:Corte costituzionale|98/2014
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Recesso dal contratto
+event_id: c20170f9d4ea326490f3
+scheda: ist-recesso-contratto
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|27237/2026, pronuncia:Corte di Cassazione — civile|27922/2026, pronuncia:Corte di Cassazione — civile|29148/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|27237/2026, pronuncia:Corte di Cassazione — civile|27922/2026, pronuncia:Corte di Cassazione — civile|29148/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Risarcimento del danno da inadempimento
+event_id: 12db09f8fdc1a7b76b11
+scheda: ist-risarcimento-contrattuale
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|203/2022, pronuncia:Corte costituzionale|29/2019, pronuncia:Corte costituzionale|372/1994, pronuncia:Corte di Cassazione — civile|29101/2026, pronuncia:Corte di Cassazione — civile|29294/2026, pronuncia:Corte di Cassazione — penale|40661/2026
+fonti_tolte: pronuncia:Corte costituzionale|203/2022, pronuncia:Corte costituzionale|29/2019, pronuncia:Corte costituzionale|372/1994, pronuncia:Corte di Cassazione — civile|29101/2026, pronuncia:Corte di Cassazione — civile|29294/2026, pronuncia:Corte di Cassazione — penale|40661/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Diffida ad adempiere (art. 1454)
+event_id: beeca0c2adfb05c43ae0
+scheda: ist-diffida-1454
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte costituzionale|362/2000, pronuncia:Corte costituzionale|427/1993, pronuncia:Corte costituzionale|71/2025, pronuncia:Corte costituzionale|8/1975, pronuncia:Corte di Cassazione — civile|26176/2026, pronuncia:Corte di Cassazione — civile|29148/2026
+fonti_tolte: pronuncia:Corte costituzionale|362/2000, pronuncia:Corte costituzionale|427/1993, pronuncia:Corte costituzionale|71/2025, pronuncia:Corte costituzionale|8/1975, pronuncia:Corte di Cassazione — civile|26176/2026, pronuncia:Corte di Cassazione — civile|29148/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Vizi e difformità nell'appalto
+event_id: 0d0901702437a2c9ca2d
+scheda: ist-vizi-appalto
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Sinistro stradale: richiesta di risarcimento (art. 148 cod. ass.)
+event_id: 7dfb1e4b1b6cb270d0ee
+scheda: ist-sinistro-stradale
+status: completato
+revision: 15 -> 16
+motivo: fonti cambiate: pronuncia:Corte costituzionale|111/2012, pronuncia:Corte costituzionale|159/2022, pronuncia:Corte costituzionale|162/2016, pronuncia:Corte di Cassazione — civile|29113/2025, pronuncia:Corte di Cassazione — penale|25009/2026
+fonti_tolte: pronuncia:Corte costituzionale|111/2012, pronuncia:Corte costituzionale|159/2022, pronuncia:Corte costituzionale|162/2016, pronuncia:Corte di Cassazione — civile|29113/2025, pronuncia:Corte di Cassazione — penale|25009/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Negoziazione assistita per sinistri stradali
+event_id: 9af6b08cdb8068be92a1
+scheda: ist-negoziazione-sinistri
+status: completato
+revision: 14 -> 15
+motivo: fonti cambiate: pronuncia:Corte costituzionale|111/2012, pronuncia:Corte costituzionale|162/2016, pronuncia:Corte di Cassazione — civile|2345/2026, pronuncia:Corte di Cassazione — civile|29113/2025, pronuncia:Corte di Cassazione — penale|25009/2026
+fonti_tolte: pronuncia:Corte costituzionale|111/2012, pronuncia:Corte costituzionale|162/2016, pronuncia:Corte di Cassazione — civile|2345/2026, pronuncia:Corte di Cassazione — civile|29113/2025, pronuncia:Corte di Cassazione — penale|25009/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Responsabilità sanitaria (l. 24/2017)
+event_id: 233500e081b38df8dc56
+scheda: ist-responsabilita-medica
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: pronuncia:Corte costituzionale|170/2025, pronuncia:Corte costituzionale|177/2024, pronuncia:Corte costituzionale|182/2023, pronuncia:Corte costituzionale|87/2021
+fonti_tolte: pronuncia:Corte costituzionale|170/2025, pronuncia:Corte costituzionale|177/2024, pronuncia:Corte costituzionale|182/2023, pronuncia:Corte costituzionale|87/2021
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Danno da cose in custodia (art. 2051) e insidia stradale
+event_id: 4bda863b5525d55342ee
+scheda: ist-cose-in-custodia
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|156/1999, pronuncia:Corte di Cassazione — civile|28246/2026, pronuncia:Corte di Cassazione — civile|28768/2026, pronuncia:Corte di Cassazione — civile|29682/2026, pronuncia:Corte di Cassazione — penale|40573/2026, pronuncia:Corte di Cassazione — penale|40661/2026
+fonti_tolte: pronuncia:Corte costituzionale|156/1999, pronuncia:Corte di Cassazione — civile|28246/2026, pronuncia:Corte di Cassazione — civile|28768/2026, pronuncia:Corte di Cassazione — civile|29682/2026, pronuncia:Corte di Cassazione — penale|40573/2026, pronuncia:Corte di Cassazione — penale|40661/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Diffamazione: risarcimento civile
+event_id: 89276c5f4501324df390
+scheda: ist-diffamazione-civile
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|2/2026, pronuncia:Corte costituzionale|96/2025, pronuncia:Corte di Cassazione — civile|29682/2026, pronuncia:Corte di Cassazione — penale|40573/2026, pronuncia:Corte di Cassazione — penale|40661/2026
+fonti_tolte: pronuncia:Corte costituzionale|2/2026, pronuncia:Corte costituzionale|96/2025, pronuncia:Corte di Cassazione — civile|29682/2026, pronuncia:Corte di Cassazione — penale|40573/2026, pronuncia:Corte di Cassazione — penale|40661/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Impugnazione del licenziamento
+event_id: 4ef54cba6a28bfcafbc6
+scheda: ist-licenziamento
+status: completato
+revision: 14 -> 15
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28298/2026, pronuncia:Corte costituzionale|212/2020, pronuncia:Corte di Cassazione — civile|28345/2026, pronuncia:Corte di Cassazione — civile|28948/2026, pronuncia:Corte di Cassazione — civile|29047/2026, pronuncia:Corte di Cassazione — civile|29446/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|28298/2026
+fonti_tolte: pronuncia:Corte costituzionale|212/2020, pronuncia:Corte di Cassazione — civile|28345/2026, pronuncia:Corte di Cassazione — civile|28948/2026, pronuncia:Corte di Cassazione — civile|29047/2026, pronuncia:Corte di Cassazione — civile|29446/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Differenze retributive e crediti di lavoro
+event_id: a3d58840e3bbc8151b1d
+scheda: ist-differenze-retributive
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: pronuncia:Corte costituzionale|190/2023, pronuncia:Corte costituzionale|155/2024, pronuncia:Corte costituzionale|266/2014, pronuncia:Corte costituzionale|444/2007, pronuncia:Corte di Cassazione — civile|27991/2026, pronuncia:Corte di Cassazione — civile|29446/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|190/2023
+fonti_tolte: pronuncia:Corte costituzionale|155/2024, pronuncia:Corte costituzionale|266/2014, pronuncia:Corte costituzionale|444/2007, pronuncia:Corte di Cassazione — civile|27991/2026, pronuncia:Corte di Cassazione — civile|29446/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | TFR (trattamento di fine rapporto)
+event_id: 54439aab62c8417eaae3
+scheda: ist-tfr
+status: completato
+revision: 19 -> 20
+motivo: fonti cambiate: pronuncia:Corte costituzionale|190/2023, pronuncia:Corte costituzionale|155/2024, pronuncia:Corte costituzionale|266/2014, pronuncia:Corte di Cassazione — civile|27991/2026, pronuncia:Corte di Cassazione — civile|29047/2026, pronuncia:Corte di Cassazione — civile|29446/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|190/2023
+fonti_tolte: pronuncia:Corte costituzionale|155/2024, pronuncia:Corte costituzionale|266/2014, pronuncia:Corte di Cassazione — civile|27991/2026, pronuncia:Corte di Cassazione — civile|29047/2026, pronuncia:Corte di Cassazione — civile|29446/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Mobbing, straining e demansionamento
+event_id: f90cd59f2f4b4742dd97
+scheda: ist-mobbing
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte costituzionale|15/2023, pronuncia:Corte costituzionale|188/2024, pronuncia:Corte costituzionale|48/2024, pronuncia:Corte di Cassazione — civile|28296/2026, pronuncia:Corte di Cassazione — civile|29099/2026, pronuncia:Corte di Cassazione — civile|29100/2026
+fonti_tolte: pronuncia:Corte costituzionale|15/2023, pronuncia:Corte costituzionale|188/2024, pronuncia:Corte costituzionale|48/2024, pronuncia:Corte di Cassazione — civile|28296/2026, pronuncia:Corte di Cassazione — civile|29099/2026, pronuncia:Corte di Cassazione — civile|29100/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Ricorso nel rito del lavoro (art. 414)
+event_id: 7541fa73bf45b3e1660a
+scheda: ist-ricorso-414
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: pronuncia:Corte costituzionale|155/2024, pronuncia:Corte costituzionale|266/2014, pronuncia:Corte di Cassazione — civile|27991/2026, pronuncia:Corte di Cassazione — civile|29047/2026, pronuncia:Corte di Cassazione — civile|29446/2026
+fonti_tolte: pronuncia:Corte costituzionale|155/2024, pronuncia:Corte costituzionale|266/2014, pronuncia:Corte di Cassazione — civile|27991/2026, pronuncia:Corte di Cassazione — civile|29047/2026, pronuncia:Corte di Cassazione — civile|29446/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Conciliazione in materia di lavoro (artt. 410-412-ter)
+event_id: 25c77b5508270cd08c51
+scheda: ist-conciliazione-lavoro
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|369/2001, pronuncia:Corte costituzionale|384/2005, pronuncia:Corte costituzionale|460/2006, pronuncia:Corte di Cassazione — civile|12056/2026, pronuncia:Corte di Cassazione — civile|31008/2025, pronuncia:Corte di Cassazione — civile|7759/2026
+fonti_tolte: pronuncia:Corte costituzionale|369/2001, pronuncia:Corte costituzionale|384/2005, pronuncia:Corte costituzionale|460/2006, pronuncia:Corte di Cassazione — civile|12056/2026, pronuncia:Corte di Cassazione — civile|31008/2025, pronuncia:Corte di Cassazione — civile|7759/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Decreto ingiuntivo per retribuzioni
+event_id: 9b44eed5ac1e4ead0a8d
+scheda: ist-di-retribuzioni
+status: completato
+revision: 17 -> 18
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|24031/2026, pronuncia:Corte costituzionale|96/2008, pronuncia:Corte di Cassazione — civile|12660/2026, pronuncia:Corte di Cassazione — civile|19040/2026, pronuncia:Corte di Cassazione — civile|29047/2026, pronuncia:Corte di Cassazione — civile|29446/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|24031/2026
+fonti_tolte: pronuncia:Corte costituzionale|96/2008, pronuncia:Corte di Cassazione — civile|12660/2026, pronuncia:Corte di Cassazione — civile|19040/2026, pronuncia:Corte di Cassazione — civile|29047/2026, pronuncia:Corte di Cassazione — civile|29446/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Appello nel rito del lavoro (art. 434)
+event_id: 8552ed39e0a8c2238602
+scheda: ist-appello-lavoro
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: pronuncia:Corte costituzionale|171/1975, pronuncia:Corte costituzionale|88/2018, pronuncia:Corte di Cassazione — civile|20065/2026, pronuncia:Corte di Cassazione — civile|29273/2026, pronuncia:Corte di Cassazione — civile|29493/2026
+fonti_tolte: pronuncia:Corte costituzionale|171/1975, pronuncia:Corte costituzionale|88/2018, pronuncia:Corte di Cassazione — civile|20065/2026, pronuncia:Corte di Cassazione — civile|29273/2026, pronuncia:Corte di Cassazione — civile|29493/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Ricorso del dipendente pubblico al giudice del lavoro (art. 63 d.lgs. 165/2001)
+event_id: 58af046b8417d03c0948
+scheda: ist-ricorso-dipendente-pubblico
+status: completato
+revision: 17 -> 18
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|29147/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606266/2026, pronuncia:Corte costituzionale|144/2025, pronuncia:Corte costituzionale|81/2010, pronuncia:Corte di Cassazione — civile|28345/2026, pronuncia:Corte di Cassazione — civile|28818/2026, pronuncia:Corte di Cassazione — civile|28948/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|29147/2026
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202606266/2026, pronuncia:Corte costituzionale|144/2025, pronuncia:Corte costituzionale|81/2010, pronuncia:Corte di Cassazione — civile|28345/2026, pronuncia:Corte di Cassazione — civile|28818/2026, pronuncia:Corte di Cassazione — civile|28948/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Carta del docente per i supplenti
+event_id: 79c31053cfa867b28090
+scheda: ist-carta-docente
+status: completato
+revision: 17 -> 18
+motivo: fonti cambiate: pronuncia:Corte costituzionale|144/2025, pronuncia:Corte costituzionale|81/2010, pronuncia:Corte di Cassazione — civile|7556/2026
+fonti_tolte: pronuncia:Corte costituzionale|144/2025, pronuncia:Corte costituzionale|81/2010, pronuncia:Corte di Cassazione — civile|7556/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Abuso dei contratti a termine nella PA (art. 36 d.lgs. 165/2001)
+event_id: 78c7a1089a22b9ad36a1
+scheda: ist-abuso-termine-pa
+status: completato
+revision: 16 -> 17
+motivo: fonti cambiate: pronuncia:Corte costituzionale|5/2022, pronuncia:Corte costituzionale|53/2023, pronuncia:Corte costituzionale|61/2023, pronuncia:Corte di Cassazione — civile|28873/2026, pronuncia:Corte di Cassazione — civile|7556/2026
+fonti_tolte: pronuncia:Corte costituzionale|5/2022, pronuncia:Corte costituzionale|53/2023, pronuncia:Corte costituzionale|61/2023, pronuncia:Corte di Cassazione — civile|28873/2026, pronuncia:Corte di Cassazione — civile|7556/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Esecuzione forzata contro la PA e ottemperanza del giudicato
+event_id: 4b9ca5f7719a5073a482
+scheda: ist-esecuzione-contro-pa
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202604590/2026, pronuncia:Corte costituzionale|121/2025, pronuncia:Corte costituzionale|225/2018, pronuncia:Corte di Cassazione — civile|11181/2026, pronuncia:Corte di Cassazione — civile|13401/2026, pronuncia:Corte di Cassazione — civile|14206/2026
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202604590/2026, pronuncia:Corte costituzionale|121/2025, pronuncia:Corte costituzionale|225/2018, pronuncia:Corte di Cassazione — civile|11181/2026, pronuncia:Corte di Cassazione — civile|13401/2026, pronuncia:Corte di Cassazione — civile|14206/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Ricorso amministrativo INPS
+event_id: f687cc398314f65faf3b
+scheda: ist-ricorso-amministrativo-inps
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|192/2005, pronuncia:Corte costituzionale|40/1993, pronuncia:Corte costituzionale|69/2014, pronuncia:Corte di Cassazione — civile|17415/2026, pronuncia:Corte di Cassazione — civile|29553/2026, pronuncia:Corte di Cassazione — civile|29556/2026
+fonti_tolte: pronuncia:Corte costituzionale|192/2005, pronuncia:Corte costituzionale|40/1993, pronuncia:Corte costituzionale|69/2014, pronuncia:Corte di Cassazione — civile|17415/2026, pronuncia:Corte di Cassazione — civile|29553/2026, pronuncia:Corte di Cassazione — civile|29556/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Controversie previdenziali (artt. 442-443 c.p.c.)
+event_id: abe879e70a90874cd84a
+scheda: ist-ricorso-442
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|221/2019, pronuncia:Corte costituzionale|243/2014, pronuncia:Corte di Cassazione — civile|25565/2026, pronuncia:Corte di Cassazione — civile|25678/2026, pronuncia:Corte di Cassazione — civile|25963/2026, pronuncia:Corte di Cassazione — civile|7729/2026
+fonti_tolte: pronuncia:Corte costituzionale|221/2019, pronuncia:Corte costituzionale|243/2014, pronuncia:Corte di Cassazione — civile|25565/2026, pronuncia:Corte di Cassazione — civile|25678/2026, pronuncia:Corte di Cassazione — civile|25963/2026, pronuncia:Corte di Cassazione — civile|7729/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Accertamento tecnico preventivo obbligatorio (art. 445-bis)
+event_id: c75b9e1412e83c2daa78
+scheda: ist-atpo-445bis
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|168/2023, pronuncia:Corte costituzionale|87/2021
+fonti_tolte: pronuncia:Corte costituzionale|168/2023, pronuncia:Corte costituzionale|87/2021
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Intimazione di sfratto per morosità e citazione per la convalida
+event_id: 60ec6e1e6409de25786f
+scheda: ist-sfratto-morosita
+status: completato
+revision: 16 -> 17
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|16285/2026, pronuncia:Corte di Cassazione — civile|23658/2025, pronuncia:Corte costituzionale|142/1990, pronuncia:Corte costituzionale|2/1992, pronuncia:Corte costituzionale|205/2021, pronuncia:Corte costituzionale|3/1999, pronuncia:Corte costituzionale|639/1987, pronuncia:Corte di Cassazione — civile|22105/2023
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|16285/2026, pronuncia:Corte di Cassazione — civile|23658/2025
+fonti_tolte: pronuncia:Corte costituzionale|142/1990, pronuncia:Corte costituzionale|2/1992, pronuncia:Corte costituzionale|205/2021, pronuncia:Corte costituzionale|3/1999, pronuncia:Corte costituzionale|639/1987, pronuncia:Corte di Cassazione — civile|22105/2023
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Licenza e sfratto per finita locazione
+event_id: bb8ea556c3939d625379
+scheda: ist-sfratto-finita-locazione
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte costituzionale|1080/1988, pronuncia:Corte di Cassazione — civile|10800/2026, pronuncia:Corte di Cassazione — civile|2282/2026, pronuncia:Corte di Cassazione — civile|25286/2024, pronuncia:Corte di Cassazione — civile|29253/2024, pronuncia:Corte di Cassazione — civile|4346/2026
+fonti_tolte: pronuncia:Corte costituzionale|1080/1988, pronuncia:Corte di Cassazione — civile|10800/2026, pronuncia:Corte di Cassazione — civile|2282/2026, pronuncia:Corte di Cassazione — civile|25286/2024, pronuncia:Corte di Cassazione — civile|29253/2024, pronuncia:Corte di Cassazione — civile|4346/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Opposizione alla convalida di sfratto e termine di grazia
+event_id: 29033332caf6d8f9587d
+scheda: ist-opposizione-convalida
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|23658/2025, pronuncia:Corte costituzionale|142/1990, pronuncia:Corte costituzionale|205/2021, pronuncia:Corte costituzionale|79/2020, pronuncia:Corte di Cassazione — civile|11406/2026, pronuncia:Corte di Cassazione — civile|11783/2026, pronuncia:Corte di Cassazione — civile|23217/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|23658/2025
+fonti_tolte: pronuncia:Corte costituzionale|142/1990, pronuncia:Corte costituzionale|205/2021, pronuncia:Corte costituzionale|79/2020, pronuncia:Corte di Cassazione — civile|11406/2026, pronuncia:Corte di Cassazione — civile|11783/2026, pronuncia:Corte di Cassazione — civile|23217/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Esecuzione per rilascio dell'immobile
+event_id: bf3fba5ffec7421c63b0
+scheda: ist-rilascio
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte costituzionale|607/1988, pronuncia:Corte costituzionale|793/1988, pronuncia:Corte di Cassazione — civile|19568/2026, pronuncia:Corte di Cassazione — civile|27670/2026, pronuncia:Corte di Cassazione — civile|27852/2025, pronuncia:Corte di Cassazione — civile|28734/2025
+fonti_tolte: pronuncia:Corte costituzionale|607/1988, pronuncia:Corte costituzionale|793/1988, pronuncia:Corte di Cassazione — civile|19568/2026, pronuncia:Corte di Cassazione — civile|27670/2026, pronuncia:Corte di Cassazione — civile|27852/2025, pronuncia:Corte di Cassazione — civile|28734/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Recesso del conduttore per gravi motivi
+event_id: 429d015e96d2ebe332f4
+scheda: ist-recesso-conduttore
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|10800/2026, pronuncia:Corte di Cassazione — civile|2282/2026, pronuncia:Corte di Cassazione — civile|25448/2026, pronuncia:Corte di Cassazione — civile|25718/2026, pronuncia:Corte di Cassazione — civile|25727/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|10800/2026, pronuncia:Corte di Cassazione — civile|2282/2026, pronuncia:Corte di Cassazione — civile|25448/2026, pronuncia:Corte di Cassazione — civile|25718/2026, pronuncia:Corte di Cassazione — civile|25727/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Aggiornamento ISTAT del canone
+event_id: a9eee8bfee76f8c23773
+scheda: ist-aggiornamento-canone
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|19369/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|19369/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Restituzione del deposito cauzionale e cause di locazione
+event_id: 63fd41b9a235b409635f
+scheda: ist-deposito-cauzionale
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte costituzionale|135/2016, pronuncia:Corte costituzionale|162/2016, pronuncia:Corte costituzionale|45/2018, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|21935/2026, pronuncia:Corte di Cassazione — civile|28247/2026
+fonti_tolte: pronuncia:Corte costituzionale|135/2016, pronuncia:Corte costituzionale|162/2016, pronuncia:Corte costituzionale|45/2018, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|21935/2026, pronuncia:Corte di Cassazione — civile|28247/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Restituzione del canone non registrato o in nero
+event_id: 479cf8c7fbdd8f76cb1b
+scheda: ist-canone-nero
+status: completato
+revision: 14 -> 15
+motivo: fonti cambiate: pronuncia:Corte costituzionale|110/2009, pronuncia:Corte costituzionale|238/2017, pronuncia:Corte di Cassazione — civile|23567/2026, pronuncia:Corte di Cassazione — civile|24753/2026, pronuncia:Corte di Cassazione — civile|29674/2026
+fonti_tolte: pronuncia:Corte costituzionale|110/2009, pronuncia:Corte costituzionale|238/2017, pronuncia:Corte di Cassazione — civile|23567/2026, pronuncia:Corte di Cassazione — civile|24753/2026, pronuncia:Corte di Cassazione — civile|29674/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Garanzia legale di conformità
+event_id: b7575908d764fbdcbb26
+scheda: ist-garanzia-conformita
+status: completato
+revision: 14 -> 15
+motivo: fonti cambiate: pronuncia:Corte costituzionale|162/2016, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|19979/2024, pronuncia:Corte di Cassazione — civile|21935/2026, pronuncia:Corte di Cassazione — civile|4948/2022, pronuncia:Corte di Cassazione — civile|7911/2024
+fonti_tolte: pronuncia:Corte costituzionale|162/2016, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|19979/2024, pronuncia:Corte di Cassazione — civile|21935/2026, pronuncia:Corte di Cassazione — civile|4948/2022, pronuncia:Corte di Cassazione — civile|7911/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Clausole vessatorie
+event_id: bae7b5d218f39f8e844d
+scheda: ist-clausole-vessatorie
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte costituzionale|194/2014, pronuncia:Corte costituzionale|33/1995, pronuncia:Corte costituzionale|52/2010, pronuncia:Corte di Cassazione — civile|21771/2026, pronuncia:Corte di Cassazione — civile|27040/2026, pronuncia:Corte di Cassazione — civile|27601/2026
+fonti_tolte: pronuncia:Corte costituzionale|194/2014, pronuncia:Corte costituzionale|33/1995, pronuncia:Corte costituzionale|52/2010, pronuncia:Corte di Cassazione — civile|21771/2026, pronuncia:Corte di Cassazione — civile|27040/2026, pronuncia:Corte di Cassazione — civile|27601/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Pratiche commerciali scorrette
+event_id: d7645aa6d4fd045b7823
+scheda: ist-pratiche-scorrette
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Foro del consumatore e competenza
+event_id: 0fa6e7c1659db55d25f8
+scheda: ist-foro-consumatore
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|97/2019, pronuncia:Corte di Cassazione — civile|27040/2026, pronuncia:Corte di Cassazione — civile|27601/2026, pronuncia:Corte di Cassazione — civile|27718/2026
+fonti_tolte: pronuncia:Corte costituzionale|97/2019, pronuncia:Corte di Cassazione — civile|27040/2026, pronuncia:Corte di Cassazione — civile|27601/2026, pronuncia:Corte di Cassazione — civile|27718/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Usura bancaria
+event_id: 8e9d01f629b3d091b9b1
+scheda: ist-usura
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|12/2002, pronuncia:Corte costituzionale|236/2000, pronuncia:Corte di Cassazione — civile|28799/2026
+fonti_tolte: pronuncia:Corte costituzionale|12/2002, pronuncia:Corte costituzionale|236/2000, pronuncia:Corte di Cassazione — civile|28799/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Anatocismo e ripetizione di indebito bancario
+event_id: 0f3454c98cc69d08906e
+scheda: ist-anatocismo
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|129/2001, pronuncia:Corte costituzionale|23/2002, pronuncia:Corte costituzionale|341/2007, pronuncia:Corte di Cassazione — civile|29225/2026, pronuncia:Corte di Cassazione — civile|29413/2026, pronuncia:Corte di Cassazione — civile|29666/2026
+fonti_tolte: pronuncia:Corte costituzionale|129/2001, pronuncia:Corte costituzionale|23/2002, pronuncia:Corte costituzionale|341/2007, pronuncia:Corte di Cassazione — civile|29225/2026, pronuncia:Corte di Cassazione — civile|29413/2026, pronuncia:Corte di Cassazione — civile|29666/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Contestazione degli estratti conto e richiesta documenti (art. 119 TUB)
+event_id: d80dd6f8523f4afc4aa1
+scheda: ist-estratti-conto
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|170/2023, pronuncia:Corte di Cassazione — civile|24277/2026
+fonti_tolte: pronuncia:Corte costituzionale|170/2023, pronuncia:Corte di Cassazione — civile|24277/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Arbitro Bancario Finanziario (ABF)
+event_id: d3c0a3cfcbcd8a9e9d30
+scheda: ist-abf
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Segnalazione illegittima in Centrale Rischi o CRIF
+event_id: 28d2024c89d58be95bdb
+scheda: ist-centrale-rischi
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|263/2022, pronuncia:Corte di Cassazione — civile|22512/2026, pronuncia:Corte di Cassazione — civile|9559/2026
+fonti_tolte: pronuncia:Corte costituzionale|263/2022, pronuncia:Corte di Cassazione — civile|22512/2026, pronuncia:Corte di Cassazione — civile|9559/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Impugnazione delle delibere societarie
+event_id: 9912d4a9d88d6a33b336
+scheda: ist-impugnazione-delibere-societarie
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte costituzionale|223/2013, pronuncia:Corte costituzionale|321/2007, pronuncia:Corte costituzionale|409/1992, pronuncia:Corte di Cassazione — civile|15159/2026, pronuncia:Corte di Cassazione — civile|17688/2026, pronuncia:Corte di Cassazione — civile|7162/2026
+fonti_tolte: pronuncia:Corte costituzionale|223/2013, pronuncia:Corte costituzionale|321/2007, pronuncia:Corte costituzionale|409/1992, pronuncia:Corte di Cassazione — civile|15159/2026, pronuncia:Corte di Cassazione — civile|17688/2026, pronuncia:Corte di Cassazione — civile|7162/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Azione di responsabilità contro gli amministratori
+event_id: 490aa99a92feb5ba207e
+scheda: ist-responsabilita-amministratori
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte costituzionale|481/2005, pronuncia:Corte di Cassazione — civile|28117/2026, pronuncia:Corte di Cassazione — penale|35590/2026
+fonti_tolte: pronuncia:Corte costituzionale|481/2005, pronuncia:Corte di Cassazione — civile|28117/2026, pronuncia:Corte di Cassazione — penale|35590/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Recesso del socio
+event_id: 4abfd23129186ea43012
+scheda: ist-recesso-socio
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte costituzionale|115/1969, pronuncia:Corte costituzionale|29/1997, pronuncia:Corte costituzionale|99/2018, pronuncia:Corte di Cassazione — civile|15087/2025, pronuncia:Corte di Cassazione — civile|21939/2026, pronuncia:Corte di Cassazione — penale|27946/2026
+fonti_tolte: pronuncia:Corte costituzionale|115/1969, pronuncia:Corte costituzionale|29/1997, pronuncia:Corte costituzionale|99/2018, pronuncia:Corte di Cassazione — civile|15087/2025, pronuncia:Corte di Cassazione — civile|21939/2026, pronuncia:Corte di Cassazione — penale|27946/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Concordato preventivo
+event_id: 42b54c1edcfa39b90c8e
+scheda: ist-concordato
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|27604/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|27604/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Liquidazione controllata del sovraindebitato
+event_id: f3c8df9ad49a92314cf4
+scheda: ist-liquidazione-controllata
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|20965/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|20965/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Ristrutturazione dei debiti del consumatore
+event_id: c103842dc4dcced999ac
+scheda: ist-ristrutturazione-consumatore
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|65/2022, pronuncia:Corte di Cassazione — civile|11225/2026
+fonti_tolte: pronuncia:Corte costituzionale|65/2022, pronuncia:Corte di Cassazione — civile|11225/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Esdebitazione (anche del debitore incapiente)
+event_id: c316e231b783bd8fd5b5
+scheda: ist-esdebitazione
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Ricorso al TAR (art. 29 c.p.a.)
+event_id: 5c4a4d065e2e6ccb5ce9
+scheda: ist-ricorso-tar
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202604368/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606174/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606842/2026, pronuncia:Corte costituzionale|148/2021, pronuncia:Corte di Cassazione — civile|3656/2026, pronuncia:Corte di Cassazione — civile|5839/2026
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202604368/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606174/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606842/2026, pronuncia:Corte costituzionale|148/2021, pronuncia:Corte di Cassazione — civile|3656/2026, pronuncia:Corte di Cassazione — civile|5839/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Motivi aggiunti
+event_id: 687d156aea9c8cd4c509
+scheda: ist-motivi-aggiunti
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202606403/2026
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202606403/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Sospensiva e misure cautelari al TAR
+event_id: 66aea9c241a7f57a81a6
+scheda: ist-sospensiva
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202604368/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606174/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606842/2026, pronuncia:Corte costituzionale|148/2021, pronuncia:Corte di Cassazione — civile|3656/2026, pronuncia:Corte di Cassazione — civile|5839/2026
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202604368/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606174/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606842/2026, pronuncia:Corte costituzionale|148/2021, pronuncia:Corte di Cassazione — civile|3656/2026, pronuncia:Corte di Cassazione — civile|5839/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Giudizio di ottemperanza
+event_id: 5585ca699755150fc6af
+scheda: ist-ottemperanza
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202606943/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607008/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607136/2026, pronuncia:Corte costituzionale|186/2013, pronuncia:Corte costituzionale|24/2018, pronuncia:Corte di Cassazione — civile|12157/2026
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202606943/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607008/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607136/2026, pronuncia:Corte costituzionale|186/2013, pronuncia:Corte costituzionale|24/2018, pronuncia:Corte di Cassazione — civile|12157/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Accesso agli atti (l. 241/1990, art. 116 c.p.a.)
+event_id: 40fb0db476954046e15a
+scheda: ist-accesso-atti
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202603767/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605914/2026, pronuncia:Corte costituzionale|223/2002, pronuncia:Corte costituzionale|42/2023, pronuncia:Corte di Cassazione — civile|14535/2026, pronuncia:Corte di Cassazione — civile|6272/2026
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202603767/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605914/2026, pronuncia:Corte costituzionale|223/2002, pronuncia:Corte costituzionale|42/2023, pronuncia:Corte di Cassazione — civile|14535/2026, pronuncia:Corte di Cassazione — civile|6272/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Ricorso avverso il silenzio della PA
+event_id: 76f3dbc943a3681adbe7
+scheda: ist-silenzio
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202606205/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606299/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606541/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606774/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606820/2026, pronuncia:Corte costituzionale|132/2024
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202606205/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606299/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606541/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606774/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606820/2026, pronuncia:Corte costituzionale|132/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Ricorso straordinario al Capo dello Stato
+event_id: 6e4ba069c69287298861
+scheda: ist-ricorso-straordinario
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202505162/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202605491/2026, pronuncia:Corte costituzionale|150/2026, pronuncia:Corte costituzionale|406/2007, pronuncia:Corte costituzionale|427/1999, pronuncia:Corte di Cassazione — civile|26410/2026
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202505162/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202605491/2026, pronuncia:Corte costituzionale|150/2026, pronuncia:Corte costituzionale|406/2007, pronuncia:Corte costituzionale|427/1999, pronuncia:Corte di Cassazione — civile|26410/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Contenzioso sugli appalti pubblici (art. 120 c.p.a.)
+event_id: c0d7a2b7265181c626a1
+scheda: ist-appalti-120
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202604071/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604090/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606153/2026, pronuncia:Corte costituzionale|204/2021, pronuncia:Corte costituzionale|271/2019, pronuncia:Corte di Cassazione — civile|30388/2024
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202604071/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604090/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606153/2026, pronuncia:Corte costituzionale|204/2021, pronuncia:Corte costituzionale|271/2019, pronuncia:Corte di Cassazione — civile|30388/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Ricorso tributario di primo grado
+event_id: a895da7624c75df9769a
+scheda: ist-ricorso-tributario
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte costituzionale|55/2013, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|28817/2026, pronuncia:Corte di Cassazione — civile|29088/2026, pronuncia:Corte di Cassazione — civile|29410/2026
+fonti_tolte: pronuncia:Corte costituzionale|55/2013, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|28817/2026, pronuncia:Corte di Cassazione — civile|29088/2026, pronuncia:Corte di Cassazione — civile|29410/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Reclamo e mediazione tributaria (istituto abrogato: oggi ricorso diretto)
+event_id: 491cf5203ce690a040a7
+scheda: ist-reclamo-mediazione-tributaria
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|55/2013, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|28817/2026, pronuncia:Corte di Cassazione — civile|29410/2026
+fonti_tolte: pronuncia:Corte costituzionale|55/2013, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|28817/2026, pronuncia:Corte di Cassazione — civile|29410/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Autotutela tributaria
+event_id: c830dda6500d4da43eb0
+scheda: ist-autotutela-tributaria
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Accertamento con adesione
+event_id: 87ad63de16c3453a47a5
+scheda: ist-adesione
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|140/2011, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|22574/2026, pronuncia:Corte di Cassazione — civile|24569/2026, pronuncia:Corte di Cassazione — civile|27182/2026
+fonti_tolte: pronuncia:Corte costituzionale|140/2011, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|22574/2026, pronuncia:Corte di Cassazione — civile|24569/2026, pronuncia:Corte di Cassazione — civile|27182/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Sospensione dell'atto impugnato (art. 47)
+event_id: 1e905f497f1d9efeed1a
+scheda: ist-sospensione-tributaria
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|38/2017
+fonti_tolte: pronuncia:Corte costituzionale|38/2017
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Appello tributario
+event_id: 66ebf26eb8bc468be67c
+scheda: ist-appello-tributario
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|525/2000, pronuncia:Corte costituzionale|56/2009, pronuncia:Corte di Cassazione — civile|27904/2026, pronuncia:Corte di Cassazione — civile|28425/2026, pronuncia:Corte di Cassazione — civile|29043/2026, pronuncia:Corte di Cassazione — civile|29493/2026
+fonti_tolte: pronuncia:Corte costituzionale|525/2000, pronuncia:Corte costituzionale|56/2009, pronuncia:Corte di Cassazione — civile|27904/2026, pronuncia:Corte di Cassazione — civile|28425/2026, pronuncia:Corte di Cassazione — civile|29043/2026, pronuncia:Corte di Cassazione — civile|29493/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Rateizzazione delle cartelle
+event_id: 272a82b489415abfd97f
+scheda: ist-rateizzazione
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28730/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|28730/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Definizioni agevolate (rottamazione)
+event_id: 1fdbcb198adbf1e38fb8
+scheda: ist-definizioni-agevolate
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|27678/2026, pronuncia:Corte di Cassazione — civile|28730/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|27678/2026, pronuncia:Corte di Cassazione — civile|28730/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Querela
+event_id: 5c47a8150e1fe83636a6
+scheda: ist-querela
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte costituzionale|146/2010, pronuncia:Corte costituzionale|236/2011, pronuncia:Corte costituzionale|244/2021, pronuncia:Corte di Cassazione — penale|38104/2026
+fonti_tolte: pronuncia:Corte costituzionale|146/2010, pronuncia:Corte costituzionale|236/2011, pronuncia:Corte costituzionale|244/2021, pronuncia:Corte di Cassazione — penale|38104/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Remissione della querela
+event_id: 7cf8fc60339ab19fe581
+scheda: ist-remissione-querela
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|151/2023, pronuncia:Corte di Cassazione — penale|34509/2026, pronuncia:Corte di Cassazione — penale|39695/2026, pronuncia:Corte di Cassazione — penale|40471/2026, pronuncia:Corte di Cassazione — penale|40536/2026
+fonti_tolte: pronuncia:Corte costituzionale|151/2023, pronuncia:Corte di Cassazione — penale|34509/2026, pronuncia:Corte di Cassazione — penale|39695/2026, pronuncia:Corte di Cassazione — penale|40471/2026, pronuncia:Corte di Cassazione — penale|40536/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Opposizione alla richiesta di archiviazione
+event_id: c483944bd16fb4c1a7bb
+scheda: ist-opposizione-archiviazione
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|116/2023, pronuncia:Corte costituzionale|132/2026, pronuncia:Corte costituzionale|59/2026, pronuncia:Corte di Cassazione — penale|37820/2026, pronuncia:Corte di Cassazione — penale|40560/2026
+fonti_tolte: pronuncia:Corte costituzionale|116/2023, pronuncia:Corte costituzionale|132/2026, pronuncia:Corte costituzionale|59/2026, pronuncia:Corte di Cassazione — penale|37820/2026, pronuncia:Corte di Cassazione — penale|40560/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Applicazione della pena su richiesta (patteggiamento)
+event_id: 1679dc4e92f986e52754
+scheda: ist-patteggiamento
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|114/2026, pronuncia:Corte costituzionale|123/2026, pronuncia:Corte costituzionale|243/2022, pronuncia:Corte di Cassazione — penale|2072/2026, pronuncia:Corte di Cassazione — penale|40643/2026
+fonti_tolte: pronuncia:Corte costituzionale|114/2026, pronuncia:Corte costituzionale|123/2026, pronuncia:Corte costituzionale|243/2022, pronuncia:Corte di Cassazione — penale|2072/2026, pronuncia:Corte di Cassazione — penale|40643/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Giudizio abbreviato
+event_id: 690f66bd738f26f1233d
+scheda: ist-abbreviato
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte costituzionale|208/2024, pronuncia:Corte costituzionale|83/2024, pronuncia:Corte costituzionale|87/2026, pronuncia:Corte di Cassazione — penale|32113/2026, pronuncia:Corte di Cassazione — penale|36365/2026
+fonti_tolte: pronuncia:Corte costituzionale|208/2024, pronuncia:Corte costituzionale|83/2024, pronuncia:Corte costituzionale|87/2026, pronuncia:Corte di Cassazione — penale|32113/2026, pronuncia:Corte di Cassazione — penale|36365/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Sospensione del procedimento con messa alla prova
+event_id: fb3544ac65cfc3d5d233
+scheda: ist-messa-alla-prova
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|139/2020, pronuncia:Corte costituzionale|34/2026, pronuncia:Corte di Cassazione — penale|37308/2026, pronuncia:Corte di Cassazione — penale|38057/2026
+fonti_tolte: pronuncia:Corte costituzionale|139/2020, pronuncia:Corte costituzionale|34/2026, pronuncia:Corte di Cassazione — penale|37308/2026, pronuncia:Corte di Cassazione — penale|38057/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Riesame e appello cautelare
+event_id: 382e5a22595b0a179267
+scheda: ist-riesame
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte costituzionale|212/2025, pronuncia:Corte costituzionale|263/2017, pronuncia:Corte di Cassazione — penale|40429/2026, pronuncia:Corte di Cassazione — penale|40562/2026, pronuncia:Corte di Cassazione — penale|40563/2026, pronuncia:Corte di Cassazione — penale|40578/2026
+fonti_tolte: pronuncia:Corte costituzionale|212/2025, pronuncia:Corte costituzionale|263/2017, pronuncia:Corte di Cassazione — penale|40429/2026, pronuncia:Corte di Cassazione — penale|40562/2026, pronuncia:Corte di Cassazione — penale|40563/2026, pronuncia:Corte di Cassazione — penale|40578/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Appello penale
+event_id: 373892ff67708173680f
+scheda: ist-appello-penale
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte costituzionale|113/2020, pronuncia:Corte costituzionale|136/2026, pronuncia:Corte costituzionale|166/2023, pronuncia:Corte costituzionale|34/2020, pronuncia:Corte costituzionale|45/2024, pronuncia:Corte di Cassazione — penale|40378/2026
+fonti_tolte: pronuncia:Corte costituzionale|113/2020, pronuncia:Corte costituzionale|136/2026, pronuncia:Corte costituzionale|166/2023, pronuncia:Corte costituzionale|34/2020, pronuncia:Corte costituzionale|45/2024, pronuncia:Corte di Cassazione — penale|40378/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Ricorso per cassazione penale
+event_id: feae5f34d8f919ea05f6
+scheda: ist-cassazione-penale
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte costituzionale|136/2026, pronuncia:Corte costituzionale|193/2026, pronuncia:Corte costituzionale|205/2025, pronuncia:Corte costituzionale|206/2026, pronuncia:Corte di Cassazione — penale|26775/2026, pronuncia:Corte di Cassazione — penale|40014/2026
+fonti_tolte: pronuncia:Corte costituzionale|136/2026, pronuncia:Corte costituzionale|193/2026, pronuncia:Corte costituzionale|205/2025, pronuncia:Corte costituzionale|206/2026, pronuncia:Corte di Cassazione — penale|26775/2026, pronuncia:Corte di Cassazione — penale|40014/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Costituzione di parte civile
+event_id: fada38601ebf476b974e
+scheda: ist-parte-civile
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|249/2020, pronuncia:Corte costituzionale|302/2008, pronuncia:Corte costituzionale|41/2019, pronuncia:Corte di Cassazione — penale|35590/2026, pronuncia:Corte di Cassazione — penale|36695/2026, pronuncia:Corte di Cassazione — penale|39447/2026
+fonti_tolte: pronuncia:Corte costituzionale|249/2020, pronuncia:Corte costituzionale|302/2008, pronuncia:Corte costituzionale|41/2019, pronuncia:Corte di Cassazione — penale|35590/2026, pronuncia:Corte di Cassazione — penale|36695/2026, pronuncia:Corte di Cassazione — penale|39447/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Giustizia riparativa
+event_id: 6481b90f2c2b91a333b9
+scheda: ist-giustizia-riparativa
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|151/2023, pronuncia:Corte di Cassazione — penale|37425/2026, pronuncia:Corte di Cassazione — penale|38879/2026
+fonti_tolte: pronuncia:Corte costituzionale|151/2023, pronuncia:Corte di Cassazione — penale|37425/2026, pronuncia:Corte di Cassazione — penale|38879/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Esecuzione penale e incidente di esecuzione
+event_id: bc7912553b56ff7237d6
+scheda: ist-esecuzione-penale
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|172/2023, pronuncia:Corte costituzionale|203/2026, pronuncia:Corte costituzionale|68/2026, pronuncia:Corte costituzionale|95/2020, pronuncia:Corte di Cassazione — penale|40477/2026, pronuncia:Corte di Cassazione — penale|40625/2026
+fonti_tolte: pronuncia:Corte costituzionale|172/2023, pronuncia:Corte costituzionale|203/2026, pronuncia:Corte costituzionale|68/2026, pronuncia:Corte costituzionale|95/2020, pronuncia:Corte di Cassazione — penale|40477/2026, pronuncia:Corte di Cassazione — penale|40625/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Ricorso al Prefetto contro il verbale (art. 203 cod. strada)
+event_id: b4f20d03587a13ffefbf
+scheda: ist-ricorso-prefetto
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte costituzionale|149/2000, pronuncia:Corte costituzionale|228/2006, pronuncia:Corte di Cassazione — civile|17694/2026, pronuncia:Corte di Cassazione — civile|2857/2026, pronuncia:Corte di Cassazione — civile|29409/2026
+fonti_tolte: pronuncia:Corte costituzionale|149/2000, pronuncia:Corte costituzionale|228/2006, pronuncia:Corte di Cassazione — civile|17694/2026, pronuncia:Corte di Cassazione — civile|2857/2026, pronuncia:Corte di Cassazione — civile|29409/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Opposizione al verbale davanti al giudice di pace (art. 204-bis cod. strada, art. 7 d.lgs. 150/2011)
+event_id: 97f10f22db9ac32563c1
+scheda: ist-ricorso-gdp-cds
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte costituzionale|149/2000, pronuncia:Corte costituzionale|228/2006, pronuncia:Corte di Cassazione — civile|17694/2026, pronuncia:Corte di Cassazione — civile|2857/2026, pronuncia:Corte di Cassazione — civile|29409/2026
+fonti_tolte: pronuncia:Corte costituzionale|149/2000, pronuncia:Corte costituzionale|228/2006, pronuncia:Corte di Cassazione — civile|17694/2026, pronuncia:Corte di Cassazione — civile|2857/2026, pronuncia:Corte di Cassazione — civile|29409/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Opposizione all'ordinanza-ingiunzione (l. 689/1981, art. 6 d.lgs. 150/2011)
+event_id: 4c1a48de16e3fd002cf0
+scheda: ist-ordinanza-ingiunzione
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|189/2018, pronuncia:Corte costituzionale|95/2022, pronuncia:Corte di Cassazione — civile|26111/2026, pronuncia:Corte di Cassazione — civile|26119/2026, pronuncia:Corte di Cassazione — civile|27426/2026, pronuncia:Corte di Cassazione — civile|27788/2026
+fonti_tolte: pronuncia:Corte costituzionale|189/2018, pronuncia:Corte costituzionale|95/2022, pronuncia:Corte di Cassazione — civile|26111/2026, pronuncia:Corte di Cassazione — civile|26119/2026, pronuncia:Corte di Cassazione — civile|27426/2026, pronuncia:Corte di Cassazione — civile|27788/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Ricorso contro il diniego di protezione internazionale
+event_id: 6ed74c65a4454b9b326e
+scheda: ist-protezione-internazionale
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte costituzionale|205/2023, pronuncia:Corte di Cassazione — civile|28337/2026
+fonti_tolte: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte costituzionale|205/2023, pronuncia:Corte di Cassazione — civile|28337/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Diniego o revoca del permesso di soggiorno ed espulsione
+event_id: afca6918b50a3a406545
+scheda: ist-permesso-soggiorno
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202500916/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202501085/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202510342/2025, pronuncia:Corte costituzionale|19/2022, pronuncia:Corte di Cassazione — civile|20412/2026, pronuncia:Corte di Cassazione — penale|34755/2026
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202500916/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202501085/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202510342/2025, pronuncia:Corte costituzionale|19/2022, pronuncia:Corte di Cassazione — civile|20412/2026, pronuncia:Corte di Cassazione — penale|34755/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Reclamo al Garante privacy
+event_id: 363b97f5bb77a996dd9d
+scheda: ist-reclamo-garante
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|12124/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|12124/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Ricorso al giudice per violazione dei dati personali
+event_id: d67fad6608544475df51
+scheda: ist-ricorso-giudice-privacy
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|164/2022, pronuncia:Corte costituzionale|266/2014, pronuncia:Corte di Cassazione — civile|23566/2025
+fonti_tolte: pronuncia:Corte costituzionale|164/2022, pronuncia:Corte costituzionale|266/2014, pronuncia:Corte di Cassazione — civile|23566/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Diffida e messa in mora
+event_id: 76ea0e1f86664891bb5f
+scheda: ist-diffida-messa-mora
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte costituzionale|162/2016, pronuncia:Corte costituzionale|362/2000, pronuncia:Corte costituzionale|427/1993, pronuncia:Corte costituzionale|71/2025, pronuncia:Corte di Cassazione — civile|21935/2026, pronuncia:Corte di Cassazione — civile|26176/2026
+fonti_tolte: pronuncia:Corte costituzionale|162/2016, pronuncia:Corte costituzionale|362/2000, pronuncia:Corte costituzionale|427/1993, pronuncia:Corte costituzionale|71/2025, pronuncia:Corte di Cassazione — civile|21935/2026, pronuncia:Corte di Cassazione — civile|26176/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Mediazione civile e commerciale (d.lgs. 28/2010)
+event_id: 8452eaf896f75ecdbdfb
+scheda: ist-mediazione
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: pronuncia:Corte costituzionale|133/2016, pronuncia:Corte costituzionale|156/2013, pronuncia:Corte costituzionale|98/2014
+fonti_tolte: pronuncia:Corte costituzionale|133/2016, pronuncia:Corte costituzionale|156/2013, pronuncia:Corte costituzionale|98/2014
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Negoziazione assistita (d.l. 132/2014)
+event_id: 57ab6504ced0996445a7
+scheda: ist-negoziazione-assistita
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|133/2016, pronuncia:Corte costituzionale|162/2016, pronuncia:Corte di Cassazione — civile|2345/2026, pronuncia:Corte di Cassazione — civile|3888/2023
+fonti_tolte: pronuncia:Corte costituzionale|133/2016, pronuncia:Corte costituzionale|162/2016, pronuncia:Corte di Cassazione — civile|2345/2026, pronuncia:Corte di Cassazione — civile|3888/2023
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Transazione
+event_id: b4eb73916683d04766d7
+scheda: ist-transazione
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|178/2010, pronuncia:Corte costituzionale|51/1977, pronuncia:Corte di Cassazione — civile|29587/2026
+fonti_tolte: pronuncia:Corte costituzionale|178/2010, pronuncia:Corte costituzionale|51/1977, pronuncia:Corte di Cassazione — civile|29587/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Parere legale scritto
+event_id: d5d1d1d014303414751a
+scheda: ist-parere
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Consulenza tecnica preventiva ai fini conciliativi (art. 696-bis)
+event_id: dbd74c7d0d71f39fb8f1
+scheda: ist-atp-conciliativo
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|202/2023, pronuncia:Corte costituzionale|222/2023, pronuncia:Corte di Cassazione — civile|27464/2026, pronuncia:Corte di Cassazione — civile|27731/2026, pronuncia:Corte di Cassazione — civile|28988/2026
+fonti_tolte: pronuncia:Corte costituzionale|202/2023, pronuncia:Corte costituzionale|222/2023, pronuncia:Corte di Cassazione — civile|27464/2026, pronuncia:Corte di Cassazione — civile|27731/2026, pronuncia:Corte di Cassazione — civile|28988/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Condizioni di procedibilità nelle cause di locazione
+event_id: 4a930e1c2f8d9f527810
+scheda: ist-procedibilita-locazione
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|23658/2025, pronuncia:Corte costituzionale|133/2016, pronuncia:Corte costituzionale|2/1992, pronuncia:Corte costituzionale|3/1999, pronuncia:Corte costituzionale|98/2014
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|23658/2025
+fonti_tolte: pronuncia:Corte costituzionale|133/2016, pronuncia:Corte costituzionale|2/1992, pronuncia:Corte costituzionale|3/1999, pronuncia:Corte costituzionale|98/2014
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Sequestro ante causam: efficacia e inizio del giudizio di merito
+event_id: 9e863ce485584c661ecb
+scheda: ist-sequestro-ante-causam
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte costituzionale|162/2016, pronuncia:Corte costituzionale|258/1996, pronuncia:Corte costituzionale|99/1997
+fonti_tolte: pronuncia:Corte costituzionale|162/2016, pronuncia:Corte costituzionale|258/1996, pronuncia:Corte costituzionale|99/1997
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Competenza per territorio nelle cause di pagamento
+event_id: d87d16c1c46cdb91bab1
+scheda: ist-competenza-pagamento
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|78/2016
+fonti_tolte: pronuncia:Corte costituzionale|78/2016
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Rimessione in termini (art. 153 c.p.c.)
+event_id: 84920f385dd4a6f2fc83
+scheda: ist-rimessione-termini
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|36/2025, pronuncia:Corte di Cassazione — civile|29405/2026, pronuncia:Corte di Cassazione — civile|29677/2026
+fonti_tolte: pronuncia:Corte costituzionale|36/2025, pronuncia:Corte di Cassazione — civile|29405/2026, pronuncia:Corte di Cassazione — civile|29677/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Danno da attività pericolose (art. 2050 c.c.)
+event_id: c98ab6c2ed6b27882c6e
+scheda: ist-attivita-pericolose
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte costituzionale|156/1999, pronuncia:Corte costituzionale|23/2010, pronuncia:Corte di Cassazione — civile|28246/2026, pronuncia:Corte di Cassazione — civile|29682/2026, pronuncia:Corte di Cassazione — penale|40573/2026, pronuncia:Corte di Cassazione — penale|40661/2026
+fonti_tolte: pronuncia:Corte costituzionale|156/1999, pronuncia:Corte costituzionale|23/2010, pronuncia:Corte di Cassazione — civile|28246/2026, pronuncia:Corte di Cassazione — civile|29682/2026, pronuncia:Corte di Cassazione — penale|40573/2026, pronuncia:Corte di Cassazione — penale|40661/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Persone fisiche
+event_id: a76ff54a6673ad4ca8bb
+scheda: ist-cc-persone-fisiche
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|135/2024
+fonti_tolte: pronuncia:Corte costituzionale|135/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Persone giuridiche: disposizioni generali
+event_id: 2c69e815aeec31538bb2
+scheda: ist-cc-persone-giuridiche-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Associazioni e fondazioni
+event_id: 91df468c47cc49b0e9d5
+scheda: ist-cc-associazioni-e-delle-fondazioni
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|86/2025
+fonti_tolte: pronuncia:Corte costituzionale|86/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Associazioni non riconosciute e comitati
+event_id: e52a960a39cf77154a3d
+scheda: ist-cc-associazioni-non-riconosciute-e-dei-comitati
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|79/2000, pronuncia:Corte costituzionale|86/2025, pronuncia:Corte di Cassazione — civile|21600/2026, pronuncia:Corte di Cassazione — civile|21601/2026, pronuncia:Corte di Cassazione — civile|28132/2026
+fonti_tolte: pronuncia:Corte costituzionale|79/2000, pronuncia:Corte costituzionale|86/2025, pronuncia:Corte di Cassazione — civile|21600/2026, pronuncia:Corte di Cassazione — civile|21601/2026, pronuncia:Corte di Cassazione — civile|28132/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Domicilio e residenza
+event_id: 346dcb7cc236537c6096
+scheda: ist-cc-domicilio-e-della-residenza
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|186/2020, pronuncia:Corte costituzionale|202/2022, pronuncia:Corte costituzionale|209/2022, pronuncia:Corte di Cassazione — civile|27646/2026, pronuncia:Corte di Cassazione — civile|27718/2026, pronuncia:Corte di Cassazione — civile|34894/2025
+fonti_tolte: pronuncia:Corte costituzionale|186/2020, pronuncia:Corte costituzionale|202/2022, pronuncia:Corte costituzionale|209/2022, pronuncia:Corte di Cassazione — civile|27646/2026, pronuncia:Corte di Cassazione — civile|27718/2026, pronuncia:Corte di Cassazione — civile|34894/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Parentela e affinità
+event_id: bd7fd9a1e9416442ff14
+scheda: ist-cc-parentela-e-dell-affinita
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|16/2026
+fonti_tolte: pronuncia:Corte costituzionale|16/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Promessa di matrimonio
+event_id: 2e9bb83a3141997c34c9
+scheda: ist-cc-promessa-di-matrimonio
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|24409/2025, pronuncia:Corte di Cassazione — civile|28390/2024
+fonti_tolte: pronuncia:Corte di Cassazione — civile|24409/2025, pronuncia:Corte di Cassazione — civile|28390/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Condizioni necessarie per contrarre matrimonio
+event_id: d989f8f5f2470ed6156f
+scheda: ist-cc-condizioni-necessarie-per-contrarre-matrimonio
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|114/2019, pronuncia:Corte costituzionale|148/2024, pronuncia:Corte costituzionale|183/1988, pronuncia:Corte costituzionale|195/2026, pronuncia:Corte costituzionale|66/2024
+fonti_tolte: pronuncia:Corte costituzionale|114/2019, pronuncia:Corte costituzionale|148/2024, pronuncia:Corte costituzionale|183/1988, pronuncia:Corte costituzionale|195/2026, pronuncia:Corte costituzionale|66/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Nullità del matrimonio
+event_id: fb2a3b3cee034c295349
+scheda: ist-cc-nullita-del-matrimonio
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|111/2025, pronuncia:Corte costituzionale|16/1982, pronuncia:Corte costituzionale|168/2023, pronuncia:Corte costituzionale|329/2001, pronuncia:Corte di Cassazione — civile|3659/2025, pronuncia:Corte di Cassazione — civile|4794/2026
+fonti_tolte: pronuncia:Corte costituzionale|111/2025, pronuncia:Corte costituzionale|16/1982, pronuncia:Corte costituzionale|168/2023, pronuncia:Corte costituzionale|329/2001, pronuncia:Corte di Cassazione — civile|3659/2025, pronuncia:Corte di Cassazione — civile|4794/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Diritti e doveri che nascono dal matrimonio
+event_id: b5a74e6bb9f2c70f4f14
+scheda: ist-cc-diritti-e-dei-doveri-che-nascono-dal-matrimonio
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|134/2026, pronuncia:Corte costituzionale|195/2026, pronuncia:Corte costituzionale|209/2022, pronuncia:Corte costituzionale|91/2026, pronuncia:Corte di Cassazione — civile|29089/2026, pronuncia:Corte di Cassazione — penale|38758/2026
+fonti_tolte: pronuncia:Corte costituzionale|134/2026, pronuncia:Corte costituzionale|195/2026, pronuncia:Corte costituzionale|209/2022, pronuncia:Corte costituzionale|91/2026, pronuncia:Corte di Cassazione — civile|29089/2026, pronuncia:Corte di Cassazione — penale|38758/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Scioglimento del matrimonio e separazione dei coniugi
+event_id: a71770ad9591730aca25
+scheda: ist-cc-scioglimento-del-matrimonio-e-della-separazione-dei-coniugi
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|104/1983, pronuncia:Corte costituzionale|107/2024, pronuncia:Corte costituzionale|169/1971, pronuncia:Corte costituzionale|299/1998, pronuncia:Corte costituzionale|6/1987, pronuncia:Corte di Cassazione — civile|16747/2022
+fonti_tolte: pronuncia:Corte costituzionale|104/1983, pronuncia:Corte costituzionale|107/2024, pronuncia:Corte costituzionale|169/1971, pronuncia:Corte costituzionale|299/1998, pronuncia:Corte costituzionale|6/1987, pronuncia:Corte di Cassazione — civile|16747/2022
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Regime patrimoniale della famiglia: disposizioni generali
+event_id: cf6268ae329adb67084c
+scheda: ist-cc-regime-patrimoniale-della-famiglia-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|111/1995, pronuncia:Corte costituzionale|385/1988, pronuncia:Corte costituzionale|436/2001, pronuncia:Corte costituzionale|464/1989, pronuncia:Corte costituzionale|62/1995
+fonti_tolte: pronuncia:Corte costituzionale|111/1995, pronuncia:Corte costituzionale|385/1988, pronuncia:Corte costituzionale|436/2001, pronuncia:Corte costituzionale|464/1989, pronuncia:Corte costituzionale|62/1995
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Fondo patrimoniale
+event_id: de538864212b459bf90c
+scheda: ist-cc-fondo-patrimoniale
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|18/1992, pronuncia:Corte di Cassazione — civile|10672/2025, pronuncia:Corte di Cassazione — civile|11600/2025, pronuncia:Corte di Cassazione — civile|16909/2025, pronuncia:Corte di Cassazione — civile|26690/2026
+fonti_tolte: pronuncia:Corte costituzionale|18/1992, pronuncia:Corte di Cassazione — civile|10672/2025, pronuncia:Corte di Cassazione — civile|11600/2025, pronuncia:Corte di Cassazione — civile|16909/2025, pronuncia:Corte di Cassazione — civile|26690/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Comunione legale
+event_id: 537bba06e0a1f9d11ccd
+scheda: ist-cc-comunione-legale
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|254/2006, pronuncia:Corte di Cassazione — civile|21412/2026, pronuncia:Corte di Cassazione — civile|24232/2026, pronuncia:Corte di Cassazione — civile|29302/2024
+fonti_tolte: pronuncia:Corte costituzionale|254/2006, pronuncia:Corte di Cassazione — civile|21412/2026, pronuncia:Corte di Cassazione — civile|24232/2026, pronuncia:Corte di Cassazione — civile|29302/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Regime di separazione dei beni
+event_id: e479cbaef7004166d067
+scheda: ist-cc-regime-di-separazione-dei-beni
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|286/1995, pronuncia:Corte di Cassazione — civile|33925/2024
+fonti_tolte: pronuncia:Corte costituzionale|286/1995, pronuncia:Corte di Cassazione — civile|33925/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Impresa familiare
+event_id: e149c36936fb6e1c55f9
+scheda: ist-cc-impresa-familiare
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|148/2024, pronuncia:Corte costituzionale|202/2022, pronuncia:Corte di Cassazione — civile|16079/2025, pronuncia:Corte di Cassazione — civile|16891/2026, pronuncia:Corte di Cassazione — civile|24478/2026
+fonti_tolte: pronuncia:Corte costituzionale|148/2024, pronuncia:Corte costituzionale|202/2022, pronuncia:Corte di Cassazione — civile|16079/2025, pronuncia:Corte di Cassazione — civile|16891/2026, pronuncia:Corte di Cassazione — civile|24478/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Presunzione di paternità
+event_id: 258d2f4eb244d0100d8a
+scheda: ist-cc-presunzione-di-paternita
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|155/2025, pronuncia:Corte costituzionale|162/2014
+fonti_tolte: pronuncia:Corte costituzionale|155/2025, pronuncia:Corte costituzionale|162/2014
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Prove della filiazione
+event_id: e866b378c477ffb824d0
+scheda: ist-cc-prove-della-filiazione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|133/2021, pronuncia:Corte costituzionale|177/2022, pronuncia:Corte costituzionale|61/2006
+fonti_tolte: pronuncia:Corte costituzionale|133/2021, pronuncia:Corte costituzionale|177/2022, pronuncia:Corte costituzionale|61/2006
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Azione di disconoscimento e azioni di contestazione e di reclamo dello stato di figlio
+event_id: 125aa03192c1421a0f0f
+scheda: ist-cc-azione-di-disconoscimento-e-delle-azioni-di-contestazione-e-di-recl
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|133/2021, pronuncia:Corte costituzionale|177/2022, pronuncia:Corte costituzionale|322/2011, pronuncia:Corte costituzionale|379/2008
+fonti_tolte: pronuncia:Corte costituzionale|133/2021, pronuncia:Corte costituzionale|177/2022, pronuncia:Corte costituzionale|322/2011, pronuncia:Corte costituzionale|379/2008
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Riconoscimento dei figli nati fuori dal matrimonio
+event_id: e6f20bd381dc31fcc479
+scheda: ist-cc-riconoscimento-dei-figli-nati-fuori-dal-matrimonio
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|494/2002, pronuncia:Corte di Cassazione — civile|8762/2023
+fonti_tolte: pronuncia:Corte costituzionale|494/2002, pronuncia:Corte di Cassazione — civile|8762/2023
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Dichiarazione giudiziale della paternità e maternità
+event_id: 78791aa671632f81e194
+scheda: ist-cc-dichiarazione-giudiziale-della-paternita-e-della-maternita
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|155/2025, pronuncia:Corte costituzionale|177/2022, pronuncia:Corte costituzionale|319/2007, pronuncia:Corte costituzionale|80/2009, pronuncia:Corte di Cassazione — civile|28576/2025
+fonti_tolte: pronuncia:Corte costituzionale|155/2025, pronuncia:Corte costituzionale|177/2022, pronuncia:Corte costituzionale|319/2007, pronuncia:Corte costituzionale|80/2009, pronuncia:Corte di Cassazione — civile|28576/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Diritti e doveri del figlio
+event_id: 41e2ecd262f30f6b8a2e
+scheda: ist-cc-diritti-e-doveri-del-figlio
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|33/2025, pronuncia:Corte costituzionale|68/2025, pronuncia:Corte costituzionale|71/2024, pronuncia:Corte costituzionale|79/2022, pronuncia:Corte di Cassazione — penale|10648/2024
+fonti_tolte: pronuncia:Corte costituzionale|33/2025, pronuncia:Corte costituzionale|68/2025, pronuncia:Corte costituzionale|71/2024, pronuncia:Corte costituzionale|79/2022, pronuncia:Corte di Cassazione — penale|10648/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Esercizio della responsabilità genitoriale a seguito di separazione, scioglimento, cessazione degli effetti civili, annullamento, nullità del matrimonio ovvero all'esito di procedimenti relativi ai figli nati fuori del matrimonio
+event_id: dde352de633e844e8dcd
+scheda: ist-cc-esercizio-della-responsabilita-genitoriale-a-seguito-di-separazione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|194/2015, pronuncia:Corte costituzionale|68/2025, pronuncia:Corte costituzionale|71/2024, pronuncia:Corte di Cassazione — civile|25446/2023, pronuncia:Corte di Cassazione — civile|32587/2025, pronuncia:Corte di Cassazione — civile|34143/2025
+fonti_tolte: pronuncia:Corte costituzionale|194/2015, pronuncia:Corte costituzionale|68/2025, pronuncia:Corte costituzionale|71/2024, pronuncia:Corte di Cassazione — civile|25446/2023, pronuncia:Corte di Cassazione — civile|32587/2025, pronuncia:Corte di Cassazione — civile|34143/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Tutore e protutore
+event_id: df579a897517a14bf2ab
+scheda: ist-cc-tutore-e-del-protutore
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|182/1988, pronuncia:Corte di Cassazione — civile|24027/2026, pronuncia:Corte di Cassazione — civile|28483/2025
+fonti_tolte: pronuncia:Corte costituzionale|182/1988, pronuncia:Corte di Cassazione — civile|24027/2026, pronuncia:Corte di Cassazione — civile|28483/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Esercizio della tutela
+event_id: 442ca70650b6e5adae41
+scheda: ist-cc-esercizio-della-tutela
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|102/2020, pronuncia:Corte costituzionale|182/1988, pronuncia:Corte costituzionale|76/2025, pronuncia:Corte costituzionale|83/2011
+fonti_tolte: pronuncia:Corte costituzionale|102/2020, pronuncia:Corte costituzionale|182/1988, pronuncia:Corte costituzionale|76/2025, pronuncia:Corte costituzionale|83/2011
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Affiliazione e affidamento
+event_id: 89d9f8f6076f5c4a55b0
+scheda: ist-cc-affiliazione-e-dell-affidamento
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|179/2009, pronuncia:Corte di Cassazione — civile|31036/2023, pronuncia:Corte di Cassazione — civile|32004/2025
+fonti_tolte: pronuncia:Corte costituzionale|179/2009, pronuncia:Corte di Cassazione — civile|31036/2023, pronuncia:Corte di Cassazione — civile|32004/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Amministrazione di sostegno
+event_id: e554b9dfb1b29da2a8fb
+scheda: ist-cc-amministrazione-di-sostegno
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|114/2019, pronuncia:Corte costituzionale|168/2023, pronuncia:Corte di Cassazione — civile|2549/2025, pronuncia:Corte di Cassazione — civile|30177/2025, pronuncia:Corte di Cassazione — civile|31403/2025, pronuncia:Corte di Cassazione — penale|37940/2025
+fonti_tolte: pronuncia:Corte costituzionale|114/2019, pronuncia:Corte costituzionale|168/2023, pronuncia:Corte di Cassazione — civile|2549/2025, pronuncia:Corte di Cassazione — civile|30177/2025, pronuncia:Corte di Cassazione — civile|31403/2025, pronuncia:Corte di Cassazione — penale|37940/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Interdizione, inabilitazione e incapacità naturale
+event_id: a39d240b0f58a5645906
+scheda: ist-cc-interdizione-della-inabilitazione-e-della-incapacita-naturale
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|126/2012, pronuncia:Corte costituzionale|196/2012, pronuncia:Corte costituzionale|440/2005, pronuncia:Corte costituzionale|88/2022, pronuncia:Corte di Cassazione — civile|19525/2023, pronuncia:Corte di Cassazione — penale|30908/2022
+fonti_tolte: pronuncia:Corte costituzionale|126/2012, pronuncia:Corte costituzionale|196/2012, pronuncia:Corte costituzionale|440/2005, pronuncia:Corte costituzionale|88/2022, pronuncia:Corte di Cassazione — civile|19525/2023, pronuncia:Corte di Cassazione — penale|30908/2022
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Alimenti (c.c., artt. 433-448-bis)
+event_id: c22b5da13b95a63f222d
+scheda: ist-cc-alimenti
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|195/2026, pronuncia:Corte costituzionale|349/1989, pronuncia:Corte di Cassazione — civile|25112/2026, pronuncia:Corte di Cassazione — civile|29111/2025, pronuncia:Corte di Cassazione — civile|34934/2023, pronuncia:Corte di Cassazione — penale|21682/2026
+fonti_tolte: pronuncia:Corte costituzionale|195/2026, pronuncia:Corte costituzionale|349/1989, pronuncia:Corte di Cassazione — civile|25112/2026, pronuncia:Corte di Cassazione — civile|29111/2025, pronuncia:Corte di Cassazione — civile|34934/2023, pronuncia:Corte di Cassazione — penale|21682/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Apertura della successione, delazione e acquisto dell'eredità
+event_id: 4cda74bc41e94dd14831
+scheda: ist-cc-apertura-della-successione-della-delazione-e-dell-acquisto-dell-ere
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|120/2020, pronuncia:Corte costituzionale|83/2021, pronuncia:Corte di Cassazione — civile|17750/2026, pronuncia:Corte di Cassazione — civile|26306/2026, pronuncia:Corte di Cassazione — civile|29678/2026, pronuncia:Corte di Cassazione — penale|29269/2026
+fonti_tolte: pronuncia:Corte costituzionale|120/2020, pronuncia:Corte costituzionale|83/2021, pronuncia:Corte di Cassazione — civile|17750/2026, pronuncia:Corte di Cassazione — civile|26306/2026, pronuncia:Corte di Cassazione — civile|29678/2026, pronuncia:Corte di Cassazione — penale|29269/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Indegnità (c.c., artt. 463-466)
+event_id: 99c5ba53fa8e62bb692e
+scheda: ist-cc-indegnita
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|289/1992, pronuncia:Corte di Cassazione — civile|1443/2022, pronuncia:Corte di Cassazione — civile|20653/2025, pronuncia:Corte di Cassazione — civile|41491/2021
+fonti_tolte: pronuncia:Corte costituzionale|289/1992, pronuncia:Corte di Cassazione — civile|1443/2022, pronuncia:Corte di Cassazione — civile|20653/2025, pronuncia:Corte di Cassazione — civile|41491/2021
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Rappresentazione (c.c., artt. 467-469)
+event_id: 0b8a2f6d03408dad0099
+scheda: ist-cc-rappresentazione
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|29146/2022, pronuncia:Corte di Cassazione — civile|5852/2025, pronuncia:Corte di Cassazione — civile|8191/2024, pronuncia:Corte di Cassazione — civile|8579/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|29146/2022, pronuncia:Corte di Cassazione — civile|5852/2025, pronuncia:Corte di Cassazione — civile|8191/2024, pronuncia:Corte di Cassazione — civile|8579/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Accettazione dell'eredità: disposizioni generali
+event_id: e621af514d12a3e5c88c
+scheda: ist-cc-accettazione-dell-eredita-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|152/2024, pronuncia:Corte di Cassazione — civile|18069/2025, pronuncia:Corte di Cassazione — civile|19318/2025, pronuncia:Corte di Cassazione — civile|34852/2023, pronuncia:Corte di Cassazione — civile|450/2024, pronuncia:Corte di Cassazione — civile|9289/2026
+fonti_tolte: pronuncia:Corte costituzionale|152/2024, pronuncia:Corte di Cassazione — civile|18069/2025, pronuncia:Corte di Cassazione — civile|19318/2025, pronuncia:Corte di Cassazione — civile|34852/2023, pronuncia:Corte di Cassazione — civile|450/2024, pronuncia:Corte di Cassazione — civile|9289/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Beneficio d'inventario
+event_id: 9e520a958a60356b47a8
+scheda: ist-cc-beneficio-d-inventario
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|17382/2024, pronuncia:Corte di Cassazione — civile|20852/2026, pronuncia:Corte di Cassazione — civile|21931/2026, pronuncia:Corte di Cassazione — civile|22239/2026, pronuncia:Corte di Cassazione — civile|9900/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|17382/2024, pronuncia:Corte di Cassazione — civile|20852/2026, pronuncia:Corte di Cassazione — civile|21931/2026, pronuncia:Corte di Cassazione — civile|22239/2026, pronuncia:Corte di Cassazione — civile|9900/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Separazione dei beni del defunto da quelli dell'erede
+event_id: 67fa55562bf9ea7dd8fd
+scheda: ist-cc-separazione-dei-beni-del-defunto-da-quelli-dell-erede
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|7031/2022
+fonti_tolte: pronuncia:Corte di Cassazione — civile|7031/2022
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Rinunzia all'eredità
+event_id: 86b60675b28f57754be3
+scheda: ist-cc-rinunzia-all-eredita
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|10832/2026, pronuncia:Corte di Cassazione — civile|17656/2026, pronuncia:Corte di Cassazione — civile|18000/2026, pronuncia:Corte di Cassazione — civile|18652/2026, pronuncia:Corte di Cassazione — civile|20168/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|10832/2026, pronuncia:Corte di Cassazione — civile|17656/2026, pronuncia:Corte di Cassazione — civile|18000/2026, pronuncia:Corte di Cassazione — civile|18652/2026, pronuncia:Corte di Cassazione — civile|20168/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Eredità giacente
+event_id: a953260d8653dc71ebe5
+scheda: ist-cc-eredita-giacente
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|83/2021, pronuncia:Corte di Cassazione — civile|11487/2023, pronuncia:Corte di Cassazione — civile|27081/2024, pronuncia:Corte di Cassazione — civile|27768/2026, pronuncia:Corte di Cassazione — civile|28869/2024, pronuncia:Corte di Cassazione — civile|5781/2026
+fonti_tolte: pronuncia:Corte costituzionale|83/2021, pronuncia:Corte di Cassazione — civile|11487/2023, pronuncia:Corte di Cassazione — civile|27081/2024, pronuncia:Corte di Cassazione — civile|27768/2026, pronuncia:Corte di Cassazione — civile|28869/2024, pronuncia:Corte di Cassazione — civile|5781/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Diritti riservati ai legittimari
+event_id: 28623e037002554f361d
+scheda: ist-cc-diritti-riservati-ai-legittimari
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|168/1984, pronuncia:Corte costituzionale|335/2009, pronuncia:Corte costituzionale|82/1974, pronuncia:Corte di Cassazione — civile|16283/2026, pronuncia:Corte di Cassazione — civile|5108/2026, pronuncia:Corte di Cassazione — civile|6612/2026
+fonti_tolte: pronuncia:Corte costituzionale|168/1984, pronuncia:Corte costituzionale|335/2009, pronuncia:Corte costituzionale|82/1974, pronuncia:Corte di Cassazione — civile|16283/2026, pronuncia:Corte di Cassazione — civile|5108/2026, pronuncia:Corte di Cassazione — civile|6612/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Successione dei parenti
+event_id: e1819bbc14e6e4a5f5e8
+scheda: ist-cc-successione-dei-parenti
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|76/1977, pronuncia:Corte costituzionale|82/1974, pronuncia:Corte di Cassazione — civile|26170/2026, pronuncia:Corte di Cassazione — penale|7407/2025
+fonti_tolte: pronuncia:Corte costituzionale|76/1977, pronuncia:Corte costituzionale|82/1974, pronuncia:Corte di Cassazione — civile|26170/2026, pronuncia:Corte di Cassazione — penale|7407/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Successione del coniuge
+event_id: ca7a79b46ebeec037cd3
+scheda: ist-cc-successione-del-coniuge
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|527/1988, pronuncia:Corte di Cassazione — civile|16914/2026, pronuncia:Corte di Cassazione — civile|18000/2026
+fonti_tolte: pronuncia:Corte costituzionale|527/1988, pronuncia:Corte di Cassazione — civile|16914/2026, pronuncia:Corte di Cassazione — civile|18000/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Successioni testamentarie: disposizioni generali
+event_id: 08f0befb2bada80a7694
+scheda: ist-cc-successioni-testamentarie-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|14063/2025, pronuncia:Corte di Cassazione — civile|17356/2026, pronuncia:Corte di Cassazione — civile|28749/2024
+fonti_tolte: pronuncia:Corte di Cassazione — civile|14063/2025, pronuncia:Corte di Cassazione — civile|17356/2026, pronuncia:Corte di Cassazione — civile|28749/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Capacità di ricevere per testamento
+event_id: 97603428aab194857747
+scheda: ist-cc-capacita-di-ricevere-per-testamento
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|1174/2023, pronuncia:Corte di Cassazione — civile|2033/2023, pronuncia:Corte di Cassazione — civile|24593/2023
+fonti_tolte: pronuncia:Corte di Cassazione — civile|1174/2023, pronuncia:Corte di Cassazione — civile|2033/2023, pronuncia:Corte di Cassazione — civile|24593/2023
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Testamenti ordinari
+event_id: cc727dd144d3553bc825
+scheda: ist-cc-testamenti-ordinari
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|12981/2026, pronuncia:Corte di Cassazione — civile|1431/2024, pronuncia:Corte di Cassazione — civile|24375/2025, pronuncia:Corte di Cassazione — civile|9319/2025, pronuncia:Corte di Cassazione — civile|9763/2025, pronuncia:Corte di Cassazione — penale|38220/2022
+fonti_tolte: pronuncia:Corte di Cassazione — civile|12981/2026, pronuncia:Corte di Cassazione — civile|1431/2024, pronuncia:Corte di Cassazione — civile|24375/2025, pronuncia:Corte di Cassazione — civile|9319/2025, pronuncia:Corte di Cassazione — civile|9763/2025, pronuncia:Corte di Cassazione — penale|38220/2022
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Pubblicazione dei testamenti olografi e testamenti segreti
+event_id: e3e893ae04d90b1f78d5
+scheda: ist-cc-pubblicazione-dei-testamenti-olografi-e-dei-testamenti-segreti
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|129/1987, pronuncia:Corte di Cassazione — civile|16517/2024, pronuncia:Corte di Cassazione — civile|32996/2023
+fonti_tolte: pronuncia:Corte costituzionale|129/1987, pronuncia:Corte di Cassazione — civile|16517/2024, pronuncia:Corte di Cassazione — civile|32996/2023
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Istituzione di erede e legati: disposizioni generali
+event_id: ea15b3c3bb32c8febda5
+scheda: ist-cc-istituzione-di-erede-e-dei-legati-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|153/1979, pronuncia:Corte di Cassazione — civile|25116/2024, pronuncia:Corte di Cassazione — civile|35821/2021
+fonti_tolte: pronuncia:Corte costituzionale|153/1979, pronuncia:Corte di Cassazione — civile|25116/2024, pronuncia:Corte di Cassazione — civile|35821/2021
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Legati (c.c., artt. 649-673)
+event_id: 8ebe17c3a500bb11a4fd
+scheda: ist-cc-legati
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|18000/2026, pronuncia:Corte di Cassazione — civile|19752/2022, pronuncia:Corte di Cassazione — civile|19906/2022, pronuncia:Corte di Cassazione — civile|28962/2023, pronuncia:Corte di Cassazione — civile|32267/2022, pronuncia:Corte di Cassazione — civile|32593/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|18000/2026, pronuncia:Corte di Cassazione — civile|19752/2022, pronuncia:Corte di Cassazione — civile|19906/2022, pronuncia:Corte di Cassazione — civile|28962/2023, pronuncia:Corte di Cassazione — civile|32267/2022, pronuncia:Corte di Cassazione — civile|32593/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Diritto di accrescimento
+event_id: 4290d3ce54863ce4b2e8
+scheda: ist-cc-diritto-di-accrescimento
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|259/1993, pronuncia:Corte di Cassazione — civile|18519/2024, pronuncia:Corte di Cassazione — civile|23906/2022
+fonti_tolte: pronuncia:Corte costituzionale|259/1993, pronuncia:Corte di Cassazione — civile|18519/2024, pronuncia:Corte di Cassazione — civile|23906/2022
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Revocazione delle disposizioni testamentarie
+event_id: 9cf000c4b7f60cb9cd2b
+scheda: ist-cc-revocazione-delle-disposizioni-testamentarie
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|14063/2025, pronuncia:Corte di Cassazione — civile|15785/2026, pronuncia:Corte di Cassazione — civile|16397/2026, pronuncia:Corte di Cassazione — civile|18007/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|14063/2025, pronuncia:Corte di Cassazione — civile|15785/2026, pronuncia:Corte di Cassazione — civile|16397/2026, pronuncia:Corte di Cassazione — civile|18007/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Esecutori testamentari
+event_id: c0d6fb97601b19efd968
+scheda: ist-cc-esecutori-testamentari
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|1174/2023, pronuncia:Corte di Cassazione — civile|15272/2026, pronuncia:Corte di Cassazione — civile|16429/2025, pronuncia:Corte di Cassazione — civile|21803/2024
+fonti_tolte: pronuncia:Corte di Cassazione — civile|1174/2023, pronuncia:Corte di Cassazione — civile|15272/2026, pronuncia:Corte di Cassazione — civile|16429/2025, pronuncia:Corte di Cassazione — civile|21803/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Divisione: disposizioni generali (c.c., artt. 713-736)
+event_id: 3b12cb171b5dbfd86023
+scheda: ist-cc-divisione-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|103/1985, pronuncia:Corte costituzionale|191/1983, pronuncia:Corte di Cassazione — civile|25955/2026, pronuncia:Corte di Cassazione — civile|26885/2026, pronuncia:Corte di Cassazione — civile|36401/2022, pronuncia:Corte di Cassazione — civile|9384/2025
+fonti_tolte: pronuncia:Corte costituzionale|103/1985, pronuncia:Corte costituzionale|191/1983, pronuncia:Corte di Cassazione — civile|25955/2026, pronuncia:Corte di Cassazione — civile|26885/2026, pronuncia:Corte di Cassazione — civile|36401/2022, pronuncia:Corte di Cassazione — civile|9384/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Collazione (c.c., artt. 737-751)
+event_id: 301216bef945b0f61517
+scheda: ist-cc-collazione
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|12813/2023, pronuncia:Corte di Cassazione — civile|17409/2023, pronuncia:Corte di Cassazione — civile|18814/2023, pronuncia:Corte di Cassazione — civile|26306/2026, pronuncia:Corte di Cassazione — civile|29575/2026, pronuncia:Corte di Cassazione — civile|6386/2024
+fonti_tolte: pronuncia:Corte di Cassazione — civile|12813/2023, pronuncia:Corte di Cassazione — civile|17409/2023, pronuncia:Corte di Cassazione — civile|18814/2023, pronuncia:Corte di Cassazione — civile|26306/2026, pronuncia:Corte di Cassazione — civile|29575/2026, pronuncia:Corte di Cassazione — civile|6386/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Pagamento dei debiti
+event_id: 02f7654b94a8fff77059
+scheda: ist-cc-pagamento-dei-debiti
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|22206/2026, pronuncia:Corte di Cassazione — civile|22500/2026, pronuncia:Corte di Cassazione — civile|28759/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|22206/2026, pronuncia:Corte di Cassazione — civile|22500/2026, pronuncia:Corte di Cassazione — civile|28759/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Effetti della divisione e garanzia delle quote
+event_id: b155c9ef7a414532b53e
+scheda: ist-cc-effetti-della-divisione-e-della-garanzia-delle-quote
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|15/2021, pronuncia:Corte costituzionale|82/1957, pronuncia:Corte di Cassazione — civile|14268/2026, pronuncia:Corte di Cassazione — civile|19318/2025
+fonti_tolte: pronuncia:Corte costituzionale|15/2021, pronuncia:Corte costituzionale|82/1957, pronuncia:Corte di Cassazione — civile|14268/2026, pronuncia:Corte di Cassazione — civile|19318/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Annullamento e rescissione in materia di divisione
+event_id: ca0b770a16f7ae2f0514
+scheda: ist-cc-annullamento-e-della-rescissione-in-materia-di-divisione
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|12807/2026, pronuncia:Corte di Cassazione — civile|18369/2022, pronuncia:Corte di Cassazione — civile|2064/2024, pronuncia:Corte di Cassazione — civile|22491/2026, pronuncia:Corte di Cassazione — civile|33356/2023, pronuncia:Corte di Cassazione — civile|9869/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|12807/2026, pronuncia:Corte di Cassazione — civile|18369/2022, pronuncia:Corte di Cassazione — civile|2064/2024, pronuncia:Corte di Cassazione — civile|22491/2026, pronuncia:Corte di Cassazione — civile|33356/2023, pronuncia:Corte di Cassazione — civile|9869/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Patto di famiglia
+event_id: 2264bde5ed8d6360631c
+scheda: ist-cc-patto-di-famiglia
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|120/2020, pronuncia:Corte di Cassazione — civile|10536/2025, pronuncia:Corte di Cassazione — civile|12268/2025, pronuncia:Corte di Cassazione — civile|29036/2025, pronuncia:Corte di Cassazione — civile|6612/2026, pronuncia:Corte di Cassazione — civile|7965/2026
+fonti_tolte: pronuncia:Corte costituzionale|120/2020, pronuncia:Corte di Cassazione — civile|10536/2025, pronuncia:Corte di Cassazione — civile|12268/2025, pronuncia:Corte di Cassazione — civile|29036/2025, pronuncia:Corte di Cassazione — civile|6612/2026, pronuncia:Corte di Cassazione — civile|7965/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Donazioni: disposizioni generali (c.c., artt. 769-773)
+event_id: 6f79b56f3afea92b16b4
+scheda: ist-cc-donazioni-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|29186/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|29186/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Capacità di disporre e di ricevere per donazione
+event_id: 311e07e17c51569f9f40
+scheda: ist-cc-capacita-di-disporre-e-di-ricevere-per-donazione
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|111/2025, pronuncia:Corte di Cassazione — civile|10979/2024, pronuncia:Corte di Cassazione — civile|22384/2025, pronuncia:Corte di Cassazione — penale|18125/2026
+fonti_tolte: pronuncia:Corte costituzionale|111/2025, pronuncia:Corte di Cassazione — civile|10979/2024, pronuncia:Corte di Cassazione — civile|22384/2025, pronuncia:Corte di Cassazione — penale|18125/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Forma e effetti della donazione
+event_id: 7435493cc01bf49cc39e
+scheda: ist-cc-forma-e-degli-effetti-della-donazione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|160/1975, pronuncia:Corte costituzionale|31/1960, pronuncia:Corte costituzionale|73/1958, pronuncia:Corte di Cassazione — civile|24534/2026
+fonti_tolte: pronuncia:Corte costituzionale|160/1975, pronuncia:Corte costituzionale|31/1960, pronuncia:Corte costituzionale|73/1958, pronuncia:Corte di Cassazione — civile|24534/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Revocazione delle donazioni
+event_id: 035aaf1c4adbadab515f
+scheda: ist-cc-revocazione-delle-donazioni
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|250/2000, pronuncia:Corte di Cassazione — civile|16213/2026, pronuncia:Corte di Cassazione — civile|24913/2026, pronuncia:Corte di Cassazione — civile|32672/2024, pronuncia:Corte di Cassazione — civile|32692/2024, pronuncia:Corte di Cassazione — penale|7301/2023
+fonti_tolte: pronuncia:Corte costituzionale|250/2000, pronuncia:Corte di Cassazione — civile|16213/2026, pronuncia:Corte di Cassazione — civile|24913/2026, pronuncia:Corte di Cassazione — civile|32672/2024, pronuncia:Corte di Cassazione — civile|32692/2024, pronuncia:Corte di Cassazione — penale|7301/2023
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Beni immobili e mobili
+event_id: cfa7c4e765faefdf4cca
+scheda: ist-cc-beni-immobili-e-mobili
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|162/2008, pronuncia:Corte costituzionale|59/2024, pronuncia:Corte costituzionale|596/1987, pronuncia:Corte di Cassazione — civile|22189/2026, pronuncia:Corte di Cassazione — civile|35013/2023, pronuncia:Corte di Cassazione — civile|4189/2024
+fonti_tolte: pronuncia:Corte costituzionale|162/2008, pronuncia:Corte costituzionale|59/2024, pronuncia:Corte costituzionale|596/1987, pronuncia:Corte di Cassazione — civile|22189/2026, pronuncia:Corte di Cassazione — civile|35013/2023, pronuncia:Corte di Cassazione — civile|4189/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Proprietà: disposizioni generali (c.c., artt. 832-839)
+event_id: 4e6ed56ce521b23a65ac
+scheda: ist-cc-proprieta-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|175/2019, pronuncia:Corte costituzionale|186/2025, pronuncia:Corte costituzionale|218/2025, pronuncia:Corte costituzionale|236/2022, pronuncia:Corte costituzionale|54/1994, pronuncia:Corte di Cassazione — civile|11403/2026
+fonti_tolte: pronuncia:Corte costituzionale|175/2019, pronuncia:Corte costituzionale|186/2025, pronuncia:Corte costituzionale|218/2025, pronuncia:Corte costituzionale|236/2022, pronuncia:Corte costituzionale|54/1994, pronuncia:Corte di Cassazione — civile|11403/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Proprietà edilizia
+event_id: 92d7244a81bc2f0571c9
+scheda: ist-cc-proprieta-edilizia
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|120/2022, pronuncia:Corte di Cassazione — civile|11642/2024, pronuncia:Corte di Cassazione — civile|13632/2024, pronuncia:Corte di Cassazione — civile|19475/2026, pronuncia:Corte di Cassazione — civile|27924/2026
+fonti_tolte: pronuncia:Corte costituzionale|120/2022, pronuncia:Corte di Cassazione — civile|11642/2024, pronuncia:Corte di Cassazione — civile|13632/2024, pronuncia:Corte di Cassazione — civile|19475/2026, pronuncia:Corte di Cassazione — civile|27924/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Distanze nelle costruzioni, piantagioni e scavi, e muri, fossi e siepi interposti tra i fondi
+event_id: 5c6ef33c07af8b644e14
+scheda: ist-cc-distanze-nelle-costruzioni-piantagioni-e-scavi-e-dei-muri-fossi-e-s
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|119/2020, pronuncia:Corte costituzionale|134/2014, pronuncia:Corte costituzionale|86/2019, pronuncia:Corte di Cassazione — civile|21254/2026, pronuncia:Corte di Cassazione — civile|28906/2026, pronuncia:Corte di Cassazione — civile|29673/2026
+fonti_tolte: pronuncia:Corte costituzionale|119/2020, pronuncia:Corte costituzionale|134/2014, pronuncia:Corte costituzionale|86/2019, pronuncia:Corte di Cassazione — civile|21254/2026, pronuncia:Corte di Cassazione — civile|28906/2026, pronuncia:Corte di Cassazione — civile|29673/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Luci e vedute
+event_id: 056af571905dde195e68
+scheda: ist-cc-luci-e-delle-vedute
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|15340/2025, pronuncia:Corte di Cassazione — civile|16011/2026, pronuncia:Corte di Cassazione — civile|16942/2026, pronuncia:Corte di Cassazione — civile|26801/2026, pronuncia:Corte di Cassazione — civile|28178/2026, pronuncia:Corte di Cassazione — civile|431/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|15340/2025, pronuncia:Corte di Cassazione — civile|16011/2026, pronuncia:Corte di Cassazione — civile|16942/2026, pronuncia:Corte di Cassazione — civile|26801/2026, pronuncia:Corte di Cassazione — civile|28178/2026, pronuncia:Corte di Cassazione — civile|431/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Accessione, specificazione, unione e commistione
+event_id: 639933f1b95e4ed844cd
+scheda: ist-cc-accessione-della-specificazione-dell-unione-e-della-commistione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|113/2018, pronuncia:Corte costituzionale|50/1967, pronuncia:Corte di Cassazione — civile|11344/2024, pronuncia:Corte di Cassazione — civile|25213/2026, pronuncia:Corte di Cassazione — civile|26044/2026, pronuncia:Corte di Cassazione — civile|26655/2026
+fonti_tolte: pronuncia:Corte costituzionale|113/2018, pronuncia:Corte costituzionale|50/1967, pronuncia:Corte di Cassazione — civile|11344/2024, pronuncia:Corte di Cassazione — civile|25213/2026, pronuncia:Corte di Cassazione — civile|26044/2026, pronuncia:Corte di Cassazione — civile|26655/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Azioni a difesa della proprietà
+event_id: d3f59f333e9231e920e9
+scheda: ist-cc-azioni-a-difesa-della-proprieta
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|21/2018, pronuncia:Corte costituzionale|247/1974, pronuncia:Corte costituzionale|370/2008, pronuncia:Corte di Cassazione — civile|27619/2026, pronuncia:Corte di Cassazione — civile|27620/2026
+fonti_tolte: pronuncia:Corte costituzionale|21/2018, pronuncia:Corte costituzionale|247/1974, pronuncia:Corte costituzionale|370/2008, pronuncia:Corte di Cassazione — civile|27619/2026, pronuncia:Corte di Cassazione — civile|27620/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Superficie (c.c., artt. 952-956)
+event_id: 1b7508f58551d1b9e07d
+scheda: ist-cc-superficie
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|12991/2026, pronuncia:Corte di Cassazione — civile|13322/2026, pronuncia:Corte di Cassazione — civile|25213/2026, pronuncia:Corte di Cassazione — civile|25541/2026, pronuncia:Corte di Cassazione — civile|26655/2026, pronuncia:Corte di Cassazione — civile|26660/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|12991/2026, pronuncia:Corte di Cassazione — civile|13322/2026, pronuncia:Corte di Cassazione — civile|25213/2026, pronuncia:Corte di Cassazione — civile|25541/2026, pronuncia:Corte di Cassazione — civile|26655/2026, pronuncia:Corte di Cassazione — civile|26660/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Usufrutto: disposizioni generali (c.c., artt. 978-980)
+event_id: 73c97c1574c4fccb017b
+scheda: ist-cc-usufrutto-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|1140/2022, pronuncia:Corte di Cassazione — civile|22011/2022, pronuncia:Corte di Cassazione — civile|28829/2024, pronuncia:Corte di Cassazione — civile|31400/2025, pronuncia:Corte di Cassazione — civile|3614/2025, pronuncia:Corte di Cassazione — civile|40748/2021
+fonti_tolte: pronuncia:Corte di Cassazione — civile|1140/2022, pronuncia:Corte di Cassazione — civile|22011/2022, pronuncia:Corte di Cassazione — civile|28829/2024, pronuncia:Corte di Cassazione — civile|31400/2025, pronuncia:Corte di Cassazione — civile|3614/2025, pronuncia:Corte di Cassazione — civile|40748/2021
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Diritti nascenti dall'usufrutto
+event_id: 6795cfece4ead1372379
+scheda: ist-cc-diritti-nascenti-dall-usufrutto
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|1314/2024, pronuncia:Corte di Cassazione — civile|20635/2025, pronuncia:Corte di Cassazione — civile|28426/2025, pronuncia:Corte di Cassazione — civile|33108/2021
+fonti_tolte: pronuncia:Corte di Cassazione — civile|1314/2024, pronuncia:Corte di Cassazione — civile|20635/2025, pronuncia:Corte di Cassazione — civile|28426/2025, pronuncia:Corte di Cassazione — civile|33108/2021
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Obblighi nascenti dall'usufrutto
+event_id: cdf78f88578341c2bafb
+scheda: ist-cc-obblighi-nascenti-dall-usufrutto
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|267/1974, pronuncia:Corte di Cassazione — civile|16914/2026, pronuncia:Corte di Cassazione — civile|19011/2026, pronuncia:Corte di Cassazione — civile|8012/2026
+fonti_tolte: pronuncia:Corte costituzionale|267/1974, pronuncia:Corte di Cassazione — civile|16914/2026, pronuncia:Corte di Cassazione — civile|19011/2026, pronuncia:Corte di Cassazione — civile|8012/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Estinzione e modificazioni dell'usufrutto
+event_id: d04cbf83cbd8f8eb0c2c
+scheda: ist-cc-estinzione-e-modificazioni-dell-usufrutto
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|11357/2024, pronuncia:Corte di Cassazione — civile|11627/2023, pronuncia:Corte di Cassazione — civile|7963/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|11357/2024, pronuncia:Corte di Cassazione — civile|11627/2023, pronuncia:Corte di Cassazione — civile|7963/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Uso e abitazione
+event_id: a7fe79639b171615e813
+scheda: ist-cc-uso-e-dell-abitazione
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|310/1989, pronuncia:Corte di Cassazione — civile|14810/2026, pronuncia:Corte di Cassazione — civile|21411/2026, pronuncia:Corte di Cassazione — penale|33627/2026
+fonti_tolte: pronuncia:Corte costituzionale|310/1989, pronuncia:Corte di Cassazione — civile|14810/2026, pronuncia:Corte di Cassazione — civile|21411/2026, pronuncia:Corte di Cassazione — penale|33627/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Servitù prediali: disposizioni generali
+event_id: 6783616140ad0fe6b07d
+scheda: ist-cc-servitu-prediali-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|310/1997, pronuncia:Corte di Cassazione — civile|16825/2026, pronuncia:Corte di Cassazione — civile|29199/2024
+fonti_tolte: pronuncia:Corte costituzionale|310/1997, pronuncia:Corte di Cassazione — civile|16825/2026, pronuncia:Corte di Cassazione — civile|29199/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Passaggio coattivo
+event_id: 1d994056530fdbd28061
+scheda: ist-cc-passaggio-coattivo
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|9/1975, pronuncia:Corte di Cassazione — civile|11078/2025, pronuncia:Corte di Cassazione — civile|19968/2025, pronuncia:Corte di Cassazione — civile|21704/2026, pronuncia:Corte di Cassazione — civile|28230/2026, pronuncia:Corte di Cassazione — civile|28234/2026
+fonti_tolte: pronuncia:Corte costituzionale|9/1975, pronuncia:Corte di Cassazione — civile|11078/2025, pronuncia:Corte di Cassazione — civile|19968/2025, pronuncia:Corte di Cassazione — civile|21704/2026, pronuncia:Corte di Cassazione — civile|28230/2026, pronuncia:Corte di Cassazione — civile|28234/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Servitù volontarie
+event_id: baec9309945ab2570863
+scheda: ist-cc-servitu-volontarie
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|14176/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|14176/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Servitù acquistate per usucapione e per destinazione del padre di famiglia
+event_id: 00f3c9c99c63dbced7dd
+scheda: ist-cc-servitu-acquistate-per-usucapione-e-per-destinazione-del-padre-di-f
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|27780/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|27780/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Esercizio delle servitù
+event_id: 75d604023efc7b77171c
+scheda: ist-cc-esercizio-delle-servitu
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|1462/2026, pronuncia:Corte di Cassazione — civile|26411/2026, pronuncia:Corte di Cassazione — civile|27557/2026, pronuncia:Corte di Cassazione — civile|33074/2025, pronuncia:Corte di Cassazione — civile|9247/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|1462/2026, pronuncia:Corte di Cassazione — civile|26411/2026, pronuncia:Corte di Cassazione — civile|27557/2026, pronuncia:Corte di Cassazione — civile|33074/2025, pronuncia:Corte di Cassazione — civile|9247/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Estinzione delle servitù
+event_id: 975d1e669b0fc9c23bdb
+scheda: ist-cc-estinzione-delle-servitu
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|11403/2026, pronuncia:Corte di Cassazione — civile|16218/2023, pronuncia:Corte di Cassazione — civile|8434/2023, pronuncia:Corte di Cassazione — civile|9247/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|11403/2026, pronuncia:Corte di Cassazione — civile|16218/2023, pronuncia:Corte di Cassazione — civile|8434/2023, pronuncia:Corte di Cassazione — civile|9247/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Comunione in generale
+event_id: b186cbf695f81c0bc838
+scheda: ist-cc-comunione-in-generale
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|20676/2026, pronuncia:Corte di Cassazione — civile|22812/2026, pronuncia:Corte di Cassazione — civile|24375/2026, pronuncia:Corte di Cassazione — civile|26306/2026, pronuncia:Corte di Cassazione — civile|28901/2026, pronuncia:Corte di Cassazione — civile|29455/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|20676/2026, pronuncia:Corte di Cassazione — civile|22812/2026, pronuncia:Corte di Cassazione — civile|24375/2026, pronuncia:Corte di Cassazione — civile|26306/2026, pronuncia:Corte di Cassazione — civile|28901/2026, pronuncia:Corte di Cassazione — civile|29455/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Condominio negli edifici
+event_id: ae71bbd5c5774868c99f
+scheda: ist-cc-condominio-negli-edifici
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|49/1990, pronuncia:Corte di Cassazione — civile|25840/2026, pronuncia:Corte di Cassazione — civile|28136/2026, pronuncia:Corte di Cassazione — civile|28451/2026, pronuncia:Corte di Cassazione — civile|29579/2026, pronuncia:Corte di Cassazione — civile|29580/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|49/1990
+fonti_tolte: pronuncia:Corte di Cassazione — civile|25840/2026, pronuncia:Corte di Cassazione — civile|28136/2026, pronuncia:Corte di Cassazione — civile|28451/2026, pronuncia:Corte di Cassazione — civile|29579/2026, pronuncia:Corte di Cassazione — civile|29580/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Possesso: disposizioni generali (c.c., artt. 1140-1147)
+event_id: d1d7c47b2a604d39b0f1
+scheda: ist-cc-possesso-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|18990/2024, pronuncia:Corte di Cassazione — civile|24253/2026, pronuncia:Corte di Cassazione — civile|27608/2026, pronuncia:Corte di Cassazione — civile|27778/2026, pronuncia:Corte di Cassazione — penale|39568/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|18990/2024, pronuncia:Corte di Cassazione — civile|24253/2026, pronuncia:Corte di Cassazione — civile|27608/2026, pronuncia:Corte di Cassazione — civile|27778/2026, pronuncia:Corte di Cassazione — penale|39568/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Diritti e obblighi del possessore nella restituzione della cosa
+event_id: f14e70a4d55e4e15ee7a
+scheda: ist-cc-diritti-e-degli-obblighi-del-possessore-nella-restituzione-della-co
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|184/1986, pronuncia:Corte di Cassazione — civile|16982/2026, pronuncia:Corte di Cassazione — civile|27606/2026, pronuncia:Corte di Cassazione — civile|29164/2026
+fonti_tolte: pronuncia:Corte costituzionale|184/1986, pronuncia:Corte di Cassazione — civile|16982/2026, pronuncia:Corte di Cassazione — civile|27606/2026, pronuncia:Corte di Cassazione — civile|29164/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Possesso di buona fede di beni mobili
+event_id: 9d45ce8cecf3d14bffcf
+scheda: ist-cc-possesso-di-buona-fede-di-beni-mobili
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|25/1992, pronuncia:Corte di Cassazione — civile|15015/2025, pronuncia:Corte di Cassazione — civile|23006/2025, pronuncia:Corte di Cassazione — penale|31512/2026
+fonti_tolte: pronuncia:Corte costituzionale|25/1992, pronuncia:Corte di Cassazione — civile|15015/2025, pronuncia:Corte di Cassazione — civile|23006/2025, pronuncia:Corte di Cassazione — penale|31512/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Usucapione (c.c., artt. 1158-1167)
+event_id: 25029ae3581e528c7d23
+scheda: ist-cc-usucapione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|103/1969, pronuncia:Corte costituzionale|160/2024, pronuncia:Corte di Cassazione — civile|24684/2026, pronuncia:Corte di Cassazione — civile|26073/2026, pronuncia:Corte di Cassazione — civile|33969/2021
+fonti_tolte: pronuncia:Corte costituzionale|103/1969, pronuncia:Corte costituzionale|160/2024, pronuncia:Corte di Cassazione — civile|24684/2026, pronuncia:Corte di Cassazione — civile|26073/2026, pronuncia:Corte di Cassazione — civile|33969/2021
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Obbligazioni in generale: disposizioni preliminari
+event_id: bc7edc2126d2b358b09e
+scheda: ist-cc-obbligazioni-in-generale-disposizioni-preliminari
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|154/2013, pronuncia:Corte costituzionale|222/2023, pronuncia:Corte costituzionale|54/2019, pronuncia:Corte costituzionale|90/2024, pronuncia:Corte di Cassazione — civile|28286/2026, pronuncia:Corte di Cassazione — civile|29595/2026
+fonti_tolte: pronuncia:Corte costituzionale|154/2013, pronuncia:Corte costituzionale|222/2023, pronuncia:Corte costituzionale|54/2019, pronuncia:Corte costituzionale|90/2024, pronuncia:Corte di Cassazione — civile|28286/2026, pronuncia:Corte di Cassazione — civile|29595/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Adempimento in generale
+event_id: 7e964adf81138e3f1788
+scheda: ist-cc-adempimento-in-generale
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|27741/2026, pronuncia:Corte costituzionale|150/1973, pronuncia:Corte costituzionale|290/1987, pronuncia:Corte costituzionale|439/1991, pronuncia:Corte di Cassazione — civile|15878/2026, pronuncia:Corte di Cassazione — civile|28759/2026, pronuncia:Corte di Cassazione — civile|34536/2025
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|27741/2026
+fonti_tolte: pronuncia:Corte costituzionale|150/1973, pronuncia:Corte costituzionale|290/1987, pronuncia:Corte costituzionale|439/1991, pronuncia:Corte di Cassazione — civile|15878/2026, pronuncia:Corte di Cassazione — civile|28759/2026, pronuncia:Corte di Cassazione — civile|34536/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Pagamento con surrogazione
+event_id: b5785c6a402e56ff1e8b
+scheda: ist-cc-pagamento-con-surrogazione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|101/2022, pronuncia:Corte di Cassazione — civile|18591/2025, pronuncia:Corte di Cassazione — civile|29176/2026, pronuncia:Corte di Cassazione — civile|5522/2026, pronuncia:Corte di Cassazione — civile|5964/2025, pronuncia:Corte di Cassazione — civile|8892/2025
+fonti_tolte: pronuncia:Corte costituzionale|101/2022, pronuncia:Corte di Cassazione — civile|18591/2025, pronuncia:Corte di Cassazione — civile|29176/2026, pronuncia:Corte di Cassazione — civile|5522/2026, pronuncia:Corte di Cassazione — civile|5964/2025, pronuncia:Corte di Cassazione — civile|8892/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Mora del creditore
+event_id: 396204e6ab5eed89bf38
+scheda: ist-cc-mora-del-creditore
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|379/2000, pronuncia:Corte di Cassazione — civile|17802/2026, pronuncia:Corte di Cassazione — civile|28751/2026, pronuncia:Corte di Cassazione — penale|20841/2026, pronuncia:Corte di Cassazione — penale|21089/2026, pronuncia:Corte di Cassazione — penale|31894/2026
+fonti_tolte: pronuncia:Corte costituzionale|379/2000, pronuncia:Corte di Cassazione — civile|17802/2026, pronuncia:Corte di Cassazione — civile|28751/2026, pronuncia:Corte di Cassazione — penale|20841/2026, pronuncia:Corte di Cassazione — penale|21089/2026, pronuncia:Corte di Cassazione — penale|31894/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Novazione (c.c., artt. 1230-1235)
+event_id: e4a3e0e65c549785bd1c
+scheda: ist-cc-novazione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|17258/2024, pronuncia:Corte di Cassazione — civile|8532/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|17258/2024, pronuncia:Corte di Cassazione — civile|8532/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Remissione (c.c., artt. 1236-1240)
+event_id: a06dcc8bf32d877305b8
+scheda: ist-cc-remissione
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|141/1980, pronuncia:Corte di Cassazione — civile|23636/2025, pronuncia:Corte di Cassazione — civile|28315/2026, pronuncia:Corte di Cassazione — civile|28325/2026, pronuncia:Corte di Cassazione — civile|28763/2025, pronuncia:Corte di Cassazione — civile|29021/2026
+fonti_tolte: pronuncia:Corte costituzionale|141/1980, pronuncia:Corte di Cassazione — civile|23636/2025, pronuncia:Corte di Cassazione — civile|28315/2026, pronuncia:Corte di Cassazione — civile|28325/2026, pronuncia:Corte di Cassazione — civile|28763/2025, pronuncia:Corte di Cassazione — civile|29021/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Compensazione (c.c., artt. 1241-1252)
+event_id: a83e25203172ce91b8d1
+scheda: ist-cc-compensazione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|431/2000, pronuncia:Corte di Cassazione — civile|20874/2026, pronuncia:Corte di Cassazione — civile|25430/2025, pronuncia:Corte di Cassazione — civile|26698/2026, pronuncia:Corte di Cassazione — civile|28278/2026
+fonti_tolte: pronuncia:Corte costituzionale|431/2000, pronuncia:Corte di Cassazione — civile|20874/2026, pronuncia:Corte di Cassazione — civile|25430/2025, pronuncia:Corte di Cassazione — civile|26698/2026, pronuncia:Corte di Cassazione — civile|28278/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Impossibilità sopravvenuta per causa non imputabile al debitore
+event_id: 722ae35dd57e080d262d
+scheda: ist-cc-impossibilita-sopravvenuta-per-causa-non-imputabile-al-debitore
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|90/1984, pronuncia:Corte di Cassazione — civile|2411/2025, pronuncia:Corte di Cassazione — civile|28137/2026, pronuncia:Corte di Cassazione — civile|28286/2026, pronuncia:Corte di Cassazione — civile|28607/2026, pronuncia:Corte di Cassazione — civile|8699/2026
+fonti_tolte: pronuncia:Corte costituzionale|90/1984, pronuncia:Corte di Cassazione — civile|2411/2025, pronuncia:Corte di Cassazione — civile|28137/2026, pronuncia:Corte di Cassazione — civile|28286/2026, pronuncia:Corte di Cassazione — civile|28607/2026, pronuncia:Corte di Cassazione — civile|8699/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Cessione dei crediti
+event_id: 16aca6b6489cdc52f519
+scheda: ist-cc-cessione-dei-crediti
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|131/2013, pronuncia:Corte costituzionale|154/2021, pronuncia:Corte di Cassazione — civile|15450/2026, pronuncia:Corte di Cassazione — civile|20214/2026, pronuncia:Corte di Cassazione — civile|27037/2026
+fonti_tolte: pronuncia:Corte costituzionale|131/2013, pronuncia:Corte costituzionale|154/2021, pronuncia:Corte di Cassazione — civile|15450/2026, pronuncia:Corte di Cassazione — civile|20214/2026, pronuncia:Corte di Cassazione — civile|27037/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delegazione, espromissione e accollo
+event_id: 055df91e7e83c7adea58
+scheda: ist-cc-delegazione-dell-espromissione-e-dell-accollo
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|141/2014, pronuncia:Corte costituzionale|154/2021, pronuncia:Corte costituzionale|59/2010, pronuncia:Corte di Cassazione — civile|28329/2026, pronuncia:Corte di Cassazione — civile|28666/2026
+fonti_tolte: pronuncia:Corte costituzionale|141/2014, pronuncia:Corte costituzionale|154/2021, pronuncia:Corte costituzionale|59/2010, pronuncia:Corte di Cassazione — civile|28329/2026, pronuncia:Corte di Cassazione — civile|28666/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Obbligazioni pecuniarie
+event_id: 44769bd2c68e8cb438f0
+scheda: ist-cc-obbligazioni-pecuniarie
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|143/1997, pronuncia:Corte costituzionale|441/1991, pronuncia:Corte di Cassazione — civile|15799/2023, pronuncia:Corte di Cassazione — civile|5657/2023, pronuncia:Corte di Cassazione — penale|14647/2023
+fonti_tolte: pronuncia:Corte costituzionale|143/1997, pronuncia:Corte costituzionale|441/1991, pronuncia:Corte di Cassazione — civile|15799/2023, pronuncia:Corte di Cassazione — civile|5657/2023, pronuncia:Corte di Cassazione — penale|14647/2023
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Obbligazioni alternative
+event_id: 47d688e5be747a76ae65
+scheda: ist-cc-obbligazioni-alternative
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|19072/2024, pronuncia:Corte di Cassazione — civile|19680/2025, pronuncia:Corte di Cassazione — civile|33778/2024
+fonti_tolte: pronuncia:Corte di Cassazione — civile|19072/2024, pronuncia:Corte di Cassazione — civile|19680/2025, pronuncia:Corte di Cassazione — civile|33778/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Obbligazioni in solido
+event_id: aa94bc0ddedd4d0f246d
+scheda: ist-cc-obbligazioni-in-solido
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|128/1990, pronuncia:Corte costituzionale|363/1995, pronuncia:Corte costituzionale|90/2018, pronuncia:Corte di Cassazione — civile|13745/2025, pronuncia:Corte di Cassazione — civile|25818/2026, pronuncia:Corte di Cassazione — civile|26535/2026
+fonti_tolte: pronuncia:Corte costituzionale|128/1990, pronuncia:Corte costituzionale|363/1995, pronuncia:Corte costituzionale|90/2018, pronuncia:Corte di Cassazione — civile|13745/2025, pronuncia:Corte di Cassazione — civile|25818/2026, pronuncia:Corte di Cassazione — civile|26535/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Contratti in generale: disposizioni preliminari
+event_id: 3fd0cd76542789246b11
+scheda: ist-cc-contratti-in-generale-disposizioni-preliminari
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|202/2014, pronuncia:Corte costituzionale|39/2021, pronuncia:Corte di Cassazione — civile|14482/2026, pronuncia:Corte di Cassazione — civile|27955/2026
+fonti_tolte: pronuncia:Corte costituzionale|202/2014, pronuncia:Corte costituzionale|39/2021, pronuncia:Corte di Cassazione — civile|14482/2026, pronuncia:Corte di Cassazione — civile|27955/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Requisiti del contratto
+event_id: 6a62dab8d0665d70e745
+scheda: ist-cc-requisiti-del-contratto
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|29167/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|29167/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Accordo delle parti
+event_id: d2e50c3ee7870d2a986e
+scheda: ist-cc-accordo-delle-parti
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|25715/2023, pronuncia:Corte di Cassazione — civile|27834/2026, pronuncia:Corte di Cassazione — civile|28745/2026, pronuncia:Corte di Cassazione — civile|30706/2025, pronuncia:Corte di Cassazione — penale|37078/2023
+fonti_tolte: pronuncia:Corte di Cassazione — civile|25715/2023, pronuncia:Corte di Cassazione — civile|27834/2026, pronuncia:Corte di Cassazione — civile|28745/2026, pronuncia:Corte di Cassazione — civile|30706/2025, pronuncia:Corte di Cassazione — penale|37078/2023
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Causa del contratto
+event_id: d0a1a0ad9290190b6d3c
+scheda: ist-cc-causa-del-contratto
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|141/2019, pronuncia:Corte costituzionale|296/1990, pronuncia:Corte di Cassazione — civile|27884/2026, pronuncia:Corte di Cassazione — civile|28739/2026, pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte di Cassazione — civile|29131/2026
+fonti_tolte: pronuncia:Corte costituzionale|141/2019, pronuncia:Corte costituzionale|296/1990, pronuncia:Corte di Cassazione — civile|27884/2026, pronuncia:Corte di Cassazione — civile|28739/2026, pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte di Cassazione — civile|29131/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Oggetto del contratto
+event_id: 0fa1de12f02dc28e299a
+scheda: ist-cc-oggetto-del-contratto
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|115/2000, pronuncia:Corte costituzionale|204/1997, pronuncia:Corte costituzionale|32/2018, pronuncia:Corte di Cassazione — civile|19729/2026, pronuncia:Corte di Cassazione — civile|28832/2026, pronuncia:Corte di Cassazione — civile|29186/2026
+fonti_tolte: pronuncia:Corte costituzionale|115/2000, pronuncia:Corte costituzionale|204/1997, pronuncia:Corte costituzionale|32/2018, pronuncia:Corte di Cassazione — civile|19729/2026, pronuncia:Corte di Cassazione — civile|28832/2026, pronuncia:Corte di Cassazione — civile|29186/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Forma del contratto
+event_id: b10ccd22eaa07ef7062d
+scheda: ist-cc-forma-del-contratto
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|26272/2026, pronuncia:Corte di Cassazione — civile|26548/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|26272/2026, pronuncia:Corte di Cassazione — civile|26548/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Condizione nel contratto
+event_id: acbd5d8a9c355d6be750
+scheda: ist-cc-condizione-nel-contratto
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|11285/2026, pronuncia:Corte di Cassazione — civile|11348/2026, pronuncia:Corte di Cassazione — civile|20987/2026, pronuncia:Corte di Cassazione — civile|26306/2026, pronuncia:Corte di Cassazione — civile|28259/2026, pronuncia:Corte di Cassazione — civile|28666/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|11285/2026, pronuncia:Corte di Cassazione — civile|11348/2026, pronuncia:Corte di Cassazione — civile|20987/2026, pronuncia:Corte di Cassazione — civile|26306/2026, pronuncia:Corte di Cassazione — civile|28259/2026, pronuncia:Corte di Cassazione — civile|28666/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Interpretazione del contratto
+event_id: 95e0c3108b8c76c58406
+scheda: ist-cc-interpretazione-del-contratto
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|158/2020, pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte di Cassazione — civile|29294/2026, pronuncia:Corte di Cassazione — civile|29674/2026
+fonti_tolte: pronuncia:Corte costituzionale|158/2020, pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte di Cassazione — civile|29294/2026, pronuncia:Corte di Cassazione — civile|29674/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Effetti del contratto: disposizioni generali
+event_id: 1e323f4cdf2b5a4fd972
+scheda: ist-cc-effetti-del-contratto-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|108/2016, pronuncia:Corte costituzionale|109/2021, pronuncia:Corte costituzionale|52/2023, pronuncia:Corte costituzionale|70/2000, pronuncia:Corte di Cassazione — civile|27922/2026
+fonti_tolte: pronuncia:Corte costituzionale|108/2016, pronuncia:Corte costituzionale|109/2021, pronuncia:Corte costituzionale|52/2023, pronuncia:Corte costituzionale|70/2000, pronuncia:Corte di Cassazione — civile|27922/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Rappresentanza (contratti in generale)
+event_id: 51fbb2a31bfc367114b9
+scheda: ist-cc-rappresentanza-contratti-in-generale
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|10171/2026, pronuncia:Corte di Cassazione — civile|22778/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|10171/2026, pronuncia:Corte di Cassazione — civile|22778/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Contratto per persona da nominare
+event_id: 456807ef3af485f27289
+scheda: ist-cc-contratto-per-persona-da-nominare
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|204/2019, pronuncia:Corte di Cassazione — civile|17508/2026, pronuncia:Corte di Cassazione — civile|236/2025, pronuncia:Corte di Cassazione — civile|24073/2026, pronuncia:Corte di Cassazione — civile|24077/2026, pronuncia:Corte di Cassazione — civile|29412/2026
+fonti_tolte: pronuncia:Corte costituzionale|204/2019, pronuncia:Corte di Cassazione — civile|17508/2026, pronuncia:Corte di Cassazione — civile|236/2025, pronuncia:Corte di Cassazione — civile|24073/2026, pronuncia:Corte di Cassazione — civile|24077/2026, pronuncia:Corte di Cassazione — civile|29412/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Cessione del contratto
+event_id: d7b295fa9935d845a59a
+scheda: ist-cc-cessione-del-contratto
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|90/2018, pronuncia:Corte costituzionale|95/2006, pronuncia:Corte costituzionale|99/2025, pronuncia:Corte di Cassazione — civile|28348/2026, pronuncia:Corte di Cassazione — civile|28358/2026, pronuncia:Corte di Cassazione — civile|28360/2026
+fonti_tolte: pronuncia:Corte costituzionale|90/2018, pronuncia:Corte costituzionale|95/2006, pronuncia:Corte costituzionale|99/2025, pronuncia:Corte di Cassazione — civile|28348/2026, pronuncia:Corte di Cassazione — civile|28358/2026, pronuncia:Corte di Cassazione — civile|28360/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Contratto a favore di terzi
+event_id: a694532252e3c414760c
+scheda: ist-cc-contratto-a-favore-di-terzi
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|26070/2026, pronuncia:Corte di Cassazione — civile|27069/2026, pronuncia:Corte di Cassazione — civile|4338/2022
+fonti_tolte: pronuncia:Corte di Cassazione — civile|26070/2026, pronuncia:Corte di Cassazione — civile|27069/2026, pronuncia:Corte di Cassazione — civile|4338/2022
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Simulazione (c.c., artt. 1414-1417)
+event_id: 55074a70d31eeff68c3b
+scheda: ist-cc-simulazione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|188/1970, pronuncia:Corte di Cassazione — civile|28677/2026
+fonti_tolte: pronuncia:Corte costituzionale|188/1970, pronuncia:Corte di Cassazione — civile|28677/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Incapacità (c.c., artt. 1425-1426)
+event_id: ddabb511f966b4aaab18
+scheda: ist-cc-incapacita
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Vizi del consenso
+event_id: 4c01e7dd7193cd761907
+scheda: ist-cc-vizi-del-consenso
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|20781/2025, pronuncia:Corte di Cassazione — civile|20782/2025, pronuncia:Corte di Cassazione — civile|16326/2026, pronuncia:Corte di Cassazione — civile|24335/2025, pronuncia:Corte di Cassazione — civile|25047/2026, pronuncia:Corte di Cassazione — civile|26183/2026, pronuncia:Corte di Cassazione — civile|27121/2026, pronuncia:Corte di Cassazione — civile|2861
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|20781/2025, pronuncia:Corte di Cassazione — civile|20782/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|16326/2026, pronuncia:Corte di Cassazione — civile|24335/2025, pronuncia:Corte di Cassazione — civile|25047/2026, pronuncia:Corte di Cassazione — civile|26183/2026, pronuncia:Corte di Cassazione — civile|27121/2026, pronuncia:Corte di Cassazione — civile|28614/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Impossibilità sopravvenuta
+event_id: 5c22479c7c7fc757de6a
+scheda: ist-cc-impossibilita-sopravvenuta
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|152/2022, pronuncia:Corte di Cassazione — civile|28286/2026, pronuncia:Corte di Cassazione — civile|29223/2026, pronuncia:Corte di Cassazione — civile|29361/2026
+fonti_tolte: pronuncia:Corte costituzionale|152/2022, pronuncia:Corte di Cassazione — civile|28286/2026, pronuncia:Corte di Cassazione — civile|29223/2026, pronuncia:Corte di Cassazione — civile|29361/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Eccessiva onerosità
+event_id: 563e81c068097a987e7f
+scheda: ist-cc-eccessiva-onerosita
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: pronuncia:Corte costituzionale|109/2021, pronuncia:Corte costituzionale|239/2021, pronuncia:Corte di Cassazione — civile|20781/2025, pronuncia:Corte di Cassazione — civile|23782/2026, pronuncia:Corte di Cassazione — civile|28286/2026
+fonti_tolte: pronuncia:Corte costituzionale|109/2021, pronuncia:Corte costituzionale|239/2021, pronuncia:Corte di Cassazione — civile|20781/2025, pronuncia:Corte di Cassazione — civile|23782/2026, pronuncia:Corte di Cassazione — civile|28286/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Vendita: disposizioni generali (c.c., artt. 1470-1475)
+event_id: 0c9682fd9642f7a16adc
+scheda: ist-cc-vendita-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|32/2018, pronuncia:Corte di Cassazione — civile|16756/2026, pronuncia:Corte di Cassazione — civile|24795/2026, pronuncia:Corte di Cassazione — civile|25539/2026, pronuncia:Corte di Cassazione — civile|29087/2026
+fonti_tolte: pronuncia:Corte costituzionale|32/2018, pronuncia:Corte di Cassazione — civile|16756/2026, pronuncia:Corte di Cassazione — civile|24795/2026, pronuncia:Corte di Cassazione — civile|25539/2026, pronuncia:Corte di Cassazione — civile|29087/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Obbligazioni del venditore
+event_id: ff211eba3d112fd91cdf
+scheda: ist-cc-obbligazioni-del-venditore
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|37/1968, pronuncia:Corte di Cassazione — civile|16630/2026, pronuncia:Corte di Cassazione — civile|16919/2026, pronuncia:Corte di Cassazione — civile|25540/2026, pronuncia:Corte di Cassazione — civile|26486/2026, pronuncia:Corte di Cassazione — civile|27237/2026
+fonti_tolte: pronuncia:Corte costituzionale|37/1968, pronuncia:Corte di Cassazione — civile|16630/2026, pronuncia:Corte di Cassazione — civile|16919/2026, pronuncia:Corte di Cassazione — civile|25540/2026, pronuncia:Corte di Cassazione — civile|26486/2026, pronuncia:Corte di Cassazione — civile|27237/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Obbligazioni del compratore
+event_id: a49da85b1e6eb1d1ac11
+scheda: ist-cc-obbligazioni-del-compratore
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|15634/2026, pronuncia:Corte di Cassazione — civile|24795/2026, pronuncia:Corte di Cassazione — civile|25325/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|15634/2026, pronuncia:Corte di Cassazione — civile|24795/2026, pronuncia:Corte di Cassazione — civile|25325/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Vendita di cose mobili: disposizioni generali
+event_id: cc0efc1541e1d7684c54
+scheda: ist-cc-vendita-di-cose-mobili-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|23775/2025, pronuncia:Corte di Cassazione — civile|3000/2024
+fonti_tolte: pronuncia:Corte di Cassazione — civile|23775/2025, pronuncia:Corte di Cassazione — civile|3000/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Vendita con riserva della proprietà
+event_id: e30adcaa71e2439a4e16
+scheda: ist-cc-vendita-con-riserva-della-proprieta
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|17495/2026, pronuncia:Corte di Cassazione — civile|28260/2024, pronuncia:Corte di Cassazione — civile|28739/2026, pronuncia:Corte di Cassazione — civile|29159/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|17495/2026, pronuncia:Corte di Cassazione — civile|28260/2024, pronuncia:Corte di Cassazione — civile|28739/2026, pronuncia:Corte di Cassazione — civile|29159/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Vendita di cose immobili
+event_id: 836a5ca3af0bb5269590
+scheda: ist-cc-vendita-di-cose-immobili
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|60/1960, pronuncia:Corte di Cassazione — civile|22652/2025, pronuncia:Corte di Cassazione — civile|23428/2026
+fonti_tolte: pronuncia:Corte costituzionale|60/1960, pronuncia:Corte di Cassazione — civile|22652/2025, pronuncia:Corte di Cassazione — civile|23428/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Permuta (c.c., artt. 1552-1555)
+event_id: 27c2244cf6d5d7e1fe5e
+scheda: ist-cc-permuta
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|14343/2026, pronuncia:Corte di Cassazione — civile|18544/2026, pronuncia:Corte di Cassazione — civile|6960/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|14343/2026, pronuncia:Corte di Cassazione — civile|18544/2026, pronuncia:Corte di Cassazione — civile|6960/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Somministrazione (c.c., artt. 1559-1570)
+event_id: 663d8c569626e6d6d194
+scheda: ist-cc-somministrazione
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|17880/2026, pronuncia:Corte di Cassazione — civile|24343/2025, pronuncia:Corte di Cassazione — civile|30511/2025, pronuncia:Corte di Cassazione — civile|33412/2024, pronuncia:Corte di Cassazione — civile|4524/2022
+fonti_tolte: pronuncia:Corte di Cassazione — civile|17880/2026, pronuncia:Corte di Cassazione — civile|24343/2025, pronuncia:Corte di Cassazione — civile|30511/2025, pronuncia:Corte di Cassazione — civile|33412/2024, pronuncia:Corte di Cassazione — civile|4524/2022
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Locazione: disposizioni generali (c.c., artt. 1571-1606)
+event_id: e60fdc2f63e69fff1c43
+scheda: ist-cc-locazione-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|14482/2026, pronuncia:Corte di Cassazione — civile|19350/2024, pronuncia:Corte di Cassazione — civile|25213/2026, pronuncia:Corte di Cassazione — civile|25768/2026, pronuncia:Corte di Cassazione — civile|28985/2026, pronuncia:Corte di Cassazione — civile|33390/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|14482/2026, pronuncia:Corte di Cassazione — civile|19350/2024, pronuncia:Corte di Cassazione — civile|25213/2026, pronuncia:Corte di Cassazione — civile|25768/2026, pronuncia:Corte di Cassazione — civile|28985/2026, pronuncia:Corte di Cassazione — civile|33390/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Locazione di fondi urbani
+event_id: 795d2dcf14346ddab4a6
+scheda: ist-cc-locazione-di-fondi-urbani
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|27998/2026, pronuncia:Corte di Cassazione — civile|7830/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|27998/2026, pronuncia:Corte di Cassazione — civile|7830/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Affitto: disposizioni generali (c.c., artt. 1615-1627)
+event_id: 94b09cd7f4204f165c62
+scheda: ist-cc-affitto-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|25966/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|25966/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Affitto di fondi rustici
+event_id: 6f0cebc5da9524aa382b
+scheda: ist-cc-affitto-di-fondi-rustici
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte costituzionale|109/1957
+fonti_tolte: pronuncia:Corte costituzionale|109/1957
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Appalto (c.c., artt. 1655-1677-bis)
+event_id: b35623f5aaffb66ca609
+scheda: ist-cc-appalto
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|254/2017, pronuncia:Corte costituzionale|386/1996, pronuncia:Corte costituzionale|91/2022, pronuncia:Corte di Cassazione — civile|17646/2026, pronuncia:Corte di Cassazione — civile|28227/2026, pronuncia:Corte di Cassazione — civile|6960/2026
+fonti_tolte: pronuncia:Corte costituzionale|254/2017, pronuncia:Corte costituzionale|386/1996, pronuncia:Corte costituzionale|91/2022, pronuncia:Corte di Cassazione — civile|17646/2026, pronuncia:Corte di Cassazione — civile|28227/2026, pronuncia:Corte di Cassazione — civile|6960/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Trasporto di cose
+event_id: 98b86fc2736ddd1a8595
+scheda: ist-cc-trasporto-di-cose
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Mandato: disposizioni generali (c.c., artt. 1703-1709)
+event_id: 048056bbfe8627361e52
+scheda: ist-cc-mandato-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|13098/2025, pronuncia:Corte di Cassazione — civile|22287/2026, pronuncia:Corte di Cassazione — civile|26545/2026, pronuncia:Corte di Cassazione — civile|27268/2026, pronuncia:Corte di Cassazione — civile|28768/2026, pronuncia:Corte di Cassazione — penale|39659/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|13098/2025, pronuncia:Corte di Cassazione — civile|22287/2026, pronuncia:Corte di Cassazione — civile|26545/2026, pronuncia:Corte di Cassazione — civile|27268/2026, pronuncia:Corte di Cassazione — civile|28768/2026, pronuncia:Corte di Cassazione — penale|39659/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Obbligazioni del mandatario
+event_id: d306d182ccddbcedf97d
+scheda: ist-cc-obbligazioni-del-mandatario
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|136/1992, pronuncia:Corte di Cassazione — civile|27047/2026, pronuncia:Corte di Cassazione — civile|27804/2026, pronuncia:Corte di Cassazione — civile|31662/2024, pronuncia:Corte di Cassazione — civile|9168/2026
+fonti_tolte: pronuncia:Corte costituzionale|136/1992, pronuncia:Corte di Cassazione — civile|27047/2026, pronuncia:Corte di Cassazione — civile|27804/2026, pronuncia:Corte di Cassazione — civile|31662/2024, pronuncia:Corte di Cassazione — civile|9168/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Obbligazioni del mandante
+event_id: dc7577c9e45bd1480c32
+scheda: ist-cc-obbligazioni-del-mandante
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|10247/2025, pronuncia:Corte di Cassazione — civile|22815/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|10247/2025, pronuncia:Corte di Cassazione — civile|22815/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Estinzione del mandato
+event_id: 8c489b9caf7a1c81652e
+scheda: ist-cc-estinzione-del-mandato
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|168/2023, pronuncia:Corte di Cassazione — civile|17760/2025, pronuncia:Corte di Cassazione — civile|7078/2026, pronuncia:Corte di Cassazione — civile|7252/2026, pronuncia:Corte di Cassazione — civile|9283/2026
+fonti_tolte: pronuncia:Corte costituzionale|168/2023, pronuncia:Corte di Cassazione — civile|17760/2025, pronuncia:Corte di Cassazione — civile|7078/2026, pronuncia:Corte di Cassazione — civile|7252/2026, pronuncia:Corte di Cassazione — civile|9283/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Contratto di agenzia
+event_id: 9954f130d6c689f0455d
+scheda: ist-cc-contratto-di-agenzia
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|167/2022, pronuncia:Corte costituzionale|57/1968, pronuncia:Corte costituzionale|75/1970, pronuncia:Corte di Cassazione — civile|10443/2026, pronuncia:Corte di Cassazione — civile|14823/2026, pronuncia:Corte di Cassazione — civile|22446/2026
+fonti_tolte: pronuncia:Corte costituzionale|167/2022, pronuncia:Corte costituzionale|57/1968, pronuncia:Corte costituzionale|75/1970, pronuncia:Corte di Cassazione — civile|10443/2026, pronuncia:Corte di Cassazione — civile|14823/2026, pronuncia:Corte di Cassazione — civile|22446/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Mediazione (c.c., artt. 1754-1765)
+event_id: 31f0ce5a08d746d3942a
+scheda: ist-cc-mediazione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|1238/2026, pronuncia:Corte di Cassazione — civile|27036/2025, pronuncia:Corte di Cassazione — civile|31228/2024, pronuncia:Corte di Cassazione — civile|33208/2024, pronuncia:Corte di Cassazione — civile|34487/2024, pronuncia:Corte di Cassazione — civile|34633/2024
+fonti_tolte: pronuncia:Corte di Cassazione — civile|1238/2026, pronuncia:Corte di Cassazione — civile|27036/2025, pronuncia:Corte di Cassazione — civile|31228/2024, pronuncia:Corte di Cassazione — civile|33208/2024, pronuncia:Corte di Cassazione — civile|34487/2024, pronuncia:Corte di Cassazione — civile|34633/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Deposito in generale
+event_id: 734f7940cd9bbc8cadcf
+scheda: ist-cc-deposito-in-generale
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|14294/2026, pronuncia:Corte di Cassazione — civile|18254/2026, pronuncia:Corte di Cassazione — civile|21340/2026, pronuncia:Corte di Cassazione — civile|6497/2026, pronuncia:Corte di Cassazione — civile|7078/2026, pronuncia:Corte di Cassazione — civile|7478/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|14294/2026, pronuncia:Corte di Cassazione — civile|18254/2026, pronuncia:Corte di Cassazione — civile|21340/2026, pronuncia:Corte di Cassazione — civile|6497/2026, pronuncia:Corte di Cassazione — civile|7078/2026, pronuncia:Corte di Cassazione — civile|7478/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Comodato (c.c., artt. 1803-1812)
+event_id: 0d60e78fab1e82b64a1b
+scheda: ist-cc-comodato
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|15149/2026, pronuncia:Corte di Cassazione — civile|22316/2025, pronuncia:Corte di Cassazione — civile|32675/2024, pronuncia:Corte di Cassazione — penale|1906/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|15149/2026, pronuncia:Corte di Cassazione — civile|22316/2025, pronuncia:Corte di Cassazione — civile|32675/2024, pronuncia:Corte di Cassazione — penale|1906/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Mutuo (c.c., artt. 1813-1822)
+event_id: f4a58956ea65c3a408d3
+scheda: ist-cc-mutuo
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|9714/2025, pronuncia:Corte costituzionale|143/1982, pronuncia:Corte di Cassazione — civile|16343/2026, pronuncia:Corte di Cassazione — civile|28134/2026, pronuncia:Corte di Cassazione — civile|29030/2026, pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte di Cassazione — penale|39904/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|9714/2025
+fonti_tolte: pronuncia:Corte costituzionale|143/1982, pronuncia:Corte di Cassazione — civile|16343/2026, pronuncia:Corte di Cassazione — civile|28134/2026, pronuncia:Corte di Cassazione — civile|29030/2026, pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte di Cassazione — penale|39904/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Conto corrente
+event_id: d1664e018b9930d43a01
+scheda: ist-cc-conto-corrente
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|78/2012, pronuncia:Corte di Cassazione — civile|13988/2026, pronuncia:Corte di Cassazione — civile|26003/2026, pronuncia:Corte di Cassazione — civile|26558/2026, pronuncia:Corte di Cassazione — civile|861/2026
+fonti_tolte: pronuncia:Corte costituzionale|78/2012, pronuncia:Corte di Cassazione — civile|13988/2026, pronuncia:Corte di Cassazione — civile|26003/2026, pronuncia:Corte di Cassazione — civile|26558/2026, pronuncia:Corte di Cassazione — civile|861/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Depositi bancari
+event_id: 15cf0cc9ed4aca24d7b9
+scheda: ist-cc-depositi-bancari
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|12/2019, pronuncia:Corte costituzionale|85/2015, pronuncia:Corte di Cassazione — civile|32631/2025, pronuncia:Corte di Cassazione — penale|22675/2026, pronuncia:Corte di Cassazione — penale|34036/2025
+fonti_tolte: pronuncia:Corte costituzionale|12/2019, pronuncia:Corte costituzionale|85/2015, pronuncia:Corte di Cassazione — civile|32631/2025, pronuncia:Corte di Cassazione — penale|22675/2026, pronuncia:Corte di Cassazione — penale|34036/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Apertura di credito bancario
+event_id: 3173dae787d88526da35
+scheda: ist-cc-apertura-di-credito-bancario
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|23901/2026, pronuncia:Corte di Cassazione — civile|27053/2026, pronuncia:Corte di Cassazione — civile|9082/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|23901/2026, pronuncia:Corte di Cassazione — civile|27053/2026, pronuncia:Corte di Cassazione — civile|9082/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Operazioni bancarie in conto corrente
+event_id: 07fcbd7833a536f60612
+scheda: ist-cc-operazioni-bancarie-in-conto-corrente
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|26250/2026, pronuncia:Corte di Cassazione — civile|20932/2026, pronuncia:Corte di Cassazione — civile|21269/2026, pronuncia:Corte di Cassazione — civile|26003/2026, pronuncia:Corte di Cassazione — civile|28848/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|26250/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|20932/2026, pronuncia:Corte di Cassazione — civile|21269/2026, pronuncia:Corte di Cassazione — civile|26003/2026, pronuncia:Corte di Cassazione — civile|28848/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Rendita vitalizia
+event_id: 9083d2d836bd775292f7
+scheda: ist-cc-rendita-vitalizia
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte costituzionale|112/1985, pronuncia:Corte costituzionale|89/2026, pronuncia:Corte di Cassazione — civile|17258/2024, pronuncia:Corte di Cassazione — civile|27049/2025, pronuncia:Corte di Cassazione — civile|8213/2024
+fonti_tolte: pronuncia:Corte costituzionale|112/1985, pronuncia:Corte costituzionale|89/2026, pronuncia:Corte di Cassazione — civile|17258/2024, pronuncia:Corte di Cassazione — civile|27049/2025, pronuncia:Corte di Cassazione — civile|8213/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Assicurazione: disposizioni generali (c.c., artt. 1882-1903)
+event_id: 7421cc7013712feb804a
+scheda: ist-cc-assicurazione-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|263/2009, pronuncia:Corte costituzionale|32/2024, pronuncia:Corte costituzionale|396/1988, pronuncia:Corte costituzionale|47/2008, pronuncia:Corte di Cassazione — civile|19287/2026, pronuncia:Corte di Cassazione — civile|29754/2025
+fonti_tolte: pronuncia:Corte costituzionale|263/2009, pronuncia:Corte costituzionale|32/2024, pronuncia:Corte costituzionale|396/1988, pronuncia:Corte costituzionale|47/2008, pronuncia:Corte di Cassazione — civile|19287/2026, pronuncia:Corte di Cassazione — civile|29754/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Assicurazione contro i danni
+event_id: 08ee471910e2a209f914
+scheda: ist-cc-assicurazione-contro-i-danni
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|100/2022, pronuncia:Corte di Cassazione — civile|18485/2026, pronuncia:Corte di Cassazione — civile|22135/2026, pronuncia:Corte di Cassazione — civile|31345/2022, pronuncia:Corte di Cassazione — civile|33402/2024
+fonti_tolte: pronuncia:Corte costituzionale|100/2022, pronuncia:Corte di Cassazione — civile|18485/2026, pronuncia:Corte di Cassazione — civile|22135/2026, pronuncia:Corte di Cassazione — civile|31345/2022, pronuncia:Corte di Cassazione — civile|33402/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Assicurazione sulla vita
+event_id: 25d4e5b5723711e01808
+scheda: ist-cc-assicurazione-sulla-vita
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|32/2024, pronuncia:Corte costituzionale|65/1962, pronuncia:Corte di Cassazione — civile|25121/2025, pronuncia:Corte di Cassazione — civile|5303/2026, pronuncia:Corte di Cassazione — penale|34306/2025
+fonti_tolte: pronuncia:Corte costituzionale|32/2024, pronuncia:Corte costituzionale|65/1962, pronuncia:Corte di Cassazione — civile|25121/2025, pronuncia:Corte di Cassazione — civile|5303/2026, pronuncia:Corte di Cassazione — penale|34306/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Fideiussione: disposizioni generali (c.c., artt. 1936-1943)
+event_id: fbc8ebe54aa3d1af87a4
+scheda: ist-cc-fideiussione-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|128/1990, pronuncia:Corte di Cassazione — civile|16263/2026, pronuncia:Corte di Cassazione — civile|22172/2026, pronuncia:Corte di Cassazione — civile|23369/2026, pronuncia:Corte di Cassazione — civile|28023/2026
+fonti_tolte: pronuncia:Corte costituzionale|128/1990, pronuncia:Corte di Cassazione — civile|16263/2026, pronuncia:Corte di Cassazione — civile|22172/2026, pronuncia:Corte di Cassazione — civile|23369/2026, pronuncia:Corte di Cassazione — civile|28023/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Rapporti tra creditore e fideiussore
+event_id: be94532ada25b4a21324
+scheda: ist-cc-rapporti-tra-creditore-e-fideiussore
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|27342/2026, pronuncia:Corte di Cassazione — civile|27921/2026, pronuncia:Corte di Cassazione — civile|28202/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|27342/2026, pronuncia:Corte di Cassazione — civile|27921/2026, pronuncia:Corte di Cassazione — civile|28202/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Rapporti tra fideiussore e debitore principale
+event_id: 91bb2c3f04dd596e6afd
+scheda: ist-cc-rapporti-tra-fideiussore-e-debitore-principale
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28023/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|28023/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Estinzione della fideiussione
+event_id: c06ffb1668475ad4fd52
+scheda: ist-cc-estinzione-della-fideiussione
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|19503/2026, pronuncia:Corte di Cassazione — civile|21751/2026, pronuncia:Corte di Cassazione — civile|28023/2026, pronuncia:Corte di Cassazione — civile|29052/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|19503/2026, pronuncia:Corte di Cassazione — civile|21751/2026, pronuncia:Corte di Cassazione — civile|28023/2026, pronuncia:Corte di Cassazione — civile|29052/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Transazione (c.c., artt. 1965-1976)
+event_id: 3bb186d30eac0b3d4b25
+scheda: ist-cc-transazione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|178/2010, pronuncia:Corte costituzionale|51/1977, pronuncia:Corte di Cassazione — civile|22778/2026, pronuncia:Corte di Cassazione — civile|25537/2022, pronuncia:Corte di Cassazione — civile|29587/2026, pronuncia:Corte di Cassazione — civile|33917/2025
+fonti_tolte: pronuncia:Corte costituzionale|178/2010, pronuncia:Corte costituzionale|51/1977, pronuncia:Corte di Cassazione — civile|22778/2026, pronuncia:Corte di Cassazione — civile|25537/2022, pronuncia:Corte di Cassazione — civile|29587/2026, pronuncia:Corte di Cassazione — civile|33917/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Cessione dei beni ai creditori
+event_id: 16c19d2222df4b9290d3
+scheda: ist-cc-cessione-dei-beni-ai-creditori
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte costituzionale|471/1994, pronuncia:Corte di Cassazione — civile|18833/2024, pronuncia:Corte di Cassazione — civile|20425/2026, pronuncia:Corte di Cassazione — civile|4299/2024, pronuncia:Corte di Cassazione — civile|7928/2024
+fonti_tolte: pronuncia:Corte costituzionale|471/1994, pronuncia:Corte di Cassazione — civile|18833/2024, pronuncia:Corte di Cassazione — civile|20425/2026, pronuncia:Corte di Cassazione — civile|4299/2024, pronuncia:Corte di Cassazione — civile|7928/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Promesse unilaterali
+event_id: 10c66b928dd4f4b84fbc
+scheda: ist-cc-promesse-unilaterali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|34226/2025, pronuncia:Corte di Cassazione — civile|3466/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|34226/2025, pronuncia:Corte di Cassazione — civile|3466/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Titoli di credito: disposizioni generali
+event_id: 07b17a2e646537b1e9be
+scheda: ist-cc-titoli-di-credito-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|12742/2024, pronuncia:Corte di Cassazione — civile|18602/2026, pronuncia:Corte di Cassazione — civile|20710/2025, pronuncia:Corte di Cassazione — civile|5578/2026, pronuncia:Corte di Cassazione — civile|8426/2025, pronuncia:Corte di Cassazione — civile|9151/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|12742/2024, pronuncia:Corte di Cassazione — civile|18602/2026, pronuncia:Corte di Cassazione — civile|20710/2025, pronuncia:Corte di Cassazione — civile|5578/2026, pronuncia:Corte di Cassazione — civile|8426/2025, pronuncia:Corte di Cassazione — civile|9151/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Titoli all'ordine
+event_id: 5da58bfb257f64938ab5
+scheda: ist-cc-titoli-all-ordine
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|20710/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|20710/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Gestione di affari
+event_id: 0138df8166e820b8766a
+scheda: ist-cc-gestione-di-affari
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|101/2023, pronuncia:Corte di Cassazione — civile|12748/2026, pronuncia:Corte di Cassazione — civile|17112/2026, pronuncia:Corte di Cassazione — civile|22579/2026, pronuncia:Corte di Cassazione — penale|29071/2026
+fonti_tolte: pronuncia:Corte costituzionale|101/2023, pronuncia:Corte di Cassazione — civile|12748/2026, pronuncia:Corte di Cassazione — civile|17112/2026, pronuncia:Corte di Cassazione — civile|22579/2026, pronuncia:Corte di Cassazione — penale|29071/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Pagamento dell'indebito
+event_id: dce0492988f120021777
+scheda: ist-cc-pagamento-dell-indebito
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|141/2019, pronuncia:Corte di Cassazione — civile|25533/2026, pronuncia:Corte di Cassazione — civile|25690/2026, pronuncia:Corte di Cassazione — civile|29413/2026, pronuncia:Corte di Cassazione — civile|29666/2026, pronuncia:Corte di Cassazione — penale|38923/2026
+fonti_tolte: pronuncia:Corte costituzionale|141/2019, pronuncia:Corte di Cassazione — civile|25533/2026, pronuncia:Corte di Cassazione — civile|25690/2026, pronuncia:Corte di Cassazione — civile|29413/2026, pronuncia:Corte di Cassazione — civile|29666/2026, pronuncia:Corte di Cassazione — penale|38923/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Arricchimento senza causa
+event_id: 1a389f5a6dc4fafe1a52
+scheda: ist-cc-arricchimento-senza-causa
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|7/2026, pronuncia:Corte di Cassazione — civile|27862/2026, pronuncia:Corte di Cassazione — civile|29542/2026, pronuncia:Corte di Cassazione — civile|29649/2026
+fonti_tolte: pronuncia:Corte costituzionale|7/2026, pronuncia:Corte di Cassazione — civile|27862/2026, pronuncia:Corte di Cassazione — civile|29542/2026, pronuncia:Corte di Cassazione — civile|29649/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Fatti illeciti
+event_id: aef13b21d1f088834334
+scheda: ist-cc-fatti-illeciti
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|2/2026, pronuncia:Corte costituzionale|63/2025, pronuncia:Corte costituzionale|96/2025, pronuncia:Corte di Cassazione — civile|29682/2026, pronuncia:Corte di Cassazione — penale|40573/2026, pronuncia:Corte di Cassazione — penale|40661/2026
+fonti_tolte: pronuncia:Corte costituzionale|2/2026, pronuncia:Corte costituzionale|63/2025, pronuncia:Corte costituzionale|96/2025, pronuncia:Corte di Cassazione — civile|29682/2026, pronuncia:Corte di Cassazione — penale|40573/2026, pronuncia:Corte di Cassazione — penale|40661/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Imprenditore (c.c., artt. 2082-2093)
+event_id: ceb83ad46d78a51ec183
+scheda: ist-cc-imprenditore
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|186/2025, pronuncia:Corte costituzionale|200/1987, pronuncia:Corte costituzionale|325/2010, pronuncia:Corte di Cassazione — civile|28458/2026, pronuncia:Corte di Cassazione — penale|39746/2026, pronuncia:Corte di Cassazione — penale|40360/2026
+fonti_tolte: pronuncia:Corte costituzionale|186/2025, pronuncia:Corte costituzionale|200/1987, pronuncia:Corte costituzionale|325/2010, pronuncia:Corte di Cassazione — civile|28458/2026, pronuncia:Corte di Cassazione — penale|39746/2026, pronuncia:Corte di Cassazione — penale|40360/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Collaboratori dell'imprenditore
+event_id: 4926e759a0694099bac5
+scheda: ist-cc-collaboratori-dell-imprenditore
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|141/2025, pronuncia:Corte costituzionale|174/2019, pronuncia:Corte costituzionale|360/2000, pronuncia:Corte costituzionale|460/2006, pronuncia:Corte di Cassazione — civile|29246/2026, pronuncia:Corte di Cassazione — civile|29392/2026
+fonti_tolte: pronuncia:Corte costituzionale|141/2025, pronuncia:Corte costituzionale|174/2019, pronuncia:Corte costituzionale|360/2000, pronuncia:Corte costituzionale|460/2006, pronuncia:Corte di Cassazione — civile|29246/2026, pronuncia:Corte di Cassazione — civile|29392/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Costituzione del rapporto di lavoro
+event_id: 60cba1930e6139c00d79
+scheda: ist-cc-costituzione-del-rapporto-di-lavoro
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|17081/2026, pronuncia:Corte di Cassazione — civile|28827/2026, pronuncia:Corte di Cassazione — civile|28829/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|17081/2026, pronuncia:Corte di Cassazione — civile|28827/2026, pronuncia:Corte di Cassazione — civile|28829/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Diritti e obblighi delle parti
+event_id: 0fd712270203bb29980e
+scheda: ist-cc-diritti-e-degli-obblighi-delle-parti
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|156/1971, pronuncia:Corte costituzionale|212/2020, pronuncia:Corte costituzionale|51/2015, pronuncia:Corte costituzionale|54/1967, pronuncia:Corte di Cassazione — civile|29099/2026, pronuncia:Corte di Cassazione — civile|29100/2026
+fonti_tolte: pronuncia:Corte costituzionale|156/1971, pronuncia:Corte costituzionale|212/2020, pronuncia:Corte costituzionale|51/2015, pronuncia:Corte costituzionale|54/1967, pronuncia:Corte di Cassazione — civile|29099/2026, pronuncia:Corte di Cassazione — civile|29100/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Previdenza e assistenza
+event_id: 5a484b80cc2b0e750ec8
+scheda: ist-cc-previdenza-e-dell-assistenza
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|159/2025, pronuncia:Corte costituzionale|173/2018, pronuncia:Corte costituzionale|51/1977, pronuncia:Corte di Cassazione — civile|21017/2026, pronuncia:Corte di Cassazione — civile|26356/2026, pronuncia:Corte di Cassazione — civile|28349/2026
+fonti_tolte: pronuncia:Corte costituzionale|159/2025, pronuncia:Corte costituzionale|173/2018, pronuncia:Corte costituzionale|51/1977, pronuncia:Corte di Cassazione — civile|21017/2026, pronuncia:Corte di Cassazione — civile|26356/2026, pronuncia:Corte di Cassazione — civile|28349/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Estinzione del rapporto di lavoro
+event_id: 00b55f5186a4f12ad2cf
+scheda: ist-cc-estinzione-del-rapporto-di-lavoro
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|141/2025, pronuncia:Corte costituzionale|44/2024, pronuncia:Corte di Cassazione — civile|24615/2026, pronuncia:Corte di Cassazione — civile|24668/2026, pronuncia:Corte di Cassazione — civile|24671/2026, pronuncia:Corte di Cassazione — civile|29439/2026
+fonti_tolte: pronuncia:Corte costituzionale|141/2025, pronuncia:Corte costituzionale|44/2024, pronuncia:Corte di Cassazione — civile|24615/2026, pronuncia:Corte di Cassazione — civile|24668/2026, pronuncia:Corte di Cassazione — civile|24671/2026, pronuncia:Corte di Cassazione — civile|29439/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Rapporto di lavoro: disposizioni finali
+event_id: fd65af508db3d7a09b7a
+scheda: ist-cc-rapporto-di-lavoro-disposizioni-finali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|192/1983, pronuncia:Corte costituzionale|61/2023, pronuncia:Corte costituzionale|8/2023, pronuncia:Corte di Cassazione — civile|1471/2024, pronuncia:Corte di Cassazione — civile|28750/2026, pronuncia:Corte di Cassazione — civile|28836/2026
+fonti_tolte: pronuncia:Corte costituzionale|192/1983, pronuncia:Corte costituzionale|61/2023, pronuncia:Corte costituzionale|8/2023, pronuncia:Corte di Cassazione — civile|1471/2024, pronuncia:Corte di Cassazione — civile|28750/2026, pronuncia:Corte di Cassazione — civile|28836/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Tirocinio (c.c., artt. 2130-2134)
+event_id: 453e5729f2c8a0fa99ef
+scheda: ist-cc-tirocinio
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|14/1970, pronuncia:Corte costituzionale|169/1973
+fonti_tolte: pronuncia:Corte costituzionale|14/1970, pronuncia:Corte costituzionale|169/1973
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Registro delle imprese
+event_id: d034234a721c0f005c8f
+scheda: ist-cc-registro-delle-imprese
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|361/2001, pronuncia:Corte costituzionale|477/2000, pronuncia:Corte costituzionale|6/1956, pronuncia:Corte di Cassazione — civile|22470/2026, pronuncia:Corte di Cassazione — civile|27541/2026, pronuncia:Corte di Cassazione — civile|28669/2026
+fonti_tolte: pronuncia:Corte costituzionale|361/2001, pronuncia:Corte costituzionale|477/2000, pronuncia:Corte costituzionale|6/1956, pronuncia:Corte di Cassazione — civile|22470/2026, pronuncia:Corte di Cassazione — civile|27541/2026, pronuncia:Corte di Cassazione — civile|28669/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Rappresentanza (disposizioni particolari per le imprese commerciali)
+event_id: 4755e9c3afbf3baaef49
+scheda: ist-cc-rappresentanza-disposizioni-particolari-per-le-imprese-commerciali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|20190/2025, pronuncia:Corte di Cassazione — penale|26328/2026, pronuncia:Corte di Cassazione — penale|28869/2026, pronuncia:Corte di Cassazione — penale|2908/2024
+fonti_tolte: pronuncia:Corte di Cassazione — civile|20190/2025, pronuncia:Corte di Cassazione — penale|26328/2026, pronuncia:Corte di Cassazione — penale|28869/2026, pronuncia:Corte di Cassazione — penale|2908/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Scritture contabili
+event_id: 4efc9abe73674448acdc
+scheda: ist-cc-scritture-contabili
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|129/1987, pronuncia:Corte di Cassazione — civile|10690/2025, pronuncia:Corte di Cassazione — civile|5240/2024, pronuncia:Corte di Cassazione — civile|8722/2026, pronuncia:Corte di Cassazione — penale|34241/2024, pronuncia:Corte di Cassazione — penale|38163/2026
+fonti_tolte: pronuncia:Corte costituzionale|129/1987, pronuncia:Corte di Cassazione — civile|10690/2025, pronuncia:Corte di Cassazione — civile|5240/2024, pronuncia:Corte di Cassazione — civile|8722/2026, pronuncia:Corte di Cassazione — penale|34241/2024, pronuncia:Corte di Cassazione — penale|38163/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Lavoro autonomo: disposizioni generali
+event_id: 5897f48cf51cfb217762
+scheda: ist-cc-lavoro-autonomo-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|101/2022, pronuncia:Corte costituzionale|167/2022, pronuncia:Corte costituzionale|192/2015, pronuncia:Corte costituzionale|234/2022, pronuncia:Corte di Cassazione — civile|14473/2026, pronuncia:Corte di Cassazione — civile|25638/2026
+fonti_tolte: pronuncia:Corte costituzionale|101/2022, pronuncia:Corte costituzionale|167/2022, pronuncia:Corte costituzionale|192/2015, pronuncia:Corte costituzionale|234/2022, pronuncia:Corte di Cassazione — civile|14473/2026, pronuncia:Corte di Cassazione — civile|25638/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Professioni intellettuali
+event_id: 7b0d6931c3e38c00e566
+scheda: ist-cc-professioni-intellettuali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|138/2009, pronuncia:Corte costituzionale|144/1995, pronuncia:Corte costituzionale|443/2007, pronuncia:Corte di Cassazione — civile|16396/2026, pronuncia:Corte di Cassazione — civile|18947/2026, pronuncia:Corte di Cassazione — civile|27464/2026
+fonti_tolte: pronuncia:Corte costituzionale|138/2009, pronuncia:Corte costituzionale|144/1995, pronuncia:Corte costituzionale|443/2007, pronuncia:Corte di Cassazione — civile|16396/2026, pronuncia:Corte di Cassazione — civile|18947/2026, pronuncia:Corte di Cassazione — civile|27464/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Lavoro subordinato in particolari rapporti: disposizioni generali
+event_id: b0e21633d39b8792905a
+scheda: ist-cc-lavoro-subordinato-in-particolari-rapporti-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|135/1969
+fonti_tolte: pronuncia:Corte costituzionale|135/1969
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Lavoro domestico
+event_id: d35891c34ab8dcf2c283
+scheda: ist-cc-lavoro-domestico
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|135/1969, pronuncia:Corte costituzionale|27/1976, pronuncia:Corte costituzionale|486/1988, pronuncia:Corte costituzionale|86/1994, pronuncia:Corte di Cassazione — civile|1265/2025, pronuncia:Corte di Cassazione — civile|15527/2025
+fonti_tolte: pronuncia:Corte costituzionale|135/1969, pronuncia:Corte costituzionale|27/1976, pronuncia:Corte costituzionale|486/1988, pronuncia:Corte costituzionale|86/1994, pronuncia:Corte di Cassazione — civile|1265/2025, pronuncia:Corte di Cassazione — civile|15527/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Società semplice: disposizioni generali
+event_id: 6c2c381085c4ebe8887c
+scheda: ist-cc-societa-semplice-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|16504/2024
+fonti_tolte: pronuncia:Corte di Cassazione — civile|16504/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Rapporti tra i soci
+event_id: 36e94d129fe0154f664d
+scheda: ist-cc-rapporti-tra-i-soci
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|15479/2026, pronuncia:Corte di Cassazione — civile|7105/2025, pronuncia:Corte di Cassazione — civile|8779/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|15479/2026, pronuncia:Corte di Cassazione — civile|7105/2025, pronuncia:Corte di Cassazione — civile|8779/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Rapporti con i terzi
+event_id: 372e9ed4c4bfd77aaade
+scheda: ist-cc-rapporti-con-i-terzi
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|10620/2026, pronuncia:Corte di Cassazione — civile|1762/2026, pronuncia:Corte di Cassazione — civile|20674/2026, pronuncia:Corte di Cassazione — civile|27342/2026, pronuncia:Corte di Cassazione — civile|27889/2026, pronuncia:Corte di Cassazione — civile|5052/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|10620/2026, pronuncia:Corte di Cassazione — civile|1762/2026, pronuncia:Corte di Cassazione — civile|20674/2026, pronuncia:Corte di Cassazione — civile|27342/2026, pronuncia:Corte di Cassazione — civile|27889/2026, pronuncia:Corte di Cassazione — civile|5052/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Scioglimento della società
+event_id: 9c4b1df7bc6f69485de2
+scheda: ist-cc-scioglimento-della-societa
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|248/2026, pronuncia:Corte di Cassazione — civile|34336/2022
+fonti_tolte: pronuncia:Corte di Cassazione — civile|248/2026, pronuncia:Corte di Cassazione — civile|34336/2022
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Scioglimento del rapporto sociale limitatamente a un socio
+event_id: 2f2c446c34004d3e9938
+scheda: ist-cc-scioglimento-del-rapporto-sociale-limitatamente-a-un-socio
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|13030/2026, pronuncia:Corte di Cassazione — civile|15087/2025, pronuncia:Corte di Cassazione — civile|15479/2026, pronuncia:Corte di Cassazione — civile|24256/2026, pronuncia:Corte di Cassazione — civile|29036/2025, pronuncia:Corte di Cassazione — civile|29775/2023
+fonti_tolte: pronuncia:Corte di Cassazione — civile|13030/2026, pronuncia:Corte di Cassazione — civile|15087/2025, pronuncia:Corte di Cassazione — civile|15479/2026, pronuncia:Corte di Cassazione — civile|24256/2026, pronuncia:Corte di Cassazione — civile|29036/2025, pronuncia:Corte di Cassazione — civile|29775/2023
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Società in nome collettivo
+event_id: dfd39600af2c3f6f06a0
+scheda: ist-cc-societa-in-nome-collettivo
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|125/1998, pronuncia:Corte di Cassazione — civile|27889/2026, pronuncia:Corte di Cassazione — civile|28912/2026, pronuncia:Corte di Cassazione — penale|31690/2024
+fonti_tolte: pronuncia:Corte costituzionale|125/1998, pronuncia:Corte di Cassazione — civile|27889/2026, pronuncia:Corte di Cassazione — civile|28912/2026, pronuncia:Corte di Cassazione — penale|31690/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Società in accomandita semplice
+event_id: 24061bc7778c75267227
+scheda: ist-cc-societa-in-accomandita-semplice
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|11190/2026, pronuncia:Corte di Cassazione — civile|16844/2026, pronuncia:Corte di Cassazione — civile|27558/2026, pronuncia:Corte di Cassazione — civile|28176/2026, pronuncia:Corte di Cassazione — civile|30875/2024
+fonti_tolte: pronuncia:Corte di Cassazione — civile|11190/2026, pronuncia:Corte di Cassazione — civile|16844/2026, pronuncia:Corte di Cassazione — civile|27558/2026, pronuncia:Corte di Cassazione — civile|28176/2026, pronuncia:Corte di Cassazione — civile|30875/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Società per azioni: disposizioni generali
+event_id: f5e6598fe717399682eb
+scheda: ist-cc-societa-per-azioni-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|35/1992, pronuncia:Corte di Cassazione — civile|28416/2026, pronuncia:Corte di Cassazione — civile|4347/2022, pronuncia:Corte di Cassazione — civile|5420/2022, pronuncia:Corte di Cassazione — civile|9434/2023, pronuncia:Corte di Cassazione — penale|13299/2025
+fonti_tolte: pronuncia:Corte costituzionale|35/1992, pronuncia:Corte di Cassazione — civile|28416/2026, pronuncia:Corte di Cassazione — civile|4347/2022, pronuncia:Corte di Cassazione — civile|5420/2022, pronuncia:Corte di Cassazione — civile|9434/2023, pronuncia:Corte di Cassazione — penale|13299/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Patti parasociali
+event_id: 66ee834993a3037267f0
+scheda: ist-cc-patti-parasociali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|11494/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|11494/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Conferimenti (c.c., artt. 2342-2345)
+event_id: 5d7db7d8d9c02fa5b3ab
+scheda: ist-cc-conferimenti
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|10742/2024, pronuncia:Corte di Cassazione — civile|23258/2024, pronuncia:Corte di Cassazione — civile|31126/2023, pronuncia:Corte di Cassazione — civile|4034/2023, pronuncia:Corte di Cassazione — penale|19120/2026, pronuncia:Corte di Cassazione — penale|42447/2024
+fonti_tolte: pronuncia:Corte di Cassazione — civile|10742/2024, pronuncia:Corte di Cassazione — civile|23258/2024, pronuncia:Corte di Cassazione — civile|31126/2023, pronuncia:Corte di Cassazione — civile|4034/2023, pronuncia:Corte di Cassazione — penale|19120/2026, pronuncia:Corte di Cassazione — penale|42447/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Azioni e di altri strumenti finanziari partecipativi
+event_id: 18b4cb30e57f9f9af13e
+scheda: ist-cc-azioni-e-di-altri-strumenti-finanziari-partecipativi
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|11357/2024, pronuncia:Corte di Cassazione — civile|15875/2026, pronuncia:Corte di Cassazione — civile|30903/2025, pronuncia:Corte di Cassazione — civile|9221/2025, pronuncia:Corte di Cassazione — penale|33297/2023
+fonti_tolte: pronuncia:Corte di Cassazione — civile|11357/2024, pronuncia:Corte di Cassazione — civile|15875/2026, pronuncia:Corte di Cassazione — civile|30903/2025, pronuncia:Corte di Cassazione — civile|9221/2025, pronuncia:Corte di Cassazione — penale|33297/2023
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Assemblea (c.c., artt. 2363-2379-ter)
+event_id: 5307fdf74bc5b9625727
+scheda: ist-cc-assemblea
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|321/2007, pronuncia:Corte costituzionale|409/1992, pronuncia:Corte costituzionale|69/2009, pronuncia:Corte di Cassazione — civile|14547/2026, pronuncia:Corte di Cassazione — civile|15159/2026, pronuncia:Corte di Cassazione — civile|4346/2022
+fonti_tolte: pronuncia:Corte costituzionale|321/2007, pronuncia:Corte costituzionale|409/1992, pronuncia:Corte costituzionale|69/2009, pronuncia:Corte di Cassazione — civile|14547/2026, pronuncia:Corte di Cassazione — civile|15159/2026, pronuncia:Corte di Cassazione — civile|4346/2022
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Amministrazione e controllo: disposizioni generali
+event_id: ba12a7c55db6c229e89d
+scheda: ist-cc-amministrazione-e-del-controllo-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28196/2024, pronuncia:Corte costituzionale|441/1994, pronuncia:Corte di Cassazione — civile|15679/2026, pronuncia:Corte di Cassazione — civile|28117/2026, pronuncia:Corte di Cassazione — penale|1133/2022, pronuncia:Corte di Cassazione — penale|25393/2026, pronuncia:Corte di Cassazione — penale|37181/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|28196/2024
+fonti_tolte: pronuncia:Corte costituzionale|441/1994, pronuncia:Corte di Cassazione — civile|15679/2026, pronuncia:Corte di Cassazione — civile|28117/2026, pronuncia:Corte di Cassazione — penale|1133/2022, pronuncia:Corte di Cassazione — penale|25393/2026, pronuncia:Corte di Cassazione — penale|37181/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Sistema con collegio sindacale
+event_id: 6478fa8c774aa62cab81
+scheda: ist-cc-sistema-con-collegio-sindacale
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Bilancio (c.c., artt. 2423-2435-ter)
+event_id: 6c4443ba394dc3b5817d
+scheda: ist-cc-bilancio
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|16099/2026, pronuncia:Corte di Cassazione — civile|16865/2026, pronuncia:Corte di Cassazione — civile|26013/2026, pronuncia:Corte di Cassazione — civile|26014/2026, pronuncia:Corte di Cassazione — civile|27997/2026, pronuncia:Corte di Cassazione — civile|28005/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|16099/2026, pronuncia:Corte di Cassazione — civile|16865/2026, pronuncia:Corte di Cassazione — civile|26013/2026, pronuncia:Corte di Cassazione — civile|26014/2026, pronuncia:Corte di Cassazione — civile|27997/2026, pronuncia:Corte di Cassazione — civile|28005/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Modificazioni dello statuto
+event_id: 40d8f6ad66d2e65575f2
+scheda: ist-cc-modificazioni-dello-statuto
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|115/1969, pronuncia:Corte costituzionale|29/1997, pronuncia:Corte di Cassazione — civile|15087/2025, pronuncia:Corte di Cassazione — civile|21939/2026, pronuncia:Corte di Cassazione — civile|2819/2026, pronuncia:Corte di Cassazione — penale|26323/2026
+fonti_tolte: pronuncia:Corte costituzionale|115/1969, pronuncia:Corte costituzionale|29/1997, pronuncia:Corte di Cassazione — civile|15087/2025, pronuncia:Corte di Cassazione — civile|21939/2026, pronuncia:Corte di Cassazione — civile|2819/2026, pronuncia:Corte di Cassazione — penale|26323/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Società in accomandita per azioni
+event_id: 3dcca8b14d9406dbe07d
+scheda: ist-cc-societa-in-accomandita-per-azioni
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|14592/2022, pronuncia:Corte di Cassazione — civile|8559/2024, pronuncia:Corte costituzionale|481/2005, pronuncia:Corte di Cassazione — civile|19072/2023, pronuncia:Corte di Cassazione — civile|22251/2024, pronuncia:Corte di Cassazione — civile|2411/2025
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|14592/2022, pronuncia:Corte di Cassazione — civile|8559/2024
+fonti_tolte: pronuncia:Corte costituzionale|481/2005, pronuncia:Corte di Cassazione — civile|19072/2023, pronuncia:Corte di Cassazione — civile|22251/2024, pronuncia:Corte di Cassazione — civile|2411/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Società a responsabilità limitata: disposizioni generali
+event_id: ad1db801a06e020f7b18
+scheda: ist-cc-societa-a-responsabilita-limitata-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|15087/2022, pronuncia:Corte di Cassazione — civile|26806/2026, pronuncia:Corte di Cassazione — civile|29048/2026, pronuncia:Corte di Cassazione — penale|20000/2026, pronuncia:Corte di Cassazione — penale|5109/2024
+fonti_tolte: pronuncia:Corte di Cassazione — civile|15087/2022, pronuncia:Corte di Cassazione — civile|26806/2026, pronuncia:Corte di Cassazione — civile|29048/2026, pronuncia:Corte di Cassazione — penale|20000/2026, pronuncia:Corte di Cassazione — penale|5109/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Conferimenti e quote
+event_id: 7505bb4efa06bab6dda2
+scheda: ist-cc-conferimenti-e-delle-quote
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|15641/2026, pronuncia:Corte di Cassazione — civile|17679/2026, pronuncia:Corte di Cassazione — civile|19189/2026, pronuncia:Corte di Cassazione — civile|22089/2026, pronuncia:Corte di Cassazione — civile|23365/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|15641/2026, pronuncia:Corte di Cassazione — civile|17679/2026, pronuncia:Corte di Cassazione — civile|19189/2026, pronuncia:Corte di Cassazione — civile|22089/2026, pronuncia:Corte di Cassazione — civile|23365/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Amministrazione della società e controlli
+event_id: 01682ca6db055815a2cd
+scheda: ist-cc-amministrazione-della-societa-e-dei-controlli
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|116/2014, pronuncia:Corte costituzionale|481/2005, pronuncia:Corte di Cassazione — civile|1390/2026, pronuncia:Corte di Cassazione — civile|15798/2026, pronuncia:Corte di Cassazione — civile|21807/2026, pronuncia:Corte di Cassazione — civile|5540/2025
+fonti_tolte: pronuncia:Corte costituzionale|116/2014, pronuncia:Corte costituzionale|481/2005, pronuncia:Corte di Cassazione — civile|1390/2026, pronuncia:Corte di Cassazione — civile|15798/2026, pronuncia:Corte di Cassazione — civile|21807/2026, pronuncia:Corte di Cassazione — civile|5540/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Decisioni dei soci
+event_id: b560a769ec13ee9f2f60
+scheda: ist-cc-decisioni-dei-soci
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|223/2013, pronuncia:Corte di Cassazione — civile|17688/2026, pronuncia:Corte di Cassazione — civile|23547/2026, pronuncia:Corte di Cassazione — civile|24244/2026, pronuncia:Corte di Cassazione — civile|7162/2026
+fonti_tolte: pronuncia:Corte costituzionale|223/2013, pronuncia:Corte di Cassazione — civile|17688/2026, pronuncia:Corte di Cassazione — civile|23547/2026, pronuncia:Corte di Cassazione — civile|24244/2026, pronuncia:Corte di Cassazione — civile|7162/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Modificazioni dell'atto costitutivo (società a responsabilità limitata)
+event_id: 1adaf7e7d85db9bbde6f
+scheda: ist-cc-modificazioni-dell-atto-costitutivo-societa-a-responsabilita-limita
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|2338/2023, pronuncia:Corte di Cassazione — civile|32224/2025, pronuncia:Corte di Cassazione — penale|33465/2024, pronuncia:Corte di Cassazione — penale|40460/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|2338/2023, pronuncia:Corte di Cassazione — civile|32224/2025, pronuncia:Corte di Cassazione — penale|33465/2024, pronuncia:Corte di Cassazione — penale|40460/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Scioglimento e liquidazione delle società di capitali
+event_id: 4c9de01f98d916f0ae38
+scheda: ist-cc-scioglimento-e-liquidazione-delle-societa-di-capitali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|11745/2025, pronuncia:Corte costituzionale|172/2006, pronuncia:Corte di Cassazione — civile|171/2026, pronuncia:Corte di Cassazione — civile|20552/2026, pronuncia:Corte di Cassazione — civile|23877/2026, pronuncia:Corte di Cassazione — civile|28117/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|11745/2025
+fonti_tolte: pronuncia:Corte costituzionale|172/2006, pronuncia:Corte di Cassazione — civile|171/2026, pronuncia:Corte di Cassazione — civile|20552/2026, pronuncia:Corte di Cassazione — civile|23877/2026, pronuncia:Corte di Cassazione — civile|28117/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Direzione e coordinamento di società
+event_id: 70565cf888a9de7f7c70
+scheda: ist-cc-direzione-e-coordinamento-di-societa
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|2256/2024, pronuncia:Corte di Cassazione — civile|28117/2026, pronuncia:Corte di Cassazione — civile|9906/2026, pronuncia:Corte di Cassazione — civile|9907/2026, pronuncia:Corte di Cassazione — penale|38161/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|2256/2024, pronuncia:Corte di Cassazione — civile|28117/2026, pronuncia:Corte di Cassazione — civile|9906/2026, pronuncia:Corte di Cassazione — civile|9907/2026, pronuncia:Corte di Cassazione — penale|38161/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Trasformazione (c.c., artt. 2498-2500-novies)
+event_id: 8f248682ff0d54f2bb48
+scheda: ist-cc-trasformazione
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|319/2000, pronuncia:Corte costituzionale|409/1992, pronuncia:Corte costituzionale|47/1995, pronuncia:Corte di Cassazione — civile|14000/2026, pronuncia:Corte di Cassazione — civile|32591/2022, pronuncia:Corte di Cassazione — penale|27586/2026
+fonti_tolte: pronuncia:Corte costituzionale|319/2000, pronuncia:Corte costituzionale|409/1992, pronuncia:Corte costituzionale|47/1995, pronuncia:Corte di Cassazione — civile|14000/2026, pronuncia:Corte di Cassazione — civile|32591/2022, pronuncia:Corte di Cassazione — penale|27586/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Fusione delle società
+event_id: f3c75dbf83d10db4c249
+scheda: ist-cc-fusione-delle-societa
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|18451/2026, pronuncia:Corte di Cassazione — civile|2033/2026, pronuncia:Corte di Cassazione — penale|27942/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|18451/2026, pronuncia:Corte di Cassazione — civile|2033/2026, pronuncia:Corte di Cassazione — penale|27942/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Scissione delle società
+event_id: 5591bbd30554fa1e9cdb
+scheda: ist-cc-scissione-delle-societa
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|90/2018, pronuncia:Corte di Cassazione — civile|23313/2026, pronuncia:Corte di Cassazione — civile|24723/2026, pronuncia:Corte di Cassazione — civile|32551/2025, pronuncia:Corte di Cassazione — penale|19120/2026
+fonti_tolte: pronuncia:Corte costituzionale|90/2018, pronuncia:Corte di Cassazione — civile|23313/2026, pronuncia:Corte di Cassazione — civile|24723/2026, pronuncia:Corte di Cassazione — civile|32551/2025, pronuncia:Corte di Cassazione — penale|19120/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Disposizioni generali. Cooperative a mutualità prevalente
+event_id: 74d23abae0a44bed715d
+scheda: ist-cc-disposizioni-generali-cooperative-a-mutualita-prevalente
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|116/2025, pronuncia:Corte costituzionale|131/2020, pronuncia:Corte di Cassazione — civile|10926/2026, pronuncia:Corte di Cassazione — civile|34631/2025, pronuncia:Corte di Cassazione — civile|7002/2026, pronuncia:Corte di Cassazione — civile|8113/2026
+fonti_tolte: pronuncia:Corte costituzionale|116/2025, pronuncia:Corte costituzionale|131/2020, pronuncia:Corte di Cassazione — civile|10926/2026, pronuncia:Corte di Cassazione — civile|34631/2025, pronuncia:Corte di Cassazione — civile|7002/2026, pronuncia:Corte di Cassazione — civile|8113/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Modificazioni dell'atto costitutivo (società cooperative)
+event_id: 948da8c4c3ed381fb3ad
+scheda: ist-cc-modificazioni-dell-atto-costitutivo-societa-cooperative
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|8001/2023, pronuncia:Corte di Cassazione — civile|991/2024
+fonti_tolte: pronuncia:Corte di Cassazione — civile|8001/2023, pronuncia:Corte di Cassazione — civile|991/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Azienda: disposizioni generali (c.c., artt. 2555-2562)
+event_id: 5f397091143eb16315ef
+scheda: ist-cc-azienda-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|227/2015, pronuncia:Corte di Cassazione — civile|28400/2026, pronuncia:Corte di Cassazione — civile|28408/2026, pronuncia:Corte di Cassazione — civile|28495/2026, pronuncia:Corte di Cassazione — civile|28859/2026, pronuncia:Corte di Cassazione — penale|31425/2026
+fonti_tolte: pronuncia:Corte costituzionale|227/2015, pronuncia:Corte di Cassazione — civile|28400/2026, pronuncia:Corte di Cassazione — civile|28408/2026, pronuncia:Corte di Cassazione — civile|28495/2026, pronuncia:Corte di Cassazione — civile|28859/2026, pronuncia:Corte di Cassazione — penale|31425/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Ditta e insegna
+event_id: 1512bc4f015d5192a591
+scheda: ist-cc-ditta-e-dell-insegna
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|362/1998, pronuncia:Corte di Cassazione — civile|21265/2022
+fonti_tolte: pronuncia:Corte costituzionale|362/1998, pronuncia:Corte di Cassazione — civile|21265/2022
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Marchio (c.c., artt. 2569-2574)
+event_id: 5b2878ab976c38ca9ba1
+scheda: ist-cc-marchio
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|206/2009, pronuncia:Corte costituzionale|44/1967, pronuncia:Corte costituzionale|75/2023, pronuncia:Corte di Cassazione — civile|5866/2024, pronuncia:Corte di Cassazione — penale|37165/2024
+fonti_tolte: pronuncia:Corte costituzionale|206/2009, pronuncia:Corte costituzionale|44/1967, pronuncia:Corte costituzionale|75/2023, pronuncia:Corte di Cassazione — civile|5866/2024, pronuncia:Corte di Cassazione — penale|37165/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Diritto di autore sulle opere dell'ingegno letterarie e artistiche
+event_id: 03f3c0d23bac1e1d2fb1
+scheda: ist-cc-diritto-di-autore-sulle-opere-dell-ingegno-letterarie-e-artistiche
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|24636/2023, pronuncia:Corte di Cassazione — civile|32926/2022, pronuncia:Corte di Cassazione — civile|33100/2023
+fonti_tolte: pronuncia:Corte di Cassazione — civile|24636/2023, pronuncia:Corte di Cassazione — civile|32926/2022, pronuncia:Corte di Cassazione — civile|33100/2023
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Concorrenza sleale
+event_id: 2887642302adc03a57ac
+scheda: ist-cc-concorrenza-sleale
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|241/1990, pronuncia:Corte costituzionale|477/2000, pronuncia:Corte di Cassazione — civile|22439/2026, pronuncia:Corte di Cassazione — civile|22603/2026, pronuncia:Corte di Cassazione — civile|29426/2026
+fonti_tolte: pronuncia:Corte costituzionale|241/1990, pronuncia:Corte costituzionale|477/2000, pronuncia:Corte di Cassazione — civile|22439/2026, pronuncia:Corte di Cassazione — civile|22603/2026, pronuncia:Corte di Cassazione — civile|29426/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Falsità (c.c., artt. 2621-2625)
+event_id: 328bf415f0282d1f4d33
+scheda: ist-cc-falsita
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|70/2006, pronuncia:Corte di Cassazione — penale|17833/2022, pronuncia:Corte di Cassazione — penale|32898/2026, pronuncia:Corte di Cassazione — penale|33942/2026, pronuncia:Corte di Cassazione — penale|36334/2024
+fonti_tolte: pronuncia:Corte costituzionale|70/2006, pronuncia:Corte di Cassazione — penale|17833/2022, pronuncia:Corte di Cassazione — penale|32898/2026, pronuncia:Corte di Cassazione — penale|33942/2026, pronuncia:Corte di Cassazione — penale|36334/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Illeciti commessi dagli amministratori
+event_id: 38698cab959b1e479615
+scheda: ist-cc-illeciti-commessi-dagli-amministratori
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|10573/2025, pronuncia:Corte di Cassazione — penale|27569/2025, pronuncia:Corte di Cassazione — penale|30020/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|10573/2025, pronuncia:Corte di Cassazione — penale|27569/2025, pronuncia:Corte di Cassazione — penale|30020/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Altri illeciti, circostanze attenuanti e misure di sicurezza patrimoniali
+event_id: 888601253d90557a605f
+scheda: ist-cc-altri-illeciti-delle-circostanze-attenuanti-e-delle-misure-di-sicur
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|129/2026, pronuncia:Corte di Cassazione — penale|31061/2026, pronuncia:Corte di Cassazione — penale|32282/2023, pronuncia:Corte di Cassazione — penale|38636/2026
+fonti_tolte: pronuncia:Corte costituzionale|129/2026, pronuncia:Corte di Cassazione — penale|31061/2026, pronuncia:Corte di Cassazione — penale|32282/2023, pronuncia:Corte di Cassazione — penale|38636/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Trascrizione degli atti relativi ai beni immobili
+event_id: 1a2b14f24a3bcb946cd6
+scheda: ist-cc-trascrizione-degli-atti-relativi-ai-beni-immobili
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|151/2026, pronuncia:Corte costituzionale|318/2009, pronuncia:Corte costituzionale|50/2017, pronuncia:Corte di Cassazione — civile|28451/2026, pronuncia:Corte di Cassazione — civile|28677/2026
+fonti_tolte: pronuncia:Corte costituzionale|151/2026, pronuncia:Corte costituzionale|318/2009, pronuncia:Corte costituzionale|50/2017, pronuncia:Corte di Cassazione — civile|28451/2026, pronuncia:Corte di Cassazione — civile|28677/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Prove: disposizioni generali (c.c., artt. 2697-2698)
+event_id: b5041a37d7810aec69b3
+scheda: ist-cc-prove-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|158/2020
+fonti_tolte: pronuncia:Corte costituzionale|158/2020
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Atto pubblico
+event_id: bb237b48af7ff4397fa3
+scheda: ist-cc-atto-pubblico
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|3/2015, pronuncia:Corte costituzionale|394/2006
+fonti_tolte: pronuncia:Corte costituzionale|3/2015, pronuncia:Corte costituzionale|394/2006
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Scrittura privata
+event_id: 108c9cc2508fd26578a8
+scheda: ist-cc-scrittura-privata
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|16/1957, pronuncia:Corte di Cassazione — civile|28561/2026, pronuncia:Corte di Cassazione — civile|28677/2026, pronuncia:Corte di Cassazione — civile|29106/2026, pronuncia:Corte di Cassazione — civile|29320/2026
+fonti_tolte: pronuncia:Corte costituzionale|16/1957, pronuncia:Corte di Cassazione — civile|28561/2026, pronuncia:Corte di Cassazione — civile|28677/2026, pronuncia:Corte di Cassazione — civile|29106/2026, pronuncia:Corte di Cassazione — civile|29320/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Riproduzioni meccaniche
+event_id: 9c7c8a5e0eda69b9416a
+scheda: ist-cc-riproduzioni-meccaniche
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|29066/2026, pronuncia:Corte di Cassazione — civile|29596/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|29066/2026, pronuncia:Corte di Cassazione — civile|29596/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Prova testimoniale
+event_id: e2f49c4597b7eb0fdd77
+scheda: ist-cc-prova-testimoniale
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|103/1983, pronuncia:Corte costituzionale|115/1997, pronuncia:Corte di Cassazione — civile|22424/2026, pronuncia:Corte di Cassazione — civile|28018/2026, pronuncia:Corte di Cassazione — civile|29167/2026
+fonti_tolte: pronuncia:Corte costituzionale|103/1983, pronuncia:Corte costituzionale|115/1997, pronuncia:Corte di Cassazione — civile|22424/2026, pronuncia:Corte di Cassazione — civile|28018/2026, pronuncia:Corte di Cassazione — civile|29167/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Presunzioni (c.c., artt. 2727-2729)
+event_id: 0d4c99fb09a0cc609841
+scheda: ist-cc-presunzioni
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|112/1970, pronuncia:Corte costituzionale|55/2026, pronuncia:Corte costituzionale|93/1976, pronuncia:Corte di Cassazione — civile|25253/2026, pronuncia:Corte di Cassazione — civile|29484/2026, pronuncia:Corte di Cassazione — civile|29496/2026
+fonti_tolte: pronuncia:Corte costituzionale|112/1970, pronuncia:Corte costituzionale|55/2026, pronuncia:Corte costituzionale|93/1976, pronuncia:Corte di Cassazione — civile|25253/2026, pronuncia:Corte di Cassazione — civile|29484/2026, pronuncia:Corte di Cassazione — civile|29496/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Confessione (c.c., artt. 2730-2735)
+event_id: 11c0a549deca4c0d8759
+scheda: ist-cc-confessione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|21267/2026, pronuncia:Corte di Cassazione — civile|21435/2026, pronuncia:Corte di Cassazione — civile|23778/2026, pronuncia:Corte di Cassazione — civile|28277/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|21267/2026, pronuncia:Corte di Cassazione — civile|21435/2026, pronuncia:Corte di Cassazione — civile|23778/2026, pronuncia:Corte di Cassazione — civile|28277/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Giuramento (prove)
+event_id: eb1035c502a259fed470
+scheda: ist-cc-giuramento-prove
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|7/1972, pronuncia:Corte di Cassazione — civile|1240/2026, pronuncia:Corte di Cassazione — civile|21596/2025, pronuncia:Corte di Cassazione — civile|25442/2023, pronuncia:Corte di Cassazione — civile|33400/2022, pronuncia:Corte di Cassazione — penale|11020/2026
+fonti_tolte: pronuncia:Corte costituzionale|7/1972, pronuncia:Corte di Cassazione — civile|1240/2026, pronuncia:Corte di Cassazione — civile|21596/2025, pronuncia:Corte di Cassazione — civile|25442/2023, pronuncia:Corte di Cassazione — civile|33400/2022, pronuncia:Corte di Cassazione — penale|11020/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Responsabilità patrimoniale, cause di prelazione e conservazione della garanzia patrimoniale: disposizioni generali
+event_id: 24681efa44df510800e3
+scheda: ist-cc-responsabilita-patrimoniale-delle-cause-di-prelazione-e-della-conse
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|126/2026, pronuncia:Corte costituzionale|167/2022, pronuncia:Corte costituzionale|221/2023, pronuncia:Corte costituzionale|6/2024, pronuncia:Corte di Cassazione — civile|28677/2026, pronuncia:Corte di Cassazione — civile|28954/2026
+fonti_tolte: pronuncia:Corte costituzionale|126/2026, pronuncia:Corte costituzionale|167/2022, pronuncia:Corte costituzionale|221/2023, pronuncia:Corte costituzionale|6/2024, pronuncia:Corte di Cassazione — civile|28677/2026, pronuncia:Corte di Cassazione — civile|28954/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Privilegi: disposizioni generali (c.c., artt. 2745-2750)
+event_id: dae260c70517022a150e
+scheda: ist-cc-privilegi-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|7337/2024, pronuncia:Corte costituzionale|101/2022, pronuncia:Corte costituzionale|167/2022, pronuncia:Corte costituzionale|287/1991, pronuncia:Corte costituzionale|94/2015, pronuncia:Corte di Cassazione — civile|31585/2024
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|7337/2024
+fonti_tolte: pronuncia:Corte costituzionale|101/2022, pronuncia:Corte costituzionale|167/2022, pronuncia:Corte costituzionale|287/1991, pronuncia:Corte costituzionale|94/2015, pronuncia:Corte di Cassazione — civile|31585/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Privilegi generali sui mobili
+event_id: 94a1e3fcba8ac6086e99
+scheda: ist-cc-privilegi-generali-sui-mobili
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|55/1996, pronuncia:Corte costituzionale|80/2024, pronuncia:Corte costituzionale|90/2018, pronuncia:Corte di Cassazione — civile|26356/2026, pronuncia:Corte di Cassazione — civile|35314/2023, pronuncia:Corte di Cassazione — penale|8099/2026
+fonti_tolte: pronuncia:Corte costituzionale|55/1996, pronuncia:Corte costituzionale|80/2024, pronuncia:Corte costituzionale|90/2018, pronuncia:Corte di Cassazione — civile|26356/2026, pronuncia:Corte di Cassazione — civile|35314/2023, pronuncia:Corte di Cassazione — penale|8099/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Privilegi sopra gli immobili
+event_id: 793a24aecf371c3477c1
+scheda: ist-cc-privilegi-sopra-gli-immobili
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|25/1984, pronuncia:Corte costituzionale|51/1982, pronuncia:Corte di Cassazione — civile|19314/2024, pronuncia:Corte di Cassazione — civile|22885/2026, pronuncia:Corte di Cassazione — civile|24023/2026, pronuncia:Corte di Cassazione — civile|30640/2024
+fonti_tolte: pronuncia:Corte costituzionale|25/1984, pronuncia:Corte costituzionale|51/1982, pronuncia:Corte di Cassazione — civile|19314/2024, pronuncia:Corte di Cassazione — civile|22885/2026, pronuncia:Corte di Cassazione — civile|24023/2026, pronuncia:Corte di Cassazione — civile|30640/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Ordine dei privilegi
+event_id: 08ada371241db0061e95
+scheda: ist-cc-ordine-dei-privilegi
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|1/2000, pronuncia:Corte costituzionale|113/2004, pronuncia:Corte di Cassazione — civile|26364/2026, pronuncia:Corte di Cassazione — penale|31243/2026
+fonti_tolte: pronuncia:Corte costituzionale|1/2000, pronuncia:Corte costituzionale|113/2004, pronuncia:Corte di Cassazione — civile|26364/2026, pronuncia:Corte di Cassazione — penale|31243/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Pegno: disposizioni generali (c.c., artt. 2784-2785)
+event_id: 2f7e5507e64013224b0d
+scheda: ist-cc-pegno-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|19505/2024
+fonti_tolte: pronuncia:Corte di Cassazione — civile|19505/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Pegno dei beni mobili
+event_id: c092c1fc18f6022d85e9
+scheda: ist-cc-pegno-dei-beni-mobili
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|24674/2026, pronuncia:Corte di Cassazione — civile|26251/2026, pronuncia:Corte di Cassazione — civile|29269/2026, pronuncia:Corte di Cassazione — civile|29831/2024, pronuncia:Corte di Cassazione — civile|6549/2023, pronuncia:Corte di Cassazione — penale|13413/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|24674/2026, pronuncia:Corte di Cassazione — civile|26251/2026, pronuncia:Corte di Cassazione — civile|29269/2026, pronuncia:Corte di Cassazione — civile|29831/2024, pronuncia:Corte di Cassazione — civile|6549/2023, pronuncia:Corte di Cassazione — penale|13413/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Ipoteche: disposizioni generali (c.c., artt. 2808-2816)
+event_id: c48552babdbd1b2ac345
+scheda: ist-cc-ipoteche-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|151/2026, pronuncia:Corte costituzionale|364/1990, pronuncia:Corte di Cassazione — civile|12863/2026, pronuncia:Corte di Cassazione — civile|21847/2026, pronuncia:Corte di Cassazione — civile|28677/2026, pronuncia:Corte di Cassazione — civile|9300/2026
+fonti_tolte: pronuncia:Corte costituzionale|151/2026, pronuncia:Corte costituzionale|364/1990, pronuncia:Corte di Cassazione — civile|12863/2026, pronuncia:Corte di Cassazione — civile|21847/2026, pronuncia:Corte di Cassazione — civile|28677/2026, pronuncia:Corte di Cassazione — civile|9300/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Ipoteca giudiziale
+event_id: db6f2dd1baa9114c1c77
+scheda: ist-cc-ipoteca-giudiziale
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|177/2017, pronuncia:Corte di Cassazione — civile|25112/2026, pronuncia:Corte di Cassazione — civile|2840/2025, pronuncia:Corte di Cassazione — civile|28751/2026, pronuncia:Corte di Cassazione — civile|3899/2024
+fonti_tolte: pronuncia:Corte costituzionale|177/2017, pronuncia:Corte di Cassazione — civile|25112/2026, pronuncia:Corte di Cassazione — civile|2840/2025, pronuncia:Corte di Cassazione — civile|28751/2026, pronuncia:Corte di Cassazione — civile|3899/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Ipoteca volontaria
+event_id: 13f1b03cdbb7e210aec0
+scheda: ist-cc-ipoteca-volontaria
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|20529/2024, pronuncia:Corte di Cassazione — civile|25519/2026, pronuncia:Corte di Cassazione — civile|29111/2025, pronuncia:Corte di Cassazione — civile|29186/2026, pronuncia:Corte di Cassazione — civile|30150/2024
+fonti_tolte: pronuncia:Corte di Cassazione — civile|20529/2024, pronuncia:Corte di Cassazione — civile|25519/2026, pronuncia:Corte di Cassazione — civile|29111/2025, pronuncia:Corte di Cassazione — civile|29186/2026, pronuncia:Corte di Cassazione — civile|30150/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Iscrizione (c.c., artt. 2827-2846)
+event_id: 7b0599a6dbea094c3cb6
+scheda: ist-cc-iscrizione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|83/2021, pronuncia:Corte di Cassazione — civile|15235/2025, pronuncia:Corte di Cassazione — civile|21847/2026, pronuncia:Corte di Cassazione — civile|27626/2024, pronuncia:Corte di Cassazione — civile|40672/2021, pronuncia:Corte di Cassazione — civile|6805/2026
+fonti_tolte: pronuncia:Corte costituzionale|83/2021, pronuncia:Corte di Cassazione — civile|15235/2025, pronuncia:Corte di Cassazione — civile|21847/2026, pronuncia:Corte di Cassazione — civile|27626/2024, pronuncia:Corte di Cassazione — civile|40672/2021, pronuncia:Corte di Cassazione — civile|6805/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Estinzione delle ipoteche
+event_id: d5912eaccd49376402ad
+scheda: ist-cc-estinzione-delle-ipoteche
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte costituzionale|160/2024, pronuncia:Corte di Cassazione — civile|14250/2026, pronuncia:Corte di Cassazione — civile|15235/2025, pronuncia:Corte di Cassazione — civile|27787/2026, pronuncia:Corte di Cassazione — civile|7504/2026, pronuncia:Corte di Cassazione — penale|5044/2025
+fonti_tolte: pronuncia:Corte costituzionale|160/2024, pronuncia:Corte di Cassazione — civile|14250/2026, pronuncia:Corte di Cassazione — civile|15235/2025, pronuncia:Corte di Cassazione — civile|27787/2026, pronuncia:Corte di Cassazione — civile|7504/2026, pronuncia:Corte di Cassazione — penale|5044/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Azione surrogatoria
+event_id: 83eeb8ba091778f95eaf
+scheda: ist-cc-azione-surrogatoria
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|120/1972, pronuncia:Corte costituzionale|227/2001, pronuncia:Corte costituzionale|446/1995, pronuncia:Corte di Cassazione — civile|27791/2026, pronuncia:Corte di Cassazione — civile|29678/2026
+fonti_tolte: pronuncia:Corte costituzionale|120/1972, pronuncia:Corte costituzionale|227/2001, pronuncia:Corte costituzionale|446/1995, pronuncia:Corte di Cassazione — civile|27791/2026, pronuncia:Corte di Cassazione — civile|29678/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Azione revocatoria
+event_id: cbd552f56843887aa4e0
+scheda: ist-cc-azione-revocatoria
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|227/2001, pronuncia:Corte costituzionale|258/2006, pronuncia:Corte di Cassazione — civile|22655/2026, pronuncia:Corte di Cassazione — civile|26006/2026, pronuncia:Corte di Cassazione — civile|29089/2026
+fonti_tolte: pronuncia:Corte costituzionale|227/2001, pronuncia:Corte costituzionale|258/2006, pronuncia:Corte di Cassazione — civile|22655/2026, pronuncia:Corte di Cassazione — civile|26006/2026, pronuncia:Corte di Cassazione — civile|29089/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Sequestro conservativo (mezzi di conservazione della garanzia patrimoniale)
+event_id: 149a5beb186877388724
+scheda: ist-cc-sequestro-conservativo-mezzi-di-conservazione-della-garanzia-patrim
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|227/2001, pronuncia:Corte di Cassazione — civile|25966/2026, pronuncia:Corte di Cassazione — civile|4663/2026
+fonti_tolte: pronuncia:Corte costituzionale|227/2001, pronuncia:Corte di Cassazione — civile|25966/2026, pronuncia:Corte di Cassazione — civile|4663/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Tutela giurisdizionale dei diritti: disposizioni generali
+event_id: 05409e470764363c52e1
+scheda: ist-cc-tutela-giurisdizionale-dei-diritti-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|13/2019, pronuncia:Corte costituzionale|149/2025, pronuncia:Corte costituzionale|246/1984, pronuncia:Corte di Cassazione — civile|24108/2026, pronuncia:Corte di Cassazione — civile|9332/2026
+fonti_tolte: pronuncia:Corte costituzionale|13/2019, pronuncia:Corte costituzionale|149/2025, pronuncia:Corte costituzionale|246/1984, pronuncia:Corte di Cassazione — civile|24108/2026, pronuncia:Corte di Cassazione — civile|9332/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Espropriazione: disposizioni generali (c.c., artt. 2910-2911)
+event_id: 17c2c265402444eac8bd
+scheda: ist-cc-espropriazione-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|237/2021, pronuncia:Corte costituzionale|622/1988, pronuncia:Corte di Cassazione — civile|11676/2026, pronuncia:Corte di Cassazione — civile|13889/2024, pronuncia:Corte di Cassazione — civile|9789/2024
+fonti_tolte: pronuncia:Corte costituzionale|237/2021, pronuncia:Corte costituzionale|622/1988, pronuncia:Corte di Cassazione — civile|11676/2026, pronuncia:Corte di Cassazione — civile|13889/2024, pronuncia:Corte di Cassazione — civile|9789/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Effetti del pignoramento
+event_id: 7ddffac143da365100e0
+scheda: ist-cc-effetti-del-pignoramento
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|151/2026, pronuncia:Corte costituzionale|159/2023, pronuncia:Corte costituzionale|87/2022, pronuncia:Corte di Cassazione — civile|21512/2026, pronuncia:Corte di Cassazione — civile|25966/2026, pronuncia:Corte di Cassazione — civile|28260/2026
+fonti_tolte: pronuncia:Corte costituzionale|151/2026, pronuncia:Corte costituzionale|159/2023, pronuncia:Corte costituzionale|87/2022, pronuncia:Corte di Cassazione — civile|21512/2026, pronuncia:Corte di Cassazione — civile|25966/2026, pronuncia:Corte di Cassazione — civile|28260/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Effetti della vendita forzata e assegnazione
+event_id: ed8b29cafb3b426887fa
+scheda: ist-cc-effetti-della-vendita-forzata-e-dell-assegnazione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|13362/2023, pronuncia:Corte di Cassazione — civile|1463/2026, pronuncia:Corte di Cassazione — civile|27450/2026, pronuncia:Corte di Cassazione — civile|27677/2022, pronuncia:Corte di Cassazione — civile|7676/2026, pronuncia:Corte di Cassazione — civile|9300/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|13362/2023, pronuncia:Corte di Cassazione — civile|1463/2026, pronuncia:Corte di Cassazione — civile|27450/2026, pronuncia:Corte di Cassazione — civile|27677/2022, pronuncia:Corte di Cassazione — civile|7676/2026, pronuncia:Corte di Cassazione — civile|9300/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Espropriazione di beni oggetto di vincoli di indisponibilità o di alienazioni a titolo gratuito
+event_id: 149cc5814c815911113c
+scheda: ist-cc-espropriazione-di-beni-oggetto-di-vincoli-di-indisponibilita-o-di-a
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28677/2026, pronuncia:Corte di Cassazione — penale|15468/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|28677/2026, pronuncia:Corte di Cassazione — penale|15468/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Esecuzione forzata in forma specifica
+event_id: 2063c6cc7a068e28fbb4
+scheda: ist-cc-esecuzione-forzata-in-forma-specifica
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|25/1992
+fonti_tolte: pronuncia:Corte costituzionale|25/1992
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Prescrizione: disposizioni generali (c.c., artt. 2934-2940)
+event_id: 5e529caea5c5bd487068
+scheda: ist-cc-prescrizione-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|15232/2026, pronuncia:Corte costituzionale|2/1998, pronuncia:Corte costituzionale|33/1974, pronuncia:Corte costituzionale|63/1966, pronuncia:Corte di Cassazione — civile|27716/2026, pronuncia:Corte di Cassazione — civile|28759/2026, pronuncia:Corte di Cassazione — civile|29089/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|15232/2026
+fonti_tolte: pronuncia:Corte costituzionale|2/1998, pronuncia:Corte costituzionale|33/1974, pronuncia:Corte costituzionale|63/1966, pronuncia:Corte di Cassazione — civile|27716/2026, pronuncia:Corte di Cassazione — civile|28759/2026, pronuncia:Corte di Cassazione — civile|29089/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Sospensione della prescrizione
+event_id: c00783dc047e40720231
+scheda: ist-cc-sospensione-della-prescrizione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|192/2004, pronuncia:Corte di Cassazione — civile|24696/2026, pronuncia:Corte di Cassazione — civile|24733/2026, pronuncia:Corte di Cassazione — civile|26050/2026, pronuncia:Corte di Cassazione — civile|27777/2026, pronuncia:Corte di Cassazione — civile|28616/2026
+fonti_tolte: pronuncia:Corte costituzionale|192/2004, pronuncia:Corte di Cassazione — civile|24696/2026, pronuncia:Corte di Cassazione — civile|24733/2026, pronuncia:Corte di Cassazione — civile|26050/2026, pronuncia:Corte di Cassazione — civile|27777/2026, pronuncia:Corte di Cassazione — civile|28616/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Interruzione della prescrizione
+event_id: 30c8adba327ad00d6f36
+scheda: ist-cc-interruzione-della-prescrizione
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|196/2007, pronuncia:Corte costituzionale|1021/1988, pronuncia:Corte costituzionale|489/1989, pronuncia:Corte costituzionale|7/2026, pronuncia:Corte di Cassazione — civile|28751/2026, pronuncia:Corte di Cassazione — civile|29187/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|196/2007
+fonti_tolte: pronuncia:Corte costituzionale|1021/1988, pronuncia:Corte costituzionale|489/1989, pronuncia:Corte costituzionale|7/2026, pronuncia:Corte di Cassazione — civile|28751/2026, pronuncia:Corte di Cassazione — civile|29187/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Prescrizione ordinaria
+event_id: 4bb4869d7fb84d8238a9
+scheda: ist-cc-prescrizione-ordinaria
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|29413/2026, pronuncia:Corte di Cassazione — civile|29479/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|29413/2026, pronuncia:Corte di Cassazione — civile|29479/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Prescrizioni brevi
+event_id: 01d31720e4a0373ae09f
+scheda: ist-cc-prescrizioni-brevi
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|143/2023, pronuncia:Corte costituzionale|324/2008, pronuncia:Corte costituzionale|57/2015, pronuncia:Corte di Cassazione — civile|28834/2026, pronuncia:Corte di Cassazione — civile|29573/2026
+fonti_tolte: pronuncia:Corte costituzionale|143/2023, pronuncia:Corte costituzionale|324/2008, pronuncia:Corte costituzionale|57/2015, pronuncia:Corte di Cassazione — civile|28834/2026, pronuncia:Corte di Cassazione — civile|29573/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Prescrizioni presuntive
+event_id: c885a00c0d24d533b91e
+scheda: ist-cc-prescrizioni-presuntive
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|14563/2026, pronuncia:Corte di Cassazione — civile|16984/2026, pronuncia:Corte di Cassazione — civile|28074/2025, pronuncia:Corte di Cassazione — civile|28726/2026, pronuncia:Corte di Cassazione — civile|29530/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|14563/2026, pronuncia:Corte di Cassazione — civile|16984/2026, pronuncia:Corte di Cassazione — civile|28074/2025, pronuncia:Corte di Cassazione — civile|28726/2026, pronuncia:Corte di Cassazione — civile|29530/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Computo dei termini
+event_id: a219a955e26c5d0a5dff
+scheda: ist-cc-computo-dei-termini
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|22160/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|22160/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Decadenza (c.c., artt. 2964-2969)
+event_id: f9f0e6bcf435389d1887
+scheda: ist-cc-decadenza
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|111/2025, pronuncia:Corte di Cassazione — civile|23567/2026, pronuncia:Corte di Cassazione — civile|24753/2026
+fonti_tolte: pronuncia:Corte costituzionale|111/2025, pronuncia:Corte di Cassazione — civile|23567/2026, pronuncia:Corte di Cassazione — civile|24753/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Competenza per materia e valore
+event_id: fdeaad577daabcfd21e3
+scheda: ist-cpc-competenza-per-materia-e-valore
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|303/2006, pronuncia:Corte costituzionale|79/2022, pronuncia:Corte di Cassazione — civile|22087/2026, pronuncia:Corte di Cassazione — civile|22818/2026, pronuncia:Corte di Cassazione — civile|26686/2026, pronuncia:Corte di Cassazione — civile|28754/2026
+fonti_tolte: pronuncia:Corte costituzionale|303/2006, pronuncia:Corte costituzionale|79/2022, pronuncia:Corte di Cassazione — civile|22087/2026, pronuncia:Corte di Cassazione — civile|22818/2026, pronuncia:Corte di Cassazione — civile|26686/2026, pronuncia:Corte di Cassazione — civile|28754/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Competenza per territorio (giudice)
+event_id: a2fe7734873f9dc9d2f6
+scheda: ist-cpc-competenza-per-territorio-giudice
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|194/2005, pronuncia:Corte di Cassazione — civile|27788/2026, pronuncia:Corte di Cassazione — civile|28286/2026, pronuncia:Corte di Cassazione — civile|29255/2026, pronuncia:Corte di Cassazione — civile|29421/2026, pronuncia:Corte di Cassazione — civile|29647/2026
+fonti_tolte: pronuncia:Corte costituzionale|194/2005, pronuncia:Corte di Cassazione — civile|27788/2026, pronuncia:Corte di Cassazione — civile|28286/2026, pronuncia:Corte di Cassazione — civile|29255/2026, pronuncia:Corte di Cassazione — civile|29421/2026, pronuncia:Corte di Cassazione — civile|29647/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Modificazioni della competenza per ragione di connessione
+event_id: 9080255afe1421bab5ef
+scheda: ist-cpc-modificazioni-della-competenza-per-ragione-di-connessione
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|112/1998, pronuncia:Corte costituzionale|232/2004, pronuncia:Corte costituzionale|67/2023, pronuncia:Corte di Cassazione — civile|25429/2026, pronuncia:Corte di Cassazione — civile|29087/2026
+fonti_tolte: pronuncia:Corte costituzionale|112/1998, pronuncia:Corte costituzionale|232/2004, pronuncia:Corte costituzionale|67/2023, pronuncia:Corte di Cassazione — civile|25429/2026, pronuncia:Corte di Cassazione — civile|29087/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Difetto di giurisdizione, incompetenza e litispendenza
+event_id: 328fe59938c349563788
+scheda: ist-cpc-difetto-di-giurisdizione-della-incompetenza-e-della-litispendenza
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|10418/2026, pronuncia:Corte di Cassazione — civile|13227/2026, pronuncia:Corte costituzionale|361/2002, pronuncia:Corte costituzionale|92/2026, pronuncia:Corte di Cassazione — civile|16640/2022, pronuncia:Corte di Cassazione — civile|28023/2026, pronuncia:Corte di Cassazione — civile|29087/2026, pronuncia:Corte di Cassazione — civile|29294/2026, pronuncia:Cor
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|10418/2026, pronuncia:Corte di Cassazione — civile|13227/2026
+fonti_tolte: pronuncia:Corte costituzionale|361/2002, pronuncia:Corte costituzionale|92/2026, pronuncia:Corte di Cassazione — civile|16640/2022, pronuncia:Corte di Cassazione — civile|28023/2026, pronuncia:Corte di Cassazione — civile|29087/2026, pronuncia:Corte di Cassazione — civile|29294/2026, pronuncia:Corte di Cassazione — civile|36734/2022
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Astensione, ricusazione e responsabilità dei giudici
+event_id: 94832cdfdf1829673e44
+scheda: ist-cpc-astensione-della-ricusazione-e-della-responsabilita-dei-giudici
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|122/1998, pronuncia:Corte costituzionale|460/2005, pronuncia:Corte costituzionale|91/2023, pronuncia:Corte di Cassazione — civile|27336/2026, pronuncia:Corte di Cassazione — civile|28678/2026
+fonti_tolte: pronuncia:Corte costituzionale|122/1998, pronuncia:Corte costituzionale|460/2005, pronuncia:Corte costituzionale|91/2023, pronuncia:Corte di Cassazione — civile|27336/2026, pronuncia:Corte di Cassazione — civile|28678/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Consulente tecnico, custode e altri ausiliari del giudice
+event_id: c99e33182937b915403c
+scheda: ist-cpc-consulente-tecnico-del-custode-e-degli-altri-ausiliari-del-giudice
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|128/1979, pronuncia:Corte costituzionale|179/2025, pronuncia:Corte costituzionale|217/2019, pronuncia:Corte costituzionale|32/1974, pronuncia:Corte di Cassazione — civile|21298/2026, pronuncia:Corte di Cassazione — civile|34959/2025
+fonti_tolte: pronuncia:Corte costituzionale|128/1979, pronuncia:Corte costituzionale|179/2025, pronuncia:Corte costituzionale|217/2019, pronuncia:Corte costituzionale|32/1974, pronuncia:Corte di Cassazione — civile|21298/2026, pronuncia:Corte di Cassazione — civile|34959/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Parti (c.p.c., artt. 75-81)
+event_id: 1bd5539dda68e337abb3
+scheda: ist-cpc-parti
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|168/2023, pronuncia:Corte costituzionale|301/2011, pronuncia:Corte costituzionale|310/2005, pronuncia:Corte costituzionale|468/1992, pronuncia:Corte di Cassazione — civile|27074/2026
+fonti_tolte: pronuncia:Corte costituzionale|168/2023, pronuncia:Corte costituzionale|301/2011, pronuncia:Corte costituzionale|310/2005, pronuncia:Corte costituzionale|468/1992, pronuncia:Corte di Cassazione — civile|27074/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Difensori (c.p.c., artt. 82-87)
+event_id: 14dc15d000d403daad52
+scheda: ist-cpc-difensori
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte costituzionale|157/2014, pronuncia:Corte costituzionale|205/2021, pronuncia:Corte costituzionale|82/1996, pronuncia:Corte di Cassazione — civile|32073/2025, pronuncia:Corte di Cassazione — civile|33921/2025
+fonti_tolte: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte costituzionale|157/2014, pronuncia:Corte costituzionale|205/2021, pronuncia:Corte costituzionale|82/1996, pronuncia:Corte di Cassazione — civile|32073/2025, pronuncia:Corte di Cassazione — civile|33921/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Responsabilità delle parti per le spese e per i danni processuali
+event_id: 16e3f6248076154591cc
+scheda: ist-cpc-responsabilita-delle-parti-per-le-spese-e-per-i-danni-processuali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|128/2022, pronuncia:Corte costituzionale|130/1985, pronuncia:Corte costituzionale|132/1974, pronuncia:Corte costituzionale|64/2024, pronuncia:Corte di Cassazione — civile|23789/2026, pronuncia:Corte di Cassazione — civile|29585/2026
+fonti_tolte: pronuncia:Corte costituzionale|128/2022, pronuncia:Corte costituzionale|130/1985, pronuncia:Corte costituzionale|132/1974, pronuncia:Corte costituzionale|64/2024, pronuncia:Corte di Cassazione — civile|23789/2026, pronuncia:Corte di Cassazione — civile|29585/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Esercizio dell'azione
+event_id: cfc081b44d4b5c3dfdfb
+scheda: ist-cpc-esercizio-dell-azione
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|203/2022, pronuncia:Corte costituzionale|230/2010, pronuncia:Corte costituzionale|47/2012, pronuncia:Corte di Cassazione — civile|26890/2026, pronuncia:Corte di Cassazione — civile|29237/2026, pronuncia:Corte di Cassazione — civile|29682/2026
+fonti_tolte: pronuncia:Corte costituzionale|203/2022, pronuncia:Corte costituzionale|230/2010, pronuncia:Corte costituzionale|47/2012, pronuncia:Corte di Cassazione — civile|26890/2026, pronuncia:Corte di Cassazione — civile|29237/2026, pronuncia:Corte di Cassazione — civile|29682/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Poteri del giudice
+event_id: b8da37a0cf4192c75116
+scheda: ist-cpc-poteri-del-giudice
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|139/2019, pronuncia:Corte costituzionale|280/2012, pronuncia:Corte di Cassazione — civile|29005/2026, pronuncia:Corte di Cassazione — civile|29542/2026, pronuncia:Corte di Cassazione — civile|29645/2026
+fonti_tolte: pronuncia:Corte costituzionale|139/2019, pronuncia:Corte costituzionale|280/2012, pronuncia:Corte di Cassazione — civile|29005/2026, pronuncia:Corte di Cassazione — civile|29542/2026, pronuncia:Corte di Cassazione — civile|29645/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Comunicazioni e notificazioni
+event_id: b7cb1f950868ddde9d8c
+scheda: ist-cpc-comunicazioni-e-delle-notificazioni
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte costituzionale|1/2002, pronuncia:Corte costituzionale|131/2007, pronuncia:Corte costituzionale|67/2019, pronuncia:Corte di Cassazione — civile|23703/2026, pronuncia:Corte di Cassazione — civile|26200/2026, pronuncia:Corte di Cassazione — civile|28828/2026
+fonti_tolte: pronuncia:Corte costituzionale|1/2002, pronuncia:Corte costituzionale|131/2007, pronuncia:Corte costituzionale|67/2019, pronuncia:Corte di Cassazione — civile|23703/2026, pronuncia:Corte di Cassazione — civile|26200/2026, pronuncia:Corte di Cassazione — civile|28828/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Termini (atti processuali)
+event_id: d4fef87e222f1aef30bf
+scheda: ist-cpc-termini-atti-processuali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|40/2000, pronuncia:Corte di Cassazione — civile|25137/2026, pronuncia:Corte di Cassazione — civile|27604/2026, pronuncia:Corte di Cassazione — civile|28034/2026, pronuncia:Corte di Cassazione — civile|29405/2026, pronuncia:Corte di Cassazione — civile|29677/2026
+fonti_tolte: pronuncia:Corte costituzionale|40/2000, pronuncia:Corte di Cassazione — civile|25137/2026, pronuncia:Corte di Cassazione — civile|27604/2026, pronuncia:Corte di Cassazione — civile|28034/2026, pronuncia:Corte di Cassazione — civile|29405/2026, pronuncia:Corte di Cassazione — civile|29677/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Nullità degli atti
+event_id: 406196820ff8f572e524
+scheda: ist-cpc-nullita-degli-atti
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|132/2018, pronuncia:Corte costituzionale|148/2021, pronuncia:Corte costituzionale|45/2018, pronuncia:Corte di Cassazione — civile|29359/2026, pronuncia:Corte di Cassazione — civile|29671/2026
+fonti_tolte: pronuncia:Corte costituzionale|132/2018, pronuncia:Corte costituzionale|148/2021, pronuncia:Corte costituzionale|45/2018, pronuncia:Corte di Cassazione — civile|29359/2026, pronuncia:Corte di Cassazione — civile|29671/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Trattazione della causa
+event_id: b9e4cabb75ca1501d536
+scheda: ist-cpc-trattazione-della-causa
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|173/2007, pronuncia:Corte costituzionale|296/2007, pronuncia:Corte costituzionale|429/2005, pronuncia:Corte di Cassazione — civile|18201/2026, pronuncia:Corte di Cassazione — civile|20957/2026, pronuncia:Corte di Cassazione — civile|21426/2026
+fonti_tolte: pronuncia:Corte costituzionale|173/2007, pronuncia:Corte costituzionale|296/2007, pronuncia:Corte costituzionale|429/2005, pronuncia:Corte di Cassazione — civile|18201/2026, pronuncia:Corte di Cassazione — civile|20957/2026, pronuncia:Corte di Cassazione — civile|21426/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Nomina e indagini del consulente tecnico
+event_id: 8d6684552cc01b5ab1f2
+scheda: ist-cpc-nomina-e-delle-indagini-del-consulente-tecnico
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|117/1979, pronuncia:Corte costituzionale|243/2014, pronuncia:Corte costituzionale|72/1964, pronuncia:Corte di Cassazione — civile|26987/2026, pronuncia:Corte di Cassazione — civile|2817/2026, pronuncia:Corte di Cassazione — civile|8580/2026
+fonti_tolte: pronuncia:Corte costituzionale|117/1979, pronuncia:Corte costituzionale|243/2014, pronuncia:Corte costituzionale|72/1964, pronuncia:Corte di Cassazione — civile|26987/2026, pronuncia:Corte di Cassazione — civile|2817/2026, pronuncia:Corte di Cassazione — civile|8580/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Assunzione dei mezzi di prova in generale
+event_id: 444b3a5869535aa1168f
+scheda: ist-cpc-assunzione-dei-mezzi-di-prova-in-generale
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|376/2007, pronuncia:Corte di Cassazione — civile|3184/2024
+fonti_tolte: pronuncia:Corte costituzionale|376/2007, pronuncia:Corte di Cassazione — civile|3184/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Esibizione delle prove
+event_id: b91bb4dad6436b25b7a7
+scheda: ist-cpc-esibizione-delle-prove
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|203/2022, pronuncia:Corte costituzionale|205/2021, pronuncia:Corte di Cassazione — civile|28086/2026, pronuncia:Corte di Cassazione — civile|28983/2026, pronuncia:Corte di Cassazione — civile|29106/2026, pronuncia:Corte di Cassazione — penale|7284/2022
+fonti_tolte: pronuncia:Corte costituzionale|203/2022, pronuncia:Corte costituzionale|205/2021, pronuncia:Corte di Cassazione — civile|28086/2026, pronuncia:Corte di Cassazione — civile|28983/2026, pronuncia:Corte di Cassazione — civile|29106/2026, pronuncia:Corte di Cassazione — penale|7284/2022
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Riconoscimento e verificazione della scrittura privata
+event_id: 3e6a3a9f8118ca7ebab7
+scheda: ist-cpc-riconoscimento-e-della-verificazione-della-scrittura-privata
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|16439/2026, pronuncia:Corte di Cassazione — civile|27015/2026, pronuncia:Corte di Cassazione — civile|29094/2026, pronuncia:Corte di Cassazione — civile|29577/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|16439/2026, pronuncia:Corte di Cassazione — civile|27015/2026, pronuncia:Corte di Cassazione — civile|29094/2026, pronuncia:Corte di Cassazione — civile|29577/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Querela di falso
+event_id: 653c4b3e4166aa202759
+scheda: ist-cpc-querela-di-falso
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|10428/2026, pronuncia:Corte di Cassazione — civile|12254/2026, pronuncia:Corte di Cassazione — civile|12614/2026, pronuncia:Corte di Cassazione — civile|20134/2026, pronuncia:Corte di Cassazione — civile|25658/2026, pronuncia:Corte di Cassazione — civile|6474/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|10428/2026, pronuncia:Corte di Cassazione — civile|12254/2026, pronuncia:Corte di Cassazione — civile|12614/2026, pronuncia:Corte di Cassazione — civile|20134/2026, pronuncia:Corte di Cassazione — civile|25658/2026, pronuncia:Corte di Cassazione — civile|6474/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Confessione giudiziale e interrogatorio formale
+event_id: ee4218acd38efe731ab5
+scheda: ist-cpc-confessione-giudiziale-e-dell-interrogatorio-formale
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|182/2004, pronuncia:Corte costituzionale|41/1983, pronuncia:Corte di Cassazione — civile|12129/2026, pronuncia:Corte di Cassazione — civile|24711/2026
+fonti_tolte: pronuncia:Corte costituzionale|182/2004, pronuncia:Corte costituzionale|41/1983, pronuncia:Corte di Cassazione — civile|12129/2026, pronuncia:Corte di Cassazione — civile|24711/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Giuramento (istruzione probatoria)
+event_id: aa9206203df514a05396
+scheda: ist-cpc-giuramento-istruzione-probatoria
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|412/1997, pronuncia:Corte di Cassazione — civile|21407/2025, pronuncia:Corte di Cassazione — penale|47673/2023
+fonti_tolte: pronuncia:Corte costituzionale|412/1997, pronuncia:Corte di Cassazione — civile|21407/2025, pronuncia:Corte di Cassazione — penale|47673/2023
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Prova per testimoni
+event_id: fe15210c1506567305a7
+scheda: ist-cpc-prova-per-testimoni
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|106/1973, pronuncia:Corte costituzionale|182/2021, pronuncia:Corte costituzionale|62/1995, pronuncia:Corte di Cassazione — civile|28228/2026, pronuncia:Corte di Cassazione — civile|32592/2025
+fonti_tolte: pronuncia:Corte costituzionale|106/1973, pronuncia:Corte costituzionale|182/2021, pronuncia:Corte costituzionale|62/1995, pronuncia:Corte di Cassazione — civile|28228/2026, pronuncia:Corte di Cassazione — civile|32592/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Ispezioni, riproduzioni meccaniche e esperimenti
+event_id: 5f52c4f527ffee5995bc
+scheda: ist-cpc-ispezioni-delle-riproduzioni-meccaniche-e-degli-esperimenti
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|471/2000, pronuncia:Corte di Cassazione — civile|11232/2023, pronuncia:Corte di Cassazione — civile|18822/2024, pronuncia:Corte di Cassazione — civile|20526/2025, pronuncia:Corte di Cassazione — civile|27040/2024
+fonti_tolte: pronuncia:Corte costituzionale|471/2000, pronuncia:Corte di Cassazione — civile|11232/2023, pronuncia:Corte di Cassazione — civile|18822/2024, pronuncia:Corte di Cassazione — civile|20526/2025, pronuncia:Corte di Cassazione — civile|27040/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Intervento di terzi
+event_id: 5c29c17424efc84d8d10
+scheda: ist-cpc-intervento-di-terzi
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|117/2003, pronuncia:Corte costituzionale|215/2005, pronuncia:Corte costituzionale|331/2008, pronuncia:Corte di Cassazione — civile|14896/2026, pronuncia:Corte di Cassazione — civile|25835/2026, pronuncia:Corte di Cassazione — civile|28017/2026
+fonti_tolte: pronuncia:Corte costituzionale|117/2003, pronuncia:Corte costituzionale|215/2005, pronuncia:Corte costituzionale|331/2008, pronuncia:Corte di Cassazione — civile|14896/2026, pronuncia:Corte di Cassazione — civile|25835/2026, pronuncia:Corte di Cassazione — civile|28017/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Riunione dei procedimenti
+event_id: 8e1e49f4bc22adef56f9
+scheda: ist-cpc-riunione-dei-procedimenti
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|177/2022, pronuncia:Corte costituzionale|253/2020, pronuncia:Corte di Cassazione — civile|21695/2026, pronuncia:Corte di Cassazione — civile|22772/2026, pronuncia:Corte di Cassazione — civile|28729/2026
+fonti_tolte: pronuncia:Corte costituzionale|177/2022, pronuncia:Corte costituzionale|253/2020, pronuncia:Corte di Cassazione — civile|21695/2026, pronuncia:Corte di Cassazione — civile|22772/2026, pronuncia:Corte di Cassazione — civile|28729/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Decisione della causa
+event_id: 8053c7b3b5b23dfc26d2
+scheda: ist-cpc-decisione-della-causa
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|164/2017, pronuncia:Corte costituzionale|266/2014, pronuncia:Corte costituzionale|275/1998, pronuncia:Corte di Cassazione — civile|21874/2023, pronuncia:Corte di Cassazione — civile|21876/2023, pronuncia:Corte di Cassazione — civile|22567/2026
+fonti_tolte: pronuncia:Corte costituzionale|164/2017, pronuncia:Corte costituzionale|266/2014, pronuncia:Corte costituzionale|275/1998, pronuncia:Corte di Cassazione — civile|21874/2023, pronuncia:Corte di Cassazione — civile|21876/2023, pronuncia:Corte di Cassazione — civile|22567/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Procedimento davanti al tribunale in composizione monocratica
+event_id: 1c6858846964f923be4b
+scheda: ist-cpc-procedimento-davanti-al-tribunale-in-composizione-monocratica
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|69/2003, pronuncia:Corte di Cassazione — civile|18151/2024, pronuncia:Corte di Cassazione — civile|22140/2025, pronuncia:Corte di Cassazione — civile|24325/2024, pronuncia:Corte di Cassazione — civile|28660/2025
+fonti_tolte: pronuncia:Corte costituzionale|69/2003, pronuncia:Corte di Cassazione — civile|18151/2024, pronuncia:Corte di Cassazione — civile|22140/2025, pronuncia:Corte di Cassazione — civile|24325/2024, pronuncia:Corte di Cassazione — civile|28660/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Esecutorietà e notificazione delle sentenze
+event_id: 642c2add42ec051085d6
+scheda: ist-cpc-esecutorieta-e-della-notificazione-delle-sentenze
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|101/2006, pronuncia:Corte costituzionale|105/2004, pronuncia:Corte costituzionale|57/1975, pronuncia:Corte di Cassazione — civile|26102/2026, pronuncia:Corte di Cassazione — civile|26563/2026
+fonti_tolte: pronuncia:Corte costituzionale|101/2006, pronuncia:Corte costituzionale|105/2004, pronuncia:Corte costituzionale|57/1975, pronuncia:Corte di Cassazione — civile|26102/2026, pronuncia:Corte di Cassazione — civile|26563/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Correzione delle sentenze e ordinanze
+event_id: abca509ac5978a23fdcb
+scheda: ist-cpc-correzione-delle-sentenze-e-delle-ordinanze
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|335/2004, pronuncia:Corte costituzionale|393/1994, pronuncia:Corte di Cassazione — civile|20174/2026, pronuncia:Corte di Cassazione — civile|29041/2026
+fonti_tolte: pronuncia:Corte costituzionale|335/2004, pronuncia:Corte costituzionale|393/1994, pronuncia:Corte di Cassazione — civile|20174/2026, pronuncia:Corte di Cassazione — civile|29041/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Procedimento in contumacia
+event_id: 4e9e8ab36417f337c436
+scheda: ist-cpc-procedimento-in-contumacia
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|132/2018, pronuncia:Corte costituzionale|276/2009, pronuncia:Corte costituzionale|96/2024, pronuncia:Corte di Cassazione — civile|26102/2026
+fonti_tolte: pronuncia:Corte costituzionale|132/2018, pronuncia:Corte costituzionale|276/2009, pronuncia:Corte costituzionale|96/2024, pronuncia:Corte di Cassazione — civile|26102/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Sospensione del processo (sospensione, interruzione ed estinzione del processo)
+event_id: 9974274abaf4e0ea44b4
+scheda: ist-cpc-sospensione-del-processo-sospensione-interruzione-ed-estinzione-de
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|12/2023, pronuncia:Corte costituzionale|39/2026, pronuncia:Corte di Cassazione — civile|28504/2026, pronuncia:Corte di Cassazione — civile|29274/2026, pronuncia:Corte di Cassazione — civile|29275/2026, pronuncia:Corte di Cassazione — civile|29361/2026
+fonti_tolte: pronuncia:Corte costituzionale|12/2023, pronuncia:Corte costituzionale|39/2026, pronuncia:Corte di Cassazione — civile|28504/2026, pronuncia:Corte di Cassazione — civile|29274/2026, pronuncia:Corte di Cassazione — civile|29275/2026, pronuncia:Corte di Cassazione — civile|29361/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Interruzione del processo
+event_id: c42a07b4c5d39cf67a48
+scheda: ist-cpc-interruzione-del-processo
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|151/2000, pronuncia:Corte costituzionale|168/2023, pronuncia:Corte di Cassazione — civile|25636/2026, pronuncia:Corte di Cassazione — civile|28143/2026, pronuncia:Corte di Cassazione — civile|28147/2026
+fonti_tolte: pronuncia:Corte costituzionale|151/2000, pronuncia:Corte costituzionale|168/2023, pronuncia:Corte di Cassazione — civile|25636/2026, pronuncia:Corte di Cassazione — civile|28143/2026, pronuncia:Corte di Cassazione — civile|28147/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Estinzione del processo (sospensione, interruzione ed estinzione del processo)
+event_id: e8feab4387fdf5c39c1c
+scheda: ist-cpc-estinzione-del-processo-sospensione-interruzione-ed-estinzione-del
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|163/2010, pronuncia:Corte costituzionale|230/2009, pronuncia:Corte costituzionale|88/2018, pronuncia:Corte di Cassazione — civile|25596/2026, pronuncia:Corte di Cassazione — civile|27000/2026, pronuncia:Corte di Cassazione — civile|28117/2026
+fonti_tolte: pronuncia:Corte costituzionale|163/2010, pronuncia:Corte costituzionale|230/2009, pronuncia:Corte costituzionale|88/2018, pronuncia:Corte di Cassazione — civile|25596/2026, pronuncia:Corte di Cassazione — civile|27000/2026, pronuncia:Corte di Cassazione — civile|28117/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Procedimento davanti al giudice di pace
+event_id: 4b4d6aeb4916f9718309
+scheda: ist-cpc-procedimento-davanti-al-giudice-di-pace
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|153/2002, pronuncia:Corte costituzionale|206/2004, pronuncia:Corte costituzionale|447/2002, pronuncia:Corte di Cassazione — civile|15095/2026, pronuncia:Corte di Cassazione — civile|28660/2025, pronuncia:Corte di Cassazione — civile|32539/2025
+fonti_tolte: pronuncia:Corte costituzionale|153/2002, pronuncia:Corte costituzionale|206/2004, pronuncia:Corte costituzionale|447/2002, pronuncia:Corte di Cassazione — civile|15095/2026, pronuncia:Corte di Cassazione — civile|28660/2025, pronuncia:Corte di Cassazione — civile|32539/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Impugnazioni in generale
+event_id: d1b361cddc6a4b11fd89
+scheda: ist-cpc-impugnazioni-in-generale
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|212/2020, pronuncia:Corte costituzionale|75/2019, pronuncia:Corte costituzionale|89/2021, pronuncia:Corte di Cassazione — civile|28268/2026, pronuncia:Corte di Cassazione — civile|28276/2026, pronuncia:Corte di Cassazione — civile|28413/2026
+fonti_tolte: pronuncia:Corte costituzionale|212/2020, pronuncia:Corte costituzionale|75/2019, pronuncia:Corte costituzionale|89/2021, pronuncia:Corte di Cassazione — civile|28268/2026, pronuncia:Corte di Cassazione — civile|28276/2026, pronuncia:Corte di Cassazione — civile|28413/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Appello (impugnazioni)
+event_id: 2983a1e1fb008a743207
+scheda: ist-cpc-appello-impugnazioni
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|139/2008, pronuncia:Corte costituzionale|304/2012, pronuncia:Corte costituzionale|77/2018, pronuncia:Corte di Cassazione — civile|24562/2026, pronuncia:Corte di Cassazione — civile|27020/2026, pronuncia:Corte di Cassazione — civile|29123/2026
+fonti_tolte: pronuncia:Corte costituzionale|139/2008, pronuncia:Corte costituzionale|304/2012, pronuncia:Corte costituzionale|77/2018, pronuncia:Corte di Cassazione — civile|24562/2026, pronuncia:Corte di Cassazione — civile|27020/2026, pronuncia:Corte di Cassazione — civile|29123/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Provvedimenti impugnabili e ricorsi
+event_id: 80f4e18aed7d4325cd52
+scheda: ist-cpc-provvedimenti-impugnabili-e-dei-ricorsi
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28669/2026, pronuncia:Corte costituzionale|164/2017, pronuncia:Corte costituzionale|193/2026, pronuncia:Corte costituzionale|200/2026, pronuncia:Corte di Cassazione — civile|29539/2026, pronuncia:Corte di Cassazione — civile|29575/2026, pronuncia:Corte di Cassazione — civile|29676/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|28669/2026
+fonti_tolte: pronuncia:Corte costituzionale|164/2017, pronuncia:Corte costituzionale|193/2026, pronuncia:Corte costituzionale|200/2026, pronuncia:Corte di Cassazione — civile|29539/2026, pronuncia:Corte di Cassazione — civile|29575/2026, pronuncia:Corte di Cassazione — civile|29676/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Procedimento e provvedimenti
+event_id: 75a95b5cbb8d607d6ed2
+scheda: ist-cpc-procedimento-e-dei-provvedimenti
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte di Cassazione — civile|25250/2026, pronuncia:Corte di Cassazione — civile|27414/2026, pronuncia:Corte di Cassazione — civile|28964/2026, pronuncia:Corte di Cassazione — civile|29037/2026, pronuncia:Corte di Cassazione — civile|29374/2026
+fonti_tolte: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte di Cassazione — civile|25250/2026, pronuncia:Corte di Cassazione — civile|27414/2026, pronuncia:Corte di Cassazione — civile|28964/2026, pronuncia:Corte di Cassazione — civile|29037/2026, pronuncia:Corte di Cassazione — civile|29374/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Giudizio di rinvio
+event_id: cd21249d9cc6e357e8cf
+scheda: ist-cpc-giudizio-di-rinvio
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|23732/2026, pronuncia:Corte di Cassazione — civile|24678/2026, pronuncia:Corte di Cassazione — civile|28500/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|23732/2026, pronuncia:Corte di Cassazione — civile|24678/2026, pronuncia:Corte di Cassazione — civile|28500/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Procedimento di primo grado
+event_id: 76608b635e9fad16cced
+scheda: ist-cpc-procedimento-di-primo-grado
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|212/2020, pronuncia:Corte costituzionale|66/2002, pronuncia:Corte di Cassazione — civile|28345/2026, pronuncia:Corte di Cassazione — civile|28948/2026, pronuncia:Corte di Cassazione — civile|29446/2026
+fonti_tolte: pronuncia:Corte costituzionale|212/2020, pronuncia:Corte costituzionale|66/2002, pronuncia:Corte di Cassazione — civile|28345/2026, pronuncia:Corte di Cassazione — civile|28948/2026, pronuncia:Corte di Cassazione — civile|29446/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Impugnazioni (procedimento)
+event_id: a104de7c043e500a1b87
+scheda: ist-cpc-impugnazioni-procedimento
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|171/1975, pronuncia:Corte costituzionale|60/2010, pronuncia:Corte di Cassazione — civile|17921/2026, pronuncia:Corte di Cassazione — civile|20065/2026, pronuncia:Corte di Cassazione — civile|28347/2026, pronuncia:Corte di Cassazione — civile|29273/2026
+fonti_tolte: pronuncia:Corte costituzionale|171/1975, pronuncia:Corte costituzionale|60/2010, pronuncia:Corte di Cassazione — civile|17921/2026, pronuncia:Corte di Cassazione — civile|20065/2026, pronuncia:Corte di Cassazione — civile|28347/2026, pronuncia:Corte di Cassazione — civile|29273/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Controversie relative ai licenziamenti
+event_id: 6b5fddba5938a65d1b36
+scheda: ist-cpc-controversie-relative-ai-licenziamenti
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|12277/2025, pronuncia:Corte di Cassazione — civile|32563/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|12277/2025, pronuncia:Corte di Cassazione — civile|32563/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Controversie in materia di previdenza e di assistenza obbligatorie
+event_id: b93e4368c84e92bfd09e
+scheda: ist-cpc-controversie-in-materia-di-previdenza-e-di-assistenza-obbligatorie
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|221/2019, pronuncia:Corte costituzionale|243/2014, pronuncia:Corte costituzionale|45/2021, pronuncia:Corte di Cassazione — civile|17415/2026, pronuncia:Corte di Cassazione — civile|25565/2026, pronuncia:Corte di Cassazione — civile|25678/2026
+fonti_tolte: pronuncia:Corte costituzionale|221/2019, pronuncia:Corte costituzionale|243/2014, pronuncia:Corte costituzionale|45/2021, pronuncia:Corte di Cassazione — civile|17415/2026, pronuncia:Corte di Cassazione — civile|25565/2026, pronuncia:Corte di Cassazione — civile|25678/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Norme per il procedimento in materia di persone, minorenni e famiglie: disposizioni generali
+event_id: 8a20b73fee041cf55bbe
+scheda: ist-cpc-norme-per-il-procedimento-in-materia-di-persone-minorenni-e-famigl
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Modi e forme dell'espropriazione forzata in generale
+event_id: 29eba96d6521c6f9b2ca
+scheda: ist-cpc-modi-e-delle-forme-dell-espropriazione-forzata-in-generale
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|128/2021, pronuncia:Corte costituzionale|138/1981, pronuncia:Corte costituzionale|211/1976, pronuncia:Corte di Cassazione — civile|11698/2024, pronuncia:Corte di Cassazione — civile|26779/2026, pronuncia:Corte di Cassazione — civile|9228/2026
+fonti_tolte: pronuncia:Corte costituzionale|128/2021, pronuncia:Corte costituzionale|138/1981, pronuncia:Corte costituzionale|211/1976, pronuncia:Corte di Cassazione — civile|11698/2024, pronuncia:Corte di Cassazione — civile|26779/2026, pronuncia:Corte di Cassazione — civile|9228/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Pignoramento (espropriazione forzata in generale)
+event_id: b8b8b95e55a1ffd2e9be
+scheda: ist-cpc-pignoramento-espropriazione-forzata-in-generale
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|26776/2026, pronuncia:Corte costituzionale|12/2019, pronuncia:Corte costituzionale|87/2022, pronuncia:Corte di Cassazione — civile|15507/2026, pronuncia:Corte di Cassazione — civile|24518/2026, pronuncia:Corte di Cassazione — civile|25217/2026, pronuncia:Corte di Cassazione — penale|25015/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|26776/2026
+fonti_tolte: pronuncia:Corte costituzionale|12/2019, pronuncia:Corte costituzionale|87/2022, pronuncia:Corte di Cassazione — civile|15507/2026, pronuncia:Corte di Cassazione — civile|24518/2026, pronuncia:Corte di Cassazione — civile|25217/2026, pronuncia:Corte di Cassazione — penale|25015/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Intervento dei creditori (espropriazione forzata in generale)
+event_id: 5eadd6b4562bdb559c2c
+scheda: ist-cpc-intervento-dei-creditori-espropriazione-forzata-in-generale
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|151/2026, pronuncia:Corte costituzionale|202/2011, pronuncia:Corte costituzionale|211/2024, pronuncia:Corte di Cassazione — civile|18230/2026, pronuncia:Corte di Cassazione — civile|32143/2023, pronuncia:Corte di Cassazione — civile|573/2026
+fonti_tolte: pronuncia:Corte costituzionale|151/2026, pronuncia:Corte costituzionale|202/2011, pronuncia:Corte costituzionale|211/2024, pronuncia:Corte di Cassazione — civile|18230/2026, pronuncia:Corte di Cassazione — civile|32143/2023, pronuncia:Corte di Cassazione — civile|573/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Vendita e assegnazione
+event_id: 4b701e6f1c44b758ceb8
+scheda: ist-cpc-vendita-e-dell-assegnazione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|12985/2026, pronuncia:Corte di Cassazione — civile|13090/2026, pronuncia:Corte di Cassazione — civile|18421/2022, pronuncia:Corte di Cassazione — civile|21860/2024, pronuncia:Corte di Cassazione — civile|25076/2024, pronuncia:Corte di Cassazione — civile|9195/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|12985/2026, pronuncia:Corte di Cassazione — civile|13090/2026, pronuncia:Corte di Cassazione — civile|18421/2022, pronuncia:Corte di Cassazione — civile|21860/2024, pronuncia:Corte di Cassazione — civile|25076/2024, pronuncia:Corte di Cassazione — civile|9195/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Distribuzione della somma ricavata (espropriazione forzata in generale)
+event_id: 5cb9a59a83befde6b689
+scheda: ist-cpc-distribuzione-della-somma-ricavata-espropriazione-forzata-in-gener
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|281/2011, pronuncia:Corte costituzionale|37/2012, pronuncia:Corte di Cassazione — civile|17195/2025, pronuncia:Corte di Cassazione — civile|21835/2025, pronuncia:Corte di Cassazione — civile|22105/2025, pronuncia:Corte di Cassazione — civile|2309/2026
+fonti_tolte: pronuncia:Corte costituzionale|281/2011, pronuncia:Corte costituzionale|37/2012, pronuncia:Corte di Cassazione — civile|17195/2025, pronuncia:Corte di Cassazione — civile|21835/2025, pronuncia:Corte di Cassazione — civile|22105/2025, pronuncia:Corte di Cassazione — civile|2309/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Pignoramento (espropriazione mobiliare presso il debitore)
+event_id: bd2c589df6eddea4c382
+scheda: ist-cpc-pignoramento-espropriazione-mobiliare-presso-il-debitore
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|24168/2026, pronuncia:Corte costituzionale|189/1994, pronuncia:Corte costituzionale|343/2006, pronuncia:Corte costituzionale|414/1997, pronuncia:Corte costituzionale|492/1990, pronuncia:Corte costituzionale|84/1973, pronuncia:Corte di Cassazione — civile|14536/2024
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|24168/2026
+fonti_tolte: pronuncia:Corte costituzionale|189/1994, pronuncia:Corte costituzionale|343/2006, pronuncia:Corte costituzionale|414/1997, pronuncia:Corte costituzionale|492/1990, pronuncia:Corte costituzionale|84/1973, pronuncia:Corte di Cassazione — civile|14536/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Intervento dei creditori (espropriazione mobiliare presso il debitore)
+event_id: f99f69f8f24c67e4c0c2
+scheda: ist-cpc-intervento-dei-creditori-espropriazione-mobiliare-presso-il-debito
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|25294/2023
+fonti_tolte: pronuncia:Corte di Cassazione — civile|25294/2023
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Assegnazione e vendita (espropriazione mobiliare presso il debitore)
+event_id: 567448f0680a6b15a3ab
+scheda: ist-cpc-assegnazione-e-della-vendita-espropriazione-mobiliare-presso-il-de
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|326/2000, pronuncia:Corte costituzionale|37/1973, pronuncia:Corte costituzionale|407/2000, pronuncia:Corte costituzionale|68/1994, pronuncia:Corte di Cassazione — civile|15678/2024, pronuncia:Corte di Cassazione — civile|29059/2025
+fonti_tolte: pronuncia:Corte costituzionale|326/2000, pronuncia:Corte costituzionale|37/1973, pronuncia:Corte costituzionale|407/2000, pronuncia:Corte costituzionale|68/1994, pronuncia:Corte di Cassazione — civile|15678/2024, pronuncia:Corte di Cassazione — civile|29059/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Distribuzione della somma ricavata (espropriazione mobiliare presso il debitore)
+event_id: b0fe66901db913953d93
+scheda: ist-cpc-distribuzione-della-somma-ricavata-espropriazione-mobiliare-presso
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Assegnazione e vendita (espropriazione presso terzi)
+event_id: 78745c3b5e131f67f86e
+scheda: ist-cpc-assegnazione-e-della-vendita-espropriazione-presso-terzi
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|65/2022, pronuncia:Corte di Cassazione — civile|18056/2025
+fonti_tolte: pronuncia:Corte costituzionale|65/2022, pronuncia:Corte di Cassazione — civile|18056/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Pignoramento (espropriazione immobiliare)
+event_id: 78d28876f663e739a9fa
+scheda: ist-cpc-pignoramento-espropriazione-immobiliare
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|128/2021, pronuncia:Corte costituzionale|213/2021, pronuncia:Corte costituzionale|87/2022, pronuncia:Corte di Cassazione — civile|13093/2026, pronuncia:Corte di Cassazione — civile|14200/2026, pronuncia:Corte di Cassazione — civile|32817/2025
+fonti_tolte: pronuncia:Corte costituzionale|128/2021, pronuncia:Corte costituzionale|213/2021, pronuncia:Corte costituzionale|87/2022, pronuncia:Corte di Cassazione — civile|13093/2026, pronuncia:Corte di Cassazione — civile|14200/2026, pronuncia:Corte di Cassazione — civile|32817/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Intervento dei creditori (espropriazione immobiliare)
+event_id: 41bd0f3e25cbdf20da78
+scheda: ist-cpc-intervento-dei-creditori-espropriazione-immobiliare
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|11698/2024, pronuncia:Corte di Cassazione — civile|17195/2025, pronuncia:Corte di Cassazione — civile|17647/2025, pronuncia:Corte di Cassazione — civile|23766/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|11698/2024, pronuncia:Corte di Cassazione — civile|17195/2025, pronuncia:Corte di Cassazione — civile|17647/2025, pronuncia:Corte di Cassazione — civile|23766/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Vendita e assegnazione: disposizioni generali
+event_id: 29b81797a06c5ff82c1d
+scheda: ist-cpc-vendita-e-dell-assegnazione-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|379/2005, pronuncia:Corte costituzionale|90/2019, pronuncia:Corte di Cassazione — civile|17397/2026, pronuncia:Corte di Cassazione — civile|25306/2026
+fonti_tolte: pronuncia:Corte costituzionale|379/2005, pronuncia:Corte costituzionale|90/2019, pronuncia:Corte di Cassazione — civile|17397/2026, pronuncia:Corte di Cassazione — civile|25306/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Vendita senza incanto
+event_id: 20259f22d65be7ed392c
+scheda: ist-cpc-vendita-senza-incanto
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|22290/2026, pronuncia:Corte di Cassazione — civile|2309/2026, pronuncia:Corte di Cassazione — civile|31423/2025, pronuncia:Corte di Cassazione — civile|5633/2023
+fonti_tolte: pronuncia:Corte di Cassazione — civile|22290/2026, pronuncia:Corte di Cassazione — civile|2309/2026, pronuncia:Corte di Cassazione — civile|31423/2025, pronuncia:Corte di Cassazione — civile|5633/2023
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Vendita con incanto
+event_id: be05a52ceeccaa389a4b
+scheda: ist-cpc-vendita-con-incanto
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|1466/2026, pronuncia:Corte di Cassazione — civile|21982/2026, pronuncia:Corte di Cassazione — civile|24678/2026, pronuncia:Corte di Cassazione — civile|30159/2023, pronuncia:Corte di Cassazione — civile|32808/2025, pronuncia:Corte di Cassazione — penale|30016/2024
+fonti_tolte: pronuncia:Corte di Cassazione — civile|1466/2026, pronuncia:Corte di Cassazione — civile|21982/2026, pronuncia:Corte di Cassazione — civile|24678/2026, pronuncia:Corte di Cassazione — civile|30159/2023, pronuncia:Corte di Cassazione — civile|32808/2025, pronuncia:Corte di Cassazione — penale|30016/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delega delle operazioni di vendita
+event_id: 559acf66449293cfcf7c
+scheda: ist-cpc-delega-delle-operazioni-di-vendita
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|379/2005, pronuncia:Corte di Cassazione — civile|27223/2026, pronuncia:Corte di Cassazione — civile|27665/2026, pronuncia:Corte di Cassazione — civile|29430/2026, pronuncia:Corte di Cassazione — civile|6554/2026
+fonti_tolte: pronuncia:Corte costituzionale|379/2005, pronuncia:Corte di Cassazione — civile|27223/2026, pronuncia:Corte di Cassazione — civile|27665/2026, pronuncia:Corte di Cassazione — civile|29430/2026, pronuncia:Corte di Cassazione — civile|6554/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Distribuzione della somma ricavata (espropriazione immobiliare)
+event_id: 28b33f3160dbb3ffed60
+scheda: ist-cpc-distribuzione-della-somma-ricavata-espropriazione-immobiliare
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|11481/2025, pronuncia:Corte di Cassazione — civile|15996/2022, pronuncia:Corte di Cassazione — civile|31423/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|11481/2025, pronuncia:Corte di Cassazione — civile|15996/2022, pronuncia:Corte di Cassazione — civile|31423/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Espropriazione di beni indivisi
+event_id: 7cdb08e0febb4e8dd148
+scheda: ist-cpc-espropriazione-di-beni-indivisi
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|436/2001, pronuncia:Corte di Cassazione — civile|16074/2026, pronuncia:Corte di Cassazione — civile|19694/2026, pronuncia:Corte di Cassazione — civile|2309/2026, pronuncia:Corte di Cassazione — civile|4523/2026, pronuncia:Corte di Cassazione — civile|4525/2026
+fonti_tolte: pronuncia:Corte costituzionale|436/2001, pronuncia:Corte di Cassazione — civile|16074/2026, pronuncia:Corte di Cassazione — civile|19694/2026, pronuncia:Corte di Cassazione — civile|2309/2026, pronuncia:Corte di Cassazione — civile|4523/2026, pronuncia:Corte di Cassazione — civile|4525/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Esecuzione forzata di obblighi di fare e di non fare
+event_id: f540dabbd4d1033c0b19
+scheda: ist-cpc-esecuzione-forzata-di-obblighi-di-fare-e-di-non-fare
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|194/1992, pronuncia:Corte costituzionale|55/1982, pronuncia:Corte di Cassazione — civile|20855/2026, pronuncia:Corte di Cassazione — civile|24856/2026, pronuncia:Corte di Cassazione — civile|28262/2026, pronuncia:Corte di Cassazione — civile|4407/2025
+fonti_tolte: pronuncia:Corte costituzionale|194/1992, pronuncia:Corte costituzionale|55/1982, pronuncia:Corte di Cassazione — civile|20855/2026, pronuncia:Corte di Cassazione — civile|24856/2026, pronuncia:Corte di Cassazione — civile|28262/2026, pronuncia:Corte di Cassazione — civile|4407/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Misure di coercizione indiretta
+event_id: 267c1d51eef23b33aa74
+scheda: ist-cpc-misure-di-coercizione-indiretta
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|15/2024, pronuncia:Corte costituzionale|159/2025, pronuncia:Corte di Cassazione — civile|29656/2026
+fonti_tolte: pronuncia:Corte costituzionale|15/2024, pronuncia:Corte costituzionale|159/2025, pronuncia:Corte di Cassazione — civile|29656/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Opposizioni in materia di lavoro, di previdenza e di assistenza
+event_id: 6d65d47f4588d680e347
+scheda: ist-cpc-opposizioni-in-materia-di-lavoro-di-previdenza-e-di-assistenza
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|24947/2026, pronuncia:Corte di Cassazione — civile|34326/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|24947/2026, pronuncia:Corte di Cassazione — civile|34326/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Sospensione del processo (sospensione e estinzione del processo)
+event_id: 0ace0f75285c35bf023d
+scheda: ist-cpc-sospensione-del-processo-sospensione-e-dell-estinzione-del-process
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|105/2004, pronuncia:Corte costituzionale|234/1992, pronuncia:Corte di Cassazione — civile|17395/2026, pronuncia:Corte di Cassazione — civile|27292/2026, pronuncia:Corte di Cassazione — civile|27675/2026, pronuncia:Corte di Cassazione — civile|7500/2026
+fonti_tolte: pronuncia:Corte costituzionale|105/2004, pronuncia:Corte costituzionale|234/1992, pronuncia:Corte di Cassazione — civile|17395/2026, pronuncia:Corte di Cassazione — civile|27292/2026, pronuncia:Corte di Cassazione — civile|27675/2026, pronuncia:Corte di Cassazione — civile|7500/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Estinzione del processo (sospensione e estinzione del processo)
+event_id: adc9f8aa7c78ad8b3f50
+scheda: ist-cpc-estinzione-del-processo-sospensione-e-dell-estinzione-del-processo
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|17397/2026, pronuncia:Corte di Cassazione — civile|27675/2026, pronuncia:Corte di Cassazione — civile|28021/2026, pronuncia:Corte di Cassazione — civile|28681/2026, pronuncia:Corte di Cassazione — civile|9319/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|17397/2026, pronuncia:Corte di Cassazione — civile|27675/2026, pronuncia:Corte di Cassazione — civile|28021/2026, pronuncia:Corte di Cassazione — civile|28681/2026, pronuncia:Corte di Cassazione — civile|9319/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Procedimento d'ingiunzione
+event_id: 62b9e2212de51660b0cd
+scheda: ist-cpc-procedimento-d-ingiunzione
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|24031/2026, pronuncia:Corte costituzionale|545/2000, pronuncia:Corte costituzionale|65/1996, pronuncia:Corte costituzionale|96/2008, pronuncia:Corte di Cassazione — civile|11846/2025, pronuncia:Corte di Cassazione — civile|29102/2026, pronuncia:Corte di Cassazione — penale|39356/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|24031/2026
+fonti_tolte: pronuncia:Corte costituzionale|545/2000, pronuncia:Corte costituzionale|65/1996, pronuncia:Corte costituzionale|96/2008, pronuncia:Corte di Cassazione — civile|11846/2025, pronuncia:Corte di Cassazione — civile|29102/2026, pronuncia:Corte di Cassazione — penale|39356/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Procedimenti cautelari in generale
+event_id: dc6fcf040f9ec66b651e
+scheda: ist-cpc-procedimenti-cautelari-in-generale
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|44/1998, pronuncia:Corte costituzionale|54/2023, pronuncia:Corte di Cassazione — civile|15129/2026, pronuncia:Corte di Cassazione — civile|17523/2026, pronuncia:Corte di Cassazione — civile|31666/2025, pronuncia:Corte di Cassazione — civile|6152/2026
+fonti_tolte: pronuncia:Corte costituzionale|44/1998, pronuncia:Corte costituzionale|54/2023, pronuncia:Corte di Cassazione — civile|15129/2026, pronuncia:Corte di Cassazione — civile|17523/2026, pronuncia:Corte di Cassazione — civile|31666/2025, pronuncia:Corte di Cassazione — civile|6152/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Sequestro (c.p.c., artt. 670-687)
+event_id: d2cfe6e398c7ec7fd6f5
+scheda: ist-cpc-sequestro
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|258/1996, pronuncia:Corte costituzionale|99/1997, pronuncia:Corte di Cassazione — civile|11417/2026, pronuncia:Corte di Cassazione — civile|25967/2026, pronuncia:Corte di Cassazione — civile|825/2025, pronuncia:Corte di Cassazione — civile|8420/2026
+fonti_tolte: pronuncia:Corte costituzionale|258/1996, pronuncia:Corte costituzionale|99/1997, pronuncia:Corte di Cassazione — civile|11417/2026, pronuncia:Corte di Cassazione — civile|25967/2026, pronuncia:Corte di Cassazione — civile|825/2025, pronuncia:Corte di Cassazione — civile|8420/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Procedimenti di denuncia di nuova opera e di danno temuto
+event_id: 18dd7677dffbe5f04a5a
+scheda: ist-cpc-procedimenti-di-denuncia-di-nuova-opera-e-di-danno-temuto
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|29706/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|29706/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Provvedimenti d'urgenza
+event_id: 841bebc091cc701a8055
+scheda: ist-cpc-provvedimenti-d-urgenza
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Procedimenti in camera di consiglio: disposizioni comuni ai procedimenti in camera di consiglio
+event_id: 8460be163ade14445864
+scheda: ist-cpc-procedimenti-in-camera-di-consiglio-disposizioni-comuni-ai-procedi
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|133/2021, pronuncia:Corte costituzionale|205/2025, pronuncia:Corte costituzionale|39/2025, pronuncia:Corte costituzionale|59/1990, pronuncia:Corte di Cassazione — civile|22936/2026, pronuncia:Corte di Cassazione — penale|27379/2026
+fonti_tolte: pronuncia:Corte costituzionale|133/2021, pronuncia:Corte costituzionale|205/2025, pronuncia:Corte costituzionale|39/2025, pronuncia:Corte costituzionale|59/1990, pronuncia:Corte di Cassazione — civile|22936/2026, pronuncia:Corte di Cassazione — penale|27379/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Scioglimento di comunioni
+event_id: b43d90f0cb075cb62fb7
+scheda: ist-cpc-scioglimento-di-comunioni
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|13302/2026, pronuncia:Corte costituzionale|276/2009, pronuncia:Corte di Cassazione — civile|16433/2026, pronuncia:Corte di Cassazione — civile|18878/2026, pronuncia:Corte di Cassazione — civile|24842/2026, pronuncia:Corte di Cassazione — civile|6228/2023
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|13302/2026
+fonti_tolte: pronuncia:Corte costituzionale|276/2009, pronuncia:Corte di Cassazione — civile|16433/2026, pronuncia:Corte di Cassazione — civile|18878/2026, pronuncia:Corte di Cassazione — civile|24842/2026, pronuncia:Corte di Cassazione — civile|6228/2023
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Processo di liberazione degli immobili dalle ipoteche
+event_id: 889f518d93f26c4a0767
+scheda: ist-cpc-processo-di-liberazione-degli-immobili-dalle-ipoteche
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|23992/2023
+fonti_tolte: pronuncia:Corte di Cassazione — civile|23992/2023
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Convenzione d'arbitrato
+event_id: 7c54dc2b4e7b0dda936e
+scheda: ist-cpc-convenzione-d-arbitrato
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|31/2011, pronuncia:Corte costituzionale|488/1991, pronuncia:Corte di Cassazione — civile|15095/2025, pronuncia:Corte di Cassazione — civile|25554/2026, pronuncia:Corte di Cassazione — civile|27866/2026, pronuncia:Corte di Cassazione — civile|9328/2025
+fonti_tolte: pronuncia:Corte costituzionale|31/2011, pronuncia:Corte costituzionale|488/1991, pronuncia:Corte di Cassazione — civile|15095/2025, pronuncia:Corte di Cassazione — civile|25554/2026, pronuncia:Corte di Cassazione — civile|27866/2026, pronuncia:Corte di Cassazione — civile|9328/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Arbitri (c.p.c., artt. 809-815)
+event_id: c7feaa269478b75ead5c
+scheda: ist-cpc-arbitri
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|204/1982, pronuncia:Corte costituzionale|250/2016, pronuncia:Corte di Cassazione — civile|11406/2026, pronuncia:Corte di Cassazione — civile|12600/2025, pronuncia:Corte di Cassazione — civile|12689/2022
+fonti_tolte: pronuncia:Corte costituzionale|204/1982, pronuncia:Corte costituzionale|250/2016, pronuncia:Corte di Cassazione — civile|11406/2026, pronuncia:Corte di Cassazione — civile|12600/2025, pronuncia:Corte di Cassazione — civile|12689/2022
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Procedimento (arbitrato)
+event_id: 28496a02d588a547fd72
+scheda: ist-cpc-procedimento-arbitrato
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|13015/2026, pronuncia:Corte di Cassazione — civile|13542/2026, pronuncia:Corte di Cassazione — civile|163/2026, pronuncia:Corte di Cassazione — civile|1867/2023, pronuncia:Corte di Cassazione — civile|20853/2026, pronuncia:Corte di Cassazione — civile|31210/2022
+fonti_tolte: pronuncia:Corte di Cassazione — civile|13015/2026, pronuncia:Corte di Cassazione — civile|13542/2026, pronuncia:Corte di Cassazione — civile|163/2026, pronuncia:Corte di Cassazione — civile|1867/2023, pronuncia:Corte di Cassazione — civile|20853/2026, pronuncia:Corte di Cassazione — civile|31210/2022
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Lodo (c.p.c., artt. 820-826)
+event_id: b456720fac1e67e24121
+scheda: ist-cpc-lodo
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|139/2019, pronuncia:Corte di Cassazione — civile|11482/2025, pronuncia:Corte di Cassazione — civile|21771/2026, pronuncia:Corte di Cassazione — civile|29005/2026, pronuncia:Corte di Cassazione — civile|31350/2022
+fonti_tolte: pronuncia:Corte costituzionale|139/2019, pronuncia:Corte di Cassazione — civile|11482/2025, pronuncia:Corte di Cassazione — civile|21771/2026, pronuncia:Corte di Cassazione — civile|29005/2026, pronuncia:Corte di Cassazione — civile|31350/2022
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Impugnazioni (arbitrato)
+event_id: d20e67ba3feed4ae1d2f
+scheda: ist-cpc-impugnazioni-arbitrato
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|35/1958, pronuncia:Corte costituzionale|49/2011, pronuncia:Corte costituzionale|80/1992, pronuncia:Corte di Cassazione — civile|21867/2026, pronuncia:Corte di Cassazione — civile|4417/2026
+fonti_tolte: pronuncia:Corte costituzionale|35/1958, pronuncia:Corte costituzionale|49/2011, pronuncia:Corte costituzionale|80/1992, pronuncia:Corte di Cassazione — civile|21867/2026, pronuncia:Corte di Cassazione — civile|4417/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Arbitrato societario
+event_id: 0c63e7e785f7dbf90f24
+scheda: ist-cpc-arbitrato-societario
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|15668/2023, pronuncia:Corte di Cassazione — civile|27717/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|15668/2023, pronuncia:Corte di Cassazione — civile|27717/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Procedimenti collettivi
+event_id: d605cd6dd71feb584365
+scheda: ist-cpc-procedimenti-collettivi
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte costituzionale|89/2021
+fonti_tolte: pronuncia:Corte costituzionale|89/2021
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Legge penale
+event_id: 6d29df8e53af1326a2a7
+scheda: ist-cp-legge-penale
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Specie di pene, in generale
+event_id: a9a6e86f0444614c3b1a
+scheda: ist-cp-specie-di-pene-in-generale
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|274/1983, pronuncia:Corte costituzionale|278/2020, pronuncia:Corte costituzionale|54/2026, pronuncia:Corte di Cassazione — civile|12239/2026, pronuncia:Corte di Cassazione — penale|23041/2026, pronuncia:Corte di Cassazione — penale|29390/2026
+fonti_tolte: pronuncia:Corte costituzionale|274/1983, pronuncia:Corte costituzionale|278/2020, pronuncia:Corte costituzionale|54/2026, pronuncia:Corte di Cassazione — civile|12239/2026, pronuncia:Corte di Cassazione — penale|23041/2026, pronuncia:Corte di Cassazione — penale|29390/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Pene accessorie, in particolare
+event_id: 972362a5c32070a496c1
+scheda: ist-cp-pene-accessorie-in-particolare
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|132/2001, pronuncia:Corte costituzionale|297/1993, pronuncia:Corte di Cassazione — civile|9216/2026, pronuncia:Corte di Cassazione — penale|22786/2026, pronuncia:Corte di Cassazione — penale|39342/2026, pronuncia:Corte di Cassazione — penale|40731/2026
+fonti_tolte: pronuncia:Corte costituzionale|132/2001, pronuncia:Corte costituzionale|297/1993, pronuncia:Corte di Cassazione — civile|9216/2026, pronuncia:Corte di Cassazione — penale|22786/2026, pronuncia:Corte di Cassazione — penale|39342/2026, pronuncia:Corte di Cassazione — penale|40731/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Reato consumato e tentato
+event_id: 45b8fee55c8115fec575
+scheda: ist-cp-reato-consumato-e-tentato
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|146/2023, pronuncia:Corte costituzionale|54/2026, pronuncia:Corte costituzionale|88/2019, pronuncia:Corte di Cassazione — penale|23041/2026, pronuncia:Corte di Cassazione — penale|25798/2026, pronuncia:Corte di Cassazione — penale|39361/2026
+fonti_tolte: pronuncia:Corte costituzionale|146/2023, pronuncia:Corte costituzionale|54/2026, pronuncia:Corte costituzionale|88/2019, pronuncia:Corte di Cassazione — penale|23041/2026, pronuncia:Corte di Cassazione — penale|25798/2026, pronuncia:Corte di Cassazione — penale|39361/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Circostanze del reato
+event_id: ab57e86eae82ae1fc076
+scheda: ist-cp-circostanze-del-reato
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|171/2025, pronuncia:Corte costituzionale|305/1993, pronuncia:Corte di Cassazione — penale|17154/2024, pronuncia:Corte di Cassazione — penale|24701/2026, pronuncia:Corte di Cassazione — penale|38452/2026, pronuncia:Corte di Cassazione — penale|40358/2026
+fonti_tolte: pronuncia:Corte costituzionale|171/2025, pronuncia:Corte costituzionale|305/1993, pronuncia:Corte di Cassazione — penale|17154/2024, pronuncia:Corte di Cassazione — penale|24701/2026, pronuncia:Corte di Cassazione — penale|38452/2026, pronuncia:Corte di Cassazione — penale|40358/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Concorso di reati
+event_id: 3fe8bd4bd2f136376239
+scheda: ist-cp-concorso-di-reati
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|235/2013, pronuncia:Corte di Cassazione — penale|28298/2026, pronuncia:Corte di Cassazione — penale|28332/2026, pronuncia:Corte di Cassazione — penale|34752/2026, pronuncia:Corte di Cassazione — penale|37214/2026
+fonti_tolte: pronuncia:Corte costituzionale|235/2013, pronuncia:Corte di Cassazione — penale|28298/2026, pronuncia:Corte di Cassazione — penale|28332/2026, pronuncia:Corte di Cassazione — penale|34752/2026, pronuncia:Corte di Cassazione — penale|37214/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Imputabilita (c.p., artt. 85-98)
+event_id: f764d4a4c380231d61db
+scheda: ist-cp-imputabilita
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|208/2009, pronuncia:Corte costituzionale|21/2026, pronuncia:Corte costituzionale|274/2009, pronuncia:Corte di Cassazione — penale|28856/2026, pronuncia:Corte di Cassazione — penale|39772/2026
+fonti_tolte: pronuncia:Corte costituzionale|208/2009, pronuncia:Corte costituzionale|21/2026, pronuncia:Corte costituzionale|274/2009, pronuncia:Corte di Cassazione — penale|28856/2026, pronuncia:Corte di Cassazione — penale|39772/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Recidiva, abitualità e professionalità nel reato e tendenza a delinquere
+event_id: 56b036334150869f2cb1
+scheda: ist-cp-recidiva-dell-abitualita-e-professionalita-nel-reato-e-della-tenden
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|154/2025, pronuncia:Corte costituzionale|73/1971, pronuncia:Corte costituzionale|74/2025, pronuncia:Corte di Cassazione — penale|36480/2026, pronuncia:Corte di Cassazione — penale|40415/2026, pronuncia:Corte di Cassazione — penale|40587/2026
+fonti_tolte: pronuncia:Corte costituzionale|154/2025, pronuncia:Corte costituzionale|73/1971, pronuncia:Corte costituzionale|74/2025, pronuncia:Corte di Cassazione — penale|36480/2026, pronuncia:Corte di Cassazione — penale|40415/2026, pronuncia:Corte di Cassazione — penale|40587/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Concorso di persone nel reato
+event_id: c7a2ee2687c8edb7a070
+scheda: ist-cp-concorso-di-persone-nel-reato
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|143/1984, pronuncia:Corte costituzionale|177/2026, pronuncia:Corte costituzionale|224/1985, pronuncia:Corte di Cassazione — penale|33558/2026, pronuncia:Corte di Cassazione — penale|33912/2026, pronuncia:Corte di Cassazione — penale|36940/2026
+fonti_tolte: pronuncia:Corte costituzionale|143/1984, pronuncia:Corte costituzionale|177/2026, pronuncia:Corte costituzionale|224/1985, pronuncia:Corte di Cassazione — penale|33558/2026, pronuncia:Corte di Cassazione — penale|33912/2026, pronuncia:Corte di Cassazione — penale|36940/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Persona offesa dal reato (reo e persona offesa dal reato)
+event_id: b633ad81de602b6b4bf3
+scheda: ist-cp-persona-offesa-dal-reato-reo-e-della-persona-offesa-dal-reato
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|137/1981, pronuncia:Corte costituzionale|248/2020, pronuncia:Corte costituzionale|299/1992, pronuncia:Corte costituzionale|901/1988, pronuncia:Corte di Cassazione — penale|22535/2026
+fonti_tolte: pronuncia:Corte costituzionale|137/1981, pronuncia:Corte costituzionale|248/2020, pronuncia:Corte costituzionale|299/1992, pronuncia:Corte costituzionale|901/1988, pronuncia:Corte di Cassazione — penale|22535/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Non punibilità per particolare tenuità del fatto. Della modificazione e applicazione della pena
+event_id: 56974493d5c26f50b65a
+scheda: ist-cp-non-punibilita-per-particolare-tenuita-del-fatto-della-modificazion
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|206/2026, pronuncia:Corte costituzionale|96/2026, pronuncia:Corte di Cassazione — penale|40016/2026, pronuncia:Corte di Cassazione — penale|40182/2026, pronuncia:Corte di Cassazione — penale|40669/2026
+fonti_tolte: pronuncia:Corte costituzionale|206/2026, pronuncia:Corte costituzionale|96/2026, pronuncia:Corte di Cassazione — penale|40016/2026, pronuncia:Corte di Cassazione — penale|40182/2026, pronuncia:Corte di Cassazione — penale|40669/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Estinzione del reato
+event_id: 8fe2bdb36375a4d04e91
+scheda: ist-cp-estinzione-del-reato
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|109/2009, pronuncia:Corte costituzionale|141/2001, pronuncia:Corte costituzionale|23/2013, pronuncia:Corte costituzionale|251/2007, pronuncia:Corte costituzionale|4/2016, pronuncia:Corte di Cassazione — penale|32418/2026
+fonti_tolte: pronuncia:Corte costituzionale|109/2009, pronuncia:Corte costituzionale|141/2001, pronuncia:Corte costituzionale|23/2013, pronuncia:Corte costituzionale|251/2007, pronuncia:Corte costituzionale|4/2016, pronuncia:Corte di Cassazione — penale|32418/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Estinzione della pena
+event_id: b29307a3b89e420dd7d6
+scheda: ist-cp-estinzione-della-pena
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|39/2001, pronuncia:Corte di Cassazione — penale|16180/2026, pronuncia:Corte di Cassazione — penale|33296/2026, pronuncia:Corte di Cassazione — penale|39796/2026, pronuncia:Corte di Cassazione — penale|40415/2026, pronuncia:Corte di Cassazione — penale|40764/2024
+fonti_tolte: pronuncia:Corte costituzionale|39/2001, pronuncia:Corte di Cassazione — penale|16180/2026, pronuncia:Corte di Cassazione — penale|33296/2026, pronuncia:Corte di Cassazione — penale|39796/2026, pronuncia:Corte di Cassazione — penale|40415/2026, pronuncia:Corte di Cassazione — penale|40764/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Sanzioni civili
+event_id: 19afffbf9595e3f777c8
+scheda: ist-cp-sanzioni-civili
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|108/2026, pronuncia:Corte costituzionale|182/2023, pronuncia:Corte costituzionale|443/1990, pronuncia:Corte costituzionale|72/2026, pronuncia:Corte di Cassazione — civile|25082/2026, pronuncia:Corte di Cassazione — penale|16684/2025
+fonti_tolte: pronuncia:Corte costituzionale|108/2026, pronuncia:Corte costituzionale|182/2023, pronuncia:Corte costituzionale|443/1990, pronuncia:Corte costituzionale|72/2026, pronuncia:Corte di Cassazione — civile|25082/2026, pronuncia:Corte di Cassazione — penale|16684/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Misure di sicurezza personali: disposizioni generali
+event_id: a8db3cc700e5fe0ea1c0
+scheda: ist-cp-misure-di-sicurezza-personali-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|20/2026, pronuncia:Corte di Cassazione — penale|28621/2026, pronuncia:Corte di Cassazione — penale|35399/2026, pronuncia:Corte di Cassazione — penale|37536/2026, pronuncia:Corte di Cassazione — penale|38283/2025, pronuncia:Corte di Cassazione — penale|38636/2026
+fonti_tolte: pronuncia:Corte costituzionale|20/2026, pronuncia:Corte di Cassazione — penale|28621/2026, pronuncia:Corte di Cassazione — penale|35399/2026, pronuncia:Corte di Cassazione — penale|37536/2026, pronuncia:Corte di Cassazione — penale|38283/2025, pronuncia:Corte di Cassazione — penale|38636/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Misure di sicurezza patrimoniali
+event_id: 53ec5831f56f46280b4d
+scheda: ist-cp-misure-di-sicurezza-patrimoniali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|166/2025, pronuncia:Corte costituzionale|429/1992, pronuncia:Corte costituzionale|440/1993, pronuncia:Corte di Cassazione — penale|20959/2026, pronuncia:Corte di Cassazione — penale|40501/2026, pronuncia:Corte di Cassazione — penale|40502/2026
+fonti_tolte: pronuncia:Corte costituzionale|166/2025, pronuncia:Corte costituzionale|429/1992, pronuncia:Corte costituzionale|440/1993, pronuncia:Corte di Cassazione — penale|20959/2026, pronuncia:Corte di Cassazione — penale|40501/2026, pronuncia:Corte di Cassazione — penale|40502/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delitti dei pubblici ufficiali contro la pubblica Amministrazione
+event_id: 292b7eec8720f2584db0
+scheda: ist-cp-delitti-dei-pubblici-ufficiali-contro-la-pubblica-amministrazione
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|122/2026, pronuncia:Corte costituzionale|190/2026, pronuncia:Corte di Cassazione — penale|19923/2026, pronuncia:Corte di Cassazione — penale|39080/2026, pronuncia:Corte di Cassazione — penale|39530/2026, pronuncia:Corte di Cassazione — penale|40020/2026
+fonti_tolte: pronuncia:Corte costituzionale|122/2026, pronuncia:Corte costituzionale|190/2026, pronuncia:Corte di Cassazione — penale|19923/2026, pronuncia:Corte di Cassazione — penale|39080/2026, pronuncia:Corte di Cassazione — penale|39530/2026, pronuncia:Corte di Cassazione — penale|40020/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Peculato (c.p., art. 314)
+event_id: eaa78a8f33eac475ea99
+scheda: ist-cp-peculato
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|122/2026, pronuncia:Corte costituzionale|190/2026, pronuncia:Corte di Cassazione — penale|39530/2026, pronuncia:Corte di Cassazione — penale|40020/2026
+fonti_tolte: pronuncia:Corte costituzionale|122/2026, pronuncia:Corte costituzionale|190/2026, pronuncia:Corte di Cassazione — penale|39530/2026, pronuncia:Corte di Cassazione — penale|40020/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Indebita percezione di erogazioni pubbliche
+event_id: c90b858a5fb5871b4460
+scheda: ist-cp-indebita-percezione-di-erogazioni-pubbliche
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|102/2017, pronuncia:Corte di Cassazione — penale|40427/2026
+fonti_tolte: pronuncia:Corte costituzionale|102/2017, pronuncia:Corte di Cassazione — penale|40427/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Corruzione per un atto contrario ai doveri d'ufficio
+event_id: b2873bb146a14e15622f
+scheda: ist-cp-corruzione-per-un-atto-contrario-ai-doveri-d-ufficio
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte costituzionale|185/2025, pronuncia:Corte costituzionale|194/2022, pronuncia:Corte di Cassazione — penale|3358/2026, pronuncia:Corte di Cassazione — penale|37271/2026, pronuncia:Corte di Cassazione — penale|7962/2026
+fonti_tolte: pronuncia:Corte costituzionale|185/2025, pronuncia:Corte costituzionale|194/2022, pronuncia:Corte di Cassazione — penale|3358/2026, pronuncia:Corte di Cassazione — penale|37271/2026, pronuncia:Corte di Cassazione — penale|7962/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Induzione indebita a dare o promettere utilità
+event_id: 392e27cdd432df1e359a
+scheda: ist-cp-induzione-indebita-a-dare-o-promettere-utilita
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|37985/2026, pronuncia:Corte di Cassazione — penale|39558/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|37985/2026, pronuncia:Corte di Cassazione — penale|39558/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delitti dei privati contro la pubblica Amministrazione
+event_id: 2cba9b03aa1ab26f5edc
+scheda: ist-cp-delitti-dei-privati-contro-la-pubblica-amministrazione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|111/2026, pronuncia:Corte costituzionale|180/2026, pronuncia:Corte di Cassazione — penale|39813/2026, pronuncia:Corte di Cassazione — penale|40081/2026, pronuncia:Corte di Cassazione — penale|40636/2026, pronuncia:Corte di Cassazione — penale|40641/2026
+fonti_tolte: pronuncia:Corte costituzionale|111/2026, pronuncia:Corte costituzionale|180/2026, pronuncia:Corte di Cassazione — penale|39813/2026, pronuncia:Corte di Cassazione — penale|40081/2026, pronuncia:Corte di Cassazione — penale|40636/2026, pronuncia:Corte di Cassazione — penale|40641/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Violenza o minaccia a un pubblico ufficiale
+event_id: 3256b203fec66707d3c6
+scheda: ist-cp-violenza-o-minaccia-a-un-pubblico-ufficiale
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|111/2026, pronuncia:Corte costituzionale|180/2026, pronuncia:Corte di Cassazione — penale|39813/2026
+fonti_tolte: pronuncia:Corte costituzionale|111/2026, pronuncia:Corte costituzionale|180/2026, pronuncia:Corte di Cassazione — penale|39813/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Resistenza a un pubblico ufficiale
+event_id: 9c4f223836f6d3feb06c
+scheda: ist-cp-resistenza-a-un-pubblico-ufficiale
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte costituzionale|118/2026, pronuncia:Corte costituzionale|180/2026
+fonti_tolte: pronuncia:Corte costituzionale|118/2026, pronuncia:Corte costituzionale|180/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Oltraggio a pubblico ufficiale
+event_id: b6429c21ebd355419f04
+scheda: ist-cp-oltraggio-a-pubblico-ufficiale
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|111/2026, pronuncia:Corte costituzionale|180/2026, pronuncia:Corte costituzionale|186/2026
+fonti_tolte: pronuncia:Corte costituzionale|111/2026, pronuncia:Corte costituzionale|180/2026, pronuncia:Corte costituzionale|186/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Turbata libertà degli incanti
+event_id: 44814dbedcec35e80a84
+scheda: ist-cp-turbata-liberta-degli-incanti
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|180/2026, pronuncia:Corte di Cassazione — penale|39080/2026, pronuncia:Corte di Cassazione — penale|39681/2026
+fonti_tolte: pronuncia:Corte costituzionale|180/2026, pronuncia:Corte di Cassazione — penale|39080/2026, pronuncia:Corte di Cassazione — penale|39681/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delitti contro la pubblica amministrazione: disposizioni comuni ai capi precedenti
+event_id: 055fa0b0a2c71a902f33
+scheda: ist-cp-delitti-contro-la-pubblica-amministrazione-disposizioni-comuni-ai-c
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|129/2026, pronuncia:Corte costituzionale|47/1992, pronuncia:Corte di Cassazione — civile|27238/2026, pronuncia:Corte di Cassazione — civile|29286/2026, pronuncia:Corte di Cassazione — penale|32969/2026
+fonti_tolte: pronuncia:Corte costituzionale|129/2026, pronuncia:Corte costituzionale|47/1992, pronuncia:Corte di Cassazione — civile|27238/2026, pronuncia:Corte di Cassazione — civile|29286/2026, pronuncia:Corte di Cassazione — penale|32969/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delitti contro l'attività giudiziaria
+event_id: 72319a3d32e1e41ca01a
+scheda: ist-cp-delitti-contro-l-attivita-giudiziaria
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|111/2023, pronuncia:Corte costituzionale|230/1989, pronuncia:Corte costituzionale|301/1994, pronuncia:Corte di Cassazione — penale|25575/2026, pronuncia:Corte di Cassazione — penale|33999/2022, pronuncia:Corte di Cassazione — penale|39559/2026
+fonti_tolte: pronuncia:Corte costituzionale|111/2023, pronuncia:Corte costituzionale|230/1989, pronuncia:Corte costituzionale|301/1994, pronuncia:Corte di Cassazione — penale|25575/2026, pronuncia:Corte di Cassazione — penale|33999/2022, pronuncia:Corte di Cassazione — penale|39559/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Calunnia (c.p., art. 368)
+event_id: 26ed5a9d6b8bb8c15e2e
+scheda: ist-cp-calunnia
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|39559/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|39559/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Favoreggiamento personale
+event_id: ff67809932f7f43fec3b
+scheda: ist-cp-favoreggiamento-personale
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|122/2026, pronuncia:Corte costituzionale|190/2026, pronuncia:Corte di Cassazione — penale|40436/2026
+fonti_tolte: pronuncia:Corte costituzionale|122/2026, pronuncia:Corte costituzionale|190/2026, pronuncia:Corte di Cassazione — penale|40436/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delitti contro l'autorità delle decisioni giudiziarie
+event_id: 8291973a17e5025e4284
+scheda: ist-cp-delitti-contro-l-autorita-delle-decisioni-giudiziarie
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|107/2025, pronuncia:Corte costituzionale|149/2026, pronuncia:Corte di Cassazione — penale|39477/2026, pronuncia:Corte di Cassazione — penale|40186/2026, pronuncia:Corte di Cassazione — penale|41327/2025
+fonti_tolte: pronuncia:Corte costituzionale|107/2025, pronuncia:Corte costituzionale|149/2026, pronuncia:Corte di Cassazione — penale|39477/2026, pronuncia:Corte di Cassazione — penale|40186/2026, pronuncia:Corte di Cassazione — penale|41327/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Evasione (c.p., art. 385)
+event_id: 2ec70ca8d1aa88f7e2a3
+scheda: ist-cp-evasione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|149/2026
+fonti_tolte: pronuncia:Corte costituzionale|149/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Tutela arbitraria delle private ragioni
+event_id: 7d6c2d5d4408b97fe49b
+scheda: ist-cp-tutela-arbitraria-delle-private-ragioni
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|166/2024, pronuncia:Corte costituzionale|82/2022, pronuncia:Corte di Cassazione — penale|39187/2026, pronuncia:Corte di Cassazione — penale|39834/2026, pronuncia:Corte di Cassazione — penale|40573/2026
+fonti_tolte: pronuncia:Corte costituzionale|166/2024, pronuncia:Corte costituzionale|82/2022, pronuncia:Corte di Cassazione — penale|39187/2026, pronuncia:Corte di Cassazione — penale|39834/2026, pronuncia:Corte di Cassazione — penale|40573/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delitti contro l'ordine pubblico
+event_id: 7fd94c8127f48b25ca69
+scheda: ist-cp-delitti-contro-l-ordine-pubblico
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|126/1985, pronuncia:Corte costituzionale|286/2006, pronuncia:Corte di Cassazione — penale|10541/2026, pronuncia:Corte di Cassazione — penale|14953/2024, pronuncia:Corte di Cassazione — penale|17203/2025, pronuncia:Corte di Cassazione — penale|8188/2026
+fonti_tolte: pronuncia:Corte costituzionale|126/1985, pronuncia:Corte costituzionale|286/2006, pronuncia:Corte di Cassazione — penale|10541/2026, pronuncia:Corte di Cassazione — penale|14953/2024, pronuncia:Corte di Cassazione — penale|17203/2025, pronuncia:Corte di Cassazione — penale|8188/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Associazione per delinquere
+event_id: a028a452e7b132b0a457
+scheda: ist-cp-associazione-per-delinquere
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|118/2022, pronuncia:Corte costituzionale|138/2024, pronuncia:Corte costituzionale|225/2023, pronuncia:Corte di Cassazione — penale|40159/2026
+fonti_tolte: pronuncia:Corte costituzionale|118/2022, pronuncia:Corte costituzionale|138/2024, pronuncia:Corte costituzionale|225/2023, pronuncia:Corte di Cassazione — penale|40159/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Associazioni di tipo mafioso anche straniere
+event_id: 05e8e78fb1bf5dea5caa
+scheda: ist-cp-associazioni-di-tipo-mafioso-anche-straniere
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|138/2024, pronuncia:Corte di Cassazione — penale|40701/2026
+fonti_tolte: pronuncia:Corte costituzionale|138/2024, pronuncia:Corte di Cassazione — penale|40701/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delitti di comune pericolo mediante violenza
+event_id: a6cc54477d6e1367fe3e
+scheda: ist-cp-delitti-di-comune-pericolo-mediante-violenza
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|2/2025, pronuncia:Corte costituzionale|22/2022, pronuncia:Corte costituzionale|94/2023, pronuncia:Corte di Cassazione — penale|29601/2025, pronuncia:Corte di Cassazione — penale|34425/2026, pronuncia:Corte di Cassazione — penale|35470/2026
+fonti_tolte: pronuncia:Corte costituzionale|2/2025, pronuncia:Corte costituzionale|22/2022, pronuncia:Corte costituzionale|94/2023, pronuncia:Corte di Cassazione — penale|29601/2025, pronuncia:Corte di Cassazione — penale|34425/2026, pronuncia:Corte di Cassazione — penale|35470/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delitti di comune pericolo mediante frode
+event_id: ada50953c36e02f21a04
+scheda: ist-cp-delitti-di-comune-pericolo-mediante-frode
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|265/2017, pronuncia:Corte costituzionale|326/1993, pronuncia:Corte costituzionale|78/1997, pronuncia:Corte di Cassazione — civile|28836/2026, pronuncia:Corte di Cassazione — penale|15730/2025, pronuncia:Corte di Cassazione — penale|333/2025
+fonti_tolte: pronuncia:Corte costituzionale|265/2017, pronuncia:Corte costituzionale|326/1993, pronuncia:Corte costituzionale|78/1997, pronuncia:Corte di Cassazione — civile|28836/2026, pronuncia:Corte di Cassazione — penale|15730/2025, pronuncia:Corte di Cassazione — penale|333/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delitti colposi di comune pericolo
+event_id: 12bfbfa4608c83d59747
+scheda: ist-cp-delitti-colposi-di-comune-pericolo
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|120/2026, pronuncia:Corte costituzionale|44/2026, pronuncia:Corte costituzionale|5/2026, pronuncia:Corte di Cassazione — penale|27154/2026, pronuncia:Corte di Cassazione — penale|31513/2026, pronuncia:Corte di Cassazione — penale|3604/2026
+fonti_tolte: pronuncia:Corte costituzionale|120/2026, pronuncia:Corte costituzionale|44/2026, pronuncia:Corte costituzionale|5/2026, pronuncia:Corte di Cassazione — penale|27154/2026, pronuncia:Corte di Cassazione — penale|31513/2026, pronuncia:Corte di Cassazione — penale|3604/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delitti contro l'ambiente
+event_id: 3dc076c197c7278cab3b
+scheda: ist-cp-delitti-contro-l-ambiente
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte costituzionale|38/2025, pronuncia:Corte costituzionale|5/2026, pronuncia:Corte di Cassazione — penale|17576/2026, pronuncia:Corte di Cassazione — penale|22855/2026, pronuncia:Corte di Cassazione — penale|38764/2026, pronuncia:Corte di Cassazione — penale|38765/2026
+fonti_tolte: pronuncia:Corte costituzionale|38/2025, pronuncia:Corte costituzionale|5/2026, pronuncia:Corte di Cassazione — penale|17576/2026, pronuncia:Corte di Cassazione — penale|22855/2026, pronuncia:Corte di Cassazione — penale|38764/2026, pronuncia:Corte di Cassazione — penale|38765/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Falsità in atti
+event_id: 3d129b75eba95998296d
+scheda: ist-cp-falsita-in-atti
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|152/2022, pronuncia:Corte costituzionale|264/2002, pronuncia:Corte costituzionale|80/2026, pronuncia:Corte di Cassazione — penale|16153/2026, pronuncia:Corte di Cassazione — penale|16155/2026, pronuncia:Corte di Cassazione — penale|40212/2026
+fonti_tolte: pronuncia:Corte costituzionale|152/2022, pronuncia:Corte costituzionale|264/2002, pronuncia:Corte costituzionale|80/2026, pronuncia:Corte di Cassazione — penale|16153/2026, pronuncia:Corte di Cassazione — penale|16155/2026, pronuncia:Corte di Cassazione — penale|40212/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Falsità ideologica commessa dal pubblico ufficiale in atti pubblici
+event_id: ea5e524d834436632624
+scheda: ist-cp-falsita-ideologica-commessa-dal-pubblico-ufficiale-in-atti-pubblici
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|223/2015, pronuncia:Corte costituzionale|80/2026, pronuncia:Corte di Cassazione — penale|40212/2026
+fonti_tolte: pronuncia:Corte costituzionale|223/2015, pronuncia:Corte costituzionale|80/2026, pronuncia:Corte di Cassazione — penale|40212/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Falsità materiale commessa dal privato
+event_id: a178ae832f6db9f1b935
+scheda: ist-cp-falsita-materiale-commessa-dal-privato
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|195/2025
+fonti_tolte: pronuncia:Corte costituzionale|195/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Falsità ideologica commessa dal privato in atto pubblico
+event_id: bf83f5be119fb1e5813c
+scheda: ist-cp-falsita-ideologica-commessa-dal-privato-in-atto-pubblico
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|156/2017
+fonti_tolte: pronuncia:Corte costituzionale|156/2017
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Indebito utilizzo e falsificazione di strumenti di pagamento diversi dai contanti
+event_id: cb0033759e3aa861f60e
+scheda: ist-cp-indebito-utilizzo-e-falsificazione-di-strumenti-di-pagamento-divers
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte costituzionale|151/2025, pronuncia:Corte di Cassazione — penale|40281/2026
+fonti_tolte: pronuncia:Corte costituzionale|151/2025, pronuncia:Corte di Cassazione — penale|40281/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Falsità personale
+event_id: f067bee5f99ac08b5130
+scheda: ist-cp-falsita-personale
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|111/2023, pronuncia:Corte costituzionale|137/2020, pronuncia:Corte costituzionale|394/2006, pronuncia:Corte costituzionale|66/2010, pronuncia:Corte di Cassazione — penale|39663/2026, pronuncia:Corte di Cassazione — penale|40178/2026
+fonti_tolte: pronuncia:Corte costituzionale|111/2023, pronuncia:Corte costituzionale|137/2020, pronuncia:Corte costituzionale|394/2006, pronuncia:Corte costituzionale|66/2010, pronuncia:Corte di Cassazione — penale|39663/2026, pronuncia:Corte di Cassazione — penale|40178/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Sostituzione di persona
+event_id: a48ac84fc9bd9066acfb
+scheda: ist-cp-sostituzione-di-persona
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|39663/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|39663/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Falsa attestazione o dichiarazione a un pubblico ufficiale sulla identità o su qualità personali proprie o di altri
+event_id: 21dffecd7cb849f8f3e0
+scheda: ist-cp-falsa-attestazione-o-dichiarazione-a-un-pubblico-ufficiale-sulla-id
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte costituzionale|394/2006, pronuncia:Corte di Cassazione — penale|40178/2026
+fonti_tolte: pronuncia:Corte costituzionale|394/2006, pronuncia:Corte di Cassazione — penale|40178/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | False dichiarazioni sulla identità o su qualità personali proprie o di altri
+event_id: f047babe87fbbe35306e
+scheda: ist-cp-false-dichiarazioni-sulla-identita-o-su-qualita-personali-proprie-o
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte costituzionale|66/2010
+fonti_tolte: pronuncia:Corte costituzionale|66/2010
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Possesso e fabbricazione di documenti di identificazione falsi
+event_id: ef59d9417f8e93175722
+scheda: ist-cp-possesso-e-fabbricazione-di-documenti-di-identificazione-falsi
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|63/2022
+fonti_tolte: pronuncia:Corte costituzionale|63/2022
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delitti contro l'economia pubblica
+event_id: 7da36fd6c76b22b141aa
+scheda: ist-cp-delitti-contro-l-economia-pubblica
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|161/2004, pronuncia:Corte costituzionale|198/1987, pronuncia:Corte costituzionale|222/1975, pronuncia:Corte costituzionale|233/1983, pronuncia:Corte costituzionale|73/1983, pronuncia:Corte di Cassazione — penale|27569/2025
+fonti_tolte: pronuncia:Corte costituzionale|161/2004, pronuncia:Corte costituzionale|198/1987, pronuncia:Corte costituzionale|222/1975, pronuncia:Corte costituzionale|233/1983, pronuncia:Corte costituzionale|73/1983, pronuncia:Corte di Cassazione — penale|27569/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Trasferimento fraudolento di valori
+event_id: ebd66f2d657954f9d32a
+scheda: ist-cp-trasferimento-fraudolento-di-valori
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|40348/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|40348/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delitti contro l'industria e il commercio
+event_id: 88713cd2802a08fae702
+scheda: ist-cp-delitti-contro-l-industria-e-il-commercio
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|514/2000, pronuncia:Corte di Cassazione — penale|31443/2026, pronuncia:Corte di Cassazione — penale|38437/2025, pronuncia:Corte di Cassazione — penale|38946/2026, pronuncia:Corte di Cassazione — penale|39648/2026, pronuncia:Corte di Cassazione — penale|40589/2026
+fonti_tolte: pronuncia:Corte costituzionale|514/2000, pronuncia:Corte di Cassazione — penale|31443/2026, pronuncia:Corte di Cassazione — penale|38437/2025, pronuncia:Corte di Cassazione — penale|38946/2026, pronuncia:Corte di Cassazione — penale|39648/2026, pronuncia:Corte di Cassazione — penale|40589/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Offese al pudore e all'onore sessuale
+event_id: 9dd3102bee487014c297
+scheda: ist-cp-offese-al-pudore-e-all-onore-sessuale
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|49/1980, pronuncia:Corte costituzionale|91/2010, pronuncia:Corte di Cassazione — penale|37942/2025, pronuncia:Corte di Cassazione — penale|38778/2025
+fonti_tolte: pronuncia:Corte costituzionale|49/1980, pronuncia:Corte costituzionale|91/2010, pronuncia:Corte di Cassazione — penale|37942/2025, pronuncia:Corte di Cassazione — penale|38778/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delitti contro gli animali
+event_id: b11d12999aa6bb30fd89
+scheda: ist-cp-delitti-contro-gli-animali
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|10849/2026, pronuncia:Corte di Cassazione — penale|33957/2026, pronuncia:Corte di Cassazione — penale|37473/2026, pronuncia:Corte di Cassazione — penale|39492/2024
+fonti_tolte: pronuncia:Corte di Cassazione — penale|10849/2026, pronuncia:Corte di Cassazione — penale|33957/2026, pronuncia:Corte di Cassazione — penale|37473/2026, pronuncia:Corte di Cassazione — penale|39492/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delitti contro il matrimonio
+event_id: 6a7510642b05448eda43
+scheda: ist-cp-delitti-contro-il-matrimonio
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|148/2024
+fonti_tolte: pronuncia:Corte costituzionale|148/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delitti contro l'assistenza famigliare
+event_id: 531716574b77a6edfe59
+scheda: ist-cp-delitti-contro-l-assistenza-famigliare
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|145/2020, pronuncia:Corte costituzionale|198/2026, pronuncia:Corte costituzionale|96/2026, pronuncia:Corte di Cassazione — penale|13965/2026, pronuncia:Corte di Cassazione — penale|22961/2026, pronuncia:Corte di Cassazione — penale|871/2026
+fonti_tolte: pronuncia:Corte costituzionale|145/2020, pronuncia:Corte costituzionale|198/2026, pronuncia:Corte costituzionale|96/2026, pronuncia:Corte di Cassazione — penale|13965/2026, pronuncia:Corte di Cassazione — penale|22961/2026, pronuncia:Corte di Cassazione — penale|871/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delitti contro la vita e l'incolumità individuale
+event_id: e851fa1996cc5b5f9121
+scheda: ist-cp-delitti-contro-la-vita-e-l-incolumita-individuale
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|151/2025, pronuncia:Corte costituzionale|203/2025, pronuncia:Corte costituzionale|204/2025, pronuncia:Corte costituzionale|214/2021, pronuncia:Corte di Cassazione — penale|26659/2026, pronuncia:Corte di Cassazione — penale|41622/2025
+fonti_tolte: pronuncia:Corte costituzionale|151/2025, pronuncia:Corte costituzionale|203/2025, pronuncia:Corte costituzionale|204/2025, pronuncia:Corte costituzionale|214/2021, pronuncia:Corte di Cassazione — penale|26659/2026, pronuncia:Corte di Cassazione — penale|41622/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Omicidio (c.p., artt. 575-576)
+event_id: 7b8faf8f412857f4b435
+scheda: ist-cp-omicidio
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|151/2025, pronuncia:Corte costituzionale|203/2025
+fonti_tolte: pronuncia:Corte costituzionale|151/2025, pronuncia:Corte costituzionale|203/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Lesione personale
+event_id: a0336069db89aa3fd07e
+scheda: ist-cp-lesione-personale
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|195/2023, pronuncia:Corte di Cassazione — penale|26659/2026
+fonti_tolte: pronuncia:Corte costituzionale|195/2023, pronuncia:Corte di Cassazione — penale|26659/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Omicidio colposo
+event_id: 72c9246c4def11c79be9
+scheda: ist-cp-omicidio-colposo
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte costituzionale|3/2023, pronuncia:Corte di Cassazione — penale|40633/2026
+fonti_tolte: pronuncia:Corte costituzionale|3/2023, pronuncia:Corte di Cassazione — penale|40633/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Omicidio stradale o nautico
+event_id: 7b385206be73922cbdd5
+scheda: ist-cp-omicidio-stradale-o-nautico
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte costituzionale|195/2023, pronuncia:Corte costituzionale|32/2026, pronuncia:Corte di Cassazione — penale|40004/2026
+fonti_tolte: pronuncia:Corte costituzionale|195/2023, pronuncia:Corte costituzionale|32/2026, pronuncia:Corte di Cassazione — penale|40004/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Lesioni personali colpose
+event_id: 97a1a7fa1d9e3fbc8e88
+scheda: ist-cp-lesioni-personali-colpose
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|35767/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|35767/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Lesioni personali stradali o nautiche gravi o gravissime
+event_id: 2c6c83013995fb4c744d
+scheda: ist-cp-lesioni-personali-stradali-o-nautiche-gravi-o-gravissime
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|40004/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|40004/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delitti contro l'onore
+event_id: e44eec3a29645d9195a5
+scheda: ist-cp-delitti-contro-l-onore
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|273/2009, pronuncia:Corte costituzionale|37/2024, pronuncia:Corte costituzionale|86/1974, pronuncia:Corte di Cassazione — penale|27260/2025, pronuncia:Corte di Cassazione — penale|40463/2026, pronuncia:Corte di Cassazione — penale|4263/2026
+fonti_tolte: pronuncia:Corte costituzionale|273/2009, pronuncia:Corte costituzionale|37/2024, pronuncia:Corte costituzionale|86/1974, pronuncia:Corte di Cassazione — penale|27260/2025, pronuncia:Corte di Cassazione — penale|40463/2026, pronuncia:Corte di Cassazione — penale|4263/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delitti contro la personalità individuale
+event_id: 67a7f42bbfb06e47ec20
+scheda: ist-cp-delitti-contro-la-personalita-individuale
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|163/2007, pronuncia:Corte costituzionale|185/2015, pronuncia:Corte costituzionale|24/2019, pronuncia:Corte di Cassazione — penale|13312/2023, pronuncia:Corte di Cassazione — penale|19041/2026, pronuncia:Corte di Cassazione — penale|20726/2024
+fonti_tolte: pronuncia:Corte costituzionale|163/2007, pronuncia:Corte costituzionale|185/2015, pronuncia:Corte costituzionale|24/2019, pronuncia:Corte di Cassazione — penale|13312/2023, pronuncia:Corte di Cassazione — penale|19041/2026, pronuncia:Corte di Cassazione — penale|20726/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delitti contro l'eguaglianza
+event_id: 95b9a11b147194028b4a
+scheda: ist-cp-delitti-contro-l-eguaglianza
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte costituzionale|20/2026, pronuncia:Corte di Cassazione — penale|33386/2026, pronuncia:Corte di Cassazione — penale|36665/2025, pronuncia:Corte di Cassazione — penale|37812/2026
+fonti_tolte: pronuncia:Corte costituzionale|20/2026, pronuncia:Corte di Cassazione — penale|33386/2026, pronuncia:Corte di Cassazione — penale|36665/2025, pronuncia:Corte di Cassazione — penale|37812/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delitti contro la libertà personale
+event_id: e9ea3313fde0d6b4e001
+scheda: ist-cp-delitti-contro-la-liberta-personale
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte costituzionale|110/2026, pronuncia:Corte costituzionale|113/2025, pronuncia:Corte costituzionale|223/2019, pronuncia:Corte costituzionale|224/1983, pronuncia:Corte di Cassazione — penale|33410/2026, pronuncia:Corte di Cassazione — penale|34104/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|110/2026
+fonti_tolte: pronuncia:Corte costituzionale|113/2025, pronuncia:Corte costituzionale|223/2019, pronuncia:Corte costituzionale|224/1983, pronuncia:Corte di Cassazione — penale|33410/2026, pronuncia:Corte di Cassazione — penale|34104/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delitti contro la libertà morale
+event_id: b93bcc23028c758cdbe0
+scheda: ist-cp-delitti-contro-la-liberta-morale
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|151/2023, pronuncia:Corte costituzionale|154/2026, pronuncia:Corte costituzionale|248/2020, pronuncia:Corte costituzionale|28/2022, pronuncia:Corte di Cassazione — penale|38456/2026, pronuncia:Corte di Cassazione — penale|40374/2026
+fonti_tolte: pronuncia:Corte costituzionale|151/2023, pronuncia:Corte costituzionale|154/2026, pronuncia:Corte costituzionale|248/2020, pronuncia:Corte costituzionale|28/2022, pronuncia:Corte di Cassazione — penale|38456/2026, pronuncia:Corte di Cassazione — penale|40374/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Violenza privata
+event_id: 9c17b79056e17f4bf8ca
+scheda: ist-cp-violenza-privata
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|151/2023, pronuncia:Corte costituzionale|28/2022, pronuncia:Corte di Cassazione — penale|38456/2026
+fonti_tolte: pronuncia:Corte costituzionale|151/2023, pronuncia:Corte costituzionale|28/2022, pronuncia:Corte di Cassazione — penale|38456/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Minaccia (c.p., art. 612)
+event_id: 45be44fe467badb8f34a
+scheda: ist-cp-minaccia
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|154/2026, pronuncia:Corte di Cassazione — penale|40374/2026
+fonti_tolte: pronuncia:Corte costituzionale|154/2026, pronuncia:Corte di Cassazione — penale|40374/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delitti contro la inviolabilità del domicilio
+event_id: cf352e58662e15ae229b
+scheda: ist-cp-delitti-contro-la-inviolabilita-del-domicilio
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|116/2023, pronuncia:Corte costituzionale|248/2020, pronuncia:Corte costituzionale|47/2026, pronuncia:Corte di Cassazione — penale|10995/2026, pronuncia:Corte di Cassazione — penale|37806/2026, pronuncia:Corte di Cassazione — penale|40573/2026
+fonti_tolte: pronuncia:Corte costituzionale|116/2023, pronuncia:Corte costituzionale|248/2020, pronuncia:Corte costituzionale|47/2026, pronuncia:Corte di Cassazione — penale|10995/2026, pronuncia:Corte di Cassazione — penale|37806/2026, pronuncia:Corte di Cassazione — penale|40573/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delitti contro la inviolabilità dei segreti
+event_id: d57416e4d8646f1e895b
+scheda: ist-cp-delitti-contro-la-inviolabilita-dei-segreti
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte costituzionale|12/2010, pronuncia:Corte di Cassazione — penale|19328/2026, pronuncia:Corte di Cassazione — penale|25063/2026, pronuncia:Corte di Cassazione — penale|25185/2025
+fonti_tolte: pronuncia:Corte costituzionale|12/2010, pronuncia:Corte di Cassazione — penale|19328/2026, pronuncia:Corte di Cassazione — penale|25063/2026, pronuncia:Corte di Cassazione — penale|25185/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delitti contro la persona: disposizioni comuni
+event_id: f81637a2f9ef31ede6d8
+scheda: ist-cp-delitti-contro-la-persona-disposizioni-comuni
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|33866/2025, pronuncia:Corte di Cassazione — penale|46829/2024, pronuncia:Corte di Cassazione — penale|47147/2022
+fonti_tolte: pronuncia:Corte di Cassazione — penale|33866/2025, pronuncia:Corte di Cassazione — penale|46829/2024, pronuncia:Corte di Cassazione — penale|47147/2022
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delitti contro il patrimonio mediante violenza alle cose o alle persone
+event_id: 9b125f6711413675e7a9
+scheda: ist-cp-delitti-contro-il-patrimonio-mediante-violenza-alle-cose-o-alle-per
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|130/2026, pronuncia:Corte costituzionale|171/2025, pronuncia:Corte costituzionale|193/2025, pronuncia:Corte costituzionale|96/2026, pronuncia:Corte di Cassazione — penale|40630/2026, pronuncia:Corte di Cassazione — penale|40632/2026
+fonti_tolte: pronuncia:Corte costituzionale|130/2026, pronuncia:Corte costituzionale|171/2025, pronuncia:Corte costituzionale|193/2025, pronuncia:Corte costituzionale|96/2026, pronuncia:Corte di Cassazione — penale|40630/2026, pronuncia:Corte di Cassazione — penale|40632/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Furto (c.p., art. 624)
+event_id: 8edd3f6a75e481c78f4d
+scheda: ist-cp-furto
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|171/2025, pronuncia:Corte costituzionale|193/2025
+fonti_tolte: pronuncia:Corte costituzionale|171/2025, pronuncia:Corte costituzionale|193/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Furto in abitazione, furto con strappo e furto con destrezza in casi particolari
+event_id: 32cd5f0b14efa20c94fe
+scheda: ist-cp-furto-in-abitazione-furto-con-strappo-e-furto-con-destrezza-in-casi
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|171/2025, pronuncia:Corte costituzionale|56/2025, pronuncia:Corte di Cassazione — penale|39710/2026
+fonti_tolte: pronuncia:Corte costituzionale|171/2025, pronuncia:Corte costituzionale|56/2025, pronuncia:Corte di Cassazione — penale|39710/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Rapina (c.p., art. 628)
+event_id: 0693eef29b9b62adaa2f
+scheda: ist-cp-rapina
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|44/2026
+fonti_tolte: pronuncia:Corte costituzionale|44/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Estorsione (c.p., art. 629)
+event_id: fee8991bdaadad92ebbc
+scheda: ist-cp-estorsione
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|113/2025, pronuncia:Corte costituzionale|171/2025
+fonti_tolte: pronuncia:Corte costituzionale|113/2025, pronuncia:Corte costituzionale|171/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Invasione di terreni o edifici
+event_id: 62b2b9418e7a5d90d8e2
+scheda: ist-cp-invasione-di-terreni-o-edifici
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|60/2024, pronuncia:Corte di Cassazione — penale|39493/2026
+fonti_tolte: pronuncia:Corte costituzionale|60/2024, pronuncia:Corte di Cassazione — penale|39493/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Danneggiamento (c.p., art. 635)
+event_id: 9a6278d861d06f5a416e
+scheda: ist-cp-danneggiamento
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delitti contro il patrimonio mediante frode
+event_id: 2cac079131f4d861c55b
+scheda: ist-cp-delitti-contro-il-patrimonio-mediante-frode
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|39655/2026, pronuncia:Corte costituzionale|184/2018, pronuncia:Corte costituzionale|4/2023, pronuncia:Corte costituzionale|85/2011, pronuncia:Corte di Cassazione — penale|40427/2026, pronuncia:Corte di Cassazione — penale|40468/2026, pronuncia:Corte di Cassazione — penale|40584/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|39655/2026
+fonti_tolte: pronuncia:Corte costituzionale|184/2018, pronuncia:Corte costituzionale|4/2023, pronuncia:Corte costituzionale|85/2011, pronuncia:Corte di Cassazione — penale|40427/2026, pronuncia:Corte di Cassazione — penale|40468/2026, pronuncia:Corte di Cassazione — penale|40584/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Truffa (c.p., art. 640)
+event_id: 7966a7c729b762e2dcba
+scheda: ist-cp-truffa
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|184/2018
+fonti_tolte: pronuncia:Corte costituzionale|184/2018
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Truffa aggravata per il conseguimento di erogazioni pubbliche
+event_id: e6f6223a01264d070128
+scheda: ist-cp-truffa-aggravata-per-il-conseguimento-di-erogazioni-pubbliche
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte costituzionale|35/2026, pronuncia:Corte costituzionale|94/2026, pronuncia:Corte di Cassazione — penale|39454/2026, pronuncia:Corte di Cassazione — penale|40427/2026
+fonti_tolte: pronuncia:Corte costituzionale|35/2026, pronuncia:Corte costituzionale|94/2026, pronuncia:Corte di Cassazione — penale|39454/2026, pronuncia:Corte di Cassazione — penale|40427/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Appropriazione indebita
+event_id: c69219710753c8f232fe
+scheda: ist-cp-appropriazione-indebita
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte costituzionale|137/2020
+fonti_tolte: pronuncia:Corte costituzionale|137/2020
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Ricettazione (c.p., art. 648)
+event_id: e56c7ded394ace8aedad
+scheda: ist-cp-ricettazione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|180/2026, pronuncia:Corte costituzionale|88/2023, pronuncia:Corte di Cassazione — penale|40644/2026
+fonti_tolte: pronuncia:Corte costituzionale|180/2026, pronuncia:Corte costituzionale|88/2023, pronuncia:Corte di Cassazione — penale|40644/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Riciclaggio (c.p., art. 648-bis)
+event_id: d348305c54997ccbc3e9
+scheda: ist-cp-riciclaggio
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|12/2010, pronuncia:Corte costituzionale|33/2018, pronuncia:Corte di Cassazione — penale|40435/2026
+fonti_tolte: pronuncia:Corte costituzionale|12/2010, pronuncia:Corte costituzionale|33/2018, pronuncia:Corte di Cassazione — penale|40435/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Impiego di denaro, beni o utilità di provenienza illecita
+event_id: 68d7a406929db925766f
+scheda: ist-cp-impiego-di-denaro-beni-o-utilita-di-provenienza-illecita
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delitti contro il patrimonio: disposizioni comuni ai capi precedenti
+event_id: 5a96621ec5790f53997a
+scheda: ist-cp-delitti-contro-il-patrimonio-disposizioni-comuni-ai-capi-precedenti
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte costituzionale|44/2026, pronuncia:Corte di Cassazione — penale|37591/2026
+fonti_tolte: pronuncia:Corte costituzionale|44/2026, pronuncia:Corte di Cassazione — penale|37591/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Delitti contro il patrimonio: disposizioni comuni sulla procedibilità
+event_id: 6bea64c9aed7ca54ba86
+scheda: ist-cp-delitti-contro-il-patrimonio-disposizioni-comuni-sulla-procedibilit
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|4/2023, pronuncia:Corte di Cassazione — penale|34105/2026
+fonti_tolte: pronuncia:Corte costituzionale|4/2023, pronuncia:Corte di Cassazione — penale|34105/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Contravvenzioni concernenti la prevenzione di delitti contro la vita e l'incolumità individuale
+event_id: 9eeb2c4d01df3cf030d4
+scheda: ist-cp-contravvenzioni-concernenti-la-prevenzione-di-delitti-contro-la-vit
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|158/2004, pronuncia:Corte costituzionale|208/2023, pronuncia:Corte di Cassazione — penale|12477/2024, pronuncia:Corte di Cassazione — penale|29537/2024, pronuncia:Corte di Cassazione — penale|30796/2026, pronuncia:Corte di Cassazione — penale|32998/2026
+fonti_tolte: pronuncia:Corte costituzionale|158/2004, pronuncia:Corte costituzionale|208/2023, pronuncia:Corte di Cassazione — penale|12477/2024, pronuncia:Corte di Cassazione — penale|29537/2024, pronuncia:Corte di Cassazione — penale|30796/2026, pronuncia:Corte di Cassazione — penale|32998/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Detenzione abusiva di armi
+event_id: 0c26663951da9a44851e
+scheda: ist-cp-detenzione-abusiva-di-armi
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte costituzionale|158/2004
+fonti_tolte: pronuncia:Corte costituzionale|158/2004
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Contravvenzioni concernenti la tutela della riservatezza
+event_id: a1646cba974e5428ac8a
+scheda: ist-cp-contravvenzioni-concernenti-la-tutela-della-riservatezza
+status: completato
+revision: 2 -> 3
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|818/2025
+fonti_tolte: pronuncia:Corte di Cassazione — penale|818/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Competenza per territorio
+event_id: 20b4a1d63f3797e59a32
+scheda: ist-cpp-competenza-per-territorio
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|58/2022, pronuncia:Corte di Cassazione — penale|14851/2026, pronuncia:Corte di Cassazione — penale|33750/2025, pronuncia:Corte di Cassazione — penale|33972/2025, pronuncia:Corte di Cassazione — penale|35702/2026
+fonti_tolte: pronuncia:Corte costituzionale|58/2022, pronuncia:Corte di Cassazione — penale|14851/2026, pronuncia:Corte di Cassazione — penale|33750/2025, pronuncia:Corte di Cassazione — penale|33972/2025, pronuncia:Corte di Cassazione — penale|35702/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Competenza per connessione
+event_id: bb8c52398b0b20f4806b
+scheda: ist-cpp-competenza-per-connessione
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|157/2025, pronuncia:Corte costituzionale|204/2001, pronuncia:Corte costituzionale|225/2023, pronuncia:Corte di Cassazione — penale|39538/2026, pronuncia:Corte di Cassazione — penale|45785/2024
+fonti_tolte: pronuncia:Corte costituzionale|157/2025, pronuncia:Corte costituzionale|204/2001, pronuncia:Corte costituzionale|225/2023, pronuncia:Corte di Cassazione — penale|39538/2026, pronuncia:Corte di Cassazione — penale|45785/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Provvedimenti sulla giurisdizione e sulla competenza
+event_id: 91d1bc5211d1a0c5faea
+scheda: ist-cpp-provvedimenti-sulla-giurisdizione-e-sulla-competenza
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|225/2023, pronuncia:Corte costituzionale|286/2008, pronuncia:Corte di Cassazione — penale|19641/2026, pronuncia:Corte di Cassazione — penale|28340/2026, pronuncia:Corte di Cassazione — penale|36808/2026
+fonti_tolte: pronuncia:Corte costituzionale|225/2023, pronuncia:Corte costituzionale|286/2008, pronuncia:Corte di Cassazione — penale|19641/2026, pronuncia:Corte di Cassazione — penale|28340/2026, pronuncia:Corte di Cassazione — penale|36808/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Incompatibilità, astensione e ricusazione del giudice
+event_id: 2fe61e404f8fe625f883
+scheda: ist-cpp-incompatibilita-astensione-e-ricusazione-del-giudice
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|212/2025, pronuncia:Corte costituzionale|27/2026, pronuncia:Corte costituzionale|64/2026, pronuncia:Corte di Cassazione — penale|37759/2026, pronuncia:Corte di Cassazione — penale|37824/2025, pronuncia:Corte di Cassazione — penale|37967/2026
+fonti_tolte: pronuncia:Corte costituzionale|212/2025, pronuncia:Corte costituzionale|27/2026, pronuncia:Corte costituzionale|64/2026, pronuncia:Corte di Cassazione — penale|37759/2026, pronuncia:Corte di Cassazione — penale|37824/2025, pronuncia:Corte di Cassazione — penale|37967/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Imputato (c.p.p., artt. 60-73)
+event_id: 756192140de1b3a08dd1
+scheda: ist-cpp-imputato
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|107/2025, pronuncia:Corte costituzionale|41/2024, pronuncia:Corte costituzionale|8/2024, pronuncia:Corte di Cassazione — penale|38194/2026, pronuncia:Corte di Cassazione — penale|39710/2024
+fonti_tolte: pronuncia:Corte costituzionale|107/2025, pronuncia:Corte costituzionale|41/2024, pronuncia:Corte costituzionale|8/2024, pronuncia:Corte di Cassazione — penale|38194/2026, pronuncia:Corte di Cassazione — penale|39710/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Parte civile, responsabile civile e civilmente obbligato per la pena pecuniaria
+event_id: 4523da57cc67c4578fe5
+scheda: ist-cpp-parte-civile-responsabile-civile-e-civilmente-obbligato-per-la-pen
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|283/1997, pronuncia:Corte costituzionale|249/2020, pronuncia:Corte costituzionale|302/2008, pronuncia:Corte costituzionale|41/2019, pronuncia:Corte di Cassazione — civile|29361/2026, pronuncia:Corte di Cassazione — penale|35590/2026, pronuncia:Corte di Cassazione — penale|36695/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|283/1997
+fonti_tolte: pronuncia:Corte costituzionale|249/2020, pronuncia:Corte costituzionale|302/2008, pronuncia:Corte costituzionale|41/2019, pronuncia:Corte di Cassazione — civile|29361/2026, pronuncia:Corte di Cassazione — penale|35590/2026, pronuncia:Corte di Cassazione — penale|36695/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Persona offesa dal reato (soggetti)
+event_id: f0a87a0fe9e03392e88f
+scheda: ist-cpp-persona-offesa-dal-reato-soggetti
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|132/2026, pronuncia:Corte costituzionale|203/2021, pronuncia:Corte costituzionale|249/2020, pronuncia:Corte di Cassazione — penale|10963/2026, pronuncia:Corte di Cassazione — penale|37847/2025, pronuncia:Corte di Cassazione — penale|5198/2026
+fonti_tolte: pronuncia:Corte costituzionale|132/2026, pronuncia:Corte costituzionale|203/2021, pronuncia:Corte costituzionale|249/2020, pronuncia:Corte di Cassazione — penale|10963/2026, pronuncia:Corte di Cassazione — penale|37847/2025, pronuncia:Corte di Cassazione — penale|5198/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Difensore (c.p.p., artt. 96-108)
+event_id: 3a6d4c5320009e176c08
+scheda: ist-cpp-difensore
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|39075/2026, pronuncia:Corte di Cassazione — penale|40609/2026, pronuncia:Corte costituzionale|157/2026, pronuncia:Corte costituzionale|419/2006, pronuncia:Corte di Cassazione — penale|29622/2026, pronuncia:Corte di Cassazione — penale|37213/2026, pronuncia:Corte di Cassazione — penale|38111/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|39075/2026, pronuncia:Corte di Cassazione — penale|40609/2026
+fonti_tolte: pronuncia:Corte costituzionale|157/2026, pronuncia:Corte costituzionale|419/2006, pronuncia:Corte di Cassazione — penale|29622/2026, pronuncia:Corte di Cassazione — penale|37213/2026, pronuncia:Corte di Cassazione — penale|38111/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Atti: disposizioni generali (c.p.p., artt. 109-124)
+event_id: a02d4dbb2c0ce0a83bb1
+scheda: ist-cpp-atti-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|254/2007, pronuncia:Corte costituzionale|337/2006, pronuncia:Corte costituzionale|406/1999, pronuncia:Corte di Cassazione — penale|21226/2026, pronuncia:Corte di Cassazione — penale|28464/2026
+fonti_tolte: pronuncia:Corte costituzionale|254/2007, pronuncia:Corte costituzionale|337/2006, pronuncia:Corte costituzionale|406/1999, pronuncia:Corte di Cassazione — penale|21226/2026, pronuncia:Corte di Cassazione — penale|28464/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Notificazioni (c.p.p., artt. 148-171)
+event_id: 52f2ea3c173718eb5ebc
+scheda: ist-cpp-notificazioni
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|164/2017, pronuncia:Corte costituzionale|96/2022, pronuncia:Corte di Cassazione — penale|12141/2023, pronuncia:Corte di Cassazione — penale|27409/2024, pronuncia:Corte di Cassazione — penale|30675/2026, pronuncia:Corte di Cassazione — penale|5412/2026
+fonti_tolte: pronuncia:Corte costituzionale|164/2017, pronuncia:Corte costituzionale|96/2022, pronuncia:Corte di Cassazione — penale|12141/2023, pronuncia:Corte di Cassazione — penale|27409/2024, pronuncia:Corte di Cassazione — penale|30675/2026, pronuncia:Corte di Cassazione — penale|5412/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Termini (atti)
+event_id: 9792d35b4abc1d2b4593
+scheda: ist-cpp-termini-atti
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|232/1998, pronuncia:Corte costituzionale|235/1996, pronuncia:Corte di Cassazione — penale|14593/2026, pronuncia:Corte di Cassazione — penale|27582/2026, pronuncia:Corte di Cassazione — penale|30795/2026
+fonti_tolte: pronuncia:Corte costituzionale|232/1998, pronuncia:Corte costituzionale|235/1996, pronuncia:Corte di Cassazione — penale|14593/2026, pronuncia:Corte di Cassazione — penale|27582/2026, pronuncia:Corte di Cassazione — penale|30795/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Nullità (c.p.p., artt. 177-186)
+event_id: f77dbbff64c52d233d60
+scheda: ist-cpp-nullita
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|101/1997, pronuncia:Corte costituzionale|67/2025, pronuncia:Corte di Cassazione — penale|37112/2026, pronuncia:Corte di Cassazione — penale|37820/2026, pronuncia:Corte di Cassazione — penale|38549/2026, pronuncia:Corte di Cassazione — penale|40451/2026
+fonti_tolte: pronuncia:Corte costituzionale|101/1997, pronuncia:Corte costituzionale|67/2025, pronuncia:Corte di Cassazione — penale|37112/2026, pronuncia:Corte di Cassazione — penale|37820/2026, pronuncia:Corte di Cassazione — penale|38549/2026, pronuncia:Corte di Cassazione — penale|40451/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Testimonianza (c.p.p., artt. 194-207)
+event_id: 270292ecedebf4338088
+scheda: ist-cpp-testimonianza
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|193/2006, pronuncia:Corte costituzionale|258/2003, pronuncia:Corte costituzionale|361/1998, pronuncia:Corte costituzionale|489/2002, pronuncia:Corte di Cassazione — penale|39401/2026, pronuncia:Corte di Cassazione — penale|40683/2026
+fonti_tolte: pronuncia:Corte costituzionale|193/2006, pronuncia:Corte costituzionale|258/2003, pronuncia:Corte costituzionale|361/1998, pronuncia:Corte costituzionale|489/2002, pronuncia:Corte di Cassazione — penale|39401/2026, pronuncia:Corte di Cassazione — penale|40683/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Perizia (c.p.p., artt. 220-233)
+event_id: a9004c90f980fcb503ff
+scheda: ist-cpp-perizia
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|260/1986, pronuncia:Corte costituzionale|122/1971, pronuncia:Corte costituzionale|33/1999, pronuncia:Corte di Cassazione — penale|33612/2026, pronuncia:Corte di Cassazione — penale|36100/2026, pronuncia:Corte di Cassazione — penale|37149/2025
+fonti_aggiunte: pronuncia:Corte costituzionale|260/1986
+fonti_tolte: pronuncia:Corte costituzionale|122/1971, pronuncia:Corte costituzionale|33/1999, pronuncia:Corte di Cassazione — penale|33612/2026, pronuncia:Corte di Cassazione — penale|36100/2026, pronuncia:Corte di Cassazione — penale|37149/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Documenti (c.p.p., artt. 234-243)
+event_id: 76ffb0bab4f4878be9d7
+scheda: ist-cpp-documenti
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|111/2026, pronuncia:Corte costituzionale|58/2026, pronuncia:Corte costituzionale|94/2026, pronuncia:Corte di Cassazione — penale|33327/2026, pronuncia:Corte di Cassazione — penale|33635/2026, pronuncia:Corte di Cassazione — penale|39310/2026
+fonti_tolte: pronuncia:Corte costituzionale|111/2026, pronuncia:Corte costituzionale|58/2026, pronuncia:Corte costituzionale|94/2026, pronuncia:Corte di Cassazione — penale|33327/2026, pronuncia:Corte di Cassazione — penale|33635/2026, pronuncia:Corte di Cassazione — penale|39310/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Perquisizioni (c.p.p., artt. 247-252-bis)
+event_id: 0fe808b452248d59960c
+scheda: ist-cpp-perquisizioni
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|252/2020, pronuncia:Corte costituzionale|47/2026, pronuncia:Corte costituzionale|56/1985, pronuncia:Corte di Cassazione — penale|32892/2023, pronuncia:Corte di Cassazione — penale|36185/2026, pronuncia:Corte di Cassazione — penale|38125/2024
+fonti_tolte: pronuncia:Corte costituzionale|252/2020, pronuncia:Corte costituzionale|47/2026, pronuncia:Corte costituzionale|56/1985, pronuncia:Corte di Cassazione — penale|32892/2023, pronuncia:Corte di Cassazione — penale|36185/2026, pronuncia:Corte di Cassazione — penale|38125/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Sequestri (c.p.p., artt. 253-265)
+event_id: b5164b46a1f163961e46
+scheda: ist-cpp-sequestri
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|12096/2025, pronuncia:Corte costituzionale|94/2026, pronuncia:Corte di Cassazione — penale|36847/2026, pronuncia:Corte di Cassazione — penale|37794/2026, pronuncia:Corte di Cassazione — penale|38933/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|12096/2025
+fonti_tolte: pronuncia:Corte costituzionale|94/2026, pronuncia:Corte di Cassazione — penale|36847/2026, pronuncia:Corte di Cassazione — penale|37794/2026, pronuncia:Corte di Cassazione — penale|38933/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Intercettazioni di conversazioni o comunicazioni
+event_id: e961c83a5f6392c9bb7b
+scheda: ist-cpp-intercettazioni-di-conversazioni-o-comunicazioni
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|1/2013, pronuncia:Corte costituzionale|149/2008, pronuncia:Corte costituzionale|157/2009, pronuncia:Corte costituzionale|170/2023, pronuncia:Corte di Cassazione — penale|33138/2026, pronuncia:Corte di Cassazione — penale|37218/2026
+fonti_tolte: pronuncia:Corte costituzionale|1/2013, pronuncia:Corte costituzionale|149/2008, pronuncia:Corte costituzionale|157/2009, pronuncia:Corte costituzionale|170/2023, pronuncia:Corte di Cassazione — penale|33138/2026, pronuncia:Corte di Cassazione — penale|37218/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Misure cautelari personali: disposizioni generali
+event_id: 31379152234529b19711
+scheda: ist-cpp-misure-cautelari-personali-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|137/2020, pronuncia:Corte costituzionale|292/1998, pronuncia:Corte costituzionale|299/2005, pronuncia:Corte costituzionale|57/2022, pronuncia:Corte di Cassazione — penale|34136/2026, pronuncia:Corte di Cassazione — penale|40578/2026
+fonti_tolte: pronuncia:Corte costituzionale|137/2020, pronuncia:Corte costituzionale|292/1998, pronuncia:Corte costituzionale|299/2005, pronuncia:Corte costituzionale|57/2022, pronuncia:Corte di Cassazione — penale|34136/2026, pronuncia:Corte di Cassazione — penale|40578/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Misure coercitive
+event_id: 7ec0683c8c4d42b5db77
+scheda: ist-cpp-misure-coercitive
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|109/1994, pronuncia:Corte costituzionale|137/2020, pronuncia:Corte costituzionale|41/2022, pronuncia:Corte costituzionale|57/1985, pronuncia:Corte costituzionale|57/2022, pronuncia:Corte di Cassazione — penale|44347/2024
+fonti_tolte: pronuncia:Corte costituzionale|109/1994, pronuncia:Corte costituzionale|137/2020, pronuncia:Corte costituzionale|41/2022, pronuncia:Corte costituzionale|57/1985, pronuncia:Corte costituzionale|57/2022, pronuncia:Corte di Cassazione — penale|44347/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Misure interdittive
+event_id: 440b1efc132a53c0e198
+scheda: ist-cpp-misure-interdittive
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|206/1999, pronuncia:Corte di Cassazione — penale|31469/2026, pronuncia:Corte di Cassazione — penale|38347/2026, pronuncia:Corte di Cassazione — penale|42250/2023, pronuncia:Corte di Cassazione — penale|8994/2024
+fonti_tolte: pronuncia:Corte costituzionale|206/1999, pronuncia:Corte di Cassazione — penale|31469/2026, pronuncia:Corte di Cassazione — penale|38347/2026, pronuncia:Corte di Cassazione — penale|42250/2023, pronuncia:Corte di Cassazione — penale|8994/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Forma ed esecuzione dei provvedimenti
+event_id: 1697b2916fcd65d9229f
+scheda: ist-cpp-forma-ed-esecuzione-dei-provvedimenti
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|228/1999, pronuncia:Corte costituzionale|263/2017, pronuncia:Corte costituzionale|336/2008, pronuncia:Corte costituzionale|87/2016, pronuncia:Corte di Cassazione — penale|40576/2026, pronuncia:Corte di Cassazione — penale|40598/2026
+fonti_tolte: pronuncia:Corte costituzionale|228/1999, pronuncia:Corte costituzionale|263/2017, pronuncia:Corte costituzionale|336/2008, pronuncia:Corte costituzionale|87/2016, pronuncia:Corte di Cassazione — penale|40576/2026, pronuncia:Corte di Cassazione — penale|40598/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Estinzione delle misure
+event_id: 2f36d6576642a5854989
+scheda: ist-cpp-estinzione-delle-misure
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|165/2015, pronuncia:Corte costituzionale|69/2021, pronuncia:Corte di Cassazione — penale|26087/2026, pronuncia:Corte di Cassazione — penale|31664/2026, pronuncia:Corte di Cassazione — penale|40563/2026, pronuncia:Corte di Cassazione — penale|40577/2026
+fonti_tolte: pronuncia:Corte costituzionale|165/2015, pronuncia:Corte costituzionale|69/2021, pronuncia:Corte di Cassazione — penale|26087/2026, pronuncia:Corte di Cassazione — penale|31664/2026, pronuncia:Corte di Cassazione — penale|40563/2026, pronuncia:Corte di Cassazione — penale|40577/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Riparazione per l'ingiusta detenzione
+event_id: bfd57db511d6145e58c7
+scheda: ist-cpp-riparazione-per-l-ingiusta-detenzione
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|113/2011, pronuncia:Corte costituzionale|214/2013, pronuncia:Corte di Cassazione — penale|40611/2026
+fonti_tolte: pronuncia:Corte costituzionale|113/2011, pronuncia:Corte costituzionale|214/2013, pronuncia:Corte di Cassazione — penale|40611/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Sequestro conservativo (misure cautelari reali)
+event_id: 5465b092dc1acd7dc99b
+scheda: ist-cpp-sequestro-conservativo-misure-cautelari-reali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|29550/2026, pronuncia:Corte costituzionale|214/1992, pronuncia:Corte costituzionale|48/1998, pronuncia:Corte di Cassazione — civile|11417/2026, pronuncia:Corte di Cassazione — penale|16221/2026, pronuncia:Corte di Cassazione — penale|24904/2025, pronuncia:Corte di Cassazione — penale|31544/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|29550/2026
+fonti_tolte: pronuncia:Corte costituzionale|214/1992, pronuncia:Corte costituzionale|48/1998, pronuncia:Corte di Cassazione — civile|11417/2026, pronuncia:Corte di Cassazione — penale|16221/2026, pronuncia:Corte di Cassazione — penale|24904/2025, pronuncia:Corte di Cassazione — penale|31544/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Sequestro preventivo
+event_id: dfc316968c6cc1573529
+scheda: ist-cpp-sequestro-preventivo
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|158/2026, pronuncia:Corte costituzionale|60/2024, pronuncia:Corte di Cassazione — penale|12652/2024, pronuncia:Corte di Cassazione — penale|26350/2026, pronuncia:Corte di Cassazione — penale|40604/2026, pronuncia:Corte di Cassazione — penale|41434/2024
+fonti_tolte: pronuncia:Corte costituzionale|158/2026, pronuncia:Corte costituzionale|60/2024, pronuncia:Corte di Cassazione — penale|12652/2024, pronuncia:Corte di Cassazione — penale|26350/2026, pronuncia:Corte di Cassazione — penale|40604/2026, pronuncia:Corte di Cassazione — penale|41434/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Impugnazioni (misure cautelari reali)
+event_id: 5ba0731be93293258b4a
+scheda: ist-cpp-impugnazioni-misure-cautelari-reali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|263/2017, pronuncia:Corte costituzionale|91/2023, pronuncia:Corte di Cassazione — penale|40501/2026, pronuncia:Corte di Cassazione — penale|40502/2026, pronuncia:Corte di Cassazione — penale|40604/2026, pronuncia:Corte di Cassazione — penale|40701/2026
+fonti_tolte: pronuncia:Corte costituzionale|263/2017, pronuncia:Corte costituzionale|91/2023, pronuncia:Corte di Cassazione — penale|40501/2026, pronuncia:Corte di Cassazione — penale|40502/2026, pronuncia:Corte di Cassazione — penale|40604/2026, pronuncia:Corte di Cassazione — penale|40701/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Notizia di reato
+event_id: 63a14e824acf2a7f630d
+scheda: ist-cpp-notizia-di-reato
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|148/2025, pronuncia:Corte costituzionale|226/2010, pronuncia:Corte costituzionale|274/2010, pronuncia:Corte costituzionale|366/1991, pronuncia:Corte di Cassazione — civile|29484/2026
+fonti_tolte: pronuncia:Corte costituzionale|148/2025, pronuncia:Corte costituzionale|226/2010, pronuncia:Corte costituzionale|274/2010, pronuncia:Corte costituzionale|366/1991, pronuncia:Corte di Cassazione — civile|29484/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Condizioni di procedibilità
+event_id: c65b686fea0ac9bf9358
+scheda: ist-cpp-condizioni-di-procedibilita
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|115/2004, pronuncia:Corte costituzionale|161/2004, pronuncia:Corte costituzionale|287/1995, pronuncia:Corte di Cassazione — penale|38104/2026, pronuncia:Corte di Cassazione — penale|40274/2026
+fonti_tolte: pronuncia:Corte costituzionale|115/2004, pronuncia:Corte costituzionale|161/2004, pronuncia:Corte costituzionale|287/1995, pronuncia:Corte di Cassazione — penale|38104/2026, pronuncia:Corte di Cassazione — penale|40274/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Arresto in flagranza e fermo
+event_id: 8b6ca63d4974e7bf88a7
+scheda: ist-cpp-arresto-in-flagranza-e-fermo
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|122/1966, pronuncia:Corte costituzionale|146/2026, pronuncia:Corte costituzionale|43/2024, pronuncia:Corte di Cassazione — penale|22670/2024, pronuncia:Corte di Cassazione — penale|23496/2025, pronuncia:Corte di Cassazione — penale|40695/2026
+fonti_tolte: pronuncia:Corte costituzionale|122/1966, pronuncia:Corte costituzionale|146/2026, pronuncia:Corte costituzionale|43/2024, pronuncia:Corte di Cassazione — penale|22670/2024, pronuncia:Corte di Cassazione — penale|23496/2025, pronuncia:Corte di Cassazione — penale|40695/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Investigazioni difensive
+event_id: 0be79596b1190a4d79e5
+scheda: ist-cpp-investigazioni-difensive
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|103/2010, pronuncia:Corte costituzionale|229/2018, pronuncia:Corte costituzionale|264/2002, pronuncia:Corte costituzionale|67/2025, pronuncia:Corte di Cassazione — penale|3071/2025, pronuncia:Corte di Cassazione — penale|31851/2025
+fonti_tolte: pronuncia:Corte costituzionale|103/2010, pronuncia:Corte costituzionale|229/2018, pronuncia:Corte costituzionale|264/2002, pronuncia:Corte costituzionale|67/2025, pronuncia:Corte di Cassazione — penale|3071/2025, pronuncia:Corte di Cassazione — penale|31851/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Incidente probatorio
+event_id: 6e8fa09e059e595dc3f4
+scheda: ist-cpp-incidente-probatorio
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|132/2019, pronuncia:Corte costituzionale|14/2021, pronuncia:Corte costituzionale|153/1991, pronuncia:Corte costituzionale|565/1990, pronuncia:Corte di Cassazione — civile|1618/2024
+fonti_tolte: pronuncia:Corte costituzionale|132/2019, pronuncia:Corte costituzionale|14/2021, pronuncia:Corte costituzionale|153/1991, pronuncia:Corte costituzionale|565/1990, pronuncia:Corte di Cassazione — civile|1618/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Chiusura delle indagini preliminari
+event_id: 05d18ca05aa39c08cfa4
+scheda: ist-cpp-chiusura-delle-indagini-preliminari
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|16/2013, pronuncia:Corte costituzionale|184/2015, pronuncia:Corte costituzionale|270/2019, pronuncia:Corte di Cassazione — civile|28870/2026, pronuncia:Corte di Cassazione — penale|15129/2026, pronuncia:Corte di Cassazione — penale|33008/2026
+fonti_tolte: pronuncia:Corte costituzionale|16/2013, pronuncia:Corte costituzionale|184/2015, pronuncia:Corte costituzionale|270/2019, pronuncia:Corte di Cassazione — civile|28870/2026, pronuncia:Corte di Cassazione — penale|15129/2026, pronuncia:Corte di Cassazione — penale|33008/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Udienza preliminare
+event_id: cc00c772a4b7ca398f39
+scheda: ist-cpp-udienza-preliminare
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|142/2009, pronuncia:Corte costituzionale|286/2012, pronuncia:Corte di Cassazione — penale|16542/2026, pronuncia:Corte di Cassazione — penale|27330/2026, pronuncia:Corte di Cassazione — penale|31460/2026, pronuncia:Corte di Cassazione — penale|38619/2026
+fonti_tolte: pronuncia:Corte costituzionale|142/2009, pronuncia:Corte costituzionale|286/2012, pronuncia:Corte di Cassazione — penale|16542/2026, pronuncia:Corte di Cassazione — penale|27330/2026, pronuncia:Corte di Cassazione — penale|31460/2026, pronuncia:Corte di Cassazione — penale|38619/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Giudizio direttissimo
+event_id: 55c5f9286e006c92add8
+scheda: ist-cpp-giudizio-direttissimo
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|229/2010, pronuncia:Corte costituzionale|353/2010, pronuncia:Corte costituzionale|98/2005, pronuncia:Corte di Cassazione — civile|5764/2026, pronuncia:Corte di Cassazione — penale|10071/2025, pronuncia:Corte di Cassazione — penale|18374/2024
+fonti_tolte: pronuncia:Corte costituzionale|229/2010, pronuncia:Corte costituzionale|353/2010, pronuncia:Corte costituzionale|98/2005, pronuncia:Corte di Cassazione — civile|5764/2026, pronuncia:Corte di Cassazione — penale|10071/2025, pronuncia:Corte di Cassazione — penale|18374/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Giudizio immediato
+event_id: 6a44f9c435f4e3085451
+scheda: ist-cpp-giudizio-immediato
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|122/1997, pronuncia:Corte costituzionale|203/2002, pronuncia:Corte costituzionale|23/2025, pronuncia:Corte di Cassazione — civile|5764/2026, pronuncia:Corte di Cassazione — penale|16229/2026, pronuncia:Corte di Cassazione — penale|22812/2026
+fonti_tolte: pronuncia:Corte costituzionale|122/1997, pronuncia:Corte costituzionale|203/2002, pronuncia:Corte costituzionale|23/2025, pronuncia:Corte di Cassazione — civile|5764/2026, pronuncia:Corte di Cassazione — penale|16229/2026, pronuncia:Corte di Cassazione — penale|22812/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Procedimento per decreto
+event_id: 080af19938ce689df1b0
+scheda: ist-cpp-procedimento-per-decreto
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|155/2019, pronuncia:Corte costituzionale|23/2015, pronuncia:Corte costituzionale|59/2019, pronuncia:Corte di Cassazione — penale|26847/2026, pronuncia:Corte di Cassazione — penale|28842/2026
+fonti_tolte: pronuncia:Corte costituzionale|155/2019, pronuncia:Corte costituzionale|23/2015, pronuncia:Corte costituzionale|59/2019, pronuncia:Corte di Cassazione — penale|26847/2026, pronuncia:Corte di Cassazione — penale|28842/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Sospensione del procedimento con messa alla prova
+event_id: cd78bdab609c814211c4
+scheda: ist-cpp-sospensione-del-procedimento-con-messa-alla-prova
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|20171/2025, pronuncia:Corte costituzionale|139/2020, pronuncia:Corte costituzionale|23/2025, pronuncia:Corte costituzionale|8/2025, pronuncia:Corte di Cassazione — penale|12264/2026, pronuncia:Corte di Cassazione — penale|37308/2026, pronuncia:Corte di Cassazione — penale|38057/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|20171/2025
+fonti_tolte: pronuncia:Corte costituzionale|139/2020, pronuncia:Corte costituzionale|23/2025, pronuncia:Corte costituzionale|8/2025, pronuncia:Corte di Cassazione — penale|12264/2026, pronuncia:Corte di Cassazione — penale|37308/2026, pronuncia:Corte di Cassazione — penale|38057/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Atti introduttivi
+event_id: 4c5c7ba1dabcdb83f392
+scheda: ist-cpp-atti-introduttivi
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|262/2009, pronuncia:Corte costituzionale|361/1998, pronuncia:Corte costituzionale|39/1982, pronuncia:Corte di Cassazione — penale|20900/2025, pronuncia:Corte di Cassazione — penale|38062/2026, pronuncia:Corte di Cassazione — penale|38211/2026
+fonti_tolte: pronuncia:Corte costituzionale|262/2009, pronuncia:Corte costituzionale|361/1998, pronuncia:Corte costituzionale|39/1982, pronuncia:Corte di Cassazione — penale|20900/2025, pronuncia:Corte di Cassazione — penale|38062/2026, pronuncia:Corte di Cassazione — penale|38211/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Istruzione dibattimentale
+event_id: 0c96252d652144fe5be8
+scheda: ist-cpp-istruzione-dibattimentale
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|149/1995, pronuncia:Corte costituzionale|500/2002, pronuncia:Corte costituzionale|58/2026, pronuncia:Corte di Cassazione — penale|30016/2024, pronuncia:Corte di Cassazione — penale|33310/2025, pronuncia:Corte di Cassazione — penale|41198/2024
+fonti_tolte: pronuncia:Corte costituzionale|149/1995, pronuncia:Corte costituzionale|500/2002, pronuncia:Corte costituzionale|58/2026, pronuncia:Corte di Cassazione — penale|30016/2024, pronuncia:Corte di Cassazione — penale|33310/2025, pronuncia:Corte di Cassazione — penale|41198/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Nuove contestazioni
+event_id: 943a2525bb5a5349b20b
+scheda: ist-cpp-nuove-contestazioni
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|16/2022, pronuncia:Corte di Cassazione — penale|33773/2026, pronuncia:Corte di Cassazione — penale|38080/2026, pronuncia:Corte di Cassazione — penale|39307/2026, pronuncia:Corte di Cassazione — penale|40612/2026
+fonti_tolte: pronuncia:Corte costituzionale|16/2022, pronuncia:Corte di Cassazione — penale|33773/2026, pronuncia:Corte di Cassazione — penale|38080/2026, pronuncia:Corte di Cassazione — penale|39307/2026, pronuncia:Corte di Cassazione — penale|40612/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Sentenza di proscioglimento
+event_id: 284db980c10b6f78d689
+scheda: ist-cpp-sentenza-di-proscioglimento
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|50/2026, pronuncia:Corte di Cassazione — penale|34571/2026, pronuncia:Corte di Cassazione — penale|40362/2026
+fonti_tolte: pronuncia:Corte costituzionale|50/2026, pronuncia:Corte di Cassazione — penale|34571/2026, pronuncia:Corte di Cassazione — penale|40362/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Sentenza di condanna
+event_id: 00f15b7bf21d11df5215
+scheda: ist-cpp-sentenza-di-condanna
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|123/2023, pronuncia:Corte costituzionale|126/2021, pronuncia:Corte costituzionale|182/2021, pronuncia:Corte di Cassazione — penale|38382/2026, pronuncia:Corte di Cassazione — penale|39132/2026, pronuncia:Corte di Cassazione — penale|40287/2026
+fonti_tolte: pronuncia:Corte costituzionale|123/2023, pronuncia:Corte costituzionale|126/2021, pronuncia:Corte costituzionale|182/2021, pronuncia:Corte di Cassazione — penale|38382/2026, pronuncia:Corte di Cassazione — penale|39132/2026, pronuncia:Corte di Cassazione — penale|40287/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Decisione sulle questioni civili
+event_id: dde94587187722699bbf
+scheda: ist-cpp-decisione-sulle-questioni-civili
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|173/2022, pronuncia:Corte costituzionale|176/2019, pronuncia:Corte costituzionale|185/1994, pronuncia:Corte di Cassazione — civile|25298/2026, pronuncia:Corte di Cassazione — penale|38380/2026, pronuncia:Corte di Cassazione — penale|41752/2025
+fonti_tolte: pronuncia:Corte costituzionale|173/2022, pronuncia:Corte costituzionale|176/2019, pronuncia:Corte costituzionale|185/1994, pronuncia:Corte di Cassazione — civile|25298/2026, pronuncia:Corte di Cassazione — penale|38380/2026, pronuncia:Corte di Cassazione — penale|41752/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Citazione diretta a giudizio
+event_id: 268a687c7d279028ba80
+scheda: ist-cpp-citazione-diretta-a-giudizio
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|180/2026, pronuncia:Corte costituzionale|30/2026, pronuncia:Corte di Cassazione — penale|16762/2023, pronuncia:Corte di Cassazione — penale|36935/2026, pronuncia:Corte di Cassazione — penale|37530/2026, pronuncia:Corte di Cassazione — penale|38771/2026
+fonti_tolte: pronuncia:Corte costituzionale|180/2026, pronuncia:Corte costituzionale|30/2026, pronuncia:Corte di Cassazione — penale|16762/2023, pronuncia:Corte di Cassazione — penale|36935/2026, pronuncia:Corte di Cassazione — penale|37530/2026, pronuncia:Corte di Cassazione — penale|38771/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Dibattimento (c.p.p., artt. 559-567)
+event_id: 6306de91c8f6eae65b7a
+scheda: ist-cpp-dibattimento
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|101/1994, pronuncia:Corte costituzionale|155/1996, pronuncia:Corte costituzionale|305/1994
+fonti_tolte: pronuncia:Corte costituzionale|101/1994, pronuncia:Corte costituzionale|155/1996, pronuncia:Corte costituzionale|305/1994
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Impugnazioni: disposizioni generali (c.p.p., artt. 568-592)
+event_id: 39140bdb27d151aa4e5f
+scheda: ist-cpp-impugnazioni-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|158/2026, pronuncia:Corte costituzionale|258/2010, pronuncia:Corte costituzionale|298/2008, pronuncia:Corte costituzionale|306/2013, pronuncia:Corte di Cassazione — penale|38181/2026, pronuncia:Corte di Cassazione — penale|40378/2026
+fonti_tolte: pronuncia:Corte costituzionale|158/2026, pronuncia:Corte costituzionale|258/2010, pronuncia:Corte costituzionale|298/2008, pronuncia:Corte costituzionale|306/2013, pronuncia:Corte di Cassazione — penale|38181/2026, pronuncia:Corte di Cassazione — penale|40378/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Appello (impugnazioni)
+event_id: 044de74ba2b4a34f7c77
+scheda: ist-cpp-appello-impugnazioni
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|166/2023, pronuncia:Corte costituzionale|34/2020, pronuncia:Corte costituzionale|45/2024, pronuncia:Corte di Cassazione — penale|36879/2026, pronuncia:Corte di Cassazione — penale|38321/2026, pronuncia:Corte di Cassazione — penale|40378/2026
+fonti_tolte: pronuncia:Corte costituzionale|166/2023, pronuncia:Corte costituzionale|34/2020, pronuncia:Corte costituzionale|45/2024, pronuncia:Corte di Cassazione — penale|36879/2026, pronuncia:Corte di Cassazione — penale|38321/2026, pronuncia:Corte di Cassazione — penale|40378/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Ricorso per cassazione: disposizioni generali
+event_id: b58d0b1074bf1347dff2
+scheda: ist-cpp-ricorso-per-cassazione-disposizioni-generali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|193/2026, pronuncia:Corte costituzionale|205/2025, pronuncia:Corte costituzionale|206/2026, pronuncia:Corte di Cassazione — penale|22890/2026, pronuncia:Corte di Cassazione — penale|26775/2026, pronuncia:Corte di Cassazione — penale|40506/2026
+fonti_tolte: pronuncia:Corte costituzionale|193/2026, pronuncia:Corte costituzionale|205/2025, pronuncia:Corte costituzionale|206/2026, pronuncia:Corte di Cassazione — penale|22890/2026, pronuncia:Corte di Cassazione — penale|26775/2026, pronuncia:Corte di Cassazione — penale|40506/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Procedimento (ricorso per cassazione)
+event_id: 4896381c439a17e3f2cf
+scheda: ist-cpp-procedimento-ricorso-per-cassazione
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|186/2000, pronuncia:Corte costituzionale|262/2009, pronuncia:Corte costituzionale|39/2025, pronuncia:Corte di Cassazione — civile|25298/2026, pronuncia:Corte di Cassazione — penale|38163/2026, pronuncia:Corte di Cassazione — penale|40375/2026
+fonti_tolte: pronuncia:Corte costituzionale|186/2000, pronuncia:Corte costituzionale|262/2009, pronuncia:Corte costituzionale|39/2025, pronuncia:Corte di Cassazione — civile|25298/2026, pronuncia:Corte di Cassazione — penale|38163/2026, pronuncia:Corte di Cassazione — penale|40375/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Sentenza (ricorso per cassazione)
+event_id: b0724bb0638e1a50e367
+scheda: ist-cpp-sentenza-ricorso-per-cassazione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|16/2018, pronuncia:Corte costituzionale|78/2002, pronuncia:Corte di Cassazione — penale|13795/2025, pronuncia:Corte di Cassazione — penale|40629/2026, pronuncia:Corte di Cassazione — penale|40674/2026, pronuncia:Corte di Cassazione — penale|9425/2026
+fonti_tolte: pronuncia:Corte costituzionale|16/2018, pronuncia:Corte costituzionale|78/2002, pronuncia:Corte di Cassazione — penale|13795/2025, pronuncia:Corte di Cassazione — penale|40629/2026, pronuncia:Corte di Cassazione — penale|40674/2026, pronuncia:Corte di Cassazione — penale|9425/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Rimedi per l'esecuzione delle decisioni della Corte europea dei diritti dell'uomo
+event_id: 60e61baf7a270a754e6c
+scheda: ist-cpp-rimedi-per-l-esecuzione-delle-decisioni-della-corte-europea-dei-di
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|35770/2026, pronuncia:Corte di Cassazione — penale|37625/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|35770/2026, pronuncia:Corte di Cassazione — penale|37625/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Revisione (c.p.p., artt. 629-647)
+event_id: be97452298c57d51d2bd
+scheda: ist-cpp-revisione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|192/2023, pronuncia:Corte costituzionale|336/2009, pronuncia:Corte di Cassazione — penale|33037/2026, pronuncia:Corte di Cassazione — penale|37755/2026, pronuncia:Corte di Cassazione — penale|39108/2026, pronuncia:Corte di Cassazione — penale|39797/2026
+fonti_tolte: pronuncia:Corte costituzionale|192/2023, pronuncia:Corte costituzionale|336/2009, pronuncia:Corte di Cassazione — penale|33037/2026, pronuncia:Corte di Cassazione — penale|37755/2026, pronuncia:Corte di Cassazione — penale|39108/2026, pronuncia:Corte di Cassazione — penale|39797/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Giudicato (c.p.p., artt. 648-654)
+event_id: ef8f57f19cd3e5891f67
+scheda: ist-cpp-giudicato
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|118/2026, pronuncia:Corte costituzionale|27/2026, pronuncia:Corte costituzionale|7/2023, pronuncia:Corte di Cassazione — penale|38861/2026, pronuncia:Corte di Cassazione — penale|39936/2026
+fonti_tolte: pronuncia:Corte costituzionale|118/2026, pronuncia:Corte costituzionale|27/2026, pronuncia:Corte costituzionale|7/2023, pronuncia:Corte di Cassazione — penale|38861/2026, pronuncia:Corte di Cassazione — penale|39936/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Esecuzione dei provvedimenti giurisdizionali
+event_id: 9ce5451e17192301d7f2
+scheda: ist-cpp-esecuzione-dei-provvedimenti-giurisdizionali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|203/2026, pronuncia:Corte costituzionale|369/1999, pronuncia:Corte di Cassazione — penale|39802/2026, pronuncia:Corte di Cassazione — penale|40477/2026, pronuncia:Corte di Cassazione — penale|40625/2026
+fonti_tolte: pronuncia:Corte costituzionale|203/2026, pronuncia:Corte costituzionale|369/1999, pronuncia:Corte di Cassazione — penale|39802/2026, pronuncia:Corte di Cassazione — penale|40477/2026, pronuncia:Corte di Cassazione — penale|40625/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Giudice dell'esecuzione
+event_id: 10e645e66dd561a9ac69
+scheda: ist-cpp-giudice-dell-esecuzione
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|40472/2026, pronuncia:Corte costituzionale|149/2026, pronuncia:Corte costituzionale|172/2023, pronuncia:Corte costituzionale|240/2000, pronuncia:Corte costituzionale|95/2020, pronuncia:Corte di Cassazione — penale|40451/2026, pronuncia:Corte di Cassazione — penale|40602/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|40472/2026
+fonti_tolte: pronuncia:Corte costituzionale|149/2026, pronuncia:Corte costituzionale|172/2023, pronuncia:Corte costituzionale|240/2000, pronuncia:Corte costituzionale|95/2020, pronuncia:Corte di Cassazione — penale|40451/2026, pronuncia:Corte di Cassazione — penale|40602/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Magistratura di sorveglianza
+event_id: 6e6b2819fc21d7c9706b
+scheda: ist-cpp-magistratura-di-sorveglianza
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|97/2015, pronuncia:Corte costituzionale|162/2024, pronuncia:Corte costituzionale|178/2009, pronuncia:Corte costituzionale|22/2022, pronuncia:Corte costituzionale|74/2022, pronuncia:Corte costituzionale|95/2020, pronuncia:Corte di Cassazione — penale|34988/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|97/2015
+fonti_tolte: pronuncia:Corte costituzionale|162/2024, pronuncia:Corte costituzionale|178/2009, pronuncia:Corte costituzionale|22/2022, pronuncia:Corte costituzionale|74/2022, pronuncia:Corte costituzionale|95/2020, pronuncia:Corte di Cassazione — penale|34988/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Procedimento (estradizione per l'estero)
+event_id: c4333560fdea21ea4cf4
+scheda: ist-cpp-procedimento-estradizione-per-l-estero
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|223/1996, pronuncia:Corte di Cassazione — penale|11761/2026, pronuncia:Corte di Cassazione — penale|29834/2025, pronuncia:Corte di Cassazione — penale|36023/2026, pronuncia:Corte di Cassazione — penale|8931/2025
+fonti_tolte: pronuncia:Corte costituzionale|223/1996, pronuncia:Corte di Cassazione — penale|11761/2026, pronuncia:Corte di Cassazione — penale|29834/2025, pronuncia:Corte di Cassazione — penale|36023/2026, pronuncia:Corte di Cassazione — penale|8931/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Giurisdizione amministrativa
+event_id: ac87b3500e2e85b221e0
+scheda: ist-cpa-giurisdizione-amministrativa
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202604828/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607008/2026, pronuncia:Corte costituzionale|19/2016, pronuncia:Corte costituzionale|39/2026, pronuncia:Corte costituzionale|65/2024, pronuncia:Corte di Cassazione — civile|27292/2026
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202604828/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607008/2026, pronuncia:Corte costituzionale|19/2016, pronuncia:Corte costituzionale|39/2026, pronuncia:Corte costituzionale|65/2024, pronuncia:Corte di Cassazione — civile|27292/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Competenza (principi e organi della giurisdizione amministrativa)
+event_id: 95409c8f8cfa12fb7429
+scheda: ist-cpa-competenza-principi-e-organi-della-giurisdizione-amministrativa
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202409552/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202505036/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202604542/2026, pronuncia:Corte costituzionale|159/2014, pronuncia:Corte costituzionale|81/2022
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202409552/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202505036/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202604542/2026, pronuncia:Corte costituzionale|159/2014, pronuncia:Corte costituzionale|81/2022
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Parti e difensori
+event_id: 2af2a7ed58edbd619729
+scheda: ist-cpa-parti-e-difensori
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202409776/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202505302/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202507882/2025, pronuncia:Corte costituzionale|316/2012, pronuncia:Corte di Cassazione — civile|20019/2024, pronuncia:Corte di Cassazione — civile|2067/2022
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202409776/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202505302/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202507882/2025, pronuncia:Corte costituzionale|316/2012, pronuncia:Corte di Cassazione — civile|20019/2024, pronuncia:Corte di Cassazione — civile|2067/2022
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Contraddittorio e intervento
+event_id: 0e61afd7034e9207402f
+scheda: ist-cpa-contraddittorio-e-intervento
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202600006/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604073/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604590/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605658/2026, pronuncia:Corte di Cassazione — civile|10398/2023, pronuncia:Corte di Cassazione — civile|7308/2024
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202600006/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604073/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604590/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605658/2026, pronuncia:Corte di Cassazione — civile|10398/2023, pronuncia:Corte di Cassazione — civile|7308/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Azioni di cognizione
+event_id: c9f7c1b552f8c40e6ea4
+scheda: ist-cpa-azioni-di-cognizione
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202606174/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606842/2026, pronuncia:Corte costituzionale|148/2021, pronuncia:Corte costituzionale|160/2019, pronuncia:Corte di Cassazione — civile|24725/2026, pronuncia:Corte di Cassazione — civile|3656/2026
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202606174/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606842/2026, pronuncia:Corte costituzionale|148/2021, pronuncia:Corte costituzionale|160/2019, pronuncia:Corte di Cassazione — civile|24725/2026, pronuncia:Corte di Cassazione — civile|3656/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Pronunce giurisdizionali
+event_id: 5017141dbf1a5036228a
+scheda: ist-cpa-pronunce-giurisdizionali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202604576/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606943/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607070/2026, pronuncia:Corte di Cassazione — civile|23512/2026, pronuncia:Corte di Cassazione — civile|24701/2026, pronuncia:Corte di Cassazione — civile|27426/2026, pronuncia:Corte di Cassazione — civile|28962/2025
+fonti_aggiunte: pronuncia:CdS GIURISDIZIONALE - ROMA|202604576/2026
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202606943/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607070/2026, pronuncia:Corte di Cassazione — civile|23512/2026, pronuncia:Corte di Cassazione — civile|24701/2026, pronuncia:Corte di Cassazione — civile|27426/2026, pronuncia:Corte di Cassazione — civile|28962/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Ricorso e costituzione delle parti
+event_id: d687a54729df3c35910c
+scheda: ist-cpa-ricorso-e-costituzione-delle-parti
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202507120/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202601973/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604366/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604368/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605395/2026, pronuncia:Corte di Cassazione — civile|5839/2026
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202507120/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202601973/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604366/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604368/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605395/2026, pronuncia:Corte di Cassazione — civile|5839/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Abbreviazione, proroga e sospensione dei termini
+event_id: 82a2c841e7fa87088ba5
+scheda: ist-cpa-abbreviazione-proroga-e-sospensione-dei-termini
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202505854/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202506284/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202509101/2025, pronuncia:Corte di Cassazione — civile|4637/2023
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202505854/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202506284/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202509101/2025, pronuncia:Corte di Cassazione — civile|4637/2023
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Procedimento cautelare
+event_id: 1621ab20e03173047b2e
+scheda: ist-cpa-procedimento-cautelare
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202600737/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604005/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604875/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606212/2026, pronuncia:Corte costituzionale|160/2019, pronuncia:Corte costituzionale|278/2016
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202600737/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604005/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604875/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606212/2026, pronuncia:Corte costituzionale|160/2019, pronuncia:Corte costituzionale|278/2016
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Ammissione e assunzione delle prove
+event_id: 682f2bcdc5be4c6daccc
+scheda: ist-cpa-ammissione-e-assunzione-delle-prove
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202606277/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606541/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607085/2026, pronuncia:Corte costituzionale|116/2020, pronuncia:Corte di Cassazione — civile|4800/2024, pronuncia:Corte di Cassazione — civile|7049/2024
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202606277/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606541/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607085/2026, pronuncia:Corte costituzionale|116/2020, pronuncia:Corte di Cassazione — civile|4800/2024, pronuncia:Corte di Cassazione — civile|7049/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Sospensione e interruzione del processo
+event_id: 3e431e992beb01cdbeaa
+scheda: ist-cpa-sospensione-e-interruzione-del-processo
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202602647/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605549/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606269/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607093/2026, pronuncia:Corte costituzionale|254/2019, pronuncia:Corte di Cassazione — civile|13144/2022
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202602647/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605549/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606269/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607093/2026, pronuncia:Corte costituzionale|254/2019, pronuncia:Corte di Cassazione — civile|13144/2022
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Estinzione e improcedibilità
+event_id: f5181404faaa471f0b96
+scheda: ist-cpa-estinzione-e-improcedibilita
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202407186/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202407404/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202507285/2025, pronuncia:Corte costituzionale|119/2021, pronuncia:Corte di Cassazione — civile|688/2025
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202407186/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202407404/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202507285/2025, pronuncia:Corte costituzionale|119/2021, pronuncia:Corte di Cassazione — civile|688/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Sentenza (processo amministrativo di primo grado)
+event_id: 38eb9b8a12c9d68ab6b4
+scheda: ist-cpa-sentenza-processo-amministrativo-di-primo-grado
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202410478/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202509307/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202607006/2026
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202410478/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202509307/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202607006/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Impugnazioni in generale
+event_id: 289ba8472334478bb51e
+scheda: ist-cpa-impugnazioni-in-generale
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202600278/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202602457/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605718/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606730/2026, pronuncia:Corte di Cassazione — civile|10224/2024, pronuncia:Corte di Cassazione — civile|9871/2023
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202600278/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202602457/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605718/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606730/2026, pronuncia:Corte di Cassazione — civile|10224/2024, pronuncia:Corte di Cassazione — civile|9871/2023
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Appello (impugnazioni)
+event_id: 49e84d6a2821f11597a0
+scheda: ist-cpa-appello-impugnazioni
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202509184/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202607061/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607062/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607132/2026, pronuncia:Corte di Cassazione — civile|38737/2021, pronuncia:Corte di Cassazione — civile|7308/2024
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202509184/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202607061/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607062/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607132/2026, pronuncia:Corte di Cassazione — civile|38737/2021, pronuncia:Corte di Cassazione — civile|7308/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Revocazione (impugnazioni)
+event_id: 10dc9303fc9f3bfad5f6
+scheda: ist-cpa-revocazione-impugnazioni
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202506925/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202509369/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202606624/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606672/2026, pronuncia:Corte di Cassazione — civile|28373/2026
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202506925/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202509369/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202606624/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606672/2026, pronuncia:Corte di Cassazione — civile|28373/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Opposizione di terzo (impugnazioni)
+event_id: 686afe0a5f2c579e0c6e
+scheda: ist-cpa-opposizione-di-terzo-impugnazioni
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202508569/2025
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202508569/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Ricorso per cassazione
+event_id: c4a2b064e94ba0ec1d6c
+scheda: ist-cpa-ricorso-per-cassazione
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202404109/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202405244/2024, pronuncia:Corte di Cassazione — civile|14786/2026, pronuncia:Corte di Cassazione — civile|28665/2026
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202404109/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202405244/2024, pronuncia:Corte di Cassazione — civile|14786/2026, pronuncia:Corte di Cassazione — civile|28665/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Rito in materia di accesso ai documenti amministrativi
+event_id: 5b1e7d1ce3d0719c6724
+scheda: ist-cpa-rito-in-materia-di-accesso-ai-documenti-amministrativi
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202606148/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606625/2026, pronuncia:Corte di Cassazione — civile|18893/2023, pronuncia:Corte di Cassazione — civile|27420/2022
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202606148/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606625/2026, pronuncia:Corte di Cassazione — civile|18893/2023, pronuncia:Corte di Cassazione — civile|27420/2022
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Tutela contro l'inerzia della pubblica amministrazione
+event_id: ea274e37f8a227382265
+scheda: ist-cpa-tutela-contro-l-inerzia-della-pubblica-amministrazione
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202606205/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606541/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606774/2026
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202606205/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606541/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606774/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Procedimento di ingiunzione
+event_id: d5dff55729440ecc4b36
+scheda: ist-cpa-procedimento-di-ingiunzione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202603735/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606268/2026, pronuncia:Corte di Cassazione — civile|11252/2022, pronuncia:Corte di Cassazione — civile|32026/2022
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202603735/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606268/2026, pronuncia:Corte di Cassazione — civile|11252/2022, pronuncia:Corte di Cassazione — civile|32026/2022
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Riti abbreviati relativi a speciali controversie
+event_id: 3314cc60e0ee12c9691f
+scheda: ist-cpa-riti-abbreviati-relativi-a-speciali-controversie
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202603299/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604871/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607084/2026, pronuncia:Corte costituzionale|132/2018, pronuncia:Corte di Cassazione — civile|10218/2024, pronuncia:Corte di Cassazione — civile|30388/2024
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202603299/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604871/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607084/2026, pronuncia:Corte costituzionale|132/2018, pronuncia:Corte di Cassazione — civile|10218/2024, pronuncia:Corte di Cassazione — civile|30388/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Pratiche commerciali scorrette
+event_id: 1837d18de13fef54c7a7
+scheda: ist-dlgs206-pratiche-commerciali-scorrette
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Pratiche commerciali aggressive
+event_id: d01c1f3f243a2d73edba
+scheda: ist-dlgs206-pratiche-commerciali-aggressive
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Contratti del consumatore in generale
+event_id: f01d036c52723e6b5c24
+scheda: ist-dlgs206-contratti-del-consumatore-in-generale
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|52/2010, pronuncia:Corte di Cassazione — civile|21771/2026, pronuncia:Corte di Cassazione — civile|27040/2026, pronuncia:Corte di Cassazione — civile|27601/2026
+fonti_tolte: pronuncia:Corte costituzionale|52/2010, pronuncia:Corte di Cassazione — civile|21771/2026, pronuncia:Corte di Cassazione — civile|27040/2026, pronuncia:Corte di Cassazione — civile|27601/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Diritti dei consumatori nei contratti
+event_id: 71f027080a7a496cad48
+scheda: ist-dlgs206-diritti-dei-consumatori-nei-contratti
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|597/2022
+fonti_tolte: pronuncia:Corte di Cassazione — civile|597/2022
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Altri diritti del consumatore
+event_id: 2b7c2f0704db8f68101a
+scheda: ist-dlgs206-altri-diritti-del-consumatore
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|19017/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|19017/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Diritti dei consumatori nei contratti: disposizioni generali
+event_id: aca2bc56fe3ba7c9e72a
+scheda: ist-dlgs206-diritti-dei-consumatori-nei-contratti-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|27718/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|27718/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Sicurezza dei prodotti
+event_id: 3726d80b5ffe86ccf456
+scheda: ist-dlgs206-sicurezza-dei-prodotti
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Responsabilità per danno da prodotti difettosi
+event_id: 1999aefa12c8bb7fb3e7
+scheda: ist-dlgs206-responsabilita-per-danno-da-prodotti-difettosi
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|3716/2024
+fonti_tolte: pronuncia:Corte di Cassazione — civile|3716/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Ambito di applicazione e definizioni
+event_id: 216e4bfac7e83372f7e3
+scheda: ist-ccii-ambito-di-applicazione-e-definizioni
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|103/2026, pronuncia:Corte costituzionale|118/2025
+fonti_tolte: pronuncia:Corte costituzionale|103/2026, pronuncia:Corte costituzionale|118/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Principi di carattere processuale
+event_id: d7a0712590750a489cb2
+scheda: ist-ccii-principi-di-carattere-processuale
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|23874/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|23874/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Competenza (procedimento per la regolazione giudiziale della crisi e insolvenza)
+event_id: bf828208467d428f6c23
+scheda: ist-ccii-competenza-procedimento-per-la-regolazione-giudiziale-della-crisi
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Procedimento unitario per l'accesso agli strumenti di regolazione della crisi e insolvenza e alla liquidazione giudiziale
+event_id: 0bc0a5e036488e5e4bdb
+scheda: ist-ccii-procedimento-unitario-per-l-accesso-agli-strumenti-di-regolazione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|27604/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|27604/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Procedure di composizione delle crisi da sovraindebitamento: disposizioni di carattere generale
+event_id: 222f8c4df30ed5a30e2e
+scheda: ist-ccii-procedure-di-composizione-delle-crisi-da-sovraindebitamento-dispo
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Concordato minore
+event_id: ebd857db4abdecc53c58
+scheda: ist-ccii-concordato-minore
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Finalità e contenuti del concordato preventivo
+event_id: eb68d223b9522b4e9d1b
+scheda: ist-ccii-finalita-e-contenuti-del-concordato-preventivo
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|19648/2023
+fonti_tolte: pronuncia:Corte di Cassazione — civile|19648/2023
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Voto nel concordato preventivo
+event_id: 9a228fbae8b55c077390
+scheda: ist-ccii-voto-nel-concordato-preventivo
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|19790/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|19790/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Effetti dell'apertura della liquidazione giudiziale per il debitore
+event_id: 40bf6e42f1db4ec26bb2
+scheda: ist-ccii-effetti-dell-apertura-della-liquidazione-giudiziale-per-il-debito
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|23224/2026, pronuncia:Corte di Cassazione — civile|26021/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|23224/2026, pronuncia:Corte di Cassazione — civile|26021/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Effetti dell'apertura della liquidazione giudiziale per i creditori
+event_id: a8659b1af5ee07d1e74d
+scheda: ist-ccii-effetti-dell-apertura-della-liquidazione-giudiziale-per-i-credito
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|219/2022, pronuncia:Corte di Cassazione — civile|19189/2026
+fonti_tolte: pronuncia:Corte costituzionale|219/2022, pronuncia:Corte di Cassazione — civile|19189/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Accertamento del passivo e diritti dei terzi sui beni compresi nella liquidazione giudiziale
+event_id: 061a91c7868d496c71d9
+scheda: ist-ccii-accertamento-del-passivo-e-dei-diritti-dei-terzi-sui-beni-compres
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|22421/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|22421/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Liquidazione controllata del sovraindebitato
+event_id: e4fa3e36123fc1156506
+scheda: ist-ccii-liquidazione-controllata-del-sovraindebitato
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|20965/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|20965/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Disposizioni generali in materia di esdebitazione
+event_id: 3f70ad637f54d262c756
+scheda: ist-ccii-disposizioni-generali-in-materia-di-esdebitazione
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Disposizioni in materia di esdebitazione nella liquidazione giudiziale
+event_id: e31e702fa499fa9b2a9f
+scheda: ist-ccii-disposizioni-in-materia-di-esdebitazione-nella-liquidazione-giudi
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|74/2026
+fonti_tolte: pronuncia:Corte costituzionale|74/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Reati commessi dall'imprenditore in liquidazione giudiziale
+event_id: 08478a976cca9923d4f6
+scheda: ist-ccii-reati-commessi-dall-imprenditore-in-liquidazione-giudiziale
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|28165/2025, pronuncia:Corte di Cassazione — penale|5963/2024
+fonti_tolte: pronuncia:Corte di Cassazione — penale|28165/2025, pronuncia:Corte di Cassazione — penale|5963/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Reati commessi da persone diverse dall'imprenditore in liquidazione giudiziale
+event_id: 2308f085b25b07357372
+scheda: ist-ccii-reati-commessi-da-persone-diverse-dall-imprenditore-in-liquidazio
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|24692/2025
+fonti_tolte: pronuncia:Corte di Cassazione — penale|24692/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Disposizioni applicabili nel caso di concordato preventivo, accordi di ristrutturazione dei debiti, piani attestati e liquidazione coatta amministrativa
+event_id: 95f83f59daf290aeabe6
+scheda: ist-ccii-disposizioni-applicabili-nel-caso-di-concordato-preventivo-accord
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|26886/2024
+fonti_tolte: pronuncia:Corte di Cassazione — penale|26886/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Credito fondiario e alle opere pubbliche
+event_id: e1e8faea45906643f9de
+scheda: ist-tub-credito-fondiario-e-alle-opere-pubbliche
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|23404/2024
+fonti_tolte: pronuncia:Corte di Cassazione — civile|23404/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Assegni circolari e decreto ingiuntivo
+event_id: ec774a5b90daa62be3c0
+scheda: ist-tub-assegni-circolari-e-decreto-ingiuntivo
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28744/2026, pronuncia:Corte di Cassazione — civile|29009/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|28744/2026, pronuncia:Corte di Cassazione — civile|29009/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Operazioni e servizi bancari e finanziari
+event_id: 71e79d6c7e75af7cfdf5
+scheda: ist-tub-operazioni-e-servizi-bancari-e-finanziari
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|170/2023, pronuncia:Corte costituzionale|23/2002, pronuncia:Corte costituzionale|256/1999, pronuncia:Corte costituzionale|341/2007, pronuncia:Corte di Cassazione — civile|18741/2026, pronuncia:Corte di Cassazione — civile|29225/2026
+fonti_tolte: pronuncia:Corte costituzionale|170/2023, pronuncia:Corte costituzionale|23/2002, pronuncia:Corte costituzionale|256/1999, pronuncia:Corte costituzionale|341/2007, pronuncia:Corte di Cassazione — civile|18741/2026, pronuncia:Corte di Cassazione — civile|29225/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Credito ai consumatori
+event_id: 7126d442de4bc1b20ddf
+scheda: ist-tub-credito-ai-consumatori
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|263/2022, pronuncia:Corte di Cassazione — civile|13328/2026
+fonti_tolte: pronuncia:Corte costituzionale|263/2022, pronuncia:Corte di Cassazione — civile|13328/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Svolgimento dei servizi e attività
+event_id: bcf444313d932904bd6f
+scheda: ist-tuf-svolgimento-dei-servizi-e-delle-attivita
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|32/2024, pronuncia:Corte costituzionale|52/2010, pronuncia:Corte di Cassazione — civile|26250/2026, pronuncia:Corte di Cassazione — civile|26546/2026
+fonti_tolte: pronuncia:Corte costituzionale|32/2024, pronuncia:Corte costituzionale|52/2010, pronuncia:Corte di Cassazione — civile|26250/2026, pronuncia:Corte di Cassazione — civile|26546/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Disciplina dell'offerta fuori sede e vigilanza sui consulenti finanziari
+event_id: 8b472e0cdcec5453ed8e
+scheda: ist-tuf-disciplina-dell-offerta-fuori-sede-e-della-vigilanza-sui-consulent
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|21087/2026, pronuncia:Corte di Cassazione — civile|22605/2026, pronuncia:Corte di Cassazione — civile|25056/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|21087/2026, pronuncia:Corte di Cassazione — civile|22605/2026, pronuncia:Corte di Cassazione — civile|25056/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Principi (d.lgs. 196/2003, artt. 2-ter-2-decies)
+event_id: 3f5c76e58e1d815fa239
+scheda: ist-privacy-principi
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|15625/2026, pronuncia:Corte di Cassazione — civile|15626/2026, pronuncia:Corte di Cassazione — civile|34152/2024, pronuncia:Corte di Cassazione — civile|6067/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|15625/2026, pronuncia:Corte di Cassazione — civile|15626/2026, pronuncia:Corte di Cassazione — civile|34152/2024, pronuncia:Corte di Cassazione — civile|6067/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Controllo a distanza, lavoro agile e telelavoro
+event_id: e7ed52841c960787821f
+scheda: ist-privacy-controllo-a-distanza-lavoro-agile-e-telelavoro
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Giornalismo, libertà di informazione e di espressione: profili generali
+event_id: 3c7dd32164fdfcef026b
+scheda: ist-privacy-giornalismo-liberta-di-informazione-e-di-espressione-profili-g
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Tutela giurisdizionale
+event_id: ba2e9c9cfff0c2e2df40
+scheda: ist-privacy-tutela-giurisdizionale
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|164/2022, pronuncia:Corte costituzionale|266/2014, pronuncia:Corte di Cassazione — civile|23566/2025
+fonti_tolte: pronuncia:Corte costituzionale|164/2022, pronuncia:Corte costituzionale|266/2014, pronuncia:Corte di Cassazione — civile|23566/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Illeciti penali
+event_id: eed09d5ce2e1b4e20cb8
+scheda: ist-privacy-illeciti-penali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|29683/2025, pronuncia:Corte di Cassazione — penale|31411/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|29683/2025, pronuncia:Corte di Cassazione — penale|31411/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Guida dei veicoli e conduzione degli animali
+event_id: 20b1bfb56524adbc2e01
+scheda: ist-dlgs285-guida-dei-veicoli-e-conduzione-degli-animali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|39010/2026, pronuncia:Corte di Cassazione — penale|40011/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|39010/2026, pronuncia:Corte di Cassazione — penale|40011/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Norme di comportamento
+event_id: c2f538be04e7f8688a9e
+scheda: ist-dlgs285-norme-di-comportamento
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|218/2005, pronuncia:Corte di Cassazione — penale|14412/2026, pronuncia:Corte di Cassazione — penale|15209/2025, pronuncia:Corte di Cassazione — penale|1733/2024, pronuncia:Corte di Cassazione — penale|24910/2026, pronuncia:Corte di Cassazione — penale|35424/2025
+fonti_tolte: pronuncia:Corte costituzionale|218/2005, pronuncia:Corte di Cassazione — penale|14412/2026, pronuncia:Corte di Cassazione — penale|15209/2025, pronuncia:Corte di Cassazione — penale|1733/2024, pronuncia:Corte di Cassazione — penale|24910/2026, pronuncia:Corte di Cassazione — penale|35424/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Guida sotto l'influenza dell'alcool
+event_id: c1ea9557f4d73affb3ac
+scheda: ist-dlgs285-guida-sotto-l-influenza-dell-alcool
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|173/2022
+fonti_tolte: pronuncia:Corte costituzionale|173/2022
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Illeciti amministrativi importanti sanzioni amministrative pecuniarie ed applicazione di queste ultime
+event_id: bfaff31ed3e5a52dc6d7
+scheda: ist-dlgs285-illeciti-amministrativi-importanti-sanzioni-amministrative-pec
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|149/2000, pronuncia:Corte costituzionale|228/2006, pronuncia:Corte costituzionale|27/2005, pronuncia:Corte costituzionale|39/2009, pronuncia:Corte di Cassazione — civile|2857/2026, pronuncia:Corte di Cassazione — civile|378/2026
+fonti_tolte: pronuncia:Corte costituzionale|149/2000, pronuncia:Corte costituzionale|228/2006, pronuncia:Corte costituzionale|27/2005, pronuncia:Corte costituzionale|39/2009, pronuncia:Corte di Cassazione — civile|2857/2026, pronuncia:Corte di Cassazione — civile|378/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Sanzioni amministrative accessorie a sanzioni amministrative pecuniarie
+event_id: 43245392ae1b1da4de67
+scheda: ist-dlgs285-sanzioni-amministrative-accessorie-a-sanzioni-amministrative-p
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|27/2005, pronuncia:Corte costituzionale|58/2012, pronuncia:Corte di Cassazione — civile|11446/2025, pronuncia:Corte di Cassazione — penale|39089/2026
+fonti_tolte: pronuncia:Corte costituzionale|27/2005, pronuncia:Corte costituzionale|58/2012, pronuncia:Corte di Cassazione — civile|11446/2025, pronuncia:Corte di Cassazione — penale|39089/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Sanzioni amministrative accessorie a sanzioni penali
+event_id: 4c06e494e16d776795e5
+scheda: ist-dlgs285-sanzioni-amministrative-accessorie-a-sanzioni-penali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|184/2021, pronuncia:Corte costituzionale|68/2021, pronuncia:Corte costituzionale|92/2020, pronuncia:Corte di Cassazione — civile|3245/2024, pronuncia:Corte di Cassazione — penale|40267/2026
+fonti_tolte: pronuncia:Corte costituzionale|184/2021, pronuncia:Corte costituzionale|68/2021, pronuncia:Corte costituzionale|92/2020, pronuncia:Corte di Cassazione — civile|3245/2024, pronuncia:Corte di Cassazione — penale|40267/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Disposizioni sull'ingresso e il soggiorno
+event_id: 0a8f790640efeaa2bb6c
+scheda: ist-dlgs286-disposizioni-sull-ingresso-e-il-soggiorno
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|186/2020, pronuncia:Corte costituzionale|19/2022, pronuncia:Corte costituzionale|25/2025, pronuncia:Corte costituzionale|43/2024, pronuncia:Corte costituzionale|88/2023, pronuncia:Corte di Cassazione — civile|22869/2026
+fonti_tolte: pronuncia:Corte costituzionale|186/2020, pronuncia:Corte costituzionale|19/2022, pronuncia:Corte costituzionale|25/2025, pronuncia:Corte costituzionale|43/2024, pronuncia:Corte costituzionale|88/2023, pronuncia:Corte di Cassazione — civile|22869/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Controllo delle frontiere, respingimento ed espulsione
+event_id: 67b0491e2b07382dd194
+scheda: ist-dlgs286-controllo-delle-frontiere-respingimento-ed-espulsione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|270/2019, pronuncia:Corte costituzionale|81/2025, pronuncia:Corte costituzionale|88/2024, pronuncia:Corte di Cassazione — civile|10457/2026, pronuncia:Corte di Cassazione — penale|21276/2026, pronuncia:Corte di Cassazione — penale|34098/2026
+fonti_tolte: pronuncia:Corte costituzionale|270/2019, pronuncia:Corte costituzionale|81/2025, pronuncia:Corte costituzionale|88/2024, pronuncia:Corte di Cassazione — civile|10457/2026, pronuncia:Corte di Cassazione — penale|21276/2026, pronuncia:Corte di Cassazione — penale|34098/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Disposizioni di carattere umanitario
+event_id: 33c8d270261e850dc79a
+scheda: ist-dlgs286-disposizioni-di-carattere-umanitario
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202600749/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202600905/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202602397/2026
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202600749/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202600905/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202602397/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Disciplina del lavoro
+event_id: 68c67c484c990471da99
+scheda: ist-dlgs286-disciplina-del-lavoro
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202501570/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202501572/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202507892/2025, pronuncia:Corte costituzionale|78/2007, pronuncia:Corte di Cassazione — penale|19948/2026, pronuncia:Corte di Cassazione — penale|28831/2026
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202501570/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202501572/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202507892/2025, pronuncia:Corte costituzionale|78/2007, pronuncia:Corte di Cassazione — penale|19948/2026, pronuncia:Corte di Cassazione — penale|28831/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Diritto all'unità familiare e tutela dei minori
+event_id: 0d0a037414149a87c101
+scheda: ist-dlgs286-diritto-all-unita-familiare-e-tutela-dei-minori
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202508318/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202509602/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202603819/2026, pronuncia:Corte costituzionale|156/2009, pronuncia:Corte costituzionale|2/2013, pronuncia:Corte di Cassazione — civile|20412/2026
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202508318/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202509602/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202603819/2026, pronuncia:Corte costituzionale|156/2009, pronuncia:Corte costituzionale|2/2013, pronuncia:Corte di Cassazione — civile|20412/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Disposizioni sull'integrazione sociale, sulle discriminazioni e istituzione del fondo per le politiche migratorie
+event_id: d6d076f8051f541718dc
+scheda: ist-dlgs286-disposizioni-sull-integrazione-sociale-sulle-discriminazioni-e
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202509602/2025, pronuncia:Corte costituzionale|186/2020, pronuncia:Corte costituzionale|309/2013, pronuncia:Corte costituzionale|40/2025, pronuncia:Corte costituzionale|50/2008
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202509602/2025, pronuncia:Corte costituzionale|186/2020, pronuncia:Corte costituzionale|309/2013, pronuncia:Corte costituzionale|40/2025, pronuncia:Corte costituzionale|50/2008
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Uffici, piante organiche, mobilità e accessi
+event_id: 2fd28ff216456b9bb1a5
+scheda: ist-dlgs165-uffici-piante-organiche-mobilita-e-accessi
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|25/2021, pronuncia:Corte costituzionale|255/2022, pronuncia:Corte di Cassazione — civile|13976/2026, pronuncia:Corte di Cassazione — civile|19912/2025, pronuncia:Corte di Cassazione — civile|27729/2026, pronuncia:Corte di Cassazione — civile|29294/2026
+fonti_tolte: pronuncia:Corte costituzionale|25/2021, pronuncia:Corte costituzionale|255/2022, pronuncia:Corte di Cassazione — civile|13976/2026, pronuncia:Corte di Cassazione — civile|19912/2025, pronuncia:Corte di Cassazione — civile|27729/2026, pronuncia:Corte di Cassazione — civile|29294/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Contrattazione collettiva e rappresentatività sindacale
+event_id: bf02875803c3eeba4df4
+scheda: ist-dlgs165-contrattazione-collettiva-e-rappresentativita-sindacale
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202408082/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202506869/2025, pronuncia:Corte costituzionale|253/2022, pronuncia:Corte costituzionale|26/2024, pronuncia:Corte di Cassazione — civile|26990/2026, pronuncia:Corte di Cassazione — civile|28604/2026
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202408082/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202506869/2025, pronuncia:Corte costituzionale|253/2022, pronuncia:Corte costituzionale|26/2024, pronuncia:Corte di Cassazione — civile|26990/2026, pronuncia:Corte di Cassazione — civile|28604/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Rapporto di lavoro
+event_id: 483daf6b559ddee3f032
+scheda: ist-dlgs165-rapporto-di-lavoro
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202503385/2025, pronuncia:Corte di Cassazione — civile|23816/2026, pronuncia:Corte costituzionale|108/2016, pronuncia:Corte costituzionale|133/2023, pronuncia:Corte costituzionale|71/2021, pronuncia:Corte di Cassazione — civile|25716/2026, pronuncia:Corte di Cassazione — civile|28818/2026, pronuncia:Corte di Cassazione — civile|29623/2026
+fonti_aggiunte: pronuncia:CdS GIURISDIZIONALE - ROMA|202503385/2025, pronuncia:Corte di Cassazione — civile|23816/2026
+fonti_tolte: pronuncia:Corte costituzionale|108/2016, pronuncia:Corte costituzionale|133/2023, pronuncia:Corte costituzionale|71/2021, pronuncia:Corte di Cassazione — civile|25716/2026, pronuncia:Corte di Cassazione — civile|28818/2026, pronuncia:Corte di Cassazione — civile|29623/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Giurisdizione (d.lgs. 165/2001, artt. 63-66)
+event_id: 5469688d0c93fcac20d9
+scheda: ist-dlgs165-giurisdizione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|144/2025, pronuncia:Corte costituzionale|178/2015, pronuncia:Corte costituzionale|81/2010, pronuncia:Corte di Cassazione — civile|28818/2026, pronuncia:Corte di Cassazione — civile|28820/2026, pronuncia:Corte di Cassazione — civile|29294/2026
+fonti_tolte: pronuncia:Corte costituzionale|144/2025, pronuncia:Corte costituzionale|178/2015, pronuncia:Corte costituzionale|81/2010, pronuncia:Corte di Cassazione — civile|28818/2026, pronuncia:Corte di Cassazione — civile|28820/2026, pronuncia:Corte di Cassazione — civile|29294/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Giudice tributario e suoi ausiliari
+event_id: cb386e62c7a1ca805ae2
+scheda: ist-dlgs546-giudice-tributario-e-suoi-ausiliari
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|25632/2026, pronuncia:Corte costituzionale|149/2021, pronuncia:Corte costituzionale|188/2018, pronuncia:Corte costituzionale|91/2019, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|29352/2026, pronuncia:Corte di Cassazione — civile|29466/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|25632/2026
+fonti_tolte: pronuncia:Corte costituzionale|149/2021, pronuncia:Corte costituzionale|188/2018, pronuncia:Corte costituzionale|91/2019, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|29352/2026, pronuncia:Corte di Cassazione — civile|29466/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Parti e loro rappresentanza e assistenza in giudizio
+event_id: 9b402cf72107c9f87b12
+scheda: ist-dlgs546-parti-e-della-loro-rappresentanza-e-assistenza-in-giudizio
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|238/2009, pronuncia:Corte costituzionale|248/2017, pronuncia:Corte costituzionale|36/2025, pronuncia:Corte di Cassazione — civile|27738/2026, pronuncia:Corte di Cassazione — civile|28398/2026, pronuncia:Corte di Cassazione — civile|28600/2026
+fonti_tolte: pronuncia:Corte costituzionale|238/2009, pronuncia:Corte costituzionale|248/2017, pronuncia:Corte costituzionale|36/2025, pronuncia:Corte di Cassazione — civile|27738/2026, pronuncia:Corte di Cassazione — civile|28398/2026, pronuncia:Corte di Cassazione — civile|28600/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Introduzione del giudizio
+event_id: 1db4781ec536400d1025
+scheda: ist-dlgs546-introduzione-del-giudizio
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|17/2011, pronuncia:Corte costituzionale|36/2025, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|29088/2026, pronuncia:Corte di Cassazione — civile|29290/2026, pronuncia:Corte di Cassazione — civile|29410/2026
+fonti_tolte: pronuncia:Corte costituzionale|17/2011, pronuncia:Corte costituzionale|36/2025, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|29088/2026, pronuncia:Corte di Cassazione — civile|29290/2026, pronuncia:Corte di Cassazione — civile|29410/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | L'esame preliminare del ricorso
+event_id: bcc64f8c5a4754fcfadf
+scheda: ist-dlgs546-l-esame-preliminare-del-ricorso
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|189/2024, pronuncia:Corte di Cassazione — civile|24373/2026, pronuncia:Corte di Cassazione — civile|28504/2026, pronuncia:Corte di Cassazione — civile|28508/2026
+fonti_tolte: pronuncia:Corte costituzionale|189/2024, pronuncia:Corte di Cassazione — civile|24373/2026, pronuncia:Corte di Cassazione — civile|28504/2026, pronuncia:Corte di Cassazione — civile|28508/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | La trattazione della controversia
+event_id: ad25cc9ebb970238a991
+scheda: ist-dlgs546-la-trattazione-della-controversia
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|180/2025, pronuncia:Corte costituzionale|260/1998, pronuncia:Corte costituzionale|73/2022, pronuncia:Corte di Cassazione — civile|28470/2026, pronuncia:Corte di Cassazione — civile|28683/2026
+fonti_tolte: pronuncia:Corte costituzionale|180/2025, pronuncia:Corte costituzionale|260/1998, pronuncia:Corte costituzionale|73/2022, pronuncia:Corte di Cassazione — civile|28470/2026, pronuncia:Corte di Cassazione — civile|28683/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | La decisione della controversia
+event_id: dab8ff852a66da947d95
+scheda: ist-dlgs546-la-decisione-della-controversia
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|525/2000, pronuncia:Corte di Cassazione — civile|29484/2026
+fonti_tolte: pronuncia:Corte costituzionale|525/2000, pronuncia:Corte di Cassazione — civile|29484/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Sospensione, interruzione ed estinzione del processo
+event_id: db0400a1c68891ad28a9
+scheda: ist-dlgs546-sospensione-interruzione-ed-estinzione-del-processo
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|141/2022, pronuncia:Corte costituzionale|304/2011, pronuncia:Corte costituzionale|335/2010, pronuncia:Corte di Cassazione — civile|18351/2026, pronuncia:Corte di Cassazione — civile|28508/2026, pronuncia:Corte di Cassazione — civile|4462/2026
+fonti_tolte: pronuncia:Corte costituzionale|141/2022, pronuncia:Corte costituzionale|304/2011, pronuncia:Corte costituzionale|335/2010, pronuncia:Corte di Cassazione — civile|18351/2026, pronuncia:Corte di Cassazione — civile|28508/2026, pronuncia:Corte di Cassazione — civile|4462/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | I procedimenti cautelare e conciliativo
+event_id: 197f1cf2f37c32bf1eb6
+scheda: ist-dlgs546-i-procedimenti-cautelare-e-conciliativo
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|110/2013, pronuncia:Corte costituzionale|38/2017, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|16167/2025, pronuncia:Corte di Cassazione — civile|28423/2026, pronuncia:Corte di Cassazione — civile|28823/2026
+fonti_tolte: pronuncia:Corte costituzionale|110/2013, pronuncia:Corte costituzionale|38/2017, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|16167/2025, pronuncia:Corte di Cassazione — civile|28423/2026, pronuncia:Corte di Cassazione — civile|28823/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Le impugnazioni in generale
+event_id: 64a17e913daa5cf2e4bc
+scheda: ist-dlgs546-le-impugnazioni-in-generale
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte costituzionale|189/2024, pronuncia:Corte costituzionale|25/2014, pronuncia:Corte costituzionale|254/2012, pronuncia:Corte di Cassazione — civile|21729/2026, pronuncia:Corte di Cassazione — civile|29153/2026, pronuncia:Corte di Cassazione — civile|29155/2026
+fonti_tolte: pronuncia:Corte costituzionale|189/2024, pronuncia:Corte costituzionale|25/2014, pronuncia:Corte costituzionale|254/2012, pronuncia:Corte di Cassazione — civile|21729/2026, pronuncia:Corte di Cassazione — civile|29153/2026, pronuncia:Corte di Cassazione — civile|29155/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Il giudizio di appello davanti alla corte di giustizia tributaria di secondo grado
+event_id: cd72a3f82dfa6e70e54f
+scheda: ist-dlgs546-il-giudizio-di-appello-davanti-alla-corte-di-giustizia-tributa
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|121/2016, pronuncia:Corte costituzionale|141/2011, pronuncia:Corte costituzionale|17/2011, pronuncia:Corte costituzionale|56/2009, pronuncia:Corte di Cassazione — civile|29043/2026, pronuncia:Corte di Cassazione — civile|29145/2026
+fonti_tolte: pronuncia:Corte costituzionale|121/2016, pronuncia:Corte costituzionale|141/2011, pronuncia:Corte costituzionale|17/2011, pronuncia:Corte costituzionale|56/2009, pronuncia:Corte di Cassazione — civile|29043/2026, pronuncia:Corte di Cassazione — civile|29145/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Il ricorso per cassazione
+event_id: 6519999fe39e5370b427
+scheda: ist-dlgs546-il-ricorso-per-cassazione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|23068/2025, pronuncia:Corte di Cassazione — civile|28434/2026, pronuncia:Corte di Cassazione — civile|28507/2026, pronuncia:Corte di Cassazione — civile|29668/2026, pronuncia:Corte di Cassazione — civile|33408/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|23068/2025, pronuncia:Corte di Cassazione — civile|28434/2026, pronuncia:Corte di Cassazione — civile|28507/2026, pronuncia:Corte di Cassazione — civile|29668/2026, pronuncia:Corte di Cassazione — civile|33408/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | La revocazione
+event_id: 31f6c12ea39a670c99ff
+scheda: ist-dlgs546-la-revocazione
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|21169/2022
+fonti_tolte: pronuncia:Corte di Cassazione — civile|21169/2022
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | L'esecuzione delle sentenze delle corti di giustizia tributaria di primo e secondo grado
+event_id: 485d79082e0a82f9b581
+scheda: ist-dlgs546-l-esecuzione-delle-sentenze-delle-corti-di-giustizia-tributari
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|441/2005, pronuncia:Corte costituzionale|161/2015, pronuncia:Corte costituzionale|181/2012, pronuncia:Corte di Cassazione — civile|18782/2026, pronuncia:Corte di Cassazione — civile|27385/2026, pronuncia:Corte di Cassazione — civile|28912/2026, pronuncia:Corte di Cassazione — civile|29135/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|441/2005
+fonti_tolte: pronuncia:Corte costituzionale|161/2015, pronuncia:Corte costituzionale|181/2012, pronuncia:Corte di Cassazione — civile|18782/2026, pronuncia:Corte di Cassazione — civile|27385/2026, pronuncia:Corte di Cassazione — civile|28912/2026, pronuncia:Corte di Cassazione — civile|29135/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Procedimento di mediazione
+event_id: 4d53d413f84cf9af8448
+scheda: ist-dlgs28-procedimento-di-mediazione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|156/2013, pronuncia:Corte costituzionale|272/2012, pronuncia:Corte costituzionale|97/2019, pronuncia:Corte di Cassazione — civile|14378/2026, pronuncia:Corte di Cassazione — civile|20170/2025, pronuncia:Corte di Cassazione — civile|9608/2026
+fonti_tolte: pronuncia:Corte costituzionale|156/2013, pronuncia:Corte costituzionale|272/2012, pronuncia:Corte costituzionale|97/2019, pronuncia:Corte di Cassazione — civile|14378/2026, pronuncia:Corte di Cassazione — civile|20170/2025, pronuncia:Corte di Cassazione — civile|9608/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Disposizioni sul patrocinio a spese dello Stato nella mediazione civile e commerciale
+event_id: 8cd9a9a6cba6e9e29188
+scheda: ist-dlgs28-disposizioni-sul-patrocinio-a-spese-dello-stato-nella-mediazion
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Locazione di immobili urbani adibiti ad uso di abitazione
+event_id: 75a5716c060fb29a0a6c
+scheda: ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-di-abitazione
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|105/1987, pronuncia:Corte costituzionale|13/1980, pronuncia:Corte costituzionale|3/1999, pronuncia:Corte costituzionale|340/1998, pronuncia:Corte costituzionale|79/2020
+fonti_tolte: pronuncia:Corte costituzionale|105/1987, pronuncia:Corte costituzionale|13/1980, pronuncia:Corte costituzionale|3/1999, pronuncia:Corte costituzionale|340/1998, pronuncia:Corte costituzionale|79/2020
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Locazione di immobili urbani adibiti ad uso diverso da quello di abitazione
+event_id: 9e5a374eaa05ff5d3e9f
+scheda: ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-diverso-da-quello-di
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|108/1986, pronuncia:Corte di Cassazione — civile|20768/2025, pronuncia:Corte di Cassazione — civile|25448/2026, pronuncia:Corte di Cassazione — civile|25718/2026, pronuncia:Corte di Cassazione — civile|4346/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|108/1986
+fonti_tolte: pronuncia:Corte di Cassazione — civile|20768/2025, pronuncia:Corte di Cassazione — civile|25448/2026, pronuncia:Corte di Cassazione — civile|25718/2026, pronuncia:Corte di Cassazione — civile|4346/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Disposizioni processuali
+event_id: af1de3cd31e79cbf3962
+scheda: ist-l392-disposizioni-processuali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|192/2014, pronuncia:Corte costituzionale|486/1987, pronuncia:Corte costituzionale|79/2020, pronuncia:Corte di Cassazione — civile|18538/2025, pronuncia:Corte di Cassazione — civile|22327/2025
+fonti_tolte: pronuncia:Corte costituzionale|192/2014, pronuncia:Corte costituzionale|486/1987, pronuncia:Corte costituzionale|79/2020, pronuncia:Corte di Cassazione — civile|18538/2025, pronuncia:Corte di Cassazione — civile|22327/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Disposizioni finali (l. 392/1978)
+event_id: 74ad6e4528ed52e2cb6a
+scheda: ist-l392-disposizioni-finali-l-392-1978
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|185/1988, pronuncia:Corte costituzionale|287/2002, pronuncia:Corte costituzionale|463/2000, pronuncia:Corte di Cassazione — civile|20782/2025, pronuncia:Corte di Cassazione — civile|28152/2026
+fonti_tolte: pronuncia:Corte costituzionale|185/1988, pronuncia:Corte costituzionale|287/2002, pronuncia:Corte costituzionale|463/2000, pronuncia:Corte di Cassazione — civile|20782/2025, pronuncia:Corte di Cassazione — civile|28152/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Locazione di immobili adibiti ad uso abitativo
+event_id: 8139f15c761f18d9a592
+scheda: ist-l431-locazione-di-immobili-adibiti-ad-uso-abitativo
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|166/2018, pronuncia:Corte costituzionale|186/2025, pronuncia:Corte costituzionale|87/2017, pronuncia:Corte di Cassazione — civile|26029/2026, pronuncia:Corte di Cassazione — civile|29674/2026, pronuncia:Corte di Cassazione — civile|9749/2026
+fonti_tolte: pronuncia:Corte costituzionale|166/2018, pronuncia:Corte costituzionale|186/2025, pronuncia:Corte costituzionale|87/2017, pronuncia:Corte di Cassazione — civile|26029/2026, pronuncia:Corte di Cassazione — civile|29674/2026, pronuncia:Corte di Cassazione — civile|9749/2026
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Contratti di locazione stipulati in base ad accordi definiti in sede locale
+event_id: 4cd71910e2a3ea7cd3b8
+scheda: ist-l431-contratti-di-locazione-stipulati-in-base-ad-accordi-definiti-in-s
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|373/2003, pronuncia:Corte costituzionale|374/1999, pronuncia:Corte di Cassazione — civile|21045/2024, pronuncia:Corte di Cassazione — civile|23655/2025, pronuncia:Corte di Cassazione — civile|746/2024
+fonti_tolte: pronuncia:Corte costituzionale|373/2003, pronuncia:Corte costituzionale|374/1999, pronuncia:Corte di Cassazione — civile|21045/2024, pronuncia:Corte di Cassazione — civile|23655/2025, pronuncia:Corte di Cassazione — civile|746/2024
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Esecuzione dei provvedimenti di rilascio degli immobili adibiti ad uso abitativo
+event_id: 02a748a0757134050d0a
+scheda: ist-l431-esecuzione-dei-provvedimenti-di-rilascio-degli-immobili-adibiti-a
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|333/2001, pronuncia:Corte di Cassazione — civile|32227/2025
+fonti_tolte: pronuncia:Corte costituzionale|333/2001, pronuncia:Corte di Cassazione — civile|32227/2025
+
+## [2026-11-25T13:40:19+01:00] aggiornamento | Disposizioni finali (l. 431/1998)
+event_id: 1e779a91340350222ad8
+scheda: ist-l431-disposizioni-finali-l-431-1998
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|110/2009, pronuncia:Corte costituzionale|238/2017, pronuncia:Corte costituzionale|526/2002, pronuncia:Corte di Cassazione — civile|21082/2024, pronuncia:Corte di Cassazione — civile|29672/2026
+fonti_tolte: pronuncia:Corte costituzionale|110/2009, pronuncia:Corte costituzionale|238/2017, pronuncia:Corte costituzionale|526/2002, pronuncia:Corte di Cassazione — civile|21082/2024, pronuncia:Corte di Cassazione — civile|29672/2026
+
+## [2026-11-25T13:40:19+01:00] controllo | passaggio di controllo
+event_id: c4c5ae8672205bef999d
+status: completato
+generate: 0
+aggiornate: 728
+rinominate: 0
+invariate: 53
+ritirate: 0
+schede: 781
+
+## [2026-11-26T05:36:45+01:00] aggiornamento | Atto di citazione (rito ordinario di cognizione)
+event_id: 7d26382d17760fc435e6
+scheda: ist-citazione
+status: completato
+revision: 14 -> 15
+motivo: fonti cambiate: pronuncia:Corte costituzionale|98/2014
+fonti_aggiunte: pronuncia:Corte costituzionale|98/2014
+
+## [2026-11-26T05:36:45+01:00] aggiornamento | Opposizione agli atti esecutivi (art. 617)
+event_id: 04538444d0d72868aad2
+scheda: ist-opposizione-atti-esecutivi
+status: completato
+revision: 15 -> 16
+motivo: fonti cambiate: pronuncia:Corte costituzionale|98/2014
+fonti_aggiunte: pronuncia:Corte costituzionale|98/2014
+
+## [2026-11-26T05:36:45+01:00] aggiornamento | Divorzio (scioglimento e cessazione degli effetti civili)
+event_id: de6c0f4584c0e20f43dd
+scheda: ist-divorzio
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte costituzionale|98/2014
+fonti_aggiunte: pronuncia:Corte costituzionale|98/2014
+
+## [2026-11-26T05:36:45+01:00] aggiornamento | Divisione ereditaria (e scioglimento della comunione)
+event_id: b9f5d2b3348baa3aaada
+scheda: ist-divisione
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte costituzionale|98/2014
+fonti_aggiunte: pronuncia:Corte costituzionale|98/2014
+
+## [2026-11-26T05:36:45+01:00] aggiornamento | Impugnazione della delibera condominiale (art. 1137)
+event_id: 834d0e1d5ec54e93d89f
+scheda: ist-delibera-condominio
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte costituzionale|98/2014
+fonti_aggiunte: pronuncia:Corte costituzionale|98/2014
+
+## [2026-11-26T05:36:45+01:00] aggiornamento | Danni da parti comuni e liti condominiali
+event_id: 866bc071d89ed015e5e6
+scheda: ist-lite-condominio
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: pronuncia:Corte costituzionale|98/2014
+fonti_aggiunte: pronuncia:Corte costituzionale|98/2014
+
+## [2026-11-26T05:36:45+01:00] aggiornamento | Usucapione
+event_id: 6ea9ed881e7f0506d21b
+scheda: ist-usucapione
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte costituzionale|98/2014
+fonti_aggiunte: pronuncia:Corte costituzionale|98/2014
+
+## [2026-11-26T05:36:45+01:00] aggiornamento | Esecuzione in forma specifica dell'obbligo di concludere il contratto (art. 2932)
+event_id: 314dcbd8713f872375ef
+scheda: ist-esecuzione-2932
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: pronuncia:Corte costituzionale|98/2014
+fonti_aggiunte: pronuncia:Corte costituzionale|98/2014
+
+## [2026-11-26T05:36:45+01:00] aggiornamento | Restituzione del deposito cauzionale e cause di locazione
+event_id: 71e49d9339a1644d042d
+scheda: ist-deposito-cauzionale
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: pronuncia:Corte costituzionale|98/2014
+fonti_aggiunte: pronuncia:Corte costituzionale|98/2014
+
+## [2026-11-26T05:36:45+01:00] aggiornamento | Garanzia legale di conformità
+event_id: 73c770791295bbcae4dc
+scheda: ist-garanzia-conformita
+status: completato
+revision: 15 -> 16
+motivo: fonti cambiate: pronuncia:Corte costituzionale|98/2014
+fonti_aggiunte: pronuncia:Corte costituzionale|98/2014
+
+## [2026-11-26T05:36:45+01:00] aggiornamento | Reclamo e mediazione tributaria (istituto abrogato: oggi ricorso diretto)
+event_id: b41af8f543c57ea9faeb
+scheda: ist-reclamo-mediazione-tributaria
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte costituzionale|98/2014
+fonti_aggiunte: pronuncia:Corte costituzionale|98/2014
+
+## [2026-11-26T05:36:45+01:00] aggiornamento | Mediazione civile e commerciale (d.lgs. 28/2010)
+event_id: 97d9919db909c668a6e8
+scheda: ist-mediazione
+status: completato
+revision: 14 -> 15
+motivo: fonti cambiate: pronuncia:Corte costituzionale|98/2014
+fonti_aggiunte: pronuncia:Corte costituzionale|98/2014
+
+## [2026-11-26T05:36:45+01:00] aggiornamento | Condizioni di procedibilità nelle cause di locazione
+event_id: 0e0ed2ef517b0e332037
+scheda: ist-procedibilita-locazione
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte costituzionale|98/2014
+fonti_aggiunte: pronuncia:Corte costituzionale|98/2014
+
+## [2026-11-26T05:36:45+01:00] aggiornamento | Diritti e doveri che nascono dal matrimonio
+event_id: e862b92cf59e6cc04a13
+scheda: ist-cc-diritti-e-dei-doveri-che-nascono-dal-matrimonio
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|133/1970
+fonti_aggiunte: pronuncia:Corte costituzionale|133/1970
+
+## [2026-11-26T05:36:45+01:00] aggiornamento | Passaggio coattivo
+event_id: 57c66ede861e360fb490
+scheda: ist-cc-passaggio-coattivo
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|9/1975
+fonti_aggiunte: pronuncia:Corte costituzionale|9/1975
+
+## [2026-11-26T05:36:45+01:00] aggiornamento | Simulazione (c.c., artt. 1414-1417)
+event_id: be9ff033446227d6bf60
+scheda: ist-cc-simulazione
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|188/1970
+fonti_aggiunte: pronuncia:Corte costituzionale|188/1970
+
+## [2026-11-26T05:36:45+01:00] aggiornamento | Estinzione del rapporto di lavoro
+event_id: 4be4684dcae3bef654ec
+scheda: ist-cc-estinzione-del-rapporto-di-lavoro
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|99/2025
+fonti_aggiunte: pronuncia:Corte costituzionale|99/2025
+
+## [2026-11-26T05:36:45+01:00] aggiornamento | Prova testimoniale
+event_id: d2a18901f4f33bac3609
+scheda: ist-cc-prova-testimoniale
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|115/1997
+fonti_aggiunte: pronuncia:Corte costituzionale|115/1997
+
+## [2026-11-26T05:36:45+01:00] aggiornamento | Estinzione del processo (sospensione, interruzione ed estinzione del processo)
+event_id: 3f64e594b7815e8bbe0a
+scheda: ist-cpc-estinzione-del-processo-sospensione-interruzione-ed-estinzione-del
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|88/1977
+fonti_aggiunte: pronuncia:Corte costituzionale|88/1977
+
+## [2026-11-26T05:36:45+01:00] aggiornamento | Reato consumato e tentato
+event_id: 258b55c0f931c60279c9
+scheda: ist-cp-reato-consumato-e-tentato
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|9/1972
+fonti_aggiunte: pronuncia:Corte costituzionale|9/1972
+
+## [2026-11-26T05:36:45+01:00] aggiornamento | Concorso di persone nel reato
+event_id: 3891b11d491188a62802
+scheda: ist-cp-concorso-di-persone-nel-reato
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|224/1985
+fonti_aggiunte: pronuncia:Corte costituzionale|224/1985
+
+## [2026-11-26T05:36:45+01:00] aggiornamento | Termini (atti)
+event_id: ae31fdae0bcac96d1635
+scheda: ist-cpp-termini-atti
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|101/1993
+fonti_aggiunte: pronuncia:Corte costituzionale|101/1993
+
+## [2026-11-26T05:36:45+01:00] aggiornamento | Procedimento (estradizione per l'estero)
+event_id: 8eb302cb9b9a1115bb44
+scheda: ist-cpp-procedimento-estradizione-per-l-estero
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|183/1983
+fonti_aggiunte: pronuncia:Corte costituzionale|183/1983
+
+## [2026-11-26T05:36:45+01:00] aggiornamento | Procedimento di mediazione
+event_id: a88fcf1bb67801614913
+scheda: ist-dlgs28-procedimento-di-mediazione
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|98/2014
+fonti_aggiunte: pronuncia:Corte costituzionale|98/2014
+
+## [2026-11-26T05:36:45+01:00] controllo | passaggio di controllo
+event_id: 252cfd6d05fc3a6492a5
+status: completato
+generate: 0
+aggiornate: 24
+rinominate: 0
+invariate: 757
+ritirate: 0
+schede: 781
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Atto di citazione (rito ordinario di cognizione)
+event_id: 0383c1066824c8c98348
+scheda: ist-citazione
+status: completato
+revision: 15 -> 16
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|29526/2026, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|28758/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|29526/2026
+fonti_tolte: pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|28758/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Comparsa di costituzione e risposta
+event_id: f1196cff4c5176a040a8
+scheda: ist-comparsa
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|29526/2026, pronuncia:Corte costituzionale|174/2013
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|29526/2026
+fonti_tolte: pronuncia:Corte costituzionale|174/2013
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Memorie integrative art. 171-ter c.p.c.
+event_id: 33113f3a8e481d49a333
+scheda: ist-memorie-171ter
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Atto di appello civile
+event_id: a6c5656ce4613d83afa5
+scheda: ist-appello-civile
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|29351/2026, pronuncia:Corte di Cassazione — civile|29405/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|29351/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|29405/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ricorso per cassazione civile
+event_id: 5f4587f9b5de8c07446e
+scheda: ist-cassazione-civile
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte di Cassazione — civile|29351/2026, pronuncia:Corte costituzionale|359/1999, pronuncia:Corte costituzionale|403/1999, pronuncia:Corte di Cassazione — civile|28832/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte di Cassazione — civile|29351/2026
+fonti_tolte: pronuncia:Corte costituzionale|359/1999, pronuncia:Corte costituzionale|403/1999, pronuncia:Corte di Cassazione — civile|28832/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Revocazione della sentenza
+event_id: d24cf2f3b3b3a8d34b9a
+scheda: ist-revocazione
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28911/2026, pronuncia:Corte costituzionale|189/2024, pronuncia:Corte di Cassazione — civile|19456/2026, pronuncia:Corte di Cassazione — civile|28964/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|28911/2026
+fonti_tolte: pronuncia:Corte costituzionale|189/2024, pronuncia:Corte di Cassazione — civile|19456/2026, pronuncia:Corte di Cassazione — civile|28964/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Opposizione di terzo
+event_id: 6af41e3a83c67dd2077a
+scheda: ist-opposizione-terzo
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Regolamento di competenza
+event_id: 97fdde7c45f80e52d6c6
+scheda: ist-regolamento-competenza
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|92/2026, pronuncia:Corte costituzionale|163/2024, pronuncia:Corte costituzionale|236/2015, pronuncia:Corte costituzionale|241/2010, pronuncia:Corte costituzionale|449/2007, pronuncia:Corte di Cassazione — civile|28022/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|92/2026
+fonti_tolte: pronuncia:Corte costituzionale|163/2024, pronuncia:Corte costituzionale|236/2015, pronuncia:Corte costituzionale|241/2010, pronuncia:Corte costituzionale|449/2007, pronuncia:Corte di Cassazione — civile|28022/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Procedimento semplificato di cognizione (art. 281-decies)
+event_id: cdb09643b10ffd32992f
+scheda: ist-rito-semplificato
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Provvedimento d'urgenza (art. 700 c.p.c.)
+event_id: 6f69cf54dbc2c8ff7e41
+scheda: ist-ricorso-700
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Sequestro conservativo e giudiziario
+event_id: bc40cbb541124e54ec27
+scheda: ist-sequestro
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: pronuncia:Corte costituzionale|237/1995, pronuncia:Corte di Cassazione — penale|43389/2023
+fonti_aggiunte: pronuncia:Corte costituzionale|237/1995
+fonti_tolte: pronuncia:Corte di Cassazione — penale|43389/2023
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Accertamento tecnico preventivo e consulenza tecnica preventiva (artt. 696 e 696-bis)
+event_id: e9266a5912451648d628
+scheda: ist-atp
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Istruzione preventiva (testimoni a futura memoria, art. 692)
+event_id: 3bd27e7d10810e71d28a
+scheda: ist-istruzione-preventiva
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Reclamo cautelare (art. 669-terdecies)
+event_id: a4212971fd6f01d9b41f
+scheda: ist-reclamo-cautelare
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Azione di reintegrazione (spoglio)
+event_id: bbd267d2eaf4b5b0201f
+scheda: ist-reintegrazione
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Azione di manutenzione
+event_id: 0632e2f6a120899702e3
+scheda: ist-manutenzione
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Denuncia di nuova opera e di danno temuto
+event_id: 2e33efe8861a943eb3df
+scheda: ist-nuova-opera
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ricorso per decreto ingiuntivo
+event_id: 156c15ffa18546d16dbb
+scheda: ist-decreto-ingiuntivo
+status: completato
+revision: 18 -> 19
+motivo: fonti cambiate: pronuncia:Corte costituzionale|137/1975, pronuncia:Corte costituzionale|78/2012
+fonti_aggiunte: pronuncia:Corte costituzionale|137/1975
+fonti_tolte: pronuncia:Corte costituzionale|78/2012
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Provvisoria esecuzione del decreto (artt. 642 e 648)
+event_id: fe1946b57521cc23828a
+scheda: ist-provvisoria-esecuzione
+status: completato
+revision: 15 -> 16
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Opposizione a decreto ingiuntivo
+event_id: 16bf143f1f159021f0c5
+scheda: ist-opposizione-di
+status: completato
+revision: 16 -> 17
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|29293/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|29293/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Opposizione tardiva a decreto ingiuntivo (art. 650)
+event_id: 18a7a373d07cb21adae6
+scheda: ist-opposizione-tardiva-di
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Atto di precetto
+event_id: 0b562e6221fcbaa695bc
+scheda: ist-precetto
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Pignoramento mobiliare presso il debitore
+event_id: d65de9328255924ec3ff
+scheda: ist-pignoramento-mobiliare
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Pignoramento immobiliare
+event_id: 26b366d041334cfdb43e
+scheda: ist-pignoramento-immobiliare
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte costituzionale|379/2005, pronuncia:Corte di Cassazione — civile|12863/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|379/2005, pronuncia:Corte di Cassazione — civile|12863/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Pignoramento presso terzi
+event_id: 936e33bef1626aa161a9
+scheda: ist-pignoramento-terzi
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Opposizione all'esecuzione (art. 615)
+event_id: 1604c1f081a38772db59
+scheda: ist-opposizione-esecuzione
+status: completato
+revision: 14 -> 15
+motivo: fonti cambiate: pronuncia:Corte costituzionale|109/2026, pronuncia:Corte costituzionale|139/2019, pronuncia:Corte di Cassazione — civile|23935/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|109/2026, pronuncia:Corte costituzionale|139/2019, pronuncia:Corte di Cassazione — civile|23935/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Opposizione agli atti esecutivi (art. 617)
+event_id: 8e4e6ef3103f75d8c97a
+scheda: ist-opposizione-atti-esecutivi
+status: completato
+revision: 16 -> 17
+motivo: fonti cambiate: pronuncia:Corte costituzionale|109/2026, pronuncia:Corte costituzionale|139/2019, pronuncia:Corte di Cassazione — civile|23935/2026, pronuncia:Corte costituzionale|271/2017, pronuncia:Corte costituzionale|98/2014
+fonti_aggiunte: pronuncia:Corte costituzionale|109/2026, pronuncia:Corte costituzionale|139/2019, pronuncia:Corte di Cassazione — civile|23935/2026
+fonti_tolte: pronuncia:Corte costituzionale|271/2017, pronuncia:Corte costituzionale|98/2014
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Opposizione di terzo all'esecuzione (art. 619)
+event_id: 8fa722b571f6be4dc6dc
+scheda: ist-opposizione-terzo-esecuzione
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|143/1967, pronuncia:Corte costituzionale|85/1973, pronuncia:Corte di Cassazione — civile|26785/2026, pronuncia:Corte di Cassazione — civile|26964/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|143/1967, pronuncia:Corte costituzionale|85/1973, pronuncia:Corte di Cassazione — civile|26785/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|26964/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Conversione del pignoramento (art. 495)
+event_id: 1b8b8c6bc33323acdaf3
+scheda: ist-conversione-pignoramento
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|26776/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|26776/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ricerca telematica dei beni (art. 492-bis)
+event_id: cbb5cbecb68475c130d8
+scheda: ist-ricerca-beni
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Esecuzione degli obblighi di fare e non fare; misure coercitive (artt. 612 e 614-bis)
+event_id: 4c4bbfae942ca354a337
+scheda: ist-obblighi-fare
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte costituzionale|109/2026, pronuncia:Corte costituzionale|194/1992, pronuncia:Corte di Cassazione — civile|24856/2026, pronuncia:Corte costituzionale|444/2002
+fonti_aggiunte: pronuncia:Corte costituzionale|109/2026, pronuncia:Corte costituzionale|194/1992, pronuncia:Corte di Cassazione — civile|24856/2026
+fonti_tolte: pronuncia:Corte costituzionale|444/2002
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Separazione personale (giudiziale e consensuale)
+event_id: 23a0a4fe66819952f0af
+scheda: ist-separazione
+status: completato
+revision: 15 -> 16
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|34143/2025, pronuncia:Corte costituzionale|1009/1988
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|34143/2025
+fonti_tolte: pronuncia:Corte costituzionale|1009/1988
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Divorzio (scioglimento e cessazione degli effetti civili)
+event_id: be6abb577dcb5a55bccf
+scheda: ist-divorzio
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|34143/2025, pronuncia:Corte costituzionale|1009/1988, pronuncia:Corte costituzionale|98/2014
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|34143/2025
+fonti_tolte: pronuncia:Corte costituzionale|1009/1988, pronuncia:Corte costituzionale|98/2014
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Modifica delle condizioni di separazione o divorzio
+event_id: 2efeecdff496713fd1c1
+scheda: ist-modifica-condizioni
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Affidamento e collocamento dei figli (anche nati fuori dal matrimonio)
+event_id: ad1d1eb4366fae968748
+scheda: ist-affidamento
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|34143/2025
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|34143/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Mantenimento dei figli e del coniuge
+event_id: d948ea2906e1f4ffd929
+scheda: ist-mantenimento
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|34143/2025
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|34143/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ordini di protezione contro gli abusi familiari
+event_id: 4e32e1f124bc29e38fd6
+scheda: ist-ordini-protezione
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Negoziazione assistita familiare
+event_id: 7cdb9551c88d8667b1b3
+scheda: ist-negoziazione-familiare
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Disconoscimento di paternità
+event_id: 4d68bb8c7202f29844d5
+scheda: ist-disconoscimento
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Accettazione con beneficio d'inventario
+event_id: 4d66d0024101cc2c291d
+scheda: ist-beneficio-inventario
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Rinuncia all'eredità
+event_id: fe69ad8313b3497e31de
+scheda: ist-rinuncia-eredita
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|17656/2026, pronuncia:Corte di Cassazione — civile|18652/2026, pronuncia:Corte di Cassazione — civile|24651/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|17656/2026, pronuncia:Corte di Cassazione — civile|18652/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|24651/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Petizione di eredità
+event_id: 1a0156b2898b02c1ea0d
+scheda: ist-petizione-eredita
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Divisione ereditaria (e scioglimento della comunione)
+event_id: fbf9b92289f958bad07c
+scheda: ist-divisione
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: pronuncia:Corte costituzionale|5/1957, pronuncia:Corte costituzionale|98/2014
+fonti_aggiunte: pronuncia:Corte costituzionale|5/1957
+fonti_tolte: pronuncia:Corte costituzionale|98/2014
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Azione di riduzione (lesione di legittima)
+event_id: 37cf834a37ef910d9857
+scheda: ist-riduzione
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|22986/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|22986/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Impugnazione della delibera condominiale (art. 1137)
+event_id: cb74d51177686447a2ab
+scheda: ist-delibera-condominio
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28134/2026, pronuncia:Corte costituzionale|98/2014
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|28134/2026
+fonti_tolte: pronuncia:Corte costituzionale|98/2014
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Revoca giudiziale dell'amministratore di condominio
+event_id: fc430cf2a608870108f6
+scheda: ist-revoca-amministratore
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Danni da parti comuni e liti condominiali
+event_id: fc1b18b34826c3706a65
+scheda: ist-lite-condominio
+status: completato
+revision: 14 -> 15
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|29579/2026, pronuncia:Corte costituzionale|98/2014
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|29579/2026
+fonti_tolte: pronuncia:Corte costituzionale|98/2014
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Azione negatoria
+event_id: e61eeb7badf39af115c2
+scheda: ist-negatoria
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Azione confessoria (servitù)
+event_id: 535f71cdc9e553c82a97
+scheda: ist-confessoria
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Usucapione
+event_id: 455a123228f04929f4e8
+scheda: ist-usucapione
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: pronuncia:Corte costituzionale|98/2014
+fonti_tolte: pronuncia:Corte costituzionale|98/2014
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Regolamento di confini
+event_id: a306d58f1de1fb749929
+scheda: ist-regolamento-confini
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|27619/2026, pronuncia:Corte di Cassazione — civile|27638/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|27619/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|27638/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Risoluzione per inadempimento
+event_id: 0c6230ea839c5719727f
+scheda: ist-risoluzione
+status: completato
+revision: 15 -> 16
+motivo: fonti cambiate: pronuncia:Corte costituzionale|109/2021, pronuncia:Corte costituzionale|129/2024, pronuncia:Corte costituzionale|192/2014
+fonti_aggiunte: pronuncia:Corte costituzionale|109/2021, pronuncia:Corte costituzionale|129/2024
+fonti_tolte: pronuncia:Corte costituzionale|192/2014
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Caparra confirmatoria e preliminare
+event_id: 30e08a3654ce4215de43
+scheda: ist-caparra
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Rescissione del contratto
+event_id: 1726dd1a2260746a40b4
+scheda: ist-rescissione
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte costituzionale|19/2025
+fonti_tolte: pronuncia:Corte costituzionale|19/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Annullamento del contratto (vizi del consenso, incapacità)
+event_id: 8f894eb4a4d51413e853
+scheda: ist-annullamento
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Nullità del contratto
+event_id: 1850be11cda338d25764
+scheda: ist-nullita
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte costituzionale|22/2024, pronuncia:Corte costituzionale|237/1992, pronuncia:Corte costituzionale|109/2026, pronuncia:Corte costituzionale|50/2014
+fonti_aggiunte: pronuncia:Corte costituzionale|22/2024, pronuncia:Corte costituzionale|237/1992
+fonti_tolte: pronuncia:Corte costituzionale|109/2026, pronuncia:Corte costituzionale|50/2014
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Esecuzione in forma specifica dell'obbligo di concludere il contratto (art. 2932)
+event_id: f5dcb6c4234153ce3570
+scheda: ist-esecuzione-2932
+status: completato
+revision: 14 -> 15
+motivo: fonti cambiate: pronuncia:Corte costituzionale|143/2022, pronuncia:Corte di Cassazione — penale|31870/2026, pronuncia:Corte costituzionale|98/2014
+fonti_aggiunte: pronuncia:Corte costituzionale|143/2022, pronuncia:Corte di Cassazione — penale|31870/2026
+fonti_tolte: pronuncia:Corte costituzionale|98/2014
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Recesso dal contratto
+event_id: 7b8ff1a3af3c3edd0c46
+scheda: ist-recesso-contratto
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Risarcimento del danno da inadempimento
+event_id: fee802b3ac98044f6d69
+scheda: ist-risarcimento-contrattuale
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte costituzionale|427/1993, pronuncia:Corte di Cassazione — civile|29294/2026, pronuncia:Corte di Cassazione — civile|27716/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|427/1993, pronuncia:Corte di Cassazione — civile|29294/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|27716/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Diffida ad adempiere (art. 1454)
+event_id: 5725936b14ef2aeb2cc6
+scheda: ist-diffida-1454
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Vizi e difformità nell'appalto
+event_id: 00713bea81ce0aa02237
+scheda: ist-vizi-appalto
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|27842/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|27842/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Sinistro stradale: richiesta di risarcimento (art. 148 cod. ass.)
+event_id: 15d31b5f6b250cadb452
+scheda: ist-sinistro-stradale
+status: completato
+revision: 16 -> 17
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|16602/2025, pronuncia:Corte di Cassazione — civile|24358/2026, pronuncia:Corte di Cassazione — civile|32152/2024
+fonti_tolte: pronuncia:Corte di Cassazione — civile|16602/2025, pronuncia:Corte di Cassazione — civile|24358/2026, pronuncia:Corte di Cassazione — civile|32152/2024
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Negoziazione assistita per sinistri stradali
+event_id: 8fbd9c0055a91d7629bd
+scheda: ist-negoziazione-sinistri
+status: completato
+revision: 15 -> 16
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|24358/2026, pronuncia:Corte di Cassazione — civile|32152/2024
+fonti_tolte: pronuncia:Corte di Cassazione — civile|24358/2026, pronuncia:Corte di Cassazione — civile|32152/2024
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Responsabilità sanitaria (l. 24/2017)
+event_id: 31e0315a2405a308dc45
+scheda: ist-responsabilita-medica
+status: completato
+revision: 14 -> 15
+motivo: fonti cambiate: pronuncia:Corte costituzionale|87/2021
+fonti_aggiunte: pronuncia:Corte costituzionale|87/2021
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Danno da cose in custodia (art. 2051) e insidia stradale
+event_id: fefcbf9fb0556b9a4f5f
+scheda: ist-cose-in-custodia
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte costituzionale|115/2024
+fonti_aggiunte: pronuncia:Corte costituzionale|115/2024
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Diffamazione: risarcimento civile
+event_id: d463ceb53ade3611d95f
+scheda: ist-diffamazione-civile
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte costituzionale|181/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|181/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Impugnazione del licenziamento
+event_id: 5ae954ae49723f8c4738
+scheda: ist-licenziamento
+status: completato
+revision: 15 -> 16
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28745/2026, pronuncia:Corte di Cassazione — civile|28298/2026, pronuncia:Corte di Cassazione — civile|29147/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|28745/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|28298/2026, pronuncia:Corte di Cassazione — civile|29147/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Differenze retributive e crediti di lavoro
+event_id: b69a2071fe08b9fa4e86
+scheda: ist-differenze-retributive
+status: completato
+revision: 14 -> 15
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28745/2026, pronuncia:Corte costituzionale|190/2023, pronuncia:Corte di Cassazione — civile|29147/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|28745/2026
+fonti_tolte: pronuncia:Corte costituzionale|190/2023, pronuncia:Corte di Cassazione — civile|29147/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | TFR (trattamento di fine rapporto)
+event_id: b35f6823ab3da9b41338
+scheda: ist-tfr
+status: completato
+revision: 20 -> 21
+motivo: fonti cambiate: pronuncia:Corte costituzionale|73/2024, pronuncia:Corte costituzionale|190/2023, pronuncia:Corte di Cassazione — civile|29147/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|73/2024
+fonti_tolte: pronuncia:Corte costituzionale|190/2023, pronuncia:Corte di Cassazione — civile|29147/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Mobbing, straining e demansionamento
+event_id: aef2960f4951eb17e51b
+scheda: ist-mobbing
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|133/2023, pronuncia:Corte costituzionale|15/2023
+fonti_aggiunte: pronuncia:Corte costituzionale|133/2023, pronuncia:Corte costituzionale|15/2023
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ricorso nel rito del lavoro (art. 414)
+event_id: c84f4e5c027ae165de85
+scheda: ist-ricorso-414
+status: completato
+revision: 14 -> 15
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28745/2026, pronuncia:Corte di Cassazione — civile|29147/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|28745/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|29147/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Conciliazione in materia di lavoro (artt. 410-412-ter)
+event_id: 59d8c52b74a64f4c06ea
+scheda: ist-conciliazione-lavoro
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|29372/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|29372/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Decreto ingiuntivo per retribuzioni
+event_id: 1a60cc4907c6a4c0ca91
+scheda: ist-di-retribuzioni
+status: completato
+revision: 18 -> 19
+motivo: fonti cambiate: pronuncia:Corte costituzionale|137/1975, pronuncia:Corte costituzionale|78/2012, pronuncia:Corte di Cassazione — civile|29147/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|137/1975
+fonti_tolte: pronuncia:Corte costituzionale|78/2012, pronuncia:Corte di Cassazione — civile|29147/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Appello nel rito del lavoro (art. 434)
+event_id: 4c72702d88afb9082ec5
+scheda: ist-appello-lavoro
+status: completato
+revision: 14 -> 15
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28409/2026, pronuncia:Corte di Cassazione — civile|29351/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|28409/2026, pronuncia:Corte di Cassazione — civile|29351/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ricorso del dipendente pubblico al giudice del lavoro (art. 63 d.lgs. 165/2001)
+event_id: 2bcfc3c40c7b993061e6
+scheda: ist-ricorso-dipendente-pubblico
+status: completato
+revision: 18 -> 19
+motivo: fonti cambiate: pronuncia:Corte costituzionale|81/2010, pronuncia:Corte di Cassazione — civile|28745/2026, pronuncia:Corte di Cassazione — civile|10418/2026, pronuncia:Corte di Cassazione — civile|13227/2026, pronuncia:Corte di Cassazione — civile|16640/2022, pronuncia:Corte di Cassazione — civile|18718/2024, pronuncia:Corte di Cassazione — civile|21012/2026, pronuncia:Corte di Cassazione — civile|22195/2026, pro
+fonti_aggiunte: pronuncia:Corte costituzionale|81/2010, pronuncia:Corte di Cassazione — civile|28745/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|10418/2026, pronuncia:Corte di Cassazione — civile|13227/2026, pronuncia:Corte di Cassazione — civile|16640/2022, pronuncia:Corte di Cassazione — civile|18718/2024, pronuncia:Corte di Cassazione — civile|21012/2026, pronuncia:Corte di Cassazione — civile|22195/2026, pronuncia:Corte di Cassazione — civile|29147/2026, pronuncia:Corte di Cassazione — civile|33240/2025, pronuncia:Corte di Cassazione — civile|33846/2021, pronuncia:Corte di Cassazione — civile|36734/2022, pronuncia:Corte di Cassazione — civile|38737/2021
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Carta del docente per i supplenti
+event_id: e241aecf1cb8921d3d3c
+scheda: ist-carta-docente
+status: completato
+revision: 18 -> 19
+motivo: fonti cambiate: pronuncia:Corte costituzionale|81/2010, pronuncia:Corte di Cassazione — civile|10418/2026, pronuncia:Corte di Cassazione — civile|13227/2026, pronuncia:Corte di Cassazione — civile|16640/2022, pronuncia:Corte di Cassazione — civile|18718/2024, pronuncia:Corte di Cassazione — civile|21012/2026, pronuncia:Corte di Cassazione — civile|22195/2026, pronuncia:Corte di Cassazione — civile|33240/2025, pro
+fonti_aggiunte: pronuncia:Corte costituzionale|81/2010
+fonti_tolte: pronuncia:Corte di Cassazione — civile|10418/2026, pronuncia:Corte di Cassazione — civile|13227/2026, pronuncia:Corte di Cassazione — civile|16640/2022, pronuncia:Corte di Cassazione — civile|18718/2024, pronuncia:Corte di Cassazione — civile|21012/2026, pronuncia:Corte di Cassazione — civile|22195/2026, pronuncia:Corte di Cassazione — civile|33240/2025, pronuncia:Corte di Cassazione — civile|33846/2021, pronuncia:Corte di Cassazione — civile|36734/2022, pronuncia:Corte di Cassazione — civile|38737/2021
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Abuso dei contratti a termine nella PA (art. 36 d.lgs. 165/2001)
+event_id: a536f8b1a041571fcc75
+scheda: ist-abuso-termine-pa
+status: completato
+revision: 17 -> 18
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28820/2026, pronuncia:Corte di Cassazione — civile|10418/2026, pronuncia:Corte di Cassazione — civile|13227/2026, pronuncia:Corte di Cassazione — civile|16640/2022, pronuncia:Corte di Cassazione — civile|18718/2024, pronuncia:Corte di Cassazione — civile|21012/2026, pronuncia:Corte di Cassazione — civile|22195/2026, pronuncia:Corte di Cassazione — civile|3324
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|28820/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|10418/2026, pronuncia:Corte di Cassazione — civile|13227/2026, pronuncia:Corte di Cassazione — civile|16640/2022, pronuncia:Corte di Cassazione — civile|18718/2024, pronuncia:Corte di Cassazione — civile|21012/2026, pronuncia:Corte di Cassazione — civile|22195/2026, pronuncia:Corte di Cassazione — civile|33240/2025, pronuncia:Corte di Cassazione — civile|33846/2021, pronuncia:Corte di Cassazione — civile|36734/2022, pronuncia:Corte di Cassazione — civile|38737/2021
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Esecuzione forzata contro la PA e ottemperanza del giudicato
+event_id: 3d1d525820fe8e912ee8
+scheda: ist-esecuzione-contro-pa
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte costituzionale|225/2018
+fonti_aggiunte: pronuncia:Corte costituzionale|225/2018
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ricorso amministrativo INPS
+event_id: 4cba8430f59eff090430
+scheda: ist-ricorso-amministrativo-inps
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte costituzionale|40/1993
+fonti_aggiunte: pronuncia:Corte costituzionale|40/1993
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Controversie previdenziali (artt. 442-443 c.p.c.)
+event_id: d5d648b6d6b87ff5ba82
+scheda: ist-ricorso-442
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte costituzionale|40/1993, pronuncia:Corte di Cassazione — civile|20059/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|40/1993, pronuncia:Corte di Cassazione — civile|20059/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Accertamento tecnico preventivo obbligatorio (art. 445-bis)
+event_id: c584ab73d55d00983bd1
+scheda: ist-atpo-445bis
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Intimazione di sfratto per morosità e citazione per la convalida
+event_id: 47b16034d8f88469dfdb
+scheda: ist-sfratto-morosita
+status: completato
+revision: 17 -> 18
+motivo: fonti cambiate: pronuncia:Corte costituzionale|639/1987, pronuncia:Corte di Cassazione — civile|25889/2023, pronuncia:Corte di Cassazione — civile|29253/2024, pronuncia:Corte di Cassazione — civile|33807/2025, pronuncia:Corte di Cassazione — civile|5328/2026, pronuncia:Corte costituzionale|79/2020, pronuncia:Corte di Cassazione — civile|16285/2026, pronuncia:Corte di Cassazione — civile|23658/2025
+fonti_aggiunte: pronuncia:Corte costituzionale|639/1987, pronuncia:Corte di Cassazione — civile|25889/2023, pronuncia:Corte di Cassazione — civile|29253/2024, pronuncia:Corte di Cassazione — civile|33807/2025, pronuncia:Corte di Cassazione — civile|5328/2026
+fonti_tolte: pronuncia:Corte costituzionale|79/2020, pronuncia:Corte di Cassazione — civile|16285/2026, pronuncia:Corte di Cassazione — civile|23658/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Licenza e sfratto per finita locazione
+event_id: 14e29f784e9ac54bb149
+scheda: ist-sfratto-finita-locazione
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|29253/2024, pronuncia:Corte costituzionale|348/1998, pronuncia:Corte di Cassazione — civile|25727/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|29253/2024
+fonti_tolte: pronuncia:Corte costituzionale|348/1998, pronuncia:Corte di Cassazione — civile|25727/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Opposizione alla convalida di sfratto e termine di grazia
+event_id: 278d8fa137f0adfe6b63
+scheda: ist-opposizione-convalida
+status: completato
+revision: 14 -> 15
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|5328/2026, pronuncia:Corte di Cassazione — civile|23658/2025
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|5328/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|23658/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Esecuzione per rilascio dell'immobile
+event_id: 593bc5be1f9b62cf7aea
+scheda: ist-rilascio
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Recesso del conduttore per gravi motivi
+event_id: 88019d43187615b60ce2
+scheda: ist-recesso-conduttore
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Aggiornamento ISTAT del canone
+event_id: 5f7bb837d80a7adf0639
+scheda: ist-aggiornamento-canone
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte costituzionale|108/1986
+fonti_tolte: pronuncia:Corte costituzionale|108/1986
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Restituzione del deposito cauzionale e cause di locazione
+event_id: 9b44df56ce29c1d5d4bb
+scheda: ist-deposito-cauzionale
+status: completato
+revision: 14 -> 15
+motivo: fonti cambiate: pronuncia:Corte costituzionale|98/2014
+fonti_tolte: pronuncia:Corte costituzionale|98/2014
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Restituzione del canone non registrato o in nero
+event_id: 2a0311098b809936c4f9
+scheda: ist-canone-nero
+status: completato
+revision: 15 -> 16
+motivo: fonti cambiate: pronuncia:Corte costituzionale|128/2019
+fonti_tolte: pronuncia:Corte costituzionale|128/2019
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Garanzia legale di conformità
+event_id: 87392bad85e79a623573
+scheda: ist-garanzia-conformita
+status: completato
+revision: 16 -> 17
+motivo: fonti cambiate: pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|14390/2024
+fonti_tolte: pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|14390/2024
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Diritto di recesso del consumatore
+event_id: 18dc8825afb84555ba7b
+scheda: ist-recesso-consumatore
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Clausole vessatorie
+event_id: 86c8edda33c1cebd7a67
+scheda: ist-clausole-vessatorie
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28286/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|28286/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Pratiche commerciali scorrette
+event_id: 1bdbafeedffaf7c928a6
+scheda: ist-pratiche-scorrette
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Risoluzione alternativa delle controversie di consumo (ADR, Corecom)
+event_id: 6c91c40bc59e5bcff6cb
+scheda: ist-adr-consumo
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Foro del consumatore e competenza
+event_id: 06e4d6094b41e9fa2485
+scheda: ist-foro-consumatore
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Usura bancaria
+event_id: deea74b5e4a7e77b7df7
+scheda: ist-usura
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Anatocismo e ripetizione di indebito bancario
+event_id: 5dc8211e47d9d4faa4ba
+scheda: ist-anatocismo
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte costituzionale|254/2008, pronuncia:Corte costituzionale|43/2025
+fonti_aggiunte: pronuncia:Corte costituzionale|254/2008
+fonti_tolte: pronuncia:Corte costituzionale|43/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Contestazione degli estratti conto e richiesta documenti (art. 119 TUB)
+event_id: 2bf83dd22d801b75b0e4
+scheda: ist-estratti-conto
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28803/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|28803/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Arbitro Bancario Finanziario (ABF)
+event_id: da8f4d850d9bf877ff69
+scheda: ist-abf
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Arbitro per le Controversie Finanziarie (ACF)
+event_id: 8b447b422dfd5ecf16ef
+scheda: ist-acf
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Segnalazione illegittima in Centrale Rischi o CRIF
+event_id: 028ce150b245f4ae0fc2
+scheda: ist-centrale-rischi
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Impugnazione delle delibere societarie
+event_id: f40020aa1ca756915ae6
+scheda: ist-impugnazione-delibere-societarie
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Azione di responsabilità contro gli amministratori
+event_id: 23c6318304092a3029c0
+scheda: ist-responsabilita-amministratori
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Recesso del socio
+event_id: 278d10613ba55f71e531
+scheda: ist-recesso-socio
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|15087/2025, pronuncia:Corte di Cassazione — civile|5590/2026, pronuncia:Corte costituzionale|506/1988
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|15087/2025, pronuncia:Corte di Cassazione — civile|5590/2026
+fonti_tolte: pronuncia:Corte costituzionale|506/1988
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Composizione negoziata della crisi
+event_id: dca65d1aaee21cfaa26a
+scheda: ist-composizione-negoziata
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Concordato preventivo
+event_id: 56d9f70cff978e502261
+scheda: ist-concordato
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Liquidazione controllata del sovraindebitato
+event_id: ae3f2cb833f503e60312
+scheda: ist-liquidazione-controllata
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ristrutturazione dei debiti del consumatore
+event_id: ea57a6e5bcbbf852b48a
+scheda: ist-ristrutturazione-consumatore
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Esdebitazione (anche del debitore incapiente)
+event_id: 36581c830617d8b32976
+scheda: ist-esdebitazione
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ricorso al TAR (art. 29 c.p.a.)
+event_id: f0a94fd0ee03ae3fc9f6
+scheda: ist-ricorso-tar
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Motivi aggiunti
+event_id: f9b44afefc2bab213d1c
+scheda: ist-motivi-aggiunti
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|22924/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|22924/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Sospensiva e misure cautelari al TAR
+event_id: ecb02640f581e6536ea0
+scheda: ist-sospensiva
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Giudizio di ottemperanza
+event_id: d998990d69456e88509e
+scheda: ist-ottemperanza
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Accesso agli atti (l. 241/1990, art. 116 c.p.a.)
+event_id: 3262f0136f028fee4ba0
+scheda: ist-accesso-atti
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ricorso avverso il silenzio della PA
+event_id: 9bb6b3e5700e8dfc2535
+scheda: ist-silenzio
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ricorso straordinario al Capo dello Stato
+event_id: 52ea6b315afb49ecc533
+scheda: ist-ricorso-straordinario
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Contenzioso sugli appalti pubblici (art. 120 c.p.a.)
+event_id: a49836a8479339d3a34b
+scheda: ist-appalti-120
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ricorso tributario di primo grado
+event_id: a1d844eeef4abe33dd59
+scheda: ist-ricorso-tributario
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Reclamo e mediazione tributaria (istituto abrogato: oggi ricorso diretto)
+event_id: 2fc9264d29467fb4bcb8
+scheda: ist-reclamo-mediazione-tributaria
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte costituzionale|98/2014
+fonti_tolte: pronuncia:Corte costituzionale|98/2014
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Autotutela tributaria
+event_id: 0c60c6fe250466cf8b0a
+scheda: ist-autotutela-tributaria
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Accertamento con adesione
+event_id: 46d3e9c136559d99d180
+scheda: ist-adesione
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Sospensione dell'atto impugnato (art. 47)
+event_id: d2d7d1dc28c52b43f7b6
+scheda: ist-sospensione-tributaria
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Appello tributario
+event_id: c7cecb8bf4446dcf9588
+scheda: ist-appello-tributario
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|27904/2026, pronuncia:Corte di Cassazione — civile|29351/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|27904/2026, pronuncia:Corte di Cassazione — civile|29351/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Rateizzazione delle cartelle
+event_id: 55be142f1c8d46a74a2b
+scheda: ist-rateizzazione
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Definizioni agevolate (rottamazione)
+event_id: bea6492e81bd4be94716
+scheda: ist-definizioni-agevolate
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Querela
+event_id: eb7bf570faf8548e7297
+scheda: ist-querela
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|39664/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|39664/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Remissione della querela
+event_id: 4620ef9c5841aaf8bab2
+scheda: ist-remissione-querela
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Opposizione alla richiesta di archiviazione
+event_id: c19c26ae60b51a90f8b1
+scheda: ist-opposizione-archiviazione
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte costituzionale|116/2023, pronuncia:Corte di Cassazione — penale|34289/2026, pronuncia:Corte costituzionale|93/2024
+fonti_aggiunte: pronuncia:Corte costituzionale|116/2023, pronuncia:Corte di Cassazione — penale|34289/2026
+fonti_tolte: pronuncia:Corte costituzionale|93/2024
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Applicazione della pena su richiesta (patteggiamento)
+event_id: e9a18914ff4cf31843cb
+scheda: ist-patteggiamento
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte costituzionale|83/2024, pronuncia:Corte costituzionale|58/2001
+fonti_aggiunte: pronuncia:Corte costituzionale|83/2024
+fonti_tolte: pronuncia:Corte costituzionale|58/2001
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Giudizio abbreviato
+event_id: 145d3f49255e11d418cb
+scheda: ist-abbreviato
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte costituzionale|208/2024, pronuncia:Corte costituzionale|127/2021
+fonti_aggiunte: pronuncia:Corte costituzionale|208/2024
+fonti_tolte: pronuncia:Corte costituzionale|127/2021
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Sospensione del procedimento con messa alla prova
+event_id: a8feec7732f9cbfaf189
+scheda: ist-messa-alla-prova
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|146/2026
+fonti_tolte: pronuncia:Corte costituzionale|146/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Riesame e appello cautelare
+event_id: 551ad90bd5c99f6ee8c8
+scheda: ist-riesame
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|212/2025, pronuncia:Corte costituzionale|263/2017, pronuncia:Corte costituzionale|232/1998
+fonti_aggiunte: pronuncia:Corte costituzionale|212/2025, pronuncia:Corte costituzionale|263/2017
+fonti_tolte: pronuncia:Corte costituzionale|232/1998
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Appello penale
+event_id: 93d7161d2e83be04950e
+scheda: ist-appello-penale
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ricorso per cassazione penale
+event_id: 871836fbf479b41c5af3
+scheda: ist-cassazione-penale
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|40560/2026, pronuncia:Corte di Cassazione — penale|40705/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|40560/2026, pronuncia:Corte di Cassazione — penale|40705/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Costituzione di parte civile
+event_id: 37d27443baddc7f48d93
+scheda: ist-parte-civile
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|20677/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|20677/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Giustizia riparativa
+event_id: 0baba35f6bfc3e08ceeb
+scheda: ist-giustizia-riparativa
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Esecuzione penale e incidente di esecuzione
+event_id: e9425750d67ffdc218a7
+scheda: ist-esecuzione-penale
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte costituzionale|203/2026, pronuncia:Corte costituzionale|68/2026, pronuncia:Corte di Cassazione — penale|40602/2026, pronuncia:Corte di Cassazione — penale|38651/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|203/2026, pronuncia:Corte costituzionale|68/2026, pronuncia:Corte di Cassazione — penale|40602/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|38651/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ricorso al Prefetto contro il verbale (art. 203 cod. strada)
+event_id: 6bcd152052daace6fcc4
+scheda: ist-ricorso-prefetto
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|2857/2026, pronuncia:Corte di Cassazione — civile|16210/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|2857/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|16210/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Opposizione al verbale davanti al giudice di pace (art. 204-bis cod. strada, art. 7 d.lgs. 150/2011)
+event_id: 77c911c9599e48c1b521
+scheda: ist-ricorso-gdp-cds
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Opposizione all'ordinanza-ingiunzione (l. 689/1981, art. 6 d.lgs. 150/2011)
+event_id: aa47f85fb9bd5e4fc9cb
+scheda: ist-ordinanza-ingiunzione
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|173/2020
+fonti_tolte: pronuncia:Corte costituzionale|173/2020
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ricorso contro il diniego di protezione internazionale
+event_id: 1c4bebe7d6bd12961849
+scheda: ist-protezione-internazionale
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Diniego o revoca del permesso di soggiorno ed espulsione
+event_id: a8c035d5fdc0d8a794e3
+scheda: ist-permesso-soggiorno
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Reclamo al Garante privacy
+event_id: 64c314297f6a34b6a5de
+scheda: ist-reclamo-garante
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ricorso al giudice per violazione dei dati personali
+event_id: 22aa09ee0aaf9fd70cf9
+scheda: ist-ricorso-giudice-privacy
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte costituzionale|164/2022
+fonti_aggiunte: pronuncia:Corte costituzionale|164/2022
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Diffida e messa in mora
+event_id: b97a965994f9a649beaa
+scheda: ist-diffida-messa-mora
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: pronuncia:Corte costituzionale|78/2020, pronuncia:Corte di Cassazione — civile|27716/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|78/2020
+fonti_tolte: pronuncia:Corte di Cassazione — civile|27716/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Mediazione civile e commerciale (d.lgs. 28/2010)
+event_id: e9e501fa30101f152275
+scheda: ist-mediazione
+status: completato
+revision: 15 -> 16
+motivo: fonti cambiate: pronuncia:Corte costituzionale|98/2014
+fonti_tolte: pronuncia:Corte costituzionale|98/2014
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Negoziazione assistita (d.l. 132/2014)
+event_id: 7494b9bc4cb1267955ec
+scheda: ist-negoziazione-assistita
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Transazione
+event_id: 6fe73eec613feb1a792d
+scheda: ist-transazione
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Parere legale scritto
+event_id: d97fcb2a9d166ed37bb8
+scheda: ist-parere
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Consulenza tecnica preventiva ai fini conciliativi (art. 696-bis)
+event_id: c529550abc463049fd16
+scheda: ist-atp-conciliativo
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Condizioni di procedibilità nelle cause di locazione
+event_id: cd78733d189904e50358
+scheda: ist-procedibilita-locazione
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: pronuncia:Corte costituzionale|79/2020, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|16285/2026, pronuncia:Corte di Cassazione — civile|23658/2025
+fonti_tolte: pronuncia:Corte costituzionale|79/2020, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|16285/2026, pronuncia:Corte di Cassazione — civile|23658/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Sequestro ante causam: efficacia e inizio del giudizio di merito
+event_id: b661ff24fb00c17ab386
+scheda: ist-sequestro-ante-causam
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Competenza per territorio nelle cause di pagamento
+event_id: 5f4abac41e7aca600e93
+scheda: ist-competenza-pagamento
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Rimessione in termini (art. 153 c.p.c.)
+event_id: 664350df9e383136873c
+scheda: ist-rimessione-termini
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|29677/2026, pronuncia:Corte costituzionale|3/2015
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|29677/2026
+fonti_tolte: pronuncia:Corte costituzionale|3/2015
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Danno da attività pericolose (art. 2050 c.c.)
+event_id: 6cdb50eeff819675601d
+scheda: ist-attivita-pericolose
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte costituzionale|115/2024
+fonti_aggiunte: pronuncia:Corte costituzionale|115/2024
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Violazione dei dati personali (data breach)
+event_id: 3f2d34d5326b42f5f055
+scheda: ist-data-breach
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Persone fisiche
+event_id: 3c9b14b5d1e713b2012d
+scheda: ist-cc-persone-fisiche
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Persone giuridiche: disposizioni generali
+event_id: 3c1f39bd1ae0768f6038
+scheda: ist-cc-persone-giuridiche-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Associazioni e fondazioni
+event_id: 0d9a382ac755b3500575
+scheda: ist-cc-associazioni-e-delle-fondazioni
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Associazioni non riconosciute e comitati
+event_id: b4f51ca31ac8e276001c
+scheda: ist-cc-associazioni-non-riconosciute-e-dei-comitati
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|25/2016
+fonti_tolte: pronuncia:Corte costituzionale|25/2016
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Domicilio e residenza
+event_id: 3b08c5a39227fa13287e
+scheda: ist-cc-domicilio-e-della-residenza
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|171/1976
+fonti_aggiunte: pronuncia:Corte costituzionale|171/1976
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Parentela e affinità
+event_id: d15014cd96e343ebad6c
+scheda: ist-cc-parentela-e-dell-affinita
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|183/2023
+fonti_tolte: pronuncia:Corte costituzionale|183/2023
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Promessa di matrimonio
+event_id: ab84fb462df21b73b954
+scheda: ist-cc-promessa-di-matrimonio
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Condizioni necessarie per contrarre matrimonio
+event_id: 3f6b4e559161df55b1e9
+scheda: ist-cc-condizioni-necessarie-per-contrarre-matrimonio
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|44/1990
+fonti_tolte: pronuncia:Corte costituzionale|44/1990
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Nullità del matrimonio
+event_id: 28a1b1b0b395397c482f
+scheda: ist-cc-nullita-del-matrimonio
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Diritti e doveri che nascono dal matrimonio
+event_id: 002c510acbb54118c8ff
+scheda: ist-cc-diritti-e-dei-doveri-che-nascono-dal-matrimonio
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|134/2026, pronuncia:Corte costituzionale|68/2025
+fonti_aggiunte: pronuncia:Corte costituzionale|134/2026
+fonti_tolte: pronuncia:Corte costituzionale|68/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Scioglimento del matrimonio e separazione dei coniugi
+event_id: 2f80d4870b33adabf7ed
+scheda: ist-cc-scioglimento-del-matrimonio-e-della-separazione-dei-coniugi
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|1009/1988
+fonti_tolte: pronuncia:Corte costituzionale|1009/1988
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Regime patrimoniale della famiglia: disposizioni generali
+event_id: a43d12ce5dfc774bbec0
+scheda: ist-cc-regime-patrimoniale-della-famiglia-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|111/1995, pronuncia:Corte costituzionale|188/1970, pronuncia:Corte costituzionale|436/2001, pronuncia:Corte di Cassazione — civile|14562/2026, pronuncia:Corte di Cassazione — civile|9355/2025
+fonti_aggiunte: pronuncia:Corte costituzionale|111/1995, pronuncia:Corte costituzionale|188/1970, pronuncia:Corte costituzionale|436/2001, pronuncia:Corte di Cassazione — civile|14562/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|9355/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Fondo patrimoniale
+event_id: 62863913506ed18057e2
+scheda: ist-cc-fondo-patrimoniale
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|18/1992, pronuncia:Corte di Cassazione — civile|11600/2025, pronuncia:Corte di Cassazione — civile|26690/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|18/1992, pronuncia:Corte di Cassazione — civile|11600/2025, pronuncia:Corte di Cassazione — civile|26690/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Comunione legale
+event_id: 3f0764222e007d7a1cef
+scheda: ist-cc-comunione-legale
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|11599/2026, pronuncia:Corte di Cassazione — civile|21412/2026, pronuncia:Corte costituzionale|76/1983, pronuncia:Corte di Cassazione — civile|15246/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|11599/2026, pronuncia:Corte di Cassazione — civile|21412/2026
+fonti_tolte: pronuncia:Corte costituzionale|76/1983, pronuncia:Corte di Cassazione — civile|15246/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Regime di separazione dei beni
+event_id: cf176a7f6549f78db52e
+scheda: ist-cc-regime-di-separazione-dei-beni
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|6544/2023, pronuncia:Corte di Cassazione — civile|6545/2023
+fonti_tolte: pronuncia:Corte di Cassazione — civile|6544/2023, pronuncia:Corte di Cassazione — civile|6545/2023
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Impresa familiare
+event_id: d6c99796c5e5ff59da2e
+scheda: ist-cc-impresa-familiare
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|148/2024, pronuncia:Corte di Cassazione — civile|24478/2026, pronuncia:Corte costituzionale|91/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|148/2024, pronuncia:Corte di Cassazione — civile|24478/2026
+fonti_tolte: pronuncia:Corte costituzionale|91/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Presunzione di paternità
+event_id: e033df8b111e42dc071d
+scheda: ist-cc-presunzione-di-paternita
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Prove della filiazione
+event_id: a902e3873feed56fe127
+scheda: ist-cc-prove-della-filiazione
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Azione di disconoscimento e azioni di contestazione e di reclamo dello stato di figlio
+event_id: 5dfa7667f9834d2015a2
+scheda: ist-cc-azione-di-disconoscimento-e-delle-azioni-di-contestazione-e-di-recl
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|322/2011
+fonti_aggiunte: pronuncia:Corte costituzionale|322/2011
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Riconoscimento dei figli nati fuori dal matrimonio
+event_id: cec77acc84be910675ba
+scheda: ist-cc-riconoscimento-dei-figli-nati-fuori-dal-matrimonio
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|494/2002, pronuncia:Corte costituzionale|177/2022, pronuncia:Corte di Cassazione — civile|22093/2023
+fonti_aggiunte: pronuncia:Corte costituzionale|494/2002
+fonti_tolte: pronuncia:Corte costituzionale|177/2022, pronuncia:Corte di Cassazione — civile|22093/2023
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Dichiarazione giudiziale della paternità e maternità
+event_id: 0ea62a6943c649a2fca4
+scheda: ist-cc-dichiarazione-giudiziale-della-paternita-e-della-maternita
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte costituzionale|193/1987, pronuncia:Corte di Cassazione — civile|27341/2025
+fonti_aggiunte: pronuncia:Corte costituzionale|193/1987, pronuncia:Corte di Cassazione — civile|27341/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Diritti e doveri del figlio
+event_id: 03c7ec6a59a21cba4735
+scheda: ist-cc-diritti-e-doveri-del-figlio
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|131/2022, pronuncia:Corte di Cassazione — civile|28901/2025
+fonti_aggiunte: pronuncia:Corte costituzionale|131/2022, pronuncia:Corte di Cassazione — civile|28901/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Esercizio della responsabilità genitoriale a seguito di separazione, scioglimento, cessazione degli effetti civili, annullamento, nullità del matrimonio ovvero all'esito di procedimenti relativi ai figli nati fuori del matrimonio
+event_id: 74f47bd27ca8776bd32a
+scheda: ist-cc-esercizio-della-responsabilita-genitoriale-a-seguito-di-separazione
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|34143/2025
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|34143/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Tutore e protutore
+event_id: 61f6db116ce901a61355
+scheda: ist-cc-tutore-e-del-protutore
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Esercizio della tutela
+event_id: d49d4c77d4b9600a1fc7
+scheda: ist-cc-esercizio-della-tutela
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|334/2008
+fonti_tolte: pronuncia:Corte costituzionale|334/2008
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Affiliazione e affidamento
+event_id: 7f03442d0ee302739506
+scheda: ist-cc-affiliazione-e-dell-affidamento
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Amministrazione di sostegno
+event_id: 66eb89191e132abad7d9
+scheda: ist-cc-amministrazione-di-sostegno
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|144/2019
+fonti_tolte: pronuncia:Corte costituzionale|144/2019
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Interdizione, inabilitazione e incapacità naturale
+event_id: b6d4934352d52c08689b
+scheda: ist-cc-interdizione-della-inabilitazione-e-della-incapacita-naturale
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Alimenti (c.c., artt. 433-448-bis)
+event_id: d6aa411e594102beb16f
+scheda: ist-cc-alimenti
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Apertura della successione, delazione e acquisto dell'eredità
+event_id: e1ded36285703a0f897f
+scheda: ist-cc-apertura-della-successione-della-delazione-e-dell-acquisto-dell-ere
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|8/1972, pronuncia:Corte di Cassazione — civile|19214/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|8/1972
+fonti_tolte: pronuncia:Corte di Cassazione — civile|19214/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Indegnità (c.c., artt. 463-466)
+event_id: dbc72c2539db1ad8e178
+scheda: ist-cc-indegnita
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Rappresentazione (c.c., artt. 467-469)
+event_id: 6249c93225bab2b3027b
+scheda: ist-cc-rappresentazione
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Accettazione dell'eredità: disposizioni generali
+event_id: 7c0633bad9fdb3d5e9f8
+scheda: ist-cc-accettazione-dell-eredita-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|7995/2024
+fonti_tolte: pronuncia:Corte di Cassazione — civile|7995/2024
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Beneficio d'inventario
+event_id: 249e9db89e9977b34703
+scheda: ist-cc-beneficio-d-inventario
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|17382/2024
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|17382/2024
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Separazione dei beni del defunto da quelli dell'erede
+event_id: c076d8f3466aeffc2a98
+scheda: ist-cc-separazione-dei-beni-del-defunto-da-quelli-dell-erede
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Rinunzia all'eredità
+event_id: 637f7b2a6d4d0e9243c1
+scheda: ist-cc-rinunzia-all-eredita
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|17656/2026, pronuncia:Corte di Cassazione — civile|18652/2026, pronuncia:Corte di Cassazione — civile|29678/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|17656/2026, pronuncia:Corte di Cassazione — civile|18652/2026, pronuncia:Corte di Cassazione — civile|29678/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Eredità giacente
+event_id: 5bc00d60cf023199aecc
+scheda: ist-cc-eredita-giacente
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Diritti riservati ai legittimari
+event_id: 8f0b0c94b3a6ecd1c4ee
+scheda: ist-cc-diritti-riservati-ai-legittimari
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Successione dei parenti
+event_id: b65f89fffd8c059b1d1a
+scheda: ist-cc-successione-dei-parenti
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Successione del coniuge
+event_id: c26a29fca813e0ae9c1a
+scheda: ist-cc-successione-del-coniuge
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|527/1988
+fonti_aggiunte: pronuncia:Corte costituzionale|527/1988
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Successioni testamentarie: disposizioni generali
+event_id: b8f3f61787b64a38e25e
+scheda: ist-cc-successioni-testamentarie-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Capacità di ricevere per testamento
+event_id: 1d6a745be99586f92e1f
+scheda: ist-cc-capacita-di-ricevere-per-testamento
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Testamenti ordinari
+event_id: db9f59848b725b50bd8e
+scheda: ist-cc-testamenti-ordinari
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Pubblicazione dei testamenti olografi e testamenti segreti
+event_id: 300cf32fc7e82d54d7f4
+scheda: ist-cc-pubblicazione-dei-testamenti-olografi-e-dei-testamenti-segreti
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Istituzione di erede e legati: disposizioni generali
+event_id: a6444aec62368b1dd19b
+scheda: ist-cc-istituzione-di-erede-e-dei-legati-disposizioni-generali
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Legati (c.c., artt. 649-673)
+event_id: 66e8a023e3fcfc24c087
+scheda: ist-cc-legati
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|19906/2022
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|19906/2022
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Diritto di accrescimento
+event_id: 630697ff07e23024c76a
+scheda: ist-cc-diritto-di-accrescimento
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|259/1993
+fonti_aggiunte: pronuncia:Corte costituzionale|259/1993
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Revocazione delle disposizioni testamentarie
+event_id: 32add5f2046a76dec703
+scheda: ist-cc-revocazione-delle-disposizioni-testamentarie
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Esecutori testamentari
+event_id: 2ebe0c070cd94580037c
+scheda: ist-cc-esecutori-testamentari
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Divisione: disposizioni generali (c.c., artt. 713-736)
+event_id: 4710bbbc17971d1a3190
+scheda: ist-cc-divisione-disposizioni-generali
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|5/1957
+fonti_aggiunte: pronuncia:Corte costituzionale|5/1957
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Collazione (c.c., artt. 737-751)
+event_id: ce89dbd7619873d3d0d9
+scheda: ist-cc-collazione
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Pagamento dei debiti
+event_id: 86b134991f89aeb00bce
+scheda: ist-cc-pagamento-dei-debiti
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Effetti della divisione e garanzia delle quote
+event_id: c43c04bac41066331e89
+scheda: ist-cc-effetti-della-divisione-e-della-garanzia-delle-quote
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|14268/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|14268/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Annullamento e rescissione in materia di divisione
+event_id: f2c1816cb2e77c40a711
+scheda: ist-cc-annullamento-e-della-rescissione-in-materia-di-divisione
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Patto di famiglia
+event_id: 9a9a5dfc92f389025827
+scheda: ist-cc-patto-di-famiglia
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Donazioni: disposizioni generali (c.c., artt. 769-773)
+event_id: a21ff09677b964a55b73
+scheda: ist-cc-donazioni-disposizioni-generali
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|15944/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|15944/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Capacità di disporre e di ricevere per donazione
+event_id: ace11a88d5d85603cf64
+scheda: ist-cc-capacita-di-disporre-e-di-ricevere-per-donazione
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Forma e effetti della donazione
+event_id: 6a0e3d96656b98524bb3
+scheda: ist-cc-forma-e-degli-effetti-della-donazione
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|160/1975, pronuncia:Corte costituzionale|73/1958, pronuncia:Corte di Cassazione — civile|19114/2026, pronuncia:Corte di Cassazione — civile|1950/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|160/1975, pronuncia:Corte costituzionale|73/1958
+fonti_tolte: pronuncia:Corte di Cassazione — civile|19114/2026, pronuncia:Corte di Cassazione — civile|1950/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Revocazione delle donazioni
+event_id: 2bda97b044db5e69690d
+scheda: ist-cc-revocazione-delle-donazioni
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|250/2000
+fonti_aggiunte: pronuncia:Corte costituzionale|250/2000
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Beni immobili e mobili
+event_id: 501cfe00f1cf540b556f
+scheda: ist-cc-beni-immobili-e-mobili
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|162/2008, pronuncia:Corte costituzionale|596/1987
+fonti_aggiunte: pronuncia:Corte costituzionale|162/2008, pronuncia:Corte costituzionale|596/1987
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Proprietà: disposizioni generali (c.c., artt. 832-839)
+event_id: 4452399dcc3e9ca9f208
+scheda: ist-cc-proprieta-disposizioni-generali
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|120/2022
+fonti_aggiunte: pronuncia:Corte costituzionale|120/2022
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Proprietà edilizia
+event_id: 125ffa8a000e4921cabc
+scheda: ist-cc-proprieta-edilizia
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Distanze nelle costruzioni, piantagioni e scavi, e muri, fossi e siepi interposti tra i fondi
+event_id: dd517238efb1f4b87c3d
+scheda: ist-cc-distanze-nelle-costruzioni-piantagioni-e-scavi-e-dei-muri-fossi-e-s
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|134/2014, pronuncia:Corte costituzionale|38/1959, pronuncia:Corte di Cassazione — civile|29673/2026, pronuncia:Corte di Cassazione — civile|17259/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|134/2014, pronuncia:Corte costituzionale|38/1959, pronuncia:Corte di Cassazione — civile|29673/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|17259/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Luci e vedute
+event_id: 8e69f5a7ee9eae92d543
+scheda: ist-cc-luci-e-delle-vedute
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Accessione, specificazione, unione e commistione
+event_id: 78f42b376bc363e262b5
+scheda: ist-cc-accessione-della-specificazione-dell-unione-e-della-commistione
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Azioni a difesa della proprietà
+event_id: 97630b55ace6a6dfd218
+scheda: ist-cc-azioni-a-difesa-della-proprieta
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|27619/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|27619/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Superficie (c.c., artt. 952-956)
+event_id: 393c6c32e77a0b3a41a1
+scheda: ist-cc-superficie
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Usufrutto: disposizioni generali (c.c., artt. 978-980)
+event_id: 8ca93cf57b7572ac52f8
+scheda: ist-cc-usufrutto-disposizioni-generali
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Diritti nascenti dall'usufrutto
+event_id: c109d5eda10eff5942b8
+scheda: ist-cc-diritti-nascenti-dall-usufrutto
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Obblighi nascenti dall'usufrutto
+event_id: 394d880884696b9d3d7e
+scheda: ist-cc-obblighi-nascenti-dall-usufrutto
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Estinzione e modificazioni dell'usufrutto
+event_id: 2ae3c66053539f8bcb79
+scheda: ist-cc-estinzione-e-modificazioni-dell-usufrutto
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Uso e abitazione
+event_id: 565087fedb4c60f6eaf6
+scheda: ist-cc-uso-e-dell-abitazione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28677/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|28677/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Servitù prediali: disposizioni generali
+event_id: aa2dd952eb546c9a320a
+scheda: ist-cc-servitu-prediali-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|24526/2022, pronuncia:Corte di Cassazione — civile|29455/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|24526/2022
+fonti_tolte: pronuncia:Corte di Cassazione — civile|29455/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Passaggio coattivo
+event_id: 1c8ced97f0656356caaf
+scheda: ist-cc-passaggio-coattivo
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|19968/2025, pronuncia:Corte di Cassazione — civile|28234/2026, pronuncia:Corte di Cassazione — civile|28907/2026, pronuncia:Corte di Cassazione — civile|5146/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|19968/2025, pronuncia:Corte di Cassazione — civile|28234/2026, pronuncia:Corte di Cassazione — civile|28907/2026, pronuncia:Corte di Cassazione — civile|5146/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Servitù volontarie
+event_id: 319afa96c04f3d322c5c
+scheda: ist-cc-servitu-volontarie
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Servitù acquistate per usucapione e per destinazione del padre di famiglia
+event_id: 2a02af70b00b8a6ca81e
+scheda: ist-cc-servitu-acquistate-per-usucapione-e-per-destinazione-del-padre-di-f
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Esercizio delle servitù
+event_id: bb4be7d816f90fdbb03e
+scheda: ist-cc-esercizio-delle-servitu
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|12386/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|12386/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Estinzione delle servitù
+event_id: 73a40ca89f2cf612a4cc
+scheda: ist-cc-estinzione-delle-servitu
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|25630/2024
+fonti_tolte: pronuncia:Corte di Cassazione — civile|25630/2024
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Comunione in generale
+event_id: f566fe7cac0f2422d3d9
+scheda: ist-cc-comunione-in-generale
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|29455/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|29455/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Condominio negli edifici
+event_id: 849e8e90e08b441fb641
+scheda: ist-cc-condominio-negli-edifici
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28134/2026, pronuncia:Corte di Cassazione — civile|29579/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|28134/2026, pronuncia:Corte di Cassazione — civile|29579/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Possesso: disposizioni generali (c.c., artt. 1140-1147)
+event_id: 7133a9793857d4daa700
+scheda: ist-cc-possesso-disposizioni-generali
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|102/2008
+fonti_tolte: pronuncia:Corte costituzionale|102/2008
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Diritti e obblighi del possessore nella restituzione della cosa
+event_id: 68cd67504faf7cade2af
+scheda: ist-cc-diritti-e-degli-obblighi-del-possessore-nella-restituzione-della-co
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Possesso di buona fede di beni mobili
+event_id: b7cfe871ee520f741795
+scheda: ist-cc-possesso-di-buona-fede-di-beni-mobili
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|34560/2026, pronuncia:Corte di Cassazione — penale|37982/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|34560/2026, pronuncia:Corte di Cassazione — penale|37982/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Usucapione (c.c., artt. 1158-1167)
+event_id: 149440b99229933faf34
+scheda: ist-cc-usucapione
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|33969/2021
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|33969/2021
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Obbligazioni in generale: disposizioni preliminari
+event_id: b27a4279af8793938843
+scheda: ist-cc-obbligazioni-in-generale-disposizioni-preliminari
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|8/2023, pronuncia:Corte costituzionale|90/2024
+fonti_aggiunte: pronuncia:Corte costituzionale|8/2023, pronuncia:Corte costituzionale|90/2024
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Adempimento in generale
+event_id: ea22a9ef424a7aa9a6bd
+scheda: ist-cc-adempimento-in-generale
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28759/2026, pronuncia:Corte di Cassazione — civile|27741/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|28759/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|27741/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Pagamento con surrogazione
+event_id: 91ec67b2a4f07de276b1
+scheda: ist-cc-pagamento-con-surrogazione
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Mora del creditore
+event_id: 1e8ca9637a7830b65263
+scheda: ist-cc-mora-del-creditore
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Novazione (c.c., artt. 1230-1235)
+event_id: 30eb423fc91c26a2bdd0
+scheda: ist-cc-novazione
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|8532/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|8532/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Remissione (c.c., artt. 1236-1240)
+event_id: 1989d0a308cd590a1670
+scheda: ist-cc-remissione
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Compensazione (c.c., artt. 1241-1252)
+event_id: dfb650f2b51fac7f2f71
+scheda: ist-cc-compensazione
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|20874/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|20874/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Impossibilità sopravvenuta per causa non imputabile al debitore
+event_id: 505938b5a832420f68ad
+scheda: ist-cc-impossibilita-sopravvenuta-per-causa-non-imputabile-al-debitore
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Cessione dei crediti
+event_id: 5d3656a95a0547926fce
+scheda: ist-cc-cessione-dei-crediti
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delegazione, espromissione e accollo
+event_id: 4072a695ac0ddc9639e7
+scheda: ist-cc-delegazione-dell-espromissione-e-dell-accollo
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|26176/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|26176/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Obbligazioni pecuniarie
+event_id: 6aa4b9fad2a5aa17421e
+scheda: ist-cc-obbligazioni-pecuniarie
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|254/2008, pronuncia:Corte costituzionale|441/1991
+fonti_aggiunte: pronuncia:Corte costituzionale|254/2008, pronuncia:Corte costituzionale|441/1991
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Obbligazioni alternative
+event_id: 145def6fdfa4229050da
+scheda: ist-cc-obbligazioni-alternative
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Obbligazioni in solido
+event_id: c80afefdafc131b77a77
+scheda: ist-cc-obbligazioni-in-solido
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|90/2018
+fonti_aggiunte: pronuncia:Corte costituzionale|90/2018
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Contratti in generale: disposizioni preliminari
+event_id: 3afccbffadf8e6306d31
+scheda: ist-cc-contratti-in-generale-disposizioni-preliminari
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|25899/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|25899/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Requisiti del contratto
+event_id: 17b4e1d35b94f0671688
+scheda: ist-cc-requisiti-del-contratto
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|26/2003
+fonti_tolte: pronuncia:Corte costituzionale|26/2003
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Accordo delle parti
+event_id: 01fd7b489b06387f787d
+scheda: ist-cc-accordo-delle-parti
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28286/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|28286/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Causa del contratto
+event_id: 2a9b76e141c70a0837b7
+scheda: ist-cc-causa-del-contratto
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|296/1990
+fonti_aggiunte: pronuncia:Corte costituzionale|296/1990
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Oggetto del contratto
+event_id: 8d88e3b481615ec3ce72
+scheda: ist-cc-oggetto-del-contratto
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|115/2000
+fonti_aggiunte: pronuncia:Corte costituzionale|115/2000
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Forma del contratto
+event_id: 024d89faa5a717024754
+scheda: ist-cc-forma-del-contratto
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Condizione nel contratto
+event_id: 2ea1f815bfd719ef69c3
+scheda: ist-cc-condizione-nel-contratto
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28259/2026, pronuncia:Corte costituzionale|226/1984
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|28259/2026
+fonti_tolte: pronuncia:Corte costituzionale|226/1984
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Interpretazione del contratto
+event_id: 66fa84524bfbe9e37c7e
+scheda: ist-cc-interpretazione-del-contratto
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|29133/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|29133/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Effetti del contratto: disposizioni generali
+event_id: 1f6efc781f72fb181521
+scheda: ist-cc-effetti-del-contratto-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Rappresentanza (contratti in generale)
+event_id: ae09412d4ac86aae0c4c
+scheda: ist-cc-rappresentanza-contratti-in-generale
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Contratto per persona da nominare
+event_id: d8d141bb5dfe91440af7
+scheda: ist-cc-contratto-per-persona-da-nominare
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|10171/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|10171/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Cessione del contratto
+event_id: 397a2e165333e64b9fac
+scheda: ist-cc-cessione-del-contratto
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|20718/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|20718/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Contratto a favore di terzi
+event_id: eb1a5465a5d36373ef5a
+scheda: ist-cc-contratto-a-favore-di-terzi
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|11101/2023
+fonti_tolte: pronuncia:Corte di Cassazione — civile|11101/2023
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Simulazione (c.c., artt. 1414-1417)
+event_id: e3615eca2cd9c503121e
+scheda: ist-cc-simulazione
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28232/2026, pronuncia:Corte di Cassazione — penale|39661/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|28232/2026, pronuncia:Corte di Cassazione — penale|39661/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Incapacità (c.c., artt. 1425-1426)
+event_id: e09db1408f02080f1455
+scheda: ist-cc-incapacita
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Vizi del consenso
+event_id: 1d47ac3e552abad82656
+scheda: ist-cc-vizi-del-consenso
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|20781/2025, pronuncia:Corte di Cassazione — civile|20782/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|20781/2025, pronuncia:Corte di Cassazione — civile|20782/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Impossibilità sopravvenuta
+event_id: 7d4cbf7893d4d833036b
+scheda: ist-cc-impossibilita-sopravvenuta
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|29223/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|29223/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Eccessiva onerosità
+event_id: 9bc1acb87f587f35bfa3
+scheda: ist-cc-eccessiva-onerosita
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte costituzionale|2/1976
+fonti_aggiunte: pronuncia:Corte costituzionale|2/1976
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Vendita: disposizioni generali (c.c., artt. 1470-1475)
+event_id: 4ae819f659835ed3dd23
+scheda: ist-cc-vendita-disposizioni-generali
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|48/1968, pronuncia:Corte di Cassazione — civile|16628/2026
+fonti_tolte: pronuncia:Corte costituzionale|48/1968, pronuncia:Corte di Cassazione — civile|16628/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Obbligazioni del venditore
+event_id: f0055e23e0e0887b0aab
+scheda: ist-cc-obbligazioni-del-venditore
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|15632/2026, pronuncia:Corte di Cassazione — civile|25139/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|15632/2026, pronuncia:Corte di Cassazione — civile|25139/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Obbligazioni del compratore
+event_id: a8001e7de415e322f5d0
+scheda: ist-cc-obbligazioni-del-compratore
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Vendita di cose mobili: disposizioni generali
+event_id: 72fdefc191b2378165fb
+scheda: ist-cc-vendita-di-cose-mobili-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|465/1992, pronuncia:Corte di Cassazione — civile|23775/2025
+fonti_aggiunte: pronuncia:Corte costituzionale|465/1992, pronuncia:Corte di Cassazione — civile|23775/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Vendita con riserva della proprietà
+event_id: d50c03ea24a42cb04fe3
+scheda: ist-cc-vendita-con-riserva-della-proprieta
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Vendita di cose immobili
+event_id: 0f0b0fa24b73a808f877
+scheda: ist-cc-vendita-di-cose-immobili
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Permuta (c.c., artt. 1552-1555)
+event_id: 9237826a06cee5a00600
+scheda: ist-cc-permuta
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Somministrazione (c.c., artt. 1559-1570)
+event_id: e5c7b65a215b0712e8bf
+scheda: ist-cc-somministrazione
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Locazione: disposizioni generali (c.c., artt. 1571-1606)
+event_id: 1b7471b981c2f23d66bf
+scheda: ist-cc-locazione-disposizioni-generali
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|25819/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|25819/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Locazione di fondi urbani
+event_id: 8e89a87218db09cea225
+scheda: ist-cc-locazione-di-fondi-urbani
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Affitto: disposizioni generali (c.c., artt. 1615-1627)
+event_id: d75a22fcc0202d5ea74b
+scheda: ist-cc-affitto-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Affitto di fondi rustici
+event_id: c1ce39b020df426d7b80
+scheda: ist-cc-affitto-di-fondi-rustici
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Appalto (c.c., artt. 1655-1677-bis)
+event_id: 71174132a8274194a427
+scheda: ist-cc-appalto
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|17646/2026, pronuncia:Corte di Cassazione — civile|27842/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|17646/2026, pronuncia:Corte di Cassazione — civile|27842/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Trasporto di cose
+event_id: 2b9c9648b037bdc82aba
+scheda: ist-cc-trasporto-di-cose
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Mandato: disposizioni generali (c.c., artt. 1703-1709)
+event_id: 28da7a6f604d83d1b32c
+scheda: ist-cc-mandato-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Obbligazioni del mandatario
+event_id: 14250da6c8430540e20c
+scheda: ist-cc-obbligazioni-del-mandatario
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|151/2000, pronuncia:Corte di Cassazione — civile|32269/2025
+fonti_aggiunte: pronuncia:Corte costituzionale|151/2000
+fonti_tolte: pronuncia:Corte di Cassazione — civile|32269/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Obbligazioni del mandante
+event_id: 4ab913a2eb001c64f05e
+scheda: ist-cc-obbligazioni-del-mandante
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Estinzione del mandato
+event_id: 59a02914749e886aa5fd
+scheda: ist-cc-estinzione-del-mandato
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|3702/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|3702/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Contratto di agenzia
+event_id: fa25dbe4ab4a107c70ca
+scheda: ist-cc-contratto-di-agenzia
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|14823/2026, pronuncia:Corte di Cassazione — civile|15885/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|14823/2026, pronuncia:Corte di Cassazione — civile|15885/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Mediazione (c.c., artt. 1754-1765)
+event_id: 9d820bc7f8346d526c81
+scheda: ist-cc-mediazione
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|27036/2025
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|27036/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Deposito in generale
+event_id: bda5f3851ebd1d27ebf4
+scheda: ist-cc-deposito-in-generale
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Comodato (c.c., artt. 1803-1812)
+event_id: 4550628987e0577088b2
+scheda: ist-cc-comodato
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Mutuo (c.c., artt. 1813-1822)
+event_id: dc4c67406d6331b3dc23
+scheda: ist-cc-mutuo
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|9714/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|9714/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Conto corrente
+event_id: f63682f93a89c7e90467
+scheda: ist-cc-conto-corrente
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28803/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|28803/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Depositi bancari
+event_id: ae7202eff10c1379594d
+scheda: ist-cc-depositi-bancari
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|12/2019, pronuncia:Corte costituzionale|85/2015
+fonti_aggiunte: pronuncia:Corte costituzionale|12/2019, pronuncia:Corte costituzionale|85/2015
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Apertura di credito bancario
+event_id: 0dad28eb34cee8da73a6
+scheda: ist-cc-apertura-di-credito-bancario
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|6512/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|6512/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Operazioni bancarie in conto corrente
+event_id: 8ca1e263c556a18cb87a
+scheda: ist-cc-operazioni-bancarie-in-conto-corrente
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|78/2012, pronuncia:Corte di Cassazione — civile|26250/2026
+fonti_tolte: pronuncia:Corte costituzionale|78/2012, pronuncia:Corte di Cassazione — civile|26250/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Rendita vitalizia
+event_id: a9469c7c6b4ebbede042
+scheda: ist-cc-rendita-vitalizia
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Assicurazione: disposizioni generali (c.c., artt. 1882-1903)
+event_id: 0f035848548f9e266ad0
+scheda: ist-cc-assicurazione-disposizioni-generali
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Assicurazione contro i danni
+event_id: 117f1694c771872518d5
+scheda: ist-cc-assicurazione-contro-i-danni
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|3487/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|3487/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Assicurazione sulla vita
+event_id: 6943edc565eae2b4da35
+scheda: ist-cc-assicurazione-sulla-vita
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|34306/2025, pronuncia:Corte di Cassazione — civile|22135/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|34306/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|22135/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Fideiussione: disposizioni generali (c.c., artt. 1936-1943)
+event_id: 94697c5d09a3e1fabd22
+scheda: ist-cc-fideiussione-disposizioni-generali
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|204/1997
+fonti_aggiunte: pronuncia:Corte costituzionale|204/1997
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Rapporti tra creditore e fideiussore
+event_id: 66e4646bdf6e1a2402db
+scheda: ist-cc-rapporti-tra-creditore-e-fideiussore
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|7076/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|7076/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Rapporti tra fideiussore e debitore principale
+event_id: edf08f76733d9a5647e4
+scheda: ist-cc-rapporti-tra-fideiussore-e-debitore-principale
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|164/2017
+fonti_tolte: pronuncia:Corte costituzionale|164/2017
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Estinzione della fideiussione
+event_id: 7c01ce9c80bc8582834c
+scheda: ist-cc-estinzione-della-fideiussione
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Transazione (c.c., artt. 1965-1976)
+event_id: b4074fc577af79fdbc99
+scheda: ist-cc-transazione
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|5573/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|5573/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Cessione dei beni ai creditori
+event_id: e80156bc5396f5bb24ca
+scheda: ist-cc-cessione-dei-beni-ai-creditori
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Promesse unilaterali
+event_id: 441028d17f57f766c1c4
+scheda: ist-cc-promesse-unilaterali
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Titoli di credito: disposizioni generali
+event_id: fb867b6d095a6a0cb84c
+scheda: ist-cc-titoli-di-credito-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|8426/2025
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|8426/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Titoli all'ordine
+event_id: 935451842942cad99a09
+scheda: ist-cc-titoli-all-ordine
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Gestione di affari
+event_id: bc53b55b3dd766f97cb4
+scheda: ist-cc-gestione-di-affari
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|15135/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|15135/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Pagamento dell'indebito
+event_id: d1a33609c6d1d05d10e8
+scheda: ist-cc-pagamento-dell-indebito
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Arricchimento senza causa
+event_id: baab62fcf66851648412
+scheda: ist-cc-arricchimento-senza-causa
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|409/2002
+fonti_tolte: pronuncia:Corte costituzionale|409/2002
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Fatti illeciti
+event_id: c36b068fbfdb922e6fb1
+scheda: ist-cc-fatti-illeciti
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|12/2016, pronuncia:Corte costituzionale|96/2025, pronuncia:Corte di Cassazione — civile|25670/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|12/2016, pronuncia:Corte costituzionale|96/2025, pronuncia:Corte di Cassazione — civile|25670/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Imprenditore (c.c., artt. 2082-2093)
+event_id: 8001ef74cdd8f1dfe079
+scheda: ist-cc-imprenditore
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|15/2023, pronuncia:Corte costituzionale|200/1987, pronuncia:Corte di Cassazione — civile|26054/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|15/2023, pronuncia:Corte costituzionale|200/1987, pronuncia:Corte di Cassazione — civile|26054/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Collaboratori dell'imprenditore
+event_id: 4b2cb76c152ca2f0de81
+scheda: ist-cc-collaboratori-dell-imprenditore
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|141/2025
+fonti_aggiunte: pronuncia:Corte costituzionale|141/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Costituzione del rapporto di lavoro
+event_id: ce0d2663416f54b04d62
+scheda: ist-cc-costituzione-del-rapporto-di-lavoro
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|172/1996, pronuncia:Corte di Cassazione — civile|28827/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|172/1996, pronuncia:Corte di Cassazione — civile|28827/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Diritti e obblighi delle parti
+event_id: 03b229008c99b3817d07
+scheda: ist-cc-diritti-e-degli-obblighi-delle-parti
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|133/2023, pronuncia:Corte di Cassazione — civile|13704/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|133/2023, pronuncia:Corte di Cassazione — civile|13704/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Previdenza e assistenza
+event_id: 82ff940ca0c4e0d0162c
+scheda: ist-cc-previdenza-e-dell-assistenza
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|15821/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|15821/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Estinzione del rapporto di lavoro
+event_id: 345f558f72cff4c9f59c
+scheda: ist-cc-estinzione-del-rapporto-di-lavoro
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|128/2024, pronuncia:Corte costituzionale|458/2005, pronuncia:Corte costituzionale|73/2024, pronuncia:Corte di Cassazione — civile|24615/2026, pronuncia:Corte costituzionale|99/2025
+fonti_aggiunte: pronuncia:Corte costituzionale|128/2024, pronuncia:Corte costituzionale|458/2005, pronuncia:Corte costituzionale|73/2024, pronuncia:Corte di Cassazione — civile|24615/2026
+fonti_tolte: pronuncia:Corte costituzionale|99/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Rapporto di lavoro: disposizioni finali
+event_id: 7591f15c1fb7a972bdbe
+scheda: ist-cc-rapporto-di-lavoro-disposizioni-finali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|12/1994, pronuncia:Corte costituzionale|49/2000
+fonti_aggiunte: pronuncia:Corte costituzionale|12/1994
+fonti_tolte: pronuncia:Corte costituzionale|49/2000
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Tirocinio (c.c., artt. 2130-2134)
+event_id: 8bfdc34453c6ca5985ca
+scheda: ist-cc-tirocinio
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|14/1970
+fonti_aggiunte: pronuncia:Corte costituzionale|14/1970
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Registro delle imprese
+event_id: ca6babb61a96d5f9aae2
+scheda: ist-cc-registro-delle-imprese
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Rappresentanza (disposizioni particolari per le imprese commerciali)
+event_id: 0c6c10b90647750c0422
+scheda: ist-cc-rappresentanza-disposizioni-particolari-per-le-imprese-commerciali
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Scritture contabili
+event_id: ad181f15ba168bca8051
+scheda: ist-cc-scritture-contabili
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|18356/2025
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|18356/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Lavoro autonomo: disposizioni generali
+event_id: d25780ddece7f0887fae
+scheda: ist-cc-lavoro-autonomo-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|234/2022, pronuncia:Corte di Cassazione — civile|33649/2024
+fonti_aggiunte: pronuncia:Corte costituzionale|234/2022, pronuncia:Corte di Cassazione — civile|33649/2024
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Professioni intellettuali
+event_id: a9ad0f62f73f915b50f9
+scheda: ist-cc-professioni-intellettuali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|144/1995, pronuncia:Corte costituzionale|184/2024
+fonti_aggiunte: pronuncia:Corte costituzionale|144/1995
+fonti_tolte: pronuncia:Corte costituzionale|184/2024
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Lavoro subordinato in particolari rapporti: disposizioni generali
+event_id: 55716537bd312516e493
+scheda: ist-cc-lavoro-subordinato-in-particolari-rapporti-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|135/1969
+fonti_aggiunte: pronuncia:Corte costituzionale|135/1969
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Lavoro domestico
+event_id: 34759779831f89ecfa83
+scheda: ist-cc-lavoro-domestico
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|135/1969, pronuncia:Corte costituzionale|16/1969, pronuncia:Corte di Cassazione — civile|1265/2025, pronuncia:Corte di Cassazione — civile|15527/2025
+fonti_aggiunte: pronuncia:Corte costituzionale|135/1969, pronuncia:Corte costituzionale|16/1969, pronuncia:Corte di Cassazione — civile|1265/2025, pronuncia:Corte di Cassazione — civile|15527/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Società semplice: disposizioni generali
+event_id: 027095f099bf3b906d3e
+scheda: ist-cc-societa-semplice-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Rapporti tra i soci
+event_id: fe5bf869059fbec37ac9
+scheda: ist-cc-rapporti-tra-i-soci
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Rapporti con i terzi
+event_id: 7db20bab438d802f686b
+scheda: ist-cc-rapporti-con-i-terzi
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Scioglimento della società
+event_id: 35a73950efa35cc2b584
+scheda: ist-cc-scioglimento-della-societa
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Scioglimento del rapporto sociale limitatamente a un socio
+event_id: 92212638f31ba68d8aaa
+scheda: ist-cc-scioglimento-del-rapporto-sociale-limitatamente-a-un-socio
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|15087/2025, pronuncia:Corte di Cassazione — civile|29775/2023
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|15087/2025, pronuncia:Corte di Cassazione — civile|29775/2023
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Società in nome collettivo
+event_id: 48f0c7ca825add7d7a72
+scheda: ist-cc-societa-in-nome-collettivo
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28759/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|28759/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Società in accomandita semplice
+event_id: 01bfb43bd64a1f4f589f
+scheda: ist-cc-societa-in-accomandita-semplice
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|262/2015, pronuncia:Corte di Cassazione — civile|28650/2024
+fonti_tolte: pronuncia:Corte costituzionale|262/2015, pronuncia:Corte di Cassazione — civile|28650/2024
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Società per azioni: disposizioni generali
+event_id: 85decb53fb6d1b887956
+scheda: ist-cc-societa-per-azioni-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Patti parasociali
+event_id: 77336a8ea6d599d1bde1
+scheda: ist-cc-patti-parasociali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|18272/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|18272/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Conferimenti (c.c., artt. 2342-2345)
+event_id: 298bcfaa83b0a1392176
+scheda: ist-cc-conferimenti
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Azioni e di altri strumenti finanziari partecipativi
+event_id: 34c28e719fdb1ceaf46d
+scheda: ist-cc-azioni-e-di-altri-strumenti-finanziari-partecipativi
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Assemblea (c.c., artt. 2363-2379-ter)
+event_id: 7dd65612459e86287399
+scheda: ist-cc-assemblea
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Amministrazione e controllo: disposizioni generali
+event_id: 785beae3b4aef4334c16
+scheda: ist-cc-amministrazione-e-del-controllo-disposizioni-generali
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|441/1994, pronuncia:Corte di Cassazione — civile|28196/2024
+fonti_aggiunte: pronuncia:Corte costituzionale|441/1994
+fonti_tolte: pronuncia:Corte di Cassazione — civile|28196/2024
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Sistema con collegio sindacale
+event_id: e2a9e0deed164a306561
+scheda: ist-cc-sistema-con-collegio-sindacale
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Bilancio (c.c., artt. 2423-2435-ter)
+event_id: ecfc440dc2fd688bfecc
+scheda: ist-cc-bilancio
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|18954/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|18954/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Modificazioni dello statuto
+event_id: 25ef44be60e88b2b8374
+scheda: ist-cc-modificazioni-dello-statuto
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|15087/2025
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|15087/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Società in accomandita per azioni
+event_id: 1314f9fe03c67eafdaf7
+scheda: ist-cc-societa-in-accomandita-per-azioni
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|53/2016, pronuncia:Corte di Cassazione — civile|8647/2025
+fonti_tolte: pronuncia:Corte costituzionale|53/2016, pronuncia:Corte di Cassazione — civile|8647/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Società a responsabilità limitata: disposizioni generali
+event_id: b8816006b8cb6dda6158
+scheda: ist-cc-societa-a-responsabilita-limitata-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Conferimenti e quote
+event_id: 8b695099a617f5d1a8eb
+scheda: ist-cc-conferimenti-e-delle-quote
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|5590/2026, pronuncia:Corte di Cassazione — penale|38161/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|5590/2026, pronuncia:Corte di Cassazione — penale|38161/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Amministrazione della società e controlli
+event_id: 0a19a821b4e4d5bf7e14
+scheda: ist-cc-amministrazione-della-societa-e-dei-controlli
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Decisioni dei soci
+event_id: ae8fda27aac39b7233e1
+scheda: ist-cc-decisioni-dei-soci
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Modificazioni dell'atto costitutivo (società a responsabilità limitata)
+event_id: 6e06b95a3db4a69c61ee
+scheda: ist-cc-modificazioni-dell-atto-costitutivo-societa-a-responsabilita-limita
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|13299/2025
+fonti_tolte: pronuncia:Corte di Cassazione — penale|13299/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Scioglimento e liquidazione delle società di capitali
+event_id: 0c6e90d817441aba4a36
+scheda: ist-cc-scioglimento-e-liquidazione-delle-societa-di-capitali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|20552/2026, pronuncia:Corte di Cassazione — penale|11745/2025, pronuncia:Corte di Cassazione — penale|32537/2025
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|20552/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|11745/2025, pronuncia:Corte di Cassazione — penale|32537/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Direzione e coordinamento di società
+event_id: 8b7465a5fa344888dd6a
+scheda: ist-cc-direzione-e-coordinamento-di-societa
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|2629/2024
+fonti_tolte: pronuncia:Corte di Cassazione — civile|2629/2024
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Trasformazione (c.c., artt. 2498-2500-novies)
+event_id: 262f590a2f7192678ec7
+scheda: ist-cc-trasformazione
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Fusione delle società
+event_id: d8eeeff89d5deb436939
+scheda: ist-cc-fusione-delle-societa
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Scissione delle società
+event_id: ad9b8ad0af6f30127d65
+scheda: ist-cc-scissione-delle-societa
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28271/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|28271/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Disposizioni generali. Cooperative a mutualità prevalente
+event_id: 7ee212b15430ba28941b
+scheda: ist-cc-disposizioni-generali-cooperative-a-mutualita-prevalente
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Modificazioni dell'atto costitutivo (società cooperative)
+event_id: 02a2aa1a437dba3fefe1
+scheda: ist-cc-modificazioni-dell-atto-costitutivo-societa-cooperative
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Azienda: disposizioni generali (c.c., artt. 2555-2562)
+event_id: b0be7358fd4f6f21e151
+scheda: ist-cc-azienda-disposizioni-generali
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|27944/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|27944/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ditta e insegna
+event_id: d3d1c85eb2bfb81d8f17
+scheda: ist-cc-ditta-e-dell-insegna
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Marchio (c.c., artt. 2569-2574)
+event_id: 6eefd91bd744a7d21d1a
+scheda: ist-cc-marchio
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Diritto di autore sulle opere dell'ingegno letterarie e artistiche
+event_id: c96ef7a6bf86f5f9ba7c
+scheda: ist-cc-diritto-di-autore-sulle-opere-dell-ingegno-letterarie-e-artistiche
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Concorrenza sleale
+event_id: 9ce39e3706d5b6bede18
+scheda: ist-cc-concorrenza-sleale
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|59/1988, pronuncia:Corte di Cassazione — civile|14944/2024
+fonti_aggiunte: pronuncia:Corte costituzionale|59/1988
+fonti_tolte: pronuncia:Corte di Cassazione — civile|14944/2024
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Falsità (c.c., artt. 2621-2625)
+event_id: d01f94c8dc278ec8491f
+scheda: ist-cc-falsita
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|37331/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|37331/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Illeciti commessi dagli amministratori
+event_id: eb2de838cd4091d4f93d
+scheda: ist-cc-illeciti-commessi-dagli-amministratori
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Altri illeciti, circostanze attenuanti e misure di sicurezza patrimoniali
+event_id: 41b593a1ed48b2ed3cbb
+scheda: ist-cc-altri-illeciti-delle-circostanze-attenuanti-e-delle-misure-di-sicur
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Trascrizione degli atti relativi ai beni immobili
+event_id: 552497d0d47e99c78f40
+scheda: ist-cc-trascrizione-degli-atti-relativi-ai-beni-immobili
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|143/2022, pronuncia:Corte costituzionale|318/2009
+fonti_aggiunte: pronuncia:Corte costituzionale|143/2022, pronuncia:Corte costituzionale|318/2009
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Prove: disposizioni generali (c.c., artt. 2697-2698)
+event_id: b7af746ca9773e15fbc8
+scheda: ist-cc-prove-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Atto pubblico
+event_id: 2f56ad2dd548b0793e10
+scheda: ist-cc-atto-pubblico
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Scrittura privata
+event_id: fa8f478863171d7b0f93
+scheda: ist-cc-scrittura-privata
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|16/1957, pronuncia:Corte costituzionale|568/1989, pronuncia:Corte di Cassazione — civile|7451/2023, pronuncia:Corte di Cassazione — penale|14702/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|16/1957, pronuncia:Corte costituzionale|568/1989, pronuncia:Corte di Cassazione — civile|7451/2023
+fonti_tolte: pronuncia:Corte di Cassazione — penale|14702/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Riproduzioni meccaniche
+event_id: 390f356727f7b6c53f1d
+scheda: ist-cc-riproduzioni-meccaniche
+status: completato
+revision: 3 -> 4
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|29066/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|29066/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Prova testimoniale
+event_id: eb06e4304dd1ed7fb8cc
+scheda: ist-cc-prova-testimoniale
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|29185/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|29185/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Presunzioni (c.c., artt. 2727-2729)
+event_id: 08d53a414bd3c4dcf5fb
+scheda: ist-cc-presunzioni
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|10/2023, pronuncia:Corte costituzionale|93/1976
+fonti_aggiunte: pronuncia:Corte costituzionale|10/2023, pronuncia:Corte costituzionale|93/1976
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Confessione (c.c., artt. 2730-2735)
+event_id: 16104f9921be3d22bccb
+scheda: ist-cc-confessione
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Giuramento (prove)
+event_id: 27487f95abf2144ebdd2
+scheda: ist-cc-giuramento-prove
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Responsabilità patrimoniale, cause di prelazione e conservazione della garanzia patrimoniale: disposizioni generali
+event_id: 148c38e7adb5ef5eeb9f
+scheda: ist-cc-responsabilita-patrimoniale-delle-cause-di-prelazione-e-della-conse
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|101/2022, pronuncia:Corte costituzionale|167/2022, pronuncia:Corte di Cassazione — civile|29595/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|101/2022, pronuncia:Corte costituzionale|167/2022
+fonti_tolte: pronuncia:Corte di Cassazione — civile|29595/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Privilegi: disposizioni generali (c.c., artt. 2745-2750)
+event_id: e70cf40fe4fb9068d32d
+scheda: ist-cc-privilegi-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|167/2022, pronuncia:Corte costituzionale|287/1991, pronuncia:Corte costituzionale|113/2004, pronuncia:Corte di Cassazione — civile|20232/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|167/2022, pronuncia:Corte costituzionale|287/1991
+fonti_tolte: pronuncia:Corte costituzionale|113/2004, pronuncia:Corte di Cassazione — civile|20232/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Privilegi generali sui mobili
+event_id: 07c49e53717b24bf553e
+scheda: ist-cc-privilegi-generali-sui-mobili
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|1/2020, pronuncia:Corte costituzionale|113/2004, pronuncia:Corte costituzionale|167/2022, pronuncia:Corte costituzionale|526/1990, pronuncia:Corte di Cassazione — civile|23357/2025
+fonti_aggiunte: pronuncia:Corte costituzionale|1/2020, pronuncia:Corte costituzionale|113/2004, pronuncia:Corte costituzionale|167/2022, pronuncia:Corte costituzionale|526/1990, pronuncia:Corte di Cassazione — civile|23357/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Privilegi sopra gli immobili
+event_id: d86cd1d974c39a209c7e
+scheda: ist-cc-privilegi-sopra-gli-immobili
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|18/2023
+fonti_tolte: pronuncia:Corte costituzionale|18/2023
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ordine dei privilegi
+event_id: a6e1626ae8cde1dca286
+scheda: ist-cc-ordine-dei-privilegi
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|19314/2024, pronuncia:Corte di Cassazione — penale|28651/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|19314/2024, pronuncia:Corte di Cassazione — penale|28651/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Pegno: disposizioni generali (c.c., artt. 2784-2785)
+event_id: 8a94e728411c2454f568
+scheda: ist-cc-pegno-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Pegno dei beni mobili
+event_id: 6c7f630bd8c89b03fc36
+scheda: ist-cc-pegno-dei-beni-mobili
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|6549/2023
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|6549/2023
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ipoteche: disposizioni generali (c.c., artt. 2808-2816)
+event_id: c023c3caeff0b3d8697d
+scheda: ist-cc-ipoteche-disposizioni-generali
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|151/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|151/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ipoteca giudiziale
+event_id: 3ad6d2c70c7b5638eff5
+scheda: ist-cc-ipoteca-giudiziale
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ipoteca volontaria
+event_id: ff34a6deac12471ff3d5
+scheda: ist-cc-ipoteca-volontaria
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Iscrizione (c.c., artt. 2827-2846)
+event_id: bcfedfa9d06b9d852530
+scheda: ist-cc-iscrizione
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Estinzione delle ipoteche
+event_id: 7d1ba253a36461effc30
+scheda: ist-cc-estinzione-delle-ipoteche
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Azione surrogatoria
+event_id: 312baa2720ef72f5758c
+scheda: ist-cc-azione-surrogatoria
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Azione revocatoria
+event_id: 15936f3674d85f07ec4f
+scheda: ist-cc-azione-revocatoria
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|90/2018
+fonti_tolte: pronuncia:Corte costituzionale|90/2018
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Sequestro conservativo (mezzi di conservazione della garanzia patrimoniale)
+event_id: 7ed125e278979d1157d4
+scheda: ist-cc-sequestro-conservativo-mezzi-di-conservazione-della-garanzia-patrim
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Tutela giurisdizionale dei diritti: disposizioni generali
+event_id: 1aac45c9cdbbb3d3067b
+scheda: ist-cc-tutela-giurisdizionale-dei-diritti-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Espropriazione: disposizioni generali (c.c., artt. 2910-2911)
+event_id: d7150df69ee3fc3eba3c
+scheda: ist-cc-espropriazione-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Effetti del pignoramento
+event_id: 6d49d059371cce3d2216
+scheda: ist-cc-effetti-del-pignoramento
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|87/2022
+fonti_aggiunte: pronuncia:Corte costituzionale|87/2022
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Effetti della vendita forzata e assegnazione
+event_id: cffd51b7c017187d10a2
+scheda: ist-cc-effetti-della-vendita-forzata-e-dell-assegnazione
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Espropriazione di beni oggetto di vincoli di indisponibilità o di alienazioni a titolo gratuito
+event_id: b0128684e452f9285d71
+scheda: ist-cc-espropriazione-di-beni-oggetto-di-vincoli-di-indisponibilita-o-di-a
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|15138/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|15138/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Esecuzione forzata in forma specifica
+event_id: 9e1adf6f97d501076b37
+scheda: ist-cc-esecuzione-forzata-in-forma-specifica
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Prescrizione: disposizioni generali (c.c., artt. 2934-2940)
+event_id: f4d64b66a88cef76237c
+scheda: ist-cc-prescrizione-disposizioni-generali
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|115/2024, pronuncia:Corte di Cassazione — civile|27716/2026, pronuncia:Corte costituzionale|128/2019, pronuncia:Corte costituzionale|39/2018, pronuncia:Corte di Cassazione — civile|15232/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|115/2024, pronuncia:Corte di Cassazione — civile|27716/2026
+fonti_tolte: pronuncia:Corte costituzionale|128/2019, pronuncia:Corte costituzionale|39/2018, pronuncia:Corte di Cassazione — civile|15232/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Sospensione della prescrizione
+event_id: 37ed967a386af056d129
+scheda: ist-cc-sospensione-della-prescrizione
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Interruzione della prescrizione
+event_id: c7ac70fb0d5487e41d89
+scheda: ist-cc-interruzione-della-prescrizione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|196/2007
+fonti_tolte: pronuncia:Corte costituzionale|196/2007
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Prescrizione ordinaria
+event_id: 5d4479416f25e3936b27
+scheda: ist-cc-prescrizione-ordinaria
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Prescrizioni brevi
+event_id: c02226fd1af5f0840bb2
+scheda: ist-cc-prescrizioni-brevi
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|115/2024, pronuncia:Corte costituzionale|365/1995, pronuncia:Corte costituzionale|190/2023
+fonti_aggiunte: pronuncia:Corte costituzionale|115/2024, pronuncia:Corte costituzionale|365/1995
+fonti_tolte: pronuncia:Corte costituzionale|190/2023
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Prescrizioni presuntive
+event_id: 5c3b67c25a6fe647e072
+scheda: ist-cc-prescrizioni-presuntive
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|29530/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|29530/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Computo dei termini
+event_id: 3f9c1f4fe62195b5176e
+scheda: ist-cc-computo-dei-termini
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Decadenza (c.c., artt. 2964-2969)
+event_id: 50dcdc582bf04d948817
+scheda: ist-cc-decadenza
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|128/2019
+fonti_tolte: pronuncia:Corte costituzionale|128/2019
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Giurisdizione e competenza in generale
+event_id: abe9d20fcbb2d8f53b29
+scheda: ist-cpc-giurisdizione-e-della-competenza-in-generale
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Competenza per materia e valore
+event_id: e5a7c3ee487a0eda43cc
+scheda: ist-cpc-competenza-per-materia-e-valore
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Competenza per territorio (giudice)
+event_id: 988eed52312bee34fba8
+scheda: ist-cpc-competenza-per-territorio-giudice
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|23935/2026, pronuncia:Corte di Cassazione — civile|27788/2026, pronuncia:Corte costituzionale|161/2000
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|23935/2026, pronuncia:Corte di Cassazione — civile|27788/2026
+fonti_tolte: pronuncia:Corte costituzionale|161/2000
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Modificazioni della competenza per ragione di connessione
+event_id: 716e407a9eb3e83cfd82
+scheda: ist-cpc-modificazioni-della-competenza-per-ragione-di-connessione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|232/2004
+fonti_aggiunte: pronuncia:Corte costituzionale|232/2004
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Difetto di giurisdizione, incompetenza e litispendenza
+event_id: 2b569ce03063769fd193
+scheda: ist-cpc-difetto-di-giurisdizione-della-incompetenza-e-della-litispendenza
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28023/2026, pronuncia:Corte di Cassazione — civile|10418/2026, pronuncia:Corte di Cassazione — civile|13227/2026, pronuncia:Corte di Cassazione — civile|18718/2024, pronuncia:Corte di Cassazione — civile|33240/2025, pronuncia:Corte di Cassazione — civile|33846/2021, pronuncia:Corte di Cassazione — civile|38737/2021
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|28023/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|10418/2026, pronuncia:Corte di Cassazione — civile|13227/2026, pronuncia:Corte di Cassazione — civile|18718/2024, pronuncia:Corte di Cassazione — civile|33240/2025, pronuncia:Corte di Cassazione — civile|33846/2021, pronuncia:Corte di Cassazione — civile|38737/2021
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Astensione, ricusazione e responsabilità dei giudici
+event_id: 27300768c979f450aea5
+scheda: ist-cpc-astensione-della-ricusazione-e-della-responsabilita-dei-giudici
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Consulente tecnico, custode e altri ausiliari del giudice
+event_id: 3d3ac07dcf0d90aa0176
+scheda: ist-cpc-consulente-tecnico-del-custode-e-degli-altri-ausiliari-del-giudice
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Parti (c.p.c., artt. 75-81)
+event_id: 6c4f2a3e3dd0f2d74d70
+scheda: ist-cpc-parti
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte costituzionale|168/2023, pronuncia:Corte costituzionale|83/2011
+fonti_aggiunte: pronuncia:Corte costituzionale|168/2023, pronuncia:Corte costituzionale|83/2011
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Difensori (c.p.c., artt. 82-87)
+event_id: 9ba2f845c10623d4855d
+scheda: ist-cpc-difensori
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte di Cassazione — civile|26602/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|13/2022
+fonti_tolte: pronuncia:Corte di Cassazione — civile|26602/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Responsabilità delle parti per le spese e per i danni processuali
+event_id: 90eae2b560c8ada22b4a
+scheda: ist-cpc-responsabilita-delle-parti-per-le-spese-e-per-i-danni-processuali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|139/2019, pronuncia:Corte costituzionale|64/2024, pronuncia:Corte di Cassazione — civile|23723/2026, pronuncia:Corte costituzionale|271/2017
+fonti_aggiunte: pronuncia:Corte costituzionale|139/2019, pronuncia:Corte costituzionale|64/2024, pronuncia:Corte di Cassazione — civile|23723/2026
+fonti_tolte: pronuncia:Corte costituzionale|271/2017
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Esercizio dell'azione
+event_id: 05faba1de571b8ca17a3
+scheda: ist-cpc-esercizio-dell-azione
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Poteri del giudice
+event_id: 0a1594f26bf7a68a4be8
+scheda: ist-cpc-poteri-del-giudice
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|157/2014
+fonti_tolte: pronuncia:Corte costituzionale|157/2014
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Comunicazioni e notificazioni
+event_id: 70da02b75ea789969266
+scheda: ist-cpc-comunicazioni-e-delle-notificazioni
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte costituzionale|104/2019
+fonti_tolte: pronuncia:Corte costituzionale|104/2019
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Termini (atti processuali)
+event_id: ce1def547d2ac857d5bf
+scheda: ist-cpc-termini-atti-processuali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|75/2019, pronuncia:Corte costituzionale|85/2012, pronuncia:Corte di Cassazione — civile|29292/2026, pronuncia:Corte di Cassazione — civile|29677/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|75/2019, pronuncia:Corte costituzionale|85/2012, pronuncia:Corte di Cassazione — civile|29292/2026, pronuncia:Corte di Cassazione — civile|29677/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Nullità degli atti
+event_id: 920ccaeae641ed2b810c
+scheda: ist-cpc-nullita-degli-atti
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|132/2018, pronuncia:Corte di Cassazione — civile|29503/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|132/2018
+fonti_tolte: pronuncia:Corte di Cassazione — civile|29503/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Trattazione della causa
+event_id: 0d6e97046f82cb51d0d6
+scheda: ist-cpc-trattazione-della-causa
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|120/2016, pronuncia:Corte costituzionale|96/2024, pronuncia:Corte di Cassazione — civile|20957/2026, pronuncia:Corte di Cassazione — civile|29578/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|120/2016, pronuncia:Corte costituzionale|96/2024, pronuncia:Corte di Cassazione — civile|20957/2026, pronuncia:Corte di Cassazione — civile|29578/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Nomina e indagini del consulente tecnico
+event_id: 6ba9609f1c6ba729bb9b
+scheda: ist-cpc-nomina-e-delle-indagini-del-consulente-tecnico
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|26987/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|26987/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Assunzione dei mezzi di prova in generale
+event_id: 4d7e6c8177ea4de1ba31
+scheda: ist-cpc-assunzione-dei-mezzi-di-prova-in-generale
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Esibizione delle prove
+event_id: 185f187ec340079096f5
+scheda: ist-cpc-esibizione-delle-prove
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|35/2002
+fonti_aggiunte: pronuncia:Corte costituzionale|35/2002
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Riconoscimento e verificazione della scrittura privata
+event_id: 31450c455abb438cfcf5
+scheda: ist-cpc-riconoscimento-e-della-verificazione-della-scrittura-privata
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|32670/2024, pronuncia:Corte di Cassazione — penale|38939/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|32670/2024, pronuncia:Corte di Cassazione — penale|38939/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Querela di falso
+event_id: ca3311b0f3781246bfc7
+scheda: ist-cpc-querela-di-falso
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Confessione giudiziale e interrogatorio formale
+event_id: 6643c3e7a418126221a5
+scheda: ist-cpc-confessione-giudiziale-e-dell-interrogatorio-formale
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|8376/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|8376/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Giuramento (istruzione probatoria)
+event_id: d613a2c3189a9298a5b9
+scheda: ist-cpc-giuramento-istruzione-probatoria
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Prova per testimoni
+event_id: 1959333c0b157bfcacc2
+scheda: ist-cpc-prova-per-testimoni
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|139/1975, pronuncia:Corte costituzionale|62/1995, pronuncia:Corte di Cassazione — civile|28228/2026, pronuncia:Corte di Cassazione — civile|29283/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|139/1975, pronuncia:Corte costituzionale|62/1995, pronuncia:Corte di Cassazione — civile|28228/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|29283/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ispezioni, riproduzioni meccaniche e esperimenti
+event_id: 943bf391e9a06e196e29
+scheda: ist-cpc-ispezioni-delle-riproduzioni-meccaniche-e-degli-esperimenti
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Intervento di terzi
+event_id: 23d3ae9a78136f0fd330
+scheda: ist-cpc-intervento-di-terzi
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|67/2023, pronuncia:Corte costituzionale|193/1983
+fonti_aggiunte: pronuncia:Corte costituzionale|67/2023
+fonti_tolte: pronuncia:Corte costituzionale|193/1983
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Riunione dei procedimenti
+event_id: ccecedf492c5d6d9624a
+scheda: ist-cpc-riunione-dei-procedimenti
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Decisione della causa
+event_id: 4c6a7c46c2044919b387
+scheda: ist-cpc-decisione-della-causa
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28375/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|28375/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Procedimento davanti al tribunale in composizione monocratica
+event_id: b52e6bd0db34e00d16d7
+scheda: ist-cpc-procedimento-davanti-al-tribunale-in-composizione-monocratica
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Esecutorietà e notificazione delle sentenze
+event_id: d76bfb24a33b4799b0c6
+scheda: ist-cpc-esecutorieta-e-della-notificazione-delle-sentenze
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|25955/2026, pronuncia:Corte di Cassazione — civile|26102/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|25955/2026, pronuncia:Corte di Cassazione — civile|26102/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Correzione delle sentenze e ordinanze
+event_id: 60b36c9ee67e9ee5c47d
+scheda: ist-cpc-correzione-delle-sentenze-e-delle-ordinanze
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|393/1994, pronuncia:Corte di Cassazione — civile|21778/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|393/1994
+fonti_tolte: pronuncia:Corte di Cassazione — civile|21778/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Procedimento in contumacia
+event_id: 8933d6e472e5c3452895
+scheda: ist-cpc-procedimento-in-contumacia
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|185/1980, pronuncia:Corte di Cassazione — civile|29526/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|185/1980, pronuncia:Corte di Cassazione — civile|29526/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Sospensione del processo (sospensione, interruzione ed estinzione del processo)
+event_id: d43e1a5646de57712026
+scheda: ist-cpc-sospensione-del-processo-sospensione-interruzione-ed-estinzione-de
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|29491/2026, pronuncia:Corte costituzionale|77/1972
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|29491/2026
+fonti_tolte: pronuncia:Corte costituzionale|77/1972
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Interruzione del processo
+event_id: 2eb19ccca36b6921cd28
+scheda: ist-cpc-interruzione-del-processo
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|26102/2026, pronuncia:Corte di Cassazione — civile|28143/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|26102/2026, pronuncia:Corte di Cassazione — civile|28143/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Estinzione del processo (sospensione, interruzione ed estinzione del processo)
+event_id: 5d52ee9dd1f9841f233a
+scheda: ist-cpc-estinzione-del-processo-sospensione-interruzione-ed-estinzione-del
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|123/1987, pronuncia:Corte costituzionale|88/1977
+fonti_tolte: pronuncia:Corte costituzionale|123/1987, pronuncia:Corte costituzionale|88/1977
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Procedimento davanti al giudice di pace
+event_id: 73e61a5ef53dd3bc5f11
+scheda: ist-cpc-procedimento-davanti-al-giudice-di-pace
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|206/2004, pronuncia:Corte costituzionale|214/1991, pronuncia:Corte costituzionale|447/2002
+fonti_aggiunte: pronuncia:Corte costituzionale|206/2004, pronuncia:Corte costituzionale|214/1991, pronuncia:Corte costituzionale|447/2002
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Impugnazioni in generale
+event_id: 67efb664e3569182827d
+scheda: ist-cpc-impugnazioni-in-generale
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|41/1986, pronuncia:Corte di Cassazione — civile|29351/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|41/1986, pronuncia:Corte di Cassazione — civile|29351/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Appello (impugnazioni)
+event_id: 56c5acc312a566d5e961
+scheda: ist-cpc-appello-impugnazioni
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|29405/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|29405/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Provvedimenti impugnabili e ricorsi
+event_id: 8c00e92f17bb448563fa
+scheda: ist-cpc-provvedimenti-impugnabili-e-dei-ricorsi
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: pronuncia:Corte costituzionale|125/2026, pronuncia:Corte costituzionale|126/2026, pronuncia:Corte costituzionale|183/2023, pronuncia:Corte costituzionale|39/2026, pronuncia:Corte di Cassazione — civile|28832/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|125/2026, pronuncia:Corte costituzionale|126/2026, pronuncia:Corte costituzionale|183/2023, pronuncia:Corte costituzionale|39/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|28832/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Procedimento e provvedimenti
+event_id: 0c7409969bd05b840cda
+scheda: ist-cpc-procedimento-e-dei-provvedimenti
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte di Cassazione — civile|27414/2026, pronuncia:Corte di Cassazione — civile|2682/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte di Cassazione — civile|27414/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|2682/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Giudizio di rinvio
+event_id: 16ee801e20062b8ff954
+scheda: ist-cpc-giudizio-di-rinvio
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|299/1987, pronuncia:Corte di Cassazione — civile|28434/2026
+fonti_tolte: pronuncia:Corte costituzionale|299/1987, pronuncia:Corte di Cassazione — civile|28434/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Procedimento di primo grado
+event_id: f761efa165978c0aafeb
+scheda: ist-cpc-procedimento-di-primo-grado
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|67/2023, pronuncia:Corte di Cassazione — civile|28745/2026, pronuncia:Corte di Cassazione — civile|29147/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|67/2023, pronuncia:Corte di Cassazione — civile|28745/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|29147/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Impugnazioni (procedimento)
+event_id: 43f1ada15ab47d43ea4c
+scheda: ist-cpc-impugnazioni-procedimento
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28409/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|28409/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Controversie relative ai licenziamenti
+event_id: 0dcc93f38b793a87dd02
+scheda: ist-cpc-controversie-relative-ai-licenziamenti
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Controversie in materia di previdenza e di assistenza obbligatorie
+event_id: 89daf2eceb734b04d950
+scheda: ist-cpc-controversie-in-materia-di-previdenza-e-di-assistenza-obbligatorie
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|40/1993, pronuncia:Corte di Cassazione — civile|20059/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|40/1993, pronuncia:Corte di Cassazione — civile|20059/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Norme per il procedimento in materia di persone, minorenni e famiglie: disposizioni generali
+event_id: 6852a29a0b04eb4591c2
+scheda: ist-cpc-norme-per-il-procedimento-in-materia-di-persone-minorenni-e-famigl
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|32211/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|32211/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Procedimento: disposizioni comuni al giudizio di primo grado (c.p.c., artt. 473-bis.11-473-bis.29)
+event_id: f5b1c3f974f2c05c443f
+scheda: ist-cpc-procedimento-disposizioni-comuni-al-giudizio-di-primo-grado
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Appello (procedimento)
+event_id: aeb7bbfd0cbebbd80d47
+scheda: ist-cpc-appello-procedimento
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Attuazione dei provvedimenti
+event_id: 5c2e9e64a001b8985da5
+scheda: ist-cpc-attuazione-dei-provvedimenti
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Violenza domestica o di genere
+event_id: d13c6c62715245697d66
+scheda: ist-cpc-violenza-domestica-o-di-genere
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Procedimenti di separazione, di scioglimento o cessazione degli effetti civili del matrimonio, di scioglimento dell'unione civile e di regolamentazione dell'esercizio della responsabilità genitoriale, nonchè di modifica delle relative condizioni
+event_id: fca3ca671857eb06248e
+scheda: ist-cpc-procedimenti-di-separazione-di-scioglimento-o-cessazione-degli-eff
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Procedimenti di interdizione, di inabilitazione e di nomina di amministratore di sostegno
+event_id: e00d90370cb7c99ba923
+scheda: ist-cpc-procedimenti-di-interdizione-di-inabilitazione-e-di-nomina-di-ammi
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Assenza e morte presunta
+event_id: ac24b4d7646da417d7d7
+scheda: ist-cpc-assenza-e-morte-presunta
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Disposizioni relative a minori interdetti e inabilitati
+event_id: c0c6c9c9e0764e2ab13d
+scheda: ist-cpc-disposizioni-relative-a-minori-interdetti-e-inabilitati
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ordini di protezione contro gli abusi familiari
+event_id: 39d887853eef752951ef
+scheda: ist-cpc-ordini-di-protezione-contro-gli-abusi-familiari
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Modi e forme dell'espropriazione forzata in generale
+event_id: b7f34a3dd5db893a1e1a
+scheda: ist-cpc-modi-e-delle-forme-dell-espropriazione-forzata-in-generale
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Pignoramento (espropriazione forzata in generale)
+event_id: 235fa2192d23ffceed6c
+scheda: ist-cpc-pignoramento-espropriazione-forzata-in-generale
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|37/1973, pronuncia:Corte di Cassazione — penale|26776/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|37/1973
+fonti_tolte: pronuncia:Corte di Cassazione — penale|26776/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Intervento dei creditori (espropriazione forzata in generale)
+event_id: 8e5a54ef07979d951dfd
+scheda: ist-cpc-intervento-dei-creditori-espropriazione-forzata-in-generale
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Vendita e assegnazione
+event_id: e40a9c5de24d3904c2f9
+scheda: ist-cpc-vendita-e-dell-assegnazione
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|9195/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|9195/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Distribuzione della somma ricavata (espropriazione forzata in generale)
+event_id: a4f91fc8bdd58cec354c
+scheda: ist-cpc-distribuzione-della-somma-ricavata-espropriazione-forzata-in-gener
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|25306/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|25306/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Pignoramento (espropriazione mobiliare presso il debitore)
+event_id: 3e08d9b55d5f27099594
+scheda: ist-cpc-pignoramento-espropriazione-mobiliare-presso-il-debitore
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|24168/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|24168/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Intervento dei creditori (espropriazione mobiliare presso il debitore)
+event_id: a96975676c89fa04bf17
+scheda: ist-cpc-intervento-dei-creditori-espropriazione-mobiliare-presso-il-debito
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Assegnazione e vendita (espropriazione mobiliare presso il debitore)
+event_id: c0848737c9b7823cafeb
+scheda: ist-cpc-assegnazione-e-della-vendita-espropriazione-mobiliare-presso-il-de
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|194/1992, pronuncia:Corte costituzionale|37/1973
+fonti_aggiunte: pronuncia:Corte costituzionale|194/1992, pronuncia:Corte costituzionale|37/1973
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Distribuzione della somma ricavata (espropriazione mobiliare presso il debitore)
+event_id: dfd1738bcfcfc8d5d06a
+scheda: ist-cpc-distribuzione-della-somma-ricavata-espropriazione-mobiliare-presso
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Assegnazione e vendita (espropriazione presso terzi)
+event_id: 345f31a4a4c4936e9ef6
+scheda: ist-cpc-assegnazione-e-della-vendita-espropriazione-presso-terzi
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|12/2019
+fonti_tolte: pronuncia:Corte costituzionale|12/2019
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Pignoramento (espropriazione immobiliare)
+event_id: 2b21045ccfa0db818e0e
+scheda: ist-cpc-pignoramento-espropriazione-immobiliare
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|12863/2026, pronuncia:Corte di Cassazione — civile|25966/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|12863/2026, pronuncia:Corte di Cassazione — civile|25966/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Intervento dei creditori (espropriazione immobiliare)
+event_id: b3a3f327b78d16c00735
+scheda: ist-cpc-intervento-dei-creditori-espropriazione-immobiliare
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Vendita e assegnazione: disposizioni generali
+event_id: 2da402532b2a232c9e35
+scheda: ist-cpc-vendita-e-dell-assegnazione-disposizioni-generali
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Vendita senza incanto
+event_id: db9b259eaeda520e0cde
+scheda: ist-cpc-vendita-senza-incanto
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|1466/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|1466/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Vendita con incanto
+event_id: e6a55aa5c27817f28abf
+scheda: ist-cpc-vendita-con-incanto
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delega delle operazioni di vendita
+event_id: 18d08dd988d340fd754c
+scheda: ist-cpc-delega-delle-operazioni-di-vendita
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|25966/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|25966/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Distribuzione della somma ricavata (espropriazione immobiliare)
+event_id: 44bf75b7bb36fa87a950
+scheda: ist-cpc-distribuzione-della-somma-ricavata-espropriazione-immobiliare
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Espropriazione di beni indivisi
+event_id: f3d7fbafbb89ddd4dc76
+scheda: ist-cpc-espropriazione-di-beni-indivisi
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Esecuzione forzata di obblighi di fare e di non fare
+event_id: ee1d3ebb0c89cad62a05
+scheda: ist-cpc-esecuzione-forzata-di-obblighi-di-fare-e-di-non-fare
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|194/1992, pronuncia:Corte di Cassazione — civile|24856/2026, pronuncia:Corte costituzionale|444/2002
+fonti_aggiunte: pronuncia:Corte costituzionale|194/1992, pronuncia:Corte di Cassazione — civile|24856/2026
+fonti_tolte: pronuncia:Corte costituzionale|444/2002
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Misure di coercizione indiretta
+event_id: 81657fd16b007d74219a
+scheda: ist-cpc-misure-di-coercizione-indiretta
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|109/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|109/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Opposizioni in materia di lavoro, di previdenza e di assistenza
+event_id: 4962a4acebb3f20d7db8
+scheda: ist-cpc-opposizioni-in-materia-di-lavoro-di-previdenza-e-di-assistenza
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Sospensione del processo (sospensione e estinzione del processo)
+event_id: 20bb4b94696aeaa04693
+scheda: ist-cpc-sospensione-del-processo-sospensione-e-dell-estinzione-del-process
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Estinzione del processo (sospensione e estinzione del processo)
+event_id: eb541e6d40997298bb1b
+scheda: ist-cpc-estinzione-del-processo-sospensione-e-dell-estinzione-del-processo
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|45/2023, pronuncia:Corte costituzionale|481/1993
+fonti_aggiunte: pronuncia:Corte costituzionale|45/2023, pronuncia:Corte costituzionale|481/1993
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Procedimento d'ingiunzione
+event_id: a5c62ff90b2984a68ce2
+scheda: ist-cpc-procedimento-d-ingiunzione
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|137/1975, pronuncia:Corte costituzionale|295/1995, pronuncia:Corte di Cassazione — civile|29293/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|137/1975, pronuncia:Corte costituzionale|295/1995, pronuncia:Corte di Cassazione — civile|29293/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Procedimenti cautelari in generale
+event_id: 58d654de7663a91e6eba
+scheda: ist-cpc-procedimenti-cautelari-in-generale
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|26/2010, pronuncia:Corte costituzionale|54/2023
+fonti_aggiunte: pronuncia:Corte costituzionale|26/2010, pronuncia:Corte costituzionale|54/2023
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Sequestro (c.p.c., artt. 670-687)
+event_id: d57488b011446c8da6e0
+scheda: ist-cpc-sequestro
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|237/1995, pronuncia:Corte di Cassazione — penale|43389/2023
+fonti_aggiunte: pronuncia:Corte costituzionale|237/1995
+fonti_tolte: pronuncia:Corte di Cassazione — penale|43389/2023
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Procedimenti di denuncia di nuova opera e di danno temuto
+event_id: 79e8d7f961ea42b3609e
+scheda: ist-cpc-procedimenti-di-denuncia-di-nuova-opera-e-di-danno-temuto
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Provvedimenti d'urgenza
+event_id: 24cabef0c1c55dfded81
+scheda: ist-cpc-provvedimenti-d-urgenza
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Procedimenti in camera di consiglio: disposizioni comuni ai procedimenti in camera di consiglio
+event_id: ac5b3233ef852bf48164
+scheda: ist-cpc-procedimenti-in-camera-di-consiglio-disposizioni-comuni-ai-procedi
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|157/1989, pronuncia:Corte di Cassazione — civile|22027/2023, pronuncia:Corte di Cassazione — civile|28293/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|157/1989, pronuncia:Corte di Cassazione — civile|22027/2023
+fonti_tolte: pronuncia:Corte di Cassazione — civile|28293/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Scioglimento di comunioni
+event_id: 9c80309f93495d8d16b5
+scheda: ist-cpc-scioglimento-di-comunioni
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|276/2009, pronuncia:Corte di Cassazione — civile|13302/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|276/2009
+fonti_tolte: pronuncia:Corte di Cassazione — civile|13302/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Processo di liberazione degli immobili dalle ipoteche
+event_id: 9df13d117b78e979b346
+scheda: ist-cpc-processo-di-liberazione-degli-immobili-dalle-ipoteche
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Convenzione d'arbitrato
+event_id: 2ea4d5d187c23dea01ea
+scheda: ist-cpc-convenzione-d-arbitrato
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|488/1991
+fonti_aggiunte: pronuncia:Corte costituzionale|488/1991
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Arbitri (c.p.c., artt. 809-815)
+event_id: 2852790e0e1e31380aa2
+scheda: ist-cpc-arbitri
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|1183/2025, pronuncia:Corte di Cassazione — penale|22004/2023
+fonti_tolte: pronuncia:Corte di Cassazione — civile|1183/2025, pronuncia:Corte di Cassazione — penale|22004/2023
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Procedimento (arbitrato)
+event_id: f0b7d1b36fed4787ac71
+scheda: ist-cpc-procedimento-arbitrato
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|20853/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|20853/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Lodo (c.p.c., artt. 820-826)
+event_id: 4cf5db1cb335341662cc
+scheda: ist-cpc-lodo
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|11482/2025
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|11482/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Impugnazioni (arbitrato)
+event_id: f3fb75c420e7f74a9e9c
+scheda: ist-cpc-impugnazioni-arbitrato
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|80/1992, pronuncia:Corte di Cassazione — civile|12231/2026, pronuncia:Corte di Cassazione — civile|24391/2025
+fonti_aggiunte: pronuncia:Corte costituzionale|80/1992, pronuncia:Corte di Cassazione — civile|12231/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|24391/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Arbitrato societario
+event_id: ff1a39ef3d7217040f71
+scheda: ist-cpc-arbitrato-societario
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Procedimenti collettivi
+event_id: d8e8171dbc37df8aabcd
+scheda: ist-cpc-procedimenti-collettivi
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Legge penale
+event_id: f1490f95408a29b20fb8
+scheda: ist-cp-legge-penale
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Specie di pene, in generale
+event_id: 2dc6f203f0f61d01d7f3
+scheda: ist-cp-specie-di-pene-in-generale
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|278/2020
+fonti_aggiunte: pronuncia:Corte costituzionale|278/2020
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Pene accessorie, in particolare
+event_id: 8911549b16614fe72135
+scheda: ist-cp-pene-accessorie-in-particolare
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|20410/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|20410/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Reato consumato e tentato
+event_id: eab0f18f5809ae7ec1ed
+scheda: ist-cp-reato-consumato-e-tentato
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|29436/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|29436/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Circostanze del reato
+event_id: 4d5a633c3772eb4a178c
+scheda: ist-cp-circostanze-del-reato
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|118/2026, pronuncia:Corte costituzionale|34/2026
+fonti_tolte: pronuncia:Corte costituzionale|118/2026, pronuncia:Corte costituzionale|34/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Concorso di reati
+event_id: 25674113745fa62f7b24
+scheda: ist-cp-concorso-di-reati
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|386/1989, pronuncia:Corte costituzionale|509/1990, pronuncia:Corte di Cassazione — penale|37214/2026, pronuncia:Corte di Cassazione — penale|11786/2025
+fonti_aggiunte: pronuncia:Corte costituzionale|386/1989, pronuncia:Corte costituzionale|509/1990, pronuncia:Corte di Cassazione — penale|37214/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|11786/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Imputabilita (c.p., artt. 85-98)
+event_id: af9c6d260dff24305946
+scheda: ist-cp-imputabilita
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Recidiva, abitualità e professionalità nel reato e tendenza a delinquere
+event_id: 6ede6ef9f2cec59b37ec
+scheda: ist-cp-recidiva-dell-abitualita-e-professionalita-nel-reato-e-della-tenden
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|154/2025, pronuncia:Corte costituzionale|94/2023, pronuncia:Corte di Cassazione — penale|36027/2026, pronuncia:Corte di Cassazione — penale|39924/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|154/2025, pronuncia:Corte costituzionale|94/2023, pronuncia:Corte di Cassazione — penale|36027/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|39924/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Concorso di persone nel reato
+event_id: b795dea8830400d94621
+scheda: ist-cp-concorso-di-persone-nel-reato
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|224/1985
+fonti_tolte: pronuncia:Corte costituzionale|224/1985
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Persona offesa dal reato (reo e persona offesa dal reato)
+event_id: 5d660ed4c04dc876cd84
+scheda: ist-cp-persona-offesa-dal-reato-reo-e-della-persona-offesa-dal-reato
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|299/1992, pronuncia:Corte di Cassazione — penale|39664/2026, pronuncia:Corte di Cassazione — civile|7224/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|299/1992, pronuncia:Corte di Cassazione — penale|39664/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|7224/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Non punibilità per particolare tenuità del fatto. Della modificazione e applicazione della pena
+event_id: d6a8d2e82cc4b65221d4
+scheda: ist-cp-non-punibilita-per-particolare-tenuita-del-fatto-della-modificazion
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|40016/2026, pronuncia:Corte di Cassazione — penale|40182/2026, pronuncia:Corte costituzionale|214/2014
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|40016/2026, pronuncia:Corte di Cassazione — penale|40182/2026
+fonti_tolte: pronuncia:Corte costituzionale|214/2014
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Estinzione del reato
+event_id: f947e4be21e59eeb59c6
+scheda: ist-cp-estinzione-del-reato
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|146/2026
+fonti_tolte: pronuncia:Corte costituzionale|146/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Estinzione della pena
+event_id: 9e1a7e6bdd0fb1f5a252
+scheda: ist-cp-estinzione-della-pena
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|25/2023, pronuncia:Corte di Cassazione — penale|39796/2026, pronuncia:Corte di Cassazione — penale|40155/2026, pronuncia:Corte di Cassazione — penale|40415/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|25/2023, pronuncia:Corte di Cassazione — penale|39796/2026, pronuncia:Corte di Cassazione — penale|40155/2026, pronuncia:Corte di Cassazione — penale|40415/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Sanzioni civili
+event_id: 672162aa526f76238258
+scheda: ist-cp-sanzioni-civili
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|167/1973, pronuncia:Corte costituzionale|214/1992, pronuncia:Corte costituzionale|98/1998, pronuncia:Corte di Cassazione — penale|2942/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|167/1973, pronuncia:Corte costituzionale|214/1992, pronuncia:Corte costituzionale|98/1998, pronuncia:Corte di Cassazione — penale|2942/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Misure di sicurezza personali: disposizioni generali
+event_id: f3d2dba6405f621656c3
+scheda: ist-cp-misure-di-sicurezza-personali-disposizioni-generali
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|215/2017, pronuncia:Corte costituzionale|153/2025, pronuncia:Corte costituzionale|51/2024
+fonti_aggiunte: pronuncia:Corte costituzionale|215/2017
+fonti_tolte: pronuncia:Corte costituzionale|153/2025, pronuncia:Corte costituzionale|51/2024
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Misure di sicurezza patrimoniali
+event_id: 8aadd75f27dea3e815c2
+scheda: ist-cp-misure-di-sicurezza-patrimoniali
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delitti dei pubblici ufficiali contro la pubblica Amministrazione
+event_id: cf243c1f5edbed23fc6b
+scheda: ist-cp-delitti-dei-pubblici-ufficiali-contro-la-pubblica-amministrazione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|35/2026, pronuncia:Corte di Cassazione — penale|14982/2026, pronuncia:Corte di Cassazione — penale|37732/2026, pronuncia:Corte di Cassazione — penale|37985/2026, pronuncia:Corte di Cassazione — penale|9843/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|35/2026, pronuncia:Corte di Cassazione — penale|14982/2026, pronuncia:Corte di Cassazione — penale|37732/2026, pronuncia:Corte di Cassazione — penale|37985/2026, pronuncia:Corte di Cassazione — penale|9843/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Peculato (c.p., art. 314)
+event_id: cd3ee8f8874f7a510d07
+scheda: ist-cp-peculato
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Indebita percezione di erogazioni pubbliche
+event_id: c65d43e4d0f2c5814d65
+scheda: ist-cp-indebita-percezione-di-erogazioni-pubbliche
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Corruzione per un atto contrario ai doveri d'ufficio
+event_id: 1cc4df711d0cf02ad74e
+scheda: ist-cp-corruzione-per-un-atto-contrario-ai-doveri-d-ufficio
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Induzione indebita a dare o promettere utilità
+event_id: 8f6cc837f8517ba1965f
+scheda: ist-cp-induzione-indebita-a-dare-o-promettere-utilita
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|37985/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|37985/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delitti dei privati contro la pubblica Amministrazione
+event_id: bf3a07082f167f068af7
+scheda: ist-cp-delitti-dei-privati-contro-la-pubblica-amministrazione
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Violenza o minaccia a un pubblico ufficiale
+event_id: 19b51de4a2b765497ed8
+scheda: ist-cp-violenza-o-minaccia-a-un-pubblico-ufficiale
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Resistenza a un pubblico ufficiale
+event_id: a91616653ac30be8cd42
+scheda: ist-cp-resistenza-a-un-pubblico-ufficiale
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Oltraggio a pubblico ufficiale
+event_id: 7488b08950cbd57a0cf1
+scheda: ist-cp-oltraggio-a-pubblico-ufficiale
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Turbata libertà degli incanti
+event_id: 0e0f6d7f24921f897c49
+scheda: ist-cp-turbata-liberta-degli-incanti
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delitti contro la pubblica amministrazione: disposizioni comuni ai capi precedenti
+event_id: ec63d2cc42f715227714
+scheda: ist-cp-delitti-contro-la-pubblica-amministrazione-disposizioni-comuni-ai-c
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delitti contro l'attività giudiziaria
+event_id: 1184fa6a5429376806ad
+scheda: ist-cp-delitti-contro-l-attivita-giudiziaria
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|301/1994, pronuncia:Corte di Cassazione — civile|16581/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|301/1994
+fonti_tolte: pronuncia:Corte di Cassazione — civile|16581/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Calunnia (c.p., art. 368)
+event_id: 73e320bafa61147d4751
+scheda: ist-cp-calunnia
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Favoreggiamento personale
+event_id: c5e575b88ed209c9ed6d
+scheda: ist-cp-favoreggiamento-personale
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delitti contro l'autorità delle decisioni giudiziarie
+event_id: 0d0fc0fdd878deec432e
+scheda: ist-cp-delitti-contro-l-autorita-delle-decisioni-giudiziarie
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Evasione (c.p., art. 385)
+event_id: 218aba7feb10db89cf29
+scheda: ist-cp-evasione
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Tutela arbitraria delle private ragioni
+event_id: 8092a45b06dab1ebc228
+scheda: ist-cp-tutela-arbitraria-delle-private-ragioni
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delitti contro l'ordine pubblico
+event_id: d29f5db5c8a7e64b680d
+scheda: ist-cp-delitti-contro-l-ordine-pubblico
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|40435/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|40435/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Associazione per delinquere
+event_id: faef14437ecf147802b8
+scheda: ist-cp-associazione-per-delinquere
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|40435/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|40435/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Associazioni di tipo mafioso anche straniere
+event_id: ec2cd164ab3ace8c0396
+scheda: ist-cp-associazioni-di-tipo-mafioso-anche-straniere
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delitti di comune pericolo mediante violenza
+event_id: 0694ea5da53d9abd1c71
+scheda: ist-cp-delitti-di-comune-pericolo-mediante-violenza
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delitti di comune pericolo mediante frode
+event_id: dc46009036f9a84f6b4e
+scheda: ist-cp-delitti-di-comune-pericolo-mediante-frode
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|39460/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|39460/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delitti colposi di comune pericolo
+event_id: e2ac4ff4d2b7e6d452d5
+scheda: ist-cp-delitti-colposi-di-comune-pericolo
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|16903/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|16903/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delitti contro l'ambiente
+event_id: 2248afdae164ba7063e1
+scheda: ist-cp-delitti-contro-l-ambiente
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|5/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|5/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Attività organizzate per il traffico illecito di rifiuti
+event_id: dea85ce62d619613e731
+scheda: ist-cp-attivita-organizzate-per-il-traffico-illecito-di-rifiuti
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Falsità in atti
+event_id: c79b7ae951fbb2391d74
+scheda: ist-cp-falsita-in-atti
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|39276/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|39276/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Falsità ideologica commessa dal pubblico ufficiale in atti pubblici
+event_id: 5b30627646142f5b7ec9
+scheda: ist-cp-falsita-ideologica-commessa-dal-pubblico-ufficiale-in-atti-pubblici
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Falsità materiale commessa dal privato
+event_id: 5e10a65fbbd1e260c465
+scheda: ist-cp-falsita-materiale-commessa-dal-privato
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|72/2023
+fonti_tolte: pronuncia:Corte costituzionale|72/2023
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Falsità ideologica commessa dal privato in atto pubblico
+event_id: 3ff2347f976d8fbdb46a
+scheda: ist-cp-falsita-ideologica-commessa-dal-privato-in-atto-pubblico
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Indebito utilizzo e falsificazione di strumenti di pagamento diversi dai contanti
+event_id: 2b88c9233c1f88c53334
+scheda: ist-cp-indebito-utilizzo-e-falsificazione-di-strumenti-di-pagamento-divers
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Falsità personale
+event_id: 3b25d445f9d5d7975c2c
+scheda: ist-cp-falsita-personale
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|40178/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|40178/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Sostituzione di persona
+event_id: 58970958c0239c51b7c4
+scheda: ist-cp-sostituzione-di-persona
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Falsa attestazione o dichiarazione a un pubblico ufficiale sulla identità o su qualità personali proprie o di altri
+event_id: d80d78290bcf6147169f
+scheda: ist-cp-falsa-attestazione-o-dichiarazione-a-un-pubblico-ufficiale-sulla-id
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|40178/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|40178/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | False dichiarazioni sulla identità o su qualità personali proprie o di altri
+event_id: c87af29189cdd70273ac
+scheda: ist-cp-false-dichiarazioni-sulla-identita-o-su-qualita-personali-proprie-o
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Possesso e fabbricazione di documenti di identificazione falsi
+event_id: 470a33d3a4497e0a2b9a
+scheda: ist-cp-possesso-e-fabbricazione-di-documenti-di-identificazione-falsi
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delitti contro l'economia pubblica
+event_id: 0f2dfbe98006308500f1
+scheda: ist-cp-delitti-contro-l-economia-pubblica
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|141/1967
+fonti_aggiunte: pronuncia:Corte costituzionale|141/1967
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Trasferimento fraudolento di valori
+event_id: a86c000d17d3bc9e1152
+scheda: ist-cp-trasferimento-fraudolento-di-valori
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delitti contro l'industria e il commercio
+event_id: aadb33644f797963711c
+scheda: ist-cp-delitti-contro-l-industria-e-il-commercio
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Offese al pudore e all'onore sessuale
+event_id: 391a9e3a5d2e22acb0a7
+scheda: ist-cp-offese-al-pudore-e-all-onore-sessuale
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|368/1992, pronuncia:Corte di Cassazione — penale|44905/2023
+fonti_aggiunte: pronuncia:Corte costituzionale|368/1992
+fonti_tolte: pronuncia:Corte di Cassazione — penale|44905/2023
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delitti contro gli animali
+event_id: 28383ec0c02d935692e5
+scheda: ist-cp-delitti-contro-gli-animali
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|29766/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|29766/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delitti contro il matrimonio
+event_id: dd0da79609f310d541fc
+scheda: ist-cp-delitti-contro-il-matrimonio
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|147/1969
+fonti_aggiunte: pronuncia:Corte costituzionale|147/1969
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delitti contro l'assistenza famigliare
+event_id: 2b0d117c4f43c7f3a6ec
+scheda: ist-cp-delitti-contro-l-assistenza-famigliare
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|7/2026, pronuncia:Corte di Cassazione — penale|19922/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|7/2026, pronuncia:Corte di Cassazione — penale|19922/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delitti contro la vita e l'incolumità individuale
+event_id: cc6ed14e673e4e81b049
+scheda: ist-cp-delitti-contro-la-vita-e-l-incolumita-individuale
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Omicidio (c.p., artt. 575-576)
+event_id: cd6a219eae656816806a
+scheda: ist-cp-omicidio
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Lesione personale
+event_id: e30ef6b261a71990c39f
+scheda: ist-cp-lesione-personale
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Omicidio colposo
+event_id: db565f043009f5044e2a
+scheda: ist-cp-omicidio-colposo
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Omicidio stradale o nautico
+event_id: 8e6d9d7f1fbf7c2665e1
+scheda: ist-cp-omicidio-stradale-o-nautico
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Lesioni personali colpose
+event_id: 5ee5497a2d5e91a5c965
+scheda: ist-cp-lesioni-personali-colpose
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Lesioni personali stradali o nautiche gravi o gravissime
+event_id: 0a264d6307f88d49c935
+scheda: ist-cp-lesioni-personali-stradali-o-nautiche-gravi-o-gravissime
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delitti contro l'onore
+event_id: 9e14d633679d15ca1b23
+scheda: ist-cp-delitti-contro-l-onore
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|181/2026, pronuncia:Corte costituzionale|273/2009, pronuncia:Corte costituzionale|380/1999, pronuncia:Corte di Cassazione — penale|22233/2026, pronuncia:Corte di Cassazione — penale|4263/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|181/2026, pronuncia:Corte costituzionale|273/2009, pronuncia:Corte costituzionale|380/1999, pronuncia:Corte di Cassazione — penale|22233/2026, pronuncia:Corte di Cassazione — penale|4263/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delitti contro la personalità individuale
+event_id: 5df1e508bfb63eb56efb
+scheda: ist-cp-delitti-contro-la-personalita-individuale
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|19041/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|19041/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delitti contro l'eguaglianza
+event_id: ddbfc1e8359c8bddcc12
+scheda: ist-cp-delitti-contro-l-eguaglianza
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delitti contro la libertà personale
+event_id: fe84d4971e447b428a8c
+scheda: ist-cp-delitti-contro-la-liberta-personale
+status: completato
+revision: 4 -> 5
+motivo: fonti cambiate: pronuncia:Corte costituzionale|113/2025, pronuncia:Corte costituzionale|387/1987, pronuncia:Corte di Cassazione — penale|2747/2024, pronuncia:Corte di Cassazione — penale|33410/2026, pronuncia:Corte di Cassazione — penale|36838/2026, pronuncia:Corte costituzionale|110/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|113/2025, pronuncia:Corte costituzionale|387/1987, pronuncia:Corte di Cassazione — penale|2747/2024, pronuncia:Corte di Cassazione — penale|33410/2026, pronuncia:Corte di Cassazione — penale|36838/2026
+fonti_tolte: pronuncia:Corte costituzionale|110/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delitti contro la libertà morale
+event_id: 13d0e57afe74f96ef208
+scheda: ist-cp-delitti-contro-la-liberta-morale
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Violenza privata
+event_id: 9fa068eea9f1f3b2aa16
+scheda: ist-cp-violenza-privata
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Minaccia (c.p., art. 612)
+event_id: 9cfa0f8e3dc6b135ebdf
+scheda: ist-cp-minaccia
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delitti contro la inviolabilità del domicilio
+event_id: 526b6173d2c6a02c37c7
+scheda: ist-cp-delitti-contro-la-inviolabilita-del-domicilio
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delitti contro la inviolabilità dei segreti
+event_id: 60ab1e530e50b058e747
+scheda: ist-cp-delitti-contro-la-inviolabilita-dei-segreti
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delitti contro la persona: disposizioni comuni
+event_id: 3123aaa4627ad2dbfcfc
+scheda: ist-cp-delitti-contro-la-persona-disposizioni-comuni
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delitti contro il patrimonio mediante violenza alle cose o alle persone
+event_id: 076b85af716350b4e01b
+scheda: ist-cp-delitti-contro-il-patrimonio-mediante-violenza-alle-cose-o-alle-per
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|40636/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|40636/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Furto (c.p., art. 624)
+event_id: f47c89ea8f98e872a527
+scheda: ist-cp-furto
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Furto in abitazione, furto con strappo e furto con destrezza in casi particolari
+event_id: 945d212a53d77001652a
+scheda: ist-cp-furto-in-abitazione-furto-con-strappo-e-furto-con-destrezza-in-casi
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|40636/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|40636/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Rapina (c.p., art. 628)
+event_id: ba372b3317a627e81805
+scheda: ist-cp-rapina
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Estorsione (c.p., art. 629)
+event_id: 00af3e5ef48dc09ef23c
+scheda: ist-cp-estorsione
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Invasione di terreni o edifici
+event_id: c44426785efe1f0a4ff4
+scheda: ist-cp-invasione-di-terreni-o-edifici
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Danneggiamento (c.p., art. 635)
+event_id: 2277581f01fe9fe468e7
+scheda: ist-cp-danneggiamento
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delitti contro il patrimonio mediante frode
+event_id: 1f5cd79e77700686e533
+scheda: ist-cp-delitti-contro-il-patrimonio-mediante-frode
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|40644/2026, pronuncia:Corte di Cassazione — penale|39655/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|40644/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|39655/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Truffa (c.p., art. 640)
+event_id: 587997182f2465ec8223
+scheda: ist-cp-truffa
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Truffa aggravata per il conseguimento di erogazioni pubbliche
+event_id: de1ad51b8e44953d8493
+scheda: ist-cp-truffa-aggravata-per-il-conseguimento-di-erogazioni-pubbliche
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Appropriazione indebita
+event_id: ec071d2748660fad5243
+scheda: ist-cp-appropriazione-indebita
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ricettazione (c.p., art. 648)
+event_id: 72c9cdd818939485c54a
+scheda: ist-cp-ricettazione
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Riciclaggio (c.p., art. 648-bis)
+event_id: c6592111becd64efdbac
+scheda: ist-cp-riciclaggio
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Impiego di denaro, beni o utilità di provenienza illecita
+event_id: a5739d31ccc561490428
+scheda: ist-cp-impiego-di-denaro-beni-o-utilita-di-provenienza-illecita
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delitti contro il patrimonio: disposizioni comuni ai capi precedenti
+event_id: c5a0040cfa31a91bcc89
+scheda: ist-cp-delitti-contro-il-patrimonio-disposizioni-comuni-ai-capi-precedenti
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Delitti contro il patrimonio: disposizioni comuni sulla procedibilità
+event_id: ff5d2d4a388750ef1481
+scheda: ist-cp-delitti-contro-il-patrimonio-disposizioni-comuni-sulla-procedibilit
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|46/2024
+fonti_tolte: pronuncia:Corte costituzionale|46/2024
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Contravvenzioni concernenti la prevenzione di delitti contro la vita e l'incolumità individuale
+event_id: fda6d7cbbdaf7583ca5f
+scheda: ist-cp-contravvenzioni-concernenti-la-prevenzione-di-delitti-contro-la-vit
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Detenzione abusiva di armi
+event_id: 9bb6381fc1353ce6ca53
+scheda: ist-cp-detenzione-abusiva-di-armi
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Contravvenzioni concernenti la tutela della riservatezza
+event_id: b49ede4ae855ef3fbe53
+scheda: ist-cp-contravvenzioni-concernenti-la-tutela-della-riservatezza
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Competenza: disposizione generale (c.p.p., art. 4)
+event_id: cb4848c170a80abee5a4
+scheda: ist-cpp-competenza-disposizione-generale
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Competenza per materia
+event_id: 20815b54822e224a677c
+scheda: ist-cpp-competenza-per-materia
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Competenza per territorio
+event_id: 09f37cb1177d7b76f8ce
+scheda: ist-cpp-competenza-per-territorio
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|33750/2025, pronuncia:Corte di Cassazione — penale|33972/2025
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|33750/2025, pronuncia:Corte di Cassazione — penale|33972/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Competenza per connessione
+event_id: 405589a73c804d229db7
+scheda: ist-cpp-competenza-per-connessione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|68/2009
+fonti_tolte: pronuncia:Corte costituzionale|68/2009
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Provvedimenti sulla giurisdizione e sulla competenza
+event_id: fe7c620e8546d21a2993
+scheda: ist-cpp-provvedimenti-sulla-giurisdizione-e-sulla-competenza
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|280/1994, pronuncia:Corte costituzionale|70/1996, pronuncia:Corte di Cassazione — penale|32110/2026, pronuncia:Corte di Cassazione — penale|39366/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|280/1994, pronuncia:Corte costituzionale|70/1996
+fonti_tolte: pronuncia:Corte di Cassazione — penale|32110/2026, pronuncia:Corte di Cassazione — penale|39366/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Incompatibilità, astensione e ricusazione del giudice
+event_id: b859c83231b07446b414
+scheda: ist-cpp-incompatibilita-astensione-e-ricusazione-del-giudice
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|1/1965, pronuncia:Corte costituzionale|182/2025, pronuncia:Corte costituzionale|212/2025, pronuncia:Corte costituzionale|27/2026, pronuncia:Corte costituzionale|64/2026, pronuncia:Corte di Cassazione — penale|37759/2026, pronuncia:Corte di Cassazione — penale|36096/2026, pronuncia:Corte di Cassazione — penale|38497/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|1/1965, pronuncia:Corte costituzionale|182/2025, pronuncia:Corte costituzionale|212/2025, pronuncia:Corte costituzionale|27/2026, pronuncia:Corte costituzionale|64/2026, pronuncia:Corte di Cassazione — penale|37759/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|36096/2026, pronuncia:Corte di Cassazione — penale|38497/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Imputato (c.p.p., artt. 60-73)
+event_id: 15d78bb1268fbc73e1e2
+scheda: ist-cpp-imputato
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|280/2009, pronuncia:Corte costituzionale|473/1993, pronuncia:Corte costituzionale|60/1995, pronuncia:Corte di Cassazione — penale|16932/2025
+fonti_aggiunte: pronuncia:Corte costituzionale|280/2009, pronuncia:Corte costituzionale|473/1993, pronuncia:Corte costituzionale|60/1995
+fonti_tolte: pronuncia:Corte di Cassazione — penale|16932/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Parte civile, responsabile civile e civilmente obbligato per la pena pecuniaria
+event_id: 867a7410169a87595f8e
+scheda: ist-cpp-parte-civile-responsabile-civile-e-civilmente-obbligato-per-la-pen
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|20677/2026, pronuncia:Corte costituzionale|283/1997
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|20677/2026
+fonti_tolte: pronuncia:Corte costituzionale|283/1997
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Persona offesa dal reato (soggetti)
+event_id: 16230634433e0d47347a
+scheda: ist-cpp-persona-offesa-dal-reato-soggetti
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Difensore (c.p.p., artt. 96-108)
+event_id: fa74a6e68ddc7554eac0
+scheda: ist-cpp-difensore
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|263/2017, pronuncia:Corte di Cassazione — penale|33677/2026, pronuncia:Corte di Cassazione — penale|34735/2026, pronuncia:Corte di Cassazione — penale|39075/2026
+fonti_tolte: pronuncia:Corte costituzionale|263/2017, pronuncia:Corte di Cassazione — penale|33677/2026, pronuncia:Corte di Cassazione — penale|34735/2026, pronuncia:Corte di Cassazione — penale|39075/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Atti: disposizioni generali (c.p.p., artt. 109-124)
+event_id: a9650349713611dad1e3
+scheda: ist-cpp-atti-disposizioni-generali
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Notificazioni (c.p.p., artt. 148-171)
+event_id: e7b6d2d5a9557a67b01e
+scheda: ist-cpp-notificazioni
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|155/1974, pronuncia:Corte costituzionale|249/1989, pronuncia:Corte costituzionale|275/1990
+fonti_aggiunte: pronuncia:Corte costituzionale|155/1974, pronuncia:Corte costituzionale|249/1989, pronuncia:Corte costituzionale|275/1990
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Termini (atti)
+event_id: ab1ecf7a98743c8db986
+scheda: ist-cpp-termini-atti
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|30795/2026, pronuncia:Corte di Cassazione — penale|32873/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|30795/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|32873/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Nullità (c.p.p., artt. 177-186)
+event_id: f7d7543762ac981f96d1
+scheda: ist-cpp-nullita
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|142/2009, pronuncia:Corte costituzionale|247/2022, pronuncia:Corte costituzionale|419/1998
+fonti_aggiunte: pronuncia:Corte costituzionale|142/2009, pronuncia:Corte costituzionale|247/2022
+fonti_tolte: pronuncia:Corte costituzionale|419/1998
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Testimonianza (c.p.p., artt. 194-207)
+event_id: f09a63e17a2e1795adc4
+scheda: ist-cpp-testimonianza
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|21/2017, pronuncia:Corte costituzionale|33/1986, pronuncia:Corte di Cassazione — penale|39347/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|21/2017, pronuncia:Corte costituzionale|33/1986, pronuncia:Corte di Cassazione — penale|39347/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Perizia (c.p.p., artt. 220-233)
+event_id: 630a05d452f7727992d8
+scheda: ist-cpp-perizia
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|122/1971, pronuncia:Corte costituzionale|190/1974, pronuncia:Corte costituzionale|33/1999, pronuncia:Corte di Cassazione — penale|663/2026, pronuncia:Corte costituzionale|260/1986, pronuncia:Corte di Cassazione — penale|312/2026, pronuncia:Corte di Cassazione — penale|35628/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|122/1971, pronuncia:Corte costituzionale|190/1974, pronuncia:Corte costituzionale|33/1999, pronuncia:Corte di Cassazione — penale|663/2026
+fonti_tolte: pronuncia:Corte costituzionale|260/1986, pronuncia:Corte di Cassazione — penale|312/2026, pronuncia:Corte di Cassazione — penale|35628/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Documenti (c.p.p., artt. 234-243)
+event_id: 9decc02fd9b4da3356c7
+scheda: ist-cpp-documenti
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|111/2026, pronuncia:Corte costituzionale|205/2010, pronuncia:Corte costituzionale|3/1972
+fonti_aggiunte: pronuncia:Corte costituzionale|111/2026, pronuncia:Corte costituzionale|205/2010, pronuncia:Corte costituzionale|3/1972
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Perquisizioni (c.p.p., artt. 247-252-bis)
+event_id: 9f40b27c0fb1b68cdac6
+scheda: ist-cpp-perquisizioni
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|197/1972
+fonti_aggiunte: pronuncia:Corte costituzionale|197/1972
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Sequestri (c.p.p., artt. 253-265)
+event_id: 98d6192021cbb0fb4073
+scheda: ist-cpp-sequestri
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|170/2023, pronuncia:Corte di Cassazione — penale|12096/2025
+fonti_tolte: pronuncia:Corte costituzionale|170/2023, pronuncia:Corte di Cassazione — penale|12096/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Intercettazioni di conversazioni o comunicazioni
+event_id: 2db703b3ad58f1013dc0
+scheda: ist-cpp-intercettazioni-di-conversazioni-o-comunicazioni
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|20/2017, pronuncia:Corte costituzionale|47/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|20/2017, pronuncia:Corte costituzionale|47/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Misure cautelari personali: disposizioni generali
+event_id: c723deec54b73a63f2b0
+scheda: ist-cpp-misure-cautelari-personali-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|38425/2026, pronuncia:Corte di Cassazione — penale|40163/2026, pronuncia:Corte di Cassazione — penale|40429/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|38425/2026, pronuncia:Corte di Cassazione — penale|40163/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|40429/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Misure coercitive
+event_id: ac60c52722d4218dcc6a
+scheda: ist-cpp-misure-coercitive
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|109/1994
+fonti_aggiunte: pronuncia:Corte costituzionale|109/1994
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Misure interdittive
+event_id: a86cf1ba3e147279dd51
+scheda: ist-cpp-misure-interdittive
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|33122/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|33122/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Forma ed esecuzione dei provvedimenti
+event_id: 598b548d2432466a8fc8
+scheda: ist-cpp-forma-ed-esecuzione-dei-provvedimenti
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|147/1994, pronuncia:Corte costituzionale|52/1972, pronuncia:Corte di Cassazione — penale|29559/2026, pronuncia:Corte di Cassazione — penale|37199/2026, pronuncia:Corte di Cassazione — penale|40598/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|147/1994, pronuncia:Corte costituzionale|52/1972, pronuncia:Corte di Cassazione — penale|29559/2026, pronuncia:Corte di Cassazione — penale|37199/2026, pronuncia:Corte di Cassazione — penale|40598/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Estinzione delle misure
+event_id: 31fe240c58432f2c2a27
+scheda: ist-cpp-estinzione-delle-misure
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|219/1994
+fonti_aggiunte: pronuncia:Corte costituzionale|219/1994
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Riparazione per l'ingiusta detenzione
+event_id: 4ed60c3650b85bd18352
+scheda: ist-cpp-riparazione-per-l-ingiusta-detenzione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|446/1997
+fonti_aggiunte: pronuncia:Corte costituzionale|446/1997
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Sequestro conservativo (misure cautelari reali)
+event_id: 7a4920978e0c2e09920e
+scheda: ist-cpp-sequestro-conservativo-misure-cautelari-reali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|31544/2026, pronuncia:Corte di Cassazione — penale|29550/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|31544/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|29550/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Sequestro preventivo
+event_id: 2341477a243a472dd118
+scheda: ist-cpp-sequestro-preventivo
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|38/2025, pronuncia:Corte di Cassazione — penale|40429/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|38/2025
+fonti_tolte: pronuncia:Corte di Cassazione — penale|40429/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Impugnazioni (misure cautelari reali)
+event_id: ba120a6f1f0fbd3b7de9
+scheda: ist-cpp-impugnazioni-misure-cautelari-reali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|40600/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|40600/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Notizia di reato
+event_id: 1c7898dab02ec6659b7d
+scheda: ist-cpp-notizia-di-reato
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Condizioni di procedibilità
+event_id: 116368f8165dc777f4b3
+scheda: ist-cpp-condizioni-di-procedibilita
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|287/1995
+fonti_aggiunte: pronuncia:Corte costituzionale|287/1995
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Arresto in flagranza e fermo
+event_id: 982f68c849da28f827a9
+scheda: ist-cpp-arresto-in-flagranza-e-fermo
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|16225/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|16225/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Investigazioni difensive
+event_id: 1c4b3ffc5f277f7d0800
+scheda: ist-cpp-investigazioni-difensive
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|31121/2024
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|31121/2024
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Incidente probatorio
+event_id: d35e0e5ca7c623d47b78
+scheda: ist-cpp-incidente-probatorio
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|17826/2025
+fonti_tolte: pronuncia:Corte di Cassazione — penale|17826/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Chiusura delle indagini preliminari
+event_id: 354a635e7bce615c6e48
+scheda: ist-cpp-chiusura-delle-indagini-preliminari
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|116/2023, pronuncia:Corte costituzionale|59/2026, pronuncia:Corte di Cassazione — penale|34289/2026, pronuncia:Corte di Cassazione — penale|9578/2025
+fonti_aggiunte: pronuncia:Corte costituzionale|116/2023, pronuncia:Corte costituzionale|59/2026, pronuncia:Corte di Cassazione — penale|34289/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|9578/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Udienza preliminare
+event_id: 5561dd220b24c71d0a43
+scheda: ist-cpp-udienza-preliminare
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Giudizio direttissimo
+event_id: 712e12bcefd2d3eac39b
+scheda: ist-cpp-giudizio-direttissimo
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|442/1994
+fonti_aggiunte: pronuncia:Corte costituzionale|442/1994
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Giudizio immediato
+event_id: 73c9c1e4350f3b3fcf3b
+scheda: ist-cpp-giudizio-immediato
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|27994/2026, pronuncia:Corte di Cassazione — penale|6203/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|27994/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|6203/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Procedimento per decreto
+event_id: 1a19e4ad5ec8330efd11
+scheda: ist-cpp-procedimento-per-decreto
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|225/1993, pronuncia:Corte costituzionale|254/2011, pronuncia:Corte costituzionale|3/2019, pronuncia:Corte di Cassazione — penale|26847/2026, pronuncia:Corte di Cassazione — penale|38564/2025, pronuncia:Corte di Cassazione — penale|39713/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|225/1993, pronuncia:Corte costituzionale|254/2011, pronuncia:Corte costituzionale|3/2019, pronuncia:Corte di Cassazione — penale|26847/2026, pronuncia:Corte di Cassazione — penale|38564/2025
+fonti_tolte: pronuncia:Corte di Cassazione — penale|39713/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Sospensione del procedimento con messa alla prova
+event_id: 62e0de9e954a486ea230
+scheda: ist-cpp-sospensione-del-procedimento-con-messa-alla-prova
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|26038/2026, pronuncia:Corte di Cassazione — penale|20171/2025
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|26038/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|20171/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Atti introduttivi
+event_id: dd4f3da29f2df54f39f0
+scheda: ist-cpp-atti-introduttivi
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|31493/2026, pronuncia:Corte di Cassazione — penale|37819/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|31493/2026, pronuncia:Corte di Cassazione — penale|37819/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Istruzione dibattimentale
+event_id: 22037830277d1146221d
+scheda: ist-cpp-istruzione-dibattimentale
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|111/1970, pronuncia:Corte costituzionale|197/2009, pronuncia:Corte di Cassazione — penale|29378/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|111/1970, pronuncia:Corte costituzionale|197/2009, pronuncia:Corte di Cassazione — penale|29378/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Nuove contestazioni
+event_id: 37d90058a64dc49cc3b0
+scheda: ist-cpp-nuove-contestazioni
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|184/2014, pronuncia:Corte di Cassazione — penale|31587/2026, pronuncia:Corte di Cassazione — penale|38080/2026, pronuncia:Corte costituzionale|146/2022, pronuncia:Corte costituzionale|28/2015
+fonti_aggiunte: pronuncia:Corte costituzionale|184/2014, pronuncia:Corte di Cassazione — penale|31587/2026, pronuncia:Corte di Cassazione — penale|38080/2026
+fonti_tolte: pronuncia:Corte costituzionale|146/2022, pronuncia:Corte costituzionale|28/2015
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Sentenza di proscioglimento
+event_id: 7b5447719c5bf9fa77cd
+scheda: ist-cpp-sentenza-di-proscioglimento
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Sentenza di condanna
+event_id: 3c21c7774d93d5f35937
+scheda: ist-cpp-sentenza-di-condanna
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|3/2019, pronuncia:Corte di Cassazione — penale|37634/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|3/2019
+fonti_tolte: pronuncia:Corte di Cassazione — penale|37634/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Decisione sulle questioni civili
+event_id: b6ac510f61ad7d19f483
+scheda: ist-cpp-decisione-sulle-questioni-civili
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|234/1976, pronuncia:Corte di Cassazione — civile|25298/2026, pronuncia:Corte di Cassazione — penale|33614/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|234/1976, pronuncia:Corte di Cassazione — civile|25298/2026, pronuncia:Corte di Cassazione — penale|33614/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Citazione diretta a giudizio
+event_id: c9e50f0f6f55ac835295
+scheda: ist-cpp-citazione-diretta-a-giudizio
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|166/2024, pronuncia:Corte di Cassazione — penale|37530/2026, pronuncia:Corte costituzionale|183/2003
+fonti_aggiunte: pronuncia:Corte costituzionale|166/2024, pronuncia:Corte di Cassazione — penale|37530/2026
+fonti_tolte: pronuncia:Corte costituzionale|183/2003
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Dibattimento (c.p.p., artt. 559-567)
+event_id: 8090d5752681645b530e
+scheda: ist-cpp-dibattimento
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Impugnazioni: disposizioni generali (c.p.p., artt. 568-592)
+event_id: 3f534e23579fd0d09022
+scheda: ist-cpp-impugnazioni-disposizioni-generali
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|33614/2026, pronuncia:Corte di Cassazione — penale|40661/2026, pronuncia:Corte costituzionale|114/2016, pronuncia:Corte di Cassazione — penale|39081/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|33614/2026, pronuncia:Corte di Cassazione — penale|40661/2026
+fonti_tolte: pronuncia:Corte costituzionale|114/2016, pronuncia:Corte di Cassazione — penale|39081/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Appello (impugnazioni)
+event_id: 0274a864a21c1684ef36
+scheda: ist-cpp-appello-impugnazioni
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|40491/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|40491/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ricorso per cassazione: disposizioni generali
+event_id: bf661b5ea40e8f8e3f8d
+scheda: ist-cpp-ricorso-per-cassazione-disposizioni-generali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|40560/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|40560/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Procedimento (ricorso per cassazione)
+event_id: 479962698fa1500a9ba0
+scheda: ist-cpp-procedimento-ricorso-per-cassazione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|40705/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|40705/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Sentenza (ricorso per cassazione)
+event_id: 263854305677f2ef8ed2
+scheda: ist-cpp-sentenza-ricorso-per-cassazione
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|132/2026, pronuncia:Corte costituzionale|32/2007
+fonti_tolte: pronuncia:Corte costituzionale|132/2026, pronuncia:Corte costituzionale|32/2007
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Rimedi per l'esecuzione delle decisioni della Corte europea dei diritti dell'uomo
+event_id: f59dc080fb59971b4c4b
+scheda: ist-cpp-rimedi-per-l-esecuzione-delle-decisioni-della-corte-europea-dei-di
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Revisione (c.p.p., artt. 629-647)
+event_id: 057c1d133618b733c309
+scheda: ist-cpp-revisione
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Giudicato (c.p.p., artt. 648-654)
+event_id: de943355a9b23b5ad52e
+scheda: ist-cpp-giudicato
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|28647/2026, pronuncia:Corte di Cassazione — penale|27100/2026, pronuncia:Corte di Cassazione — penale|40619/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|28647/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|27100/2026, pronuncia:Corte di Cassazione — penale|40619/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Esecuzione dei provvedimenti giurisdizionali
+event_id: 374421fe142dc8c11575
+scheda: ist-cpp-esecuzione-dei-provvedimenti-giurisdizionali
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|203/2026, pronuncia:Corte costituzionale|68/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|203/2026, pronuncia:Corte costituzionale|68/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Giudice dell'esecuzione
+event_id: 1f78c7a9f17ed60ef7d4
+scheda: ist-cpp-giudice-dell-esecuzione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|39123/2026, pronuncia:Corte di Cassazione — penale|39327/2026, pronuncia:Corte di Cassazione — penale|40213/2026, pronuncia:Corte di Cassazione — penale|40602/2026, pronuncia:Corte di Cassazione — penale|40472/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|39123/2026, pronuncia:Corte di Cassazione — penale|39327/2026, pronuncia:Corte di Cassazione — penale|40213/2026, pronuncia:Corte di Cassazione — penale|40602/2026
+fonti_tolte: pronuncia:Corte di Cassazione — penale|40472/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Magistratura di sorveglianza
+event_id: b74f860f605dd2ae4bb2
+scheda: ist-cpp-magistratura-di-sorveglianza
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|73/2020, pronuncia:Corte costituzionale|97/2015
+fonti_aggiunte: pronuncia:Corte costituzionale|73/2020
+fonti_tolte: pronuncia:Corte costituzionale|97/2015
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Procedimento (estradizione per l'estero)
+event_id: ac30279b86f79ddc0af4
+scheda: ist-cpp-procedimento-estradizione-per-l-estero
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|9195/2026, pronuncia:Corte costituzionale|183/1983, pronuncia:Corte di Cassazione — penale|26195/2025
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|9195/2026
+fonti_tolte: pronuncia:Corte costituzionale|183/1983, pronuncia:Corte di Cassazione — penale|26195/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Giurisdizione amministrativa
+event_id: 7231e259c70805baf32f
+scheda: ist-cpa-giurisdizione-amministrativa
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|39/2026, pronuncia:Corte di Cassazione — civile|24843/2026, pronuncia:Corte di Cassazione — civile|25141/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|39/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|24843/2026, pronuncia:Corte di Cassazione — civile|25141/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Competenza (principi e organi della giurisdizione amministrativa)
+event_id: acfc23511246cb0e1d45
+scheda: ist-cpa-competenza-principi-e-organi-della-giurisdizione-amministrativa
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Parti e difensori
+event_id: db9fe705230b3f21d4f7
+scheda: ist-cpa-parti-e-difensori
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Contraddittorio e intervento
+event_id: dfdca3564ddcb9a62474
+scheda: ist-cpa-contraddittorio-e-intervento
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Azioni di cognizione
+event_id: bce39641d0249c878fc3
+scheda: ist-cpa-azioni-di-cognizione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|49/2011
+fonti_aggiunte: pronuncia:Corte costituzionale|49/2011
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Pronunce giurisdizionali
+event_id: ee0d2b66a96a256cecb0
+scheda: ist-cpa-pronunce-giurisdizionali
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|119/2021, pronuncia:CdS GIURISDIZIONALE - ROMA|202604576/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|119/2021
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202604576/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ricorso e costituzione delle parti
+event_id: 441ff6b55edff5b3e119
+scheda: ist-cpa-ricorso-e-costituzione-delle-parti
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Abbreviazione, proroga e sospensione dei termini
+event_id: 1a757ab674f220af7f92
+scheda: ist-cpa-abbreviazione-proroga-e-sospensione-dei-termini
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Procedimento cautelare
+event_id: 211225d66418f6a1d727
+scheda: ist-cpa-procedimento-cautelare
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|15/2022
+fonti_aggiunte: pronuncia:Corte costituzionale|15/2022
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ammissione e assunzione delle prove
+event_id: ccc6b78eb6410d7979f5
+scheda: ist-cpa-ammissione-e-assunzione-delle-prove
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Sospensione e interruzione del processo
+event_id: 4f0d09db6a5549c570ad
+scheda: ist-cpa-sospensione-e-interruzione-del-processo
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Estinzione e improcedibilità
+event_id: dde3f96d14f5d85c2cae
+scheda: ist-cpa-estinzione-e-improcedibilita
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Sentenza (processo amministrativo di primo grado)
+event_id: 7ec2e1dcd7a99a673709
+scheda: ist-cpa-sentenza-processo-amministrativo-di-primo-grado
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Impugnazioni in generale
+event_id: bd00cb8aecc0347fce71
+scheda: ist-cpa-impugnazioni-in-generale
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Appello (impugnazioni)
+event_id: c1977c2059f4d8287030
+scheda: ist-cpa-appello-impugnazioni
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|5874/2023
+fonti_tolte: pronuncia:Corte di Cassazione — civile|5874/2023
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Revocazione (impugnazioni)
+event_id: 5570dc54b31cf3b97871
+scheda: ist-cpa-revocazione-impugnazioni
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Opposizione di terzo (impugnazioni)
+event_id: cc9a8aed4090003b810a
+scheda: ist-cpa-opposizione-di-terzo-impugnazioni
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ricorso per cassazione
+event_id: 7599e88f540c6abc9167
+scheda: ist-cpa-ricorso-per-cassazione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202501199/2025
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202501199/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Rito in materia di accesso ai documenti amministrativi
+event_id: dcb60b5859881dcae0d9
+scheda: ist-cpa-rito-in-materia-di-accesso-ai-documenti-amministrativi
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Tutela contro l'inerzia della pubblica amministrazione
+event_id: c7cc460bbe6c0ef5fa88
+scheda: ist-cpa-tutela-contro-l-inerzia-della-pubblica-amministrazione
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Procedimento di ingiunzione
+event_id: c6d1751e15e6019a8afd
+scheda: ist-cpa-procedimento-di-ingiunzione
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Riti abbreviati relativi a speciali controversie
+event_id: 2b0ee57846746e2fb5d7
+scheda: ist-cpa-riti-abbreviati-relativi-a-speciali-controversie
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Pratiche commerciali scorrette
+event_id: 1f85f5bde62f55043ca8
+scheda: ist-dlgs206-pratiche-commerciali-scorrette
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Pratiche commerciali ingannevoli
+event_id: 0b93b76f23bdea11fdc9
+scheda: ist-dlgs206-pratiche-commerciali-ingannevoli
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Pratiche commerciali aggressive
+event_id: 27182db8c32bf32b66e8
+scheda: ist-dlgs206-pratiche-commerciali-aggressive
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Contratti del consumatore in generale
+event_id: 364cf8abf1e878844d40
+scheda: ist-dlgs206-contratti-del-consumatore-in-generale
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Diritti dei consumatori nei contratti
+event_id: c03d9a5330e3e0ff206f
+scheda: ist-dlgs206-diritti-dei-consumatori-nei-contratti
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Informazioni precontrattuali per il consumatore e diritto di recesso nei contratti a distanza e nei contratti negoziati fuori dei locali commerciali
+event_id: 85bd6a175c18270e8b89
+scheda: ist-dlgs206-informazioni-precontrattuali-per-il-consumatore-e-diritto-di-r
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Commercializzazione a distanza di servizi finanziari ai consumatori
+event_id: b98a24e7dbf3b8b262eb
+scheda: ist-dlgs206-commercializzazione-a-distanza-di-servizi-finanziari-ai-consum
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Altri diritti del consumatore
+event_id: 24be385792986f5e3a64
+scheda: ist-dlgs206-altri-diritti-del-consumatore
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Diritti dei consumatori nei contratti: disposizioni generali
+event_id: 9d233cf48a531f9b1b56
+scheda: ist-dlgs206-diritti-dei-consumatori-nei-contratti-disposizioni-generali
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Contratti di multiproprietà, contratti relativi ai prodotti per le vacanze di lungo termine, contratti di rivendita e di scambio
+event_id: 35e8084a6387d2e1d773
+scheda: ist-dlgs206-contratti-di-multiproprieta-contratti-relativi-ai-prodotti-per
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Sicurezza dei prodotti
+event_id: a27d1d3380ed43858939
+scheda: ist-dlgs206-sicurezza-dei-prodotti
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Responsabilità per danno da prodotti difettosi
+event_id: 0ae67acf0f876ca26d61
+scheda: ist-dlgs206-responsabilita-per-danno-da-prodotti-difettosi
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Riparazione dei beni
+event_id: cc7634adce1d9a6a111f
+scheda: ist-dlgs206-riparazione-dei-beni
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Contratti di fornitura di contenuto digitale e di servizi digitali
+event_id: 11486facb93710a56749
+scheda: ist-dlgs206-contratti-di-fornitura-di-contenuto-digitale-e-di-servizi-digi
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Risoluzione extragiudiziale delle controversie
+event_id: 8a2b3699c2ad84e8c43c
+scheda: ist-dlgs206-risoluzione-extragiudiziale-delle-controversie
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ambito di applicazione e definizioni
+event_id: a49054dd2886eb18dec6
+scheda: ist-ccii-ambito-di-applicazione-e-definizioni
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Principi di carattere processuale
+event_id: e912579905529dc951cf
+scheda: ist-ccii-principi-di-carattere-processuale
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Composizione negoziata della crisi
+event_id: 1117ea5374f61a8371aa
+scheda: ist-ccii-composizione-negoziata-della-crisi
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Concordato semplificato per la liquidazione del patrimonio all'esito della composizione negoziata
+event_id: a8d43f5cc30879b5fc26
+scheda: ist-ccii-concordato-semplificato-per-la-liquidazione-del-patrimonio-all-es
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Segnalazioni per la anticipata emersione della crisi e programma informatico di verifica della sostenibilità del debito e di elaborazione di piani di rateizzazione
+event_id: fca5e83f74ecca0e257a
+scheda: ist-ccii-segnalazioni-per-la-anticipata-emersione-della-crisi-e-programma
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Competenza (procedimento per la regolazione giudiziale della crisi e insolvenza)
+event_id: 2f985bb4db1329d2eb3d
+scheda: ist-ccii-competenza-procedimento-per-la-regolazione-giudiziale-della-crisi
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Iniziativa per l'accesso agli strumenti di regolazione della crisi e insolvenza e alla liquidazione giudiziale
+event_id: e3e10314d93e89f06f66
+scheda: ist-ccii-iniziativa-per-l-accesso-agli-strumenti-di-regolazione-della-cris
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Procedimento unitario per l'accesso agli strumenti di regolazione della crisi e insolvenza e alla liquidazione giudiziale
+event_id: e7ea9723f5a3d2822fa2
+scheda: ist-ccii-procedimento-unitario-per-l-accesso-agli-strumenti-di-regolazione
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|26893/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|26893/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Misure cautelari e protettive
+event_id: 3c9fb3bb2401dd374ddf
+scheda: ist-ccii-misure-cautelari-e-protettive
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Piano attestato di risanamento
+event_id: 106de308fa5a3b4b7cc2
+scheda: ist-ccii-piano-attestato-di-risanamento
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Accordi di ristrutturazione, convenzione di moratoria e accordi su crediti tributari e contributivi
+event_id: 12f599b9e7b7411a115c
+scheda: ist-ccii-accordi-di-ristrutturazione-convenzione-di-moratoria-e-accordi-su
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Piano di ristrutturazione soggetto a omologazione
+event_id: d59ba7351e9da2ca6066
+scheda: ist-ccii-piano-di-ristrutturazione-soggetto-a-omologazione
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Procedure di composizione delle crisi da sovraindebitamento: disposizioni di carattere generale
+event_id: 9633ea0781a724b8883d
+scheda: ist-ccii-procedure-di-composizione-delle-crisi-da-sovraindebitamento-dispo
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Concordato minore
+event_id: 6722ac8046c3f68dcdb8
+scheda: ist-ccii-concordato-minore
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Finalità e contenuti del concordato preventivo
+event_id: 445c2f6091591b50197c
+scheda: ist-ccii-finalita-e-contenuti-del-concordato-preventivo
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Effetti del concordato preventivo
+event_id: 803723c69fc52aaafdd9
+scheda: ist-ccii-effetti-del-concordato-preventivo
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Voto nel concordato preventivo
+event_id: 6e760040d7fab2995111
+scheda: ist-ccii-voto-nel-concordato-preventivo
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Omologazione del concordato preventivo
+event_id: 7b4cede642d60976da66
+scheda: ist-ccii-omologazione-del-concordato-preventivo
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Strumenti di regolazione della crisi e insolvenza delle società
+event_id: 789014f9a4d9b86b3f6c
+scheda: ist-ccii-strumenti-di-regolazione-della-crisi-e-dell-insolvenza-delle-soci
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Presupposti della liquidazione giudiziale e organi preposti
+event_id: 3a3de4fc53d45d68715d
+scheda: ist-ccii-presupposti-della-liquidazione-giudiziale-e-organi-preposti
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Effetti dell'apertura della liquidazione giudiziale per il debitore
+event_id: 356e862c4e6d450e9ba8
+scheda: ist-ccii-effetti-dell-apertura-della-liquidazione-giudiziale-per-il-debito
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Effetti dell'apertura della liquidazione giudiziale per i creditori
+event_id: 3387057b665b8ac9ad91
+scheda: ist-ccii-effetti-dell-apertura-della-liquidazione-giudiziale-per-i-credito
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Effetti della liquidazione giudiziale sugli atti pregiudizievoli ai creditori
+event_id: 67c381e73faa11163be3
+scheda: ist-ccii-effetti-della-liquidazione-giudiziale-sugli-atti-pregiudizievoli
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Effetti della liquidazione giudiziale sui rapporti giuridici pendenti
+event_id: 096bc14cbb3b6a2affaf
+scheda: ist-ccii-effetti-della-liquidazione-giudiziale-sui-rapporti-giuridici-pend
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Accertamento del passivo e diritti dei terzi sui beni compresi nella liquidazione giudiziale
+event_id: 6980f902d8e2cdf06b2a
+scheda: ist-ccii-accertamento-del-passivo-e-dei-diritti-dei-terzi-sui-beni-compres
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Ripartizione dell'attivo
+event_id: 88441d8e18b6176c36cc
+scheda: ist-ccii-ripartizione-dell-attivo
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Cessazione della procedura di liquidazione giudiziale
+event_id: 3950bffcd87f5e04ac8f
+scheda: ist-ccii-cessazione-della-procedura-di-liquidazione-giudiziale
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Liquidazione controllata del sovraindebitato
+event_id: 49c055c911de1f2c5078
+scheda: ist-ccii-liquidazione-controllata-del-sovraindebitato
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Disposizioni generali in materia di esdebitazione
+event_id: 6a4721848f249e576435
+scheda: ist-ccii-disposizioni-generali-in-materia-di-esdebitazione
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Disposizioni in materia di esdebitazione nella liquidazione giudiziale
+event_id: c6fc104a30fa736c4c07
+scheda: ist-ccii-disposizioni-in-materia-di-esdebitazione-nella-liquidazione-giudi
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Procedimento (liquidazione coatta amministrativa)
+event_id: 6384d0f82bcab21b6fd4
+scheda: ist-ccii-procedimento-liquidazione-coatta-amministrativa
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Reati commessi dall'imprenditore in liquidazione giudiziale
+event_id: 20a8d78c69cab50a277e
+scheda: ist-ccii-reati-commessi-dall-imprenditore-in-liquidazione-giudiziale
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Reati commessi da persone diverse dall'imprenditore in liquidazione giudiziale
+event_id: 91b2dbdb46f0e8931d35
+scheda: ist-ccii-reati-commessi-da-persone-diverse-dall-imprenditore-in-liquidazio
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Disposizioni applicabili nel caso di concordato preventivo, accordi di ristrutturazione dei debiti, piani attestati e liquidazione coatta amministrativa
+event_id: b7a411522080c219fe7b
+scheda: ist-ccii-disposizioni-applicabili-nel-caso-di-concordato-preventivo-accord
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Garanzie in favore degli acquirenti di immobili da costruire
+event_id: 0f2224e689b0a96b6300
+scheda: ist-ccii-garanzie-in-favore-degli-acquirenti-di-immobili-da-costruire
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Credito fondiario e alle opere pubbliche
+event_id: bd8e8f36ae46988fbbd1
+scheda: ist-tub-credito-fondiario-e-alle-opere-pubbliche
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Assegni circolari e decreto ingiuntivo
+event_id: 0dae206d626666cad04b
+scheda: ist-tub-assegni-circolari-e-decreto-ingiuntivo
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Operazioni e servizi bancari e finanziari
+event_id: d607e2c8cbebbe50257d
+scheda: ist-tub-operazioni-e-servizi-bancari-e-finanziari
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|18741/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|18741/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Credito immobiliare ai consumatori
+event_id: 74a812e6582c1a18bac9
+scheda: ist-tub-credito-immobiliare-ai-consumatori
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Credito ai consumatori
+event_id: b431a789a7646a9aa82d
+scheda: ist-tub-credito-ai-consumatori
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|9543/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|9543/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Servizi di pagamento
+event_id: b0818e8bf57077823c1e
+scheda: ist-tub-servizi-di-pagamento
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Svolgimento dei servizi e attività
+event_id: 2d7a6b4d124b52a8db7d
+scheda: ist-tuf-svolgimento-dei-servizi-e-delle-attivita
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Disciplina dell'offerta fuori sede e vigilanza sui consulenti finanziari
+event_id: fac8ad5e4ba77d0c1dfd
+scheda: ist-tuf-disciplina-dell-offerta-fuori-sede-e-della-vigilanza-sui-consulent
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Tutela degli investitori
+event_id: 73c48832815fc8f462ce
+scheda: ist-tuf-tutela-degli-investitori
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Diritti dei soci
+event_id: 13b110c59d4ec76229f1
+scheda: ist-tuf-diritti-dei-soci
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Principi (d.lgs. 196/2003, artt. 2-ter-2-decies)
+event_id: 8e973c9fb502fba5e974
+scheda: ist-privacy-principi
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Disposizioni in materia di diritti dell'interessato
+event_id: 0adeba8b6c77fa814041
+scheda: ist-privacy-disposizioni-in-materia-di-diritti-dell-interessato
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Controllo a distanza, lavoro agile e telelavoro
+event_id: af49e487ad68d9f5a667
+scheda: ist-privacy-controllo-a-distanza-lavoro-agile-e-telelavoro
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Servizi di comunicazione elettronica
+event_id: 8c89c6650a38580a12e3
+scheda: ist-privacy-servizi-di-comunicazione-elettronica
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Giornalismo, libertà di informazione e di espressione: profili generali
+event_id: ed3b126c25eeb45a9a19
+scheda: ist-privacy-giornalismo-liberta-di-informazione-e-di-espressione-profili-g
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Tutela giurisdizionale
+event_id: acbf49ffa412776096e2
+scheda: ist-privacy-tutela-giurisdizionale
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|164/2022
+fonti_aggiunte: pronuncia:Corte costituzionale|164/2022
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Illeciti penali
+event_id: 35e65614efde8b8dcb33
+scheda: ist-privacy-illeciti-penali
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Guida dei veicoli e conduzione degli animali
+event_id: c4f656148074de9ea838
+scheda: ist-dlgs285-guida-dei-veicoli-e-conduzione-degli-animali
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Norme di comportamento
+event_id: 4b9462de8544d67b1888
+scheda: ist-dlgs285-norme-di-comportamento
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|113/2015
+fonti_aggiunte: pronuncia:Corte costituzionale|113/2015
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Guida sotto l'influenza dell'alcool
+event_id: fd6adace791fa2663eff
+scheda: ist-dlgs285-guida-sotto-l-influenza-dell-alcool
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Illeciti amministrativi importanti sanzioni amministrative pecuniarie ed applicazione di queste ultime
+event_id: cd8cc80a23a277797586
+scheda: ist-dlgs285-illeciti-amministrativi-importanti-sanzioni-amministrative-pec
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|2857/2026, pronuncia:Corte di Cassazione — civile|16210/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|2857/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|16210/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Sanzioni amministrative accessorie a sanzioni amministrative pecuniarie
+event_id: 654d07e8dbd8ed6923b0
+scheda: ist-dlgs285-sanzioni-amministrative-accessorie-a-sanzioni-amministrative-p
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Sanzioni amministrative accessorie a sanzioni penali
+event_id: cd4df9573cef4a6ddf2d
+scheda: ist-dlgs285-sanzioni-amministrative-accessorie-a-sanzioni-penali
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — penale|40806/2025, pronuncia:Corte costituzionale|266/2011, pronuncia:Corte di Cassazione — civile|16612/2022
+fonti_aggiunte: pronuncia:Corte di Cassazione — penale|40806/2025
+fonti_tolte: pronuncia:Corte costituzionale|266/2011, pronuncia:Corte di Cassazione — civile|16612/2022
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Disposizioni sull'ingresso e il soggiorno
+event_id: 5f1507060d83f4fc41a2
+scheda: ist-dlgs286-disposizioni-sull-ingresso-e-il-soggiorno
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|22869/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|22869/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Controllo delle frontiere, respingimento ed espulsione
+event_id: a08f3c4c91ec3b8c7247
+scheda: ist-dlgs286-controllo-delle-frontiere-respingimento-ed-espulsione
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202501615/2025
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202501615/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Disposizioni di carattere umanitario
+event_id: 4dddaf944dc5d897b8d1
+scheda: ist-dlgs286-disposizioni-di-carattere-umanitario
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte costituzionale|260/2009
+fonti_aggiunte: pronuncia:Corte costituzionale|260/2009
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Disciplina del lavoro
+event_id: 35b74733d0b3580faeeb
+scheda: ist-dlgs286-disciplina-del-lavoro
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Diritto all'unità familiare e tutela dei minori
+event_id: 441cdd609b99c8161879
+scheda: ist-dlgs286-diritto-all-unita-familiare-e-tutela-dei-minori
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|22027/2023
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|22027/2023
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Disposizioni sull'integrazione sociale, sulle discriminazioni e istituzione del fondo per le politiche migratorie
+event_id: e9d6a28f96458e1b158b
+scheda: ist-dlgs286-disposizioni-sull-integrazione-sociale-sulle-discriminazioni-e
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Uffici, piante organiche, mobilità e accessi
+event_id: 8ed04a4ded6e07f17a52
+scheda: ist-dlgs165-uffici-piante-organiche-mobilita-e-accessi
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|25/2021, pronuncia:Corte costituzionale|5/2022, pronuncia:Corte di Cassazione — civile|28820/2026, pronuncia:Corte di Cassazione — civile|29294/2026, pronuncia:Corte costituzionale|322/2005, pronuncia:Corte di Cassazione — civile|25711/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|25/2021, pronuncia:Corte costituzionale|5/2022, pronuncia:Corte di Cassazione — civile|28820/2026, pronuncia:Corte di Cassazione — civile|29294/2026
+fonti_tolte: pronuncia:Corte costituzionale|322/2005, pronuncia:Corte di Cassazione — civile|25711/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Contrattazione collettiva e rappresentatività sindacale
+event_id: c0b67115b7f20e7c9931
+scheda: ist-dlgs165-contrattazione-collettiva-e-rappresentativita-sindacale
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|26/2024, pronuncia:Corte costituzionale|155/2023
+fonti_aggiunte: pronuncia:Corte costituzionale|26/2024
+fonti_tolte: pronuncia:Corte costituzionale|155/2023
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Rapporto di lavoro
+event_id: d32f21cedddec5b6572b
+scheda: ist-dlgs165-rapporto-di-lavoro
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|22/2024, pronuncia:Corte di Cassazione — civile|28818/2026, pronuncia:Corte di Cassazione — civile|23816/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|22/2024, pronuncia:Corte di Cassazione — civile|28818/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|23816/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Giurisdizione (d.lgs. 165/2001, artt. 63-66)
+event_id: 8727452bc15bd83262d6
+scheda: ist-dlgs165-giurisdizione
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|81/2010, pronuncia:CdS GIURISDIZIONALE - ROMA|202605490/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|81/2010
+fonti_tolte: pronuncia:CdS GIURISDIZIONALE - ROMA|202605490/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Giudice tributario e suoi ausiliari
+event_id: 49cdc9093e1d72c91af5
+scheda: ist-dlgs546-giudice-tributario-e-suoi-ausiliari
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28475/2026, pronuncia:Corte di Cassazione — civile|25632/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|28475/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|25632/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Parti e loro rappresentanza e assistenza in giudizio
+event_id: 793beb7a40f70c9b291c
+scheda: ist-dlgs546-parti-e-della-loro-rappresentanza-e-assistenza-in-giudizio
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|27904/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|27904/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Forma degli atti
+event_id: 3abfb108bf7fbd67f253
+scheda: ist-dlgs546-forma-degli-atti
+status: completato
+revision: 3 -> 4
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Introduzione del giudizio
+event_id: ee4b8393e98bb227f0bf
+scheda: ist-dlgs546-introduzione-del-giudizio
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|36/2025
+fonti_aggiunte: pronuncia:Corte costituzionale|36/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | L'esame preliminare del ricorso
+event_id: 8197e4115ddd4365bd58
+scheda: ist-dlgs546-l-esame-preliminare-del-ricorso
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|2642/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|2642/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | La trattazione della controversia
+event_id: 3d8f8958f56408e02832
+scheda: ist-dlgs546-la-trattazione-della-controversia
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|260/1998, pronuncia:Corte di Cassazione — civile|28561/2026
+fonti_aggiunte: pronuncia:Corte costituzionale|260/1998, pronuncia:Corte di Cassazione — civile|28561/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | La decisione della controversia
+event_id: 9c9b760164d7d35d3112
+scheda: ist-dlgs546-la-decisione-della-controversia
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|27904/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|27904/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Sospensione, interruzione ed estinzione del processo
+event_id: ec28b3ab82f9bb291f14
+scheda: ist-dlgs546-sospensione-interruzione-ed-estinzione-del-processo
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|368/1998
+fonti_aggiunte: pronuncia:Corte costituzionale|368/1998
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | I procedimenti cautelare e conciliativo
+event_id: 09593ad96825c0cd6e1d
+scheda: ist-dlgs546-i-procedimenti-cautelare-e-conciliativo
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|264/2017
+fonti_tolte: pronuncia:Corte costituzionale|264/2017
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Le impugnazioni in generale
+event_id: 26c8bc5fe4f0110268fb
+scheda: ist-dlgs546-le-impugnazioni-in-generale
+status: completato
+revision: 4 -> 5
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Il giudizio di appello davanti alla corte di giustizia tributaria di secondo grado
+event_id: a673cb3c69adb24e1d86
+scheda: ist-dlgs546-il-giudizio-di-appello-davanti-alla-corte-di-giustizia-tributa
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|36/2025
+fonti_aggiunte: pronuncia:Corte costituzionale|36/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Il ricorso per cassazione
+event_id: 24016130f7a3aca4db4b
+scheda: ist-dlgs546-il-ricorso-per-cassazione
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | La revocazione
+event_id: 09d698a2f2d1efe04d32
+scheda: ist-dlgs546-la-revocazione
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|28911/2026, pronuncia:Corte costituzionale|189/2024
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|28911/2026
+fonti_tolte: pronuncia:Corte costituzionale|189/2024
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | L'esecuzione delle sentenze delle corti di giustizia tributaria di primo e secondo grado
+event_id: b8ab0f2a26021f782ead
+scheda: ist-dlgs546-l-esecuzione-delle-sentenze-delle-corti-di-giustizia-tributari
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|27385/2026, pronuncia:Corte di Cassazione — civile|29135/2026, pronuncia:Corte costituzionale|441/2005, pronuncia:Corte di Cassazione — civile|29660/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|27385/2026, pronuncia:Corte di Cassazione — civile|29135/2026
+fonti_tolte: pronuncia:Corte costituzionale|441/2005, pronuncia:Corte di Cassazione — civile|29660/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Procedimento di mediazione
+event_id: 6474828b4d42ad22c377
+scheda: ist-dlgs28-procedimento-di-mediazione
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|98/2014
+fonti_tolte: pronuncia:Corte costituzionale|98/2014
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Disposizioni sul patrocinio a spese dello Stato nella mediazione civile e commerciale
+event_id: a0762bfcbd07224b2080
+scheda: ist-dlgs28-disposizioni-sul-patrocinio-a-spese-dello-stato-nella-mediazion
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Locazione di immobili urbani adibiti ad uso di abitazione
+event_id: 99e2573055eb4c0a195c
+scheda: ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-di-abitazione
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|16285/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|16285/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Locazione di immobili urbani adibiti ad uso diverso da quello di abitazione
+event_id: 113a88f84fc99c867dbc
+scheda: ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-diverso-da-quello-di
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|108/1986, pronuncia:Corte costituzionale|348/1998, pronuncia:Corte di Cassazione — civile|25727/2026
+fonti_tolte: pronuncia:Corte costituzionale|108/1986, pronuncia:Corte costituzionale|348/1998, pronuncia:Corte di Cassazione — civile|25727/2026
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Disposizioni processuali
+event_id: d802a7c8dc49d81b66b8
+scheda: ist-l392-disposizioni-processuali
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|23658/2025
+fonti_tolte: pronuncia:Corte di Cassazione — civile|23658/2025
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Disposizioni finali (l. 392/1978)
+event_id: 8ad413fa554a332c20ff
+scheda: ist-l392-disposizioni-finali-l-392-1978
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|308/1987
+fonti_tolte: pronuncia:Corte costituzionale|308/1987
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Locazione di immobili adibiti ad uso abitativo
+event_id: 9ffdf25447d97c7b504d
+scheda: ist-l431-locazione-di-immobili-adibiti-ad-uso-abitativo
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Contratti di locazione stipulati in base ad accordi definiti in sede locale
+event_id: e24d976be7a9b0883f34
+scheda: ist-l431-contratti-di-locazione-stipulati-in-base-ad-accordi-definiti-in-s
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Esecuzione dei provvedimenti di rilascio degli immobili adibiti ad uso abitativo
+event_id: e8246b08408446bdca57
+scheda: ist-l431-esecuzione-dei-provvedimenti-di-rilascio-degli-immobili-adibiti-a
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] aggiornamento | Disposizioni finali (l. 431/1998)
+event_id: b6dab8e92481b9bf06bd
+scheda: ist-l431-disposizioni-finali-l-431-1998
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:54:31+01:00] controllo | passaggio di controllo
+event_id: 8b6659a74a6b3d183462
+status: completato
+generate: 0
+aggiornate: 781
+rinominate: 0
+invariate: 0
+ritirate: 0
+schede: 781
+
+## [2026-11-26T05:55:35+01:00] aggiornamento | Ricorso del dipendente pubblico al giudice del lavoro (art. 63 d.lgs. 165/2001)
+event_id: 5957275b94801e7b1be7
+scheda: ist-ricorso-dipendente-pubblico
+status: completato
+revision: 19 -> 20
+motivo: fonti cambiate: pronuncia:Corte costituzionale|81/2010
+fonti_tolte: pronuncia:Corte costituzionale|81/2010
+
+## [2026-11-26T05:55:35+01:00] aggiornamento | Carta del docente per i supplenti
+event_id: e5ef3a170db9dbfc201f
+scheda: ist-carta-docente
+status: completato
+revision: 19 -> 20
+motivo: fonti cambiate: pronuncia:Corte costituzionale|81/2010
+fonti_tolte: pronuncia:Corte costituzionale|81/2010
+
+## [2026-11-26T05:55:35+01:00] aggiornamento | Esibizione delle prove
+event_id: b7aad6b2cf1e44952f4b
+scheda: ist-cpc-esibizione-delle-prove
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|35/2002
+fonti_tolte: pronuncia:Corte costituzionale|35/2002
+
+## [2026-11-26T05:55:35+01:00] aggiornamento | Persona offesa dal reato (reo e persona offesa dal reato)
+event_id: ea1ff62d951fbe8a6f40
+scheda: ist-cp-persona-offesa-dal-reato-reo-e-della-persona-offesa-dal-reato
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:55:35+01:00] aggiornamento | Estinzione della pena
+event_id: afe48232a71f2494b69d
+scheda: ist-cp-estinzione-della-pena
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:55:35+01:00] aggiornamento | Norme di comportamento
+event_id: 7036caaeba347539b30c
+scheda: ist-dlgs285-norme-di-comportamento
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|113/2015
+fonti_tolte: pronuncia:Corte costituzionale|113/2015
+
+## [2026-11-26T05:55:35+01:00] aggiornamento | Giurisdizione (d.lgs. 165/2001, artt. 63-66)
+event_id: f4dd49e51809f3fcf1be
+scheda: ist-dlgs165-giurisdizione
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|81/2010
+fonti_tolte: pronuncia:Corte costituzionale|81/2010
+
+## [2026-11-26T05:55:35+01:00] controllo | passaggio di controllo
+event_id: 4e8b2e7d7e447dfa6cc2
+status: completato
+generate: 0
+aggiornate: 7
+rinominate: 0
+invariate: 774
+ritirate: 0
+schede: 781
+
+## [2026-11-26T05:56:57+01:00] aggiornamento | Separazione personale (giudiziale e consensuale)
+event_id: 17d6a6bb3229a264be3e
+scheda: ist-separazione
+status: completato
+revision: 16 -> 17
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:56:57+01:00] aggiornamento | Divorzio (scioglimento e cessazione degli effetti civili)
+event_id: bd542e455e865c485c33
+scheda: ist-divorzio
+status: completato
+revision: 14 -> 15
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:56:57+01:00] aggiornamento | Affidamento e collocamento dei figli (anche nati fuori dal matrimonio)
+event_id: 76d6e62490e1af8b2f9a
+scheda: ist-affidamento
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:56:57+01:00] aggiornamento | Mantenimento dei figli e del coniuge
+event_id: b47172e8bce942675979
+scheda: ist-mantenimento
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:56:57+01:00] aggiornamento | Vizi e difformità nell'appalto
+event_id: 0718a51194a103c73ff9
+scheda: ist-vizi-appalto
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:56:57+01:00] aggiornamento | Responsabilità sanitaria (l. 24/2017)
+event_id: 4d83b5ecc4dfd4bc5d71
+scheda: ist-responsabilita-medica
+status: completato
+revision: 15 -> 16
+motivo: fonti cambiate: pronuncia:Corte costituzionale|87/2021
+fonti_tolte: pronuncia:Corte costituzionale|87/2021
+
+## [2026-11-26T05:56:57+01:00] aggiornamento | Intimazione di sfratto per morosità e citazione per la convalida
+event_id: 996a5aba41446ff9878e
+scheda: ist-sfratto-morosita
+status: completato
+revision: 18 -> 19
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|29253/2024
+fonti_tolte: pronuncia:Corte di Cassazione — civile|29253/2024
+
+## [2026-11-26T05:56:57+01:00] aggiornamento | Licenza e sfratto per finita locazione
+event_id: 6e1138d74c4209b5ed61
+scheda: ist-sfratto-finita-locazione
+status: completato
+revision: 14 -> 15
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|29253/2024
+fonti_tolte: pronuncia:Corte di Cassazione — civile|29253/2024
+
+## [2026-11-26T05:56:57+01:00] aggiornamento | Esecuzione penale e incidente di esecuzione
+event_id: 0f7ef5b93b1c2396c84c
+scheda: ist-esecuzione-penale
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:56:57+01:00] aggiornamento | Esercizio della responsabilità genitoriale a seguito di separazione, scioglimento, cessazione degli effetti civili, annullamento, nullità del matrimonio ovvero all'esito di procedimenti relativi ai figli nati fuori del matrimonio
+event_id: 1a79c0411aae90b595ca
+scheda: ist-cc-esercizio-della-responsabilita-genitoriale-a-seguito-di-separazione
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:56:57+01:00] aggiornamento | Appalto (c.c., artt. 1655-1677-bis)
+event_id: 99b54cf36128235ae0b6
+scheda: ist-cc-appalto
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:56:57+01:00] aggiornamento | Rapporto di lavoro: disposizioni finali
+event_id: 416c22b310618b26ed71
+scheda: ist-cc-rapporto-di-lavoro-disposizioni-finali
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:56:57+01:00] aggiornamento | Lavoro autonomo: disposizioni generali
+event_id: f5ec94378bd7dd1ff4a5
+scheda: ist-cc-lavoro-autonomo-disposizioni-generali
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:56:57+01:00] aggiornamento | Modificazioni della competenza per ragione di connessione
+event_id: 67f224c2efe7bd7b8b03
+scheda: ist-cpc-modificazioni-della-competenza-per-ragione-di-connessione
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|232/2004
+fonti_tolte: pronuncia:Corte costituzionale|232/2004
+
+## [2026-11-26T05:56:57+01:00] aggiornamento | Responsabilità delle parti per le spese e per i danni processuali
+event_id: d163613be4d94735f3b7
+scheda: ist-cpc-responsabilita-delle-parti-per-le-spese-e-per-i-danni-processuali
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte costituzionale|64/2024
+fonti_tolte: pronuncia:Corte costituzionale|64/2024
+
+## [2026-11-26T05:56:57+01:00] aggiornamento | Esecutorietà e notificazione delle sentenze
+event_id: b099d71ee76a4df93995
+scheda: ist-cpc-esecutorieta-e-della-notificazione-delle-sentenze
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:56:57+01:00] aggiornamento | Interruzione del processo
+event_id: 8f615e7d20c1b8c5037b
+scheda: ist-cpc-interruzione-del-processo
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:56:57+01:00] aggiornamento | Sanzioni civili
+event_id: 4ccb8f6391b43891af03
+scheda: ist-cp-sanzioni-civili
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|98/1998
+fonti_tolte: pronuncia:Corte costituzionale|98/1998
+
+## [2026-11-26T05:56:57+01:00] aggiornamento | Incompatibilità, astensione e ricusazione del giudice
+event_id: 921229eacd2d82bc9efc
+scheda: ist-cpp-incompatibilita-astensione-e-ricusazione-del-giudice
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|1/1965
+fonti_tolte: pronuncia:Corte costituzionale|1/1965
+
+## [2026-11-26T05:56:57+01:00] aggiornamento | Nullità (c.p.p., artt. 177-186)
+event_id: bf12002c6e96d9526fdc
+scheda: ist-cpp-nullita
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:56:57+01:00] aggiornamento | Procedimento per decreto
+event_id: 985ba2c25b0fcba206ee
+scheda: ist-cpp-procedimento-per-decreto
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|3/2019
+fonti_tolte: pronuncia:Corte costituzionale|3/2019
+
+## [2026-11-26T05:56:57+01:00] aggiornamento | Nuove contestazioni
+event_id: 61f53da35aa5388a2494
+scheda: ist-cpp-nuove-contestazioni
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:56:57+01:00] aggiornamento | Sentenza di condanna
+event_id: 9de30984e05418bd01f9
+scheda: ist-cpp-sentenza-di-condanna
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: pronuncia:Corte costituzionale|3/2019
+fonti_tolte: pronuncia:Corte costituzionale|3/2019
+
+## [2026-11-26T05:56:57+01:00] aggiornamento | Esecuzione dei provvedimenti giurisdizionali
+event_id: d1bdc05e65536eb3187b
+scheda: ist-cpp-esecuzione-dei-provvedimenti-giurisdizionali
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T05:56:57+01:00] aggiornamento | L'esecuzione delle sentenze delle corti di giustizia tributaria di primo e secondo grado
+event_id: d6a73c5fb415793095b1
+scheda: ist-dlgs546-l-esecuzione-delle-sentenze-delle-corti-di-giustizia-tributari
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|27385/2026
+fonti_tolte: pronuncia:Corte di Cassazione — civile|27385/2026
+
+## [2026-11-26T05:56:57+01:00] controllo | passaggio di controllo
+event_id: 221bfc854ba27fc26508
+status: completato
+generate: 0
+aggiornate: 25
+rinominate: 0
+invariate: 756
+ritirate: 0
+schede: 781
+
+## [2026-11-26T05:59:28+01:00] aggiornamento | Ricorso del dipendente pubblico al giudice del lavoro (art. 63 d.lgs. 165/2001)
+event_id: 6e50c0592f4a8c9a3fae
+scheda: ist-ricorso-dipendente-pubblico
+status: completato
+revision: 20 -> 21
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|13227/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|13227/2026
+
+## [2026-11-26T05:59:28+01:00] aggiornamento | Difetto di giurisdizione, incompetenza e litispendenza
+event_id: 1046a82610d793e5c43f
+scheda: ist-cpc-difetto-di-giurisdizione-della-incompetenza-e-della-litispendenza
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: pronuncia:Corte di Cassazione — civile|13227/2026
+fonti_aggiunte: pronuncia:Corte di Cassazione — civile|13227/2026
+
+## [2026-11-26T05:59:28+01:00] controllo | passaggio di controllo
+event_id: 58c8ad326edf1c3c8498
+status: completato
+generate: 0
+aggiornate: 2
+rinominate: 0
+invariate: 779
+ritirate: 0
+schede: 781

@@ -1,7 +1,7 @@
 # Segnalazione illegittima in Centrale Rischi o CRIF
 
-- ID: `ist-centrale-rischi` · materia: bancario e finanziario · revisione 8 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-centrale-rischi` · materia: bancario e finanziario · revisione 10 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 2 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** diffida alla banca per la cancellazione; ricorso d'urgenza o azione risarcitoria; reclamo al Garante privacy per i sistemi privati.
 
@@ -42,24 +42,19 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 106, «nelle parti in cui: - prevede che alle estinzioni anticipate dei contratti sottoscritti prima della data di entrata in vigore della legge di conversione del presente decreto continuano ad applicarsi le disposizioni dell'articolo 125-sexies del testo unico di cui al decreto legislativo n. 385 del 1993 e le norme secondarie contenute nelle disposizioni di trasparenza e di vigilanza della Banca d'Italia vigenti alla data della sottoscrizione dei contratti; [e] - limita ai contratti sottoscritti successivamente all'entrata in vigore della legge il principio, espresso nell'art. — _Corte costituzionale, n. 263/2022_ (passaggio letto nel testo integrale della pronuncia)
-- 0894022 del 06.07.2020, la violazione dell’art. 53,comma 1, lett. b) e d) d.lgs. 1 settembre 1993, n. 385 (Testo unico delle leggi in materia bancaria e creditizia, ‘TUB’), della Circolare n. — _Corte di Cassazione — civile, sez. 2, n. 22512/2026_ (passaggio letto nel testo integrale della pronuncia)
-- È stato osservatoche «ai fini del contenimento del rischio creditizio nelle sue diverseconfigurazioni, nonché dell’organizzazione societaria e dei controlliinterni, l’art. 53, lett. b) e d), del d.lgs. n. 385 del 1993 e ledisposizioni attuative dettate con le istruzioni di vigilanza per lebanche, mediante la circolare n. — _Corte di Cassazione — civile, sez. 2, n. 9559/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «ban_segnalazione_centrale_rischi»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Questioni interpretative.
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 13328/2026.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 13328/2026, Corte costituzionale, n. 263/2022, Corte di Cassazione — civile, sez. 2, n. 22512/2026, Corte di Cassazione — civile, sez. 2, n. 9559/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 125 d.lgs. 385/1993 (TUB) (Banche dati) — testo vigente, aggiornamento archivio n.d., versione `cdfa7c60cdb66914` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art125
 - art. 53 d.lgs. 385/1993 (TUB) (Vigilanza regolamentare) — testo vigente, aggiornamento archivio n.d., versione `ee4a8f3df5e597ac` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art53
-- Corte costituzionale, n. 263/2022 (testo integrale) — versione `cc1:b244529f1bc1` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/263
-- Corte di Cassazione — civile, sez. 2, n. 22512/2026 (testo integrale) — versione `15173d3465f6c573` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026222512S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 9559/2026 (testo integrale) — versione `422285ab4956154d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026209559O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -70,3 +65,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|22512/2026
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|263/2022, pronuncia:Corte di Cassazione — civile|22512/2026, pronuncia:Corte di Cassazione — civile|9559/2026
+- r10 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Contratti di fornitura di contenuto digitale e di servizi digitali
 
-- ID: `ist-dlgs206-contratti-di-fornitura-di-contenuto-digitale-e-di-servizi-digi` · materia: consumatori · revisione 4 · ultimo controllo 25/11/2026 13:31
+- ID: `ist-dlgs206-contratti-di-fornitura-di-contenuto-digitale-e-di-servizi-digi` · materia: consumatori · revisione 5 · ultimo controllo 26/11/2026 05:59
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 135-octies d.lgs. 206/2005 (codice del consumo), art. 135-novies d.lgs. 206/2005 (codice del consumo), art. 135-decies d.lgs. 206/2005 (codice del consumo), art. 135-undecies d.lgs. 206/2005 (codice del consumo).
@@ -57,7 +57,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
@@ -90,3 +90,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

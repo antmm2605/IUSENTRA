@@ -1,7 +1,7 @@
 # Udienza preliminare
 
-- ID: `ist-cpp-udienza-preliminare` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 31 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-udienza-preliminare` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 25 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 416 c.p.p., art. 417 c.p.p., art. 418 c.p.p., art. 419 c.p.p..
 
@@ -58,20 +58,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- izzo delle fonti e del materiale di prova presente nelfascicolo processuale.Nel giudizio abbreviato sono utilizzabili, e dunque valorizzabili come prova, leannotazioni e le relazioni di polizia giudiziaria presenti nel fascicolo, che facciano,in tutto od in parte, riferimento al contenuto di atti non ritualmente depositati dalpubblico ministero ex art. 416 cod. proc. pen. (Sez. — _Corte di Cassazione — penale, sez. 5, n. 31460/2026_ (passaggio letto nel testo integrale della pronuncia)
-- né nella richiesta di rinvio a giudizio ex art. 416 cod. proc. pen., sicché anche gli atti d'indagine successivi alla riapertura non erano utilizzabili in questo procedimento, in quanto il provvedimento di riapertura è stato prodotto dal Pubblico Ministero solo il 05/12/2022, allorquando però l'imputato aveva già chiesto ed ottenuto di essere giudicato con rito abbreviato, confidando sulla inutilizzabilità degli a — _Corte di Cassazione — penale, sez. 2, n. 27330/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e quella dell'esercizio dell'azione penale nelle forme ordinarie, prevedendo gli artt. 416 e 552, comma 2, cod. proc. pen., a pena di nullità, l'obbligo del pubblico ministero di notificare l'avviso di conclusione delle indagini e di procedere all'interrogatorio dell'indagato che lo richieda; che all'imputato rinviato a giudizio secondo la procedura prevista dall'art. — _Corte costituzionale, n. 286/2012_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 416 del codice di procedura penale promosso dal Giudice per le indagini preliminari del Tribunale di Varese con ordinanza del 29 novembre 2007, iscritta al n. — _Corte costituzionale, n. 142/2009_ (passaggio letto nel testo integrale della pronuncia)
-- (In motivazione la Corte ha evidenziato la diversità tra l'art. 417 cod. proc. pen. che, per la richiesta di rinvio a giudizio, richiede l'enunciazione dell'addebito "in forma 9chiara e precisa" e l'art. — _Corte di Cassazione — penale, sez. 1, n. 38619/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Orbene, l'art. 417 cod. proc. pen. richiede che, nella richiesta di rinvio a giudizio,l'enunciazione dell'addebito debba essere resa in forma chiara e precisa. — _Corte di Cassazione — penale, sez. 5, n. 16542/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
-- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 3, n. 28817/2026, Corte di Cassazione — penale, sez. 6, n. 26217/2026, Corte costituzionale, n. 192/2020, Corte di Cassazione — penale, sez. 5, n. 45095/2022, Corte costituzionale, n. 146/2009, Corte costituzionale, n. 50/2026.
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 32 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 31460/2026, Corte di Cassazione — penale, sez. 3, n. 28817/2026, Corte di Cassazione — penale, sez. 2, n. 27330/2026, Corte costituzionale, n. 286/2012, Corte costituzionale, n. 142/2009, Corte di Cassazione — penale, sez. 1, n. 38619/2026.
 
 ## Fonti con versione
 - art. 416 c.p.p. (Presentazione della richiesta del pubblico ministero) — testo vigente, aggiornamento archivio n.d., versione `e7cd106bed3ea1f3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art416
@@ -99,12 +94,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 431 c.p.p. (Fascicolo per il dibattimento) — testo vigente, aggiornamento archivio n.d., versione `37d57690c3a6ec64` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art431
 - art. 432 c.p.p. (Trasmissione e custodia del fascicolo per il dibattimento) — testo vigente, aggiornamento archivio n.d., versione `efc705311fd68059` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art432
 - art. 433 c.p.p. (Fascicolo del pubblico ministero) — testo vigente, aggiornamento archivio n.d., versione `87690ec665f77ba3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art433
-- Corte di Cassazione — penale, sez. 5, n. 31460/2026 (testo integrale) — versione `62059c07afc735a5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026531460S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 2, n. 27330/2026 (testo integrale) — versione `9018bf9a171f13fd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026227330S&rows=1&wt=json
-- Corte costituzionale, n. 286/2012 (testo integrale) — versione `cc1:f015208a915b` — https://www.cortecostituzionale.it/scheda-pronuncia/2012/286
-- Corte costituzionale, n. 142/2009 (testo integrale) — versione `cc1:59eac04cfa3c` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/142
-- Corte di Cassazione — penale, sez. 1, n. 38619/2026 (testo integrale) — versione `89a92ae77b8767d3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026138619S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 16542/2026 (testo integrale) — versione `0323d5d0043adf83` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026516542S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -112,3 +101,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|142/2009, pronuncia:Corte costituzionale|286/2012, pronuncia:Corte di Cassazione — penale|16542/2026, pronuncia:Corte di Cassazione — penale|27330/2026, pronuncia:Corte di Cassazione — penale|31460/2026, pronuncia:Corte di Cassazione — penale|38619/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

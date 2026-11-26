@@ -1,7 +1,7 @@
 # Esecuzione degli obblighi di fare e non fare; misure coercitive (artt. 612 e 614-bis)
 
-- ID: `ist-obblighi-fare` · materia: esecuzione · revisione 9 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-obblighi-fare` · materia: esecuzione · revisione 11 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** precetto e ricorso al giudice dell'esecuzione per le modalità dell'esecuzione; misura coercitiva per ogni giorno di ritardo.
 
@@ -39,21 +39,21 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - luogo dell'esecuzione (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-- gna, in funzione di giudice dell'esecuzione, ha sollevato questione di legittimità costituzionale dell'articolo 30-bis del codice di procedura civile, ritenendolo in contrasto con gli articoli 3, 24, 25, 97, 101 e 111 della Costituzione, nella parte in cui assoggetta l'esecuzione forzata, ed in particolare quella per obblighi di fare e non fare ex art. 612 cod. proc. civ., promossa da o contro un magistrato, alla competenza di un giudice diverso da quello di cui all'art. — _Corte costituzionale, n. 444/2002_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Poiché i soggetti soccombenti provvedevano unicamente alpagamento dell’indennità liquidata, senza eseguire le opere direcupero e ripristino imposte dalla sentenza, Montagnani notificavaper obblighi di fare ex art. 612 c.p.c., iscritta al n. — _Corte di Cassazione — civile, sez. 3, n. 28262/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ini che rendono necessarial’effettuazione di opere di arretramento da parte del trasgressore,la determinazione delle concrete modalità di tali opere è rimessa al giudice dell’esecuzione su ricorso della parte interessata ex art. 612c.p.c., negli stessi termini nei quali a quest’ultimo è rimessa lascelta fra diverse articolazioni concrete di opere aventi comunifinalità e connotazioni (Cass. — _Corte di Cassazione — civile, sez. 2, n. 24856/2026_ (passaggio letto nel testo integrale della pronuncia)
-- - Nel corso di un procedimento di esecuzione forzata in forma specifica, promosso da De Carlo Vittoria per la determinazione delle modalità esecutive degli obblighi di fare imposti con precedente provvedimento d'urgenza emesso in suo favore, il Pretore di Torino, adito ex art. 612 del codice di procedura civile, ha sollevato d'ufficio, con ordinanza del 13 maggio 1991, questione incidentale di costituzionalità dell'art. — _Corte costituzionale, n. 194/1992_ (passaggio letto nel testo integrale della pronuncia)
-- ettiva macchine 2006/42/CE, dichiararsi lanullità del contratto di leasing per illiceità dell’oggetto e condannarsi laconvenuta alla restituzione dei canoni versati, pari ad euro 451.478,70,oltre agli interessi, nonché al ritiro, a sua cura e spese, dell’impianto nonriscattato alla scadenza del rapporto, con applicazione di una penale aisensi dell’art. 614-bis c.p.c. per l’eventuale ritardo e della sanzioneprevista dall’art. — _Corte di Cassazione — civile, sez. 3, n. 29656/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Istruzioni operative e contabili: rinvio) e ogni altra comunicazione pertinente, dandone avviso al pubblico sul proprio sito istituzionale; d) di condannare l'INPS al pagamento, ai sensi dell'art. 614-bis codice di procedura civile, della somma di euro 100,00 per ogni giorno di ritardo nell'adempimento dell'obbligo, a decorrere dal novantesimo giorno successivo alla notificazione dell'emananda sentenza; e) di disporre la pubblicazione di quest'ultima sul sito istituzionale dell'INPS e/o su uno o più quotidiani a tiratura nazionale. — _Corte costituzionale, n. 159/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Circa, poi, le specifiche modalità di realizzazione di talecomando, questa Corte, con indirizzo consolidato, ha affermatoche, una volta accertata la violazione della normativa edilizia daparte di una costruzione in termini che rendono necessarial’effettuazione di opere di arretramento da parte del trasgressore,la determinazione delle concrete modalità di tali opere è rimessa al giudice dell’esecuzione su ricorso della parte interessata ex art. 612c.p.c., negli stessi termini nei quali a quest’ultimo è rimessa lascelta fra diverse articolazioni concrete di opere aventi comunifinalità e connotazioni (Cass. 8 gennaio 2024, n. 438; Cass. 27giugno 2011, n. 14194; Cass. 4 giugno 2004, n. 10649). — _Corte di Cassazione — civile, sez. 2, n. 24856/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- La mancata previsione nel censurato art. 11 del t.u. di legge sul gratuito patrocinio, appr. con r.d. 30 dicembre 1923, n. 3282, - articolo che pure, per altro verso, (ved. massima B) considera la fase dell'esecuzione - di alcun obbligo anticipatorio a carico dello Stato riguardo alle spese necessarie per l'esecuzione forzata degli obblighi di fare o di non fare, di cui agli artt. 612-614 cod. proc. civ., fa si' che la parte istante, se non abbiente, non potendo provvedere essa stessa a tale anticipazione, debba rinunciare all'esecuzione in forma specifica, che pure rientra a pieno titolo nell'area di giurisdizione. — _Corte costituzionale, n. 194/1992_ (massima: fatti e motivazione della decisione non letti)
+- CDFUE, dell’art. 614-bis cod. proc. civ. che, nel testo anteriore alle modifiche apportate dall’art. 3, comma 44, del d.lgs. n. 149 del 2022, disciplina le misure di coercizione indirette a carattere pecuniario (astreinte) senza prevedere il potere del giudice dell’esecuzione di determinarne, su istanza di parte o d’ufficio, un limite massimo, quantitativo o temporale. — _Corte costituzionale, n. 109/2026_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - Regola di Lex «es_obblighi_fare»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Prove e oneri.
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 18396/2026, Corte di Cassazione — civile, sez. 2, n. 4905/2026, Corte di Cassazione — civile, sez. 2, n. 32996/2025, Corte costituzionale, n. 336/2002, Corte di Cassazione — civile, sez. 3, n. 25859/2026, Corte di Cassazione — civile, sez. L, n. 23818/2026.
+- Sezioni senza fonte: Prove e oneri, Questioni interpretative.
+- Corte costituzionale, n. 194/1992: disponibile solo la massima; fatti e motivazione non letti.
+- Corte costituzionale, n. 109/2026: disponibile solo la massima; fatti e motivazione non letti.
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 18396/2026, Corte di Cassazione — civile, sez. 2, n. 4905/2026, Corte di Cassazione — civile, sez. 2, n. 32996/2025, Corte di Cassazione — civile, sez. 3, n. 28262/2026, Corte costituzionale, n. 444/2002, Corte costituzionale, n. 336/2002.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -61,12 +61,9 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - art. 614-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `e3f2b8f1c5a307bc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art614bis!vig=2022-10-17
 - art. 614-bis c.p.c. (Misure di coercizione indiretta) — testo vigente, aggiornamento archivio n.d., versione `542193a52b5c07f4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art614bis
 - art. 2931 c.c. (Esecuzione forzata degli obblighi di fare) — testo vigente, aggiornamento archivio n.d., versione `ab0598d254ae86d1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2931
-- Corte costituzionale, n. 444/2002 (testo integrale) — versione `cc1:9f471e162389` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/444
-- Corte di Cassazione — civile, sez. 3, n. 28262/2026 (testo integrale) — versione `f901b30350972377` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328262O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 24856/2026 (testo integrale) — versione `e668f9081e1eee73` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224856S&rows=1&wt=json
 - Corte costituzionale, n. 194/1992 (testo integrale) — versione `cc1:0ff5a8c157cc` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/194
-- Corte di Cassazione — civile, sez. 3, n. 29656/2026 (testo integrale) — versione `54ae3d16864561d5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329656I&rows=1&wt=json
-- Corte costituzionale, n. 159/2025 (testo integrale) — versione `cc1:542fb62bfa07` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/159
+- Corte costituzionale, n. 109/2026 (testo integrale) — versione `cc1:99486f8d3c2e` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/109
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -78,3 +75,5 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r7 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25859/2026
 - r8 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|159/2025, pronuncia:Corte costituzionale|194/1992, pronuncia:Corte di Cassazione — civile|24856/2026, pronuncia:Corte di Cassazione — civile|28262/2026, pronuncia:Corte di Cassazione — civile|29656/2026
+- r11 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|109/2026, pronuncia:Corte costituzionale|194/1992, pronuncia:Corte di Cassazione — civile|24856/2026, pronuncia:Corte costituzionale|444/2002

@@ -1,7 +1,7 @@
 # Furto in abitazione, furto con strappo e furto con destrezza in casi particolari
 
-- ID: `ist-cp-furto-in-abitazione-furto-con-strappo-e-furto-con-destrezza-in-casi` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-furto-in-abitazione-furto-con-strappo-e-furto-con-destrezza-in-casi` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 624-bis c.p., art. 625 c.p., art. 625-bis c.p..
 
@@ -42,10 +42,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- attenuanti, con particolare riguardo algiudizio di equivalenza previsto dal terzo comma.Dalla motivazione della sentenza di primo grado emerge, infatti, che ilTribunale ha effettuato il giudizio di bilanciamento solo parzialmente, avendoescluso l’aumento derivante dalla recidiva, ma mantenuto quello conseguente adue delle aggravanti previste dall’art. 625 cod. pen.; difatti, solo in tal modo sispiega la diversa individuazione della pena base per i due imputati, ovvero treanni di reclusione per Sarnacchiaro, in applicazione del regime previstodall’ultimo comma dell’art. — _Corte di Cassazione — penale, sez. 4, n. 39710/2026_ (passaggio letto nel testo integrale della pronuncia)
-- preveda la "blindatura" cosiddetta "totale" delle circostanze aggravanti di cui all'art. 625 cod. pen., è sempre vero che, pur non potendo eventuali attenuanti essere ritenute equivalenti o prevalenti, la disposizione stabilisce che «le diminuzioni di pena si operano sulla quantità della stessa risultante dall'aumento conseguente alle predette circostanze aggravanti». — _Corte costituzionale, n. 171/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 117 del 2021): ciò deriva non solo dalla previsione di un minimo edittale consistente, quale è quello attualmente vigente di quattro anni oltre a una multa, ma anche dalla scelta legislativa di precludere il bilanciamento di ogni attenuante (fatta eccezione per la minore età e le ipotesi della collaborazione post factum di cui all'art. 625-bis cod. pen.), rispetto alle circostanze aggravanti del reato in questione, che fanno partire la pena base da cinque anni di reclusione oltre a una multa. — _Corte costituzionale, n. 171/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 69, quarto comma, del codice penale, nella parte in cui stabilisce il divieto di prevalenza della circostanza attenuante di cui all'art. 625-bis cod. pen. sulla recidiva reiterata prevista dall'art. — _Corte costituzionale, n. 56/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Giova rammentare, in ogni caso, che, secondo consolidato orientamento diquesta Corte, integra il reato previsto dall'art. 624-bis cod. pen. la condotta dichi, introducendosi nel cortile di un edificio, si impossessa di pluviali di ramescardinandoli dai supporti infissi nel muro esterno dell'abitazione, trattandosi dibeni pertinenziali posti a servizio di una privata dimora (Sez. 5, n. 36017 del09/10/2020, Rv. 280007 — 01), e integra il reato di furto in abitazione lasottrazione di una cosa mobile altrui all'interno di un cortile condominiale, checostituisca pertinenza di una privata dimora (Sez. 7, n. 3959 del 02/10/2012,dep. 2013, Rv. 255100).4. — _Corte di Cassazione — penale, sez. 4, n. 40636/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -53,7 +50,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 4, n. 40632/2026, Corte di Cassazione — penale, sez. 4, n. 40636/2026, Corte di Cassazione — penale, sez. 7, n. 40255/2026, Corte costituzionale, n. 130/2026, Corte costituzionale, n. 105/2026, Corte costituzionale, n. 72/2026.
+- 14 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 4, n. 40632/2026, Corte di Cassazione — penale, sez. 7, n. 40255/2026, Corte costituzionale, n. 130/2026, Corte costituzionale, n. 105/2026, Corte costituzionale, n. 72/2026, Corte di Cassazione — penale, sez. 4, n. 39710/2026.
 
 ## Fonti con versione
 - art. 624-bis c.p. (Furto in abitazione , furto con strappo e furto con destrezza in casi particolari) — testo vigente, aggiornamento archivio n.d., versione `4e10001328a5f765` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art624bis
@@ -65,12 +62,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
 - art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
-- Corte di Cassazione — penale, sez. 4, n. 39710/2026 (testo integrale) — versione `2c9ded4c5a5689ef` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026439710S&rows=1&wt=json
-- Corte costituzionale, n. 171/2025 (testo integrale) — versione `cc1:acd87e4de29d` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/171
-- Corte costituzionale, n. 56/2025 (testo integrale) — versione `cc1:bdef9cda2440` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/56
+- Corte di Cassazione — penale, sez. 4, n. 40636/2026 (testo integrale) — versione `3878eb49e21986aa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026440636S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|171/2025, pronuncia:Corte costituzionale|56/2025, pronuncia:Corte di Cassazione — penale|39710/2026, pronuncia:Corte di Cassazione — penale|39778/2026, pronuncia:Corte costituzionale|105/2026, pronuncia:Corte costituzionale|130/2026, pronuncia:Corte costituzionale|72/2026, pronuncia:Corte di Cassazione — penale|40255/2026, pronuncia:Corte di Cassazione — penale|40632
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39778/2026
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|171/2025, pronuncia:Corte costituzionale|56/2025, pronuncia:Corte di Cassazione — penale|39710/2026
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40636/2026

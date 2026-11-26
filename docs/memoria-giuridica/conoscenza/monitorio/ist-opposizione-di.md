@@ -1,7 +1,7 @@
 # Opposizione a decreto ingiuntivo
 
-- ID: `ist-opposizione-di` · materia: monitorio · revisione 15 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-opposizione-di` · materia: monitorio · revisione 17 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di citazione in opposizione a decreto ingiuntivo (artt. 641 e 645 c.p.c.).
 
@@ -47,12 +47,7 @@
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Rilevava altresì, fra l’altro, che un giudizio ex art. 645 cod.proc. civ. era stato in effetti proposto.Giudicando così il ricorrere della soccombenza virtuale dell’odiernoricorrente, lo condannava al pagamento delle spese (limitatamente alsecondo grado, poiché nel primo il Condominio era rimasto contumace).Ricorre il Rotondo per cassazione, affidandosi a tre motivi, mentre ilCondominio resiste a mezzo di controricorso. — _Corte di Cassazione — civile, sez. 3, n. 29404/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 150 del 2011,l’opposizione ex art. 645 cod. proc. civ. proposta con atto di citazioneè comunque da reputare utilmente esperita qualora la citazione siastata notificata entro il termine di quaranta giorni, di cui all’art. — _Corte di Cassazione — civile, sez. 3, n. 29281/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Paglione propose opposizione ex art. 645 c.p.c., previachiamata in causa delle altre banche finanziatrici e delle società debitrici,lamentando il pregiudizio derivante dal PAR (alla luce di - a suo dire -estenuanti trattative pluriennali esitate nell’accettazione di unfinanziamento ben inferiore a quanto necessario per il ripianamento deidebiti, con successivo fallimento delle società del grupp — _Corte di Cassazione — civile, sez. 1, n. 29098/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 218 (Modifica dell'articolo 645 e interpretazione autentica dell'articolo 165 del codice di procedura civile in materia di opposizione al decreto ingiuntivo), promosso dal Tribunale ordinario di Benevento nel procedimento vertente tra Pennino Costruzioni s.r.l. — _Corte costituzionale, n. 92/2014_ (passaggio letto nel testo integrale della pronuncia)
-- 218 (Modifica dell'articolo 645 e interpretazione autentica dell'articolo 165 del codice di procedura civile in materia di opposizione a decreto ingiuntivo). — _Corte costituzionale, n. 131/2013_ (passaggio letto nel testo integrale della pronuncia)
-- proposta con atto di citazioneè comunque da reputare utilmente esperita qualora la citazione siastata notificata entro il termine di quaranta giorni, di cui all’art. 641cod. proc. civ., decorrente da quello della notificazione delprovvedimento monitorio opposto. Ciò posto, la Corte di merito ha dichiarato inammissibili entrambele opposizioni proposte da Giorgio Malavasi, per un verso giudicandoletardive — _Corte di Cassazione — civile, sez. 3, n. 29281/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Invero, secondo la consolidata giurisprudenza di legittimità, con ilprovvedimento di esecutorietà di cui all'art. 647 cod. proc. civ. il giudice compie un'attività di natura giurisdizionale avente ad oggetto la verifica delcontraddittorio e la regolarità della notificazione del decreto ingiuntivo, conconseguente passaggio in cosa giudicata formale e sostanziale del decretomedesimo; non è perciò opponibile alla procedura fallimentare il decretoingiuntivo non munito, prima della dichiarazione di fallimento, diesecutorietà ai sensi dell’art. 647 cod. proc. civ., poiché solo in virtù delladichiarazione giudiziale di esecutorietà il decreto passa in giudicato, nonrilevando l'avvenuta concessione della provvisoria esecutorietà ex art. 642cod. proc. civ. o la mancata tempestiva opposizione alla data delladichiarazione di fallimento; né ciò viola l'art. 1, protocollo n. 1, CEDU (chetutela sia i "beni" che i valori patrimoniali, compresi i crediti), poichél'aspettativa dell'ingiungente di tutela del diritto di credito in via privilegiatanon ha base legale di diritto interno alla luce della suddetta consolidatagiurisprudenza (cfr. Cass. 21583/2018; nello stesso senso, fra molte, Cass.8260/2024).6. — _Corte di Cassazione — civile, sez. 1, n. 29293/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - Regola di Lex «opposizione_decreto_ingiuntivo»
@@ -64,8 +59,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative.
 - art. 641 c.p.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 303/1986); il testo va letto con le pronunce della Corte.
-- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 35/2013, Corte di Cassazione — civile, sez. 1, n. 22847/2026, Corte costituzionale, n. 220/2016, Corte costituzionale, n. 242/2013, Corte di Cassazione — civile, sez. 3, n. 26412/2026, Corte costituzionale, n. 266/2019.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28758/2026.
+- 28 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29404/2026, Corte di Cassazione — civile, sez. 3, n. 29281/2026, Corte di Cassazione — civile, sez. 1, n. 29098/2026, Corte costituzionale, n. 92/2014, Corte costituzionale, n. 131/2013, Corte costituzionale, n. 35/2013.
 - Voci tolte da «eccezioni» dopo la revisione giuridica (revisione n. 73): non pertinenti o errate.
 - Voci di «rimedi» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 
@@ -83,11 +77,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte di Cassazione — civile, sez. 3, n. 29404/2026 (testo integrale) — versione `7a4117ecae67c197` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329404O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29281/2026 (testo integrale) — versione `2030fed4c47b7d62` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329281S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 29098/2026 (testo integrale) — versione `b9922edacd2aacb1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129098O&rows=1&wt=json
-- Corte costituzionale, n. 92/2014 (testo integrale) — versione `cc1:9ae8d0a440ad` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/92
-- Corte costituzionale, n. 131/2013 (testo integrale) — versione `cc1:09f47ed257d0` — https://www.cortecostituzionale.it/scheda-pronuncia/2013/131
+- Corte di Cassazione — civile, sez. 1, n. 29293/2026 (testo integrale) — versione `a20bf30e8d3b35b5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129293O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -105,3 +95,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r13 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:167, norma:cpc:38, norma:cpc:9
 - r15 · 25/11/2026 13:22 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|131/2013, pronuncia:Corte costituzionale|92/2014, pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte di Cassazione — civile|29281/2026, pronuncia:Corte di Cassazione — civile|29404/2026
+- r17 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29293/2026

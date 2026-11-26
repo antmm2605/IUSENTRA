@@ -1,7 +1,7 @@
 # Recesso del conduttore per gravi motivi
 
-- ID: `ist-recesso-conduttore` · materia: locazioni · revisione 8 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-recesso-conduttore` · materia: locazioni · revisione 10 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 2 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** comunicazione di recesso con preavviso di sei mesi (per gravi motivi o se previsto dal contratto).
 
@@ -43,27 +43,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Il contratto proseguì regolarmente,finché Sinergia, con raccomandata del 5.10.2022, comunicò di voler esercitareil diritto di recesso dal predetto contratto di locazione ai sensi dell’art. 27, comma8, della legge n. 392/1978, a far data dal 6.4.2023. — _Corte di Cassazione — civile, sez. 3, n. 25718/2026_ (passaggio letto nel testo integrale della pronuncia)
-- to, che consentiva allocatore di recedere alla prima scadenza.La decisione così adottata, infatti, è del tutto conforme alla giurisprudenza diquesta Corte e il mezzo non offre argomenti idonei a diversamente opinare.Risulta infatti evidente che la ridetta clausola – di portata chiaramentederogatoria rispetto alla disciplina vincolistica di cui all’art. 27 della legge n.392/1978 – sia stata correttamente considerata nulla dal giudice d’appello a N. — _Corte di Cassazione — civile, sez. 3, n. 25727/2026_ (passaggio letto nel testo integrale della pronuncia)
-- vate da Accademia/Castello e da BNPriguardanti: a) l'incompetenza arbitrale per non essere contenuta laclausola arbitrale nell'atto di transazione, b) l'improcedibilità, per mancatoesperimento del procedimento di mediazione, sollevata da BNP in relazionealla domanda svolta da K-Flex s.p.a., in via subordinata, riguardantel'esercizio del recesso ex art. 27 della legge n. 392/1978; ii) quanto almerito, invece: a) riconobbe l'inadempimento tanto di BNP quanto diAccademia/Castello ma, non ritenendolo grave, non accolse la domanda di risoluzione del contratto formulata da K-Flex s.p.a., limitandosi aric — _Corte di Cassazione — civile, sez. 1, n. 25448/2026_ (passaggio letto nel testo integrale della pronuncia)
-- In forza del rinnovo automatico per ulteriori 4 anni, previstodall’art. 3 del contratto e dall’art. 2 Legge 431/1998, la disdetta ha prodottoeffetti solo dal mese di febbraio dell’anno 2016, e da questa data gliappellanti erano tenuti a rilasciare l’immobile.”Orbene, la motivazione della Corte si fonda sulla interpretazione dell’art. — _Corte di Cassazione — civile, sez. 3, n. 10800/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ionata nella dichiarazione di riscatto, sia stata considerata comunque utilmente resa nota nel corso del processo, a decadenza maturata da oltre un anno, senza invece considerare che il titolo legale della prelazione (cioè l'invio della disdetta alla prima scadenza quadriennale, finalizzato al dichiarato scopo di vendere il bene libero, di cui all'art. 3, lett. g, della legge n. 431/1998), sarebbe stato portato a conoscenza delle parti tardivamente, e senza considerare che non si poteva fare riferimento alla richiesta di riscatto contenuta nell’atto di citazione, in quanto non specifica e non completa. — _Corte di Cassazione — civile, sez. 3, n. 2282/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «loc_recesso_conduttore»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 294/1994, Corte costituzionale, n. 562/1989, Corte di Cassazione — civile, sez. 3, n. 10834/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 25718/2026, Corte di Cassazione — civile, sez. 3, n. 25727/2026, Corte di Cassazione — civile, sez. 1, n. 25448/2026, Corte costituzionale, n. 294/1994, Corte costituzionale, n. 562/1989, Corte di Cassazione — civile, sez. 3, n. 10834/2026.
 
 ## Fonti con versione
 - art. 27 l. 392/1978 (Durata della locazione non abitativa) — testo vigente, aggiornamento archivio n.d., versione `9c738325e9dc4a12` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art27
 - art. 3 l. 431/1998 (Disdetta del contratto da parte del locatore e recesso del conduttore) — testo vigente, aggiornamento archivio n.d., versione `388fb1babc9cbc46` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art3
-- Corte di Cassazione — civile, sez. 3, n. 25718/2026 (testo integrale) — versione `7d4a555e2ea29d07` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325718O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 25727/2026 (testo integrale) — versione `b9ee8da77c469255` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325727O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 25448/2026 (testo integrale) — versione `ec1b13f490ef3e00` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026125448O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 10800/2026 (testo integrale) — versione `924016ab8d1867cb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026310800O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 2282/2026 (testo integrale) — versione `cfef9353c220d65e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026302282O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -74,3 +65,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|2282/2026, pronuncia:Corte costituzionale|294/1994, pronuncia:Corte di Cassazione — civile|10834/2026
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:447bis
+- r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10800/2026, pronuncia:Corte di Cassazione — civile|2282/2026, pronuncia:Corte di Cassazione — civile|25448/2026, pronuncia:Corte di Cassazione — civile|25718/2026, pronuncia:Corte di Cassazione — civile|25727/2026
+- r10 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

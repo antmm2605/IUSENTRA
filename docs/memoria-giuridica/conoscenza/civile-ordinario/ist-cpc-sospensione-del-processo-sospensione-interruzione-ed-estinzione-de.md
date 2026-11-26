@@ -1,7 +1,7 @@
 # Sospensione del processo (sospensione, interruzione ed estinzione del processo)
 
-- ID: `ist-cpc-sospensione-del-processo-sospensione-interruzione-ed-estinzione-de` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-sospensione-del-processo-sospensione-interruzione-ed-estinzione-de` · materia: civile ordinario · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 295 c.p.c., art. 296 c.p.c., art. 297 c.p.c., art. 298 c.p.c..
 
@@ -34,23 +34,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- 34 del 1970 di questa Corte, con la quale è stato dichiarato illegittimo l'art. 297 cod. proc. civ., nella parte in cui, per la fissazione della nuova udienza, dopo la sospensione del processo civile, faceva decorrere il termine dal momento di cessazione della causa di sospensione, anziché da quello in cui le parti ne hanno conoscenza. — _Corte costituzionale, n. 77/1972_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 2697 c.c.− argomenta ulteriormente che la sospensione non avrebbe potutoessere disposta neppure ai sensi dell'art. 295 c.p.c. in quanto - invirtù del principio di autonomia e separazione tra giudizio civile egiudizio penale - la sospensione necessaria richiede un rapporto dipregiudizialità tecnica, configurabile soltanto quando l'effetto giuri-dico dedotto nel processo civile sia normativamente collegato allacommissione del reato oggetto del processo penale;− contesta ch — _Corte di Cassazione — civile, sez. 1, n. 29361/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Sul piano processuale, l'inscindibile compenetrazione tra le questioni normative porterebbe poi a configurare il giudizio amministrativo «come vera e propria causa pregiudiziale ex art. 295 c.p.c. e art. — _Corte costituzionale, n. 39/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3.1.1.1.- Tra il giudizio relativo alle operazioni catastali e quello concernente la pretesa impositiva intercorre, tuttavia, un vincolo di pregiudizialità-dipendenza in senso tecnico, in forza del quale il secondo processo deve essere sospeso ai sensi dell'art. 295 del codice di procedura civile fino alla definizione del primo con autorità di giudicato (ex multis, Corte di cassazione, sezione quinta civile, sentenza 9 ottobre 2019, n. — _Corte costituzionale, n. 12/2023_ (passaggio letto nel testo integrale della pronuncia)
-- Nel corso del giudizio di opposizione introdotto da ADER avversotale statuizione veniva presentata una domanda di concordato fallimentare,che riceveva l’adesione maggioritaria del ceto creditorio.Il Tribunale di Napoli, all’udienza del 12 dicembre 2019 e su istanza delleparti, sospendeva il procedimento ex art. 296 cod. proc. civ. per il terminemassimo previsto dalla norma; a seguito della riassunzione del giudizio daparte di ADER (con comparsa depositata il 28 febbraio 2020), si costituivain giudizio il concordato fallimentare (in data 16 marzo 2021).Il medesimo tribunale, all’esito del giudizio, dichiarava non luogo aprovvedere in ordine all’istanza di ammissione relativa — _Corte di Cassazione — civile, sez. 1, n. 29274/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Nel corso del giudizio di opposizione introdotto da ADER venivapresentata domanda di concordato fallimentare, che riceveva l’adesionemaggioritaria del ceto creditorio.Il Tribunale di Napoli, all’udienza del 12 dicembre 2019 e su istanza delleparti, sospendeva il procedimento ex art. 296 cod. proc. civ. per il terminemassimo previsto dalla norma; a seguito della riassunzione del giudizio daparte di ADER, si costituiva in giudizio il concordato fallimentare.Il medesimo tribunale, all’esito del giudizio, dichiarava non luogo aprovvedere in ordine all’istanza di ammissione concernente le cartelle dipagamento n. — _Corte di Cassazione — civile, sez. 1, n. 29275/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e non riferibile allo schemadi cui all’art. 296 c.p.c., benché non impugnato tempestivamentemediante regolamento necessario di competenza, non trova comunqueapplicazione l’art. — _Corte di Cassazione — civile, sez. 5, n. 28504/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Deve pertanto affermarsi il seguente principio di diritto: “nel processotributario, la pendenza di un procedimento penale avente ad oggetto imedesimi fatti posti a fondamento della pretesa fiscale non giustifica lasospensione del giudizio, né ai sensi dell’art. 20 del d.lgs. n. 74 del 2000,che la esclude espressamente, né ai sensi dell’art. 39 del d.lgs. n. 546 del1992, che contempla ipotesi tassative non estensibili, né ai sensi dell’art.295 cod. proc. civ., in difetto di un rapporto di pregiudizialità necessaria,né, infine, ai sensi dell’art. 337, secondo comma, cod. proc. civ., ove manchi una sentenza resa in altro giudizio della cui autorità si invochil’efficacia”.2. — _Corte di Cassazione — civile, sez. 5, n. 29491/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare.
-- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 5, n. 29491/2026, Corte costituzionale, n. 101/2023, Corte costituzionale, n. 182/2004, Corte di Cassazione — civile, sez. 5, n. 28504/2026, Corte di Cassazione — civile, sez. 5, n. 28508/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 19 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 1, n. 29361/2026, Corte costituzionale, n. 39/2026, Corte costituzionale, n. 101/2023, Corte costituzionale, n. 12/2023, Corte di Cassazione — civile, sez. 1, n. 29274/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -58,13 +53,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 296 c.p.c. (Sospensione su istanza delle parti) — testo vigente, aggiornamento archivio n.d., versione `a095c697fd3fd42b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art296
 - art. 297 c.p.c. (Fissazione della nuova udienza dopo la sospensione) — testo vigente, aggiornamento archivio n.d., versione `5cd4b38758e4bef0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art297
 - art. 298 c.p.c. (Effetti della sospensione) — testo vigente, aggiornamento archivio n.d., versione `5353a52d1cc1e938` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art298
-- Corte costituzionale, n. 77/1972 (testo integrale) — versione `cc1:2b09f2c99698` — https://www.cortecostituzionale.it/scheda-pronuncia/1972/77
-- Corte di Cassazione — civile, sez. 1, n. 29361/2026 (testo integrale) — versione `abf8ff2a19d43c5e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129361O&rows=1&wt=json
-- Corte costituzionale, n. 39/2026 (testo integrale) — versione `cc1:4bf0ed8b1475` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/39
-- Corte costituzionale, n. 12/2023 (testo integrale) — versione `cc1:b5186f980715` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/12
-- Corte di Cassazione — civile, sez. 1, n. 29274/2026 (testo integrale) — versione `a0ec94db452b1efd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129274O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 29275/2026 (testo integrale) — versione `78df2195a1157e4e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129275O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 28504/2026 (testo integrale) — versione `d4c306b39ce032c9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528504O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 29491/2026 (testo integrale) — versione `82dcb5608306c92e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529491O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -72,3 +61,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28504/2026, pronuncia:Corte costituzionale|101/2023
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:323
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|12/2023, pronuncia:Corte costituzionale|39/2026, pronuncia:Corte di Cassazione — civile|28504/2026, pronuncia:Corte di Cassazione — civile|29274/2026, pronuncia:Corte di Cassazione — civile|29275/2026, pronuncia:Corte di Cassazione — civile|29361/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29491/2026, pronuncia:Corte costituzionale|77/1972

@@ -1,7 +1,7 @@
 # Comodato (c.c., artt. 1803-1812)
 
-- ID: `ist-cc-comodato` · materia: contratti · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-comodato` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1803 c.c., art. 1804 c.c., art. 1805 c.c., art. 1806 c.c..
 
@@ -44,18 +44,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 2 “ad uso esclusivo abitativo”, correlataal tipo di utilizzo concesso al comodatario ai sensi dell’art. 1804 cod. civ.Infine, la corte ha valorizzato la regola prevista dall’art. — _Corte di Cassazione — civile, sez. 3, n. 15149/2026_ (passaggio letto nel testo integrale della pronuncia)
-- si è occupato della facoltà attribuita dall'art. 1804 cod. civ. al comodante di chiedere l'immediata restituzione della cosa, oltre al risarcimento del danno, nel caso in cui il comodatario tenga «rispetto a essa condotte inadempienti e scarsamente diligenti»: nella sentenza richiamata il Consiglio di Stato ha dichiarato configurabile una responsabilità colposa nell'omissione del proprietario comodante che non — _Corte di Cassazione — penale, sez. 4, n. 1906/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 25.3.1991 da cui sarebbe risultato che i beni in questione erano gravati da un diritto d'uso in favore dell'Università Vanvitelli, rispetto a cui l’Università Federico II non avrebbe avuto la possibilità di continuare a utilizzarli (a differenza del comodante che, ex art. 1804 c.c., può far cessare l’uso del comodatario), essendogli stata sottratta, ex lege, la disponibilità di tali immobili. — _Corte di Cassazione — civile, sez. 5, n. 32675/2024_ (passaggio letto nel testo integrale della pronuncia)
-- liberazione del bene, l’indennizzo da occupazione ammontavaad euro 15.975 (euro 450 X 35,5 mensilità); le opere elettriche, idrauliche e murarie per le quali la Olariu aveva chiesto di essere indennizzata non potevano considerarsi come «necessarie e urgenti», ma erano delle migliorie o effetto di manutenzione straordinaria estranee all’ambito dell’art. 1808 cod. civ., sì che l’eccezione riconvenzionaledoveva essere rigettata. — _Corte di Cassazione — civile, sez. 3, n. 22316/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 24687/2026, Corte di Cassazione — civile, sez. 5, n. 22375/2026, Corte di Cassazione — civile, sez. 3, n. 21609/2026, Corte di Cassazione — civile, sez. 3, n. 28023/2023, Corte di Cassazione — civile, sez. 3, n. 5711/2026, Corte di Cassazione — civile, sez. 3, n. 25283/2024.
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 24687/2026, Corte di Cassazione — civile, sez. 5, n. 22375/2026, Corte di Cassazione — civile, sez. 3, n. 21609/2026, Corte di Cassazione — civile, sez. 3, n. 15149/2026, Corte di Cassazione — penale, sez. 4, n. 1906/2026, Corte di Cassazione — civile, sez. 5, n. 32675/2024.
 
 ## Fonti con versione
 - art. 1803 c.c. (Nozione) — testo vigente, aggiornamento archivio n.d., versione `ee801448c438bb6a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1803
@@ -69,10 +66,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1811 c.c. (Morte del comodatario) — testo vigente, aggiornamento archivio n.d., versione `bde17ae727f8d626` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1811
 - art. 1812 c.c. (Danni al comodatario per vizi della cosa) — testo vigente, aggiornamento archivio n.d., versione `e972ff91a84e8a46` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1812
 - art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
-- Corte di Cassazione — civile, sez. 3, n. 15149/2026 (testo integrale) — versione `9de5f94e0d3d44db` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026315149O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 4, n. 1906/2026 (testo integrale) — versione `b00063444abfda23` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026401906S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 32675/2024 (testo integrale) — versione `3614ef426d5b7d38` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024532675O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 22316/2025 (testo integrale) — versione `123363fa7b3a0a39` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025322316O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -81,3 +74,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:21, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Comodato» → «Comodato (c.c., artt. 1803-1812)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15149/2026, pronuncia:Corte di Cassazione — civile|22316/2025, pronuncia:Corte di Cassazione — civile|32675/2024, pronuncia:Corte di Cassazione — penale|1906/2026
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

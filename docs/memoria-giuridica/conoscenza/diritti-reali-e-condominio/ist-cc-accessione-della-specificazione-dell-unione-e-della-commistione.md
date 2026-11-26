@@ -1,7 +1,7 @@
 # Accessione, specificazione, unione e commistione
 
-- ID: `ist-cc-accessione-della-specificazione-dell-unione-e-della-commistione` · materia: diritti reali e condominio · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-accessione-della-specificazione-dell-unione-e-della-commistione` · materia: diritti reali e condominio · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 934 c.c., art. 935 c.c., art. 936 c.c., art. 937 c.c..
 
@@ -47,21 +47,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 10577/2023),che nel caso di concessione avente ad oggetto il fabbricato edificato (oedificando) su un’area demaniale, di cui lo stesso costituisca (ocostituirà) accessione (art. 934 c.c.), il concessionario acquista latitolarità di un diritto reale assimilabile, rispettivamente, al diritto disuperficie o alla proprietà superficiaria (art. — _Corte di Cassazione — civile, sez. 5, n. 26655/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La costituzione deldiritto di superficie produce l'effetto di sospendere l'efficacia del principiodell'accessione di all'art. 934 c.c. in base al quale: "Qualunquepiantagione, costruzione od opera già esistente sopra o sotto il suoloappartiene al proprietario". — _Corte di Cassazione — civile, sez. 5, n. 25213/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Diversamente, l'art. 934 del codice civile prevede il principio dell'accessione, in base al quale qualunque piantagione, costruzione od opera esistente sopra o sotto il suolo appartiene al proprietario di questo. — _Corte costituzionale, n. 113/2018_ (passaggio letto nel testo integrale della pronuncia)
-- E non urta contro tale precetto la legislazione sulla caccia allorché, come nel caso in esame, disciplina in quali situazioni e a quali condizioni la selvaggina - che prima della cattura è res nullius, e perciò non forma oggetto di proprietà (art. 934 del Codice civile e art. — _Corte costituzionale, n. 50/1967_ (passaggio letto nel testo integrale della pronuncia)
-- Quanto, poi, alla domanda diindennizzo in misura corrispondente al valore dei materiali e dellamanodopera impiegati nella realizzazione della costruzione, il giudice delmerito ha ritenuto che non sussistessero in concreto i presupposti di cuiall’art. 935 c.c., norma ritenuta applicabile alla fattispecie.3. — _Corte di Cassazione — civile, sez. 2, n. 26044/2026_ (passaggio letto nel testo integrale della pronuncia)
-- – Co n il decreto indicato in epigrafe , il Tribunale di Cuneo ha accolto la domanda di rivendica dei terreni di cui ai mappali 107, 112 e 170, dei quali ha disposto l’immediata restituzione, ed ha dichiarato « acquis ta to per accessione » in favore d i Inerti , ai sensi dell’art. 935 c.c., l’Impianto esistente sui terreni di cui ai mappali 115 e 181, condannando Inerti a corrispondere immediatamente al Fallimento la somma di euro 2.790.000,00 (erroneamente indicata nella parte dispositiva del decreto in euro 2.790,00), pari al valore dell’impianto come quantificato in sede peritale; ha invece respinto «tutte le altre domande di Ine — _Corte di Cassazione — civile, sez. 1, n. 11344/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 26660/2026, Corte di Cassazione — civile, sez. 6, n. 4166/2023, Corte di Cassazione — civile, sez. 2, n. 26044/2026, Corte di Cassazione — civile, sez. 3, n. 23897/2026, Corte di Cassazione — civile, sez. 2, n. 5921/2025, Corte costituzionale, n. 24/2000.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 71/2020.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 26655/2026, Corte di Cassazione — civile, sez. 5, n. 26660/2026, Corte di Cassazione — civile, sez. 5, n. 25213/2026, Corte costituzionale, n. 71/2020, Corte costituzionale, n. 113/2018, Corte costituzionale, n. 50/1967.
 
 ## Fonti con versione
 - art. 934 c.c. (Opere fatte sopra o sotto il suolo) — testo vigente, aggiornamento archivio n.d., versione `86c48d3579530e24` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art934
@@ -78,12 +72,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 945 c.c. (Isole e unioni di terra) — testo vigente, aggiornamento archivio n.d., versione `728d98f145693431` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art945
 - art. 946 c.c. (Alveo abbandonato) — testo vigente, aggiornamento archivio n.d., versione `490ed415fcacb7fc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art946
 - art. 947 c.c. (Mutamenti del letto dei fiumi derivanti da regolamento del loro corso) — testo vigente, aggiornamento archivio n.d., versione `76746561d431b1c4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art947
-- Corte di Cassazione — civile, sez. 5, n. 26655/2026 (testo integrale) — versione `240f830215bbf842` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026526655O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 25213/2026 (testo integrale) — versione `3652bc8436646ae7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026525213O&rows=1&wt=json
-- Corte costituzionale, n. 113/2018 (testo integrale) — versione `cc1:debadc3af3d7` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/113
-- Corte costituzionale, n. 50/1967 (testo integrale) — versione `cc1:6ec418296b92` — https://www.cortecostituzionale.it/scheda-pronuncia/1967/50
-- Corte di Cassazione — civile, sez. 2, n. 26044/2026 (testo integrale) — versione `2e1ea002ea78fa3d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026226044O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 11344/2024 (testo integrale) — versione `03549d2ef752c85a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024111344S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -92,3 +80,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:473bis, norma:dlgs168:3, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:31 · fonti cambiate: norma:cpc:473bis, norma:dlgs168:3
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|113/2018, pronuncia:Corte costituzionale|50/1967, pronuncia:Corte di Cassazione — civile|11344/2024, pronuncia:Corte di Cassazione — civile|25213/2026, pronuncia:Corte di Cassazione — civile|26044/2026, pronuncia:Corte di Cassazione — civile|26655/2026
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

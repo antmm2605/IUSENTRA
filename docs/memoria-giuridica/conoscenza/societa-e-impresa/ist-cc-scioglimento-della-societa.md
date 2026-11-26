@@ -1,7 +1,7 @@
 # Scioglimento della società
 
-- ID: `ist-cc-scioglimento-della-societa` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-scioglimento-della-societa` · materia: società e impresa · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2272 c.c., art. 2273 c.c., art. 2274 c.c., art. 2275 c.c..
 
@@ -42,16 +42,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- sia all'art.2274 cod. civ. - senza dubbio operante pur sul terreno delle società personali. — _Corte di Cassazione — civile, sez. 1, n. 34336/2022_ (passaggio letto nel testo integrale della pronuncia)
-- 662, se ne ricorrono i presupposti; il conto economico deve essere redatto, per le società, in conformità alle risultanze del conto della gestione prescritto dall'articolo 2277 del codice civile.» L’art. — _Corte di Cassazione — civile, sez. 5, n. 248/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 27917/2026, Corte di Cassazione — civile, sez. 1, n. 24256/2026, Corte di Cassazione — civile, sez. 1, n. 20552/2026, Corte di Cassazione — civile, sez. 2, n. 28031/2025, Corte di Cassazione — civile, sez. 1, n. 16467/2024, Corte di Cassazione — civile, sez. 2, n. 32637/2023.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 27917/2026, Corte di Cassazione — civile, sez. 1, n. 24256/2026, Corte di Cassazione — civile, sez. 1, n. 20552/2026, Corte di Cassazione — civile, sez. 1, n. 34336/2022, Corte di Cassazione — civile, sez. 2, n. 28031/2025, Corte di Cassazione — civile, sez. 1, n. 16467/2024.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -67,11 +66,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2281 c.c. (Restituzione dei beni conferiti in godimento) — testo vigente, aggiornamento archivio n.d., versione `d7d07e550723ad04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2281
 - art. 2282 c.c. (Ripartizione dell'attivo) — testo vigente, aggiornamento archivio n.d., versione `def0daa2166510c4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2282
 - art. 2283 c.c. (Ripartizione di beni in natura) — testo vigente, aggiornamento archivio n.d., versione `ecea2fb7578b8fac` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2283
-- Corte di Cassazione — civile, sez. 1, n. 34336/2022 (testo integrale) — versione `4a161bcfad94fbb1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022134336O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 248/2026 (testo integrale) — versione `3f7c1f24ed7ae775` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026500248O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|248/2026, pronuncia:Corte di Cassazione — civile|16467/2024, pronuncia:Corte di Cassazione — civile|20552/2026, pronuncia:Corte di Cassazione — civile|24256/2026, pronuncia:Corte di Cassazione — civile|27917/2026, pronuncia:Corte di Cassazione — civile|28031/2025
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|248/2026, pronuncia:Corte di Cassazione — civile|34336/2022
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

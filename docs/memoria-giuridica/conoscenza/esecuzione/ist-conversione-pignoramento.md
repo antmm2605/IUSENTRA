@@ -1,7 +1,7 @@
 # Conversione del pignoramento (art. 495)
 
-- ID: `ist-conversione-pignoramento` · materia: esecuzione · revisione 7 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-conversione-pignoramento` · materia: esecuzione · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 1 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza di conversione del pignoramento al giudice dell'esecuzione con il deposito di almeno un sesto.
 
@@ -41,20 +41,17 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- all’ammontaredel profitto, in sostituzione del bene individuato in sede di esecuzione della confiscae, può, finanche, chiedere la sostituzione del bena con una somma di denaro inforza dei principi di matrice civilistica in tema di esecuzione forzata immobiliare,che ammette la conversione del pignoramento immobiliare, in applicazioneanalogica dell’art. 495 cod. proc. civ. Diversamente, qualora il bene immobileconfiscato sia l’unico bene immobile del debitore, il principio di proporzionalità saràrispettato dalla restituzione di parte del ricavato dalla vendita eccedentel’ammontare della confisca.7. — _Corte di Cassazione — penale, sez. 3, n. 26776/2026_ (passaggio letto nel testo integrale della pronuncia)
-- L’immobile era stato, infatti,pignorato dal medesimo Lorenzo Villa Santa (ma per un credito diverso da quello a tutela del quale venne poi promossa l’azione revocatoria)e il prezzo della vendita servì da provvista per la conversione del pignoramento(art. 495 c.p.c.). — _Corte di Cassazione — civile, sez. 1, n. 6603/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «es_conversione_pignoramento»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 27036/2026, Corte costituzionale, n. 309/2008.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 27036/2026, Corte di Cassazione — penale, sez. 3, n. 26776/2026, Corte di Cassazione — civile, sez. 1, n. 6603/2026, Corte costituzionale, n. 309/2008.
 
 ## Fonti con versione
 - art. 495 c.p.c. (Conversione del pignoramento) — testo vigente, aggiornamento archivio n.d., versione `b048810e0228782b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art495
-- Corte di Cassazione — penale, sez. 3, n. 26776/2026 (testo integrale) — versione `8af7c877889904a9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026326776S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 6603/2026 (testo integrale) — versione `ba617e4eef8cb7d6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026106603O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -64,3 +61,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|309/2008, pronuncia:Corte di Cassazione — civile|27036/2026
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|6603/2026
+- r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|26776/2026

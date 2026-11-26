@@ -1,7 +1,7 @@
 # Diritto di accrescimento
 
-- ID: `ist-cc-diritto-di-accrescimento` · materia: successioni · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-diritto-di-accrescimento` · materia: successioni · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 674 c.c., art. 675 c.c., art. 676 c.c., art. 677 c.c..
 
@@ -42,9 +42,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- L'eccezione era però rigettata in quanto secondo la Corte muoveva da un presupposto errato, e cioè che nella fattispecie possa operare il diritto d'accrescimento tra coeredi di cui all'art.674 c.c.e ss.. — _Corte di Cassazione — civile, sez. 2, n. 18519/2024_ (passaggio letto nel testo integrale della pronuncia)
-- a concorrere nella successione legittima con i figli legittimi in base a vocazioni distinte, fondate su titoli successori diversi e in ragione di quote determinate dal concorso, ma contando ciascun legittimo per due: mancando una vocazione congiunta in parti uguali, non poteva verificarsi nei loro reciproci rapporti il fenomeno dell'accrescimento (art. 674 cod. civ.). — _Corte costituzionale, n. 259/1993_ (passaggio letto nel testo integrale della pronuncia)
-- Premesso quanto innanzi, il Tribunale di Catania afferma come nell'ultimo supplemento peritale sia stato calcolato il valore dell'usufrutto sull'intero asse relitto, in considerazione dell'accrescimento ex art. 675 c.c., di spettanza di Giuseppe Cavallaro. — _Corte di Cassazione — civile, sez. 2, n. 23906/2022_ (passaggio letto nel testo integrale della pronuncia)
+- Nell'ordinamento del codice civile del 1942, data l'appartenenza dei figli legittimi e dei figli naturali (art. 565) a due distinte classi di successibili (parenti legittimi e parenti naturali) chiamati a concorrere in base a vocazioni distinte e senza quindi che nei loro reciproci rapporti potesse verificarsi il fenomeno dell'accrescimento (art. 674 cod. civ.) una vocazione ab intestato, essenzialmente unica, come la vocazione (indiretta) per rappresentazione, non era configurabile come indirizzata congiuntamente agli uni e agli altri. — _Corte costituzionale, n. 259/1993_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -52,7 +50,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 18000/2026, Corte di Cassazione — civile, sez. 2, n. 8519/2025.
+- Corte costituzionale, n. 259/1993: disponibile solo la massima; fatti e motivazione non letti.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 18519/2024, Corte di Cassazione — civile, sez. 2, n. 23906/2022, Corte di Cassazione — civile, sez. 2, n. 18000/2026, Corte di Cassazione — civile, sez. 2, n. 8519/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -61,12 +60,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 676 c.c. (Effetti dell'accrescimento) — testo vigente, aggiornamento archivio n.d., versione `dcffae0d8c1fe42b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art676
 - art. 677 c.c. (Mancanza di accrescimento) — testo vigente, aggiornamento archivio n.d., versione `22e10c6583a1fa66` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art677
 - art. 678 c.c. (Accrescimento nel legato di usufrutto) — testo vigente, aggiornamento archivio n.d., versione `34211a149385ef90` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art678
-- Corte di Cassazione — civile, sez. 2, n. 18519/2024 (testo integrale) — versione `5eaa9fd46be871e2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024218519I&rows=1&wt=json
 - Corte costituzionale, n. 259/1993 (testo integrale) — versione `cc1:01e097bacbd4` — https://www.cortecostituzionale.it/scheda-pronuncia/1993/259
-- Corte di Cassazione — civile, sez. 2, n. 23906/2022 (testo integrale) — versione `0d504cb012547df2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022223906O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|18000/2026, pronuncia:Corte di Cassazione — civile|8519/2025
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|259/1993, pronuncia:Corte di Cassazione — civile|18519/2024, pronuncia:Corte di Cassazione — civile|23906/2022
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|259/1993

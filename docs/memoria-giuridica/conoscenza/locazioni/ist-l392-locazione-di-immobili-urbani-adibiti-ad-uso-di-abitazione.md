@@ -1,7 +1,7 @@
 # Locazione di immobili urbani adibiti ad uso di abitazione
 
-- ID: `ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-di-abitazione` · materia: locazioni · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 35 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-di-abitazione` · materia: locazioni · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 l. 392/1978, art. 2 l. 392/1978, art. 3 l. 392/1978, art. 4 l. 392/1978.
 
@@ -48,19 +48,14 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Il conduttore aveva eccepito la nullità della clausola contrattuale che stabiliva una durata della locazione inferiore a quella minima prevista dall'art. 1 della legge n. 392 del 1978. — _Corte costituzionale, n. 340/1998_ (passaggio letto nel testo integrale della pronuncia)
-- 9 ottobre 1978, emanato in applicazione dell'art. 2 (Recte: 21) della legge 27 luglio 1978, n. 392, sull'equo canone, ma può pur accogliersi altro significato, reso palese dalla stessa finalità del quarto titolo, che induca a reputare in condizioni di degrado non solo l'edificio che versi in cattivo stato di conservazione, ma anche l'edificio, la cui destinazione specifica contrasti con i normali canoni dell'utilizzazione edilizia. — _Corte costituzionale, n. 13/1980_ (passaggio letto nel testo integrale della pronuncia)
-- scio dell'immobile onde destinarlo ad abitazione del proprio figlio, avendo offerto altro appartamento sito nella stessa città ed avendo altresì proposto di accollarsi le spese di trasloco; che secondo l'ordinanza di rimessione, in tale situazione, negare la risoluzione anticipata del contratto, di durata quadriennale secondo quanto stabilito dall'art. 4 l. 392/1978, poteva comportare un'ingiustificata discriminazione a sfavore del locatore (art. — _Corte costituzionale, n. 105/1987_ (passaggio letto nel testo integrale della pronuncia)
-- Casso 30730/2019) eche "in tema di risoluzione del contratto di locazione di immobili urbani aduso diverso da quello abitativo, benché il criterio legale dipredeterminazione della gravità dell'inadempimento ex art. 5 della l. n.392 del 1978 non trovi diretta applicazione, esso può, comunque, essereconsiderato quale parametro di orientamento per valutare in concreto, aisensi dell'art. — _Corte di Cassazione — civile, sez. 3, n. 16285/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con riferimento alle locazioni urbane abitative uno specifico criterio è poi dettato dall'art. 5 della legge n. 392 del 1978, che prende in considerazione il mancato pagamento del canone decorsi venti giorni dalla scadenza prevista, ovvero il mancato pagamento, nel termine previsto, degli oneri accessori quando l'importo non pagato superi quello di due mensilità del canone. — _Corte costituzionale, n. 79/2020_ (passaggio letto nel testo integrale della pronuncia)
-- La disposizione denunciata stabilisce, nel contesto della disciplina delle locazioni di immobili urbani, che la morosità del conduttore nel pagamento del canone e degli oneri accessori (previsti dall'art. 5 della stessa legge n. 392 del 1978 per la locazione di immobili adibiti ad uso di abitazione) può essere sanata in sede giudiziale per non più di tre volte nel corso di un quadriennio se il conduttore alla prima udienza, o in caso di comprovate condizioni di difficoltà nel termine assegnato dal giudice, versa l'importo dovuto per tutti i canoni scaduti e per gli oneri accessori mat — _Corte costituzionale, n. 3/1999_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - art. 1 l. 392/1978: le note di aggiornamento di Normattiva riportano l'abrogazione («AGGIORNAMENTO (25) La L. 9 dicembre 1998, n. 431 ha disposto (con l'art. 14 comma 4) l'abrogazione del presente articolo "limitatamente alle locazioni abitative"»); il testo resta stampato ma le sue frasi non sono riportate nella scheda.
 - art. 3 l. 392/1978: le note di aggiornamento di Normattiva riportano l'abrogazione («AGGIORNAMENTO (25) La L. 9 dicembre 1998, n. 431 ha disposto (con l'art. 14 comma 4) l'abrogazione del presente articolo "limitatamente alle locazioni abitative"»); il testo resta stampato ma le sue frasi non sono riportate nella scheda.
 - art. 6 l. 392/1978: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 404/1988); il testo va letto con le pronunce della Corte.
@@ -81,7 +76,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 25 l. 392/1978: le note di aggiornamento di Normattiva riportano l'abrogazione («AGGIORNAMENTO (25) La L. 9 dicembre 1998, n. 431 ha disposto (con l'art. 14 comma 4) l'abrogazione del presente articolo "limitatamente alle locazioni abitative"»); il testo resta stampato ma le sue frasi non sono riportate nella scheda.
 - art. 26 l. 392/1978: le note di aggiornamento di Normattiva riportano l'abrogazione («AGGIORNAMENTO (25) La L. 9 dicembre 1998, n. 431 ha disposto (con l'art. 14 comma 4) l'abrogazione del presente articolo "limitatamente alle locazioni abitative"»); il testo resta stampato ma le sue frasi non sono riportate nella scheda.
 - art. 26 l. 392/1978: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 155/1988); il testo va letto con le pronunce della Corte.
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 251/1983, Corte di Cassazione — civile, sez. 3, n. 28983/2026, Corte di Cassazione — civile, sez. 3, n. 23217/2026, Corte costituzionale, n. 448/1998, Corte di Cassazione — civile, sez. 3, n. 7885/2026, Corte di Cassazione — civile, sez. 3, n. 5653/2026.
+- 18 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 340/1998, Corte costituzionale, n. 13/1980, Corte costituzionale, n. 105/1987, Corte costituzionale, n. 251/1983, Corte di Cassazione — civile, sez. 3, n. 28983/2026, Corte di Cassazione — civile, sez. 3, n. 23217/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -114,12 +109,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2 l. 431/1998 (Modalità di stipula e di rinnovo dei contratti di locazione) — testo vigente, aggiornamento archivio n.d., versione `aefccdf5f933a88d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art2
 - art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 - art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
-- Corte costituzionale, n. 340/1998 (testo integrale) — versione `cc1:d86f08869d2f` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/340
-- Corte costituzionale, n. 13/1980 (testo integrale) — versione `cc1:91333ec80989` — https://www.cortecostituzionale.it/scheda-pronuncia/1980/13
-- Corte costituzionale, n. 105/1987 (testo integrale) — versione `cc1:42ea95ee22a5` — https://www.cortecostituzionale.it/scheda-pronuncia/1987/105
-- Corte di Cassazione — civile, sez. 3, n. 16285/2026 (testo integrale) — versione `5b5ee1563b2ecee2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026316285O&rows=1&wt=json
-- Corte costituzionale, n. 79/2020 (testo integrale) — versione `cc1:17b03ab6d9e5` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/79
-- Corte costituzionale, n. 3/1999 (testo integrale) — versione `cc1:78fc60d803e9` — https://www.cortecostituzionale.it/scheda-pronuncia/1999/3
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -127,3 +116,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:21, norma:cpc:25, norma:l431:2, norma:cpc:447bis
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|105/1987, pronuncia:Corte costituzionale|13/1980, pronuncia:Corte costituzionale|3/1999, pronuncia:Corte costituzionale|340/1998, pronuncia:Corte costituzionale|79/2020
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|16285/2026

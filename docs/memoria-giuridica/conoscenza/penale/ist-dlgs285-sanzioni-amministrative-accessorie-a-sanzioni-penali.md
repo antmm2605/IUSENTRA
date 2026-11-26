@@ -1,7 +1,7 @@
 # Sanzioni amministrative accessorie a sanzioni penali
 
-- ID: `ist-dlgs285-sanzioni-amministrative-accessorie-a-sanzioni-penali` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs285-sanzioni-amministrative-accessorie-a-sanzioni-penali` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 222 d.lgs. 285/1992 (codice della strada), art. 223 d.lgs. 285/1992 (codice della strada), art. 224 d.lgs. 285/1992 (codice della strada), art. 224-bis d.lgs. 285/1992 (codice della strada).
 
@@ -48,24 +48,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- ella patente di guida, applicate da due diverse autorità giudiziarie»; che la questione è manifestamente infondata; che, infatti, questa Corte ha ripetutamente affermato che «sussiste una radicale differenza di finalità e presupposti tra il provvedimento prefettizio di sospensione provvisoria della patente di guida, adottato nei casi previsti dall'art. 223 del decreto legislativo n. 285 del 1992, e la sanzione accessoria della sospensione della patente di guida, inflitta dal giudice penale» all'esito dell'accertamento dei reati per i quali tale sanzione è prevista, in quanto, «pur costituendo anch'essa misura afflittiva, la sospensione provvisoria della patente di guida è provvedimento amministrativo di natura cautelare, strumentalmente e — _Corte costituzionale, n. 266/2011_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 2Né il giudice di merito avrebbe dovuto ridurre fino ad un terzo la durata della sanzione amministrativa di cui si discute per effetto della scelta del rito del patteggiamento; invero, la disposizione di cui all'art. 222, comma 2-bis, d.lgs. n. 285 del 1992 riguarda esclusivamente i casi di sospensione della patente per omicidio colposo commesso con violazione delle norme sulla disciplina della circolazione stradale e non anche l'ipotesi di applicazione della pena su richiesta delle parti per il reato di guida in stato di ebbrezza (così Sez. — _Corte di Cassazione — penale, sez. 7, n. 40267/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 222, commi 2, quarto periodo, e 3-ter del decreto legislativo 30 aprile 1992, n. 285 (Nuovo codice della strada), promosso dal Tribunale ordinario di Bologna, nel procedimento penale a carico di P. — _Corte costituzionale, n. 184/2021_ (passaggio letto nel testo integrale della pronuncia)
-- 589-bis del codice penale (omicidio stradale) - oltre alla pena, richiesta dalle parti e condizionalmente sospesa, di un anno e sei mesi di reclusione - la sanzione amministrativa accessoria della revoca della patente di guida, ai sensi dell'art. 222, comma 2, del decreto legislativo 30 aprile 1992, n. 285 (Nuovo codice della strada): revoca che, in esecuzione della statuizione giudiziale, è stata disposta dal Prefetto di Milano con successivo decreto. — _Corte costituzionale, n. 68/2021_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 222 del decreto legislativo 30 aprile 1992, n. 285 (Nuovo codice della strada), promosso dal Tribunale ordinario di Massa nel procedimento penale a carico di F. — _Corte costituzionale, n. 92/2020_ (passaggio letto nel testo integrale della pronuncia)
-- 21795 del 22.05.2017 , irrogava a Stefano Patteri la sanzione accessoria della sospensione della patente per mesi sei, ex art. 223 d.lgs. 30 aprile 1992, n. 285 (Codice della Strada, ‘CdS’), per guida in stato di ebbrezza con tasso etilometrico superiore ad 1,10gr/ nella prima prova, e 1,05 gr/l nella seconda prova. — _Corte di Cassazione — civile, sez. 2, n. 3245/2024_ (passaggio letto nel testo integrale della pronuncia)
-- civ.: Entrambi i motivi appaiono manifestamente inammissibili in quanto costituisce indirizzo consolidato quello secondo il quale: In tema di violazioni delle norme del codice della strada, la sospensione provvisoria della patente di guida disposta ai sensi dell'art. 223 del d.lgs. n. 285 del 1992 è misura cautelare di esclusiva spettanza prefettizia, necessariamente preventiva, strumentalmente e teleologicamente tesa a tutelare, con immediatezza, l'incolumità e l'ordine pubblico e, per ciò stesso, oggetto di un particolare e celere "iter" procedimentale. — _Corte di Cassazione — civile, sez. 6, n. 16612/2022_ (passaggio letto nel testo integrale della pronuncia)
+- La giurisprudenza di legittimità ha, infatti, già da tempo chiarito che, in tema di guida in stato di ebbrezza, il giudice che, in ragione dell'esito positivo della messa alla prova, dichiari, ex art. 168-ter cod. pen., l'estinzione dei reati di guida sotto l'effetto dell'alcool e di guida in stato di alterazione psico-fisica per uso di sostanze stupefacenti, previsti dagli artt. 186 e 187 d.lgs. n. 285 del 1992, non può applicare la sanzione amministrativa accessoria, di competenza del Prefetto, della sospensione della patente di guida, di cui all'art. 224, comma 3, d.lgs. n. 285 del 1992. 4. — _Corte di Cassazione — penale, sez. 4, n. 40806/2025_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 6, n. 14119/2022.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 4, n. 39712/2026.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 40267/2026, Corte di Cassazione — penale, sez. 4, n. 39712/2026, Corte costituzionale, n. 184/2021, Corte costituzionale, n. 68/2021, Corte costituzionale, n. 92/2020, Corte di Cassazione — civile, sez. 2, n. 3245/2024.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -74,16 +68,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 224 d.lgs. 285/1992 (codice della strada) (Procedimento di applicazione delle sanzioni amministrative accessorie della sospensione e della revoca della patente) — testo vigente, aggiornamento archivio 21/11/2026, versione `5939c4cdedea5386` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art224
 - art. 224-bis d.lgs. 285/1992 (codice della strada) (Obblighi del condannato) — testo vigente, aggiornamento archivio 21/11/2026, versione `7811c937ce7e4342` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art224bis
 - art. 224-ter d.lgs. 285/1992 (codice della strada) (Procedimento di applicazione delle sanzioni amministrative accessorie della confisca amministrativa e del fermo amministrativo in conseguenza di ipotesi di reato) — testo vigente, aggiornamento archivio 21/11/2026, versione `5bba19489194d7f5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art224ter
-- Corte costituzionale, n. 266/2011 (testo integrale) — versione `cc1:6b3d987442a8` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/266
-- Corte di Cassazione — penale, sez. 7, n. 40267/2026 (testo integrale) — versione `b1435866bd3f2db4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026740267O&rows=1&wt=json
-- Corte costituzionale, n. 184/2021 (testo integrale) — versione `cc1:35a95737095e` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/184
-- Corte costituzionale, n. 68/2021 (testo integrale) — versione `cc1:9380def3127b` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/68
-- Corte costituzionale, n. 92/2020 (testo integrale) — versione `cc1:2d17e6f802c7` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/92
-- Corte di Cassazione — civile, sez. 2, n. 3245/2024 (testo integrale) — versione `d03cb86215a31a62` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024203245O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 6, n. 16612/2022 (testo integrale) — versione `2fcb08c1e6e6fb21` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022616612O&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 4, n. 40806/2025 (testo integrale) — versione `cb5dbfe91c3ed7de` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025440806S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|68/2021, pronuncia:Corte costituzionale|92/2020, pronuncia:Corte di Cassazione — civile|3245/2024, pronuncia:Corte costituzionale|344/2004, pronuncia:Corte di Cassazione — civile|14119/2022
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|184/2021, pronuncia:Corte costituzionale|68/2021, pronuncia:Corte costituzionale|92/2020, pronuncia:Corte di Cassazione — civile|3245/2024, pronuncia:Corte di Cassazione — penale|40267/2026
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40806/2025, pronuncia:Corte costituzionale|266/2011, pronuncia:Corte di Cassazione — civile|16612/2022

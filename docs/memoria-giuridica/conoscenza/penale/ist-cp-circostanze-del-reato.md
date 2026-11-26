@@ -1,7 +1,7 @@
 # Circostanze del reato
 
-- ID: `ist-cp-circostanze-del-reato` · materia: penale · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 27 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-circostanze-del-reato` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 59 c.p., art. 60 c.p., art. 61 c.p., art. 61-bis c.p..
 
@@ -56,26 +56,19 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- 271243 - 01).La giurisprudenza di questa Corte è, poi, costante nell’affermare che, al finedi ritenere o escludere le circostanze attenuanti generiche (art. 62-bis cod.pen.), il giudice non deve necessariamente prendere in considerazione tutti glielementi favorevoli o sfavorevoli dedotti dalle parti o rilevabili dagli atti, ma puòlimitarsi a prendere in esame, tra gli elementi indicati dall'art. — _Corte di Cassazione — penale, sez. 7, n. 40710/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Al fine di «adeguare la sanzione al fatto», infine, non potrebbe utilizzarsi «l'espediente del riconoscimento delle circostanze attenuanti generiche di cui all'art. 62-bis c.p.», che si fonderebbero su presupposti diversi e non sarebbero uno strumento fisiologicamente idoneo a correggere un trattamento edittale sproporzionato (è richiamata la sentenza di questa Corte n. — _Corte costituzionale, n. 118/2026_ (passaggio letto nel testo integrale della pronuncia)
-- In tale direzione, non risultano conferenti le osservazioni, contenute nell'ordinanza di rimessione, in ordine all'istituto delle circostanze attenuanti generiche, di cui all'art. 62-bis cod. pen. Tale istituto, infatti, come già osservato da questa Corte, è specificamente volto a consentire una graduazione della pena con riguardo a circostanze del caso concreto non prevedibili in sede legislativa, anche valorizzando - in ipotesi - eventuali profili di comprensibilità umana della condotta posta in essere dagli imputati (sentenza n. — _Corte costituzionale, n. 34/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- rdo, comunque, a fronte dell’argomento difensivo secondo cui i debitierariali che avevano costituito quasi l’intero passivo non erano conoscibili all’attodel compimento degli atti in rilievo, il giudice del rinvio dovrà valutare se sussistail coefficiente psicologico di imputazione della aggravante in oggetto comedesumibile dal criterio posto dall’art. 59 cod. pen., al riguardo potendosi comunquevalutare che l’esposizione verso l’erario è di norma conoscibile in quantodiscendente dalla normativa fiscale in base ai risultati economici dell’impresa.3. — _Corte di Cassazione — penale, sez. 5, n. 40358/2026_ (passaggio letto nel testo integrale della pronuncia)
-- acti – posta con i motivi aggiunti – della mancata analisi di tuttii reperti;-violazione di legge e vizio di motivazione quanto all’accertamento dellaimputabilità soggettiva della circostanza aggravante della ingente quantità dedottaerroneamente solo dal superamento della soglia minima e senza alcuna verificadel dolo e/o della ignoranza colposa ex art. 59 cod. pen.3. — _Corte di Cassazione — penale, sez. 6, n. 38452/2026_ (passaggio letto nel testo integrale della pronuncia)
-- né la legittimità di questa preclusione potrebbe essere basata sulla più generale e sistematica impossibilità di esclusione delle circostanze da parte di detto giudice, giacché allora sarebbe proprio l'intero sistema a proporre fondati dubbi di razionalità, tanto più alla luce della nuova disciplina della imputazione delle circostanze aggravanti (art. 59 del codice penale), per le quali è richiesto un coefficiente soggettivo di colpevolezza che riduce, se non elide, la differenza tra elementi essenziali ed elementi accidentali del reato: se può pervenirsi ad una verifica della correttezza dell'imputazione in caso di imputazioni alternative sotto il profilo del concorso formale, in cui il giudice per le indagini pre — _Corte costituzionale, n. 305/1993_ (passaggio letto nel testo integrale della pronuncia)
-- 284527 – 01, in motivazione), l’asserito errore sulla età dellapersona offesa non giova all’imputato, perché in applicazione della regolagenerale che si ricava dal combinato tra il primo comma dell’art. 60 cod. pen.,secondo cui “nel caso di errore sulla persona offesa da un reato, non sono postea carico dell'agente le circostanze aggravanti, che riguardano le condizioni oqualità della persona offesa” e del terzo comma della stessa norma, secondo cui“le disposizioni di questo articolo non si applicano, se si tratta di circostanze cheriguardano l'età o altre co — _Corte di Cassazione — penale, sez. 1, n. 24701/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen., relativa al danno patrimoniale di speciale tenuità, concedibili anche qualora erroneamente supposte ai sensi dell'art. 60 cod. pen.. — _Corte di Cassazione — penale, sez. 5, n. 17154/2024_ (passaggio letto nel testo integrale della pronuncia)
-- pen., che si differenzia dalla fattispecie base solo per l'elemento di maggiore gravità (aggravanti comuni di cui all'art. 61 cod. pen. e quelle specifiche di cui all'art. — _Corte costituzionale, n. 171/2025_ (passaggio letto nel testo integrale della pronuncia)
+- La giurisprudenza di questa Corte è, poi, costante nell’affermare che, al finedi ritenere o escludere le circostanze attenuanti generiche (art. 62-bis cod.pen.), il giudice non deve necessariamente prendere in considerazione tutti glielementi favorevoli o sfavorevoli dedotti dalle parti o rilevabili dagli atti, ma puòlimitarsi a prendere in esame, tra gli elementi indicati dall'art. 133 cod. pen.,quello che ritiene prevalente ed atto a determinare o meno il riconoscimento delbeneficio, sicché anche un solo elemento attinente alla personalità del colpevoleo all'entità del reato ed alle modalità di esecuzione di esso può risultare all'uoposufficiente (Sez. 1, n. 6348 del 14/10/2022, dep. 2023, Cantone, Rv. 284409-01; Sez. 3, n. 18386 del 19/03/2021, Rv. 281296-01; Sez. 2, n. 23903 del15/07/2020, Marigliano, Rv. 279549-02; Sez. 2, n. 24995 del 14/05/2015,Rechichi, Rv. 264378-01; Sez. 3, n. 28535 del 19/03/2014, Lule, Rv. 259899-01; Sez. 2, n. 3609 del 18/01/2011, Sermone, Rv. 249163-01). — _Corte di Cassazione — penale, sez. 7, n. 40710/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - art. 61 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 249/2010); il testo va letto con le pronunce della Corte.
-- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 40233/2026, Corte costituzionale, n. 197/2023, Corte costituzionale, n. 203/1991, Corte di Cassazione — penale, sez. 5, n. 1243/2024, Corte di Cassazione — penale, sez. 5, n. 40178/2026, Corte di Cassazione — penale, sez. 2, n. 39516/2026.
+- 26 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 40233/2026, Corte di Cassazione — penale, sez. 5, n. 40358/2026, Corte di Cassazione — penale, sez. 6, n. 38452/2026, Corte costituzionale, n. 197/2023, Corte costituzionale, n. 305/1993, Corte costituzionale, n. 203/1991.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -98,14 +91,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 - art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
 - Corte di Cassazione — penale, sez. 7, n. 40710/2026 (testo integrale) — versione `6ad53e5d49f8e04c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026740710O&rows=1&wt=json
-- Corte costituzionale, n. 118/2026 (testo integrale) — versione `cc1:e45dc786f287` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/118
-- Corte costituzionale, n. 34/2026 (testo integrale) — versione `cc1:93e4ff75c66a` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/34
-- Corte di Cassazione — penale, sez. 5, n. 40358/2026 (testo integrale) — versione `b97026d5200c3511` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540358S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 6, n. 38452/2026 (testo integrale) — versione `6a3ff2b568e6f1aa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026638452S&rows=1&wt=json
-- Corte costituzionale, n. 305/1993 (testo integrale) — versione `cc1:d303029369b8` — https://www.cortecostituzionale.it/scheda-pronuncia/1993/305
-- Corte di Cassazione — penale, sez. 1, n. 24701/2026 (testo integrale) — versione `b2e796c00338c0b6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026124701S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 17154/2024 (testo integrale) — versione `db6854682c393024` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024517154S&rows=1&wt=json
-- Corte costituzionale, n. 171/2025 (testo integrale) — versione `cc1:acd87e4de29d` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/171
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -114,3 +99,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:17, norma:cpc:21, norma:cpc:413
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|171/2025, pronuncia:Corte costituzionale|305/1993, pronuncia:Corte di Cassazione — penale|17154/2024, pronuncia:Corte di Cassazione — penale|24701/2026, pronuncia:Corte di Cassazione — penale|38452/2026, pronuncia:Corte di Cassazione — penale|40358/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|118/2026, pronuncia:Corte costituzionale|34/2026

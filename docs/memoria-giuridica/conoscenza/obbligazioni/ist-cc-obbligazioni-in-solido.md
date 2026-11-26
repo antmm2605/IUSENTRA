@@ -1,7 +1,7 @@
 # Obbligazioni in solido
 
-- ID: `ist-cc-obbligazioni-in-solido` · materia: obbligazioni · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 28 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-obbligazioni-in-solido` · materia: obbligazioni · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1292 c.c., art. 1293 c.c., art. 1294 c.c., art. 1295 c.c..
 
@@ -52,12 +52,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Priva di fondamento è infine la deduzione subordinata disolidarietà: la solidarietà passiva presuppone una pluralità di debitori tenutialla medesima obbligazione (art. 1292 c.c.), presupposto che difetta unavolta accertato che la Spes non ha assunto l’obbligazione risarcitoria di cuiè causa.2. — _Corte di Cassazione — civile, sez. 2, n. 26535/2026_ (passaggio letto nel testo integrale della pronuncia)
-- nata, hariformato, rigettando l’opposizione e condannando Pastore e Ghezzani alpagamento di euro 73.652,15, oltre interessi, nonché alle spese dei duegradi di giudizio.La Corte territoriale ha ritenuto, in primo luogo, che il termine«ciascuno», utilizzato nel decreto ingiuntivo, sia coerente con la disciplinadelle obbligazioni solidali di cui agli artt. 1292 e 1294 c.c., giacché,secondo la lettera dell’art. — _Corte di Cassazione — civile, sez. 3, n. 25818/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Osserva che il riferimento, in queste ultime disposizioni, alla responsabilità solidale senza ulteriori specificazioni rimanda alla nozione generale di solidarietà contenuta nell'art. 1292 cod. civ., in forza della quale ogni condebitore può essere tenuto all'adempimento per la totalità. — _Corte costituzionale, n. 90/2018_ (passaggio letto nel testo integrale della pronuncia)
-- sarebbe tenuta all'adempimento per l'intero (art. 1292 del codice civile), e non potrebbe sollevare obiezioni in ordine alla scelta del creditore di pretendere da essa l'intero, ovvero, in assenza di un'apposita previsione del c.d. — _Corte costituzionale, n. 363/1995_ (passaggio letto nel testo integrale della pronuncia)
-- o la sentenza impugnata nella parte in cui ha posto a carico del correntista l’onere di allegazione del contratto di conto corrente, per il quale era stata eccepita l’inesistenza e nullità, in ordine al motivo d’appello concernente l’applicazione della capitalizzazione trimestrale degli interessi debitori,in violazione del divieto di anatocismo ex artt.1293 c.c. e 1418, comma 2, c.c. — _Corte di Cassazione — civile, sez. 1, n. 13745/2025_ (passaggio letto nel testo integrale della pronuncia)
-- esame le norme denunciate del codice civile producano una ingiustificata disparità di trattamento tra debitore principale singolo e condebitore solidale, e inversamente, tra coobbligati solidali, una altrettanto ingiustificata uniformità di trattamento di situazioni "ontologicamente e giuridicamente molto diverse", pur suscettibili, ai sensi dell'art. 1293 cod. civ., di diversa regolamentazione. — _Corte costituzionale, n. 128/1990_ (passaggio letto nel testo integrale della pronuncia)
+- Né il particolare regime della solidarietà delle obbligazioni tributarie - per cui, in caso di scissione societaria, opera il criterio generale posto dall'art. 1292 cod. civ. - costituisce una sopravvenienza imprevedibile, lesiva dell'affidamento delle società beneficiarie, poiché la scissione societaria trova origine in un atto negoziale non solo volontario, ma anche consapevole dei debiti tributari della società scissa. — _Corte costituzionale, n. 90/2018_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -65,7 +60,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 27898/2026, Corte di Cassazione — civile, sez. 3, n. 34984/2024, Corte di Cassazione — civile, sez. 1, n. 29186/2026, Corte di Cassazione — civile, sez. 1, n. 27857/2026, Corte di Cassazione — civile, sez. 2, n. 16396/2026, Corte di Cassazione — civile, sez. 5, n. 9651/2026.
+- Corte costituzionale, n. 90/2018: disponibile solo la massima; fatti e motivazione non letti.
+- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 27898/2026, Corte di Cassazione — civile, sez. 2, n. 26535/2026, Corte di Cassazione — civile, sez. 3, n. 25818/2026, Corte costituzionale, n. 363/1995, Corte di Cassazione — civile, sez. 1, n. 13745/2025, Corte di Cassazione — civile, sez. 3, n. 34984/2024.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -91,12 +87,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1311 c.c. (Rinunzia alla solidarietà) — testo vigente, aggiornamento archivio n.d., versione `fc32705a004176fe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1311
 - art. 1312 c.c. (Pagamento separato dei frutti o degli interessi) — testo vigente, aggiornamento archivio n.d., versione `cf58825672d602f7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1312
 - art. 1313 c.c. (Insolvenza di un condebitore in caso di rinunzia alla solidarietà) — testo vigente, aggiornamento archivio n.d., versione `de413ff32668b5e0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1313
-- Corte di Cassazione — civile, sez. 2, n. 26535/2026 (testo integrale) — versione `e9c35634cca809e4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026226535O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 25818/2026 (testo integrale) — versione `85733849f192a97b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325818I&rows=1&wt=json
 - Corte costituzionale, n. 90/2018 (testo integrale) — versione `cc1:3529a99c4f7b` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/90
-- Corte costituzionale, n. 363/1995 (testo integrale) — versione `cc1:54c27b62748a` — https://www.cortecostituzionale.it/scheda-pronuncia/1995/363
-- Corte di Cassazione — civile, sez. 1, n. 13745/2025 (testo integrale) — versione `bc0d742fb8fe148b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025113745O&rows=1&wt=json
-- Corte costituzionale, n. 128/1990 (testo integrale) — versione `cc1:e69efa3d29c0` — https://www.cortecostituzionale.it/scheda-pronuncia/1990/128
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -104,3 +95,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|128/1990, pronuncia:Corte di Cassazione — civile|27898/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|128/1990, pronuncia:Corte costituzionale|363/1995, pronuncia:Corte costituzionale|90/2018, pronuncia:Corte di Cassazione — civile|13745/2025, pronuncia:Corte di Cassazione — civile|25818/2026, pronuncia:Corte di Cassazione — civile|26535/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|90/2018

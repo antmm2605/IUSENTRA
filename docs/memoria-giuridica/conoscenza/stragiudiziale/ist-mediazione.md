@@ -1,7 +1,7 @@
 # Mediazione civile e commerciale (d.lgs. 28/2010)
 
-- ID: `ist-mediazione` · materia: stragiudiziale · revisione 13 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-mediazione` · materia: stragiudiziale · revisione 16 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di mediazione all'organismo competente.
 
@@ -45,9 +45,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - Materia non riconosciuta fra quelle dell'art. 5, comma 1: indica l'oggetto preciso della lite. — _art. 5 d.lgs. 28/2010_ (norme citate esistenti nel testo vigente; affermazione non ancorata parola per parola; art. 5 d.lgs. 28/2010: atto dedotto dalle norme citate dalla stessa regola)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- - Per la declaratoria di illegittimità costituzionale dell'art. 5, comma 1, del d.lgs. n. 28 del 2010 che prevedeva l'obbligatorietà della mediazione per la conciliazione di alcune controversie civili e commerciali, v. — _Corte costituzionale, n. 98/2014_ (massima: fatti e motivazione della decisione non letti)
-- Né la moltiplicazione dei compiti affidati agli avvocati dello Stato (media-conciliazione ex art. 5 del decreto legislativo 4 marzo 2010, n. 28, recante l'«Attuazione dell'articolo 60 della legge 18 giugno 2009, n. — _Corte costituzionale, n. 133/2016_ (passaggio letto nel testo integrale della pronuncia)
-- 3, 24, 76, 77 Cost., la questione di legittimità costituzionale dell'art. 8 del d.lgs. n. 28 del 2010, nella parte in cui prevede che dalla mancata partecipazione, senza giustificato motivo, al procedimento di mediazione il giudice può desumere argomenti di prova nel successivo giudizio, ai sensi dell'art. — _Corte costituzionale, n. 156/2013_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «mediazione_obbligatoria»
@@ -55,9 +53,8 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - Procedura guidata: Mediazione civile obbligatoria — `/legal-skills/percorsi?percorso=mediazione_civile`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Prove e oneri.
-- Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
-- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 3, n. 29096/2026, Corte di Cassazione — civile, sez. 3, n. 28205/2026, Corte costituzionale, n. 97/2019, Corte di Cassazione — civile, sez. 3, n. 29656/2026, Corte di Cassazione — civile, sez. 3, n. 23217/2026.
+- Sezioni senza fonte: Prove e oneri, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 3, n. 29096/2026, Corte di Cassazione — civile, sez. 3, n. 28205/2026, Corte costituzionale, n. 97/2019, Corte costituzionale, n. 133/2016, Corte costituzionale, n. 98/2014.
 
 ## Fonti con versione
 - art. 5 d.lgs. 28/2010 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c12928637f95f443` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art5!vig=2022-10-17
@@ -69,9 +66,6 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - art. 6 d.lgs. 28/2010 (Durata) — testo vigente, aggiornamento archivio n.d., versione `fd8899f7e387028f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art6
 - art. 12-bis d.lgs. 28/2010 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 12-bis d.lgs. 28/2010 (Conseguenze processuali della mancata partecipazione) — testo vigente, aggiornamento archivio n.d., versione `9e1770c73d60a132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art12bis
-- Corte costituzionale, n. 98/2014 (massima) — versione `bed4a7e64926d8da` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/98
-- Corte costituzionale, n. 133/2016 (testo integrale) — versione `cc1:1f14282c367d` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/133
-- Corte costituzionale, n. 156/2013 (testo integrale) — versione `cc1:874d5781d400` — https://www.cortecostituzionale.it/scheda-pronuncia/2013/156
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -87,3 +81,6 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r11 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|18248/2026, pronuncia:Corte di Cassazione — civile|29656/2026
 - r12 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|133/2016, pronuncia:Corte costituzionale|156/2013, pronuncia:Corte costituzionale|98/2014
+- r15 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|98/2014
+- r16 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|98/2014

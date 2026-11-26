@@ -1,6 +1,6 @@
 # Lavoro subordinato in particolari rapporti: disposizioni generali
 
-- ID: `ist-cc-lavoro-subordinato-in-particolari-rapporti-disposizioni-generali` · materia: lavoro · revisione 5 · ultimo controllo 25/11/2026 13:31
+- ID: `ist-cc-lavoro-subordinato-in-particolari-rapporti-disposizioni-generali` · materia: lavoro · revisione 7 · ultimo controllo 26/11/2026 05:59
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2239 c.c..
@@ -37,7 +37,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 2110 del Codice civile al rapporto di lavoro domestico, si rileva preliminarmente che, in virtù dell'art. 2239 del Codice civile, sono estese a tutti i rapporti di lavoro subordinato le disposizioni della sezione III, titolo II, dello stesso Codice, in quanto compatibili con la specialità del rapporto, e tra le norme richiamate è compresa quella del detto art. — _Corte costituzionale, n. 135/1969_ (passaggio letto nel testo integrale della pronuncia)
+- Tale disciplina trova la sua integrazione negli usi e nelle convenzioni, in quanto piu' favorevoli al lavoratore (art. 2240 Codice civile), ma non esclude, il ricorso alle norme relative al rapporto di lavoro in impresa, in quanto compatibili con la specialita' del rapporto di lavoro domestico, ai sensi dell'art. 2239 del Codice civile. — _Corte costituzionale, n. 135/1969_ (massima: fatti e motivazione della decisione non letti)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -48,7 +48,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 14744/2023, Corte costituzionale, n. 86/1994.
+- Corte costituzionale, n. 135/1969: disponibile solo la massima; fatti e motivazione non letti.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 14744/2023, Corte costituzionale, n. 86/1994.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -65,3 +66,5 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|86/1994
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2955, norma:cpc:409, norma:cpc:414
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|135/1969
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|135/1969

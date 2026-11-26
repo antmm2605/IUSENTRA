@@ -1,7 +1,7 @@
 # Falsa attestazione o dichiarazione a un pubblico ufficiale sulla identità o su qualità personali proprie o di altri
 
-- ID: `ist-cp-falsa-attestazione-o-dichiarazione-a-un-pubblico-ufficiale-sulla-id` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-falsa-attestazione-o-dichiarazione-a-un-pubblico-ufficiale-sulla-id` · materia: penale · revisione 5 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 495 c.p..
 
@@ -38,8 +38,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- La sentenza impugnata è stata pronunziata il 18 maggio 2026 dalla Cortedi appello di Bari, che ha confermato la sentenza del Tribunale di Foggia che avevacondannato Nazario Sassano per il reato di cui all’art. 495 cod. pen.Secondo l’impostazione accusatoria, ritenuta fondata dai giudici di merito,l’imputato, sottoposto a controllo dai Carabinieri, dichiarava false generalità,affermando di chiamarsi Antonio Sassano. — _Corte di Cassazione — penale, sez. 5, n. 40178/2026_ (passaggio letto nel testo integrale della pronuncia)
-- rogenee – ad esempio, la condotta di chi attesti falsamente al pubblico ufficiale la propria identità per sottoscrivere una lista di elettori e quella del pubblico ufficiale che attesti il falso nell'autenticazione della sottoscrizione – le quali, «nella loro forma ordinaria», risultano punite in modo significativamente difforme dal codice penale (artt. 495 e 479 cod. pen.). — _Corte costituzionale, n. 394/2006_ (passaggio letto nel testo integrale della pronuncia)
+- Secondo il consolidato orientamento della giurisprudenza di legittimità, neldelitto di cui all’art. 495 cod. pen. la lesione della fede pubblica si realizza per ilsolo fatto della falsa dichiarazione, con la conseguenza che il reato si consuma nelmomento stesso in cui essa viene resa, indipendentemente dalla possibilità diaccertarne agevolmente la falsità, dalla consapevolezza di quest’ultima da partedel pubblico ufficiale e dalla circostanza che questi sia stato concretamente trattoin inganno (cfr. Sez. 5, n. 2282 del 18/01/1972, Caprio, Rv. 120736; Sez. 5, n.6558 del 13/04/1977, Longobardi, Rv. 135990; Sez. 4, 12/12/1988, Messora, Rv.181075; Sez. 5, n. 49788 del 05/06/2013, Colombo, Rv. 257828; Sez. 5, n. 24850del 29/04/2026, Mosbahi, n. m.). — _Corte di Cassazione — penale, sez. 5, n. 40178/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -47,7 +46,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 39771/2026, Corte di Cassazione — penale, sez. 7, n. 39590/2026, Corte costituzionale, n. 111/2023, Corte costituzionale, n. 165/2012.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 39771/2026, Corte di Cassazione — penale, sez. 7, n. 39590/2026, Corte costituzionale, n. 165/2012, Corte costituzionale, n. 394/2006.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 111/2023.
 
 ## Fonti con versione
 - art. 495 c.p. (Falsa attestazione o dichiarazione a un pubblico ufficiale sulla identità o su qualità personali proprie o di altri) — testo vigente, aggiornamento archivio n.d., versione `ca3f58c2a55ff25a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art495
@@ -58,9 +58,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
 - Corte di Cassazione — penale, sez. 5, n. 40178/2026 (testo integrale) — versione `f7bdd06ae62a02c7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540178S&rows=1&wt=json
-- Corte costituzionale, n. 394/2006 (testo integrale) — versione `cc1:8d984f0c5eb9` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/394
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|111/2023, pronuncia:Corte costituzionale|165/2012, pronuncia:Corte di Cassazione — penale|39590/2026, pronuncia:Corte di Cassazione — penale|39771/2026
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2941, norma:cc:2943, norma:cpc:409, norma:cpc:413, norma:cp:157, norma:cpp:4, norma:cpp:6
+- r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|394/2006, pronuncia:Corte di Cassazione — penale|40178/2026
+- r5 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40178/2026

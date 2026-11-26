@@ -1,7 +1,7 @@
 # Procedimenti collettivi
 
-- ID: `ist-cpc-procedimenti-collettivi` · materia: consumatori · revisione 3 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-procedimenti-collettivi` · materia: consumatori · revisione 5 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 840-bis c.p.c., art. 840-ter c.p.c., art. 840-quater c.p.c., art. 840-quinquies c.p.c..
 
@@ -59,14 +59,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 31 (Disposizioni in materia di azione di classe), con riferimento alle azioni di classe, ha disciplinato - con l'introdotto art. 840-ter cod. proc. civ. - un rito sommario obbligatorio non convertibile, che si conclude con sentenza. — _Corte costituzionale, n. 89/2021_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 89/2021.
 
 ## Fonti con versione
 - art. 840-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio n.d., versione `fc7a2b5010e3d3ab` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art840bis
@@ -84,9 +85,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 840-quaterdecies c.p.c. (Accordi di natura transattiva) — testo vigente, aggiornamento archivio n.d., versione `7330e497dc193fba` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art840quaterdecies
 - art. 840-quinquiesdecies c.p.c. (Chiusura della procedura di adesione) — testo vigente, aggiornamento archivio n.d., versione `34d978b30452d6d5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art840quinquiesdecies
 - art. 840-sexiesdecies c.p.c. (Azione inibitoria collettiva) — testo vigente, aggiornamento archivio n.d., versione `557c6d5b5640e9d8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art840sexiesdecies
-- Corte costituzionale, n. 89/2021 (testo integrale) — versione `cc1:ac0a455d3533` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/89
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|89/2021
+- r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

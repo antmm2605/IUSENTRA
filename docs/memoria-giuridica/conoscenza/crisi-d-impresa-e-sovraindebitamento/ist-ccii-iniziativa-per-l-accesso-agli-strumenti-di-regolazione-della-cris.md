@@ -1,6 +1,6 @@
 # Iniziativa per l'accesso agli strumenti di regolazione della crisi e insolvenza e alla liquidazione giudiziale
 
-- ID: `ist-ccii-iniziativa-per-l-accesso-agli-strumenti-di-regolazione-della-cris` · materia: crisi d'impresa e sovraindebitamento · revisione 4 · ultimo controllo 25/11/2026 13:31
+- ID: `ist-ccii-iniziativa-per-l-accesso-agli-strumenti-di-regolazione-della-cris` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 26/11/2026 05:59
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 37 d.lgs. 14/2019 (CCII), art. 38 d.lgs. 14/2019 (CCII), art. 39 d.lgs. 14/2019 (CCII).
@@ -40,7 +40,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -67,3 +67,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2942, norma:cc:2943, norma:cpc:20, norma:cpc:21, norma:ccii:27, norma:ccii:51
 - r4 · 25/11/2026 13:31 · fonti cambiate: norma:cc:2945, norma:cc:2942
+- r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

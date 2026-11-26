@@ -1,7 +1,7 @@
 # Opposizione agli atti esecutivi (art. 617)
 
-- ID: `ist-opposizione-atti-esecutivi` · materia: esecuzione · revisione 14 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-opposizione-atti-esecutivi` · materia: esecuzione · revisione 17 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di citazione in opposizione a precetto (art. 615, comma 1, c.p.c.) con istanza di sospensione dell'efficacia esecutiva del titolo per gravi motivi; giudice del luogo dell'esecuzione.
 
@@ -40,16 +40,12 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - codice fiscale e PEC del creditore opposto (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-- Tale cautela è tanto più necessaria ove si consideri, da un lato, che il decreto di trasferimento è impugnabile soltanto con l'opposizione agli atti esecutivi ai sensi dell'art. 617 cod. proc. civ., strumento soggetto a un breve termine di decadenza e la cui decisione non è appellabile, ma solo ricorribile per cassazione; dall'altro, che le Sezioni unite della Corte di cassazione, nel risolvere un contrasto di giurisprudenza, hanno affermato l'obbligo del conservatore dei registri immobiliari di eseguire immediatamente le cancellazioni ordin — _Corte costituzionale, n. 151/2026_ (passaggio letto nel testo integrale della pronuncia)
-- E su questa linea viene in rilievo la consolidata giurisprudenza di legittimità e di merito, relativa all'art. 96 del codice di procedura civile (sulla responsabilità processuale aggravata) ritenuto applicabile, ed applicato, anche nei procedimenti che si concludono con ordinanza, come i procedimenti cautelari, benché quella norma (al pari dell'art. — _Corte costituzionale, n. 271/2017_ (passaggio letto nel testo integrale della pronuncia)
+- Tale cautela è tanto più necessaria ove si consideri, da un lato, che il decreto di trasferimento è impugnabile soltanto con l'opposizione agli atti esecutivi ai sensi dell'art. 617 cod. proc. civ., strumento soggetto a un breve termine di decadenza e la cui decisione non è appellabile, ma solo ricorribile per cassazione; dall'altro, che le Sezioni unite della Corte di cassazione, nel risolvere un contrasto di giurisprudenza, hanno affermato l'obbligo del conservatore dei registri immobiliari di eseguire immediatamente le cancellazioni ordinate con il decreto di trasferimento, «in ogni caso indipendentemente dal decorso del termine di proponibilità delle opposizioni esecutive a norma dell'art. 617 cod. proc. civ. — _Corte costituzionale, n. 151/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- e 617 c.p.c., per omessoaccertamento della tardività ex articolo 617 c.p.c. delmotivo di opposizione sollevato.5. — _Corte di Cassazione — civile, sez. L, n. 29520/2026_ (passaggio letto nel testo integrale della pronuncia)
-- L’appellato eccepivapreliminarmente l’inammissibilità del gravame, sostenendo che la decisionedi primo grado aveva sostanzialmente accolto un’opposizione agli attiesecutivi ex art. 617 c.p.c.; pertanto, secondo tale impostazione, il mezzodi impugnazione esperibile sarebbe stato il ricorso per cassazione e nonl’appello. — _Corte di Cassazione — civile, sez. 3, n. 29409/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1.2.- Ai fini della rilevanza delle questioni sollevate, il Tribunale di Cosenza evidenzia di dover delibare, in sede di opposizione ex art. 617 del codice di procedura civile, la sussistenza delle condizioni per la conferma della sospensione dell'ordinanza che medio tempore ha assegnato parte delle somme pignorate, escludendo dal riparto alcune posizioni debitorie, e ha disposto lo «svincolo» delle somme non assegnate. — _Corte costituzionale, n. 114/2024_ (passaggio letto nel testo integrale della pronuncia)
-- 337), ovvero dell'opposizione agli atti esecutivi, di cui all'art. 617 del codice di procedura civile. — _Corte costituzionale, n. 190/2021_ (passaggio letto nel testo integrale della pronuncia)
-- Gerardo Rotondo proponeva opposizione “pre-esecutiva” ex artt. 615 e617, cod. proc. civ., avverso il precetto notificatogli dal Condominio di ViaAquileia 49 di Napoli e fondato sul decreto n. — _Corte di Cassazione — civile, sez. 3, n. 29404/2026_ (passaggio letto nel testo integrale della pronuncia)
-- L’opposizioneoriginaria, peraltro espressamente qualificata ai sensi dell’art. 615 c.p.c. eformulata con atto di citazione, anziché con ricorso, è stata correttamentequalificata, sussistendone la potestà in assenza di univoca diversa ospecifica qualificazione da parte del primo giudice, dal Tribunale comeimpugnazione “recuperatoria” (conseguendo all’affermata omessanotificazione degli atti presupposto dell’ingiunzione: cfr. — _Corte di Cassazione — civile, sez. 3, n. 29409/2026_ (passaggio letto nel testo integrale della pronuncia)
+- L'obbligato può contestare la misura coercitiva con l'opposizione all'esecuzione ex 615 cod. proc. civ., con la quale, tuttavia, come chiarito dalla giurisprudenza di legittimità, non possono essere formulate censure inerenti agli elementi già apprezzati discrezionalmente dal giudice della cognizione nel disporre la misura stessa, in quanto ciò equivarrebbe a mettere in discussione l'intrinseco contenuto decisorio del provvedimento coercitivo. I motivi deducibili con il rimedio di cui all'art. 615 cod. proc. civ. sono, pertanto, circoscritti, oltre ai fatti estintivi, impeditivi o modificativi del diritto di credito verificatisi successivamente alla formazione del titolo, alle doglianze relative alla sussistenza dei presupposti legittimanti la concreta attuazione della misura coercitiva, «ma solo e soltanto negli esatti e precisi termini già individuati nel provvedimento di irrogazione della stessa» (Cass., n. 22714 del 2023). — _Corte costituzionale, n. 109/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Secondo il consolidato orientamento della giurisprudenza diquesta Corte (arg. ex Cass n. 14922/2026, n. 32064/2023, n.8069/2018, n. 6557/1994), le opposizioni all’esecuzione e agli attiesecutivi soggiacciono alle regole di cui all’art. 27 c.p.c., con laconseguenza che la competenza è radicata nel giudice del luogodell’esecuzione, restando esclusa l’operatività di diversi criteri, ivicompreso il foro pattizio. — _Corte di Cassazione — civile, sez. 3, n. 23935/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Tale nuova disposizione (art. 96, terzo comma, cod. proc. civ.) è stata inizialmente riprodotta - in termini analoghi, anche se non identici - nell'art. 26, secondo comma, dell'Allegato 1 al decreto legislativo 2 luglio 2010, n. 104 (Attuazione dell'articolo 44 della legge 18 giugno 2009, n. 69, recante delega al governo per il riordino del processo amministrativo) che ha parimenti previsto, nei giudizi innanzi al giudice amministrativo, la possibilità per il giudice, nel pronunciare sulle spese, di condannare, anche d'ufficio, la parte soccombente al pagamento in favore dell'altra parte di una somma di denaro equitativamente determinata, quando la decisione è fondata su ragioni manifeste o orientamenti giurisprudenziali consolidati. — _Corte costituzionale, n. 139/2019_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - Regola di Lex «opposizione_atti_esecutivi»
@@ -59,9 +55,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Prove e oneri.
-- Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
-- 26 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29404/2026, Corte di Cassazione — civile, sez. 3, n. 29522/2026, Corte costituzionale, n. 109/2026, Corte costituzionale, n. 155/2024, Corte costituzionale, n. 81/2024, Corte di Cassazione — civile, sez. 3, n. 23935/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28758/2026.
+- 35 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 29520/2026, Corte di Cassazione — civile, sez. 3, n. 29404/2026, Corte di Cassazione — civile, sez. 3, n. 29409/2026, Corte costituzionale, n. 114/2024, Corte costituzionale, n. 190/2021, Corte di Cassazione — civile, sez. 3, n. 29522/2026.
 
 ## Fonti con versione
 - art. 617 c.p.c. (Forma dell'opposizione agli atti esecutivi) — testo vigente, aggiornamento archivio 05/03/2026, versione `79b4302774c6396a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art617
@@ -79,12 +73,9 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - Corte costituzionale, n. 151/2026 (testo integrale) — versione `cc1:f28e57c96b31` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/151
-- Corte costituzionale, n. 271/2017 (testo integrale) — versione `cc1:e819d591d487` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/271
-- Corte di Cassazione — civile, sez. L, n. 29520/2026 (testo integrale) — versione `2361848f004b5c53` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29520O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29409/2026 (testo integrale) — versione `073a2915e3e9b677` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329409O&rows=1&wt=json
-- Corte costituzionale, n. 114/2024 (testo integrale) — versione `cc1:9c7528a655cb` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/114
-- Corte costituzionale, n. 190/2021 (testo integrale) — versione `cc1:a64988172f16` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/190
-- Corte di Cassazione — civile, sez. 3, n. 29404/2026 (testo integrale) — versione `7a4117ecae67c197` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329404O&rows=1&wt=json
+- Corte costituzionale, n. 109/2026 (testo integrale) — versione `cc1:99486f8d3c2e` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/109
+- Corte di Cassazione — civile, sez. 3, n. 23935/2026 (testo integrale) — versione `5fa4b27cb0c37a0e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026323935O&rows=1&wt=json
+- Corte costituzionale, n. 139/2019 (testo integrale) — versione `cc1:6cbb3e5a87ca` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/139
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -101,3 +92,6 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r12 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29522/2026
 - r13 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|114/2024, pronuncia:Corte costituzionale|190/2021, pronuncia:Corte di Cassazione — civile|29404/2026, pronuncia:Corte di Cassazione — civile|29409/2026, pronuncia:Corte di Cassazione — civile|29520/2026
+- r16 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|98/2014
+- r17 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|109/2026, pronuncia:Corte costituzionale|139/2019, pronuncia:Corte di Cassazione — civile|23935/2026, pronuncia:Corte costituzionale|271/2017, pronuncia:Corte costituzionale|98/2014

@@ -1,7 +1,7 @@
 # Memorie integrative art. 171-ter c.p.c.
 
-- ID: `ist-memorie-171ter` · materia: civile ordinario · revisione 10 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-memorie-171ter` · materia: civile ordinario · revisione 12 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** deposito delle memorie integrative a quaranta, venti e dieci giorni prima dell'udienza di prima comparizione.
 
@@ -40,19 +40,15 @@
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- del 13 marzo 2025, il giudice hasottoposto alle parti la questione, rilevabile d’ufficio, dell’incompetenza pervalore e ha assegnato i termini di cui all’art. 171-ter c.p.c., differendol’udienza al 6 novembre 2025.Disposta la sostituzione di detta udienza con lo scambio di note scritte exart. — _Corte di Cassazione — civile, sez. 2, n. 25841/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ., il giudice «dispone con ordinanza non impugnabile la prosecuzione del processo nelle forme del rito ordinario fissando l'udienza di cui all'articolo 183, rispetto alla quale decorrono i termini previsti dall'art. 171 ter c.p.c.». — _Corte costituzionale, n. 146/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Il Tribunale di Verona puntualizza, inoltre, che questo provvedimento deve essere emanato obbligatoriamente, come suggerisce tanto l'uso dell'indicativo nella disposizione, quanto la circostanza che, in mancanza, le parti rischierebbero di compiere un'attività processuale inutile nelle memorie depositate prima dell'udienza, ai sensi dell'art. 171-ter cod. proc. civ., qualora fossero solo dopo disposti adempimenti preliminari funzionali a una corretta realizzazione del principio del contraddittorio. — _Corte costituzionale, n. 96/2024_ (passaggio letto nel testo integrale della pronuncia)
-- n.150/2011, neltermine (oggi costituito dalle verifiche preliminari ex art. 171-bis cod.proc. civ.) di cui al comma 2 dello stesso art. — _Corte di Cassazione — civile, sez. 3, n. 29281/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con ordinanza n.435/2026 il Tribunale di Roma ha rilevato che, con decreto ex art. 171-bis,comma 1, c.p.c., era stato d’ufficio rilevato che la causa rientra nellacompetenza per valore del giudice di pace; che i motivi integranoun’opposizione all’esecuzione ai sensi dell’art. — _Corte di Cassazione — civile, sez. 2, n. 28754/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «civ_memorie_171ter»
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 25839/2026, Corte costituzionale, n. 67/2023, Corte di Cassazione — civile, sez. 3, n. 28249/2026, Corte costituzionale, n. 96/2024, Corte costituzionale, n. 67/2023.
+- Sezioni senza fonte: Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 25839/2026, Corte di Cassazione — civile, sez. 2, n. 25841/2026, Corte costituzionale, n. 146/2025, Corte costituzionale, n. 96/2024, Corte costituzionale, n. 67/2023, Corte di Cassazione — civile, sez. 3, n. 29281/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -60,11 +56,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 171-ter c.p.c. (Memorie integrative) — testo vigente, aggiornamento archivio 05/03/2026, versione `bc58dc903cec8cd7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art171ter
 - art. 171-bis c.p.c. (Verifiche preliminari) — testo vigente, aggiornamento archivio n.d., versione `56e2865b2097b93a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art171bis
 - art. 1 l. 742/1969 (Sospensione dei termini nel periodo feriale) — testo vigente, aggiornamento archivio n.d., versione `d2f33fde36c6cab2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art1
-- Corte di Cassazione — civile, sez. 2, n. 25841/2026 (testo integrale) — versione `27c7723e85364612` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026225841O&rows=1&wt=json
-- Corte costituzionale, n. 146/2025 (testo integrale) — versione `cc1:dc223a88169f` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/146
-- Corte costituzionale, n. 96/2024 (testo integrale) — versione `cc1:03e12edce9ff` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/96
-- Corte di Cassazione — civile, sez. 3, n. 29281/2026 (testo integrale) — versione `2030fed4c47b7d62` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329281S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 28754/2026 (testo integrale) — versione `d523f68b322d2290` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228754O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -77,3 +68,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|67/2023
 - r9 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|146/2025, pronuncia:Corte costituzionale|96/2024, pronuncia:Corte di Cassazione — civile|25841/2026, pronuncia:Corte di Cassazione — civile|28754/2026, pronuncia:Corte di Cassazione — civile|29281/2026
+- r12 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

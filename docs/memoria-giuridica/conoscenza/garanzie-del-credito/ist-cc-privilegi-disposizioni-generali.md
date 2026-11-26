@@ -1,7 +1,7 @@
 # Privilegi: disposizioni generali (c.c., artt. 2745-2750)
 
-- ID: `ist-cc-privilegi-disposizioni-generali` · materia: garanzie del credito · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-privilegi-disposizioni-generali` · materia: garanzie del credito · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2745 c.c., art. 2746 c.c., art. 2747 c.c., art. 2748 c.c..
 
@@ -36,23 +36,22 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- roso rispetto delle scelte economico-politiche riservate alla sfera di discrezionalità del legislatore, in quanto esso avrebbe la finalità di dare più completa attuazione al fondamentale principio di uguaglianza nella materia dei privilegi, in linea con quanto recentemente deciso da questa Corte in merito all'estensione della disciplina di cui all'art. 2749 cod. civ. a tutti i crediti privilegiati anche in sede di procedure concorsuali. — _Corte costituzionale, n. 113/2004_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 123 e dell’art. 2745 C.C., in tema di natura privilegiata delcredito vantato da Invitalia S.p.a. — _Corte di Cassazione — civile, sez. 1, n. 20232/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ivatori diretti (e assimilati), agli artigiani e ai soci di società ed enti cooperativi di produzione e lavoro, un privilegio generale sui beni mobili del soggetto in favore del quale avevano prestato la propria attività per determinati crediti sorti entro un certo lasso temporale (individuato, in coerenza con il principio di legalità sancito dall'art. 2745 cod. civ. che presidia l'individuazione dei crediti privilegiati, per ciascuno di essi dalla stessa norma) sul modello di quanto inizialmente previsto per i lavoratori subordinati con la legge 30 aprile 1969, n. — _Corte costituzionale, n. 167/2022_ (passaggio letto nel testo integrale della pronuncia)
-- A presidio di tale meccanismo, è posto il principio di legalità, in forza del quale solo la legge può incidere, in base ad una nuova valutazione assiologica, sull'ordine di valori espresso dalla regola della par condicio creditorum, selezionando le cause del credito che, ai sensi dell'art. 2745 cod. civ., rappresentino la ragione giustificatrice della creazione di nuovi privilegi (sentenza n. — _Corte costituzionale, n. 101/2022_ (passaggio letto nel testo integrale della pronuncia)
-- La rilevata disparità di trattamento apparirebbe irragionevole anche alla luce della considerazione che, ai sensi dell'art. 2745 del codice civile, il privilegio è accordato dalla legge a crediti reputati meritevoli di maggiore tutela, per la loro rilevanza sociale e giuridica: considerazione valevole tanto più in rapporto ai crediti da lavoro dipendente, relativamente ai quali la Corte costituzionale ha già reputato ingiustificata la disparità di trattamento rispetto ai crediti ipotecari, i — _Corte costituzionale, n. 94/2015_ (passaggio letto nel testo integrale della pronuncia)
-- Il privilegio legale ex art 44 comma 2° TUB, avendo ad oggetto non tutti i beni mobili del debitore – come il privilegio generale disciplinato dall’art. 2746 c.c. - ma solo determinati beni (ovvero quelli analiticamente indicati dalla predetta norma del TUB) che fanno parte dell’azienda dell’impresa che richiede il finanziamento agrario, è, senz’altro, un privilegio di natura speciale. — _Corte di Cassazione — civile, sez. 1, n. 31585/2024_ (passaggio letto nel testo integrale della pronuncia)
-- - Oltre a tutto l'innovazione contraddirebbe il principio dell'art. 2746 cod. civ. (non compreso tra le norme impugnate), il quale esclude la possibilità di privilegi generali sui beni immobili. — _Corte costituzionale, n. 287/1991_ (passaggio letto nel testo integrale della pronuncia)
+- Solo la legge può dunque incidere, in base ad una nuova valutazione ampiamente discrezionale, sull'ordine di valori espresso dalla regola della par condicio creditorum , selezionando le cause del credito che, ai sensi dell'art. 2745 cod. civ., costituiscano la ragione giustificatrice della creazione di nuovi privilegi. — _Corte costituzionale, n. 167/2022_ (massima: fatti e motivazione della decisione non letti)
+- Pertanto solo in base ad una non corretta interpretazione dell'indicato art. 2777, primo comma, puo' sostenersi che esso porti eccezione al principio dell'art. 2746 cod. civ. (ved. massima A), che esclude la possibilita' di privilegi generali sui beni immobili. A loro volta le spese di giustizia inerenti alla procedura fallimentare sono si' soddisfatte per prime sulle somme ricavate dalla liquidazione dell'attivo, ma non in virtu' di un privilegio generale su tutti i beni del fallito, bensi' in quanto debiti della massa pagabili (art. 111, primo comma, n. 1, legge fallim.) in via di prededuzione. — _Corte costituzionale, n. 287/1991_ (massima: fatti e motivazione della decisione non letti)
+- Èbene rammentare a tal riguardo che questa Corte ha chiarito che l’afferente privilegio speciale sul bene immobile, che assiste ai sensi dell'art. 2775-bis cod. civ. i crediti del promissario acquirente conseguenti alla mancata esecuzione del contratto preliminare trascritto ai sensi dell'art. 2645-bis cod. civ., essendo subordinato a una particolare forma di pubblicità costitutiva (come previsto dall'ultima parte dell'art. 2745 cod. civ.), resta sottratto alla regola generale di prevalenza del privilegio sull'ipoteca, sancita, se non diversamente disposto, dal secondo comma dell'art. 2748 cod. civ., e soggiace agli ordinari principi in tema di pubblicità degli atti. — _Corte di Cassazione — civile, sez. U, n. 7337/2024_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 29595/2026, Corte di Cassazione — civile, sez. 1, n. 1177/2026, Corte di Cassazione — civile, sez. 5, n. 22642/2024, Corte costituzionale, n. 195/1994.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Corte costituzionale, n. 167/2022: disponibile solo la massima; fatti e motivazione non letti.
+- Corte costituzionale, n. 287/1991: disponibile solo la massima; fatti e motivazione non letti.
+- 14 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 29595/2026, Corte di Cassazione — civile, sez. 1, n. 20232/2026, Corte di Cassazione — civile, sez. 1, n. 1177/2026, Corte costituzionale, n. 101/2022, Corte costituzionale, n. 94/2015, Corte di Cassazione — civile, sez. 1, n. 31585/2024.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -63,13 +62,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 2749 c.c. (Estensione del privilegio) — testo vigente, aggiornamento archivio n.d., versione `40efc426cde5ad35` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2749
 - art. 2750 c.c. (Privilegi marittimi, aeronautici e privilegi stabiliti da leggi speciali) — testo vigente, aggiornamento archivio n.d., versione `0f8dfda6dcbd79e9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2750
 - art. 64-bis d.lgs. 14/2019 (CCII) (Piano di ristrutturazione soggetto a omologazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `4b4aa7ac0bffa32f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art64bis
-- Corte costituzionale, n. 113/2004 (testo integrale) — versione `cc1:71685d3f90f7` — https://www.cortecostituzionale.it/scheda-pronuncia/2004/113
-- Corte di Cassazione — civile, sez. 1, n. 20232/2026 (testo integrale) — versione `0563c47d17901cdb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026120232S&rows=1&wt=json
 - Corte costituzionale, n. 167/2022 (testo integrale) — versione `cc1:fcac0129a5da` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/167
-- Corte costituzionale, n. 101/2022 (testo integrale) — versione `cc1:0954c156d91f` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/101
-- Corte costituzionale, n. 94/2015 (testo integrale) — versione `cc1:696e10569ff2` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/94
-- Corte di Cassazione — civile, sez. 1, n. 31585/2024 (testo integrale) — versione `ef6b740081d3096d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024131585O&rows=1&wt=json
 - Corte costituzionale, n. 287/1991 (testo integrale) — versione `cc1:8da09f8d2c4e` — https://www.cortecostituzionale.it/scheda-pronuncia/1991/287
+- Corte di Cassazione — civile, sez. U, n. 7337/2024 (testo integrale) — versione `810a09dfa834eb1b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024U07337S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -77,3 +72,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:64bis, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Privilegi: disposizioni generali» → «Privilegi: disposizioni generali (c.c., artt. 2745-2750)»); ID invariato
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|7337/2024, pronuncia:Corte costituzionale|101/2022, pronuncia:Corte costituzionale|167/2022, pronuncia:Corte costituzionale|287/1991, pronuncia:Corte costituzionale|94/2015, pronuncia:Corte di Cassazione — civile|31585/2024
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|167/2022, pronuncia:Corte costituzionale|287/1991, pronuncia:Corte costituzionale|113/2004, pronuncia:Corte di Cassazione — civile|20232/2026

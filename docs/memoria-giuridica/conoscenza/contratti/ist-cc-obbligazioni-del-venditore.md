@@ -1,7 +1,7 @@
 # Obbligazioni del venditore
 
-- ID: `ist-cc-obbligazioni-del-venditore` · materia: contratti · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 28 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-obbligazioni-del-venditore` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1476 c.c., art. 1477 c.c., art. 1478 c.c., art. 1479 c.c..
 
@@ -50,12 +50,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 619213), poiché“Gli effetti della garanzia per evizione, che sanziona l'inadempimentoda parte del venditore dell'obbligazione di cui all'art.1476 c.c.,conseguono al mero fatto obiettivo della perdita del diritto acquistatoe, quindi, indipendentemente dalla colpa del venditore e dalla stessaconoscenza da parte del compratore della possibile causa della futuraevizione, in quanto detta perdita comporta l'alterazione del sinallagmacontrattuale e la conseguente necessità di porvi rimedio con il ripri — _Corte di Cassazione — civile, sez. 2, n. 26486/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1) quella di consegnare lacosa al compratore; 2) quella di fargli acquistare la proprietà dellacosa o il diritto, se l’acquisto non è effetto immediato del contratto;3) quella di garantire il compratore dall’evizione e dai vizi della cosa”. In particolare, l’obbligo sub 1) è regolato dall’art. 1477 c.c., secondo cui “La cosa deve essere consegnata nello stato in cui si trDoatva apuvbabli cazlio ne 29/05/2026momento della vendita.Salvo diversa volontà delle parti, la cosa deve essere consegnatainsieme con gli accessori, le pertinenze e i frutti dal giorno dellavendita.Il venditore deve pure consegnare i titoli — _Corte di Cassazione — civile, sez. 2, n. 16919/2026_ (passaggio letto nel testo integrale della pronuncia)
-- c.c., con l’erratainterpretazione del contratto in ordine alla previsione pattizia diun’obbligazione di mezzi in capo ai venditori sottoposta acondizione sospensiva, in deroga all’obbligo di consegna previstodall’art. 1477 c.c., e la violazione e falsa applicazione degli artt.1353 e 1381 c.c., in ordine all’adempimento – da parte del terzo –della prestazione promessa, nonché dell’art. — _Corte di Cassazione — civile, sez. 2, n. 16630/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 9696/2026, non massimata, da pag.5).Diversa è la fattispecie accertata, in cui un solo comproprietario promettein vendita l’intero bene, senza spendere il nome degli altri: qui non siconfigura una parte complessa a formazione difettosa, bensì una promessadi vendita di cosa parzialmente altrui, valida ed efficace fra i contraenti aisensi degli artt. 1478 e 1480 c.c., che obbliga il promittente venditore aprocurare al promissario acquirente l’acquisto della proprietà dell’intero, sedel caso ottenendo il consenso degli altri comproprietari (Cass., SU,11624/2006; Cass. — _Corte di Cassazione — civile, sez. 2, n. 27237/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ.) o della vendita di cosa altrui(art. 1478 cod. civ.)], tale disposizione viene in rilievo conriguardo alla tipizzazione (sempre ai fini fiscali) della naturameramente potestativa della condizione sospensivadipendente dalla mera volontà del compratore, che non sembrapoter essere alterata dalla sola pattuizione della rateizzazione,giacché il pagamento frazionato del prezzo alle scadenzeconvenute sare — _Corte di Cassazione — civile, sez. 5, n. 25540/2026_ (passaggio letto nel testo integrale della pronuncia)
-- A ben considerare nella convenzione Risso non si ha una subenfiteusi ma ci si trova in presenza di una enfiteusi concessa da non proprietario, una enfiteusi cioè su cosa altrui, ipotesi questa corrispondente alla fattispecie della "vendita di cosa altrui" prevista dall'art. 1478 del Codice civile Nella specie, poiché la costituzione di enfiteusi è anche una vendita in senso tecnico, deve trovare applicazione questa norma la quale comporta che se al momento del contratto la cosa concessa in enfitousi non è di proprietà del concedente, questi è obbligato a procurarsene la proprietà e la controparte diventa enfiteuta nel momento in cui il con — _Corte costituzionale, n. 37/1968_ (passaggio letto nel testo integrale della pronuncia)
+- Ed, in effetti, l’assunto è conforme all’orientamento di questaSuprema Corte, secondo cui l'obbligazione del venditore di restituireparte del prezzo, conseguente all'accoglimento dell’actio quantiminoris ex art. 1480 c.c., ha natura di rimborso a favoredell'acquirente che, in sé, non inerisce ad un'obbligazionerisarcitoria, derivando dal venir meno, per effetto dell'accertamentodella parziale alienità della cosa, della causa dell'obbligazione di6 di 19 pagamento dell'intero prezzo (Cass. Sez. 2, n. 22087 del 4 settembre 2019). — _Corte di Cassazione — civile, sez. 2, n. 25139/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- La contestazione della convenuta deve ritenersi specificaproprio alla stregua del richiamo alla fattispecie regolata dall’art.1481, secondo comma, c.c. in ordine alla conoscenza del pericolodi rivendica da parte del creditore mutuante (evidentemente sulpresupposto che il piano rateale di pagamento non fosse stato rispettato a causa della situazione finanziaria in cui versava lapromittente venditrice). — _Corte di Cassazione — civile, sez. 2, n. 15632/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -63,7 +59,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29538/2026, Corte di Cassazione — civile, sez. 2, n. 27621/2026, Corte di Cassazione — civile, sez. 2, n. 29268/2026, Corte costituzionale, n. 4/1959, Corte di Cassazione — civile, sez. 2, n. 27621/2026, Corte di Cassazione — civile, sez. 2, n. 25139/2026.
+- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29538/2026, Corte di Cassazione — civile, sez. 2, n. 26486/2026, Corte di Cassazione — civile, sez. 2, n. 27621/2026, Corte di Cassazione — civile, sez. 2, n. 16919/2026, Corte di Cassazione — civile, sez. 2, n. 16630/2026, Corte di Cassazione — civile, sez. 2, n. 29268/2026.
 
 ## Fonti con versione
 - art. 1476 c.c. (Obbligazioni principali del venditore) — testo vigente, aggiornamento archivio n.d., versione `c5dab900485280b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1476
@@ -88,12 +84,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1495 c.c. (Termini e condizioni per l'azione) — testo vigente, aggiornamento archivio n.d., versione `70cd3b0c5c23b82d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1495
 - art. 1496 c.c. (Vendita di animali) — testo vigente, aggiornamento archivio n.d., versione `9917257502e6b28b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1496
 - art. 1497 c.c. (Mancanza di qualità) — testo vigente, aggiornamento archivio n.d., versione `8772bc620240e628` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1497
-- Corte di Cassazione — civile, sez. 2, n. 26486/2026 (testo integrale) — versione `1db7355c9ed8ff34` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026226486S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 16919/2026 (testo integrale) — versione `18cc55e45a54c30d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026216919S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 16630/2026 (testo integrale) — versione `8a4510ac4cb243da` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026216630S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 27237/2026 (testo integrale) — versione `a6f22713cf9e86ae` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227237O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 25540/2026 (testo integrale) — versione `b64465f60fb4a1bf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026525540I&rows=1&wt=json
-- Corte costituzionale, n. 37/1968 (testo integrale) — versione `cc1:c30d5f809e40` — https://www.cortecostituzionale.it/scheda-pronuncia/1968/37
+- Corte di Cassazione — civile, sez. 2, n. 25139/2026 (testo integrale) — versione `dbf9f0cc2eb83a3a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026225139S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 2, n. 15632/2026 (testo integrale) — versione `30504ead3de79e84` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026215632S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -101,3 +93,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|37/1968, pronuncia:Corte di Cassazione — civile|16630/2026, pronuncia:Corte di Cassazione — civile|16919/2026, pronuncia:Corte di Cassazione — civile|25540/2026, pronuncia:Corte di Cassazione — civile|26486/2026, pronuncia:Corte di Cassazione — civile|27237/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15632/2026, pronuncia:Corte di Cassazione — civile|25139/2026

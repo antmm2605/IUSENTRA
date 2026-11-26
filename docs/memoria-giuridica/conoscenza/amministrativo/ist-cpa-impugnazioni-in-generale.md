@@ -1,7 +1,7 @@
 # Impugnazioni in generale
 
-- ID: `ist-cpa-impugnazioni-in-generale` · materia: amministrativo · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpa-impugnazioni-in-generale` · materia: amministrativo · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 91 c.p.a., art. 92 c.p.a., art. 93 c.p.a., art. 94 c.p.a..
 
@@ -48,21 +48,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 5 della sentenza impugnata). Come è noto, l’appello è un mezzo di impugnazione delle sentenze (art. 91 c.p.a.) con il quale si può dedurre l’erroneità della decisione assunta in primo grado sotto qualsiasi profilo tecnico-giuridico, sia di rito che di merito (c.d. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 5718/2026_ (passaggio letto nel testo integrale della pronuncia)
-- vando conferma la sentenza di primo grado, seppure con diversa motivazione (non rigetto nel merito del ricorso ma inammissibilità dell’azione risarcitoria proposta per mancanza delle condizioni preliminari per la proposizione della domanda risarcitoria). Le spese del grado di appello seguono la soccombenza, in applicazione del principio di cui all’art. 91 c.p.a., per come richiamato espressamente dall’art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 2457/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 11 c.p.c., dovendosi però ritenere che, ai fini della formazione del giudicato, da cui decorre il detto termine, sia necessario il decorso del termine di sei mesi dalla pubblicazione (art. 92 c.p.a.), in difetto di notifica. — _Corte di Cassazione — civile, sez. 2, n. 10224/2024_ (passaggio letto nel testo integrale della pronuncia)
-- dopo il deposito del ricorso in riassunzione), essendo la sentenza del TAR Salerno, di declinatoria della giurisdizione, passata in giudicato il 21/7/2016, nell’ordinario termine semestrale previsto dall’art.92, comma 3, d.lgs. 104/2010 . — _Corte di Cassazione — civile, sez. 1, n. 9871/2023_ (passaggio letto nel testo integrale della pronuncia)
-- 119, comma 2, c.p.a., in combinato disposto con l’art. 92 c.p.a., a mente del quale la proposizione del ricorso in appello è sottoposta al dimezzamento dei termini ordinari laddove la controversia sia afferente ad una delle materie elencate dal comma 1, tra le quali ricadono, alla lett. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 6730/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 37 c.p.a., violazione dell’art. 92 c.p.a.; III - error in iudicando per erronea individuazione del momento in cui si sarebbe rivelata la soccombenza, violazione del termine per proporre il ricorso per revocazione; errata pronuncia sulla tempestività del ricorso sotto altro profilo, violazione dell’art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 278/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 81/2022, CdS GIURISDIZIONALE - ROMA, sentenza n. 3909/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 2426/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 762/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 4412/2026, Corte di Cassazione — civile, sez. U, n. 17250/2022.
-- 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): CdS GIURISDIZIONALE - ROMA, sentenza n. 824/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 508/2026.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 33 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): CdS GIURISDIZIONALE - ROMA, sentenza n. 5718/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 2457/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 2452/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6730/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 278/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 10413/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -75,12 +69,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 97 c.p.a. (Intervento nel giudizio di impugnazione) — testo vigente, aggiornamento archivio 23/11/2026, versione `d3cd6d45cae2b263` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art97
 - art. 98 c.p.a. (Misure cautelari) — testo vigente, aggiornamento archivio 23/11/2026, versione `9ac6e711eaad2fea` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art98
 - art. 99 c.p.a. (Deferimento all'adunanza plenaria) — testo vigente, aggiornamento archivio 23/11/2026, versione `437ee93ebceaa900` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art99
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 5718/2026 (testo integrale) — versione `f6bb9e0feb8689c2` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202406405&nomeFile=202605718_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 2457/2026 (testo integrale) — versione `0fcd30ee6953c81b` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202500945&nomeFile=202602457_11.html&subDir=Provvedimenti
-- Corte di Cassazione — civile, sez. 2, n. 10224/2024 (testo integrale) — versione `02030716e82b074b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024210224O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 9871/2023 (testo integrale) — versione `7e2a56d5e5951899` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023109871O&rows=1&wt=json
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 6730/2026 (testo integrale) — versione `9ea3e8a764b909a9` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202601121&nomeFile=202606730_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 278/2026 (testo integrale) — versione `abba16c1787f31fe` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202502061&nomeFile=202600278_11.html&subDir=Provvedimenti
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -88,3 +76,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202600278/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202602457/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605718/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606730/2026, pronuncia:Corte di Cassazione — civile|10224/2024, pronuncia:Corte di Cassazione — civile|9871/2023
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

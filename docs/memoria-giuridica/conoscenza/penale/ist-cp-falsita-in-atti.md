@@ -1,7 +1,7 @@
 # Falsità in atti
 
-- ID: `ist-cp-falsita-in-atti` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 30 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-falsita-in-atti` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 25 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 476 c.p., art. 477 c.p., art. 478 c.p., art. 479 c.p..
 
@@ -41,12 +41,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 81, 640-bis, 48 e 479, in relazione all'art. 476, del codice penale, si era visto risolvere, da parte dell'organismo di controllo e certificazione nel cui interesse aveva svolto la predetta attività, il contratto di collaborazione coordinata e continuativa precedentemente stipulato. — _Corte costituzionale, n. 152/2022_ (passaggio letto nel testo integrale della pronuncia)
-- o comunque, in caso di non corrispondenza del verbale alle dichiarazioni rese, del reato di cui all'art. 476 cod. pen., mentre analoga disciplina non sarebbe prevista per le investigazioni difensive; che inoltre, mentre il pubblico ministero deve mettere a disposizione del giudice tutti gli atti d'indagine compiuti, l'art. — _Corte costituzionale, n. 264/2002_ (passaggio letto nel testo integrale della pronuncia)
-- («falsità materiale commessa dal pubblico ufficiale in certificati o autorizzazioni amministrative») o, ancora, quello previsto dall'art. 478 cod. pen. («falsità materiale commessa dal pubblico ufficiale in copie autentiche di atti pubblici o privati e in attestati del contenuto di atti»). — _Corte di Cassazione — penale, sez. 5, n. 16155/2026_ (passaggio letto nel testo integrale della pronuncia)
-- , ossia, che vi fosse incertezza circa l'acquisto dei beni immobili oggetto di trasferimento da parte dei relativi venditori e che il compratore si fosse assunto il rischio dell'evizione da parte dei proprietari cartolari, ovvero omettendo di impedire dichiarazioni false altrui pur avendone l'obbligo giuridico; - ai capi G.1) e G.2), ai sensi dell'art. 478, secondo comma, cod. pen., di avere rilasciato, in data 9 maggio 2015 e 22 ottobre 2015, copie conformi dell'atto pubblico di compravendita recante numero di repertorio 10072/7553, rogato in data 20 dicembre 2012 e intercorso tra Antonino Carcione, classe 1969, e Carmelo Bonaccorso, difformi dall'originale, perché prive dell'indicazione di alcune particelle catastali, tra — _Corte di Cassazione — penale, sez. 5, n. 16153/2026_ (passaggio letto nel testo integrale della pronuncia)
-- (capi A, C, D, E, G, H, I, K, L) commessi in danno delle personeoffese, sopra indicate e costituitesi parti civili, che si erano rivolte agli ambulatoriove il predetto prestava servizio, nonché dei delitti di cui agli artt. 479 cod. pen.,per aver falsamente dichiarato che alcune di loro presentavano dolori e crampiaddominali, o in zona genitale (capi B, F e J), e lo aveva condannato, ritenuta lacontinuazione e applicata la diminuente per il rito abbreviato prescelto, alla penadi anni dieci di reclusione, oltre pene accessorie, risarcimento dei danni neiconfronti nei parti civilico — _Corte di Cassazione — penale, sez. 3, n. 40212/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 195, recante «Contributo dello Stato al finanziamento dei partiti politici»), falsità ideologica commessa dal pubblico ufficiale in atto pubblico (art. 479 cod. pen.) - attribuite tra gli altri a Renato Brunetta e riferite all'epoca (dal 13 febbraio 2021 al 22 ottobre 2022) in cui questi era Ministro per la pubblica amministrazione, oltre che deputato della Repubblica; che il Tribunale dei ministri, dopo avere udito l'interessato e avere svolto approfondimenti, avrebbe restituito gli atti alla Procura della Re — _Corte costituzionale, n. 80/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Ne segue che va ribadito il granitico indirizzo giurisprudenziale secondo ilquale la cartella clinica redatta dal medico di una struttura pubblica costituisce,agli effetti dell’art. 476 cod. pen., un atto – pubblico (Sez. 5, n. 19557 del17/02/2010, Allegra e altro, Rv. 247506-01; Sez. 4 n. 37925 del 07/07/2010,Marchetti, Rv. 248448-01) e fidefacente (Sez. 5, n. 17647 del 04/03/2025, P.,Rv. 288125-01; Sez. 5 n. 23255 del 01/03/2011, P.G. in proc. Huscher e altro,Rv. 250393-01) – «avente funzione di “diario” della malattia e di altri fatti clinicirilevanti, la cui annotazione deve avvenire contestualmente al loroverificarsi»(Sez. 5, n. 17647 del 04/03/2025, cit.; Sez. 5, n. 55385 del22/10/2018, Passafiume, Rv. 274607-01; conf. — _Corte di Cassazione — penale, sez. 1, n. 39276/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -54,8 +49,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 39424/2026, Corte di Cassazione — penale, sez. 7, n. 37036/2026, Corte costituzionale, n. 349/2002, Corte di Cassazione — penale, sez. 7, n. 32787/2026, Corte di Cassazione — penale, sez. 7, n. 32537/2026, Corte di Cassazione — penale, sez. 1, n. 33105/2026.
-- 3 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 1, n. 39276/2026, Corte di Cassazione — penale, sez. 5, n. 40339/2026, Corte costituzionale, n. 72/2023.
+- 31 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 39424/2026, Corte di Cassazione — penale, sez. 7, n. 37036/2026, Corte costituzionale, n. 152/2022, Corte costituzionale, n. 349/2002, Corte costituzionale, n. 264/2002, Corte di Cassazione — penale, sez. 7, n. 32787/2026.
 
 ## Fonti con versione
 - art. 476 c.p. (Falsità materiale commessa dal pubblico ufficiale in atti pubblici) — testo vigente, aggiornamento archivio n.d., versione `7ce6cd4557df7abb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art476
@@ -82,12 +76,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
-- Corte costituzionale, n. 152/2022 (testo integrale) — versione `cc1:c8fb48025d60` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/152
-- Corte costituzionale, n. 264/2002 (testo integrale) — versione `cc1:a1fce2c6bb87` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/264
-- Corte di Cassazione — penale, sez. 5, n. 16155/2026 (testo integrale) — versione `080a050a3960a827` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026516155S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 16153/2026 (testo integrale) — versione `7478030ee8194fec` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026516153S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 40212/2026 (testo integrale) — versione `112b846d31e4fb3d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026340212S&rows=1&wt=json
-- Corte costituzionale, n. 80/2026 (testo integrale) — versione `cc1:2422373c24c1` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/80
+- Corte di Cassazione — penale, sez. 1, n. 39276/2026 (testo integrale) — versione `345c13377b11fc2f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026139276S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -95,3 +84,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:207, norma:cp:124, norma:cp:157, norma:cpp:4, norma:cpp:6
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|152/2022, pronuncia:Corte costituzionale|264/2002, pronuncia:Corte costituzionale|80/2026, pronuncia:Corte di Cassazione — penale|16153/2026, pronuncia:Corte di Cassazione — penale|16155/2026, pronuncia:Corte di Cassazione — penale|40212/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39276/2026

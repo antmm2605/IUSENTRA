@@ -1,6 +1,6 @@
 # Reclamo cautelare (art. 669-terdecies)
 
-- ID: `ist-reclamo-cautelare` · materia: cautelare e urgenza · revisione 5 · ultimo controllo 25/11/2026 13:31
+- ID: `ist-reclamo-cautelare` · materia: cautelare e urgenza · revisione 6 · ultimo controllo 26/11/2026 05:59
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** reclamo al collegio del tribunale (o ad altra sezione della corte d'appello).
@@ -40,7 +40,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «cau_reclamo»
@@ -62,3 +62,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r3 · 24/11/2026 04:24 · fonti cambiate: norma:l742:3, norma:rd12:92
 - r4 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:9
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:28, norma:dlgs168:3, norma:cpc:9
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

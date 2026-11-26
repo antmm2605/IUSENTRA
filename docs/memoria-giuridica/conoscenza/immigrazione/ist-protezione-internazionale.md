@@ -1,7 +1,7 @@
 # Ricorso contro il diniego di protezione internazionale
 
-- ID: `ist-protezione-internazionale` · materia: immigrazione · revisione 10 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-protezione-internazionale` · materia: immigrazione · revisione 12 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso alla sezione specializzata immigrazione del tribunale ordinario.
 
@@ -50,20 +50,17 @@
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 4.1.- Il primo è quello dell'art. 35, comma 4, del d.lgs. n. 25 del 2008, che prevedeva che il giudizio in primo grado, la cui proposizione aveva un effetto sospensivo dell'efficacia del provvedimento impugnato, dovesse svolgersi, con la partecipazione necessaria del pubblico ministero, nelle forme dei procedimenti in camera di consiglio ex artt. — _Corte costituzionale, n. 13/2022_ (passaggio letto nel testo integrale della pronuncia)
-- a merapendenza del giudizio avverso il diniego della protezione internazionalel’intera durata del procedimento.Tale conclusione contrasterebbe con il sistema normativo vigente,poiché il Tribunale ordinario di Cagliari, adìto in opposizione alprovvedimento di diniego di protezione, aveva già rigettato l’istanza disospensione, proposta ai sensi dell’art. 35-bis del d.lgs. n. 25 del 2008, conconseguente perdita del richiedente del diritto a permanere sul territoriodello Stato e conseguente piena esecutività del provvedimento dellaCommissione territoriale, espellibilità dello straniero e legittimità dellemisure alternative al trattenimento adottate dal Questore.2. — _Corte di Cassazione — civile, sez. 1, n. 28337/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 6 della Convenzione europea dei diritti dell'uomo, nella parte in cui, laddove prevede che si considera rispettato il termine ragionevole di durata del processo se non eccede la durata di tre anni in primo grado, si applica anche al processo in materia di riconoscimento della protezione internazionale di cui all'art. 35-bis del decreto legislativo 28 gennaio 2008, n. 25 (Attuazione della direttiva 2005/85/CE recante norme minime per le procedure applicate negli Stati membri ai fini del riconoscimento e della revoca dello status di rifugiato). — _Corte costituzionale, n. 205/2023_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 35-bis, comma 13, del decreto legislativo 28 gennaio 2008, n. 25 (Attuazione della direttiva 2005/85/CE recante norme minime per le procedure applicate negli Stati membri ai fini del riconoscimento e della revoca dello status di rifugiato), come inserito dall'art. — _Corte costituzionale, n. 13/2022_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «imm_protezione_internazionale»
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Questioni interpretative.
+- Sezioni senza fonte: Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - Questione della regola imm_protezione_internazionale non riportata (senza norma citata): «Manca la data della domanda di protezione: indicarla, perché dal 12/06/2026 i termini sono quelli vigenti, prima quelli della disciplina ant»
 - Questione della regola imm_protezione_internazionale non riportata (senza norma citata): «Consiglio operativo: verificare nel provvedimento quale procedura è stata applicata (ordinaria, accelerata, di frontiera) e la data della do»
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 36328/2026, Corte di Cassazione — civile, sez. 1, n. 25774/2026, Corte di Cassazione — civile, sez. 1, n. 25721/2026, Corte costituzionale, n. 97/2024, Corte di Cassazione — civile, sez. 1, n. 34165/2025, Corte di Cassazione — civile, sez. 1, n. 16476/2023.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 36328/2026, Corte costituzionale, n. 13/2022, Corte di Cassazione — civile, sez. 1, n. 28337/2026, Corte di Cassazione — civile, sez. 1, n. 25774/2026, Corte di Cassazione — civile, sez. 1, n. 25721/2026, Corte costituzionale, n. 97/2024.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -76,9 +73,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 68 Reg. UE 2024/1348 (Effetto sospensivo dell'impugnazione) — testo vigente, aggiornamento archivio n.d., versione `798541c6f8fad98d` — 
 - art. 35-bis d.lgs. 25/2008 (testo all'11/06/2026) (Controversie in materia di protezione internazionale (testo all'11/06/2026)) — testo vigente, aggiornamento archivio 11/06/2026, versione `a03e7ac961f66a3c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2008-01-28;25~art35bis!vig=2026-06-11
 - art. 35-ter d.lgs. 25/2008 (testo all'11/06/2026) (Procedura in frontiera (testo all'11/06/2026)) — testo vigente, aggiornamento archivio 11/06/2026, versione `105161236a9cdd6b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2008-01-28;25~art35ter!vig=2026-06-11
-- Corte costituzionale, n. 13/2022 (testo integrale) — versione `cc1:d708a568bfff` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/13
-- Corte di Cassazione — civile, sez. 1, n. 28337/2026 (testo integrale) — versione `e6b0b730daa9bb00` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128337O&rows=1&wt=json
-- Corte costituzionale, n. 205/2023 (testo integrale) — versione `cc1:f89f36e97caa` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/205
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -91,3 +85,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25774/2026
 - r9 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte costituzionale|205/2023, pronuncia:Corte di Cassazione — civile|28337/2026
+- r12 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

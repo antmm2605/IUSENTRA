@@ -1,7 +1,7 @@
 # Appello (impugnazioni)
 
-- ID: `ist-cpc-appello-impugnazioni` · materia: impugnazioni civili · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-appello-impugnazioni` · materia: impugnazioni civili · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 339 c.p.c., art. 340 c.p.c., art. 341 c.p.c., art. 342 c.p.c..
 
@@ -51,24 +51,18 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- I due motivi possono essere esaminati congiuntamente, attesa la loroconnessione: e devono essere accolti.Questa Corte ha già affermato che:«L’appello proposto davanti a un giudice diverso, per territorio o grado, daquello indicato dall’art. 341 cod. proc. civ. non determina l’inammissibilitàdell’impugnazione, ma è idoneo a instaurare un valido rapportoprocessuale, suscettibile di proseguire dinanzi al giudice competente18121/2016). Tale decisione ha interpretato l’art. — _Corte di Cassazione — civile, sez. 3, n. 29405/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e diVenezia quale foro erariale.L’appellante aderì all’eccezione e il Tribunale di Padova dichiarò la propriaincompetenza, rimettendo la causa al Tribunale di Venezia.Quest’ultimo, reputandosi a sua volta incompetente, ha sollevato d’ufficioconflitto di competenza davanti a questa Corte, ritenendo che lacompetenza andasse individuata ai sensi dell’art. 341 c.p.c., a mente delquale l’appello era da attribuirsi al tribunale nella cui circoscrizione avevasede il giudice che aveva pronunciato la sentenza, e non ai sensi dell’art. — _Corte di Cassazione — civile, sez. 2, n. 28409/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- ò la propria competenza ratione lociin favore del Giudice di pace di Patti;avverso tale pronuncia dispiegò appello la compagnia assicuratrice,contestando, in via preliminare, la dichiarata competenza;la decisione in epigrafe ha dichiarato l’inammissibilità dell’appello;per quanto ancora d’interesse, il Tribunale di Patti, premesso cheai sensi dell’art. 339 cod. proc. civ. le sentenze del Giudice di pacepronunciate secondo equità sono appellabili solo «per violazione dellenorme sul procedimento, per violazione di norme costituzionali ocomunitarie ovvero dei princìpi regolatori della materia» ha ritenutoche «nessuno dei motivi di appello articolati dalla Zurich può essereinquadrato nelle ipotesi previste dalla dispos — _Corte di Cassazione — civile, sez. 3, n. 24562/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'articolo 339, terzo comma, del codice di procedura civile, promosso dal Tribunale ordinario di Napoli, in composizione monocratica, nel procedimento vertente tra C. — _Corte costituzionale, n. 304/2012_ (passaggio letto nel testo integrale della pronuncia)
-- della legge tutela i soggetti più deboli, la previsione di un grado in più di giudizio di merito non lede, di per sé, gli interessi di questi, i quali, ricorrendone le condizioni, possono avvalersi del gratuito patrocinio; che, inoltre, le sentenze del giudice di pace pronunciate secondo equità, per effetto della sostituzione del terzo comma dell'art. 339 cod. proc. civ. disposta dall'art. — _Corte costituzionale, n. 139/2008_ (passaggio letto nel testo integrale della pronuncia)
-- Riconosciuta la legittimazione attiva dellaGuarino e quella di S.G.A., ne escluse la responsabilità per la mancatastato eseguito oltre la scadenza concordata.Dopo la pubblicazione di tale sentenza, la Guarino formulò riserva digravame ex art. 340 c.p.c. alla prima udienza successiva del 19.3.2015. — _Corte di Cassazione — civile, sez. 3, n. 27020/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ., rileva al fine non già dell'ammissibilità della questione di legittimità costituzionale, ma del regime dell'impugnazione di tale pronuncia quanto alla possibilità, o no, della riserva facoltativa d'appello ex art. 340 cod. proc. civ. 9.- Nel merito la questione, sollevata congiuntamente dal Tribunale ordinario di Torino e dal Tribunale ordinario di Reggio Emilia, è fondata. — _Corte costituzionale, n. 77/2018_ (passaggio letto nel testo integrale della pronuncia)
-- 3 o 4,c.p.c., la violazione e falsa applicazione degli artt. 343 e 346c.p.c., per avere la Corte di merito pronunciato sulla domanda disimulazione in assenza di alcuna riproposizione da parte di CNPnelle conclusioni nel giudizio di appello (comparsa di costituzionee foglio di precisazione delle conclusioni), oltre che in assenza dialcun appello incidentale sulla domanda di simulazione assolutaalternativa/subordinata rigett — _Corte di Cassazione — civile, sez. 2, n. 29123/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Al riguardo, ha osservato che il d.lgs. n. 150/2011, artt. 1, 2, 6 e 7,assoggettava le opposizioni a sanzioni amministrative al rito del lavoro,senza disciplinare la competenza in appello, ed escludeva l’applicazionedell’art. 433 c.p.c.; che il foro erariale non era applicabile, poiché, nelleopposizioni a sanzioni amministrative, permaneva l’esigenza di prossimitàterritoriale, confermata dalla disciplina speciale e dalla giurisprudenza dilegittimità, come confermato da varie pronunce di questa Corte (Cass.,S.U., n. 23285/2010, Cass. n. 4426/2018, n. 5249/2018, n. 10677/2020,n. 5077/2022 e n. 16355/2025), dalle quali emergeva la competenza deltribunale del luogo in cui aveva sede il Giudice di pace che avevapronunciato la sentenza appellata; e che l’art. 341 c.p.c. configurava unacompetenza funzionale e inderogabile, rilevabile d’ufficio, anche alla lucedi Cass. n. 4875/1999 e S.U. n. 23594/2010. — _Corte di Cassazione — civile, sez. 2, n. 28409/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare.
-- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 29542/2026, Corte di Cassazione — civile, sez. 3, n. 28046/2026, Corte di Cassazione — civile, sez. 1, n. 14547/2026, Corte di Cassazione — civile, sez. 2, n. 3687/2026, Corte di Cassazione — civile, sez. 3, n. 29409/2026, Corte di Cassazione — civile, sez. L, n. 29270/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
+- 23 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 29542/2026, Corte di Cassazione — civile, sez. 3, n. 28046/2026, Corte di Cassazione — civile, sez. 3, n. 24562/2026, Corte costituzionale, n. 304/2012, Corte costituzionale, n. 139/2008, Corte di Cassazione — civile, sez. 3, n. 27020/2026.
 
 ## Fonti con versione
 - art. 339 c.p.c. (Appellabilità delle sentenze) — testo vigente, aggiornamento archivio n.d., versione `0d89355652eae1fb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art339
@@ -103,14 +97,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 356 c.p.c. (Ammissione e assunzione di prove) — testo vigente, aggiornamento archivio n.d., versione `1d3745eb4827c458` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art356
 - art. 358 c.p.c. (Non riproponibilità d'appello dichiarato inammissibile o improcedibile) — testo vigente, aggiornamento archivio n.d., versione `cceaf883bb779861` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art358
 - art. 359 c.p.c. (Rinvio alle norme relative al procedimento davanti al tribunale) — testo vigente, aggiornamento archivio n.d., versione `b174f7d06fed87a1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art359
-- Corte di Cassazione — civile, sez. 3, n. 29405/2026 (testo integrale) — versione `7ca0c6068636064d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329405O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 28409/2026 (testo integrale) — versione `c090ef102e7f2a47` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228409O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 24562/2026 (testo integrale) — versione `ee50fe2fef91c31b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026324562O&rows=1&wt=json
-- Corte costituzionale, n. 304/2012 (testo integrale) — versione `cc1:4c02f1e01a94` — https://www.cortecostituzionale.it/scheda-pronuncia/2012/304
-- Corte costituzionale, n. 139/2008 (testo integrale) — versione `cc1:326439f95523` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/139
-- Corte di Cassazione — civile, sez. 3, n. 27020/2026 (testo integrale) — versione `70919b62d4a2ba1d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327020I&rows=1&wt=json
-- Corte costituzionale, n. 77/2018 (testo integrale) — versione `cc1:9eadd14f993f` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/77
-- Corte di Cassazione — civile, sez. 2, n. 29123/2026 (testo integrale) — versione `8cbb66545923928e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229123O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -119,3 +106,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|77/2018, pronuncia:Corte di Cassazione — civile|29123/2026, pronuncia:Corte di Cassazione — civile|14547/2026, pronuncia:Corte di Cassazione — civile|3687/2026
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|139/2008, pronuncia:Corte costituzionale|304/2012, pronuncia:Corte costituzionale|77/2018, pronuncia:Corte di Cassazione — civile|24562/2026, pronuncia:Corte di Cassazione — civile|27020/2026, pronuncia:Corte di Cassazione — civile|29123/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29405/2026

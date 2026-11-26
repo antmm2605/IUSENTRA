@@ -1,7 +1,7 @@
 # Competenza per territorio (giudice)
 
-- ID: `ist-cpc-competenza-per-territorio-giudice` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-competenza-per-territorio-giudice` · materia: civile ordinario · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 18 c.p.c., art. 19 c.p.c., art. 20 c.p.c., art. 21 c.p.c..
 
@@ -43,23 +43,19 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- Secondo la giurisprudenza di legittimità nei procedimenti camerali a carattere contenzioso il giudice competente andrebbe individuato in base al criterio generale di cui all'articolo 18 del codice di procedura civile, sì che l'omessa previsione d'uno specifico criterio per la individuazione del giudice competente - nell'ipotesi in cui il ricorrente non abbia fissa dimora - creerebbe una ingiustificata disparità di trattamento, con violazione degli articoli 3 e 24 della Costituzione. — _Corte costituzionale, n. 161/2000_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 20c.p.c., anche a quelli generali, stabiliti nell'art. 18 c.p.c. e, per lepersone giuridiche, con riferimento ai criteri di collegamento indicatinell'art. — _Corte di Cassazione — civile, sez. 3, n. 28286/2026_ (passaggio letto nel testo integrale della pronuncia)
-- recuperatoria avverso la cartella esattoriale dallaquale non sia identificabile il luogo dell’illecito, trova applica-zione, ai fini dell’individuazione del giudice competente, il forogenerale delle persone fisiche ex art. 18 c.p.c.» (Cass., Sez. — _Corte di Cassazione — civile, sez. 3, n. 27788/2026_ (passaggio letto nel testo integrale della pronuncia)
-- In base al combinato disposto degli artt. 19 del codice di procedura civile e 46, secondo comma, del codice civile, infatti, il foro generale delle persone giuridiche, comprese le società, è rappresentato, indifferentemente, dal luogo ove esse hanno la sede legale ovvero da quello ove hanno la sede effettiva. — _Corte costituzionale, n. 194/2005_ (passaggio letto nel testo integrale della pronuncia)
-- Alla prima udienza di comparizione del 10/02/2026, dopo unatrattazione dedicata alla sola questione di competenza, il Tribunale,con ordinanza del 24/03/2026, ha rigettato l'eccezione, ritenendoapplicabile l'art. 20 cod. proc. civ. nonostante l'eventuale litigiosità eilliquidità del credito, e ha disposto la prosecuzione del giudizio.L’ordinanza è così motivata: «Esaminate le note di trattazione scrittadepositate dalle parti ai sensi dell’art. — _Corte di Cassazione — civile, sez. 3, n. 29647/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 15; affermava, inoltre, che, aisensi dell’art. 20 c.p.c., per le cause relative a obbligazioni daresponsabilità extracontrattuale erano competenti anche il giudice delluogo in cui l’obbligazione era sorta o doveva essere eseguita, i quali,nella specie, erano da individuarsi in Potenza, poiché la condottaaddebitata era stata posta in essere nell’esercizio delle funzioni presso laRegione Basilicata e il f — _Corte di Cassazione — civile, sez. 3, n. 29421/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3 e 5, c.p.c., la violazione o falsaapplicazione degli artt. 20 c.p.c. e 1182 c.c., per avere la Corte dimerito individuato il foro competente sulla scorta del riferimentoal luogo in cui il contratto reale di mutuo si era perfezionato,sebbene il presunto obbligo restitutorio non fosse risultatosupportato da alcun riscontro probatorio.Osserva l’istante che la qualificazione giuridica del rapportointervenuto tra le par — _Corte di Cassazione — civile, sez. 2, n. 29255/2026_ (passaggio letto nel testo integrale della pronuncia)
+- In tal caso, di conseguenza, va applicato il principio di dirittoormai consolidato nella giurisprudenza di questa Corte, cui in-tende darsi continuità, secondo il quale «in tema di violazionidel codice della strada, ove l’opposizione, in assenza di pre-gressa notifica dell’ordinanza ingiunzione, sia stata proposta infunzione cd. recuperatoria avverso la cartella esattoriale dallaquale non sia identificabile il luogo dell’illecito, trova applica-zione, ai fini dell’individuazione del giudice competente, il forogenerale delle persone fisiche ex art. 18 c.p.c.» (Cass., Sez. 2n. 435 del 08/01/2026; Sez. 2 n. 19801 del 19/09/2014). — _Corte di Cassazione — civile, sez. 3, n. 27788/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Secondo il consolidato orientamento della giurisprudenza diquesta Corte (arg. ex Cass n. 14922/2026, n. 32064/2023, n.8069/2018, n. 6557/1994), le opposizioni all’esecuzione e agli attiesecutivi soggiacciono alle regole di cui all’art. 27 c.p.c., con laconseguenza che la competenza è radicata nel giudice del luogodell’esecuzione, restando esclusa l’operatività di diversi criteri, ivicompreso il foro pattizio. — _Corte di Cassazione — civile, sez. 3, n. 23935/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
-- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29421/2026, Corte costituzionale, n. 224/2008, Corte costituzionale, n. 193/2003, Corte di Cassazione — civile, sez. L, n. 28345/2026, Corte di Cassazione — civile, sez. 1, n. 27718/2026, Corte di Cassazione — civile, sez. 1, n. 25429/2026.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 25 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29421/2026, Corte di Cassazione — civile, sez. 3, n. 28286/2026, Corte costituzionale, n. 224/2008, Corte costituzionale, n. 193/2003, Corte costituzionale, n. 161/2000, Corte di Cassazione — civile, sez. L, n. 28345/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -82,13 +78,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 17 d.lgs. 14/2019 (CCII) (Accesso alla composizione negoziata) — testo vigente, aggiornamento archivio 21/11/2026, versione `629a3f42865a3e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art17
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
-- Corte costituzionale, n. 161/2000 (testo integrale) — versione `cc1:188b1492dc1a` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/161
-- Corte di Cassazione — civile, sez. 3, n. 28286/2026 (testo integrale) — versione `d557c9f9bfcb2157` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328286O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 27788/2026 (testo integrale) — versione `29d5fac98c9704a9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327788O&rows=1&wt=json
-- Corte costituzionale, n. 194/2005 (testo integrale) — versione `cc1:926c62ba7ba2` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/194
-- Corte di Cassazione — civile, sez. 3, n. 29647/2026 (testo integrale) — versione `cfecf6c9a49ebd6e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329647O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29421/2026 (testo integrale) — versione `e5c4b97653b069f6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329421O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 29255/2026 (testo integrale) — versione `a9cf38b9c3640c65` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229255O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 3, n. 23935/2026 (testo integrale) — versione `5fa4b27cb0c37a0e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026323935O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -96,3 +87,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|194/2005, pronuncia:Corte di Cassazione — civile|29255/2026, pronuncia:Corte di Cassazione — civile|29647/2026, pronuncia:Corte costituzionale|193/2003, pronuncia:Corte di Cassazione — civile|27718/2026, pronuncia:Corte di Cassazione — civile|28345/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2957, norma:ccii:17, norma:cpc:409, norma:cpc:413, norma:cpc:152, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|194/2005, pronuncia:Corte di Cassazione — civile|27788/2026, pronuncia:Corte di Cassazione — civile|28286/2026, pronuncia:Corte di Cassazione — civile|29255/2026, pronuncia:Corte di Cassazione — civile|29421/2026, pronuncia:Corte di Cassazione — civile|29647/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23935/2026, pronuncia:Corte di Cassazione — civile|27788/2026, pronuncia:Corte costituzionale|161/2000

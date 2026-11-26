@@ -1,7 +1,7 @@
 # Offese al pudore e all'onore sessuale
 
-- ID: `ist-cp-offese-al-pudore-e-all-onore-sessuale` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-offese-al-pudore-e-all-onore-sessuale` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 527 c.p., art. 528 c.p., art. 529 c.p., art. 531 c.p..
 
@@ -41,11 +41,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Con sentenza del 22/01/2025, la Corte di appello di Brescia confermava la sentenza del GUP del Tribunale di Brescia del 28/09/2022 che aveva condannato XXXXXXXXXXXXXXXXXXX in relazione al reato continuato di cui all’articolo 527 cod. pen., asseritamente commesso alla presenza di minori nel piazzale delle piscine di XXXXXXXXX, alla pena condizionalmente sospesa di mesi 8 di reclusione. — _Corte di Cassazione — penale, sez. 3, n. 38778/2025_ (passaggio letto nel testo integrale della pronuncia)
-- n proposito evidenziato come siano stati di volta in volta piegati alle esigenze di giustizia altri reati, i quali tuttavia sono destinati a tutelare beni giudici diversi rispetto alla libertà sessuale e al corretto sviluppo della sfera sessuale del minore, quali il «comune senso del pudore», a cui si riferiscono gli atti osceni in luogo pubblico (art. 527 c.p.), la «libertà morale», in riferimento alla «violenza privata» (art. — _Corte di Cassazione — penale, sez. 3, n. 37942/2025_ (passaggio letto nel testo integrale della pronuncia)
-- e la figura delittuosa delineata all'art. 527 cod. pen. (Atti osceni), la cui condotta tipica «offende più intensamente ed in modo più grave il pudore sessuale»; che, nonostante la maggior gravità della fattispecie delittuosa, il legislatore, con le censurate norme di depenalizzazione, ha degradato ad illecito amministrativo l'ipotesi colposa di «atti osceni» già sanzionata dal secondo comma dell'art. — _Corte costituzionale, n. 91/2010_ (passaggio letto nel testo integrale della pronuncia)
-- 204053; in tema di percepibilità dell'osceno per effetto della esposizione al pubblico delle pubblicazioni nel reato già previsto dall'art. 528 cod. pen. e ora depenalizzato ex art. — _Corte di Cassazione — penale, sez. 4, n. 44905/2023_ (passaggio letto nel testo integrale della pronuncia)
-- Basti menzionare ad esempio: gli artt. 529 c.p. (atti osceni), 594 e 595 (offesa all'onore e decoro e alla reputazione), 591 (abbandono di persona incapace "per altra causa"), 570 (condotta contraria all'ordine e alla morale della famiglia), 705 (commercio non autorizzato di "cose preziose"), 708 (possesso di oggetti di valore non confacenti al proprio stato), 61 nn. — _Corte costituzionale, n. 49/1980_ (passaggio letto nel testo integrale della pronuncia)
+- Sicché il giudice che si trovi ad applicare la norma contenuta nell'art. 528 del codice penale, la quale punisce chiunque, allo scopo di farne commercio o distribuzione, detiene scritti, disegni, immagini od altri oggetti osceni di qualsiasi specie, deve aver presente, come ha precisamente avvertito la più recente giurisprudenza di legittimità, che la misura di illiceità dell'osceno è data dalla capacità offensiva di questo verso gli altri, considerata in relazione alle modalità di espressione e alle circostanze in cui l'osceno è manifestato. E tale capacità, come ha precisato lo stesso giudice, non può certo riscontrarsi nelle ipotesi in cui l'accesso alle immagini o alle rappresentazioni pornografiche non sia indiscriminatamente aperto al pubblico, ma sia riservato soltanto alle persone adulte che ne facciano richiesta. — _Corte costituzionale, n. 368/1992_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -53,7 +49,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 3, n. 35277/2026, Corte costituzionale, n. 95/2022, Corte costituzionale, n. 92/2002, Corte costituzionale, n. 293/2000, Corte costituzionale, n. 368/1992, Corte di Cassazione — penale, sez. 3, n. 32890/2026.
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 3, n. 35277/2026, Corte di Cassazione — penale, sez. 3, n. 38778/2025, Corte di Cassazione — penale, sez. 3, n. 37942/2025, Corte costituzionale, n. 95/2022, Corte costituzionale, n. 91/2010, Corte di Cassazione — penale, sez. 4, n. 44905/2023.
 
 ## Fonti con versione
 - art. 527 c.p. (Atti osceni) — testo vigente, aggiornamento archivio n.d., versione `d3559a316048ea32` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art527
@@ -72,14 +68,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
-- Corte di Cassazione — penale, sez. 3, n. 38778/2025 (testo integrale) — versione `dee4e5493cae2d6b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025338778S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 37942/2025 (testo integrale) — versione `9ddc635e91551bd7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025337942S&rows=1&wt=json
-- Corte costituzionale, n. 91/2010 (testo integrale) — versione `cc1:e08ab1c340a7` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/91
-- Corte di Cassazione — penale, sez. 4, n. 44905/2023 (testo integrale) — versione `293e283b79f04b25` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2023444905S&rows=1&wt=json
-- Corte costituzionale, n. 49/1980 (testo integrale) — versione `cc1:ebbf7bd6a063` — https://www.cortecostituzionale.it/scheda-pronuncia/1980/49
+- Corte costituzionale, n. 368/1992 (testo integrale) — versione `cc1:6dbd5a1f7bb9` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/368
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|49/1980, pronuncia:Corte costituzionale|95/2022, pronuncia:Corte di Cassazione — penale|35277/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:4, norma:cpp:6
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|49/1980, pronuncia:Corte costituzionale|91/2010, pronuncia:Corte di Cassazione — penale|37942/2025, pronuncia:Corte di Cassazione — penale|38778/2025
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|368/1992, pronuncia:Corte di Cassazione — penale|44905/2023

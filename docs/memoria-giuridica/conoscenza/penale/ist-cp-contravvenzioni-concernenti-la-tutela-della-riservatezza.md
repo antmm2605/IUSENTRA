@@ -1,7 +1,7 @@
 # Contravvenzioni concernenti la tutela della riservatezza
 
-- ID: `ist-cp-contravvenzioni-concernenti-la-tutela-della-riservatezza` · materia: penale · revisione 2 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-contravvenzioni-concernenti-la-tutela-della-riservatezza` · materia: penale · revisione 4 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 734-bis c.p..
 
@@ -38,14 +38,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- responsabile del reato di cui all'art. 734-bis cod. pen., per aver, nella qualità di direttore del quotidiano "il Sole 24 ore" divulgato sulla rete internet le generalità della minore S.C. — _Corte di Cassazione — penale, sez. 3, n. 818/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 3, n. 818/2025.
 
 ## Fonti con versione
 - art. 734-bis c.p. (Divulgazione delle generalità o dell'immagine di persona offesa da atti di violenza sessuale) — testo vigente, aggiornamento archivio n.d., versione `bc07c48fc85297da` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art734bis
@@ -55,8 +56,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
-- Corte di Cassazione — penale, sez. 3, n. 818/2025 (testo integrale) — versione `d0ef0b0423096b5f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025300818S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2941, norma:cc:2951, norma:cpc:409, norma:cpc:442, norma:cp:157, norma:cpp:4, norma:cpp:6
+- r3 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — penale|818/2025
+- r4 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

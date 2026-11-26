@@ -1,7 +1,7 @@
 # Induzione indebita a dare o promettere utilità
 
-- ID: `ist-cp-induzione-indebita-a-dare-o-promettere-utilita` · materia: penale · revisione 3 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-induzione-indebita-a-dare-o-promettere-utilita` · materia: penale · revisione 5 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 319-quater c.p..
 
@@ -38,8 +38,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- ovembre 2013 dalla Corte di appello di Palermo (divenutairrevocabile in data 29 gennaio 2015) che, in parziale riforma della sentenzaemessa dal Tribunale di Trapani in data 22 novembre 2011, riqualificato il fattodi cui al capo A della rubrica delle imputazioni, contestato originariamente comeconcussione, nel reato di induzione indebita di cui all’art. 319-quater cod. pen.,confermava la responsabilità dell’imputato in relazione a tale reato.La Corte di appello aveva affermato la penale responsabilità dell’imputatoanche in relazione al reato di istigazione alla corruzione di cui al capo B maquest’ultimo reato è stato dichiarato estinto per prescrizione con sentenza indata 29 gennaio 2015 della Sesta Sezione penale de — _Corte di Cassazione — penale, sez. 2, n. 39558/2026_ (passaggio letto nel testo integrale della pronuncia)
-- implicita, di un danno "contra ius" da cui derivauna grave limitazione della libertà di determinazione del destinatario che, senzaalcun vantaggio indebito per sé, viene posto di fronte all'alternativa di subire undanno o di evitarlo con la dazione o la promessa di una utilità indebita e si distinguedal delitto di induzione indebita, previsto dall'art. 319-quater cod. pen. introdottodalla medesima l. — _Corte di Cassazione — penale, sez. 6, n. 37985/2026_ (passaggio letto nel testo integrale della pronuncia)
+- In tema di indebita induzioneex art. 319-quater cod. pen., l'abuso della qualità che connota la prevaricazioneabusiva del pubblico ufficiale comprende la spendita o la prospettazione, da partedell'agente, di un efficace potere di ingerenza nel compimento di atti formalmenteestranei alle proprie competenze, ma pur sempre spettanti alla pubblicaamministrazione cui egli è preposto, in modo da procurare nel soggetto interessatola percezione di poter subire conseguenze sfavorevoli o, al contrario,ingiustamente favorevoli (Sez. 3, n. 29321 del 14/07/2020, Rv. 280439-02:fattispecie relativa ad un sindaco che, abusando della propria qualità, avevaindotto le persone offese a prostituirsi, con lo stesso e con altre persone, al fine difar loro ottenere benefici economici erogati dall'ufficio comunale per i servizisociali).I Giudici del merito non hanno fatto buon governo dei principi sopra esposti,avendo dato per scontato, anche nella prospettiva accusatoria di una richiesta didenaro formulata dal Navacchi al De Felice, per conto del Miotto, per nonincontrare difficoltà nella pratica edilizia a lui cara, che il De Felice non avessealternative, che, a fronte degli indubbi vantaggi, non avesse deciso, invece, diprestare acquiescenza alla richiesta della prestazione non dovuta, formulataperentoriamente, per tornaconto personale. — _Corte di Cassazione — penale, sez. 6, n. 37985/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -47,7 +46,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 39448/2026, Corte costituzionale, n. 197/2018.
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 39448/2026, Corte di Cassazione — penale, sez. 2, n. 39558/2026, Corte costituzionale, n. 197/2018.
 
 ## Fonti con versione
 - art. 319-quater c.p. (Induzione indebita a dare o promettere utilità) — testo vigente, aggiornamento archivio n.d., versione `a6af1294d6b70fb4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art319quater
@@ -56,10 +55,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 33-bis c.p.p. (Attribuzioni del tribunale in composizione collegiale) — testo vigente, aggiornamento archivio n.d., versione `04b875a9eb484889` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33bis
-- Corte di Cassazione — penale, sez. 2, n. 39558/2026 (testo integrale) — versione `d4c4b8ad2db4bd6c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026239558S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 6, n. 37985/2026 (testo integrale) — versione `921f4b7eb356b0ff` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026637985S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|197/2018, pronuncia:Corte di Cassazione — penale|39448/2026
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33bis, norma:cpp:50, norma:cpp:4, norma:cpp:6
+- r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — penale|37985/2026, pronuncia:Corte di Cassazione — penale|39558/2026
+- r5 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|37985/2026

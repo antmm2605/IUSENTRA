@@ -1,7 +1,7 @@
 # Assegnazione e vendita (espropriazione mobiliare presso il debitore)
 
-- ID: `ist-cpc-assegnazione-e-della-vendita-espropriazione-mobiliare-presso-il-de` · materia: esecuzione · revisione 7 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-assegnazione-e-della-vendita-espropriazione-mobiliare-presso-il-de` · materia: esecuzione · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 529 c.p.c., art. 530 c.p.c., art. 531 c.p.c., art. 532 c.p.c..
 
@@ -47,12 +47,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Inoltre l'art. 530 cod. proc. civ., inserito nel contesto sull'assegnazione e la vendita nell'ambito dell'espropriazione mobiliare presso il debitore, prevede un'udienza per l'audizione delle parti successiva all'istanza di vendita e assegnazione e anteriore al conseguente provvedimento. — _Corte costituzionale, n. 407/2000_ (passaggio letto nel testo integrale della pronuncia)
-- 518, comma 3, c.p.c.); e, dall'altra, che al debitore esecutato è comunicato il decreto di fissazione dell'udienza per la vendita o l'assegnazione del bene pignorato (art. 530 c.p.c.). — _Corte costituzionale, n. 68/1994_ (passaggio letto nel testo integrale della pronuncia)
-- L'ordine di vendita contemporaneamente impartito dal pretore viene, a sua volta, equiparato al provvedimento con cui il giudice (ai sensi dell'art. 530 c.p.c.) dispone la vendita dei beni pignorati, nell'ordinario procedimento di esecuzione mobiliare. — _Corte costituzionale, n. 37/1973_ (passaggio letto nel testo integrale della pronuncia)
-- 492 del 1990 e 60 del 1971), mentre la norma non vieterebbe l'esecuzione forzata mediante vendita da parte di un commissionario abilitato a tale commercio (art. 532 del codice di procedura civile), con le cautele prescritte dalla legge. — _Corte costituzionale, n. 326/2000_ (passaggio letto nel testo integrale della pronuncia)
-- 4 cpc, nella parte in cui il giudice dell’opposizione ha affermato l’inutilizzabilità della rettifica senza far comprendere se detta inutilizzabilità dipendesse dal fatto che essa era stata ritenuta tardiva (in quanto successiva all’udienza ex art. 533 c.p.c.) ovvero inammissibile a causa dei motivi per i quali era stata resa. — _Corte di Cassazione — civile, sez. 3, n. 29059/2025_ (passaggio letto nel testo integrale della pronuncia)
-- I l debitore è , dunque, destinato ad essere custode del bene pignorato non per tutto il corso della procedura, come nel precedente sistema, ma solo limitatamente alla faseiniziale; quando si passa a quella liquidativa, la custodia dei beni pignorati è attribuitadal giudice ad un istituto autorizzato, di cui al primo co mma dell'art. 534 c.p.c., oppure, nel caso di delega delle operazioni di vendita, al professionista delegato. — _Corte di Cassazione — civile, sez. 3, n. 15678/2024_ (passaggio letto nel testo integrale della pronuncia)
+- L'ordine di vendita contemporaneamente impartito dal pretore viene, a sua volta, equiparato al provvedimento con cui il giudice (ai sensi dell'art. 530 c.p.c.) dispone la vendita dei beni pignorati nell'ordinario procedimento di esecuzione mobiliare. — _Corte costituzionale, n. 37/1973_ (massima: fatti e motivazione della decisione non letti)
+- In particolare l'art. 11 - oltre a prevedere benefici fiscali o di natura similare (esenzione dall'imposta di bollo, diritti o altre spese relative al compimento di atti giudiziari od amministrativi; annotazione a debito dell'imposta di registro) - contempla fondamentalmente due distinti effetti dell'ammissione al gratuito patrocinio: la gratuita' di alcune prestazioni (la difesa del procuratore o dell'avvocato, l'attivita' degli ufficiali giudiziari, dei notai, dei periti; inserzioni in giornali incaricati di pubblicazioni giudiziarie) e l'anticipazione a carico dell'erario pubblico di alcune spese (quelle di viaggio e di soggiorno di funzionari e pubblici ufficiali; le spese dei periti; quelle necessarie per l'audizione di testimoni o per l'inserzione sui giornali dei provvedimenti di cui agli artt. 723, 727 e 729 del codice di procedura civile, nonche' della decisione di merito nel caso di cui all'art. 120 del codice di procedura civile e dell'ordinanza di vendita di cui agli artt. 534, 570 e 576 del codice di procedura civile). — _Corte costituzionale, n. 194/1992_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -60,7 +56,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 30533/2025, Corte di Cassazione — civile, sez. 5, n. 5340/2024, Corte di Cassazione — civile, sez. 1, n. 30203/2025, Corte di Cassazione — civile, sez. 2, n. 16517/2024, Corte di Cassazione — civile, sez. 2, n. 15832/2024, Corte costituzionale, n. 118/1967.
+- Corte costituzionale, n. 37/1973: disponibile solo la massima; fatti e motivazione non letti.
+- Corte costituzionale, n. 194/1992: disponibile solo la massima; fatti e motivazione non letti.
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 30533/2025, Corte di Cassazione — civile, sez. 5, n. 5340/2024, Corte costituzionale, n. 407/2000, Corte costituzionale, n. 68/1994, Corte costituzionale, n. 326/2000, Corte di Cassazione — civile, sez. 1, n. 30203/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -80,12 +78,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 539 c.p.c. (Vendita o assegnazione degli oggetti d'oro e d'argento) — testo vigente, aggiornamento archivio n.d., versione `5e3e88dd98190d22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art539
 - art. 540 c.p.c. (Pagamento del prezzo e rivendita) — testo vigente, aggiornamento archivio n.d., versione `a786fab6005c3055` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art540
 - art. 540-bis c.p.c. (Integrazione del pignoramento) — testo vigente, aggiornamento archivio n.d., versione `0f025b7d40c4293f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art540bis
-- Corte costituzionale, n. 407/2000 (testo integrale) — versione `cc1:f06f192b61fe` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/407
-- Corte costituzionale, n. 68/1994 (testo integrale) — versione `cc1:956d492a9d88` — https://www.cortecostituzionale.it/scheda-pronuncia/1994/68
 - Corte costituzionale, n. 37/1973 (testo integrale) — versione `cc1:6720354c0846` — https://www.cortecostituzionale.it/scheda-pronuncia/1973/37
-- Corte costituzionale, n. 326/2000 (testo integrale) — versione `cc1:7301ea095232` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/326
-- Corte di Cassazione — civile, sez. 3, n. 29059/2025 (testo integrale) — versione `ceb08fb16ad05eb2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025329059O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 15678/2024 (testo integrale) — versione `14a21d90c3c81c97` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024315678S&rows=1&wt=json
+- Corte costituzionale, n. 194/1992 (testo integrale) — versione `cc1:0ff5a8c157cc` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/194
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -95,3 +89,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:31 · titolo o materia cambiati («Assegnazione e della vendita (espropriazione mobiliare presso il debitore)» → «Assegnazione e vendita (espropriazione mobiliare presso il debitore)»); ID invariato
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|326/2000, pronuncia:Corte costituzionale|37/1973, pronuncia:Corte costituzionale|407/2000, pronuncia:Corte costituzionale|68/1994, pronuncia:Corte di Cassazione — civile|15678/2024, pronuncia:Corte di Cassazione — civile|29059/2025
+- r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|194/1992, pronuncia:Corte costituzionale|37/1973

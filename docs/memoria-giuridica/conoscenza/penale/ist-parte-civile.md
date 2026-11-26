@@ -1,7 +1,7 @@
 # Costituzione di parte civile
 
-- ID: `ist-parte-civile` · materia: penale · revisione 8 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-parte-civile` · materia: penale · revisione 10 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di costituzione di parte civile depositata o presentata in udienza, con procura speciale.
 
@@ -43,19 +43,14 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- È infondato anche il secondo motivo, relativo al dedotto difetto digiurisdizione sulle statuizioni civili.Una volta ritenuta la giurisdizione penale del giudice italiano, la domandarisarcitoria proposta dalla parte civile trova titolo nell’art. 74 cod. proc. pen., checonsente al soggetto al quale il reato ha recato danno di esercitare nel processopenale l’azione civile per le restituzioni e il risarcimento del danno di cui all’art. — _Corte di Cassazione — penale, sez. 5, n. 36695/2026_ (passaggio letto nel testo integrale della pronuncia)
-- fall.titolato «Disposizioni di procedura» - eccezionale, in quanto in deroga alla generaledisciplina prevista dall’art. 74 cod. proc. pen., della stessa deve esser data unainterpretazione non estensiva, cosicché i relativi limiti alla costituzione riguardanooggettivamente i delitti ivi indicati – comprensivi della bancarotta preferenziale(cfr. — _Corte di Cassazione — penale, sez. 5, n. 35590/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 90 del codice di procedura penale, e il soggetto al quale il reato ha recato danno, contemplato dall'art. 74 cod. proc. pen. ai fini della legittimazione all'azione civile, non sono immancabilmente coincidenti. — _Corte costituzionale, n. 249/2020_ (passaggio letto nel testo integrale della pronuncia)
-- 117, secondo comma, lettera l), Cost., contrastando, in particolare, con l'art. 74 del codice di procedura penale che stabilisce per il titolare dell'azione civile non già un obbligo, ma la mera facoltà di costituirsi parte civile nel processo penale. — _Corte costituzionale, n. 41/2019_ (passaggio letto nel testo integrale della pronuncia)
-- 111, secondo comma, Cost.), stante l'irragionevole discriminazione operata nei confronti del danneggiato dal reato – al quale pure è concesso di esercitare l'azione civile nel processo penale (artt. 74 cod. proc. pen. e 185 cod. — _Corte costituzionale, n. 302/2008_ (passaggio letto nel testo integrale della pronuncia)
-- Per quanto di interesse in questa sede, va richiamato allora il nuovo testo dell'art. 78 cod. proc. pen., a tenore del quale l'atto di costituzione di parte civile deve contenere, a pena di inammissibilità: a) le generalità della persona fisica o la denominazione dell'associazione o dell'ente che si costituisce parte civile e le generalità del suo legale rappresentante; 3b) le generalità dell'imputato nei cui confronti viene esercitata l'azione civil — _Corte di Cassazione — penale, sez. 6, n. 39447/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Va, in definitiva, ribadito che la parte civile costituita, che non partecipi algiudizio di appello personalmente e non presenti conclusioni scritte ai sensi dell'art.523 cod. proc. pen., deve ritenersi comunque presente nel processo e le sueconclusioni, pur rassegnate in primo grado, restano valide in ogni stato e grado invirtù del principio di immanenza previsto dall'art. 76 cod. proc. pen. — _Corte di Cassazione — penale, sez. 5, n. 20677/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - Regola di Lex «pen_parte_civile»
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 29361/2026, Corte di Cassazione — penale, sez. 2, n. 36186/2026, Corte di Cassazione — penale, sez. 5, n. 20677/2026, Corte di Cassazione — penale, sez. 3, n. 17088/2026, Corte costituzionale, n. 371/2006.
+- 21 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 29361/2026, Corte di Cassazione — penale, sez. 5, n. 36695/2026, Corte di Cassazione — penale, sez. 5, n. 35590/2026, Corte costituzionale, n. 249/2020, Corte costituzionale, n. 41/2019, Corte costituzionale, n. 302/2008.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -65,12 +60,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 79 c.p.p. (Termine per la costituzione di parte civile) — testo vigente, aggiornamento archivio n.d., versione `1458feb1e7fec86f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art79
 - art. 3 d.lgs. 168/2003 (Competenza per materia delle sezioni specializzate) — testo vigente, aggiornamento archivio n.d., versione `e8dffe114b3924f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-27;168~art3
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
-- Corte di Cassazione — penale, sez. 5, n. 36695/2026 (testo integrale) — versione `ab90c965fc27ac37` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026536695S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 35590/2026 (testo integrale) — versione `8fc2130e925a31af` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026535590S&rows=1&wt=json
-- Corte costituzionale, n. 249/2020 (testo integrale) — versione `cc1:72234554c206` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/249
-- Corte costituzionale, n. 41/2019 (testo integrale) — versione `cc1:1c94e063929d` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/41
-- Corte costituzionale, n. 302/2008 (testo integrale) — versione `cc1:94b561f51be5` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/302
-- Corte di Cassazione — penale, sez. 6, n. 39447/2026 (testo integrale) — versione `754f97a36497e51f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026639447S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 5, n. 20677/2026 (testo integrale) — versione `4ea538030923678b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026520677S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -81,3 +71,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs168:3, norma:dlgs206:33, norma:cpp:4, norma:cpp:6
+- r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|249/2020, pronuncia:Corte costituzionale|302/2008, pronuncia:Corte costituzionale|41/2019, pronuncia:Corte di Cassazione — penale|35590/2026, pronuncia:Corte di Cassazione — penale|36695/2026, pronuncia:Corte di Cassazione — penale|39447/2026
+- r10 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|20677/2026

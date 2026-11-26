@@ -1,7 +1,7 @@
 # Introduzione del giudizio
 
-- ID: `ist-dlgs546-introduzione-del-giudizio` · materia: tributario · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 31 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs546-introduzione-del-giudizio` · materia: tributario · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 18 d.lgs. 546/1992, art. 19 d.lgs. 546/1992, art. 20 d.lgs. 546/1992, art. 21 d.lgs. 546/1992.
 
@@ -62,12 +62,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- L’Agenzia delle Entratesi è costituita eccependo, in via preliminare, l’inammissibilità del ricorso permancata indicazione del legale rappresentante della società, ai sensidell’art. 18 del d.lgs. n. 546/1992.2. — _Corte di Cassazione — civile, sez. 5, n. 29088/2026_ (passaggio letto nel testo integrale della pronuncia)
-- anche là dove impone, al comma 6 - in virtù del richiamo, da questo operato, all'art. 18 dello stesso d.lgs. n. 546 del 1992 - che il contenuto del reclamo sia identico a quello del ricorso di cui potrà, eventualmente, produrre gli effetti. — _Corte costituzionale, n. 98/2014_ (passaggio letto nel testo integrale della pronuncia)
-- n.136 del 2018, qualora la predetta cartella costituisca il primo ed unicocome tale impugnabile, ex art. 19 del d. Lgs. n. 546 del 1992, non soloper vizi propri, ma anche per motivi attinenti al merito della pretesaimpositiva” (Cass. — _Corte di Cassazione — civile, sez. 5, n. 29290/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Va, inoltre, considerato che, come chiarito dalle pronunce ora richiamate, in quest'ultimo caso la nullità può essere fatta valere dal contribuente mediante la scelta, consentita dall'art. 19, comma 3, del d.lgs. n. 546 del 1992 di impugnare solo l'atto consequenziale notificatogli, facendo valere il vizio derivante dall'omessa notifica dell'atto presupposto, o di impugnare cumulativamente anche quello presupposto (nell'ordine, cartella di pagamento, avviso di accertamento o avviso di liquidazione) non notificato, facendo valere i vizi che inficiano quest'ultimo, per cont — _Corte costituzionale, n. 36/2025_ (passaggio letto nel testo integrale della pronuncia)
-- La disposizione censurata, inoltre, introdurrebbe una disparità di trattamento tra colui che utilizza lo strumento della notifica dell'appello a mezzo dell'ufficiale giudiziario e colui che, anche per ragioni di convenienza, quali la celerità della procedura, si avvale dello strumento previsto dall'art. 20, comma 2, del d.lgs. n. 546 del 1992, richiamato dall'art. — _Corte costituzionale, n. 17/2011_ (passaggio letto nel testo integrale della pronuncia)
-- riceveva la notificadel diniego dell’istanza di rimborso dell’IVA relativa all’anno 2007 eimpugnava l’atto dinanzi alla Commissione tributaria provinciale di Roma,che accoglieva il ricorso.L’Amministrazione finanziaria proponeva appello, deducendo latardività dell’istanza di rimborso rispetto al termine biennale previstodall’art. 21, comma 2, del d.lgs. n. 546 del 1992.La Commissione tributaria regionale del Lazio riteneva fondato ilgravame.Osservava che il termine per la presentazione dell’istanza decorrevadal pagamento del tributo oppure, se successivo, dal momento in cui siverificava il presupposto per la restituzione. — _Corte di Cassazione — civile, sez. 5, n. 29410/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Va, inoltre, considerato che la nullità può essere fatta valere dal contribuente mediante la scelta, consentita dall’art. 19, comma 3, del d.lgs. n. 546 del 1992 di impugnare solo l’atto consequenziale notificatogli, facendo valere il vizio derivante dall’omessa notifica dell’atto presupposto, o di impugnare cumulativamente anche quello presupposto (nell’ordine, cartella di pagamento, avviso di accertamento o avviso di liquidazione) non notificato, facendo valere i vizi che inficiano quest’ultimo, per contestare radicalmente la pretesa tributaria. — _Corte costituzionale, n. 36/2025_ (massima: fatti e motivazione della decisione non letti)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 - 136/2018, quando detta cartella rappresenti il primo ed unico atto col quale la pretesa fiscale è comunicata al contribuente, essendo, come tale, impugnabile, ai sensi dell’art. 19 del d. lgs. n. 546/1992, non solo per vizi propri, ma anche per motivi attinenti al merito della pretesa impositiva»10. Il principio affermato dalle sezioni unite è stato confermato dalle successive pronunce della Suprema Corte (tra le altre, Cass. — _Agenzia delle Entrate, circolare n. 9 del 19/04/2023_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
@@ -83,8 +78,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - art. 22 d.lgs. 546/1992: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 520/2002); il testo va letto con le pronunce della Corte.
-- 16 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 28016/2026, Corte di Cassazione — civile, sez. 5, n. 27119/2026, Corte costituzionale, n. 189/2000, Corte costituzionale, n. 160/2026, Corte costituzionale, n. 190/2023, Corte di Cassazione — civile, sez. 5, n. 20808/2026.
-- 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. U, n. 29466/2026, Corte di Cassazione — civile, sez. 5, n. 19823/2026.
+- Corte costituzionale, n. 36/2025: disponibile solo la massima; fatti e motivazione non letti.
+- 30 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 29088/2026, Corte di Cassazione — civile, sez. 5, n. 28016/2026, Corte di Cassazione — civile, sez. 5, n. 27119/2026, Corte costituzionale, n. 98/2014, Corte costituzionale, n. 189/2000, Corte di Cassazione — civile, sez. U, n. 29466/2026.
 
 ## Fonti con versione
 - art. 18 d.lgs. 546/1992 (Il ricorso) — testo vigente, aggiornamento archivio 12/05/2026, versione `5dc3c967321cdeaa` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art18
@@ -107,12 +102,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 70 d.lgs. 175/2024 (TU giustizia tributaria) (Produzione di documenti e motivi aggiunti) — testo vigente, aggiornamento archivio 24/11/2026, versione `c3b267c26dff057e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art70
 - art. 71 d.lgs. 175/2024 (TU giustizia tributaria) (Iscrizione del ricorso nel registro generale. Fascicolo d'ufficio del processo e fascicoli di parte) — testo vigente, aggiornamento archivio 24/11/2026, versione `62b3fae40086100c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art71
 - art. 73 d.lgs. 175/2024 (TU giustizia tributaria) (Assegnazione del ricorso) — testo vigente, aggiornamento archivio 24/11/2026, versione `9cb608f4116d95ab` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art73
-- Corte di Cassazione — civile, sez. 5, n. 29088/2026 (testo integrale) — versione `568f41497f7443e8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529088O&rows=1&wt=json
-- Corte costituzionale, n. 98/2014 (testo integrale) — versione `cc1:650366e797c4` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/98
-- Corte di Cassazione — civile, sez. 5, n. 29290/2026 (testo integrale) — versione `908c42e466d4a7d0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529290O&rows=1&wt=json
 - Corte costituzionale, n. 36/2025 (testo integrale) — versione `cc1:c5e60de417bc` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/36
-- Corte costituzionale, n. 17/2011 (testo integrale) — versione `cc1:cb526932620e` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/17
-- Corte di Cassazione — civile, sez. 5, n. 29410/2026 (testo integrale) — versione `e8731db2aed82a06` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529410O&rows=1&wt=json
 - Agenzia delle Entrate, circolare n. 9 del 19/04/2023 (documento di prassi) — versione `a2cfc557d42377f1` — https://www.agenziaentrate.gov.it/portale/aprile-2023-circolari
 - Agenzia delle Entrate, circolare n. 9/E del 01/04/2016 (documento di prassi) — versione `ae9b73d3f499533e` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2016/aprile-2016
 - Agenzia delle Entrate, circolare n. 12 del 12/03/2010 (documento di prassi) — versione `33547163eeda5a92` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2010/marzo-2010
@@ -126,3 +116,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|17/2011, pronuncia:Corte costituzionale|36/2025, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|29088/2026, pronuncia:Corte di Cassazione — civile|29290/2026, pronuncia:Corte di Cassazione — civile|29410/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|36/2025

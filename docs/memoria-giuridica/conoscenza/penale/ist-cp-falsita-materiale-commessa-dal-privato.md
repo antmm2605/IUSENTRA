@@ -1,7 +1,7 @@
 # Falsità materiale commessa dal privato
 
-- ID: `ist-cp-falsita-materiale-commessa-dal-privato` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-falsita-materiale-commessa-dal-privato` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 482 c.p..
 
@@ -35,17 +35,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- 73 del 2020 di questa Corte); che, sotto il secondo profilo, la disciplina censurata divergerebbe poi irragionevolmente da quella prevista dal codice penale per i comuni delitti di falso; che, infatti, ai sensi dell'art. 482 cod. pen. la falsificazione materiale di un atto pubblico o di certificato o autorizzazione amministrativa, ove commessa da un privato, è sanzionata con le pene previste dagli artt. — _Corte costituzionale, n. 72/2023_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- raffronto tra la sanzione prevista nella disposizione censurata per le diverse condotte ivi configurate e la disciplina codicistica dei reati di falso documentale, che è caratterizzata, invece, da una marcata differenziazione del trattamento sanzionatorio delle condotte di falsificazione rispetto a quella di utilizzo di atti falsi; che, infatti, l'art. 482 cod. pen. sanziona la falsificazione materiale di un atto pubblico o di un certificato o di un'autorizzazione amministrativa, ove commessa da soggetto privato, con le pene previste dagli artt. — _Corte costituzionale, n. 195/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 195/2025, Corte costituzionale, n. 72/2023.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -56,11 +57,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
-- Corte costituzionale, n. 72/2023 (testo integrale) — versione `cc1:c319c33e0a1c` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/72
-- Corte costituzionale, n. 195/2025 (testo integrale) — versione `cc1:567b52059647` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/195
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2968, norma:cc:2969, norma:cpc:21, norma:cpc:409, norma:cp:157, norma:cpp:4, norma:cpp:6
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|195/2025
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|72/2023

@@ -1,6 +1,6 @@
 # Tutela degli investitori
 
-- ID: `ist-tuf-tutela-degli-investitori` · materia: bancario e finanziario · revisione 3 · ultimo controllo 25/11/2026 13:31
+- ID: `ist-tuf-tutela-degli-investitori` · materia: bancario e finanziario · revisione 4 · ultimo controllo 26/11/2026 05:59
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 32-bis d.lgs. 58/1998 (TUF), art. 32-ter d.lgs. 58/1998 (TUF), art. 32-ter.1 d.lgs. 58/1998 (TUF).
@@ -37,7 +37,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
@@ -58,3 +58,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:473bis, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r4 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

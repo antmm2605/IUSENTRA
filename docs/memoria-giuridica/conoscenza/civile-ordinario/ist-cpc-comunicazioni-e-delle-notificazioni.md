@@ -1,7 +1,7 @@
 # Comunicazioni e notificazioni
 
-- ID: `ist-cpc-comunicazioni-e-delle-notificazioni` · materia: civile ordinario · revisione 9 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 28 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-comunicazioni-e-delle-notificazioni` · materia: civile ordinario · revisione 11 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 136 c.p.c., art. 137 c.p.c., art. 138 c.p.c., art. 139 c.p.c..
 
@@ -41,24 +41,19 @@ _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- 890 del 1982, l'avviso di accertamento o liquidazione senza intermediazione dell'ufficiale giudiziario, è quella dettata dalle disposizioni sul servizio postale ordinario per la consegna dei plichi raccomandati, in quanto le disposizioni di cui alla legge citata attengono esclusivamente alla notifica eseguita dall'ufficiale giudiziario ex art. 140 del codice di procedura civile; che conseguentemente non deve essere redatta alcuna relata di notifica o annotazione specifica sull'avviso di ricevimento in ordine alla persona cui è stato consegnato il plico e l'atto pervenuto all'indirizzo del destinatario deve ritenersi ritualmente consegnato a quest'ultimo, stante la presunzione di conoscenza di cui all'art. — _Corte costituzionale, n. 104/2019_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Luigi D’Orazio previste dall'art. 137 c.p.c., e quindi mediante consegna di una copiaconforme all'originale, eventualmente presso il domicilio eletto nelcorso del procedimento previsto dall'art. — _Corte di Cassazione — civile, sez. 1, n. 23703/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Nei casi di cui all'articolo 16, entro trenta giorni dal deposito dell'atto cui si collega il pagamento o l'integrazione del contributo, l'ufficio notifica alla parte, ai sensi dell'articolo 137 del codice di procedura civile, l'invito al pagamento dell'importo dovuto, quale risulta dal raffronto tra il valore della causa ed il corrispondente scaglione dell'articolo 13, con espressa avvertenza che si procederà ad iscrizione a ruolo, con addebito degli interessi al saggio legale, in caso di mancato pagamento entro un mese. — _Corte costituzionale, n. 67/2019_ (passaggio letto nel testo integrale della pronuncia)
-- 890 del 1982, in quanto la successiva consegna del plico al destinatario, a cura del portiere, non avrebbe più il carattere di «operazione qualificata» ex art. 137 cod. proc. civ., ma degraderebbe a semplice consegna di corrispondenza effettuata da persona non qualificata, quale, appunto, il portiere; che, conseguentemente, non sarebbe ragionevole (ai fini dell'art. — _Corte costituzionale, n. 131/2007_ (passaggio letto nel testo integrale della pronuncia)
-- ex art. 137 cod. proc. civ. Tuttavia i tribunali per i minorenni ed anche quello di Torino "comunicano non l'intero decreto ma solo il suo dispositivo, a mente dell'art. — _Corte costituzionale, n. 1/2002_ (passaggio letto nel testo integrale della pronuncia)
-- 600 del 1973 e dell’art. 138 c.p.c., in relazioneall’art. — _Corte di Cassazione — civile, sez. 5, n. 28828/2026_ (passaggio letto nel testo integrale della pronuncia)
-- In taleipotesi, la querela di falso non è tesa ad aggredire sic et simpliciter l’autenticitàdella sottoscrizione, bensì l’attestazione del pubblico ufficiale in essa insita, valea dire l’intervenuta consegna a mani proprie del destinatario, ex art. 138 c.p.c.,ossia dell’avvenuta apposizione della firma sulla relata ad opera di persona pertale identificatasi (Cass. — _Corte di Cassazione — civile, sez. 5, n. 26200/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Documenti e dati da verificare.
+- Sezioni senza fonte: Rimedi e forme, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - art. 147 c.p.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 75/2019); il testo va letto con le pronunce della Corte.
-- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 29506/2026, Corte di Cassazione — civile, sez. 5, n. 27984/2026, Corte costituzionale, n. 279/2010, Corte di Cassazione — civile, sez. 5, n. 25844/2026, Corte di Cassazione — civile, sez. 3, n. 24182/2026, Corte costituzionale, n. 153/2004.
+- 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 29506/2026, Corte di Cassazione — civile, sez. 5, n. 27984/2026, Corte costituzionale, n. 279/2010, Corte di Cassazione — civile, sez. 5, n. 25844/2026, Corte di Cassazione — civile, sez. 3, n. 24182/2026, Corte di Cassazione — civile, sez. 1, n. 23703/2026.
 
 ## Fonti con versione
 - art. 136 c.p.c. (Comunicazioni) — testo vigente, aggiornamento archivio n.d., versione `df83efd96248e632` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art136
@@ -87,13 +82,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
 - art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
-- Corte costituzionale, n. 104/2019 (testo integrale) — versione `cc1:354f55de7e54` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/104
-- Corte di Cassazione — civile, sez. 1, n. 23703/2026 (testo integrale) — versione `03b7b1ab0fc78009` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026123703O&rows=1&wt=json
-- Corte costituzionale, n. 67/2019 (testo integrale) — versione `cc1:afd43a1a9955` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/67
-- Corte costituzionale, n. 131/2007 (testo integrale) — versione `cc1:7a01d1faf801` — https://www.cortecostituzionale.it/scheda-pronuncia/2007/131
-- Corte costituzionale, n. 1/2002 (testo integrale) — versione `cc1:60f3ba9a8b80` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/1
-- Corte di Cassazione — civile, sez. 5, n. 28828/2026 (testo integrale) — versione `3c0e7fe7db85f3b1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528828O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 26200/2026 (testo integrale) — versione `b70270c82b846c6e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026526200O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -105,3 +93,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2943, norma:cc:2945, norma:cpc:23, norma:cpc:473bis, norma:cpc:152, norma:cpc:323, norma:cpc:9
 - r9 · 25/11/2026 13:31 · titolo o materia cambiati («Comunicazioni e delle notificazioni» → «Comunicazioni e notificazioni»); ID invariato
+- r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|1/2002, pronuncia:Corte costituzionale|131/2007, pronuncia:Corte costituzionale|67/2019, pronuncia:Corte di Cassazione — civile|23703/2026, pronuncia:Corte di Cassazione — civile|26200/2026, pronuncia:Corte di Cassazione — civile|28828/2026
+- r11 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|104/2019

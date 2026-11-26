@@ -1,7 +1,7 @@
 # Rapporti tra creditore e fideiussore
 
-- ID: `ist-cc-rapporti-tra-creditore-e-fideiussore` · materia: contratti · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-rapporti-tra-creditore-e-fideiussore` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1944 c.c., art. 1945 c.c., art. 1946 c.c., art. 1947 c.c..
 
@@ -41,18 +41,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- per violazione dellanorma di diritto ex art. 1944 c.c. per aver assunto, in modo illogico econtraddittorio, il difetto del beneficio di preventiva escussione a favoredei fideiussori e per violazione della norma di diritto ex artt. — _Corte di Cassazione — civile, sez. 1, n. 27921/2026_ (passaggio letto nel testo integrale della pronuncia)
-- iguardava un contratto di appalto ed eccepìl’improcedibilità della domanda per mancato esperimento del tentativo diconciliazione, l’incompetenza territoriale del giudice adito per nullità dellarelativa clausola derogatoria, non specificamente approvata, nonché ladecadenza, la nullità o l’inesistenza delle obbligazioni azionate, anche aisensi degli artt. 1945 e 1957 c.c. Allianz s.p.a. — _Corte di Cassazione — civile, sez. 3, n. 28202/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 10 delle fideiussioni, per cui, in presenza di più fideiussori,ciascuno risponde dell’intero ammontare del debito, entro il limitedell’importo garantito.Va considerato che la cofideiussione, ai sensi dell’art. 1946 c.c., ricorrequando più persone prestano fideiussione per il medesimo debitore e agaranzia del medesimo debito, e postula un collegamento tra leobbligazioni fideiussorie sorretto dal comune intento dei garanti digarantire congiuntamente lo stesso debito, senza che la circostanza che le — _Corte di Cassazione — civile, sez. 3, n. 27342/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Giusta principio consolidato “in tema di cofideiussione, ex art.1946 c.c., al cofideiussore che ha pagato l'intero spetta neiconfronti degli altri un diritto che è suscettibile di dupliceinquadramento: come di surroga, ex artt. — _Corte di Cassazione — civile, sez. 3, n. 7076/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 28837/2026, Corte di Cassazione — civile, sez. 1, n. 29102/2026, Corte di Cassazione — civile, sez. U, n. 5889/2026, Corte di Cassazione — civile, sez. 1, n. 25387/2023, Corte di Cassazione — civile, sez. 3, n. 242/2025, Corte di Cassazione — civile, sez. 1, n. 30505/2023.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 28837/2026, Corte di Cassazione — civile, sez. 1, n. 27921/2026, Corte di Cassazione — civile, sez. 1, n. 29102/2026, Corte di Cassazione — civile, sez. 3, n. 28202/2026, Corte di Cassazione — civile, sez. U, n. 5889/2026, Corte di Cassazione — civile, sez. 3, n. 27342/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -65,10 +62,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2949 c.c. (Prescrizione in materia di società) — testo vigente, aggiornamento archivio n.d., versione `4ce0de036e914aa4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2949
 - art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
-- Corte di Cassazione — civile, sez. 1, n. 27921/2026 (testo integrale) — versione `c09d7ea90426626f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127921O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28202/2026 (testo integrale) — versione `ce29ece5c2b7d816` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328202O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 27342/2026 (testo integrale) — versione `1cab853720f7840f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327342O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 7076/2026 (testo integrale) — versione `c239f6a14d0f87f8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026307076O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -76,3 +69,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25387/2023, pronuncia:Corte di Cassazione — civile|5889/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2939, norma:cc:2949, norma:cpc:22, norma:dlgs206:33, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27342/2026, pronuncia:Corte di Cassazione — civile|27921/2026, pronuncia:Corte di Cassazione — civile|28202/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|7076/2026

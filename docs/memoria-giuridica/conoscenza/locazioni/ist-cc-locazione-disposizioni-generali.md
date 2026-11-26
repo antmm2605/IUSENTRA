@@ -1,7 +1,7 @@
 # Locazione: disposizioni generali (c.c., artt. 1571-1606)
 
-- ID: `ist-cc-locazione-disposizioni-generali` · materia: locazioni · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 40 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-locazione-disposizioni-generali` · materia: locazioni · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 33 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1571 c.c., art. 1572 c.c., art. 1573 c.c., art. 1574 c.c..
 
@@ -46,23 +46,18 @@
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- 5 c.p.c.».I ricorrenti lamentano che Duomo Food avendo piena legittimazionepassiva ad esercitare le azioni attinenti alla prosecuzione del rapporto dilocazione deve ritenersi legittimata a richiedere in via riconvenzionale lariduzione dei canoni di locazione a causa dell’inadempimento della stessalocatrice all’obbligo ex art.1576 c.c.Il motivo è inammissibile.Ed infatti, con esso i ricorrenti pongono nuovamente in discussione laquestione della legittimazione passiva nel giudizio di convalida,legittimazione su cui già si è argomentato con riguardo al precedentemotivo, ed inoltre non allegano ove in sede di appello hanno contestato ladecisione impugnata alla luce della dichiarata — _Corte di Cassazione — civile, sez. 3, n. 25819/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Non v’è chi non veda come la caratteristica essenziale delcontratto di locazione, rappresentata dal godimento da parte del locatariodl bene immobile (art. 1571 cod. civ.) sia snaturata dalla limitazionecontestuale del godimento a mezzo della costituzione di servitù le quali, difatto, impediscono ogni utilizzazione dell’area in questione. — _Corte di Cassazione — civile, sez. 5, n. 25213/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1108, comma 3, c.c., non derogando la6 di 9 richiamata normativa speciale alla previsione codicistica dettata perdeliberazioni che concernono le locazioni ultranovennali (art. 1572 c.c.).Il fatto che tra i partecipanti alla comunione esista un reciproco rapporto dirappresentanza – in virtù del quale ciascuno di essi può procedere allalocazione della cosa comune ed agire per la cessazione o la risoluzione delcontratto e la consegna del bene locato, anche nell'interesse degli altripartecipanti alla comunione, trattandosi di atti di — _Corte di Cassazione — civile, sez. 2, n. 14482/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 0, nella quale le parti [avevano indicato] la durata trentennale del godimento di tali immobili, [era] finalizzata unicamente a “consentire l’autentica notarile necessaria alla trascrizione del contratto di locazione degli immobili nell’atto stesso descritti, trascrizione che le parti autorizza[ro]no per la durata contrattuale massimaprevista dall’art. 1573 c.c., con proroga tacita fino al termine della concessione demaniale definitiva a favore della Marina di Cervia s.p.a”” (pag. — _Corte di Cassazione — civile, sez. 3, n. 33390/2025_ (passaggio letto nel testo integrale della pronuncia)
-- In tal modo, infatti, si perverrebbe all’inaccettabile conclusione secondo la quale il locatore si vedrebbe costretto, in un caso come quello odierno, a prolungare senza alcun termine la locazione in corso, mentre la locazione è, per sua stessa natura, un contratto destinato ad una conclusione (tale considerazione discende indirettamente dall’art. 1573 cod. civ., com’è stato recentemente messo in luce, anche se in relazione ad un caso del tutto diverso, dalla sentenza 19 febbraio 2024, n. — _Corte di Cassazione — civile, sez. 3, n. 19350/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Invece, allorché iproblemi afferenti l’utilizzabilità dell’immobile sorgano in corso dicontratto, e per fatti sopravvenuti, il conduttore non può avvalersi di altroche del diritto che gli deriva dall’art. 1575 c.c., e dei conseguenti obblighiche sussistono a carico del locatore.Il motivo è infondato. Premesso che, essendo stata dichiarata cessata la materia delcontendere dal giudice di prime cure, le censure attengonoesclusivamente a — _Corte di Cassazione — civile, sez. 3, n. 25768/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Ha qualificato gli interventi necessaricome opere di manutenzione straordinaria gravanti sulla locatrice aisensi dell'art. 1576 cod. civ. e ha reputato inadeguata la meratinteggiatura proposta da RFI, escludendo pertanto che il rifiutoopposto dalla conduttrice a tale intervento potesse assumere efficaciacausale nella produzione del danno.La Corte territoriale ha, quindi, dichiarato risolto il contratto pergrave inadempimento di RFI e ha condannato quest'ultima alNumero registro gene — _Corte di Cassazione — civile, sez. 3, n. 28985/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare.
-- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 28615/2026, Corte di Cassazione — civile, sez. L, n. 25368/2026, Corte di Cassazione — civile, sez. 3, n. 20130/2024, Corte di Cassazione — civile, sez. 3, n. 28741/2026, Corte di Cassazione — civile, sez. 3, n. 23764/2026, Corte di Cassazione — civile, sez. 3, n. 28741/2026.
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 20 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 28615/2026, Corte di Cassazione — civile, sez. L, n. 25368/2026, Corte di Cassazione — civile, sez. 5, n. 25213/2026, Corte di Cassazione — civile, sez. 2, n. 14482/2026, Corte di Cassazione — civile, sez. 3, n. 33390/2025, Corte di Cassazione — civile, sez. 3, n. 20130/2024.
 
 ## Fonti con versione
 - art. 1571 c.c. (Nozione) — testo vigente, aggiornamento archivio n.d., versione `cad8653337c7e9fe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1571
@@ -98,13 +93,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 2948 c.c. (Prescrizione di cinque anni) — testo vigente, aggiornamento archivio 29/04/2026, versione `2a98b667c3d09a22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2948
 - art. 40 l. 392/1978 (Diritto di prelazione in caso di nuova locazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `db97e45a62f1bb0c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art40
 - art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
-- Corte di Cassazione — civile, sez. 3, n. 25819/2026 (testo integrale) — versione `6d4b7b71ff9e34df` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325819O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 25213/2026 (testo integrale) — versione `3652bc8436646ae7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026525213O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 14482/2026 (testo integrale) — versione `0099f6beb2509310` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026214482O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 33390/2025 (testo integrale) — versione `f1113a2e71bbaff5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025333390O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 19350/2024 (testo integrale) — versione `f2fe43f7ce665cfa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024319350S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 25768/2026 (testo integrale) — versione `2a356311e5969a7c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325768O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28985/2026 (testo integrale) — versione `e8cd4974c151d4cf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328985O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -113,3 +101,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:21, norma:l392:40, norma:cpc:447bis
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Locazione: disposizioni generali» → «Locazione: disposizioni generali (c.c., artt. 1571-1606)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14482/2026, pronuncia:Corte di Cassazione — civile|19350/2024, pronuncia:Corte di Cassazione — civile|25213/2026, pronuncia:Corte di Cassazione — civile|25768/2026, pronuncia:Corte di Cassazione — civile|28985/2026, pronuncia:Corte di Cassazione — civile|33390/2025
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25819/2026

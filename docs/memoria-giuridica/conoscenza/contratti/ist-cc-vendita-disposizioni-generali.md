@@ -1,7 +1,7 @@
 # Vendita: disposizioni generali (c.c., artt. 1470-1475)
 
-- ID: `ist-cc-vendita-disposizioni-generali` · materia: contratti · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-vendita-disposizioni-generali` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1470 c.c., art. 1471 c.c., art. 1472 c.c., art. 1473 c.c..
 
@@ -39,24 +39,19 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- Con riferimento particolare all'imposta di registro, rispetto ad essa manca spesso un interesse comune financo fra gli autori dell'atto che vi soggiace, se pure alcuni di costoro siano in comunione riguardo al diritto che è oggetto del negozio documentato: basterà ricordare che l'art. 1475 del Codice civile, se non vi è patto contrario, pone a carico dell'acquirente le spese del contratto di vendita e le altre accessorie (tra le quali si sogliono comprendere quelle inerenti all'imposta di registro), in modo da porre in contrasto di interessi, rispetto a questa imposta, venditore e compratore. — _Corte costituzionale, n. 48/1968_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Assumendocome riferimento, solo ai fini di un inquadramento sistematico dellavicenda, le norme sul contratto di compravendita, al quale consegue iltrasferimento della proprietà di una cosa o il trasferimento di un altrodiritto (art. 1470 cod. civ.), si ha, quindi, che il pagamento del prezzocostituisce solo una delle obbligazioni del compratore (art. — _Corte di Cassazione — civile, sez. 5, n. 24795/2026_ (passaggio letto nel testo integrale della pronuncia)
-- abile in cambio diimmobili da costruire nella stessa area integra gli estremi dellapermuta di cosa presente con cosa futura; ne consegue chel’effetto traslativo della proprietà degli immobili da costruire si verifica, ex art. 1472 c.c., non appena la cosa viene a esistenza,momento che si identifica nella conclusione del processoedificatorio nelle sue componenti essenziali, ossia nellarealizzazione delle strutture fondamentali (Cass. — _Corte di Cassazione — civile, sez. 2, n. 29087/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ndenza della compravendita di immobile in corso dicostruzione, con rogito notarile del 23 marzo 2001, per la qualela contribuente ha impugnato in altra sede l’avviso diliquidazione, trattandosi di negozi distinti sul piano funzionalee soggetti ad autonoma imposizione in relazione ai diversieffetti esplicati.Invero, la compravendita di bene futuro (art. 1472 cod. civ.),in quanto caratterizzata da effetti reali differiti (con iltrasferimento della proprietà al completamento dellacostruzione), sconta l’imposta ipotecaria (al pari dell’impostadi registro e dell’imposta catastale) in misura fissa, salva lasuccessiva liquidazione della medesima imposta in misuraproporzionale dopo l’ultimazione del fabbricato (second — _Corte di Cassazione — civile, sez. 5, n. 25539/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1348 del codice civile «salvi i particolari divieti di legge» ed essendo legittima la vendita di cose future (art. 1472 cod. civ.). — _Corte costituzionale, n. 32/2018_ (passaggio letto nel testo integrale della pronuncia)
-- 1346 c.c., i contratti in cui la determinazione delcorrispettivo è rimessa ad un terzo ex art. 1473 c.c. o al giudice ex art.1349 c.c., i contratti di somministrazione e i contratti d’appalto. — _Corte di Cassazione — civile, sez. 5, n. 16756/2026_ (passaggio letto nel testo integrale della pronuncia)
-- nel senso della diretta attinenza di tali esborsi allavendita stipulata.Ne consegue che gli interessi passivi del mutuo contrattodal compratore per l’acquisto dell’immobile non possono esserecompresi fra le spese e i pagamenti legittimamente fatti per lavendita.Tali oneri sono, infatti, quelli strettamente connessi alnegozio traslativo, di cui all’art. 1475 c.c. (recte le spese delcontratto di vendita e le altre accessorie), quali oneri notarili, ditrascrizione, imposta di registro, etc. — _Corte di Cassazione — civile, sez. 2, n. 16628/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 25692/2026, Corte costituzionale, n. 4/1959, Corte di Cassazione — civile, sez. 2, n. 27996/2025, Corte di Cassazione — civile, sez. 2, n. 28607/2026, Corte costituzionale, n. 103/2012.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 22188/2026.
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 25692/2026, Corte di Cassazione — civile, sez. 5, n. 24795/2026, Corte costituzionale, n. 4/1959, Corte di Cassazione — civile, sez. 2, n. 27996/2025, Corte di Cassazione — civile, sez. 2, n. 29087/2026, Corte di Cassazione — civile, sez. 2, n. 28607/2026.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 32/2018.
 
 ## Fonti con versione
 - art. 1470 c.c. (Nozione) — testo vigente, aggiornamento archivio n.d., versione `810bbd3c5d1004e4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1470
@@ -67,13 +62,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 1475 c.c. (Spese della vendita) — testo vigente, aggiornamento archivio n.d., versione `f5338e1a6514f5cb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1475
 - art. 1495 c.c. (Termini e condizioni per l'azione) — testo vigente, aggiornamento archivio n.d., versione `70cd3b0c5c23b82d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1495
 - art. 134 d.lgs. 206/2005 (codice del consumo) (Diritto di regresso) — testo vigente, aggiornamento archivio 11/11/2026, versione `c01023f1b0332ecb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art134
-- Corte costituzionale, n. 48/1968 (testo integrale) — versione `cc1:648c74fb0fc4` — https://www.cortecostituzionale.it/scheda-pronuncia/1968/48
-- Corte di Cassazione — civile, sez. 5, n. 24795/2026 (testo integrale) — versione `2415e26d9a1cae51` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026524795O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 29087/2026 (testo integrale) — versione `9c369123d8e4f4d7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229087O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 25539/2026 (testo integrale) — versione `74b0c6b06a92235a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026525539O&rows=1&wt=json
-- Corte costituzionale, n. 32/2018 (testo integrale) — versione `cc1:39933aeb72b5` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/32
-- Corte di Cassazione — civile, sez. 5, n. 16756/2026 (testo integrale) — versione `1ee06dcc22d44ef5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026516756O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 16628/2026 (testo integrale) — versione `937e4fdaaabcc6a6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026216628S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -82,3 +70,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:1495, norma:dlgs206:134, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Vendita: disposizioni generali» → «Vendita: disposizioni generali (c.c., artt. 1470-1475)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|32/2018, pronuncia:Corte di Cassazione — civile|16756/2026, pronuncia:Corte di Cassazione — civile|24795/2026, pronuncia:Corte di Cassazione — civile|25539/2026, pronuncia:Corte di Cassazione — civile|29087/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|48/1968, pronuncia:Corte di Cassazione — civile|16628/2026

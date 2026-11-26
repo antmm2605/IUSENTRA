@@ -1,7 +1,7 @@
 # Interpretazione del contratto
 
-- ID: `ist-cc-interpretazione-del-contratto` · materia: contratti · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-interpretazione-del-contratto` · materia: contratti · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1362 c.c., art. 1363 c.c., art. 1364 c.c., art. 1365 c.c..
 
@@ -38,23 +38,18 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- L’art. 1365 c.c. permette di estendere il patto acasi non espressamente indicati soltanto quando, secondoragione, essi presentino una sufficiente omogeneità con quelliesemplificati.La ricorrente non individua quale specifica espressione dellaclausola sia stata interpretata in contrasto con il suo significato,quale previsione sia stata isolata dal complesso dell’ac — _Corte di Cassazione — civile, sez. L, n. 29133/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- civ.) e l'interpretazione del negozio giuridico (art. 1362 cod. civ.), che valorizza il comportamento successivo delle parti, con ciò includendo la valutazione degli elementi extratestuali. — _Corte costituzionale, n. 158/2020_ (passaggio letto nel testo integrale della pronuncia)
-- 1362 c.c.), nonché lascorrettezza dell’interpretazione complessiva attribuita ai terminidell’atto negoziale (ex art. 1363 c.c.) , oltre alla violazione del principiodella ragionevole estensione dell’indicazione esemplificativa (ex art.1365 c.c.), dei canoni interpretativi della buona fede (art. — _Corte di Cassazione — civile, sez. 3, n. 29674/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1363 c.c.) , oltre alla violazione del principiodella ragionevole estensione dell’indicazione esemplificativa (ex art.1365 c.c.), dei canoni interpretativi della buona fede (art. — _Corte di Cassazione — civile, sez. 3, n. 29674/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1363 c.c.) , oltre alla violazione del principiodella ragionevole estensione dell’indicazione esemplificativa (ex art.1365 c.c.), dei canoni interpretativi della buona fede (art. 1366 c.c.),delle pratiche generali interpretative (art. — _Corte di Cassazione — civile, sez. 3, n. 29674/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e, in caso di loro insufficienza, a quelli interpretativi integrativi previstidall'art. 1366 c.c. all'art. — _Corte di Cassazione — civile, sez. 1, n. 29098/2026_ (passaggio letto nel testo integrale della pronuncia)
-- resenta è una mera interpretazione alternativaa quella adottata dal giudice di merito, e non rivela alcun vizioin iure; tanto più che il criterio dell’interpretazione letterale,unito a quello dell’interpretazione complessiva, ha caratterepreminente, nell’individuazione della volontà negoziale, mentreil giudice può avvalersi del criterio di cui all'art. 1367 c.c.,avente carattere sussidiario ed integrativo, solo qualora non sia stato in condizione di individuare il comune intento delle parti,o nell’atto unilaterale la volontà del dichiarante, attraversol'utilizzazione delle pred — _Corte di Cassazione — civile, sez. L, n. 29294/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Documenti e dati da verificare.
-- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29666/2026, Corte di Cassazione — civile, sez. 3, n. 29674/2026, Corte di Cassazione — civile, sez. 3, n. 29676/2026, Corte costituzionale, n. 287/1995, Corte di Cassazione — civile, sez. 3, n. 29666/2026, Corte di Cassazione — civile, sez. 3, n. 29666/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29666/2026, Corte di Cassazione — civile, sez. 3, n. 29674/2026, Corte di Cassazione — civile, sez. 3, n. 29676/2026, Corte costituzionale, n. 158/2020, Corte costituzionale, n. 287/1995, Corte di Cassazione — civile, sez. 3, n. 29666/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -70,14 +65,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 1371 c.c. (Regole finali) — testo vigente, aggiornamento archivio n.d., versione `06c58ebe34f3379f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1371
 - art. 135-novies d.lgs. 206/2005 (codice del consumo) (Esclusioni) — testo vigente, aggiornamento archivio n.d., versione `10e6e492a065612a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art135novies
 - art. 2 l. 431/1998 (Modalità di stipula e di rinnovo dei contratti di locazione) — testo vigente, aggiornamento archivio n.d., versione `aefccdf5f933a88d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art2
-- Corte di Cassazione — civile, sez. L, n. 29133/2026 (testo integrale) — versione `fa20bb05ca60e003` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29133O&rows=1&wt=json
-- Corte costituzionale, n. 158/2020 (testo integrale) — versione `cc1:b0528d21c0fb` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/158
-- Corte di Cassazione — civile, sez. 3, n. 29674/2026 (testo integrale) — versione `eae93b47699e70f0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329674O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 29098/2026 (testo integrale) — versione `b9922edacd2aacb1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129098O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 29294/2026 (testo integrale) — versione `0cd99a5d6e2e4a62` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29294O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte di Cassazione — civile|29294/2026, pronuncia:Corte costituzionale|287/1995, pronuncia:Corte di Cassazione — civile|29666/2026, pronuncia:Corte di Cassazione — civile|29676/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:135novies, norma:l431:2, norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|158/2020, pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte di Cassazione — civile|29294/2026, pronuncia:Corte di Cassazione — civile|29674/2026
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29133/2026

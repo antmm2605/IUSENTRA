@@ -1,7 +1,7 @@
 # Revoca giudiziale dell'amministratore di condominio
 
-- ID: `ist-revoca-amministratore` · materia: diritti reali e condominio · revisione 8 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-revoca-amministratore` · materia: diritti reali e condominio · revisione 10 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per revoca giudiziale dell'amministratore (procedimento in camera di consiglio).
 
@@ -42,15 +42,14 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 7247 del 2026; n.14039 del 2025), a seguito delle modifiche alla disciplina delcondominio negli edifici introdotte dalla legge 11 dicembre 2012, n.220, l’amministratore di condominio, alla cessazione dell’incarico perla scadenza del termine di durata, o per la revoca o le dimissioni, aisensi dell’art. 1129, comma 8, c.c., non può continuare ad esercitaretutti i poteri previsti dall'art. — _Corte di Cassazione — civile, sez. 2, n. 22005/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 64 delle disposizioni di attuazione al codice civile, in relazione alla norma di cui all'art. 1129 del codice civile, nella parte riguardante la revoca dell'amministrazione condominiale; ed altre ancora. — _Corte costituzionale, n. 267/1974_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «dr_revoca_amministratore»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 25615/2026, Corte di Cassazione — civile, sez. 2, n. 14738/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 25615/2026, Corte di Cassazione — civile, sez. 2, n. 22005/2026, Corte di Cassazione — civile, sez. 2, n. 14738/2026, Corte costituzionale, n. 267/1974.
 
 ## Fonti con versione
 - art. 1129 c.c. (Nomina, revoca ed obblighi dell'amministratore) — testo vigente, aggiornamento archivio n.d., versione `a85293fad27252f1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1129
@@ -58,8 +57,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 27 d.lgs. 116/2017 (Modifiche al codice civile e alle disposizioni di attuazione) — testo vigente, aggiornamento archivio 23/11/2026, versione `81d33016e495182c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2017-07-13;116~art27
 - art. 32 d.lgs. 116/2017 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d137590dfec6e75c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2017-07-13;116~art32!vig=2022-10-17
 - art. 32 d.lgs. 116/2017 (Disposizioni transitorie e abrogazioni) — testo vigente, aggiornamento archivio 23/11/2026, versione `5fc13abc6d4dc9d3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2017-07-13;116~art32
-- Corte di Cassazione — civile, sez. 2, n. 22005/2026 (testo integrale) — versione `c73b77a0f8d700e0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026222005S&rows=1&wt=json
-- Corte costituzionale, n. 267/1974 (testo integrale) — versione `cc1:af0e64c562a3` — https://www.cortecostituzionale.it/scheda-pronuncia/1974/267
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -70,3 +67,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14738/2026, pronuncia:Corte di Cassazione — civile|25615/2026
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|267/1974, pronuncia:Corte di Cassazione — civile|22005/2026
+- r10 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Riconoscimento e verificazione della scrittura privata
 
-- ID: `ist-cpc-riconoscimento-e-della-verificazione-della-scrittura-privata` · materia: prove · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-riconoscimento-e-della-verificazione-della-scrittura-privata` · materia: prove · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 214 c.p.c., art. 215 c.p.c., art. 216 c.p.c., art. 217 c.p.c..
 
@@ -39,22 +39,18 @@ _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- Il combinato disposto di tali norme, unitamente a quelle desu- mibili dall’art. 218 c.p.c. (benché tale ultima disposizione si ri- ferisca, in realtà, alle scritture di comparazione), a giudizio di questa Corte, impone di ritenere consentita l’acquisizione dell’originale della scrittura prodotta in copia fotostatica,di cui sia stata accertata in qualunque modo la conformità all’origi- nale, ovvero il suo esame diretto presso il luogo in — _Corte di Cassazione — civile, sez. 3, n. 32670/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Ildisconoscimento ex art. 214 c.p.c. ha, infatti, la sola funzione dideterminare la necessità per la controparte di procedere alla verificazionedella scrittura (artt. — _Corte di Cassazione — civile, sez. 2, n. 29577/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 17313 del17/06/2021); inoltre, il disconoscimento di una scrittura privata, ai sensidell’art. 214 c.p.c., pur non richiedendo formule sacramentali o vincolate,deve, comunque, rivestire i caratteri della specificità e delladeterminatezza e non risolversi in espressioni di stile con la conseguenzache colui il quale vuole negare l’autenticità della propria sottoscrizione ètenuto a specificare, ove più siano i documenti prodotti, se siffattanegazione si — _Corte di Cassazione — civile, sez. 3, n. 29094/2026_ (passaggio letto nel testo integrale della pronuncia)
-- l fatto.In disparte le superiori argomentazioni, sufficienti a ritenere inammissibile lacensura, deve rimarcarsi la totale inconferenza dei princìpi di diritto (invocati a p.4 del ricorso) in tema di valore probatorio della scrittura privata non autenticata.Quei princìpi, relativi al disconoscimento della scrittura privata nelle forme regolatedall’art. 214 cod. proc. civ. (cfr. — _Corte di Cassazione — penale, sez. 2, n. 38939/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Ha aggiunto che l’art. 216, secondo comma, c.p.c. attribuiscealla parte interessata una mera facoltà di promuovere la verificazione in viaprincipale e non prevede alcun obbligo in tal senso; ha evidenziato infineche, una volta reiterato il disconoscimento nel giudizio di opposizione adecreto ingiuntivo, Enrica Quintili aveva tempestivamente richiesto la4 di 13 N — _Corte di Cassazione — civile, sez. 2, n. 27015/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Infatti, la consulenza tecnica sull’autografia di unascrittura, da un lato, non costituisce un mezzo imprescindibile per la verificadell’autenticità della sottoscrizione, come si desume dalla formulazione dell’art.217 c.p.c., e, dall’altro, non è suscettibile di conclusioni obiettivamente certe,tenuto conto del carattere irripetibile della forma della scrittura umana (Cass.,Sez. — _Corte di Cassazione — civile, sez. 2, n. 16439/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Documenti e dati da verificare.
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 15194/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 29577/2026, Corte di Cassazione — civile, sez. 3, n. 29094/2026, Corte di Cassazione — penale, sez. 2, n. 38939/2026, Corte di Cassazione — civile, sez. 2, n. 27015/2026, Corte di Cassazione — civile, sez. 2, n. 16439/2026, Corte di Cassazione — civile, sez. 3, n. 32670/2024.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -67,12 +63,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 220 c.p.c. (Pronuncia del collegio) — testo vigente, aggiornamento archivio n.d., versione `590cdc26cec7565e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art220
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
 - art. 2944 c.c. (Interruzione per effetto di riconoscimento) — testo vigente, aggiornamento archivio n.d., versione `5d8dcfb7aa0d0cc7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2944
-- Corte di Cassazione — civile, sez. 3, n. 32670/2024 (testo integrale) — versione `9fb44f5d1fb82270` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024332670O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 29577/2026 (testo integrale) — versione `40aaf6d37fe27b79` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229577S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29094/2026 (testo integrale) — versione `b90fc752426cbd04` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329094O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 2, n. 38939/2026 (testo integrale) — versione `e044313edfa6bb7f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026238939S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 27015/2026 (testo integrale) — versione `0fb6525800b7ebb7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227015O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 16439/2026 (testo integrale) — versione `85d075612d81b353` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026216439O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -80,3 +70,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2943, norma:cc:2944, norma:cpc:152, norma:cpc:323
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Riconoscimento e della verificazione della scrittura privata» → «Riconoscimento e verificazione della scrittura privata»); ID invariato
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|16439/2026, pronuncia:Corte di Cassazione — civile|27015/2026, pronuncia:Corte di Cassazione — civile|29094/2026, pronuncia:Corte di Cassazione — civile|29577/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|32670/2024, pronuncia:Corte di Cassazione — penale|38939/2026

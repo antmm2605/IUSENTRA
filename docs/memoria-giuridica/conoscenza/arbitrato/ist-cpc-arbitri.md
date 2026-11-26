@@ -1,7 +1,7 @@
 # Arbitri (c.p.c., artt. 809-815)
 
-- ID: `ist-cpc-arbitri` · materia: arbitrato · revisione 7 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-arbitri` · materia: arbitrato · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 809 c.p.c., art. 810 c.p.c., art. 811 c.p.c., art. 812 c.p.c..
 
@@ -47,24 +47,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- 5.2 Anche il silenzio normativo sulla qualifica pubblicistica del liquidatore concordatario non ha la valenza dirimente sostenuta dall'orientamento qui disatteso, dovendosi, di contro, evidenziare che laddove il legislatore ha inteso escludere la qualifica pubblicistica lo ha previsto espressamente come nel caso dell'arbitro (si veda al riguardo l'art. 813 cod. proc. civ. che prevede espressamente che agli arbitri non compete la qualifica di pubblico ufficiale o di incaricato di pubblico servizio).5.3 Né a diverse conclusioni può giungersi, come sostenuto dall'orientamento qui disatteso, sulla base delle considerazioni espresse dalle Sezioni Unite nella citata sentenza n. — _Corte di Cassazione — penale, sez. 6, n. 22004/2023_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 21 deve conformarsi anche alle norme in tema di arbitrato rituale, per il quale il numero dispari degli arbitri è obbligatorio (art. 809 cod. proc. civ.). — _Corte di Cassazione — civile, sez. 1, n. 1183/2025_ (passaggio letto nel testo integrale della pronuncia)
-- in definitiva, il ricorso proposto da Simone Maioli va rigettato e vadichiarata la competenza del collegio arbitrale di cui all’art.16 del contratto diaffitto di ramo d’azienda del 29 marzo 2007, con fissazione alle parti deltermine di tre mesi dalla comunicazione del deposito della presente ordinanzaper procedere a norma dell’art.810 cod. proc. civ.;10. — _Corte di Cassazione — civile, sez. 3, n. 11406/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2017, prendeva posizione circa le richieste di FSE, ritenendole sostanzialmente infondate e/o comunque irrituali, e, non essendosi presentata la FSE all’incontro fissato, si era proceduto alla designazione del terzo arbitro quale Presidente del Collegio, nonché alla sostituzione dell’arbitro nominato da FSE (per sua indisponibilità), su ricorso ex art.810 c.p.c. del Simoncini al Presidente del Tribunale di Roma, che, in data 1° marzo 2018, disponeva con ordinanza la nomina del prof. — _Corte di Cassazione — civile, sez. 1, n. 12600/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Il Ministero delle Infrastrutture e dei Trasporti, con atto notificato il 19 novembre 2007, ha nominato il proprio arbitro, il quale ha rassegnato le dimissioni dall'incarico; a seguito dell'inerzia del Ministero nel sostituirlo, il Presidente del Tribunale Ordinario di Roma, su istanza ai sensi dell'art. 810 del codice di procedura civile dell'Impresa Pizzarotti & C. — _Corte costituzionale, n. 250/2016_ (passaggio letto nel testo integrale della pronuncia)
-- togata, sulle quali è massima di comune esperienza che non corrano frecce di qualsiasi colore: è una scelta di politica legislativa, che, se non estesa al licenziamento disciplinare, non sbarra al lavoratore, che siasi rivolto all'ufficio provinciale del lavoro e della massima occupazione, la via del ricorso al presidente del tribunale di cui all'art. 810 c.p.c. al fine di conseguire - malgrado la indifferenza del datore - la integrazione del collegio. — _Corte costituzionale, n. 204/1982_ (passaggio letto nel testo integrale della pronuncia)
-- A norma dell'art. 811 c.p.c. «quando per qualsiasi motivo vengono a mancare tutti o alcuni degli arbitri nominati, si provvede alla loro sostituzione secondo quanto è stabilito per la loro nomina nella convenzione d'arbitrato. — _Corte di Cassazione — civile, sez. 2, n. 12689/2022_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 5198/2025, Corte di Cassazione — civile, sez. 3, n. 15888/2026, Corte di Cassazione — civile, sez. 1, n. 23444/2025, Corte di Cassazione — civile, sez. 3, n. 24859/2024, Corte di Cassazione — civile, sez. 1, n. 23214/2022, Corte di Cassazione — civile, sez. 1, n. 21579/2022.
-- 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 1, n. 23498/2023, Corte di Cassazione — civile, sez. 1, n. 18601/2023.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 5198/2025, Corte di Cassazione — civile, sez. 1, n. 1183/2025, Corte di Cassazione — civile, sez. 3, n. 15888/2026, Corte di Cassazione — civile, sez. 3, n. 11406/2026, Corte di Cassazione — civile, sez. 1, n. 12600/2025, Corte costituzionale, n. 250/2016.
 
 ## Fonti con versione
 - art. 809 c.p.c. (Numero degli arbitri) — testo vigente, aggiornamento archivio n.d., versione `06670fb8d4f2df91` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art809
@@ -79,13 +73,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 814 c.p.c. (Diritti degli arbitri) — testo vigente, aggiornamento archivio n.d., versione `8a0bb92b5e476e1f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art814
 - art. 815 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `0055f85ca6c0a3fc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art815!vig=2022-10-17
 - art. 815 c.p.c. (Ricusazione degli arbitri) — testo vigente, aggiornamento archivio n.d., versione `136e1b28001a419f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art815
-- Corte di Cassazione — penale, sez. 6, n. 22004/2023 (testo integrale) — versione `dd1b664ea6fa1079` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2023622004S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 1183/2025 (testo integrale) — versione `f18cad13cf62e70c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025101183O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 11406/2026 (testo integrale) — versione `8e574bc669a41d3f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026311406O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 12600/2025 (testo integrale) — versione `383bca84dc728275` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025112600O&rows=1&wt=json
-- Corte costituzionale, n. 250/2016 (testo integrale) — versione `cc1:d70fd9969a4c` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/250
-- Corte costituzionale, n. 204/1982 (testo integrale) — versione `cc1:5503011c543c` — https://www.cortecostituzionale.it/scheda-pronuncia/1982/204
-- Corte di Cassazione — civile, sez. 2, n. 12689/2022 (testo integrale) — versione `b929c38ffbf25259` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022212689O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -95,3 +82,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:31 · titolo o materia cambiati («Arbitri» → «Arbitri (c.p.c., artt. 809-815)»); ID invariato
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|204/1982, pronuncia:Corte costituzionale|250/2016, pronuncia:Corte di Cassazione — civile|11406/2026, pronuncia:Corte di Cassazione — civile|12600/2025, pronuncia:Corte di Cassazione — civile|12689/2022
+- r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|1183/2025, pronuncia:Corte di Cassazione — penale|22004/2023

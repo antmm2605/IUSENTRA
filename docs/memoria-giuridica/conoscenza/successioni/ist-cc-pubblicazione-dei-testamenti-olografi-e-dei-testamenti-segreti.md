@@ -1,7 +1,7 @@
 # Pubblicazione dei testamenti olografi e testamenti segreti
 
-- ID: `ist-cc-pubblicazione-dei-testamenti-olografi-e-dei-testamenti-segreti` · materia: successioni · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-pubblicazione-dei-testamenti-olografi-e-dei-testamenti-segreti` · materia: successioni · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 620 c.c., art. 621 c.c., art. 622 c.c., art. 623 c.c..
 
@@ -42,17 +42,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- otivata pregiudizi alità alla lite ereditaria, che,secondo il principio giurisprudenziale affermato nell’arresto da ultimo ricordato, il testamento produrrebbe immediatamente e direttamente effetti nella sferagiuridica del terzo e costituirebbe “ una volta pubblicato, titolo immediato di acquisto per l’erede e per il legatario come prescritto dall’art. 620 c.c.,comma 5, trattandosi di scrittura la cui efficacia non necessita dell’accertamento della sua autenticità ” e si differenzierebbe dalle altre scritture private, per loro natura inidonee a costituire titolo immediatamente costitutivo di diritti verso i beneficiati” , mancando in tal modo ogni presupposto di fatto e diritto per ilsimultaneus processu — _Corte di Cassazione — civile, sez. 1, n. 32996/2023_ (passaggio letto nel testo integrale della pronuncia)
-- 2216 c.c.) o per i fogli sui quali è redatto il testamento olografo (art. 620 c.c.), nonché al pretore mandamentale per ciascuna pagina dei registri dello stato civile (art. — _Corte costituzionale, n. 129/1987_ (passaggio letto nel testo integrale della pronuncia)
-- effettuata a carico di Valentini Malvina dai promittenti acquirenti, che con gli eredi legittimi della stessa avevano concluso un contratto preliminare di vendita, e benché non fosse stata data comunicazione dal cancelliere della Pretura ex art. 622 cod. civ. agli eredi legittimi di Valentini Malvina dell'avvenuta pubblicazione del testamento olografo alla stessa attribuito. — _Corte di Cassazione — civile, sez. 2, n. 16517/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 7679/2026, Corte di Cassazione — penale, sez. 5, n. 26409/2022.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 7679/2026, Corte di Cassazione — civile, sez. 1, n. 32996/2023, Corte di Cassazione — penale, sez. 5, n. 26409/2022, Corte costituzionale, n. 129/1987, Corte di Cassazione — civile, sez. 2, n. 16517/2024.
 
 ## Fonti con versione
 - art. 620 c.c. (Pubblicazione del testamento olografo) — testo vigente, aggiornamento archivio n.d., versione `52098197b9c892a3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art620
@@ -61,9 +59,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 623 c.c. (Comunicazioni agli eredi e legatari) — testo vigente, aggiornamento archivio n.d., versione `3299fe206818b928` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art623
 - art. 2951 c.c. (Prescrizione in materia di spedizione e di trasporto) — testo vigente, aggiornamento archivio n.d., versione `184e4863846cf2eb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2951
 - art. 17 d.lgs. 14/2019 (CCII) (Accesso alla composizione negoziata) — testo vigente, aggiornamento archivio 21/11/2026, versione `629a3f42865a3e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art17
-- Corte di Cassazione — civile, sez. 1, n. 32996/2023 (testo integrale) — versione `0086d7fe09423e63` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023132996O&rows=1&wt=json
-- Corte costituzionale, n. 129/1987 (testo integrale) — versione `cc1:56839f9378a5` — https://www.cortecostituzionale.it/scheda-pronuncia/1987/129
-- Corte di Cassazione — civile, sez. 2, n. 16517/2024 (testo integrale) — versione `3757fd2b9e65e984` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024216517S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -72,3 +67,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2951, norma:ccii:17, norma:cc:2907, norma:cc:2934, norma:cc:2946
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Pubblicazione dei testamenti olografi e dei testamenti segreti» → «Pubblicazione dei testamenti olografi e testamenti segreti»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|129/1987, pronuncia:Corte di Cassazione — civile|16517/2024, pronuncia:Corte di Cassazione — civile|32996/2023
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

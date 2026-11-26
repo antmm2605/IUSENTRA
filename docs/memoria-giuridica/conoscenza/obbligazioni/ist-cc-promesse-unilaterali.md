@@ -1,7 +1,7 @@
 # Promesse unilaterali
 
-- ID: `ist-cc-promesse-unilaterali` · materia: obbligazioni · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-promesse-unilaterali` · materia: obbligazioni · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1987 c.c., art. 1988 c.c., art. 1989 c.c., art. 1990 c.c..
 
@@ -40,16 +40,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Essa va ricondotta nell’ambito della fattispecie della promessa al pubblico, disciplinata dall'art. 1989 cod. civ., quale particolare specie di negozio unilaterale non recettizio che vincola il promittente, non appena la sua volontà ̀ resa pubblica, nei confronti di persone indeterminate (anche se i destinatari della pro- messa non devono necessariamente coincidere con la generalità del pubblico). — _Corte di Cassazione — civile, sez. 5, n. 3466/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Quanto alla giusta causa di revoca, ai sensi dell’art.1990 cod. civ. correttamente la Corte d’appello ha rilevato che era stata addotta solo una generica impossibilità sopravvenuta, impossibilità non dimostrata e che sicuramente sopravvenuta non era, tanto che proprio in sede di delibera del Consiglio di Amministrazione si era ritenuto, considerate le condizioni di difficoltà in cui versava la Fondazione, di ridurr — _Corte di Cassazione — civile, sez. 1, n. 34226/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
-- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 16207/2026, Corte di Cassazione — civile, sez. 1, n. 29307/2026, Corte di Cassazione — civile, sez. 1, n. 29187/2026, Corte costituzionale, n. 126/2026, Corte costituzionale, n. 205/2019, Corte di Cassazione — civile, sez. 5, n. 18144/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 16207/2026, Corte di Cassazione — civile, sez. 1, n. 29307/2026, Corte di Cassazione — civile, sez. 1, n. 29187/2026, Corte costituzionale, n. 126/2026, Corte costituzionale, n. 205/2019, Corte di Cassazione — civile, sez. 5, n. 18144/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -58,8 +57,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1989 c.c. (Promessa al pubblico) — testo vigente, aggiornamento archivio n.d., versione `63c3b93d71243a82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1989
 - art. 1990 c.c. (Revoca della promessa) — testo vigente, aggiornamento archivio n.d., versione `6fdd520a91c63102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1990
 - art. 1991 c.c. (Cooperazione di più persone) — testo vigente, aggiornamento archivio n.d., versione `23df675db12d1e9d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1991
-- Corte di Cassazione — civile, sez. 5, n. 3466/2026 (testo integrale) — versione `3ded70d1835828d8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026503466O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 34226/2025 (testo integrale) — versione `8ee1aeef252f9337` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025134226O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -67,3 +64,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|16207/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|34226/2025, pronuncia:Corte di Cassazione — civile|3466/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

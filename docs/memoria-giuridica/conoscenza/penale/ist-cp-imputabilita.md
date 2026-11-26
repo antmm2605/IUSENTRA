@@ -1,7 +1,7 @@
 # Imputabilita (c.p., artt. 85-98)
 
-- ID: `ist-cp-imputabilita` · materia: penale · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-imputabilita` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 85 c.p., art. 86 c.p., art. 87 c.p., art. 88 c.p..
 
@@ -40,20 +40,16 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- stabiliscono in via generale - in applicazione del principio espresso dall'art. 85 cod. pen. («Nessuno può essere punito per un fatto preveduto dalla legge come reato, se, al momento in cui lo ha commesso, non era imputabile. — _Corte costituzionale, n. 21/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Tuttavia, il caso in esame non è sovrapponibile a quello oggetto dellarichiamata pronuncia di legittimità: in quella vicenda era stata emessa unasentenza liberatoria per vizio totale di mente ex art. 88 cod. pen. nei confronti diun soggetto recidivo e la recidiva era stata considerata ai fini del giudizio dipericolosità per l’applicazione di una misura di sicurezza; nel caso in esame,invece, i giudici di primo grado avevano già escluso la specificità della recidiva,sul presupposto che l’imputato fosse stato prosciolto per vizio totale di mente inrelazione — _Corte di Cassazione — penale, sez. 3, n. 28856/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 46 (Modifiche al codice di procedura penale, in materia di inappellabilità delle sentenze di proscioglimento), «nella parte in cui esclude che», nel giudizio abbreviato, «l'imputato possa proporre appello contro le sentenze di assoluzione pronunziate ai sensi dell'art. 88 del codice penale (proscioglimento per vizio totale di mente)». — _Corte costituzionale, n. 274/2009_ (passaggio letto nel testo integrale della pronuncia)
-- Come rilevato in dottrina e in giurisprudenza, vi è una sostanziale identità concettuale tra vizio totale e vizio parziale di mente, il cui unico elemento differenziatore consiste nella diversa incidenza quantitativa esercitata sulla capacità d'intendere e di volere, capacità esclusa nell'ipotesi di cui all'art. 88 cod. pen., soltanto diminuita – ma comunque grandemente scemata – nell'ipotesi di cui all'art. — _Corte costituzionale, n. 208/2009_ (passaggio letto nel testo integrale della pronuncia)
-- Il vizio parziale di mente è stato, inoltre, già considerato attraverso il riconoscimento della diminuente prevista dall'art. 89 cod. pen. Non vi sono, pertanto, ulteriori elementi concreti che giustifichino la concessione delle attenuanti generiche. — _Corte di Cassazione — penale, sez. 7, n. 39772/2026_ (passaggio letto nel testo integrale della pronuncia)
-- responsabilità oggettiva, fondat[a] sul mero versari in re illicita, sia, nelle ipotesi di possibile riconoscimento di un vizio di mente parziale» ai sensi dell'art. 89 cod. pen., «in termini di "individualizzazione del trattamento sanzionatorio"» (è citata la sentenza n. — _Corte costituzionale, n. 21/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 37484/2025, Corte costituzionale, n. 374/2004, Corte costituzionale, n. 114/1998, Corte di Cassazione — penale, sez. 1, n. 18932/2026, Corte di Cassazione — penale, sez. 6, n. 8556/2026, Corte costituzionale, n. 86/1977.
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 23 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 21/2026, Corte di Cassazione — penale, sez. 7, n. 37484/2025, Corte costituzionale, n. 374/2004, Corte costituzionale, n. 114/1998, Corte di Cassazione — penale, sez. 6, n. 8556/2026, Corte costituzionale, n. 86/1977.
+- 2 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte di Cassazione — penale, sez. 1, n. 18932/2026, Corte costituzionale, n. 298/1995.
 
 ## Fonti con versione
 - art. 85 c.p. (Capacità d'intendere e di volere) — testo vigente, aggiornamento archivio n.d., versione `08dc3a9815bd5fcf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art85
@@ -70,11 +66,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 96 c.p. (Sordomutismo) — testo vigente, aggiornamento archivio n.d., versione `6b89aadc090c8543` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art96
 - art. 97 c.p. (Minore degli anni quattordici) — testo vigente, aggiornamento archivio n.d., versione `b04862413cf7ff8a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art97
 - art. 98 c.p. (Minore degli anni diciotto) — testo vigente, aggiornamento archivio n.d., versione `9bf92719c2895483` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art98
-- Corte costituzionale, n. 21/2026 (testo integrale) — versione `cc1:bc3c92066af1` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/21
-- Corte di Cassazione — penale, sez. 3, n. 28856/2026 (testo integrale) — versione `23cf745021a90a5b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026328856S&rows=1&wt=json
-- Corte costituzionale, n. 274/2009 (testo integrale) — versione `cc1:5202600fdeec` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/274
-- Corte costituzionale, n. 208/2009 (testo integrale) — versione `cc1:59c985a51b64` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/208
-- Corte di Cassazione — penale, sez. 7, n. 39772/2026 (testo integrale) — versione `df3d6ced245da212` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026739772O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -83,3 +74,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Imputabilita» → «Imputabilita (c.p., artt. 85-98)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|208/2009, pronuncia:Corte costituzionale|21/2026, pronuncia:Corte costituzionale|274/2009, pronuncia:Corte di Cassazione — penale|28856/2026, pronuncia:Corte di Cassazione — penale|39772/2026
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

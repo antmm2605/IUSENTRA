@@ -1,7 +1,7 @@
 # Rimessione in termini (art. 153 c.p.c.)
 
-- ID: `ist-rimessione-termini` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-rimessione-termini` · materia: civile ordinario · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 2 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza di rimessione in termini al giudice, con la prova della causa non imputabile, appena cessato l'impedimento.
 
@@ -35,26 +35,21 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - data in cui l'impedimento è cessato (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-- Qualora ciò accada, il ricorso all'istituto della rimessione in termini per causa non imputabile (art. 153 cod. proc. civ.), utilizzato dalle sezioni unite (e che pure in situazioni particolari può costituire un utile strumento di chiusura equitativa del sistema), va inteso come doveroso riconoscimento d'ufficio di uno stato di fatto contra legem che, in quanto imputabile alla sola amministrazione giudiziaria, non può in alcun modo incidere sul fondamentale diritto al — _Corte costituzionale, n. 3/2015_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 602 del 1973 (nel rilievo che il ragionevole bilanciamento degliinteressi pubblici e privati è comunque assicurato dalla facoltà per ilcontribuente di richiedere la rimessione in termini, ex art. 153 c.p.c., ovedimostri, anche sulla base di idonei elementi presuntivi, di non aver avutoconoscenza effettiva dell'atto per causa a lui non imputabile) (Cass.28/05/2020, n. — _Corte di Cassazione — civile, sez. 5, n. 29677/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La stessa ha poi esaminato lasussistenza di indici relativi all’imputabilità dell’errore commesso in sede diiscrizione a ruolo, questione propria del diverso istituto della rimessione intermini previsto dalla disposizione generale dell’art. 153 cod. proc. civ.,peraltro neppure citata e, comunque, non pertinente al caso di specie.4. — _Corte di Cassazione — civile, sez. 3, n. 29405/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La regola della deducibilità in secondo grado costituisce, in questo caso, una declinazione dell'istituto della rimessione in termini previsto dall'art. 153 cod. proc. civ. - applicabile anche nel processo tributario (ex aliis, Corte di cassazione, sezione quinta civile, sentenza 17 giugno 2015, n. — _Corte costituzionale, n. 36/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Questa Corte ha già chiarito che in tema di notifica diretta deglil'intermediazione dell'ufficiale giudiziario, in caso di mancato recapito pertemporanea assenza del destinatario, la notificazione si intende eseguitadecorsi dieci giorni dalla data del rilascio dell'avviso di giacenza e di depositopresso l'Ufficio Postale (o dalla data di spedizione dell'avviso di giacenza,nel caso in cui l'agente postale, sebbene non tenuto, vi abbia provveduto),trovando applicazione in detto procedimento semplificato, posto a tuteladelle preminenti ragioni del fisco, il regolamento sul servizio postaleordinario che non prevede la comunicazione di avvenuta notifica, avendoperaltro Corte Cost. n. 175 del 2018 ritenuto legittimo l'art. 26, comma 1,d.P.R. 602 del 1973 (nel rilievo che il ragionevole bilanciamento degliinteressi pubblici e privati è comunque assicurato dalla facoltà per ilcontribuente di richiedere la rimessione in termini, ex art. 153 c.p.c., ovedimostri, anche sulla base di idonei elementi presuntivi, di non aver avutoconoscenza effettiva dell'atto per causa a lui non imputabile) (Cass.28/05/2020, n. 10131 (Rv. 657732 – 01; e tra le tante altre Cass.08/08/2024, n. 22444 e Cass. 16/03/2025, n. 6976). — _Corte di Cassazione — civile, sez. 5, n. 29677/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - Regola di Lex «civ_rimessione_termini»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri.
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 74/2026.
+- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Questioni interpretative.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29405/2026, Corte costituzionale, n. 74/2026, Corte costituzionale, n. 36/2025, Corte costituzionale, n. 3/2015.
 
 ## Fonti con versione
 - art. 153 c.p.c. (Improrogabilità dei termini perentori) — testo vigente, aggiornamento archivio n.d., versione `4246adfe0e97b15f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art153
-- Corte costituzionale, n. 3/2015 (testo integrale) — versione `cc1:ac8e4a42ed6e` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/3
 - Corte di Cassazione — civile, sez. 5, n. 29677/2026 (testo integrale) — versione `dc6a253779f49586` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529677O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29405/2026 (testo integrale) — versione `7ca0c6068636064d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329405O&rows=1&wt=json
-- Corte costituzionale, n. 36/2025 (testo integrale) — versione `cc1:c5e60de417bc` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/36
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 01:12 · prima generazione
@@ -62,3 +57,5 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r3 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:152, norma:cpc:9, pronuncia:Corte costituzionale|3/2015, pronuncia:Corte costituzionale|36/2025, pronuncia:Corte costituzionale|74/2026, pronuncia:Corte di Cassazione — civile|29405/2026, pronuncia:Corte di Cassazione — civile|29677/2026
 - r4 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|74/2026
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:152, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|36/2025, pronuncia:Corte di Cassazione — civile|29405/2026, pronuncia:Corte di Cassazione — civile|29677/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29677/2026, pronuncia:Corte costituzionale|3/2015

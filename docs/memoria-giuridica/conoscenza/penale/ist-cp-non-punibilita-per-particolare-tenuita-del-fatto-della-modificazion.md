@@ -1,7 +1,7 @@
 # Non punibilità per particolare tenuità del fatto. Della modificazione e applicazione della pena
 
-- ID: `ist-cp-non-punibilita-per-particolare-tenuita-del-fatto-della-modificazion` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-non-punibilita-per-particolare-tenuita-del-fatto-della-modificazion` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 131-bis c.p., art. 132 c.p., art. 133 c.p., art. 133-bis c.p..
 
@@ -48,12 +48,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Il secondo motivo invocava l’applicazione dell'art.131-bis cod. pen., in ragione dell’occasionalità della condotta, dell’assenza diconcreti pregiudizi patrimoniali arrecati a terzi, delle modalità del fatto e delmodesto valore complessivo delle banconote. — _Corte di Cassazione — penale, sez. 5, n. 40669/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen.), ma non ha ad oggetto capi o questioni civili, i quali sono assenti nella sentenza di proscioglimento, salvo che si tratti di proscioglimento per particolare tenuità del fatto, ex art. 131-bis del codice penale -, la sezione penale non si limita a valutare la non inammissibilità del ricorso, ma procede alla sua delibazione nel merito e, se lo accoglie, rinvia quando occorra al giudice civile competente per valore in grado d'appello. — _Corte costituzionale, n. 206/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Né tale regime sembra idoneo a stimolare comportamenti riparatori successivi, restando indifferente, ai fini della declaratoria di responsabilità, un eventuale pagamento tardivo, al di fuori degli angusti limiti della novella apportata al primo comma dell'art. 131-bis cod. pen. dall'art. — _Corte costituzionale, n. 96/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 282269, il giudice di merito, nel calcolare l'incremento sanzionatorio in modo distinto per ciascuno dei reati satellite, non è tenuto a rendere una motivazione specifica e dettagliata qualora individui aumenti di esigua entità, essendo in tal caso escluso in radice ogni abuso del potere discrezionale conferito dall'art. 132 cod. pen. (Sez. — _Corte di Cassazione — penale, sez. 6, n. 40016/2026_ (passaggio letto nel testo integrale della pronuncia)
-- prudenza di legittimità, l’onere motivazionale relativo agliincrementi applicati per la continuazione va rapportato alla loro concretaconsistenza: aumenti contenuti non richiedono una puntuale illustrazione deisingoli criteri di quantificazione, essendo sufficiente che non emerga un usoarbitrario del potere discrezionale attribuito al giudice dall’art. 132 cod. pen. (Sez.6, n. — _Corte di Cassazione — penale, sez. 5, n. 40182/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen.: conclusione, questa, avvalorata tanto dall'inciso «per qualsiasi effetto giuridico», che compare nella norma, quanto dalla regola generale in tema di discrezionalità del giudice nell'applicazione della pena di cui all'art. 132 cod. pen. 1.- Il Tribunale ordinario di Imperia, in composizione monocratica, dubita della legittimità costituzionale della disposizione combinata dell'art. — _Corte costituzionale, n. 214/2014_ (passaggio letto nel testo integrale della pronuncia)
+- Inoltre, con riferimento agli aumenti per la continuazione, va ribadito che, coerentemente con le coordinate ermeneutiche tracciate da Sez. U, n. 47127 del 24/06/2021, Pizzone, Rv. 282269, il giudice di merito, nel calcolare l'incremento sanzionatorio in modo distinto per ciascuno dei reati satellite, non è tenuto a rendere una motivazione specifica e dettagliata qualora individui aumenti di esigua entità, essendo in tal caso escluso in radice ogni abuso del potere discrezionale conferito dall'art. 132 cod. pen. — _Corte di Cassazione — penale, sez. 6, n. 40016/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Secondo la giurisprudenza di legittimità, l’onere motivazionale relativo agliincrementi applicati per la continuazione va rapportato alla loro concretaconsistenza: aumenti contenuti non richiedono una puntuale illustrazione deisingoli criteri di quantificazione, essendo sufficiente che non emerga un usoarbitrario del potere discrezionale attribuito al giudice dall’art. 132 cod. pen. — _Corte di Cassazione — penale, sez. 5, n. 40182/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -61,8 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 40651/2026, Corte di Cassazione — penale, sez. 7, n. 40718/2026, Corte costituzionale, n. 186/2026, Corte di Cassazione — penale, sez. 6, n. 40663/2026, Corte di Cassazione — penale, sez. 6, n. 40666/2026, Corte costituzionale, n. 181/2026.
-- 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 120/2026, Corte costituzionale, n. 7/2025.
+- 26 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 40669/2026, Corte di Cassazione — penale, sez. 7, n. 40651/2026, Corte di Cassazione — penale, sez. 7, n. 40718/2026, Corte costituzionale, n. 206/2026, Corte costituzionale, n. 186/2026, Corte costituzionale, n. 96/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -81,15 +76,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2947 c.c. (Prescrizione del diritto al risarcimento del danno) — testo vigente, aggiornamento archivio 29/04/2026, versione `f792d4d582c83466` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2947
 - art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
 - art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
-- Corte di Cassazione — penale, sez. 5, n. 40669/2026 (testo integrale) — versione `05dab21570f40a69` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540669S&rows=1&wt=json
-- Corte costituzionale, n. 206/2026 (testo integrale) — versione `cc1:9cd00442dabc` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/206
-- Corte costituzionale, n. 96/2026 (testo integrale) — versione `cc1:3008cd5a7cc9` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/96
 - Corte di Cassazione — penale, sez. 6, n. 40016/2026 (testo integrale) — versione `52f2a28f72fdd043` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640016S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 40182/2026 (testo integrale) — versione `90ff6aa16473b76c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540182S&rows=1&wt=json
-- Corte costituzionale, n. 214/2014 (testo integrale) — versione `cc1:996cfc7c655e` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/214
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|214/2014, pronuncia:Corte di Cassazione — penale|40016/2026, pronuncia:Corte di Cassazione — penale|40182/2026, pronuncia:Corte costituzionale|186/2026, pronuncia:Corte di Cassazione — penale|40651/2026, pronuncia:Corte di Cassazione — penale|40718/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2936, norma:cc:2947, norma:cpc:23, norma:cpc:413
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|206/2026, pronuncia:Corte costituzionale|96/2026, pronuncia:Corte di Cassazione — penale|40016/2026, pronuncia:Corte di Cassazione — penale|40182/2026, pronuncia:Corte di Cassazione — penale|40669/2026
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40016/2026, pronuncia:Corte di Cassazione — penale|40182/2026, pronuncia:Corte costituzionale|214/2014

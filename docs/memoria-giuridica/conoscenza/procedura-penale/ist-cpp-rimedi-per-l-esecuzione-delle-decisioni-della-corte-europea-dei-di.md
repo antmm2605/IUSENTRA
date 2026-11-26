@@ -1,7 +1,7 @@
 # Rimedi per l'esecuzione delle decisioni della Corte europea dei diritti dell'uomo
 
-- ID: `ist-cpp-rimedi-per-l-esecuzione-delle-decisioni-della-corte-europea-dei-di` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-rimedi-per-l-esecuzione-delle-decisioni-della-corte-europea-dei-di` · materia: procedura penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 1 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 628-bis c.p.p..
 
@@ -40,25 +40,24 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- che, pronunciandosi sul ricorso proposto da Varvara Vincenzo ex art. 628-bis cod. proc. pen. revocava la sentenza emessa da questa Sezione n. — _Corte di Cassazione — penale, sez. 3, n. 37625/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Ricorrono per cassazione con unitario atto, ai sensi dell’art. 628-bis cod.proc. pen., Petruzzo Saverio, Norrito Angelica, Cognata Ninfa, Nigro Clementina,Pellicane Domenico, con il patrocinio del comune difensore di fiducia, cui è stataconferita procura speciale, il quale chiede che si adottino i provvedimentinecessari per l’eliminazione degli effetti pregiudizievoli collegati alla confiscapatita dagli istanti del terreno di loro — _Corte di Cassazione — penale, sez. 4, n. 35770/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 4, n. 37813/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 3, n. 37625/2026, Corte di Cassazione — penale, sez. 4, n. 37813/2026, Corte di Cassazione — penale, sez. 4, n. 35770/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 628-bis c.p.p. (Richiesta per l'eliminazione degli effetti pregiudizievoli delle decisioni adottate in violazione della Convenzione per la salvaguardia dei diritti dell'uomo e delle libertà fondamentali o dei Protocolli addizionali) — testo vigente, aggiornamento archivio n.d., versione `6758040889bb66d8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art628bis
-- Corte di Cassazione — penale, sez. 3, n. 37625/2026 (testo integrale) — versione `201090d18599a874` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026337625S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 4, n. 35770/2026 (testo integrale) — versione `594899b649049119` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026435770O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|37813/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — penale|35770/2026, pronuncia:Corte di Cassazione — penale|37625/2026
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

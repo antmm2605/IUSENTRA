@@ -1,7 +1,7 @@
 # Regolamento di confini
 
-- ID: `ist-regolamento-confini` · materia: diritti reali e condominio · revisione 11 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-regolamento-confini` · materia: diritti reali e condominio · revisione 13 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** citazione per regolamento di confini (o per apposizione di termini).
 
@@ -43,18 +43,18 @@
 - eventuale CTU topografica (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-- la comune intenzione delle parti, frazionamento seguito davoltura nel 1936; si sottolineava che la situazione di fatto, o possessoriaera ininfluente sull'azione di regolamento dei confini, e che lagiurisprudenza di questa Corte, in caso di terreni originariamenteappartenenti ad un unico fondo poi diviso, imponeva di fare riferimentoper l'azione ex art. 950 c.c. non al criterio residuale delle mappe catastali,ma agli atti di frazionamento allegati agli atti di compravendita, o didivisione, espressivi della comune intenzione delle parti, quando dallemisure ivi contenute potevano essere desunti elementi idonei adindividuare con esattezza la linea di confine tra le due proprietà (Cass.n.12322/2020; Cass. — _Corte di Cassazione — civile, sez. 2, n. 27638/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Conseguentemente, escludeva il ricorso al criterio residualedelle risultanze catastali, che secondo l'ultimo comma dell'art. 950 c.c.valeva solo in mancanza di altri elementi identificativi dei confini nei titolidi acquisto. Avverso AB s.r.l. — _Corte di Cassazione — civile, sez. 2, n. 27619/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Conclude osservando come l'intervento operato dalla legge impugnata non abbia determinato una modifica delle circoscrizioni dei Comuni di Magomadas e Tresnuraghes, bensì «una ridefinizione dei confini che richiama l'azione di ridefinizione dei confini tra proprietà private di cui all'art. 950 del codice civile». — _Corte costituzionale, n. 21/2018_ (passaggio letto nel testo integrale della pronuncia)
-- vanza sia perché la Corte di Cassazione, per ben due volte, ha annullato il provvedimento del Tribunale del riesame di Campobasso in relazione alla mancanza del periculum, sia perché il Tribunale del riesame non ha considerato le argomentazioni difensive circa la decisività dell'intestazione catastale dei beni in sequestro, anche alla stregua dell'art. 950 cod. civ. che, in caso di incertezza sui confini, ed in mancanza di altre prove, assume come dirimente proprio la intestazione catastale. — _Corte costituzionale, n. 370/2008_ (passaggio letto nel testo integrale della pronuncia)
+- In realtà per giurisprudenza consolidata di questa Corte, si ha incertezzasoggettiva del confine, quando, in assenza di contestazioni sulla validitàdei titoli di acquisto dei confinanti, una delle parti, pur in presenza di unconfine materiale apparente, sostenga che lo stesso non coincida con ilconfine giuridico (Cass. n. 27952/2023; Cass. n. 20912/2021; Cass.n.21607/2017; Cass. n. 27413/2005; Cass. n. 2283/1995), ma ciò puòavvenire sia in quanto l'attore neghi la coincidenza del confine identificatonei titoli di acquisto della proprietà delle parti con il confine materialmenteesistente, sia in quanto lo stesso neghi radicalmente l'esistenza di unospecifico confine individuato nei titoli di acquisto delle parti, o attraversoaltri elementi, e conseguentemente invochi l'applicazione del criterioresiduale dell'ultimo comma dell'art. 950 c.c. del riferimento alle mappecatastali. — _Corte di Cassazione — civile, sez. 2, n. 27619/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - Regola di Lex «dr_regolamento_confini»
 
 ## Limiti e lacune dichiarate
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 14016/2026, Corte di Cassazione — civile, sez. 2, n. 31844/2025, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 3, n. 29096/2026, Corte di Cassazione — civile, sez. 3, n. 28205/2026, Corte costituzionale, n. 97/2019.
+- Sezioni senza fonte: Questioni interpretative.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 21/2018, Corte costituzionale, n. 370/2008, Corte di Cassazione — civile, sez. 2, n. 14016/2026, Corte di Cassazione — civile, sez. 2, n. 31844/2025, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 3, n. 29096/2026.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte di Cassazione — civile, sez. 2, n. 27638/2026.
 
 ## Fonti con versione
 - art. 950 c.c. (Azione di regolamento di confini) — testo vigente, aggiornamento archivio n.d., versione `3543f04343c434ff` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art950
@@ -73,10 +73,7 @@
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte di Cassazione — civile, sez. 2, n. 27638/2026 (testo integrale) — versione `6da91654e8530d28` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227638O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 27619/2026 (testo integrale) — versione `831741a105e7ca44` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026227619O&rows=1&wt=json
-- Corte costituzionale, n. 21/2018 (testo integrale) — versione `cc1:70829a5f5527` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/21
-- Corte costituzionale, n. 370/2008 (testo integrale) — versione `cc1:dd286856ed1a` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/370
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -90,3 +87,5 @@
 - r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29672/2026
 - r10 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14016/2026, pronuncia:Corte di Cassazione — civile|31844/2025
 - r11 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2967, norma:cpc:21, norma:cpc:473bis, norma:tub:125, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|21/2018, pronuncia:Corte costituzionale|370/2008, pronuncia:Corte di Cassazione — civile|27619/2026
+- r13 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27619/2026, pronuncia:Corte di Cassazione — civile|27638/2026

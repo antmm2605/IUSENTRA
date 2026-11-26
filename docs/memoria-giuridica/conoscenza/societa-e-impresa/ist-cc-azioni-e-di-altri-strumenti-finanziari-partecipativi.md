@@ -1,7 +1,7 @@
 # Azioni e di altri strumenti finanziari partecipativi
 
-- ID: `ist-cc-azioni-e-di-altri-strumenti-finanziari-partecipativi` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 31 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-azioni-e-di-altri-strumenti-finanziari-partecipativi` · materia: società e impresa · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2346 c.c., art. 2347 c.c., art. 2348 c.c., art. 2349 c.c..
 
@@ -53,19 +53,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- a), ossia le societàdi capitali residenti, al cui capitale sociale partecipano esclusivamente isoggetti indicati nella medesima disposizione (altre società di capitaliresidenti), ciascuno con una percentuale del diritto di voto esercitabilenell'assemblea generale, richiamata dall’art. 2346 c.c., e di partecipazioneagli utili non inferiore al 10 per cento e non superiore al 50 per cento, èimputato a ciascun socio, indipendentemente dall'effettiva percezione,proporzionalmente alla sua quota di partecipazione agli utili.Il successivo art. — _Corte di Cassazione — civile, sez. 5, n. 15875/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 73, comma 1, lettera a), al cui capitale sociale partecipano esclusivamente i soggetti indicati nella medesima disposizione, ciascuno con una percentuale del diritto di voto esercitabile nell'assemblea generale, richiamata dall’art. 2346 c.c., e di partecipazione agli utili non inferiore al 10 per cento e non superiore al 50 per cento, è imputato a ciascun socio, indipendentemente dall'effettiva percezione, proporzionalmente alla sua quota di partecipazione agli utili. — _Corte di Cassazione — civile, sez. 5, n. 9221/2025_ (passaggio letto nel testo integrale della pronuncia)
-- zione del prodotto offerto dall'indagato ai clienti, ritenuto, senza adeguata motivazione, un prodotto finanziario in senso stretto, laddove l'indagato si sarebbe limitato ad offrire la sottoscrizione di contratti di finanziamento qualificabili in termini di negozi sinallagnnatici tra privati aventi per oggetto la categoria di azioni prevista dall'art. 2348 del codice civile. — _Corte di Cassazione — penale, sez. 5, n. 33297/2023_ (passaggio letto nel testo integrale della pronuncia)
-- I soci di tali società ( salvo che per le pretese creditorie che gli stessi vantino verso la società stessa quali residual claimants, le quali, però, presuppongono, onde venire in rilievo, la soddisfazione integrale di tutti gli altri creditori e, dunque, l’esistenza effettiva, all’esito della liquidazione, di un “patrimonio netto”: art. 2350 c.c.)sono portatori, tanto prima dell’apertura della procedura (cfr. — _Corte di Cassazione — civile, sez. 1, n. 30903/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Il fatto, dunque, che, sul piano delle nozioni strettamente commercialistiche, vi sia una netta distinzione tra “utili netti” e “patrimonio netto risultante dalla liquidazione” (art. 2350 c.c.) non esclude che la differenza tra la somma spettante in caso di liquidazionee il prezzo pagato per l’acquisto o la sottoscrizione della quota costituisca un “reddito” , cioè un frutto civile della partecipazione sociale, con la conseguenza che, nel caso in cui tale partecipazione sociale sia costituita in usufrutto, quel reddito spetta all’usufru — _Corte di Cassazione — civile, sez. 5, n. 11357/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 15295/2025, Corte di Cassazione — civile, sez. 1, n. 14210/2022, Corte di Cassazione — civile, sez. L, n. 15300/2025, Corte di Cassazione — civile, sez. 1, n. 14016/2025, Corte di Cassazione — civile, sez. 5, n. 19886/2026.
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 15875/2026, Corte di Cassazione — civile, sez. L, n. 15295/2025, Corte di Cassazione — civile, sez. 5, n. 9221/2025, Corte di Cassazione — civile, sez. 1, n. 14210/2022, Corte di Cassazione — civile, sez. L, n. 15300/2025, Corte di Cassazione — civile, sez. 1, n. 14016/2025.
 
 ## Fonti con versione
 - art. 2346 c.c. (Emissione delle azioni) — testo vigente, aggiornamento archivio n.d., versione `ea82c553cfbbfa9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2346
@@ -94,14 +90,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2361 c.c. (Partecipazioni) — testo vigente, aggiornamento archivio n.d., versione `840ef955e3c4d307` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2361
 - art. 2362 c.c. (Unico azionista) — testo vigente, aggiornamento archivio n.d., versione `920451bf1da8ed20` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2362
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
-- Corte di Cassazione — civile, sez. 5, n. 15875/2026 (testo integrale) — versione `f3c5fdc17e42d20a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026515875O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 9221/2025 (testo integrale) — versione `90c052b25b60bc73` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025509221O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 33297/2023 (testo integrale) — versione `cc6b04d575f2df49` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2023533297S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 30903/2025 (testo integrale) — versione `e8f3ba2bfe760fc6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025130903O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 11357/2024 (testo integrale) — versione `37dd9072a0e88fe4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024511357S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11357/2024, pronuncia:Corte di Cassazione — civile|30903/2025, pronuncia:Corte di Cassazione — penale|33297/2023, pronuncia:Corte di Cassazione — civile|14016/2025, pronuncia:Corte di Cassazione — civile|14210/2022, pronuncia:Corte di Cassazione — civile|15295/2025, pronuncia:Corte di Cassazione — civile|15300/2025
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11357/2024, pronuncia:Corte di Cassazione — civile|15875/2026, pronuncia:Corte di Cassazione — civile|30903/2025, pronuncia:Corte di Cassazione — civile|9221/2025, pronuncia:Corte di Cassazione — penale|33297/2023
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

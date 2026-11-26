@@ -1,7 +1,7 @@
 # Conferimenti e quote
 
-- ID: `ist-cc-conferimenti-e-delle-quote` · materia: società e impresa · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-conferimenti-e-delle-quote` · materia: società e impresa · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2464 c.c., art. 2465 c.c., art. 2466 c.c., art. 2467 c.c..
 
@@ -47,12 +47,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 2481-bis, al quarto comma, secondo periodo, nel rinviare alleprevisioni dell’art. 2464 c.c., consente, inoltre, che il pagamento siasostituito dalla stipula di una polizza di assicurazione o di una fideiussionebancaria a garanzia del credito della società, a conferma della serietàdell’impegno del sottoscrittore.Come evidenziato dalla Corte di merito, la delibera non conteneva alcunaomissione, avendo il notaio dato atto che il versamento — _Corte di Cassazione — civile, sez. 2, n. 23365/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2467 c.c.; insussistenzadi crisi aziendale, mancata evidenza di detta, insussistenza di necessità diconferimenti, insussistenza detti; falsa applicazione dell’art. 2464 c.c. equindi dell’art. — _Corte di Cassazione — civile, sez. 1, n. 19189/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2, c.c., nella formulazione successivaal 01.01.2004, stabilisc[a] la limitata responsabilità del socio unico inipotesi di adempimento di quanto previsto dagli artt. 2464 e 2470 c.c.”;nella specie “il capitale sociale della MGM GROUP s.r.l. — _Corte di Cassazione — civile, sez. 5, n. 15641/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 6132/5490, debitamente iscritto nel Registro delle Imprese,l'allegata perizia di stima relativa al conferimento (passata al repertorio dalnotaio al numero 6131), redatta ai sensi dell'art. 2465 c.c. non era giurata,in quanto il relativo verbale di asseverazione era nullo ai sensi dell'art. — _Corte di Cassazione — civile, sez. 2, n. 22089/2026_ (passaggio letto nel testo integrale della pronuncia)
-- una nullità per illiceità dell’oggetto, né una nullità per mancanza di formaad substantiam.In definitiva, il capitale può essere inadeguatamente garantito, ma l’attoesiste ed è riconoscibile dall’ordinamento.La mancanza del giuramento non è, peraltro, irrilevante, ma produce effettidiversi dalla nullità, quali la responsabilità del conferente (ex art. 2466 c.c.,se il valore non è reale), quella del revisore (ex art. — _Corte di Cassazione — civile, sez. 2, n. 22089/2026_ (passaggio letto nel testo integrale della pronuncia)
-- compiuto dagli amministratorisenza potere e, soprattutto, senza alcun vincolo diconsequenzialità rispetto alla delibera assembleare del 16settembre 2010 e che la successiva delibera assembleare del2011 – parimenti impugnata – è illegittima, siccome, sempre pereffetto dell’erronea interpretazione della delibera del 2010, haerroneamente applicato l’art. 2466 cod. civ, poiché il versamentoin conto capitale (che è quello che hanno deliberato i soci) nonpuò essere equiparato ai conferimenti in capitale e, in ogni caso,r.g. — _Corte di Cassazione — civile, sez. 1, n. 17679/2026_ (passaggio letto nel testo integrale della pronuncia)
+- La giurisprudenza di legittimità aveva precisato come solo i finanziamenti fattiin un momento di crisi finanziaria potevano considerarsi inquadrabili nel capitaledi rischio ai sensi dell’art. 2467 cod. civ. — _Corte di Cassazione — penale, sez. 5, n. 38161/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Invero, va ribadito quanto già affermato in proposito da questa stessa Sezione ( Ordinanza n. 4481 del 19/02/2021), secondo cui la disciplina normativa inderogabile della forma scritta ad substantiam, prevista per l'atto costitutivo della r.g. n. 02712/2022 Cons. est. Paolo Fraulini società a responsabilità limitata, non è trasponibile all'atto di recesso, dal momento che l'art. 2473 cod.civ . stabilisce l'opposto principio della libera determinazione delle ipotesi di recesso e della libertà di forma, con il solo limite delle inderogabili ipotesi previste nel primo comma del citato articolo, fatte salve ulteriori ipotesi convenzionali e affidate a specifiche previsioni statutarie. — _Corte di Cassazione — civile, sez. 1, n. 5590/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -60,8 +56,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 23365/2026, Corte di Cassazione — civile, sez. 1, n. 17761/2025, Corte di Cassazione — civile, sez. 1, n. 5590/2026, Corte di Cassazione — civile, sez. 2, n. 803/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 5, n. 38161/2026.
+- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 23365/2026, Corte di Cassazione — civile, sez. 1, n. 19189/2026, Corte di Cassazione — civile, sez. 5, n. 15641/2026, Corte di Cassazione — civile, sez. 2, n. 23365/2026, Corte di Cassazione — civile, sez. 2, n. 22089/2026, Corte di Cassazione — civile, sez. 1, n. 17679/2026.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte di Cassazione — civile, sez. 2, n. 22089/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -78,11 +74,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2473 c.c. (Recesso del socio) — testo vigente, aggiornamento archivio n.d., versione `00791bd6b18f4d85` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2473
 - art. 2473-bis c.c. (Esclusione del socio) — testo vigente, aggiornamento archivio n.d., versione `42d835d0ec8d295a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2473bis
 - art. 2474 c.c. (Operazioni sulle proprie partecipazioni) — testo vigente, aggiornamento archivio n.d., versione `0fe485683d9b3acd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2474
-- Corte di Cassazione — civile, sez. 2, n. 23365/2026 (testo integrale) — versione `efae8c905629a735` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026223365S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 19189/2026 (testo integrale) — versione `286d1e351e192c30` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026119189O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 15641/2026 (testo integrale) — versione `4af8aba02cb2608b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026515641O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 22089/2026 (testo integrale) — versione `f34e84790178cb71` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026222089S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 17679/2026 (testo integrale) — versione `3c7709a1b4750765` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026117679O&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 5, n. 38161/2026 (testo integrale) — versione `d7e9315db97b1930` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026538161S&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 5590/2026 (testo integrale) — versione `b69fbf62b1f1a108` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026105590O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -91,3 +84,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Conferimenti e delle quote» → «Conferimenti e quote»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15641/2026, pronuncia:Corte di Cassazione — civile|17679/2026, pronuncia:Corte di Cassazione — civile|19189/2026, pronuncia:Corte di Cassazione — civile|22089/2026, pronuncia:Corte di Cassazione — civile|23365/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|5590/2026, pronuncia:Corte di Cassazione — penale|38161/2026

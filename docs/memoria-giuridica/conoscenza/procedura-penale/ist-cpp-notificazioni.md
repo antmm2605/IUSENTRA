@@ -1,7 +1,7 @@
 # Notificazioni (c.p.p., artt. 148-171)
 
-- ID: `ist-cpp-notificazioni` · materia: procedura penale · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 30 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-notificazioni` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 27 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 148 c.p.p., art. 149 c.p.p., art. 152 c.p.p., art. 153 c.p.p..
 
@@ -49,12 +49,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- pen., la comunicazione del deposito al pubblico ministero avviene ai sensi dell’art. 148, comma 1, cod. proc. pen. e 64 disp. — _Corte di Cassazione — penale, sez. 1, n. 5412/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 131 del codice di procedura civile) ed in quello penale (art. 148 del codice di procedura penale) - il verbale relativo alla opinione dissenziente per i provvedimenti collegiali, per i conseguenti riverberi che la stessa disciplina presentava proprio sul piano della responsabilità civile. — _Corte costituzionale, n. 164/2017_ (passaggio letto nel testo integrale della pronuncia)
-- a, invece, ampiamente argomentato le ragioni della ravvisatacontraddittorietà della prova dichiarativa circa la sussistenza del fatto e la responsabilitàdell’imputato, peraltro scrutinando compiutamente i temi, introdotti dalla difesa della partecivile, delle conseguenze della assunzione della prova testimoniale in violazione del divieto dicui all’art. 149 cod. proc. pen. (per avere la teste Symonenko assistito, nel dibattimento,all’esame delle altre parti), correttamente considerando che l'inosservanza di tale regola nondetermina alcuna conseguenza processuale, in particolare nè inutilizzabilità nè nullità(Sez. — _Corte di Cassazione — penale, sez. 5, n. 30675/2026_ (passaggio letto nel testo integrale della pronuncia)
-- stante la nullità della notifica dell'avviso di fissazione di udienza camerale che non poteva ritenersi perfezionata, fuoriuscendosi dalla previsione di cui all'art. 149 cod. proc. pen., a mezzo del telefono rilevando la conseguente lesione del diritto di difesa, tenuto altresì conto che con l'istanza di riesame si era formulata riserva di successiva articolazione dei motivi di doglianza. — _Corte di Cassazione — penale, sez. 3, n. 27409/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Il difensore, secondo quanto esposto in ricorso, non era stato avvisato dell'arresto del proprio assistito ed era stato sostituito con uno d'ufficio, senza il rispetto della procedura conseguente all'avviso telefonico, dovendo gli operanti procedere anche a comunicazione confermativa a mezzo telegramma o via p.e.c., come stabilito dall'art. 149, cod. proc. pen. Pertanto, nella specie, non può dirsi raggiunta la prova della conoscenza formale dell'arresto in capo al difensore fiduciario, con conseguente irritualità della nomina di quello d'ufficio che ha presenziato all'udienza, quest'ultima da ritenersi radicalmente nulla, siccome celebrata in assenza del difensore di fiducia. — _Corte di Cassazione — penale, sez. 4, n. 12141/2023_ (passaggio letto nel testo integrale della pronuncia)
-- pen.); b) le notificazioni urgenti nei confronti di persone diverse dall'imputato (art. 149 cod. proc. pen.); c) le notificazioni in circostanze particolari, indicate dal giudice in apposito decreto motivato, a persone diverse dall'imputato (art. — _Corte costituzionale, n. 96/2022_ (passaggio letto nel testo integrale della pronuncia)
+- In seguito alla dichiarazione di illegittimita' dell'art. 157 cod. pen., nella parte in cui non prevede che la prescrizione del reato possa essere rinunciata dall'imputato (v. massima A) il diritto dell'imputato che, per ottenere, attraverso i necessari accertamenti, il riconoscimento dell'innocenza, intenda rinunciare alla prescrizione, non trova ostacolo nel disposto dell'art. 152 cod. proc. pen. del 1930 (art. 129 cod. proc. pen. vigente) per cui, in caso di prescrizione del reato, se gia' non risulti evidente che il fatto non sussiste, che l'imputato non lo ha commesso o che il fatto non e' preveduto come reato, va senz'altro dichiarata l'estinzione del processo. — _Corte costituzionale, n. 275/1990_ (massima: fatti e motivazione della decisione non letti)
+- La medesima 'ratio decidendi' posta a base, con riguardo all'amnistia e alla prescrizione, della sentenza n.224 del 1983, implica che nel caso in cui la sentenza istruttoria di proscioglimento riconosce che il reato e' estinto per remissione di querela dopo aver accertato l'esistenza degli elementi costitutivi del reato contestato, cosi' escludendo l'applicabilita' delle formule piu' ampiamente liberatorie richiamate dall'art.152, 2^ comma, c.p.p., non possa negarsi pure all'imputato prosciolto per remissione della querela l'interesse a sottoporre la mancata applicazione dell'art.152, 2^ comma, alla verifica di un giudice di merito prima che alla verifica di un giudice di legittimita' (Illegittimita' costituzionale dell'art.387, 3^ comma, c.p.p., nella parte in cui esclude il diritto dell'imputato di proporre appello ai fini e nei limiti di cui all'art.152, 2^comma, c.p.p., avverso la sentenza del giudice istruttore che lo abbia prosciolto per estinzione del reato per remissione della querela; illegittimita' conseguenziale, dichiarata d'ufficio, a norma dell'art.27 l.11 marzo 1953, n.87, dell'art.399, 1^ comma, c.p.p., nella parte in cui esclude il diritto dell'imputato di proporre appello, ai fini e nei limiti di cui all'art.152, 2^ comma, c.p.p., avverso la sentenza del pretore che lo abbia prosciolto per estinzione del reato per remissione della querela). - cfr. S. nn.175/71, 224/83, 922/88. — _Corte costituzionale, n. 249/1989_ (massima: fatti e motivazione della decisione non letti)
+- Aggiungasi che in base all'art. 154 c.p.p. i cancellieri sono tenuti ad osservare le norme processuali ed il pubblico ministero ha il diritto-dovere di vigilanza sull'operato degli stessi. — _Corte costituzionale, n. 155/1974_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -62,7 +59,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 5, n. 37087/2025, Corte costituzionale, n. 96/2022, Corte costituzionale, n. 229/1975, Corte di Cassazione — penale, sez. 7, n. 36409/2026, Corte di Cassazione — penale, sez. 7, n. 30990/2026, Corte costituzionale, n. 249/1989.
+- Corte costituzionale, n. 275/1990: disponibile solo la massima; fatti e motivazione non letti.
+- Corte costituzionale, n. 249/1989: disponibile solo la massima; fatti e motivazione non letti.
+- Corte costituzionale, n. 155/1974: disponibile solo la massima; fatti e motivazione non letti.
+- 25 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 5412/2026, Corte di Cassazione — penale, sez. 5, n. 37087/2025, Corte costituzionale, n. 96/2022, Corte costituzionale, n. 164/2017, Corte costituzionale, n. 229/1975, Corte di Cassazione — penale, sez. 5, n. 30675/2026.
 
 ## Fonti con versione
 - art. 148 c.p.p. (Organi e forme delle notificazioni) — testo vigente, aggiornamento archivio n.d., versione `9cd3d5aa571f3ad2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art148
@@ -89,12 +89,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 169 c.p.p. (Notificazioni all'imputato all'estero) — testo vigente, aggiornamento archivio n.d., versione `1bba8f553b681c44` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art169
 - art. 170 c.p.p. (Notificazioni col mezzo della posta) — testo vigente, aggiornamento archivio n.d., versione `1e8995cfb5253d73` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art170
 - art. 171 c.p.p. (Nullità delle notificazioni) — testo vigente, aggiornamento archivio n.d., versione `f266615a0c786a78` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art171
-- Corte di Cassazione — penale, sez. 1, n. 5412/2026 (testo integrale) — versione `6ec3cfa20b063c33` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026105412S&rows=1&wt=json
-- Corte costituzionale, n. 164/2017 (testo integrale) — versione `cc1:9af0f4693cd2` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/164
-- Corte di Cassazione — penale, sez. 5, n. 30675/2026 (testo integrale) — versione `72e845ff492b92d7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026530675S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 27409/2024 (testo integrale) — versione `510586ab819765ab` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024327409S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 4, n. 12141/2023 (testo integrale) — versione `8e4c1fb8cbb2215a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2023412141S&rows=1&wt=json
-- Corte costituzionale, n. 96/2022 (testo integrale) — versione `cc1:686b2818b99f` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/96
+- Corte costituzionale, n. 275/1990 (testo integrale) — versione `cc1:48b751b71654` — https://www.cortecostituzionale.it/scheda-pronuncia/1990/275
+- Corte costituzionale, n. 249/1989 (testo integrale) — versione `cc1:a7f1a825373d` — https://www.cortecostituzionale.it/scheda-pronuncia/1989/249
+- Corte costituzionale, n. 155/1974 (testo integrale) — versione `cc1:3dc8e46613a4` — https://www.cortecostituzionale.it/scheda-pronuncia/1974/155
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -103,3 +100,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Notificazioni» → «Notificazioni (c.p.p., artt. 148-171)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|164/2017, pronuncia:Corte costituzionale|96/2022, pronuncia:Corte di Cassazione — penale|12141/2023, pronuncia:Corte di Cassazione — penale|27409/2024, pronuncia:Corte di Cassazione — penale|30675/2026, pronuncia:Corte di Cassazione — penale|5412/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|155/1974, pronuncia:Corte costituzionale|249/1989, pronuncia:Corte costituzionale|275/1990

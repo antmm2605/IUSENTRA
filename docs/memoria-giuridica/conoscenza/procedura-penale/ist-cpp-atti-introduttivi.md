@@ -1,7 +1,7 @@
 # Atti introduttivi
 
-- ID: `ist-cpp-atti-introduttivi` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-atti-introduttivi` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 484 c.p.p., art. 489 c.p.p., art. 490 c.p.p., art. 491 c.p.p..
 
@@ -49,12 +49,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- vi è la fase che spazia dalla costituzione delle parti (art. 484 c.p.p.) alla decisione sulle questioni preliminari (art. — _Corte costituzionale, n. 262/2009_ (passaggio letto nel testo integrale della pronuncia)
-- Non avrebbe considerato, la corte territoriale, il disposto di cui all’art. 489 cod.proc.pen. nella parte in cui ha previsto che l’imputato venga rimesso in termini se fornisce la prova di non essere stato in grado di comparire al processo e di non aver potuto trasmettere tempestivamente la prova dell’impedimento. — _Corte di Cassazione — penale, sez. 3, n. 20900/2025_ (passaggio letto nel testo integrale della pronuncia)
-- el giudizio penale a carico di Lazzaretti Vieri, imputato di lesioni colpose prodotte a seguito di incidente stradale, il Pretore di Livorno, con ordinanza 17 febbraio 1976, ravvisata una situazione processuale, analoga a quella prospettata nella precedente ordinanza del Pretore di Orvieto, ha sollevato questione di legittimità costituzionale dell'art. 489 c.p.p., nella parte in cui esclude che il giudice penale possa pronunziarsi sull'azione civile in caso di proscioglimento dell'imputato, per pretesa violazione degli artt. — _Corte costituzionale, n. 39/1982_ (passaggio letto nel testo integrale della pronuncia)
-- pen.; non è previsto l'obbligo di comparire e non è consentito l'accompagnamento coattivo dell'imputato (art. 490 cod. proc. pen.). — _Corte costituzionale, n. 361/1998_ (passaggio letto nel testo integrale della pronuncia)
-- 3.1 A ciò si aggiunga che: la nullità della richiesta di rinvio a giudizio e del decreto di citazione a giudizio per indeterminatezza e genericità dell'imputazione ha natura relativa e, in quanto tale, è non rilevabile d'ufficio e deve essere eccepita, a pena di decadenza, entro il termine previsto dall'art. 491 cod. proc. pen., eccezione che nel caso di specie non risulta sollevata nel giudizio di primo grado (Sez. — _Corte di Cassazione — penale, sez. 3, n. 38211/2026_ (passaggio letto nel testo integrale della pronuncia)
-- assoggetta alle specifiche preclusioni dell’art. 491 cod.proc. pen., nonché quella relativa al controllo e alla modificazione dell’imputazione,disciplinata dai commi 5 e 6 attraverso un peculiare contraddittorio con le parti eun potere di interlocuzione del giudice con il pubblico ministero, fino allarestituzione degli atti nei casi previsti dalla legge.2.3. — _Corte di Cassazione — penale, sez. 2, n. 38062/2026_ (passaggio letto nel testo integrale della pronuncia)
+- La suddetta insuperabile preclusione processuale, ultimo dei tre requisitidella fattispecie estintiva, deve ritenersi inequivocabilmente maturata, a seguitodella dichiarazione di apertura del dibattimento, ai sensi dell’art. 492 cod. proc.pen., con la quale si conclude il segmento procedimentale dedicato agli attiintroduttivi. — _Corte di Cassazione — penale, sez. 2, n. 37819/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Inoltre, secondo ius receptum, detto termine vaindividuato nell'avvenuta dichiarazione di apertura del dibattimento ai sensidell'art. 492 cod. proc. pen., poiché «è a partire da questo momento che puòritenersi esaurita la fase degli atti introduttivi al dibattimento comprensiva, oltreche della verifica della regolare costituzione delle parti, della trattazione delleeventuali questioni preliminari sollevate dalle medesime (Sez. 6, n. 498/97 del16 dicembre 1996, Fazio Baffo, citata; si veda anche Sez. 5, n. 20625 del 17aprile 2025, n.m.); ed è sempre a partire da questo momento che ha iniziol'istruttoria dibattimentale e che dunque, coerentemente alla ratio che ispira ilprimo comma dell'art. 468 c.p.p., è necessario arginare il pericolo di prove asorpresa» (Sez. 5, n. 10425 del 28/10/2015 dep. 2016, Lanzafame, cit. inmotivazione). — _Corte di Cassazione — penale, sez. 1, n. 31493/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -62,8 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
-- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 14878/2026, Corte costituzionale, n. 31/2017, Corte costituzionale, n. 773/1988, Corte di Cassazione — penale, sez. 2, n. 14290/2022, Corte costituzionale, n. 97/1999, Corte di Cassazione — penale, sez. 5, n. 40349/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 2, n. 37819/2026.
+- 23 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 14878/2026, Corte costituzionale, n. 262/2009, Corte di Cassazione — penale, sez. 3, n. 20900/2025, Corte costituzionale, n. 31/2017, Corte costituzionale, n. 773/1988, Corte costituzionale, n. 39/1982.
 
 ## Fonti con versione
 - art. 484 c.p.p. (Costituzione delle parti) — testo vigente, aggiornamento archivio n.d., versione `a983f515d2f7cd32` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art484
@@ -76,12 +71,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 495 c.p.p. (Provvedimenti del giudice in ordine alla prova) — testo vigente, aggiornamento archivio n.d., versione `6fb8e960d9f1d3eb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art495
 - art. 116 d.lgs. 206/2005 (codice del consumo) (Responsabilità del fornitore) — testo vigente, aggiornamento archivio n.d., versione `477dac6544264057` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art116
 - art. 40 d.lgs. 14/2019 (CCII) (Domanda di accesso agli strumenti di regolazione della crisi e dell'insolvenza e alla liquidazione giudiziale) — testo vigente, aggiornamento archivio 21/11/2026, versione `52527e09ace4cb33` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art40
-- Corte costituzionale, n. 262/2009 (testo integrale) — versione `cc1:e2c3bd8c3591` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/262
-- Corte di Cassazione — penale, sez. 3, n. 20900/2025 (testo integrale) — versione `a4fa34fbdb50ffc0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025320900S&rows=1&wt=json
-- Corte costituzionale, n. 39/1982 (testo integrale) — versione `cc1:bed950d019ce` — https://www.cortecostituzionale.it/scheda-pronuncia/1982/39
-- Corte costituzionale, n. 361/1998 (testo integrale) — versione `cc1:2764e204835c` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/361
-- Corte di Cassazione — penale, sez. 3, n. 38211/2026 (testo integrale) — versione `ebba3655277fe4aa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026338211S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 2, n. 38062/2026 (testo integrale) — versione `254106f0fb9bf972` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026238062S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 2, n. 37819/2026 (testo integrale) — versione `5ddaaddfcdd10772` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026237819S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 1, n. 31493/2026 (testo integrale) — versione `4c583c9aef915727` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026131493S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -89,3 +80,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|38062/2026, pronuncia:Corte di Cassazione — penale|40349/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:40, norma:dlgs206:116, norma:cpp:173, norma:cpp:4
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|262/2009, pronuncia:Corte costituzionale|361/1998, pronuncia:Corte costituzionale|39/1982, pronuncia:Corte di Cassazione — penale|20900/2025, pronuncia:Corte di Cassazione — penale|38062/2026, pronuncia:Corte di Cassazione — penale|38211/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|31493/2026, pronuncia:Corte di Cassazione — penale|37819/2026

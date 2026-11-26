@@ -1,7 +1,7 @@
 # Delitti contro l'economia pubblica
 
-- ID: `ist-cp-delitti-contro-l-economia-pubblica` · materia: penale · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 28 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-l-economia-pubblica` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 499 c.p., art. 500 c.p., art. 501 c.p., art. 501-bis c.p..
 
@@ -46,12 +46,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- aggiotaggio comune, incriminato dall'art. 501 cod. pen. (sotto la rubrica «Rialzo e ribasso fraudolento di prezzi sul pubblico mercato o nelle borse di commercio»). — _Corte di Cassazione — penale, sez. 5, n. 27569/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Da un lato, infatti, essa implicherebbe una irragionevole disparità di trattamento delle false comunicazioni sociali rispetto ad altri reati di frode lesivi del medesimo interesse alla trasparenza del mercato, quali, in specie, i reati di aggiotaggio «comune» (art. 501 cod. pen.) e «speciale» (art. — _Corte costituzionale, n. 161/2004_ (passaggio letto nel testo integrale della pronuncia)
-- licarsi nelle fasi della produzione e del commercio all'ingrosso, lasciava libero il potere degli Stati membri di emanare, come aveva fatto l'Italia, gli opportuni provvedimenti per disciplinare i prezzi al minuto; che, disposta una nuova citazione in giudizio, al Grosoli veniva contestata per lo stesso fatto anche l'imputazione di aggiotaggio, ex art. 501 cod. pen.; che con ordinanza del 20 maggio 1980 (reg. — _Corte costituzionale, n. 198/1987_ (passaggio letto nel testo integrale della pronuncia)
-- Nota ancora il Tribunale come, mentre per il reato di aggiotaggio comune l'art. 501 cod. pen. richiede il dolo specifico, punendo la divulgazione di notizie false, esagerate o tendenziose solo se diretta al fine di turbare il mercato interno dei valori o delle merci, per la sussistenza del reato di aggiotaggio bancario è sufficiente il dolo generico, senza che la diversa disciplina legislativa di condotte materialmente assimilabili trovi u — _Corte costituzionale, n. 73/1983_ (passaggio letto nel testo integrale della pronuncia)
-- (Incidenti di esecuzione - impugnabilità della decisione) e dell'art. 501 bis cod. pen. (Manovre speculative su merci) promossi con quattro ordinanze emesse 1'8 marzo 1980 dal Pretore di Roma, iscritte ai nn. — _Corte costituzionale, n. 233/1983_ (passaggio letto nel testo integrale della pronuncia)
-- el resto confermata dalla stessa struttura giuridica dell'incriminazione prevista dall'articolo 506 del codice penale la quale - a differenza di quanto stabilito per la vera serrata posta in essere dal datore di lavoro che abbia dipendenti ed in perfetta simiglianza, invece, con lo sciopero per fini contrattuali compiuto dai lavoratori dipendenti (art. 502 cod. pen.) - esige per la punibilità dei piccoli esercenti che essi sospendano collettivamente - almeno in numero di tre - il lavoro. — _Corte costituzionale, n. 222/1975_ (passaggio letto nel testo integrale della pronuncia)
+- Con la scomparsa dall'ordinamento (a seguito della sentenza n. 29 del 1960) dell'art. 502 codice penale, all'art. 505 codice penale, nella parte relativa alla serrata per protesta, va attribuito un significato restrittivo, per cui se la protesta sia posta in essere nell'ambito del rapporto di lavoro e per influire sulla disciplina di esso, la serrata e' penalmente lecita. — _Corte costituzionale, n. 141/1967_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -63,8 +58,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 503 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 290/1974); il testo va letto con le pronunce della Corte.
 - art. 506 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 222/1975); il testo va letto con le pronunce della Corte.
 - art. 507 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 84/1969); il testo va letto con le pronunce della Corte.
-- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 3, n. 35936/2025, Corte di Cassazione — penale, sez. 6, n. 6849/2025, Corte costituzionale, n. 84/1969, Corte di Cassazione — civile, sez. 6, n. 36134/2021, Corte costituzionale, n. 290/1974, Corte di Cassazione — penale, sez. 2, n. 40432/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 3, n. 35936/2025.
+- Corte costituzionale, n. 141/1967: disponibile solo la massima; fatti e motivazione non letti.
+- 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 3, n. 35936/2025, Corte di Cassazione — penale, sez. 5, n. 27569/2025, Corte di Cassazione — penale, sez. 6, n. 6849/2025, Corte costituzionale, n. 161/2004, Corte costituzionale, n. 198/1987, Corte costituzionale, n. 73/1983.
 
 ## Fonti con versione
 - art. 499 c.p. (Distruzione di materie prime o di prodotti agricoli o industriali ovvero di mezzi di produzione) — testo vigente, aggiornamento archivio n.d., versione `80cf94c04ea71023` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art499
@@ -89,12 +84,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
 - art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
-- Corte di Cassazione — penale, sez. 5, n. 27569/2025 (testo integrale) — versione `5ceabff23820d9d1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025527569S&rows=1&wt=json
-- Corte costituzionale, n. 161/2004 (testo integrale) — versione `cc1:bfe2971b7e58` — https://www.cortecostituzionale.it/scheda-pronuncia/2004/161
-- Corte costituzionale, n. 198/1987 (testo integrale) — versione `cc1:eb0beddc4f70` — https://www.cortecostituzionale.it/scheda-pronuncia/1987/198
-- Corte costituzionale, n. 73/1983 (testo integrale) — versione `cc1:c471f7e646a5` — https://www.cortecostituzionale.it/scheda-pronuncia/1983/73
-- Corte costituzionale, n. 233/1983 (testo integrale) — versione `cc1:5c9d3ddb4e11` — https://www.cortecostituzionale.it/scheda-pronuncia/1983/233
-- Corte costituzionale, n. 222/1975 (testo integrale) — versione `cc1:71265145fd4b` — https://www.cortecostituzionale.it/scheda-pronuncia/1975/222
+- Corte costituzionale, n. 141/1967 (testo integrale) — versione `cc1:82926d52df8d` — https://www.cortecostituzionale.it/scheda-pronuncia/1967/141
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -103,3 +93,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|161/2004, pronuncia:Corte costituzionale|198/1987, pronuncia:Corte costituzionale|222/1975, pronuncia:Corte costituzionale|233/1983, pronuncia:Corte costituzionale|73/1983, pronuncia:Corte di Cassazione — penale|27569/2025
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|141/1967

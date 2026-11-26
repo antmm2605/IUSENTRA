@@ -1,7 +1,7 @@
 # Il ricorso per cassazione
 
-- ID: `ist-dlgs546-il-ricorso-per-cassazione` · materia: tributario · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs546-il-ricorso-per-cassazione` · materia: tributario · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 62 d.lgs. 546/1992, art. 62-bis d.lgs. 546/1992, art. 63 d.lgs. 546/1992.
 
@@ -40,11 +40,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- La richiesta di sospensione della sentenza appellata è inammissibile, spettando il potere di sospendere, in tutto o in parte, l’esecutività della pronunzia, ex art. 62 bis D. Lgs. n. 546/1992 ed al fine di evitare un danno grave ed irreparabile, alla Corte di giustizia tributaria che ha pronunziato la sentenza impugnata. — _Corte di Cassazione — civile, sez. 5, n. 33408/2025_ (passaggio letto nel testo integrale della pronuncia)
-- CONSIDERATO CHE 1.Il citato contribuente, dopo aver ottenuto la sospensione dell’esecutività della sentenza impugnata dalla CTR ai sensi dell’art. 62 bis, d.lgs. n. 546/1992, ha presentato istanza di definizione agevolata ai sensi dell’art. — _Corte di Cassazione — civile, sez. 5, n. 23068/2025_ (passaggio letto nel testo integrale della pronuncia)
-- La società riassunse il giudizio, ma la Corte di giustizia tributaria disecondo grado della Liguria dichiarò l’inammissibilità del ricorso inriassunzione, ritenendo che non fosse stata depositata copia autenticadell’ordinanza di cassazione come stabilito dall’art. 63, comma 3°, d.lgs.546/1992. — _Corte di Cassazione — civile, sez. 5, n. 29668/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 4, c.p.c., la violazione o falsa applicazionedell’art. 63 del d.lgs. n. 546 del 1992 e dell’art. — _Corte di Cassazione — civile, sez. 5, n. 28507/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 4, c.p.c., la violazione e/ola falsa applicazione dell’art. 63 d.lgs. 546/1992, avendo laCommissione Tributaria Regionale deciso la controversia laddoveinvece avrebbe dovuto dichiarare estinto il giudizio, stante la mancatariassunzione dopo l’annullamento con rinvio della sentenza n.141/2008 della Commissione Tributaria Regionale da parte della Cortedi Cassazione con sentenza n. — _Corte di Cassazione — civile, sez. 5, n. 28434/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -54,8 +50,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 28688/2026, Corte di Cassazione — civile, sez. 5, n. 28473/2026, Corte di Cassazione — civile, sez. 5, n. 27994/2026, Corte di Cassazione — civile, sez. 5, n. 8367/2026.
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 28688/2026, Corte di Cassazione — civile, sez. 5, n. 28473/2026, Corte di Cassazione — civile, sez. 5, n. 27994/2026, Corte di Cassazione — civile, sez. 5, n. 8367/2026, Corte di Cassazione — civile, sez. 5, n. 33408/2025, Corte di Cassazione — civile, sez. 5, n. 23068/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -66,14 +62,11 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 116 d.lgs. 175/2024 (TU giustizia tributaria) (Norme applicabili) — testo vigente, aggiornamento archivio 24/11/2026, versione `a65aeaed63bff94a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art116
 - art. 117 d.lgs. 175/2024 (TU giustizia tributaria) (Provvedimenti sull'esecuzione provvisoria della sentenza impugnata per cassazione) — testo vigente, aggiornamento archivio 24/11/2026, versione `bb8fed89793659c3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art117
 - art. 118 d.lgs. 175/2024 (TU giustizia tributaria) (Giudizio di rinvio) — testo vigente, aggiornamento archivio 24/11/2026, versione `6499d295417064dd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art118
-- Corte di Cassazione — civile, sez. 5, n. 33408/2025 (testo integrale) — versione `41fd0a293a5ffcd2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025533408O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 23068/2025 (testo integrale) — versione `bc61fb5d047f2a37` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025523068O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 29668/2026 (testo integrale) — versione `ea1d6241e9f875c2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529668O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 28507/2026 (testo integrale) — versione `9cdcf354a7ccf360` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528507O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 28434/2026 (testo integrale) — versione `33637636b4438dd0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528434O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28434/2026, pronuncia:Corte di Cassazione — civile|28507/2026, pronuncia:Corte di Cassazione — civile|27994/2026, pronuncia:Corte di Cassazione — civile|28473/2026, pronuncia:Corte di Cassazione — civile|8367/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs546:19
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23068/2025, pronuncia:Corte di Cassazione — civile|28434/2026, pronuncia:Corte di Cassazione — civile|28507/2026, pronuncia:Corte di Cassazione — civile|29668/2026, pronuncia:Corte di Cassazione — civile|33408/2025
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

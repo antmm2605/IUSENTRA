@@ -1,7 +1,7 @@
 # Guida dei veicoli e conduzione degli animali
 
-- ID: `ist-dlgs285-guida-dei-veicoli-e-conduzione-degli-animali` · materia: circolazione stradale · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 31 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs285-guida-dei-veicoli-e-conduzione-degli-animali` · materia: circolazione stradale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 115 d.lgs. 285/1992 (codice della strada), art. 116 d.lgs. 285/1992 (codice della strada), art. 116-bis d.lgs. 285/1992 (codice della strada), art. 117 d.lgs. 285/1992 (codice della strada).
 
@@ -68,21 +68,20 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- La Corte territoriale rigettava, in particolare, il motivo di appello concernente il reato di cui all'art. 116, comma 15, d.lgs. 30 aprile 1992, n. 285, contestato al capo c), rilevando che Francesco Pagano era stato sorpreso, il 27 aprile 2022, alla guida del ciclomotore senza avere conseguito la patente, entro il biennio dalla precedente contestazione del medesimo illecito amministrativo, avvenuta il 14 gennaio 2022. — _Corte di Cassazione — penale, sez. 4, n. 40011/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Sicolo Marco, a mezzo del difensore di fiducia, propone ricorso per cassazione avverso la sentenza con cui la Corte d'appello di Bari in data 3 ottobre 2025 ha confermato la sentenza con cui il locale Tribunale lo aveva ritenuto colpevole del reato di cui all'art. 116, comma 15, d.lgs 30 aprile 1992 n. 285, condannandolo alla pena di mesi tre di arresto ed Euro 1200,00 di ammenda. — _Corte di Cassazione — penale, sez. 7, n. 39010/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - art. 116 d.lgs. 285/1992 (codice della strada): le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 3/1997); il testo va letto con le pronunce della Corte.
 - art. 120 d.lgs. 285/1992 (codice della strada): le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 354/1998, Corte cost. n. 427/2000, Corte cost. n. 239/2003); il testo va letto con le pronunce della Corte.
 - art. 126-bis d.lgs. 285/1992 (codice della strada): le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 27/2005); il testo va letto con le pronunce della Corte.
 - art. 130 d.lgs. 285/1992 (codice della strada): le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 354/1998, Corte cost. n. 427/2000, Corte cost. n. 239/2003); il testo va letto con le pronunce della Corte.
 - art. 134 d.lgs. 285/1992 (codice della strada): le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 110/1996); il testo va letto con le pronunce della Corte.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 39038/2026, Corte costituzionale, n. 154/2025, Corte costituzionale, n. 183/2024, Corte costituzionale, n. 176/2007.
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 4, n. 40011/2026, Corte di Cassazione — penale, sez. 7, n. 39010/2026, Corte di Cassazione — penale, sez. 7, n. 39038/2026, Corte costituzionale, n. 154/2025, Corte costituzionale, n. 183/2024, Corte costituzionale, n. 176/2007.
 - Voci di «presupposti» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 
 ## Fonti con versione
@@ -115,8 +114,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 137 d.lgs. 285/1992 (codice della strada) (Certificati internazionali per autoveicoli, motoveicoli, rimorchi e permessi internazionali di guida) — testo vigente, aggiornamento archivio 21/11/2026, versione `edffa1a5e6db7243` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art137
 - art. 138 d.lgs. 285/1992 (codice della strada) (Veicoli e conducenti delle Forze armate) — testo vigente, aggiornamento archivio 21/11/2026, versione `3bc33a611250fba4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art138
 - art. 139 d.lgs. 285/1992 (codice della strada) (Patente di servizio per il personale abilitato allo svolgimento di compiti di polizia stradale) — testo vigente, aggiornamento archivio 21/11/2026, versione `a95eae73b6d07424` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art139
-- Corte di Cassazione — penale, sez. 4, n. 40011/2026 (testo integrale) — versione `81a799833dd3cf53` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026440011S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 7, n. 39010/2026 (testo integrale) — versione `90a1c58f286c40e3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026739010O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -124,3 +121,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39010/2026, pronuncia:Corte di Cassazione — penale|40011/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

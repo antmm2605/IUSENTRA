@@ -1,7 +1,7 @@
 # Annullamento e rescissione in materia di divisione
 
-- ID: `ist-cc-annullamento-e-della-rescissione-in-materia-di-divisione` · materia: successioni · revisione 7 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-annullamento-e-della-rescissione-in-materia-di-divisione` · materia: successioni · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 761 c.c., art. 762 c.c., art. 763 c.c., art. 764 c.c..
 
@@ -45,21 +45,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- ovvero annullamento perviolenza o dolo ai sensi dell’art. 761 c.c.2.1. — _Corte di Cassazione — civile, sez. 2, n. 12807/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con citazione in data 6-8 novembre 2008 GINO VALLOTTO formulava innanzi al Tribunale di Venezia domanda alternativa di annullamento per errore ex art. 761 c.c. o di rescissione ex art. — _Corte di Cassazione — civile, sez. 2, n. 18369/2022_ (passaggio letto nel testo integrale della pronuncia)
-- Secondo la Corte d’appello, nel caso di scoperta di ulteriori beni, è possibile procedere ad un supplemento di divisione, ai sensi dell’art.762 c.c., ma, nel caso di specie, l’esistenza dei conti correnti era nota al momento dell’apertura della successione e la collazione delle somme oggetto di donazione riguardava beni non più esistenti nel patrimonio del de cuius. — _Corte di Cassazione — civile, sez. 2, n. 9869/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 3930/1980), e che la mancata inclusione del casotto meridionale tra i beni indicati nell'atto di divisione degli eredi di Manzo Francesco non é di per sé significativa dell'uscita di quel bene dalla massa ereditaria, posto che per tale ipotesi l'art. 762 cod. civ. si limita a prevedere la possibilità del supplemento di divisione, non attribuendo alcun significato di implicita esclusione dalla massa da dividere al fatto che un bene non sia stato ricompreso in un atto di divisione tra gli eredi. — _Corte di Cassazione — civile, sez. 2, n. 33356/2023_ (passaggio letto nel testo integrale della pronuncia)
-- 597/95) terminò con ordinanza cheaveva recepito l’esito dell’estrazione a sorte dei due lotti formati dal c.t.u.Sciotti Sergio, ritenendo di aver ottenuto porzione dell’immobile di valoreinferiore di oltre un quarto rispetto alla quota di sua spettanza, adì ilTribunale di Velletri con l’azione di rescissione di cui all’art. 763 c.c. Con la sentenza n. — _Corte di Cassazione — civile, sez. 2, n. 22491/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 16-01-2024 -4- pretesa di rescindere un atto equiparabile alla divisone ex art.764 c.c. Infatti, mancavano delle clausole che denotassero la volontà di correlare i due negozi, e la mera coincidenza cronologica degli atti non permetteva di sostenere che con gli stessi le parti avessero inteso produrre effetti ulteriori e diversi da quelli propri del singolo negozio posto in essere. — _Corte di Cassazione — civile, sez. 2, n. 2064/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 12807/2026, Corte di Cassazione — civile, sez. 2, n. 12807/2026, Corte di Cassazione — civile, sez. 2, n. 28197/2026, Corte di Cassazione — civile, sez. 2, n. 32722/2024, Corte costituzionale, n. 15/2021.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 5, n. 23580/2024.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 12807/2026, Corte di Cassazione — penale, sez. 5, n. 23580/2024, Corte di Cassazione — civile, sez. 2, n. 18369/2022, Corte di Cassazione — civile, sez. 2, n. 12807/2026, Corte di Cassazione — civile, sez. 2, n. 9869/2025, Corte di Cassazione — civile, sez. 2, n. 33356/2023.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -73,12 +67,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 768 c.c. (Alienazione della porzione ereditaria) — testo vigente, aggiornamento archivio n.d., versione `883a6bea246f1b3e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art768
 - art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
 - art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
-- Corte di Cassazione — civile, sez. 2, n. 12807/2026 (testo integrale) — versione `e113096de07c997f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026212807O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 18369/2022 (testo integrale) — versione `86ce41e87161e0d2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022218369O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 9869/2025 (testo integrale) — versione `ff1b2999a764ef15` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025209869S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 33356/2023 (testo integrale) — versione `5e9679d648c5c76f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023233356O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 22491/2026 (testo integrale) — versione `95f57eaa4b1524cd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026222491O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 2064/2024 (testo integrale) — versione `c9459e4e172598f3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024202064O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -88,3 +76,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:22, norma:cpc:23, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r7 · 25/11/2026 13:31 · titolo o materia cambiati («Annullamento e della rescissione in materia di divisione» → «Annullamento e rescissione in materia di divisione»); ID invariato
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12807/2026, pronuncia:Corte di Cassazione — civile|18369/2022, pronuncia:Corte di Cassazione — civile|2064/2024, pronuncia:Corte di Cassazione — civile|22491/2026, pronuncia:Corte di Cassazione — civile|33356/2023, pronuncia:Corte di Cassazione — civile|9869/2025
+- r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

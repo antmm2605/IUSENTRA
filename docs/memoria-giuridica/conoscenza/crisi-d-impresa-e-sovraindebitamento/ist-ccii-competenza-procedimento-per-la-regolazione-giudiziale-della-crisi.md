@@ -1,6 +1,6 @@
 # Competenza (procedimento per la regolazione giudiziale della crisi e insolvenza)
 
-- ID: `ist-ccii-competenza-procedimento-per-la-regolazione-giudiziale-della-crisi` · materia: crisi d'impresa e sovraindebitamento · revisione 6 · ultimo controllo 25/11/2026 13:31
+- ID: `ist-ccii-competenza-procedimento-per-la-regolazione-giudiziale-della-crisi` · materia: crisi d'impresa e sovraindebitamento · revisione 8 · ultimo controllo 26/11/2026 05:59
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 27 d.lgs. 14/2019 (CCII), art. 28 d.lgs. 14/2019 (CCII), art. 29 d.lgs. 14/2019 (CCII), art. 30 d.lgs. 14/2019 (CCII).
@@ -44,7 +44,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -55,7 +55,7 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 21731/2025, Corte di Cassazione — civile, sez. 3, n. 21833/2025.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 21731/2025, Corte di Cassazione — civile, sez. 3, n. 21833/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -73,3 +73,5 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:51
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Competenza (procedimento per la regolazione giudiziale della crisi e dell'insolvenza)» → «Competenza (procedimento per la regolazione giudiziale della crisi e insolvenza)»); ID invariato
+- r7 · 25/11/2026 13:40 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

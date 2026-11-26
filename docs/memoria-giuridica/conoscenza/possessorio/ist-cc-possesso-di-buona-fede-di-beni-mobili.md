@@ -1,7 +1,7 @@
 # Possesso di buona fede di beni mobili
 
-- ID: `ist-cc-possesso-di-buona-fede-di-beni-mobili` · materia: possessorio · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-possesso-di-buona-fede-di-beni-mobili` · materia: possessorio · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1153 c.c., art. 1154 c.c., art. 1155 c.c., art. 1156 c.c..
 
@@ -38,23 +38,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- prietari del bene.Va richiamato e condiviso al riguardo il consolidato orientamento dellagiurisprudenza civile di legittimità secondo cui l'acquirente di un autoveicolo a nondomino non ne acquista la proprietà mediante il possesso di buona fede, ancorchéabbia trascritto il suo acquisto nel pubblico registro automobilistico, atteso che,escludendo l'art. 1156 cod. civ. l'applicazione delle disposizioni sull'acquisto inbuona fede del possesso per i beni mobili iscritti in pubblici registri, l'acquisto diun tale bene, sebbene l'acquirente sia in buona fede, si opera solo conl'usucapione, restando la buona fede rilevante unicamente ai fini del terminedell'usucapione stessa (Cass. — _Corte di Cassazione — penale, sez. 2, n. 37982/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- civ., norma che, a differenza di quanto previsto per i beni mobilidall’art. 1153 cod. civ., escludeva che dal mero possesso in buona fede derivasseil diritto di proprietà sul bene.Gli istanti, pertanto, non potendosi considerare proprietari, non avevanointeresse attuale e concreto all’impugnazione del provvedimento di sequestro enon erano legittimati a richiedere la restituzione dell’autovettura, di proprietà dellaLocauto s.p.a.CONSIDER — _Corte di Cassazione — penale, sez. 2, n. 37982/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e non dal disposto di cui all’art. 1153 cod. civ.:ne consegue che l’acquirente non ne acquista la proprietà in forza del possessoin buona fede, ancorché abbia trascritto il suo acquisto e richiama al riguardo ilprincipio giurisprudenziale (in particolare quello espresso in un casosovrapponibile a quello qui in esame da Sez. — _Corte di Cassazione — penale, sez. 2, n. 34560/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ., non dal disposto di cui all’art. 1153 cod. civ. chesancisce il principio del “possesso vale titolo”.Colui che acquista un veicolo da chi non ne è il proprietario (nel caso di specie,un bene concesso in leasing dalla Locauto Rent s.p.a. — _Corte di Cassazione — penale, sez. 2, n. 31512/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Rientrato in possesso della cosa, in esecuzione della sentenza di reintegrazione, egli potrà alienarla a un terzo di buona fede, che ne diventerà proprietario in virtù dell'art. 1153 cod. civ., applicabile anche alle cose rubate o smarrite. — _Corte costituzionale, n. 25/1992_ (passaggio letto nel testo integrale della pronuncia)
-- 3 in relazione all’erronea applicazione della presunzione di cessione al caso di specie -errata applicazione della normativa in materia di beni mobili registrati-art. 1156 c.c. – art. — _Corte di Cassazione — civile, sez. 5, n. 23006/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Quello fatto dal Pompei, il quale aveva pagato il prezzo di euro 9.700, era da considerare come a non domino, sì che egli non avrebbe potuto acquistare la proprietà del bene in base al possesso di buona fede ex art. 1156 cod. civ., pur avendo provveduto alla trascrizione nel pubblico registro. — _Corte di Cassazione — civile, sez. 3, n. 15015/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 1/1997, Corte costituzionale, n. 702/1988, Corte di Cassazione — civile, sez. 6, n. 36616/2022.
+- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 37982/2026, Corte di Cassazione — penale, sez. 2, n. 34560/2026, Corte di Cassazione — penale, sez. 2, n. 31512/2026, Corte costituzionale, n. 1/1997, Corte costituzionale, n. 25/1992, Corte costituzionale, n. 702/1988.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -66,15 +61,11 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 17 d.lgs. 14/2019 (CCII) (Accesso alla composizione negoziata) — testo vigente, aggiornamento archivio 21/11/2026, versione `629a3f42865a3e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art17
 - art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 - art. 28 c.p.c. (Foro stabilito per accordo delle parti) — testo vigente, aggiornamento archivio n.d., versione `f2ddaad82cceb193` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art28
-- Corte di Cassazione — penale, sez. 2, n. 37982/2026 (testo integrale) — versione `c5483266fb261b12` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026237982S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 2, n. 34560/2026 (testo integrale) — versione `4789c95418954729` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026234560S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 2, n. 31512/2026 (testo integrale) — versione `4b2dc342b3ef4bfe` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026231512S&rows=1&wt=json
-- Corte costituzionale, n. 25/1992 (testo integrale) — versione `cc1:4a8cf49e27fb` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/25
-- Corte di Cassazione — civile, sez. 5, n. 23006/2025 (testo integrale) — versione `940a926988761833` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025523006O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 15015/2025 (testo integrale) — versione `d1c667972b465961` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025315015O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15015/2025, pronuncia:Corte di Cassazione — civile|23006/2025, pronuncia:Corte costituzionale|1/1997, pronuncia:Corte costituzionale|702/1988
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:17, norma:cpc:21, norma:cpc:28, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|25/1992, pronuncia:Corte di Cassazione — civile|15015/2025, pronuncia:Corte di Cassazione — civile|23006/2025, pronuncia:Corte di Cassazione — penale|31512/2026
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|34560/2026, pronuncia:Corte di Cassazione — penale|37982/2026

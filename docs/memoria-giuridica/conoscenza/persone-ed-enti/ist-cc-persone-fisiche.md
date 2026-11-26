@@ -1,7 +1,7 @@
 # Persone fisiche
 
-- ID: `ist-cc-persone-fisiche` · materia: persone ed enti · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-persone-fisiche` · materia: persone ed enti · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 c.c., art. 2 c.c., art. 4 c.c., art. 5 c.c..
 
@@ -43,16 +43,17 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Nell'ordinamento è, d'altro canto, presente una serie di disposizioni di rango primario (dalla disciplina degli stupefacenti a quella contro il doping o in materia di prelievi e trapianti di organi e di tessuti, oltre all'art. 5 del codice civile) finalizzate a tutelare la salute e la vita della persona anche contro la sua stessa volontà. — _Corte costituzionale, n. 135/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - art. 5 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 162/2014, Corte cost. n. 96/2015); il testo va letto con le pronunce della Corte.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 142/2025, Corte di Cassazione — civile, sez. L, n. 28331/2026, Corte costituzionale, n. 53/2025.
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 135/2024, Corte di Cassazione — civile, sez. L, n. 28331/2026.
+- 2 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 142/2025, Corte costituzionale, n. 53/2025.
 
 ## Fonti con versione
 - art. 1 c.c. (Capacità giuridica) — testo vigente, aggiornamento archivio n.d., versione `26a0b15740c6a092` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1
@@ -64,7 +65,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 8 c.c. (Tutela del nome per ragioni familiari) — testo vigente, aggiornamento archivio n.d., versione `0293455d46a81adf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art8
 - art. 9 c.c. (Tutela dello pseudonimo) — testo vigente, aggiornamento archivio n.d., versione `0e4ac72d12c1167c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art9
 - art. 10 c.c. (Abuso dell'immagine altrui) — testo vigente, aggiornamento archivio n.d., versione `7209c00ca0adf834` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art10
-- Corte costituzionale, n. 135/2024 (testo integrale) — versione `cc1:903695f715e6` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/135
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -72,3 +72,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|135/2024
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

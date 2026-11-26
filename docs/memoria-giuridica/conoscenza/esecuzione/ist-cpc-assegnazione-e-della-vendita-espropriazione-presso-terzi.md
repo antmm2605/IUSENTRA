@@ -1,7 +1,7 @@
 # Assegnazione e vendita (espropriazione presso terzi)
 
-- ID: `ist-cpc-assegnazione-e-della-vendita-espropriazione-presso-terzi` · materia: esecuzione · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-assegnazione-e-della-vendita-espropriazione-presso-terzi` · materia: esecuzione · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 552 c.p.c., art. 553 c.p.c., art. 554 c.p.c..
 
@@ -37,29 +37,24 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- 2.1.‒ Innanzitutto, non è fondata l'eccezione di inammissibilità per erroneità del presupposto, secondo cui l'atto in base al quale andrebbe identificata la normativa applicabile non sarebbe il provvedimento che dispone l'assegnazione dei crediti (art. 553 cod. proc. civ.), bensì il pignoramento ai sensi dell'art. — _Corte costituzionale, n. 12/2019_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Peraltro, ai sensi dell’art.552 c.p.c., trattandosi di legittimario che non era stato dispensato dall’imputazione, le assegnazioni fatte dal testatore sarebbero soggette a riduzione. — _Corte di Cassazione — civile, sez. 2, n. 18056/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Il giudice dell'esecuzione, attraverso la richiamata ordinanza, non esercita alcun potere decisorio di tipo contenzioso, né attribuisce al creditore un nuovo titolo, ma si limita - dopo aver verificato la sussistenza dei presupposti previsti dall'art. 553 del codice di procedura civile - ad autorizzare il creditore ad avvalersi della citata modalità esecutiva. — _Corte costituzionale, n. 65/2022_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 28541/2026, Corte di Cassazione — civile, sez. 3, n. 28263/2026, Corte costituzionale, n. 193/2022.
-- Voci di «orientamenti» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 18056/2025, Corte di Cassazione — civile, sez. 3, n. 29962/2024, Corte di Cassazione — civile, sez. 3, n. 28541/2026, Corte di Cassazione — civile, sez. 3, n. 28263/2026, Corte costituzionale, n. 193/2022, Corte costituzionale, n. 65/2022.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 552 c.p.c. (Assegnazione e vendita di cose dovute dal terzo) — testo vigente, aggiornamento archivio n.d., versione `4efffda88c236df4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art552
 - art. 553 c.p.c. (Assegnazione e vendita di crediti) — testo vigente, aggiornamento archivio n.d., versione `761eaa4b2aaf4821` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art553
 - art. 554 c.p.c. (Pegno o ipoteca a garanzia del credito assegnato) — testo vigente, aggiornamento archivio n.d., versione `21b4826e9123e3a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art554
-- Corte costituzionale, n. 12/2019 (testo integrale) — versione `cc1:0a75af18927c` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/12
-- Corte di Cassazione — civile, sez. 2, n. 18056/2025 (testo integrale) — versione `98f176406b14f636` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025218056S&rows=1&wt=json
-- Corte costituzionale, n. 65/2022 (testo integrale) — versione `cc1:beb583f3e30f` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/65
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -68,3 +63,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:615, pronuncia:Corte di Cassazione — civile|29962/2024
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Assegnazione e della vendita (espropriazione presso terzi)» → «Assegnazione e vendita (espropriazione presso terzi)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|65/2022, pronuncia:Corte di Cassazione — civile|18056/2025
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|12/2019

@@ -1,7 +1,7 @@
 # Contratti del consumatore in generale
 
-- ID: `ist-dlgs206-contratti-del-consumatore-in-generale` · materia: consumatori · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs206-contratti-del-consumatore-in-generale` · materia: consumatori · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 33 d.lgs. 206/2005 (codice del consumo), art. 34 d.lgs. 206/2005 (codice del consumo), art. 35 d.lgs. 206/2005 (codice del consumo), art. 36 d.lgs. 206/2005 (codice del consumo).
 
@@ -51,18 +51,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 3,c.p.c., violazione e falsa applicazione dell’art. 33, secondo comma, d.lgs.n. 206/2005 per il mancato riconoscimento della qualità di consumatore incapo a Gabriele Vicari, con conseguente nullità della clausola n. — _Corte di Cassazione — civile, sez. 3, n. 27601/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 6/09/2023, n.25977: «È nulla la clausola contrattuale che escluda il rimborso dei costisostenuti in caso di estinzione anticipata del contratto di finanziamento,perché determina a carico del consumatore un significativo squilibrio deidiritti e degli obblighi derivanti dal contratto, ai sensi dell'art. 33 del d.lgs.n. 206 del 2005»; Cass. — _Corte di Cassazione — civile, sez. 1, n. 27040/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e dell’art. 36, primo e terzo comma, deld.lgs. n. 206/2005, in ordine all’omesso rilievo d’ufficio dellanullità di protezione, per avere la Corte di merito mancato didichiarare la nullità della clausola penale che imponeva ilpagamento di una somma di denaro a titolo di risarcimento diimporto manifestamente eccessivo, determinando così unapresunzione di vessatorietà per il significativo squilibrio dei diri — _Corte di Cassazione — civile, sez. 2, n. 21771/2026_ (passaggio letto nel testo integrale della pronuncia)
-- si indirizza, a fronte della regola generale vigente per i contratti disciplinati dal codice civile (secondo la quale, la nullità può essere fatta valere da chiunque vi abbia interesse), giustifica la qualificazione del rimedio previsto come «nullità di protezione»; espressione questa utilizzata, in una fattispecie per molti aspetti analoga, dall'art. 36 del decreto legislativo 6 settembre 2005, n. 206 (Codice del consumo, a norma dell'art. — _Corte costituzionale, n. 52/2010_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 27880/2026, Corte di Cassazione — civile, sez. 3, n. 15629/2026, Corte di Cassazione — civile, sez. 3, n. 22060/2026, Corte di Cassazione — civile, sez. 2, n. 4197/2026, Corte di Cassazione — civile, sez. 3, n. 35336/2023, Corte di Cassazione — civile, sez. 1, n. 3709/2026.
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 27880/2026, Corte di Cassazione — civile, sez. 3, n. 27601/2026, Corte di Cassazione — civile, sez. 1, n. 27040/2026, Corte di Cassazione — civile, sez. 3, n. 15629/2026, Corte di Cassazione — civile, sez. 3, n. 22060/2026, Corte di Cassazione — civile, sez. 2, n. 4197/2026.
 
 ## Fonti con versione
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio n.d., versione `e874a59c9d01b386` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
@@ -72,10 +69,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 37 d.lgs. 206/2005 (codice del consumo) (Azione inibitoria) — testo vigente, aggiornamento archivio n.d., versione `a988374d0ba10204` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art37
 - art. 37-bis d.lgs. 206/2005 (codice del consumo) (Tutela amministrativa contro le clausole vessatorie) — testo vigente, aggiornamento archivio n.d., versione `ab117b8462d3e5c5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art37bis
 - art. 38 d.lgs. 206/2005 (codice del consumo) (Rinvio) — testo vigente, aggiornamento archivio n.d., versione `a499fbe668effedb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art38
-- Corte di Cassazione — civile, sez. 3, n. 27601/2026 (testo integrale) — versione `10b56e95feeee7de` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327601O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 27040/2026 (testo integrale) — versione `bc511087f423aa17` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127040O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 21771/2026 (testo integrale) — versione `1242b59c4d12d9b2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026221771S&rows=1&wt=json
-- Corte costituzionale, n. 52/2010 (testo integrale) — versione `cc1:adc5e34ae324` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/52
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -84,3 +77,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|22060/2026, pronuncia:Corte di Cassazione — civile|27880/2026
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|52/2010, pronuncia:Corte di Cassazione — civile|21771/2026, pronuncia:Corte di Cassazione — civile|27040/2026, pronuncia:Corte di Cassazione — civile|27601/2026
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

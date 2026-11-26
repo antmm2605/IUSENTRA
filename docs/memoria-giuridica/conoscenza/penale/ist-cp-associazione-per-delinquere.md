@@ -1,7 +1,7 @@
 # Associazione per delinquere
 
-- ID: `ist-cp-associazione-per-delinquere` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-associazione-per-delinquere` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 416 c.p..
 
@@ -40,10 +40,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- o fra il delitto di associazione per delinquere e il concorso di persone nelreato continuato è rappresentato dal carattere dell’accordo criminoso, che, nelconcorso, è occasionale e limitato, in quanto volto alla sola commissione di piùreati ispirati da un medesimo disegno criminoso, mentre, ai fini dellaconfigurabilità della fattispecie di cui all’art. 416 cod. pen., deve essere stabile efinalizzato alla costituzione o al sostegno di una struttura collettiva idonea allarealizzazione di un programma delittuoso indeterminato, condiviso tra i partecipi,con permanenza del vincolo associativo anche dopo la commissione dei singolireati; elementi che possono essere provati anche attraverso la valutazione deireati sc — _Corte di Cassazione — penale, sez. 2, n. 40159/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 74, il quale prevede che «[s]e l'associazione è costituita per commettere i fatti descritti dal comma 5 dell'articolo 73, si applicano il primo e il secondo comma dell'articolo 416 del codice penale». — _Corte costituzionale, n. 138/2024_ (passaggio letto nel testo integrale della pronuncia)
-- pen., dalla contestazione ad alcuni degli imputati del delitto di associazione per delinquere di cui all'art. 416 del codice penale, attribuito al tribunale in composizione collegiale dall'art. — _Corte costituzionale, n. 225/2023_ (passaggio letto nel testo integrale della pronuncia)
-- La Corte d'appello di Cagliari aveva invece escluso la sussistenza della contestata fattispecie di associazione per delinquere di cui all'art. 416 cod. pen., giacché non vi era prova che il riscontrato e pur «ben congegnato sistema criminoso, non occasionale o contingente» fosse assimilabile ad un più generale programma permanente ed indeterminato di azioni illecite, anche del medesimo genere. — _Corte costituzionale, n. 118/2022_ (passaggio letto nel testo integrale della pronuncia)
+- Secondo la consolidata giurisprudenza, per la configurabilità di un sodaliziorilevante ex art. 416 cod. pen. occorre la presenza di- un’organizzazione, anche minima, di uomini e mezzi (Sez. 3, n. 18806 del20/02/2025, Piattella, Rv. 287997-01; Sez. 2, n. 20451 del 03/04/2013,Ciaramitaro, Rv. 256054-01);- uno stabile vincolo associativo, trascendente la commissione dei singolireati-fine, con il susseguirsi, per un apprezzabile intervallo cronologico, dellecondotte integranti detti reati ad opera di soggetti stabilmente collegati (Sez. 2,n. 22906 del 08/03/2023, Bronzellino, Rv. 284724-01; Sez. 5, n. 1964 del07/12/2018, dep. 2019, Magnani, Rv. 274442-01; Sez. 2, n. 53000 del04/10/2016, Basso, Rv. 268540-01);- di un programma criminoso che preveda un numero indeterminato di delittida commettere, ben potendo l’associazione essere progettata per operare per untempo determinato (Sez. 3, n. 39478 del 25/06/2024, P., Rv. 287108-01; Sez.5, n. 41720 del 13/09/2019, Magliacano, Rv. 277531-01; Sez. 6, n. 38524 del11/07/2018, P., Rv. 274099-01). — _Corte di Cassazione — penale, sez. 2, n. 40435/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -51,7 +48,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 40435/2026, Corte di Cassazione — penale, sez. 5, n. 40365/2026.
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 40365/2026, Corte di Cassazione — penale, sez. 2, n. 40159/2026, Corte costituzionale, n. 138/2024, Corte costituzionale, n. 225/2023, Corte costituzionale, n. 118/2022.
 
 ## Fonti con versione
 - art. 416 c.p. (Associazione per delinquere) — testo vigente, aggiornamento archivio n.d., versione `455dd4c61b9de9be` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art416
@@ -59,13 +56,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
-- Corte di Cassazione — penale, sez. 2, n. 40159/2026 (testo integrale) — versione `ef4d3be0ad4361c8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026240159S&rows=1&wt=json
-- Corte costituzionale, n. 138/2024 (testo integrale) — versione `cc1:b3a448dc96c3` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/138
-- Corte costituzionale, n. 225/2023 (testo integrale) — versione `cc1:54cd6d6a9c55` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/225
-- Corte costituzionale, n. 118/2022 (testo integrale) — versione `cc1:11ddcf13eae3` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/118
+- Corte di Cassazione — penale, sez. 2, n. 40435/2026 (testo integrale) — versione `728bdf6a7b0a43a7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026240435S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40365/2026, pronuncia:Corte di Cassazione — penale|40435/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:447bis, norma:l431:2, norma:cp:157, norma:cpp:4, norma:cpp:6
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|118/2022, pronuncia:Corte costituzionale|138/2024, pronuncia:Corte costituzionale|225/2023, pronuncia:Corte di Cassazione — penale|40159/2026
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40435/2026

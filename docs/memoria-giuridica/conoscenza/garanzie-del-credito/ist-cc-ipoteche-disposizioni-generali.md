@@ -1,7 +1,7 @@
 # Ipoteche: disposizioni generali (c.c., artt. 2808-2816)
 
-- ID: `ist-cc-ipoteche-disposizioni-generali` · materia: garanzie del credito · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-ipoteche-disposizioni-generali` · materia: garanzie del credito · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2808 c.c., art. 2809 c.c., art. 2810 c.c., art. 2811 c.c..
 
@@ -41,12 +41,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Criteri analoghi sono dettati per l'ipoteca che, ai sensi dell'art. 2808 cod. civ., «attribuisce al creditore il diritto di espropriare, anche in confronto del terzo acquirente, i beni vincolati a garanzia del suo credito e di essere soddisfatto con preferenza sul prezzo ricavato dall'espropriazione», precisando che essa «si costituisce mediante iscrizione nei registri immobiliari». — _Corte costituzionale, n. 151/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 7, possono concedere mutui garantiti da ipoteca di primo grado su immobili; b) l'art. 2808 del codice civile attribuisce al creditore ipotecario il diritto di espropriare i beni vincolati a garanzia del suo credito; c) il patrimonio degli Istituti autonomi per le case popolari, in quanto destinato al pubblico servizio dell'edilizia residenziale, è indisponibile e pertanto, per il combinato disposto degli artt. — _Corte costituzionale, n. 364/1990_ (passaggio letto nel testo integrale della pronuncia)
-- 2822 prevede che, salve deroghe qui non pertinenti,l’iscrizione di ipoteca su beni altrui non è «validamente presa».Le trascritte disposizioni, oltre a specificare il principio di specialitàdella garanzia ipotecaria sancito in via generale dall’art. 2809 cod. civ.,costituiscono coerente corollario dell’articolazione su base personaledel sistema di pubblicità immobiliare vigente nel nostro ordinamento.2.2.3. — _Corte di Cassazione — civile, sez. 3, n. 21847/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ne sancisce espressamente l’incedibilità e ildivieto di darlo in locazione, mentre le norme in materia di garanziereali (art. 2810 c.c.) ne escludono l’assoggettabilità ad ipoteca.Il combinato disposto di tali precetti normativi - nonostante laconclusione pretoria (richiamata dalla corte territoriale) delladerogabilità convenzionale di quei divieti (pur sempre da riferirsi, agaranzia di chi costituisce il diritto reale sottraendone il contenuto allapiena proprietà, ad una sua mani — _Corte di Cassazione — civile, sez. 3, n. 28677/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Qualora poi,come affermato in controricorso, vi fosse stata la successiva costruzione di un terzo piano, ad esso l’ipoteca dovrebbe intendersi estesa ai sensidell’art. 2811 c.c. Infine, quanto ai piani interrati, non ne viene negataspecificatamente la valenza di pertinenza (art. — _Corte di Cassazione — civile, sez. 1, n. 12863/2026_ (passaggio letto nel testo integrale della pronuncia)
-- possa veder opporre atti limitatividel diritto di proprietà, acquisito pur sempre a titolo derivativo, senzaaverne potuto avere la dovuta conoscenza.E’ pur vero tuttavia che la lettura della norma non può prescindere dalcontesto di garanzie normativamente attribuite ai diversi creditori ai finiesecutivi e dagli effetti del pignoramento di cui agli artt.2812, 2918 e2919 c.c.: in particolare, le cessioni e liberazioni ultratriennali se trascrittesono integralmente opponibili ai sensi degli artt. — _Corte di Cassazione — civile, sez. 3, n. 9300/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Segnala, invece, l'assenza di un indirizzo consolidato, qualificabile come diritto vivente, in ordine alla cancellazione delle trascrizioni degli atti costitutivi di diritti di servitù, usufrutto, uso e abitazione, eseguite dopo l'iscrizione di un'ipoteca e, per ciò stesso, non opponibili al creditore ipotecario e all'aggiudicatario, trattandosi di diritti «destinati ad estinguersi con l'espropriazione del relativo bene», ai sensi dell'art. 2812, secondo comma, cod. civ. — _Corte costituzionale, n. 151/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -54,7 +49,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 27057/2026, Corte di Cassazione — civile, sez. 3, n. 9300/2026, Corte di Cassazione — civile, sez. 1, n. 33066/2025, Corte di Cassazione — civile, sez. L, n. 1900/2026, Corte di Cassazione — civile, sez. 1, n. 18845/2025, Corte di Cassazione — civile, sez. 3, n. 17028/2026.
+- 19 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 27057/2026, Corte di Cassazione — civile, sez. 3, n. 9300/2026, Corte costituzionale, n. 151/2026, Corte di Cassazione — civile, sez. 1, n. 33066/2025, Corte costituzionale, n. 364/1990, Corte di Cassazione — civile, sez. 3, n. 21847/2026.
 
 ## Fonti con versione
 - art. 2808 c.c. (Costituzione ed effetti dell'ipoteca) — testo vigente, aggiornamento archivio n.d., versione `c707669dfec65db2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2808
@@ -67,11 +62,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2815 c.c. (Ipoteca sul diritto del concedente e sul diritto dell'enfiteuta) — testo vigente, aggiornamento archivio n.d., versione `0740275e43a085ea` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2815
 - art. 2816 c.c. (Ipoteca sul diritto di superficie) — testo vigente, aggiornamento archivio n.d., versione `afe063a069a0f7bd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2816
 - Corte costituzionale, n. 151/2026 (testo integrale) — versione `cc1:f28e57c96b31` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/151
-- Corte costituzionale, n. 364/1990 (testo integrale) — versione `cc1:4cca3efc1f04` — https://www.cortecostituzionale.it/scheda-pronuncia/1990/364
-- Corte di Cassazione — civile, sez. 3, n. 21847/2026 (testo integrale) — versione `153698fbf5372c9c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026321847O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28677/2026 (testo integrale) — versione `ef159868a5b68b10` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328677O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 12863/2026 (testo integrale) — versione `5bf71aebbcac3c12` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026112863O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 9300/2026 (testo integrale) — versione `51f4734d10f5c460` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026309300O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -80,3 +70,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Ipoteche: disposizioni generali» → «Ipoteche: disposizioni generali (c.c., artt. 2808-2816)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|151/2026, pronuncia:Corte costituzionale|364/1990, pronuncia:Corte di Cassazione — civile|12863/2026, pronuncia:Corte di Cassazione — civile|21847/2026, pronuncia:Corte di Cassazione — civile|28677/2026, pronuncia:Corte di Cassazione — civile|9300/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|151/2026

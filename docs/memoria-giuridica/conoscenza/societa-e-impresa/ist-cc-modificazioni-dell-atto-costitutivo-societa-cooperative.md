@@ -1,7 +1,7 @@
 # Modificazioni dell'atto costitutivo (società cooperative)
 
-- ID: `ist-cc-modificazioni-dell-atto-costitutivo-societa-cooperative` · materia: società e impresa · revisione 3 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-modificazioni-dell-atto-costitutivo-societa-cooperative` · materia: società e impresa · revisione 5 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2545-octies c.c., art. 2545-novies c.c., art. 2545-decies c.c., art. 2545-undecies c.c..
 
@@ -40,15 +40,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- considerato che la riduzione del numero dei soci determina lo scioglimento della cooperativa; dell’art. 2545- octies cod. civ., per omessa considerazione del le conseguenze previste dall’ordinamento in caso di perdita del requisito di mutualità; dell’art. — _Corte di Cassazione — civile, sez. 5, n. 991/2024_ (passaggio letto nel testo integrale della pronuncia)
-- civ.e possibilità di perdere detta qualifica solo nell’ipotesi prevista dall’art. 2545-octies, primo comma, seconda parte, cod. civ., nella specie non verificatasi, di modifica delle previsioni statutarie di cui all’art. — _Corte di Cassazione — civile, sez. 5, n. 8001/2023_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 991/2024, Corte di Cassazione — civile, sez. 5, n. 8001/2023.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -60,10 +60,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2545-terdecies c.c. (Insolvenza) — testo vigente, aggiornamento archivio n.d., versione `cf7bf1fe42aeb372` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2545terdecies
 - art. 3 d.lgs. 168/2003 (Competenza per materia delle sezioni specializzate) — testo vigente, aggiornamento archivio n.d., versione `e8dffe114b3924f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-27;168~art3
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
-- Corte di Cassazione — civile, sez. 5, n. 991/2024 (testo integrale) — versione `29f30ce819744c17` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024500991S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 8001/2023 (testo integrale) — versione `7bc0cc6e139d3540` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023508001S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs168:3, norma:dlgs206:33, norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|8001/2023, pronuncia:Corte di Cassazione — civile|991/2024
+- r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

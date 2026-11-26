@@ -1,7 +1,7 @@
 # Rapporti tra fideiussore e debitore principale
 
-- ID: `ist-cc-rapporti-tra-fideiussore-e-debitore-principale` · materia: contratti · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-rapporti-tra-fideiussore-e-debitore-principale` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1949 c.c., art. 1950 c.c., art. 1951 c.c., art. 1952 c.c..
 
@@ -39,22 +39,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- in relazione agli artt. 1951 cod.civ., 38 e 56 legge doganale secondo la costante interpretazione ad essi data dalla Corte di cassazione con riferimento alle fideiussioni doganali, per possibile contrasto con gli artt. — _Corte costituzionale, n. 128/1990_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- ai fini della liberazione del fideiussore, deve costituireviolazione di un dovere giuridico imposto dalla legge o nascente dal contrattoe integrante un fatto quanto meno colposo, o comunque illecito, dal quale siaderivato un pregiudizio giuridico e non solo economico, come la perdita deldiritto di surrogazione ex art. 1949 c.c. o di regresso ex art. — _Corte di Cassazione — civile, sez. 1, n. 28023/2026_ (passaggio letto nel testo integrale della pronuncia)
-- o di regresso ex art. 1950 c.c.” (cfr.Cass. — _Corte di Cassazione — civile, sez. 1, n. 28023/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Tale ultima azione - in base ai principi generali in tema di azione di garanzia personale (art. 1950 del codice civile), non derogati dall'art. — _Corte costituzionale, n. 164/2017_ (passaggio letto nel testo integrale della pronuncia)
-- ingiustificata disparità di trattamento tra obbligato singolare e obbligato solidale, nonché tra obbligati solidali: e ciò perché, mentre nel caso di unico obbligato principale, questi non può subire pregiudizi della fideiussione anche se la ignora", dovendo in ogni caso, il fideiussore avvertirlo prima di pagare, in modo che egli possa tutelarsi (art. 1952 cod.civ.), invece nel caso di coobbligati solidali, come quello di specie, quando il contratto di fideiussione sia stato stipulato da uno solo di essi "il condebitore estraneo al contratto, ignaro della prestata fideiussione, non ha diritto di essere avvertito dal fideiussore prima di pagare, in quanto egli nel contratto non è considerato debitore principa — _Corte costituzionale, n. 128/1990_ (passaggio letto nel testo integrale della pronuncia)
+- Ne consegue, secondo la giurisprudenza consolidata dalla Cassazione, l'applicabilità dell'art. 1951 cod.civ., a mente del quale, nel caso di coobbligati solidali, "il fideiussore che ha garantito per tutti ha regresso contro ciascuno per ripetere integralmente ciò che ha pagato". — _Corte costituzionale, n. 128/1990_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 128/1990, Corte di Cassazione — civile, sez. 3, n. 23475/2026, Corte di Cassazione — civile, sez. 3, n. 9095/2026, Corte di Cassazione — civile, sez. 1, n. 29102/2026, Corte di Cassazione — civile, sez. 3, n. 12144/2026, Corte di Cassazione — civile, sez. 3, n. 29052/2026.
-- Voci di «orientamenti» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 28023/2026, Corte di Cassazione — civile, sez. 3, n. 25302/2026, Corte di Cassazione — civile, sez. 1, n. 28023/2026, Corte costituzionale, n. 164/2017, Corte costituzionale, n. 128/1990, Corte di Cassazione — civile, sez. 3, n. 23475/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -65,8 +61,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 1953 c.c. (Rilievo del fideiussore) — testo vigente, aggiornamento archivio n.d., versione `c0a621d7cf8ba203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1953
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
 - Corte costituzionale, n. 128/1990 (testo integrale) — versione `cc1:e69efa3d29c0` — https://www.cortecostituzionale.it/scheda-pronuncia/1990/128
-- Corte di Cassazione — civile, sez. 1, n. 28023/2026 (testo integrale) — versione `41bb68a29ef32843` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128023O&rows=1&wt=json
-- Corte costituzionale, n. 164/2017 (testo integrale) — versione `cc1:9af0f4693cd2` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/164
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -75,3 +69,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|25302/2026
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28023/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|164/2017

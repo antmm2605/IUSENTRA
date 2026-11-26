@@ -1,7 +1,7 @@
 # Prova per testimoni
 
-- ID: `ist-cpc-prova-per-testimoni` · materia: prove · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-prova-per-testimoni` · materia: prove · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 244 c.p.c., art. 245 c.p.c., art. 246 c.p.c., art. 247 c.p.c..
 
@@ -40,12 +40,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 244, ultimo comma, del codice di procedura civile, promosso con ordinanza emessa il 12 giugno 1971 dal tribunale di Cremona nel procedimento civile vertente tra la ditta Maxima di Caione Angelo e la società Industria Confezioni, iscritta al n. — _Corte costituzionale, n. 106/1973_ (passaggio letto nel testo integrale della pronuncia)
-- con riferimentoagli artt. 246 c.p.c. in tema di incapacità a testimoniare, e 24 Cost. — _Corte di Cassazione — civile, sez. 3, n. 29283/2026_ (passaggio letto nel testo integrale della pronuncia)
-- hannonatura relativa e sono sanate per acquiescenza delle parti, in quantosono stabilite dalla legge a tutela dei loro interessi, e non per motividi ordine pubblico e, inoltre, è pure affermato che la nullità perincapacità a testimoniare (art. 246 cod. proc. civ.) deve essereopposta tempestivamente dalla parte interessata secondo le modalitàpreviste dall'art. — _Corte di Cassazione — civile, sez. 3, n. 28228/2026_ (passaggio letto nel testo integrale della pronuncia)
-- L'applicazione dello statuto della prova penale è pieno e concerne sia i mezzi di prova (sarà così ammissibile e utilizzabile, ad esempio, la testimonianza della persona offesa che nel processo civile sarebbe interdetta dall'art. 246 cod. proc. civ.), sia le modalità di assunzione della prova (le prove costituende saranno così assunte per cross examination ex art. — _Corte costituzionale, n. 182/2021_ (passaggio letto nel testo integrale della pronuncia)
-- È vero che non sussiste alcun principio di necessaria inattendibilità deltestimone che abbia vincoli di parentela o coniugali con una delle parti, atteso che, caduto il divieto di testimoniare previsto dall'art. 247 c.p.c. per effetto della sentenza della Corte cost. — _Corte di Cassazione — civile, sez. 2, n. 32592/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 248 del 1974, dichiarativa dell'illegittimità dell'articolo 247 c.p.c. (che sanciva il divieto di testimoniare per il coniuge, ancorché separato, nonché per altri parenti o affini della parte in causa), il Pretore di Torino rileva che quel divieto rivive, per effetto dell'art. — _Corte costituzionale, n. 62/1995_ (passaggio letto nel testo integrale della pronuncia)
+- È giurisprudenza di questa Corte (Cass. 25/09/2009 n.20652) che le nullità o decadenze derivanti dalla violazione delledisposizioni contenute negli artt. 244 e seguenti cod. proc. civ. hannonatura relativa e sono sanate per acquiescenza delle parti, in quantosono stabilite dalla legge a tutela dei loro interessi, e non per motividi ordine pubblico e, inoltre, è pure affermato che la nullità perincapacità a testimoniare (art. 246 cod. proc. civ.) deve essereopposta tempestivamente dalla parte interessata secondo le modalitàpreviste dall'art. 157, secondo comma, cod. proc. civ. (in tema si vedaanche Cass. n. 19/08/2014 n. 18036). — _Corte di Cassazione — civile, sez. 3, n. 28228/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Con la sentenza n. 248 del 1974, richiamata nell'ordinanza di rimessione, questa Corte ha ritenuto ingiustificato il divieto di cui all'art. 247 c.p.c., perché non aveva alcun riferimento all'oggetto specifico del giudizio ma discriminava la capacità (rectius, la legittimazione) dei testimoni secondo che fossero o non fossero in un dato rapporto personale con le parti, sulla base d'un giudizio preventivo, fatto dal legislatore, di inattendibilità della deposizione resa da chi è legato alla parte da stretto vincolo familiare. — _Corte costituzionale, n. 62/1995_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- L'art. 248 cod. proc. civ. - diversamente dall'art. 348 cod. proc. pen., che riconosce, in via di principio, la capacita' a testimoniare di qualsiasi persona, salvo al giudice di valutarne l'attendibilita' - limita l'audizione dei testi minori degli anni quattordici a quei casi in cui sia resa necessaria da particolari circostanze, il che determina una disparita' del tutto irrazionale ed ingiustificata, non essendoci motivo perche' sul punto la disciplina sia diversa secondo che trattasi di processo penale o civile. — _Corte costituzionale, n. 139/1975_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -53,7 +50,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Rimedi e forme, Documenti e dati da verificare, Questioni interpretative.
-- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29676/2026, Corte di Cassazione — civile, sez. 3, n. 28739/2026, Corte costituzionale, n. 18/2000, Corte di Cassazione — civile, sez. 3, n. 29581/2026, Corte di Cassazione — civile, sez. L, n. 24305/2026, Corte di Cassazione — civile, sez. 3, n. 29671/2026.
+- Corte costituzionale, n. 139/1975: disponibile solo la massima; fatti e motivazione non letti.
+- 19 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29676/2026, Corte di Cassazione — civile, sez. 3, n. 28739/2026, Corte costituzionale, n. 18/2000, Corte costituzionale, n. 106/1973, Corte di Cassazione — civile, sez. 3, n. 29581/2026, Corte di Cassazione — civile, sez. L, n. 24305/2026.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 205/1997.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -72,12 +71,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 256 c.p.c. (Rifiuto di deporre e falsità della testimonianza) — testo vigente, aggiornamento archivio n.d., versione `c65e01f878af2b1f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art256
 - art. 257 c.p.c. (Assunzione di nuovi testimoni e rinnovazione dell'esame) — testo vigente, aggiornamento archivio n.d., versione `8bf2e9a956b1aac1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art257
 - art. 257-bis c.p.c. (Testimonianza scritta) — testo vigente, aggiornamento archivio n.d., versione `d15a745aa5d56d96` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art257bis
-- Corte costituzionale, n. 106/1973 (testo integrale) — versione `cc1:9f7acd1c755b` — https://www.cortecostituzionale.it/scheda-pronuncia/1973/106
-- Corte di Cassazione — civile, sez. 3, n. 29283/2026 (testo integrale) — versione `405988c6a38c7e72` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329283S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 28228/2026 (testo integrale) — versione `983703a63fd41a22` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328228O&rows=1&wt=json
-- Corte costituzionale, n. 182/2021 (testo integrale) — versione `cc1:c0c5b1994529` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/182
-- Corte di Cassazione — civile, sez. 2, n. 32592/2025 (testo integrale) — versione `b1c2d6a0c67c7684` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025232592S&rows=1&wt=json
 - Corte costituzionale, n. 62/1995 (testo integrale) — versione `cc1:854d5895d4a4` — https://www.cortecostituzionale.it/scheda-pronuncia/1995/62
+- Corte costituzionale, n. 139/1975 (testo integrale) — versione `cc1:0f14f21d4a37` — https://www.cortecostituzionale.it/scheda-pronuncia/1975/139
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -85,3 +81,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|62/1995, pronuncia:Corte di Cassazione — civile|28739/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:152, norma:cpc:323
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|106/1973, pronuncia:Corte costituzionale|182/2021, pronuncia:Corte costituzionale|62/1995, pronuncia:Corte di Cassazione — civile|28228/2026, pronuncia:Corte di Cassazione — civile|32592/2025
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|139/1975, pronuncia:Corte costituzionale|62/1995, pronuncia:Corte di Cassazione — civile|28228/2026, pronuncia:Corte di Cassazione — civile|29283/2026

@@ -1,7 +1,7 @@
 # Pegno dei beni mobili
 
-- ID: `ist-cc-pegno-dei-beni-mobili` · materia: garanzie del credito · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-pegno-dei-beni-mobili` · materia: garanzie del credito · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2786 c.c., art. 2787 c.c., art. 2788 c.c., art. 2789 c.c..
 
@@ -45,12 +45,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 119,entrato in vigore in epoca successiva) - ha determinato, secondo quanto previsto in via generale dall’art. 2786 cod. civ., lo spossessamento dellasocietà controllante a beneficio della creditrice pignoratizia.1.6.1. — _Corte di Cassazione — civile, sez. 5, n. 26251/2026_ (passaggio letto nel testo integrale della pronuncia)
-- da parte dellabanca del relativo controvalore di euro 311.250, avvenute nel corsodella procedura di concordato preventivo cui era stata ammessa lasocietà, nonché l’efficacia e opponibilità della clausola di estensionedel pegno contenuta nel contratto stipulato il 3 giugno 2013.La questione centrale investe il rapporto tra la disciplina del pegno,l’art. 2787 c.c., la normativa concorsuale e le regole in tema diconcordato preventivo, sullo sfondo della controversa qualificazionegiuridica dell’operazione compiuta dalla banca, qualificata dallaricorrente come escussione del pegno e dalla banca comecompensazione tra opposte posizioni creditorie. — _Corte di Cassazione — civile, sez. 3, n. 29269/2026_ (passaggio letto nel testo integrale della pronuncia)
-- si è costituito in giudizioed ha eccepito: - il difetto della legittimazione (rectius titolarità)della opponente, non risultando dimostrato che la stessa siadivenuta cessionaria del credito insinuato; - che l’atto costitutivodel pegno non ha data certa e non è, quindi, opponibile alfallimento; - che non risulta integrato il requisito richiestodall’art. 2787 c.c., sul rilievo che né l’atto costitutivo né ladocumentazione contabile allegata, peraltro privi di data certa,contengono una sufficiente indicazione del credito garantito.2.1. — _Corte di Cassazione — civile, sez. 1, n. 24674/2026_ (passaggio letto nel testo integrale della pronuncia)
-- za diinteresse della Deutsche Bank che con riguardo al rapporto tra sequestro penale e procedura diespropriazione forzata presso terzi intrapresa dall’istituto bancario sulla scorta della sentenza n.7200/2023 del Tribunale di Milano, provvisoriamente esecutiva, che – riconosciuto l’indebitooggettivo – aveva condannato Dagna Valentina ai sensi dell’art. 2789 cod. civ. alla reintegrazionedella garanzia pignoratizia lesa.1.2. — _Corte di Cassazione — penale, sez. 2, n. 13413/2026_ (passaggio letto nel testo integrale della pronuncia)
-- in relazione agli artt. 2790, 1176, 2795, 1227 cod.civ., con riferimento alla omessa vendita delle azioni privilegiate Unipol che erano in via di deterioramento ed alla violazione da parte della banca del dovere impostogli quale custode delle azioni Unicredit S.p.A. — _Corte di Cassazione — civile, sez. 3, n. 29831/2024_ (passaggio letto nel testo integrale della pronuncia)
-- s.p.a., violato lo specifico obbligo di conservazione dei beni conferiti in pegno, ex art. 2790 cod. civ. (che imponeva loro di trasferire i titoli azionari in oggetto prima della comRita perdita di valore o, quantomeno, di fornire informazioni al titolare delle azioni sull'imminente rischio di insolvenza della FIN.PART., in modo tale da consentirne tempestivamente la vendita), e per non aver eseguito il contratto di pegno secondo buona fede, ex art. — _Corte di Cassazione — civile, sez. 1, n. 6549/2023_ (passaggio letto nel testo integrale della pronuncia)
+- Questa Corte - in una fattispecie assai simile a quella di cui è causa, in cui erano stati pignorati dalla banca titoli quotati nel mercato regolamentato e soggetti ad un forte decremento di valore - con la sentenza n. 12863/2019, ha enunciato il principio di diritto, cui questo Collegio intende dare continuità, secondo cui "viola l'obbligo di buona fede oggettiva nell'esecuzione del contratto e di conservazione della cosa ricevuta ex art. 2790 cod. civ., il creditore garantito che, a fronte di un rischio oggettivo e sensibile di deterioramento del bene in garanzia, non si attiva per procedere all'eventuale liquidazione del medesimo... — _Corte di Cassazione — civile, sez. 1, n. 6549/2023_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -58,7 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 2316/2026, Corte di Cassazione — civile, sez. 3, n. 18496/2024.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 26251/2026, Corte di Cassazione — civile, sez. 3, n. 29269/2026, Corte di Cassazione — civile, sez. 1, n. 24674/2026, Corte di Cassazione — penale, sez. 2, n. 13413/2026, Corte di Cassazione — civile, sez. 3, n. 2316/2026, Corte di Cassazione — civile, sez. 3, n. 29831/2024.
 
 ## Fonti con versione
 - art. 2786 c.c. (Costituzione) — testo vigente, aggiornamento archivio n.d., versione `9bd4b4ea6f8b81ff` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2786
@@ -76,11 +71,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2798 c.c. (Assegnazione della cosa in pagamento) — testo vigente, aggiornamento archivio n.d., versione `f5898374b0c5c1a9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2798
 - art. 2799 c.c. (Indivisibilità del pegno) — testo vigente, aggiornamento archivio n.d., versione `dbb31d70e1038ad0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2799
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
-- Corte di Cassazione — civile, sez. 5, n. 26251/2026 (testo integrale) — versione `a8f4e9c2029782c2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026526251O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29269/2026 (testo integrale) — versione `a34455249aaf1ccb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329269S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 24674/2026 (testo integrale) — versione `c8a2753a80b078c6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026124674O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 2, n. 13413/2026 (testo integrale) — versione `246a2b41338afc86` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026213413S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29831/2024 (testo integrale) — versione `90a839d66fba5a66` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024329831O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 6549/2023 (testo integrale) — versione `a349856b91aac80e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023106549O&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -89,3 +79,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24674/2026, pronuncia:Corte di Cassazione — civile|26251/2026, pronuncia:Corte di Cassazione — civile|29269/2026, pronuncia:Corte di Cassazione — civile|29831/2024, pronuncia:Corte di Cassazione — civile|6549/2023, pronuncia:Corte di Cassazione — penale|13413/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|6549/2023

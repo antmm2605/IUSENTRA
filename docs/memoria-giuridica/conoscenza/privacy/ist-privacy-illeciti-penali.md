@@ -1,7 +1,7 @@
 # Illeciti penali
 
-- ID: `ist-privacy-illeciti-penali` · materia: privacy · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-privacy-illeciti-penali` · materia: privacy · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 167 d.lgs. 196/2003, art. 167-bis d.lgs. 196/2003, art. 167-ter d.lgs. 196/2003, art. 168 d.lgs. 196/2003.
 
@@ -41,16 +41,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 159 del 2011, contestati ai capiA), B), C) e D), unificati nel vincolo della continuazione, e lo aveva condannatoalla pena di anni quattro e mesi otto di reclusione, oltre alle pene accessorie,assolvendolo, invece, dal reato di cui all’art. 167 d.lgs. n. 196 del 2003, contestatoal capo E), perché il fatto non è previsto dalla legge come reato.All'imputato erano contestati, in sintesi: al capo A), il reato di cui all’art. — _Corte di Cassazione — penale, sez. 5, n. 31411/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen.), D (trattamento illecito di dati personali di cui all’art. 167, d.lgs. 196/2003), E (diffamazione aggravata di cui all’art. — _Corte di Cassazione — penale, sez. 5, n. 29683/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 66/2009, Corte di Cassazione — penale, sez. 2, n. 27240/2025, Corte di Cassazione — penale, sez. 3, n. 46188/2023, Corte di Cassazione — civile, sez. L, n. 18168/2023.
+- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 31411/2026, Corte di Cassazione — penale, sez. 5, n. 29683/2025, Corte costituzionale, n. 66/2009, Corte di Cassazione — penale, sez. 2, n. 27240/2025, Corte di Cassazione — penale, sez. 3, n. 46188/2023, Corte di Cassazione — civile, sez. L, n. 18168/2023.
 
 ## Fonti con versione
 - art. 167 d.lgs. 196/2003 (Trattamento illecito di dati) — testo vigente, aggiornamento archivio 21/11/2026, versione `c3295e934886f2ca` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art167
@@ -62,8 +61,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 172 d.lgs. 196/2003 (Pene accessorie) — testo vigente, aggiornamento archivio 21/11/2026, versione `2163a11b23e35631` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art172
 - art. 2947 c.c. (Prescrizione del diritto al risarcimento del danno) — testo vigente, aggiornamento archivio 29/04/2026, versione `f792d4d582c83466` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2947
 - art. 76 d.lgs. 206/2005 (codice del consumo) (Disposizioni specifiche concernenti i contratti relativi a prodotti per le vacanze di lungo termine) — testo vigente, aggiornamento archivio n.d., versione `3a792d49f6f4bed0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art76
-- Corte di Cassazione — penale, sez. 5, n. 31411/2026 (testo integrale) — versione `f99ae54a7f88471a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026531411S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 29683/2025 (testo integrale) — versione `f5f926bfee78921c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025529683S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -71,3 +68,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|66/2009, pronuncia:Corte di Cassazione — penale|11431/2025, pronuncia:Corte di Cassazione — penale|27240/2025, pronuncia:Corte di Cassazione — penale|44012/2023
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2947, norma:dlgs206:76, norma:cc:2934, norma:cc:2946, norma:cpc:9, norma:privacy:140bis, norma:privacy:152
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — penale|29683/2025, pronuncia:Corte di Cassazione — penale|31411/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

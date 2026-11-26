@@ -1,7 +1,7 @@
 # Indebita percezione di erogazioni pubbliche
 
-- ID: `ist-cp-indebita-percezione-di-erogazioni-pubbliche` · materia: penale · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-indebita-percezione-di-erogazioni-pubbliche` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 316-ter c.p..
 
@@ -40,16 +40,16 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Riqualificava, pertanto, i fatti ai sensi dell’art. 316-ter cod. pen. e, rilevatoche ciascun bonus aveva importo non superiore a euro 500 e costituiva una distinta percezione,inferiore alla soglia prevista dal secondo comma della disposizione, revocava il sequestro residuo,disponendo l’immediata restituzione della somma.2. — _Corte di Cassazione — penale, sez. 2, n. 40427/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen.) e l'indebita percezione di erogazioni a danno dello Stato (art. 316-ter cod. pen.): reati in rapporto ai quali l'accesso al rito alternativo non incontra analoghi ostacoli; che risulterebbe violato, altresì, l'art. — _Corte costituzionale, n. 102/2017_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 39860/2026, Corte di Cassazione — penale, sez. 6, n. 39881/2026, Corte costituzionale, n. 35/2026, Corte costituzionale, n. 136/2008.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 40427/2026, Corte di Cassazione — penale, sez. 6, n. 39860/2026, Corte di Cassazione — penale, sez. 6, n. 39881/2026, Corte costituzionale, n. 102/2017, Corte costituzionale, n. 136/2008.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 35/2026.
 
 ## Fonti con versione
 - art. 316-ter c.p. (Indebita percezione di erogazioni pubbliche) — testo vigente, aggiornamento archivio n.d., versione `9a2235f389722157` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art316ter
@@ -58,8 +58,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 33-bis c.p.p. (Attribuzioni del tribunale in composizione collegiale) — testo vigente, aggiornamento archivio n.d., versione `04b875a9eb484889` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33bis
-- Corte di Cassazione — penale, sez. 2, n. 40427/2026 (testo integrale) — versione `30c77941a0c262f5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026240427S&rows=1&wt=json
-- Corte costituzionale, n. 102/2017 (testo integrale) — versione `cc1:12d7b46b3da1` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/102
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -67,3 +65,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39881/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33bis, norma:cpp:50, norma:cpp:4, norma:cpp:6
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|102/2017, pronuncia:Corte di Cassazione — penale|40427/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

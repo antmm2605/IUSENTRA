@@ -1,7 +1,7 @@
 # Affitto: disposizioni generali (c.c., artt. 1615-1627)
 
-- ID: `ist-cc-affitto-disposizioni-generali` · materia: locazioni · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-affitto-disposizioni-generali` · materia: locazioni · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1615 c.c., art. 1616 c.c., art. 1617 c.c., art. 1618 c.c..
 
@@ -45,15 +45,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- possa rientrare anche l’affitto agrario, tuttavia privodi effetti dispositivi in senso stretto, dando esso soltanto luogo ad un rapportoobbligatorio di carattere personale; inoltre, la Corte toscana non avrebbeconsiderato che l’affitto, ai sensi dell’art. 1615 c.c., obbliga l’affittuario atenere la res che ne è oggetto in piena conformità alla sua destinazione, sicchénon può affermarsi lapidariamente che un compendio libero abbia maggioreappetibilità di uno occupato; ancora, la Corte avrebbe contraddittoriamenterapportato il pregiudizio alla scadenza del quindicennio successivo al rinnovo(quindi, al 2032), b — _Corte di Cassazione — civile, sez. 3, n. 25966/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 5406/2026.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 25966/2026, Corte di Cassazione — civile, sez. 3, n. 5406/2026.
 
 ## Fonti con versione
 - art. 1615 c.c. (Gestione e godimento della cosa produttiva) — testo vigente, aggiornamento archivio n.d., versione `1340f5fc63e466dc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1615
@@ -71,7 +71,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1627 c.c. (Morte dell'affittuario) — testo vigente, aggiornamento archivio n.d., versione `e02f25abeaaacc6d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1627
 - art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
-- Corte di Cassazione — civile, sez. 3, n. 25966/2026 (testo integrale) — versione `e469f86a28e96c87` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325966O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -79,3 +78,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:21, norma:cpc:409, norma:cpc:447bis
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Affitto: disposizioni generali» → «Affitto: disposizioni generali (c.c., artt. 1615-1627)»); ID invariato
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25966/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

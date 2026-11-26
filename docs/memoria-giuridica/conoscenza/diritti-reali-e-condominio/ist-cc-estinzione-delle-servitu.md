@@ -1,7 +1,7 @@
 # Estinzione delle servitù
 
-- ID: `ist-cc-estinzione-delle-servitu` · materia: diritti reali e condominio · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-estinzione-delle-servitu` · materia: diritti reali e condominio · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1072 c.c., art. 1073 c.c., art. 1074 c.c., art. 1075 c.c..
 
@@ -41,23 +41,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- L'art. 1075 cod. civ. stabilisce, infatti che la servitù esercitata in modo da trarne un'utilità minore di quella indicata dal titolo si conserva per intero, sicché, come gi affermato da questa Corte, l'uso parziale della servitù, anche se protratto nel tempo, non vale a ridurne il contenuto nei limiti della minore utilità rispetto a quella consentita dal titolo, in qu — _Corte di Cassazione — civile, sez. 2, n. 25630/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- di utilizzarla, per tutto il percorso e in tutte le direzioni, spetta a tutti i comunisti, senza che rilevi la circostanza, che una porzione di detta strada (nella specie, quella finale) sia divenuta, per ambedue i lati che vi si affacciano, di proprietà di un unico frontista, non trovando applicazione l'istituto dell'estinzione per confusione ex art. 1072 cod. civ., che ha ad oggetto solo il diritto di servitù»: (così appunto Sez. — _Corte di Cassazione — civile, sez. 2, n. 16218/2023_ (passaggio letto nel testo integrale della pronuncia)
-- Pertanto, non vi è più interesse alla prosecuzione del giudizio, tenuto conto che con l’esecuzione del preliminare di compravendita la chiesta servitù, ove riconosciuta, si estinguerebbe per confusione (art. 1072 c.c.). — _Corte di Cassazione — civile, sez. 2, n. 8434/2023_ (passaggio letto nel testo integrale della pronuncia)
-- za dell'onere di riattivazione del dirittosuccessivamente ad un evento che lo abbia violato e assume rilievo soltanto ove perduri per un periodo di oltre venti anni, comportandol'estinzione della servitù per prescrizione ex art. 1073 c.c. Pertanto,intendendosi convenzionalmente costituita una servitus altius nontollendi a carico del piano superiore, il mancato uso dello jusprohibendi da parte dei restanti condomini per un periodo di oltreventi anni comporta l'estinzione della servitù per prescrizione, ma neilimiti segnati dalla dimensione della costruzione di altezza superioreesegu — _Corte di Cassazione — civile, sez. 2, n. 11403/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1074 c.c., per avere il giudice di rinvio dichiarato l’estinzione dellaservitù per impossibilità di fatto, pur non essendo decorso il termine diprescrizione di cui al precedente art. 1073 c.c..Il terzo motivo è infondato perché non tiene conto che comunque si èrealizzato l’effetto legale dell’estinzione della servitù a seguito deltrasferimento del luogo di esercizio disposto con la pronuncia, estinzionedestinata a consolidarsi con il giudicato, per la quale non è invocabile ilnon uso ventennale ai sensi dell’art. — _Corte di Cassazione — civile, sez. 2, n. 9247/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3) c.p.c., la violazione e falsa applicazionedell’art. 1074 c.c., per avere il giudice di rinvio dichiarato l’estinzione dellaservitù per impossibilità di fatto, pur non essendo decorso il termine diprescrizione di cui al precedente art. — _Corte di Cassazione — civile, sez. 2, n. 9247/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 17651/2026, Corte di Cassazione — civile, sez. 2, n. 12548/2026, Corte di Cassazione — civile, sez. 2, n. 28230/2026, Corte di Cassazione — civile, sez. 2, n. 21313/2024.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 16825/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 16218/2023, Corte di Cassazione — civile, sez. 2, n. 8434/2023, Corte di Cassazione — civile, sez. 2, n. 16825/2026, Corte di Cassazione — civile, sez. 2, n. 11403/2026, Corte di Cassazione — civile, sez. 2, n. 9247/2026, Corte di Cassazione — civile, sez. 2, n. 17651/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -68,11 +63,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 1076 c.c. (Esercizio della servitù non conforme al titolo o al possesso) — testo vigente, aggiornamento archivio n.d., versione `fb1bc9444c3c017f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1076
 - art. 1077 c.c. (Servitù costituite sul fondo enfiteutico) — testo vigente, aggiornamento archivio n.d., versione `200e991585893f3d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1077
 - art. 1078 c.c. (Servitù costituite a favore del fondo enfiteutico, dotale o in usufrutto) — testo vigente, aggiornamento archivio n.d., versione `c3d58ed14301da76` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1078
-- Corte di Cassazione — civile, sez. 2, n. 25630/2024 (testo integrale) — versione `a050a97fc2610434` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024225630O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 16218/2023 (testo integrale) — versione `fd268d0027486551` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023216218S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 8434/2023 (testo integrale) — versione `8cda8a84cea68854` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023208434O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 11403/2026 (testo integrale) — versione `cf439f122bbb0faf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026211403S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 9247/2026 (testo integrale) — versione `9226727dc3b04e52` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026209247O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -80,3 +70,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|21313/2024
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11403/2026, pronuncia:Corte di Cassazione — civile|16218/2023, pronuncia:Corte di Cassazione — civile|8434/2023, pronuncia:Corte di Cassazione — civile|9247/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25630/2024

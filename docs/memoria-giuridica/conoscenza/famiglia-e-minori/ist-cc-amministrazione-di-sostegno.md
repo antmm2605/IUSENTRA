@@ -1,7 +1,7 @@
 # Amministrazione di sostegno
 
-- ID: `ist-cc-amministrazione-di-sostegno` · materia: famiglia e minori · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-amministrazione-di-sostegno` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 404 c.c., art. 405 c.c., art. 406 c.c., art. 407 c.c..
 
@@ -47,24 +47,19 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- civ.), può essere chiamato a prendere gli opportuni provvedimenti - su ricorso del beneficiario, del pubblico ministero o degli altri soggetti di cui all'art. 406 cod. civ. - in caso di contrasto, di scelte o di atti dannosi ovvero di negligenza dell'amministratore nel perseguire l'interesse o nel soddisfare i bisogni o le richieste della persona disabile (art. — _Corte costituzionale, n. 144/2019_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Va peraltro evidenziato che l'art. 404 cod. civ., nel disciplinare l'amministrazione di sostegno, stabilisce che “la persona che, per effetto di una infermità ovvero di una menomazione fisica o psichica, si trova nella impossibilità, anche parziale o temporanea, di provvedere ai propri interessi, può essere assistita da un amministratore di sostegno, nominato dal giudice tutelare”; il presuppost — _Corte di Cassazione — penale, sez. 2, n. 37940/2025_ (passaggio letto nel testo integrale della pronuncia)
-- ll’incarico e degli atti che l’amministratore di sostegno può compiere in nomee per conto del beneficiario (art.405, quarto comma, n.3, c.c.), siadegli atti che il beneficiario può compiere solo con l’assistenzadell’amministratore di sostegno (art.405, quarto comma, n.4, c.c.).Alla disciplina dell’istituto prevista dall’art.404 c.c. e ss. — _Corte di Cassazione — civile, sez. 1, n. 30177/2025_ (passaggio letto nel testo integrale della pronuncia)
-- I rimedi successivi sono, dunque, correlati al compimento di specifici atti; e tuttavia l'incapacità di intendere o di volere è nozione estremamente lata, che potrebbe riguardare non solo una condizione transitoria del soggetto, presente al momento dell'atto, ma potrebbe essere anche indice di uno stato di infermità (artt. 404, 414 e 415 cod. civ.) o di una «menomazione fisica o psichica» (art. — _Corte costituzionale, n. 168/2023_ (passaggio letto nel testo integrale della pronuncia)
-- el codice civile, accanto ai tradizionali istituti dell'interdizione e dell'inabilitazione, l'innovativo istituto della amministrazione di sostegno, a vantaggio della «persona che, per effetto di una infermità ovvero di una menomazione fisica o psichica, si trova nella impossibilità, anche parziale o temporanea, di provvedere ai propri interessi» (art. 404 cod. civ.), sono sorte alcune difficoltà di coordinamento con la preesistente disciplina codicistica. — _Corte costituzionale, n. 114/2019_ (passaggio letto nel testo integrale della pronuncia)
-- senza delle disposizionianticipate di trattamento (DAT) di cui all'articolo 4, o ilrappresentante legale della persona minore rifiuti le cure propostee il medico ritenga invece che queste siano appropriate enecessarie, la decisione è rimessa al giudice tutelare su ricorso delrappresentante legale della persona interessata o dei soggetti di cuiagli articoli 406 e seguenti del codice civile o del medico o delrappresentante legale della struttura sanitaria».Si tratta quindi di una procedura in esito alla quale si adottaun provvedimento che incide sul diritto personalissimo alla sceltadei trattamenti sanitari e sul diritto -dovere dei genitori dirappresentare il minore anche nelle scelte attinenti alle cure.2.4.- Come si rende evidente — _Corte di Cassazione — civile, sez. 1, n. 2549/2025_ (passaggio letto nel testo integrale della pronuncia)
-- lismo” (evocato nelle memorie del pubblico ministero) tra amministrazione di sostegno e la “dichiarazione di fallimento (ora liquidazione giudiziale)” stante “la logica peculiare del processo fallimentare”, osserva che gli interrogativi oggetto del rinvio pregiudiziale non troverebbe una risposta dirimente neppure nel disposto del comma terzo dell’art. 407 c.c., là dove si prevede che il giudice tutelare “in caso di mancata comparizione provvede comunque sul ricorso”. — _Corte di Cassazione — civile, sez. U, n. 31403/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 27406/2024, Corte costituzionale, n. 57/1970, Corte costituzionale, n. 262/2016, Corte costituzionale, n. 150/1977, Corte costituzionale, n. 66/1977.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 111/2025.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 37940/2025, Corte di Cassazione — civile, sez. 1, n. 30177/2025, Corte costituzionale, n. 111/2025, Corte costituzionale, n. 168/2023, Corte costituzionale, n. 114/2019, Corte di Cassazione — civile, sez. 1, n. 2549/2025.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 57/1970.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -79,13 +74,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 411 c.c. (Norme applicabili all'amministrazione di sostegno) — testo vigente, aggiornamento archivio n.d., versione `6f1c68d9e6fe1b7c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art411
 - art. 412 c.c. (Atti compiuti dal beneficiario o dall'amministratore di sostegno in violazione di norme di legge o delle disposizioni del giudice) — testo vigente, aggiornamento archivio n.d., versione `1e0d1c89e2d81f0e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art412
 - art. 413 c.c. (Revoca dell'amministrazione di sostegno) — testo vigente, aggiornamento archivio n.d., versione `91ceac301750b33f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art413
-- Corte costituzionale, n. 144/2019 (testo integrale) — versione `cc1:877ab79c320a` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/144
-- Corte di Cassazione — penale, sez. 2, n. 37940/2025 (testo integrale) — versione `31f78e2e0c43aadc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025237940S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 30177/2025 (testo integrale) — versione `38b39d96aecfc845` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025130177O&rows=1&wt=json
-- Corte costituzionale, n. 168/2023 (testo integrale) — versione `cc1:e37726899f17` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/168
-- Corte costituzionale, n. 114/2019 (testo integrale) — versione `cc1:c62a7084b780` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/114
-- Corte di Cassazione — civile, sez. 1, n. 2549/2025 (testo integrale) — versione `eecae788fd3f150e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025102549O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. U, n. 31403/2025 (testo integrale) — versione `8a4bb59e4904e4e0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025U31403D&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -93,3 +81,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|31403/2025, pronuncia:Corte di Cassazione — civile|27406/2024
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|114/2019, pronuncia:Corte costituzionale|168/2023, pronuncia:Corte di Cassazione — civile|2549/2025, pronuncia:Corte di Cassazione — civile|30177/2025, pronuncia:Corte di Cassazione — civile|31403/2025, pronuncia:Corte di Cassazione — penale|37940/2025
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|144/2019

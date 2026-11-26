@@ -1,7 +1,7 @@
 # Ricorso avverso il silenzio della PA
 
-- ID: `ist-silenzio` · materia: amministrativo · revisione 8 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-silenzio` · materia: amministrativo · revisione 10 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso al TAR avverso il silenzio, per l'accertamento dell'obbligo di provvedere.
 
@@ -43,30 +43,19 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- ente ad adottare un provvedimento espresso, senza possibilità per il giudice amministrativo sia di indicarne il contenuto, pena la sostituzione del giudice all’amministrazione nell’esercizio della funzione di amministrazione attiva, sia di esaminare nel merito la fondatezza delle pretese sostanziali sottese all’istanza se non in casi previsti dall’art. 31 c.p.a. Compito principale del giudice del “silenzio” è la verifica (rispetto al contenuto sostanziale del rapporto tra le parti) della inerzia mantenuta dalla pubblica amministrazione, che dovrà ritenersi insussistente a fronte di una risposta dell’amministrazione che non sia meramente soprassessoria. In altri termini, il giudice del silenzio non può spi — _CdS GIURISDIZIONALE - ROMA, sentenza n. 6299/2026_ (passaggio letto nel testo integrale della pronuncia)
-- – Il ricorso in primo grado della Tinaia s.n.c., proposto ai sensi dell’art. 117 cod. proc. amm., chiede, come premesso, l’annullamento del silenzio serbato dal Comune di Forio sull’istanza/diffida del 28 ottobre 2025, originato da pregresse domande, in data 23 giugno e 13 agosto 2025, finalizzate all’ostensione documentale relativa all’esercizio commerciale “Jack all’Epomeo” rimaste inevase, oltre che da un’istanza del luglio 2023 recante la — _CdS GIURISDIZIONALE - ROMA, sentenza n. 6774/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Né avrebbe potuto essere altrimenti, stante che l’avvenuta impugnativa dello stesso con motivi aggiunti ha inevitabilmente determinato la definizione del giudizio avverso il silenzio e la prosecuzione del nuovo giudizio instaurato con la proposizione di motivi aggiunti, ai sensi dell’art. 117, comma 5, c.p.a.,, ed attesa inoltre la constatata verifica di un evento impeditivo (il provvedimento espresso) che determina tipicamente il venir meno di una condizione dell’azione (l’interesse ad agire nel giudizio avverso il silenzio). 10. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 6541/2026_ (passaggio letto nel testo integrale della pronuncia)
-- “ Decorsi i termini per la conclusione del procedimento amministrativo e negli altri casi previsti dalla legge, chi vi ha interesse può chiedere l’accertamento dell’obbligo dell’amministrazione di provvedere ” (la disciplina del rito è contenuta nell’art. 117 c.p.a.). Tipicamente la posizione differenziata si acquisisce, nei procedimenti a istanza di parte, con la presentazione di quest’ultima da parte del soggetto indicato nella fattispecie legale, volta a ottenere l’adozione di un provvedimento amministrativo il cui rilascio rientra fra i poteri (e doveri) intestati dall’ordinamento al soggetto pubblico al — _CdS GIURISDIZIONALE - ROMA, sentenza n. 6205/2026_ (passaggio letto nel testo integrale della pronuncia)
-- bito della cornice legislativa, i mezzi di azione ritenuti più appropriati, di ponderare i molteplici interessi pubblici e privati coinvolti dalla decisione amministrativa, di legare insieme in un disegno unitario differenti atti e provvedimenti, e di assicurare l'efficienza, operando in un orizzonte temporale ben preciso (il tempo, a partire dall'art. 2 della legge n. 241 del 1990, non è più una variabile indipendente dell'agire amministrativo). — _Corte costituzionale, n. 132/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Il motivo è infondato, poiché con riferimento al lamentato mancato rispetto del termine massimo di 180 giorni per la conclusione del procedimento di verifica, previsto dall’articolo 10 del decreto del Ministro dello sviluppo economico del 31 gennaio 2014, nella parte in cui richiama l’art. 2 della legge 7 agosto 1990, n. 241, « è dirimente osservare che la perentorietà del termine non è sancita né dall'art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 6820/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «silenzio»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Questioni interpretative.
-- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 10074/2025, Corte costituzionale, n. 153/2020, Corte costituzionale, n. 45/2019, CdS GIURISDIZIONALE - ROMA, sentenza n. 6334/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6271/2026, Corte di Cassazione — civile, sez. 3, n. 29421/2026.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 18 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): CdS GIURISDIZIONALE - ROMA, sentenza n. 6334/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6299/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6271/2026, Corte di Cassazione — civile, sez. 1, n. 10074/2025, Corte costituzionale, n. 153/2020, Corte costituzionale, n. 45/2019.
 
 ## Fonti con versione
 - art. 117 c.p.a. (Ricorsi avverso il silenzio) — testo vigente, aggiornamento archivio 12/12/2025, versione `dc80bdd430b87b9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art117
 - art. 31 c.p.a. (Azione avverso il silenzio e declaratoria di nullità) — testo vigente, aggiornamento archivio 12/12/2025, versione `e524ff92f123c5ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art31
 - art. 2 l. 241/1990 (Conclusione del procedimento) — testo vigente, aggiornamento archivio n.d., versione `564f700a143de7d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art2
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 6299/2026 (testo integrale) — versione `9f36778e73bb3406` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202508299&nomeFile=202606299_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 6774/2026 (testo integrale) — versione `5b2904f26c64349a` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202603434&nomeFile=202606774_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 6541/2026 (testo integrale) — versione `9df43a17859f3b94` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202501392&nomeFile=202606541_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 6205/2026 (testo integrale) — versione `1239bea2dda8ddad` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202603378&nomeFile=202606205_11.html&subDir=Provvedimenti
-- Corte costituzionale, n. 132/2024 (testo integrale) — versione `cc1:06f8f40c731c` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/132
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 6820/2026 (testo integrale) — versione `7b9edbab0fbdd600` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202506908&nomeFile=202606820_11.html&subDir=Provvedimenti
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -77,3 +66,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 12:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202606205/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606541/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606774/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606820/2026, pronuncia:Corte costituzionale|132/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202606271/2026, pronuncia:Corte costituzionale|153/2020, pronuncia:Corte costituzionale|45/2019, pronuncia:Cor
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 13:20 · fonti cambiate: norma:cpa:7
+- r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202606205/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606299/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606541/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606774/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606820/2026, pronuncia:Corte costituzionale|132/2024
+- r10 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

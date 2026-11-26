@@ -1,7 +1,7 @@
 # Giudizio immediato
 
-- ID: `ist-cpp-giudizio-immediato` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-giudizio-immediato` · materia: procedura penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 453 c.p.p., art. 454 c.p.p., art. 455 c.p.p., art. 456 c.p.p..
 
@@ -50,24 +50,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- Questa Corte ha costantemente affermato che avverso il decreto, emesso ai sensi dell'art. 455 cod. proc. pen., con il quale il giudice per le indagini preliminari rigetta la richiesta del pubblico ministero di giudizio immediato, non è prevista alcuna forma di impugnazione; pertanto, atteso il principio di tassatività dei mezzi di impugnazione fissato dall'art. — _Corte di Cassazione — penale, sez. 2, n. 6203/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- giudizio “immediato cautelare”.La Corte di merito sarebbe incorsa in una violazione della previsione di cuiall'articolo 453 cod. proc. pen.; tale circostanza determinerebbe la nullità delprocedimento, da intendersi assoluta ai sensi dell'articolo 178, comma 1, lett. — _Corte di Cassazione — penale, sez. 4, n. 22812/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ‘custodiale’, ex art. 453, comma 1-bis, cod.proc. pen., rilevando anche, però, che dagli atti di indagine emergeva l’evidenzadella prova (requisito, questo, previsto dal precedente comma per l’immediato c.d.‘ordinario’).7. — _Corte di Cassazione — penale, sez. 6, n. 16229/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen.), richiesta di giudizio immediato (art. 453 cod. proc. pen.), richiesta di decreto penale di condanna (art. — _Corte di Cassazione — civile, sez. 5, n. 5764/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Peraltro, «[n]el caso in cui il minore non intenda accedere al percorso di reinserimento e rieducazione o lo interrompa senza giustificato motivo, il giudice restituisce gli atti al pubblico ministero, che può procedere con richiesta di giudizio immediato anche fuori dei casi previsti dall'articolo 453 del codice di procedura penale» (art. — _Corte costituzionale, n. 23/2025_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 453 del codice di procedura penale, promosso, nell'ambito di un procedimento penale, con ordinanza del Tribunale di La Spezia in data 8 giugno 2001, iscritta al n. — _Corte costituzionale, n. 203/2002_ (passaggio letto nel testo integrale della pronuncia)
-- Ma accanto a ciò, un ulteriore requisito - di essenziale rilievo ai fini che qui interessano - è previsto per l'emissione del decreto di giudizio immediato, giacché prima della formulazione della relativa richiesta è necessario - a norma dell'art. 453 del codice di procedura penale - che la persona sottoposta alle indagini sia stata interrogata "sui fatti dai quali emerge l'evidenza della prova", ovvero abbia omesso di comparire senza addurre un legittimo impedimento a seguito di invito a presentarsi emesso con l'osservanza delle forme indicate nell'art. — _Corte costituzionale, n. 122/1997_ (passaggio letto nel testo integrale della pronuncia)
+- Inoltre, ha evidenziato come l'art.456, comma 3, cod. proc. pen. non preveda la notifica del decreto dispositivo del giudizio immediato al difensore dell'imputato essendo sufficiente, anche ai fini dell'esercizio dell'opzione di riti alternativi, che notifica sia eseguita nei confronti dell'imputato, mentre al difensore è dovuto il solo avviso di udienza, conformemente alla giurisprudenza di legittimità correttamente richiamata (Sez. 3, n. 24257 del 27/05/2010, Eze, Rv. 247701 - 01; Sez. 6, n. 24321 del 22/03/2023, Addis, Rv. 284877 - 01). — _Corte di Cassazione — penale, sez. 4, n. 27994/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 12/2026, Corte di Cassazione — penale, sez. 5, n. 30770/2026, Corte costituzionale, n. 127/2021, Corte di Cassazione — penale, sez. 3, n. 14862/2026, Corte di Cassazione — penale, sez. 6, n. 39514/2026.
-- 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — penale, sez. 1, n. 18178/2026, Corte costituzionale, n. 127/2021.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 28 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 4, n. 22812/2026, Corte di Cassazione — penale, sez. 6, n. 16229/2026, Corte di Cassazione — civile, sez. 5, n. 5764/2026, Corte costituzionale, n. 23/2025, Corte costituzionale, n. 203/2002, Corte costituzionale, n. 122/1997.
 
 ## Fonti con versione
 - art. 453 c.p.p. (Casi e modi di giudizio immediato) — testo vigente, aggiornamento archivio n.d., versione `b857c88650fc0ed4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art453
@@ -77,16 +71,12 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 457 c.p.p. (Trasmissione degli atti) — testo vigente, aggiornamento archivio n.d., versione `f939ca09ad00b403` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art457
 - art. 458 c.p.p. (Richiesta di giudizio abbreviato) — testo vigente, aggiornamento archivio n.d., versione `066b96c1e8dd6643` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art458
 - art. 458-bis c.p.p. (Richiesta di applicazione della pena) — testo vigente, aggiornamento archivio n.d., versione `5d439c0dc4966ed2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art458bis
-- Corte di Cassazione — penale, sez. 2, n. 6203/2026 (testo integrale) — versione `031371c48c5fbce7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026206203S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 4, n. 22812/2026 (testo integrale) — versione `28fffb1ec7ac6f82` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026422812S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 6, n. 16229/2026 (testo integrale) — versione `5188d154f6346b6d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026616229S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 5764/2026 (testo integrale) — versione `cf9c67ee2f40c1fa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026505764O&rows=1&wt=json
-- Corte costituzionale, n. 23/2025 (testo integrale) — versione `cc1:57b733cb068b` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/23
-- Corte costituzionale, n. 203/2002 (testo integrale) — versione `cc1:13b1cbaa314d` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/203
-- Corte costituzionale, n. 122/1997 (testo integrale) — versione `cc1:4012b48b25e9` — https://www.cortecostituzionale.it/scheda-pronuncia/1997/122
+- Corte di Cassazione — penale, sez. 4, n. 27994/2026 (testo integrale) — versione `30b679d0198e9f82` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026427994S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|122/1997, pronuncia:Corte costituzionale|203/2002, pronuncia:Corte costituzionale|23/2025, pronuncia:Corte di Cassazione — civile|5764/2026, pronuncia:Corte di Cassazione — penale|16229/2026, pronuncia:Corte di Cassazione — penale|22812/2026
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|27994/2026, pronuncia:Corte di Cassazione — penale|6203/2026

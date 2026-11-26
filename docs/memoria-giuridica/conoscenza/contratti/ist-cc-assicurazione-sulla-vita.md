@@ -1,7 +1,7 @@
 # Assicurazione sulla vita
 
-- ID: `ist-cc-assicurazione-sulla-vita` · materia: contratti · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-assicurazione-sulla-vita` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1919 c.c., art. 1920 c.c., art. 1921 c.c., art. 1922 c.c..
 
@@ -46,23 +46,19 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- e dei principi di diritto in tema di interpretazione deltestamento.Le ricorrenti muovono dal presupposto che, secondo quantoaffermato dalle Sezioni Unite di questa Corte, “la designazione delbeneficiario dei vantaggi di un’assicurazione sulla vita”, quale chesia la forma prescelta fra quelle previste dell’art. 1920, comma 2,cod. civ., si pone come “atto inter vivos con effetti post mortem,da cui discende l’effetto dell’immediato acquisto di un dirittoproprio ai vantaggi dell’assicurazione”, essendosi, inoltre,precisato che “la generica individuazione quali beneficiari degli«eredi (legittimi e/o testamentari)» ne comporta l’identificazionesoggettiva con coloro che, al momento d — _Corte di Cassazione — civile, sez. 3, n. 10382/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- ric.te).Ne consegue che, quale logico corollario di quanto precede, le sole parti delcontratto assicurativo in questione non possono che essere la banca el’assicuratrice, non anche la Pellegrino: e tanto spiega perché questa harilasciato l’autorizzazione alla stipula dell’assicurazione per il caso della propriamorte ai sensi dell’art. 1919, comma 2, c.c., essendo intuitivo che non occorreautorizzare chicchessia qualora si intenda assicurare la propria vitadirettamente, ai sensi del primo comma della citata disposizione.In definitiva, la Pellegrino – anche e proprio in forza dell’autorizzazione ut supraresa – non può che essere soggetto terzo rispetto al contratto assicurativo, incui (a scanso di e — _Corte di Cassazione — civile, sez. 3, n. 22135/2026_ (passaggio letto nel testo integrale della pronuncia)
-- escludendo che la rete di protezione, da azioni esecutive o cautelari, che detta norma appresta al credito dell'assicurato, per le somme dovutegli dall'assicuratore in base al contratto di assicurazione sulla vita di cui all'art. 1919 cod. civ., si dissolva a fronte di esecuzione concorsuale e che, nel quadro di bilanciamento degli opposti interessi, potesse risolversi privilegiando quello dei creditori. — _Corte di Cassazione — penale, sez. 6, n. 34306/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 2081 del 22 settembre 2022, riformò integralmente la decisione di primo grado; −p er quanto qui rileva, il giudice d ’ appello affermò che la polizza stipulata dalla banca era riconducibile allo schema dell’assicurazione sulla vita a favore del terzo ex art. 1920 c.c. e attribuiva agli eredi il diritto di riscuotere l’indennizzo e, inoltre, che il cosiddetto «abbuono» del debito residuo del mutuo trovava specifica giustificazione nel regolamento aziendale; poiché entrambe le provvidenze, tra loro distinte, ancorché rientranti nell’ambito di vari benefits riconosciuti ai dipendenti, trovav ano giustificazione ne — _Corte di Cassazione — civile, sez. 3, n. 5303/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ.), finanche tramite testamento (art. 1920 cod. civ.), salvo che l'evento si sia verificato o l'assicurato abbia rinunciato per iscritto alla revoca e il beneficiario abbia dichiarato di voler profittare del beneficio (così il citato art. — _Corte costituzionale, n. 32/2024_ (passaggio letto nel testo integrale della pronuncia)
-- 2 della Costituzione, in quanto le disposizioni in esame sarebbero lesive dei principi basilari sulla libertà dei diritti dell'uomo ed in quanto impongono contributi per persone non determinate, violando così anche il disposto dell'art. 1920 del Codice civile. — _Corte costituzionale, n. 65/1962_ (passaggio letto nel testo integrale della pronuncia)
-- o una revoca implicita dell’originaria designazione a favore di tutti gli eredi testamentari”, e ciò perché, qualora l’indicazione dovesse essere ricostruita in questi secondi termini, “si tratterebbe di revoca effettuata nel rispetto dei requisiti formali e temporali previsti dall’art. 1921 cod. civ.”. — _Corte di Cassazione — civile, sez. 3, n. 25121/2025_ (passaggio letto nel testo integrale della pronuncia)
+- In definitiva, la controversia va risolta in applicazione delseguente principio di diritto: “In tema di assicurazione sulla vita,la designazione del beneficiario dei relativi vantaggi, quale che siala forma prescelta fra quelle previste dal secondo comma dell’art.1920 cod. civ., si pone alla stregua di «atto inter vivos con effettipost mortem», sicché l’individuazione quali beneficiari degli«eredi testamentari o, in mancanza, gli eredi legittimi» necomporta l’identificazione soggettiva con coloro che, al momentodella morte dello stipulante, rivestano o meno tale qualità in forzadel titolo della astratta delazione ereditaria prescelto dalmedesimo contraente. — _Corte di Cassazione — civile, sez. 3, n. 10382/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Le Sezioni Unite evidenziavano la percezione, in termini di diritto vivente, ontologicamente inteso, della dimensione evolutivamente assunta, nell'attuale contesto economico sociale, dall'assicurazione sulla vita (che in ragione, appunto, della sua funzione previdenziale, il "divieto" sub art. 1923 cod. civ. è volto a presidiare), quale forma di assicurazione privata (pur nelle possibili sue varie modulazioni negoziali) maggiormente affine agli istituti di previdenza elaborati dalle assicurazioni sociali e "che - osservava la sentenza 8271 cit.- proprio in ragione di ciò, tende ora porsi, come osservato da attenta dottrina, come "Terzo Pilastro" della previdenza, in una congiuntura, quale quella attuale, caratterizzata dalle crescenti difficoltà dello Stato sociale che, sull'apporto integrativo della assicurazione privata deve necessariamente contare". — _Corte di Cassazione — penale, sez. 6, n. 34306/2025_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 16/1963, Corte di Cassazione — penale, sez. 2, n. 5686/2026, Corte di Cassazione — penale, sez. 6, n. 34306/2025, Corte di Cassazione — civile, sez. 1, n. 12844/2025.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 22135/2026, Corte di Cassazione — penale, sez. 6, n. 34306/2025, Corte di Cassazione — civile, sez. 3, n. 5303/2026, Corte costituzionale, n. 32/2024, Corte costituzionale, n. 16/1963, Corte costituzionale, n. 65/1962.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -77,12 +73,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 1927 c.c. (Suicidio dell'assicurato) — testo vigente, aggiornamento archivio n.d., versione `b6cfcbcceb408a3c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1927
 - art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
 - Corte di Cassazione — civile, sez. 3, n. 10382/2026 (testo integrale) — versione `b90b108b65c35e6f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026310382S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 22135/2026 (testo integrale) — versione `b9c4e5b144297603` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026322135O&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 6, n. 34306/2025 (testo integrale) — versione `dd5c28aae9c172ff` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025634306S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 5303/2026 (testo integrale) — versione `1d7beb71cfc49f95` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026305303O&rows=1&wt=json
-- Corte costituzionale, n. 32/2024 (testo integrale) — versione `cc1:08ca6dab3591` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/32
-- Corte costituzionale, n. 65/1962 (testo integrale) — versione `cc1:f581ea0de313` — https://www.cortecostituzionale.it/scheda-pronuncia/1962/65
-- Corte di Cassazione — civile, sez. 3, n. 25121/2025 (testo integrale) — versione `673af1336b4016cf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025325121S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -90,3 +81,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:442, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|32/2024, pronuncia:Corte costituzionale|65/1962, pronuncia:Corte di Cassazione — civile|25121/2025, pronuncia:Corte di Cassazione — civile|5303/2026, pronuncia:Corte di Cassazione — penale|34306/2025
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|34306/2025, pronuncia:Corte di Cassazione — civile|22135/2026

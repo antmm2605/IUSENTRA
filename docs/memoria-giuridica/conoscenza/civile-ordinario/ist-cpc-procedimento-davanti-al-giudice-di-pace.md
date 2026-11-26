@@ -1,7 +1,7 @@
 # Procedimento davanti al giudice di pace
 
-- ID: `ist-cpc-procedimento-davanti-al-giudice-di-pace` · materia: civile ordinario · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-procedimento-davanti-al-giudice-di-pace` · materia: civile ordinario · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 311 c.p.c., art. 313 c.p.c., art. 316 c.p.c., art. 317 c.p.c..
 
@@ -42,12 +42,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 149 del 2022),che la decisione della causa in tali processi avvenga a seguito di discussioneorale, tale istanza non è incompatibile strutturalmente con il rito davanti algiudice di pace, alla stregua dell'art. 311 c.p.c., e riveste comunquefunzione acceleratoria in riferimento alle modalità di discussione dellacausa, redazione della sentenza e pubblicazione della stessa.Com’è noto, l’art. — _Corte di Cassazione — civile, sez. 2, n. 15095/2026_ (passaggio letto nel testo integrale della pronuncia)
-- - ai procedimenti dinanzi al tribunale in composizione monocratica e, quindi, di riflesso, ai sensi dell'art. 311 cod.proc.civ., ai procedimenti dinanzi al giudice onorario, debbono ritenersi soggette alla stessa forma. — _Corte di Cassazione — civile, sez. 3, n. 28660/2025_ (passaggio letto nel testo integrale della pronuncia)
-- formativa (o sostitutiva), non correttiva (o integrativa), fondata su un giudizio di tipo intuitivo, con osservanza, peraltro, ai sensi dell'art. 311 cod. proc. civ., delle norme processuali, nonché di quelle in cui la regola del giudizio è contenuta in una norma di procedura che rinvia ad una norma sostanziale. — _Corte costituzionale, n. 206/2004_ (passaggio letto nel testo integrale della pronuncia)
-- Alle lacune della disciplina specifica del procedimento in questione sopperisce il rinvio, contenuto nell'art. 311 cod. proc. civ., alle norme che regolano il procedimento davanti al tribunale in composizione monocratica, in quanto applicabili. — _Corte costituzionale, n. 447/2002_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale degli artt. 311, 320, 113, secondo comma, e 316, secondo comma, del codice di procedura civile, promosso con sentenza emessa il 20 novembre 2000 dal Giudice di pace di Roma nel procedimento civile vertente tra Fortuna Luigi e Paganucci Marcella, iscritta al n. — _Corte costituzionale, n. 153/2002_ (passaggio letto nel testo integrale della pronuncia)
-- Laquerela verrà proposta personalmente dalla parte in sede di primaudienza ai sensi del disposto di cui all’art. 313 c.p.c., a seguito diapposita valutazione preliminare operata dall’Ill.mo Giudice”». — _Corte di Cassazione — civile, sez. 2, n. 32539/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Secondo la giurisprudenza di legittimità formatasi sul nuovo testo, il legislatore del 1991, eliminando dalla norma l'inciso riguardante l'obbligo del rispetto dei principi regolatori, ha sostanzialmente modificato la natura del giudizio di equità, dovendo il giudice di pace, senza necessità di procedere alla previa individuazione della norma di diritto astrattamente applicabile alla fattispecie, adottare la sua decisione facendo immediata applicazione della equità c.d. formativa (o sostitutiva), non correttiva (o integrativa), fondata su un giudizio di tipo intuitivo, con osservanza, peraltro, ai sensi dell'art. 311 cod. proc. civ., delle norme processuali, nonché di quelle in cui la regola del giudizio è contenuta in una norma di procedura che rinvia ad una norma sostanziale. — _Corte costituzionale, n. 206/2004_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- In virtù del rinvio, contenuto nell'articolo 311 del codice di procedura civile con riguardo al procedimento davanti al giudice di pace – che riguarda un tipo di "controversia semplice" – alle norme che regolano il procedimento davanti al tribunale in composizione monocratica, in quanto applicabili, può affermarsi che il principio del contraddittorio comporta che anche nei confronti dell'attore convenuto in riconvenzionale davanti al giudice di pace debba essere assicurato "il leale svolgimento del procedimento", sicché la relativa normativa deve essere interpretata in armonia con il suddetto principio. — _Corte costituzionale, n. 447/2002_ (massima: fatti e motivazione della decisione non letti)
+- Pertanto e' costituzionalmente illegittimo l'art. 313 cod. proc. civ. nella parte in cui non prevede che l'atto introduttivo del giudizio davanti al pretore o al giudice conciliatore debba contenere (cosi' come e' invece pevisto per lo atto introduttivo davanti al tribunale) l'indicazione specifica dei documenti offerti in comunicazione dalla parte attrice o comunque delle scritture private suscettibili di tacito riconoscimento ai sensi dell'art. 215 n. 1 dello stesso codice nei confronti della controparte contumace. - V., riguardo all'ipotesi di deposito di documenti in corso di causa innanzi al Pretore la sent. n. 250/1986 e innanzi al Tribunale la n. 317/1989. — _Corte costituzionale, n. 214/1991_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -55,7 +52,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 14 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 15570/2026, Corte di Cassazione — civile, sez. L, n. 5696/2026, Corte costituzionale, n. 62/1980, Corte di Cassazione — civile, sez. 3, n. 1515/2026, Corte di Cassazione — civile, sez. 3, n. 19314/2024, Corte costituzionale, n. 282/1998.
+- Corte costituzionale, n. 447/2002: disponibile solo la massima; fatti e motivazione non letti.
+- Corte costituzionale, n. 214/1991: disponibile solo la massima; fatti e motivazione non letti.
+- 31 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 15570/2026, Corte di Cassazione — civile, sez. 2, n. 15095/2026, Corte di Cassazione — civile, sez. 3, n. 28660/2025, Corte costituzionale, n. 153/2002, Corte di Cassazione — civile, sez. L, n. 5696/2026, Corte di Cassazione — civile, sez. 2, n. 32539/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -75,12 +74,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 321 c.p.c. (Decisione) — testo vigente, aggiornamento archivio n.d., versione `d5bad920dab591d9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art321
 - art. 322 c.p.c. (Conciliazione in sede non contenziosa) — testo vigente, aggiornamento archivio n.d., versione `6d57984a2e28658e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art322
 - art. 2378 c.c. (Procedimento d'impugnazione) — testo vigente, aggiornamento archivio n.d., versione `ee47e868079fdfd8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2378
-- Corte di Cassazione — civile, sez. 2, n. 15095/2026 (testo integrale) — versione `bc6a77e7572f8dec` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026215095O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28660/2025 (testo integrale) — versione `91f475379c0d7d7a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025328660O&rows=1&wt=json
 - Corte costituzionale, n. 206/2004 (testo integrale) — versione `cc1:9832515f882e` — https://www.cortecostituzionale.it/scheda-pronuncia/2004/206
 - Corte costituzionale, n. 447/2002 (testo integrale) — versione `cc1:76e574c59989` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/447
-- Corte costituzionale, n. 153/2002 (testo integrale) — versione `cc1:c46502418c75` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/153
-- Corte di Cassazione — civile, sez. 2, n. 32539/2025 (testo integrale) — versione `d28a1701471aaae9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025232539O&rows=1&wt=json
+- Corte costituzionale, n. 214/1991 (testo integrale) — versione `cc1:c2d3b9f9cd41` — https://www.cortecostituzionale.it/scheda-pronuncia/1991/214
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -89,3 +85,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2378, norma:cpc:152, norma:cpc:323
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|153/2002, pronuncia:Corte costituzionale|206/2004, pronuncia:Corte costituzionale|447/2002, pronuncia:Corte di Cassazione — civile|15095/2026, pronuncia:Corte di Cassazione — civile|28660/2025, pronuncia:Corte di Cassazione — civile|32539/2025
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|206/2004, pronuncia:Corte costituzionale|214/1991, pronuncia:Corte costituzionale|447/2002

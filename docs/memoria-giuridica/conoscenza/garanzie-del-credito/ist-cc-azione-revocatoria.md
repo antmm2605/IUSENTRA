@@ -1,7 +1,7 @@
 # Azione revocatoria
 
-- ID: `ist-cc-azione-revocatoria` · materia: garanzie del credito · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-azione-revocatoria` · materia: garanzie del credito · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2901 c.c., art. 2902 c.c., art. 2903 c.c., art. 2904 c.c..
 
@@ -37,22 +37,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- 205), quale tutela ulteriore per l'amministrazione finanziaria rispetto al generale rimedio civilistico dell'azione revocatoria ex art. 2901 cod. civ. In generale, questa Corte, ponendo in comparazione le obbligazioni civili e quelle tributarie, ha precisato che «non è possibile una piena equiparazione tra l'inadempimento delle stesse e quello delle obbligazioni tributarie, oggetto, per la particolarità dei presupposti e dei fini, di disciplina diversa da quella civilistica» (sentenza n. — _Corte costituzionale, n. 90/2018_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Loreto a favore della moglie e da questa a favore dei figli e, in via subordinata, la dichiarazione di inefficacia nei propri confronti, ex art. 2901 del codice civile, dei suddetti atti. — _Corte costituzionale, n. 258/2006_ (passaggio letto nel testo integrale della pronuncia)
-- 2900 del codice civile) o revocatorie (art. 2901 del codice civile), nonché per il procedimento di sequestro conservativo funzionale all'esercizio della revocatoria (art. — _Corte costituzionale, n. 227/2001_ (passaggio letto nel testo integrale della pronuncia)
-- Il fatto lesivo ( cioè lacostituzione in fondo patrimoniale che pregiudicava il diritto delle parti asoddisfarsi mediante le azioni di cui all’art. 2902 c.c. ) si era verificato,infatti, nell’anno 2010 e, dunque, nessuna azione risarcitoria o direstituzione del prezzo ( mai versato perché si trattava di donazione )poteva essere utilmente proposta .Si dolgono non essersi dalla corte di merito considerato che l’espressione codicistica dell’interesse ad agire è generalmente intesanella realizzazione attra — _Corte di Cassazione — civile, sez. 3, n. 22655/2026_ (passaggio letto nel testo integrale della pronuncia)
-- In tal modo la corteterritoriale si è attenuta all’orientamento già espresso da questa SupremaCorte e che si intende nuovamente confermare, per cui l'art. 2903 c.c.,laddove stabilisce che l'azione revocatoria si prescrive in cinque anni dalladata dell'atto, deve essere interpretato, attraverso il coordinamento con laregola contenuta nell'art. — _Corte di Cassazione — civile, sez. 3, n. 29089/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 66 l.fall., non nasce col fallimento (e perciò laprescrizione quinquennale decorre, ai sensi dell'art. 2903 c.c.,dalla data dell’atto impugnato anche nei confronti della curatela fallimentare, e l’interruzione della prescrizione, ad opera delcreditore cui il curatore è subentrato giova all’intera massa); iv)sul piano probatorio, il c — _Corte di Cassazione — civile, sez. 1, n. 26006/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare.
-- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 29647/2026, Corte di Cassazione — civile, sez. 3, n. 29678/2026, Corte di Cassazione — civile, sez. 2, n. 29523/2026, Corte di Cassazione — civile, sez. 1, n. 24669/2026, Corte di Cassazione — civile, sez. L, n. 32941/2025, Corte di Cassazione — civile, sez. L, n. 16153/2025.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29647/2026, Corte di Cassazione — civile, sez. 3, n. 29678/2026, Corte di Cassazione — civile, sez. 2, n. 29523/2026, Corte costituzionale, n. 90/2018, Corte costituzionale, n. 258/2006, Corte costituzionale, n. 227/2001.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -60,12 +56,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 2902 c.c. (Effetti) — testo vigente, aggiornamento archivio n.d., versione `c0f137ca4a09b928` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2902
 - art. 2903 c.c. (Prescrizione dell'azione) — testo vigente, aggiornamento archivio n.d., versione `4c4fc9825a6ec21f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2903
 - art. 2904 c.c. (Rinvio) — testo vigente, aggiornamento archivio n.d., versione `f28c01890a0263b9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2904
-- Corte costituzionale, n. 90/2018 (testo integrale) — versione `cc1:3529a99c4f7b` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/90
-- Corte costituzionale, n. 258/2006 (testo integrale) — versione `cc1:5b0df8720ea9` — https://www.cortecostituzionale.it/scheda-pronuncia/2006/258
-- Corte costituzionale, n. 227/2001 (testo integrale) — versione `cc1:97b01e3c07f3` — https://www.cortecostituzionale.it/scheda-pronuncia/2001/227
-- Corte di Cassazione — civile, sez. 3, n. 22655/2026 (testo integrale) — versione `71a642f4543debf1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026322655O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29089/2026 (testo integrale) — versione `c27d5dc7a36909b3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329089O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 26006/2026 (testo integrale) — versione `b30808f52f16fedf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026126006O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -73,3 +63,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29678/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|227/2001, pronuncia:Corte costituzionale|258/2006, pronuncia:Corte di Cassazione — civile|22655/2026, pronuncia:Corte di Cassazione — civile|26006/2026, pronuncia:Corte di Cassazione — civile|29089/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|90/2018

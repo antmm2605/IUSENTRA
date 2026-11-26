@@ -1,7 +1,7 @@
 # Impugnazioni (arbitrato)
 
-- ID: `ist-cpc-impugnazioni-arbitrato` · materia: arbitrato · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-impugnazioni-arbitrato` · materia: arbitrato · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 827 c.p.c., art. 828 c.p.c., art. 829 c.p.c., art. 830 c.p.c..
 
@@ -45,12 +45,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- cod.proc.civ.., è impugnabile esclusivamente ai sensi dell’art. 827 cod.proc.civ., pur a fronte di un compromesso o di una clausola compromissoria prevedenti un arbitrato irrituale”. — _Corte di Cassazione — civile, sez. 1, n. 4417/2026_ (passaggio letto nel testo integrale della pronuncia)
-- In tema di arbitrato la declaratoria di incompetenza adottata dagli arbitri è impugnabile per nullità ai sensi dell art. 827 c.p.c. dinanzi alla Corte dappello nei casi di questioni non compromettibili, che non hanno formato oggetto di compromesso o in caso di nullità della convenzione arbitrale ( Cass. — _Corte di Cassazione — civile, sez. 2, n. 24391/2025_ (passaggio letto nel testo integrale della pronuncia)
-- sia interessata la pubblica amministrazione, e ciò particolarmente nella materia dei lavori pubblici; né sarebbe esatto - sempre secondo la difesa della Regione - vedere in tali forme di arbitrato obbligatorio la istituzione di una giurisdizione speciale, in quanto il regime di esecutorietà del lodo e la ammissione delle impugnazioni previste nell'art. 827 Cod. proc. civ., che discenderebbero dalla esplicita qualificazione contenuta nella legge regionale, escluderebbero senz'altro tale conclusione. — _Corte costituzionale, n. 35/1958_ (passaggio letto nel testo integrale della pronuncia)
-- amente di "competenza arbitrale" e le cui decisioni, definite "lodi" e alle quali si perviene a seguito di un iter procedurale ampiamente ricalcato su quello previsto dal codice di rito per i giudizi arbitrali, sono, se assunte riguardo a controversie «rilevanti per l'ordinamento giuridico dello Stato», suscettibili del mezzo di gravame di cui all'art. 828 cod. proc. civ. Privo, invece, di siffatta connotazione arbitrale sarebbe, invece, l'altro organo ora previsto al vertice della giustizia sportiva, l'Alta Corte di giustizia sportiva, che, in quanto destinato a giudicare su materie sottratte ai poteri di disposizione delle parti o in assenza di regolamentazione pattizia e poiché munito di un'investitura di fonte — _Corte costituzionale, n. 49/2011_ (passaggio letto nel testo integrale della pronuncia)
-- 8374 del 2026) che quello di impugnazione per nullità del lodo arbitralecostituisce un giudizio a critica limitata, proponibile soltanto per determinatierrores in procedendo specificamente previsti, nonché per inosservanza, daparte degli arbitri, delle regole di diritto nei limiti indicati dall'art. 829, comma3, cod. proc. civ. (nel testo, qui applicabile ratione temporis, come modificatodal d.lgs. — _Corte di Cassazione — civile, sez. 1, n. 21867/2026_ (passaggio letto nel testo integrale della pronuncia)
-- È anche vero però che nei confronti della sentenza arbitrale è esperibile l'impugnazione per nullità nei casi previsti dall'art. 829 c.p.c. (e segnatamente, in riferimento alla regolarità formale del lodo, nel caso contemplato dal n.5 della norma), come anche è possibile, ricorrendone i presupposti, l'opposizione all'esecuzione. — _Corte costituzionale, n. 80/1992_ (passaggio letto nel testo integrale della pronuncia)
+- Infatti il provvedimento del pretore che ha controllato i presupposti per la dichiarazione di esecutivita' del lodo e' esso stesso sindacabile, anche se successivamente, nel caso in cui abbia negato l'esecutorieta' del lodo, con ricorso al Presidente del Tribunale (art. 825, ultimo comma, cod. proc. civ.) e nel caso in cui ne abbia dichiarato l'esecutivita', facendo venire ad esistenza la sentenza arbitrale, mediante la impugnativa per nullita' nei casi previsti dall'art. 829 cod.proc.civ., ed, inoltre, ricorrendone i presupposti, attraverso la opposizione all'esecuzione e la opposizione agli atti esecutivi, con facolta' del giudice, sia dell'una che dell'altra (artt. 830, secondo comma, e 624 cod.proc.civ.) di sospendere la esecuzione stessa. — _Corte costituzionale, n. 80/1992_ (massima: fatti e motivazione della decisione non letti)
+- Si enuncia il seguente principio di diritto:“In base al disposto dell’art. 831, co. 2, c.p.c., durante la pendenzadel processo di impugnazione del lodo per nullità è sospeso il termine perproporre la domanda di revocazione per i casi, di cui al primo commadell’art. 831 c.p.c., che si siano verificati durante il corso di tale processo,fino alla comunicazione della sentenza che abbia pronunciato sulla nullitàe non fino al passaggio in giudicato di questa”.2) Secondo motivo di impugnazione: “Violazione e/o falsaapplicazione die principi in materia di responsabilità aggravata di cuiall’art. 96, co. 3, c.p.c., in relazione all’art. 360, co. 1, n. 3, c.p.c.”. — _Corte di Cassazione — civile, sez. 1, n. 12231/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -58,8 +54,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 20038/2026, Corte costituzionale, n. 80/1992, Corte di Cassazione — civile, sez. 2, n. 21771/2026, Corte di Cassazione — civile, sez. 1, n. 16763/2026, Corte di Cassazione — civile, sez. 1, n. 27875/2026, Corte di Cassazione — civile, sez. 1, n. 25448/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 1, n. 25448/2026.
+- Corte costituzionale, n. 80/1992: disponibile solo la massima; fatti e motivazione non letti.
+- 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 20038/2026, Corte di Cassazione — civile, sez. 1, n. 4417/2026, Corte di Cassazione — civile, sez. 2, n. 24391/2025, Corte costituzionale, n. 80/1992, Corte costituzionale, n. 35/1958, Corte di Cassazione — civile, sez. 2, n. 21771/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -69,12 +65,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 829 c.p.c. (Casi di nullità) — testo vigente, aggiornamento archivio n.d., versione `2dc9113c3956f503` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art829
 - art. 830 c.p.c. (Decisione sull'impugnazione per nullità) — testo vigente, aggiornamento archivio n.d., versione `5bb85422906ab990` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art830
 - art. 831 c.p.c. (Revocazione ed opposizione di terzo) — testo vigente, aggiornamento archivio n.d., versione `59b8825b50a766e8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art831
-- Corte di Cassazione — civile, sez. 1, n. 4417/2026 (testo integrale) — versione `4f53039bf571b220` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026104417O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 24391/2025 (testo integrale) — versione `5414fd9d29f3d532` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025224391O&rows=1&wt=json
-- Corte costituzionale, n. 35/1958 (testo integrale) — versione `cc1:9e98b092057e` — https://www.cortecostituzionale.it/scheda-pronuncia/1958/35
-- Corte costituzionale, n. 49/2011 (testo integrale) — versione `cc1:ffd3d4b92786` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/49
-- Corte di Cassazione — civile, sez. 1, n. 21867/2026 (testo integrale) — versione `5bd82a15d606e722` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026121867O&rows=1&wt=json
 - Corte costituzionale, n. 80/1992 (testo integrale) — versione `cc1:8d4ed0f96740` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/80
+- Corte di Cassazione — civile, sez. 1, n. 12231/2026 (testo integrale) — versione `82380b602102227d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026112231O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -83,3 +75,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|80/1992, pronuncia:Corte di Cassazione — civile|21771/2026
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|35/1958, pronuncia:Corte costituzionale|49/2011, pronuncia:Corte costituzionale|80/1992, pronuncia:Corte di Cassazione — civile|21867/2026, pronuncia:Corte di Cassazione — civile|4417/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|80/1992, pronuncia:Corte di Cassazione — civile|12231/2026, pronuncia:Corte di Cassazione — civile|24391/2025

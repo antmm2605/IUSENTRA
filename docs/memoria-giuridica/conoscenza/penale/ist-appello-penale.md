@@ -1,7 +1,7 @@
 # Appello penale
 
-- ID: `ist-appello-penale` · materia: penale · revisione 10 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-appello-penale` · materia: penale · revisione 12 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di appello con motivi specifici.
 
@@ -41,33 +41,22 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - Per il difensore dell'imputato giudicato in assenza i termini sono aumentati di quindici giorni: verifica il caso concreto sul testo dell'art. 585 c.p.p. — _art. 585 c.p.p._ (norme citate esistenti nel testo vigente; affermazione non ancorata parola per parola)
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 585, comma 1-bis, del codice di procedura penale, promosso dalla Corte d'appello di Roma, sezione seconda penale, nel procedimento penale a carico di S. — _Corte costituzionale, n. 136/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Tale termine - che peraltro coincide con quello previsto in via generale dall'art. 585 cod. proc. pen. per l'impugnazione dei provvedimenti emessi all'esito della camera di consiglio - costituisce dunque una soluzione già esistente nel sistema, che si presta naturalmente a essere estesa al reclamo avverso i provvedimenti del magistrato di sorveglianza concernenti i permessi premio, da presentare parimenti al tribunale di sorveglianza. — _Corte costituzionale, n. 113/2020_ (passaggio letto nel testo integrale della pronuncia)
-- a alla penadi mesi due di arresto ed euro 2.300,00 di ammenda per il reato previstodall’art.116, commi 15 e 17, Codice della strada.Va premesso che, essendo stata pronunciata una condanna congiunta apena detentiva e a pena pecuniaria, non si verte nell'ambito dei casi diinappellabilità della sentenza da parte dell'imputato, così come delineatedall’art.593 cod.proc.pen.; si verte, pertanto, in una fattispecie di ricorso direttoper Cassazione ai sensi dell’art.569 cod.proc.pen..Tanto premesso, i due motivi di ricorso sono inammissibili in quanto riferitialle ipotesi di cui all’art.606, comma 1, lett.d) ed e), cod.proc.pen., nondeducibili in sede di ricorso immediato ai sensi dell’art.569. — _Corte di Cassazione — penale, sez. 7, n. 40378/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Delega al Governo in materia di competenza penale del giudice di pace e modifica dell'articolo 593 del codice di procedura penale), l'art. — _Corte costituzionale, n. 45/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Delega al Governo in materia di competenza penale del giudice di pace e modifica dell'articolo 593 del codice di procedura penale), aveva fissato, in modo preciso ed esauriente, il principio e criterio direttivo in presenza di malattia, con determinazione per relationem (sono menzionate le sentenze n. — _Corte costituzionale, n. 166/2023_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell'art. 593 del codice di procedura penale, come sostituito dall'art. — _Corte costituzionale, n. 34/2020_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «impugnazione_penale»
 - Regola di Lex «pen_appello»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Giudice e rito, Prove e oneri.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Giurisprudenza che cita le norme (orientamenti da valutare).
 - art. 593 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 26/2007); il testo va letto con le pronunce della Corte.
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 1, n. 40606/2026, Corte di Cassazione — penale, sez. 6, n. 40014/2026, Corte di Cassazione — penale, sez. 7, n. 39848/2026, Corte costituzionale, n. 88/2010, Corte di Cassazione — penale, sez. 4, n. 39902/2026, Corte di Cassazione — penale, sez. 2, n. 39669/2026.
+- 18 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 40606/2026, Corte di Cassazione — penale, sez. 6, n. 40014/2026, Corte di Cassazione — penale, sez. 7, n. 39848/2026, Corte costituzionale, n. 136/2026, Corte costituzionale, n. 113/2020, Corte costituzionale, n. 88/2010.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 593 c.p.p. (Casi di appello) — testo vigente, aggiornamento archivio n.d., versione `3092542ba73ababf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art593
 - art. 585 c.p.p. (Termini per l'impugnazione) — testo vigente, aggiornamento archivio 11/11/2026, versione `1d00080d59bf8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1988-09-22;447~art585
 - art. 581 c.p.p. ((Forma dell'impugnazione)) — testo vigente, aggiornamento archivio n.d., versione `f683c8914a5364a7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art581
-- Corte costituzionale, n. 136/2026 (testo integrale) — versione `cc1:b4ad9af34f86` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/136
-- Corte costituzionale, n. 113/2020 (testo integrale) — versione `cc1:7ef3b0f39598` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/113
-- Corte di Cassazione — penale, sez. 7, n. 40378/2026 (testo integrale) — versione `f2e3d34fd4a0e2b6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026740378O&rows=1&wt=json
-- Corte costituzionale, n. 45/2024 (testo integrale) — versione `cc1:092c3bb68d76` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/45
-- Corte costituzionale, n. 166/2023 (testo integrale) — versione `cc1:367e1699eee8` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/166
-- Corte costituzionale, n. 34/2020 (testo integrale) — versione `cc1:2d9620cf916b` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/34
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -80,3 +69,5 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r8 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4, norma:cpp:6
+- r11 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|113/2020, pronuncia:Corte costituzionale|136/2026, pronuncia:Corte costituzionale|166/2023, pronuncia:Corte costituzionale|34/2020, pronuncia:Corte costituzionale|45/2024, pronuncia:Corte di Cassazione — penale|40378/2026
+- r12 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

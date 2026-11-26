@@ -1,7 +1,7 @@
 # Giuramento (istruzione probatoria)
 
-- ID: `ist-cpc-giuramento-istruzione-probatoria` · materia: prove · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-giuramento-istruzione-probatoria` · materia: prove · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 233 c.p.c., art. 234 c.p.c., art. 235 c.p.c., art. 236 c.p.c..
 
@@ -41,18 +41,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- La Corte di appello ha anche correttamente osservato che tale giurisprudenza lascia al giurante la possibilità di apportare precisazioni e chiarimenti alla formula del giuramento, possibilità di cui l'imputato non si è, tuttavia, avvalso nel caso concreto e che l'art. 234 cod. proc. civ. consente al deferito l'ulteriore facoltà di non dichiararsi pronto a prestare il giuramento, riferendolo alla controparte. — _Corte di Cassazione — penale, sez. 6, n. 47673/2023_ (passaggio letto nel testo integrale della pronuncia)
-- za del 12.6.2024) in conseguenza della mancata notifica dell’ordinanza di ammissione del giuramento decisorio nel termine fissato dai giudici di merito: invero, la mancata notifica dell’ordinanza ammissiva del giuramento decisorio non determinava la decadenza del deferente dalla facoltà di farlo assumere, dovendosi considerare i termini di cui all’art. 237 c.p.c. (rectius 437 c.p.c.) solamente ordinatori in difetto di un’espressa disposizione che li dichiari perentori, facoltà che – nel caso di specie –la Corte territoriale non poteva esercitare in quanto in tale materia non è espressamente consentito. — _Corte di Cassazione — civile, sez. L, n. 21407/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 149 del 1995, in ordine alla formula del giuramento del testimone in sede civile, e la "conseguente" questione di costituzionalità, sollevata da altro giudice, dell'art. 238 cod. proc. civ., contenente la formula che deve essere pronunciata dalla parte che presta il giuramento decisorio (questione poi decisa con sentenza n. — _Corte costituzionale, n. 412/1997_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 11685/2026, Corte costituzionale, n. 248/1974, Corte costituzionale, n. 221/1998, Corte costituzionale, n. 410/1997.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 28276/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 11685/2026, Corte di Cassazione — penale, sez. 6, n. 47673/2023, Corte di Cassazione — civile, sez. 2, n. 28276/2026, Corte di Cassazione — civile, sez. L, n. 21407/2025, Corte costituzionale, n. 248/1974, Corte costituzionale, n. 221/1998.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -68,9 +65,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 242 c.p.c. (Divieto di riferire il giuramento suppletorio) — testo vigente, aggiornamento archivio n.d., versione `c6e64b943885308f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art242
 - art. 243 c.p.c. (Rinvio alle norme sul giuramento decisorio) — testo vigente, aggiornamento archivio n.d., versione `3e494335fc03624c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art243
 - art. 2960 c.c. (Delazione di giuramento) — testo vigente, aggiornamento archivio n.d., versione `8244ef293502b268` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2960
-- Corte di Cassazione — penale, sez. 6, n. 47673/2023 (testo integrale) — versione `a39d86eee0aee3ef` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2023647673S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 21407/2025 (testo integrale) — versione `adc52b4a771d47b4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025L21407O&rows=1&wt=json
-- Corte costituzionale, n. 412/1997 (testo integrale) — versione `cc1:6137cd2adc65` — https://www.cortecostituzionale.it/scheda-pronuncia/1997/412
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -78,3 +72,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11685/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2960, norma:cpc:152
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|412/1997, pronuncia:Corte di Cassazione — civile|21407/2025, pronuncia:Corte di Cassazione — penale|47673/2023
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

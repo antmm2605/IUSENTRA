@@ -1,7 +1,7 @@
 # Distanze nelle costruzioni, piantagioni e scavi, e muri, fossi e siepi interposti tra i fondi
 
-- ID: `ist-cc-distanze-nelle-costruzioni-piantagioni-e-scavi-e-dei-muri-fossi-e-s` · materia: diritti reali e condominio · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 36 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-distanze-nelle-costruzioni-piantagioni-e-scavi-e-dei-muri-fossi-e-s` · materia: diritti reali e condominio · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 32 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 873 c.c., art. 874 c.c., art. 875 c.c., art. 876 c.c..
 
@@ -49,23 +49,21 @@
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- 5.Come più volte spiegato da questa Corte il principio della prevenzionedi cui all'art. 875 c.c. non è derogato nel caso in cui il regolamento ediliziosi limiti a fissare la distanza minima tra le costruzioni, mentre lo è qualorala norma regolamentare stabilisca anche (o soltanto)la distanza minima delle costruzioni dal confine, atteso che in quest'ultimocaso l'obbligo di arretrare la costruzione è assoluto, come il corrispondentedivieto di c — _Corte di Cassazione — civile, sez. 2, n. 17259/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 7 lettera d) delle norme tecniche operative del Pianodegli Interventi del Comune di Dosson di Casier, il cui contenuto è statoriportato ai fini dell’autosufficienza alla pagina 9 del ricorso principale, nonè una norma integrativa delle distanze tra costruzioni dell’art. 873 c.c., lacui violazione legittimi la domanda di riduzione in pristino, in quanto adifferenza dell’art. — _Corte di Cassazione — civile, sez. 2, n. 29673/2026_ (passaggio letto nel testo integrale della pronuncia)
-- L’art. 873 c.c., infatti, non prevede alcuna distanzaminima dal confine, ma soltanto la distanza di tre metri tra edifici, che(nel caso in cui sia presente almeno una parete finestrata) diviene di10 metri, giusta la disposizione di cui all’art. — _Corte di Cassazione — civile, sez. 2, n. 28906/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 117, secondo comma, lettera l), Cost., atteso che le norme edilizie locali, le quali prescrivono maggiori distanze dal confine rispetto alla distanza nelle costruzioni stabilita dall'art. 873 del codice civile, hanno carattere integrativo per gli effetti dell'art. — _Corte costituzionale, n. 119/2020_ (passaggio letto nel testo integrale della pronuncia)
-- Essa, infatti, prevede che, nel caso di «pertinenze della residenza», tali interventi «possono essere realizzati separatamente dall'edificio principale nell'ambito del lotto fondiario» a condizione che siano rispettati i limiti indicati dalla legge e, in particolare, «quanto previsto dall'art. 873 del codice civile, primo capoverso, e quanto stabilito dall'art. — _Corte costituzionale, n. 86/2019_ (passaggio letto nel testo integrale della pronuncia)
-- Peraltro, venendo in rilievo una competenza concorrente riguardo ad una materia che, relativamente alla disciplina delle distanze, interferisce con altra di spettanza esclusiva dello Stato, non v'è dubbio che debbano essere comunque osservati i principi della legislazione statale quali «si ricavano dall'art. 873 cod. civ. e dall'ultimo comma dell'art. — _Corte costituzionale, n. 134/2014_ (passaggio letto nel testo integrale della pronuncia)
-- 5,la violazione e falsa applicazione degli artt. 874, 876, 880, 884 e 885cod. civ.: la Corte avrebbe erroneamente ritenuto dirimente il requisitodella forma scritta ad substatiam che sarebbe invece prevista soltantoper la comunione del muro sul confine chiesta ex art. — _Corte di Cassazione — civile, sez. 2, n. 21254/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Secondo la giurisprudenza di questa Corte, infatti, nell’ambito delle normedei regolamenti locali edilizi, e lo stesso vale per le norme tecnichedettate nelle materie disciplinate dagli articoli 873 c.c. e seguenti quelledirette a completare, rafforzare, armonizzare con il pubblico interesse diun ordinato assetto urbanistico la disciplina dei rapporti intersoggettivi divicinato; non rivestono invece tale carattere le norme che hanno comescopo principale la tutela di interessi generali urbanistici, quali lalimitazione del volume, dell’altezza e della densità degli edifici, le esigenzedell’igiene, della viabilità, la conservazione dell’ambiente ed altro (Cass.n.13624/2021; Cass. n.1073/2009; Cass. n.7384/2001). — _Corte di Cassazione — civile, sez. 2, n. 29673/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Peraltro, venendo in rilievo una competenza concorrente riguardo ad una materia che, relativamente alla disciplina delle distanze, interferisce con altra di spettanza esclusiva dello Stato, non v'è dubbio che debbano essere comunque osservati i principi della legislazione statale quali «si ricavano dall'art. 873 cod. civ. e dall'ultimo comma dell'art. 9 del d.m. 2 aprile 1968, n. 1444, emesso ai sensi dell'art. 41-quinquies della legge 17 agosto 1942, n. 1150 (introdotto dall'art. 17 della legge 6 agosto 1967, n. 765), avente efficacia precettiva e inderogabile, secondo un principio giurisprudenziale consolidato» (sentenza n. 230 del 2005). — _Corte costituzionale, n. 134/2014_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- L'inciso "ovvero a distanza minore della meta' di quella stabilita' dai regolamenti locali", inserito nell'art. 875 in sede di unificazione del testo del Codice civile, gia' pubblicato in libri separati, non costituisce una modificazione sostanziale, ma una precisazione esplicativa della norma dell'art. 66 del libro della proprieta' che detto inciso non conteneva: precisazione del tutto aderente al sistema, accolto nel Codice, della prevalenza dei regolamenti locali nella disciplina dei rapporti di vicinato (art. 873 Codice civile e art. 64 libro separato della proprieta'). — _Corte costituzionale, n. 38/1959_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 28412/2026, Corte di Cassazione — civile, sez. 2, n. 22207/2025, Corte di Cassazione — civile, sez. 2, n. 27176/2024, Corte di Cassazione — civile, sez. 2, n. 25693/2026, Corte di Cassazione — civile, sez. 2, n. 20490/2026, Corte di Cassazione — penale, sez. 3, n. 16438/2026.
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- Corte costituzionale, n. 38/1959: disponibile solo la massima; fatti e motivazione non letti.
+- 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 28906/2026, Corte di Cassazione — civile, sez. 2, n. 28412/2026, Corte costituzionale, n. 119/2020, Corte costituzionale, n. 86/2019, Corte di Cassazione — civile, sez. 2, n. 21254/2026, Corte di Cassazione — civile, sez. 2, n. 22207/2025.
 
 ## Fonti con versione
 - art. 873 c.c. (Distanze nelle costruzioni) — testo vigente, aggiornamento archivio n.d., versione `cbac161a71877fdb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art873
@@ -97,13 +95,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 898 c.c. (Comunione di siepi) — testo vigente, aggiornamento archivio n.d., versione `d8898dd5947568c6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art898
 - art. 899 c.c. (Comunione di alberi) — testo vigente, aggiornamento archivio n.d., versione `44b8ee7b4abc53c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art899
 - art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
-- Corte di Cassazione — civile, sez. 2, n. 17259/2026 (testo integrale) — versione `1c3feeda468c78fa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026217259O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 29673/2026 (testo integrale) — versione `1f38d2e4385c6279` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229673S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 28906/2026 (testo integrale) — versione `26d96179f3d6c52c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228906O&rows=1&wt=json
-- Corte costituzionale, n. 119/2020 (testo integrale) — versione `cc1:57c501b3d2dd` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/119
-- Corte costituzionale, n. 86/2019 (testo integrale) — versione `cc1:750f5c15040c` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/86
 - Corte costituzionale, n. 134/2014 (testo integrale) — versione `cc1:f581b80d4152` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/134
-- Corte di Cassazione — civile, sez. 2, n. 21254/2026 (testo integrale) — versione `311431f3aa3fd061` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026221254S&rows=1&wt=json
+- Corte costituzionale, n. 38/1959 (testo integrale) — versione `cc1:404e24ac7099` — https://www.cortecostituzionale.it/scheda-pronuncia/1959/38
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -112,3 +106,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:21, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Distanze nelle costruzioni, piantagioni e scavi, e dei muri, fossi e siepi interposti tra i fondi» → «Distanze nelle costruzioni, piantagioni e scavi, e muri, fossi e siepi interposti tra i fondi»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|119/2020, pronuncia:Corte costituzionale|134/2014, pronuncia:Corte costituzionale|86/2019, pronuncia:Corte di Cassazione — civile|21254/2026, pronuncia:Corte di Cassazione — civile|28906/2026, pronuncia:Corte di Cassazione — civile|29673/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|134/2014, pronuncia:Corte costituzionale|38/1959, pronuncia:Corte di Cassazione — civile|29673/2026, pronuncia:Corte di Cassazione — civile|17259/2026

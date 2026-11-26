@@ -1,7 +1,7 @@
 # Mutuo (c.c., artt. 1813-1822)
 
-- ID: `ist-cc-mutuo` · materia: contratti · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-mutuo` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1813 c.c., art. 1814 c.c., art. 1815 c.c., art. 1816 c.c..
 
@@ -44,20 +44,16 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 24699 del 2017: «Nel mutuodi scopo convenzionale si verifica una deviazione dal tipo contrattuale di cuiall'art. 1813 c.c. che si configura quando il mutuatario abbia assuntoespressamente un obbligo nei confronti del mutuante, in ragionedell'interesse di quest'ultimo – diretto o indiretto – ad una specifica modalitàdi utilizzazione delle somme per un determinato scopo. — _Corte di Cassazione — civile, sez. 1, n. 29098/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1995 e richiamata dalla scrittura privata del 30 ottobre2004, essendo consistita nella cessione di un credito, a fronte delpagamento differito del capitale e degli interessi corrispettivi, agaranzia del quale erano state rilasciate cambiali ipotecarie, nonera giuridicamente sussumibile nell’archetipo normativo delcontratto di mutuo, ai sensi dell’art. 1813 c.c.; difettava, sotto ilprofilo strutturale, l’indispensabile requisito della traditio rei,giacché i coniugi Lamassa-Stanziola non avevano consegnato aiconiugi Vigorito-Multari la somma di lire 200.000.000, pari a euro103.291,38, neanche con modalità dematerializzate che negarantissero la disponibilità giuridica, ma avevano trasferito loro ildiritto d — _Corte di Cassazione — civile, sez. 2, n. 29030/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Quel che appunto non appare legittimo èche da una deliberazione presa a maggioranza dall’assemblea possaderivare l’obbligo per tutti i condomini di concedere al condominio unfinanziamento versando una determinata somma di danaro, chequest’ultimo è poi tenuto a restituire a norma dell’art. 1813 c.c.5. — _Corte di Cassazione — civile, sez. 2, n. 28134/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 5, che non ne limitasse il significato a quello dell'espressione contenuta nell'art. 1813 cod. civ., ma che lo estendesse ad ogni fattispecie debitoria, tale da diminuire il reddito percepito dal contribuente ed in cui la connessa obbligazione di interessi passivi potesse essere sicuramente dimostrabile attraverso la costituzione della garanzia ipotecaria. — _Corte costituzionale, n. 143/1982_ (passaggio letto nel testo integrale della pronuncia)
-- iderazionein merito all’esatta qualificazione dell’operazione economica sottesa alcontratto di mutuo fondiario del 4 ottobre 2005 che, secondo la purcondivisibile prospettazione della difesa della curatela opposta, avrebberealizzato un “trasferimento solo ideale di denaro che non è mai entrato nelladisponibilità della debitrice, così come impone l’art. 1814 c.c.”, non vi eracomunque la prova agli atti del presente giudizio dell’erogazione delle sommeoggetto del finanziamento; (ii) secondo quanto testualmente previsto negliartt. — _Corte di Cassazione — civile, sez. 1, n. 16343/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il termine direstituzione è stabilito a favore del mutuatario (art. 1816 cod.civ.). — _Corte di Cassazione — penale, sez. 4, n. 39904/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 29098/2026, Corte di Cassazione — civile, sez. 5, n. 29057/2026, Corte costituzionale, n. 29/2002, Corte costituzionale, n. 236/2000, Corte di Cassazione — civile, sez. 3, n. 16144/2025, Corte costituzionale, n. 7/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 29098/2026, Corte di Cassazione — civile, sez. 2, n. 29030/2026, Corte di Cassazione — civile, sez. 2, n. 28134/2026, Corte costituzionale, n. 143/1982, Corte di Cassazione — civile, sez. 1, n. 29098/2026, Corte di Cassazione — civile, sez. 5, n. 29057/2026.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte di Cassazione — civile, sez. 1, n. 16343/2026.
 
 ## Fonti con versione
 - art. 1813 c.c. (Nozione) — testo vigente, aggiornamento archivio n.d., versione `7d00528812be93b6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1813
@@ -70,12 +66,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1820 c.c. (Mancato pagamento degli interessi) — testo vigente, aggiornamento archivio n.d., versione `3dc43ee0ee2cb556` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1820
 - art. 1821 c.c. (Danni al mutuatario per vizi delle cose) — testo vigente, aggiornamento archivio n.d., versione `6518dae33d347c3b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1821
 - art. 1822 c.c. (Promessa di mutuo) — testo vigente, aggiornamento archivio n.d., versione `7393927ba1f45cac` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1822
-- Corte di Cassazione — civile, sez. 1, n. 29098/2026 (testo integrale) — versione `b9922edacd2aacb1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129098O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 29030/2026 (testo integrale) — versione `21c8b1c239e18dea` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229030O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 28134/2026 (testo integrale) — versione `7b876f209a3c6f99` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228134S&rows=1&wt=json
-- Corte costituzionale, n. 143/1982 (testo integrale) — versione `cc1:4c65e2e1034d` — https://www.cortecostituzionale.it/scheda-pronuncia/1982/143
-- Corte di Cassazione — civile, sez. 1, n. 16343/2026 (testo integrale) — versione `7c21c3fc8d37658f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026116343O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 4, n. 39904/2026 (testo integrale) — versione `0b6eeb80829c173c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026439904S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -84,3 +74,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Mutuo» → «Mutuo (c.c., artt. 1813-1822)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|9714/2025, pronuncia:Corte costituzionale|143/1982, pronuncia:Corte di Cassazione — civile|16343/2026, pronuncia:Corte di Cassazione — civile|28134/2026, pronuncia:Corte di Cassazione — civile|29030/2026, pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte di Cassazione — penale|39904/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|9714/2025

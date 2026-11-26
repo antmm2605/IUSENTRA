@@ -1,7 +1,7 @@
 # Impossibilità sopravvenuta per causa non imputabile al debitore
 
-- ID: `ist-cc-impossibilita-sopravvenuta-per-causa-non-imputabile-al-debitore` · materia: obbligazioni · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-impossibilita-sopravvenuta-per-causa-non-imputabile-al-debitore` · materia: obbligazioni · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1256 c.c., art. 1257 c.c., art. 1258 c.c., art. 1259 c.c..
 
@@ -41,20 +41,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 21 avevano inteso farsi carico del rischio connesso alla pendenza delprocedimento amministrativo conclusosi sfavorevolmente e avevanocercato di raggiungere un accordo transattivo, pur senza riuscirci; e) lafattispecie era sussumibile nella previsione dell’art. 1256 c.c.; f) almomento in cui era stata emessa la sentenza del Consiglio di Stato, la merceancora non era diventata di proprietà dell’acquirente, con la conseguenzache la prestazione, da allora, era divenuta impossibile e l’acquirente non erapiù tenuta a versare il corrispettivo; g) la previsione contenuta nellaclausola 2.8 del contratto-quadro del 29.9 (r — _Corte di Cassazione — civile, sez. 2, n. 28607/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1379 c.c.,dovendosi contenere detto vincolo di inalienabilità nel lasso temporaledi 80 anni, tenuto conto dell’impianto complessivo dell’atto, edovendosi indagare se ricorresse l’applicabilità dell’art. 1256 c.c.(valutazione della impossibilità ad adempiere rispetto alla prestazioneaddotta in obbligazione o solo ai meri interessi attuali dei contraenti), e comunque un interesse meritevole di tutela nell’ambito dell’economiadel co — _Corte di Cassazione — civile, sez. 3, n. 28137/2026_ (passaggio letto nel testo integrale della pronuncia)
-- In un primo tempo, la Cassazione aveva ritenuto che l'arresto e la conseguente detenzione andassero inquadrati fra le cause d'impossibilità sopravvenuta della prestazione atte a risolvere il rapporto ipso iure, indipendentemente da ogni manifestazione di recesso ad opera del datore di lavoro: in applicazione del primo comma dell'art. 1256 cod. civ., per cui "l'obbligazione si estingue, quando, per una causa non imputabile al debitore, la prestazione diventa impossibile". — _Corte costituzionale, n. 90/1984_ (passaggio letto nel testo integrale della pronuncia)
-- Il secondo motivo è infondato.Deve premettersi che la disciplina dell’impossibilità sopravvenutaè dettata nel contesto dei modi di estinzione dell’obbligazione diversidall’adempimento ex art. 1257 c.c., mentre gli artt. — _Corte di Cassazione — civile, sez. 1, n. 8699/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Vi è, poi, l’ipotesi della “impossibilità parziale” dellaprestazione, in relazione alla quale la disciplina generale delleobbligazioni consente al debitore di liberarsi “eseguendo la prestazioneper la parte che è rimasta possibile” (art. 1258 c.c.); particolarmenteconfacente a questa ipotesi risulta essere l’art. — _Corte di Cassazione — civile, sez. 3, n. 28286/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 4993 del 2019, a tenore delle quali, «Qualoraun soggetto, qualificandosi come cessionario di un credito o come beneficiario di un contratto a favore di terzi o come creditore subentrato nei diritti del debitore ai sensi dell'art. 1259 cod. civ., faccia valere il credito ceduto, la prestazione prevista a suo favoreo i detti diritti, convenendo in giudizio anziché - come pure gli è consentito - rispettivamente, soltanto il debitore ceduto, il promittente, il terzo responsabile verso il suo debitore, anche il creditore cedente, lo stipulante, il debitore cui assuma di essere subentrato, la — _Corte di Cassazione — civile, sez. 1, n. 2411/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 248/2013, Corte di Cassazione — civile, sez. 3, n. 28137/2026, Corte di Cassazione — civile, sez. 3, n. 15589/2025.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 28607/2026, Corte di Cassazione — civile, sez. 3, n. 28137/2026, Corte costituzionale, n. 248/2013, Corte costituzionale, n. 90/1984, Corte di Cassazione — civile, sez. 3, n. 28137/2026, Corte di Cassazione — civile, sez. 1, n. 8699/2026.
 
 ## Fonti con versione
 - art. 1256 c.c. (Impossibilità definitiva e impossibilità temporanea) — testo vigente, aggiornamento archivio n.d., versione `881109b19af0d809` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1256
@@ -64,12 +59,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2941 c.c. (Sospensione per rapporti tra le parti) — testo vigente, aggiornamento archivio n.d., versione `c9c5b220bda92dae` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2941
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
-- Corte di Cassazione — civile, sez. 2, n. 28607/2026 (testo integrale) — versione `146a2fdb31bc560f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228607O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28137/2026 (testo integrale) — versione `a06801c60d166042` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328137O&rows=1&wt=json
-- Corte costituzionale, n. 90/1984 (testo integrale) — versione `cc1:aa6f2c06de50` — https://www.cortecostituzionale.it/scheda-pronuncia/1984/90
-- Corte di Cassazione — civile, sez. 1, n. 8699/2026 (testo integrale) — versione `a73b44deba6e268b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026108699O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28286/2026 (testo integrale) — versione `d557c9f9bfcb2157` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328286O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 2411/2025 (testo integrale) — versione `14f7e71051265d35` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025102411O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -77,3 +66,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|2411/2025, pronuncia:Corte di Cassazione — civile|15589/2025
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2941, norma:cc:2943, norma:dlgs206:33, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|90/1984, pronuncia:Corte di Cassazione — civile|2411/2025, pronuncia:Corte di Cassazione — civile|28137/2026, pronuncia:Corte di Cassazione — civile|28286/2026, pronuncia:Corte di Cassazione — civile|28607/2026, pronuncia:Corte di Cassazione — civile|8699/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

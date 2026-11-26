@@ -1,7 +1,7 @@
 # Procedimento e provvedimenti
 
-- ID: `ist-cpc-procedimento-e-dei-provvedimenti` · materia: impugnazioni civili · revisione 7 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 30 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-procedimento-e-dei-provvedimenti` · materia: impugnazioni civili · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 25 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 374 c.p.c., art. 375 c.p.c., art. 376 c.p.c., art. 377 c.p.c..
 
@@ -47,24 +47,19 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- Nel prosieguo dell’atto di impugnazione il ricorrente chiede che la questione del rimedio esperibile avverso un provvedimento decisorio non firmato anche dall’estensore sia rimessa alle Sezioni Unite, ai sensi dell’art.376 cod. proc. civ. Il primo motivo, per essere l’ordinanza firmata dal solo presidente e non anche dal consigliere relatore, è inammissibile, in quanto costituisce nozione comune, basilare e scolastica , che le ordinanze collegiali civili sono firmate, in qualsiasi grado del giudizio, dal solo presidentedel collegio giudicante. — _Corte di Cassazione — civile, sez. 3, n. 2682/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 15177 del 2021), laddove invece l'art. 374, terzo comma, cod. proc. civ., prescrive che, in tale evenienza, la sezione semplice "dissenziente" deve rimettere a queste ultime, con ordinanza motivata, la decisione del ricorso. — _Corte costituzionale, n. 13/2022_ (passaggio letto nel testo integrale della pronuncia)
-- P.Q.MLa Corte, visto l’art. 375 cod. proc. civ., rinvia alla pubblica udienzadel giorno 28 gennaio 2027, stesso relatore.Così deciso in Roma in data 4 novembre 2026.La PresidenteMaria Acierno — _Corte di Cassazione — civile, sez. 1, n. 29374/2026_ (passaggio letto nel testo integrale della pronuncia)
-- stessi adeliminarle, anche mediante apposita azione giudiziaria».CONSIDERATO CHE:La questione di diritto posto dal primo motivo (e cioè se il promissarioacquirente possa riparare da sé i vizi dell’immobile promesso invendita, per poi rivolgersi per il rimborso al promittente) giustifica latrattazione del ricorso in pubblica udienza, ai sensi dell’art. 375 c.p.c. P.Q.Mrinvia la causa a nuovo ruolo per la fissazione in pubblica udienzadinanzi alla Seconda Sezione civile della Corte di cassazione.Così deciso in Roma, nella camera di consiglio della Seconda Sezionecivile della Corte suprema di cassazione, il 7 ottobre 2026.La PresidenteLinalisa Cavallino — _Corte di Cassazione — civile, sez. 2, n. 29037/2026_ (passaggio letto nel testo integrale della pronuncia)
-- – ed avuto riguardo alla nuovaformulazione dell’art. 375 cod. proc. civ. (che prevede la pubblicaudienza nei casi di revocazione di cui all’art. — _Corte di Cassazione — civile, sez. 3, n. 28964/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il Ministero resisteva con controricorso.Con istanza ex art. 376 c.p.c. veniva chiesta la riunione con il ricorsoR.G. — _Corte di Cassazione — civile, sez. 1, n. 25250/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 26 di assistenza tecnica non deriva da un difetto di conoscenza del processo oda una lesione del contraddittorio, ma dall'inerzia della parte; risultanoconseguentemente venuti meno i presupposti per ulteriori differimentidella trattazione o per la reiterazione delle comunicazioni previste dall'art.377 c.p.c. e non sussistono ragioni per disporre un nuovo rinvio dellacausa (cfr. — _Corte di Cassazione — civile, sez. 3, n. 27414/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Proprio allo scopo di rafforzare il ruolo svolto dalle Sezioni unite nell'esercizio di tale fondamentale funzione ordinamentale dell'interpretazione della legge, l'art. 8 del decreto legislativo 2 febbraio 2006, n. 40 (Modifiche al codice di procedura civile in materia di processo di cassazione in funzione nomofilattica e di arbitrato, a norma dell'articolo 1, comma 2, della legge 14 maggio 2005, n. 80) ha novellato l'art. 374 cod. proc. civ., il cui terzo comma prevede che «[s]e la sezione semplice ritiene di non condividere il principio di diritto enunciato dalle sezioni unite, rimette a queste ultime, con ordinanza motivata, la decisione del ricorso»; disposizione questa poi sostanzialmente replicata, allo stesso fine di assicurare la certezza del diritto, da ultimo nel giudizio penale di cassazione (art. 618, comma 1-bis, del codice di procedura penale), e prima ancora nel processo amministrativo, quanto alle pronunce dell'Adunanza plenaria del Consiglio di Stato (art. 99, comma 3, del codice del processo amministrativo), e in quello contabile, quanto alle pronunce delle Sezioni riunite della Corte dei conti (art. 117 del decreto legislativo 26 agosto 2016, n. 174, recante «Codice di giustizia contabile, adottato ai sensi dell'articolo 20 della legge 7 agosto 2015, n. 124»). — _Corte costituzionale, n. 13/2022_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Considerato che la garanzia difensiva giustificante il differimento dellatrattazione deve ritenersi integralmente soddisfatta, la persistente assenza di assistenza tecnica non deriva da un difetto di conoscenza del processo oda una lesione del contraddittorio, ma dall'inerzia della parte; risultanoconseguentemente venuti meno i presupposti per ulteriori differimentidella trattazione o per la reiterazione delle comunicazioni previste dall'art.377 c.p.c. e non sussistono ragioni per disporre un nuovo rinvio dellacausa (cfr. Cass., Sez. Lav., 29 aprile 2026 n. 11732; Sez. Un. 13 gennaio2006 n. 477; Cass. 24 gennaio 2023 n. 2107; Cass. 28 aprile 2023 n.11300). — _Corte di Cassazione — civile, sez. 3, n. 27414/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
-- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 102/2025, Corte costituzionale, n. 97/2024, Corte costituzionale, n. 6/2024, Corte costituzionale, n. 206/2026, Corte di Cassazione — civile, sez. 1, n. 22568/2026, Corte di Cassazione — civile, sez. 1, n. 22569/2026.
-- 6 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 1, n. 27718/2026, Corte di Cassazione — civile, sez. U, n. 27526/2026, Corte di Cassazione — civile, sez. U, n. 27527/2026, Corte costituzionale, n. 10/2023, Corte costituzionale, n. 30/2011, Corte di Cassazione — civile, sez. 3, n. 34902/2025.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 32 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 27526/2026, Corte di Cassazione — civile, sez. U, n. 27527/2026, Corte di Cassazione — civile, sez. 1, n. 27718/2026, Corte costituzionale, n. 10/2023, Corte costituzionale, n. 30/2011, Corte di Cassazione — civile, sez. 1, n. 29374/2026.
 
 ## Fonti con versione
 - art. 374 c.p.c. (Pronuncia a sezioni unite) — testo vigente, aggiornamento archivio n.d., versione `6890b3acb6878802` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art374
@@ -103,12 +98,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 391-ter c.p.c. (Altri casi di revocazione ed opposizione di terzo) — testo vigente, aggiornamento archivio n.d., versione `f35c73f485a93c56` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art391ter
 - art. 391-quater c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 391-quater c.p.c. (Revocazione per contrarietà alla Convenzione europea dei diritti dell'uomo) — testo vigente, aggiornamento archivio n.d., versione `45d0b87bfcc84aa1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art391quater
-- Corte di Cassazione — civile, sez. 3, n. 2682/2026 (testo integrale) — versione `f83e22bb15ac28fb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026302682O&rows=1&wt=json
 - Corte costituzionale, n. 13/2022 (testo integrale) — versione `cc1:d708a568bfff` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/13
-- Corte di Cassazione — civile, sez. 1, n. 29374/2026 (testo integrale) — versione `4f295ab98bdd6aba` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129374I&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 29037/2026 (testo integrale) — versione `5874f2e0079ba063` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229037I&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28964/2026 (testo integrale) — versione `14b7cf639ec61e74` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328964O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 25250/2026 (testo integrale) — versione `aca8ef21e5ac99b1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026125250O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 27414/2026 (testo integrale) — versione `4c102e9a86b490c1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026327414O&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -119,3 +109,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:31 · titolo o materia cambiati («Procedimento e dei provvedimenti» → «Procedimento e provvedimenti»); ID invariato
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte di Cassazione — civile|25250/2026, pronuncia:Corte di Cassazione — civile|27414/2026, pronuncia:Corte di Cassazione — civile|28964/2026, pronuncia:Corte di Cassazione — civile|29037/2026, pronuncia:Corte di Cassazione — civile|29374/2026
+- r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte di Cassazione — civile|27414/2026, pronuncia:Corte di Cassazione — civile|2682/2026

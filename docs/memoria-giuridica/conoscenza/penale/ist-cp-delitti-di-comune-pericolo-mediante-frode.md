@@ -1,7 +1,7 @@
 # Delitti di comune pericolo mediante frode
 
-- ID: `ist-cp-delitti-di-comune-pericolo-mediante-frode` · materia: penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: completa con norme generali · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-di-comune-pericolo-mediante-frode` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: completa con norme generali · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 438 c.p., art. 439 c.p., art. 440 c.p., art. 441 c.p..
 
@@ -42,12 +42,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Intanto, con sentenza del 26.10.2018, il Giudice per leindagini preliminari del Tribunale di Venezia condannavaGiovanni Artico per il reato di falso ideologico in atto pubblico(art. 438 c.p.) e di truffa ai danni della Regione Veneto (art.640, comma 2, c.p.). — _Corte di Cassazione — civile, sez. L, n. 28836/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 309/90, ovvero la salute collettiva, considerata sin dal codice del 1931 un bene fondamentale da proteggere con sanzioni assai più severe rispetto ad altri beni giuridicamente protetti, laddove, ad esempio la fattispecie di cui all'art. 438 cod. pen., ovvero l'epidemia, cui può essere accostato lo spaccio di ingenti quantitativi di sostanze stupefacenti, è punita con la pena massima dell'ergastolo. — _Corte di Cassazione — penale, sez. 3, n. 15730/2025_ (passaggio letto nel testo integrale della pronuncia)
-- La pronuncia di primo grado aveva assolto il Beltramo, altresì, dal reato di cui all’art. 440 cod. pen. (per avere – nella sopra detta qualità e con la condotta ivi descritta – adulterato i prodotti carnei prima della distribuzione, così rendendoli pericolosi per la salute pubblica, in ragione del quantitativo di solfiti ivi contenuto); in ordine a tale imputazione, però, non era stato interposto gravame. — _Corte di Cassazione — penale, sez. 1, n. 333/2025_ (passaggio letto nel testo integrale della pronuncia)
-- La comune obiettività giuridica di tale disposizione rispetto a quelle di cui al capo III, del titolo VI, del libro secondo del codice penale (ricavabile univocamente dal riferimento alle sostanze medicinali da parte degli artt. 440, terzo comma, 441, 443, 445, del codice penale, tutti richiamati dall'art. — _Corte costituzionale, n. 78/1997_ (passaggio letto nel testo integrale della pronuncia)
-- 5, prima serie speciale, dell'anno 1993; Visto l'atto di intervento del Presidente del Consiglio dei Ministri; Uditi nella camera di consiglio del 5 maggio 1993 il Giudice relatore Vincenzo Caianiello; Ritenuto che nel corso di un procedimento penale a carico di persona imputata del reato previsto dall'art. 440 del codice penale, per avere, in qualità di titolare di azienda agricola, "corrotto ed adulterato sostanze destinate all'alimentazione, nella specie carni bovine, prima che venissero distribuite per il consumo, in particolare somministrando ai bovini del proprio allevamento sostanze estrogene ed anabolizzanti al fine di ottenere un illecito accrescimento ponderale — _Corte costituzionale, n. 326/1993_ (passaggio letto nel testo integrale della pronuncia)
-- pen.), e parimente un sessennio è richiesto per la prescrizione del delitto di «adulterazione o contraffazione di altre cose in danno della salute pubblica», sia esso doloso (art. 441 cod. pen.) o colposo (art. — _Corte costituzionale, n. 265/2017_ (passaggio letto nel testo integrale della pronuncia)
+- In questo senso si è espressa ripetutamente la giurisprudenza di legittimità,che ha escluso l’applicazione analogica della norma incriminatrice dell’art. 443cod. pen. a chi detiene i medicinali guasti per la somministrazione ed ha ritenuto,invece, configurabile il tentativo di somministrazione, sempre che, nel casoconcreto, ricorrano gli estremi di cui all'art. 56, primo comma, cod. pen. (daultimoSez. 1, n. 24704 del 26/02/2015, Appio, Rv. 263923 – 01; in precedenzatra le altreSez. 1, n. 3198 del 12/01/1999 Camoirano Rv. 212633 – 01, che haescluso la sussistenza del delitto di cui all'art. 443 cod. pen. nei confronti di uncapo-sala in servizio presso un presidio socio-sanitario al quale era stataaddebitata la detenzione per la somministrazione di medicinali imperfetti perchéscaduti di validità).2.2. — _Corte di Cassazione — penale, sez. 1, n. 39460/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -55,7 +50,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 16 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 7, n. 12906/2025, Corte costituzionale, n. 94/2023, Corte di Cassazione — penale, sez. 7, n. 29037/2025, Corte di Cassazione — penale, sez. 1, n. 2875/2024, Corte di Cassazione — penale, sez. 4, n. 36955/2025, Corte di Cassazione — penale, sez. 1, n. 22241/2024.
+- 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 28836/2026, Corte di Cassazione — penale, sez. 3, n. 15730/2025, Corte di Cassazione — penale, sez. 7, n. 12906/2025, Corte costituzionale, n. 94/2023, Corte di Cassazione — penale, sez. 7, n. 29037/2025, Corte di Cassazione — penale, sez. 1, n. 2875/2024.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte di Cassazione — penale, sez. 2, n. 31674/2025.
 
 ## Fonti con versione
 - art. 438 c.p. (Epidemia) — testo vigente, aggiornamento archivio n.d., versione `7b7e7befea8c3b0d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art438
@@ -75,15 +71,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 5 c.p.p. (Competenza della corte di assise) — testo vigente, aggiornamento archivio n.d., versione `ff911e9c8c323d1e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art5
-- Corte di Cassazione — civile, sez. L, n. 28836/2026 (testo integrale) — versione `3b53add02c3a9bf2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28836S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 15730/2025 (testo integrale) — versione `b56827dd4310d8cb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025315730S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 333/2025 (testo integrale) — versione `7804b8a82e1c2a3f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025100333S&rows=1&wt=json
-- Corte costituzionale, n. 78/1997 (testo integrale) — versione `cc1:e20fd02c5f2e` — https://www.cortecostituzionale.it/scheda-pronuncia/1997/78
-- Corte costituzionale, n. 326/1993 (testo integrale) — versione `cc1:afa2efeadecc` — https://www.cortecostituzionale.it/scheda-pronuncia/1993/326
-- Corte costituzionale, n. 265/2017 (testo integrale) — versione `cc1:108717f6f5c6` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/265
+- Corte di Cassazione — penale, sez. 1, n. 39460/2026 (testo integrale) — versione `9746c16772192011` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026139460S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|326/1993, pronuncia:Corte costituzionale|78/1997, pronuncia:Corte di Cassazione — penale|333/2025, pronuncia:Corte costituzionale|94/2023, pronuncia:Corte di Cassazione — penale|2875/2024, pronuncia:Corte di Cassazione — penale|29037/2025
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|265/2017, pronuncia:Corte di Cassazione — penale|12906/2025
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:1669, norma:cc:2945, norma:cpp:5, norma:cpp:50, norma:cp:157, norma:cpp:4, norma:cpp:6
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|265/2017, pronuncia:Corte costituzionale|326/1993, pronuncia:Corte costituzionale|78/1997, pronuncia:Corte di Cassazione — civile|28836/2026, pronuncia:Corte di Cassazione — penale|15730/2025, pronuncia:Corte di Cassazione — penale|333/2025
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39460/2026

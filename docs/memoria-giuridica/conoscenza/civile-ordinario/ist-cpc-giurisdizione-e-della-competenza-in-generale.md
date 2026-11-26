@@ -1,6 +1,6 @@
 # Giurisdizione e competenza in generale
 
-- ID: `ist-cpc-giurisdizione-e-della-competenza-in-generale` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 13:31
+- ID: `ist-cpc-giurisdizione-e-della-competenza-in-generale` · materia: civile ordinario · revisione 6 · ultimo controllo 26/11/2026 05:59
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 c.p.c., art. 5 c.p.c., art. 6 c.p.c..
@@ -39,7 +39,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
@@ -64,3 +64,4 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2957, norma:ccii:17, norma:cpc:20, norma:cpc:21, norma:cpc:152, norma:cpc:323, norma:cpc:9
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Giurisdizione e della competenza in generale» → «Giurisdizione e competenza in generale»); ID invariato
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

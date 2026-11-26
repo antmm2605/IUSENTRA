@@ -1,7 +1,7 @@
 # Opposizione di terzo all'esecuzione (art. 619)
 
-- ID: `ist-opposizione-terzo-esecuzione` · materia: esecuzione · revisione 7 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-opposizione-terzo-esecuzione` · materia: esecuzione · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso di opposizione di terzo al giudice dell'esecuzione prima della vendita o dell'assegnazione.
 
@@ -37,23 +37,21 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - data fissata per la vendita (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-- In quel caso il ricorrentechiese a questa Corte di stabilire quale fosse il rimedio esperibile dalcreditore escluso avverso l’ordinanza di assegnazione pronunciata all’esitodella procedure avviata per seconda (se l’opposizione ex art. 619 c.p.c.,ovvero l’opposizione agli atti esecutivi ex art. — _Corte di Cassazione — civile, sez. 3, n. 26964/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- c.p.c.), ma soltanto, se del caso, l’opposizione del terzo (art.619 c.p.c.); va aggiunto che non vi sarebbero nemmeno motiviconcreti per procedere ad una riqualificazione (in termini appunto diopposizione del terzo) del rimedio esperito da Ver s.r.l.congiuntamente con il Versaci, la cui causa petendi è esplicitamentetesa a negare il diritto del creditore a procedere esecutivamente(persino con riferimento al profilo relat — _Corte di Cassazione — civile, sez. 3, n. 28260/2026_ (passaggio letto nel testo integrale della pronuncia)
-- L’Istituto di Servizi per il Mercato Agricolo Alimentare (ISMEA)proponeva opposizione di terzo all’esecuzione ex art. 619 c.p.c., concontestuale domanda di rivendicazione della proprietà, nell’ambitodella procedura esecutiva immobiliare n. — _Corte di Cassazione — civile, sez. 3, n. 26785/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 6190/1979), che la dimostrazione della proprietà, da parte del terzo rivendicante ai sensi dell'art. 619 cod. proc. civ., può essere fornita anche con le fatture relative all'acquisto dei beni successivamente pignorati, purché, a termini degli articoli 2702 e 2704 cod. — _Corte costituzionale, n. 73/2019_ (passaggio letto nel testo integrale della pronuncia)
-- da 615 a 618 del codice di procedura civile non sono ammesse» - escludeva qualsiasi opposizione del contribuente, consentendo solo quella di terzo ex art. 619 cod. proc. civ. Questa preclusione assoluta era però bilanciata, in termini di disciplina speciale derogatoria, dall'ulteriore prescrizione del medesimo art. — _Corte costituzionale, n. 114/2018_ (passaggio letto nel testo integrale della pronuncia)
-- giungeche, una volta intervenuta la vendita forzata e il decreto ditrasferimento, il terzo non avrebbe più potuto esperire utilmentel’opposizione di terzo, essendo ormai configurabile soltanto l’ipotesi disciplinata dall’art. 620 c.p.c., ritenuta peraltro inapplicabileall’espropriazione immobiliare. — _Corte di Cassazione — civile, sez. 3, n. 26785/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 3 della Costituzione) al terzo opponente, non diversamente che nella ordinaria procedura esecutiva, era consentita l'opposizione tardiva di cui all'art. 620 c.p.c. . — _Corte costituzionale, n. 198/1993_ (passaggio letto nel testo integrale della pronuncia)
+- Questa Corte ha già affermato, con orientamento consolidato, cui sideve dare continuità, che il terzo che non abbia partecipato al processoesecutivo, e che vanti un diritto reale sul bene ivi staggito, incompatibilecon quanto acquisito dall’aggiudicatario, non è legittimato a proporrel’opposizione ex art. 617 c.p.c. avverso gli atti del procedimento, ivicompreso il decreto di trasferimento, ma può invece proporrel’opposizione di terzo, ai sensi dell’art. 619 c.p.c., se l’esecuzione siaancora pendente, oppure, dopo la vendita, un’autonoma azione dirivendicazione nei confronti dell’aggiudicatario (cfr. Cass., 8 febbraio2022, n. 4005; Cass., 13 novembre 2012, n. 19761). — _Corte di Cassazione — civile, sez. 3, n. 26785/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Invero, la relativa brevita' del termine, entro cui puo' rimaner circoscritta l'opposizione del terzo, assolve ad esigenze di celerita' ed efficienza, cui si informa il processo di esecuzione esattoriale nell'interesse fondamentale del regolare svolgimento della vita finanziaria dello Stato; e, d'altra parte, neppure vulnera il diritto di difesa del terzo opponente, ove si consideri che, in ogni caso, e' garantita al medesimo, ex art. 214 D.P.R. 1958 cit., la possibilita' di conoscenza del pignoramento almeno cinque giorni prima della data fissata per il primo incanto: che, inoltre, per la tempestivita' dell'opposizione non e' richiesta anche la notifica del ricorso all'esattore, essendo sufficiente la presentazione, nel termine, del ricorso stesso; che, infine, residua, comunque, per il terzo, il rimedio dell'opposizione tardiva di cui all'art. 620 cod. proc. civile. — _Corte costituzionale, n. 85/1973_ (massima: fatti e motivazione della decisione non letti)
+- L'art. 622 c.p.c., negando alla moglie (a differenza da quanto e' previsto, nella stessa situazione, nei confronti del marito) convivente del debitore, il diritto di proporre opposizione al pignoramento di mobili di proprieta' di lei e siti nella casa coniugale, si rifa' ad una situazione non piu' rispondente all'attuale posizione economica e sociale che la donna riveste nella famiglia e al di fuori di essa. — _Corte costituzionale, n. 143/1967_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - Regola di Lex «es_opposizione_terzo»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Prove e oneri.
-- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 389/2005, Corte di Cassazione — civile, sez. 3, n. 7742/2026, Corte di Cassazione — civile, sez. U, n. 27292/2026, Corte di Cassazione — civile, sez. 3, n. 13095/2026, Corte costituzionale, n. 393/2008, Corte costituzionale, n. 306/2007.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 1, n. 25035/2026.
+- Sezioni senza fonte: Presupposti, Prove e oneri, Questioni interpretative.
+- Corte costituzionale, n. 85/1973: disponibile solo la massima; fatti e motivazione non letti.
+- Corte costituzionale, n. 143/1967: disponibile solo la massima; fatti e motivazione non letti.
+- 23 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28260/2026, Corte di Cassazione — civile, sez. 3, n. 26964/2026, Corte costituzionale, n. 73/2019, Corte costituzionale, n. 114/2018, Corte costituzionale, n. 389/2005, Corte di Cassazione — civile, sez. 3, n. 26785/2026.
 
 ## Fonti con versione
 - art. 619 c.p.c. (Opposizione di terzo all'esecuzione) — testo vigente, aggiornamento archivio n.d., versione `20d9a6c02efe3e6d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art619
@@ -61,12 +59,9 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - art. 621 c.p.c. (Limiti della prova testimoniale) — testo vigente, aggiornamento archivio n.d., versione `5d8be2eef43717a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art621
 - art. 622 c.p.c. (Opposizione della moglie del debitore) — testo vigente, aggiornamento archivio n.d., versione `6ca6baf51e949823` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art622
 - art. 624 c.p.c. (Sospensione per opposizione all'esecuzione) — testo vigente, aggiornamento archivio 05/03/2026, versione `158a7a6ded98357b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art624
-- Corte di Cassazione — civile, sez. 3, n. 26964/2026 (testo integrale) — versione `31b649e49cf8b658` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026326964O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28260/2026 (testo integrale) — versione `480745dda23ac23f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328260O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 26785/2026 (testo integrale) — versione `7548e057bf9da57c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026326785O&rows=1&wt=json
-- Corte costituzionale, n. 73/2019 (testo integrale) — versione `cc1:0ccec53ec439` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/73
-- Corte costituzionale, n. 114/2018 (testo integrale) — versione `cc1:499010218436` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/114
-- Corte costituzionale, n. 198/1993 (testo integrale) — versione `cc1:d8005eae0c88` — https://www.cortecostituzionale.it/scheda-pronuncia/1993/198
+- Corte costituzionale, n. 85/1973 (testo integrale) — versione `cc1:8d7710750ac6` — https://www.cortecostituzionale.it/scheda-pronuncia/1973/85
+- Corte costituzionale, n. 143/1967 (testo integrale) — versione `cc1:cd76f45dcd6a` — https://www.cortecostituzionale.it/scheda-pronuncia/1967/143
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -76,3 +71,5 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|7742/2026, pronuncia:Corte costituzionale|389/2005
 - r6 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|198/1993, pronuncia:Corte di Cassazione — civile|7742/2026
 - r7 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|114/2018, pronuncia:Corte costituzionale|198/1993, pronuncia:Corte costituzionale|73/2019, pronuncia:Corte di Cassazione — civile|26785/2026, pronuncia:Corte di Cassazione — civile|28260/2026
+- r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|143/1967, pronuncia:Corte costituzionale|85/1973, pronuncia:Corte di Cassazione — civile|26785/2026, pronuncia:Corte di Cassazione — civile|26964/2026

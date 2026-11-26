@@ -1,7 +1,7 @@
 # Divisione: disposizioni generali (c.c., artt. 713-736)
 
-- ID: `ist-cc-divisione-disposizioni-generali` · materia: successioni · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-divisione-disposizioni-generali` · materia: successioni · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 713 c.c., art. 714 c.c., art. 715 c.c., art. 717 c.c..
 
@@ -46,12 +46,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- n.25021/2019), aggiungendo altresì che l’applicazione della nullitàanche alle comunioni di origine ereditaria si impone in ragione delfatto che la regolarità edilizia del fabbricato è una condizionedell'azione ex art. 713 c.c., sotto il profilo della "possibilitàgiuridica", non potendo la pronuncia del giudice realizzare uneffetto maggiore e diverso rispetto a quello che è consentito alleparti nell'ambito della loro autonomia negoziale.La sentenza impugnata, sul presupposto del carattere abusivo diun terzo appartamento realizzato al primo piano, ha valutato ladivisibili — _Corte di Cassazione — civile, sez. 2, n. 25955/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Ha e videnzia to che i fratelli Bruno erano consapevoli al momento della cessione delle quote che Renata Broda rivendicava lo status di figlia e che, anziché chiedere all’autorità giudiziaria le opportune cautele ex art. 715 cod. civ., hanno deciso di vendere il bene che era della coerede a un prezzo unilateralmente e discrezionalmente da loro stabilito; ha dichiarato che la sentenza ha errato nell’onerare la coerede Broda della prova sulla simulazione del prezzo, perché il valore ai cui fare riferimento è esclusivamente quello venale di mercato stabilito dall’art. — _Corte di Cassazione — civile, sez. 2, n. 9384/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Estranee al problema della decorrenza del termine fissato per la accettazione dell'eredità devono poi ritenersi, continua l'ordinanza, le disposizioni di cui all'art. 715 cod. civ. (che solo vieta la divisione in pendenza del giudizio sulla filiazione naturale di colui che, in caso di esito favorevole del giudizio stesso, sarebbe chiamato a succedere) ed alla legge n. — _Corte costituzionale, n. 191/1983_ (passaggio letto nel testo integrale della pronuncia)
-- 1-12-2022 -6- quindi, una valutazione del giudice intrinsecamente non sindacabile (in senso analogo, per la similare valutazione di cui all’art. 717 c.c., v. — _Corte di Cassazione — civile, sez. 2, n. 36401/2022_ (passaggio letto nel testo integrale della pronuncia)
-- in luogo dell’art. 718 c.c., in assenza di alcuna ragione strutturale– non potendosi qualificare il corpo di fabbrica de quo come un villinocielo-terra, indipendente e distaccato dai limitrofi edifici –, funzionale –stante l’insussistenza di parti in comune tra le tre unità immobiliari – oeconomica – giacché un’assegnazione separata dei tre beni non avrebbecomportato conguag — _Corte di Cassazione — civile, sez. 2, n. 26885/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 720 e 722 c.c., diretti a sancire, in deroga all'art. 718 c.c., rispettivamente l'indivisibilità dei beni ereditari il cui frazionamento recherebbe pregiudizio alle ragioni della pubblica economia, e quella dei beni dichiarati indivisibili per legge nell'interesse della produzione nazionale). — _Corte costituzionale, n. 103/1985_ (passaggio letto nel testo integrale della pronuncia)
+- Lo stesso art. 31 della legge provinciale, nello stabilire l'indivisibilita' del maso chiuso, non viola, poi, il sistema degli artt. 718, 720, 722 e 846 del Codice civile, i quali prevedono anch'essi, in alcuni casi, l'indivisibilita' di beni immobili; ne' viola l'art. 1111 dello stesso Codice, secondo cui nemo invitus ad comunionem compellitur, perche' non impedisce che alcuno dei consortes possa uscire dalla comunione. — _Corte costituzionale, n. 5/1957_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -59,7 +54,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 26725/2026, Corte di Cassazione — civile, sez. 2, n. 24842/2026, Corte di Cassazione — civile, sez. 2, n. 30246/2023, Corte di Cassazione — civile, sez. 2, n. 16794/2023, Corte di Cassazione — civile, sez. 2, n. 28159/2022, Corte costituzionale, n. 32/1990.
+- Corte costituzionale, n. 5/1957: disponibile solo la massima; fatti e motivazione non letti.
+- 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 26725/2026, Corte di Cassazione — civile, sez. 2, n. 25955/2026, Corte di Cassazione — civile, sez. 2, n. 24842/2026, Corte di Cassazione — civile, sez. 2, n. 30246/2023, Corte di Cassazione — civile, sez. 2, n. 16794/2023, Corte di Cassazione — civile, sez. 2, n. 28159/2022.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -86,12 +82,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 734 c.c. (Divisione fatta dal testatore) — testo vigente, aggiornamento archivio n.d., versione `d4dc0979259480bf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art734
 - art. 735 c.c. (Preterizione di eredi e lesione di legittima) — testo vigente, aggiornamento archivio n.d., versione `349cab33604ea2d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art735
 - art. 736 c.c. (Consegna dei documenti) — testo vigente, aggiornamento archivio n.d., versione `4bcac0344131f950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art736
-- Corte di Cassazione — civile, sez. 2, n. 25955/2026 (testo integrale) — versione `700382a612159a70` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026225955S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 9384/2025 (testo integrale) — versione `086641619e6262f3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025209384O&rows=1&wt=json
-- Corte costituzionale, n. 191/1983 (testo integrale) — versione `cc1:abc8aa0e02c9` — https://www.cortecostituzionale.it/scheda-pronuncia/1983/191
-- Corte di Cassazione — civile, sez. 2, n. 36401/2022 (testo integrale) — versione `ff6eea4e230f2be2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022236401O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 26885/2026 (testo integrale) — versione `bd9f143a2ceb3da8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026226885O&rows=1&wt=json
-- Corte costituzionale, n. 103/1985 (testo integrale) — versione `cc1:02b5356c4bd6` — https://www.cortecostituzionale.it/scheda-pronuncia/1985/103
+- Corte costituzionale, n. 5/1957 (testo integrale) — versione `cc1:deac650d53ed` — https://www.cortecostituzionale.it/scheda-pronuncia/1957/5
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -100,3 +91,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Divisione: disposizioni generali» → «Divisione: disposizioni generali (c.c., artt. 713-736)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|103/1985, pronuncia:Corte costituzionale|191/1983, pronuncia:Corte di Cassazione — civile|25955/2026, pronuncia:Corte di Cassazione — civile|26885/2026, pronuncia:Corte di Cassazione — civile|36401/2022, pronuncia:Corte di Cassazione — civile|9384/2025
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|5/1957

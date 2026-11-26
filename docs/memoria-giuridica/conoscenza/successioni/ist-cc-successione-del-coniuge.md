@@ -1,7 +1,7 @@
 # Successione del coniuge
 
-- ID: `ist-cc-successione-del-coniuge` · materia: successioni · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-successione-del-coniuge` · materia: successioni · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 581 c.c., art. 582 c.c., art. 583 c.c., art. 584 c.c..
 
@@ -42,10 +42,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- e rimanevanocontumaci Zoppini Luca e Zoppini Cristian.Il Tribunale di Vicenza ha definito il giudizio in primo gradoproponendo le seguenti considerazioni: la rinunzia delle figlie della decuius, istituite erede testamentarie, aveva determinato l’applicazionedelle norme sulla successione legittima, con conseguente chiamata inconcorso, ai sensi dell’art. 581 c.c., del coniuge e delle tre figlie. — _Corte di Cassazione — civile, sez. 2, n. 18000/2026_ (passaggio letto nel testo integrale della pronuncia)
-- /2026 successivamente con gli eredi cui era stata trasferita la nuda proprietà, ecumulava a tale qualità quella di usufruttuaria dell’intero per effetto dellascito, godendo dell’azienda in virtù del titolo testamentario (nello stessosenso, con riferimento alla comunione impropria ex art. 581 c.c., nel testoanteriore alla riforma del diritto di famiglia: Cass. — _Corte di Cassazione — civile, sez. 2, n. 16914/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 540, secondo comma, del codice civile, da parte della disposizione impugnata (come anche del successivo art. 582 c.c.) vale unicamente ad escludere che i diritti in argomento competano al coniuge autonomamente e cioè si cumulino con la quota riconosciutagli dagli articoli medesimi; che, per converso, il rinvio contenuto nell'art. — _Corte costituzionale, n. 527/1988_ (passaggio letto nel testo integrale della pronuncia)
-- 540, secondo comma, del codice civile; che tali diritti sono viceversa riconosciuti al coniuge putativo, secondo il rinvio operato dall'art. 584, primo comma, del codice civile, che espressamente richiama l'art. — _Corte costituzionale, n. 527/1988_ (passaggio letto nel testo integrale della pronuncia)
+- Il diritto di abitazione sulla casa adibita a residenza familiare e quello di uso sui mobili che la corredano sono attribuiti al coniuge, nella sua qualita' di legittimario, dall'art. 540, comma secondo, cod. civ., e gli spettano anche nella successione "ab intestato", in quanto l'omesso richiamo della suddetta norma negli artt. 581 e 582 cod. civ. vale unicamente ad escludere che tale diritti si cumulino con la quota ereditaria riconosciuta al coniuge dagli stessi articoli, mentre il rinvio contenuto nell'art. 584 sta solo a significare che i due diritti spettano anche al "coniuge putativo". — _Corte costituzionale, n. 527/1988_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -53,7 +50,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 13857/2026, Corte costituzionale, n. 527/1988, Corte costituzionale, n. 235/1985, Corte di Cassazione — civile, sez. 2, n. 27853/2026, Corte di Cassazione — civile, sez. 2, n. 17476/2026, Corte di Cassazione — civile, sez. 2, n. 22239/2026.
+- Corte costituzionale, n. 527/1988: disponibile solo la massima; fatti e motivazione non letti.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 18000/2026, Corte di Cassazione — civile, sez. 2, n. 16914/2026, Corte di Cassazione — civile, sez. 2, n. 13857/2026, Corte costituzionale, n. 235/1985, Corte di Cassazione — civile, sez. 2, n. 27853/2026, Corte di Cassazione — civile, sez. 2, n. 17476/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -66,8 +64,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2942 c.c. (Sospensione per la condizione del titolare) — testo vigente, aggiornamento archivio n.d., versione `09d95478c4c03f24` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2942
 - art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
 - art. 3 d.lgs. 168/2003 (Competenza per materia delle sezioni specializzate) — testo vigente, aggiornamento archivio n.d., versione `e8dffe114b3924f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-27;168~art3
-- Corte di Cassazione — civile, sez. 2, n. 18000/2026 (testo integrale) — versione `03b3a7a368680b0f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026218000S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 16914/2026 (testo integrale) — versione `edd6f6aa1bdd2a5e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026216914S&rows=1&wt=json
 - Corte costituzionale, n. 527/1988 (testo integrale) — versione `cc1:154ed7a74d5e` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/527
 
 ## Cronologia delle revisioni
@@ -76,3 +72,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|235/1985, pronuncia:Corte di Cassazione — civile|15076/2023
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2941, norma:cc:2942, norma:cpc:22, norma:dlgs168:3, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|527/1988, pronuncia:Corte di Cassazione — civile|16914/2026, pronuncia:Corte di Cassazione — civile|18000/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|527/1988

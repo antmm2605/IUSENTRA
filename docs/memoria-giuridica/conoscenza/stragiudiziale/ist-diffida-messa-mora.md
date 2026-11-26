@@ -1,7 +1,7 @@
 # Diffida e messa in mora
 
-- ID: `ist-diffida-messa-mora` · materia: stragiudiziale · revisione 12 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-diffida-messa-mora` · materia: stragiudiziale · revisione 14 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** lettera di diffida e messa in mora via PEC o raccomandata, con termine per adempiere.
 
@@ -40,15 +40,10 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 - tasso di riferimento BCE dei semestri interessati (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-- della motivazione),l'atto di costituzione in mora, come delineato dall'art. 1219 cod. civ., consistenella manifestazione di volontà del creditore rivolta al debitore di pretenderesubito l'adempimento o, più in generale, di non voler tollerare ulteriore ritardoo indugio da parte dell'obbligato.In questo senso, la qui condivisa giurisprudenza di questa Corte haaffermato che, sebbene non sia necessaria una particolare formula solenne,affin — _Corte di Cassazione — civile, sez. 1, n. 27716/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Ed invero, lanatura quérable dell’obbligazione in questione, affermata dalla medesimacorte territoriale nelle premesse della decisione, avrebbe comportato laspettanza a Credifarma degli interessi moratori al tasso legale nonché delmaggior danno dal giorno di una tempestiva diffida ad adempiere ex art.1219 c.c., diffida che, tuttavia, è indiscutibilmente mancata primadell’intervenuto pagamento.3. — _Corte di Cassazione — civile, sez. 3, n. 26176/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 990), la richiesta di risarcimento è una figura particolare della richiesta del creditore ai sensi dell'art. 1219 cod. civ., alla quale la disciplina speciale in esame ricollega l'effetto di costituire in mora l'assicuratore che non provveda a liquidare il danno in una somma congrua alla sua entità, offrendola al danneggiato entro un certo termine. — _Corte costituzionale, n. 427/1993_ (passaggio letto nel testo integrale della pronuncia)
-- notificava al MIT una diffida a adempiere, ai sensi dell'art. 1454 del codice civile, affinché il Ministero provvedesse alla liquidazione del compenso. — _Corte costituzionale, n. 71/2025_ (passaggio letto nel testo integrale della pronuncia)
-- civ.), o di risoluzione a seguito di diffida ad adempiere (art. 1454 cod. civ.), tale riferimento al reddito locativo non sarà più praticabile, tornando in vigore la regola generale. — _Corte costituzionale, n. 362/2000_ (passaggio letto nel testo integrale della pronuncia)
-- Il diritto alla restituzione, infatti, sorge solocome conseguenza della sentenza costitutiva che accoglie la domanda direvoca.L’art. 3 D.L. n. 132/2014, nello stabilire l'obbligo per le domande dipagamento, stabilisce che tale obbligo vale «fuori dei casi previsti [...]dall’art. — _Corte di Cassazione — civile, sez. 3, n. 21935/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2, 3 e 24 della Costituzione - ed ha, per ciò, sollevato, con l'ordinanza in epigrafe - questione di legittimità costituzionale del suddetto art. 3, comma 1, del d.l. n. 132 del 2014, convertito, «relativamente alla parte in cui - disponendo "Chi intende esercitare in giudizio un'azione relativa a una controversia in materia di risarcimento del danno da circolazione di veicoli e natanti deve, tramite il suo avvocato, invitare l'altra parte a stipulare una convenzione di negoziazione assistita" - sottopone la procedibilità dell — _Corte costituzionale, n. 162/2016_ (passaggio letto nel testo integrale della pronuncia)
+- Nel loro combinato disposto, tali previsioni, poi differite al 2021, impongono alle pubbliche amministrazioni di stanziare in bilancio un accantonamento denominato "fondo di garanzia debiti commerciali" se nell'esercizio precedente hanno presentato un indicatore di ritardo annuale dei pagamenti non rispettoso dei termini fissati dall'art. 4 del d.lgs. n. 231 del 2002, importo graduato in percentuale crescente in relazione all'entità del ritardo e riferito allo stanziamento della spesa prevista per acquisto di beni e servizi. — _Corte costituzionale, n. 78/2020_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - Regola di Lex «diffida_commerciale»
@@ -57,9 +52,10 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 - Procedura guidata: Recupero credito in via monitoria — `/legal-skills/percorsi?percorso=recupero_credito_monitorio`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Giudice e rito.
-- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 27719/2026, Corte costituzionale, n. 8/1975, Corte di Cassazione — civile, sez. 2, n. 29148/2026, Corte di Cassazione — civile, sez. 1, n. 27061/2026, Corte di Cassazione — civile, sez. 2, n. 26722/2026, Corte di Cassazione — civile, sez. 3, n. 26412/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28758/2026.
+- Sezioni senza fonte: Giudice e rito, Questioni interpretative.
+- Corte costituzionale, n. 78/2020: disponibile solo la massima; fatti e motivazione non letti.
+- 29 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 27716/2026, Corte di Cassazione — civile, sez. 1, n. 27719/2026, Corte di Cassazione — civile, sez. 3, n. 26176/2026, Corte costituzionale, n. 8/1975, Corte di Cassazione — civile, sez. 2, n. 29148/2026, Corte di Cassazione — civile, sez. 1, n. 27061/2026.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 427/1993.
 - Voci di «presupposti» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 
 ## Fonti con versione
@@ -71,13 +67,7 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 - art. 3 d.l. 132/2014 (Improcedibilità) — testo vigente, aggiornamento archivio n.d., versione `71186d080e513109` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2014-09-12;132~art3
 - art. 1454 c.c. (Diffida ad adempiere) — testo vigente, aggiornamento archivio 29/04/2026, versione `b3a45ab979a4e6d7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1454
 - art. 6 d.lgs. 231/2002 (Risarcimento delle spese di recupero) — testo vigente, aggiornamento archivio 01/01/2020, versione `960757015f4d4785` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2002-10-09;231~art6
-- Corte di Cassazione — civile, sez. 1, n. 27716/2026 (testo integrale) — versione `cdd81cf2c684663a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127716O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 26176/2026 (testo integrale) — versione `3c3aac0b10f68895` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026326176O&rows=1&wt=json
-- Corte costituzionale, n. 427/1993 (testo integrale) — versione `cc1:83029b0a83c7` — https://www.cortecostituzionale.it/scheda-pronuncia/1993/427
-- Corte costituzionale, n. 71/2025 (testo integrale) — versione `cc1:b9df9edeb91b` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/71
-- Corte costituzionale, n. 362/2000 (testo integrale) — versione `cc1:e356ba89c66e` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/362
-- Corte di Cassazione — civile, sez. 3, n. 21935/2026 (testo integrale) — versione `f05c2d6c87ffe234` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026321935O&rows=1&wt=json
-- Corte costituzionale, n. 162/2016 (testo integrale) — versione `cc1:92253397a247` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/162
+- Corte costituzionale, n. 78/2020 (testo integrale) — versione `cc1:7a20375e0a6d` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/78
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -92,3 +82,5 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 - r10 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|362/2000, pronuncia:Corte costituzionale|71/2025, pronuncia:Corte di Cassazione — civile|26722/2026, pronuncia:Corte costituzionale|8/1975, pronuncia:Corte di Cassazione — civile|27719/2026, pronuncia:Corte di Cassazione — civile|29148/2026
 - r11 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|162/2016, pronuncia:Corte di Cassazione — civile|21935/2026, pronuncia:Corte di Cassazione — civile|26722/2026, pronuncia:Corte di Cassazione — civile|27061/2026
 - r12 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r13 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|162/2016, pronuncia:Corte costituzionale|362/2000, pronuncia:Corte costituzionale|427/1993, pronuncia:Corte costituzionale|71/2025, pronuncia:Corte di Cassazione — civile|21935/2026, pronuncia:Corte di Cassazione — civile|26176/2026
+- r14 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|78/2020, pronuncia:Corte di Cassazione — civile|27716/2026

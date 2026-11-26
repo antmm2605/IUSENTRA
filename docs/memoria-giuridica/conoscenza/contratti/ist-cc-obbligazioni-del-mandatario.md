@@ -1,7 +1,7 @@
 # Obbligazioni del mandatario
 
-- ID: `ist-cc-obbligazioni-del-mandatario` · materia: contratti · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-obbligazioni-del-mandatario` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1710 c.c., art. 1711 c.c., art. 1712 c.c., art. 1713 c.c..
 
@@ -42,12 +42,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- ampio e generale,mentre il riferimento allo «smobilizzo crediti nazionali ed export eoperazioni import» aveva funzione meramente esemplificativa;b) la violazione degli obblighi informativi della banca mandataria poichéil contratto prevedeva espressamente, al punto 10, l’esonero della bancadall’obbligo di effettuare le comunicazioni previste dagli artt. 1710,secondo comma, 1712 e 1713 c.c., al punto 8 del medesimo contrattoponeva a carico del mandante l’onere di mantenersi informato sullecondizioni patrimoniali della beneficiaria e sull’andamento dei rapporti diquest’ultima con la banca, rispetto ai quali la mandante disponeva diconcreti strumenti per conoscere la sua situazione economica tanto chedai documenti prodotti emergeva che — _Corte di Cassazione — civile, sez. 1, n. 27047/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2 della stessa norma, di fallimento del mandatario) e dell'art. 1710 cod. civ. A tenore dei quali "quando il mandato si estingue per morte od incapacità sopravvenuta" (come nel caso di fallimento) "del mandante, il mandatario che ha iniziato l'esecuzione deve continuarla se vi è pericolo nel ritardo" (art. — _Corte costituzionale, n. 136/1992_ (passaggio letto nel testo integrale della pronuncia)
-- arte trasmittente di impostareautonomamente la data e l’ora di inoltro del messaggio con laconseguenza che la data impressa nelle scritture prodotte [era]priva della necessaria certezza come invece, ad esempio, latimbratura postale quando viene eseguita da un pubblicoufficiale»;- era infondato anche il richiamo all'approvazione tacita previstadall'art. 1712 c.c., con riferimento alla comunicazionedell'eseguito mandato, a fronte della quale il silenzio delmandante poteva valere come assenso alle operazioni svolte,laddove il successivo art. — _Corte di Cassazione — civile, sez. 3, n. 9168/2026_ (passaggio letto nel testo integrale della pronuncia)
-- per tutte le operazioni regolate in conto corrente) ed elementi di altri negozi: tanto non basta, tuttavia, a far credere che il rendiconto della banca per l'attività prestata in esecuzione del contratto trovi la sua disciplina nella regola posta dall'art. 1712 c.c.; vero è invece, che in tema di conto corrente bancario ha fondamento applicativo l'art. — _Corte di Cassazione — civile, sez. 1, n. 32269/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 1856 c.c., che assoggetta alle regole del mandatol’esecuzione degli incarichi conferiti alla banca, e l’art. 1713 c.c.,che impone al mandatario di rendere il conto del propriooperato.− conclude che la Corte territoriale, limitandosi a negarel’applicabilità delle norme sul mandato e ponendo a carico dellacorrentista le conseguenze della mancata produzione deicontratti, avrebbe violato gli artt. — _Corte di Cassazione — civile, sez. 1, n. 27804/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Ai sensi dell’art.1714 c.c. il mandatario doveva corrispondere al mandante gli interessi legali con decorrenza dal giorno in cui avrebbe dovuto fargliene consegna. — _Corte di Cassazione — civile, sez. 1, n. 31662/2024_ (passaggio letto nel testo integrale della pronuncia)
+- Infatti, il procuratore della parte costituita, alla cui iniziativa e' rimessa la produzione dell'effetto interruttivo, e' tenuto, in dipendenza del mandato conferitogli con la procura "ad litem", ad adempiere le obbligazioni derivanti da tale contratto con la diligenza imposta dall'art. 1710 del codice civile, obbligazioni tra le quali rientra, come attesta la necessaria correlazione tra le norme sostanziali in tema di mandato e quelle processuali, relative alla disciplina dell'interruzione, l'obbligo di rendere noto agli eredi del mandante il verificarsi dell'evento che abbia colpito quest'ultimo e di concordare con essi la eventuale prescritta dichiarazione. — _Corte costituzionale, n. 151/2000_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -55,7 +50,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 151/2000, Corte di Cassazione — civile, sez. 1, n. 27047/2026, Corte di Cassazione — civile, sez. 1, n. 27716/2026, Corte costituzionale, n. 86/2025, Corte costituzionale, n. 101/2023, Corte di Cassazione — civile, sez. 2, n. 9393/2025.
+- Corte costituzionale, n. 151/2000: disponibile solo la massima; fatti e motivazione non letti.
+- 14 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 27047/2026, Corte costituzionale, n. 136/1992, Corte di Cassazione — civile, sez. 1, n. 27047/2026, Corte di Cassazione — civile, sez. 3, n. 9168/2026, Corte di Cassazione — civile, sez. 1, n. 32269/2025, Corte di Cassazione — civile, sez. 1, n. 27804/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -68,12 +64,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1716 c.c. (Pluralità di mandatari) — testo vigente, aggiornamento archivio n.d., versione `cb8d4d21b6107b90` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1716
 - art. 1717 c.c. (Sostituto del mandatario) — testo vigente, aggiornamento archivio n.d., versione `875458b04d7b80a7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1717
 - art. 1718 c.c. (Custodia delle cose e tutela dei diritti del mandante) — testo vigente, aggiornamento archivio n.d., versione `2d7bea5f54dee16d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1718
-- Corte di Cassazione — civile, sez. 1, n. 27047/2026 (testo integrale) — versione `0da06f33d1e3195d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127047O&rows=1&wt=json
-- Corte costituzionale, n. 136/1992 (testo integrale) — versione `cc1:ae63c781eb54` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/136
-- Corte di Cassazione — civile, sez. 3, n. 9168/2026 (testo integrale) — versione `03f906f44e9f7a54` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026309168O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 32269/2025 (testo integrale) — versione `5a50316bc902a664` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025132269O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 27804/2026 (testo integrale) — versione `4e6ee666d3d33659` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127804O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 31662/2024 (testo integrale) — versione `169cc376112b4a45` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024131662O&rows=1&wt=json
+- Corte costituzionale, n. 151/2000 (testo integrale) — versione `cc1:8a4f8d639d2b` — https://www.cortecostituzionale.it/scheda-pronuncia/2000/151
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -81,3 +72,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|31662/2024, pronuncia:Corte di Cassazione — civile|27716/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|136/1992, pronuncia:Corte di Cassazione — civile|27047/2026, pronuncia:Corte di Cassazione — civile|27804/2026, pronuncia:Corte di Cassazione — civile|31662/2024, pronuncia:Corte di Cassazione — civile|9168/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|151/2000, pronuncia:Corte di Cassazione — civile|32269/2025

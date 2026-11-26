@@ -1,7 +1,7 @@
 # Prova testimoniale
 
-- ID: `ist-cc-prova-testimoniale` · materia: prove · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-prova-testimoniale` · materia: prove · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2721 c.c., art. 2722 c.c., art. 2723 c.c., art. 2724 c.c..
 
@@ -40,12 +40,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- ibilità chepotessero operare i criteri legali di imputazione ad una modificanegoziale.Il motivo è infondato.Si evidenzia, in quanto precipitato delle argomentazioni cheseguiranno, che, quando, nel corso o al termine dell’esecuzionedel contratto d’appalto, l’appaltatore realizzi lavoriextracontrattuali, non opera la limitazione probatoria di cuiall’art. 2723 c.c., poiché tale pattuizione non costituisce un pattoaggiunto all’originario contratto di appalto, ma ha valenza dinuovo e autonomo negozio, che non necessita di forma scritta adsubstantiam, avente ad oggetto lavori ulteriori rispettoall’originaria opera, che non ne costituiscono un completamento ouno sviluppo, ma integrano un’opera a sé stante ovvero — _Corte di Cassazione — civile, sez. 2, n. 29167/2026_ (passaggio letto nel testo integrale della pronuncia)
-- La Suprema Corte ha affermato, infatti che “ Lavalutazione delle circostanze in presenza delle quali èconsentita, a norma dell'art. 2723 c.c., l'ammissione dellaprova per testimoni di patti, aggiunti o contrari, posteriori allaformazione di un documento, è demandata al poterediscrezionale del giudice di merito, il quale può ancheo ad alcune di esse, con apprezzamento insindacabile in sededi legittimità se congruamente motivato” (Cass. — _Corte di Cassazione — civile, sez. 1, n. 22424/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Alriguardo, la parte rileva che nella specie vi era un principio di prova periscritto ex art. 2724 c.c. e che detta inammissibilità non avrebbe potutoessere rilevata d’ufficio.Il motivo è inammissibile.Sul punto, deve premettersi che, come affermato in tema di contratto chedeve essere provato per iscritto ai sensi dell'art. — _Corte di Cassazione — civile, sez. 2, n. 29185/2026_ (passaggio letto nel testo integrale della pronuncia)
-- cit.) in quanto l'onere di provare i crediti vantati per la suddetta imposta, non puo' essere assolto, nel caso di incolpevole impossibilita' di produrre i relativi documenti, con le modalita' previste dall'art. 2724 c.c. e, quindi, con altri mezzi atti a dimostrare le operazioni che il contribuente stesso assume produttive di dette posizioni creditorie. — _Corte costituzionale, n. 115/1997_ (massima: fatti e motivazione della decisione non letti)
-- 50 del 1965, l'impossibilità materiale di fornire la prova richiesta si risolve in un impedimento di mero fatto, come tale estraneo alla problematica costituzionale; e d'altra parte, ove tale impossibilità sia incolpevole torneranno applicabili le disposizioni dettate, in via generale, dall'art. 2724 c.c. Né può dirsi che la configurazione di una prova legale rigorosa equivalga a dare una base fittizia all'imposizione tributaria. — _Corte costituzionale, n. 103/1983_ (passaggio letto nel testo integrale della pronuncia)
-- 2721-2726 c.c.La corte d'appello ha tuttavia ritenuto inammissibile la prova orale «poichégenerica e priva di specifico riferimento temporale», richiamandocorrettamente il principio per cui, ai sensi dell'art. 2726 c.c., «le normestabilite per la prova testimoniale si applicano anche al pagamento e allaremissione del debito», e la deroga al divieto di prova testimoniale persomme eccedenti il limite dell'art. — _Corte di Cassazione — civile, sez. 3, n. 28018/2026_ (passaggio letto nel testo integrale della pronuncia)
+- L'accertamento induttivo di cui all'art. 55 non comporta automaticamente la perdita del credito maturato, in sede di esercizio del diritto di detrazione dell'IVA assolta per rivalsa sugli acquisti di beni e servizi (ex art. 19 d.P.R. cit.) in quanto l'onere di provare i crediti vantati per la suddetta imposta, non puo' essere assolto, nel caso di incolpevole impossibilita' di produrre i relativi documenti, con le modalita' previste dall'art. 2724 c.c. e, quindi, con altri mezzi atti a dimostrare le operazioni che il contribuente stesso assume produttive di dette posizioni creditorie. — _Corte costituzionale, n. 115/1997_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -54,8 +49,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Termini, Rimedi e forme, Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 115/1997: disponibile solo la massima; fatti e motivazione non letti.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 29185/2026, Corte di Cassazione — civile, sez. 3, n. 28018/2026, Corte di Cassazione — civile, sez. 3, n. 28018/2026, Corte di Cassazione — civile, sez. 3, n. 26406/2026, Corte di Cassazione — civile, sez. 2, n. 24233/2026.
-- 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 1, n. 26556/2026, Corte costituzionale, n. 36/2025.
+- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 29185/2026, Corte di Cassazione — civile, sez. 3, n. 28018/2026, Corte di Cassazione — civile, sez. 3, n. 28018/2026, Corte di Cassazione — civile, sez. 1, n. 26556/2026, Corte di Cassazione — civile, sez. 2, n. 29167/2026, Corte di Cassazione — civile, sez. 1, n. 22424/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -65,12 +59,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2724 c.c. (Eccezioni al divieto della prova testimoniale) — testo vigente, aggiornamento archivio n.d., versione `2ab98b214ca17cab` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2724
 - art. 2725 c.c. (Atti per i quali è richiesta la prova per iscritto o la forma scritta) — testo vigente, aggiornamento archivio n.d., versione `f8277da5078d4c84` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2725
 - art. 2726 c.c. (Prova del pagamento e della remissione) — testo vigente, aggiornamento archivio n.d., versione `dff224f8902adec6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2726
-- Corte di Cassazione — civile, sez. 2, n. 29167/2026 (testo integrale) — versione `4853ab1c550b7e0d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229167O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 22424/2026 (testo integrale) — versione `2399f7af16bde1ca` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026122424O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 29185/2026 (testo integrale) — versione `1d2648e3b7efb6a7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229185O&rows=1&wt=json
 - Corte costituzionale, n. 115/1997 (massima) — versione `bbe39f799ff085d1` — https://www.cortecostituzionale.it/scheda-pronuncia/1997/115
-- Corte costituzionale, n. 103/1983 (testo integrale) — versione `cc1:65fec70413fe` — https://www.cortecostituzionale.it/scheda-pronuncia/1983/103
-- Corte di Cassazione — civile, sez. 3, n. 28018/2026 (testo integrale) — versione `70f1d3f8ff4344d8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328018O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -78,3 +67,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28018/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:152, norma:cpc:323, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|103/1983, pronuncia:Corte costituzionale|115/1997, pronuncia:Corte di Cassazione — civile|22424/2026, pronuncia:Corte di Cassazione — civile|28018/2026, pronuncia:Corte di Cassazione — civile|29167/2026
+- r7 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|115/1997
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29185/2026

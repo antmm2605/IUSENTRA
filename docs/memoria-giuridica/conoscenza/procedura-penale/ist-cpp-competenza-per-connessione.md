@@ -1,7 +1,7 @@
 # Competenza per connessione
 
-- ID: `ist-cpp-competenza-per-connessione` · materia: procedura penale · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-competenza-per-connessione` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 12 c.p.p., art. 13 c.p.p., art. 14 c.p.p., art. 15 c.p.p..
 
@@ -42,20 +42,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- itroverebbero applicazione solo nel caso in cui si chieda il riconoscimento dellacontinuazione ai fini della determinazione della pena, mentre nel caso di specie –in cui la continuazione costituisce il presupposto per la messa alla prova –dovrebbero trovare applicazione “i criteri originari che servono a determinare lacompetenza per connessione ex art.12 cod.proc.pen.”.Invero, l’oggetto della valutazione demandata al giudice del dibattimento – ecioè la sussistenza della continuazione -non muta a seconda della finalità dellarichiesta, sicchè non è corretto sostenere che, nel caso di specie, l’onere diallegazione degli elementi a supporto dell’individuazione del medesimo disegnocriminoso sarebbe meno pregnante di — _Corte di Cassazione — penale, sez. 6, n. 39538/2026_ (passaggio letto nel testo integrale della pronuncia)
-- pen.), nonché l'indagato o l'imputato in procedimento connesso ai sensi dell'art. 12 cod. proc. pen., ovvero per reato collegato ai sensi dell'art. — _Corte costituzionale, n. 157/2025_ (passaggio letto nel testo integrale della pronuncia)
-- te rileva, peraltro, come «non appaiano manifestamente infondate, almeno in questa fase e salva una più approfondita valutazione che potrà essere abilitata solo dalla rimozione dell'ostacolo di inammissibilità da parte della Corte adita», le denunciate violazioni del riparto di attribuzioni, per insussistenza di effettive ragioni di connessione ex art. 12 cod. proc. pen. idonee a giustificare l'instaurazione di un simultaneus processus innanzi al tribunale collegiale. — _Corte costituzionale, n. 225/2023_ (passaggio letto nel testo integrale della pronuncia)
-- esupposto che essi rientrino tutti nella sua competenza (vuoi in base alle regole in tema di competenza per materia o per territorio, vuoi per effetto della disciplina derogatoria dettata in tema di connessione); che l'ipotesi dei reati commessi da più persone in danno reciproco non rientra tra i casi di connessione previsti, in via generale, dall'art. 12 cod. proc. pen.: essa è annoverata, invece – tanto dal codice di rito (art. — _Corte costituzionale, n. 68/2009_ (passaggio letto nel testo integrale della pronuncia)
-- ione deriverebbero dalla disciplina della connessione tra reati comuni e reati militari: giacché, qualora l'appartenente alle Forze armate sia imputato di un reato militare connesso con un reato comune più grave, ma comunque compreso tra quelli per i quali è prevista la composizione monocratica del tribunale, egli verrebbe giudicato, in forza dell'art. 13 cod. proc. pen., non più dal giudice militare collegiale, ma dal giudice ordinario, con rito ed in composizione monocratici; che, inoltre, avendo il citato art. — _Corte costituzionale, n. 204/2001_ (passaggio letto nel testo integrale della pronuncia)
-- pen., dunque, deriva dalla incompetenza funzionale della Corte di appello di Catanzaro, per essere invece competente la Corte di assise di appello della medesima città, originariamente competente per connessione ex art. 15 cod. proc. pen. Una volta dichiarata la nullità parziale della prima sentenza e una volta regrediti gli atti, la competenza funzionale avrebbe dovuto rimanere identica a quella individuata nel primo giudizio. — _Corte di Cassazione — penale, sez. 1, n. 45785/2024_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 9 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 6, n. 39681/2026, Corte di Cassazione — penale, sez. 6, n. 38244/2026, Corte di Cassazione — penale, sez. 1, n. 34122/2026, Corte costituzionale, n. 96/2004, Corte costituzionale, n. 34/2001, Corte costituzionale, n. 2/2022.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 20 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 39681/2026, Corte di Cassazione — penale, sez. 6, n. 39538/2026, Corte di Cassazione — penale, sez. 6, n. 38244/2026, Corte costituzionale, n. 157/2025, Corte costituzionale, n. 225/2023, Corte costituzionale, n. 68/2009.
 
 ## Fonti con versione
 - art. 12 c.p.p. (Casi di connessione) — testo vigente, aggiornamento archivio n.d., versione `fa2badb3cc115c5a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art12
@@ -65,12 +60,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 16 c.p.p. (Competenza per territorio determinata dalla connessione) — testo vigente, aggiornamento archivio n.d., versione `711102eb93c3af36` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art16
 - art. 2957 c.c. (Decorrenza delle prescrizioni presuntive) — testo vigente, aggiornamento archivio n.d., versione `ed3a4fca070cdf57` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2957
 - art. 17 d.lgs. 14/2019 (CCII) (Accesso alla composizione negoziata) — testo vigente, aggiornamento archivio 21/11/2026, versione `629a3f42865a3e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art17
-- Corte di Cassazione — penale, sez. 6, n. 39538/2026 (testo integrale) — versione `5535fbfa08ac2d36` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026639538S&rows=1&wt=json
-- Corte costituzionale, n. 157/2025 (testo integrale) — versione `cc1:30178c1d0d4b` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/157
-- Corte costituzionale, n. 225/2023 (testo integrale) — versione `cc1:54cd6d6a9c55` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/225
-- Corte costituzionale, n. 68/2009 (testo integrale) — versione `cc1:218bcb84b28c` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/68
-- Corte costituzionale, n. 204/2001 (testo integrale) — versione `cc1:e067fdf4dd8a` — https://www.cortecostituzionale.it/scheda-pronuncia/2001/204
-- Corte di Cassazione — penale, sez. 1, n. 45785/2024 (testo integrale) — versione `fbf6ec19e5956c43` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024145785S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -78,3 +67,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|45785/2024, pronuncia:Corte di Cassazione — penale|38244/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2957, norma:ccii:17, norma:cpp:173
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|157/2025, pronuncia:Corte costituzionale|204/2001, pronuncia:Corte costituzionale|225/2023, pronuncia:Corte di Cassazione — penale|39538/2026, pronuncia:Corte di Cassazione — penale|45785/2024
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|68/2009

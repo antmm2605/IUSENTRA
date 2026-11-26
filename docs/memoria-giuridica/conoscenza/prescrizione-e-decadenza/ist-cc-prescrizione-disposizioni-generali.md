@@ -1,7 +1,7 @@
 # Prescrizione: disposizioni generali (c.c., artt. 2934-2940)
 
-- ID: `ist-cc-prescrizione-disposizioni-generali` · materia: prescrizione e decadenza · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-prescrizione-disposizioni-generali` · materia: prescrizione e decadenza · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2934 c.c., art. 2935 c.c., art. 2936 c.c., art. 2937 c.c..
 
@@ -39,24 +39,19 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- 4.1.- Alla luce della costante giurisprudenza costituzionale, quanto al primo profilo, l'eccezione non è fondata per il decisivo rilievo che la prescrizione non può essere esaminata d'ufficio dal giudice, ma deve essere eccepita dalla parte ai sensi dell'art. 2938 del codice civile (sentenza n. — _Corte costituzionale, n. 128/2019_ (passaggio letto nel testo integrale della pronuncia)
-- L'eccezione non è fondata per il decisivo rilievo che il tema della prescrizione non può essere esaminato d'ufficio dal giudice, ma deve essere introdotto nel dibattito processuale attraverso un'eccezione di parte (art. 2938 del codice civile), rispettosa delle preclusioni che governano l'ordinato e sollecito svolgimento del giudizio. — _Corte costituzionale, n. 39/2018_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- civ., così come intesa nel diritto vivente,emerge che per determinare l'estinzione del diritto è sufficiente il suomancato esercizio per il tempo determinato dalla legge (art. 2934 cod. civ.),non occorrendo, quindi, alcuna qualificazione o caratteristica del suddettomancato esercizio. — _Corte di Cassazione — civile, sez. 1, n. 27716/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Se infatti ogni diritto, salvo specifiche eccezioni, "si estingue per prescrizione, quando il titolare non lo esercita per il tempo determinato dalla legge" (art. 2934 cod. civ.), ne deriva coerentemente che non è possibile riconoscere ipotesi di sospensione che non siano espressamente regolate dal codice civile o da altre norme speciali in materia (v., ad esempio, l'art. — _Corte costituzionale, n. 2/1998_ (passaggio letto nel testo integrale della pronuncia)
-- 57 del 1962, mentre nessun argomento potrebbe trarsi dal principio secondo cui sono imprescrittibili i diritti indisponibili, essendo esso desunto dall'art. 2934 del codice civile, che è norma ordinaria. — _Corte costituzionale, n. 33/1974_ (passaggio letto nel testo integrale della pronuncia)
-- - Vero è che nel nostro ordinamento non sono soggetti a prescrizione i diritti indisponibili (art. 2934 del Codice civile); ma l'indisponibilità del diritto alle prestazioni salariali non è sancita nell'art. — _Corte costituzionale, n. 63/1966_ (passaggio letto nel testo integrale della pronuncia)
-- 2903 c.c.,laddove stabilisce che l'azione revocatoria si prescrive in cinque anni dalladata dell'atto, deve essere interpretato, attraverso il coordinamento con laregola contenuta nell'art. 2935 c.c., nel senso che la prescrizione decorredal giorno in cui dell'atto è stata data pubblicità ai terzi, in quanto solo daquesto momento il diritto può esser fatto valere e l'inerzia del titolareprotratta nel tempo assume effetto estintivo (Cass. — _Corte di Cassazione — civile, sez. 3, n. 29089/2026_ (passaggio letto nel testo integrale della pronuncia)
-- civ., nei confronti degli eredi dei socilimitatamente alla quota di liquidazione ad essi attribuita, non avendoquesti inteso continuare la società - cancellata il 16 gennaio 2017 - dopo ildecesso di Bruno Bellotti intervenuto il 20 novembre 2015.Il Tribunale ha, poi, accolto l’eccezione di prescrizione sollevata daiconvenuti ex art. 2935 cod. civ., avendo ritenuto che il termine decennaledi prescrizione fosse cominciato a decorrere dall’atto rogato dal notaioPasquale Landi e che la prima contestazione del danno, formulata conlettera del 18 settembre 2017, fosse, quindi, tardiva.Ciò detto il Tribunale, pur rilevando la natura assorbente dell’eccezione diprescrizione, ha comunque, incidenter — _Corte di Cassazione — civile, sez. 3, n. 28759/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Invero, dalla disciplina dellaprescrizione, facendo riferimento, in particolare, alla norma sulla suainterruzione di cui all'art. 2943 cod. civ., così come intesa nel diritto vivente,emerge che per determinare l'estinzione del diritto è sufficiente il suomancato esercizio per il tempo determinato dalla legge (art. 2934 cod. civ.),non occorrendo, quindi, alcuna qualificazione o caratteristica del suddettomancato esercizio. — _Corte di Cassazione — civile, sez. 1, n. 27716/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- In tale prospettiva, l'interpretazione che il diritto vivente ha dato dell'art. 2947 cod. civ., in raccordo con l'art. 2935 cod. civ. - con riguardo a talune vicende risarcitorie, che hanno tratto la loro origine soprattutto dai danni alla persona lungolatenti (ex plurimis, Corte di cassazione, sezione terza civile, ordinanza 29 gennaio 2024, n. 2725; sentenza 17 febbraio 2023, n. 5119; sentenza 2 settembre 2022, n. 25887), ma che hanno toccato anche altri ambiti (per un'estensione agli illeciti anticoncorrenziali, Corte di cassazione, sezione prima civile, ordinanza 19 ottobre 2022, n. 30783; sentenza 3 aprile 2020, n. 7677; per l'allargamento alla responsabilità contrattuale, Corte di cassazione, sezione seconda civile, n. 5504 del 2012, sezione terza civile, sentenze 5 dicembre 2011, n. 26020 e n. 10493 del 2006, sezione prima civile, sentenza 29 agosto 1995, n. 9060) - deriva proprio dall'esigenza di potenziare, in quei contesti, la tutela del danneggiato. — _Corte costituzionale, n. 115/2024_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare.
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 29187/2026, Corte di Cassazione — civile, sez. L, n. 24547/2026, Corte costituzionale, n. 115/2024, Corte costituzionale, n. 35/2023, Corte di Cassazione — civile, sez. 3, n. 14487/2026, Corte di Cassazione — civile, sez. 1, n. 22841/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 23 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 29187/2026, Corte di Cassazione — civile, sez. L, n. 24547/2026, Corte costituzionale, n. 2/1998, Corte costituzionale, n. 33/1974, Corte costituzionale, n. 63/1966, Corte di Cassazione — civile, sez. 3, n. 29089/2026.
 
 ## Fonti con versione
 - art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
@@ -66,14 +61,8 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 2938 c.c. (Non rilevabilità d'ufficio) — testo vigente, aggiornamento archivio n.d., versione `32b6891035863c22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2938
 - art. 2939 c.c. (Opponibilità della prescrizione da parte dei terzi) — testo vigente, aggiornamento archivio n.d., versione `951aa8dd2c377852` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2939
 - art. 2940 c.c. (Pagamento del debito prescritto) — testo vigente, aggiornamento archivio n.d., versione `a48016b8aacd3347` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2940
-- Corte costituzionale, n. 128/2019 (testo integrale) — versione `cc1:c8bf867a3893` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/128
-- Corte costituzionale, n. 39/2018 (testo integrale) — versione `cc1:6f1319a9249a` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/39
 - Corte di Cassazione — civile, sez. 1, n. 27716/2026 (testo integrale) — versione `cdd81cf2c684663a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127716O&rows=1&wt=json
-- Corte costituzionale, n. 2/1998 (testo integrale) — versione `cc1:978ee537ed38` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/2
-- Corte costituzionale, n. 33/1974 (testo integrale) — versione `cc1:810150299dd3` — https://www.cortecostituzionale.it/scheda-pronuncia/1974/33
-- Corte costituzionale, n. 63/1966 (testo integrale) — versione `cc1:64654925f101` — https://www.cortecostituzionale.it/scheda-pronuncia/1966/63
-- Corte di Cassazione — civile, sez. 3, n. 29089/2026 (testo integrale) — versione `c27d5dc7a36909b3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329089O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28759/2026 (testo integrale) — versione `e9964698c1a4caec` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328759O&rows=1&wt=json
+- Corte costituzionale, n. 115/2024 (testo integrale) — versione `cc1:076141043cdf` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/115
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -82,3 +71,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Prescrizione: disposizioni generali» → «Prescrizione: disposizioni generali (c.c., artt. 2934-2940)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15232/2026, pronuncia:Corte costituzionale|2/1998, pronuncia:Corte costituzionale|33/1974, pronuncia:Corte costituzionale|63/1966, pronuncia:Corte di Cassazione — civile|27716/2026, pronuncia:Corte di Cassazione — civile|28759/2026, pronuncia:Corte di Cassazione — civile|29089/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|115/2024, pronuncia:Corte di Cassazione — civile|27716/2026, pronuncia:Corte costituzionale|128/2019, pronuncia:Corte costituzionale|39/2018, pronuncia:Corte di Cassazione — civile|15232/2026

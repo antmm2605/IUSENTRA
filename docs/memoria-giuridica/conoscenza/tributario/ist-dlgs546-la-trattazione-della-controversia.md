@@ -1,7 +1,7 @@
 # La trattazione della controversia
 
-- ID: `ist-dlgs546-la-trattazione-della-controversia` · materia: tributario · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs546-la-trattazione-della-controversia` · materia: tributario · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 30 d.lgs. 546/1992, art. 31 d.lgs. 546/1992, art. 32 d.lgs. 546/1992, art. 33 d.lgs. 546/1992.
 
@@ -47,15 +47,12 @@ _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- ta dalla norma emergenziale tra udienza didiscussione e trattazione scritta, deve essere richiamato l’orientamentodella prevalente giurisprudenza di questa Corte secondo cui, in tema dicontenzioso tributario, la trattazione del ricorso in camera di consiglioinvece che alla pubblica udienza, in presenza di un'istanza di una delle partiai sensi dell'art. 33 del d.lgs. n. 546 del 1992, integra una nullitàprocessuale che travolge la successiva sentenza per violazione del diritto didifesa (Cass. — _Corte di Cassazione — civile, sez. 5, n. 25199/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 546 del 1992, il giudice avrebbe dovutoritenere ammissibile la produzione della documentazione, essendostato rispettato il termine di venti giorni liberi prima dell’udienzaprevisto dall’art. 32 d.lgs. n. 546 del 1992.2. — _Corte di Cassazione — civile, sez. 5, n. 28683/2026_ (passaggio letto nel testo integrale della pronuncia)
-- s.p.a.ed in via incidentale dal Comune, quest’ultimo per violazione dell’art. 32,comma 1, del d.lgs. n. 546 del 1992.Il giudice di secondo grado respinse l’appello osservando che idocumenti tardivamente prodotti in primo grado (con memoria illustrativadel 29.3.2018), non riprodotti in appello, non potevano essere consideratipoiché tale documentazione riguardava una produzione comunque irritualeex art. — _Corte di Cassazione — civile, sez. 5, n. 28470/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2.1.‒ La CGT di Cagliari dà atto che la società, con memoria depositata ai sensi dell'art. 32 del decreto legislativo 31 dicembre 1992, n. 546 (Disposizioni sul processo tributario in attuazione della delega al Governo contenuta nell'art. — _Corte costituzionale, n. 180/2025_ (passaggio letto nel testo integrale della pronuncia)
-- nei confronti di Riscossione Sicilia spa ed evidenzia che, non avendo nessuna delle parti costituite richiesto la discussione in pubblica udienza, la necessità di applicare l'art. 33, comma 1, del d.lgs. n. 546 del 1992, secondo il quale «[l]a controversia è trattata in camera di consiglio salvo che almeno una delle parti non abbia chiesto la discussione in pubblica udienza, con apposita istanza da depositare nella segreteria e notificare alle altre parti costituite entro il termine di cui all'art. — _Corte costituzionale, n. 73/2022_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nei giudizi di legittimità costituzionale dell'art. 33, comma 1, del decreto legislativo 31 dicembre 1992, n. 546 (Disposizioni sul processo tributario in attuazione della delega al Governo contenuta nell'art. — _Corte costituzionale, n. 260/1998_ (passaggio letto nel testo integrale della pronuncia)
-- 1.5.- L'ablazione delle norme in scrutinio, conclude la Commissione tributaria provinciale di Catania, avrebbe come effetto l'estensione a tutti i processi tributari dell'art. 34 del d.lgs. n. 546 del 1992 - recante la disciplina della trattazione in pubblica udienza - il cui contenuto precettivo, divenendo identico a quello di cui al combinato disposto degli artt. — _Corte costituzionale, n. 73/2022_ (passaggio letto nel testo integrale della pronuncia)
+- Secondo la giurisprudenza di questa Corte «Nel processotributario, la comunicazione della data di udienza, ai sensi dell'art.31 del d.lgs n. 546 del 1992, applicabile anche ai giudizi di appelloin relazione al richiamo operato dall'art. 61 del medesimo decreto,adempie ad un'essenziale funzione di garanzia del diritto di difesa e4 di 6 del principio del contraddittorio, sicché l'omessa comDautan ipcuabzbiolincaez aiolnlee 06/11/2026parti, almeno trenta giorni prima, dell'avviso di fissazionedell'udienza di discussione, determina la nullità della decisionecomunque pronunciata» (Cass. n. 13837 del 2020; Cass. n. 18279del 11/07/2018; Cass. n. 1786 del 29/01/2016; Cass. n. 11487 del14/05/2013). — _Corte di Cassazione — civile, sez. 5, n. 28561/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- In ragione dell’equivalenza posta dalla norma emergenziale tra udienza didiscussione e trattazione scritta, deve essere richiamato l’orientamentodella prevalente giurisprudenza di questa Corte secondo cui, in tema dicontenzioso tributario, la trattazione del ricorso in camera di consiglioinvece che alla pubblica udienza, in presenza di un'istanza di una delle partiai sensi dell'art. 33 del d.lgs. n. 546 del 1992, integra una nullitàprocessuale che travolge la successiva sentenza per violazione del diritto didifesa (Cass. n. 19579 del 2018; Cass. n. 3559 del 2010; Cass. n. 10678 del 2009; Cass. n. 14380 del 2007; Cass. n. 20852 del 2005; Cass. n.10099 del 2001; Cass. n. 5643 del 2001; Cass. n. 5986 del 2001).5.3. — _Corte di Cassazione — civile, sez. 5, n. 25199/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- E' manifestamente infondata, con riferimento agli artt. 24, comma secondo, 53, comma primo, e 101, comma primo, Cost., la questione di legittimita' costituzionale dell'art. 33, comma 1, d.lgs. 31 dicembre 1992, n. 546 (Disposizioni sul processo tributario in attuazione della delega al Governo contenuta nell'art. 30 della legge 30 dicembre 1991, n. 413), "laddove subordina la pubblicita' dell'udienza in cui si svolge la trattazione della causa alla previa tempestiva istanza di almeno una delle parti", in quanto identica questione e' stata gia' dichiarata non fondata con sentenza n. 141 del 1998 e non sono stati dedotti profili nuovi o diversi che possano indurre la Corte ad un riesame della medesima. - S. n. 141/1998. red.: S. Di Palma — _Corte costituzionale, n. 260/1998_ (massima: fatti e motivazione della decisione non letti)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -65,9 +62,9 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Documenti e dati da verificare, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
-- 13 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 21582/2026, Corte costituzionale, n. 309/2007, Corte di Cassazione — civile, sez. 5, n. 28561/2026, Corte di Cassazione — civile, sez. 5, n. 27329/2026, Corte costituzionale, n. 12/2003, Corte di Cassazione — civile, sez. 5, n. 28474/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 112/2000.
+- Sezioni senza fonte: Rimedi e forme, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- Corte costituzionale, n. 260/1998: disponibile solo la massima; fatti e motivazione non letti.
+- 18 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 21582/2026, Corte costituzionale, n. 309/2007, Corte di Cassazione — civile, sez. 5, n. 27329/2026, Corte costituzionale, n. 12/2003, Corte di Cassazione — civile, sez. 5, n. 28683/2026, Corte di Cassazione — civile, sez. 5, n. 28470/2026.
 
 ## Fonti con versione
 - art. 30 d.lgs. 546/1992 (Nomina del relatore e fissazione della data di trattazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `6c9765fc8dcdc51e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art30
@@ -87,11 +84,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 84 d.lgs. 175/2024 (TU giustizia tributaria) (Deliberazioni della corte di giustizia tributaria) — testo vigente, aggiornamento archivio 24/11/2026, versione `84f2942d955a62c0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art84
 - art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
+- Corte di Cassazione — civile, sez. 5, n. 28561/2026 (testo integrale) — versione `63cbbbc6d74300bc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528561O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 25199/2026 (testo integrale) — versione `01b6ff822fc17c3d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026525199O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 28683/2026 (testo integrale) — versione `c3a2f77457c6432a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528683O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 28470/2026 (testo integrale) — versione `da2ca966ae222b9f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528470O&rows=1&wt=json
-- Corte costituzionale, n. 180/2025 (testo integrale) — versione `cc1:e297bd757ed7` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/180
-- Corte costituzionale, n. 73/2022 (testo integrale) — versione `cc1:5680ecae437d` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/73
 - Corte costituzionale, n. 260/1998 (testo integrale) — versione `cc1:465650eb4cbe` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/260
 
 ## Cronologia delle revisioni
@@ -100,3 +94,5 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|12/2003
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:22, norma:cpc:409, norma:dlgs546:19, norma:dlgs546:2
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|180/2025, pronuncia:Corte costituzionale|260/1998, pronuncia:Corte costituzionale|73/2022, pronuncia:Corte di Cassazione — civile|28470/2026, pronuncia:Corte di Cassazione — civile|28683/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|260/1998, pronuncia:Corte di Cassazione — civile|28561/2026

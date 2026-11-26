@@ -1,7 +1,7 @@
 # Sospensione dell'atto impugnato (art. 47)
 
-- ID: `ist-sospensione-tributaria` · materia: tributario · revisione 8 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-sospensione-tributaria` · materia: tributario · revisione 10 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza motivata di sospensione dell'atto impugnato alla Corte di giustizia tributaria.
 
@@ -40,7 +40,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- situazione dei contribuenti in ragione di un mero dato quantitativo che non troverebbe riscontro in altri istituti del diritto tributario; che la violazione del menzionato parametro risulterebbe anche dal fatto che il contribuente potrebbe invocare la tutela cautelare solo a seguito della proposizione del ricorso giurisdizionale, dal momento che l'art. 47 del d.lgs. n. 546 del 1992 consente di ottenere la sospensione dell'esecuzione dell'atto impugnato solo a condizione che il contribuente si sia costituito nel giudizio sul merito dell'atto stesso, come si evince sia dal comma 1 dell'art. — _Corte costituzionale, n. 38/2017_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 - ito di ulteriori atti e documenti qualora intervengano fatti nuovi. A tal fine si ricorda che il collegamento telematic o con la banca dati delle Commissioni tributarie consente di rilevare tempest ivamente i depositi di ulteriori atti e documenti della controparte. Qualora il contribuente abbia richiesto la sospensi one dell’esecuzione dell’atto (art. 47 del D.Lgs. n. 546 del 1992), l’U fficio prende posizione al riguardo in sede di controdeduzioni o con separate memorie, valutando l’opportunità di chiedere che la sospensione sia su bordinata alla prestazione di idonea garanzia. Per quanto riguarda i ricorsi per cassazione notifi cati dai contribuenti si rinvia alle istruzioni di cui alle note prott. — _Agenzia delle Entrate, circolare n. 26 del 20/05/2010_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
@@ -51,16 +51,15 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Regola di Lex «sospensione_tributaria»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - art. 96 d.lgs. 175/2024 (TU giustizia tributaria): testo unico della giustizia tributaria, si applica dal 1° gennaio 2027 (art. 131 d.lgs. 175/2024): fino ad allora vale la norma corrispondente del d.lgs. 546/1992.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 5, n. 24571/2026, Corte costituzionale, n. 114/2018, Corte costituzionale, n. 65/2018.
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 24571/2026, Corte costituzionale, n. 114/2018, Corte costituzionale, n. 65/2018, Corte costituzionale, n. 38/2017.
 
 ## Fonti con versione
 - art. 47 d.lgs. 546/1992 (Sospensione dell'atto impugnato) — testo vigente, aggiornamento archivio 12/05/2026, versione `0bd64c25c67793ae` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art47
 - art. 96 d.lgs. 175/2024 (TU giustizia tributaria) (Sospensione dell'atto impugnato) — testo vigente, aggiornamento archivio n.d., versione `7f9f781d031bbc94` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art96
 - art. 131 d.lgs. 175/2024 (testo unico della giustizia tributaria) (Decorrenza) — testo vigente, aggiornamento archivio 24/11/2026, versione `3f51c5dce49f7375` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art131
 - art. 96 d.lgs. 175/2024 (testo unico della giustizia tributaria) (Sospensione dell'atto impugnato) — testo vigente, aggiornamento archivio 24/11/2026, versione `c715de5c3f923693` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art96
-- Corte costituzionale, n. 38/2017 (testo integrale) — versione `cc1:304e1663f32f` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/38
 - Agenzia delle Entrate, circolare n. 26 del 20/05/2010 (documento di prassi) — versione `e8ce8b5bd8452a8f` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2010/maggio-2010
 - Agenzia delle Entrate, circolare n. 12 del 12/03/2010 (documento di prassi) — versione `33547163eeda5a92` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2010/marzo-2010
 - Agenzia delle Entrate, circolare n. 24 del 15/05/2009 (documento di prassi) — versione `4a80bb7154668d47` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2009/maggio-2009
@@ -74,3 +73,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|114/2018, pronuncia:Corte costituzionale|65/2018
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|38/2017
+- r10 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

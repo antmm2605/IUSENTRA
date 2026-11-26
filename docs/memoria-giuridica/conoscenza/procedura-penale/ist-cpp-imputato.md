@@ -1,7 +1,7 @@
 # Imputato (c.p.p., artt. 60-73)
 
-- ID: `ist-cpp-imputato` · materia: procedura penale · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-imputato` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 60 c.p.p., art. 61 c.p.p., art. 62 c.p.p., art. 63 c.p.p..
 
@@ -51,12 +51,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- D'altra parte, il divieto di rappresentanza di cui si discute, nell'indicare a suo fondamento la qualità di imputato in un procedimento penale assunta dal rappresentante legale dell'ente, non può che fare riferimento alla stessa nozione di imputato in un procedimento penale e alle regole che la sovrintendono, le quali si ricavano dall'art. 60 cod. proc. pen., applicabile, in tema di responsabilità da reato degli enti, in forza del generale rinvio di cui all'art. — _Corte di Cassazione — penale, sez. 2, n. 16932/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 07/08/1992, n 185) nella parte in cui non prevede che qualora i beni appartengano a terzi questi siano legittimati ad intervenire nel procedimento ovvero siano parti necessarie del procedimento con conseguente obbligo della pubblica accusa, ovvero del giudice di merito di citarli in giudizio, nonché dell'art. 60 cod. proc. pen. laddove non prevede, oltre all'imputato, quale parte processuale anche il terzo proprietario del bene di cui viene chiesta la confisca con estensione allo stesso di ogni garanzia, diritto e facoltà prevista a favore dell'imputato per violazione degli artt. — _Corte di Cassazione — penale, sez. 1, n. 39710/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Al riguardo, l'art. 60, comma 1, del vigente codice di procedura penale, dispone che assume la qualità di «imputato» colui nei confronti del quale è esercitata l'azione penale e, di conseguenza, prima di tale momento, il soggetto nei cui confronti sono svolti accertamenti penali ricopre il ruolo di «indagato». — _Corte costituzionale, n. 107/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Ancora una volta, il riferimento testuale è qui soltanto all'imputato, e dunque a colui nei cui confronti è stata esercitata l'azione penale ai sensi dell'art. 60, comma 1, cod. proc. pen. Ciò non escluderebbe, in verità, la possibilità di estendere in via ermeneutica alla persona sottoposta alle indagini il diritto di rinunciare alla prescrizione. — _Corte costituzionale, n. 41/2024_ (passaggio letto nel testo integrale della pronuncia)
-- Il principio di ragionevolezza sarebbe, inoltre, compromesso perché la preclusione in parola, essendo ancorata alla sola pendenza del carico, opererebbe in virtù del «mero esercizio dell'azione penale da parte del P.M., ex art. 60 c.p.p., in assenza di qualsivoglia vaglio da parte dell'organo giudicante, anche di tipo sommario - quale quello espresso in sede di rinvio a giudizio o in sede di adozione di una misura cautelare personale - ovvero in assenza di una sentenza di condanna anche di primo grado». — _Corte costituzionale, n. 8/2024_ (passaggio letto nel testo integrale della pronuncia)
-- pen.) indica qualisoggetti legittimati a proporre impugnazione avverso la misura cautelare reale“l'imputato - e dunque ai sensi dell'art. 61 cod. proc. pen. anche l’indagato -, la personaalla quale le cose sono state sequestrate e quella che avrebbe diritto alla restituzione”.L'impugnazione può, pertanto, ritenersi ammissibile solo nel caso in cui taluno deisoggetti legittimati disponga anche di un interesse concreto e attuale, riconducibile allaprospettiva di vantaggio o di eliminazione di un pregiud — _Corte di Cassazione — penale, sez. 4, n. 38194/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Dato che, per comune opinione, le norme sull'incompatibilita' e sulla ricusazione, in quanto limitative dell'idoneita' al giudizio del giudice, sono di stretta interpretazione, l'esigenza di certezza delle regole processuali impedisce di ritenere in via interpretativa implicitamente ricompreso, sulla base della 'eadem ratio', tra i rapporti che l'art. 62 cod. proc. pen. 1930 considera cause di incompatibilita', anche il rapporto di coniugio. — _Corte costituzionale, n. 473/1993_ (massima: fatti e motivazione della decisione non letti)
+- Perciò delle due l'una: o si ritiene che l'inutilizzabilità ex art. 63, comma 2, cod. proc. pen. colpisca anche le dichiarazioni rese da chi non è mai stato formalmente indagato, ma allora il giudice ha il potere-dovere di sentire tale soggetto nelle forme dell'art. 210 cod. proc. pen., oppure si nega al giudice tale potere-dovere, ma allora bisogna ritenere che anche la inutilizzabilità non può prescindere dalla formale assunzione della qualità di indagato, il che farebbe cadere uno dei presupposti delle censure sollevate. — _Corte costituzionale, n. 280/2009_ (massima: fatti e motivazione della decisione non letti)
+- In seguito alle modifiche apportate dall'art. 5, comma 3, del d.l. n. 306 del 1992 (convertito in legge n. 356 del 1992) all'art. 370, comma 1, cod. proc. pen., interrogatori, confronti ed altri atti di indagine delegati, per gli indagati in stato di liberta', alla polizia giudiziaria, si svolgono - in conformita' ai principi generali in materia di attivita' delegata - con le stesse modalita' di quelli compiuti personalmente dal pubblico ministero, e quindi, in particolare, con l'assistenza obbligatoria del difensore (cfr. artt. 65, 364 e 370, comma 1, cod. proc. pen.). — _Corte costituzionale, n. 60/1995_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -64,7 +61,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — penale, sez. 2, n. 2235/2026, Corte di Cassazione — penale, sez. 2, n. 39104/2026, Corte di Cassazione — penale, sez. 6, n. 33526/2026, Corte costituzionale, n. 136/1995, Corte costituzionale, n. 473/1993, Corte costituzionale, n. 148/2022.
+- Corte costituzionale, n. 473/1993: disponibile solo la massima; fatti e motivazione non letti.
+- Corte costituzionale, n. 280/2009: disponibile solo la massima; fatti e motivazione non letti.
+- Corte costituzionale, n. 60/1995: disponibile solo la massima; fatti e motivazione non letti.
+- 26 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 2235/2026, Corte di Cassazione — penale, sez. 2, n. 16932/2025, Corte costituzionale, n. 107/2025, Corte di Cassazione — penale, sez. 1, n. 39710/2024, Corte costituzionale, n. 41/2024, Corte costituzionale, n. 8/2024.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -84,12 +84,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 72 c.p.p. (Revoca dell'ordinanza di sospensione) — testo vigente, aggiornamento archivio n.d., versione `bca0dd892f847501` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art72
 - art. 72-bis c.p.p. (Definizione del procedimento per incapacità irreversibile dell'imputato) — testo vigente, aggiornamento archivio n.d., versione `6ab6d38f70446855` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art72bis
 - art. 73 c.p.p. (Provvedimenti cautelari) — testo vigente, aggiornamento archivio n.d., versione `c9ea8e5b4d474b3d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art73
-- Corte di Cassazione — penale, sez. 2, n. 16932/2025 (testo integrale) — versione `e85ba91094391890` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025216932S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 1, n. 39710/2024 (testo integrale) — versione `05d0b01a45b20bc6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2024139710S&rows=1&wt=json
-- Corte costituzionale, n. 107/2025 (testo integrale) — versione `cc1:009d3f132e7e` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/107
-- Corte costituzionale, n. 41/2024 (testo integrale) — versione `cc1:61a560e17f33` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/41
-- Corte costituzionale, n. 8/2024 (testo integrale) — versione `cc1:c645966c92b5` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/8
-- Corte di Cassazione — penale, sez. 4, n. 38194/2026 (testo integrale) — versione `e7b76b779cd9c662` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026438194S&rows=1&wt=json
+- Corte costituzionale, n. 473/1993 (testo integrale) — versione `cc1:57fea1b23232` — https://www.cortecostituzionale.it/scheda-pronuncia/1993/473
+- Corte costituzionale, n. 280/2009 (testo integrale) — versione `cc1:a597f404df9c` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/280
+- Corte costituzionale, n. 60/1995 (testo integrale) — versione `cc1:5dedb8fc589c` — https://www.cortecostituzionale.it/scheda-pronuncia/1995/60
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -98,3 +95,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:173, norma:cpp:4
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Imputato» → «Imputato (c.p.p., artt. 60-73)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|107/2025, pronuncia:Corte costituzionale|41/2024, pronuncia:Corte costituzionale|8/2024, pronuncia:Corte di Cassazione — penale|38194/2026, pronuncia:Corte di Cassazione — penale|39710/2024
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|280/2009, pronuncia:Corte costituzionale|473/1993, pronuncia:Corte costituzionale|60/1995, pronuncia:Corte di Cassazione — penale|16932/2025

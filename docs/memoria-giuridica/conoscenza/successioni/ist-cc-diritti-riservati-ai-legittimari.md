@@ -1,7 +1,7 @@
 # Diritti riservati ai legittimari
 
-- ID: `ist-cc-diritti-riservati-ai-legittimari` · materia: successioni · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-diritti-riservati-ai-legittimari` · materia: successioni · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 536 c.c., art. 537 c.c., art. 538 c.c., art. 540 c.c..
 
@@ -44,22 +44,17 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- l figlio Silvano Bacchini la propria azienda comprensiva di tutti i beni e diritti che la costituivano, per un valore complessivo di euro 1.000.000,00; contestualmente, con lo stesso atto, veniva pattuito che:1) Velia Balducci , moglie di Nando Bacchini, rinunciava allaliquidazione in suo favore del valore della quota a lei spettante in forza dell'art. 536 c.c. e ss., quale legittimaria non assegnataria dell'azienda;2) Lucia Bacchini, figlia di Nando Bacchini, riceveva ex art. — _Corte di Cassazione — civile, sez. 5, n. 6612/2026_ (passaggio letto nel testo integrale della pronuncia)
-- zo di Catania del 09.03.2007, la Sangiorgi aveva donato a PattiGiovanni, l’immobile sito in Palagonia, alla Via Alessandro, 18-20.Assumendo che i detti atti integravano donazioni indirette lesivedella quota di legittima ex art. 537 c.c., Patti Orazio ne chiedevala riduzione fino alla reintegrazione della stessa e, quindi, lacondanna, in proprio favore, di Patti Giovanni al pagamento dellasomma equivalente all’ammontare della superiore lesione, oltread accessori e spese di giudizio.Nel giudizio, si costituivano Patti Anna Maria e Patti Antonina lequali, sulla scorta degli stessi f — _Corte di Cassazione — civile, sez. 2, n. 16283/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2974/15, ha dichiarato che: il testamento olografo del 16 aprile 2005 era valido; le sorelle Pallotti erano eredi testamentarie di Francesco Provasi; Federica Provasi era figlia ederede di Francesco Provasi e, quale legittimaria, aveva diritto alla metà dell’eredità ex art. 537 c.c.; il contratto di compravendita dell’8 marzo 1991, concluso fra Francesco Provasi e Norma Bonazzi, dissimulava una donazione, che era nulla per difetto di forma; Federica Provasi, quale erede di Francesco Provasi, era proprietaria esclusiva dell’immobile sito al piano terzo di via Emilia Ponente in Bologna; Norma Bonazzi era proprietaria esclusiva, — _Corte di Cassazione — civile, sez. 2, n. 5108/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale dell’art. 537, terzo comma, del codice civile, promosso dal Tribunale ordinario di Cosenza, nel procedimento vertente tra A. — _Corte costituzionale, n. 335/2009_ (passaggio letto nel testo integrale della pronuncia)
-- 541 e la modificazione degli artt. 537 e 542 del codice civile, la posizione dei figli naturali a quella dei figli legittimi. — _Corte costituzionale, n. 168/1984_ (passaggio letto nel testo integrale della pronuncia)
-- 539 del codice civile limitatamente alla parte in cui attribuiva ai figli naturali riconosciuti o dichiarati, in assenza di membri della famiglia legittima, una quota di riserva inferiore a quella stabilita dall'art. 537 c.c. a favore dei figli legittimi. — _Corte costituzionale, n. 82/1974_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - art. 538 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 50/1973); il testo va letto con le pronunce della Corte.
 - art. 540 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 50/1973); il testo va letto con le pronunce della Corte.
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 15835/2026, Corte costituzionale, n. 15/2006, Corte di Cassazione — civile, sez. 2, n. 27778/2023, Corte di Cassazione — civile, sez. 2, n. 8554/2023, Corte di Cassazione — civile, sez. 2, n. 17995/2026, Corte costituzionale, n. 310/1989.
+- 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 15835/2026, Corte di Cassazione — civile, sez. 5, n. 6612/2026, Corte costituzionale, n. 15/2006, Corte di Cassazione — civile, sez. 2, n. 16283/2026, Corte di Cassazione — civile, sez. 2, n. 5108/2026, Corte costituzionale, n. 335/2009.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -74,12 +69,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 550 c.c. (Lascito eccedente la porzione disponibile) — testo vigente, aggiornamento archivio n.d., versione `f3a69a8f5f803fcc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art550
 - art. 551 c.c. (Legato in sostituzione di legittima) — testo vigente, aggiornamento archivio n.d., versione `a26370d7b843e7d7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art551
 - art. 552 c.c. (Donazioni e legati in conto di legittima) — testo vigente, aggiornamento archivio n.d., versione `775da386ab8e7eef` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art552
-- Corte di Cassazione — civile, sez. 5, n. 6612/2026 (testo integrale) — versione `c565d9147634f9ac` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026506612O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 16283/2026 (testo integrale) — versione `a3ba59cee462ef51` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026216283O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 5108/2026 (testo integrale) — versione `2e6169ff65045e1a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026205108O&rows=1&wt=json
-- Corte costituzionale, n. 335/2009 (testo integrale) — versione `cc1:8826b2c6a7fd` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/335
-- Corte costituzionale, n. 168/1984 (testo integrale) — versione `cc1:014806731e85` — https://www.cortecostituzionale.it/scheda-pronuncia/1984/168
-- Corte costituzionale, n. 82/1974 (testo integrale) — versione `cc1:be08c66b2745` — https://www.cortecostituzionale.it/scheda-pronuncia/1974/82
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -88,3 +77,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|168/1984, pronuncia:Corte costituzionale|335/2009, pronuncia:Corte costituzionale|82/1974, pronuncia:Corte di Cassazione — civile|16283/2026, pronuncia:Corte di Cassazione — civile|5108/2026, pronuncia:Corte di Cassazione — civile|6612/2026
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

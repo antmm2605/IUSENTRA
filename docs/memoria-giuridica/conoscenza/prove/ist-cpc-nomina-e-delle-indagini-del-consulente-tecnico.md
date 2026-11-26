@@ -1,7 +1,7 @@
 # Nomina e indagini del consulente tecnico
 
-- ID: `ist-cpc-nomina-e-delle-indagini-del-consulente-tecnico` · materia: prove · revisione 7 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-nomina-e-delle-indagini-del-consulente-tecnico` · materia: prove · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 191 c.p.c., art. 192 c.p.c., art. 193 c.p.c., art. 194 c.p.c..
 
@@ -44,12 +44,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 3105).Ed infatti, i motivi di ricusazione del consulente tecnico conosciutidalla parte dopo la scadenza del termine per proporre l'istanza diricusazione prevista dall'art. 192 cod. proc. civ., o sopravvenuti alsuindicato termine, non possono di per sè stessi giustificare unapronuncia di nullità della relazione o di sostituzione del consulente,ma possono soltanto essere prospettati al giudice al fine di unavalutazione, a norma dell'art. — _Corte di Cassazione — civile, sez. 1, n. 8580/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Ragioni di dubbio possono invece sorgere per quanto riguarda le garanzie di indipendenza, non essendo previsto, per i consulenti di cui si parla, il ricorso agli istituti della astensione e della ricusazione (di cui al citato art. 192 del Codice di procedura civile). — _Corte costituzionale, n. 72/1964_ (passaggio letto nel testo integrale della pronuncia)
-- 57, comma 1, CCII, peraltro in assenza di giuramento ex art. 193 c.p.c. e di assunzione di responsabilità ex art. — _Corte di Cassazione — civile, sez. 1, n. 2817/2026_ (passaggio letto nel testo integrale della pronuncia)
-- m'è a mere formule) mantiene un suo rilievo è fornita non soltanto dal riproporsi, a quasi un ventennio di distanza, della questione di legittimità costituzionale, ma dalla diffusa consapevolezza, nella dottrina e nella giurisprudenza, che in taluni casi l'imposizione della formula di giuramento prevista nei codici di rito (ma non nelle ipotesi ex artt. 193 del codice di procedura civile e 161 disposizioni di attuazione del codice di procedura civile) provoca turbamenti, casi di coscienza, conflitti di lealtà tra doveri del cittadino e fedeltà alle convinzioni del non credente. — _Corte costituzionale, n. 117/1979_ (passaggio letto nel testo integrale della pronuncia)
-- è eccepitonella prima difesa utile successiva al deposito della perizia; la sanatoria puòavvenire anche per rinnovazione, quando il contraddittorio sia recuperato dalgiudice dopo il deposito della relazione, con la rimessione in termini delle partiper formulare le proprie osservazioni, al fine di consentire il pieno eserciziodei poteri di cui all’art. 196 c.p.c. (Cass. — _Corte di Cassazione — civile, sez. L, n. 26987/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Unica facoltà che al giudice residua è quella - prevista dall'art. 196 cod. proc. civ. - di disporre la rinnovazione delle indagini o di sostituire il consulente, di talché l'accertamento delle condizioni sanitarie, in questa fase, è integralmente sottratto all'apprezzamento del giudice, che è astretto al parere dell'esperto. — _Corte costituzionale, n. 243/2014_ (passaggio letto nel testo integrale della pronuncia)
+- Al riguardo questa Corte ha già affermato che in tema di consulenza tecnicad'ufficio, l'omesso invio alle parti della bozza di relazione dà luogo a un'ipotesidi nullità a carattere relativo, suscettibile di sanatoria se il vizio non è eccepitonella prima difesa utile successiva al deposito della perizia; la sanatoria puòavvenire anche per rinnovazione, quando il contraddittorio sia recuperato dalgiudice dopo il deposito della relazione, con la rimessione in termini delle partiper formulare le proprie osservazioni, al fine di consentire il pieno eserciziodei poteri di cui all’art. 196 c.p.c. (Cass. ord. n. 16196/2023; Cass. ord. n.21984/2018; Cass. ord. n. 23493/2017). — _Corte di Cassazione — civile, sez. L, n. 26987/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -57,7 +52,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 21298/2026, Corte di Cassazione — civile, sez. 3, n. 34788/2025, Corte di Cassazione — civile, sez. 3, n. 9799/2026, Corte di Cassazione — civile, sez. 3, n. 23370/2026, Corte costituzionale, n. 243/2014, Corte di Cassazione — civile, sez. L, n. 29444/2026.
+- 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 21298/2026, Corte di Cassazione — civile, sez. 1, n. 8580/2026, Corte di Cassazione — civile, sez. 3, n. 34788/2025, Corte costituzionale, n. 72/1964, Corte di Cassazione — civile, sez. 3, n. 9799/2026, Corte di Cassazione — civile, sez. 1, n. 2817/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -76,12 +71,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 201 c.p.c. (Consulente tecnico di parte) — testo vigente, aggiornamento archivio n.d., versione `5c45663feb6426ee` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art201
 - art. 2942 c.c. (Sospensione per la condizione del titolare) — testo vigente, aggiornamento archivio n.d., versione `09d95478c4c03f24` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2942
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
-- Corte di Cassazione — civile, sez. 1, n. 8580/2026 (testo integrale) — versione `df4fc76138b0d7d4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026108580O&rows=1&wt=json
-- Corte costituzionale, n. 72/1964 (testo integrale) — versione `cc1:230729149f31` — https://www.cortecostituzionale.it/scheda-pronuncia/1964/72
-- Corte di Cassazione — civile, sez. 1, n. 2817/2026 (testo integrale) — versione `1c76c5d23d766771` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026102817S&rows=1&wt=json
-- Corte costituzionale, n. 117/1979 (testo integrale) — versione `cc1:887492234055` — https://www.cortecostituzionale.it/scheda-pronuncia/1979/117
 - Corte di Cassazione — civile, sez. L, n. 26987/2026 (testo integrale) — versione `833251be29b4833e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L26987O&rows=1&wt=json
-- Corte costituzionale, n. 243/2014 (testo integrale) — versione `cc1:4cbe53d86cae` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/243
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -91,3 +81,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2942, norma:cc:2943, norma:cpc:152, norma:cpc:323
 - r7 · 25/11/2026 13:31 · titolo o materia cambiati («Nomina e delle indagini del consulente tecnico» → «Nomina e indagini del consulente tecnico»); ID invariato
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|117/1979, pronuncia:Corte costituzionale|243/2014, pronuncia:Corte costituzionale|72/1964, pronuncia:Corte di Cassazione — civile|26987/2026, pronuncia:Corte di Cassazione — civile|2817/2026, pronuncia:Corte di Cassazione — civile|8580/2026
+- r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26987/2026

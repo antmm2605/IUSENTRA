@@ -1,7 +1,7 @@
 # Processo di liberazione degli immobili dalle ipoteche
 
-- ID: `ist-cpc-processo-di-liberazione-degli-immobili-dalle-ipoteche` · materia: diritti reali e condominio · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-processo-di-liberazione-degli-immobili-dalle-ipoteche` · materia: diritti reali e condominio · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 792 c.p.c., art. 793 c.p.c., art. 794 c.p.c., art. 795 c.p.c..
 
@@ -38,16 +38,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- e dell’art. 792 cod. proc. civ., liberare gli immobili compravenduti dalle ipoteche sugli stessi insistenti, offrendo di pagare, a tal fine ed ai sensi dell’art. — _Corte di Cassazione — civile, sez. 3, n. 23992/2023_ (passaggio letto nel testo integrale della pronuncia)
-- Detta valutazione - si prosegue - va compiuta nel contraddittorio tra le parti, nella udienza ad hoc fissata ai sensi dell’art. 793 cod. proc. civ., attraverso l’ausilio di un esperto stimatore: determinato così il valore del bene, ove esso sia superiore al prezzo offerto, il terzo offerente può aumentare l’offerta ma, in caso contrario, la richiesta di liberazione va disattesa. — _Corte di Cassazione — civile, sez. 3, n. 23992/2023_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 4958/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 23992/2023, Corte di Cassazione — civile, sez. 3, n. 23992/2023, Corte di Cassazione — civile, sez. 2, n. 4958/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -55,10 +54,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 793 c.p.c. (Convocazione dei creditori) — testo vigente, aggiornamento archivio n.d., versione `d6ac53c4111f3d14` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art793
 - art. 794 c.p.c. (Provvedimenti del giudice) — testo vigente, aggiornamento archivio n.d., versione `2f91a6f43f88e782` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art794
 - art. 795 c.p.c. (Espropriazione) — testo vigente, aggiornamento archivio n.d., versione `f5604d1cd3eec2d1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art795
-- Corte di Cassazione — civile, sez. 3, n. 23992/2023 (testo integrale) — versione `d9675153b7e91b39` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023323992S&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|4958/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23992/2023
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

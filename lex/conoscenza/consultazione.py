@@ -30,6 +30,42 @@ def registro_attivo() -> Path:
     return percorsi_attivi()[1]
 
 
+RILASCIO = Path(__file__).with_name("dati") / "rilascio_graduale.json"
+
+
+@lru_cache(maxsize=1)
+def _rilascio_dichiarato() -> dict[str, Any]:
+    import json
+
+    try:
+        return json.loads(RILASCIO.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def rilascio() -> dict[str, Any]:
+    """Rilascio graduale (dati/rilascio_graduale.json): all'avvocato e a Lex si mostrano solo le schede indicate, con la
+    dicitura «Da verificare da parte dell'avvocato». ``IUSENTRA_CONOSCENZA_RILASCIO=completo`` mostra tutte le schede
+    (revisione interna e collaudo). Se il file manca o non si legge non si mostra nessuna scheda (blocco prudente)."""
+    import os
+
+    if os.environ.get("IUSENTRA_CONOSCENZA_RILASCIO", "graduale").strip().lower() == "completo":
+        return {}
+    return _rilascio_dichiarato() or {"schede": {}, "dicitura": "Da verificare da parte dell'avvocato",
+                                      "criterio": "elenco del rilascio graduale non leggibile: nessuna scheda mostrata"}
+
+
+def _rilasciata(s: dict[str, Any]) -> dict[str, Any] | None:
+    r = rilascio()
+    if not r:
+        return s
+    # Solo istituti veri costruiti su regole di Lex: una pagina di norma o una scheda ritirata non si rilascia mai.
+    if s["id"] not in (r.get("schede") or {}) or s.get("tipo") == "pagina_di_norma" or not s.get("regole") or s.get("ritirata"):
+        return None
+    return {**s, "rilascio": {"dicitura": r.get("dicitura", "Da verificare da parte dell'avvocato"),
+                              "voto_revisione": r["schede"][s["id"]].get("voto")}}
+
+
 def schede(percorso: Path | None = None, *, anche_ritirate: bool = False) -> list[dict[str, Any]]:
     p = percorso or archivio_attivo()
     try:
@@ -42,6 +78,16 @@ def schede(percorso: Path | None = None, *, anche_ritirate: bool = False) -> lis
 
 def scheda(ident: str, percorso: Path | None = None) -> dict[str, Any] | None:
     return next((s for s in schede(percorso, anche_ritirate=True) if s["id"] == ident), None)
+
+
+def visibili(percorso: Path | None = None) -> list[dict[str, Any]]:
+    """Le schede mostrate all'avvocato e a Lex: con il rilascio graduale solo quelle indicate, con la dicitura."""
+    return [x for s in schede(percorso) if (x := _rilasciata(s)) is not None]
+
+
+def scheda_visibile(ident: str, percorso: Path | None = None) -> dict[str, Any] | None:
+    s = scheda(ident, percorso)
+    return _rilasciata(s) if s else None
 
 
 # --------------------------------------------------------------------------------------------- riconvalida
@@ -103,7 +149,7 @@ def stato_attuale(s: dict[str, Any], versioni=versione_attuale) -> dict[str, Any
 # --------------------------------------------------------------------------------------------- catalogo e ricerca
 def catalogo(percorso: Path | None = None) -> dict[str, Any]:
     ordine, _ = carica()
-    elenco = schede(percorso)
+    elenco = visibili(percorso)
     per: dict[str, list[dict[str, Any]]] = {}
     for s in elenco:
         per.setdefault(s["materia"], []).append(voce_indice(s))
@@ -111,6 +157,8 @@ def catalogo(percorso: Path | None = None) -> dict[str, Any]:
     return {"materie": [{"materia": m, "schede": sorted(per[m], key=lambda x: x["titolo"].lower()),
                          "conteggi": _conteggi(per[m])} for m in materie],
             "totale": len(elenco), "conteggi": _conteggi([voce_indice(s) for s in elenco]),
+            "rilascio": ({"dicitura": r.get("dicitura", ""), "criterio": r.get("criterio", ""),
+                          "schede_in_archivio": len(schede(percorso))} if (r := rilascio()) else None),
             "aggiornato_il": deposito.leggi_archivio(percorso or archivio_attivo()).get("aggiornato_il", "")}
 
 
@@ -125,7 +173,7 @@ def voce_indice(s: dict[str, Any]) -> dict[str, Any]:
     return {"id": s["id"], "titolo": s["titolo"], "materia": s["materia"], "sintesi": s.get("sintesi", ""),
             "fonti_dirette": s.get("fonti_dirette", 0), "stato": s.get("stato_verifica", "lacune"),
             "sezioni_compilate": s.get("sezioni_compilate", 0), "sezioni_mancanti": s.get("sezioni_mancanti", []),
-            "tipo": s.get("tipo", "istituto"),
+            "tipo": s.get("tipo", "istituto"), "rilascio": s.get("rilascio"),
             "revisione": s.get("revisione", 0), "ultimo_controllo": s.get("ultimo_controllo", "")}
 
 
@@ -147,7 +195,7 @@ def cerca(q: str, *, materia: str = "", limite: int = 30, percorso: Path | None 
     if not parole:
         return []
     risultati = []
-    for s in schede(percorso):
+    for s in visibili(percorso):
         if materia and s["materia"] != materia:
             continue
         titolo = _norm(s["titolo"] + " " + s["istituto"].replace("_", " "))
@@ -180,7 +228,7 @@ def _frammento(s: dict[str, Any], parole: list[str]) -> str:
 # --------------------------------------------------------------------------------------------- Lex e fonti
 def scheda_per_regola(regola: str, percorso: Path | None = None) -> dict[str, Any] | None:
     """La scheda dell'istituto trattato da una regola di Lex (prima quella con lo stesso nome)."""
-    candidate = [s for s in schede(percorso) if regola in (s.get("regole") or []) and s.get("tipo") != "pagina_di_norma"]
+    candidate = [s for s in visibili(percorso) if regola in (s.get("regole") or []) and s.get("tipo") != "pagina_di_norma"]
     if not candidate:
         return None
     return next((s for s in candidate if s["istituto"] == regola), candidate[0])

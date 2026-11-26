@@ -1,7 +1,7 @@
 # Comunione in generale
 
-- ID: `ist-cc-comunione-in-generale` · materia: diritti reali e condominio · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 25 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-comunione-in-generale` · materia: diritti reali e condominio · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1100 c.c., art. 1101 c.c., art. 1102 c.c., art. 1103 c.c..
 
@@ -49,12 +49,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 1134 c.c., a differenza di quanto previstodall'art. 1100 c.c. nella comunione ordinaria, non insorge in caso ditrascuranza degli altri comunisti, ma presuppone il requisitodell'urgenza, intendendo la legge trattare con rigore la possibilità cheil singolo possa intervenire nell'amministrazione dei beni in proprietà”(Cass. — _Corte di Cassazione — civile, sez. 2, n. 22812/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ei due de cuius divengono della massa e, poiché ibeni intestati ai coeredi formano oggetto di collazione in natura - conle sentenze sono stati assegnati ad altri coeredi -, anche detti benientrano a far parte della comunione ereditaria; il contratto di affitto,quindi, ha ad oggetto beni ereditari, rispetto ai quali vi è concorso deipartecipanti ex art. 1101 c.c.; poiché si tratta del corrispettivomaturato dopo l'apertura della successione, esso costituisce uncredito sorto direttamente, giorno per giorno ex art. — _Corte di Cassazione — civile, sez. 2, n. 24375/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1118 c.c., al principiodi proporzionalità tra proprietà individuali e intero fabbricato, ecomunque nel rispetto dell’art. 1101 c.c., a mente del quale le quotedei partecipanti alla comunione si presumono uguali. — _Corte di Cassazione — civile, sez. 2, n. 20676/2026_ (passaggio letto nel testo integrale della pronuncia)
-- partizione dellespese del condominio secondo le tabelle millesimali elaborate dalperito ed accolse la domanda riconvenzionale proposta da SimoneConti, ritenendo che l’utilizzo della cosa comune (in particolarel’androne del palazzo per accedere al magazzino e ai bagni) da partedi quest’ultimo non esorbitasse l’uso consentito a ciascun comunistadall’art. 1102 cod. civ.3.La Corte d’appello di Roma riformò la sentenza di primo grado,ritenendo che l’attività di ristorazione esercitata dal Contideterminasse un uso esorbitante rispetto a quello consentito dall’art.1102 cod. — _Corte di Cassazione — civile, sez. 2, n. 29455/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a principale e chiedevano, in via riconvenzionale,accertarsi l’intervenuta usucapione della servitù di passaggio dellecondutture oggetto di causa.Si costituivano anche Cinzia Ziliani e Gabriele Verzelletti, resistendoa loro volta alla domanda, eccependo di aver diritto di usare la cortecomune come comproprietari, nei limiti di quanto previsto dall’art.1102 c.c., ed eccependo comunque l’usucapione della servitù dipassaggio delle condutture. Si costituivano anche Giovanni Francesco Baresi, Tommaso MarioBaresi, Luisa Domeneghini, Paola Domeneghini, Marco Domeneghini eresistevano a — _Corte di Cassazione — civile, sez. 2, n. 28901/2026_ (passaggio letto nel testo integrale della pronuncia)
-- allorché si deduca e sidimostri, a superamento di tale presunzione, il dissenso della maggioranza degli altri comproprietari, essendo in tal caso necessario il preventivointervento dell'autorità giudiziaria ai sensi dell'art. 1105 c.c. (Cass., Sez.3, 31/01/2008, n. — _Corte di Cassazione — civile, sez. 2, n. 26306/2026_ (passaggio letto nel testo integrale della pronuncia)
+- In tema di comunione, l’uso del bene comune è disciplinatodall’art. 1102 c.c., che prevede il diritto di ciascun condomino sulleparti comuni, purché non ne alteri la destinazione e non impediscaagli altri partecipanti di farne parimenti uso secondo il loro diritto. — _Corte di Cassazione — civile, sez. 2, n. 29455/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -62,7 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
-- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 25731/2026, Corte di Cassazione — civile, sez. 2, n. 20468/2026, Corte di Cassazione — civile, sez. 2, n. 27799/2026, Corte di Cassazione — civile, sez. 3, n. 4523/2026, Corte costituzionale, n. 32/1990, Corte di Cassazione — civile, sez. 2, n. 27796/2026.
+- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 25731/2026, Corte di Cassazione — civile, sez. 2, n. 22812/2026, Corte di Cassazione — civile, sez. 2, n. 24375/2026, Corte di Cassazione — civile, sez. 2, n. 20676/2026, Corte di Cassazione — civile, sez. 2, n. 20468/2026, Corte di Cassazione — civile, sez. 2, n. 28901/2026.
 
 ## Fonti con versione
 - art. 1100 c.c. (Norme regolatrici) — testo vigente, aggiornamento archivio n.d., versione `a985c17a0d78764f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1100
@@ -85,12 +80,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
 - art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
-- Corte di Cassazione — civile, sez. 2, n. 22812/2026 (testo integrale) — versione `3f4a5d6d5a02cd30` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026222812O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 24375/2026 (testo integrale) — versione `8a9972b0f7029e1a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224375O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 20676/2026 (testo integrale) — versione `5acd95d2496bc48b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026220676O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 29455/2026 (testo integrale) — versione `9969eb438cd8af01` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229455O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 28901/2026 (testo integrale) — versione `cdee5a2f110cb8da` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228901O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 26306/2026 (testo integrale) — versione `222b739ffd3dfdbb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026226306O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -98,3 +88,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26306/2026, pronuncia:Corte di Cassazione — civile|27796/2026
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:23, norma:cpc:473bis, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20676/2026, pronuncia:Corte di Cassazione — civile|22812/2026, pronuncia:Corte di Cassazione — civile|24375/2026, pronuncia:Corte di Cassazione — civile|26306/2026, pronuncia:Corte di Cassazione — civile|28901/2026, pronuncia:Corte di Cassazione — civile|29455/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29455/2026

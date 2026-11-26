@@ -1,7 +1,7 @@
 # Uso e abitazione
 
-- ID: `ist-cc-uso-e-dell-abitazione` · materia: diritti reali e condominio · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-uso-e-dell-abitazione` · materia: diritti reali e condominio · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1021 c.c., art. 1022 c.c., art. 1023 c.c., art. 1024 c.c..
 
@@ -37,23 +37,18 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Questioni interpretative
-- sezionale 2962/2026 In secondo luogo, sempre secondo la corte di merito, il Giudicedi primo grado aveva errato nel ritenere tale diritto impignorabile,poiché secondo la giurisprudenza di legittimità:- il diritto di abitazione può talvolta essere pignorato, in quantol’incedibilità e la non ipotecabilità del diritto gli artt. 1024 e 2810 c.c.non rappresentano disposizioni inderogabili di ordine pubblico e,parimenti, in quanto l’incedibilità è stabilita nell’interesse del nudoproprietario al consolidamento della proprietà;- in casi concettualmente analoghi a quello di specie, èriconosciuta la pignorabilità dell’immobile di proprietà di un coniugeda parte dei creditori dell’altro coniuge — _Corte di Cassazione — civile, sez. 3, n. 28677/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Si osserva che in assenza della prova del diritto reale acquisito iure hereditatis, come la vicenda procedimentale sub iudice sembrerebbe suggerire, e, soprattutto, della sua datazione, onde verificare la legittimazione degli istanti all'epoca della presentazione della domanda, non assumerebbe rilievo neppure l'eventuale diritto di uso (ex art. 1021 cod.civ.) o il diritto di abitazione (ex art. — _Corte di Cassazione — penale, sez. 3, n. 33627/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 5-06-2025 -9- punto, il Condominio non ha inteso contestare specificamentel’interpretazione del contenuto del diritto attribuito ai due condominicon l’uso esclusivo (se di natura obbligatoria o quale diritto reale d'usoex art. 1021 cod. civ. – cfr. — _Corte di Cassazione — civile, sez. 2, n. 21411/2026_ (passaggio letto nel testo integrale della pronuncia)
-- In particolare, i giudici di appello hanno escluso l’esistenza diun diritto reale di uso, rilevando che dagli atti emergesse solo unrapporto di natura obbligatoria e non la volontà di costituire un dirittoreale ai sensi dell’art. 1021 c.c. È stato evidenziato, nello specifico, chel’Associazione ONLUS gode dell’immobile con forti limitazioni,incompatibili con un diritto reale: l’uso è vincolato ai soggiorni dianziani residenti nei comuni concedenti, la durata è limitata a sei mesil’anno e i proprietari mantengono ampi poteri di controllo sullagestione, sulle tariffe e sulla manutenzi — _Corte di Cassazione — civile, sez. 5, n. 14810/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1024 c.c., abbia natura meramente dispositiva e siaposto a presidio degli esclusivi interessi del nudo proprietario, conconseguente derogabilità dell’incedibilità e pignorabilità del dirittostesso.Tale impostazione non può essere condivisa.Il diritto di abitazione (art. 1022 c.c.) possiede naturapersonalissima ed è conformato dal legislatore al solo ed esclusivosoddisfacimento dei bisogni abitativi del titolare e della sua famiglia.L’art. — _Corte di Cassazione — civile, sez. 3, n. 28677/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1021 cod.civ.) o il diritto di abitazione (ex art. 1022 cod.civ.), che devono essere attribuiti con contratto avente necessariamente forma scritta, richiesta ad substantiam dall'art. — _Corte di Cassazione — penale, sez. 3, n. 33627/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ), ma sono altri interessi di natura non patrimoniale, riconoscibili solo in connessione con la qualità di erede del coniuge, quali la conservazione della memoria del coniuge scomparso, il mantenimento del tenore di vita, delle relazioni sociali e degli status symbols goduti durante il matrimonio, con conseguente inapplicabilità, tra l'altro, dell'art. 1022 cod. civ., che regola l'ampiezza del diritto di abitazione in rapporto al bisogno dell'abitatore. — _Corte costituzionale, n. 310/1989_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare.
-- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 3, n. 30619/2025, Corte di Cassazione — civile, sez. 1, n. 23615/2023, Corte di Cassazione — civile, sez. 5, n. 28424/2025, Corte di Cassazione — civile, sez. 2, n. 21125/2024.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 3, n. 33627/2026, Corte di Cassazione — civile, sez. 2, n. 21411/2026, Corte di Cassazione — civile, sez. 5, n. 14810/2026, Corte di Cassazione — civile, sez. 3, n. 28677/2026, Corte di Cassazione — penale, sez. 3, n. 33627/2026, Corte di Cassazione — civile, sez. 3, n. 30619/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -64,11 +59,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 1025 c.c. (Obblighi inerenti all'uso e all'abitazione) — testo vigente, aggiornamento archivio n.d., versione `2cd3353aa3fdf655` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1025
 - art. 1026 c.c. (Applicabilità delle norme sull'usufrutto) — testo vigente, aggiornamento archivio n.d., versione `b94c42513dac11a5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1026
 - art. 31 l. 392/1978 (Sanzioni) — testo vigente, aggiornamento archivio 21/11/2026, versione `6e80d801ea9917c3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art31
-- Corte di Cassazione — civile, sez. 3, n. 28677/2026 (testo integrale) — versione `ef159868a5b68b10` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328677O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 3, n. 33627/2026 (testo integrale) — versione `6c0591192273d1a8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026333627S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 21411/2026 (testo integrale) — versione `79068e4671407a66` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026221411S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 14810/2026 (testo integrale) — versione `d40c401297e99de6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026514810O&rows=1&wt=json
-- Corte costituzionale, n. 310/1989 (testo integrale) — versione `cc1:a29522f697d9` — https://www.cortecostituzionale.it/scheda-pronuncia/1989/310
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -76,3 +66,5 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r5 · 25/11/2026 13:31 · fonti cambiate: norma:l392:31
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|310/1989, pronuncia:Corte di Cassazione — civile|14810/2026, pronuncia:Corte di Cassazione — civile|21411/2026, pronuncia:Corte di Cassazione — penale|33627/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28677/2026

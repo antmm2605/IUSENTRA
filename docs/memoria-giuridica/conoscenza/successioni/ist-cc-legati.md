@@ -1,7 +1,7 @@
 # Legati (c.c., artt. 649-673)
 
-- ID: `ist-cc-legati` · materia: successioni · revisione 6 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 32 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-legati` · materia: successioni · revisione 8 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 27 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 649 c.c., art. 650 c.c., art. 651 c.c., art. 652 c.c..
 
@@ -49,12 +49,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- In linea generale occorre ricordare che mentre ilchiamato si può immettere da sé nel possesso dei beni ereditari, illegatario è tenuto a fare la richiesta di possesso all’onerato, anche sevi sia stata espressa dispensa da parte del testatore (art. 649 c.c.).Non si dubita che l’onerato sia sempre l’erede, perché il chiamato nonpuò provvedervi senza perdere tale sua qualità, in quanto compie unpossesso della cosa legata al chiamato, lo possono invece otteneredal curatore dell’eredità giacente.La regola che il legatario dipende dall'erede per conseguire ilpossesso del bene legato (Cass. — _Corte di Cassazione — civile, sez. 2, n. 18000/2026_ (passaggio letto nel testo integrale della pronuncia)
-- come ipotizzato dalla Corte d’appello; che dunque non può reputarsi affatto paradossale la protrazione nel tempo del suddetto negozio; che, d’altronde, è lo stesso sistema a prevedere una serie di meccanismi volti a modificare lo status quo, ove necessario, come nell’ipotesi della fissazione giudiziale di un termine per l’accettazione del legato (art. 650 c.c.) o come la necessità dell’interversione dalla mera detenzione al possesso ai fini dell’usucapione (artt. — _Corte di Cassazione — civile, sez. 6, n. 32267/2022_ (passaggio letto nel testo integrale della pronuncia)
-- In linea di principio l’oggetto particolare del lascito poneva l’alternativa fra il legato di cosa parzialmente altrui, ex art. 652 c.c., e un’istituzione ex re fatta con un bene solo in parte del testatore: nell’uno nell’altro caso occorreva una presa di posizione specifica sulla validità della disposizione. — _Corte di Cassazione — civile, sez. 2, n. 28962/2023_ (passaggio letto nel testo integrale della pronuncia)
-- - che disciplina il legato di cosa particolare o determinata solo nel genere inesistente nell’asse -, dovendosi ricercare il discrimine tra gli artt. 653 e 654 cod. civ. nella sola volontà del testatore, allorché questa manifesti la sua intenzione di disporre dei soli beni dell’asse, circostanza questa non rinvenibile nella specie, nella quale la de cuius aveva inteso lasciare alla figlia “Gabriella la sola legittima in denaro” e nominare il figlio erede universale. — _Corte di Cassazione — civile, sez. 2, n. 32593/2025_ (passaggio letto nel testo integrale della pronuncia)
-- 1.2 Va premesso che, in base al tenore letterale delle disposizioni testamentarie (il cui testo è stato integralmente riportato in ricorso in ossequio al canone dell'autosufficienza), Pizio Gianni, Pizio Sara e Nari Ivana sono stati beneficiati da legati di genere (art. 653 cod. civ.) aventi ad oggetto somme di danaro, rispettivamente, il primo, per l'ammontare di C 15.200,00, la seconda, per l'ammontare di C 50.000,00 e, la terza, per l'ammontare di C 50.000,00, senza alcun riferimento alla fonte da cui tali importi avrebbero dovuto essere attinti. — _Corte di Cassazione — civile, sez. 5, n. 19906/2022_ (passaggio letto nel testo integrale della pronuncia)
-- sull'onere che può essere apposto all'istituzione di erede, l'art. 653 c.c. sul legato di cosa genericamente determinata e l'art. — _Corte di Cassazione — civile, sez. 2, n. 19752/2022_ (passaggio letto nel testo integrale della pronuncia)
+- Ai fini civilistici, secondo la più recente giurisprudenza di legittimità, la disposizione testamentaria con cui il testatore abbia lasciato ad un legatario le somme risultanti a credito su un conto corrente bancario al momento della sua morte è un legato di specie; per converso, il legato di somme di denaro, senza indicazione di un conto specifico, va qualificato legato di genere con conseguente applicazione dell'art. 653 cod. civ.. — _Corte di Cassazione — civile, sez. 5, n. 19906/2022_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - nessuno
@@ -62,8 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
-- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 2, n. 24584/2026, Corte di Cassazione — civile, sez. 2, n. 16593/2026, Corte di Cassazione — civile, sez. 2, n. 8969/2026, Corte di Cassazione — civile, sez. 2, n. 32593/2025, Corte di Cassazione — civile, sez. 2, n. 20253/2023.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 2, n. 15135/2026.
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 24584/2026, Corte di Cassazione — civile, sez. 2, n. 18000/2026, Corte di Cassazione — civile, sez. 2, n. 15135/2026, Corte di Cassazione — civile, sez. 6, n. 32267/2022, Corte di Cassazione — civile, sez. 2, n. 16593/2026, Corte di Cassazione — civile, sez. 2, n. 8969/2026.
 
 ## Fonti con versione
 - art. 649 c.c. (Acquisto del legato) — testo vigente, aggiornamento archivio n.d., versione `87396c7afb576ab1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art649
@@ -92,12 +86,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 672 c.c. (Spese per la prestazione del legato) — testo vigente, aggiornamento archivio n.d., versione `4c7eb0fca12759bc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art672
 - art. 673 c.c. (Perimento della cosa legata. Impossibilità della prestazione) — testo vigente, aggiornamento archivio n.d., versione `71d4902173803d90` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art673
 - art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
-- Corte di Cassazione — civile, sez. 2, n. 18000/2026 (testo integrale) — versione `03b3a7a368680b0f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026218000S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 6, n. 32267/2022 (testo integrale) — versione `1aa06f38cc98af7a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022632267O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 28962/2023 (testo integrale) — versione `a4593b9b23f5669a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023228962S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 32593/2025 (testo integrale) — versione `198d265bb64ec886` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025232593S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 19906/2022 (testo integrale) — versione `99b29eec53672890` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022519906O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 19752/2022 (testo integrale) — versione `0366cfada4589c56` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022219752O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -106,3 +95,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:22, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Legati» → «Legati (c.c., artt. 649-673)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|18000/2026, pronuncia:Corte di Cassazione — civile|19752/2022, pronuncia:Corte di Cassazione — civile|19906/2022, pronuncia:Corte di Cassazione — civile|28962/2023, pronuncia:Corte di Cassazione — civile|32267/2022, pronuncia:Corte di Cassazione — civile|32593/2025
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19906/2022

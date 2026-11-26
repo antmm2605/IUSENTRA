@@ -1,7 +1,7 @@
 # Ristrutturazione dei debiti del consumatore
 
-- ID: `ist-ristrutturazione-consumatore` · materia: crisi d'impresa e sovraindebitamento · revisione 8 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ristrutturazione-consumatore` · materia: crisi d'impresa e sovraindebitamento · revisione 10 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di ristrutturazione dei debiti tramite l'OCC al tribunale.
 
@@ -44,8 +44,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Tale disposizione dunque - con un contenuto ricalcato sull'art. 67, comma 3, del d.lgs. n. 14 del 2019 - stabilisce, come già precisato, che «[l]a proposta di piano del consumatore può prevedere anche la falcidia e la ristrutturazione dei debiti derivanti da contratti di finanziamento con cessione del quinto dello stipendio, del trattamento di fine rapporto o della pensione e dalle operazioni di prestito su pegno, salvo quanto previsto dall'articol — _Corte costituzionale, n. 65/2022_ (passaggio letto nel testo integrale della pronuncia)
-- 67 CCII., per esserecompetente il Tribunale di Palermo, assegnando a parte reclamante iltermine di legge per la riassunzione del giudizio innanzi al giudicecompetente.1.1 Rilevava la Corte che con la modifica apportata dal d.lvo 13.9.2024 n.136 all’art. 70 D.Lgs. n. 14/2019, applicabile ratione temporis al caso dispecie, è stato chiarito che competente a conoscere del reclamo è ilTribunale in composizione collegiale disponendo la norma che « Se nonricorrono le condizioni di ammissibilità provvede con decreto motivatoreclamabile nel termine di trenta giorni dalla comunicazione dinanzi altribunale, il quale provvede in — _Corte di Cassazione — civile, sez. 1, n. 11225/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
@@ -54,8 +53,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - Regola di Lex «crisi_ristrutturazione_consumatore»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Prove e oneri, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
-- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 11676/2026.
+- Sezioni senza fonte: Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 11676/2026, Corte costituzionale, n. 65/2022, Corte di Cassazione — civile, sez. 1, n. 11225/2026.
 
 ## Fonti con versione
 - art. 67 d.lgs. 14/2019 (CCII) (Procedura di ristrutturazione dei debiti) — testo vigente, aggiornamento archivio 21/11/2026, versione `23aaa0541764192d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art67
@@ -65,8 +64,6 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 71 d.lgs. 14/2019 (CCII) (Esecuzione del piano) — testo vigente, aggiornamento archivio 21/11/2026, versione `5254943f4770ebca` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art71
 - art. 72 d.lgs. 14/2019 (CCII) (Revoca della sentenza di omologazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `af5fe6764044ff82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art72
 - art. 73 d.lgs. 14/2019 (CCII) (Apertura della liquidazione controllata dopo la revoca dell'omologazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `ef762eb21ce21874` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art73
-- Corte costituzionale, n. 65/2022 (testo integrale) — versione `cc1:beb583f3e30f` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/65
-- Corte di Cassazione — civile, sez. 1, n. 11225/2026 (testo integrale) — versione `c3c4513415061a4b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026111225O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -77,3 +74,5 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11676/2026
 - r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|65/2022, pronuncia:Corte di Cassazione — civile|11225/2026
+- r10 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

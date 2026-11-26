@@ -1,7 +1,7 @@
 # Imprenditore (c.c., artt. 2082-2093)
 
-- ID: `ist-cc-imprenditore` · materia: società e impresa · revisione 5 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-imprenditore` · materia: società e impresa · revisione 7 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2082 c.c., art. 2083 c.c., art. 2084 c.c., art. 2085 c.c..
 
@@ -40,12 +40,9 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- T.U.B), della prestazione di abusiva attività di servizi dipagamento; b) la necessità di un’attività organizzata nelle forme imprenditoriali dicui all’art. 2082 cod. civ. affinché i servizi di pagamento non autorizzati possanoessere ricondotti sotto l’egida della predetta norma incriminatrice.1.1. — _Corte di Cassazione — penale, sez. 5, n. 40360/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 152, costituito dalla qualifica di titolare di impresa o di responsabile di ente del soggetto agente, non rileva l'astratta qualifica di legale rappresentante da questi rivestita, ma, piuttosto, l'espletamento, sul piano oggettivo, di un'attività qualificabile come imprenditoriale ex art. 2082 cod. civ. e il concreto esercizio, su quello soggettivo, di poteri gestori o di rappresentanza (Sez. — _Corte di Cassazione — penale, sez. 7, n. 39746/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 5/11/2026iii) la cancellazione dal registro delle imprese è un atto formale, nonrealizzabile per facta concludentia, attesa la necessità di coniugare le istanzedell’imprenditore con le esigenze di certezza dei traffici giuridici e di pubblicitàsottesi alle formalità richieste anche agli imprenditori individuali cheesercitano attività di impresa ex art. 2082 c.c.;iv) il sistema concorsuale, ammettendo (entro un anno dalla cancellazione)la fallibilità dell'impresa cessata, mira ad evitare, per un verso, che lacondotta del debitore possa vanificare le aspettative dei creditori –provocando, con la dissoluzione dell'impresa, quella della loro garanzia – e,per altro verso, un'indefinita incertezza in ordine all — _Corte di Cassazione — civile, sez. 1, n. 28458/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Come si vedrà (punto 6.2.), l'obbligo di gestione in forma imprenditoriale implica diverse conseguenze: la prima, intrinseca al concetto di imprenditore (art. 2082 cod. civ.), è la necessaria professionalità dell'attività, ovvero la sua stabilità. — _Corte costituzionale, n. 186/2025_ (passaggio letto nel testo integrale della pronuncia)
-- La nozione di «attività economica» dovrebbe essere ricostruita alla luce dell'art. 2082 cod. civ., ai sensi del quale «è imprenditore chi esercita professionalmente un'attività economica organizzata al fine della produzione o dello scambio di beni o servizi», con la conseguenza che il carattere dell'economicità è riferibile solo a quelle attività in grado di essere condotte in modo da produrre degli utili e in ultima analisi l'autosufficienza — _Corte costituzionale, n. 325/2010_ (passaggio letto nel testo integrale della pronuncia)
-- Secondo la dottrina e la giurisprudenza assolutamente prevalenti, infatti, la nozione di imprenditore e quella di società, di cui agli artt. 2082 e 2247 cod. civ., coincidono. — _Corte costituzionale, n. 200/1987_ (passaggio letto nel testo integrale della pronuncia)
+- Ai sensi dell'art. 20 della legge n. 1 del 1956, solo l'effettivo abituale esercizio di attivita` commerciali - ancorche` non organizzate nella forma civilistica dell'impresa (ex art. 2082 cod. civ.) - che, per presunzione legislativa, perseguono fini di lucro, realizza il "reddito d'impresa" valido ai fini dell'assoggettabilita` delle plusvalenze all'imposta di ricchezza mobile. — _Corte costituzionale, n. 200/1987_ (massima: fatti e motivazione della decisione non letti)
+- Del resto, come si legge, affatto condivisibilmente, nella motivazione diCass. n. 4760 del 2018 (cfr. pag. 9), «sebbene, […], alla stregua dellemodificazioni introdotte dal d.lgs. n. 385 del 1993, e prima ancora di quelleapportate alla disciplina previgente in attuazione delle norme comunitarie(che avevano indotto, tra l'altro, ad escludere il carattere discrezionaledell'autorizzazione all'esercizio del credito), l'attività bancaria non possa piùesser qualificata come una «pubblica funzione che persegue fini d'interessegenerale», configurandosi piuttosto come una manifestazione della libertàd'iniziativa economica privata, deve ritenersi ancora valida l'affermazione diquesta Corte, secondo cui «il principio della libertà professionale, cui pure èinformato l'esercizio dell'attività bancaria, incontra limiti, che sonorappresentati da un controllo preventivo, che lo Stato esercita nel momentocostitutivo dell'impresa (art. 2084 cod. civ.), e da quello di caratterepermanente, che lo Stato esercita nello svolgimento della gestionedell'impresa (art. 2085 cod. civ.)» (cfr. Cass., Sez. Un., 13/03/ 1965, n. 425). — _Corte di Cassazione — civile, sez. 1, n. 26054/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- All'inosservanza dell'obbligo vaccinale, infatti, si attribuisce rilevanza meramente sinallagmatica, cioè solo sul piano degli obblighi e dei diritti nascenti dal contratto di lavoro, quale evento determinante la sopravvenuta e temporanea impossibilità per il dipendente di svolgere attività lavorative che comportassero il rischio di diffusione del contagio, in sintonia con l'obbligo di sicurezza imposto al datore di lavoro dall'art. 2087 cod. civ. e dall'art. 18 del d.lgs. n. 81 del 2008. — _Corte costituzionale, n. 15/2023_ (massima: fatti e motivazione della decisione non letti)
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 - L’art. 2087 del codice civile, come noto, infatti, impegna il datore di lavoro ad adottare tutte le misure necessarie a tutelare l’integrità fisica dei prestatori di lavoro e l’art. — _INPS, circolare n. 79 del 02/05/2017_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
@@ -56,8 +53,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 29131/2026, Corte di Cassazione — civile, sez. L, n. 28827/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 1, n. 26054/2026.
+- Corte costituzionale, n. 200/1987: disponibile solo la massima; fatti e motivazione non letti.
+- Corte costituzionale, n. 15/2023: disponibile solo la massima; fatti e motivazione non letti.
+- 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 40360/2026, Corte di Cassazione — penale, sez. 7, n. 39746/2026, Corte di Cassazione — civile, sez. 1, n. 28458/2026, Corte costituzionale, n. 186/2025, Corte costituzionale, n. 325/2010, Corte di Cassazione — civile, sez. 1, n. 27488/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -73,12 +71,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2091 c.c. (Sanzioni) — testo vigente, aggiornamento archivio n.d., versione `2ffe58e1e627beb4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2091
 - art. 2092 c.c. (Sanzioni previste da leggi speciali) — testo vigente, aggiornamento archivio n.d., versione `b1ef3f8d4aac90c4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2092
 - art. 2093 c.c. (Imprese esercitate da enti pubblici) — testo vigente, aggiornamento archivio n.d., versione `d1f8d3fef69cb25e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2093
-- Corte di Cassazione — penale, sez. 5, n. 40360/2026 (testo integrale) — versione `ea72f999c760ec6f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540360S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 7, n. 39746/2026 (testo integrale) — versione `0db18bdc9adf87f9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026739746O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 28458/2026 (testo integrale) — versione `a4c7e2b747933381` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128458O&rows=1&wt=json
-- Corte costituzionale, n. 186/2025 (testo integrale) — versione `cc1:2c7d7a312eaf` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/186
-- Corte costituzionale, n. 325/2010 (testo integrale) — versione `cc1:97611ae9fc64` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/325
 - Corte costituzionale, n. 200/1987 (testo integrale) — versione `cc1:fc8b6abfcb7f` — https://www.cortecostituzionale.it/scheda-pronuncia/1987/200
+- Corte di Cassazione — civile, sez. 1, n. 26054/2026 (testo integrale) — versione `5ef37f51344940b2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026126054O&rows=1&wt=json
+- Corte costituzionale, n. 15/2023 (testo integrale) — versione `cc1:a46ec40e72a2` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/15
 - INPS, circolare n. 79 del 02/05/2017 (documento di prassi) — versione `d7292729afdf37c1` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2017.05.circolare-numero-79-del-02-05-2017_7557.html
 
 ## Cronologia delle revisioni
@@ -87,3 +82,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cc:2949
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Imprenditore» → «Imprenditore (c.c., artt. 2082-2093)»); ID invariato
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|186/2025, pronuncia:Corte costituzionale|200/1987, pronuncia:Corte costituzionale|325/2010, pronuncia:Corte di Cassazione — civile|28458/2026, pronuncia:Corte di Cassazione — penale|39746/2026, pronuncia:Corte di Cassazione — penale|40360/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|15/2023, pronuncia:Corte costituzionale|200/1987, pronuncia:Corte di Cassazione — civile|26054/2026

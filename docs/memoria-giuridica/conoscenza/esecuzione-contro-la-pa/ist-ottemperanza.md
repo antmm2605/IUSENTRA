@@ -1,7 +1,7 @@
 # Giudizio di ottemperanza
 
-- ID: `ist-ottemperanza` · materia: esecuzione contro la PA · revisione 7 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ottemperanza` · materia: esecuzione contro la PA · revisione 9 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 2 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per l'ottemperanza al giudice amministrativo, con nomina eventuale di un commissario ad acta.
 
@@ -39,30 +39,18 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- di un giudizio di ottemperanza ai sensidell’art. 112 c.p.a. per non avere l’Amministrazione dato seguito al dictum dellasentenza del T.A.R. — _Corte di Cassazione — civile, sez. U, n. 12157/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Neppure gioverebbe a sostegno della tesi della portata di giudicato delle decisioni rese sui ricorsi straordinari prima della riforma l'orientamento giurisprudenziale che ammette anche per esse il giudizio di ottemperanza ex art. 112 cod. proc. amm., in quanto l'equiparazione di tali decisioni alle sentenze passate in giudicato opera ai soli fini dell'esperibilità del giudizio di ottemperanza, in applicazione del principio tempus regit actum sotteso al disposto dell'art. — _Corte costituzionale, n. 24/2018_ (passaggio letto nel testo integrale della pronuncia)
-- 3.1.- Mentre le modificazioni apportate al primo periodo della disposizione censurata hanno una finalità meramente chiarificatrice del suo contenuto normativo - si è, infatti, precisato che non possono essere intraprese o proseguite azioni esecutive «anche ai sensi dell'art. 112 del codice del processo amministrativo», con ciò chiarendosi definitivamente che nel novero delle azioni esecutive oggetto di blocco vi sono anche i giudizi di ottemperanza di fronte al giudice amministrativo - ovvero di mera proroga - sino al «31 dicembre 2013» - del medesimo contenuto normativo, il secondo periodo è stato integralmente sostituito dalla disposizione sopravvenuta. — _Corte costituzionale, n. 186/2013_ (passaggio letto nel testo integrale della pronuncia)
-- per il Lazio ha respinto i motivi di ricorso per la parte relativa alla domanda ex art. 112 c.p.a. e ha convertito l’azione e il rito ai sensi dell’art. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 7136/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Violazione del principio di corrispondenza tra chiesto e pronunciato (art. 112 c.p.a.): omessa pronuncia » rilevando come il Tar avrebbe deciso in carenza di potere giurisdizionale avendo basato la propria decisione sull’insussistente presupposto che con provvedimento del 19 febbraio 2014 fosse stata respinta l’istanza di condono nonostante fosse documentato che il diniego interveniva solo nel 2020; III. — _CdS GIURISDIZIONALE - ROMA, sentenza n. 7008/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Violazione del principio di corrispondenza tra chiesto e pronunciato (art. 112 c.p.a.): omessa pronuncia » rilevando come il Tar avrebbe deciso in carenza di potere giurisdizionale avendo basato la propria decisione sull’insussistente presupposto che con provvedimento del 19 febbraio 2014 fosse stata respinta l’istanza di condono nonostante fosse documentato che il diniego interveniva solo nel 2020; « Violazione e falsa applicazion — _CdS GIURISDIZIONALE - ROMA, sentenza n. 6943/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «ottemperanza»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. 1, n. 16392/2026, Corte costituzionale, n. 173/2013, CdS GIURISDIZIONALE - ROMA, sentenza n. 6895/2026.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 9242/2026.
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 12157/2026, Corte di Cassazione — civile, sez. 1, n. 16392/2026, Corte di Cassazione — civile, sez. 3, n. 9242/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 7136/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 7008/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6943/2026.
 
 ## Fonti con versione
 - art. 112 c.p.a. (Disposizioni generali sul giudizio di ottemperanza) — testo vigente, aggiornamento archivio 12/12/2025, versione `c6d0414c43505bb3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art112
 - art. 114 c.p.a. (Procedimento) — testo vigente, aggiornamento archivio 12/12/2025, versione `8a4a21dd906b837b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art114
-- Corte di Cassazione — civile, sez. U, n. 12157/2026 (testo integrale) — versione `873a02a7e8c81068` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U12157O&rows=1&wt=json
-- Corte costituzionale, n. 24/2018 (testo integrale) — versione `cc1:560865622e5e` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/24
-- Corte costituzionale, n. 186/2013 (testo integrale) — versione `cc1:490d248819be` — https://www.cortecostituzionale.it/scheda-pronuncia/2013/186
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 7136/2026 (testo integrale) — versione `01918061a9b4ddbd` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202602727&nomeFile=202607136_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 7008/2026 (testo integrale) — versione `cfea83e57264f353` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202100981&nomeFile=202607008_11.html&subDir=Provvedimenti
-- CdS GIURISDIZIONALE - ROMA, sentenza n. 6943/2026 (testo integrale) — versione `2fb4a082797c4911` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202100945&nomeFile=202606943_11.html&subDir=Provvedimenti
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -72,3 +60,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202606943/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607008/2026, pronuncia:Corte costituzionale|173/2013, pronuncia:Corte di Cassazione — civile|16392/2026
 - r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202606943/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607008/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202607136/2026, pronuncia:Corte costituzionale|186/2013, pronuncia:Corte costituzionale|24/2018, pronuncia:Corte di Cassazione — civile|12157/2026
+- r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

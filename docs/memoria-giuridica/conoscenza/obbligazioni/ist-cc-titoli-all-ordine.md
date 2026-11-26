@@ -1,7 +1,7 @@
 # Titoli all'ordine
 
-- ID: `ist-cc-titoli-all-ordine` · materia: obbligazioni · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-titoli-all-ordine` · materia: obbligazioni · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2008 c.c., art. 2009 c.c., art. 2010 c.c., art. 2011 c.c..
 
@@ -46,15 +46,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 2003,comma 1, c.c.per i titoli al portatore, dell’art. 2011 c.c. per i titoli all ’ ordine, come per l’appunto l’assegno, e degli artt. — _Corte di Cassazione — civile, sez. 3, n. 20710/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte di Cassazione — civile, sez. L, n. 17726/2025, Corte di Cassazione — civile, sez. L, n. 24668/2026, Corte di Cassazione — civile, sez. L, n. 22644/2026.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 20710/2025, Corte di Cassazione — civile, sez. L, n. 17726/2025, Corte di Cassazione — civile, sez. L, n. 24668/2026, Corte di Cassazione — civile, sez. L, n. 22644/2026.
 
 ## Fonti con versione
 - art. 2008 c.c. (Legittimazione del possessore) — testo vigente, aggiornamento archivio n.d., versione `ef2091a90ceb3020` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2008
@@ -70,10 +70,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2018 c.c. (Diritti del ricorrente durante il termine per l'opposizione) — testo vigente, aggiornamento archivio n.d., versione `a5203d9a05edc739` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2018
 - art. 2019 c.c. (Effetti dell'ammortamento) — testo vigente, aggiornamento archivio n.d., versione `c93857eb26701abf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2019
 - art. 2020 c.c. (Leggi speciali) — testo vigente, aggiornamento archivio n.d., versione `554b123091d1184e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2020
-- Corte di Cassazione — civile, sez. 3, n. 20710/2025 (testo integrale) — versione `53b73c0baece4b2e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025320710O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17726/2025, pronuncia:Corte di Cassazione — civile|22644/2026, pronuncia:Corte di Cassazione — civile|24668/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20710/2025
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

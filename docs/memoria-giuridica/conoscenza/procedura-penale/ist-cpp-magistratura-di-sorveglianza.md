@@ -1,7 +1,7 @@
 # Magistratura di sorveglianza
 
-- ID: `ist-cpp-magistratura-di-sorveglianza` · materia: procedura penale · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-magistratura-di-sorveglianza` · materia: procedura penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 677 c.p.p., art. 678 c.p.p., art. 679 c.p.p., art. 680 c.p.p..
 
@@ -54,12 +54,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- pen., bensì ladisciplina generale dettata dall'art. 677 cod. proc. pen., secondo la quale, per isoggetti detenuti, è competente il tribunale di sorveglianza che esercita lagiurisdizione sul luogo di detenzione. — _Corte di Cassazione — penale, sez. 1, n. 34988/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il pubblico ministero deve quindi attivare la conversione presso il magistrato di sorveglianza competente, il quale va individuato in base a criteri diversi, ai sensi dell'art. 677 cod. proc. pen., secondo che il condannato sia detenuto o internato, ovvero in stato di libertà: con un «altro "pericolo di stasi"», dovendo il pubblico ministero effettuare ricerche per verificare se e dove l'interessato si trovi ristretto, ovvero dove abbia la residenza o il domicilio, se libero; elementi tutti che possono, d'altronde, subire variazioni nelle m — _Corte costituzionale, n. 95/2020_ (passaggio letto nel testo integrale della pronuncia)
-- e dell'art. 677, II comma, ultimo periodo, c. p. p.) è chiaramente nel senso di agganciare e legare strettamente, sul piano territoriale, la competenza del tribunale di sorveglianza a quella del pubblico ministero che cura l'esecuzione della condanna definitiva, prevedendo espressamente che l'individuazione del tribunale di sorveglianza territorialmente competente è determinata dal luogo in cui ha — _Corte costituzionale, n. 178/2009_ (passaggio letto nel testo integrale della pronuncia)
-- gli ostacoli alla vita lavorativa e di relazione frapposti dalle pene accessorie e dagli effetti penali della condanna; circostanza che varrebbe a giustificare il diverso regime procedurale rispetto all'applicazione delle misure di prevenzione e di sicurezza, alla concessione dei provvedimenti di competenza del tribunale di sorveglianza di cui all'art. 678 cod. proc. pen., nonché all'applicazione di misure ablative quali la confisca. — _Corte costituzionale, n. 74/2022_ (passaggio letto nel testo integrale della pronuncia)
-- 3, primo comma, Cost., in relazione al tertium comparationis rappresentato dall'art. 679 del codice di procedura penale, in ragione dell'«ingiustificato trattamento differenziato fra soggetti che si trovano in posizioni analoghe», e segnatamente tra persone destinatarie di misure di sicurezza e di misure di prevenzione. — _Corte costituzionale, n. 162/2024_ (passaggio letto nel testo integrale della pronuncia)
-- pen.); - sulla sua concreta esecuzione sovraintende il magistrato di sorveglianza (art. 679, comma 2, cod. proc. pen.; art. — _Corte costituzionale, n. 22/2022_ (passaggio letto nel testo integrale della pronuncia)
+- Secondo la giurisprudenza costituzionale, la misura di sicurezza, non avendo alcun connotato "punitivo", non è subordinata alla rimproverabilità soggettiva del suo destinatario, bensì alla sua persistente pericolosità sociale, che peraltro, ai sensi dell'art. 679 cod. proc. pen., deve essere oggetto di vaglio caso per caso da parte del magistrato di sorveglianza una volta che la pena sia stata scontata. — _Corte costituzionale, n. 73/2020_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - nessuno
@@ -67,8 +62,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 341/2006, Corte di Cassazione — penale, sez. 1, n. 38696/2026, Corte di Cassazione — penale, sez. 1, n. 35845/2026, Corte di Cassazione — penale, sez. 1, n. 35739/2026, Corte di Cassazione — penale, sez. 3, n. 30530/2024, Corte costituzionale, n. 382/1991.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 185/2020.
+- Corte costituzionale, n. 73/2020: disponibile solo la massima; fatti e motivazione non letti.
+- 20 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 34988/2026, Corte costituzionale, n. 95/2020, Corte costituzionale, n. 178/2009, Corte costituzionale, n. 341/2006, Corte costituzionale, n. 74/2022, Corte costituzionale, n. 185/2020.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -80,15 +75,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 682 c.p.p. (Liberazione condizionale) — testo vigente, aggiornamento archivio n.d., versione `29cdda919cf96736` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art682
 - art. 683 c.p.p. (Riabilitazione) — testo vigente, aggiornamento archivio n.d., versione `10c32356954de491` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art683
 - art. 684 c.p.p. (Rinvio dell'esecuzione) — testo vigente, aggiornamento archivio n.d., versione `7c2c1820f9a643ee` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art684
-- Corte di Cassazione — penale, sez. 1, n. 34988/2026 (testo integrale) — versione `310c752f0b81dd13` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026134988S&rows=1&wt=json
-- Corte costituzionale, n. 95/2020 (testo integrale) — versione `cc1:45c0efb148d0` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/95
-- Corte costituzionale, n. 178/2009 (testo integrale) — versione `cc1:127342393b05` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/178
-- Corte costituzionale, n. 74/2022 (testo integrale) — versione `cc1:5f8b97937413` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/74
-- Corte costituzionale, n. 162/2024 (testo integrale) — versione `cc1:87c7611fb71b` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/162
-- Corte costituzionale, n. 22/2022 (testo integrale) — versione `cc1:39fd4f241057` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/22
+- Corte costituzionale, n. 73/2020 (testo integrale) — versione `cc1:56b851370be0` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/73
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|162/2024, pronuncia:Corte costituzionale|22/2022, pronuncia:Corte costituzionale|341/2006, pronuncia:Corte di Cassazione — penale|38696/2026
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|97/2015, pronuncia:Corte costituzionale|162/2024, pronuncia:Corte costituzionale|178/2009, pronuncia:Corte costituzionale|22/2022, pronuncia:Corte costituzionale|74/2022, pronuncia:Corte costituzionale|95/2020, pronuncia:Corte di Cassazione — penale|34988/2026
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|73/2020, pronuncia:Corte costituzionale|97/2015

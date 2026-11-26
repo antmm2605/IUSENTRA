@@ -1,7 +1,7 @@
 # Sanzioni amministrative accessorie a sanzioni amministrative pecuniarie
 
-- ID: `ist-dlgs285-sanzioni-amministrative-accessorie-a-sanzioni-amministrative-p` · materia: violazioni amministrative · revisione 4 · ultimo controllo 25/11/2026 13:31
-- Stato: verificata · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs285-sanzioni-amministrative-accessorie-a-sanzioni-amministrative-p` · materia: violazioni amministrative · revisione 6 · ultimo controllo 26/11/2026 05:59
+- Stato: verificata · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 210 d.lgs. 285/1992 (codice della strada), art. 211 d.lgs. 285/1992 (codice della strada), art. 212 d.lgs. 285/1992 (codice della strada), art. 213 d.lgs. 285/1992 (codice della strada).
 
@@ -56,18 +56,15 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Tale articolo, difatti, «enuncia il principio della personalità della pena», valevole anche per una «sanzione afflittiva che limita la libertà personale e l'autonomia di locomozione» (qual è la decurtazione dei punti dalla patente), non a caso «intrasmissibile ad altri soggetti come previsto dall'art. 210» del medesimo d.lgs. n. 285 del 1992. — _Corte costituzionale, n. 27/2005_ (passaggio letto nel testo integrale della pronuncia)
-- Si tratta di una stradina di campagna, poco frequentata, ma,comunque, non interdetta al pubblico passaggio, trattandosi di strada non privata.L’art. 213, comma 2, d. lgs. n. 285 del 1992 ascrive al custode l'obbligo didepositare il veicolo in un luogo di cui abbia la disponibilità o di custodirlo, a propriespese, in un luogo “non sottoposto a pubblico passaggio”. — _Corte di Cassazione — penale, sez. 6, n. 39089/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1963, secondo cui la condotta di chi circola abusivamente con il veicolo sottoposto a sequestro amministrativo, ai sensi dell'art. 213 del nuovo codice della strada (decreto legislativo 30 aprile 1992, n. 285, come modificato dall'art. — _Corte costituzionale, n. 58/2012_ (passaggio letto nel testo integrale della pronuncia)
-- 700018421500 0 elevat o in data 25.07.2021 – conil qual e la Polizia Stradale di Barcellona Pozzo di Gotto contestava la violazione dell’art. 214, comma 8, d.lgs. 30 aprile 1992, n. 285 (Codice della Strada: ‘CdS’), per avere circolatocon motoveicolo Harley Davidson sottoposto a fermo amministrativo per violazione del l’art. — _Corte di Cassazione — civile, sez. 2, n. 11446/2025_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - nessuno
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non parlano dell'istituto o riferiscono solo i motivi delle parti: Corte costituzionale, n. 246/2022, Corte costituzionale, n. 159/2021, Corte di Cassazione — civile, sez. 2, n. 10014/2025, Corte costituzionale, n. 52/2024, Corte costituzionale, n. 172/2003, Corte costituzionale, n. 323/2002.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 27/2005, Corte di Cassazione — penale, sez. 6, n. 39089/2026, Corte costituzionale, n. 246/2022, Corte costituzionale, n. 159/2021, Corte costituzionale, n. 58/2012, Corte di Cassazione — civile, sez. 2, n. 11446/2025.
 
 ## Fonti con versione
 - art. 210 d.lgs. 285/1992 (codice della strada) (Sanzioni amministrative accessorie a sanzioni amministrative pecuniarie in generale) — testo vigente, aggiornamento archivio 21/11/2026, versione `de519b0cd96772db` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art210
@@ -86,13 +83,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 218-ter d.lgs. 285/1992 (codice della strada) (Sospensione della patente in relazione al punteggio) — testo vigente, aggiornamento archivio 21/11/2026, versione `0e000768b3af35bc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art218ter
 - art. 219 d.lgs. 285/1992 (codice della strada) (Revoca della patente di guida) — testo vigente, aggiornamento archivio 21/11/2026, versione `6702e776234b613d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art219
 - art. 219-bis d.lgs. 285/1992 (codice della strada) (Inapplicabilità delle sanzioni amministrative accessorie del ritiro, della sospensione e della revoca della patente ai conducenti minorenni) — testo vigente, aggiornamento archivio 21/11/2026, versione `45ad483dac6b2c2c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art219bis
-- Corte costituzionale, n. 27/2005 (testo integrale) — versione `cc1:9efc4cf057ce` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/27
-- Corte di Cassazione — penale, sez. 6, n. 39089/2026 (testo integrale) — versione `f7f9f8894792824b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026639089S&rows=1&wt=json
-- Corte costituzionale, n. 58/2012 (testo integrale) — versione `cc1:ddbe982319a2` — https://www.cortecostituzionale.it/scheda-pronuncia/2012/58
-- Corte di Cassazione — civile, sez. 2, n. 11446/2025 (testo integrale) — versione `62f3fa48c8908150` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025211446O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11446/2025, pronuncia:Corte costituzionale|159/2021, pronuncia:Corte costituzionale|246/2022, pronuncia:Corte di Cassazione — civile|10014/2025
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|27/2005, pronuncia:Corte costituzionale|58/2012, pronuncia:Corte di Cassazione — civile|11446/2025, pronuncia:Corte di Cassazione — penale|39089/2026
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti

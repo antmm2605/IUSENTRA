@@ -1,6 +1,6 @@
 # Atto di citazione (rito ordinario di cognizione)
 
-- ID: `ist-citazione` · materia: civile ordinario · revisione 19 · ultimo controllo 26/11/2026 15:29
+- ID: `ist-citazione` · materia: civile ordinario · revisione 19 · ultimo controllo 26/11/2026 15:31
 - Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di citazione a udienza fissa notificato al convenuto, con iscrizione a ruolo.

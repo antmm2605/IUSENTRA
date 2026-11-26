@@ -1,6 +1,6 @@
 # Rapporti tra i soci
 
-- ID: `ist-cc-rapporti-tra-i-soci` · materia: società e impresa · revisione 8 · ultimo controllo 26/11/2026 15:29
+- ID: `ist-cc-rapporti-tra-i-soci` · materia: società e impresa · revisione 8 · ultimo controllo 26/11/2026 15:31
 - Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2253 c.c., art. 2254 c.c., art. 2255 c.c., art. 2256 c.c..

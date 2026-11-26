@@ -1,9 +1,9 @@
 # Provvisoria esecuzione del decreto (artt. 642 e 648)
 
-- ID: `ist-provvisoria-esecuzione` · materia: monitorio · revisione 20 · ultimo controllo 26/11/2026 15:29
+- ID: `ist-provvisoria-esecuzione` · materia: monitorio · revisione 21 · ultimo controllo 26/11/2026 15:31
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
-**Sintesi.** atto di citazione in opposizione a decreto ingiuntivo (artt. 641 e 645 c.p.c.).
+**Sintesi.** opposizione a decreto ingiuntivo con l'atto introduttivo del rito applicabile: citazione nel rito ordinario, ricorso nel rito del lavoro e delle locazioni (artt. 641 e 645 c.p.c.).
 
 ## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
 - Si dice anche: provvisoria esecuzione · decreto ingiuntivo provvisoriamente esecutivo · esecutorietà del decreto · esecuzione provvisoria in pendenza di opposizione
@@ -16,7 +16,7 @@
 - Per i crediti di imprenditori relativi a somministrazioni di merci e di danaro o a prestazioni di servizi sono prova scritta anche gli estratti autentici delle scritture contabili. — _art. 634 c.p.c._ (ancora letterale trovata nel testo vigente)
 - L'esecuzione provvisoria si può chiedere, fra l'altro, se il credito è fondato su cambiale, assegno o atto ricevuto da notaio, o se c'è pericolo di grave pregiudizio nel ritardo. — _art. 642 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Né mediazione né negoziazione assistita sono condizioni di procedibilità del ricorso per decreto ingiuntivo: entrambe le discipline escludono i procedimenti per ingiunzione. — _art. 3 d.l. 132/2014; art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
-- L'opposizione si propone entro quaranta giorni dalla notificazione, con atto di citazione davanti all'ufficio giudiziario al quale appartiene il giudice che ha emesso il decreto. — _art. 641 c.p.c.; art. 645 c.p.c._ (ancora letterale trovata nel testo vigente)
+- L'opposizione si propone entro quaranta giorni dalla notificazione davanti all'ufficio giudiziario al quale appartiene il giudice che ha emesso il decreto, con l'atto introduttivo del rito che regola la causa: citazione nel rito ordinario; ricorso, da depositare entro lo stesso termine, nel rito del lavoro e in quello delle locazioni. — _art. 641 c.p.c.; art. 645 c.p.c._ (ancora letterale trovata nel testo vigente)
 - La negoziazione assistita non si applica ai procedimenti per ingiunzione, inclusa l'opposizione; la mediazione, se la materia la richiede, non si applica fino alla pronuncia sulle istanze di provvisoria esecuzione. — _art. 3 d.l. 132/2014; art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
@@ -83,7 +83,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. U, n. 24031/2026 (testo integrale) — versione `c814fd6235ccf4a7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U24031O&rows=1&wt=json
 
 ## Cronologia delle revisioni
-- r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 24/11/2026 04:04 · fonti cambiate: pronuncia:Corte costituzionale|78/2012, pronuncia:Corte costituzionale|137/1975, pronuncia:Corte costituzionale|410/2005, pronuncia:Corte costituzionale|50/2010
 - r4 · 24/11/2026 04:13 · fonti cambiate: pronuncia:Corte costituzionale|78/2012
@@ -103,3 +102,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r18 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r19 · 26/11/2026 15:09 · contenuto delle regole cambiato con le stesse fonti
 - r20 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r21 · 26/11/2026 15:31 · contenuto delle regole cambiato con le stesse fonti

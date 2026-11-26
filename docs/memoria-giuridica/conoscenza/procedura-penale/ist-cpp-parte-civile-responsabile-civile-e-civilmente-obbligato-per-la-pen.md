@@ -1,6 +1,6 @@
 # Parte civile, responsabile civile e civilmente obbligato per la pena pecuniaria
 
-- ID: `ist-cpp-parte-civile-responsabile-civile-e-civilmente-obbligato-per-la-pen` · materia: procedura penale · revisione 10 · ultimo controllo 26/11/2026 15:29
+- ID: `ist-cpp-parte-civile-responsabile-civile-e-civilmente-obbligato-per-la-pen` · materia: procedura penale · revisione 10 · ultimo controllo 26/11/2026 15:31
 - Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 74 c.p.p., art. 75 c.p.p., art. 76 c.p.p., art. 77 c.p.p..

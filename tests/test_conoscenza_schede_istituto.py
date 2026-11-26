@@ -899,3 +899,16 @@ def test_terza_revisione_errori_pieni_e_ancora_presenti():
     assert any("anche se appellate" in t and "335/2004" in t for t in _voci(correzione["id"], "presupposti"))
     assert not any("solo se contro le prime non sia stato proposto appello" in v["testo"]
                    for v in correzione["sezioni"]["orientamenti"]["voci"])
+
+
+def test_opposizione_a_decreto_ingiuntivo_con_l_atto_introduttivo_del_rito():
+    """Terza revisione, punto 7: art. 645 c.p.c. dopo il d.lgs. 164/2024 («atto introduttivo», non la sola citazione)."""
+    from lex.harness.norme import contiene
+
+    assert contiene("cpc:645", "L'atto introduttivo e' notificato al ricorrente")
+    assert contiene("cpc:645", "il giudizio si svolge secondo le norme del processo di cognizione davanti al giudice adito")
+    for ident in ("ist-opposizione-di", "ist-provvisoria-esecuzione", "ist-opposizione-tardiva-di"):
+        s = consultazione.scheda(ident)
+        testo = s["sintesi"] + " " + " ".join(_voci(ident))
+        assert "con atto di citazione" not in testo and "atto di citazione in opposizione" not in testo, ident
+        assert "rito del lavoro" in testo and "ricorso" in testo, ident

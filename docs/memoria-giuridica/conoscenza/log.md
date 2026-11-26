@@ -57367,3 +57367,34 @@ rinominate: 0
 invariate: 780
 ritirate: 0
 schede: 781
+
+## [2026-11-26T15:31:46+01:00] aggiornamento | Provvisoria esecuzione del decreto (artt. 642 e 648)
+event_id: d2ada2aeed905e49d714
+scheda: ist-provvisoria-esecuzione
+status: completato
+revision: 20 -> 21
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:31:46+01:00] aggiornamento | Opposizione a decreto ingiuntivo
+event_id: ecf9b4520505638f776a
+scheda: ist-opposizione-di
+status: completato
+revision: 20 -> 21
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:31:46+01:00] aggiornamento | Opposizione tardiva a decreto ingiuntivo (art. 650)
+event_id: 82e5e78a90e516245c29
+scheda: ist-opposizione-tardiva-di
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:31:46+01:00] controllo | passaggio di controllo
+event_id: ad601548fb5f059e2dd4
+status: completato
+generate: 0
+aggiornate: 3
+rinominate: 0
+invariate: 778
+ritirate: 0
+schede: 781

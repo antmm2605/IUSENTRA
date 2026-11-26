@@ -1,6 +1,6 @@
 # Disposizioni finali (l. 392/1978)
 
-- ID: `ist-l392-disposizioni-finali-l-392-1978` · materia: locazioni · revisione 11 · ultimo controllo 26/11/2026 15:29
+- ID: `ist-l392-disposizioni-finali-l-392-1978` · materia: locazioni · revisione 11 · ultimo controllo 26/11/2026 15:31
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 79 l. 392/1978, art. 80 l. 392/1978, art. 81 l. 392/1978, art. 82 l. 392/1978.

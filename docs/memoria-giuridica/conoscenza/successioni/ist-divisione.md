@@ -1,6 +1,6 @@
 # Divisione ereditaria (e scioglimento della comunione)
 
-- ID: `ist-divisione` · materia: successioni · revisione 17 · ultimo controllo 26/11/2026 15:29
+- ID: `ist-divisione` · materia: successioni · revisione 17 · ultimo controllo 26/11/2026 15:31
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** mediazione obbligatoria e poi citazione per divisione giudiziale nei confronti di tutti i condividenti.

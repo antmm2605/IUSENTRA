@@ -1,6 +1,6 @@
 # Decisione sulle questioni civili
 
-- ID: `ist-cpp-decisione-sulle-questioni-civili` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 15:29
+- ID: `ist-cpp-decisione-sulle-questioni-civili` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 15:31
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 538 c.p.p., art. 539 c.p.p., art. 540 c.p.p., art. 541 c.p.p..

@@ -1,6 +1,6 @@
 # Procedimenti in camera di consiglio: disposizioni comuni ai procedimenti in camera di consiglio
 
-- ID: `ist-cpc-procedimenti-in-camera-di-consiglio-disposizioni-comuni-ai-procedi` · materia: civile ordinario · revisione 10 · ultimo controllo 26/11/2026 15:29
+- ID: `ist-cpc-procedimenti-in-camera-di-consiglio-disposizioni-comuni-ai-procedi` · materia: civile ordinario · revisione 10 · ultimo controllo 26/11/2026 15:31
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 737 c.p.c., art. 738 c.p.c., art. 739 c.p.c., art. 740 c.p.c..

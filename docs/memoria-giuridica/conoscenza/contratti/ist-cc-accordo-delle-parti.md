@@ -1,6 +1,6 @@
 # Accordo delle parti
 
-- ID: `ist-cc-accordo-delle-parti` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 15:29
+- ID: `ist-cc-accordo-delle-parti` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 15:31
 - Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1326 c.c., art. 1327 c.c., art. 1328 c.c., art. 1329 c.c..

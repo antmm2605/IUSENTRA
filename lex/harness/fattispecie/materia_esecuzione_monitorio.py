@@ -258,7 +258,8 @@ OPPOSIZIONE_TARDIVA = Scheda(
              r"mai ricevut|mai notificat|notifica\w* (?:era |e )?(?:nulla|irregolar|inesistent)|(?:40|quaranta) giorni (?:sono )?(?:scadut|passat|decors)|non (?:ne )?(?:ho|abbiamo|ha) avuto conoscenza"),
     esclusi=(r"ordinanza.ingiunzione|\(creditore",), punteggio=6,
     capito="Ingiunto che ha saputo del decreto dopo la scadenza del termine per l'opposizione.",
-    rimedio="opposizione tardiva con atto di citazione davanti all'ufficio che ha emesso il decreto, provando l'incolpevole ignoranza",
+    rimedio=("opposizione tardiva davanti all'ufficio che ha emesso il decreto, con l'atto introduttivo del rito applicabile "
+             "(citazione nel rito ordinario, ricorso nel rito del lavoro e delle locazioni), provando l'incolpevole ignoranza"),
     conclusione=[
         p("L'intimato può opporsi anche dopo il termine se prova di non aver avuto tempestiva conoscenza del decreto per "
           "irregolarità della notificazione o per caso fortuito o forza maggiore; l'esecutorietà può essere sospesa.",

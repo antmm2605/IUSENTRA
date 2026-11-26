@@ -1,9 +1,9 @@
 # Opposizione a decreto ingiuntivo
 
-- ID: `ist-opposizione-di` · materia: monitorio · revisione 20 · ultimo controllo 26/11/2026 15:29
+- ID: `ist-opposizione-di` · materia: monitorio · revisione 21 · ultimo controllo 26/11/2026 15:31
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
-**Sintesi.** atto di citazione in opposizione a decreto ingiuntivo (artt. 641 e 645 c.p.c.).
+**Sintesi.** opposizione a decreto ingiuntivo con l'atto introduttivo del rito applicabile: citazione nel rito ordinario, ricorso nel rito del lavoro e delle locazioni (artt. 641 e 645 c.p.c.).
 
 ## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
 - Si dice anche: opposizione a decreto ingiuntivo · opposizione al monitorio · giudizio di opposizione
@@ -12,7 +12,7 @@
 - «Mi chiedono di pagare una fattura che avevo già saldato.»
 
 ## Presupposti
-- L'opposizione si propone entro quaranta giorni dalla notificazione, con atto di citazione davanti all'ufficio giudiziario al quale appartiene il giudice che ha emesso il decreto. — _art. 641 c.p.c.; art. 645 c.p.c._ (ancora letterale trovata nel testo vigente)
+- L'opposizione si propone entro quaranta giorni dalla notificazione davanti all'ufficio giudiziario al quale appartiene il giudice che ha emesso il decreto, con l'atto introduttivo del rito che regola la causa: citazione nel rito ordinario; ricorso, da depositare entro lo stesso termine, nel rito del lavoro e in quello delle locazioni. — _art. 641 c.p.c.; art. 645 c.p.c._ (ancora letterale trovata nel testo vigente)
 - La negoziazione assistita non si applica ai procedimenti per ingiunzione, inclusa l'opposizione; la mediazione, se la materia la richiede, non si applica fino alla pronuncia sulle istanze di provvisoria esecuzione. — _art. 3 d.l. 132/2014; art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
@@ -23,7 +23,7 @@
 - Opposizione entro 40 giorni, con la decorrenza indicata dalla norma citata (con sospensione feriale); la data si calcola dal fatto del fascicolo con il motore dei termini. — _art. 641 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
-- L'opposizione si propone davanti all'ufficio giudiziario al quale appartiene il giudice che ha emesso il decreto, con atto di citazione notificato al ricorrente nel termine indicato nel decreto. — _art. 645 c.p.c._ (ancora letterale trovata nel testo vigente)
+- L'opposizione si propone davanti all'ufficio giudiziario al quale appartiene il giudice che ha emesso il decreto, nel termine indicato nel decreto, con l'atto introduttivo del rito che regola la causa: citazione notificata al ricorrente nel rito ordinario; ricorso, da depositare entro lo stesso termine, nel rito del lavoro e in quello delle locazioni. — _art. 645 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Il termine ordinario è di quaranta giorni dalla notificazione. — _art. 641 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
@@ -80,7 +80,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. 1, n. 29293/2026 (testo integrale) — versione `a20bf30e8d3b35b5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129293O&rows=1&wt=json
 
 ## Cronologia delle revisioni
-- r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · fonti cambiate: norma:cpc:647
 - r3 · 24/11/2026 01:12 · fonti cambiate: norma:dlgs28:5bis
 - r4 · 24/11/2026 04:04 · fonti cambiate: norma:cc:1218, norma:cc:2697, norma:cpc:167, norma:cpc:38
@@ -100,3 +99,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r18 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r19 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r20 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r21 · 26/11/2026 15:31 · contenuto delle regole cambiato con le stesse fonti

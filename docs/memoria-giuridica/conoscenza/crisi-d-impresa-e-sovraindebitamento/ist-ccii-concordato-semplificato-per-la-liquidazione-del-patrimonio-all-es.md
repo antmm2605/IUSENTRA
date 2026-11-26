@@ -1,6 +1,6 @@
 # Concordato semplificato per la liquidazione del patrimonio all'esito della composizione negoziata
 
-- ID: `ist-ccii-concordato-semplificato-per-la-liquidazione-del-patrimonio-all-es` · materia: crisi d'impresa e sovraindebitamento · revisione 4 · ultimo controllo 26/11/2026 15:29
+- ID: `ist-ccii-concordato-semplificato-per-la-liquidazione-del-patrimonio-all-es` · materia: crisi d'impresa e sovraindebitamento · revisione 4 · ultimo controllo 26/11/2026 15:31
 - Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 25-sexies d.lgs. 14/2019 (CCII), art. 25-septies d.lgs. 14/2019 (CCII).

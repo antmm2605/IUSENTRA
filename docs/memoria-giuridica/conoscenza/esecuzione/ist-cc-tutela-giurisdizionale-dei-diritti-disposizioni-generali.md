@@ -1,6 +1,6 @@
 # Tutela giurisdizionale dei diritti: disposizioni generali
 
-- ID: `ist-cc-tutela-giurisdizionale-dei-diritti-disposizioni-generali` · materia: esecuzione · revisione 8 · ultimo controllo 26/11/2026 15:29
+- ID: `ist-cc-tutela-giurisdizionale-dei-diritti-disposizioni-generali` · materia: esecuzione · revisione 8 · ultimo controllo 26/11/2026 15:31
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2907 c.c., art. 2908 c.c., art. 2909 c.c..

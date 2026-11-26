@@ -1,6 +1,6 @@
 # Convenzione d'arbitrato
 
-- ID: `ist-cpc-convenzione-d-arbitrato` · materia: arbitrato · revisione 8 · ultimo controllo 26/11/2026 15:29
+- ID: `ist-cpc-convenzione-d-arbitrato` · materia: arbitrato · revisione 8 · ultimo controllo 26/11/2026 15:31
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 806 c.p.c., art. 807 c.p.c., art. 808 c.p.c., art. 808-bis c.p.c..

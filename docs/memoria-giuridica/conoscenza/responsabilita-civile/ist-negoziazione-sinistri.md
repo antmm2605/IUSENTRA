@@ -1,6 +1,6 @@
 # Negoziazione assistita per sinistri stradali
 
-- ID: `ist-negoziazione-sinistri` · materia: responsabilità civile · revisione 18 · ultimo controllo 26/11/2026 15:29
+- ID: `ist-negoziazione-sinistri` · materia: responsabilità civile · revisione 18 · ultimo controllo 26/11/2026 15:31
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Richiesta di risarcimento all'assicurazione, attesa dei termini, poi invito alla negoziazione assistita tramite avvocato; per la causa: giudice di pace fino a venticinquemila euro, tribunale oltre.

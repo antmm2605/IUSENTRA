@@ -1,6 +1,6 @@
 # Omicidio (c.p., artt. 575-576)
 
-- ID: `ist-cp-omicidio` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 15:29
+- ID: `ist-cp-omicidio` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 15:31
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 575 c.p., art. 576 c.p..

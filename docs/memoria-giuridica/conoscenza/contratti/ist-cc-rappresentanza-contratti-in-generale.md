@@ -1,7 +1,7 @@
 # Rappresentanza (contratti in generale)
 
-- ID: `ist-cc-rappresentanza-contratti-in-generale` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-rappresentanza-contratti-in-generale` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1387 c.c., art. 1388 c.c., art. 1389 c.c., art. 1390 c.c..
 
@@ -24,8 +24,7 @@
 - La ratifica ha effetto retroattivo, ma sono salvi i diritti dei terzi. — _art. 1399 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- La prescrizione rimane sospesa: 1) contro i minori non emancipati e gli interdetti per infermità di mente, per il tempo in cui non hanno rappresentante legale e per sei mesi successivi alla nomina del medesimo o alla cessazione dell'incapacità; 2) in tempo di guerra, contro i militari in servizio e gli appartenenti alle forze armate dello Stato e contro coloro che si trovano per ragioni di servizio al seguito delle forze stesse, per il tempo indicato dalle disposizioni delle leggi di guerra. — _art. 2942 c.c._ (ancora letterale trovata nel testo vigente)
-- Le procedure ADR devono rispettare le seguenti prescrizioni: a) essere disponibili e facilmente accessibili online e offline per entrambe le parti, a prescindere dalla loro ubicazione; b) consentire la partecipazione alle parti senza obbligo di assistenza legale; è fatto sempre salvo il diritto delle parti di ricorrere al parere di un soggetto indipendente o di essere rappresentate o assistite da terzi in qualsiasi fase della procedura; c) essere gratuite o disponibili a costi minimi per i consumatori; d) l'organismo ADR che ha ricevuto una domanda dà alle parti comunicazione dell'avvio della procedura relativa alla controversia non appena riceve il fascicolo completo della domanda; e) concludersi entro il termine di novanta giorni dalla data di ricevimento del fascicolo completo della domanda da parte dell'organismo ADR; in caso di controversie particolarmente complesse, l'organismo ADR — _art. 141-quater d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Il contratto è annullabile se è viziata la volontà del rappresentante. — _art. 1390 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -35,8 +34,7 @@
 - L'impugnazione può essere proposta soltanto dal rappresentato. — _art. 1395 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per le cause nelle quali è parte un'amministrazione dello Stato è competente, a norma delle leggi speciali sulla rappresentanza e difesa dello Stato in giudizio e nei casi ivi previsti, il giudice del luogo dove ha sede l'ufficio dell'avvocatura dello Stato, nel cui distretto si trova il giudice che sarebbe competente secondo le norme ordinarie. — _art. 25 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - In mancanza, esse non sono opponibili ai terzi, se non si prova che questi le conoscevano al momento della conclusione del contratto. — _art. 1396 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -55,7 +53,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Termini, Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 22668/2026, Corte di Cassazione — civile, sez. 3, n. 26884/2026, Corte di Cassazione — civile, sez. 3, n. 26144/2026, Corte di Cassazione — civile, sez. 2, n. 33368/2022, Corte di Cassazione — civile, sez. 6, n. 26871/2022, Corte di Cassazione — civile, sez. 3, n. 10171/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -74,10 +72,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 1398 c.c. (Rappresentanza senza potere) — testo vigente, aggiornamento archivio n.d., versione `6883e21f1a72164a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1398
 - art. 1399 c.c. (Ratifica) — testo vigente, aggiornamento archivio n.d., versione `91db630d773ba784` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1399
 - art. 1400 c.c. (Speciali forme di rappresentanza) — testo vigente, aggiornamento archivio n.d., versione `315218daade45a24` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1400
-- art. 2942 c.c. (Sospensione per la condizione del titolare) — testo vigente, aggiornamento archivio n.d., versione `09d95478c4c03f24` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2942
-- art. 141-quater d.lgs. 206/2005 (codice del consumo) (Trasparenza, efficacia, equità e libertà) — testo vigente, aggiornamento archivio n.d., versione `1fcd20d5af3eb5b3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art141quater
-- art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
-- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -87,3 +81,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2942, norma:cpc:25, norma:cpc:409, norma:dlgs206:141quater, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10171/2026, pronuncia:Corte di Cassazione — civile|22778/2026
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2942, norma:cpc:25, norma:cpc:409, norma:dlgs206:141quater

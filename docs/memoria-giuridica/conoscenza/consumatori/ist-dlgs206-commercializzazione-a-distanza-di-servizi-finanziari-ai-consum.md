@@ -1,7 +1,7 @@
 # Commercializzazione a distanza di servizi finanziari ai consumatori
 
-- ID: `ist-dlgs206-commercializzazione-a-distanza-di-servizi-finanziari-ai-consum` · materia: consumatori · revisione 5 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs206-commercializzazione-a-distanza-di-servizi-finanziari-ai-consum` · materia: consumatori · revisione 6 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 59-bis d.lgs. 206/2005 (codice del consumo), art. 59-ter d.lgs. 206/2005 (codice del consumo), art. 59-quater d.lgs. 206/2005 (codice del consumo), art. 59-quinquies d.lgs. 206/2005 (codice del consumo).
 
@@ -40,8 +40,7 @@
 - È fatto salvo il diritto del consumatore ad agire per il risarcimento dei danni. — _art. 59-terdecies d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per le cause relative a diritti reali su beni immobili, per le cause in materia di locazione e comodato di immobili e di affitto di aziende, nonché per le cause relative ad apposizione di termini ed osservanza delle distanze stabilite dalla legge, dai regolamenti o dagli usi riguardo al piantamento degli alberi e delle siepi, è competente il giudice del luogo dove è posto l'immobile o l'azienda. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - L'onere della prova relativo all'adempimento degli obblighi di informazione di cui agli articoli 59-quater e 59-quinquies, nonché di quelli di cui all'articolo 59-septies ove applicabili, incombe sul professionista. — _art. 59-sexies d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -61,7 +60,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 
 ## Fonti con versione
 - art. 59-bis d.lgs. 206/2005 (codice del consumo) (Oggetto e ambito di applicazione) — testo vigente, aggiornamento archivio n.d., versione `25848ee942bdd4c5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art59bis
@@ -76,8 +75,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 59-undecies d.lgs. 206/2005 (codice del consumo) (Protezione supplementare relativa alle interfacce online) — testo vigente, aggiornamento archivio n.d., versione `339c687f665639da` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art59undecies
 - art. 59-duodecies d.lgs. 206/2005 (codice del consumo) (Esercizio dei poteri di vigilanza) — testo vigente, aggiornamento archivio n.d., versione `df665597f7e3a052` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art59duodecies
 - art. 59-terdecies d.lgs. 206/2005 (codice del consumo) (Sanzioni) — testo vigente, aggiornamento archivio n.d., versione `eef5db8e49cca77b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art59terdecies
-- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
-- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -85,3 +82,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:21, norma:cpc:409, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:21, norma:cpc:409

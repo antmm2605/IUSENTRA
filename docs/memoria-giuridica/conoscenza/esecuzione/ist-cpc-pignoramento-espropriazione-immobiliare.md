@@ -1,6 +1,6 @@
 # Pignoramento (espropriazione immobiliare)
 
-- ID: `ist-cpc-pignoramento-espropriazione-immobiliare` · materia: esecuzione · revisione 8 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cpc-pignoramento-espropriazione-immobiliare` · materia: esecuzione · revisione 9 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 555 c.p.c., art. 556 c.p.c., art. 557 c.p.c., art. 558 c.p.c..
@@ -78,3 +78,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:615
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|128/2021, pronuncia:Corte costituzionale|213/2021, pronuncia:Corte costituzionale|87/2022, pronuncia:Corte di Cassazione — civile|13093/2026, pronuncia:Corte di Cassazione — civile|14200/2026, pronuncia:Corte di Cassazione — civile|32817/2025
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12863/2026, pronuncia:Corte di Cassazione — civile|25966/2026
+- r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

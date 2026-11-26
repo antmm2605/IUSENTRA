@@ -1,6 +1,6 @@
 # Forma degli atti
 
-- ID: `ist-dlgs546-forma-degli-atti` · materia: tributario · revisione 4 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-dlgs546-forma-degli-atti` · materia: tributario · revisione 5 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 17-ter d.lgs. 546/1992.
@@ -58,3 +58,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs546:19, norma:dlgs546:2
 - r4 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Eredità giacente
 
-- ID: `ist-cc-eredita-giacente` · materia: successioni · revisione 7 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-eredita-giacente` · materia: successioni · revisione 8 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 528 c.c., art. 529 c.c., art. 530 c.c., art. 531 c.c..
@@ -65,3 +65,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2907, norma:cc:2934, norma:cc:2946
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|83/2021, pronuncia:Corte di Cassazione — civile|11487/2023, pronuncia:Corte di Cassazione — civile|27081/2024, pronuncia:Corte di Cassazione — civile|27768/2026, pronuncia:Corte di Cassazione — civile|28869/2024, pronuncia:Corte di Cassazione — civile|5781/2026
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

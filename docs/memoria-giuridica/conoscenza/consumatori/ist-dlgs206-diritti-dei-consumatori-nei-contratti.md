@@ -1,7 +1,7 @@
 # Diritti dei consumatori nei contratti
 
-- ID: `ist-dlgs206-diritti-dei-consumatori-nei-contratti` · materia: consumatori · revisione 5 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs206-diritti-dei-consumatori-nei-contratti` · materia: consumatori · revisione 6 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 45 d.lgs. 206/2005 (codice del consumo), art. 46 d.lgs. 206/2005 (codice del consumo), art. 47 d.lgs. 206/2005 (codice del consumo).
 
@@ -24,8 +24,7 @@
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Per le controversie civili inerenti all'applicazione delle Sezioni da I a IV del presente capo la competenza territoriale inderogabile è del giudice del luogo di residenza o di domicilio del consumatore, se ubicati nel territorio dello Stato. — _art. 66-bis d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
-- Nel contratto concluso tra il consumatore ed il professionista si considerano vessatorie le clausole che, malgrado la buona fede, determinano a carico del consumatore un significativo squilibrio dei diritti e degli obblighi derivanti dal contratto. — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -44,15 +43,13 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 1 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 6, n. 597/2022.
 
 ## Fonti con versione
 - art. 45 d.lgs. 206/2005 (codice del consumo) (Definizioni) — testo vigente, aggiornamento archivio n.d., versione `ed04a2d5318fb20f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art45
 - art. 46 d.lgs. 206/2005 (codice del consumo) (Ambito di applicazione) — testo vigente, aggiornamento archivio n.d., versione `755beb4fbc5977fe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art46
 - art. 47 d.lgs. 206/2005 (codice del consumo) (Esclusioni) — testo vigente, aggiornamento archivio n.d., versione `3164a061533bec35` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art47
-- art. 66-bis d.lgs. 206/2005 (codice del consumo) (Foro competente) — testo vigente, aggiornamento archivio 11/11/2026, versione `613f14b22deaf2a5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art66bis
-- art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -60,3 +57,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:33, norma:dlgs206:66bis, norma:cc:1218, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|597/2022
 - r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs206:33, norma:dlgs206:66bis

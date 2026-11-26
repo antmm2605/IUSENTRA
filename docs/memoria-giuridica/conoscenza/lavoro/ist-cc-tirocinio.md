@@ -1,6 +1,6 @@
 # Tirocinio (c.c., artt. 2130-2134)
 
-- ID: `ist-cc-tirocinio` · materia: lavoro · revisione 7 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-tirocinio` · materia: lavoro · revisione 8 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2130 c.c., art. 2131 c.c., art. 2132 c.c., art. 2133 c.c..
@@ -69,3 +69,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Tirocinio» → «Tirocinio (c.c., artt. 2130-2134)»); ID invariato
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|14/1970, pronuncia:Corte costituzionale|169/1973
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|14/1970
+- r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

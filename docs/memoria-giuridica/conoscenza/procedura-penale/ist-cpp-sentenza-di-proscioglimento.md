@@ -1,6 +1,6 @@
 # Sentenza di proscioglimento
 
-- ID: `ist-cpp-sentenza-di-proscioglimento` · materia: procedura penale · revisione 6 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cpp-sentenza-di-proscioglimento` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 529 c.p.p., art. 530 c.p.p., art. 531 c.p.p., art. 532 c.p.p..
@@ -65,3 +65,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:173, norma:cpp:4
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|50/2026, pronuncia:Corte di Cassazione — penale|34571/2026, pronuncia:Corte di Cassazione — penale|40362/2026
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

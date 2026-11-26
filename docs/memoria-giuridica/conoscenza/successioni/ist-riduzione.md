@@ -1,7 +1,7 @@
 # Azione di riduzione (lesione di legittima)
 
-- ID: `ist-riduzione` · materia: successioni · revisione 14 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-riduzione` · materia: successioni · revisione 15 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** mediazione obbligatoria e citazione per riduzione delle disposizioni testamentarie e delle donazioni.
 
@@ -20,7 +20,7 @@
 - Mancata mediazione obbligatoria: l'improcedibilità è eccepita dal convenuto, a pena di decadenza, o rilevata d'ufficio dal giudice non oltre la prima udienza. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-- Eventuali rimborsi dovuti al consumatore dal professionista a norma dell'articolo 135-octiesdecies, commi 4 e 5, o dell'articolo 135-noviesdecies, comma 2, dovuti alla riduzione del prezzo o alla risoluzione del contratto sono effettuati senza ritardo ingiustificato e, in ogni caso, entro quattordici giorni dal giorno in cui il professionista è informato della decisione del consumatore di esercitare il diritto del consumatore a una riduzione di prezzo o il suo diritto alla risoluzione dal contratto. — _art. 135-vicies d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Le disposizioni testamentarie eccedenti la quota disponibile sono soggette a riduzione; la riduzione può essere chiesta solo dai legittimari, dai loro eredi o aventi causa, che non possono rinunciarvi finché vive il donante. — _art. 554 c.c.; art. 557 c.c._ (ancora letterale trovata nel testo vigente)
@@ -51,7 +51,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Regola di Lex «suc_riduzione»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Termini, Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - Avvertenza della regola suc_riduzione non riportata (senza norma citata): «Giurisprudenza letta — Cass., sez. II, n. 8517/2025 (dep. 01/04/2025): l'azione di riduzione si prescrive in dieci anni; se la qualità di le»
 - Questione della regola suc_riduzione non riportata (senza norma citata): «Da verificare: la decorrenza ordinaria della prescrizione (Cass. SU n. 20644/2004, citata da Cass. n. 17749/2023) non ha un testo ufficiale »
 - 21 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 32592/2025, Corte di Cassazione — civile, sez. 2, n. 1431/2024, Corte di Cassazione — civile, sez. 3, n. 18058/2026, Corte di Cassazione — civile, sez. 2, n. 4949/2026, Corte di Cassazione — civile, sez. 2, n. 25955/2026, Corte di Cassazione — civile, sez. 2, n. 24242/2026.
@@ -75,7 +75,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 38 c.p.c. (Incompetenza) — testo vigente, aggiornamento archivio 05/03/2026, versione `72001d1a46f88212` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art38
 - art. 167 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `bd6d7602771dbd96` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art167!vig=2022-10-17
 - art. 167 c.p.c. (Comparsa di risposta) — testo vigente, aggiornamento archivio 05/03/2026, versione `7257d32f84e2c086` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art167
-- art. 135-vicies d.lgs. 206/2005 (codice del consumo) (Rimborso al consumatore) — testo vigente, aggiornamento archivio n.d., versione `f5b397f3d0ec0cc9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art135vicies
 - art. 2697 c.c. (Onere della prova) — testo vigente, aggiornamento archivio 29/04/2026, versione `96cac2d7c8ce98b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2697
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
@@ -96,3 +95,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|235/1985, pronuncia:Corte di Cassazione — civile|1431/2024, pronuncia:Corte di Cassazione — civile|24242/2026, pronuncia:Corte di Cassazione — civile|33894/2025, pronuncia:Corte di Cassazione — civile|4949/2026
 - r13 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|22986/2026
 - r14 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs206:135vicies

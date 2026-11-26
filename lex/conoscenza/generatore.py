@@ -596,7 +596,7 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
             v["verifica"] = "frase esatta del testo vigente (ancora letterale controllata)"
         _aggiungi(sez[sezione], v, sez)
     # Reati: competenza, rito, prescrizione e procedibilità calcolati dal testo dell'articolo (lex/conoscenza/speciali.py).
-    from .speciali import ETICHETTA_SPECIALE, cerca_speciale, nozione, punti_reato
+    from .speciali import nozione, punti_reato
 
     if ist.materia == "penale" and chiavi_rif:
         for sezione, punto, etichetta in punti_reato(chiavi_rif[0]):
@@ -714,8 +714,6 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
     # l'istituto; se non c'è nulla la sezione resta «da completare» (mai la sola norma generale della materia).
     from lex.harness.norme import NORME as _NORME
 
-    from .speciali import DOVE
-
     ricerca: dict[str, dict[str, Any]] = {}
     vuote = [k for k in ESSENZIALI if not sez[k]]
     # Reati: il rimedio civile (restituzioni e risarcimento, parte civile) è quello generale ed è corretto.
@@ -727,19 +725,15 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
                 v["etichetta"] = etichetta
                 _aggiungi(sez["rimedi"], v, sez)
         vuote = [k for k in vuote if k != "rimedi" or not sez["rimedi"]]
+    # Seconda revisione giuridica, causa A: la ricerca automatica delle norme che «nominano l'istituto» è spenta. Metteva
+    # in «giudice e rito» e «termini» norme di competenza scelte per una parola del nome (foro erariale nel pubblico
+    # impiego, foro delle successioni nella responsabilità degli amministratori, rito di famiglia per il Garante). Una
+    # norma di competenza o un termine entrano solo da una regola di Lex o da una correzione della revisione giuridica;
+    # altrimenti la sezione resta «da completare».
     for k in vuote:
-        trovate = []
-        for punto, chiave in cerca_speciale(ist.nome, list(ist.extra.get("sinonimi", [])), k, set(chiavi_rif)):
-            _verifica_punto(punto)
-            v = _voce_punto(punto, f"disciplina speciale: {_NORME[chiave].citazione} nomina l'istituto") if punto.verificato else None
-            if v:
-                v["etichetta"] = ETICHETTA_SPECIALE
-                trovate.append(v)
-        cercato = DOVE.get(k, "norme dell'istituto") + " che nominano l'istituto con una parola del suo nome"
-        for v in trovate:
-            _aggiungi(sez[k], v, sez)
-        ricerca[k] = {"esito": "trovata" if trovate else "nessuna",
-                      "norme": [v["fonti"][0]["citazione"] for v in trovate], "cercato": cercato}
+        ricerca[k] = {"esito": "nessuna", "norme": [],
+                      "cercato": "ricerca automatica per parole del nome dell'istituto spenta dopo la seconda revisione "
+                                 "giuridica: la norma entra solo da una regola di Lex o dalla revisione"}
     # Presupposti: se nessuna voce dà la nozione o la fattispecie, la si cerca fra le frasi delle norme dell'istituto.
     from .testo_norme import ETICHETTA_NON_SINTESI
 

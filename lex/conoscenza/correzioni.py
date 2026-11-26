@@ -278,6 +278,17 @@ CORREZIONI: dict[str, Correzione] = {
     # le retribuzioni (vale la regola di Corte cost. n. 63/1966, scritta fra i termini).
     # Seconda revisione, punto 10: la decadenza dell'art. 47 d.P.R. 639/1970 è il termine che fa perdere la causa.
     "ricorso_442": Correzione(sposta=(("rimedi", "termini", r"^Decadenza:"),), motivo="seconda revisione, punto 10"),
+    # Procedibilità nelle locazioni: i termini della morosità stanno fra i termini; effetto della domanda di mediazione.
+    "procedibilita_locazione": Correzione(aggiungi=(
+        A("termini", "Dal momento in cui la comunicazione della domanda di mediazione perviene alle parti, la domanda produce "
+                     "sulla prescrizione gli effetti della domanda giudiziale e impedisce la decadenza, per una sola volta.",
+          (("dlgs28:8", "la domanda di mediazione produce sulla prescrizione gli effetti della domanda giudiziale e impedisce "
+                        "la decadenza per una sola volta"),)),),
+        sposta=(("presupposti", "termini", r"decorsi venti giorni dalla scadenza|non superiore a novanta giorni"),),
+        sintesi="Azioni ordinarie di locazione: la mediazione è condizione di procedibilità. Sfratto per morosità o per "
+                "finita locazione: intimazione con citazione per la convalida senza mediazione preventiva; la mediazione "
+                "va avviata dopo il mutamento del rito. Tribunale del luogo dell'immobile.",
+        motivo="seconda revisione, §2.10"),
     "differenze_retributive": Correzione(togli=_TOGLI_DECORRENZA, motivo="seconda revisione, punto 2"),
     "ricorso_414": Correzione(aggiungi=(
         A("termini", "Il ricorso e il decreto che fissa l'udienza si notificano al convenuto, a cura dell'attore, entro dieci "

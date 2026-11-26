@@ -1,7 +1,7 @@
 # Le impugnazioni in generale
 
-- ID: `ist-dlgs546-le-impugnazioni-in-generale` · materia: tributario · revisione 5 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs546-le-impugnazioni-in-generale` · materia: tributario · revisione 6 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 49 d.lgs. 546/1992, art. 50 d.lgs. 546/1992, art. 51 d.lgs. 546/1992.
 
@@ -27,7 +27,7 @@ _Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
 - I mezzi d'impugnazione 1. i mezzi per impugnare le sentenze delle corti di giustizia tributaria di primo e secondo grado sono l'appello, il ricorso per cassazione e la revocazione. — _art. 50 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il giudice d'appello può disporre con ordinanza non impugnabile che l'efficacia esecutiva o l'esecuzione siano sospese quando dalle stessa possa derivare l'altra parte gravissimo danno. — _art. 447-bis c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -49,7 +49,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Presupposti, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Presupposti, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 29153/2026, Corte di Cassazione — civile, sez. 5, n. 29154/2026, Corte di Cassazione — civile, sez. 5, n. 29155/2026, Corte costituzionale, n. 25/2014, Corte costituzionale, n. 254/2012, Corte costituzionale, n. 181/2012.
 
 ## Fonti con versione
@@ -60,7 +60,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 103 d.lgs. 175/2024 (TU giustizia tributaria) (Disposizioni generali applicabili) — testo vigente, aggiornamento archivio 24/11/2026, versione `a51d64e8f6a5eeb9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art103
 - art. 104 d.lgs. 175/2024 (TU giustizia tributaria) (I mezzi d'impugnazione) — testo vigente, aggiornamento archivio 24/11/2026, versione `e013e6720c3d8604` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art104
 - art. 105 d.lgs. 175/2024 (testo unico della giustizia tributaria) (Termini di impugnazione) — testo vigente, aggiornamento archivio 24/11/2026, versione `063848e8fc90c28b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art105
-- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
 - Agenzia delle Entrate, circolare n. 10 del 16/04/2020 (documento di prassi) — versione `5e30bf068263af48` — https://www.agenziaentrate.gov.it/portale/aprile-2020-circolari
 
 ## Cronologia delle revisioni
@@ -69,3 +68,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:447bis, norma:dlgs546:2
 - r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|189/2024, pronuncia:Corte costituzionale|25/2014, pronuncia:Corte costituzionale|254/2012, pronuncia:Corte di Cassazione — civile|21729/2026, pronuncia:Corte di Cassazione — civile|29153/2026, pronuncia:Corte di Cassazione — civile|29155/2026
 - r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:447bis

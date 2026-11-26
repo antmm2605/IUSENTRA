@@ -1,7 +1,7 @@
 # Confessione giudiziale e interrogatorio formale
 
-- ID: `ist-cpc-confessione-giudiziale-e-dell-interrogatorio-formale` · materia: prove · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-confessione-giudiziale-e-dell-interrogatorio-formale` · materia: prove · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 228 c.p.c., art. 229 c.p.c., art. 230 c.p.c., art. 231 c.p.c..
 
@@ -23,15 +23,13 @@
 - Non possono farsi domande su fatti diversi da quelli formulati nei capitoli, a eccezione delle domande su cui le parti concordano e che il giudice ritiene utili; ma il giudice può sempre chiedere i chiarimenti opportuni sulle risposte date. — _art. 230 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- La prescrizione è interrotta dalla notificazione dell'atto con il quale si inizia un giudizio, sia questo di cognizione ovvero conservativo o esecutivo. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
-- La prescrizione è interrotta dal riconoscimento del diritto da parte di colui contro il quale il diritto stesso può essere fatto valere. — _art. 2944 c.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Per le cause relative a diritti di obbligazione è anche competente il giudice del luogo in cui è sorta o deve eseguirsi l'obbligazione dedotta in giudizio. — _art. 20 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Qualora l'immobile sia compreso in più circoscrizioni giudiziarie, è competente il giudice della circoscrizione nella quale è compresa la parte soggetta a maggior tributo verso lo Stato; quando non è sottoposto a tributo, è competente ogni giudice nella cui circoscrizione si trova una parte dell'immobile. 90 Per le azioni possessorie e per la denuncia di nuova opera e di danno temuto è competente il giudice del luogo nel quale è avvenuto il fatto denunciato. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -50,7 +48,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 24711/2026, Corte di Cassazione — civile, sez. 3, n. 27681/2026, Corte di Cassazione — civile, sez. 3, n. 26585/2026, Corte di Cassazione — civile, sez. 3, n. 5681/2026, Corte di Cassazione — civile, sez. 1, n. 12129/2026, Corte di Cassazione — civile, sez. 1, n. 8376/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -60,10 +58,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 230 c.p.c. (Modo dell'interrogatorio) — testo vigente, aggiornamento archivio n.d., versione `86f9d1f8436397f4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art230
 - art. 231 c.p.c. (Risposta) — testo vigente, aggiornamento archivio n.d., versione `29387090b5eafeaf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art231
 - art. 232 c.p.c. (Mancata risposta) — testo vigente, aggiornamento archivio n.d., versione `3a7090e9be2111e1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art232
-- art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
-- art. 2944 c.c. (Interruzione per effetto di riconoscimento) — testo vigente, aggiornamento archivio n.d., versione `5d8dcfb7aa0d0cc7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2944
-- art. 20 c.p.c. (Foro facoltativo per le cause relative a diritti di obbligazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `a85515452e1b2416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art20
-- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -73,3 +67,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:31 · fonti cambiate: norma:cc:2944, norma:cc:2942
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|182/2004, pronuncia:Corte costituzionale|41/1983, pronuncia:Corte di Cassazione — civile|12129/2026, pronuncia:Corte di Cassazione — civile|24711/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|8376/2026
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2943, norma:cc:2944, norma:cpc:20, norma:cpc:21

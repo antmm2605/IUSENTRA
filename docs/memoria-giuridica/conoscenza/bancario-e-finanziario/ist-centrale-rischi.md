@@ -1,6 +1,6 @@
 # Segnalazione illegittima in Centrale Rischi o CRIF
 
-- ID: `ist-centrale-rischi` · materia: bancario e finanziario · revisione 10 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-centrale-rischi` · materia: bancario e finanziario · revisione 11 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 2 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** diffida alla banca per la cancellazione; ricorso d'urgenza o azione risarcitoria; reclamo al Garante privacy per i sistemi privati.
@@ -67,3 +67,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r8 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|263/2022, pronuncia:Corte di Cassazione — civile|22512/2026, pronuncia:Corte di Cassazione — civile|9559/2026
 - r10 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

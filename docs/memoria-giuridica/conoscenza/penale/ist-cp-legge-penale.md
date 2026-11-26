@@ -1,6 +1,6 @@
 # Legge penale
 
-- ID: `ist-cp-legge-penale` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cp-legge-penale` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 c.p., art. 2 c.p., art. 3 c.p., art. 3-bis c.p..
@@ -86,3 +86,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:40 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

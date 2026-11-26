@@ -1,7 +1,7 @@
 # Fideiussione: disposizioni generali (c.c., artt. 1936-1943)
 
-- ID: `ist-cc-fideiussione-disposizioni-generali` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-fideiussione-disposizioni-generali` · materia: contratti · revisione 9 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1936 c.c., art. 1937 c.c., art. 1938 c.c., art. 1939 c.c..
 
@@ -22,7 +22,7 @@
 - Quando il fideiussore è divenuto insolvente, deve esserne dato un altro, tranne che la fideiussione sia stata prestata dalla persona voluta dal creditore. — _art. 1943 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Con decreto del Ministro della giustizia, di concerto con il Ministro dell'economia e delle finanze, da adottarsi entro novanta giorni dalla data di entrata in vigore della presente disposizione, è determinato il modello standard della fideiussione.». Note all'art. 385: - Si riporta il testo dell' articolo 3 del decreto legislativo 20 giugno 2005, n. 122 (Disposizioni per la tutela dei diritti patrimoniali degli acquirenti di immobili da costruire, a norma della L. 2 agosto 2004, n. 210 ), così come modificato dal presente decreto legislativo: "Art. — _art. 385 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
@@ -47,7 +47,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 204/1997: disponibile solo la massima; fatti e motivazione non letti.
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28744/2026, Corte costituzionale, n. 128/1990, Corte di Cassazione — civile, sez. 3, n. 23369/2026, Corte di Cassazione — civile, sez. 3, n. 22172/2026, Corte di Cassazione — civile, sez. 3, n. 21404/2026, Corte di Cassazione — civile, sez. 1, n. 28799/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
@@ -61,7 +61,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1941 c.c. (Limiti della fideiussione) — testo vigente, aggiornamento archivio n.d., versione `c68332bbf0b91b50` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1941
 - art. 1942 c.c. (Estensione della fideiussione) — testo vigente, aggiornamento archivio n.d., versione `fe4a2e3ba1ecd766` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1942
 - art. 1943 c.c. (Obbligazione di prestare fideiussione) — testo vigente, aggiornamento archivio n.d., versione `b13df8b22f8296fb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1943
-- art. 385 d.lgs. 14/2019 (CCII) (Modifiche all'articolo 3 del decreto legislativo n. 122 del 2005) — testo vigente, aggiornamento archivio 21/11/2026, versione `4a97c803ab51da13` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art385
 - Corte costituzionale, n. 204/1997 (testo integrale) — versione `cc1:6683ec97f33a` — https://www.cortecostituzionale.it/scheda-pronuncia/1997/204
 
 ## Cronologia delle revisioni
@@ -73,3 +72,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Fideiussione: disposizioni generali» → «Fideiussione: disposizioni generali (c.c., artt. 1936-1943)»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|128/1990, pronuncia:Corte di Cassazione — civile|16263/2026, pronuncia:Corte di Cassazione — civile|22172/2026, pronuncia:Corte di Cassazione — civile|23369/2026, pronuncia:Corte di Cassazione — civile|28023/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|204/1997
+- r9 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:385

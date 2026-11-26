@@ -1,7 +1,7 @@
 # Diritto di autore sulle opere dell'ingegno letterarie e artistiche
 
-- ID: `ist-cc-diritto-di-autore-sulle-opere-dell-ingegno-letterarie-e-artistiche` · materia: società e impresa · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-diritto-di-autore-sulle-opere-dell-ingegno-letterarie-e-artistiche` · materia: società e impresa · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2575 c.c., art. 2576 c.c., art. 2577 c.c., art. 2578 c.c..
 
@@ -22,8 +22,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- La prescrizione rimane sospesa: 1) contro i minori non emancipati e gli interdetti per infermità di mente, per il tempo in cui non hanno rappresentante legale e per sei mesi successivi alla nomina del medesimo o alla cessazione dell'incapacità; 2) in tempo di guerra, contro i militari in servizio e gli appartenenti alle forze armate dello Stato e contro coloro che si trovano per ragioni di servizio al seguito delle forze stesse, per il tempo indicato dalle disposizioni delle leggi di guerra. — _art. 2942 c.c._ (ancora letterale trovata nel testo vigente)
-- Per effetto dell'interruzione s'inizia un nuovo periodo di prescrizione. — _art. 2945 c.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - L'autore, anche dopo la cessione dei diritti previsti dal comma precedente, può rivendicare la paternità dell'opera e può opporsi a qualsiasi deformazione, mutilazione o altra modificazione dell'opera stessa, che possa essere di pregiudizio al suo onore o alla sua reputazione. — _art. 2577 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -31,7 +30,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - L'autore, qualora concorrano gravi ragioni morali, ha diritto di ritirare l'opera dal commercio, salvo l'obbligo d'indennizzare coloro che hanno acquistato i diritti di riprodurre, diffondere, eseguire, rappresentare o mettere in commercio l'opera medesima. — _art. 2582 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Se il contratto ha ad oggetto la prestazione di servizi finanziari a tempo indeterminato il professionista può, in deroga alle lettere h) e m) del comma 2: a) recedere, qualora vi sia un giustificato motivo, senza preavviso, dandone immediata comunicazione al consumatore; b) modificare, qualora sussista un giustificato motivo, le condizioni del contratto, preavvisando entro un congruo termine il consumatore, che ha diritto di recedere dal contratto. — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -50,7 +49,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 21851/2025, Corte di Cassazione — civile, sez. 1, n. 11065/2025, Corte di Cassazione — civile, sez. L, n. 24636/2023, Corte di Cassazione — civile, sez. 1, n. 33100/2023, Corte di Cassazione — civile, sez. 1, n. 1015/2023, Corte di Cassazione — civile, sez. 3, n. 32926/2022.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -64,9 +63,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 2581 c.c. (Trasferimento dei diritti di utilizzazione) — testo vigente, aggiornamento archivio n.d., versione `6d5a8f45d75592fe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2581
 - art. 2582 c.c. (Ritiro dell'opera dal commercio) — testo vigente, aggiornamento archivio n.d., versione `923775ad90e9e7dd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2582
 - art. 2583 c.c. (Leggi speciali) — testo vigente, aggiornamento archivio n.d., versione `6be2325cc3680fb5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2583
-- art. 2942 c.c. (Sospensione per la condizione del titolare) — testo vigente, aggiornamento archivio n.d., versione `09d95478c4c03f24` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2942
-- art. 2945 c.c. (Effetti e durata dell'interruzione) — testo vigente, aggiornamento archivio n.d., versione `811094f229a8917e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2945
-- art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -76,3 +72,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2942, norma:cc:2945, norma:dlgs206:33, norma:cc:2934, norma:cc:2946, norma:cc:2949, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24636/2023, pronuncia:Corte di Cassazione — civile|32926/2022, pronuncia:Corte di Cassazione — civile|33100/2023
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2942, norma:cc:2945, norma:dlgs206:33

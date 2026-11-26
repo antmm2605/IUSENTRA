@@ -1,7 +1,7 @@
 # Registro delle imprese
 
-- ID: `ist-cc-registro-delle-imprese` · materia: società e impresa · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-registro-delle-imprese` · materia: società e impresa · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2188 c.c., art. 2189 c.c., art. 2190 c.c., art. 2191 c.c..
 
@@ -30,7 +30,7 @@
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -49,7 +49,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 20 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 28669/2026, Corte di Cassazione — civile, sez. L, n. 27541/2026, Corte di Cassazione — civile, sez. 5, n. 22470/2026, Corte costituzionale, n. 361/2001, Corte costituzionale, n. 477/2000, Corte costituzionale, n. 6/1956.
 
 ## Fonti con versione
@@ -60,7 +60,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 2192 c.c. (Ricorso contro il decreto del giudice del registro) — testo vigente, aggiornamento archivio n.d., versione `12f816bf89ea7345` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2192
 - art. 2193 c.c. (Efficacia dell'iscrizione) — testo vigente, aggiornamento archivio n.d., versione `1c57270f9a2496bd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2193
 - art. 2194 c.c. (Inosservanza dell'obbligo d'iscrizione) — testo vigente, aggiornamento archivio n.d., versione `2f1241af690dcd39` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2194
-- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -70,3 +69,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:409, norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|361/2001, pronuncia:Corte costituzionale|477/2000, pronuncia:Corte costituzionale|6/1956, pronuncia:Corte di Cassazione — civile|22470/2026, pronuncia:Corte di Cassazione — civile|27541/2026, pronuncia:Corte di Cassazione — civile|28669/2026
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:409

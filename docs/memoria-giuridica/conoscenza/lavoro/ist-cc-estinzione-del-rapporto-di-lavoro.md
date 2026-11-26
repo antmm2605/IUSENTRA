@@ -1,7 +1,7 @@
 # Estinzione del rapporto di lavoro
 
-- ID: `ist-cc-estinzione-del-rapporto-di-lavoro` · materia: lavoro · revisione 8 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-estinzione-del-rapporto-di-lavoro` · materia: lavoro · revisione 9 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2118 c.c., art. 2119 c.c., art. 2120 c.c., art. 2121 c.c..
 
@@ -22,8 +22,7 @@
 - art. 2122 c.c.: Corte cost. n. 8/1972 ha dichiarato «l'illegittimità costituzionale dell'art. 2122, comma terzo, del codice civile, nella parte in cui esclude che il lavoratore subordinato, in mancanza delle persone indicate nel primo comma, possa disporre per testamento delle indennità di cui allo stesso articolo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2122 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-- Tuttavia, se il reato è estinto per causa diversa dalla prescrizione o è intervenuta sentenza irrevocabile nel giudizio penale, il diritto al risarcimento del danno si prescrive nei termini indicati dai primi due commi, con decorrenza dalla data di estinzione del reato o dalla data in cui la sentenza è divenuta irrevocabile. — _art. 2947 c.c._ (ancora letterale trovata nel testo vigente)
-- Si prescrivono in cinque anni: 1) le annualità delle rendite perpetue o vitalizie; 1-bis) il capitale nominale dei titoli di Stato emessi al portatore; 2) le annualità delle pensioni alimentari; 3) le pigioni delle case, i fitti dei beni rustici e ogni altro corrispettivo di locazioni; 4) gli interessi e, in generale, tutto ciò che deve pagarsi periodicamente ad anno o in termini più brevi; 5) le indennità spettanti per la cessazione del rapporto di lavoro. — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Ciascuno dei contraenti può recedere dal contratto di lavoro a tempo indeterminato, dando il preavviso nel termine e nei modi stabiliti dalle norme corporative, dagli usi o secondo equità. — _art. 2118 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -33,8 +32,7 @@
 - Se il contratto è a tempo indeterminato, al prestatore di lavoro che recede per giusta causa compete l'indennità indicata nel secondo comma dell'articolo precedente. Non costituisce giusta causa di risoluzione del contratto la liquidazione coatta amministrativa dell'impresa. — _art. 2119 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Le controversie previste dall'articolo 409 sono in primo grado di competenza del tribunale in funzione di giudice del lavoro. 90 Competente per territorio è il giudice nella cui circoscrizione è sorto il rapporto ovvero si trova l'azienda o una sua dipendenza alla quale è addetto il lavoratore o presso la quale egli prestava la sua opera al momento della fine del rapporto. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -63,7 +61,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare.
 - Corte costituzionale, n. 128/2024: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 458/2005: disponibile solo la massima; fatti e motivazione non letti.
 - 26 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 24671/2026, Corte di Cassazione — civile, sez. L, n. 24668/2026, Corte costituzionale, n. 141/2025, Corte costituzionale, n. 44/2024, Corte costituzionale, n. 194/2018, Corte di Cassazione — civile, sez. L, n. 29435/2026.
@@ -79,10 +77,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 2123 c.c. (Forme di previdenza) — testo vigente, aggiornamento archivio n.d., versione `84caf65e6481e2ac` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2123
 - art. 2124 c.c. (Certificato di lavoro) — testo vigente, aggiornamento archivio n.d., versione `584888f07b70b6df` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2124
 - art. 2125 c.c. (Patto di non concorrenza) — testo vigente, aggiornamento archivio n.d., versione `b113a665e6259a04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2125
-- art. 2947 c.c. (Prescrizione del diritto al risarcimento del danno) — testo vigente, aggiornamento archivio 29/04/2026, versione `f792d4d582c83466` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2947
-- art. 2948 c.c. (Prescrizione di cinque anni) — testo vigente, aggiornamento archivio 29/04/2026, versione `2a98b667c3d09a22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2948
-- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
-- art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
 - Corte costituzionale, n. 73/2024 (testo integrale) — versione `cc1:1186957717b0` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/73
 - Corte di Cassazione — civile, sez. L, n. 24615/2026 (testo integrale) — versione `43bc2199bbf55ae4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L24615S&rows=1&wt=json
 - Corte costituzionale, n. 128/2024 (testo integrale) — versione `cc1:b639fcc2eb76` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/128
@@ -103,3 +97,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r6 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|99/2025
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|128/2024, pronuncia:Corte costituzionale|458/2005, pronuncia:Corte costituzionale|73/2024, pronuncia:Corte di Cassazione — civile|24615/2026, pronuncia:Corte costituzionale|99/2025
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2947, norma:cc:2948, norma:cpc:409, norma:cpc:413

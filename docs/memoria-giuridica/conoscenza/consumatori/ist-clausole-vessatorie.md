@@ -1,7 +1,7 @@
 # Clausole vessatorie
 
-- ID: `ist-clausole-vessatorie` · materia: consumatori · revisione 14 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-clausole-vessatorie` · materia: consumatori · revisione 15 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** eccezione o domanda di nullità della clausola (nullità di protezione), con il contratto che resta valido.
 
@@ -20,7 +20,7 @@
 - Le lettere h), m), n) e o) del comma 2 non si applicano ai contratti aventi ad oggetto valori mobiliari, strumenti finanziari ed altri prodotti o servizi il cui prezzo è collegato alle fluttuazioni di un corso e di un indice di borsa o di un tasso di mercato finanziario non controllato dal professionista, nonché la compravendita di valuta estera, di assegni di viaggio o di vaglia postali internazionali emessi in valuta estera. — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- L'interruzione si verifica anche se il giudice adito è incompetente. La prescrizione è inoltre interrotta da ogni altro atto che valga a costituire in mora il debitore e dall'atto notificato con il quale una parte, in presenza di compromesso o clausola compromissoria, dichiara la propria intenzione di promuovere il procedimento arbitrale, propone la domanda e procede, per quanto le spetta, alla nomina degli arbitri . — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Nel contratto fra consumatore e professionista sono vessatorie le clausole che, malgrado la buona fede, determinano un significativo squilibrio dei diritti e degli obblighi; alcune si presumono vessatorie. — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
@@ -28,8 +28,7 @@
 - Fra non consumatori, le condizioni generali che limitano la responsabilità, attribuiscono recesso o stabiliscono decadenze non hanno effetto se non approvate specificamente per iscritto. — _art. 1341 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Sono nulle le clausole derogative della competenza per territorio. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Sono nulle le clausole di deroga alla competenza. Il giudice può disporre d'ufficio, in qualsiasi momento, l'ispezione della cosa e l'ammissione di ogni mezzo, di prova, ad eccezione del giuramento decisorio, nonché la richiesta di informazioni, sia scritte che orali, alle associazioni di categoria indicate dalle parti. — _art. 447-bis c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -52,7 +51,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Regola di Lex «cons_clausole_vessatorie»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Questioni interpretative.
+- Sezioni senza fonte: Termini, Giudice e rito, Questioni interpretative.
 - la regola «consumatore» richiede fatti concreti (ValueError)
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 27880/2026, Corte di Cassazione — civile, sez. 3, n. 27601/2026, Corte di Cassazione — civile, sez. 1, n. 27040/2026, Corte di Cassazione — civile, sez. 3, n. 28744/2026, Corte di Cassazione — civile, sez. L, n. 28331/2026, Corte costituzionale, n. 194/2014.
 
@@ -61,9 +60,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 34 d.lgs. 206/2005 (codice del consumo) (Accertamento della vessatorieta' delle clausole) — testo vigente, aggiornamento archivio n.d., versione `11cf2ee510548a01` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art34
 - art. 36 d.lgs. 206/2005 (codice del consumo) (Nullita' di protezione) — testo vigente, aggiornamento archivio n.d., versione `aa4ad800dec8e662` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art36
 - art. 1341 c.c. (Condizioni generali di contratto) — testo vigente, aggiornamento archivio n.d., versione `81d9e1d6d82f724e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1341
-- art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
-- art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
-- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
 - art. 2697 c.c. (Onere della prova) — testo vigente, aggiornamento archivio 29/04/2026, versione `96cac2d7c8ce98b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2697
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
@@ -85,3 +81,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r12 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2943, norma:cpc:413, norma:cpc:447bis, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r13 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|194/2014, pronuncia:Corte costituzionale|33/1995, pronuncia:Corte costituzionale|52/2010, pronuncia:Corte di Cassazione — civile|21771/2026, pronuncia:Corte di Cassazione — civile|27040/2026, pronuncia:Corte di Cassazione — civile|27601/2026
 - r14 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28286/2026
+- r15 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2943, norma:cpc:413, norma:cpc:447bis

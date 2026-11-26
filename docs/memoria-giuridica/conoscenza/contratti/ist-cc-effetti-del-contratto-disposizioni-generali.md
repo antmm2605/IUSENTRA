@@ -1,6 +1,6 @@
 # Effetti del contratto: disposizioni generali
 
-- ID: `ist-cc-effetti-del-contratto-disposizioni-generali` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-effetti-del-contratto-disposizioni-generali` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1372 c.c., art. 1373 c.c., art. 1374 c.c., art. 1375 c.c..
@@ -72,3 +72,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|29649/2026
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|108/2016, pronuncia:Corte costituzionale|109/2021, pronuncia:Corte costituzionale|52/2023, pronuncia:Corte costituzionale|70/2000, pronuncia:Corte di Cassazione — civile|27922/2026
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

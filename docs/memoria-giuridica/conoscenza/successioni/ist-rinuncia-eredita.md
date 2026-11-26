@@ -1,6 +1,6 @@
 # Rinuncia all'eredità
 
-- ID: `ist-rinuncia-eredita` · materia: successioni · revisione 12 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-rinuncia-eredita` · materia: successioni · revisione 13 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di rinuncia davanti al notaio o al cancelliere del tribunale del luogo di apertura della successione.
@@ -82,3 +82,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10832/2026, pronuncia:Corte di Cassazione — civile|17656/2026, pronuncia:Corte di Cassazione — civile|18000/2026, pronuncia:Corte di Cassazione — civile|18652/2026, pronuncia:Corte di Cassazione — civile|8579/2026
 - r11 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17656/2026, pronuncia:Corte di Cassazione — civile|18652/2026, pronuncia:Corte di Cassazione — civile|24651/2026
 - r12 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

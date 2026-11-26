@@ -1,7 +1,7 @@
 # Recidiva, abitualità e professionalità nel reato e tendenza a delinquere
 
-- ID: `ist-cp-recidiva-dell-abitualita-e-professionalita-nel-reato-e-della-tenden` · materia: penale · revisione 11 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-recidiva-dell-abitualita-e-professionalita-nel-reato-e-della-tenden` · materia: penale · revisione 12 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 99 c.p., art. 101 c.p., art. 102 c.p., art. 103 c.p..
 
@@ -29,8 +29,7 @@
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Nei procedimenti relativi a controversie derivanti dall'applicazione delle norme riguardanti le assicurazioni sociali, gli infortuni sul lavoro, le malattie professionali, gli assegni familiari nonché ogni altra forma di previdenza e di assistenza obbligatorie, si osservano le disposizioni di cui al capo primo di questo titolo. — _art. 442 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Nel contratto concluso tra il consumatore ed il professionista si considerano vessatorie le clausole che, malgrado la buona fede, determinano a carico del consumatore un significativo squilibrio dei diritti e degli obblighi derivanti dal contratto. — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -51,7 +50,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 25 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 40677/2026, Corte di Cassazione — penale, sez. 1, n. 40587/2026, Corte di Cassazione — penale, sez. 1, n. 40415/2026, Corte costituzionale, n. 74/2025, Corte di Cassazione — penale, sez. 7, n. 39924/2026, Corte di Cassazione — penale, sez. 7, n. 36480/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -66,8 +65,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 107 c.p. (Condanna per vari reati con una sola sentenza) — testo vigente, aggiornamento archivio n.d., versione `bda1ee8350e214e5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art107
 - art. 108 c.p. (Tendenza a delinquere) — testo vigente, aggiornamento archivio n.d., versione `58df87d6e9f9b660` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art108
 - art. 109 c.p. (Effetti della dichiarazione di abitualità, professionalità o tendenza a delinquere) — testo vigente, aggiornamento archivio n.d., versione `8aa18542dc60ac76` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art109
-- art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
-- art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
 - Corte costituzionale, n. 154/2025 (testo integrale) — versione `cc1:f30cd659f84b` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/154
 - Corte costituzionale, n. 94/2023 (testo integrale) — versione `cc1:b01cedb6ac16` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/94
 - Corte di Cassazione — penale, sez. 4, n. 36027/2026 (testo integrale) — versione `7661448bce02d241` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026436027S&rows=1&wt=json
@@ -84,3 +81,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|154/2025, pronuncia:Corte costituzionale|94/2023, pronuncia:Corte di Cassazione — penale|36027/2026, pronuncia:Corte di Cassazione — penale|39924/2026
 - r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:442, norma:dlgs206:33

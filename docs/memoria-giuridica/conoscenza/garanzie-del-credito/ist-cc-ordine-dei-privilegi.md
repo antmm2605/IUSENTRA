@@ -1,7 +1,7 @@
 # Ordine dei privilegi
 
-- ID: `ist-cc-ordine-dei-privilegi` · materia: garanzie del credito · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-ordine-dei-privilegi` · materia: garanzie del credito · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2777 c.c., art. 2778 c.c., art. 2779 c.c., art. 2780 c.c..
 
@@ -21,8 +21,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- In ogni caso i crediti assistiti dal privilegio di cui all' articolo 2751-bis, n. 1, del codice civile , sono soddisfatti in denaro integralmente entro trenta giorni dall'omologazione. — _art. 64-bis d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
-- Il curatore, entro sessanta giorni dal deposito del decreto di esecutività dello stato passivo, presenta al giudice delegato una relazione particolareggiata in ordine al tempo e alle cause dell'insorgere della crisi e del manifestarsi dell'insolvenza del debitore, sulla diligenza spiegata dal debitore nell'esercizio dell'impresa, sulla responsabilità del debitore o di altri e su quanto può interessare anche ai fini delle indagini preliminari in sede penale. Il curatore allega alla relazione il bilancio dell'ultimo esercizio formato ai sensi dell'articolo 198, comma 2, nonché il rendiconto di gestione di cui all'articolo 2487-bis del codice civile, evidenziando le rettifiche apportate. — _art. 130 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
@@ -47,7 +46,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 26364/2026, Corte di Cassazione — penale, sez. 3, n. 31243/2026, Corte di Cassazione — penale, sez. 3, n. 28651/2026, Corte costituzionale, n. 345/2002, Corte costituzionale, n. 1/2000, Corte costituzionale, n. 287/1991.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -61,8 +60,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 2783 c.c. (Preferenza non determinata dalla legge) — testo vigente, aggiornamento archivio n.d., versione `58be489518238e46` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2783
 - art. 2783-bis c.c. (Crediti derivanti dall'applicazione dei prelievi di cui agli articoli 49 e 50 del trattato che istituisce la Comunità europea del carbone e dell'acciaio) — testo vigente, aggiornamento archivio n.d., versione `ef418f3513641c53` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2783bis
 - art. 2783-ter c.c. (Crediti dello Stato attinenti alle risorse proprie tradizionali di pertinenza del bilancio generale dell'Unione europea) — testo vigente, aggiornamento archivio n.d., versione `5b01ed923866f20b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2783ter
-- art. 64-bis d.lgs. 14/2019 (CCII) (Piano di ristrutturazione soggetto a omologazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `4b4aa7ac0bffa32f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art64bis
-- art. 130 d.lgs. 14/2019 (CCII) (Relazioni e rapporti riepilogativi del curatore) — testo vigente, aggiornamento archivio 21/11/2026, versione `d6f13dc7f7b454ff` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art130
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -72,3 +69,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:130, norma:ccii:64bis, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|1/2000, pronuncia:Corte costituzionale|113/2004, pronuncia:Corte di Cassazione — civile|26364/2026, pronuncia:Corte di Cassazione — penale|31243/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19314/2024, pronuncia:Corte di Cassazione — penale|28651/2026
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:130, norma:ccii:64bis

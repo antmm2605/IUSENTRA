@@ -1,7 +1,7 @@
 # Revocazione delle disposizioni testamentarie
 
-- ID: `ist-cc-revocazione-delle-disposizioni-testamentarie` · materia: successioni · revisione 6 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-revocazione-delle-disposizioni-testamentarie` · materia: successioni · revisione 7 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 679 c.c., art. 680 c.c., art. 681 c.c., art. 682 c.c..
 
@@ -20,8 +20,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- Per le competenze dovute agli avvocati, ai procuratori e ai patrocinatori legali il termine decorre dalla decisione della lite, dalla conciliazione delle parti o dalla revoca del mandato; per gli affari non terminati, la prescrizione decorre dall'ultima prestazione. — _art. 2957 c.c._ (ancora letterale trovata nel testo vigente)
-- In caso di eccezionale e motivata urgenza, il presidente del tribunale, omessa la convocazione della società convenuta, provvede sull'istanza con decreto motivato, che deve altresì contenere la designazione del giudice per la trattazione della causa di merito e la fissazione, davanti al giudice designato, entro quindici giorni, dell'udienza per la conferma, modifica o revoca dei provvedimenti emanati con il decreto, nonché la fissazione del termine per la notificazione alla controparte del ricorso e del decreto. — _art. 2378 c.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Non si può in alcun modo rinunziare alla facoltà di revocare o mutare le disposizioni testamentarie: ogni clausola o condizione contraria non ha effetto. — _art. 679 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -31,7 +30,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Il testamento posteriore, che non revoca in modo espresso i precedenti, annulla in questi soltanto le disposizioni che sono con esso incompatibili. — _art. 682 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- È competente il giudice del luogo dell'aperta successione per le cause: 1) relative a petizione o divisione di eredità e per qualunque altra tra coeredi fino alla divisione; 2) relative alla rescissione della divisione e alla garanzia delle quote, purché proposte entro un biennio dalla divisione; 3) relative a crediti verso il defunto o legati dovuti dall'erede, purché proposte prima della divisione e in ogni caso entro un biennio dall'apertura della successione; 4) contro l'esecutore testamentario, purché proposte entro i termini indicati nel numero precedente. — _art. 22 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -50,7 +49,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 14063/2025, Corte di Cassazione — civile, sez. 2, n. 18007/2026, Corte di Cassazione — civile, sez. 2, n. 16397/2026, Corte di Cassazione — civile, sez. 5, n. 14063/2025, Corte di Cassazione — civile, sez. 2, n. 18007/2026, Corte di Cassazione — civile, sez. 2, n. 16916/2026.
 
 ## Fonti con versione
@@ -63,9 +62,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 685 c.c. (Effetti del ritiro del testamento segreto) — testo vigente, aggiornamento archivio n.d., versione `df54b77917863f83` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art685
 - art. 686 c.c. (Alienazione e trasformazione della cosa legata) — testo vigente, aggiornamento archivio n.d., versione `2cb46f049935a1e6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art686
 - art. 687 c.c. (Revocazione per sopravvenienza di figli) — testo vigente, aggiornamento archivio n.d., versione `6e155164915cd462` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art687
-- art. 2957 c.c. (Decorrenza delle prescrizioni presuntive) — testo vigente, aggiornamento archivio n.d., versione `ed3a4fca070cdf57` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2957
-- art. 2378 c.c. (Procedimento d'impugnazione) — testo vigente, aggiornamento archivio n.d., versione `ee47e868079fdfd8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2378
-- art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
 - Corte di Cassazione — civile, sez. 2, n. 32855/2022 (testo integrale) — versione `825d29ebb6d0d436` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022232855S&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -75,3 +71,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2378, norma:cc:2957, norma:cpc:22, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14063/2025, pronuncia:Corte di Cassazione — civile|15785/2026, pronuncia:Corte di Cassazione — civile|16397/2026, pronuncia:Corte di Cassazione — civile|18007/2026
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2378, norma:cc:2957, norma:cpc:22

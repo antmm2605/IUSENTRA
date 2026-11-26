@@ -1,6 +1,6 @@
 # Mutuo (c.c., artt. 1813-1822)
 
-- ID: `ist-cc-mutuo` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-mutuo` · materia: contratti · revisione 9 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1813 c.c., art. 1814 c.c., art. 1815 c.c., art. 1816 c.c..
@@ -76,3 +76,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Mutuo» → «Mutuo (c.c., artt. 1813-1822)»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|9714/2025, pronuncia:Corte costituzionale|143/1982, pronuncia:Corte di Cassazione — civile|16343/2026, pronuncia:Corte di Cassazione — civile|28134/2026, pronuncia:Corte di Cassazione — civile|29030/2026, pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte di Cassazione — penale|39904/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|9714/2025
+- r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

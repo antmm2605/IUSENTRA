@@ -1,7 +1,7 @@
 # Diritti e doveri del figlio
 
-- ID: `ist-cc-diritti-e-doveri-del-figlio` · materia: famiglia e minori · revisione 9 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 27 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-diritti-e-doveri-del-figlio` · materia: famiglia e minori · revisione 10 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 315 c.c., art. 315-bis c.c., art. 316 c.c., art. 316-bis c.c..
 
@@ -37,7 +37,7 @@
 - L'opposizione è regolata dalle norme che disciplinano il procedimento relativo allo stato delle persone, ai minorenni e alle famiglie. 322 Le parti ed il terzo debitore possono sempre chiedere, con le medesime forme, la modificazione e la revoca del provvedimento. — _art. 316-bis c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- 178 . Le disposizioni del presente titolo si applicano ai procedimenti relativi allo stato delle persone, ai minorenni e alle famiglie attribuiti alla competenza del tribunale ordinario, del giudice tutelare e del tribunale per i minorenni nonché alle domande di risarcimento del danno conseguente a violazione dei doveri familiari, salvo che la legge disponga diversamente. — _art. 473-bis c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -57,7 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 131/2022: disponibile solo la massima; fatti e motivazione non letti.
 - 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 68/2025, Corte costituzionale, n. 33/2025, Corte di Cassazione — penale, sez. 4, n. 10648/2024, Corte di Cassazione — civile, sez. 2, n. 9066/2023, Corte costituzionale, n. 79/2022, Corte di Cassazione — civile, sez. 1, n. 30767/2025.
 
@@ -90,8 +90,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 336 c.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `7fca363f3957fdda` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art336!vig=2022-10-17
 - art. 336 c.c. (Legittimazione ad agire (321)(322)) — testo vigente, aggiornamento archivio n.d., versione `cd2874cfe270ec91` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art336
 - art. 337 c.c. (Vigilanza del giudice tutelare) — testo vigente, aggiornamento archivio n.d., versione `a5ecf013cc274c93` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art337
-- art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
-- art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
 - Corte di Cassazione — civile, sez. 1, n. 28901/2025 (testo integrale) — versione `e8fda84ecc403382` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025128901O&rows=1&wt=json
 - Corte costituzionale, n. 131/2022 (testo integrale) — versione `cc1:40dd10bf482f` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/131
 
@@ -105,3 +103,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|33/2025, pronuncia:Corte costituzionale|68/2025, pronuncia:Corte costituzionale|71/2024, pronuncia:Corte costituzionale|79/2022, pronuncia:Corte di Cassazione — penale|10648/2024
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|131/2022, pronuncia:Corte di Cassazione — civile|28901/2025
+- r10 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:473bis

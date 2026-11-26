@@ -1,7 +1,7 @@
 # Reclamo e mediazione tributaria (istituto abrogato: oggi ricorso diretto)
 
-- ID: `ist-reclamo-mediazione-tributaria` · materia: tributario · revisione 12 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-reclamo-mediazione-tributaria` · materia: tributario · revisione 13 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso diretto alla Corte di giustizia tributaria di primo grado, senza reclamo-mediazione.
 
@@ -17,8 +17,7 @@ _Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- Dal momento in cui la comunicazione di cui al comma 1 perviene a conoscenza delle parti, la domanda di mediazione produce sulla prescrizione gli effetti della domanda giudiziale e impedisce la decadenza per una sola volta. — _art. 8 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
-- Le disposizioni di cui al presente titolo non si applicano: a) alle procedure presso sistemi di trattamento dei reclami dei consumatori gestiti dal professionista; b) ai servizi non economici d'interesse generale; c) alle controversie fra professionisti; d) alla negoziazione diretta tra consumatore e professionista; e) ai tentativi di conciliazione giudiziale per la composizione della controversia nel corso di un procedimento giudiziario riguardante la controversia stessa; f) alle procedure avviate da un professionista nei confronti di un consumatore; g) ai servizi di assistenza sanitaria, prestati da professionisti sanitari a pazienti, al fine di valutare, mantenere o ristabilire il loro stato di salute, compresa la prescrizione, la somministrazione e la fornitura di medicinali e dispositivi medici; h) agli organismi pubblici di istruzione superiore o di formazione continua. — _art. 141 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Il reclamo e la mediazione tributaria non esistono più: l'art. 17-bis d.lgs. 546/1992 è stato abrogato dal d.lgs. 30 dicembre 2023, n. 220, per i ricorsi notificati dopo la sua entrata in vigore. Oggi il ricorso, anche di piccolo valore, non produce effetti di reclamo e va proposto direttamente alla Corte di giustizia tributaria. — _art. 17-bis d.lgs. 546/1992_ (ancora letterale trovata nel testo vigente)
@@ -26,7 +25,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - La mediazione civile del d.lgs. 28/2010 non riguarda le liti tributarie: le sue materie obbligatorie sono elencate tassativamente e non comprendono i tributi. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Qualora l'immobile sia compreso in più circoscrizioni giudiziarie, è competente il giudice della circoscrizione nella quale è compresa la parte soggetta a maggior tributo verso lo Stato; quando non è sottoposto a tributo, è competente ogni giudice nella cui circoscrizione si trova una parte dell'immobile. 90 Per le azioni possessorie e per la denuncia di nuova opera e di danno temuto è competente il giudice del luogo nel quale è avvenuto il fatto denunciato. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -47,20 +46,16 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - Regola di Lex «reclamo_mediazione_tributaria»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
 - 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 29410/2026, Corte di Cassazione — civile, sez. 5, n. 29055/2026, Corte di Cassazione — civile, sez. 5, n. 28817/2026, Corte costituzionale, n. 128/2019, Corte costituzionale, n. 98/2014, Corte costituzionale, n. 55/2013.
 - art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
 - art. 17-bis d.lgs. 546/1992 è citato come norma abrogata (Articolo abrogato dal d.lgs. 30 dicembre 2023, n. 220): vale per i fatti e i giudizi anteriori secondo la disciplina transitoria, non come diritto vigente.
 
 ## Fonti con versione
-- art. 8 d.lgs. 28/2010 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `6df9d7666472a6e6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art8!vig=2022-10-17
-- art. 8 d.lgs. 28/2010 (Procedimento) — testo vigente, aggiornamento archivio 19/06/2025, versione `5e15fd9c44cea6e9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art8
-- art. 141 d.lgs. 206/2005 (codice del consumo) (Risoluzione extragiudiziale delle controversie) — testo vigente, aggiornamento archivio n.d., versione `dd16a321402a92c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art141
 - art. 17-bis d.lgs. 546/1992 — NORMA ABROGATA (Articolo abrogato dal d.lgs. 30 dicembre 2023, n. 220), versione `ec908f64a3e7523e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art17bis
 - art. 21 d.lgs. 546/1992 (Termine per la proposizione del ricorso) — testo vigente, aggiornamento archivio 12/05/2026, versione `0e3a2c96f7e731ca` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art21
 - art. 5 d.lgs. 28/2010 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c12928637f95f443` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art5!vig=2022-10-17
 - art. 5 d.lgs. 28/2010 (Condizione di procedibilità e rapporti con il processo) — testo vigente, aggiornamento archivio 19/06/2025, versione `0316e6a116391430` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art5
-- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 
 ## Norme abrogate (storico, non norme di riferimento)
 - art. 17-bis d.lgs. 546/1992: abrogato dal d.lgs. 30 dicembre 2023, n. 220, art. 2, comma 3, lett. a); decorrenza: dal 04/01/2024: l'abrogazione opera «a decorrere dalla data di entrata in vigore» del decreto (art. 2, comma 3), che entra in vigore il giorno successivo alla pubblicazione (art. 4, comma 1) nella G.U. del 03/01/2024. La decorrenza differita dell'art. 4, comma 2 (ricorsi notificati dopo il 01/09/2024) riguarda le disposizioni dell'art. 1, non l'abrogazione dell'art. 17-bis; sede vigente: nessuna: il ricorso si propone direttamente (art. 21 d.lgs. 546/1992) (fonte letta: d.lgs. 220/2023 nel testo vigente al 24/11/2026, acquisito da Normattiva nella biblioteca (pacchetto pacchetti-11/20261124))
@@ -78,3 +73,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r10 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|98/2014
 - r11 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|98/2014
 - r12 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:21, norma:dlgs206:141, norma:dlgs28:8

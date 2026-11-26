@@ -1,7 +1,7 @@
 # Comunicazioni e notificazioni
 
-- ID: `ist-cpc-comunicazioni-e-delle-notificazioni` · materia: civile ordinario · revisione 12 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-comunicazioni-e-delle-notificazioni` · materia: civile ordinario · revisione 13 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 136 c.p.c., art. 137 c.p.c., art. 138 c.p.c., art. 139 c.p.c..
 
@@ -26,15 +26,13 @@
 - art. 143 c.p.c., ultimo comma: Corte cost. n. 10/1978 ha dichiarato «l'illegittimità costituzionale dell'art. 143, ultimo comma, c.p.c. nella parte in cui non prevede, per quanto attiene alla operatività della notifica nei confronti del destinatario dell'atto da notificare, nei casi previsti dal precedente art. 142, che la sua applicazione sia subordinata alla accertata impossibilità di eseguire la notificazione nei modi consentiti dalle convenzioni internazionali e dal d.P.R. 5 gennaio 1967, n. 200, recante nuove disposizioni sulle funzioni e sui poteri consolari». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 143 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-- La prescrizione è interrotta dalla notificazione dell'atto con il quale si inizia un giudizio, sia questo di cognizione ovvero conservativo o esecutivo. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
-- Se il processo si estingue, rimane fermo l'effetto interruttivo e il nuovo periodo di prescrizione comincia dalla data dell'atto interruttivo. Nel caso di arbitrato la prescrizione non corre dal momento della notificazione dell'atto contenente la domanda di arbitrato sino al momento in cui il lodo che definisce il giudizio non è più impugnabile o passa in giudicato la sentenza resa sull'impugnazione . — _art. 2945 c.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Per le cause tra soci è competente il giudice del luogo dove ha sede la società; per le cause tra condomini , ovvero tra condomini e condominio, , il giudice del luogo dove si trovano i beni comuni o la maggior parte di essi. — _art. 23 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Sono in ogni caso esclusi i procedimenti di scioglimento della comunione legale, quelli volti alla dichiarazione di adottabilità, quelli di adozione di minori di età e quelli attribuiti alla competenza delle sezioni specializzate in materia di immigrazione, protezione internazionale e libera circolazione dei cittadini dell'Unione europea. 178 Per quanto non disciplinato dal presente titolo, i procedimenti di cui al primo comma sono regolati dalle norme previste dai titoli I e III del libro secondo. Quando rileva che uno dei procedimenti previsti dal primo comma è promosso in forme diverse da quelle previste dal presente titolo, il giudice ordina il mutamento del rito e fissa l'udienza di cui all'articolo 473-bis.21 assegnando alle parti termini perentori per l'eventuale integrazione degli atti. 178 . Quando rileva che una causa promossa nelle forme stabilite dal presente titolo riguarda  — _art. 473-bis c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - In ogni caso, copia dell'atto è depositata nella casa comunale del luogo in cui ha sede l'ufficio giudiziario davanti al quale si promuove o si svolge il processo, e un estratto di esso è inserito nella Gazzetta Ufficiale del Regno e nel Foglio degli annunzi legali delle province dove risiedono i destinatari o si presume che risieda la maggior parte di essi. — _art. 150 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -53,7 +51,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Termini, Rimedi e forme, Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 29506/2026, Corte di Cassazione — civile, sez. 5, n. 27984/2026, Corte costituzionale, n. 279/2010, Corte di Cassazione — civile, sez. 5, n. 25844/2026, Corte di Cassazione — civile, sez. 3, n. 24182/2026, Corte di Cassazione — civile, sez. 1, n. 23703/2026.
 - art. 147 c.p.c.: Corte cost. n. 75/2019 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1)…)); non è riportata come regola attuale.
 - art. 149 c.p.c.: Corte cost. n. 477/2002 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 28 dicembre 2005, n. 263 come modificata dal D.L. 30 dicembre 20…)); non è riportata come regola attuale.
@@ -80,11 +78,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 149-bis c.p.c. (Notificazione a mezzo posta elettronica certificata eseguita dall'ufficiale giudiziario) — testo vigente, aggiornamento archivio n.d., versione `5b547525efd7557d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art149bis
 - art. 150 c.p.c. (Notificazione per pubblici proclami) — testo vigente, aggiornamento archivio n.d., versione `c1e6677ecf004a1c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art150
 - art. 151 c.p.c. (Forme di notificazione ordinate dal giudice) — testo vigente, aggiornamento archivio n.d., versione `02db908d97dba8a0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art151
-- art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
-- art. 2945 c.c. (Effetti e durata dell'interruzione) — testo vigente, aggiornamento archivio n.d., versione `811094f229a8917e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2945
-- art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
-- art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
-- art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -99,3 +92,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|1/2002, pronuncia:Corte costituzionale|131/2007, pronuncia:Corte costituzionale|67/2019, pronuncia:Corte di Cassazione — civile|23703/2026, pronuncia:Corte di Cassazione — civile|26200/2026, pronuncia:Corte di Cassazione — civile|28828/2026
 - r11 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|104/2019
 - r12 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2943, norma:cc:2945, norma:cpc:23, norma:cpc:473bis

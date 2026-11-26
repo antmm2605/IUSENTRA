@@ -1,6 +1,6 @@
 # Notizia di reato
 
-- ID: `ist-cpp-notizia-di-reato` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cpp-notizia-di-reato` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 330 c.p.p., art. 331 c.p.p., art. 332 c.p.p., art. 333 c.p.p..
@@ -77,3 +77,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|148/2025, pronuncia:Corte costituzionale|226/2010, pronuncia:Corte costituzionale|274/2010, pronuncia:Corte costituzionale|366/1991, pronuncia:Corte di Cassazione — civile|29484/2026
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

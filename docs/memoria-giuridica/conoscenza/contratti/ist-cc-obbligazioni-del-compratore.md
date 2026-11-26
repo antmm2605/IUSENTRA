@@ -1,7 +1,7 @@
 # Obbligazioni del compratore
 
-- ID: `ist-cc-obbligazioni-del-compratore` · materia: contratti · revisione 6 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-obbligazioni-del-compratore` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1498 c.c., art. 1499 c.c..
 
@@ -25,7 +25,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Le lettere h), m), n) e o) del comma 2 non si applicano ai contratti aventi ad oggetto valori mobiliari, strumenti finanziari ed altri prodotti o servizi il cui prezzo è collegato alle fluttuazioni di un corso e di un indice di borsa o di un tasso di mercato finanziario non controllato dal professionista, nonché la compravendita di valuta estera, di assegni di viaggio o di vaglia postali internazionali emessi in valuta estera. — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -44,14 +44,13 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 27059/2026, Corte di Cassazione — civile, sez. 5, n. 24795/2026, Corte di Cassazione — civile, sez. 3, n. 25325/2025, Corte costituzionale, n. 75/1987, Corte di Cassazione — civile, sez. 3, n. 16819/2026, Corte di Cassazione — civile, sez. 2, n. 15634/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 1498 c.c. (Pagamento del prezzo) — testo vigente, aggiornamento archivio n.d., versione `e2f487d7310fa350` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1498
 - art. 1499 c.c. (Interessi compensativi sul prezzo) — testo vigente, aggiornamento archivio n.d., versione `2e76fa0954d3da53` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1499
-- art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -60,3 +59,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:33, norma:cc:1218, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15634/2026, pronuncia:Corte di Cassazione — civile|24795/2026, pronuncia:Corte di Cassazione — civile|25325/2025
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs206:33

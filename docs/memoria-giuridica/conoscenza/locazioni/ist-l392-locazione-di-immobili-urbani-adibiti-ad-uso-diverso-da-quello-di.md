@@ -1,7 +1,7 @@
 # Locazione di immobili urbani adibiti ad uso diverso da quello di abitazione
 
-- ID: `ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-diverso-da-quello-di` · materia: locazioni · revisione 10 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-diverso-da-quello-di` · materia: locazioni · revisione 11 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 27 l. 392/1978, art. 28 l. 392/1978, art. 29 l. 392/1978, art. 30 l. 392/1978.
 
@@ -40,8 +40,7 @@
 - Nel caso di opposizione del convenuto il giudice esperisce il tentativo di conciliazione. — _art. 30 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per le cause relative a diritti reali su beni immobili, per le cause in materia di locazione e comodato di immobili e di affitto di aziende, nonché per le cause relative ad apposizione di termini ed osservanza delle distanze stabilite dalla legge, dai regolamenti o dagli usi riguardo al piantamento degli alberi e delle siepi, è competente il giudice del luogo dove è posto l'immobile o l'azienda. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Quando l'amministrazione è convenuta, tale distretto si determina con riguardo al giudice del luogo in cui è sorta o deve eseguirsi l'obbligazione o in cui si trova la cosa mobile o immobile oggetto della domanda. — _art. 25 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -60,7 +59,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 25718/2026, Corte di Cassazione — civile, sez. 3, n. 25727/2026, Corte di Cassazione — civile, sez. 1, n. 25448/2026, Corte costituzionale, n. 294/1994, Corte costituzionale, n. 562/1989, Corte di Cassazione — civile, sez. 1, n. 4346/2026.
 
 ## Fonti con versione
@@ -80,8 +79,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 40 l. 392/1978 (Diritto di prelazione in caso di nuova locazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `db97e45a62f1bb0c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art40
 - art. 41 l. 392/1978 (Norme applicabili) — testo vigente, aggiornamento archivio 21/11/2026, versione `63cb22eccfbd6baf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art41
 - art. 42 l. 392/1978 (Destinazione degli immobili a particolari attività) — testo vigente, aggiornamento archivio 21/11/2026, versione `66058e22ad266550` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art42
-- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
-- art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -94,3 +91,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|108/1986, pronuncia:Corte costituzionale|348/1998, pronuncia:Corte di Cassazione — civile|25727/2026
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:21, norma:cpc:25

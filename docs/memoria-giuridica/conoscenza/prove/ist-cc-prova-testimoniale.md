@@ -1,6 +1,6 @@
 # Prova testimoniale
 
-- ID: `ist-cc-prova-testimoniale` · materia: prove · revisione 8 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-prova-testimoniale` · materia: prove · revisione 9 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2721 c.c., art. 2722 c.c., art. 2723 c.c., art. 2724 c.c..
@@ -70,3 +70,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|103/1983, pronuncia:Corte costituzionale|115/1997, pronuncia:Corte di Cassazione — civile|22424/2026, pronuncia:Corte di Cassazione — civile|28018/2026, pronuncia:Corte di Cassazione — civile|29167/2026
 - r7 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|115/1997
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29185/2026
+- r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

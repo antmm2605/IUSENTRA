@@ -1,6 +1,6 @@
 # Permuta (c.c., artt. 1552-1555)
 
-- ID: `ist-cc-permuta` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-permuta` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1552 c.c., art. 1553 c.c., art. 1554 c.c., art. 1555 c.c..
@@ -62,3 +62,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Permuta» → «Permuta (c.c., artt. 1552-1555)»); ID invariato
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14343/2026, pronuncia:Corte di Cassazione — civile|18544/2026, pronuncia:Corte di Cassazione — civile|6960/2026
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

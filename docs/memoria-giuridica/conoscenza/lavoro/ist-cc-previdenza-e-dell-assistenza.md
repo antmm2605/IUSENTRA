@@ -1,7 +1,7 @@
 # Previdenza e assistenza
 
-- ID: `ist-cc-previdenza-e-dell-assistenza` · materia: lavoro · revisione 8 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-previdenza-e-dell-assistenza` · materia: lavoro · revisione 9 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2114 c.c., art. 2115 c.c., art. 2116 c.c., art. 2117 c.c..
 
@@ -20,14 +20,13 @@
 - L'imprenditore è responsabile del versamento del contributo, anche per la parte che è a carico del prestatore di lavoro, salvo il diritto di rivalsa secondo le leggi speciali. — _art. 2115 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Le disposizioni di cui al presente titolo non si applicano: a) alle procedure presso sistemi di trattamento dei reclami dei consumatori gestiti dal professionista; b) ai servizi non economici d'interesse generale; c) alle controversie fra professionisti; d) alla negoziazione diretta tra consumatore e professionista; e) ai tentativi di conciliazione giudiziale per la composizione della controversia nel corso di un procedimento giudiziario riguardante la controversia stessa; f) alle procedure avviate da un professionista nei confronti di un consumatore; g) ai servizi di assistenza sanitaria, prestati da professionisti sanitari a pazienti, al fine di valutare, mantenere o ristabilire il loro stato di salute, compresa la prescrizione, la somministrazione e la fornitura di medicinali e dispositivi medici; h) agli organismi pubblici di istruzione superiore o di formazione continua. — _art. 141 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
-- Le disposizioni delle Sezioni da I a IV del presente Capo non si applicano ai contratti: a) per i servizi sociali, compresi gli alloggi popolari, l'assistenza all'infanzia e il sostegno alle famiglie e alle persone temporaneamente o permanentemente in stato di bisogno, ivi compresa l'assistenza a lungo termine; b) di assistenza sanitaria, per i servizi prestati da professionisti sanitari a pazienti, al fine di valutare, mantenere o ristabilire il loro stato di salute, ivi compresa la prescrizione, la somministrazione e la fornitura di medicinali e dispositivi medici, sia essa fornita o meno attraverso le strutture di assistenza sanitaria; c) di attività di azzardo che implicano una posta di valore pecuniario in giochi di fortuna, comprese le lotterie, i giochi d'azzardo nei casinò e le scommesse; d) di servizi finanziari non contemplati dalla sezione II-bis - parte III - titolo III - cap — _art. 47 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - È nullo qualsiasi patto diretto ad eludere gli obblighi relativi alla previdenza o all'assistenza. — _art. 2115 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Nei procedimenti relativi a controversie derivanti dall'applicazione delle norme riguardanti le assicurazioni sociali, gli infortuni sul lavoro, le malattie professionali, gli assegni familiari nonché ogni altra forma di previdenza e di assistenza obbligatorie, si osservano le disposizioni di cui al capo primo di questo titolo. — _art. 442 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -54,7 +53,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 26356/2026, Corte di Cassazione — civile, sez. L, n. 27188/2026, Corte di Cassazione — civile, sez. L, n. 21017/2026, Corte di Cassazione — civile, sez. L, n. 21631/2026, Corte di Cassazione — civile, sez. L, n. 15453/2026, Corte costituzionale, n. 33/2009.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -63,9 +62,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 2115 c.c. (Contribuzioni) — testo vigente, aggiornamento archivio n.d., versione `e6d959b73573c2d0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2115
 - art. 2116 c.c. (Prestazioni) — testo vigente, aggiornamento archivio n.d., versione `5004595a215641dc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2116
 - art. 2117 c.c. (Fondi speciali per la previdenza e l'assistenza) — testo vigente, aggiornamento archivio n.d., versione `ea40db29ac4b5fdc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2117
-- art. 141 d.lgs. 206/2005 (codice del consumo) (Risoluzione extragiudiziale delle controversie) — testo vigente, aggiornamento archivio n.d., versione `dd16a321402a92c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art141
-- art. 47 d.lgs. 206/2005 (codice del consumo) (Esclusioni) — testo vigente, aggiornamento archivio n.d., versione `3164a061533bec35` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art47
-- art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
 - INPS, circolare n. 30 del 30/01/2025 (documento di prassi) — versione `69070d4b44cf6a3d` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2025.01.circolare-numero-30-del-30-01-2025_14810.html
 - INPS, circolare n. 7 del 14/01/2022 (documento di prassi) — versione `0a9f8f2e96bbdd76` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2022.01.circolare-numero-7-del-14-01-2022_13676.html
 - INPS, circolare n. 129 del 04/10/2019 (documento di prassi) — versione `f3c7869cdc7f34df` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2019.10.circolare-numero-129-del-04-10-2019_1244.html
@@ -82,3 +78,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:31 · fonti cambiate: norma:dlgs206:141, norma:dlgs206:47, norma:ccii:25novies, norma:ccii:63
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|159/2025, pronuncia:Corte costituzionale|173/2018, pronuncia:Corte costituzionale|51/1977, pronuncia:Corte di Cassazione — civile|21017/2026, pronuncia:Corte di Cassazione — civile|26356/2026, pronuncia:Corte di Cassazione — civile|28349/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15821/2025
+- r9 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:442, norma:dlgs206:141, norma:dlgs206:47

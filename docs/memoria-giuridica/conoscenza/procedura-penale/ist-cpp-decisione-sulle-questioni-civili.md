@@ -1,7 +1,7 @@
 # Decisione sulle questioni civili
 
-- ID: `ist-cpp-decisione-sulle-questioni-civili` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-decisione-sulle-questioni-civili` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 538 c.p.p., art. 539 c.p.p., art. 540 c.p.p., art. 541 c.p.p..
 
@@ -22,8 +22,7 @@
 - art. 538 c.p.p.: Corte cost. n. 173/2022 ha dichiarato «l'illegittimità costituzionale dell'art. 538 del codice di procedura penale, nella parte in cui non prevede che il giudice, quando pronuncia sentenza di proscioglimento per la particolare tenuità del fatto, ai sensi dell'art. 131-bis del codice penale, decide sulla domanda per le restituzioni e il risarcimento del danno proposta dalla parte civile, a norma degli artt. 74 e seguenti cod. proc. pen». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 538 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-- Per le competenze dovute agli avvocati, ai procuratori e ai patrocinatori legali il termine decorre dalla decisione della lite, dalla conciliazione delle parti o dalla revoca del mandato; per gli affari non terminati, la prescrizione decorre dall'ultima prestazione. — _art. 2957 c.c._ (ancora letterale trovata nel testo vigente)
-- Entro trenta giorni dalla comunicazione della predetta decisione, l'impresa deve comunicare al danneggiato le sue determinazioni conclusive in merito alla richiesta di risarcimento. — _art. 148 d.lgs. 209/2005_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Quando pronuncia sentenza di condanna, il giudice decide sulla domanda per le restituzioni e il risarcimento del danno, proposta a norma degli articoli 74 e seguenti. — _art. 538 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -33,8 +32,7 @@
 - Con la sentenza che accoglie la domanda di restituzione o di risarcimento del danno, il giudice condanna l'imputato e il responsabile civile in solido al pagamento delle spese processuali in favore della parte civile, salvo che ritenga di disporne, per giusti motivi, la compensazione totale o parziale. — _art. 541 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Se la successione si è aperta fuori del Regno, le cause suindicate sono di competenza del giudice del luogo in cui è posta la maggior parte dei beni situati nel Regno, o, in mancanza di questi, del luogo di residenza del convenuto o di alcuno dei convenuti. — _art. 22 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Per le controversie civili inerenti all'applicazione delle Sezioni da I a IV del presente capo la competenza territoriale inderogabile è del giudice del luogo di residenza o di domicilio del consumatore, se ubicati nel territorio dello Stato. — _art. 66-bis d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -55,7 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 234/1976: disponibile solo la massima; fatti e motivazione non letti.
 - 18 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 38380/2026, Corte costituzionale, n. 2/2026, Corte costituzionale, n. 173/2022, Corte costituzionale, n. 176/2019, Corte costituzionale, n. 185/1994, Corte di Cassazione — penale, sez. 5, n. 41752/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
@@ -67,10 +65,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 541 c.p.p. (Condanna alle spese relative all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `3d4f8bacb6335cc3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art541
 - art. 542 c.p.p. (Condanna del querelante alle spese e ai danni) — testo vigente, aggiornamento archivio n.d., versione `c4003754e9ec8e0d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art542
 - art. 543 c.p.p. (Ordine di pubblicazione della sentenza come riparazione del danno) — testo vigente, aggiornamento archivio n.d., versione `d9d4def44e4631ba` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art543
-- art. 2957 c.c. (Decorrenza delle prescrizioni presuntive) — testo vigente, aggiornamento archivio n.d., versione `ed3a4fca070cdf57` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2957
-- art. 148 d.lgs. 209/2005 (Procedura di risarcimento) — testo vigente, aggiornamento archivio 11/11/2026, versione `c72de03ee03be23a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-07;209~art148
-- art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
-- art. 66-bis d.lgs. 206/2005 (codice del consumo) (Foro competente) — testo vigente, aggiornamento archivio 11/11/2026, versione `613f14b22deaf2a5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art66bis
 - Corte di Cassazione — penale, sez. 3, n. 33614/2026 (testo integrale) — versione `cba1b4cedc7baaa8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026333614S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 3, n. 25298/2026 (testo integrale) — versione `b2369c7e984e3899` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325298I&rows=1&wt=json
 - Corte costituzionale, n. 234/1976 (testo integrale) — versione `cc1:d075d53aa85f` — https://www.cortecostituzionale.it/scheda-pronuncia/1976/234
@@ -84,3 +78,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|173/2022, pronuncia:Corte costituzionale|176/2019, pronuncia:Corte costituzionale|185/1994, pronuncia:Corte di Cassazione — civile|25298/2026, pronuncia:Corte di Cassazione — penale|38380/2026, pronuncia:Corte di Cassazione — penale|41752/2025
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|234/1976, pronuncia:Corte di Cassazione — civile|25298/2026, pronuncia:Corte di Cassazione — penale|33614/2026
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2957, norma:cpc:22, norma:dlgs206:66bis, norma:dlgs209:148

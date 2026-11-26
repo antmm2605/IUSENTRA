@@ -1,7 +1,7 @@
 # Difensori (c.p.c., artt. 82-87)
 
-- ID: `ist-cpc-difensori` · materia: civile ordinario · revisione 8 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-difensori` · materia: civile ordinario · revisione 9 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 82 c.p.c., art. 83 c.p.c., art. 84 c.p.c., art. 85 c.p.c..
 
@@ -22,7 +22,7 @@
 - Salvi i casi in cui la legge dispone altrimenti, davanti al tribunale e alla corte d'appello le parti debbono stare in giudizio col ministero di un procuratore legalmente esercente; e davanti alla Corte di cassazione col ministero di un avvocato iscritto nell'apposito albo. — _art. 82 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- La costituzione si effettua mediante deposito di una memoria difensiva contenente, a pena di decadenza, le eccezioni processuali e di merito non rilevabili d'ufficio, nonché l'indicazione specifica dei mezzi di prova e dei documenti contestualmente prodotti. — _art. 207 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - La procura può essere sempre revocata e il difensore può sempre rinunciarvi, ma la revoca e la rinuncia non hanno effetto nei confronti dell'altra parte finchè non sia avvenuta la sostituzione del difensore. — _art. 85 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -47,7 +47,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Documenti e dati da verificare, Questioni interpretative.
 - 26 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 6329/2026, Corte di Cassazione — civile, sez. 3, n. 33921/2025, Corte di Cassazione — civile, sez. 5, n. 32073/2025, Corte costituzionale, n. 205/2021, Corte costituzionale, n. 157/2014, Corte costituzionale, n. 26/2012.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 47/1971.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
@@ -59,7 +59,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 85 c.p.c. (Revoca e rinuncia alla procura) — testo vigente, aggiornamento archivio n.d., versione `7f8486716f060985` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art85
 - art. 86 c.p.c. (Difesa personale della parte) — testo vigente, aggiornamento archivio 05/03/2026, versione `a3312334473d4bc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art86
 - art. 87 c.p.c. (Assistenza degli avvocati e del consulente tecnico) — testo vigente, aggiornamento archivio n.d., versione `b079963bd570ed9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art87
-- art. 207 d.lgs. 14/2019 (CCII) (Procedimento) — testo vigente, aggiornamento archivio 21/11/2026, versione `df8642da19615077` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art207
 - Corte costituzionale, n. 13/2022 (testo integrale) — versione `cc1:d708a568bfff` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/13
 
 ## Cronologia delle revisioni
@@ -71,3 +70,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Difensori» → «Difensori (c.p.c., artt. 82-87)»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte costituzionale|157/2014, pronuncia:Corte costituzionale|205/2021, pronuncia:Corte costituzionale|82/1996, pronuncia:Corte di Cassazione — civile|32073/2025, pronuncia:Corte di Cassazione — civile|33921/2025
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte di Cassazione — civile|26602/2026
+- r9 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:207

@@ -1,7 +1,7 @@
 # Nomina e indagini del consulente tecnico
 
-- ID: `ist-cpc-nomina-e-delle-indagini-del-consulente-tecnico` · materia: prove · revisione 9 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-nomina-e-delle-indagini-del-consulente-tecnico` · materia: prove · revisione 10 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 191 c.p.c., art. 192 c.p.c., art. 193 c.p.c., art. 194 c.p.c..
 
@@ -22,8 +22,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- La prescrizione rimane sospesa: 1) contro i minori non emancipati e gli interdetti per infermità di mente, per il tempo in cui non hanno rappresentante legale e per sei mesi successivi alla nomina del medesimo o alla cessazione dell'incapacità; 2) in tempo di guerra, contro i militari in servizio e gli appartenenti alle forze armate dello Stato e contro coloro che si trovano per ragioni di servizio al seguito delle forze stesse, per il tempo indicato dalle disposizioni delle leggi di guerra. — _art. 2942 c.c._ (ancora letterale trovata nel testo vigente)
-- L'interruzione si verifica anche se il giudice adito è incompetente. La prescrizione è inoltre interrotta da ogni altro atto che valga a costituire in mora il debitore e dall'atto notificato con il quale una parte, in presenza di compromesso o clausola compromissoria, dichiara la propria intenzione di promuovere il procedimento arbitrale, propone la domanda e procede, per quanto le spetta, alla nomina degli arbitri . — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
@@ -51,7 +50,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 21298/2026, Corte di Cassazione — civile, sez. 1, n. 8580/2026, Corte di Cassazione — civile, sez. 3, n. 34788/2025, Corte costituzionale, n. 72/1964, Corte di Cassazione — civile, sez. 3, n. 9799/2026, Corte di Cassazione — civile, sez. 1, n. 2817/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -69,8 +68,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 199 c.p.c. (Processo verbale di conciliazione) — testo vigente, aggiornamento archivio n.d., versione `914eaac060973983` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art199
 - art. 200 c.p.c. (Mancata conciliazione) — testo vigente, aggiornamento archivio n.d., versione `baf0091e7d1a50ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art200
 - art. 201 c.p.c. (Consulente tecnico di parte) — testo vigente, aggiornamento archivio n.d., versione `5c45663feb6426ee` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art201
-- art. 2942 c.c. (Sospensione per la condizione del titolare) — testo vigente, aggiornamento archivio n.d., versione `09d95478c4c03f24` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2942
-- art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
 - Corte di Cassazione — civile, sez. L, n. 26987/2026 (testo integrale) — versione `833251be29b4833e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L26987O&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -83,3 +80,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:31 · titolo o materia cambiati («Nomina e delle indagini del consulente tecnico» → «Nomina e indagini del consulente tecnico»); ID invariato
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|117/1979, pronuncia:Corte costituzionale|243/2014, pronuncia:Corte costituzionale|72/1964, pronuncia:Corte di Cassazione — civile|26987/2026, pronuncia:Corte di Cassazione — civile|2817/2026, pronuncia:Corte di Cassazione — civile|8580/2026
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26987/2026
+- r10 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2942, norma:cc:2943

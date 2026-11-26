@@ -1,7 +1,7 @@
 # Falsità (c.c., artt. 2621-2625)
 
-- ID: `ist-cc-falsita` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-falsita` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2621 c.c., art. 2621-bis c.c., art. 2621-ter c.c., art. 2622 c.c..
 
@@ -21,7 +21,7 @@
 - Salvo che costituiscano più grave reato, si applica la stessa pena di cui al comma precedente quando i fatti di cui all'articolo 2621 riguardano società che non superano i limiti indicati dal secondo comma dell'articolo 1 del regio decreto 16 marzo 1942, n. — _art. 2621-bis c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Le impugnazioni di cui all'articolo 206 si propongono con ricorso entro il termine perentorio di trenta giorni dalla comunicazione di cui all'articolo 205 ovvero, nel caso di revocazione, dalla scoperta della falsità, del dolo, dell'errore o del documento di cui all'articolo 206, comma 5. — _art. 207 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Ogni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole. — _art. 185 c.p._ (ancora letterale trovata nel testo vigente)
@@ -48,7 +48,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 18 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 39361/2026, Corte di Cassazione — penale, sez. 3, n. 37331/2026, Corte costituzionale, n. 45/2015, Corte costituzionale, n. 196/2007, Corte costituzionale, n. 70/2006, Corte di Cassazione — penale, sez. 3, n. 36334/2024.
 
 ## Fonti con versione
@@ -58,7 +58,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 2622 c.c. (False comunicazioni sociali delle società quotate) — testo vigente, aggiornamento archivio n.d., versione `186226c1a53eb654` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2622
 - art. 2623 c.c. () — testo vigente, aggiornamento archivio n.d., versione `0ed269b2b96321aa` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2623
 - art. 2625 c.c. (Impedito controllo) — testo vigente, aggiornamento archivio n.d., versione `f0364e6fac167986` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2625
-- art. 207 d.lgs. 14/2019 (CCII) (Procedimento) — testo vigente, aggiornamento archivio 21/11/2026, versione `df8642da19615077` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art207
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
@@ -71,3 +70,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Falsità» → «Falsità (c.c., artt. 2621-2625)»); ID invariato
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|70/2006, pronuncia:Corte di Cassazione — penale|17833/2022, pronuncia:Corte di Cassazione — penale|32898/2026, pronuncia:Corte di Cassazione — penale|33942/2026, pronuncia:Corte di Cassazione — penale|36334/2024
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|37331/2026
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:207

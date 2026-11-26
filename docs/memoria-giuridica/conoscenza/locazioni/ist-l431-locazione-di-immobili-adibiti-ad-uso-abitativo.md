@@ -1,7 +1,7 @@
 # Locazione di immobili adibiti ad uso abitativo
 
-- ID: `ist-l431-locazione-di-immobili-adibiti-ad-uso-abitativo` · materia: locazioni · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-l431-locazione-di-immobili-adibiti-ad-uso-abitativo` · materia: locazioni · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 l. 431/1998, art. 2 l. 431/1998, art. 3 l. 431/1998.
 
@@ -37,8 +37,7 @@
 - Qualora il locatore abbia riacquistato la disponibilità dell'alloggio a seguito di illegittimo esercizio della facoltà di disdetta ai sensi del presente articolo, il locatore stesso è tenuto a corrispondere un risarcimento al conduttore da determinare in misura non inferiore a trentasei mensilità dell'ultimo canone di locazione percepito. — _art. 3 l. 431/1998_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per le cause relative a diritti reali su beni immobili, per le cause in materia di locazione e comodato di immobili e di affitto di aziende, nonché per le cause relative ad apposizione di termini ed osservanza delle distanze stabilite dalla legge, dai regolamenti o dagli usi riguardo al piantamento degli alberi e delle siepi, è competente il giudice del luogo dove è posto l'immobile o l'azienda. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Quando l'amministrazione è convenuta, tale distretto si determina con riguardo al giudice del luogo in cui è sorta o deve eseguirsi l'obbligazione o in cui si trova la cosa mobile o immobile oggetto della domanda. — _art. 25 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -57,15 +56,13 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 9749/2026, Corte costituzionale, n. 186/2025, Corte costituzionale, n. 87/2017, Corte di Cassazione — civile, sez. 3, n. 29674/2026, Corte di Cassazione — civile, sez. 3, n. 28961/2026, Corte di Cassazione — civile, sez. 3, n. 26029/2026.
 
 ## Fonti con versione
 - art. 1 l. 431/1998 (Ambito di applicazione) — testo vigente, aggiornamento archivio n.d., versione `ba0c3f7ca5647850` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art1
 - art. 2 l. 431/1998 (Modalità di stipula e di rinnovo dei contratti di locazione) — testo vigente, aggiornamento archivio n.d., versione `aefccdf5f933a88d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art2
 - art. 3 l. 431/1998 (Disdetta del contratto da parte del locatore e recesso del conduttore) — testo vigente, aggiornamento archivio n.d., versione `388fb1babc9cbc46` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art3
-- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
-- art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -75,3 +72,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:21, norma:cpc:25, norma:cpc:447bis
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|166/2018, pronuncia:Corte costituzionale|186/2025, pronuncia:Corte costituzionale|87/2017, pronuncia:Corte di Cassazione — civile|26029/2026, pronuncia:Corte di Cassazione — civile|29674/2026, pronuncia:Corte di Cassazione — civile|9749/2026
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:21, norma:cpc:25

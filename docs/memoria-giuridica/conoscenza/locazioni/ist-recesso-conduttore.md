@@ -1,6 +1,6 @@
 # Recesso del conduttore per gravi motivi
 
-- ID: `ist-recesso-conduttore` · materia: locazioni · revisione 10 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-recesso-conduttore` · materia: locazioni · revisione 11 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 2 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** comunicazione di recesso con preavviso di sei mesi (per gravi motivi o se previsto dal contratto).
@@ -67,3 +67,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r8 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:447bis
 - r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10800/2026, pronuncia:Corte di Cassazione — civile|2282/2026, pronuncia:Corte di Cassazione — civile|25448/2026, pronuncia:Corte di Cassazione — civile|25718/2026, pronuncia:Corte di Cassazione — civile|25727/2026
 - r10 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

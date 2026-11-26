@@ -1,6 +1,6 @@
 # Rapporti con i terzi
 
-- ID: `ist-cc-rapporti-con-i-terzi` · materia: società e impresa · revisione 6 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-rapporti-con-i-terzi` · materia: società e impresa · revisione 7 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2266 c.c., art. 2267 c.c., art. 2268 c.c., art. 2269 c.c..
@@ -66,3 +66,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10620/2026, pronuncia:Corte di Cassazione — civile|1762/2026, pronuncia:Corte di Cassazione — civile|20674/2026, pronuncia:Corte di Cassazione — civile|27342/2026, pronuncia:Corte di Cassazione — civile|27889/2026, pronuncia:Corte di Cassazione — civile|5052/2025
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

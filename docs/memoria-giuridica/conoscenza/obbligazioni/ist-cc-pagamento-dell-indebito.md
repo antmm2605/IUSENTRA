@@ -1,6 +1,6 @@
 # Pagamento dell'indebito
 
-- ID: `ist-cc-pagamento-dell-indebito` · materia: obbligazioni · revisione 8 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-pagamento-dell-indebito` · materia: obbligazioni · revisione 9 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2033 c.c., art. 2034 c.c., art. 2035 c.c., art. 2036 c.c..
@@ -73,3 +73,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|141/2019, pronuncia:Corte di Cassazione — civile|25533/2026, pronuncia:Corte di Cassazione — civile|25690/2026, pronuncia:Corte di Cassazione — civile|29413/2026, pronuncia:Corte di Cassazione — civile|29666/2026, pronuncia:Corte di Cassazione — penale|38923/2026
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

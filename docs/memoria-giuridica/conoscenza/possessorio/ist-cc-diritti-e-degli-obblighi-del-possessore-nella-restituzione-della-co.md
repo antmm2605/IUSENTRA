@@ -1,7 +1,7 @@
 # Diritti e obblighi del possessore nella restituzione della cosa
 
-- ID: `ist-cc-diritti-e-degli-obblighi-del-possessore-nella-restituzione-della-co` · materia: possessorio · revisione 8 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-diritti-e-degli-obblighi-del-possessore-nella-restituzione-della-co` · materia: possessorio · revisione 9 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1148 c.c., art. 1149 c.c., art. 1150 c.c., art. 1151 c.c..
 
@@ -18,8 +18,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- L'impresa di assicurazione è tenuta a provvedere all'adempimento del predetto obbligo entro novanta giorni dalla ricezione di tale documentazione. — _art. 148 d.lgs. 209/2005_ (ancora letterale trovata nel testo vigente)
-- L'esperto, verificati la propria indipendenza e il possesso delle competenze e della disponibilità di tempo necessarie per lo svolgimento dell'incarico, entro due giorni lavorativi dalla ricezione della nomina, comunica all'imprenditore l'accettazione e contestualmente inserisce nella piattaforma la dichiarazione di accettazione e una dichiarazione resa ai sensi dell' articolo 47 del decreto del Presidente della Repubblica n. 445 del 2000 , sul possesso dei requisiti di indipendenza di cui all'articolo 16, comma. — _art. 17 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Egli, fino alla restituzione della cosa, risponde verso il rivendicante dei frutti percepiti dopo la domanda giudiziale e di quelli che avrebbe potuto percepire dopo tale data, usando la diligenza di un buon padre di famiglia. — _art. 1148 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -29,8 +28,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - L'indennità si deve corrispondere nella misura dell'aumento di valore conseguito dalla cosa per effetto dei miglioramenti, se il possessore è di buona fede, se il possessore è di mala fede, nella minor somma tra l'importo della spesa e l'aumento di valore. — _art. 1150 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per le cause relative a diritti di obbligazione è anche competente il giudice del luogo in cui è sorta o deve eseguirsi l'obbligazione dedotta in giudizio. — _art. 20 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Qualora l'immobile sia compreso in più circoscrizioni giudiziarie, è competente il giudice della circoscrizione nella quale è compresa la parte soggetta a maggior tributo verso lo Stato; quando non è sottoposto a tributo, è competente ogni giudice nella cui circoscrizione si trova una parte dell'immobile. 90 Per le azioni possessorie e per la denuncia di nuova opera e di danno temuto è competente il giudice del luogo nel quale è avvenuto il fatto denunciato. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -49,7 +47,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 18605/2026, Corte di Cassazione — civile, sez. 1, n. 16982/2026, Corte di Cassazione — civile, sez. 1, n. 5495/2022, Corte di Cassazione — civile, sez. 2, n. 29164/2026, Corte di Cassazione — civile, sez. 2, n. 27606/2026, Corte di Cassazione — civile, sez. 2, n. 26044/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -59,10 +57,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 1150 c.c. (Riparazioni, miglioramenti e addizioni) — testo vigente, aggiornamento archivio n.d., versione `1c3d0efd79486566` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1150
 - art. 1151 c.c. (Pagamento delle indennità) — testo vigente, aggiornamento archivio n.d., versione `8b565947980bf75b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1151
 - art. 1152 c.c. (Ritenzione a favore del possessore di buona fede) — testo vigente, aggiornamento archivio n.d., versione `e29d99eab410552f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1152
-- art. 148 d.lgs. 209/2005 (Procedura di risarcimento) — testo vigente, aggiornamento archivio 11/11/2026, versione `c72de03ee03be23a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-07;209~art148
-- art. 17 d.lgs. 14/2019 (CCII) (Accesso alla composizione negoziata) — testo vigente, aggiornamento archivio 21/11/2026, versione `629a3f42865a3e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art17
-- art. 20 c.p.c. (Foro facoltativo per le cause relative a diritti di obbligazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `a85515452e1b2416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art20
-- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -73,3 +67,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Diritti e degli obblighi del possessore nella restituzione della cosa» → «Diritti e obblighi del possessore nella restituzione della cosa»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|184/1986, pronuncia:Corte di Cassazione — civile|16982/2026, pronuncia:Corte di Cassazione — civile|27606/2026, pronuncia:Corte di Cassazione — civile|29164/2026
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:17, norma:cpc:20, norma:cpc:21, norma:dlgs209:148

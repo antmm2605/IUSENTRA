@@ -1,7 +1,7 @@
 # Scritture contabili
 
-- ID: `ist-cc-scritture-contabili` · materia: società e impresa · revisione 6 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-scritture-contabili` · materia: società e impresa · revisione 7 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2214 c.c., art. 2215 c.c., art. 2215-bis c.c., art. 2216 c.c..
 
@@ -29,7 +29,7 @@
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Sono nulle le clausole di deroga alla competenza. Il giudice può disporre d'ufficio, in qualsiasi momento, l'ispezione della cosa e l'ammissione di ogni mezzo, di prova, ad eccezione del giuramento decisorio, nonché la richiesta di informazioni, sia scritte che orali, alle associazioni di categoria indicate dalle parti. — _art. 447-bis c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - L'inventario si chiude con il bilancio e con il conto dei profitti e delle perdite, il quale deve dimostrare con evidenza e verità gli utili conseguiti o le perdite subite. — _art. 2217 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -49,7 +49,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
 - 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 28340/2026, Corte di Cassazione — penale, sez. 5, n. 38163/2026, Corte di Cassazione — penale, sez. 5, n. 37969/2026, Corte costituzionale, n. 202/2011, Corte di Cassazione — civile, sez. 5, n. 8722/2026, Corte di Cassazione — civile, sez. 1, n. 10690/2025.
 
 ## Fonti con versione
@@ -61,7 +61,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2218 c.c. (Bollatura facoltativa) — testo vigente, aggiornamento archivio n.d., versione `34b6d61facc8f0a7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2218
 - art. 2219 c.c. (Tenuta della contabilità) — testo vigente, aggiornamento archivio n.d., versione `1e116f68438610c5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2219
 - art. 2220 c.c. (Conservazione delle scritture contabili) — testo vigente, aggiornamento archivio n.d., versione `3e6fe813bab7d51a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2220
-- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
 - Corte di Cassazione — penale, sez. 5, n. 18356/2025 (testo integrale) — versione `0545dfa3e1955993` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025518356S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 21625/2023 (testo integrale) — versione `c685c6d410364393` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2023521625S&rows=1&wt=json
 
@@ -72,3 +71,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:447bis, norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|129/1987, pronuncia:Corte di Cassazione — civile|10690/2025, pronuncia:Corte di Cassazione — civile|5240/2024, pronuncia:Corte di Cassazione — civile|8722/2026, pronuncia:Corte di Cassazione — penale|34241/2024, pronuncia:Corte di Cassazione — penale|38163/2026
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|18356/2025
+- r7 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:447bis

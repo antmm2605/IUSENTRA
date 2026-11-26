@@ -1,7 +1,7 @@
 # Testamenti ordinari
 
-- ID: `ist-cc-testamenti-ordinari` · materia: successioni · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-testamenti-ordinari` · materia: successioni · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 601 c.c., art. 602 c.c., art. 603 c.c., art. 604 c.c..
 
@@ -32,8 +32,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Della restituzione del testamento si prende nota in margine o in calce all'atto di consegna o di deposito. — _art. 608 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- È competente il giudice del luogo dell'aperta successione per le cause: 1) relative a petizione o divisione di eredità e per qualunque altra tra coeredi fino alla divisione; 2) relative alla rescissione della divisione e alla garanzia delle quote, purché proposte entro un biennio dalla divisione; 3) relative a crediti verso il defunto o legati dovuti dall'erede, purché proposte prima della divisione e in ogni caso entro un biennio dall'apertura della successione; 4) contro l'esecutore testamentario, purché proposte entro i termini indicati nel numero precedente. — _art. 22 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Per le cause nelle quali è parte un'amministrazione dello Stato è competente, a norma delle leggi speciali sulla rappresentanza e difesa dello Stato in giudizio e nei casi ivi previsti, il giudice del luogo dove ha sede l'ufficio dell'avvocatura dello Stato, nel cui distretto si trova il giudice che sarebbe competente secondo le norme ordinarie. — _art. 25 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - La prova della non verità della data è ammessa soltanto quando si tratta di giudicare della capacità del testatore, della priorità di data tra più testamenti o di altra questione da decidersi in base al tempo del testamento. — _art. 602 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -52,7 +51,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 20524/2026, Corte di Cassazione — civile, sez. 2, n. 12981/2026, Corte di Cassazione — civile, sez. 2, n. 12793/2026, Corte di Cassazione — civile, sez. 2, n. 9763/2025, Corte di Cassazione — civile, sez. 2, n. 27585/2024, Corte di Cassazione — civile, sez. 2, n. 1431/2024.
 
 ## Fonti con versione
@@ -64,8 +63,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 606 c.c. (Nullità del testamento per difetto di forma) — testo vigente, aggiornamento archivio n.d., versione `b5ca821894e7e117` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art606
 - art. 607 c.c. (Validità del testamento segreto come olografo) — testo vigente, aggiornamento archivio n.d., versione `bb6124fad48582f3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art607
 - art. 608 c.c. (Ritiro di testamento segreto od olografo) — testo vigente, aggiornamento archivio n.d., versione `aae8f744215e023d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art608
-- art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
-- art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -75,3 +72,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:22, norma:cpc:25, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12981/2026, pronuncia:Corte di Cassazione — civile|1431/2024, pronuncia:Corte di Cassazione — civile|24375/2025, pronuncia:Corte di Cassazione — civile|9319/2025, pronuncia:Corte di Cassazione — civile|9763/2025, pronuncia:Corte di Cassazione — penale|38220/2022
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:22, norma:cpc:25

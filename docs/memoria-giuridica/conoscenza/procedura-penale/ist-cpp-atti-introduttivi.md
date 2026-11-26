@@ -1,7 +1,7 @@
 # Atti introduttivi
 
-- ID: `ist-cpp-atti-introduttivi` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-atti-introduttivi` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 484 c.p.p., art. 489 c.p.p., art. 490 c.p.p., art. 491 c.p.p..
 
@@ -24,8 +24,7 @@
 - L'ausiliario riproduce integralmente le dichiarazioni rese a norma del comma 1, salvo che il giudice disponga che il verbale sia redatto in forma riassuntiva. — _art. 494 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Se la notificazione dell'atto introduttivo del giudizio non è stata preceduta dalla richiesta prevista dal comma 2, il convenuto può effettuare la comunicazione entro i tre mesi successivi. — _art. 116 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
-- Nel caso di pendenza di un procedimento per la apertura della liquidazione giudiziale introdotto da un soggetto diverso dal debitore, la domanda di accesso a uno strumento di regolazione della crisi e dell'insolvenza è proposta, con ricorso ai sensi dell'articolo 37, comma 1 e nel rispetto degli obblighi di cui all'articolo 39, nel medesimo procedimento, a pena di decadenza, entro la prima udienza fissata ai sensi dell'articolo 41 e se entro il medesimo termine è proposta separatamente è riunita, anche d'ufficio, al procedimento pendente. — _art. 40 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Esaurita l'esposizione introduttiva, il presidente informa l'imputato che egli ha facoltà di rendere in ogni stato del dibattimento le dichiarazioni che ritiene opportune, purché esse si riferiscano all'oggetto dell'imputazione e non intralcino l'istruzione dibattimentale. — _art. 494 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -57,7 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
 - 23 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 14878/2026, Corte costituzionale, n. 262/2009, Corte di Cassazione — penale, sez. 3, n. 20900/2025, Corte costituzionale, n. 31/2017, Corte costituzionale, n. 773/1988, Corte costituzionale, n. 39/1982.
 
 ## Fonti con versione
@@ -69,8 +68,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 493 c.p.p. (Richieste di prova) — testo vigente, aggiornamento archivio n.d., versione `5e36d7cbc4636e05` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art493
 - art. 494 c.p.p. (Dichiarazioni spontanee dell'imputato) — testo vigente, aggiornamento archivio n.d., versione `928950acb88a26cf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art494
 - art. 495 c.p.p. (Provvedimenti del giudice in ordine alla prova) — testo vigente, aggiornamento archivio n.d., versione `6fb8e960d9f1d3eb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art495
-- art. 116 d.lgs. 206/2005 (codice del consumo) (Responsabilità del fornitore) — testo vigente, aggiornamento archivio n.d., versione `477dac6544264057` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art116
-- art. 40 d.lgs. 14/2019 (CCII) (Domanda di accesso agli strumenti di regolazione della crisi e dell'insolvenza e alla liquidazione giudiziale) — testo vigente, aggiornamento archivio 21/11/2026, versione `52527e09ace4cb33` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art40
 - Corte di Cassazione — penale, sez. 2, n. 37819/2026 (testo integrale) — versione `5ddaaddfcdd10772` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026237819S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 1, n. 31493/2026 (testo integrale) — versione `4c583c9aef915727` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026131493S&rows=1&wt=json
 
@@ -82,3 +79,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:40, norma:dlgs206:116, norma:cpp:173, norma:cpp:4
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|262/2009, pronuncia:Corte costituzionale|361/1998, pronuncia:Corte costituzionale|39/1982, pronuncia:Corte di Cassazione — penale|20900/2025, pronuncia:Corte di Cassazione — penale|38062/2026, pronuncia:Corte di Cassazione — penale|38211/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|31493/2026, pronuncia:Corte di Cassazione — penale|37819/2026
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:40, norma:dlgs206:116

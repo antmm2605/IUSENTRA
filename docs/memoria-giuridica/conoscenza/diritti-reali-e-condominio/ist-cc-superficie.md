@@ -1,6 +1,6 @@
 # Superficie (c.c., artt. 952-956)
 
-- ID: `ist-cc-superficie` · materia: diritti reali e condominio · revisione 7 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-superficie` · materia: diritti reali e condominio · revisione 8 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 952 c.c., art. 953 c.c., art. 954 c.c., art. 955 c.c..
@@ -66,3 +66,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Superficie» → «Superficie (c.c., artt. 952-956)»); ID invariato
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12991/2026, pronuncia:Corte di Cassazione — civile|13322/2026, pronuncia:Corte di Cassazione — civile|25213/2026, pronuncia:Corte di Cassazione — civile|25541/2026, pronuncia:Corte di Cassazione — civile|26655/2026, pronuncia:Corte di Cassazione — civile|26660/2026
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

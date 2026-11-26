@@ -1,7 +1,7 @@
 # Rapporto di lavoro
 
-- ID: `ist-dlgs165-rapporto-di-lavoro` · materia: pubblico impiego · revisione 8 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 25 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs165-rapporto-di-lavoro` · materia: pubblico impiego · revisione 9 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 51 d.lgs. 165/2001, art. 52 d.lgs. 165/2001, art. 53 d.lgs. 165/2001, art. 54 d.lgs. 165/2001.
 
@@ -41,8 +41,7 @@
 - I contratti conclusi e gli incarichi conferiti in violazione di quanto previsto dal presente comma sono nulli ed è fatto divieto ai soggetti privati che li hanno conclusi o conferiti di contrattare con le pubbliche amministrazioni per i successivi tre anni con obbligo di restituzione dei compensi eventualmente percepiti e accertati ad essi riferiti. — _art. 53 d.lgs. 165/2001_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Le controversie previste dall'articolo 409 sono in primo grado di competenza del tribunale in funzione di giudice del lavoro. 90 Competente per territorio è il giudice nella cui circoscrizione è sorto il rapporto ovvero si trova l'azienda o una sua dipendenza alla quale è addetto il lavoratore o presso la quale egli prestava la sua opera al momento della fine del rapporto. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -71,7 +70,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 39 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 25716/2026, Corte costituzionale, n. 144/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 8079/2025, Corte di Cassazione — civile, sez. L, n. 29623/2026, Corte di Cassazione — civile, sez. L, n. 29099/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6901/2026.
 
 ## Fonti con versione
@@ -89,8 +88,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 55-octies d.lgs. 165/2001 (Permanente inidoneità psicofisica) — testo vigente, aggiornamento archivio 21/11/2026, versione `f7d11e905c797446` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art55octies
 - art. 55-novies d.lgs. 165/2001 (Identificazione del personale a contatto con il pubblico) — testo vigente, aggiornamento archivio 21/11/2026, versione `5923ba82caf356d0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art55novies
 - art. 57 d.lgs. 165/2001 (Art.61 del d.lgs n.29 del 1993, come sostituito dall'art.29 del d.lgs n.546 del 1993, successivamente modificato prima dall'art.43, comma 8 del d.lgs n.80 del 1998 e poi dall'art.l7 del d.lgs n.387 del 1998) — testo vigente, aggiornamento archivio 21/11/2026, versione `35b7c9ad011b3f30` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art57
-- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
-- art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
 - Corte di Cassazione — civile, sez. L, n. 28818/2026 (testo integrale) — versione `2e0b4fcc45b066af` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28818S&rows=1&wt=json
 - CdS GIURISDIZIONALE - ROMA, sentenza n. 3385/2025 (testo integrale) — versione `ae3ec9ad385ece50` — https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202403435&nomeFile=202503385_11.html&subDir=Provvedimenti
 - Corte costituzionale, n. 22/2024 (testo integrale) — versione `cc1:a8c9a89d16c9` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/22
@@ -110,3 +107,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202503385/2025, pronuncia:Corte di Cassazione — civile|23816/2026, pronuncia:Corte costituzionale|108/2016, pronuncia:Corte costituzionale|133/2023, pronuncia:Corte costituzionale|71/2021, pronuncia:Corte di Cassazione — civile|25716/2026, pronuncia:Corte di Cassazione — civile|28818/2026, pronuncia:Corte di Cassazione — civile|29623/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|22/2024, pronuncia:Corte di Cassazione — civile|28818/2026, pronuncia:Corte di Cassazione — civile|23816/2026
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:409, norma:cpc:413

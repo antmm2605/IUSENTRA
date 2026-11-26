@@ -1,6 +1,6 @@
 # Perizia (c.p.p., artt. 220-233)
 
-- ID: `ist-cpp-perizia` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cpp-perizia` · materia: procedura penale · revisione 10 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 220 c.p.p., art. 221 c.p.p., art. 222 c.p.p., art. 223 c.p.p..
@@ -95,3 +95,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|260/1986, pronuncia:Corte costituzionale|122/1971, pronuncia:Corte costituzionale|33/1999, pronuncia:Corte di Cassazione — penale|33612/2026, pronuncia:Corte di Cassazione — penale|36100/2026, pronuncia:Corte di Cassazione — penale|37149/2025
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|122/1971, pronuncia:Corte costituzionale|190/1974, pronuncia:Corte costituzionale|33/1999, pronuncia:Corte di Cassazione — penale|663/2026, pronuncia:Corte costituzionale|260/1986, pronuncia:Corte di Cassazione — penale|312/2026, pronuncia:Corte di Cassazione — penale|35628/2026
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

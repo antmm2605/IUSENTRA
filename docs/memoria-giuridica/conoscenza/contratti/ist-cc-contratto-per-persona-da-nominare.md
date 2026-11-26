@@ -1,6 +1,6 @@
 # Contratto per persona da nominare
 
-- ID: `ist-cc-contratto-per-persona-da-nominare` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-contratto-per-persona-da-nominare` · materia: contratti · revisione 9 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1401 c.c., art. 1402 c.c., art. 1403 c.c., art. 1404 c.c..
@@ -67,3 +67,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cc:1218, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|204/2019, pronuncia:Corte di Cassazione — civile|17508/2026, pronuncia:Corte di Cassazione — civile|236/2025, pronuncia:Corte di Cassazione — civile|24073/2026, pronuncia:Corte di Cassazione — civile|24077/2026, pronuncia:Corte di Cassazione — civile|29412/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10171/2026
+- r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

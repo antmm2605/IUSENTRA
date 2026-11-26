@@ -1,6 +1,6 @@
 # Atto di precetto
 
-- ID: `ist-precetto` · materia: esecuzione · revisione 13 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-precetto` · materia: esecuzione · revisione 14 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 480 c.p.c., art. 481 c.p.c., art. 479 c.p.c., art. 474 c.p.c..
@@ -77,3 +77,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r11 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:615
 - r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|200/1996, pronuncia:Corte costituzionale|36/1988, pronuncia:Corte costituzionale|62/1985, pronuncia:Corte di Cassazione — civile|24518/2026, pronuncia:Corte di Cassazione — civile|27670/2026, pronuncia:Corte di Cassazione — civile|27788/2026
 - r13 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

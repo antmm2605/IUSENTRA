@@ -1,7 +1,7 @@
 # Procedure di composizione delle crisi da sovraindebitamento: disposizioni di carattere generale
 
-- ID: `ist-ccii-procedure-di-composizione-delle-crisi-da-sovraindebitamento-dispo` · materia: crisi d'impresa e sovraindebitamento · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-ccii-procedure-di-composizione-delle-crisi-da-sovraindebitamento-dispo` · materia: crisi d'impresa e sovraindebitamento · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 65 d.lgs. 14/2019 (CCII), art. 66 d.lgs. 14/2019 (CCII).
 
@@ -20,8 +20,7 @@
 - Quando uno dei debitori non è un consumatore, non si applicano le disposizioni della sezione II del presente capo, ad eccezione dell'articolo 67, comma. — _art. 66 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- L'interruzione si verifica anche se il giudice adito è incompetente. La prescrizione è inoltre interrotta da ogni altro atto che valga a costituire in mora il debitore e dall'atto notificato con il quale una parte, in presenza di compromesso o clausola compromissoria, dichiara la propria intenzione di promuovere il procedimento arbitrale, propone la domanda e procede, per quanto le spetta, alla nomina degli arbitri . — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
-- Se non ravvisa concrete prospettive di risanamento, all'esito della convocazione o in un momento successivo, l'esperto ne dà notizia all'imprenditore e al segretario generale della camera di commercio che dispone l'archiviazione dell'istanza di composizione negoziata entro i successivi cinque giorni lavorativi. — _art. 17 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - I debitori di cui all'articolo 2, comma 1, lettera c) possono proporre soluzioni della crisi da sovraindebitamento secondo le norme del presente capo o del titolo V, capo IX. — _art. 65 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -50,14 +49,12 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- Sezioni senza fonte: Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
 - 1 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 21731/2025.
 
 ## Fonti con versione
 - art. 65 d.lgs. 14/2019 (CCII) (Ambito di applicazione delle procedure di composizione delle crisi da sovraindebitamento) — testo vigente, aggiornamento archivio 21/11/2026, versione `902eed830190e6e3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art65
 - art. 66 d.lgs. 14/2019 (CCII) (Procedure familiari) — testo vigente, aggiornamento archivio 21/11/2026, versione `b84713c8dcf08550` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art66
-- art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
-- art. 17 d.lgs. 14/2019 (CCII) (Accesso alla composizione negoziata) — testo vigente, aggiornamento archivio 21/11/2026, versione `629a3f42865a3e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art17
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -67,3 +64,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2943, norma:ccii:17, norma:ccii:51
 - r6 · 25/11/2026 13:40 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2943, norma:ccii:17

@@ -1,7 +1,7 @@
 # Azione di responsabilità contro gli amministratori
 
-- ID: `ist-responsabilita-amministratori` · materia: società e impresa · revisione 12 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-responsabilita-amministratori` · materia: società e impresa · revisione 13 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** azione sociale di responsabilità (delibera assembleare o, nella s.r.l., anche del singolo socio); azione dei creditori sociali.
 
@@ -28,8 +28,7 @@
 - Nella s.r.l. gli amministratori sono solidalmente responsabili verso la società e l'azione può essere promossa anche da ciascun socio. — _art. 2476 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- È competente il giudice del luogo dell'aperta successione per le cause: 1) relative a petizione o divisione di eredità e per qualunque altra tra coeredi fino alla divisione; 2) relative alla rescissione della divisione e alla garanzia delle quote, purché proposte entro un biennio dalla divisione; 3) relative a crediti verso il defunto o legati dovuti dall'erede, purché proposte prima della divisione e in ogni caso entro un biennio dall'apertura della successione; 4) contro l'esecutore testamentario, purché proposte entro i termini indicati nel numero precedente. — _art. 22 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -53,15 +52,13 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Regola di Lex «soc_responsabilita_amministratori»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 7 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 27937/2026, Corte di Cassazione — penale, sez. 5, n. 35590/2026, Corte di Cassazione — civile, sez. 1, n. 28117/2026, Corte di Cassazione — penale, sez. 5, n. 35590/2026, Corte costituzionale, n. 69/2003, Corte di Cassazione — civile, sez. 1, n. 28117/2026.
 
 ## Fonti con versione
 - art. 2393 c.c. (Azione sociale di responsabilità) — testo vigente, aggiornamento archivio n.d., versione `d3e28787f3bd994a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2393
 - art. 2394 c.c. (Responsabilità verso i creditori sociali) — testo vigente, aggiornamento archivio n.d., versione `c220991743149b18` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2394
 - art. 2476 c.c. (Responsabilità degli amministratori e controllo dei soci) — testo vigente, aggiornamento archivio n.d., versione `ac86fb9f8dbb3711` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2476
-- art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
-- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - art. 2697 c.c. (Onere della prova) — testo vigente, aggiornamento archivio 29/04/2026, versione `96cac2d7c8ce98b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2697
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
@@ -80,3 +77,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r10 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:22, norma:cpc:409, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|27937/2026
 - r11 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|481/2005, pronuncia:Corte di Cassazione — civile|28117/2026, pronuncia:Corte di Cassazione — penale|35590/2026
 - r12 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:22, norma:cpc:409

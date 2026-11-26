@@ -1,6 +1,6 @@
 # Vendita con incanto
 
-- ID: `ist-cpc-vendita-con-incanto` · materia: esecuzione · revisione 8 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cpc-vendita-con-incanto` · materia: esecuzione · revisione 9 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 576 c.p.c., art. 577 c.p.c., art. 578 c.p.c., art. 579 c.p.c..
@@ -86,3 +86,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:615
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|1466/2026, pronuncia:Corte di Cassazione — civile|21982/2026, pronuncia:Corte di Cassazione — civile|24678/2026, pronuncia:Corte di Cassazione — civile|30159/2023, pronuncia:Corte di Cassazione — civile|32808/2025, pronuncia:Corte di Cassazione — penale|30016/2024
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Reati commessi da persone diverse dall'imprenditore in liquidazione giudiziale
 
-- ID: `ist-ccii-reati-commessi-da-persone-diverse-dall-imprenditore-in-liquidazio` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-ccii-reati-commessi-da-persone-diverse-dall-imprenditore-in-liquidazio` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 329 d.lgs. 14/2019 (CCII), art. 330 d.lgs. 14/2019 (CCII), art. 331 d.lgs. 14/2019 (CCII), art. 332 d.lgs. 14/2019 (CCII).
 
@@ -22,8 +22,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- La prescrizione è interrotta dalla notificazione dell'atto con il quale si inizia un giudizio, sia questo di cognizione ovvero conservativo o esecutivo. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
-- Se l'interruzione è avvenuta mediante uno degli atti indicati dai primi due commi dell'art. 2943, la prescrizione non corre fino al momento in cui passa in giudicato la sentenza che definisce il giudizio. — _art. 2945 c.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Indebita restituzione dei conferimenti. — _art. 329 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -32,8 +31,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Il risarcimento del danno ai creditori prima del giudizio estingue il reato. — _art. 329 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per le cause relative a diritti di obbligazione è anche competente il giudice del luogo in cui è sorta o deve eseguirsi l'obbligazione dedotta in giudizio. — _art. 20 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Qualora l'immobile sia compreso in più circoscrizioni giudiziarie, è competente il giudice della circoscrizione nella quale è compresa la parte soggetta a maggior tributo verso lo Stato; quando non è sottoposto a tributo, è competente ogni giudice nella cui circoscrizione si trova una parte dell'immobile. 90 Per le azioni possessorie e per la denuncia di nuova opera e di danno temuto è competente il giudice del luogo nel quale è avvenuto il fatto denunciato. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -52,7 +50,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 3 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 27406/2026, Corte di Cassazione — penale, sez. 5, n. 39782/2025, Corte di Cassazione — penale, sez. 5, n. 24692/2025.
 
 ## Fonti con versione
@@ -68,10 +66,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 338 d.lgs. 14/2019 (CCII) (Domande di ammissione di crediti simulati o distrazioni senza concorso con l'imprenditore in liquidazione giudiziale) — testo vigente, aggiornamento archivio 21/11/2026, versione `70cd84d8bdd2cce7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art338
 - art. 339 d.lgs. 14/2019 (CCII) (Mercato di voto) — testo vigente, aggiornamento archivio 21/11/2026, versione `061a7dc5957ed501` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art339
 - art. 340 d.lgs. 14/2019 (CCII) (Esercizio abusivo di attività commerciale) — testo vigente, aggiornamento archivio 21/11/2026, versione `4afa7f625f1b0291` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art340
-- art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
-- art. 2945 c.c. (Effetti e durata dell'interruzione) — testo vigente, aggiornamento archivio n.d., versione `811094f229a8917e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2945
-- art. 20 c.p.c. (Foro facoltativo per le cause relative a diritti di obbligazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `a85515452e1b2416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art20
-- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -81,3 +75,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2943, norma:cc:2945, norma:cpc:20, norma:cpc:21, norma:cp:124, norma:cp:157, norma:cpp:4, norma:cpp:6
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — penale|24692/2025
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2943, norma:cc:2945, norma:cpc:20, norma:cpc:21

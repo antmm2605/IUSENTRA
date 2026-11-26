@@ -1,7 +1,7 @@
 # Parere legale scritto
 
-- ID: `ist-parere` · materia: stragiudiziale · revisione 9 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-parere` · materia: stragiudiziale · revisione 10 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 1 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** parere scritto: quesito, fatti, norme e giurisprudenza, soluzione, rischi e alternative.
 
@@ -25,8 +25,7 @@
 - La consulenza legale e l'assistenza stragiudiziale connesse all'attività giurisdizionale, svolte in modo continuativo e organizzato, sono di competenza degli avvocati. — _art. 2 l. 247/2012_ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Sono nulle le clausole di deroga alla competenza. Il giudice può disporre d'ufficio, in qualsiasi momento, l'ispezione della cosa e l'ammissione di ogni mezzo, di prova, ad eccezione del giuramento decisorio, nonché la richiesta di informazioni, sia scritte che orali, alle associazioni di categoria indicate dalle parti. — _art. 447-bis c.p.c._ (ancora letterale trovata nel testo vigente)
-- Sono in ogni caso esclusi i procedimenti di scioglimento della comunione legale, quelli volti alla dichiarazione di adottabilità, quelli di adozione di minori di età e quelli attribuiti alla competenza delle sezioni specializzate in materia di immigrazione, protezione internazionale e libera circolazione dei cittadini dell'Unione europea. 178 Per quanto non disciplinato dal presente titolo, i procedimenti di cui al primo comma sono regolati dalle norme previste dai titoli I e III del libro secondo. Quando rileva che uno dei procedimenti previsti dal primo comma è promosso in forme diverse da quelle previste dal presente titolo, il giudice ordina il mutamento del rito e fissa l'udienza di cui all'articolo 473-bis.21 assegnando alle parti termini perentori per l'eventuale integrazione degli atti. 178 . Quando rileva che una causa promossa nelle forme stabilite dal presente titolo riguarda  — _art. 473-bis c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -46,15 +45,12 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Regola di Lex «str_parere»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 2 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 11046/2026, Corte costituzionale, n. 138/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 2 l. 247/2012 (Disciplina della professione di avvocato) — testo vigente, aggiornamento archivio n.d., versione `0a136cca59160c0c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2012-12-31;247~art2
-- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
-- art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
-- art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -66,3 +62,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:447bis, norma:cpc:473bis, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r8 · 25/11/2026 13:40 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:447bis, norma:cpc:473bis

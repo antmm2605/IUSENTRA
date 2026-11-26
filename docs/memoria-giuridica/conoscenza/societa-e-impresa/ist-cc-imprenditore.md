@@ -1,6 +1,6 @@
 # Imprenditore (c.c., artt. 2082-2093)
 
-- ID: `ist-cc-imprenditore` · materia: società e impresa · revisione 7 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-imprenditore` · materia: società e impresa · revisione 8 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2082 c.c., art. 2083 c.c., art. 2084 c.c., art. 2085 c.c..
@@ -84,3 +84,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Imprenditore» → «Imprenditore (c.c., artt. 2082-2093)»); ID invariato
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|186/2025, pronuncia:Corte costituzionale|200/1987, pronuncia:Corte costituzionale|325/2010, pronuncia:Corte di Cassazione — civile|28458/2026, pronuncia:Corte di Cassazione — penale|39746/2026, pronuncia:Corte di Cassazione — penale|40360/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|15/2023, pronuncia:Corte costituzionale|200/1987, pronuncia:Corte di Cassazione — civile|26054/2026
+- r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

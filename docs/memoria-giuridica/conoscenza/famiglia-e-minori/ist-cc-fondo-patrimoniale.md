@@ -1,7 +1,7 @@
 # Fondo patrimoniale
 
-- ID: `ist-cc-fondo-patrimoniale` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-fondo-patrimoniale` · materia: famiglia e minori · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 167 c.c., art. 168 c.c., art. 169 c.c., art. 170 c.c..
 
@@ -22,8 +22,7 @@
 - La proprietà dei beni costituenti il fondo patrimoniale spetta ad entrambi i coniugi, salvo che sia diversamente stabilito nell'atto di costituzione. — _art. 168 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Con la medesima periodicità, il debitore deposita una relazione sulla situazione economico-patrimoniale e finanziaria che, entro il giorno successivo, è iscritta nel registro delle imprese su richiesta del cancelliere; d) ordina al debitore il versamento, entro un termine perentorio non superiore a dieci giorni, di una somma per le spese della procedura, nella misura necessaria fino alla scadenza del termine fissato ai sensi del comma 1, lettera a). — _art. 44 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
-- Salvo che sia stata pronunciata l'esdebitazione nei casi preveduti dall'articolo 233, comma 1, lettere c) e d), il tribunale, entro cinque anni dal decreto di chiusura, su istanza del debitore o di qualunque creditore, può ordinare che la liquidazione giudiziale già chiusa sia riaperta, quando risulta che nel patrimonio del debitore esistono attività in misura tale da rendere utile il provvedimento. — _art. 237 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
@@ -50,7 +49,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 18/1992: disponibile solo la massima; fatti e motivazione non letti.
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 25112/2026, Corte di Cassazione — civile, sez. 5, n. 25114/2026, Corte di Cassazione — civile, sez. 2, n. 22500/2026, Corte costituzionale, n. 73/1958, Corte di Cassazione — civile, sez. 3, n. 10672/2025, Corte di Cassazione — civile, sez. 5, n. 25112/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
@@ -61,8 +60,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 169 c.c. (Alienazione dei beni del fondo) — testo vigente, aggiornamento archivio n.d., versione `b181f2771b58d084` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art169
 - art. 170 c.c. (Esecuzione sui beni e sui frutti) — testo vigente, aggiornamento archivio n.d., versione `6097dfb803969b19` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art170
 - art. 171 c.c. (Cessazione del fondo) — testo vigente, aggiornamento archivio n.d., versione `8bcc288ffb7d2e20` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art171
-- art. 44 d.lgs. 14/2019 (CCII) (Accesso con riserva) — testo vigente, aggiornamento archivio 21/11/2026, versione `727a5775e0c8bc8b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art44
-- art. 237 d.lgs. 14/2019 (CCII) (Casi di riapertura della procedura di liquidazione giudiziale) — testo vigente, aggiornamento archivio 21/11/2026, versione `22a35afe67daacda` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art237
 - Corte di Cassazione — civile, sez. 1, n. 11600/2025 (testo integrale) — versione `18fb91d8790e0bcd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025111600O&rows=1&wt=json
 - Corte costituzionale, n. 18/1992 (testo integrale) — versione `cc1:c9588d632c5c` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/18
 - Corte di Cassazione — civile, sez. 3, n. 26690/2026 (testo integrale) — versione `8a08054a0c934fe5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026326690S&rows=1&wt=json
@@ -75,3 +72,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:237, norma:ccii:44, norma:cc:2934, norma:cpc:473bis, norma:cpc:473bis12
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|18/1992, pronuncia:Corte di Cassazione — civile|10672/2025, pronuncia:Corte di Cassazione — civile|11600/2025, pronuncia:Corte di Cassazione — civile|16909/2025, pronuncia:Corte di Cassazione — civile|26690/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|18/1992, pronuncia:Corte di Cassazione — civile|11600/2025, pronuncia:Corte di Cassazione — civile|26690/2026
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:237, norma:ccii:44

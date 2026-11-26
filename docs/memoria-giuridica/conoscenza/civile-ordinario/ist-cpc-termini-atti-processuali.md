@@ -1,6 +1,6 @@
 # Termini (atti processuali)
 
-- ID: `ist-cpc-termini-atti-processuali` · materia: civile ordinario · revisione 7 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cpc-termini-atti-processuali` · materia: civile ordinario · revisione 8 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 152 c.p.c., art. 153 c.p.c., art. 154 c.p.c., art. 155 c.p.c..
@@ -72,3 +72,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|40/2000, pronuncia:Corte di Cassazione — civile|25137/2026, pronuncia:Corte di Cassazione — civile|27604/2026, pronuncia:Corte di Cassazione — civile|28034/2026, pronuncia:Corte di Cassazione — civile|29405/2026, pronuncia:Corte di Cassazione — civile|29677/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|75/2019, pronuncia:Corte costituzionale|85/2012, pronuncia:Corte di Cassazione — civile|29292/2026, pronuncia:Corte di Cassazione — civile|29677/2026
+- r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

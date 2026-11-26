@@ -1,7 +1,7 @@
 # Svolgimento dei servizi e attività
 
-- ID: `ist-tuf-svolgimento-dei-servizi-e-delle-attivita` · materia: bancario e finanziario · revisione 9 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-tuf-svolgimento-dei-servizi-e-delle-attivita` · materia: bancario e finanziario · revisione 10 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 21 d.lgs. 58/1998 (TUF), art. 21-bis d.lgs. 58/1998 (TUF), art. 22 d.lgs. 58/1998 (TUF), art. 23 d.lgs. 58/1998 (TUF).
 
@@ -27,8 +27,7 @@
 - In relazione ai prodotti di cui al comma 1 e nel perseguimento delle finalità di cui all'articolo 5, comma 3, la Consob esercita sui soggetti abilitati e sulle banche non autorizzate all'esercizio dei servizi o delle attività di investimento, ferme restando le attribuzioni delle autorità competenti degli Stati membri di origine, i poteri di cui all'articolo 6, commi 2, 2-bis e 2-quater; all'articolo 6-bis, commi 4, 5, 6, 7, 8, 9 e 10; all'articolo 6-ter, commi 1, 2, 3 e 4; all'articolo 7, ad eccezione dei commi 2, 2-bis e 3; all'articolo 7-bis, fermi restando i poteri della Banca d'Italia previsti dal medesimo articolo. — _art. 25-bis d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- La prescrizione rimane sospesa: 1) contro i minori non emancipati e gli interdetti per infermità di mente, per il tempo in cui non hanno rappresentante legale e per sei mesi successivi alla nomina del medesimo o alla cessazione dell'incapacità; 2) in tempo di guerra, contro i militari in servizio e gli appartenenti alle forze armate dello Stato e contro coloro che si trovano per ragioni di servizio al seguito delle forze stesse, per il tempo indicato dalle disposizioni delle leggi di guerra. — _art. 2942 c.c._ (ancora letterale trovata nel testo vigente)
-- Si prescrivono parimenti in un anno dalla richiesta del trasporto i diritti verso gli esercenti pubblici servizi di linea indicati dall'art. 1679. — _art. 2951 c.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Nei casi di inosservanza della forma prescritta, il contratto è nullo. — _art. 23 d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -38,7 +37,7 @@
 - Sono nulli i patti contrari alle disposizioni del presente articolo; la nullità può essere fatta valere solo dal cliente. — _art. 24 d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Se il contratto ha ad oggetto la prestazione di servizi finanziari a tempo indeterminato il professionista può, in deroga alle lettere h) e m) del comma 2: a) recedere, qualora vi sia un giustificato motivo, senza preavviso, dandone immediata comunicazione al consumatore; b) modificare, qualora sussista un giustificato motivo, le condizioni del contratto, preavvisando entro un congruo termine il consumatore, che ha diritto di recedere dal contratto. — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Nei giudizi di risarcimento dei danni cagionati al cliente nello svolgimento dei servizi di investimento e di quelli accessori, spetta ai soggetti abilitati l'onere della prova di aver agito con la specifica diligenza richiesta. — _art. 23 d.lgs. 58/1998 (TUF)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -57,7 +56,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Termini, Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 26546/2026, Corte costituzionale, n. 225/2022, Corte di Cassazione — civile, sez. 1, n. 26477/2026, Corte di Cassazione — civile, sez. 1, n. 26250/2026, Corte costituzionale, n. 32/2024, Corte costituzionale, n. 52/2010.
 
 ## Fonti con versione
@@ -71,9 +70,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 25-bis d.lgs. 58/1998 (TUF) (Depositi strutturati e prodotti finanziari, diversi dagli strumenti finanziari, emessi da banche) — testo vigente, aggiornamento archivio n.d., versione `eaf9688925780698` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-02-24;58~art25bis
 - art. 25-ter d.lgs. 58/1998 (TUF) (Prodotti di investimento assicurativo) — testo vigente, aggiornamento archivio n.d., versione `86f49a94f35fa4b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-02-24;58~art25ter
 - art. 25-quater d.lgs. 58/1998 (TUF) (Obbligazioni bancarie e altri strumenti di debito) — testo vigente, aggiornamento archivio n.d., versione `0217bbedbb35fab5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-02-24;58~art25quater
-- art. 2942 c.c. (Sospensione per la condizione del titolare) — testo vigente, aggiornamento archivio n.d., versione `09d95478c4c03f24` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2942
-- art. 2951 c.c. (Prescrizione in materia di spedizione e di trasporto) — testo vigente, aggiornamento archivio n.d., versione `184e4863846cf2eb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2951
-- art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -85,3 +81,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:31 · titolo o materia cambiati («Svolgimento dei servizi e delle attività» → «Svolgimento dei servizi e attività»); ID invariato
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|32/2024, pronuncia:Corte costituzionale|52/2010, pronuncia:Corte di Cassazione — civile|26250/2026, pronuncia:Corte di Cassazione — civile|26546/2026
 - r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2942, norma:cc:2951, norma:dlgs206:33

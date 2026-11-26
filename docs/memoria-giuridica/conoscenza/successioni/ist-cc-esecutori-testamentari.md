@@ -1,7 +1,7 @@
 # Esecutori testamentari
 
-- ID: `ist-cc-esecutori-testamentari` · materia: successioni · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-esecutori-testamentari` · materia: successioni · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 700 c.c., art. 701 c.c., art. 702 c.c., art. 703 c.c..
 
@@ -25,8 +25,7 @@
 - La dispensa non ha effetto se la dichiarazione non è effettuata da tutti i chiamati . — _art. 705 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- La prescrizione è interrotta dalla notificazione dell'atto con il quale si inizia un giudizio, sia questo di cognizione ovvero conservativo o esecutivo. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
-- Il curatore, entro sessanta giorni dal deposito del decreto di esecutività dello stato passivo, presenta al giudice delegato una relazione particolareggiata in ordine al tempo e alle cause dell'insorgere della crisi e del manifestarsi dell'insolvenza del debitore, sulla diligenza spiegata dal debitore nell'esercizio dell'impresa, sulla responsabilità del debitore o di altri e su quanto può interessare anche ai fini delle indagini preliminari in sede penale. Il curatore allega alla relazione il bilancio dell'ultimo esercizio formato ai sensi dell'articolo 198, comma 2, nonché il rendiconto di gestione di cui all'articolo 2487-bis del codice civile, evidenziando le rettifiche apportate. — _art. 130 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Questi ha facoltà d'intervenire nei giudizi promossi dall'erede e può esercitare le azioni relative all'esercizio del suo ufficio. — _art. 704 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -54,7 +53,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 21803/2024, Corte di Cassazione — civile, sez. 2, n. 8215/2023, Corte di Cassazione — civile, sez. 2, n. 1174/2023, Corte costituzionale, n. 256/1982, Corte di Cassazione — civile, sez. 5, n. 16429/2025, Corte di Cassazione — civile, sez. 2, n. 16974/2026.
 
 ## Fonti con versione
@@ -71,8 +70,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 710 c.c. (Esonero dell'esecutore testamentario) — testo vigente, aggiornamento archivio n.d., versione `13839b81c1816654` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art710
 - art. 711 c.c. (Retribuzione) — testo vigente, aggiornamento archivio n.d., versione `c517063c0274b8f0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art711
 - art. 712 c.c. (Spese) — testo vigente, aggiornamento archivio n.d., versione `a9f464e9ec013e64` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art712
-- art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
-- art. 130 d.lgs. 14/2019 (CCII) (Relazioni e rapporti riepilogativi del curatore) — testo vigente, aggiornamento archivio 21/11/2026, versione `d6f13dc7f7b454ff` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art130
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -82,3 +79,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2943, norma:ccii:130, norma:cc:2934, norma:cc:2946
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|1174/2023, pronuncia:Corte di Cassazione — civile|15272/2026, pronuncia:Corte di Cassazione — civile|16429/2025, pronuncia:Corte di Cassazione — civile|21803/2024
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2943, norma:ccii:130

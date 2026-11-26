@@ -1,7 +1,7 @@
 # Comodato (c.c., artt. 1803-1812)
 
-- ID: `ist-cc-comodato` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-comodato` · materia: contratti · revisione 9 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1803 c.c., art. 1804 c.c., art. 1805 c.c., art. 1806 c.c..
 
@@ -32,7 +32,7 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 - In caso di morte del comodatario, il comodante, benché sia stato convenuto un termine, può esigere dagli eredi l'immediata restituzione della cosa. — _art. 1811 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per le cause relative a diritti reali su beni immobili, per le cause in materia di locazione e comodato di immobili e di affitto di aziende, nonché per le cause relative ad apposizione di termini ed osservanza delle distanze stabilite dalla legge, dai regolamenti o dagli usi riguardo al piantamento degli alberi e delle siepi, è competente il giudice del luogo dove è posto l'immobile o l'azienda. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -51,7 +51,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 24687/2026, Corte di Cassazione — civile, sez. 5, n. 22375/2026, Corte di Cassazione — civile, sez. 3, n. 21609/2026, Corte di Cassazione — civile, sez. 3, n. 15149/2026, Corte di Cassazione — penale, sez. 4, n. 1906/2026, Corte di Cassazione — civile, sez. 5, n. 32675/2024.
 
 ## Fonti con versione
@@ -65,7 +65,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 1810 c.c. (Comodato senza determinazione di durata) — testo vigente, aggiornamento archivio n.d., versione `5bf02942341c1d92` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1810
 - art. 1811 c.c. (Morte del comodatario) — testo vigente, aggiornamento archivio n.d., versione `bde17ae727f8d626` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1811
 - art. 1812 c.c. (Danni al comodatario per vizi della cosa) — testo vigente, aggiornamento archivio n.d., versione `e972ff91a84e8a46` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1812
-- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -76,3 +75,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Comodato» → «Comodato (c.c., artt. 1803-1812)»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15149/2026, pronuncia:Corte di Cassazione — civile|22316/2025, pronuncia:Corte di Cassazione — civile|32675/2024, pronuncia:Corte di Cassazione — penale|1906/2026
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:21

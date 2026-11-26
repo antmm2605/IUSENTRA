@@ -1,7 +1,7 @@
 # Consulente tecnico, custode e altri ausiliari del giudice
 
-- ID: `ist-cpc-consulente-tecnico-del-custode-e-degli-altri-ausiliari-del-giudice` · materia: civile ordinario · revisione 9 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-consulente-tecnico-del-custode-e-degli-altri-ausiliari-del-giudice` · materia: civile ordinario · revisione 10 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 61 c.p.c., art. 62 c.p.c., art. 63 c.p.c., art. 64 c.p.c..
 
@@ -22,8 +22,7 @@
 - Il consulente scelto tra gli iscritti in un albo ha l'obbligo di prestare il suo ufficio, tranne che il giudice riconosca che ricorre un giusto motivo di astensione. — _art. 63 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- La conseguente consultazione deve avere inizio entro cinque giorni dal ricevimento dell'istanza e, salvo diverso accordo tra i partecipanti, si intende esaurita decorsi dieci giorni dal suo inizio. — _art. 4 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
-- Le informazioni e i dati da inserire nel programma informatico, le specifiche tecniche per il suo funzionamento e le modalità di calcolo del tasso di interesse applicabile ai crediti rateizzati sono definiti con decreto non regolamentare del Ministro dello sviluppo economico, di concerto con il Ministro della giustizia e con il Ministro delegato per l'innovazione tecnologica e la transizione digitale, da adottare entro sessanta giorni dalla data di entrata in vigore del presente decreto. — _art. 25-undecies d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - In ogni caso è dovuto il risarcimento dei danni causati alle parti . — _art. 64 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -49,7 +48,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 21298/2026, Corte di Cassazione — civile, sez. 2, n. 20478/2026, Corte costituzionale, n. 128/1979, Corte costituzionale, n. 32/1974, Corte di Cassazione — civile, sez. L, n. 20956/2026, Corte costituzionale, n. 179/2025.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 55/1964.
 
@@ -62,8 +61,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 66 c.p.c. (Sostituzione del custode) — testo vigente, aggiornamento archivio n.d., versione `a56a7ff739c1b4aa` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art66
 - art. 67 c.p.c. (Responsabilità del custode) — testo vigente, aggiornamento archivio n.d., versione `616ba1aa6fa2fad5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art67
 - art. 68 c.p.c. (Altri ausiliari) — testo vigente, aggiornamento archivio n.d., versione `cfc4ba291525c7f7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art68
-- art. 4 d.lgs. 14/2019 (CCII) (Doveri delle parti) — testo vigente, aggiornamento archivio 21/11/2026, versione `d41bf498c6e1eb6a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art4
-- art. 25-undecies d.lgs. 14/2019 (CCII) (Istituzione di programma informatico di verifica della sostenibilità del debito e per l'elaborazione di piani di rateizzazione automatici) — testo vigente, aggiornamento archivio 21/11/2026, versione `e4f112dc66bb8dd8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art25undecies
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -75,3 +72,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:31 · titolo o materia cambiati («Consulente tecnico, del custode e degli altri ausiliari del giudice» → «Consulente tecnico, custode e altri ausiliari del giudice»); ID invariato
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|128/1979, pronuncia:Corte costituzionale|179/2025, pronuncia:Corte costituzionale|217/2019, pronuncia:Corte costituzionale|32/1974, pronuncia:Corte di Cassazione — civile|21298/2026, pronuncia:Corte di Cassazione — civile|34959/2025
 - r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:25undecies, norma:ccii:4

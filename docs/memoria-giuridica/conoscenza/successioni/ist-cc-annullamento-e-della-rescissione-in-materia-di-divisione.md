@@ -1,7 +1,7 @@
 # Annullamento e rescissione in materia di divisione
 
-- ID: `ist-cc-annullamento-e-della-rescissione-in-materia-di-divisione` · materia: successioni · revisione 9 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-annullamento-e-della-rescissione-in-materia-di-divisione` · materia: successioni · revisione 10 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 761 c.c., art. 762 c.c., art. 763 c.c., art. 764 c.c..
 
@@ -32,8 +32,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - L'azione di rescissione non è ammessa contro la vendita del diritto ereditario fatta senza frode a uno dei coeredi, a suo rischio e pericolo, da parte degli altri coeredi o di uno di essi. — _art. 765 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- È competente il giudice del luogo dell'aperta successione per le cause: 1) relative a petizione o divisione di eredità e per qualunque altra tra coeredi fino alla divisione; 2) relative alla rescissione della divisione e alla garanzia delle quote, purché proposte entro un biennio dalla divisione; 3) relative a crediti verso il defunto o legati dovuti dall'erede, purché proposte prima della divisione e in ogni caso entro un biennio dall'apertura della successione; 4) contro l'esecutore testamentario, purché proposte entro i termini indicati nel numero precedente. — _art. 22 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Tale norma si applica anche dopo lo scioglimento della società o del condominio, purché la domanda sia proposta entro un biennio dalla divisione. — _art. 23 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -52,7 +51,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 12807/2026, Corte di Cassazione — penale, sez. 5, n. 23580/2024, Corte di Cassazione — civile, sez. 2, n. 18369/2022, Corte di Cassazione — civile, sez. 2, n. 12807/2026, Corte di Cassazione — civile, sez. 2, n. 9869/2025, Corte di Cassazione — civile, sez. 2, n. 33356/2023.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -65,8 +64,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 766 c.c. (Stima dei beni) — testo vigente, aggiornamento archivio n.d., versione `b6a2e3a27719782e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art766
 - art. 767 c.c. (Facoltà del coerede di dare il supplemento) — testo vigente, aggiornamento archivio n.d., versione `ff29aa18974b7436` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art767
 - art. 768 c.c. (Alienazione della porzione ereditaria) — testo vigente, aggiornamento archivio n.d., versione `883a6bea246f1b3e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art768
-- art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
-- art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -78,3 +75,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:31 · titolo o materia cambiati («Annullamento e della rescissione in materia di divisione» → «Annullamento e rescissione in materia di divisione»); ID invariato
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12807/2026, pronuncia:Corte di Cassazione — civile|18369/2022, pronuncia:Corte di Cassazione — civile|2064/2024, pronuncia:Corte di Cassazione — civile|22491/2026, pronuncia:Corte di Cassazione — civile|33356/2023, pronuncia:Corte di Cassazione — civile|9869/2025
 - r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:22, norma:cpc:23

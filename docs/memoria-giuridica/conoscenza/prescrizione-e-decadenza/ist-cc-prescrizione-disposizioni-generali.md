@@ -1,6 +1,6 @@
 # Prescrizione: disposizioni generali (c.c., artt. 2934-2940)
 
-- ID: `ist-cc-prescrizione-disposizioni-generali` · materia: prescrizione e decadenza · revisione 8 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-prescrizione-disposizioni-generali` · materia: prescrizione e decadenza · revisione 9 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2934 c.c., art. 2935 c.c., art. 2936 c.c., art. 2937 c.c..
@@ -73,3 +73,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Prescrizione: disposizioni generali» → «Prescrizione: disposizioni generali (c.c., artt. 2934-2940)»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15232/2026, pronuncia:Corte costituzionale|2/1998, pronuncia:Corte costituzionale|33/1974, pronuncia:Corte costituzionale|63/1966, pronuncia:Corte di Cassazione — civile|27716/2026, pronuncia:Corte di Cassazione — civile|28759/2026, pronuncia:Corte di Cassazione — civile|29089/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|115/2024, pronuncia:Corte di Cassazione — civile|27716/2026, pronuncia:Corte costituzionale|128/2019, pronuncia:Corte costituzionale|39/2018, pronuncia:Corte di Cassazione — civile|15232/2026
+- r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

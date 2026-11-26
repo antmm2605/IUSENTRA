@@ -1,7 +1,7 @@
 # Contratto di agenzia
 
-- ID: `ist-cc-contratto-di-agenzia` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-contratto-di-agenzia` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1742 c.c., art. 1743 c.c., art. 1744 c.c., art. 1745 c.c..
 
@@ -35,7 +35,7 @@
 - In mancanza è obbligato al risarcimento del danno. — _art. 1747 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -55,7 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 22446/2026, Corte di Cassazione — civile, sez. L, n. 19868/2026, Corte costituzionale, n. 167/2022, Corte costituzionale, n. 57/1968, Corte di Cassazione — civile, sez. 2, n. 10443/2026, Corte di Cassazione — civile, sez. L, n. 7536/2026.
 
 ## Fonti con versione
@@ -72,7 +72,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1751-bis c.c. (Patto di non concorrenza) — testo vigente, aggiornamento archivio n.d., versione `c4146a89c53f4de1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1751bis
 - art. 1752 c.c. (Agente con rappresentanza) — testo vigente, aggiornamento archivio n.d., versione `b1a3c05c6eeb8d3b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1752
 - art. 1753 c.c. (Agenti di assicurazione) — testo vigente, aggiornamento archivio n.d., versione `78ac54c6476e554c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1753
-- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - Corte di Cassazione — civile, sez. L, n. 14823/2026 (testo integrale) — versione `f1c4c5eb7237e3f1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L14823O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 15885/2026 (testo integrale) — versione `39a60abc796edcdd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026215885O&rows=1&wt=json
 
@@ -84,3 +83,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:409, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|167/2022, pronuncia:Corte costituzionale|57/1968, pronuncia:Corte costituzionale|75/1970, pronuncia:Corte di Cassazione — civile|10443/2026, pronuncia:Corte di Cassazione — civile|14823/2026, pronuncia:Corte di Cassazione — civile|22446/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14823/2026, pronuncia:Corte di Cassazione — civile|15885/2026
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:409

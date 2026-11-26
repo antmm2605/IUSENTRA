@@ -1,7 +1,7 @@
 # Società in accomandita per azioni
 
-- ID: `ist-cc-societa-in-accomandita-per-azioni` · materia: società e impresa · revisione 5 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-societa-in-accomandita-per-azioni` · materia: società e impresa · revisione 6 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2452 c.c., art. 2453 c.c., art. 2454 c.c., art. 2455 c.c..
 
@@ -30,8 +30,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - I soci accomandatari non hanno diritto di voto per le azioni ad essi spettanti nelle deliberazioni dell'assemblea che concernono la nomina e la revoca dei sindaci ovvero dei componenti del consiglio di sorveglianza e l'esercizio dell'azione di responsabilità. — _art. 2459 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per le cause tra soci è competente il giudice del luogo dove ha sede la società; per le cause tra condomini , ovvero tra condomini e condominio, , il giudice del luogo dove si trovano i beni comuni o la maggior parte di essi. — _art. 23 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Le sezioni specializzate sono altresì competenti, relativamente alle società di cui al libro V, titolo V, capi V, VI e VII, e titolo VI, del codice civile, alle società di cui al regolamento (CE) n. 2157/2001 del Consiglio, dell'8 ottobre 2001, e di cui al regolamento (CE) n. 1435/2003 del Consiglio, del 22 luglio 2003, nonché alle stabili organizzazioni nel territorio dello Stato delle società costituite all'estero, ovvero alle società che rispetto alle stesse esercitano o sono sottoposte a direzione e coordinamento, per le cause e i procedimenti: a) relativi a rapporti societari ivi compresi quelli concernenti l'accertamento, la costituzione, la modificazione o l'estinzione di un rapporto societario, le azioni di responsabilità da chiunque promosse contro i componenti degli organi amministrativi o di controllo, il liquidatore, il direttore generale ovvero il dirigente preposto alla red — _art. 3 d.lgs. 168/2003_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -51,7 +50,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 7 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 19072/2023, Corte costituzionale, n. 481/2005, Corte di Cassazione — civile, sez. 1, n. 8647/2025, Corte di Cassazione — civile, sez. 1, n. 2411/2025, Corte di Cassazione — civile, sez. 5, n. 22251/2024, Corte costituzionale, n. 53/2016.
 
 ## Fonti con versione
@@ -66,8 +65,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2459 c.c. (Sindaci, consiglio di sorveglianza e azione di responsabilità) — testo vigente, aggiornamento archivio n.d., versione `7ff73dc2d5613e38` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2459
 - art. 2460 c.c. (Modificazioni dell'atto costitutivo) — testo vigente, aggiornamento archivio n.d., versione `434358c4b5a12b12` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2460
 - art. 2461 c.c. (Responsabilità degli accomandatari verso i terzi) — testo vigente, aggiornamento archivio n.d., versione `b75e9f85dd647d08` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2461
-- art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
-- art. 3 d.lgs. 168/2003 (Competenza per materia delle sezioni specializzate) — testo vigente, aggiornamento archivio n.d., versione `e8dffe114b3924f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-27;168~art3
 - Corte di Cassazione — civile, sez. 1, n. 8559/2024 (testo integrale) — versione `cb76d926be6cffe3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024108559O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 1, n. 14592/2022 (testo integrale) — versione `c1dceea231c9dd81` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022114592O&rows=1&wt=json
 
@@ -77,3 +74,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:23, norma:dlgs168:3, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14592/2022, pronuncia:Corte di Cassazione — civile|8559/2024, pronuncia:Corte costituzionale|481/2005, pronuncia:Corte di Cassazione — civile|19072/2023, pronuncia:Corte di Cassazione — civile|22251/2024, pronuncia:Corte di Cassazione — civile|2411/2025
 - r5 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|53/2016, pronuncia:Corte di Cassazione — civile|8647/2025
+- r6 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:23, norma:dlgs168:3

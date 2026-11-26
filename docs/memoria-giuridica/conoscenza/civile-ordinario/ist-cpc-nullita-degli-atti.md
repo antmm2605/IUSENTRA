@@ -1,6 +1,6 @@
 # Nullità degli atti
 
-- ID: `ist-cpc-nullita-degli-atti` · materia: civile ordinario · revisione 8 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cpc-nullita-degli-atti` · materia: civile ordinario · revisione 9 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 156 c.p.c., art. 157 c.p.c., art. 158 c.p.c., art. 159 c.p.c..
@@ -73,3 +73,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:152, norma:cpc:9
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|132/2018, pronuncia:Corte costituzionale|148/2021, pronuncia:Corte costituzionale|45/2018, pronuncia:Corte di Cassazione — civile|29359/2026, pronuncia:Corte di Cassazione — civile|29671/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|132/2018, pronuncia:Corte di Cassazione — civile|29503/2026
+- r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

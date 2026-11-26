@@ -1,7 +1,7 @@
 # Riconoscimento e verificazione della scrittura privata
 
-- ID: `ist-cpc-riconoscimento-e-della-verificazione-della-scrittura-privata` · materia: prove · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-riconoscimento-e-della-verificazione-della-scrittura-privata` · materia: prove · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 214 c.p.c., art. 215 c.p.c., art. 216 c.p.c., art. 217 c.p.c..
 
@@ -22,8 +22,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- L'interruzione si verifica anche se il giudice adito è incompetente. La prescrizione è inoltre interrotta da ogni altro atto che valga a costituire in mora il debitore e dall'atto notificato con il quale una parte, in presenza di compromesso o clausola compromissoria, dichiara la propria intenzione di promuovere il procedimento arbitrale, propone la domanda e procede, per quanto le spetta, alla nomina degli arbitri . — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
-- La prescrizione è interrotta dal riconoscimento del diritto da parte di colui contro il quale il diritto stesso può essere fatto valere. — _art. 2944 c.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
@@ -49,7 +48,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Rimedi e forme, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 7 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 29577/2026, Corte di Cassazione — civile, sez. 3, n. 29094/2026, Corte di Cassazione — penale, sez. 2, n. 38939/2026, Corte di Cassazione — civile, sez. 2, n. 27015/2026, Corte di Cassazione — civile, sez. 2, n. 16439/2026, Corte di Cassazione — civile, sez. 3, n. 32670/2024.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -61,8 +60,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 218 c.p.c. (Scritture di comparazione presso depositari) — testo vigente, aggiornamento archivio n.d., versione `8ea22571174d95f6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art218
 - art. 219 c.p.c. (Redazione di scritture di comparazione) — testo vigente, aggiornamento archivio n.d., versione `ec5819db01d8747c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art219
 - art. 220 c.p.c. (Pronuncia del collegio) — testo vigente, aggiornamento archivio n.d., versione `590cdc26cec7565e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art220
-- art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
-- art. 2944 c.c. (Interruzione per effetto di riconoscimento) — testo vigente, aggiornamento archivio n.d., versione `5d8dcfb7aa0d0cc7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2944
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -72,3 +69,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Riconoscimento e della verificazione della scrittura privata» → «Riconoscimento e verificazione della scrittura privata»); ID invariato
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|16439/2026, pronuncia:Corte di Cassazione — civile|27015/2026, pronuncia:Corte di Cassazione — civile|29094/2026, pronuncia:Corte di Cassazione — civile|29577/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|32670/2024, pronuncia:Corte di Cassazione — penale|38939/2026
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2943, norma:cc:2944

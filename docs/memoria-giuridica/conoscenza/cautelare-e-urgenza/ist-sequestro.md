@@ -1,7 +1,7 @@
 # Sequestro conservativo e giudiziario
 
-- ID: `ist-sequestro` · materia: cautelare e urgenza · revisione 14 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-sequestro` · materia: cautelare e urgenza · revisione 15 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per sequestro al giudice competente per il merito.
 
@@ -28,8 +28,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Prima della causa la domanda va al giudice competente per il merito; accolta, il merito va iniziato nel termine fissato o entro sessanta giorni, altrimenti il sequestro perde efficacia. — _art. 669-ter c.p.c.; art. 669-octies c.p.c.; art. 669-novies c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Per le cause relative a diritti di obbligazione è anche competente il giudice del luogo in cui è sorta o deve eseguirsi l'obbligazione dedotta in giudizio. — _art. 20 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Qualora l'immobile sia compreso in più circoscrizioni giudiziarie, è competente il giudice della circoscrizione nella quale è compresa la parte soggetta a maggior tributo verso lo Stato; quando non è sottoposto a tributo, è competente ogni giudice nella cui circoscrizione si trova una parte dell'immobile. 90 Per le azioni possessorie e per la denuncia di nuova opera e di danno temuto è competente il giudice del luogo nel quale è avvenuto il fatto denunciato. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -53,7 +52,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Regola di Lex «cau_sequestro»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative.
 - Corte costituzionale, n. 237/1995: disponibile solo la massima; fatti e motivazione non letti.
 - 25 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 8579/2026, Corte costituzionale, n. 154/2021, Corte costituzionale, n. 99/1997, Corte costituzionale, n. 258/1996, Corte di Cassazione — civile, sez. U, n. 11417/2026, Corte di Cassazione — civile, sez. 3, n. 25967/2026.
 
@@ -67,8 +66,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 669-octies c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `4de89fa541ef9aa8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669octies!vig=2022-10-17
 - art. 669-octies c.p.c. (Provvedimento di accoglimento) — testo vigente, aggiornamento archivio 05/03/2026, versione `ffd546d7e00fe088` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669octies
 - art. 669-ter c.p.c. (Competenza anteriore alla causa) — testo vigente, aggiornamento archivio 05/03/2026, versione `9b0478d3ab076db9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669ter
-- art. 20 c.p.c. (Foro facoltativo per le cause relative a diritti di obbligazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `a85515452e1b2416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art20
-- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 - Corte costituzionale, n. 237/1995 (testo integrale) — versione `cc1:dee366940809` — https://www.cortecostituzionale.it/scheda-pronuncia/1995/237
 
 ## Cronologia delle revisioni
@@ -86,3 +83,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r12 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:20, norma:cpc:21, norma:cpc:9
 - r13 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|258/1996, pronuncia:Corte costituzionale|99/1997, pronuncia:Corte di Cassazione — civile|11417/2026, pronuncia:Corte di Cassazione — civile|17523/2026, pronuncia:Corte di Cassazione — civile|25967/2026, pronuncia:Corte di Cassazione — civile|8420/2026
 - r14 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|237/1995, pronuncia:Corte di Cassazione — penale|43389/2023
+- r15 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:20, norma:cpc:21

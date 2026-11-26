@@ -1,7 +1,7 @@
 # Competenza per materia e valore
 
-- ID: `ist-cpc-competenza-per-materia-e-valore` · materia: civile ordinario · revisione 6 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-competenza-per-materia-e-valore` · materia: civile ordinario · revisione 7 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 7 c.p.c., art. 9 c.p.c., art. 10 c.p.c., art. 11 c.p.c..
 
@@ -22,8 +22,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- Per le competenze dovute agli avvocati, ai procuratori e ai patrocinatori legali il termine decorre dalla decisione della lite, dalla conciliazione delle parti o dalla revoca del mandato; per gli affari non terminati, la prescrizione decorre dall'ultima prestazione. — _art. 2957 c.c._ (ancora letterale trovata nel testo vigente)
-- L'esperto, verificati la propria indipendenza e il possesso delle competenze e della disponibilità di tempo necessarie per lo svolgimento dell'incarico, entro due giorni lavorativi dalla ricezione della nomina, comunica all'imprenditore l'accettazione e contestualmente inserisce nella piattaforma la dichiarazione di accettazione e una dichiarazione resa ai sensi dell' articolo 47 del decreto del Presidente della Repubblica n. 445 del 2000 , sul possesso dei requisiti di indipendenza di cui all'articolo 16, comma. — _art. 17 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Il valore delle cause relative all'esistenza, alla validità o alla risoluzione di un rapporto giuridico obbligatorio si determina in base a quella parte del rapporto che è in contestazione. — _art. 12 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -53,7 +52,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 14 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 28754/2026, Corte costituzionale, n. 219/2025, Corte costituzionale, n. 79/2022, Corte costituzionale, n. 303/2006, Corte costituzionale, n. 322/2002, Corte di Cassazione — civile, sez. 3, n. 26686/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -69,8 +68,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 15 c.p.c. (Cause relative a beni immobili) — testo vigente, aggiornamento archivio n.d., versione `59f8bfbf5ab145fc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art15
 - art. 15-bis c.p.c. (Esecuzione forzata) — testo vigente, aggiornamento archivio n.d., versione `39e04f5f59f0c477` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art15bis
 - art. 17 c.p.c. (Cause relative all'esecuzione forzata) — testo vigente, aggiornamento archivio n.d., versione `278a948af4797e42` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art17
-- art. 2957 c.c. (Decorrenza delle prescrizioni presuntive) — testo vigente, aggiornamento archivio n.d., versione `ed3a4fca070cdf57` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2957
-- art. 17 d.lgs. 14/2019 (CCII) (Accesso alla composizione negoziata) — testo vigente, aggiornamento archivio 21/11/2026, versione `629a3f42865a3e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art17
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -79,3 +76,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2957, norma:ccii:17, norma:cpc:152
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|303/2006, pronuncia:Corte costituzionale|79/2022, pronuncia:Corte di Cassazione — civile|22087/2026, pronuncia:Corte di Cassazione — civile|22818/2026, pronuncia:Corte di Cassazione — civile|26686/2026, pronuncia:Corte di Cassazione — civile|28754/2026
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2957, norma:ccii:17

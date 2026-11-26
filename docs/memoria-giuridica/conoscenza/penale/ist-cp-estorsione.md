@@ -1,6 +1,6 @@
 # Estorsione (c.p., art. 629)
 
-- ID: `ist-cp-estorsione` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cp-estorsione` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 11:00
 - Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 629 c.p..

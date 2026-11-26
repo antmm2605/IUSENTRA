@@ -1,7 +1,7 @@
 # Deposito in generale
 
-- ID: `ist-cc-deposito-in-generale` · materia: contratti · revisione 6 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-deposito-in-generale` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1766 c.c., art. 1767 c.c., art. 1768 c.c., art. 1769 c.c..
 
@@ -32,7 +32,7 @@
 - Se più sono i depositari, il depositante ha facoltà di chiedere la restituzione a quello tra essi che detiene la cosa. — _art. 1772 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- All'esecuzione si può procedere con la sola copia del dispositivo in pendenza del termine per il deposito della sentenza. — _art. 447-bis c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Il deposito si presume gratuito, salvo che dalla qualità professionale del depositario o da altre circostanze si debba desumere una diversa volontà delle parti. — _art. 1767 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -51,7 +51,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 21340/2026, Corte di Cassazione — civile, sez. 2, n. 7078/2026, Corte di Cassazione — civile, sez. 2, n. 7084/2026, Corte di Cassazione — civile, sez. 2, n. 14294/2026, Corte di Cassazione — civile, sez. 1, n. 7478/2026, Corte di Cassazione — civile, sez. 1, n. 6497/2026.
 
 ## Fonti con versione
@@ -72,7 +72,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 1780 c.c. (Perdita non imputabile della detenzione della cosa) — testo vigente, aggiornamento archivio n.d., versione `a974c9bf83b26e0b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1780
 - art. 1781 c.c. (Diritti del depositario) — testo vigente, aggiornamento archivio n.d., versione `e98666d6b5154437` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1781
 - art. 1782 c.c. (Deposito irregolare) — testo vigente, aggiornamento archivio n.d., versione `d97467efccb94e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1782
-- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -81,3 +80,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:447bis, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14294/2026, pronuncia:Corte di Cassazione — civile|18254/2026, pronuncia:Corte di Cassazione — civile|21340/2026, pronuncia:Corte di Cassazione — civile|6497/2026, pronuncia:Corte di Cassazione — civile|7078/2026, pronuncia:Corte di Cassazione — civile|7478/2026
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:447bis

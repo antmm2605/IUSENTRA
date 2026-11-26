@@ -1,7 +1,7 @@
 # Patto di famiglia
 
-- ID: `ist-cc-patto-di-famiglia` · materia: successioni · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-patto-di-famiglia` · materia: successioni · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 768-bis c.c., art. 768-ter c.c., art. 768-quater c.c., art. 768-quinquies c.c..
 
@@ -30,7 +30,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - L'inosservanza delle disposizioni del primo comma costituisce motivo di impugnazione ai sensi dell'articolo 768-quinquies. — _art. 768-sexies c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- 178 . Le disposizioni del presente titolo si applicano ai procedimenti relativi allo stato delle persone, ai minorenni e alle famiglie attribuiti alla competenza del tribunale ordinario, del giudice tutelare e del tribunale per i minorenni nonché alle domande di risarcimento del danno conseguente a violazione dei doveri familiari, salvo che la legge disponga diversamente. — _art. 473-bis c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -49,7 +49,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 7965/2026, Corte di Cassazione — civile, sez. 2, n. 29036/2025, Corte di Cassazione — civile, sez. 2, n. 12268/2025, Corte costituzionale, n. 120/2020, Corte di Cassazione — civile, sez. 2, n. 4376/2026, Corte di Cassazione — civile, sez. 2, n. 12268/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -61,8 +61,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 768-sexies c.c. (Rapporti con i terzi) — testo vigente, aggiornamento archivio n.d., versione `798b77ed2ee1fafc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art768sexies
 - art. 768-septies c.c. (Scioglimento) — testo vigente, aggiornamento archivio n.d., versione `33e5bc74aea33566` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art768septies
 - art. 768-octies c.c. (Controversie) — testo vigente, aggiornamento archivio n.d., versione `4072d36cdc4bd95e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art768octies
-- art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
-- art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -72,3 +70,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:473bis, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|120/2020, pronuncia:Corte di Cassazione — civile|10536/2025, pronuncia:Corte di Cassazione — civile|12268/2025, pronuncia:Corte di Cassazione — civile|29036/2025, pronuncia:Corte di Cassazione — civile|6612/2026, pronuncia:Corte di Cassazione — civile|7965/2026
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:473bis

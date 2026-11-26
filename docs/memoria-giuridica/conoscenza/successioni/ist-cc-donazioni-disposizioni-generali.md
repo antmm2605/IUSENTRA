@@ -1,6 +1,6 @@
 # Donazioni: disposizioni generali (c.c., artt. 769-773)
 
-- ID: `ist-cc-donazioni-disposizioni-generali` · materia: successioni · revisione 8 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-donazioni-disposizioni-generali` · materia: successioni · revisione 9 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 769 c.c., art. 770 c.c., art. 771 c.c., art. 772 c.c..
@@ -67,3 +67,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Donazioni: disposizioni generali» → «Donazioni: disposizioni generali (c.c., artt. 769-773)»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29186/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15944/2026
+- r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

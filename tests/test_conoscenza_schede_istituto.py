@@ -796,3 +796,16 @@ def test_presentazione_delle_schede_del_rilascio(monkeypatch):
     assert not any("da completare]" in v["testo"] for s in consultazione.schede() for z in s["sezioni"].values() for v in z["voci"])
     termini = _voci("ist-ricorso-442", "termini")
     assert termini[0].startswith("Decadenza:") and not any(t.startswith("Decadenza:") for t in _voci("ist-ricorso-442", "rimedi"))
+
+
+def test_niente_norme_di_competenza_scelte_per_una_parola_del_nome():
+    """Seconda revisione, causa A: la «disciplina speciale: l'art. X nomina l'istituto» è spenta."""
+    for s in consultazione.schede():
+        for z in s["sezioni"].values():
+            assert not any(v.get("etichetta") == "Disciplina speciale" or "nomina l'istituto" in v.get("provenienza", "")
+                           for v in z["voci"]), s["id"]
+    # I giudici sbagliati trovati dal valutatore non ci sono più: la sezione resta «da completare» e lo dichiara.
+    for ident in ("ist-responsabilita-amministratori", "ist-dlgs165-rapporto-di-lavoro", "ist-privacy-tutela-giurisdizionale"):
+        g = consultazione.scheda(ident)["sezioni"]["giudice_rito"]
+        assert g["stato"] == "mancante" and g["motivo"].startswith("da completare"), ident
+        assert consultazione.scheda(ident)["stato_verifica"] == "lacune"

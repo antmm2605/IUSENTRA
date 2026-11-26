@@ -1,7 +1,7 @@
 # Transazione (c.c., artt. 1965-1976)
 
-- ID: `ist-cc-transazione` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-transazione` · materia: contratti · revisione 9 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1965 c.c., art. 1966 c.c., art. 1967 c.c., art. 1968 c.c..
 
@@ -21,8 +21,7 @@
 - La transazione che le parti hanno conclusa generalmente sopra tutti gli affari che potessero esservi tra loro non può impugnarsi per il fatto che posteriormente una di esse venga a conoscenza di documenti che le erano ignoti al tempo della transazione, salvo che questi siano stati occultati dall'altra parte. — _art. 1975 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Ai fini del comma 3, l'eventuale adesione dei creditori deve intervenire entro novanta giorni dal deposito della proposta di transazione. — _art. 63 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
-- Il collegio provvede in via definitiva sull'opposizione, impugnazione o revocazione con decreto motivato, entro sessanta giorni dall'udienza o dalla scadenza del termine eventualmente assegnato per il deposito di memorie. In caso di transazione autorizzata ai sensi dell'articolo 132, il collegio provvede disponendo la modifica dello stato passivo in conformità. — _art. 207 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - La transazione è nulla se tali diritti, per loro natura o per espressa disposizione di legge, sono sottratti alla disponibilità delle parti. — _art. 1966 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -51,7 +50,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Termini, Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 29186/2026, Corte costituzionale, n. 178/2010, Corte di Cassazione — civile, sez. U, n. 29587/2026, Corte costituzionale, n. 51/1977, Corte di Cassazione — civile, sez. 3, n. 22778/2026, Corte di Cassazione — civile, sez. 3, n. 13458/2026.
 
 ## Fonti con versione
@@ -67,8 +66,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 1974 c.c. (Annullabilità per cosa giudicata) — testo vigente, aggiornamento archivio n.d., versione `60f61a1d2e4aefec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1974
 - art. 1975 c.c. (Annullabilità per scoperta di documenti) — testo vigente, aggiornamento archivio n.d., versione `a7cb09ba69e78679` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1975
 - art. 1976 c.c. (Risoluzione della transazione per inadempimento) — testo vigente, aggiornamento archivio n.d., versione `7345de949868a170` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1976
-- art. 63 d.lgs. 14/2019 (CCII) (Transazione su crediti tributari e contributivi) — testo vigente, aggiornamento archivio 21/11/2026, versione `ae0b7e5dde7d36c5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art63
-- art. 207 d.lgs. 14/2019 (CCII) (Procedimento) — testo vigente, aggiornamento archivio 21/11/2026, versione `df8642da19615077` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art207
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -79,3 +76,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Transazione» → «Transazione (c.c., artt. 1965-1976)»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|178/2010, pronuncia:Corte costituzionale|51/1977, pronuncia:Corte di Cassazione — civile|22778/2026, pronuncia:Corte di Cassazione — civile|25537/2022, pronuncia:Corte di Cassazione — civile|29587/2026, pronuncia:Corte di Cassazione — civile|33917/2025
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|5573/2025
+- r9 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:207, norma:ccii:63

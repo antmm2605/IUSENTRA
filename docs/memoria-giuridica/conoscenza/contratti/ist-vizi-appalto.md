@@ -1,6 +1,6 @@
 # Vizi e difformità nell'appalto
 
-- ID: `ist-vizi-appalto` · materia: contratti · revisione 15 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-vizi-appalto` · materia: contratti · revisione 16 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** azione di garanzia per vizi dell'appalto (artt. 1667-1668 c.c.): diffida interruttiva della prescrizione, accertamento tecnico preventivo e poi giudizio di merito per l'eliminazione dei vizi o la riduzione del prezzo.
@@ -94,3 +94,4 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 - r13 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27842/2026
 - r14 · 26/11/2026 05:56 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

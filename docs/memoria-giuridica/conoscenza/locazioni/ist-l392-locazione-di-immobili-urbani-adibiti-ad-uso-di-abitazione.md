@@ -1,7 +1,7 @@
 # Locazione di immobili urbani adibiti ad uso di abitazione
 
-- ID: `ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-di-abitazione` · materia: locazioni · revisione 11 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-di-abitazione` · materia: locazioni · revisione 12 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Locazioni abitative: durata, rinnovo e canone seguono la l. 431/1998. Della l. 392/1978 restano in vigore gli artt. 2 e da 4 a 11 (sublocazione, recesso del conduttore, morosità, successione nel contratto, oneri accessori, deposito cauzionale); gli artt. 1, 3 e da 12 a 26 sono abrogati per le locazioni abitative.
 
@@ -34,8 +34,7 @@
 - Il conduttore ha diritto di voto, in luogo del proprietario dell'appartamento locatogli, nelle delibere dell'assemblea condominiale relative alle spese e alle modalità di gestione dei servizi di riscaldamento e di condizionamento d'aria. — _art. 10 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per le cause relative a diritti reali su beni immobili, per le cause in materia di locazione e comodato di immobili e di affitto di aziende, nonché per le cause relative ad apposizione di termini ed osservanza delle distanze stabilite dalla legge, dai regolamenti o dagli usi riguardo al piantamento degli alberi e delle siepi, è competente il giudice del luogo dove è posto l'immobile o l'azienda. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Quando l'amministrazione è convenuta, tale distretto si determina con riguardo al giudice del luogo in cui è sorta o deve eseguirsi l'obbligazione o in cui si trova la cosa mobile o immobile oggetto della domanda. — _art. 25 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -54,7 +53,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 13/1980, Corte costituzionale, n. 105/1987, Corte costituzionale, n. 251/1983, Corte di Cassazione — civile, sez. 3, n. 28983/2026, Corte di Cassazione — civile, sez. 3, n. 23217/2026, Corte di Cassazione — civile, sez. 3, n. 16285/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -70,8 +69,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 11 l. 392/1978 (Deposito cauzionale) — testo vigente, aggiornamento archivio 21/11/2026, versione `4e993de977c5ceda` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art11
 - art. 1 l. 392/1978 — ABROGATA IN PARTE (abrogazione riportata nelle note di Normattiva: AGGIORNAMENTO (25) La L. 9 dicembre 1998, n. 431 ha disposto (con l'art. 14 comma 4) l'abrogazione del presente articolo "limitatamente alle locazioni abitative"), versione `b53f5da79c0461c3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art1
 - art. 2 l. 431/1998 (Modalità di stipula e di rinnovo dei contratti di locazione) — testo vigente, aggiornamento archivio n.d., versione `aefccdf5f933a88d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art2
-- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
-- art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
 
 ## Norme abrogate (storico, non norme di riferimento)
 - art. 1 l. 392/1978: abrogato dal art. 14, comma 4, l. 9 dicembre 1998, n. 431, limitatamente alle locazioni abitative (nota di Normattiva); decorrenza: secondo la disciplina transitoria dell'art. 14 l. 431/1998; sede vigente: l. 431/1998 (artt. 2 e 3) per durata, rinnovo e canone delle locazioni abitative
@@ -104,3 +101,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:50 · fonti cambiate: norma:l392:12, norma:l392:13, norma:l392:14, norma:l392:15, norma:l392:16, norma:l392:17, norma:l392:18, norma:l392:19, norma:l392:20, norma:l392:21, norma:l392:22, norma:l392:23, norma:l392:24, norma:l392:25, norma:l392:26, norma:l392:3
 - r11 · 26/11/2026 10:57 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:21, norma:cpc:25

@@ -1,6 +1,6 @@
 # Procedimento (ricorso per cassazione)
 
-- ID: `ist-cpp-procedimento-ricorso-per-cassazione` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cpp-procedimento-ricorso-per-cassazione` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 11:00
 - Stato: verificata · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 610 c.p.p., art. 611 c.p.p., art. 612 c.p.p., art. 613 c.p.p..

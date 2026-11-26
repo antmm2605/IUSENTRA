@@ -1,6 +1,6 @@
 # Usucapione (c.c., artt. 1158-1167)
 
-- ID: `ist-cc-usucapione` · materia: possessorio · revisione 8 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-usucapione` · materia: possessorio · revisione 9 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1158 c.c., art. 1159 c.c., art. 1159-bis c.c., art. 1160 c.c..
@@ -79,3 +79,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Usucapione» → «Usucapione (c.c., artt. 1158-1167)»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|103/1969, pronuncia:Corte costituzionale|160/2024, pronuncia:Corte di Cassazione — civile|24684/2026, pronuncia:Corte di Cassazione — civile|26073/2026, pronuncia:Corte di Cassazione — civile|33969/2021
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|33969/2021
+- r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Vizi del consenso
 
-- ID: `ist-cc-vizi-del-consenso` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-vizi-del-consenso` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1427 c.c., art. 1428 c.c., art. 1429 c.c., art. 1430 c.c..
 
@@ -22,8 +22,7 @@
 - L'errore di calcolo non dà luogo ad annullamento del contratto, ma solo a rettifica, tranne che, concretandosi in errore sulla quantità, sia stato determinante del consenso. — _art. 1430 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Resta ferma l'esigibilità del debito, nei limiti e alle condizioni di cui al comma 9, se entro tre anni dal decreto del giudice sopravvengano utilità ulteriori rispetto a quanto indicato nel comma 2, che consentano l'utile soddisfacimento dei creditori. — _art. 283 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
-- Le procedure ADR devono rispettare le seguenti prescrizioni: a) essere disponibili e facilmente accessibili online e offline per entrambe le parti, a prescindere dalla loro ubicazione; b) consentire la partecipazione alle parti senza obbligo di assistenza legale; è fatto sempre salvo il diritto delle parti di ricorrere al parere di un soggetto indipendente o di essere rappresentate o assistite da terzi in qualsiasi fase della procedura; c) essere gratuite o disponibili a costi minimi per i consumatori; d) l'organismo ADR che ha ricevuto una domanda dà alle parti comunicazione dell'avvio della procedura relativa alla controversia non appena riceve il fascicolo completo della domanda; e) concludersi entro il termine di novanta giorni dalla data di ricevimento del fascicolo completo della domanda da parte dell'organismo ADR; in caso di controversie particolarmente complesse, l'organismo ADR — _art. 141-quater d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Il contraente, il cui consenso fu dato per errore, estorto con violenza o carpito con dolo, può chiedere l'annullamento del contratto secondo le disposizioni seguenti. — _art. 1427 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -31,7 +30,7 @@
 - Quando i raggiri sono stati usati da un terzo, il contratto è annullabile se essi erano noti al contraente che ne ha tratto vantaggio. — _art. 1439 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Si presumono vessatorie fino a prova contraria le clausole che hanno per oggetto, o per effetto, di: a) escludere o limitare la responsabilità del professionista in caso di morte o danno alla persona del consumatore, risultante da un fatto o da un'omissione del professionista; b) escludere o limitare le azioni o i diritti del consumatore nei confronti del professionista o di un'altra parte in caso di inadempimento totale o parziale o di adempimento inesatto da parte del professionista; c) escludere o limitare l'opportunità da parte del consumatore della compensazione di un debito nei confronti del professionista con un credito vantato nei confronti di quest'ultimo; d) prevedere un impegno definitivo del consumatore mentre l'esecuzione della prestazione del professionista è subordinata ad una condizione il cui adempimento dipende unicamente dalla sua volontà; e) consentire al professionis — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -50,7 +49,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 14 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 26479/2026, Corte di Cassazione — civile, sez. L, n. 26183/2026, Corte di Cassazione — civile, sez. 1, n. 25047/2026, Corte di Cassazione — civile, sez. 5, n. 28614/2026, Corte di Cassazione — civile, sez. 5, n. 27121/2026, Corte di Cassazione — civile, sez. L, n. 26183/2026.
 
 ## Fonti con versione
@@ -68,9 +67,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 1438 c.c. (Minaccia di far valere un diritto) — testo vigente, aggiornamento archivio n.d., versione `39dc5910385d996a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1438
 - art. 1439 c.c. (Dolo) — testo vigente, aggiornamento archivio n.d., versione `037ad90c9355e354` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1439
 - art. 1440 c.c. (Dolo incidente) — testo vigente, aggiornamento archivio n.d., versione `00675d8ca6417529` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1440
-- art. 283 d.lgs. 14/2019 (CCII) (Esdebitazione del sovraindebitato incapiente) — testo vigente, aggiornamento archivio 21/11/2026, versione `d6ac5baf2b5f991f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art283
-- art. 141-quater d.lgs. 206/2005 (codice del consumo) (Trasparenza, efficacia, equità e libertà) — testo vigente, aggiornamento archivio n.d., versione `1fcd20d5af3eb5b3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art141quater
-- art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -80,3 +76,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:283, norma:dlgs206:141quater, norma:dlgs206:33, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20781/2025, pronuncia:Corte di Cassazione — civile|20782/2025, pronuncia:Corte di Cassazione — civile|16326/2026, pronuncia:Corte di Cassazione — civile|24335/2025, pronuncia:Corte di Cassazione — civile|25047/2026, pronuncia:Corte di Cassazione — civile|26183/2026, pronuncia:Corte di Cassazione — civile|27121/2026, pronuncia:Corte di Cassazione — civile|2861
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20781/2025, pronuncia:Corte di Cassazione — civile|20782/2025
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:283, norma:dlgs206:141quater, norma:dlgs206:33

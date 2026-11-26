@@ -1,7 +1,7 @@
 # Diritto all'unità familiare e tutela dei minori
 
-- ID: `ist-dlgs286-diritto-all-unita-familiare-e-tutela-dei-minori` · materia: immigrazione · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs286-diritto-all-unita-familiare-e-tutela-dei-minori` · materia: immigrazione · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 28 d.lgs. 286/1998, art. 29 d.lgs. 286/1998, art. 29-bis d.lgs. 286/1998, art. 30 d.lgs. 286/1998.
 
@@ -37,8 +37,7 @@
 - Contro il diniego del nulla osta al ricongiungimento familiare e del permesso di soggiorno per motivi familiari, nonché contro gli altri provvedimenti dell'autorità amministrativa in materia di diritto all'unità familiare, l'interessato può proporre opposizione all'autorità giudiziaria ordinaria. — _art. 30 d.lgs. 286/1998_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Nei procedimenti relativi a controversie derivanti dall'applicazione delle norme riguardanti le assicurazioni sociali, gli infortuni sul lavoro, le malattie professionali, gli assegni familiari nonché ogni altra forma di previdenza e di assistenza obbligatorie, si osservano le disposizioni di cui al capo primo di questo titolo. — _art. 442 c.p.c._ (ancora letterale trovata nel testo vigente)
-- 178 . Le disposizioni del presente titolo si applicano ai procedimenti relativi allo stato delle persone, ai minorenni e alle famiglie attribuiti alla competenza del tribunale ordinario, del giudice tutelare e del tribunale per i minorenni nonché alle domande di risarcimento del danno conseguente a violazione dei doveri familiari, salvo che la legge disponga diversamente. — _art. 473-bis c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Salvo quanto previsto dall'articolo 29-bis, lo straniero che richiede il ricongiungimento deve dimostrare la disponibilità: a) di un alloggio conforme ai requisiti igienico-sanitari, nonché di idoneità abitativa, accertati dai competenti uffici comunali, previa verifica del numero degli occupanti dell'alloggio e degli altri requisiti previsti dal decreto del Ministro della sanità 5 luglio 1975, pubblicato nella Gazzetta Ufficiale n. 190 del 18 luglio 1975. — _art. 29 d.lgs. 286/1998_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -57,7 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
 - 25 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 187/2004, CdS GIURISDIZIONALE - ROMA, sentenza n. 3819/2026, Corte di Cassazione — civile, sez. 1, n. 20020/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 9602/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 8318/2025, Corte costituzionale, n. 2/2013.
 
 ## Fonti con versione
@@ -68,9 +67,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 31 d.lgs. 286/1998 (Disposizioni a favore dei minori) — testo vigente, aggiornamento archivio n.d., versione `dea35fa1386af164` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art31
 - art. 32 d.lgs. 286/1998 (Disposizioni concernenti minori affidati al compimento della maggiore età (Legge 6 marzo 1998, n. 40, art. 30) — testo vigente, aggiornamento archivio n.d., versione `5be29cf484308f89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art32
 - art. 33 d.lgs. 286/1998 (Comitato per i minori stranieri) — testo vigente, aggiornamento archivio n.d., versione `fa43edff49ffd835` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art33
-- art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
-- art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
-- art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
 - Corte di Cassazione — civile, sez. 1, n. 22027/2023 (testo integrale) — versione `466b1800e7a675f2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023122027O&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -81,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:442, norma:cpc:473bis, norma:dlgs286:13
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202508318/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202509602/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202603819/2026, pronuncia:Corte costituzionale|156/2009, pronuncia:Corte costituzionale|2/2013, pronuncia:Corte di Cassazione — civile|20412/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|22027/2023
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:442, norma:cpc:473bis

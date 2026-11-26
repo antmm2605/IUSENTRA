@@ -1,7 +1,7 @@
 # Esecuzione in forma specifica dell'obbligo di concludere il contratto (art. 2932)
 
-- ID: `ist-esecuzione-2932` · materia: contratti · revisione 17 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-esecuzione-2932` · materia: contratti · revisione 18 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** citazione ex art. 2932 c.c. con trascrizione della domanda (mediazione obbligatoria se diritti reali).
 
@@ -31,8 +31,7 @@
 - La domanda va trascritta: la trascrizione della sentenza di accoglimento prevale sulle trascrizioni e iscrizioni successive alla domanda. — _art. 2652 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- La competenza per territorio può essere derogata per accordo delle parti, salvo che per le cause previste nei numeri 1, 2, 3 e 5 dell'articolo 70, per i casi di esecuzione forzata, di opposizione alla stessa, di procedimenti cautelari e possessori, di procedimenti in camera di consiglio e per ogni altro caso in cui l'inderogabilità sia disposta espressamente dalla legge. — _art. 28 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Nel contratto concluso tra il consumatore ed il professionista si considerano vessatorie le clausole che, malgrado la buona fede, determinano a carico del consumatore un significativo squilibrio dei diritti e degli obblighi derivanti dal contratto. — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -60,7 +59,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Questioni interpretative.
 - Questione della regola caparra_confirmatoria non riportata (senza norma citata): «Manca l'importo della caparra: senza di esso non si calcolano domanda, valore e procedibilità.»
 - Corte costituzionale, n. 143/2022: disponibile solo la massima; fatti e motivazione non letti.
 - 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 29297/2026, Corte di Cassazione — civile, sez. 2, n. 29165/2026, Corte di Cassazione — civile, sez. 2, n. 29037/2026, Corte costituzionale, n. 143/2022, Corte costituzionale, n. 156/2013, Corte costituzionale, n. 523/2002.
@@ -82,8 +81,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2946 c.c. (Prescrizione ordinaria) — testo vigente, aggiornamento archivio 29/04/2026, versione `171d36c6eb2e8610` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2946
 - art. 2935 c.c. (Decorrenza della prescrizione) — testo vigente, aggiornamento archivio 29/04/2026, versione `2f938970c298cd9b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2935
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
-- art. 28 c.p.c. (Foro stabilito per accordo delle parti) — testo vigente, aggiornamento archivio n.d., versione `f2ddaad82cceb193` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art28
-- art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
 - art. 2697 c.c. (Onere della prova) — testo vigente, aggiornamento archivio 29/04/2026, versione `96cac2d7c8ce98b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2697
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
@@ -109,3 +106,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r15 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|143/2022, pronuncia:Corte di Cassazione — penale|31870/2026, pronuncia:Corte costituzionale|98/2014
 - r16 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r17 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r18 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:28, norma:dlgs206:33

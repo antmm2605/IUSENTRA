@@ -1,6 +1,6 @@
 # Parti e difensori
 
-- ID: `ist-cpa-parti-e-difensori` · materia: amministrativo · revisione 6 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cpa-parti-e-difensori` · materia: amministrativo · revisione 7 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 22 c.p.a., art. 23 c.p.a., art. 24 c.p.a., art. 25 c.p.a..
@@ -64,3 +64,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpa:29
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202409776/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202505302/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202507882/2025, pronuncia:Corte costituzionale|316/2012, pronuncia:Corte di Cassazione — civile|20019/2024, pronuncia:Corte di Cassazione — civile|2067/2022
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

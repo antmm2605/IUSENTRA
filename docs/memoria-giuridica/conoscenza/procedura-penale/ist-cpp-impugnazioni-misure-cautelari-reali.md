@@ -1,6 +1,6 @@
 # Impugnazioni (misure cautelari reali)
 
-- ID: `ist-cpp-impugnazioni-misure-cautelari-reali` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cpp-impugnazioni-misure-cautelari-reali` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 324 c.p.p., art. 325 c.p.p..

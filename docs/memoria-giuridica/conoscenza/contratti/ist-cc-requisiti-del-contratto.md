@@ -1,7 +1,7 @@
 # Requisiti del contratto
 
-- ID: `ist-cc-requisiti-del-contratto` · materia: contratti · revisione 5 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-requisiti-del-contratto` · materia: contratti · revisione 6 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 1 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1325 c.c..
 
@@ -18,8 +18,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- L'esperto, verificati la propria indipendenza e il possesso delle competenze e della disponibilità di tempo necessarie per lo svolgimento dell'incarico, entro due giorni lavorativi dalla ricezione della nomina, comunica all'imprenditore l'accettazione e contestualmente inserisce nella piattaforma la dichiarazione di accettazione e una dichiarazione resa ai sensi dell' articolo 47 del decreto del Presidente della Repubblica n. 445 del 2000 , sul possesso dei requisiti di indipendenza di cui all'articolo 16, comma. — _art. 17 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
-- Con regolamento del Ministro della giustizia, da adottare ai sensi dell' articolo 17, comma 3, della legge 23 agosto 1988, n. 400 , entro il termine di sei mesi dalla data di entrata in vigore del presente decreto, sono stabiliti requisiti di onorabilità e professionalità dei soggetti specializzati dei quali il curatore può avvalersi ai sensi del comma 2. — _art. 216 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
@@ -44,13 +43,11 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 3 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 29167/2026, Corte costituzionale, n. 420/2007, Corte costituzionale, n. 26/2003.
 
 ## Fonti con versione
 - art. 1325 c.c. (Indicazione dei requisiti) — testo vigente, aggiornamento archivio n.d., versione `81bc442867e08ebf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1325
-- art. 17 d.lgs. 14/2019 (CCII) (Accesso alla composizione negoziata) — testo vigente, aggiornamento archivio 21/11/2026, versione `629a3f42865a3e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art17
-- art. 216 d.lgs. 14/2019 (CCII) (Modalità della liquidazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `a0c358de3aafca68` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art216
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -58,3 +55,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:17, norma:ccii:216, norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29167/2026
 - r5 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|26/2003
+- r6 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:17, norma:ccii:216

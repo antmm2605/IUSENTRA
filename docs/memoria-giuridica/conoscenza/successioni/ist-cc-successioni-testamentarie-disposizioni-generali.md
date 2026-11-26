@@ -1,7 +1,7 @@
 # Successioni testamentarie: disposizioni generali
 
-- ID: `ist-cc-successioni-testamentarie-disposizioni-generali` · materia: successioni · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-successioni-testamentarie-disposizioni-generali` · materia: successioni · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 587 c.c., art. 588 c.c., art. 589 c.c., art. 590 c.c..
 
@@ -21,15 +21,13 @@
 - La nullità della disposizione testamentaria, da qualunque causa dipenda, non può essere fatta valere da chi, conoscendo la causa della nullità, ha, dopo la morte del testatore, confermato la disposizione o dato ad essa volontaria esecuzione. — _art. 590 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- La prescrizione rimane sospesa: 1) contro i minori non emancipati e gli interdetti per infermità di mente, per il tempo in cui non hanno rappresentante legale e per sei mesi successivi alla nomina del medesimo o alla cessazione dell'incapacità; 2) in tempo di guerra, contro i militari in servizio e gli appartenenti alle forze armate dello Stato e contro coloro che si trovano per ragioni di servizio al seguito delle forze stesse, per il tempo indicato dalle disposizioni delle leggi di guerra. — _art. 2942 c.c._ (ancora letterale trovata nel testo vigente)
-- Se non ravvisa concrete prospettive di risanamento, all'esito della convocazione o in un momento successivo, l'esperto ne dà notizia all'imprenditore e al segretario generale della camera di commercio che dispone l'archiviazione dell'istanza di composizione negoziata entro i successivi cinque giorni lavorativi. — _art. 17 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Il testamento è un atto revocabile con il quale taluno dispone, per il tempo in cui avrà cessato di vivere, di tutte le proprie sostanze o di parte di esse. — _art. 587 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- È competente il giudice del luogo dell'aperta successione per le cause: 1) relative a petizione o divisione di eredità e per qualunque altra tra coeredi fino alla divisione; 2) relative alla rescissione della divisione e alla garanzia delle quote, purché proposte entro un biennio dalla divisione; 3) relative a crediti verso il defunto o legati dovuti dall'erede, purché proposte prima della divisione e in ogni caso entro un biennio dall'apertura della successione; 4) contro l'esecutore testamentario, purché proposte entro i termini indicati nel numero precedente. — _art. 22 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Le sezioni specializzate sono competenti in materia di: a) controversie di cui all' articolo 134 del decreto legislativo 10 febbraio 2005, n. 30, e successive modificazioni, ad esclusione delle azioni di merito e cautelari per le quali l'Accordo su un tribunale unificato dei brevetti, fatto a Bruxelles il 19 febbraio 2013, pubblicato nella Gazzetta Ufficiale dell'Unione europea C 175 del 20 giugno 2013, prevede la competenza esclusiva del tribunale unificato dei brevetti, fatto salvo il regime transitorio di cui all'articolo 83 del medesimo Accordo; b) controversie in materia di diritto d'autore e di diritti connessi al diritto d'autore; c) controversie di cui all' articolo 33, comma 2, della legge 10 ottobre 1990, n. 287; d) controversie relative alla violazione della normativa antitrust dell'Unione europea. d-bis) controversie di cui al titolo VIII-bis del libro quarto del codice di pr — _art. 3 d.lgs. 168/2003_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -49,7 +47,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 14063/2025, Corte di Cassazione — civile, sez. 3, n. 28749/2024, Corte di Cassazione — civile, sez. 2, n. 18570/2024, Corte costituzionale, n. 213/1985, Corte di Cassazione — civile, sez. 2, n. 26568/2026, Corte di Cassazione — civile, sez. 2, n. 12325/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -58,10 +56,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 588 c.c. (Disposizioni a titolo universale e a titolo particolare) — testo vigente, aggiornamento archivio n.d., versione `3a503c7ef3390c64` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art588
 - art. 589 c.c. (Testamento congiuntivo o reciproco) — testo vigente, aggiornamento archivio n.d., versione `dfe211935513119f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art589
 - art. 590 c.c. (Conferma ed esecuzione volontaria di disposizioni testamentarie nulle) — testo vigente, aggiornamento archivio n.d., versione `d1969c792b052fcb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art590
-- art. 2942 c.c. (Sospensione per la condizione del titolare) — testo vigente, aggiornamento archivio n.d., versione `09d95478c4c03f24` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2942
-- art. 17 d.lgs. 14/2019 (CCII) (Accesso alla composizione negoziata) — testo vigente, aggiornamento archivio 21/11/2026, versione `629a3f42865a3e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art17
-- art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
-- art. 3 d.lgs. 168/2003 (Competenza per materia delle sezioni specializzate) — testo vigente, aggiornamento archivio n.d., versione `e8dffe114b3924f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-27;168~art3
 - Corte di Cassazione — civile, sez. 2, n. 18461/2026 (testo integrale) — versione `80c33e33fc93c43f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026218461O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 12764/2025 (testo integrale) — versione `6605abc80fcae0c3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025212764O&rows=1&wt=json
 
@@ -73,3 +67,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2942, norma:ccii:17, norma:cpc:22, norma:dlgs168:3, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14063/2025, pronuncia:Corte di Cassazione — civile|17356/2026, pronuncia:Corte di Cassazione — civile|28749/2024
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2942, norma:ccii:17, norma:cpc:22, norma:dlgs168:3

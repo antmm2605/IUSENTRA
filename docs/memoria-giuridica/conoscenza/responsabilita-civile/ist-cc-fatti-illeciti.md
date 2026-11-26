@@ -1,7 +1,7 @@
 # Fatti illeciti
 
-- ID: `ist-cc-fatti-illeciti` · materia: responsabilità civile · revisione 8 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-fatti-illeciti` · materia: responsabilità civile · revisione 9 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2043 c.c., art. 2044 c.c., art. 2045 c.c., art. 2046 c.c..
 
@@ -26,7 +26,7 @@
 - art. 2054 c.c., secondo comma: Corte cost. n. 205/1972 ha dichiarato «l'illegittimità costituzionale dell'art. 2054, secondo comma, del codice civile, limitatamente alla parte in cui nel caso di scontro fra veicoli esclude che la presunzione di egual concorso dei conducenti operi anche se uno dei veicoli non abbia riportato danni». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2054 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-- Il diritto al risarcimento del danno derivante da fatto illecito si prescrive in cinque anni dal giorno in cui il fatto si è verificato. — _art. 2947 c.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Nel caso di cui all'articolo 55, secondo comma, del codice penale, al danneggiato è dovuta una indennità la cui misura è rimessa all'equo apprezzamento del giudice, tenuto altresì conto della gravità, delle modalità realizzative e del contributo causale della condotta posta in essere dal danneggiato . — _art. 2044 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -58,7 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 96/2025: disponibile solo la massima; fatti e motivazione non letti.
 - 39 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 40661/2026, Corte di Cassazione — civile, sez. 3, n. 29682/2026, Corte di Cassazione — penale, sez. 5, n. 40573/2026, Corte costituzionale, n. 2/2026, Corte costituzionale, n. 63/2025, Corte di Cassazione — civile, sez. 3, n. 27833/2026.
 
@@ -80,7 +80,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2057 c.c. (Danni permanenti) — testo vigente, aggiornamento archivio n.d., versione `9f3286a964f53d01` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2057
 - art. 2058 c.c. (Risarcimento in forma specifica) — testo vigente, aggiornamento archivio n.d., versione `7f33f2c4301a5544` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2058
 - art. 2059 c.c. (Danni non patrimoniali) — testo vigente, aggiornamento archivio n.d., versione `b3d9fb11df277a73` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2059
-- art. 2947 c.c. (Prescrizione del diritto al risarcimento del danno) — testo vigente, aggiornamento archivio 29/04/2026, versione `f792d4d582c83466` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2947
 - Corte costituzionale, n. 96/2025 (testo integrale) — versione `cc1:27b4b8b8558b` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/96
 - Corte costituzionale, n. 12/2016 (testo integrale) — versione `cc1:70ac83531d90` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/12
 - Corte di Cassazione — civile, sez. 5, n. 25670/2026 (testo integrale) — versione `526a8822bdd2f7b8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026525670O&rows=1&wt=json
@@ -94,3 +93,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|2/2026, pronuncia:Corte costituzionale|63/2025, pronuncia:Corte costituzionale|96/2025, pronuncia:Corte di Cassazione — civile|29682/2026, pronuncia:Corte di Cassazione — penale|40573/2026, pronuncia:Corte di Cassazione — penale|40661/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|12/2016, pronuncia:Corte costituzionale|96/2025, pronuncia:Corte di Cassazione — civile|25670/2026
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2947

@@ -1,7 +1,7 @@
 # Esecuzione forzata in forma specifica
 
-- ID: `ist-cc-esecuzione-forzata-in-forma-specifica` · materia: esecuzione · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-esecuzione-forzata-in-forma-specifica` · materia: esecuzione · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2930 c.c., art. 2931 c.c., art. 2932 c.c., art. 2933 c.c..
 
@@ -18,8 +18,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- Entro sessanta giorni dalla ricezione di tale documentazione, l'impresa di assicurazione formula al danneggiato congrua e motivata offerta per il risarcimento, ovvero comunica specificatamente i motivi per i quali non ritiene di fare offerta. — _art. 148 d.lgs. 209/2005_ (ancora letterale trovata nel testo vigente)
-- La responsabilità non è esclusa se la messa in circolazione dipende da vendita forzata, salvo che il debitore abbia segnalato specificamente il difetto con dichiarazione resa all'ufficiale giudiziario all'atto del pignoramento o con atto notificato al creditore procedente e depositato presso la cancelleria del giudice dell'esecuzione entro quindici giorni dal pignoramento stesso. — _art. 119 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Se non è adempiuto l'obbligo di consegnare una cosa determinata, mobile o immobile, l'avente diritto può ottenere la consegna o il rilascio forzati a norma delle disposizioni del codice di procedura civile . — _art. 2930 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -29,7 +28,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Non può essere ordinata la distruzione della cosa e l'avente diritto può conseguire solo il risarcimento dei danni, se la distruzione della cosa è di pregiudizio all'economia nazionale. — _art. 2933 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- La competenza per territorio può essere derogata per accordo delle parti, salvo che per le cause previste nei numeri 1, 2, 3 e 5 dell'articolo 70, per i casi di esecuzione forzata, di opposizione alla stessa, di procedimenti cautelari e possessori, di procedimenti in camera di consiglio e per ogni altro caso in cui l'inderogabilità sia disposta espressamente dalla legge. — _art. 28 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -48,7 +47,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 18832/2026, Corte di Cassazione — civile, sez. 3, n. 573/2026, Corte di Cassazione — civile, sez. L, n. 9362/2024, Corte di Cassazione — civile, sez. 1, n. 18396/2026, Corte di Cassazione — civile, sez. 2, n. 4905/2026, Corte di Cassazione — civile, sez. 2, n. 32996/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -57,9 +56,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 2931 c.c. (Esecuzione forzata degli obblighi di fare) — testo vigente, aggiornamento archivio n.d., versione `ab0598d254ae86d1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2931
 - art. 2932 c.c. (Esecuzione specifica dell'obbligo di concludere un contratto) — testo vigente, aggiornamento archivio 29/04/2026, versione `63ffe47853417906` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2932
 - art. 2933 c.c. (Esecuzione forzata degli obblighi di non fare) — testo vigente, aggiornamento archivio n.d., versione `ad0beac5dc7d557d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2933
-- art. 148 d.lgs. 209/2005 (Procedura di risarcimento) — testo vigente, aggiornamento archivio 11/11/2026, versione `c72de03ee03be23a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-07;209~art148
-- art. 119 d.lgs. 206/2005 (codice del consumo) (Messa in circolazione del prodotto) — testo vigente, aggiornamento archivio n.d., versione `28332663bf983490` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art119
-- art. 28 c.p.c. (Foro stabilito per accordo delle parti) — testo vigente, aggiornamento archivio n.d., versione `f2ddaad82cceb193` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art28
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -69,3 +65,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:28, norma:dlgs206:119, norma:dlgs209:148, norma:cpc:152, norma:cpc:26
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|25/1992
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:28, norma:dlgs206:119, norma:dlgs209:148

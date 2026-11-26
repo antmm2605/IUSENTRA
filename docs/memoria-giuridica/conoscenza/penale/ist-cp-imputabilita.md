@@ -1,6 +1,6 @@
 # Imputabilita (c.p., artt. 85-98)
 
-- ID: `ist-cp-imputabilita` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cp-imputabilita` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 85 c.p., art. 86 c.p., art. 87 c.p., art. 88 c.p..
@@ -76,3 +76,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Imputabilita» → «Imputabilita (c.p., artt. 85-98)»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|208/2009, pronuncia:Corte costituzionale|21/2026, pronuncia:Corte costituzionale|274/2009, pronuncia:Corte di Cassazione — penale|28856/2026, pronuncia:Corte di Cassazione — penale|39772/2026
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

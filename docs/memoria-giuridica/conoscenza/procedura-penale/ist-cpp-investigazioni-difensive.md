@@ -1,6 +1,6 @@
 # Investigazioni difensive
 
-- ID: `ist-cpp-investigazioni-difensive` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cpp-investigazioni-difensive` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 391-bis c.p.p., art. 391-ter c.p.p., art. 391-quater c.p.p., art. 391-quinquies c.p.p..
@@ -78,3 +78,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|103/2010, pronuncia:Corte costituzionale|229/2018, pronuncia:Corte costituzionale|264/2002, pronuncia:Corte costituzionale|67/2025, pronuncia:Corte di Cassazione — penale|3071/2025, pronuncia:Corte di Cassazione — penale|31851/2025
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|31121/2024
+- r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

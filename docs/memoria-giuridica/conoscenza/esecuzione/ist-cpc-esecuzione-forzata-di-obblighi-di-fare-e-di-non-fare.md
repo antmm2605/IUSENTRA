@@ -1,7 +1,7 @@
 # Esecuzione forzata di obblighi di fare e di non fare
 
-- ID: `ist-cpc-esecuzione-forzata-di-obblighi-di-fare-e-di-non-fare` · materia: esecuzione · revisione 6 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-esecuzione-forzata-di-obblighi-di-fare-e-di-non-fare` · materia: esecuzione · revisione 7 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 612 c.p.c., art. 613 c.p.c., art. 614 c.p.c..
 
@@ -18,8 +18,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- L'impresa di assicurazione è tenuta a provvedere all'adempimento del predetto obbligo entro novanta giorni dalla ricezione di tale documentazione. — _art. 148 d.lgs. 209/2005_ (ancora letterale trovata nel testo vigente)
-- Salva diversa pattuizione delle parti del contratto di vendita, il professionista è obbligato a consegnare i beni al consumatore senza ritardo ingiustificato e al più tardi entro trenta giorni dalla data di conclusione del contratto. — _art. 61 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
@@ -47,7 +46,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 194/1992: disponibile solo la massima; fatti e motivazione non letti.
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28262/2026, Corte costituzionale, n. 444/2002, Corte costituzionale, n. 336/2002, Corte di Cassazione — civile, sez. 2, n. 21816/2024, Corte costituzionale, n. 55/1982, Corte di Cassazione — civile, sez. 2, n. 20855/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
@@ -56,8 +55,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 612 c.p.c. (Esecuzione degli obblighi di fare e non fare: provvedimento) — testo vigente, aggiornamento archivio n.d., versione `b1dfc092176839dd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art612
 - art. 613 c.p.c. (Difficoltà sorte nel corso dell'esecuzione) — testo vigente, aggiornamento archivio n.d., versione `280b787f684543fc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art613
 - art. 614 c.p.c. (Rimborso delle spese) — testo vigente, aggiornamento archivio n.d., versione `0433b9d350c4f02c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art614
-- art. 148 d.lgs. 209/2005 (Procedura di risarcimento) — testo vigente, aggiornamento archivio 11/11/2026, versione `c72de03ee03be23a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-07;209~art148
-- art. 61 d.lgs. 206/2005 (codice del consumo) (Consegna) — testo vigente, aggiornamento archivio n.d., versione `e556f04a38a39150` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art61
 - Corte di Cassazione — civile, sez. 2, n. 24856/2026 (testo integrale) — versione `e668f9081e1eee73` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026224856S&rows=1&wt=json
 - Corte costituzionale, n. 194/1992 (testo integrale) — versione `cc1:0ff5a8c157cc` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/194
 
@@ -68,3 +65,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:61, norma:dlgs209:148, norma:cpc:152, norma:cpc:615
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|194/1992, pronuncia:Corte costituzionale|55/1982, pronuncia:Corte di Cassazione — civile|20855/2026, pronuncia:Corte di Cassazione — civile|24856/2026, pronuncia:Corte di Cassazione — civile|28262/2026, pronuncia:Corte di Cassazione — civile|4407/2025
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|194/1992, pronuncia:Corte di Cassazione — civile|24856/2026, pronuncia:Corte costituzionale|444/2002
+- r7 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs206:61, norma:dlgs209:148

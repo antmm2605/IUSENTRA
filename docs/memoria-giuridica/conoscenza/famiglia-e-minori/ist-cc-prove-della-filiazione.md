@@ -1,6 +1,6 @@
 # Prove della filiazione
 
-- ID: `ist-cc-prove-della-filiazione` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-prove-della-filiazione` · materia: famiglia e minori · revisione 8 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 236 c.c., art. 237 c.c., art. 238 c.c., art. 239 c.c..
@@ -70,3 +70,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|133/2021, pronuncia:Corte costituzionale|177/2022, pronuncia:Corte costituzionale|61/2006
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

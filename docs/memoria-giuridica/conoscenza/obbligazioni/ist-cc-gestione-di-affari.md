@@ -1,7 +1,7 @@
 # Gestione di affari
 
-- ID: `ist-cc-gestione-di-affari` · materia: obbligazioni · revisione 6 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-gestione-di-affari` · materia: obbligazioni · revisione 7 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2028 c.c., art. 2029 c.c., art. 2030 c.c., art. 2031 c.c..
 
@@ -21,8 +21,7 @@
 - Questa disposizione non si applica agli atti di gestione eseguiti contro il divieto dell'interessato, eccetto che tale divieto sia contrario alla legge, all'ordine pubblico o al buon costume. — _art. 2031 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Per le competenze dovute agli avvocati, ai procuratori e ai patrocinatori legali il termine decorre dalla decisione della lite, dalla conciliazione delle parti o dalla revoca del mandato; per gli affari non terminati, la prescrizione decorre dall'ultima prestazione. — _art. 2957 c.c._ (ancora letterale trovata nel testo vigente)
-- Il curatore, entro sessanta giorni dal deposito del decreto di esecutività dello stato passivo, presenta al giudice delegato una relazione particolareggiata in ordine al tempo e alle cause dell'insorgere della crisi e del manifestarsi dell'insolvenza del debitore, sulla diligenza spiegata dal debitore nell'esercizio dell'impresa, sulla responsabilità del debitore o di altri e su quanto può interessare anche ai fini delle indagini preliminari in sede penale. Il curatore allega alla relazione il bilancio dell'ultimo esercizio formato ai sensi dell'articolo 198, comma 2, nonché il rendiconto di gestione di cui all'articolo 2487-bis del codice civile, evidenziando le rettifiche apportate. — _art. 130 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Tuttavia il giudice, in considerazione delle circostanze che hanno indotto il gestore ad assumere la gestione, può moderare il risarcimento dei danni ai quali questi sarebbe tenuto per effetto della sua colpa. — _art. 2030 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -47,7 +46,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 22579/2026, Corte di Cassazione — civile, sez. 3, n. 12748/2026, Corte di Cassazione — civile, sez. 2, n. 12784/2026, Corte di Cassazione — civile, sez. 2, n. 15135/2026, Corte costituzionale, n. 101/2023, Corte di Cassazione — civile, sez. 3, n. 28584/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -57,8 +56,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 2030 c.c. (Obbligazioni del gestore) — testo vigente, aggiornamento archivio n.d., versione `788ac593fe85aea7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2030
 - art. 2031 c.c. (Obblighi dell'interessato) — testo vigente, aggiornamento archivio n.d., versione `cc8a47abc53c5a4b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2031
 - art. 2032 c.c. (Ratifica dell'interessato) — testo vigente, aggiornamento archivio n.d., versione `f1eac6c6a530957b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2032
-- art. 2957 c.c. (Decorrenza delle prescrizioni presuntive) — testo vigente, aggiornamento archivio n.d., versione `ed3a4fca070cdf57` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2957
-- art. 130 d.lgs. 14/2019 (CCII) (Relazioni e rapporti riepilogativi del curatore) — testo vigente, aggiornamento archivio 21/11/2026, versione `d6f13dc7f7b454ff` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art130
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -67,3 +64,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2957, norma:ccii:130, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|101/2023, pronuncia:Corte di Cassazione — civile|12748/2026, pronuncia:Corte di Cassazione — civile|17112/2026, pronuncia:Corte di Cassazione — civile|22579/2026, pronuncia:Corte di Cassazione — penale|29071/2026
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15135/2026
+- r7 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2957, norma:ccii:130

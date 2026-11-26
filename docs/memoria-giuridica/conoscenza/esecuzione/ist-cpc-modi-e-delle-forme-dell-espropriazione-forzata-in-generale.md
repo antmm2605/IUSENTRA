@@ -1,7 +1,7 @@
 # Modi e forme dell'espropriazione forzata in generale
 
-- ID: `ist-cpc-modi-e-delle-forme-dell-espropriazione-forzata-in-generale` · materia: esecuzione · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-modi-e-delle-forme-dell-espropriazione-forzata-in-generale` · materia: esecuzione · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 483 c.p.c., art. 484 c.p.c., art. 485 c.p.c., art. 486 c.p.c..
 
@@ -22,8 +22,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- Entro tre giorni dalla comunicazione della convocazione le parti possono presentare osservazioni sull'indipendenza dell'esperto al segretario generale della camera di commercio il quale riferisce senza indugio alla commissione perché, valutate le circostanze esposte e sentito l'esperto, se lo ritiene opportuno provveda alla sua sostituzione entro i successivi cinque giorni lavorativi. Allo stesso modo la commissione procede se l'imprenditore e due o più parti interessate formulano osservazioni sull'operato dell'esperto. — _art. 17 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
-- La responsabilità non è esclusa se la messa in circolazione dipende da vendita forzata, salvo che il debitore abbia segnalato specificamente il difetto con dichiarazione resa all'ufficiale giudiziario all'atto del pignoramento o con atto notificato al creditore procedente e depositato presso la cancelleria del giudice dell'esecuzione entro quindici giorni dal pignoramento stesso. — _art. 119 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
@@ -50,7 +49,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 14 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 27921/2026, Corte di Cassazione — civile, sez. 3, n. 26779/2026, Corte di Cassazione — civile, sez. 5, n. 22398/2026, Corte costituzionale, n. 138/1981, Corte costituzionale, n. 128/2021, Corte costituzionale, n. 211/1976.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -63,8 +62,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 488 c.p.c. (Fascicolo dell'esecuzione) — testo vigente, aggiornamento archivio n.d., versione `193d72cc56e79067` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art488
 - art. 489 c.p.c. (Notificazioni e comunicazioni) — testo vigente, aggiornamento archivio n.d., versione `1e784ba5f7f75863` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art489
 - art. 490 c.p.c. (Pubblicità degli avvisi) — testo vigente, aggiornamento archivio n.d., versione `bc2f67d0cf4f70c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art490
-- art. 17 d.lgs. 14/2019 (CCII) (Accesso alla composizione negoziata) — testo vigente, aggiornamento archivio 21/11/2026, versione `629a3f42865a3e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art17
-- art. 119 d.lgs. 206/2005 (codice del consumo) (Messa in circolazione del prodotto) — testo vigente, aggiornamento archivio n.d., versione `28332663bf983490` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art119
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -74,3 +71,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Modi e delle forme dell'espropriazione forzata in generale» → «Modi e forme dell'espropriazione forzata in generale»); ID invariato
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|128/2021, pronuncia:Corte costituzionale|138/1981, pronuncia:Corte costituzionale|211/1976, pronuncia:Corte di Cassazione — civile|11698/2024, pronuncia:Corte di Cassazione — civile|26779/2026, pronuncia:Corte di Cassazione — civile|9228/2026
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:17, norma:dlgs206:119

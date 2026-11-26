@@ -1,7 +1,7 @@
 # Impossibilità sopravvenuta
 
-- ID: `ist-cc-impossibilita-sopravvenuta` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-impossibilita-sopravvenuta` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1463 c.c., art. 1464 c.c., art. 1465 c.c., art. 1466 c.c..
 
@@ -20,7 +20,7 @@
 - Nei contratti indicati dall'art. 1420 l'impossibilità della prestazione di una delle parti non importa scioglimento del contratto rispetto alle altre, salvo che la prestazione mancata debba, secondo le circostanze, considerarsi essenziale. — _art. 1466 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Resta ferma l'esigibilità del debito, nei limiti e alle condizioni di cui al comma 9, se entro tre anni dal decreto del giudice sopravvengano utilità ulteriori rispetto a quanto indicato nel comma 2, che consentano l'utile soddisfacimento dei creditori. — _art. 283 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Nei contratti con prestazioni corrispettive, la parte liberata per la sopravvenuta impossibilità della prestazione dovuta non può chiedere la controprestazione, e deve restituire quella che abbia già ricevuta, secondo le norme relative alla ripetizione dell'indebito. — _art. 1463 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -46,7 +46,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 29361/2026, Corte costituzionale, n. 152/2022, Corte costituzionale, n. 160/2013, Corte costituzionale, n. 262/2006, Corte di Cassazione — civile, sez. 3, n. 28286/2026, Corte costituzionale, n. 90/1984.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -55,7 +55,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1464 c.c. (Impossibilità parziale) — testo vigente, aggiornamento archivio n.d., versione `10553de65c1ae91f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1464
 - art. 1465 c.c. (Contratto con effetti traslativi o costitutivi) — testo vigente, aggiornamento archivio n.d., versione `33fde402e2b379a3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1465
 - art. 1466 c.c. (Impossibilità nel contratto plurilaterale) — testo vigente, aggiornamento archivio n.d., versione `631ca23a8db82d1d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1466
-- art. 283 d.lgs. 14/2019 (CCII) (Esdebitazione del sovraindebitato incapiente) — testo vigente, aggiornamento archivio 21/11/2026, versione `d6ac5baf2b5f991f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art283
 - Corte di Cassazione — civile, sez. L, n. 29223/2026 (testo integrale) — versione `c716287c200309b1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29223O&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -66,3 +65,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:283, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|152/2022, pronuncia:Corte di Cassazione — civile|28286/2026, pronuncia:Corte di Cassazione — civile|29223/2026, pronuncia:Corte di Cassazione — civile|29361/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29223/2026
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:283

@@ -1,6 +1,6 @@
 # Prescrizioni brevi
 
-- ID: `ist-cc-prescrizioni-brevi` · materia: prescrizione e decadenza · revisione 10 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-prescrizioni-brevi` · materia: prescrizione e decadenza · revisione 11 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2947 c.c., art. 2948 c.c., art. 2949 c.c., art. 2950 c.c..
@@ -83,3 +83,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|115/2024, pronuncia:Corte costituzionale|365/1995, pronuncia:Corte costituzionale|190/2023
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:37 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

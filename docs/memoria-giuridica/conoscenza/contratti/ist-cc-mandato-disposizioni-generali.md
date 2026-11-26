@@ -1,7 +1,7 @@
 # Mandato: disposizioni generali (c.c., artt. 1703-1709)
 
-- ID: `ist-cc-mandato-disposizioni-generali` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-mandato-disposizioni-generali` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1703 c.c., art. 1704 c.c., art. 1705 c.c., art. 1706 c.c..
 
@@ -22,7 +22,7 @@
 - Il mandante può rivendicare le cose mobili acquistate per suo conto dal mandatario che ha agito in nome proprio, salvi i diritti acquistati dai terzi per effetto del possesso di buona fede. — _art. 1706 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Per le competenze dovute agli avvocati, ai procuratori e ai patrocinatori legali il termine decorre dalla decisione della lite, dalla conciliazione delle parti o dalla revoca del mandato; per gli affari non terminati, la prescrizione decorre dall'ultima prestazione. — _art. 2957 c.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Tuttavia il mandante, sostituendosi al mandatario, può esercitare i diritti di credito derivanti dall'esecuzione del mandato, salvo che ciò possa pregiudicare i diritti attribuiti al mandatario dalle disposizioni degli articoli che seguono. — _art. 1705 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -47,7 +47,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Termini, Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 26356/2026, Corte di Cassazione — civile, sez. 3, n. 26029/2026, Corte di Cassazione — civile, sez. 5, n. 22287/2026, Corte di Cassazione — civile, sez. 5, n. 29615/2026, Corte di Cassazione — civile, sez. 5, n. 29041/2026, Corte di Cassazione — civile, sez. 3, n. 28768/2026.
 
 ## Fonti con versione
@@ -58,7 +58,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 1707 c.c. (Creditori del mandatario) — testo vigente, aggiornamento archivio n.d., versione `9d9553414c406cd1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1707
 - art. 1708 c.c. (Contenuto del mandato) — testo vigente, aggiornamento archivio n.d., versione `070539585aab3934` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1708
 - art. 1709 c.c. (Presunzione di onerosità) — testo vigente, aggiornamento archivio n.d., versione `fb333c0954560377` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1709
-- art. 2957 c.c. (Decorrenza delle prescrizioni presuntive) — testo vigente, aggiornamento archivio n.d., versione `ed3a4fca070cdf57` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2957
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -68,3 +67,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Mandato: disposizioni generali» → «Mandato: disposizioni generali (c.c., artt. 1703-1709)»); ID invariato
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|13098/2025, pronuncia:Corte di Cassazione — civile|22287/2026, pronuncia:Corte di Cassazione — civile|26545/2026, pronuncia:Corte di Cassazione — civile|27268/2026, pronuncia:Corte di Cassazione — civile|28768/2026, pronuncia:Corte di Cassazione — penale|39659/2026
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2957

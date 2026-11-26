@@ -1,7 +1,7 @@
 # Misure cautelari personali: disposizioni generali
 
-- ID: `ist-cpp-misure-cautelari-personali-disposizioni-generali` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-misure-cautelari-personali-disposizioni-generali` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 272 c.p.p., art. 273 c.p.p., art. 274 c.p.p., art. 275 c.p.p..
 
@@ -35,8 +35,7 @@
 - art. 275 c.p.p., comma 3: Corte cost. n. 48/2015 ha dichiarato «l'illegittimità costituzionale dell'art. 275, comma 3, secondo periodo, del codice di procedura penale, nella parte in cui - nel prevedere che, quando sussistono gravi indizi di colpevolezza in ordine al delitto di cui all'art. 416-bis cod. pen., è applicata custodia cautelare in carcere, salvo che siano acquisiti elementi dai quali risulti che non sussistono esigenze cautelari - non fa salva, altresì, rispetto al concorrente esterno nel suddetto delitto, l'ipotesi in cui siano acquisiti elementi specifici, in relazione al caso concreto, dai quali risulti che le esigenze cautelari possono essere soddisfatte con altre misure». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 275 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-- La prescrizione rimane sospesa: 1) tra i coniugi; 349 2) tra chi esercita la responsabilità genitoriale di cui all'articolo 316 o i poteri a essa inerenti e le persone che vi sono sottoposte; 3) tra il tutore e il minore o l'interdetto soggetti alla tutela, finché non sia stato reso e approvato il conto finale, salvo quanto è disposto dall'art. 387 per le azioni relative alla tutela; 4) tra il curatore e il minore emancipato o l'inabilitato; 5) tra l'erede e l'eredità accettata con beneficio d'inventario; 6) tra le persone i cui beni sono sottoposti per legge o per provvedimento del giudice all'amministrazione altrui e quelle da cui l'amministrazione è esercitata, finché non sia stato reso e approvato definitivamente il conto; 7) tra le persone giuridiche e i loro amministratori, finché sono in carica, per le azioni di responsabilità contro di essi; 8) tra il debitore che ha dolosamente  — _art. 2941 c.c._ (ancora letterale trovata nel testo vigente)
-- Tuttavia, se si tratta di un termine stabilito dal contratto o da una norma di legge relativa a diritti disponibili, la decadenza può essere anche impedita dal riconoscimento del diritto proveniente dalla persona contro la quale si deve far valere il diritto soggetto a decadenza. — _art. 2966 c.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - In deroga a quanto previsto nel comma 1, in caso di trasgressione alle prescrizioni degli arresti domiciliari concernenti il divieto di allontanarsi dalla propria abitazione o da altro luogo di privata dimora e, comunque, in caso di manomissione ovvero di una o più condotte gravi o reiterate che impediscono o ostacolano il regolare funzionamento dei mezzi elettronici e degli altri strumenti tecnici di controllo di cui all'articolo 275-bis, anche quando applicati ai sensi degli articoli 282-bis e 282-ter, il giudice dispone la revoca della misura e la sostituzione con la custodia cautelare in carcere, salvo che il fatto sia di lieve entità. — _art. 276 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -44,8 +43,7 @@
 - Prima dell'esercizio dell'azione penale provvede il giudice per le indagini preliminari. — _art. 279 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- La competenza per territorio può essere derogata per accordo delle parti, salvo che per le cause previste nei numeri 1, 2, 3 e 5 dell'articolo 70, per i casi di esecuzione forzata, di opposizione alla stessa, di procedimenti cautelari e possessori, di procedimenti in camera di consiglio e per ogni altro caso in cui l'inderogabilità sia disposta espressamente dalla legge. — _art. 28 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -65,7 +63,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 33 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 38349/2026, Corte di Cassazione — penale, sez. 4, n. 34136/2026, Corte di Cassazione — penale, sez. 2, n. 22912/2026, Corte costituzionale, n. 299/2005, Corte costituzionale, n. 292/1998, Corte costituzionale, n. 333/1985.
 
 ## Fonti con versione
@@ -79,10 +77,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 277 c.p.p. (Salvaguardia dei diritti della persona sottoposta a misure cautelari) — testo vigente, aggiornamento archivio n.d., versione `28527378bfbda288` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art277
 - art. 278 c.p.p. (Determinazione della pena agli effetti dell'applicazione delle misure) — testo vigente, aggiornamento archivio n.d., versione `c651d166bae38e4e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art278
 - art. 279 c.p.p. (Giudice competente) — testo vigente, aggiornamento archivio n.d., versione `711fb5a706805bb7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art279
-- art. 2941 c.c. (Sospensione per rapporti tra le parti) — testo vigente, aggiornamento archivio n.d., versione `c9c5b220bda92dae` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2941
-- art. 2966 c.c. (Cause che impediscono la decadenza) — testo vigente, aggiornamento archivio 29/04/2026, versione `5b6423cb22a12a07` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2966
-- art. 28 c.p.c. (Foro stabilito per accordo delle parti) — testo vigente, aggiornamento archivio n.d., versione `f2ddaad82cceb193` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art28
-- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - Corte di Cassazione — penale, sez. 2, n. 40163/2026 (testo integrale) — versione `5449919d3ead612c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026240163S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 6, n. 38425/2026 (testo integrale) — versione `bad46341b764c39d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026638425S&rows=1&wt=json
 
@@ -95,3 +89,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|137/2020, pronuncia:Corte costituzionale|292/1998, pronuncia:Corte costituzionale|299/2005, pronuncia:Corte costituzionale|57/2022, pronuncia:Corte di Cassazione — penale|34136/2026, pronuncia:Corte di Cassazione — penale|40578/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|38425/2026, pronuncia:Corte di Cassazione — penale|40163/2026, pronuncia:Corte di Cassazione — penale|40429/2026
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2941, norma:cc:2966, norma:cpc:28, norma:cpc:409

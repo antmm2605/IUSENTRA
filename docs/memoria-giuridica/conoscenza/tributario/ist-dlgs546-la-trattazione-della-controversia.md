@@ -1,7 +1,7 @@
 # La trattazione della controversia
 
-- ID: `ist-dlgs546-la-trattazione-della-controversia` · materia: tributario · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs546-la-trattazione-della-controversia` · materia: tributario · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 30 d.lgs. 546/1992, art. 31 d.lgs. 546/1992, art. 32 d.lgs. 546/1992, art. 33 d.lgs. 546/1992.
 
@@ -37,8 +37,7 @@
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- È competente il giudice del luogo dell'aperta successione per le cause: 1) relative a petizione o divisione di eredità e per qualunque altra tra coeredi fino alla divisione; 2) relative alla rescissione della divisione e alla garanzia delle quote, purché proposte entro un biennio dalla divisione; 3) relative a crediti verso il defunto o legati dovuti dall'erede, purché proposte prima della divisione e in ogni caso entro un biennio dall'apertura della successione; 4) contro l'esecutore testamentario, purché proposte entro i termini indicati nel numero precedente. — _art. 22 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - La controversia è trattata in camera di consiglio salvo che almeno una delle parti non chieda la discussione in pubblica udienza, in presenza o da remoto, con apposita istanza da notificare alle altre parti costituite entro il termine di cui all'articolo 32, comma 2, e da depositare nella segreteria unitamente alla prova della notificazione. — _art. 33 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -62,7 +61,7 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
 - Corte costituzionale, n. 260/1998: disponibile solo la massima; fatti e motivazione non letti.
 - 18 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 21582/2026, Corte costituzionale, n. 309/2007, Corte di Cassazione — civile, sez. 5, n. 27329/2026, Corte costituzionale, n. 12/2003, Corte di Cassazione — civile, sez. 5, n. 28683/2026, Corte di Cassazione — civile, sez. 5, n. 28470/2026.
 
@@ -82,8 +81,6 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 82 d.lgs. 175/2024 (TU giustizia tributaria) (Discussione in pubblica udienza) — testo vigente, aggiornamento archivio 24/11/2026, versione `aadcbd71dc391af3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art82
 - art. 83 d.lgs. 175/2024 (TU giustizia tributaria) (Udienza a distanza) — testo vigente, aggiornamento archivio 24/11/2026, versione `e6cea53b0ace6e61` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art83
 - art. 84 d.lgs. 175/2024 (TU giustizia tributaria) (Deliberazioni della corte di giustizia tributaria) — testo vigente, aggiornamento archivio 24/11/2026, versione `84f2942d955a62c0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art84
-- art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
-- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - Corte di Cassazione — civile, sez. 5, n. 28561/2026 (testo integrale) — versione `63cbbbc6d74300bc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026528561O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 5, n. 25199/2026 (testo integrale) — versione `01b6ff822fc17c3d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026525199O&rows=1&wt=json
 - Corte costituzionale, n. 260/1998 (testo integrale) — versione `cc1:465650eb4cbe` — https://www.cortecostituzionale.it/scheda-pronuncia/1998/260
@@ -96,3 +93,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:22, norma:cpc:409, norma:dlgs546:19, norma:dlgs546:2
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|180/2025, pronuncia:Corte costituzionale|260/1998, pronuncia:Corte costituzionale|73/2022, pronuncia:Corte di Cassazione — civile|28470/2026, pronuncia:Corte di Cassazione — civile|28683/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|260/1998, pronuncia:Corte di Cassazione — civile|28561/2026
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:22, norma:cpc:409

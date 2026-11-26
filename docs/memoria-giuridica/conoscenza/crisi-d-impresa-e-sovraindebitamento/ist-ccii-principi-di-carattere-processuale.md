@@ -1,7 +1,7 @@
 # Principi di carattere processuale
 
-- ID: `ist-ccii-principi-di-carattere-processuale` · materia: crisi d'impresa e sovraindebitamento · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-ccii-principi-di-carattere-processuale` · materia: crisi d'impresa e sovraindebitamento · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 7 d.lgs. 14/2019 (CCII), art. 8 d.lgs. 14/2019 (CCII), art. 9 d.lgs. 14/2019 (CCII), art. 10 d.lgs. 14/2019 (CCII).
 
@@ -21,8 +21,7 @@
 - Salvi i casi in cui non sia previsto altrimenti, nei procedimenti disciplinati dal presente codice, il patrocinio del difensore è obbligatorio. — _art. 9 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Se il processo si estingue, rimane fermo l'effetto interruttivo e il nuovo periodo di prescrizione comincia dalla data dell'atto interruttivo. Nel caso di arbitrato la prescrizione non corre dal momento della notificazione dell'atto contenente la domanda di arbitrato sino al momento in cui il lodo che definisce il giudizio non è più impugnabile o passa in giudicato la sentenza resa sull'impugnazione . — _art. 2945 c.c._ (ancora letterale trovata nel testo vigente)
-- La decadenza è impedita solo dalla domanda giudiziale, salvo che il processo si estingua, dalla domanda di ammissione del credito in una procedura concorsuale o dal riconoscimento del diritto da parte del responsabile. — _art. 126 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
@@ -52,7 +51,7 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- Sezioni senza fonte: Termini, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
 - 1 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 23874/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -61,8 +60,6 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 8 d.lgs. 14/2019 (CCII) (Durata massima delle misure protettive) — testo vigente, aggiornamento archivio 21/11/2026, versione `736dde79949cb9d5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art8
 - art. 9 d.lgs. 14/2019 (CCII) (Sospensione feriale dei termini e patrocinio legale) — testo vigente, aggiornamento archivio 21/11/2026, versione `33132db2ee9917c0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art9
 - art. 10 d.lgs. 14/2019 (CCII) (Comunicazioni telematiche) — testo vigente, aggiornamento archivio 21/11/2026, versione `f9b6c15874393ec5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art10
-- art. 2945 c.c. (Effetti e durata dell'interruzione) — testo vigente, aggiornamento archivio n.d., versione `811094f229a8917e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2945
-- art. 126 d.lgs. 206/2005 (codice del consumo) (Decadenza) — testo vigente, aggiornamento archivio n.d., versione `5687d47402d7b962` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art126
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -72,3 +69,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2945, norma:dlgs206:126, norma:ccii:51
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23874/2026
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2945, norma:dlgs206:126

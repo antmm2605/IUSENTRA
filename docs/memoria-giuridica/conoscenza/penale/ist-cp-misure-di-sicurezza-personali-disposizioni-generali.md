@@ -1,7 +1,7 @@
 # Misure di sicurezza personali: disposizioni generali
 
-- ID: `ist-cp-misure-di-sicurezza-personali-disposizioni-generali` · materia: penale · revisione 10 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-misure-di-sicurezza-personali-disposizioni-generali` · materia: penale · revisione 11 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 199 c.p., art. 200 c.p., art. 201 c.p., art. 202 c.p..
 
@@ -32,8 +32,7 @@
 - Le misure di sicurezza non possono essere revocate se le persone ad esse sottoposte non hanno cessato di essere socialmente pericolose. — _art. 207 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
-- 178 . Le disposizioni del presente titolo si applicano ai procedimenti relativi allo stato delle persone, ai minorenni e alle famiglie attribuiti alla competenza del tribunale ordinario, del giudice tutelare e del tribunale per i minorenni nonché alle domande di risarcimento del danno conseguente a violazione dei doveri familiari, salvo che la legge disponga diversamente. — _art. 473-bis c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -52,7 +51,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 28621/2026, Corte costituzionale, n. 367/2001, Corte di Cassazione — penale, sez. 2, n. 40434/2026, Corte di Cassazione — penale, sez. 1, n. 38636/2026, Corte di Cassazione — penale, sez. 6, n. 37536/2026, Corte costituzionale, n. 20/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -73,9 +72,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 212 c.p. (Casi di sospensione o di trasformazione di misure di sicurezza) — testo vigente, aggiornamento archivio n.d., versione `6f53b0c4fe2c1bbc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art212
 - art. 213 c.p. (Stabilimenti destinati alla esecuzione delle misure di sicurezza detentive. Regime educativo, curativo e di lavoro) — testo vigente, aggiornamento archivio n.d., versione `cf53a21eb365ee1d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art213
 - art. 214 c.p. (Inosservanza delle misure di sicurezza detentive) — testo vigente, aggiornamento archivio n.d., versione `6becab3287e64e30` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art214
-- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
-- art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
-- art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
 - Corte costituzionale, n. 215/2017 (testo integrale) — versione `cc1:6017a4ce8be9` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/215
 
 ## Cronologia delle revisioni
@@ -89,3 +85,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|215/2017, pronuncia:Corte costituzionale|153/2025, pronuncia:Corte costituzionale|51/2024
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:409, norma:cpc:473bis

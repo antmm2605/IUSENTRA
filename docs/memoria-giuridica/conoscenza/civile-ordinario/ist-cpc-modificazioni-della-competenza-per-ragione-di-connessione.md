@@ -1,6 +1,6 @@
 # Modificazioni della competenza per ragione di connessione
 
-- ID: `ist-cpc-modificazioni-della-competenza-per-ragione-di-connessione` · materia: civile ordinario · revisione 8 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cpc-modificazioni-della-competenza-per-ragione-di-connessione` · materia: civile ordinario · revisione 9 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 31 c.p.c., art. 32 c.p.c., art. 33 c.p.c., art. 34 c.p.c..
@@ -67,3 +67,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|112/1998, pronuncia:Corte costituzionale|232/2004, pronuncia:Corte costituzionale|67/2023, pronuncia:Corte di Cassazione — civile|25429/2026, pronuncia:Corte di Cassazione — civile|29087/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|232/2004
 - r8 · 26/11/2026 05:56 · fonti cambiate: pronuncia:Corte costituzionale|232/2004
+- r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

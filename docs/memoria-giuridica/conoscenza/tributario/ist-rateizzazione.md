@@ -1,6 +1,6 @@
 # Rateizzazione delle cartelle
 
-- ID: `ist-rateizzazione` · materia: tributario · revisione 9 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-rateizzazione` · materia: tributario · revisione 10 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di dilazione all'Agenzia delle entrate-Riscossione.
@@ -71,3 +71,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs546:2
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28730/2026
 - r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

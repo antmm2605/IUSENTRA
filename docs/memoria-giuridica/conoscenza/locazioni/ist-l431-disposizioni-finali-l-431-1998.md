@@ -1,6 +1,6 @@
 # Disposizioni finali (l. 431/1998)
 
-- ID: `ist-l431-disposizioni-finali-l-431-1998` · materia: locazioni · revisione 6 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-l431-disposizioni-finali-l-431-1998` · materia: locazioni · revisione 7 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 12 l. 431/1998, art. 13 l. 431/1998, art. 14 l. 431/1998, art. 15 l. 431/1998.
@@ -70,3 +70,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:447bis
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|110/2009, pronuncia:Corte costituzionale|238/2017, pronuncia:Corte costituzionale|526/2002, pronuncia:Corte di Cassazione — civile|21082/2024, pronuncia:Corte di Cassazione — civile|29672/2026
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

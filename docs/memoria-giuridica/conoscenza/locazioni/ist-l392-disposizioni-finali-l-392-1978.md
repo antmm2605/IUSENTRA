@@ -1,6 +1,6 @@
 # Disposizioni finali (l. 392/1978)
 
-- ID: `ist-l392-disposizioni-finali-l-392-1978` · materia: locazioni · revisione 10 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-l392-disposizioni-finali-l-392-1978` · materia: locazioni · revisione 11 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 79 l. 392/1978, art. 80 l. 392/1978, art. 81 l. 392/1978, art. 82 l. 392/1978.
@@ -71,3 +71,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|308/1987
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

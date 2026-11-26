@@ -1,7 +1,7 @@
 # Sospensione del procedimento con messa alla prova
 
-- ID: `ist-messa-alla-prova` · materia: penale · revisione 11 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-messa-alla-prova` · materia: penale · revisione 12 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 2 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di sospensione con messa alla prova e programma predisposto con l'UEPE.
 
@@ -20,8 +20,7 @@
 - art. 168-bis c.p., primo comma: Corte cost. n. 90/2025 ha dichiarato «l'illegittimità costituzionale dell'art. 168-bis, primo comma, del codice penale, nella parte in cui non consente la sospensione del procedimento con messa alla prova per il reato previsto dall'art. 73, comma 5, del decreto del Presidente della Repubblica 9 ottobre 1990, n. 309 (Testo unico delle leggi in materia di disciplina degli stupefacenti e sostanze psicotrope, prevenzione, cura e riabilitazione dei relativi stati di tossicodipendenza)». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 168-bis c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-- La comunicazione all'assicuratore della richiesta del terzo danneggiato o dell'azione da questo proposta sospende il corso della prescrizione finché il credito del danneggiato non sia divenuto liquido ed esigibile oppure il diritto del terzo danneggiato non sia prescritto. — _art. 2952 c.c._ (ancora letterale trovata nel testo vigente)
-- Il giudice delegato, su istanza del debitore, del comitato dei creditori o di altri interessati, previo parere dello stesso comitato dei creditori, può sospendere, con decreto motivato, le operazioni di vendita, qualora ricorrano gravi e giustificati motivi ovvero, su istanza presentata dagli stessi soggetti entro dieci giorni dal deposito di cui all'articolo 216, comma 9, impedire il perfezionamento della vendita quando il prezzo offerto risulti notevolmente inferiore a quello ritenuto congruo. — _art. 217 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - È ammessa per i reati puniti con la sola pena pecuniaria o con pena detentiva non superiore nel massimo a quattro anni e per alcuni delitti a citazione diretta; comporta condotte riparatorie, il risarcimento ove possibile, l'affidamento al servizio sociale e il lavoro di pubblica utilità. — _art. 168-bis c.p._ (ancora letterale trovata nel testo vigente)
@@ -49,14 +48,12 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Regola di Lex «pen_messa_alla_prova»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Termini, Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 39538/2026, Corte di Cassazione — penale, sez. 4, n. 37995/2026, Corte di Cassazione — penale, sez. 6, n. 38057/2026, Corte costituzionale, n. 180/2026, Corte costituzionale, n. 146/2026, Corte costituzionale, n. 34/2026.
 
 ## Fonti con versione
 - art. 168-bis c.p. (Sospensione del procedimento con messa alla prova dell'imputato) — testo vigente, aggiornamento archivio n.d., versione `56ae2df1bd300225` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art168bis
 - art. 464-bis c.p.p. (Sospensione del procedimento con messa alla prova) — testo vigente, aggiornamento archivio n.d., versione `c012dd78236e9be4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art464bis
-- art. 2952 c.c. (Prescrizione in materia di assicurazione) — testo vigente, aggiornamento archivio n.d., versione `79a6f968628af3ac` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2952
-- art. 217 d.lgs. 14/2019 (CCII) (Poteri del giudice delegato) — testo vigente, aggiornamento archivio 21/11/2026, versione `468b873fb939fc00` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art217
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -70,3 +67,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|146/2026
 - r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2952, norma:ccii:217

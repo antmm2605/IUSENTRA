@@ -1,7 +1,7 @@
 # Comunione legale
 
-- ID: `ist-cc-comunione-legale` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 25 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-comunione-legale` · materia: famiglia e minori · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 177 c.c., art. 178 c.c., art. 179 c.c., art. 180 c.c..
 
@@ -33,8 +33,7 @@
 - I creditori possono agire in via sussidiaria sui beni personali di ciascuno dei coniugi, nella misura della metà del credito, quando i beni della comunione non sono sufficienti a soddisfare i debiti su di essa gravanti . — _art. 190 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per le cause tra soci è competente il giudice del luogo dove ha sede la società; per le cause tra condomini , ovvero tra condomini e condominio, , il giudice del luogo dove si trovano i beni comuni o la maggior parte di essi. — _art. 23 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Sono in ogni caso esclusi i procedimenti di scioglimento della comunione legale, quelli volti alla dichiarazione di adottabilità, quelli di adozione di minori di età e quelli attribuiti alla competenza delle sezioni specializzate in materia di immigrazione, protezione internazionale e libera circolazione dei cittadini dell'Unione europea. 178 Per quanto non disciplinato dal presente titolo, i procedimenti di cui al primo comma sono regolati dalle norme previste dai titoli I e III del libro secondo. Quando rileva che uno dei procedimenti previsti dal primo comma è promosso in forme diverse da quelle previste dal presente titolo, il giudice ordina il mutamento del rito e fissa l'udienza di cui all'articolo 473-bis.21 assegnando alle parti termini perentori per l'eventuale integrazione degli atti. 178 . Quando rileva che una causa promossa nelle forme stabilite dal presente titolo riguarda  — _art. 473-bis c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - In mancanza di prova contraria si presume che i beni mobili facciano parte della comunione . — _art. 195 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -54,7 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
 - 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 24232/2026, Corte di Cassazione — penale, sez. 4, n. 26678/2026, Corte costituzionale, n. 795/1988, Corte costituzionale, n. 76/1983, Corte di Cassazione — civile, sez. 2, n. 21412/2026, Corte di Cassazione — civile, sez. 5, n. 15246/2026.
 
 ## Fonti con versione
@@ -79,9 +78,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 195 c.c. (Prelevamento dei beni mobili) — testo vigente, aggiornamento archivio n.d., versione `25fd06b15b893b26` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art195
 - art. 196 c.c. (Ripetizione del valore in caso di mancanza delle cose da prelevare) — testo vigente, aggiornamento archivio n.d., versione `1f3029a93c875108` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art196
 - art. 197 c.c. (Limiti al prelevamento nei riguardi dei terzi) — testo vigente, aggiornamento archivio n.d., versione `14eeab6969d277e0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art197
-- art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
-- art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
-- art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
 - Corte di Cassazione — civile, sez. 2, n. 21412/2026 (testo integrale) — versione `0f2a372ef3088fa8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026221412S&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 11599/2026 (testo integrale) — versione `8a59f1df2d4d63b0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026211599S&rows=1&wt=json
 
@@ -93,3 +89,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:23
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|254/2006, pronuncia:Corte di Cassazione — civile|21412/2026, pronuncia:Corte di Cassazione — civile|24232/2026, pronuncia:Corte di Cassazione — civile|29302/2024
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11599/2026, pronuncia:Corte di Cassazione — civile|21412/2026, pronuncia:Corte costituzionale|76/1983, pronuncia:Corte di Cassazione — civile|15246/2026
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:23, norma:cpc:473bis

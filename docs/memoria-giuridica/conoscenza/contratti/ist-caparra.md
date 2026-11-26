@@ -1,7 +1,7 @@
 # Caparra confirmatoria e preliminare
 
-- ID: `ist-caparra` · materia: contratti · revisione 14 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-caparra` · materia: contratti · revisione 15 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1385 c.c., art. 1386 c.c., art. 1382 c.c., art. 1383 c.c..
 
@@ -27,8 +27,7 @@
 - Eccezione di inadempimento: nei contratti a prestazioni corrispettive ciascuno può rifiutarsi di adempiere se l'altro non adempie, ma non se il rifiuto è contrario alla buona fede. — _art. 1460 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-- Il curatore, entro sessanta giorni dal deposito del decreto di esecutività dello stato passivo, presenta al giudice delegato una relazione particolareggiata in ordine al tempo e alle cause dell'insorgere della crisi e del manifestarsi dell'insolvenza del debitore, sulla diligenza spiegata dal debitore nell'esercizio dell'impresa, sulla responsabilità del debitore o di altri e su quanto può interessare anche ai fini delle indagini preliminari in sede penale. Il curatore allega alla relazione il bilancio dell'ultimo esercizio formato ai sensi dell'articolo 198, comma 2, nonché il rendiconto di gestione di cui all'articolo 2487-bis del codice civile, evidenziando le rettifiche apportate. — _art. 130 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
-- Il conduttore deve esercitare il diritto di prelazione entro il termine di sessanta giorni dalla ricezione della comunicazione, con atto notificato al proprietario a mezzo di ufficiale giudiziario, offrendo condizioni uguali a quelle comunicategli. 21 Ove il diritto di prelazione sia esercitato, il versamento del prezzo di acquisto, salvo diversa condizione indicata nella comunicazione del locatore, deve essere effettuato entro il termine di trenta giorni decorrenti dal sessantesimo giorno successivo a quello dell'avvenuta notificazione della comunicazione da parte del proprietario, contestualmente alla stipulazione del contratto di compravendita o del contratto preliminare. — _art. 38 l. 392/1978_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Se la parte che ha dato la caparra è inadempiente, l'altra può recedere dal contratto, ritenendo la caparra; se inadempiente è invece la parte che l'ha ricevuta, l'altra può recedere dal contratto ed esigere il doppio della caparra. — _art. 1385 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -58,7 +57,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Atto di citazione ordinario — `/template-atti?scheda=CIV_ORD_001`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Termini, Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - Questione della regola caparra_confirmatoria non riportata (senza norma citata): «Manca l'importo della caparra: senza di esso non si calcolano domanda, valore e procedibilità.»
 - 19 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 40367/2026, Corte di Cassazione — civile, sez. 2, n. 29148/2026, Corte di Cassazione — civile, sez. 2, n. 27237/2026, Corte costituzionale, n. 109/2026, Corte costituzionale, n. 77/2014, Corte costituzionale, n. 248/2013.
 - art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
@@ -79,8 +78,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 2935 c.c. (Decorrenza della prescrizione) — testo vigente, aggiornamento archivio 29/04/2026, versione `2f938970c298cd9b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2935
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
 - art. 1460 c.c. (Eccezione d'inadempimento) — testo vigente, aggiornamento archivio 29/04/2026, versione `4a69653223467c8c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1460
-- art. 130 d.lgs. 14/2019 (CCII) (Relazioni e rapporti riepilogativi del curatore) — testo vigente, aggiornamento archivio 21/11/2026, versione `d6f13dc7f7b454ff` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art130
-- art. 38 l. 392/1978 (Diritto di prelazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `c76ddb6e6fa95ad4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art38
 - art. 2697 c.c. (Onere della prova) — testo vigente, aggiornamento archivio 29/04/2026, versione `96cac2d7c8ce98b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2697
 - art. 1218 c.c. (Responsabilità del debitore) — testo vigente, aggiornamento archivio n.d., versione `c49340df4521815e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1218
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
@@ -102,3 +99,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20435/2025, pronuncia:Corte di Cassazione — civile|27237/2026, pronuncia:Corte di Cassazione — civile|29148/2026, pronuncia:Corte di Cassazione — civile|29183/2026, pronuncia:Corte di Cassazione — civile|29190/2026
 - r13 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:130, norma:l392:38

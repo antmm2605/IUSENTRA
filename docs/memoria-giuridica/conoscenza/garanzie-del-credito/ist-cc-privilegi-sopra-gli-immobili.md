@@ -1,7 +1,7 @@
 # Privilegi sopra gli immobili
 
-- ID: `ist-cc-privilegi-sopra-gli-immobili` · materia: garanzie del credito · revisione 9 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-privilegi-sopra-gli-immobili` · materia: garanzie del credito · revisione 10 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2770 c.c., art. 2772 c.c., art. 2774 c.c., art. 2775 c.c..
 
@@ -22,8 +22,7 @@
 - art. 2776 c.c.: Corte cost. n. 176/2017 ha dichiarato «l'illegittimità costituzionale dell'art. 23, comma 39, ultimo periodo del D.L. 6 luglio 2011, n. 98, convertito con modificazioni dalla L. 15 luglio 2011, n. 111». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2776 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-- Quando si tratta di edifici o di altre cose immobili destinate per loro natura a lunga durata, se, nel corso di dieci anni dal compimento, l'opera, per vizio del suolo o per difetto della costruzione, rovina in tutto o in parte, ovvero presenta evidente pericolo di rovina o gravi difetti, l'appaltatore è responsabile nei confronti del committente e dei suoi aventi causa, purché sia fatta la denunzia entro un anno dalla scoperta. — _art. 1669 c.c._ (ancora letterale trovata nel testo vigente)
-- In ogni caso i crediti assistiti dal privilegio di cui all' articolo 2751-bis, n. 1, del codice civile , sono soddisfatti in denaro integralmente entro trenta giorni dall'omologazione. — _art. 64-bis d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Il privilegio non si può esercitare in pregiudizio dei diritti che i terzi hanno anteriormente acquistato sugli immobili. — _art. 2772 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -31,8 +30,7 @@
 - I crediti relativi al trattamento di fine rapporto nonché all'indennità di cui all'articolo 2118 sono collocati sussidiariamente, in caso di infruttuosa esecuzione sui mobili, sul prezzo degli immobili, con preferenza rispetto ai crediti chirografari. — _art. 2776 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per le cause relative a diritti reali su beni immobili, per le cause in materia di locazione e comodato di immobili e di affitto di aziende, nonché per le cause relative ad apposizione di termini ed osservanza delle distanze stabilite dalla legge, dai regolamenti o dagli usi riguardo al piantamento degli alberi e delle siepi, è competente il giudice del luogo dove è posto l'immobile o l'azienda. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Quando l'amministrazione è convenuta, tale distretto si determina con riguardo al giudice del luogo in cui è sorta o deve eseguirsi l'obbligazione o in cui si trova la cosa mobile o immobile oggetto della domanda. — _art. 25 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -51,7 +49,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 21203/2026, Corte di Cassazione — civile, sez. 3, n. 19046/2026, Corte di Cassazione — civile, sez. 3, n. 19314/2024, Corte costituzionale, n. 344/2002, Corte costituzionale, n. 25/1984, Corte costituzionale, n. 51/1982.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -62,10 +60,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2775 c.c. (Contributi per opere di bonifica e di miglioramento) — testo vigente, aggiornamento archivio n.d., versione `99630a4f7cfa8b6e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2775
 - art. 2775-bis c.c. (Credito per mancata esecuzione di contratti preliminari) — testo vigente, aggiornamento archivio n.d., versione `34f9368378ee42a8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2775bis
 - art. 2776 c.c. (Collocazione sussidiaria sugli immobili) — testo vigente, aggiornamento archivio n.d., versione `f0e85ef09d9b8638` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2776
-- art. 1669 c.c. (Rovina e difetti di cose immobili) — testo vigente, aggiornamento archivio 29/04/2026, versione `3ae095d70c721fea` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1669
-- art. 64-bis d.lgs. 14/2019 (CCII) (Piano di ristrutturazione soggetto a omologazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `4b4aa7ac0bffa32f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art64bis
-- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
-- art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
 - Corte di Cassazione — civile, sez. 5, n. 29298/2026 (testo integrale) — versione `7c1f8951efaa5792` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529298O&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -78,3 +72,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|25/1984, pronuncia:Corte costituzionale|51/1982, pronuncia:Corte di Cassazione — civile|19314/2024, pronuncia:Corte di Cassazione — civile|22885/2026, pronuncia:Corte di Cassazione — civile|24023/2026, pronuncia:Corte di Cassazione — civile|30640/2024
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|18/2023
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:59 · fonti cambiate: norma:cc:1669, norma:ccii:64bis, norma:cpc:21, norma:cpc:25

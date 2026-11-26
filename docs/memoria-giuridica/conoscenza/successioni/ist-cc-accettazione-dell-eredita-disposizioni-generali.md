@@ -1,6 +1,6 @@
 # Accettazione dell'eredità: disposizioni generali
 
-- ID: `ist-cc-accettazione-dell-eredita-disposizioni-generali` · materia: successioni · revisione 7 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-accettazione-dell-eredita-disposizioni-generali` · materia: successioni · revisione 8 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 470 c.c., art. 471 c.c., art. 472 c.c., art. 473 c.c..
@@ -81,3 +81,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|152/2024, pronuncia:Corte di Cassazione — civile|18069/2025, pronuncia:Corte di Cassazione — civile|19318/2025, pronuncia:Corte di Cassazione — civile|34852/2023, pronuncia:Corte di Cassazione — civile|450/2024, pronuncia:Corte di Cassazione — civile|9289/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|7995/2024
+- r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

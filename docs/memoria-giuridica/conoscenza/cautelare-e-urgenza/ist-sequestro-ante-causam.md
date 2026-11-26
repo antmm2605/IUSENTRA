@@ -1,6 +1,6 @@
 # Sequestro ante causam: efficacia e inizio del giudizio di merito
 
-- ID: `ist-sequestro-ante-causam` · materia: cautelare e urgenza · revisione 12 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-sequestro-ante-causam` · materia: cautelare e urgenza · revisione 13 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per sequestro conservativo ante causam al giudice competente per il merito; poi esecuzione entro trenta giorni e inizio del merito nel termine perentorio; Tribunale competente per territorio sul merito.
@@ -82,3 +82,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|162/2016, pronuncia:Corte costituzionale|258/1996, pronuncia:Corte costituzionale|99/1997
 - r11 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 26/11/2026 10:53 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

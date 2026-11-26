@@ -1,6 +1,6 @@
 # Diffamazione: risarcimento civile
 
-- ID: `ist-diffamazione-civile` · materia: responsabilità civile · revisione 14 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-diffamazione-civile` · materia: responsabilità civile · revisione 15 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** citazione per risarcimento del danno (mediazione obbligatoria se a mezzo stampa o altro mezzo di pubblicità).
@@ -97,3 +97,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|2/2026, pronuncia:Corte costituzionale|96/2025, pronuncia:Corte di Cassazione — civile|29682/2026, pronuncia:Corte di Cassazione — penale|40573/2026, pronuncia:Corte di Cassazione — penale|40661/2026
 - r13 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|181/2026
 - r14 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

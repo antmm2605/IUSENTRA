@@ -1,7 +1,7 @@
 # Comunione in generale
 
-- ID: `ist-cc-comunione-in-generale` · materia: diritti reali e condominio · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-comunione-in-generale` · materia: diritti reali e condominio · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1100 c.c., art. 1101 c.c., art. 1102 c.c., art. 1103 c.c..
 
@@ -36,8 +36,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Il partecipante che, in caso di trascuranza degli altri partecipanti o dell'amministratore, ha sostenuto spese necessarie per la conservazione della cosa comune, ha diritto al rimborso. — _art. 1110 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per le cause tra soci è competente il giudice del luogo dove ha sede la società; per le cause tra condomini , ovvero tra condomini e condominio, , il giudice del luogo dove si trovano i beni comuni o la maggior parte di essi. — _art. 23 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Sono in ogni caso esclusi i procedimenti di scioglimento della comunione legale, quelli volti alla dichiarazione di adottabilità, quelli di adozione di minori di età e quelli attribuiti alla competenza delle sezioni specializzate in materia di immigrazione, protezione internazionale e libera circolazione dei cittadini dell'Unione europea. 178 Per quanto non disciplinato dal presente titolo, i procedimenti di cui al primo comma sono regolati dalle norme previste dai titoli I e III del libro secondo. Quando rileva che uno dei procedimenti previsti dal primo comma è promosso in forme diverse da quelle previste dal presente titolo, il giudice ordina il mutamento del rito e fissa l'udienza di cui all'articolo 473-bis.21 assegnando alle parti termini perentori per l'eventuale integrazione degli atti. 178 . Quando rileva che una causa promossa nelle forme stabilite dal presente titolo riguarda  — _art. 473-bis c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Le quote dei partecipanti alla comunione si presumono eguali. — _art. 1101 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -56,7 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
 - 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 25731/2026, Corte di Cassazione — civile, sez. 2, n. 22812/2026, Corte di Cassazione — civile, sez. 2, n. 24375/2026, Corte di Cassazione — civile, sez. 2, n. 20676/2026, Corte di Cassazione — civile, sez. 2, n. 20468/2026, Corte di Cassazione — civile, sez. 2, n. 28901/2026.
 
 ## Fonti con versione
@@ -77,9 +76,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1114 c.c. (Divisione in natura) — testo vigente, aggiornamento archivio n.d., versione `adeac09d47b7555c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1114
 - art. 1115 c.c. (Obbligazioni solidali dei partecipanti) — testo vigente, aggiornamento archivio n.d., versione `711a01258c689cbb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1115
 - art. 1116 c.c. (Applicabilità delle norme sulla divisione ereditaria) — testo vigente, aggiornamento archivio n.d., versione `e57bf57f376506d8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1116
-- art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
-- art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
-- art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
 - Corte di Cassazione — civile, sez. 2, n. 29455/2026 (testo integrale) — versione `9969eb438cd8af01` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229455O&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -90,3 +86,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:23, norma:cpc:473bis, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20676/2026, pronuncia:Corte di Cassazione — civile|22812/2026, pronuncia:Corte di Cassazione — civile|24375/2026, pronuncia:Corte di Cassazione — civile|26306/2026, pronuncia:Corte di Cassazione — civile|28901/2026, pronuncia:Corte di Cassazione — civile|29455/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29455/2026
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:23, norma:cpc:473bis

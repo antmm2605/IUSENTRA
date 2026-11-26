@@ -1,7 +1,7 @@
 # Estinzione del processo (sospensione e estinzione del processo)
 
-- ID: `ist-cpc-estinzione-del-processo-sospensione-e-dell-estinzione-del-processo` · materia: esecuzione · revisione 9 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-estinzione-del-processo-sospensione-e-dell-estinzione-del-processo` · materia: esecuzione · revisione 10 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 629 c.p.c., art. 630 c.p.c., art. 631 c.p.c., art. 631-bis c.p.c..
 
@@ -22,8 +22,7 @@
 - art. 630 c.p.c., terzo comma: Corte cost. n. 45/2023 ha dichiarato «l'illegittimità costituzionale dell'art. 630, terzo comma, del codice di procedura civile, nella parte in cui stabilisce che, contro l'ordinanza che dichiara l'estinzione del processo esecutivo ovvero rigetta la relativa eccezione, è ammesso reclamo al collegio con l'osservanza delle forme di cui all'art. 178, commi quarto e quinto, cod. proc. civ., senza prevedere che del collegio non possa far parte il giudice che ha emanato il provvedimento reclamato». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 630 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-- Tuttavia, se il reato è estinto per causa diversa dalla prescrizione o è intervenuta sentenza irrevocabile nel giudizio penale, il diritto al risarcimento del danno si prescrive nei termini indicati dai primi due commi, con decorrenza dalla data di estinzione del reato o dalla data in cui la sentenza è divenuta irrevocabile. — _art. 2947 c.c._ (ancora letterale trovata nel testo vigente)
-- Quando la domanda è stata iscritta nel registro delle imprese, il cancelliere comunica immediatamente il decreto di estinzione al medesimo registro per la sua iscrizione da effettuarsi entro il giorno successivo. — _art. 43 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
@@ -50,7 +49,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 481/1993: disponibile solo la massima; fatti e motivazione non letti.
 - 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 27675/2026, Corte di Cassazione — civile, sez. 3, n. 17397/2026, Corte di Cassazione — civile, sez. 3, n. 9319/2026, Corte costituzionale, n. 195/1981, Corte di Cassazione — civile, sez. 3, n. 28681/2026, Corte di Cassazione — civile, sez. 3, n. 28021/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
@@ -61,8 +60,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 631 c.p.c. (Mancata comparizione all'udienza) — testo vigente, aggiornamento archivio n.d., versione `e9cdb5f004e92727` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art631
 - art. 631-bis c.p.c. (Omessa pubblicità sul portale delle vendite pubbliche) — testo vigente, aggiornamento archivio n.d., versione `5f45a7a84aa313a9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art631bis
 - art. 632 c.p.c. (Effetti dell'estinzione del processo) — testo vigente, aggiornamento archivio n.d., versione `319980441931ab19` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art632
-- art. 2947 c.c. (Prescrizione del diritto al risarcimento del danno) — testo vigente, aggiornamento archivio 29/04/2026, versione `f792d4d582c83466` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2947
-- art. 43 d.lgs. 14/2019 (CCII) (Rinuncia alla domanda) — testo vigente, aggiornamento archivio 21/11/2026, versione `7de00c1bc2ca410f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art43
 - Corte costituzionale, n. 45/2023 (testo integrale) — versione `cc1:934bd7f19cb6` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/45
 - Corte costituzionale, n. 481/1993 (testo integrale) — versione `cc1:c45390e0df98` — https://www.cortecostituzionale.it/scheda-pronuncia/1993/481
 
@@ -76,3 +73,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17397/2026, pronuncia:Corte di Cassazione — civile|27675/2026, pronuncia:Corte di Cassazione — civile|28021/2026, pronuncia:Corte di Cassazione — civile|28681/2026, pronuncia:Corte di Cassazione — civile|9319/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|45/2023, pronuncia:Corte costituzionale|481/1993
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2947, norma:ccii:43

@@ -1,7 +1,7 @@
 # Parti e loro rappresentanza e assistenza in giudizio
 
-- ID: `ist-dlgs546-parti-e-della-loro-rappresentanza-e-assistenza-in-giudizio` · materia: tributario · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs546-parti-e-della-loro-rappresentanza-e-assistenza-in-giudizio` · materia: tributario · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 10 d.lgs. 546/1992, art. 11 d.lgs. 546/1992, art. 12 d.lgs. 546/1992, art. 14 d.lgs. 546/1992.
 
@@ -40,8 +40,7 @@
 - Con decreto del Ministro dell'economia e delle finanze, sentito il Ministero della giustizia, emesso ai sensi dell' articolo 17, comma 3, della legge 23 agosto 1988, n. 400 , sono disciplinate le modalità di tenuta dell'elenco, nonché i casi di incompatibilità, diniego, sospensione e revoca della iscrizione anche sulla base dei principi contenuti nel codice deontologico forense. — _art. 12 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per le cause nelle quali è parte un'amministrazione dello Stato è competente, a norma delle leggi speciali sulla rappresentanza e difesa dello Stato in giudizio e nei casi ivi previsti, il giudice del luogo dove ha sede l'ufficio dell'avvocatura dello Stato, nel cui distretto si trova il giudice che sarebbe competente secondo le norme ordinarie. — _art. 25 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -67,7 +66,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 25 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 23044/2026, Corte costituzionale, n. 164/2010, Corte costituzionale, n. 238/2009, Corte costituzionale, n. 56/2009, Corte di Cassazione — civile, sez. 5, n. 28398/2026, Corte di Cassazione — civile, sez. 5, n. 27738/2026.
 
 ## Fonti con versione
@@ -88,8 +87,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 60 d.lgs. 175/2024 (TU giustizia tributaria) (Comunicazioni e notificazioni) — testo vigente, aggiornamento archivio 24/11/2026, versione `e56fc1ad88206006` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art60
 - art. 61 d.lgs. 175/2024 (TU giustizia tributaria) (Comunicazioni, notificazioni e depositi telematici) — testo vigente, aggiornamento archivio 24/11/2026, versione `41178c389421613b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art61
 - art. 62 d.lgs. 175/2024 (TU giustizia tributaria) (Luogo delle comunicazioni e notificazioni) — testo vigente, aggiornamento archivio 24/11/2026, versione `e2894e25eb8dcaee` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-11-14;175~art62
-- art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
-- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - Corte di Cassazione — civile, sez. 5, n. 27904/2026 (testo integrale) — versione `8d9843d3ff36f5c3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026527904O&rows=1&wt=json
 - Agenzia delle Entrate, circolare n. 51 del 17/07/2008 (documento di prassi) — versione `4eaf0a9525c4f92b` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2008/luglio-2008
 - Agenzia delle Entrate, circolare n. 38/E del 29/12/2015 (documento di prassi) — versione `5935be385284aa9d` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2015/dicembre-2015
@@ -104,3 +101,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Parti e della loro rappresentanza e assistenza in giudizio» → «Parti e loro rappresentanza e assistenza in giudizio»); ID invariato
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|238/2009, pronuncia:Corte costituzionale|248/2017, pronuncia:Corte costituzionale|36/2025, pronuncia:Corte di Cassazione — civile|27738/2026, pronuncia:Corte di Cassazione — civile|28398/2026, pronuncia:Corte di Cassazione — civile|28600/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27904/2026
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:25, norma:cpc:409

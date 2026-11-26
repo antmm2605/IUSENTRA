@@ -1,6 +1,6 @@
 # Obbligazioni in solido
 
-- ID: `ist-cc-obbligazioni-in-solido` · materia: obbligazioni · revisione 7 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-obbligazioni-in-solido` · materia: obbligazioni · revisione 8 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1292 c.c., art. 1293 c.c., art. 1294 c.c., art. 1295 c.c..
@@ -97,3 +97,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|128/1990, pronuncia:Corte costituzionale|363/1995, pronuncia:Corte costituzionale|90/2018, pronuncia:Corte di Cassazione — civile|13745/2025, pronuncia:Corte di Cassazione — civile|25818/2026, pronuncia:Corte di Cassazione — civile|26535/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|90/2018
+- r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

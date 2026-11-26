@@ -1,6 +1,6 @@
 # Affidamento e collocamento dei figli (anche nati fuori dal matrimonio)
 
-- ID: `ist-affidamento` · materia: famiglia e minori · revisione 11 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-affidamento` · materia: famiglia e minori · revisione 12 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso al tribunale del luogo di residenza abituale del minore (rito unificato delle persone, dei minorenni e delle famiglie).
@@ -74,3 +74,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|68/2025, pronuncia:Corte costituzionale|71/2024, pronuncia:Corte costituzionale|79/2022, pronuncia:Corte di Cassazione — civile|32211/2025, pronuncia:Corte di Cassazione — civile|32587/2025, pronuncia:Corte di Cassazione — civile|34143/2025
 - r10 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|34143/2025
 - r11 · 26/11/2026 05:56 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

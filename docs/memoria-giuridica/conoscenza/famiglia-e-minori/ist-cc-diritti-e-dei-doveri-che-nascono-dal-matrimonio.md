@@ -1,7 +1,7 @@
 # Diritti e doveri che nascono dal matrimonio
 
-- ID: `ist-cc-diritti-e-dei-doveri-che-nascono-dal-matrimonio` · materia: famiglia e minori · revisione 10 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-diritti-e-dei-doveri-che-nascono-dal-matrimonio` · materia: famiglia e minori · revisione 11 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 143 c.c., art. 143-bis c.c., art. 144 c.c., art. 145 c.c..
 
@@ -28,7 +28,7 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 - In caso di disaccordo ciascuno dei coniugi può chiedere, senza formalità, l'intervento del giudice il quale, sentite le opinioni espresse dai coniugi e, dai figli conviventi che abbiano compiuto gli anni dodici o anche di età inferiore ove capaci di discernimento, tenta di raggiungere una soluzione concordata. 322 Ove questa non sia possibile e il disaccordo concerna la fissazione della residenza o altri affari essenziali, il giudice, qualora ne sia richiesto espressamente da uno o entrambi i coniugi, adotta la soluzione che ritiene più adeguata all'interesse dei figli e alle esigenze dell'unità e della vita della famiglia. 322 In caso di inadempimento all'obbligo di contribuire ai bisogni della famiglia previsto dall'articolo 143, il giudice, su istanza di chiunque vi ha interesse, provvede ai sensi dell'articolo 316-bis. — _art. 145 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- 178 . Le disposizioni del presente titolo si applicano ai procedimenti relativi allo stato delle persone, ai minorenni e alle famiglie attribuiti alla competenza del tribunale ordinario, del giudice tutelare e del tribunale per i minorenni nonché alle domande di risarcimento del danno conseguente a violazione dei doveri familiari, salvo che la legge disponga diversamente. — _art. 473-bis c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -48,7 +48,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 134/2026: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 133/1970: disponibile solo la massima; fatti e motivazione non letti.
 - 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29089/2026, Corte di Cassazione — penale, sez. 3, n. 38758/2026, Corte di Cassazione — penale, sez. 1, n. 24021/2026, Corte costituzionale, n. 91/2026, Corte costituzionale, n. 209/2022, Corte costituzionale, n. 195/2026.
@@ -64,8 +64,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 146 c.c. (Allontanamento dalla residenza familiare) — testo vigente, aggiornamento archivio n.d., versione `f63d5ebf3d191ec1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art146
 - art. 147 c.c. () — testo vigente, aggiornamento archivio n.d., versione `23e8a2a72e818f45` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art147
 - art. 148 c.c. (I coniugi devono adempiere l'obbligo di cui all'articolo 147, secondo quanto previsto dall'articolo 316-bis) — testo vigente, aggiornamento archivio n.d., versione `9187fa7237db34e4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art148
-- art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
-- art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
 - Corte costituzionale, n. 134/2026 (testo integrale) — versione `cc1:9f2c39d7a013` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/134
 - Corte costituzionale, n. 133/1970 (massima) — versione `2e42523210618725` — https://www.cortecostituzionale.it/scheda-pronuncia/1970/133
 
@@ -80,3 +78,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|133/1970
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|134/2026, pronuncia:Corte costituzionale|68/2025
 - r10 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:473bis

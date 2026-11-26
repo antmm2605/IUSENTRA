@@ -1,7 +1,7 @@
 # Disposizioni di carattere umanitario
 
-- ID: `ist-dlgs286-disposizioni-di-carattere-umanitario` · materia: immigrazione · revisione 6 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs286-disposizioni-di-carattere-umanitario` · materia: immigrazione · revisione 7 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 18 d.lgs. 286/1998, art. 18-bis d.lgs. 286/1998, art. 18-ter d.lgs. 286/1998, art. 19 d.lgs. 286/1998.
 
@@ -37,7 +37,7 @@
 - Il permesso di cui al presente articolo è revocato in caso di condotta incompatibile con le finalità dello stesso, segnalata dal procuratore della Repubblica o, per quanto di competenza, dal Ministero del lavoro e delle politiche sociali, o comunque accertata dal questore, o quando vengono meno le condizioni che ne hanno giustificato il rilascio. — _art. 18-ter d.lgs. 286/1998_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -56,7 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 260/2009: disponibile solo la massima; fatti e motivazione non letti.
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 36843/2026, Corte di Cassazione — civile, sez. 1, n. 24780/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 2397/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 905/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 749/2026, Corte costituzionale, n. 88/2023.
 
@@ -67,7 +67,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 19 d.lgs. 286/1998 (Divieti di espulsione e di respingimento. Disposizioni in materia di categorie vulnerabili) — testo vigente, aggiornamento archivio n.d., versione `d7bc6a73c684f456` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art19
 - art. 20 d.lgs. 286/1998 (Misure straordinarie di accoglienza per eventi eccezionali) — testo vigente, aggiornamento archivio n.d., versione `3dd217a98f7da2f8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art20
 - art. 20-bis d.lgs. 286/1998 (Permesso di soggiorno per calamità) — testo vigente, aggiornamento archivio n.d., versione `7bb2f1af10949097` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art20bis
-- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - Corte costituzionale, n. 260/2009 (testo integrale) — versione `cc1:848552a1b341` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/260
 
 ## Cronologia delle revisioni
@@ -77,3 +76,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:409, norma:dlgs286:13
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202600749/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202600905/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202602397/2026
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|260/2009
+- r7 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:409

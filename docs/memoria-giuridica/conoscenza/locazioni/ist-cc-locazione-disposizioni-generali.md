@@ -1,7 +1,7 @@
 # Locazione: disposizioni generali (c.c., artt. 1571-1606)
 
-- ID: `ist-cc-locazione-disposizioni-generali` · materia: locazioni · revisione 8 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 33 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-locazione-disposizioni-generali` · materia: locazioni · revisione 9 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 30 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1571 c.c., art. 1572 c.c., art. 1573 c.c., art. 1574 c.c..
 
@@ -26,8 +26,7 @@
 - La disposizione del comma precedente non si applica alla locazione di beni mobili non iscritti in pubblici registri, se l'acquirente ne ha conseguito il possesso in buona fede. — _art. 1599 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Si prescrivono in cinque anni: 1) le annualità delle rendite perpetue o vitalizie; 1-bis) il capitale nominale dei titoli di Stato emessi al portatore; 2) le annualità delle pensioni alimentari; 3) le pigioni delle case, i fitti dei beni rustici e ogni altro corrispettivo di locazioni; 4) gli interessi e, in generale, tutto ciò che deve pagarsi periodicamente ad anno o in termini più brevi; 5) le indennità spettanti per la cessazione del rapporto di lavoro. — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
-- Egli conserva tale diritto anche nel caso in cui il contratto tra il locatore e il nuovo conduttore sia sciolto entro un anno, ovvero quando il locatore abbia ottenuto il rilascio dell'immobile non intendendo locarlo a terzi, e, viceversa, lo abbia concesso in locazione entro i sei mesi successivi. — _art. 40 l. 392/1978_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Se al momento della consegna la cosa locata è affetta da vizi che ne diminuiscono in modo apprezzabile l'idoneità all'uso pattuito, il conduttore può domandare la risoluzione del contratto o una riduzione del corrispettivo, salvo che si tratti di vizi da lui conosciuti o facilmente riconoscibili. — _art. 1578 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -37,7 +36,7 @@
 - Se i terzi che arrecano le molestie pretendono di avere diritti sulla cosa locata, il conduttore è tenuto a darne pronto avviso al locatore, sotto pena del risarcimento dei danni. — _art. 1586 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per le cause relative a diritti reali su beni immobili, per le cause in materia di locazione e comodato di immobili e di affitto di aziende, nonché per le cause relative ad apposizione di termini ed osservanza delle distanze stabilite dalla legge, dai regolamenti o dagli usi riguardo al piantamento degli alberi e delle siepi, è competente il giudice del luogo dove è posto l'immobile o l'azienda. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - In mancanza di descrizione, si presume che il conduttore abbia ricevuto la cosa in buono stato di manutenzione. — _art. 1590 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -56,7 +55,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Termini, Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 20 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 28615/2026, Corte di Cassazione — civile, sez. L, n. 25368/2026, Corte di Cassazione — civile, sez. 5, n. 25213/2026, Corte di Cassazione — civile, sez. 2, n. 14482/2026, Corte di Cassazione — civile, sez. 3, n. 33390/2025, Corte di Cassazione — civile, sez. 3, n. 20130/2024.
 
 ## Fonti con versione
@@ -90,9 +89,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 1598 c.c. (Garanzie della locazione) — testo vigente, aggiornamento archivio n.d., versione `cf3845c858deff73` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1598
 - art. 1599 c.c. (Trasferimento a titolo particolare della cosa locata) — testo vigente, aggiornamento archivio n.d., versione `8c967dea54544a2e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1599
 - art. 1600 c.c. (Detenzione anteriore al trasferimento) — testo vigente, aggiornamento archivio n.d., versione `6e661216a9b2cc65` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1600
-- art. 2948 c.c. (Prescrizione di cinque anni) — testo vigente, aggiornamento archivio 29/04/2026, versione `2a98b667c3d09a22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2948
-- art. 40 l. 392/1978 (Diritto di prelazione in caso di nuova locazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `db97e45a62f1bb0c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art40
-- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -103,3 +99,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Locazione: disposizioni generali» → «Locazione: disposizioni generali (c.c., artt. 1571-1606)»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14482/2026, pronuncia:Corte di Cassazione — civile|19350/2024, pronuncia:Corte di Cassazione — civile|25213/2026, pronuncia:Corte di Cassazione — civile|25768/2026, pronuncia:Corte di Cassazione — civile|28985/2026, pronuncia:Corte di Cassazione — civile|33390/2025
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25819/2026
+- r9 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2948, norma:cpc:21, norma:l392:40

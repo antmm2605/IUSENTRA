@@ -1,6 +1,6 @@
 # Il ricorso per cassazione
 
-- ID: `ist-dlgs546-il-ricorso-per-cassazione` · materia: tributario · revisione 6 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-dlgs546-il-ricorso-per-cassazione` · materia: tributario · revisione 7 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 62 d.lgs. 546/1992, art. 62-bis d.lgs. 546/1992, art. 63 d.lgs. 546/1992.
@@ -70,3 +70,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs546:19
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23068/2025, pronuncia:Corte di Cassazione — civile|28434/2026, pronuncia:Corte di Cassazione — civile|28507/2026, pronuncia:Corte di Cassazione — civile|29668/2026, pronuncia:Corte di Cassazione — civile|33408/2025
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Delegazione, espromissione e accollo
 
-- ID: `ist-cc-delegazione-dell-espromissione-e-dell-accollo` · materia: obbligazioni · revisione 9 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-delegazione-dell-espromissione-e-dell-accollo` · materia: obbligazioni · revisione 10 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1268 c.c., art. 1269 c.c., art. 1270 c.c., art. 1271 c.c..
 
@@ -23,8 +23,7 @@
 - Se le parti non hanno diversamente pattuito, il delegato non può opporre al delegatario, benché questi ne fosse stato a conoscenza, le eccezioni che avrebbe potuto opporre al delegante, salvo che sia nullo il rapporto tra delegante e delegatario. — _art. 1271 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Le informazioni e i dati da inserire nel programma informatico, le specifiche tecniche per il suo funzionamento e le modalità di calcolo del tasso di interesse applicabile ai crediti rateizzati sono definiti con decreto non regolamentare del Ministro dello sviluppo economico, di concerto con il Ministro della giustizia e con il Ministro delegato per l'innovazione tecnologica e la transizione digitale, da adottare entro sessanta giorni dalla data di entrata in vigore del presente decreto. — _art. 25-undecies d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
-- In mancanza di accordo sulla designazione, entro quindici giorni dalla morte del debitore vi provvede il giudice delegato. — _art. 35 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Il delegante può revocare la delegazione, fino a quando il delegato non abbia assunto l'obbligazione in confronto del delegatario o non abbia eseguito il pagamento a favore di questo. — _art. 1270 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -50,7 +49,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 19 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 28666/2026, Corte di Cassazione — civile, sez. 3, n. 26176/2026, Corte di Cassazione — civile, sez. 3, n. 15835/2026, Corte costituzionale, n. 154/2021, Corte costituzionale, n. 59/2010, Corte di Cassazione — civile, sez. 2, n. 29167/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -64,8 +63,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 1274 c.c. (Insolvenza del nuovo debitore) — testo vigente, aggiornamento archivio n.d., versione `90ae3a1927d92378` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1274
 - art. 1275 c.c. (Estinzione delle garanzie) — testo vigente, aggiornamento archivio n.d., versione `6fcff9bdc0296250` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1275
 - art. 1276 c.c. (Invalidità della nuova obbligazione) — testo vigente, aggiornamento archivio n.d., versione `f4cf35439d42cac2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1276
-- art. 25-undecies d.lgs. 14/2019 (CCII) (Istituzione di programma informatico di verifica della sostenibilità del debito e per l'elaborazione di piani di rateizzazione automatici) — testo vigente, aggiornamento archivio 21/11/2026, versione `e4f112dc66bb8dd8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art25undecies
-- art. 35 d.lgs. 14/2019 (CCII) (Morte del debitore) — testo vigente, aggiornamento archivio 21/11/2026, versione `eeefc2b92f204a80` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art35
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -77,3 +74,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:31 · fonti cambiate: norma:ccii:25undecies, norma:ccii:35, norma:ccii:17, norma:dlgs206:119
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|141/2014, pronuncia:Corte costituzionale|154/2021, pronuncia:Corte costituzionale|59/2010, pronuncia:Corte di Cassazione — civile|28329/2026, pronuncia:Corte di Cassazione — civile|28666/2026
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26176/2026
+- r10 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:25undecies, norma:ccii:35

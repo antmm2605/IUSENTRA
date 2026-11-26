@@ -1,7 +1,7 @@
 # Pagamento dei debiti
 
-- ID: `ist-cc-pagamento-dei-debiti` · materia: successioni · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-pagamento-dei-debiti` · materia: successioni · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 752 c.c., art. 753 c.c., art. 754 c.c., art. 755 c.c..
 
@@ -21,8 +21,7 @@
 - Se i coeredi dividono l'eredità nello stato in cui si trova, l'immobile gravato deve stimarsi con gli stessi criteri con cui si stimano gli altri beni immobili, detratto dal valore di esso il capitale corrispondente alla prestazione, secondo le norme relative al riscatto della rendita, salvo che esista un patto speciale intorno al capitale da corrispondersi per l'affrancazione. — _art. 753 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- In tale caso il tribunale pronuncia decreto con il quale: a) fissa un termine, decorrente dall'iscrizione di cui all'articolo 45, comma 2, compreso tra trenta e sessanta giorni e prorogabile su istanza del debitore in presenza di giustificati motivi comprovati dalla predisposizione di un progetto di regolazione della crisi e dell'insolvenza, fino a ulteriori sessanta giorni, entro il quale il debitore deposita la proposta di concordato preventivo con il piano, l'attestazione di veridicità dei dati e di fattibilità e la documentazione di cui all'articolo 39, commi 1 e 2, oppure chiede l'omologazione degli accordi di ristrutturazione dei debiti, con la documentazione di cui all'articolo 39, comma 1, oppure l'omologazione del piano di ristrutturazione di cui all'articolo 64-bis, con la documentazione di cui all'articolo 39, commi 1 e 2; b) nomina un commissario giudiziale, disponendo che qu — _art. 44 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
-- L'esdebitazione consiste nella liberazione dai debiti e comporta la inesigibilità dal debitore dei crediti rimasti insoddisfatti nell'ambito di una procedura di liquidazione giudiziale o di liquidazione controllata . Con l'esdebitazione vengono meno le cause di ineleggibilità e di decadenza collegate all'apertura della liquidazione giudiziale. — _art. 278 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Ogni coerede, quando i beni immobili dell'eredità sono gravati con ipoteca da una prestazione di rendita redimibile, può chiedere che gli immobili ne siano affrancati e resi liberi prima che si proceda alla formazione delle quote ereditarie. — _art. 753 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -48,7 +47,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 7 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28759/2026, Corte di Cassazione — civile, sez. 5, n. 27768/2026, Corte di Cassazione — civile, sez. 3, n. 22206/2026, Corte di Cassazione — civile, sez. 3, n. 29664/2026, Corte di Cassazione — civile, sez. 2, n. 22500/2026, Corte di Cassazione — civile, sez. 2, n. 17647/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -58,8 +57,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 754 c.c. (Pagamento dei debiti e rivalsa) — testo vigente, aggiornamento archivio n.d., versione `11207f3be55d8d38` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art754
 - art. 755 c.c. (Quota di debito ipotecario non pagata da un coerede) — testo vigente, aggiornamento archivio n.d., versione `2389ba115f47906f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art755
 - art. 756 c.c. (Esenzione del legatario dal pagamento dei debiti) — testo vigente, aggiornamento archivio n.d., versione `069a40c99224c4d7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art756
-- art. 44 d.lgs. 14/2019 (CCII) (Accesso con riserva) — testo vigente, aggiornamento archivio 21/11/2026, versione `727a5775e0c8bc8b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art44
-- art. 278 d.lgs. 14/2019 (CCII) (Esdebitazione: oggetto) — testo vigente, aggiornamento archivio 21/11/2026, versione `5a763bc0f8d813c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art278
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -69,3 +66,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:278, norma:ccii:44, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|22206/2026, pronuncia:Corte di Cassazione — civile|22500/2026, pronuncia:Corte di Cassazione — civile|28759/2026
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:278, norma:ccii:44

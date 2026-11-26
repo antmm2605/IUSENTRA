@@ -1,6 +1,6 @@
 # Testimonianza (c.p.p., artt. 194-207)
 
-- ID: `ist-cpp-testimonianza` · materia: procedura penale · revisione 10 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cpp-testimonianza` · materia: procedura penale · revisione 11 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 194 c.p.p., art. 195 c.p.p., art. 196 c.p.p., art. 197 c.p.p..
@@ -98,3 +98,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|193/2006, pronuncia:Corte costituzionale|258/2003, pronuncia:Corte costituzionale|361/1998, pronuncia:Corte costituzionale|489/2002, pronuncia:Corte di Cassazione — penale|39401/2026, pronuncia:Corte di Cassazione — penale|40683/2026
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|21/2017, pronuncia:Corte costituzionale|33/1986, pronuncia:Corte di Cassazione — penale|39347/2026
 - r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

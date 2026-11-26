@@ -1,7 +1,7 @@
 # Adempimento in generale
 
-- ID: `ist-cc-adempimento-in-generale` · materia: obbligazioni · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-adempimento-in-generale` · materia: obbligazioni · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1176 c.c., art. 1177 c.c., art. 1178 c.c., art. 1179 c.c..
 
@@ -23,8 +23,7 @@
 - Il debitore non può liberarsi eseguendo una prestazione diversa da quella dovuta, anche se di valore uguale o maggiore, salvo che il creditore consenta. — _art. 1197 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Il ricorso per la risoluzione deve proporsi entro un anno dalla scadenza del termine fissato per l'ultimo adempimento previsto dal concordato. — _art. 119 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
-- Il ricorso per la risoluzione deve essere proposto entro un anno dalla scadenza del termine fissato per l'ultimo adempimento previsto nel concordato. — _art. 250 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Tuttavia il creditore può rifiutare l'adempimento offertogli dal terzo, se il debitore gli ha manifestato la sua opposizione. — _art. 1180 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -34,7 +33,7 @@
 - Chi ha ricevuto il pagamento è tenuto alla restituzione verso il vero creditore, secondo le regole stabilite per la ripetizione dell'indebito. — _art. 1189 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Si presumono vessatorie fino a prova contraria le clausole che hanno per oggetto, o per effetto, di: a) escludere o limitare la responsabilità del professionista in caso di morte o danno alla persona del consumatore, risultante da un fatto o da un'omissione del professionista; b) escludere o limitare le azioni o i diritti del consumatore nei confronti del professionista o di un'altra parte in caso di inadempimento totale o parziale o di adempimento inesatto da parte del professionista; c) escludere o limitare l'opportunità da parte del consumatore della compensazione di un debito nei confronti del professionista con un credito vantato nei confronti di quest'ultimo; d) prevedere un impegno definitivo del consumatore mentre l'esecuzione della prestazione del professionista è subordinata ad una condizione il cui adempimento dipende unicamente dalla sua volontà; e) consentire al professionis — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Se per l'adempimento è fissato un termine, questo si presume a favore del debitore, qualora non risulti stabilito a favore del creditore o di entrambi. — _art. 1184 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -54,7 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
 - 30 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 29169/2026, Corte costituzionale, n. 439/1991, Corte costituzionale, n. 150/1973, Corte di Cassazione — civile, sez. 3, n. 15878/2026, Corte di Cassazione — civile, sez. 2, n. 34536/2025, Corte costituzionale, n. 290/1987.
 
 ## Fonti con versione
@@ -83,9 +82,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1198 c.c. (Cessione di un credito in luogo dell'adempimento) — testo vigente, aggiornamento archivio n.d., versione `7ecb8a44e2a3cedb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1198
 - art. 1199 c.c. (Diritto del debitore alla quietanza) — testo vigente, aggiornamento archivio 29/04/2026, versione `8a28f2c2f0fb7a05` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1199
 - art. 1200 c.c. (Liberazione dalle garanzie) — testo vigente, aggiornamento archivio n.d., versione `52a8796349aeab6b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1200
-- art. 119 d.lgs. 14/2019 (CCII) (Risoluzione del concordato) — testo vigente, aggiornamento archivio 21/11/2026, versione `385801a840263175` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art119
-- art. 250 d.lgs. 14/2019 (CCII) (Risoluzione del concordato nella liquidazione giudiziale) — testo vigente, aggiornamento archivio 21/11/2026, versione `68c26fdc7823cf7d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art250
-- art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
 - Corte di Cassazione — civile, sez. 3, n. 28759/2026 (testo integrale) — versione `e9964698c1a4caec` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328759O&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -96,3 +92,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:119, norma:ccii:250, norma:dlgs206:33, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27741/2026, pronuncia:Corte costituzionale|150/1973, pronuncia:Corte costituzionale|290/1987, pronuncia:Corte costituzionale|439/1991, pronuncia:Corte di Cassazione — civile|15878/2026, pronuncia:Corte di Cassazione — civile|28759/2026, pronuncia:Corte di Cassazione — civile|34536/2025
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28759/2026, pronuncia:Corte di Cassazione — civile|27741/2026
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:119, norma:ccii:250, norma:dlgs206:33

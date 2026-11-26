@@ -1,7 +1,7 @@
 # Definizioni agevolate (rottamazione)
 
-- ID: `ist-definizioni-agevolate` · materia: tributario · revisione 11 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-definizioni-agevolate` · materia: tributario · revisione 12 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di adesione all'agente della riscossione e pagamento in unica soluzione o a rate.
 
@@ -28,7 +28,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Per le multe stradali la definizione riguarda solo gli interessi. — _art. 1 l. 199/2025_ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Si presumono vessatorie fino a prova contraria le clausole che hanno per oggetto, o per effetto, di: a) escludere o limitare la responsabilità del professionista in caso di morte o danno alla persona del consumatore, risultante da un fatto o da un'omissione del professionista; b) escludere o limitare le azioni o i diritti del consumatore nei confronti del professionista o di un'altra parte in caso di inadempimento totale o parziale o di adempimento inesatto da parte del professionista; c) escludere o limitare l'opportunità da parte del consumatore della compensazione di un debito nei confronti del professionista con un credito vantato nei confronti di quest'ultimo; d) prevedere un impegno definitivo del consumatore mentre l'esecuzione della prestazione del professionista è subordinata ad una condizione il cui adempimento dipende unicamente dalla sua volontà; e) consentire al professionis — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -57,14 +57,13 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 28730/2026, Corte di Cassazione — civile, sez. 5, n. 28044/2026, Corte di Cassazione — civile, sez. 5, n. 28730/2026, Corte di Cassazione — civile, sez. 5, n. 27678/2026, Corte di Cassazione — civile, sez. 5, n. 20157/2026.
 
 ## Fonti con versione
 - art. 19 d.P.R. 602/1973 (Dilazione del pagamento) — testo vigente, aggiornamento archivio 21/11/2026, versione `dcf1c1eea33ac8d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1973-09-29;602~art19
 - art. 15 d.lgs. 218/1997 (Sanzioni applicabili nel caso di omessa impugnazione) — testo vigente, aggiornamento archivio n.d., versione `ca0dc9082ddd50d5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1997-06-19;218~art15
 - art. 1 l. 199/2025 (Definizione agevolata dei carichi (commi 82-98)) — testo vigente, aggiornamento archivio 23/11/2026, versione `9ba12b0e851d9727` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-30;199~art1
-- art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
 - Agenzia delle Entrate, circolare n. 5 del 16/07/2026 (documento di prassi) — versione `9126768cb8961fe0` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari
 - Agenzia delle Entrate, circolare n. 2/E del 08/03/2017 (documento di prassi) — versione `63f060fd25ebb324` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2017/marzo-2017
 - Agenzia delle Entrate, circolare n. 13/E del 22/04/2016 (documento di prassi) — versione `60a50c7463c5a63e` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2016/aprile-2016
@@ -84,3 +83,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:33, norma:dlgs546:2, pronuncia:Corte di Cassazione — civile|20157/2026
 - r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27678/2026, pronuncia:Corte di Cassazione — civile|28730/2026
 - r11 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs206:33

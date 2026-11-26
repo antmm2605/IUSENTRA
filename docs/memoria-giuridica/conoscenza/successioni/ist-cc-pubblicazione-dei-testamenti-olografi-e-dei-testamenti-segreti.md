@@ -1,7 +1,7 @@
 # Pubblicazione dei testamenti olografi e testamenti segreti
 
-- ID: `ist-cc-pubblicazione-dei-testamenti-olografi-e-dei-testamenti-segreti` · materia: successioni · revisione 8 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-pubblicazione-dei-testamenti-olografi-e-dei-testamenti-segreti` · materia: successioni · revisione 9 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 620 c.c., art. 621 c.c., art. 622 c.c., art. 623 c.c..
 
@@ -20,8 +20,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- Si prescrivono parimenti in un anno dalla richiesta del trasporto i diritti verso gli esercenti pubblici servizi di linea indicati dall'art. 1679. — _art. 2951 c.c._ (ancora letterale trovata nel testo vigente)
-- Se non ravvisa concrete prospettive di risanamento, all'esito della convocazione o in un momento successivo, l'esperto ne dà notizia all'imprenditore e al segretario generale della camera di commercio che dispone l'archiviazione dell'istanza di composizione negoziata entro i successivi cinque giorni lavorativi. — _art. 17 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
@@ -49,7 +48,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 7679/2026, Corte di Cassazione — civile, sez. 1, n. 32996/2023, Corte di Cassazione — penale, sez. 5, n. 26409/2022, Corte costituzionale, n. 129/1987, Corte di Cassazione — civile, sez. 2, n. 16517/2024.
 
 ## Fonti con versione
@@ -57,8 +56,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 621 c.c. (Pubblicazione del testamento segreto) — testo vigente, aggiornamento archivio n.d., versione `26ab06d24e6b8731` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art621
 - art. 622 c.c. (Comunicazione dei testamenti alla pretura) — testo vigente, aggiornamento archivio n.d., versione `00f8b7249e0fa939` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art622
 - art. 623 c.c. (Comunicazioni agli eredi e legatari) — testo vigente, aggiornamento archivio n.d., versione `3299fe206818b928` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art623
-- art. 2951 c.c. (Prescrizione in materia di spedizione e di trasporto) — testo vigente, aggiornamento archivio n.d., versione `184e4863846cf2eb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2951
-- art. 17 d.lgs. 14/2019 (CCII) (Accesso alla composizione negoziata) — testo vigente, aggiornamento archivio 21/11/2026, versione `629a3f42865a3e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art17
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -69,3 +66,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Pubblicazione dei testamenti olografi e dei testamenti segreti» → «Pubblicazione dei testamenti olografi e testamenti segreti»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|129/1987, pronuncia:Corte di Cassazione — civile|16517/2024, pronuncia:Corte di Cassazione — civile|32996/2023
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2951, norma:ccii:17

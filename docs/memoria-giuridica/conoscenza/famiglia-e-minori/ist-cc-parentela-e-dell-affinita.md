@@ -1,7 +1,7 @@
 # Parentela e affinità
 
-- ID: `ist-cc-parentela-e-dell-affinita` · materia: famiglia e minori · revisione 8 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-parentela-e-dell-affinita` · materia: famiglia e minori · revisione 9 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 74 c.c., art. 75 c.c., art. 76 c.c., art. 77 c.c..
 
@@ -23,8 +23,7 @@
 - L'affinità non cessa per la morte, anche senza prole, del coniuge da cui deriva, salvo che per alcuni effetti specialmente determinati. — _art. 78 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Il locatore che abbia ottenuto la disponibilità dell'immobile per uno dei motivi previsti dall'articolo 29 e che, nel termine di sei mesi dall'avvenuta consegna, non abbia adibito l'immobile ad abitazione propria, del coniuge o dei parenti entro il secondo grado in linea retta, o non abbia adibito l'immobile ad esercizio in proprio di una delle attività indicate all'articolo 27, ovvero non abbia rispettato i termini della concessione o quelli del piano comunale di intervento per quanto attiene l'inizio dei lavori di demolizione, ricostruzione, ristrutturazione o restauro dell'immobile ovvero, in caso di immobili adibiti ad esercizio di albergo, pensione o locanda, non abbia completato i lavori di ricostruzione nel termine stabilito dal Ministero del turismo e dello spettacolo, è tenuto, se il conduttore lo richiede, al ripristino del contratto, salvi i diritti acquistati da terzi in buon — _art. 31 l. 392/1978_ (ancora letterale trovata nel testo vigente)
-- Il conduttore ha diritto ad una ulteriore indennità pari all'importo di quelle rispettivamente sopra previste qualora l'immobile venga, da chiunque, adibito all'esercizio della stessa attività o di attività incluse nella medesima tabella merceologica che siano affini a quella già esercitata dal conduttore uscente ed ove il nuovo esercizio venga iniziato entro un anno dalla cessazione del precedente. — _art. 34 l. 392/1978_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
@@ -49,7 +48,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 20477/2026, Corte di Cassazione — civile, sez. L, n. 8741/2026, Corte costituzionale, n. 16/2026, Corte di Cassazione — civile, sez. 5, n. 31760/2025, Corte costituzionale, n. 68/2025, Corte costituzionale, n. 183/2023.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -59,8 +58,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 76 c.c. (Computo dei gradi) — testo vigente, aggiornamento archivio n.d., versione `b08ae3747678bde6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art76
 - art. 77 c.c. (Limite della parentela) — testo vigente, aggiornamento archivio n.d., versione `9f529368fdcd407e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art77
 - art. 78 c.c. (Affinità) — testo vigente, aggiornamento archivio n.d., versione `fd9808b19d0037f8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art78
-- art. 31 l. 392/1978 (Sanzioni) — testo vigente, aggiornamento archivio 21/11/2026, versione `6e80d801ea9917c3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art31
-- art. 34 l. 392/1978 (Indennità per la perdita dell'avviamento) — testo vigente, aggiornamento archivio 21/11/2026, versione `2438a4d4b5abfeda` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art34
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -71,3 +68,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:31 · fonti cambiate: norma:l392:34
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|16/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|183/2023
+- r9 · 26/11/2026 10:59 · fonti cambiate: norma:l392:31, norma:l392:34

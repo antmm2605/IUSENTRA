@@ -1,7 +1,7 @@
 # Circostanze del reato
 
-- ID: `ist-cp-circostanze-del-reato` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-circostanze-del-reato` · materia: penale · revisione 10 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 59 c.p., art. 60 c.p., art. 61 c.p., art. 61-bis c.p..
 
@@ -40,14 +40,13 @@
 - art. 69 c.p., quarto comma: Corte cost. n. 72/2026 ha dichiarato «l'illegittimità costituzionale dell'art. 69, quarto comma, del codice penale, nella parte in cui prevede il divieto di prevalenza della circostanza attenuante della riparazione integrale del danno di cui all'art. 62, numero 6), prima parte, cod. pen. sulla recidiva di cui all'art. 99, quarto comma, cod. pen». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 69 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-- Entro tre giorni dalla comunicazione della convocazione le parti possono presentare osservazioni sull'indipendenza dell'esperto al segretario generale della camera di commercio il quale riferisce senza indugio alla commissione perché, valutate le circostanze esposte e sentito l'esperto, se lo ritiene opportuno provveda alla sua sostituzione entro i successivi cinque giorni lavorativi. Allo stesso modo la commissione procede se l'imprenditore e due o più parti interessate formulano osservazioni sull'operato dell'esperto. — _art. 17 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Agli effetti della legge penale: 1° sono circostanze oggettive quelle che concernono la natura, la specie, i mezzi, l'oggetto, il tempo, il luogo e ogni altra modalità, dell'azione, la gravità del danno o del pericolo, ovvero le condizioni o le qualità personali dell'offeso; 2° sono circostanze soggettive quelle che concernono la intensità del dolo o il grado della colpa, o le condizioni e le qualità personali del colpevole, o i rapporti fra il colpevole e l'offeso, ovvero che sono inerenti alla persona del colpevole. — _art. 70 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Qualora l'immobile sia compreso in più circoscrizioni giudiziarie, è competente il giudice della circoscrizione nella quale è compresa la parte soggetta a maggior tributo verso lo Stato; quando non è sottoposto a tributo, è competente ogni giudice nella cui circoscrizione si trova una parte dell'immobile. 90 Per le azioni possessorie e per la denuncia di nuova opera e di danno temuto è competente il giudice del luogo nel quale è avvenuto il fatto denunciato. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Le controversie previste dall'articolo 409 sono in primo grado di competenza del tribunale in funzione di giudice del lavoro. 90 Competente per territorio è il giudice nella cui circoscrizione è sorto il rapporto ovvero si trova l'azienda o una sua dipendenza alla quale è addetto il lavoratore o presso la quale egli prestava la sua opera al momento della fine del rapporto. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -66,7 +65,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 26 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 40233/2026, Corte di Cassazione — penale, sez. 5, n. 40358/2026, Corte di Cassazione — penale, sez. 6, n. 38452/2026, Corte costituzionale, n. 197/2023, Corte costituzionale, n. 305/1993, Corte costituzionale, n. 203/1991.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -86,9 +85,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 69 c.p. (Concorso di circostanze aggravanti e attenuanti) — testo vigente, aggiornamento archivio n.d., versione `dd29c2310583b214` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art69
 - art. 69-bis c.p. (Casi di esclusione del giudizio di comparazione tra circostanze) — testo vigente, aggiornamento archivio n.d., versione `d015652c9dd263ff` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art69bis
 - art. 70 c.p. (Circostanze oggettive e soggettive) — testo vigente, aggiornamento archivio n.d., versione `832d42c1efe3c6fd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art70
-- art. 17 d.lgs. 14/2019 (CCII) (Accesso alla composizione negoziata) — testo vigente, aggiornamento archivio 21/11/2026, versione `629a3f42865a3e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art17
-- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
-- art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
 - Corte di Cassazione — penale, sez. 7, n. 40710/2026 (testo integrale) — versione `6ad53e5d49f8e04c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026740710O&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -101,3 +97,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|171/2025, pronuncia:Corte costituzionale|305/1993, pronuncia:Corte di Cassazione — penale|17154/2024, pronuncia:Corte di Cassazione — penale|24701/2026, pronuncia:Corte di Cassazione — penale|38452/2026, pronuncia:Corte di Cassazione — penale|40358/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|118/2026, pronuncia:Corte costituzionale|34/2026
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:17, norma:cpc:21, norma:cpc:413

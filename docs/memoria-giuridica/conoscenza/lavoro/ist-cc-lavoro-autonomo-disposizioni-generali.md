@@ -1,7 +1,7 @@
 # Lavoro autonomo: disposizioni generali
 
-- ID: `ist-cc-lavoro-autonomo-disposizioni-generali` · materia: lavoro · revisione 8 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-lavoro-autonomo-disposizioni-generali` · materia: lavoro · revisione 9 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2222 c.c., art. 2223 c.c., art. 2224 c.c., art. 2225 c.c..
 
@@ -30,8 +30,7 @@
 - Se l'esecuzione dell'opera diventa impossibile per causa non imputabile ad alcuna delle parti, il prestatore d'opera ha diritto ad un compenso per il lavoro prestato in relazione all'utilità della parte dell'opera compiuta. — _art. 2228 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Le controversie previste dall'articolo 409 sono in primo grado di competenza del tribunale in funzione di giudice del lavoro. 90 Competente per territorio è il giudice nella cui circoscrizione è sorto il rapporto ovvero si trova l'azienda o una sua dipendenza alla quale è addetto il lavoratore o presso la quale egli prestava la sua opera al momento della fine del rapporto. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -56,7 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 234/2022: disponibile solo la massima; fatti e motivazione non letti.
 - 21 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 29024/2026, Corte di Cassazione — civile, sez. 2, n. 27464/2026, Corte di Cassazione — civile, sez. L, n. 26864/2026, Corte costituzionale, n. 167/2022, Corte costituzionale, n. 101/2022, Corte di Cassazione — civile, sez. 2, n. 4573/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
@@ -69,8 +68,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2226 c.c. (Difformità e vizi dell'opera) — testo vigente, aggiornamento archivio n.d., versione `0844d250a2ec971a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2226
 - art. 2227 c.c. (Recesso unilaterale dal contratto) — testo vigente, aggiornamento archivio n.d., versione `e6ae1173f78f2a13` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2227
 - art. 2228 c.c. (Impossibilità sopravvenuta dell'esecuzione dell'opera) — testo vigente, aggiornamento archivio n.d., versione `d59c8ee898633e0d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2228
-- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
-- art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
 - Corte costituzionale, n. 234/2022 (testo integrale) — versione `cc1:2100fe7eb3b2` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/234
 - Corte di Cassazione — civile, sez. 2, n. 33649/2024 (testo integrale) — versione `5e914f34529f2d8a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024233649O&rows=1&wt=json
 - INPS, circolare n. 35 del 20/02/2024 (documento di prassi) — versione `b6076e83ca8c5246` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2024.02.circolare-numero-35-del-20-02-2024_14481.html
@@ -86,3 +83,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|101/2022, pronuncia:Corte costituzionale|167/2022, pronuncia:Corte costituzionale|192/2015, pronuncia:Corte costituzionale|234/2022, pronuncia:Corte di Cassazione — civile|14473/2026, pronuncia:Corte di Cassazione — civile|25638/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|234/2022, pronuncia:Corte di Cassazione — civile|33649/2024
 - r8 · 26/11/2026 05:56 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:409, norma:cpc:413

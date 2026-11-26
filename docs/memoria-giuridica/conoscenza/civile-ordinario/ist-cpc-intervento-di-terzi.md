@@ -1,6 +1,6 @@
 # Intervento di terzi
 
-- ID: `ist-cpc-intervento-di-terzi` · materia: civile ordinario · revisione 9 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cpc-intervento-di-terzi` · materia: civile ordinario · revisione 10 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 267 c.p.c., art. 268 c.p.c., art. 269 c.p.c., art. 270 c.p.c..
@@ -80,3 +80,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|117/2003, pronuncia:Corte costituzionale|215/2005, pronuncia:Corte costituzionale|331/2008, pronuncia:Corte di Cassazione — civile|14896/2026, pronuncia:Corte di Cassazione — civile|25835/2026, pronuncia:Corte di Cassazione — civile|28017/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|67/2023, pronuncia:Corte costituzionale|193/1983
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

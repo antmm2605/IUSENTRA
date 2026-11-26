@@ -1,7 +1,7 @@
 # Effetti dell'apertura della liquidazione giudiziale per i creditori
 
-- ID: `ist-ccii-effetti-dell-apertura-della-liquidazione-giudiziale-per-i-credito` · materia: crisi d'impresa e sovraindebitamento · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-ccii-effetti-dell-apertura-della-liquidazione-giudiziale-per-i-credito` · materia: crisi d'impresa e sovraindebitamento · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 150 d.lgs. 14/2019 (CCII), art. 151 d.lgs. 14/2019 (CCII), art. 152 d.lgs. 14/2019 (CCII), art. 153 d.lgs. 14/2019 (CCII).
 
@@ -33,8 +33,7 @@
 - Il creditore che, prima dell'apertura della liquidazione giudiziale, ha ricevuto da un coobbligato in solido con il debitore il cui patrimonio è sottoposto alla procedura concorsuale, o da un fideiussore, una parte del proprio credito, ha diritto di concorrere nella liquidazione giudiziale per la parte non riscossa. — _art. 161 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per le cause relative a diritti di obbligazione è anche competente il giudice del luogo in cui è sorta o deve eseguirsi l'obbligazione dedotta in giudizio. — _art. 20 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Qualora l'immobile sia compreso in più circoscrizioni giudiziarie, è competente il giudice della circoscrizione nella quale è compresa la parte soggetta a maggior tributo verso lo Stato; quando non è sottoposto a tributo, è competente ogni giudice nella cui circoscrizione si trova una parte dell'immobile. 90 Per le azioni possessorie e per la denuncia di nuova opera e di danno temuto è competente il giudice del luogo nel quale è avvenuto il fatto denunciato. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -56,7 +55,7 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 19189/2026, Corte costituzionale, n. 12/2024, Corte di Cassazione — civile, sez. 1, n. 19189/2026, Corte di Cassazione — civile, sez. 5, n. 26898/2024, Corte costituzionale, n. 219/2022.
 
 ## Fonti con versione
@@ -73,8 +72,6 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 160 d.lgs. 14/2019 (CCII) (Creditore di più coobbligati solidali) — testo vigente, aggiornamento archivio 21/11/2026, versione `b496340a89ce050d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art160
 - art. 161 d.lgs. 14/2019 (CCII) (Creditore di più coobbligati solidali parzialmente soddisfatto) — testo vigente, aggiornamento archivio 21/11/2026, versione `9b943cc2cbc67228` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art161
 - art. 162 d.lgs. 14/2019 (CCII) (Coobbligato o fideiussore con diritto di garanzia) — testo vigente, aggiornamento archivio 21/11/2026, versione `da849bcf5b8be575` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art162
-- art. 20 c.p.c. (Foro facoltativo per le cause relative a diritti di obbligazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `a85515452e1b2416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art20
-- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -84,3 +81,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:20, norma:cpc:21, norma:ccii:27
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|219/2022, pronuncia:Corte di Cassazione — civile|19189/2026
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:20, norma:cpc:21

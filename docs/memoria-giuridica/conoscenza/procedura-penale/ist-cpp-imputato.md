@@ -1,6 +1,6 @@
 # Imputato (c.p.p., artt. 60-73)
 
-- ID: `ist-cpp-imputato` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cpp-imputato` · materia: procedura penale · revisione 10 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 60 c.p.p., art. 61 c.p.p., art. 62 c.p.p., art. 63 c.p.p..
@@ -98,3 +98,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|107/2025, pronuncia:Corte costituzionale|41/2024, pronuncia:Corte costituzionale|8/2024, pronuncia:Corte di Cassazione — penale|38194/2026, pronuncia:Corte di Cassazione — penale|39710/2024
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|280/2009, pronuncia:Corte costituzionale|473/1993, pronuncia:Corte costituzionale|60/1995, pronuncia:Corte di Cassazione — penale|16932/2025
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

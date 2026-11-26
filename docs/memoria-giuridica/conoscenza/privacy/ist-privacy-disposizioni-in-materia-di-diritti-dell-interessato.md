@@ -1,7 +1,7 @@
 # Disposizioni in materia di diritti dell'interessato
 
-- ID: `ist-privacy-disposizioni-in-materia-di-diritti-dell-interessato` · materia: privacy · revisione 4 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-privacy-disposizioni-in-materia-di-diritti-dell-interessato` · materia: privacy · revisione 5 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2-undecies d.lgs. 196/2003, art. 2-duodecies d.lgs. 196/2003, art. 2-terdecies d.lgs. 196/2003.
 
@@ -21,8 +21,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- La prescrizione rimane sospesa: 1) contro i minori non emancipati e gli interdetti per infermità di mente, per il tempo in cui non hanno rappresentante legale e per sei mesi successivi alla nomina del medesimo o alla cessazione dell'incapacità; 2) in tempo di guerra, contro i militari in servizio e gli appartenenti alle forze armate dello Stato e contro coloro che si trovano per ragioni di servizio al seguito delle forze stesse, per il tempo indicato dalle disposizioni delle leggi di guerra. — _art. 2942 c.c._ (ancora letterale trovata nel testo vigente)
-- Per effetto dell'interruzione s'inizia un nuovo periodo di prescrizione. — _art. 2945 c.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - L'interessato ha in ogni momento il diritto di revocare o modificare il divieto di cui ai commi 2 e 3. — _art. 2-terdecies d.lgs. 196/2003_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -47,17 +46,16 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 
 ## Fonti con versione
 - art. 2-undecies d.lgs. 196/2003 (Limitazioni ai diritti dell'interessato) — testo vigente, aggiornamento archivio 21/11/2026, versione `22bdc05b6c772024` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art2undecies
 - art. 2-duodecies d.lgs. 196/2003 (Limitazioni per ragioni di giustizia) — testo vigente, aggiornamento archivio 21/11/2026, versione `20c58e2bd5d957c3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art2duodecies
 - art. 2-terdecies d.lgs. 196/2003 (Diritti riguardanti le persone decedute) — testo vigente, aggiornamento archivio 21/11/2026, versione `822c7e3495d1e39c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art2terdecies
-- art. 2942 c.c. (Sospensione per la condizione del titolare) — testo vigente, aggiornamento archivio n.d., versione `09d95478c4c03f24` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2942
-- art. 2945 c.c. (Effetti e durata dell'interruzione) — testo vigente, aggiornamento archivio n.d., versione `811094f229a8917e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2945
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
 - r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2942, norma:cc:2945, norma:cc:2934, norma:cc:2946
 - r4 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2942, norma:cc:2945

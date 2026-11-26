@@ -1,7 +1,7 @@
 # Iscrizione (c.c., artt. 2827-2846)
 
-- ID: `ist-cc-iscrizione` · materia: garanzie del credito · revisione 8 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-iscrizione` · materia: garanzie del credito · revisione 9 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2827 c.c., art. 2828 c.c., art. 2829 c.c., art. 2830 c.c..
 
@@ -24,8 +24,7 @@
 - Se l'iscrizione è presa per obbligazioni risultanti da titoli all'ordine, le citazioni e notificazioni previste dall'articolo precedente devono farsi nei confronti di chi ha preso l'iscrizione a norma degli articoli 2831 e 2839, salvo che dai registri risulti l'annotazione a favore di un possessore successivo. — _art. 2845 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Entro il giorno successivo al deposito in cancelleria il decreto è trasmesso per estratto, a cura del cancelliere, all'ufficio del registro delle imprese ai fini della sua iscrizione, da effettuarsi entro il giorno successivo. — _art. 19 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
-- Quando la domanda è stata iscritta nel registro delle imprese, il cancelliere comunica immediatamente il decreto di estinzione al medesimo registro per la sua iscrizione da effettuarsi entro il giorno successivo. — _art. 43 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
@@ -50,7 +49,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 15235/2025, Corte di Cassazione — civile, sez. 6, n. 40672/2021, Corte di Cassazione — civile, sez. 3, n. 21847/2026, Corte di Cassazione — civile, sez. 3, n. 12130/2026, Corte di Cassazione — civile, sez. 2, n. 25951/2026, Corte di Cassazione — civile, sez. 2, n. 27626/2024.
 
 ## Fonti con versione
@@ -72,8 +71,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 2844 c.c. (Azioni e notificazioni) — testo vigente, aggiornamento archivio n.d., versione `3ed9f0203c85086c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2844
 - art. 2845 c.c. (Notificazioni relative a iscrizioni per obbligazioni all'ordine e al portatore) — testo vigente, aggiornamento archivio n.d., versione `deb61100476b8dba` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2845
 - art. 2846 c.c. (Spese d'iscrizione) — testo vigente, aggiornamento archivio n.d., versione `f88e1636018917e7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2846
-- art. 19 d.lgs. 14/2019 (CCII) (Procedimento relativo alle misure protettive e cautelari) — testo vigente, aggiornamento archivio 21/11/2026, versione `53558e0dd896f749` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art19
-- art. 43 d.lgs. 14/2019 (CCII) (Rinuncia alla domanda) — testo vigente, aggiornamento archivio 21/11/2026, versione `7de00c1bc2ca410f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art43
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -84,3 +81,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Iscrizione» → «Iscrizione (c.c., artt. 2827-2846)»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|83/2021, pronuncia:Corte di Cassazione — civile|15235/2025, pronuncia:Corte di Cassazione — civile|21847/2026, pronuncia:Corte di Cassazione — civile|27626/2024, pronuncia:Corte di Cassazione — civile|40672/2021, pronuncia:Corte di Cassazione — civile|6805/2026
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:19, norma:ccii:43

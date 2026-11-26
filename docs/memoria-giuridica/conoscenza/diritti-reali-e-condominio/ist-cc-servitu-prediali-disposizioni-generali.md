@@ -1,6 +1,6 @@
 # Servitù prediali: disposizioni generali
 
-- ID: `ist-cc-servitu-prediali-disposizioni-generali` · materia: diritti reali e condominio · revisione 7 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-servitu-prediali-disposizioni-generali` · materia: diritti reali e condominio · revisione 8 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1027 c.c., art. 1028 c.c., art. 1029 c.c., art. 1030 c.c..
@@ -66,3 +66,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|310/1997, pronuncia:Corte di Cassazione — civile|16825/2026, pronuncia:Corte di Cassazione — civile|29199/2024
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24526/2022, pronuncia:Corte di Cassazione — civile|29455/2026
+- r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

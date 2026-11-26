@@ -1,7 +1,7 @@
 # Convenzione d'arbitrato
 
-- ID: `ist-cpc-convenzione-d-arbitrato` · materia: arbitrato · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-convenzione-d-arbitrato` · materia: arbitrato · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 806 c.p.c., art. 807 c.p.c., art. 808 c.p.c., art. 808-bis c.p.c..
 
@@ -23,8 +23,7 @@
 - Al lodo contrattuale non si applica l'articolo 825. — _art. 808-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- L'azione si prescrive, in ogni caso, in un anno dalla consegna; ma il compratore, che sia convenuto per l'esecuzione del contratto, può sempre far valere la garanzia, purché il vizio della cosa sia stato denunziato entro otto giorni dalla scoperta e prima del decorso dell'anno dalla consegna. — _art. 1495 c.c._ (ancora letterale trovata nel testo vigente)
-- Il committente convenuto per il pagamento può sempre far valere la garanzia, purché le difformità o i vizi siano stati denunziati entro sessanta giorni dalla scoperta e prima che siano decorsi i due anni dalla consegna. — _art. 1667 c.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
@@ -49,7 +48,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 488/1991: disponibile solo la massima; fatti e motivazione non letti.
 - 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 29587/2026, Corte di Cassazione — civile, sez. 1, n. 25554/2026, Corte costituzionale, n. 31/2011, Corte di Cassazione — civile, sez. 1, n. 27866/2026, Corte di Cassazione — civile, sez. 2, n. 15095/2025, Corte di Cassazione — civile, sez. 1, n. 9328/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
@@ -62,8 +61,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 808-ter c.p.c. (Arbitrato irrituale) — testo vigente, aggiornamento archivio n.d., versione `abe657fa15e0aaf3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art808ter
 - art. 808-quater c.p.c. (Interpretazione della convenzione d'arbitrato) — testo vigente, aggiornamento archivio n.d., versione `b026c1fc6307782e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art808quater
 - art. 808-quinquies c.p.c. (Efficacia della convenzione d'arbitrato) — testo vigente, aggiornamento archivio n.d., versione `57d21206d89e52f3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art808quinquies
-- art. 1495 c.c. (Termini e condizioni per l'azione) — testo vigente, aggiornamento archivio n.d., versione `70cd3b0c5c23b82d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1495
-- art. 1667 c.c. (Difformità e vizi dell'opera) — testo vigente, aggiornamento archivio 29/04/2026, versione `f4267ba8c75bbdca` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1667
 - Corte costituzionale, n. 488/1991 (testo integrale) — versione `cc1:db8cc0f06de2` — https://www.cortecostituzionale.it/scheda-pronuncia/1991/488
 
 ## Cronologia delle revisioni
@@ -74,3 +71,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:1495, norma:cc:1667, norma:cpc:152, norma:cpc:323
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|31/2011, pronuncia:Corte costituzionale|488/1991, pronuncia:Corte di Cassazione — civile|15095/2025, pronuncia:Corte di Cassazione — civile|25554/2026, pronuncia:Corte di Cassazione — civile|27866/2026, pronuncia:Corte di Cassazione — civile|9328/2025
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|488/1991
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:1495, norma:cc:1667

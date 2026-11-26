@@ -1,7 +1,7 @@
 # Credito ai consumatori
 
-- ID: `ist-tub-credito-ai-consumatori` · materia: bancario e finanziario · revisione 9 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-tub-credito-ai-consumatori` · materia: bancario e finanziario · revisione 10 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 121 d.lgs. 385/1993 (TUB), art. 122 d.lgs. 385/1993 (TUB), art. 122-bis d.lgs. 385/1993 (TUB), art. 123 d.lgs. 385/1993 (TUB).
 
@@ -40,8 +40,7 @@
 - Il contratto è nullo se non contiene le informazioni essenziali ai sensi del comma 1 su: a) il tipo di contratto; b) le parti del contratto; c) l'importo totale del finanziamento e le condizioni di prelievo e di rimborso. — _art. 125-bis d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- È competente il giudice del luogo dell'aperta successione per le cause: 1) relative a petizione o divisione di eredità e per qualunque altra tra coeredi fino alla divisione; 2) relative alla rescissione della divisione e alla garanzia delle quote, purché proposte entro un biennio dalla divisione; 3) relative a crediti verso il defunto o legati dovuti dall'erede, purché proposte prima della divisione e in ogni caso entro un biennio dall'apertura della successione; 4) contro l'esecutore testamentario, purché proposte entro i termini indicati nel numero precedente. — _art. 22 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Per le controversie civili inerenti all'applicazione delle Sezioni da I a IV del presente capo la competenza territoriale inderogabile è del giudice del luogo di residenza o di domicilio del consumatore, se ubicati nel territorio dello Stato. — _art. 66-bis d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - È ammessa, da parte del terzo, la prova contraria. — _art. 125-ter d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -60,7 +59,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 3 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 9543/2025, Corte di Cassazione — civile, sez. 1, n. 13328/2026, Corte costituzionale, n. 263/2022.
 - art. 125-sexies d.lgs. 385/1993 (TUB): Corte cost. n. 263/2022 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 dicembre 2025, n. 212 ha disposto (con l'art. 6, comma 2)…)); non è riportata come regola attuale.
 
@@ -89,8 +88,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 125-duodecies d.lgs. 385/1993 (TUB) (Educazione finanziaria) — testo vigente, aggiornamento archivio n.d., versione `c01771d48a8e45f4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art125duodecies
 - art. 125-terdecies d.lgs. 385/1993 (TUB) (Servizi di consulenza al debito) — testo vigente, aggiornamento archivio n.d., versione `d15e8e770dba363f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art125terdecies
 - art. 126 d.lgs. 385/1993 (TUB) (Riservatezza delle informazioni) — testo vigente, aggiornamento archivio n.d., versione `1141bcedf0630ed2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art126
-- art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
-- art. 66-bis d.lgs. 206/2005 (codice del consumo) (Foro competente) — testo vigente, aggiornamento archivio 11/11/2026, versione `613f14b22deaf2a5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art66bis
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -102,3 +99,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|263/2022, pronuncia:Corte di Cassazione — civile|13328/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|9543/2025
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:22, norma:dlgs206:66bis

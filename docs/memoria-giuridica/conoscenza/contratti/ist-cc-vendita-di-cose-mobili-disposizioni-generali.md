@@ -1,7 +1,7 @@
 # Vendita di cose mobili: disposizioni generali
 
-- ID: `ist-cc-vendita-di-cose-mobili-disposizioni-generali` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-vendita-di-cose-mobili-disposizioni-generali` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1510 c.c., art. 1511 c.c., art. 1512 c.c., art. 1513 c.c..
 
@@ -37,7 +37,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - La risoluzione di diritto ha luogo pure a favore del venditore, se, alla scadenza del termine stabilito per la consegna, il compratore, la cui obbligazione di pagare il prezzo non sia scaduta, non si presenta per ricevere la cosa preventivamente offerta, ovvero non l'accetta. — _art. 1517 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Le lettere h), m), n) e o) del comma 2 non si applicano ai contratti aventi ad oggetto valori mobiliari, strumenti finanziari ed altri prodotti o servizi il cui prezzo è collegato alle fluttuazioni di un corso e di un indice di borsa o di un tasso di mercato finanziario non controllato dal professionista, nonché la compravendita di valuta estera, di assegni di viaggio o di vaglia postali internazionali emessi in valuta estera. — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -57,7 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 465/1992: disponibile solo la massima; fatti e motivazione non letti.
 - 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 24013/2026, Corte di Cassazione — civile, sez. 1, n. 18165/2026, Corte di Cassazione — civile, sez. 2, n. 5156/2024, Corte di Cassazione — civile, sez. 2, n. 18198/2026, Corte di Cassazione — civile, sez. 2, n. 31720/2025, Corte di Cassazione — civile, sez. 1, n. 27765/2025.
 
@@ -72,7 +72,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1517 c.c. (Risoluzione di diritto) — testo vigente, aggiornamento archivio n.d., versione `83ff7e080c5f83fb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1517
 - art. 1518 c.c. (Normale determinazione del risarcimento) — testo vigente, aggiornamento archivio n.d., versione `3532fb99f32295ad` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1518
 - art. 1519 c.c. (Restituzione di cose non pagate) — testo vigente, aggiornamento archivio n.d., versione `08240be2f46d1fcd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1519
-- art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
 - Corte costituzionale, n. 465/1992 (testo integrale) — versione `cc1:f6fffa5183d1` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/465
 - Corte di Cassazione — civile, sez. 2, n. 23775/2025 (testo integrale) — versione `204e805d2781ce55` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025223775O&rows=1&wt=json
 
@@ -84,3 +83,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23775/2025, pronuncia:Corte di Cassazione — civile|3000/2024
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|465/1992, pronuncia:Corte di Cassazione — civile|23775/2025
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs206:33

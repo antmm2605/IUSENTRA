@@ -1,6 +1,6 @@
 # Causa del contratto
 
-- ID: `ist-cc-causa-del-contratto` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-causa-del-contratto` · materia: contratti · revisione 9 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1343 c.c., art. 1344 c.c., art. 1345 c.c..
@@ -65,3 +65,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|141/2019, pronuncia:Corte costituzionale|296/1990, pronuncia:Corte di Cassazione — civile|27884/2026, pronuncia:Corte di Cassazione — civile|28739/2026, pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte di Cassazione — civile|29131/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|296/1990
+- r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

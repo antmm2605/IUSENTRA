@@ -1,6 +1,6 @@
 # Dibattimento (c.p.p., artt. 559-567)
 
-- ID: `ist-cpp-dibattimento` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cpp-dibattimento` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 559 c.p.p., art. 560 c.p.p., art. 561 c.p.p., art. 562 c.p.p..
@@ -66,3 +66,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Dibattimento» → «Dibattimento (c.p.p., artt. 559-567)»); ID invariato
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|101/1994, pronuncia:Corte costituzionale|155/1996, pronuncia:Corte costituzionale|305/1994
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

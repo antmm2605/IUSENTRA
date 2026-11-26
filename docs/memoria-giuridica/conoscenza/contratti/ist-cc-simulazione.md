@@ -1,6 +1,6 @@
 # Simulazione (c.c., artt. 1414-1417)
 
-- ID: `ist-cc-simulazione` · materia: contratti · revisione 9 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-simulazione` · materia: contratti · revisione 10 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1414 c.c., art. 1415 c.c., art. 1416 c.c., art. 1417 c.c..
@@ -67,3 +67,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|188/1970, pronuncia:Corte di Cassazione — civile|28677/2026
 - r8 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|188/1970
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28232/2026, pronuncia:Corte di Cassazione — penale|39661/2026
+- r10 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

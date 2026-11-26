@@ -1,7 +1,7 @@
 # Rendita vitalizia
 
-- ID: `ist-cc-rendita-vitalizia` · materia: contratti · revisione 5 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-rendita-vitalizia` · materia: contratti · revisione 6 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1872 c.c., art. 1873 c.c., art. 1874 c.c., art. 1875 c.c..
 
@@ -21,8 +21,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- Si prescrivono in cinque anni: 1) le annualità delle rendite perpetue o vitalizie; 1-bis) il capitale nominale dei titoli di Stato emessi al portatore; 2) le annualità delle pensioni alimentari; 3) le pigioni delle case, i fitti dei beni rustici e ogni altro corrispettivo di locazioni; 4) gli interessi e, in generale, tutto ciò che deve pagarsi periodicamente ad anno o in termini più brevi; 5) le indennità spettanti per la cessazione del rapporto di lavoro. — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
-- Al fine di favorire la realizzazione degli accordi di cui al comma 3 dell'articolo 2, il Ministro dei lavori pubblici convoca le organizzazioni della proprietà edilizia e dei conduttori maggiormente rappresentative a livello nazionale entro sessanta giorni dalla data di entrata in vigore della presente legge e, successivamente, ogni tre anni a decorrere dalla medesima data, al fine di promuovere una convenzione, di seguito denominata "convenzione nazionale", che individui i criteri generali per la definizione dei canoni, anche in relazione alla durata dei contratti, alla rendita catastale dell'immobile e ad altri parametri oggettivi, nonché delle modalità per garantire particolari esigenze delle parti. — _art. 4 l. 431/1998_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Il contratto è nullo, se la rendita è costituita per la durata della vita di persona che, al tempo del contratto, aveva già cessato di vivere. — _art. 1876 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -49,7 +48,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 89/2026, Corte di Cassazione — civile, sez. 2, n. 27049/2025, Corte costituzionale, n. 112/1985, Corte di Cassazione — civile, sez. 2, n. 8213/2024, Corte di Cassazione — civile, sez. 3, n. 17258/2024.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -64,8 +63,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 1879 c.c. (Divieto di riscatto e onerosità sopravvenuta) — testo vigente, aggiornamento archivio n.d., versione `e7b52550853c9b16` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1879
 - art. 1880 c.c. (Modalità del pagamento della rendita) — testo vigente, aggiornamento archivio n.d., versione `905df2a51c4b2f24` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1880
 - art. 1881 c.c. (Sequestro o pignoramento della rendita) — testo vigente, aggiornamento archivio n.d., versione `0031a149e80ea4bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1881
-- art. 2948 c.c. (Prescrizione di cinque anni) — testo vigente, aggiornamento archivio 29/04/2026, versione `2a98b667c3d09a22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2948
-- art. 4 l. 431/1998 (Convenzione nazionale) — testo vigente, aggiornamento archivio n.d., versione `19992c03bc85447d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art4
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -73,3 +70,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2948, norma:l431:4, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|112/1985, pronuncia:Corte costituzionale|89/2026, pronuncia:Corte di Cassazione — civile|17258/2024, pronuncia:Corte di Cassazione — civile|27049/2025, pronuncia:Corte di Cassazione — civile|8213/2024
 - r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2948, norma:l431:4

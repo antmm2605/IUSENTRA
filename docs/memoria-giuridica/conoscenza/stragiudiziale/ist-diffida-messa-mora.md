@@ -1,6 +1,6 @@
 # Diffida e messa in mora
 
-- ID: `ist-diffida-messa-mora` · materia: stragiudiziale · revisione 14 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-diffida-messa-mora` · materia: stragiudiziale · revisione 15 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** lettera di diffida e messa in mora via PEC o raccomandata, con termine per adempiere.
@@ -84,3 +84,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r12 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r13 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|162/2016, pronuncia:Corte costituzionale|362/2000, pronuncia:Corte costituzionale|427/1993, pronuncia:Corte costituzionale|71/2025, pronuncia:Corte di Cassazione — civile|21935/2026, pronuncia:Corte di Cassazione — civile|26176/2026
 - r14 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|78/2020, pronuncia:Corte di Cassazione — civile|27716/2026
+- r15 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Difensore (c.p.p., artt. 96-108)
 
-- ID: `ist-cpp-difensore` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cpp-difensore` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 96 c.p.p., art. 97 c.p.p., art. 98 c.p.p., art. 99 c.p.p..
@@ -83,3 +83,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Difensore» → «Difensore (c.p.p., artt. 96-108)»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39075/2026, pronuncia:Corte di Cassazione — penale|40609/2026, pronuncia:Corte costituzionale|157/2026, pronuncia:Corte costituzionale|419/2006, pronuncia:Corte di Cassazione — penale|29622/2026, pronuncia:Corte di Cassazione — penale|37213/2026, pronuncia:Corte di Cassazione — penale|38111/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|263/2017, pronuncia:Corte di Cassazione — penale|33677/2026, pronuncia:Corte di Cassazione — penale|34735/2026, pronuncia:Corte di Cassazione — penale|39075/2026
+- r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

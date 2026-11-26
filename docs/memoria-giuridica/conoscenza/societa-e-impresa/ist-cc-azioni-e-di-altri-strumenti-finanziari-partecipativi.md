@@ -1,7 +1,7 @@
 # Azioni e di altri strumenti finanziari partecipativi
 
-- ID: `ist-cc-azioni-e-di-altri-strumenti-finanziari-partecipativi` · materia: società e impresa · revisione 6 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-azioni-e-di-altri-strumenti-finanziari-partecipativi` · materia: società e impresa · revisione 7 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 25 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2346 c.c., art. 2347 c.c., art. 2348 c.c., art. 2349 c.c..
 
@@ -41,7 +41,7 @@
 - Ogni azione attribuisce il diritto di voto. — _art. 2351 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Se il contratto ha ad oggetto la prestazione di servizi finanziari a tempo indeterminato il professionista può, in deroga alle lettere h) e m) del comma 2: a) recedere, qualora vi sia un giustificato motivo, senza preavviso, dandone immediata comunicazione al consumatore; b) modificare, qualora sussista un giustificato motivo, le condizioni del contratto, preavvisando entro un congruo termine il consumatore, che ha diritto di recedere dal contratto. — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - L'influenza si presume quando nell'assemblea ordinaria può essere esercitato almeno un quinto dei voti ovvero un decimo se la società ha azioni quotate in mercati regolamentati . — _art. 2359 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -60,7 +60,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 15875/2026, Corte di Cassazione — civile, sez. L, n. 15295/2025, Corte di Cassazione — civile, sez. 5, n. 9221/2025, Corte di Cassazione — civile, sez. 1, n. 14210/2022, Corte di Cassazione — civile, sez. L, n. 15300/2025, Corte di Cassazione — civile, sez. 1, n. 14016/2025.
 
 ## Fonti con versione
@@ -89,7 +89,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 2360 c.c. (Divieto di sottoscrizione reciproca di azioni) — testo vigente, aggiornamento archivio n.d., versione `d54107bbaebfff8e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2360
 - art. 2361 c.c. (Partecipazioni) — testo vigente, aggiornamento archivio n.d., versione `840ef955e3c4d307` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2361
 - art. 2362 c.c. (Unico azionista) — testo vigente, aggiornamento archivio n.d., versione `920451bf1da8ed20` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2362
-- art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -98,3 +97,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11357/2024, pronuncia:Corte di Cassazione — civile|15875/2026, pronuncia:Corte di Cassazione — civile|30903/2025, pronuncia:Corte di Cassazione — civile|9221/2025, pronuncia:Corte di Cassazione — penale|33297/2023
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs206:33

@@ -1,6 +1,6 @@
 # Estinzione delle servitù
 
-- ID: `ist-cc-estinzione-delle-servitu` · materia: diritti reali e condominio · revisione 7 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-estinzione-delle-servitu` · materia: diritti reali e condominio · revisione 8 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1072 c.c., art. 1073 c.c., art. 1074 c.c., art. 1075 c.c..
@@ -72,3 +72,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11403/2026, pronuncia:Corte di Cassazione — civile|16218/2023, pronuncia:Corte di Cassazione — civile|8434/2023, pronuncia:Corte di Cassazione — civile|9247/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25630/2024
+- r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

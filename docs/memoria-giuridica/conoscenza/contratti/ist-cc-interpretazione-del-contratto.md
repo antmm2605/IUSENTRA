@@ -1,7 +1,7 @@
 # Interpretazione del contratto
 
-- ID: `ist-cc-interpretazione-del-contratto` · materia: contratti · revisione 6 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-interpretazione-del-contratto` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1362 c.c., art. 1363 c.c., art. 1364 c.c., art. 1365 c.c..
 
@@ -22,8 +22,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- Le disposizioni del presente capo non si applicano ai contratti concernenti: a) la fornitura di servizi diversi dai servizi digitali, indipendentemente dal fatto che il professionista ricorra o meno a forme o mezzi digitali per ottenere il risultato del servizio o consegnarlo o trasmetterlo al consumatore; b) servizi di comunicazioni elettroniche ai sensi dell'articolo 2, punto 4), della direttiva (UE) 2018/1972 ad eccezione dei servizi di comunicazioni interpersonale senza numero di cui all'articolo 2, punto 7), di tale direttiva; c) servizi di assistenza sanitaria, per i servizi prestati da professionisti sanitari a pazienti, al fine di valutare, mantenere o ristabilire il loro stato di salute, ivi compresa la prescrizione, la somministrazione e la fornitura di medicinali e dispositivi medici, sia essa fornita o meno attraverso le strutture di assistenza sanitaria; d) servizi di gioco  — _art. 135-novies d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
-- La parte interpellata deve rispondere a mezzo lettera raccomandata entro sessanta giorni dalla data di ricezione della raccomandata di cui al secondo periodo. — _art. 2 l. 431/1998_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
@@ -48,7 +47,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Rimedi e forme, Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29666/2026, Corte di Cassazione — civile, sez. 3, n. 29674/2026, Corte di Cassazione — civile, sez. 3, n. 29676/2026, Corte costituzionale, n. 158/2020, Corte costituzionale, n. 287/1995, Corte di Cassazione — civile, sez. 3, n. 29666/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -63,8 +62,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 1369 c.c. (Espressioni con più sensi) — testo vigente, aggiornamento archivio n.d., versione `9d57b593856284d6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1369
 - art. 1370 c.c. (Interpretazione contro l'autore della clausola) — testo vigente, aggiornamento archivio n.d., versione `df9eba01eb323953` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1370
 - art. 1371 c.c. (Regole finali) — testo vigente, aggiornamento archivio n.d., versione `06c58ebe34f3379f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1371
-- art. 135-novies d.lgs. 206/2005 (codice del consumo) (Esclusioni) — testo vigente, aggiornamento archivio n.d., versione `10e6e492a065612a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art135novies
-- art. 2 l. 431/1998 (Modalità di stipula e di rinnovo dei contratti di locazione) — testo vigente, aggiornamento archivio n.d., versione `aefccdf5f933a88d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art2
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -73,3 +70,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:135novies, norma:l431:2, norma:cc:1218, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|158/2020, pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte di Cassazione — civile|29294/2026, pronuncia:Corte di Cassazione — civile|29674/2026
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29133/2026
+- r7 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs206:135novies, norma:l431:2

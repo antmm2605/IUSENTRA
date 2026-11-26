@@ -1,7 +1,7 @@
 # Diritti e obblighi delle parti
 
-- ID: `ist-cc-diritti-e-degli-obblighi-delle-parti` · materia: lavoro · revisione 8 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 25 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-diritti-e-degli-obblighi-delle-parti` · materia: lavoro · revisione 9 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2099 c.c., art. 2100 c.c., art. 2101 c.c., art. 2102 c.c..
 
@@ -39,8 +39,7 @@
 - Nei casi indicati nel comma precedente, l'imprenditore ha diritto di recedere dal contratto a norma dell'art. 2118, decorso il periodo stabilito dalla legge, dalle norme corporative, dagli usi o secondo equità. — _art. 2110 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per le cause relative a diritti di obbligazione è anche competente il giudice del luogo in cui è sorta o deve eseguirsi l'obbligazione dedotta in giudizio. — _art. 20 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Nei procedimenti relativi a controversie derivanti dall'applicazione delle norme riguardanti le assicurazioni sociali, gli infortuni sul lavoro, le malattie professionali, gli assegni familiari nonché ogni altra forma di previdenza e di assistenza obbligatorie, si osservano le disposizioni di cui al capo primo di questo titolo. — _art. 442 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -68,7 +67,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 25179/2026, Corte costituzionale, n. 51/2015, Corte costituzionale, n. 156/1971, Corte costituzionale, n. 54/1967, Corte di Cassazione — civile, sez. L, n. 29439/2026, Corte di Cassazione — civile, sez. L, n. 29100/2026.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte di Cassazione — civile, sez. L, n. 29372/2026.
 
@@ -88,8 +87,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2111 c.c. (Servizio militare) — testo vigente, aggiornamento archivio n.d., versione `e2e21af828dbb694` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2111
 - art. 2112 c.c. (Mantenimento dei diritti dei lavoratori in caso di trasferimento d'azienda) — testo vigente, aggiornamento archivio n.d., versione `12f9a3f77d327c06` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2112
 - art. 2113 c.c. (Rinunzie e transazioni) — testo vigente, aggiornamento archivio n.d., versione `9a8d998cda986c85` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2113
-- art. 20 c.p.c. (Foro facoltativo per le cause relative a diritti di obbligazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `a85515452e1b2416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art20
-- art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
 - Corte costituzionale, n. 133/2023 (testo integrale) — versione `cc1:ae3edfe08bfe` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/133
 - Corte di Cassazione — civile, sez. L, n. 13704/2026 (testo integrale) — versione `4071beffd2b1a278` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L13704O&rows=1&wt=json
 - INPS, nota operativa n. 43 del 28/12/2011 (documento di prassi) — versione `13872a8b9f0dbaee` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2011.12.nota-operativa-numero-43-del-28-12-2011_13454.html
@@ -108,3 +105,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|156/1971, pronuncia:Corte costituzionale|212/2020, pronuncia:Corte costituzionale|51/2015, pronuncia:Corte costituzionale|54/1967, pronuncia:Corte di Cassazione — civile|29099/2026, pronuncia:Corte di Cassazione — civile|29100/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|133/2023, pronuncia:Corte di Cassazione — civile|13704/2026
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:20, norma:cpc:442

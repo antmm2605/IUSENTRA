@@ -1,6 +1,6 @@
 # Forma e effetti della donazione
 
-- ID: `ist-cc-forma-e-degli-effetti-della-donazione` · materia: successioni · revisione 8 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-forma-e-degli-effetti-della-donazione` · materia: successioni · revisione 9 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 782 c.c., art. 783 c.c., art. 784 c.c., art. 785 c.c..
@@ -87,3 +87,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Forma e degli effetti della donazione» → «Forma e effetti della donazione»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|160/1975, pronuncia:Corte costituzionale|31/1960, pronuncia:Corte costituzionale|73/1958, pronuncia:Corte di Cassazione — civile|24534/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|160/1975, pronuncia:Corte costituzionale|73/1958, pronuncia:Corte di Cassazione — civile|19114/2026, pronuncia:Corte di Cassazione — civile|1950/2026
+- r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

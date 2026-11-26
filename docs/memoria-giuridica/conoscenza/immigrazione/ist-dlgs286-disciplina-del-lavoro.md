@@ -1,7 +1,7 @@
 # Disciplina del lavoro
 
-- ID: `ist-dlgs286-disciplina-del-lavoro` · materia: immigrazione · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs286-disciplina-del-lavoro` · materia: immigrazione · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 21 d.lgs. 286/1998, art. 22 d.lgs. 286/1998, art. 23 d.lgs. 286/1998, art. 24 d.lgs. 286/1998.
 
@@ -40,8 +40,7 @@
 - In assenza di conferma entro il suddetto termine, la richiesta si intende rifiutata e il nulla osta, ove già rilasciato, è revocato. Il datore di lavoro informa tempestivamente il cittadino straniero interessato di ogni comunicazione ricevuta in relazione all'iter del nulla osta. In caso di conferma, l'ufficio consolare presso il Paese di residenza o di origine dello straniero rilascia il visto di ingresso. — _art. 22 d.lgs. 286/1998_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Le controversie previste dall'articolo 409 sono in primo grado di competenza del tribunale in funzione di giudice del lavoro. 90 Competente per territorio è il giudice nella cui circoscrizione è sorto il rapporto ovvero si trova l'azienda o una sua dipendenza alla quale è addetto il lavoratore o presso la quale egli prestava la sua opera al momento della fine del rapporto. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - La disposizione di cui al primo periodo non si applica se il datore di lavoro prova che la mancata sottoscrizione è dovuta a causa a lui non imputabile. — _art. 22 d.lgs. 286/1998_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -60,7 +59,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 30112/2026, Corte di Cassazione — penale, sez. 1, n. 28831/2026, Corte di Cassazione — penale, sez. 1, n. 19948/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 880/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 454/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 7892/2025.
 
 ## Fonti con versione
@@ -78,8 +77,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 27-quater d.lgs. 286/1998 (Ingresso e soggiorno per lavoratori altamente qualificati. Rilascio della Carta blu UE) — testo vigente, aggiornamento archivio n.d., versione `f8f03376a3b25746` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art27quater
 - art. 27-quinquies d.lgs. 286/1998 (Ingresso e soggiorno nell'ambito di trasferimenti intra-societari) — testo vigente, aggiornamento archivio n.d., versione `a6e93835e15b68a8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art27quinquies
 - art. 27-sexies d.lgs. 286/1998 (Stranieri in possesso di permesso di soggiorno per trasferimento intra-societario ICT rilasciato da altro Stato membro) — testo vigente, aggiornamento archivio n.d., versione `3d736fb361a4c83e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art27sexies
-- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
-- art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -89,3 +86,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:409, norma:cpc:413, norma:dlgs286:13
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202501570/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202501572/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202507892/2025, pronuncia:Corte costituzionale|78/2007, pronuncia:Corte di Cassazione — penale|19948/2026, pronuncia:Corte di Cassazione — penale|28831/2026
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:409, norma:cpc:413

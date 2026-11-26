@@ -1,6 +1,6 @@
 # Luci e vedute
 
-- ID: `ist-cc-luci-e-delle-vedute` · materia: diritti reali e condominio · revisione 9 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-luci-e-delle-vedute` · materia: diritti reali e condominio · revisione 10 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 900 c.c., art. 901 c.c., art. 902 c.c., art. 903 c.c..
@@ -73,3 +73,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:31 · titolo o materia cambiati («Luci e delle vedute» → «Luci e vedute»); ID invariato
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15340/2025, pronuncia:Corte di Cassazione — civile|16011/2026, pronuncia:Corte di Cassazione — civile|16942/2026, pronuncia:Corte di Cassazione — civile|26801/2026, pronuncia:Corte di Cassazione — civile|28178/2026, pronuncia:Corte di Cassazione — civile|431/2025
 - r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

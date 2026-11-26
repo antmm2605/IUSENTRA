@@ -1,6 +1,6 @@
 # Tutore e protutore
 
-- ID: `ist-cc-tutore-e-del-protutore` · materia: famiglia e minori · revisione 8 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-tutore-e-del-protutore` · materia: famiglia e minori · revisione 9 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 345 c.c., art. 346 c.c., art. 347 c.c., art. 348 c.c..
@@ -80,3 +80,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Tutore e del protutore» → «Tutore e protutore»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|182/1988, pronuncia:Corte di Cassazione — civile|24027/2026, pronuncia:Corte di Cassazione — civile|28483/2025
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

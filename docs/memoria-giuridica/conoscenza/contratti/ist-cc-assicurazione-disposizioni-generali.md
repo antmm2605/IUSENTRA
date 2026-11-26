@@ -1,7 +1,7 @@
 # Assicurazione: disposizioni generali (c.c., artt. 1882-1903)
 
-- ID: `ist-cc-assicurazione-disposizioni-generali` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-assicurazione-disposizioni-generali` · materia: contratti · revisione 9 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1882 c.c., art. 1883 c.c., art. 1884 c.c., art. 1885 c.c..
 
@@ -36,7 +36,7 @@
 - Il contratto si scioglie se il rischio cessa di esistere dopo la conclusione del contratto stesso, ma l'assicuratore ha diritto al pagamento dei premi finché la cessazione del rischio non gli sia comunicata o non venga altrimenti a sua conoscenza. — _art. 1896 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Nei procedimenti relativi a controversie derivanti dall'applicazione delle norme riguardanti le assicurazioni sociali, gli infortuni sul lavoro, le malattie professionali, gli assegni familiari nonché ogni altra forma di previdenza e di assistenza obbligatorie, si osservano le disposizioni di cui al capo primo di questo titolo. — _art. 442 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -55,7 +55,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 19282/2026, Corte di Cassazione — civile, sez. 3, n. 19287/2026, Corte di Cassazione — civile, sez. 3, n. 19293/2026, Corte costituzionale, n. 32/2024, Corte costituzionale, n. 396/1988, Corte di Cassazione — civile, sez. L, n. 29754/2025.
 
 ## Fonti con versione
@@ -81,7 +81,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 1901 c.c. (Mancato pagamento del premio) — testo vigente, aggiornamento archivio n.d., versione `9d91aa33b8d6ddc3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1901
 - art. 1902 c.c. (Fusione, concentrazione e liquidazione coatta amministrativa) — testo vigente, aggiornamento archivio n.d., versione `40c2528aa57c75a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1902
 - art. 1903 c.c. (Agenti di assicurazione) — testo vigente, aggiornamento archivio n.d., versione `3408a16d3c134eec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1903
-- art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -92,3 +91,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Assicurazione: disposizioni generali» → «Assicurazione: disposizioni generali (c.c., artt. 1882-1903)»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|263/2009, pronuncia:Corte costituzionale|32/2024, pronuncia:Corte costituzionale|396/1988, pronuncia:Corte costituzionale|47/2008, pronuncia:Corte di Cassazione — civile|19287/2026, pronuncia:Corte di Cassazione — civile|29754/2025
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:442

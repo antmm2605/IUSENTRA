@@ -1,6 +1,6 @@
 # Giudizio di rinvio
 
-- ID: `ist-cpc-giudizio-di-rinvio` · materia: impugnazioni civili · revisione 6 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cpc-giudizio-di-rinvio` · materia: impugnazioni civili · revisione 7 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 392 c.p.c., art. 393 c.p.c., art. 394 c.p.c..
@@ -59,3 +59,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:323
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23732/2026, pronuncia:Corte di Cassazione — civile|24678/2026, pronuncia:Corte di Cassazione — civile|28500/2026
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|299/1987, pronuncia:Corte di Cassazione — civile|28434/2026
+- r7 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

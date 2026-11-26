@@ -1,7 +1,7 @@
 # Privilegi generali sui mobili
 
-- ID: `ist-cc-privilegi-generali-sui-mobili` · materia: garanzie del credito · revisione 9 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-privilegi-generali-sui-mobili` · materia: garanzie del credito · revisione 10 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2751 c.c., art. 2751-bis c.c., art. 2752 c.c., art. 2753 c.c..
 
@@ -23,13 +23,13 @@
 - art. 2752 c.c.: Corte cost. n. 170/2013 ha dichiarato «l'illegittimità costituzionale dell'art. 23, comma 37, ultimo periodo del D.L. 6 luglio 2011, n. 98, convertito con modificazioni dalla L. 15 luglio 2011, n. 111, che dispone quanto segue: "La disposizione si osserva anche per i crediti sorti anteriormente all'entrata in vigore del presente decreto». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2752 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-- In ogni caso i crediti assistiti dal privilegio di cui all' articolo 2751-bis, n. 1, del codice civile , sono soddisfatti in denaro integralmente entro trenta giorni dall'omologazione. — _art. 64-bis d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Hanno privilegio generale sui mobili i crediti riguardanti: 1) le retribuzioni dovute, sotto qualsiasi forma, ai prestatori di lavoro subordinato e tutte le indennità dovute per effetto della cessazione del rapporto di lavoro, nonché il credito del lavoratore per i danni conseguenti alla mancata corresponsione, da parte del datore di lavoro, dei contributi previdenziali ed assicurativi obbligatori ed il credito per il risarcimento del danno subito per effetto di un licenziamento inefficace, nullo o annullabile; 2) le retribuzioni dei professionisti, compresi il contributo integrativo da versare alla rispettiva cassa di previdenza ed assistenza e il credito di rivalsa per l'imposta sul valore aggiunto, e di ogni altro prestatore d'opera intellettuale dovute per gli ultimi due anni di prestazione; 3) le provvigioni derivanti dal rapporto di agenzia dovute per l'ultimo anno di prestazione e — _art. 2751-bis c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Le lettere h), m), n) e o) del comma 2 non si applicano ai contratti aventi ad oggetto valori mobiliari, strumenti finanziari ed altri prodotti o servizi il cui prezzo è collegato alle fluttuazioni di un corso e di un indice di borsa o di un tasso di mercato finanziario non controllato dal professionista, nonché la compravendita di valuta estera, di assegni di viaggio o di vaglia postali internazionali emessi in valuta estera. — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -53,7 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 1/2020: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 113/2004: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 526/1990: disponibile solo la massima; fatti e motivazione non letti.
@@ -71,8 +71,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2752 c.c. () — testo vigente, aggiornamento archivio n.d., versione `dc0ca58c434a52a3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2752
 - art. 2753 c.c. (Crediti per contributi di assicurazione obbligatoria per l'invalidità, la vecchiaia e i superstiti) — testo vigente, aggiornamento archivio n.d., versione `ca3fcdea3106f2d6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2753
 - art. 2754 c.c. (Crediti per contributi relativi ad altre forme di assicurazione) — testo vigente, aggiornamento archivio n.d., versione `d5b1e3067686ded0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2754
-- art. 64-bis d.lgs. 14/2019 (CCII) (Piano di ristrutturazione soggetto a omologazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `4b4aa7ac0bffa32f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art64bis
-- art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
 - Corte costituzionale, n. 167/2022 (testo integrale) — versione `cc1:fcac0129a5da` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/167
 - Corte costituzionale, n. 1/2020 (testo integrale) — versione `cc1:cdfac6d3bcfb` — https://www.cortecostituzionale.it/scheda-pronuncia/2020/1
 - Corte costituzionale, n. 113/2004 (testo integrale) — versione `cc1:71685d3f90f7` — https://www.cortecostituzionale.it/scheda-pronuncia/2004/113
@@ -89,3 +87,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|55/1996, pronuncia:Corte costituzionale|80/2024, pronuncia:Corte costituzionale|90/2018, pronuncia:Corte di Cassazione — civile|26356/2026, pronuncia:Corte di Cassazione — civile|35314/2023, pronuncia:Corte di Cassazione — penale|8099/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|1/2020, pronuncia:Corte costituzionale|113/2004, pronuncia:Corte costituzionale|167/2022, pronuncia:Corte costituzionale|526/1990, pronuncia:Corte di Cassazione — civile|23357/2025
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:64bis, norma:dlgs206:33

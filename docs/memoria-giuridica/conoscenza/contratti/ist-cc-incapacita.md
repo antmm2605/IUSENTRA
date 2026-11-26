@@ -1,6 +1,6 @@
 # Incapacità (c.c., artt. 1425-1426)
 
-- ID: `ist-cc-incapacita` · materia: contratti · revisione 6 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-incapacita` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1425 c.c., art. 1426 c.c..
@@ -59,3 +59,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:31 · titolo o materia cambiati («Incapacità» → «Incapacità (c.c., artt. 1425-1426)»); ID invariato
 - r5 · 25/11/2026 13:40 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

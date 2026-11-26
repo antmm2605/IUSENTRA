@@ -1,7 +1,7 @@
 # Scrittura privata
 
-- ID: `ist-cc-scrittura-privata` · materia: prove · revisione 6 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-scrittura-privata` · materia: prove · revisione 7 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2702 c.c., art. 2703 c.c., art. 2704 c.c., art. 2705 c.c..
 
@@ -29,8 +29,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Sono nulle le clausole di deroga alla competenza. Il giudice può disporre d'ufficio, in qualsiasi momento, l'ispezione della cosa e l'ammissione di ogni mezzo, di prova, ad eccezione del giuramento decisorio, nonché la richiesta di informazioni, sia scritte che orali, alle associazioni di categoria indicate dalle parti. — _art. 447-bis c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - La scrittura privata fa piena prova, fino a querela di falso, della provenienza delle dichiarazioni da chi l'ha sottoscritta, se colui contro il quale la scrittura è prodotta ne riconosce la sottoscrizione, ovvero se questa è legalmente considerata come riconosciuta. — _art. 2702 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -54,7 +53,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 16/1957: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 568/1989: disponibile solo la massima; fatti e motivazione non letti.
 - 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 29106/2026, Corte di Cassazione — penale, sez. 7, n. 39427/2026, Corte di Cassazione — civile, sez. 5, n. 28561/2026, Corte di Cassazione — penale, sez. 5, n. 14702/2026, Corte di Cassazione — civile, sez. L, n. 29320/2026, Corte di Cassazione — civile, sez. 3, n. 28677/2026.
@@ -67,8 +66,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2706 c.c. (Conformità tra originale e riproduzione del telegramma) — testo vigente, aggiornamento archivio n.d., versione `baf1c8ae35d318f2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2706
 - art. 2707 c.c. (Carte e registri domestici) — testo vigente, aggiornamento archivio n.d., versione `75b2443c12b9387c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2707
 - art. 2708 c.c. (Annotazione in calce, in margine o a tergo di un documento) — testo vigente, aggiornamento archivio n.d., versione `853786f2bbdf9aa3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2708
-- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
-- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
 - Corte costituzionale, n. 16/1957 (testo integrale) — versione `cc1:84b1bc8be295` — https://www.cortecostituzionale.it/scheda-pronuncia/1957/16
 - Corte costituzionale, n. 568/1989 (testo integrale) — versione `cc1:11ec3d55cd82` — https://www.cortecostituzionale.it/scheda-pronuncia/1989/568
 - Corte di Cassazione — civile, sez. L, n. 7451/2023 (testo integrale) — versione `914e654f60316e9a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023L07451O&rows=1&wt=json
@@ -80,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:409, norma:cpc:447bis, norma:cpc:323, norma:cpc:9
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|16/1957, pronuncia:Corte di Cassazione — civile|28561/2026, pronuncia:Corte di Cassazione — civile|28677/2026, pronuncia:Corte di Cassazione — civile|29106/2026, pronuncia:Corte di Cassazione — civile|29320/2026
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|16/1957, pronuncia:Corte costituzionale|568/1989, pronuncia:Corte di Cassazione — civile|7451/2023, pronuncia:Corte di Cassazione — penale|14702/2026
+- r7 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:409, norma:cpc:447bis

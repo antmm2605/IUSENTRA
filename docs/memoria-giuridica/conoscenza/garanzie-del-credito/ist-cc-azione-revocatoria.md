@@ -1,6 +1,6 @@
 # Azione revocatoria
 
-- ID: `ist-cc-azione-revocatoria` · materia: garanzie del credito · revisione 7 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-azione-revocatoria` · materia: garanzie del credito · revisione 8 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2901 c.c., art. 2902 c.c., art. 2903 c.c., art. 2904 c.c..
@@ -65,3 +65,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|227/2001, pronuncia:Corte costituzionale|258/2006, pronuncia:Corte di Cassazione — civile|22655/2026, pronuncia:Corte di Cassazione — civile|26006/2026, pronuncia:Corte di Cassazione — civile|29089/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|90/2018
+- r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

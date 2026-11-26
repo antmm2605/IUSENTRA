@@ -1,7 +1,7 @@
 # Giudicato (c.p.p., artt. 648-654)
 
-- ID: `ist-cpp-giudicato` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-giudicato` · materia: procedura penale · revisione 10 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 648 c.p.p., art. 649 c.p.p., art. 650 c.p.p., art. 651 c.p.p..
 
@@ -26,8 +26,7 @@
 - art. 649 c.p.p.: Corte cost. n. 149/2022 ha dichiarato «l'illegittimità costituzionale dell'art. 649 del codice di procedura penale, nella parte in cui non prevede che il giudice pronunci sentenza di proscioglimento o di non luogo a procedere nei confronti di un imputato per uno dei delitti previsti dall'art. 171-ter della legge 22 aprile 1941, n. 633 (Protezione del diritto d'autore e di altri diritti connessi al suo esercizio), che, in relazione al medesimo fatto, sia già stato sottoposto a procedimento, definitivamente conclusosi, per l'illecito amministrativo di cui all'art. 174-bis della medesima legge». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 649 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-- Il giudice non può rilevare d'ufficio la prescrizione non opposta. — _art. 2938 c.c._ (ancora letterale trovata nel testo vigente)
-- La prescrizione rimane sospesa: 1) tra i coniugi; 349 2) tra chi esercita la responsabilità genitoriale di cui all'articolo 316 o i poteri a essa inerenti e le persone che vi sono sottoposte; 3) tra il tutore e il minore o l'interdetto soggetti alla tutela, finché non sia stato reso e approvato il conto finale, salvo quanto è disposto dall'art. 387 per le azioni relative alla tutela; 4) tra il curatore e il minore emancipato o l'inabilitato; 5) tra l'erede e l'eredità accettata con beneficio d'inventario; 6) tra le persone i cui beni sono sottoposti per legge o per provvedimento del giudice all'amministrazione altrui e quelle da cui l'amministrazione è esercitata, finché non sia stato reso e approvato definitivamente il conto; 7) tra le persone giuridiche e i loro amministratori, finché sono in carica, per le azioni di responsabilità contro di essi; 8) tra il debitore che ha dolosamente  — _art. 2941 c.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Sono irrevocabili le sentenze pronunciate in giudizio contro le quali non è ammessa impugnazione diversa dalla revisione. — _art. 648 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -37,8 +36,7 @@
 - La sentenza penale irrevocabile di condanna pronunciata in seguito a dibattimento ha efficacia di giudicato, quanto all'accertamento della sussistenza del fatto, della sua illiceità penale e all'affermazione che l'imputato lo ha commesso, nel giudizio civile o amministrativo per le restituzioni e il risarcimento del danno promosso nei confronti del condannato e del responsabile civile che sia stato citato ovvero sia intervenuto nel processo penale. — _art. 651 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per le cause relative a diritti di obbligazione è anche competente il giudice del luogo in cui è sorta o deve eseguirsi l'obbligazione dedotta in giudizio. — _art. 20 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Per le cause relative a diritti reali su beni immobili, per le cause in materia di locazione e comodato di immobili e di affitto di aziende, nonché per le cause relative ad apposizione di termini ed osservanza delle distanze stabilite dalla legge, dai regolamenti o dagli usi riguardo al piantamento degli alberi e delle siepi, è competente il giudice del luogo dove è posto l'immobile o l'azienda. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Nei confronti dell'imputato, della parte civile e del responsabile civile che si sia costituito o che sia intervenuto nel processo penale, la sentenza penale irrevocabile di condanna o di assoluzione pronunciata in seguito a dibattimento ha efficacia di giudicato nel giudizio civile o amministrativo, quando in questo si controverte intorno a un diritto o a un interesse legittimo il cui riconoscimento dipende dall'accertamento degli stessi fatti materiali che furono oggetto del giudizio penale, purché i fatti accertati siano stati ritenuti rilevanti ai fini della decisione penale e purché la legge civile non ponga limitazioni alla prova della posizione soggettiva controversa. — _art. 654 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -57,7 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
 - 25 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 38861/2026, Corte di Cassazione — penale, sez. 1, n. 37205/2026, Corte di Cassazione — penale, sez. 1, n. 36014/2026, Corte costituzionale, n. 432/1990, Corte di Cassazione — penale, sez. 1, n. 40619/2026, Corte di Cassazione — penale, sez. 7, n. 39936/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -70,10 +68,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 652 c.p.p. (Efficacia della sentenza penale di assoluzione nel giudizio civile o amministrativo di danno) — testo vigente, aggiornamento archivio n.d., versione `b94c4755e7bab106` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art652
 - art. 653 c.p.p. (Efficacia della sentenza penale  . . .  nel giudizio disciplinare) — testo vigente, aggiornamento archivio n.d., versione `954869637de820ba` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art653
 - art. 654 c.p.p. (Efficacia della sentenza penale di condanna o di assoluzione in altri giudizi civili o amministrativi) — testo vigente, aggiornamento archivio n.d., versione `16f430977de34973` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art654
-- art. 2938 c.c. (Non rilevabilità d'ufficio) — testo vigente, aggiornamento archivio n.d., versione `32b6891035863c22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2938
-- art. 2941 c.c. (Sospensione per rapporti tra le parti) — testo vigente, aggiornamento archivio n.d., versione `c9c5b220bda92dae` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2941
-- art. 20 c.p.c. (Foro facoltativo per le cause relative a diritti di obbligazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `a85515452e1b2416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art20
-- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 - Corte di Cassazione — penale, sez. U, n. 28647/2026 (testo integrale) — versione `04291211152b7a5f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026U28647O&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -86,3 +80,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|118/2026, pronuncia:Corte costituzionale|27/2026, pronuncia:Corte costituzionale|7/2023, pronuncia:Corte di Cassazione — penale|38861/2026, pronuncia:Corte di Cassazione — penale|39936/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|28647/2026, pronuncia:Corte di Cassazione — penale|27100/2026, pronuncia:Corte di Cassazione — penale|40619/2026
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2938, norma:cc:2941, norma:cpc:20, norma:cpc:21

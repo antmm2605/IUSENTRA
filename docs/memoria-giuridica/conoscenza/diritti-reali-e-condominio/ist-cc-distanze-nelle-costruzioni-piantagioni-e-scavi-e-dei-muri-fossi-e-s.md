@@ -1,7 +1,7 @@
 # Distanze nelle costruzioni, piantagioni e scavi, e muri, fossi e siepi interposti tra i fondi
 
-- ID: `ist-cc-distanze-nelle-costruzioni-piantagioni-e-scavi-e-dei-muri-fossi-e-s` · materia: diritti reali e condominio · revisione 8 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 32 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-distanze-nelle-costruzioni-piantagioni-e-scavi-e-dei-muri-fossi-e-s` · materia: diritti reali e condominio · revisione 9 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 31 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 873 c.c., art. 874 c.c., art. 875 c.c., art. 876 c.c..
 
@@ -36,7 +36,7 @@
 - Il vicino può esigere che si estirpino gli alberi e le siepi che sono piantati o nascono a distanza minore di quelle indicate dagli articoli precedenti. — _art. 894 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per le cause relative a diritti reali su beni immobili, per le cause in materia di locazione e comodato di immobili e di affitto di aziende, nonché per le cause relative ad apposizione di termini ed osservanza delle distanze stabilite dalla legge, dai regolamenti o dagli usi riguardo al piantamento degli alberi e delle siepi, è competente il giudice del luogo dove è posto l'immobile o l'azienda. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Il muro che serve di divisione tra edifici si presume comune fino alla sua sommità e, in caso di altezze ineguali, fino al punto in cui uno degli edifici comincia ad essere più alto. — _art. 880 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -61,7 +61,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 38/1959: disponibile solo la massima; fatti e motivazione non letti.
 - 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 28906/2026, Corte di Cassazione — civile, sez. 2, n. 28412/2026, Corte costituzionale, n. 119/2020, Corte costituzionale, n. 86/2019, Corte di Cassazione — civile, sez. 2, n. 21254/2026, Corte di Cassazione — civile, sez. 2, n. 22207/2025.
 
@@ -94,7 +94,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 897 c.c. (Comunione di fossi) — testo vigente, aggiornamento archivio n.d., versione `de2b2995ed204eed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art897
 - art. 898 c.c. (Comunione di siepi) — testo vigente, aggiornamento archivio n.d., versione `d8898dd5947568c6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art898
 - art. 899 c.c. (Comunione di alberi) — testo vigente, aggiornamento archivio n.d., versione `44b8ee7b4abc53c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art899
-- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
 - Corte di Cassazione — civile, sez. 2, n. 29673/2026 (testo integrale) — versione `1f38d2e4385c6279` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229673S&rows=1&wt=json
 - Corte costituzionale, n. 134/2014 (testo integrale) — versione `cc1:f581b80d4152` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/134
 - Corte costituzionale, n. 38/1959 (testo integrale) — versione `cc1:404e24ac7099` — https://www.cortecostituzionale.it/scheda-pronuncia/1959/38
@@ -108,3 +107,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Distanze nelle costruzioni, piantagioni e scavi, e dei muri, fossi e siepi interposti tra i fondi» → «Distanze nelle costruzioni, piantagioni e scavi, e muri, fossi e siepi interposti tra i fondi»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|119/2020, pronuncia:Corte costituzionale|134/2014, pronuncia:Corte costituzionale|86/2019, pronuncia:Corte di Cassazione — civile|21254/2026, pronuncia:Corte di Cassazione — civile|28906/2026, pronuncia:Corte di Cassazione — civile|29673/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|134/2014, pronuncia:Corte costituzionale|38/1959, pronuncia:Corte di Cassazione — civile|29673/2026, pronuncia:Corte di Cassazione — civile|17259/2026
+- r9 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:21

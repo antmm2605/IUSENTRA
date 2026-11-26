@@ -1,6 +1,6 @@
 # Appalto (c.c., artt. 1655-1677-bis)
 
-- ID: `ist-cc-appalto` · materia: contratti · revisione 10 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-appalto` · materia: contratti · revisione 11 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1655 c.c., art. 1656 c.c., art. 1657 c.c., art. 1658 c.c..
@@ -99,3 +99,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|254/2017, pronuncia:Corte costituzionale|386/1996, pronuncia:Corte costituzionale|91/2022, pronuncia:Corte di Cassazione — civile|17646/2026, pronuncia:Corte di Cassazione — civile|28227/2026, pronuncia:Corte di Cassazione — civile|6960/2026
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17646/2026, pronuncia:Corte di Cassazione — civile|27842/2026
 - r10 · 26/11/2026 05:56 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

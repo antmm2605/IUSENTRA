@@ -1,6 +1,6 @@
 # Querela
 
-- ID: `ist-querela` · materia: penale · revisione 11 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-querela` · materia: penale · revisione 12 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** querela scritta o orale all'autorità giudiziaria o alla polizia giudiziaria entro tre mesi dalla notizia del fatto.
@@ -72,3 +72,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4, norma:cpp:6
 - r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|146/2010, pronuncia:Corte costituzionale|236/2011, pronuncia:Corte costituzionale|244/2021, pronuncia:Corte di Cassazione — penale|38104/2026
 - r11 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39664/2026
+- r12 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

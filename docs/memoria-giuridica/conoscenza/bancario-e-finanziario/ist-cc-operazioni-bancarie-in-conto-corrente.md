@@ -1,6 +1,6 @@
 # Operazioni bancarie in conto corrente
 
-- ID: `ist-cc-operazioni-bancarie-in-conto-corrente` · materia: bancario e finanziario · revisione 6 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-operazioni-bancarie-in-conto-corrente` · materia: bancario e finanziario · revisione 7 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1852 c.c., art. 1853 c.c., art. 1854 c.c., art. 1855 c.c..
@@ -67,3 +67,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:1218, norma:cpc:163, norma:cpc:7, norma:cpc:9, norma:tub:128bis, pronuncia:Corte di Cassazione — civile|22585/2026
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26250/2026, pronuncia:Corte di Cassazione — civile|20932/2026, pronuncia:Corte di Cassazione — civile|21269/2026, pronuncia:Corte di Cassazione — civile|26003/2026, pronuncia:Corte di Cassazione — civile|28848/2026
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|78/2012, pronuncia:Corte di Cassazione — civile|26250/2026
+- r7 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

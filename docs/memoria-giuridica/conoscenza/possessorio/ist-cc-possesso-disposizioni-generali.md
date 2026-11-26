@@ -1,7 +1,7 @@
 # Possesso: disposizioni generali (c.c., artt. 1140-1147)
 
-- ID: `ist-cc-possesso-disposizioni-generali` · materia: possessorio · revisione 8 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-possesso-disposizioni-generali` · materia: possessorio · revisione 9 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1140 c.c., art. 1141 c.c., art. 1142 c.c., art. 1143 c.c..
 
@@ -22,7 +22,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- L'esperto, verificati la propria indipendenza e il possesso delle competenze e della disponibilità di tempo necessarie per lo svolgimento dell'incarico, entro due giorni lavorativi dalla ricezione della nomina, comunica all'imprenditore l'accettazione e contestualmente inserisce nella piattaforma la dichiarazione di accettazione e una dichiarazione resa ai sensi dell' articolo 47 del decreto del Presidente della Repubblica n. 445 del 2000 , sul possesso dei requisiti di indipendenza di cui all'articolo 16, comma. — _art. 17 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Se alcuno ha cominciato ad avere la detenzione, non può acquistare il possesso finché il titolo non venga a essere mutato per causa proveniente da un terzo o in forza di opposizione da lui fatta contro il possessore. — _art. 1141 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -30,8 +30,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Se trattasi di esercizio di facoltà, le quali possono formare oggetto di concessione da parte della pubblica amministrazione, è data altresì l'azione di manutenzione. — _art. 1145 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Qualora l'immobile sia compreso in più circoscrizioni giudiziarie, è competente il giudice della circoscrizione nella quale è compresa la parte soggetta a maggior tributo verso lo Stato; quando non è sottoposto a tributo, è competente ogni giudice nella cui circoscrizione si trova una parte dell'immobile. 90 Per le azioni possessorie e per la denuncia di nuova opera e di danno temuto è competente il giudice del luogo nel quale è avvenuto il fatto denunciato. — _art. 21 c.p.c._ (ancora letterale trovata nel testo vigente)
-- La competenza per territorio può essere derogata per accordo delle parti, salvo che per le cause previste nei numeri 1, 2, 3 e 5 dell'articolo 70, per i casi di esecuzione forzata, di opposizione alla stessa, di procedimenti cautelari e possessori, di procedimenti in camera di consiglio e per ogni altro caso in cui l'inderogabilità sia disposta espressamente dalla legge. — _art. 28 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Si presume il possesso in colui che esercita il potere di fatto, quando non si prova che ha cominciato a esercitarlo semplicemente come detenzione. — _art. 1141 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -52,7 +51,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 3, n. 39568/2026, Corte di Cassazione — civile, sez. 2, n. 27778/2026, Corte di Cassazione — civile, sez. 2, n. 27608/2026, Corte costituzionale, n. 102/2008, Corte di Cassazione — civile, sez. 2, n. 27608/2026, Corte di Cassazione — civile, sez. 2, n. 26136/2026.
 
 ## Fonti con versione
@@ -64,9 +63,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 1145 c.c. (Possesso di cose fuori commercio) — testo vigente, aggiornamento archivio n.d., versione `44a142874069adca` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1145
 - art. 1146 c.c. (Successione nel possesso. Accessione del possesso) — testo vigente, aggiornamento archivio n.d., versione `879a78a06b492306` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1146
 - art. 1147 c.c. (Possesso di buona fede) — testo vigente, aggiornamento archivio n.d., versione `fbaa97a66df25356` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1147
-- art. 17 d.lgs. 14/2019 (CCII) (Accesso alla composizione negoziata) — testo vigente, aggiornamento archivio 21/11/2026, versione `629a3f42865a3e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art17
-- art. 21 c.p.c. (Foro per le cause relative a diritti reali e ad azioni possessorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `a49b022144e077b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art21
-- art. 28 c.p.c. (Foro stabilito per accordo delle parti) — testo vigente, aggiornamento archivio n.d., versione `f2ddaad82cceb193` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art28
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -77,3 +73,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Possesso: disposizioni generali» → «Possesso: disposizioni generali (c.c., artt. 1140-1147)»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|18990/2024, pronuncia:Corte di Cassazione — civile|24253/2026, pronuncia:Corte di Cassazione — civile|27608/2026, pronuncia:Corte di Cassazione — civile|27778/2026, pronuncia:Corte di Cassazione — penale|39568/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|102/2008
+- r9 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:17, norma:cpc:21, norma:cpc:28

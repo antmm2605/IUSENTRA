@@ -1,7 +1,7 @@
 # Ditta e insegna
 
-- ID: `ist-cc-ditta-e-dell-insegna` · materia: società e impresa · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-ditta-e-dell-insegna` · materia: società e impresa · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2563 c.c., art. 2564 c.c., art. 2565 c.c., art. 2566 c.c..
 
@@ -21,8 +21,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- Si prescrive in un anno il diritto: 1) degli insegnanti, per la retribuzione delle lezioni che impartiscono a mesi o a giorni o a ore; 2) dei prestatori di lavoro, per le retribuzioni corrisposte a periodi non superiori al mese; 9 3) di coloro che tengono convitto o casa di educazione e d'istruzione, per il prezzo della pensione e dell'istruzione; 4) degli ufficiali giudiziari, per il compenso degli atti compiuti nella loro qualità; 5) dei commercianti, per il prezzo delle merci vendute a chi non ne fa commercio; 6) dei farmacisti, per il prezzo dei medicinali. — _art. 2955 c.c._ (ancora letterale trovata nel testo vigente)
-- Si prescrive in tre anni il diritto: 1) dei prestatori di lavoro, per le retribuzioni corrisposte a periodi superiori al mese; 9 2) dei professionisti, per il compenso dell'opera prestata e per il rimborso delle spese correlative; 3) dei notai, per gli atti del loro ministero; 4) degli insegnanti, per la retribuzione delle lezioni impartite a tempo più lungo di un mese. — _art. 2956 c.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - L'imprenditore ha diritto all'uso esclusivo della ditta da lui prescelta. — _art. 2563 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -47,7 +46,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 6, n. 21265/2022, Corte di Cassazione — civile, sez. 1, n. 630/2025, Corte costituzionale, n. 362/1998, Corte di Cassazione — civile, sez. 1, n. 24832/2024, Corte di Cassazione — civile, sez. 6, n. 21265/2022.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -58,8 +57,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2566 c.c. (Registrazione della ditta) — testo vigente, aggiornamento archivio n.d., versione `56612fa42f5676ce` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2566
 - art. 2567 c.c. (Società) — testo vigente, aggiornamento archivio n.d., versione `7f66b133b12e0dec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2567
 - art. 2568 c.c. (Insegna) — testo vigente, aggiornamento archivio n.d., versione `3819533d82ade9fd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2568
-- art. 2955 c.c. (Prescrizione di un anno) — testo vigente, aggiornamento archivio n.d., versione `819fcb54ad6bf317` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2955
-- art. 2956 c.c. (Prescrizione di tre anni) — testo vigente, aggiornamento archivio n.d., versione `012d272ba1d33faa` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2956
 - Corte di Cassazione — civile, sez. 1, n. 11004/2023 (testo integrale) — versione `8f320fbde1e2a5fd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023111004O&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -70,3 +67,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:31 · fonti cambiate: norma:cc:2955, norma:cc:2956, norma:cc:2942, norma:cc:2945
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|362/1998, pronuncia:Corte di Cassazione — civile|21265/2022
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2955, norma:cc:2956

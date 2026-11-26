@@ -1,7 +1,7 @@
 # Concorso di reati
 
-- ID: `ist-cp-concorso-di-reati` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-concorso-di-reati` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 71 c.p., art. 72 c.p., art. 73 c.p., art. 74 c.p..
 
@@ -23,8 +23,7 @@
 - art. 73 c.p., secondo comma: Corte cost. n. 168/1994 ha dichiarato «in applicazione dell'art. 27 della legge 11 marzo 1953, n. 87: [...] b) l'illegittimità costituzionale dell'art. 73, secondo comma, del codice penale, nella parte in cui, in caso di concorso di più delitti commessi da minore imputabile, per ciascuno dei quali deve infliggersi la pena della reclusione non inferiore a ventiquattro anni, prevede la pena dell'ergastolo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 73 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-- In tale caso il tribunale pronuncia decreto con il quale: a) fissa un termine, decorrente dall'iscrizione di cui all'articolo 45, comma 2, compreso tra trenta e sessanta giorni e prorogabile su istanza del debitore in presenza di giustificati motivi comprovati dalla predisposizione di un progetto di regolazione della crisi e dell'insolvenza, fino a ulteriori sessanta giorni, entro il quale il debitore deposita la proposta di concordato preventivo con il piano, l'attestazione di veridicità dei dati e di fattibilità e la documentazione di cui all'articolo 39, commi 1 e 2, oppure chiede l'omologazione degli accordi di ristrutturazione dei debiti, con la documentazione di cui all'articolo 39, comma 1, oppure l'omologazione del piano di ristrutturazione di cui all'articolo 64-bis, con la documentazione di cui all'articolo 39, commi 1 e 2; b) nomina un commissario giudiziale, disponendo che qu — _art. 44 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
-- La decadenza è impedita solo dalla domanda giudiziale, salvo che il processo si estingua, dalla domanda di ammissione del credito in una procedura concorsuale o dal riconoscimento del diritto da parte del responsabile. — _art. 126 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
@@ -51,7 +50,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 509/1990: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 386/1989: disponibile solo la massima; fatti e motivazione non letti.
 - 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 28298/2026, Corte di Cassazione — penale, sez. 2, n. 11786/2025, Corte di Cassazione — penale, sez. 1, n. 29390/2026, Corte costituzionale, n. 118/2026, Corte costituzionale, n. 235/2013, Corte costituzionale, n. 576/2000.
@@ -72,8 +71,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 82 c.p. (Offesa di persona diversa da quella alla quale l'offesa era diretta) — testo vigente, aggiornamento archivio n.d., versione `242f0ac7e905371d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art82
 - art. 83 c.p. (Evento diverso da quello voluto dall'agente) — testo vigente, aggiornamento archivio n.d., versione `4953991e95b9e6a9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art83
 - art. 84 c.p. (Reato complesso) — testo vigente, aggiornamento archivio n.d., versione `9ca56993af18d994` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art84
-- art. 44 d.lgs. 14/2019 (CCII) (Accesso con riserva) — testo vigente, aggiornamento archivio 21/11/2026, versione `727a5775e0c8bc8b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art44
-- art. 126 d.lgs. 206/2005 (codice del consumo) (Decadenza) — testo vigente, aggiornamento archivio n.d., versione `5687d47402d7b962` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art126
 - Corte di Cassazione — penale, sez. 1, n. 37214/2026 (testo integrale) — versione `aa81049e964fefb4` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026137214S&rows=1&wt=json
 - Corte costituzionale, n. 509/1990 (testo integrale) — versione `cc1:2f3089b3dfe1` — https://www.cortecostituzionale.it/scheda-pronuncia/1990/509
 - Corte costituzionale, n. 386/1989 (testo integrale) — versione `cc1:25f082f84ecf` — https://www.cortecostituzionale.it/scheda-pronuncia/1989/386
@@ -86,3 +83,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|235/2013, pronuncia:Corte di Cassazione — penale|28298/2026, pronuncia:Corte di Cassazione — penale|28332/2026, pronuncia:Corte di Cassazione — penale|34752/2026, pronuncia:Corte di Cassazione — penale|37214/2026
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|386/1989, pronuncia:Corte costituzionale|509/1990, pronuncia:Corte di Cassazione — penale|37214/2026, pronuncia:Corte di Cassazione — penale|11786/2025
 - r7 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:44, norma:dlgs206:126

@@ -1,7 +1,7 @@
 # Condominio negli edifici
 
-- ID: `ist-cc-condominio-negli-edifici` · materia: diritti reali e condominio · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 33 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-condominio-negli-edifici` · materia: diritti reali e condominio · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 32 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1117 c.c., art. 1117-bis c.c., art. 1117-ter c.c., art. 1117-quater c.c..
 
@@ -40,7 +40,7 @@
 - L'amministratore è obbligato a far transitare le somme ricevute a qualunque titolo dai condomini o da terzi, nonché quelle a qualsiasi titolo erogate per conto del condominio, su uno specifico conto corrente, postale o bancario, intestato al condominio; ciascun condomino, per il tramite dell'amministratore, può chiedere di prendere visione ed estrarre copia, a proprie spese, della rendicontazione periodica. — _art. 1129 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per le cause tra soci è competente il giudice del luogo dove ha sede la società; per le cause tra condomini , ovvero tra condomini e condominio, , il giudice del luogo dove si trovano i beni comuni o la maggior parte di essi. — _art. 23 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -61,7 +61,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 20 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 29580/2026, Corte di Cassazione — civile, sez. 2, n. 28451/2026, Corte di Cassazione — civile, sez. 2, n. 29580/2026, Corte di Cassazione — civile, sez. 2, n. 28136/2026, Corte di Cassazione — civile, sez. 2, n. 25840/2026, Corte di Cassazione — civile, sez. 2, n. 22857/2026.
 
 ## Fonti con versione
@@ -95,7 +95,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1137 c.c. (Impugnazione delle deliberazioni dell'assemblea) — testo vigente, aggiornamento archivio 29/04/2026, versione `b55891c7a8b508f2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1137
 - art. 1138 c.c. (Regolamento di condominio) — testo vigente, aggiornamento archivio n.d., versione `0a5548c5dbf1b8ae` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1138
 - art. 1139 c.c. (Rinvio alle norme sulla comunione) — testo vigente, aggiornamento archivio n.d., versione `9e61fca8103e7d76` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1139
-- art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
 - Corte di Cassazione — civile, sez. 2, n. 29579/2026 (testo integrale) — versione `39bfb7013f9b1eaf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229579O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 28134/2026 (testo integrale) — versione `7b876f209a3c6f99` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228134S&rows=1&wt=json
 - Corte costituzionale, n. 49/1990 (testo integrale) — versione `cc1:a05cab50cfee` — https://www.cortecostituzionale.it/scheda-pronuncia/1990/49
@@ -108,3 +107,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:23, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|49/1990, pronuncia:Corte di Cassazione — civile|25840/2026, pronuncia:Corte di Cassazione — civile|28136/2026, pronuncia:Corte di Cassazione — civile|28451/2026, pronuncia:Corte di Cassazione — civile|29579/2026, pronuncia:Corte di Cassazione — civile|29580/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28134/2026, pronuncia:Corte di Cassazione — civile|29579/2026
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:23

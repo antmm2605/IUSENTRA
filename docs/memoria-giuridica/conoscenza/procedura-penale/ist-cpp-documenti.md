@@ -1,6 +1,6 @@
 # Documenti (c.p.p., artt. 234-243)
 
-- ID: `ist-cpp-documenti` · materia: procedura penale · revisione 10 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cpp-documenti` · materia: procedura penale · revisione 11 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 234 c.p.p., art. 234-bis c.p.p., art. 235 c.p.p., art. 236 c.p.p..
@@ -88,3 +88,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|111/2026, pronuncia:Corte costituzionale|58/2026, pronuncia:Corte costituzionale|94/2026, pronuncia:Corte di Cassazione — penale|33327/2026, pronuncia:Corte di Cassazione — penale|33635/2026, pronuncia:Corte di Cassazione — penale|39310/2026
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|111/2026, pronuncia:Corte costituzionale|205/2010, pronuncia:Corte costituzionale|3/1972
 - r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

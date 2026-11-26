@@ -1,7 +1,7 @@
 # Legati (c.c., artt. 649-673)
 
-- ID: `ist-cc-legati` · materia: successioni · revisione 8 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 27 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-legati` · materia: successioni · revisione 9 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 649 c.c., art. 650 c.c., art. 651 c.c., art. 652 c.c..
 
@@ -37,7 +37,7 @@
 - Questi è obbligato a dare cose di qualità non inferiore alla media; ma se nel patrimonio ereditario vi è una sola delle cose appartenenti al genere indicato, l'onerato non ha facoltà né può essere obbligato a prestarne un'altra, salvo espressa disposizione contraria del testatore. — _art. 664 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- È competente il giudice del luogo dell'aperta successione per le cause: 1) relative a petizione o divisione di eredità e per qualunque altra tra coeredi fino alla divisione; 2) relative alla rescissione della divisione e alla garanzia delle quote, purché proposte entro un biennio dalla divisione; 3) relative a crediti verso il defunto o legati dovuti dall'erede, purché proposte prima della divisione e in ogni caso entro un biennio dall'apertura della successione; 4) contro l'esecutore testamentario, purché proposte entro i termini indicati nel numero precedente. — _art. 22 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Se il testatore, senza fare menzione del debito, fa un legato al suo creditore, il legato non si presume fatto per soddisfare il legatario del suo credito. — _art. 659 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -56,7 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 24584/2026, Corte di Cassazione — civile, sez. 2, n. 18000/2026, Corte di Cassazione — civile, sez. 2, n. 15135/2026, Corte di Cassazione — civile, sez. 6, n. 32267/2022, Corte di Cassazione — civile, sez. 2, n. 16593/2026, Corte di Cassazione — civile, sez. 2, n. 8969/2026.
 
 ## Fonti con versione
@@ -85,7 +85,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 671 c.c. (Legati e oneri a carico del legatario) — testo vigente, aggiornamento archivio n.d., versione `64daa75c97c7d6d6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art671
 - art. 672 c.c. (Spese per la prestazione del legato) — testo vigente, aggiornamento archivio n.d., versione `4c7eb0fca12759bc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art672
 - art. 673 c.c. (Perimento della cosa legata. Impossibilità della prestazione) — testo vigente, aggiornamento archivio n.d., versione `71d4902173803d90` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art673
-- art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
 - Corte di Cassazione — civile, sez. 5, n. 19906/2022 (testo integrale) — versione `99b29eec53672890` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022519906O&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -97,3 +96,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Legati» → «Legati (c.c., artt. 649-673)»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|18000/2026, pronuncia:Corte di Cassazione — civile|19752/2022, pronuncia:Corte di Cassazione — civile|19906/2022, pronuncia:Corte di Cassazione — civile|28962/2023, pronuncia:Corte di Cassazione — civile|32267/2022, pronuncia:Corte di Cassazione — civile|32593/2025
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19906/2022
+- r9 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:22

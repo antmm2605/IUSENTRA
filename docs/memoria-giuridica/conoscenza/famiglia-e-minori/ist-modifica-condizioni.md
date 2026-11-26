@@ -1,7 +1,7 @@
 # Modifica delle condizioni di separazione o divorzio
 
-- ID: `ist-modifica-condizioni` · materia: famiglia e minori · revisione 12 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-modifica-condizioni` · materia: famiglia e minori · revisione 13 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per la revisione dei provvedimenti con le forme del rito unitario della famiglia, oppure accordo con negoziazione assistita.
 
@@ -19,8 +19,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- Se il formulario separato di recesso previsto all'articolo 72, comma 4, è stato compilato dall'operatore e consegnato al consumatore per iscritto, su carta o altro supporto durevole, entro un anno dalla data di cui al comma 2 del presente articolo, il periodo di recesso inizia a decorrere dal giorno in cui il consumatore riceve tale formulario. — _art. 73 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
-- Nel caso di pendenza di un procedimento per la apertura della liquidazione giudiziale introdotto da un soggetto diverso dal debitore, la domanda di accesso a uno strumento di regolazione della crisi e dell'insolvenza è proposta, con ricorso ai sensi dell'articolo 37, comma 1 e nel rispetto degli obblighi di cui all'articolo 39, nel medesimo procedimento, a pena di decadenza, entro la prima udienza fissata ai sensi dell'articolo 41 e se entro il medesimo termine è proposta separatamente è riunita, anche d'ufficio, al procedimento pendente. — _art. 40 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Se sopravvengono giustificati motivi, le parti possono in ogni tempo chiedere la revisione dei provvedimenti a tutela dei minori e in materia di contributi economici, con le forme del procedimento in materia di famiglia. — _art. 473-bis.29 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -50,15 +49,13 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Regola di Lex «fam_modifica_condizioni»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 3 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 23851/2023, Corte di Cassazione — civile, sez. 2, n. 3888/2023, Corte di Cassazione — civile, sez. 1, n. 298/2026.
 
 ## Fonti con versione
 - art. 473-bis.29 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis.29 c.p.c. (Revisione dei provvedimenti in materia di famiglia) — testo vigente, aggiornamento archivio 05/03/2026, versione `542a0d84decdbb2e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis.29
 - art. 337-quinquies c.c. (art. 337-quinquies c.c.) — testo vigente, aggiornamento archivio n.d., versione `49fd8b0c8877cf28` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art337quinquies
-- art. 73 d.lgs. 206/2005 (codice del consumo) (Diritto di recesso) — testo vigente, aggiornamento archivio n.d., versione `c6fa67b5c447d9ab` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art73
-- art. 40 d.lgs. 14/2019 (CCII) (Domanda di accesso agli strumenti di regolazione della crisi e dell'insolvenza e alla liquidazione giudiziale) — testo vigente, aggiornamento archivio 21/11/2026, versione `52527e09ace4cb33` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art40
 - art. 6 d.l. 132/2014 (Convenzione di negoziazione assistita per la separazione e il divorzio) — testo vigente, aggiornamento archivio n.d., versione `f93d860729b2dafa` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2014-09-12;132~art6
 
 ## Norme abrogate (storico, non norme di riferimento)
@@ -77,3 +74,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r10 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:40, norma:dlgs206:73, norma:cc:2934, norma:cpc:473bis
 - r11 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23851/2023, pronuncia:Corte di Cassazione — civile|3888/2023
 - r12 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:40, norma:dlgs206:73

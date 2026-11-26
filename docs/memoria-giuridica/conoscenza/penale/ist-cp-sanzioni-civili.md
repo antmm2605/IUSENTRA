@@ -1,7 +1,7 @@
 # Sanzioni civili
 
-- ID: `ist-cp-sanzioni-civili` · materia: penale · revisione 11 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-sanzioni-civili` · materia: penale · revisione 12 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 185 c.p., art. 186 c.p., art. 187 c.p., art. 188 c.p..
 
@@ -34,7 +34,7 @@
 - Lo Stato ha ipoteca legale sui beni dell'imputato a garanzia del pagamento: 1° delle pene pecuniarie e di ogni altra somma dovuta all'erario dello Stato; 2° delle spese del procedimento; 3° delle spese relative al mantenimento del condannato negli stabilimenti di pena; 4° delle spese sostenute da un pubblico istituto sanitario, a titolo di cura e di alimenti per la persona offesa, durante l'infermità; 5° delle somme dovute a titolo di risarcimento del danno, comprese le spese processuali; 6° delle spese anticipate dal difensore e delle somme a lui dovute a titolo di onorario. — _art. 189 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per le controversie civili inerenti all'applicazione delle Sezioni da I a IV del presente capo la competenza territoriale inderogabile è del giudice del luogo di residenza o di domicilio del consumatore, se ubicati nel territorio dello Stato. — _art. 66-bis d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Gli atti a titolo oneroso, eccedenti la semplice amministrazione ovvero la gestione dell'ordinario commercio, i quali siano compiuti dal colpevole dopo il reato, si presumono fatti in frode rispetto ai crediti indicati nell'articolo 189. — _art. 193 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -56,7 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 167/1973: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 214/1992: disponibile solo la massima; fatti e motivazione non letti.
 - 20 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 38923/2026, Corte costituzionale, n. 108/2026, Corte costituzionale, n. 72/2026, Corte costituzionale, n. 182/2023, Corte di Cassazione — penale, sez. 3, n. 16684/2025, Corte costituzionale, n. 188/1996.
@@ -77,7 +77,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 196 c.p. (Obbligazione civile per le multe e le ammende inflitte a persona dipendente) — testo vigente, aggiornamento archivio n.d., versione `c8369b81fd5d1445` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art196
 - art. 197 c.p. (Obbligazione civile delle persone giuridiche per il pagamento delle multe e delle ammende) — testo vigente, aggiornamento archivio n.d., versione `b8faf68c82b6f52e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art197
 - art. 198 c.p. (Effetti dell'estinzione del reato o della pena sulle obbligazioni civili) — testo vigente, aggiornamento archivio n.d., versione `b5a0de0a95afef14` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art198
-- art. 66-bis d.lgs. 206/2005 (codice del consumo) (Foro competente) — testo vigente, aggiornamento archivio 11/11/2026, versione `613f14b22deaf2a5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art66bis
 - Corte di Cassazione — penale, sez. 3, n. 2942/2026 (testo integrale) — versione `e6fdc37069a5c884` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026302942S&rows=1&wt=json
 - Corte costituzionale, n. 167/1973 (testo integrale) — versione `cc1:d72a7fb800f2` — https://www.cortecostituzionale.it/scheda-pronuncia/1973/167
 - Corte costituzionale, n. 214/1992 (testo integrale) — versione `cc1:6d90010707db` — https://www.cortecostituzionale.it/scheda-pronuncia/1992/214
@@ -94,3 +93,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 26/11/2026 05:56 · fonti cambiate: pronuncia:Corte costituzionale|98/1998
 - r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs206:66bis

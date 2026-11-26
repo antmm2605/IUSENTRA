@@ -1,7 +1,7 @@
 # Privilegi: disposizioni generali (c.c., artt. 2745-2750)
 
-- ID: `ist-cc-privilegi-disposizioni-generali` · materia: garanzie del credito · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-privilegi-disposizioni-generali` · materia: garanzie del credito · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2745 c.c., art. 2746 c.c., art. 2747 c.c., art. 2748 c.c..
 
@@ -21,7 +21,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- In ogni caso i crediti assistiti dal privilegio di cui all' articolo 2751-bis, n. 1, del codice civile , sono soddisfatti in denaro integralmente entro trenta giorni dall'omologazione. — _art. 64-bis d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
@@ -48,7 +48,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 167/2022: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 287/1991: disponibile solo la massima; fatti e motivazione non letti.
 - 14 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 29595/2026, Corte di Cassazione — civile, sez. 1, n. 20232/2026, Corte di Cassazione — civile, sez. 1, n. 1177/2026, Corte costituzionale, n. 101/2022, Corte costituzionale, n. 94/2015, Corte di Cassazione — civile, sez. 1, n. 31585/2024.
@@ -61,7 +61,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2748 c.c. (Efficacia del privilegio speciale rispetto al pegno e alle ipoteche) — testo vigente, aggiornamento archivio n.d., versione `f07ab2de52fcb02b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2748
 - art. 2749 c.c. (Estensione del privilegio) — testo vigente, aggiornamento archivio n.d., versione `40efc426cde5ad35` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2749
 - art. 2750 c.c. (Privilegi marittimi, aeronautici e privilegi stabiliti da leggi speciali) — testo vigente, aggiornamento archivio n.d., versione `0f8dfda6dcbd79e9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2750
-- art. 64-bis d.lgs. 14/2019 (CCII) (Piano di ristrutturazione soggetto a omologazione) — testo vigente, aggiornamento archivio 21/11/2026, versione `4b4aa7ac0bffa32f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art64bis
 - Corte costituzionale, n. 167/2022 (testo integrale) — versione `cc1:fcac0129a5da` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/167
 - Corte costituzionale, n. 287/1991 (testo integrale) — versione `cc1:8da09f8d2c4e` — https://www.cortecostituzionale.it/scheda-pronuncia/1991/287
 - Corte di Cassazione — civile, sez. U, n. 7337/2024 (testo integrale) — versione `810a09dfa834eb1b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024U07337S&rows=1&wt=json
@@ -74,3 +73,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Privilegi: disposizioni generali» → «Privilegi: disposizioni generali (c.c., artt. 2745-2750)»); ID invariato
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|7337/2024, pronuncia:Corte costituzionale|101/2022, pronuncia:Corte costituzionale|167/2022, pronuncia:Corte costituzionale|287/1991, pronuncia:Corte costituzionale|94/2015, pronuncia:Corte di Cassazione — civile|31585/2024
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|167/2022, pronuncia:Corte costituzionale|287/1991, pronuncia:Corte costituzionale|113/2004, pronuncia:Corte di Cassazione — civile|20232/2026
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:64bis

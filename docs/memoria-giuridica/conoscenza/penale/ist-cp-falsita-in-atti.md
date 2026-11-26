@@ -1,7 +1,7 @@
 # Falsità in atti
 
-- ID: `ist-cp-falsita-in-atti` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 25 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-falsita-in-atti` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 476 c.p., art. 477 c.p., art. 478 c.p., art. 479 c.p..
 
@@ -21,7 +21,7 @@
 - In caso di condanna o di applicazione della pena su richiesta delle parti a norma dell' articolo 444 del codice di procedura penale per il delitto di cui al primo comma è ordinata la confisca delle cose che servirono o furono destinate a commettere il reato, nonché del profitto o del prodotto, salvo che appartengano a persona estranea al reato, ovvero quando essa non è possibile, la confisca di beni, somme di denaro e altre utilità di cui il reo ha la disponibilità per un valore corrispondente a tale profitto o prodotto. — _art. 493-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Le impugnazioni di cui all'articolo 206 si propongono con ricorso entro il termine perentorio di trenta giorni dalla comunicazione di cui all'articolo 205 ovvero, nel caso di revocazione, dalla scoperta della falsità, del dolo, dell'errore o del documento di cui all'articolo 206, comma 5. — _art. 207 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Ogni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole. — _art. 185 c.p._ (ancora letterale trovata nel testo vigente)
@@ -48,7 +48,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 31 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 39424/2026, Corte di Cassazione — penale, sez. 7, n. 37036/2026, Corte costituzionale, n. 152/2022, Corte costituzionale, n. 349/2002, Corte costituzionale, n. 264/2002, Corte di Cassazione — penale, sez. 7, n. 32787/2026.
 
 ## Fonti con versione
@@ -72,7 +72,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 493-bis c.p. (Casi di perseguibilità a querela) — testo vigente, aggiornamento archivio n.d., versione `36d30f7ff3ef5f3d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art493bis
 - art. 493-ter c.p. (Indebito utilizzo e falsificazione di strumenti di pagamento diversi dai contanti) — testo vigente, aggiornamento archivio n.d., versione `be8815aecf2064e8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art493ter
 - art. 493-quater c.p. (Detenzione e diffusione di apparecchiature, dispositivi o programmi informatici diretti a commettere reati riguardanti strumenti di pagamento diversi dai contanti) — testo vigente, aggiornamento archivio n.d., versione `b04602cbbf3c7b59` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art493quater
-- art. 207 d.lgs. 14/2019 (CCII) (Procedimento) — testo vigente, aggiornamento archivio 21/11/2026, versione `df8642da19615077` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art207
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
@@ -86,3 +85,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:207, norma:cp:124, norma:cp:157, norma:cpp:4, norma:cpp:6
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|152/2022, pronuncia:Corte costituzionale|264/2002, pronuncia:Corte costituzionale|80/2026, pronuncia:Corte di Cassazione — penale|16153/2026, pronuncia:Corte di Cassazione — penale|16155/2026, pronuncia:Corte di Cassazione — penale|40212/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39276/2026
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:207

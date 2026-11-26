@@ -1,7 +1,7 @@
 # Delitti di comune pericolo mediante frode
 
-- ID: `ist-cp-delitti-di-comune-pericolo-mediante-frode` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 10:57
-- Stato: completa con norme generali · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-di-comune-pericolo-mediante-frode` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 438 c.p., art. 439 c.p., art. 440 c.p., art. 441 c.p..
 
@@ -22,8 +22,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- Se l'interruzione è avvenuta mediante uno degli atti indicati dai primi due commi dell'art. 2943, la prescrizione non corre fino al momento in cui passa in giudicato la sentenza che definisce il giudizio. — _art. 2945 c.c._ (ancora letterale trovata nel testo vigente)
-- Quando si tratta di edifici o di altre cose immobili destinate per loro natura a lunga durata, se, nel corso di dieci anni dal compimento, l'opera, per vizio del suolo o per difetto della costruzione, rovina in tutto o in parte, ovvero presenta evidente pericolo di rovina o gravi difetti, l'appaltatore è responsabile nei confronti del committente e dei suoi aventi causa, purché sia fatta la denunzia entro un anno dalla scoperta. — _art. 1669 c.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Ogni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole. — _art. 185 c.p._ (ancora letterale trovata nel testo vigente)
@@ -49,7 +48,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 28836/2026, Corte di Cassazione — penale, sez. 3, n. 15730/2025, Corte di Cassazione — penale, sez. 7, n. 12906/2025, Corte costituzionale, n. 94/2023, Corte di Cassazione — penale, sez. 7, n. 29037/2025, Corte di Cassazione — penale, sez. 1, n. 2875/2024.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte di Cassazione — penale, sez. 2, n. 31674/2025.
 
@@ -66,8 +65,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 447 c.p. (IL D.P.R. 9 OTTOBRE 1990, N. 309 HA CONFERMATO L'ABROGAZIONE DEL PRESENTE ARTICOLO) — testo vigente, aggiornamento archivio n.d., versione `9799485305b83a84` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art447
 - art. 448 c.p. (Pene accessorie) — testo vigente, aggiornamento archivio n.d., versione `1cc7b07ea19a141b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art448
 - art. 50 c.p.p. (Azione penale) — testo vigente, aggiornamento archivio n.d., versione `f0198cb7b99de4fe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art50
-- art. 2945 c.c. (Effetti e durata dell'interruzione) — testo vigente, aggiornamento archivio n.d., versione `811094f229a8917e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2945
-- art. 1669 c.c. (Rovina e difetti di cose immobili) — testo vigente, aggiornamento archivio 29/04/2026, versione `3ae095d70c721fea` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1669
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 5 c.p.p. (Competenza della corte di assise) — testo vigente, aggiornamento archivio n.d., versione `ff911e9c8c323d1e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art5
@@ -80,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:1669, norma:cc:2945, norma:cpp:5, norma:cpp:50, norma:cp:157, norma:cpp:4, norma:cpp:6
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|265/2017, pronuncia:Corte costituzionale|326/1993, pronuncia:Corte costituzionale|78/1997, pronuncia:Corte di Cassazione — civile|28836/2026, pronuncia:Corte di Cassazione — penale|15730/2025, pronuncia:Corte di Cassazione — penale|333/2025
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39460/2026
+- r7 · 26/11/2026 10:59 · fonti cambiate: norma:cc:1669, norma:cc:2945

@@ -1,6 +1,6 @@
 # Forma del contratto
 
-- ID: `ist-cc-forma-del-contratto` · materia: contratti · revisione 6 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-forma-del-contratto` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1350 c.c., art. 1351 c.c., art. 1352 c.c..
@@ -59,3 +59,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26272/2026, pronuncia:Corte di Cassazione — civile|26548/2026
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

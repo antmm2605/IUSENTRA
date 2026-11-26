@@ -1,6 +1,6 @@
 # Correzione delle sentenze e ordinanze
 
-- ID: `ist-cpc-correzione-delle-sentenze-e-delle-ordinanze` · materia: civile ordinario · revisione 7 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cpc-correzione-delle-sentenze-e-delle-ordinanze` · materia: civile ordinario · revisione 8 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 287 c.p.c., art. 288 c.p.c., art. 289 c.p.c..
@@ -65,3 +65,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Correzione delle sentenze e delle ordinanze» → «Correzione delle sentenze e ordinanze»); ID invariato
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|335/2004, pronuncia:Corte costituzionale|393/1994, pronuncia:Corte di Cassazione — civile|20174/2026, pronuncia:Corte di Cassazione — civile|29041/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|393/1994, pronuncia:Corte di Cassazione — civile|21778/2026
+- r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

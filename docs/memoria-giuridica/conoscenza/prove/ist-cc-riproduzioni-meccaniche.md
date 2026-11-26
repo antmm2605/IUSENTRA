@@ -1,6 +1,6 @@
 # Riproduzioni meccaniche
 
-- ID: `ist-cc-riproduzioni-meccaniche` · materia: prove · revisione 4 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-riproduzioni-meccaniche` · materia: prove · revisione 5 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2712 c.c..
@@ -55,3 +55,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r2 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:152, norma:cpc:323, norma:cpc:9
 - r3 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29066/2026, pronuncia:Corte di Cassazione — civile|29596/2026
 - r4 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29066/2026
+- r5 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

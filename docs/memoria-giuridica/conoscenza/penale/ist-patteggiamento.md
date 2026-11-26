@@ -1,7 +1,7 @@
 # Applicazione della pena su richiesta (patteggiamento)
 
-- ID: `ist-patteggiamento` · materia: penale · revisione 11 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-patteggiamento` · materia: penale · revisione 12 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di applicazione della pena con il consenso del pubblico ministero.
 
@@ -31,8 +31,7 @@
 - La richiesta si formula fino alle conclusioni dell'udienza preliminare o, nel direttissimo, fino all'apertura del dibattimento; dopo il decreto di giudizio immediato, nei termini dell'art. 458; la volontà dell'imputato è espressa personalmente o con procuratore speciale. — _art. 446 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Tale norma si applica anche dopo lo scioglimento della società o del condominio, purché la domanda sia proposta entro un biennio dalla divisione. — _art. 23 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Nelle controversie nelle quali è parte una Amministrazione dello Stato non si applicano le disposizioni dell'articolo 6 del regio decreto 30 ottobre 1933, n. 1611. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -53,7 +52,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Regola di Lex «pen_patteggiamento»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Questioni interpretative.
 - 25 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 40642/2026, Corte di Cassazione — penale, sez. 6, n. 40643/2026, Corte di Cassazione — penale, sez. 1, n. 40695/2026, Corte costituzionale, n. 166/2026, Corte costituzionale, n. 123/2026, Corte costituzionale, n. 114/2026.
 
 ## Fonti con versione
@@ -62,8 +61,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 445 c.p.p. (Effetti dell'applicazione della pena su richiesta) — testo vigente, aggiornamento archivio n.d., versione `bf4eb1f543d361f3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art445
 - art. 447 c.p.p. (Richiesta di applicazione della pena nel corso delle indagini preliminari) — testo vigente, aggiornamento archivio n.d., versione `97955c60ee3c212e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art447
 - art. 448 c.p.p. (Provvedimenti del giudice) — testo vigente, aggiornamento archivio n.d., versione `5c53b8fa274003f3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art448
-- art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
-- art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
 - Corte costituzionale, n. 83/2024 (testo integrale) — versione `cc1:6ea70aff1af8` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/83
 
 ## Cronologia delle revisioni
@@ -78,3 +75,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|114/2026, pronuncia:Corte costituzionale|123/2026, pronuncia:Corte costituzionale|243/2022, pronuncia:Corte di Cassazione — penale|2072/2026, pronuncia:Corte di Cassazione — penale|40643/2026
 - r10 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|83/2024, pronuncia:Corte costituzionale|58/2001
 - r11 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:23, norma:cpc:413

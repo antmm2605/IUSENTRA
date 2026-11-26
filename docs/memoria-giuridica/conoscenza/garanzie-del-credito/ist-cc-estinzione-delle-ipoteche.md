@@ -1,6 +1,6 @@
 # Estinzione delle ipoteche
 
-- ID: `ist-cc-estinzione-delle-ipoteche` · materia: garanzie del credito · revisione 5 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-estinzione-delle-ipoteche` · materia: garanzie del credito · revisione 6 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2878 c.c., art. 2879 c.c., art. 2880 c.c., art. 2881 c.c..
@@ -60,3 +60,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|160/2024, pronuncia:Corte di Cassazione — civile|14250/2026, pronuncia:Corte di Cassazione — civile|15235/2025, pronuncia:Corte di Cassazione — civile|27787/2026, pronuncia:Corte di Cassazione — civile|7504/2026, pronuncia:Corte di Cassazione — penale|5044/2025
 - r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

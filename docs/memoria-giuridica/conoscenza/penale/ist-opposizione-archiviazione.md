@@ -1,7 +1,7 @@
 # Opposizione alla richiesta di archiviazione
 
-- ID: `ist-opposizione-archiviazione` · materia: penale · revisione 10 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-opposizione-archiviazione` · materia: penale · revisione 11 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** opposizione motivata al GIP con indicazione delle investigazioni suppletive e dei relativi elementi di prova.
 
@@ -26,8 +26,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - L'opposizione indica, a pena di inammissibilità, l'oggetto dell'investigazione suppletiva e i relativi elementi di prova. — _art. 410 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- La competenza per territorio può essere derogata per accordo delle parti, salvo che per le cause previste nei numeri 1, 2, 3 e 5 dell'articolo 70, per i casi di esecuzione forzata, di opposizione alla stessa, di procedimenti cautelari e possessori, di procedimenti in camera di consiglio e per ogni altro caso in cui l'inderogabilità sia disposta espressamente dalla legge. — _art. 28 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Sono nulle le clausole di deroga alla competenza. Il giudice può disporre d'ufficio, in qualsiasi momento, l'ispezione della cosa e l'ammissione di ogni mezzo, di prova, ad eccezione del giuramento decisorio, nonché la richiesta di informazioni, sia scritte che orali, alle associazioni di categoria indicate dalle parti. — _art. 447-bis c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -49,7 +48,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative.
 - Corte costituzionale, n. 116/2023: disponibile solo la massima; fatti e motivazione non letti.
 - 14 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 39342/2026, Corte di Cassazione — penale, sez. 2, n. 37542/2026, Corte costituzionale, n. 179/2024, Corte costituzionale, n. 249/2020, Corte di Cassazione — penale, sez. 6, n. 40560/2026, Corte di Cassazione — penale, sez. 5, n. 37820/2026.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 59/2026.
@@ -59,8 +58,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 408 c.p.p. (Richiesta di archiviazione per infondatezza della notizia di reato) — testo vigente, aggiornamento archivio n.d., versione `0dac6e79eddbc0bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art408
 - art. 410 c.p.p. (Opposizione alla richiesta di archiviazione) — testo vigente, aggiornamento archivio n.d., versione `ddfb13faac61b549` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art410
 - art. 409 c.p.p. (Provvedimenti del giudice sulla richiesta di archiviazione) — testo vigente, aggiornamento archivio n.d., versione `fa90a084e93c6183` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art409
-- art. 28 c.p.c. (Foro stabilito per accordo delle parti) — testo vigente, aggiornamento archivio n.d., versione `f2ddaad82cceb193` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art28
-- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
 - Corte costituzionale, n. 116/2023 (testo integrale) — versione `cc1:9bee451ca9b9` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/116
 - Corte di Cassazione — penale, sez. 5, n. 34289/2026 (testo integrale) — versione `ceb488b576def201` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026534289S&rows=1&wt=json
 
@@ -75,3 +72,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:28, norma:cpc:447bis, norma:cpp:4, norma:cpp:6
 - r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|116/2023, pronuncia:Corte costituzionale|132/2026, pronuncia:Corte costituzionale|59/2026, pronuncia:Corte di Cassazione — penale|37820/2026, pronuncia:Corte di Cassazione — penale|40560/2026
 - r10 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|116/2023, pronuncia:Corte di Cassazione — penale|34289/2026, pronuncia:Corte costituzionale|93/2024
+- r11 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:28, norma:cpc:447bis

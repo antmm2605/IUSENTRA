@@ -1,7 +1,7 @@
 # Illeciti penali
 
-- ID: `ist-privacy-illeciti-penali` · materia: privacy · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-privacy-illeciti-penali` · materia: privacy · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 167 d.lgs. 196/2003, art. 167-bis d.lgs. 196/2003, art. 167-ter d.lgs. 196/2003, art. 168 d.lgs. 196/2003.
 
@@ -22,8 +22,7 @@
 - Salvo che il fatto costituisca più grave reato, la pena di cui al comma 2 si applica altresì a chiunque, al fine di trarre per sé o per altri profitto ovvero di arrecare danno all'interessato, procedendo al trasferimento dei dati personali verso un paese terzo o un'organizzazione internazionale al di fuori dei casi consentiti ai sensi degli articoli 45, 46 o 49 del Regolamento, arreca nocumento all'interessato. — _art. 167 d.lgs. 196/2003_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Il diritto al risarcimento del danno derivante da fatto illecito si prescrive in cinque anni dal giorno in cui il fatto si è verificato. — _art. 2947 c.c._ (ancora letterale trovata nel testo vigente)
-- Fatto salvo quanto previsto dall'articolo 73, a partire dal secondo pagamento rateale, il consumatore può porre fine al contratto senza incorrere in penali dando preavviso all'operatore entro quattordici giorni, naturali e consecutivi, dalla ricezione della richiesta di pagamento per ciascuna rata. — _art. 76 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
@@ -48,7 +47,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 31411/2026, Corte di Cassazione — penale, sez. 5, n. 29683/2025, Corte costituzionale, n. 66/2009, Corte di Cassazione — penale, sez. 2, n. 27240/2025, Corte di Cassazione — penale, sez. 3, n. 46188/2023, Corte di Cassazione — civile, sez. L, n. 18168/2023.
 
 ## Fonti con versione
@@ -59,8 +58,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 170 d.lgs. 196/2003 (Inosservanza di provvedimenti del Garante) — testo vigente, aggiornamento archivio 21/11/2026, versione `0471e8eea61e1e03` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art170
 - art. 171 d.lgs. 196/2003 (Violazioni delle disposizioni in materia di controlli a distanza e indagini sulle opinioni dei lavoratori) — testo vigente, aggiornamento archivio 21/11/2026, versione `cff201451a69c4c5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art171
 - art. 172 d.lgs. 196/2003 (Pene accessorie) — testo vigente, aggiornamento archivio 21/11/2026, versione `2163a11b23e35631` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art172
-- art. 2947 c.c. (Prescrizione del diritto al risarcimento del danno) — testo vigente, aggiornamento archivio 29/04/2026, versione `f792d4d582c83466` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2947
-- art. 76 d.lgs. 206/2005 (codice del consumo) (Disposizioni specifiche concernenti i contratti relativi a prodotti per le vacanze di lungo termine) — testo vigente, aggiornamento archivio n.d., versione `3a792d49f6f4bed0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art76
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -70,3 +67,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2947, norma:dlgs206:76, norma:cc:2934, norma:cc:2946, norma:cpc:9, norma:privacy:140bis, norma:privacy:152
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — penale|29683/2025, pronuncia:Corte di Cassazione — penale|31411/2026
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2947, norma:dlgs206:76

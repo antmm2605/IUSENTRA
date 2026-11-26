@@ -1,7 +1,7 @@
 # Ricorso amministrativo INPS
 
-- ID: `ist-ricorso-amministrativo-inps` · materia: previdenza · revisione 10 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ricorso-amministrativo-inps` · materia: previdenza · revisione 11 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso amministrativo al comitato provinciale dell'INPS entro novanta giorni dalla comunicazione del provvedimento.
 
@@ -27,8 +27,7 @@
 - La domanda giudiziale non è procedibile finché il procedimento amministrativo non è esaurito o non sono decorsi i termini, e comunque 180 giorni dal ricorso amministrativo. — _art. 443 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Competente per territorio per le controversie relative ai rapporti di lavoro alle dipendenze delle pubbliche amministrazioni è il giudice nella cui circoscrizione ha sede l'ufficio al quale il dipendente è addetto o era addetto al momento della cessazione del rapporto. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Le sezioni specializzate sono altresì competenti, relativamente alle società di cui al libro V, titolo V, capi V, VI e VII, e titolo VI, del codice civile, alle società di cui al regolamento (CE) n. 2157/2001 del Consiglio, dell'8 ottobre 2001, e di cui al regolamento (CE) n. 1435/2003 del Consiglio, del 22 luglio 2003, nonché alle stabili organizzazioni nel territorio dello Stato delle società costituite all'estero, ovvero alle società che rispetto alle stesse esercitano o sono sottoposte a direzione e coordinamento, per le cause e i procedimenti: a) relativi a rapporti societari ivi compresi quelli concernenti l'accertamento, la costituzione, la modificazione o l'estinzione di un rapporto societario, le azioni di responsabilità da chiunque promosse contro i componenti degli organi amministrativi o di controllo, il liquidatore, il direttore generale ovvero il dirigente preposto alla red — _art. 3 d.lgs. 168/2003_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -57,7 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Questioni interpretative.
 - Corte costituzionale, n. 40/1993: disponibile solo la massima; fatti e motivazione non letti.
 - 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 19372/2026, Corte di Cassazione — civile, sez. L, n. 19379/2026, Corte di Cassazione — civile, sez. L, n. 29306/2026, Corte di Cassazione — civile, sez. L, n. 17415/2026, Corte costituzionale, n. 45/2021, Corte costituzionale, n. 82/1992.
 
@@ -66,8 +65,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 47 d.P.R. 639/1970 (Azione giudiziaria e decadenza) — testo vigente, aggiornamento archivio n.d., versione `5ac0253f553aca1a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1970-04-30;639~art47
 - art. 46 l. 88/1989 (Contenzioso in materia di prestazioni) — testo vigente, aggiornamento archivio 23/11/2026, versione `c6ad30f10e30682f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1989-03-09;88~art46
 - art. 3 l. 742/1969 (Esclusioni) — testo vigente, aggiornamento archivio n.d., versione `261cf56a55f7c3a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art3
-- art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
-- art. 3 d.lgs. 168/2003 (Competenza per materia delle sezioni specializzate) — testo vigente, aggiornamento archivio n.d., versione `e8dffe114b3924f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-27;168~art3
 - Corte costituzionale, n. 40/1993 (testo integrale) — versione `cc1:c92730f561e1` — https://www.cortecostituzionale.it/scheda-pronuncia/1993/40
 - INPS, circolare n. 32 del 10/02/2011 (documento di prassi) — versione `2a19059f86e9848c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2011.02.circolare-numero-32-del-10-02-2011_5613.html
 - INPS, messaggio n. 2272 del 14/06/2019 (documento di prassi) — versione `077d3447ae0fe5c0` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2019.06.messaggio-numero-2272-del-14-06-2019_9698.html
@@ -87,3 +84,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:413, norma:dlgs168:3
 - r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|192/2005, pronuncia:Corte costituzionale|40/1993, pronuncia:Corte costituzionale|69/2014, pronuncia:Corte di Cassazione — civile|17415/2026, pronuncia:Corte di Cassazione — civile|29553/2026, pronuncia:Corte di Cassazione — civile|29556/2026
 - r10 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|40/1993
+- r11 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:413, norma:dlgs168:3

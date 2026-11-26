@@ -1,6 +1,6 @@
 # Somministrazione (c.c., artt. 1559-1570)
 
-- ID: `ist-cc-somministrazione` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-somministrazione` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1559 c.c., art. 1560 c.c., art. 1561 c.c., art. 1562 c.c..
@@ -75,3 +75,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Somministrazione» → «Somministrazione (c.c., artt. 1559-1570)»); ID invariato
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17880/2026, pronuncia:Corte di Cassazione — civile|24343/2025, pronuncia:Corte di Cassazione — civile|30511/2025, pronuncia:Corte di Cassazione — civile|33412/2024, pronuncia:Corte di Cassazione — civile|4524/2022
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

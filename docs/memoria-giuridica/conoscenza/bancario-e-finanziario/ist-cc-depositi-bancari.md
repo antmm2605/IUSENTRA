@@ -1,7 +1,7 @@
 # Depositi bancari
 
-- ID: `ist-cc-depositi-bancari` · materia: bancario e finanziario · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-depositi-bancari` · materia: bancario e finanziario · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1834 c.c., art. 1835 c.c., art. 1836 c.c., art. 1838 c.c..
 
@@ -22,15 +22,14 @@
 - Sono salve le disposizioni delle leggi speciali. — _art. 1836 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Se l'archiviazione è richiesta dall'imprenditore con istanza depositata con le modalità previste nel comma 1 entro due mesi dall'accettazione dell'esperto, il termine di cui al primo periodo è ridotto, per una sola volta, a quattro mesi. — _art. 17 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
-- In tale caso il tribunale pronuncia decreto con il quale: a) fissa un termine, decorrente dall'iscrizione di cui all'articolo 45, comma 2, compreso tra trenta e sessanta giorni e prorogabile su istanza del debitore in presenza di giustificati motivi comprovati dalla predisposizione di un progetto di regolazione della crisi e dell'insolvenza, fino a ulteriori sessanta giorni, entro il quale il debitore deposita la proposta di concordato preventivo con il piano, l'attestazione di veridicità dei dati e di fattibilità e la documentazione di cui all'articolo 39, commi 1 e 2, oppure chiede l'omologazione degli accordi di ristrutturazione dei debiti, con la documentazione di cui all'articolo 39, comma 1, oppure l'omologazione del piano di ristrutturazione di cui all'articolo 64-bis, con la documentazione di cui all'articolo 39, commi 1 e 2; b) nomina un commissario giudiziale, disponendo che qu — _art. 44 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - È nullo ogni patto contrario. — _art. 1835 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - È nullo il patto col quale si esonera la banca dall'osservare, nell'amministrazione dei titoli, l'ordinaria diligenza. — _art. 1838 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- All'esecuzione si può procedere con la sola copia del dispositivo in pendenza del termine per il deposito della sentenza. — _art. 447-bis c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -50,7 +49,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 21334/2026, Corte di Cassazione — penale, sez. 5, n. 22675/2026, Corte di Cassazione — civile, sez. 1, n. 18691/2026, Corte di Cassazione — penale, sez. U, n. 34036/2025, Corte di Cassazione — civile, sez. 1, n. 21334/2026, Corte di Cassazione — penale, sez. 6, n. 31605/2024.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -59,9 +58,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1835 c.c. (Libretto di deposito a risparmio) — testo vigente, aggiornamento archivio n.d., versione `5652613f8d7caa71` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1835
 - art. 1836 c.c. (Legittimazione del possessore) — testo vigente, aggiornamento archivio n.d., versione `f18fc3067d338971` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1836
 - art. 1838 c.c. (Deposito di titoli in amministrazione) — testo vigente, aggiornamento archivio n.d., versione `474c35ee601b7448` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1838
-- art. 17 d.lgs. 14/2019 (CCII) (Accesso alla composizione negoziata) — testo vigente, aggiornamento archivio 21/11/2026, versione `629a3f42865a3e82` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art17
-- art. 44 d.lgs. 14/2019 (CCII) (Accesso con riserva) — testo vigente, aggiornamento archivio 21/11/2026, versione `727a5775e0c8bc8b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art44
-- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
 - Corte costituzionale, n. 12/2019 (testo integrale) — versione `cc1:0a75af18927c` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/12
 - Corte costituzionale, n. 85/2015 (testo integrale) — versione `cc1:a7487770b21b` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/85
 
@@ -73,3 +69,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:17, norma:ccii:44, norma:cpc:447bis, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|12/2019, pronuncia:Corte costituzionale|85/2015, pronuncia:Corte di Cassazione — civile|32631/2025, pronuncia:Corte di Cassazione — penale|22675/2026, pronuncia:Corte di Cassazione — penale|34036/2025
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|12/2019, pronuncia:Corte costituzionale|85/2015
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:17, norma:ccii:44, norma:cpc:447bis

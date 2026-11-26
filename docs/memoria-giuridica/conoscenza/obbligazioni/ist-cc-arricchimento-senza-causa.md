@@ -1,6 +1,6 @@
 # Arricchimento senza causa
 
-- ID: `ist-cc-arricchimento-senza-causa` · materia: obbligazioni · revisione 6 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-arricchimento-senza-causa` · materia: obbligazioni · revisione 7 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2041 c.c., art. 2042 c.c..
@@ -58,3 +58,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|7/2026, pronuncia:Corte di Cassazione — civile|27862/2026, pronuncia:Corte di Cassazione — civile|29542/2026, pronuncia:Corte di Cassazione — civile|29649/2026
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|409/2002
+- r7 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

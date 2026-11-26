@@ -1,6 +1,6 @@
 # Sentenza (processo amministrativo di primo grado)
 
-- ID: `ist-cpa-sentenza-processo-amministrativo-di-primo-grado` · materia: amministrativo · revisione 6 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cpa-sentenza-processo-amministrativo-di-primo-grado` · materia: amministrativo · revisione 7 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 88 c.p.a., art. 89 c.p.a., art. 90 c.p.a..
@@ -62,3 +62,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpa:29, norma:cpa:7
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202410478/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202509307/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202607006/2026
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

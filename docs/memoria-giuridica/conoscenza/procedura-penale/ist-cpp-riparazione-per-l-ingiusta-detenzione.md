@@ -1,6 +1,6 @@
 # Riparazione per l'ingiusta detenzione
 
-- ID: `ist-cpp-riparazione-per-l-ingiusta-detenzione` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cpp-riparazione-per-l-ingiusta-detenzione` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 314 c.p.p., art. 315 c.p.p..
@@ -65,3 +65,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|113/2011, pronuncia:Corte costituzionale|214/2013, pronuncia:Corte di Cassazione — penale|40611/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|446/1997
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

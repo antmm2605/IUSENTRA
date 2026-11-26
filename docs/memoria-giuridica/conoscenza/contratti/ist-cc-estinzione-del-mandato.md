@@ -1,7 +1,7 @@
 # Estinzione del mandato
 
-- ID: `ist-cc-estinzione-del-mandato` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-estinzione-del-mandato` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1722 c.c., art. 1723 c.c., art. 1724 c.c., art. 1725 c.c..
 
@@ -23,8 +23,7 @@
 - In ogni caso la rinunzia deve essere fatta in modo e in tempo tali che il mandante possa provvedere altrimenti, salvo il caso d'impedimento grave da parte del mandatario. — _art. 1727 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Tuttavia, se il reato è estinto per causa diversa dalla prescrizione o è intervenuta sentenza irrevocabile nel giudizio penale, il diritto al risarcimento del danno si prescrive nei termini indicati dai primi due commi, con decorrenza dalla data di estinzione del reato o dalla data in cui la sentenza è divenuta irrevocabile. — _art. 2947 c.c._ (ancora letterale trovata nel testo vigente)
-- Per le competenze dovute agli avvocati, ai procuratori e ai patrocinatori legali il termine decorre dalla decisione della lite, dalla conciliazione delle parti o dalla revoca del mandato; per gli affari non terminati, la prescrizione decorre dall'ultima prestazione. — _art. 2957 c.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Il mandato si estingue: 1) per la scadenza del termine o per il compimento, da parte del mandatario, dell'affare per il quale è stato conferito; 2) per revoca da parte del mandante; 3) per rinunzia del mandatario; 4) per la morte, l'interdizione o l'inabilitazione del mandante o del mandatario. — _art. 1722 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -53,7 +52,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 28343/2026, Corte di Cassazione — civile, sez. 3, n. 17112/2026, Corte di Cassazione — civile, sez. 3, n. 15899/2026, Corte costituzionale, n. 168/2023, Corte di Cassazione — civile, sez. 2, n. 18197/2026, Corte di Cassazione — civile, sez. 1, n. 9283/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -67,8 +66,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 1728 c.c. (Morte o incapacità del mandante o del mandatario) — testo vigente, aggiornamento archivio n.d., versione `0530c77d01a3169f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1728
 - art. 1729 c.c. (Mancata conoscenza della causa di estinzione) — testo vigente, aggiornamento archivio n.d., versione `7d4bd30300e83d1f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1729
 - art. 1730 c.c. (Estinzione del mandato conferito a più mandatari) — testo vigente, aggiornamento archivio n.d., versione `e1987defd09ff892` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1730
-- art. 2947 c.c. (Prescrizione del diritto al risarcimento del danno) — testo vigente, aggiornamento archivio 29/04/2026, versione `f792d4d582c83466` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2947
-- art. 2957 c.c. (Decorrenza delle prescrizioni presuntive) — testo vigente, aggiornamento archivio n.d., versione `ed3a4fca070cdf57` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2957
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -78,3 +75,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2947, norma:cc:2957, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|168/2023, pronuncia:Corte di Cassazione — civile|17760/2025, pronuncia:Corte di Cassazione — civile|7078/2026, pronuncia:Corte di Cassazione — civile|7252/2026, pronuncia:Corte di Cassazione — civile|9283/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|3702/2026
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2947, norma:cc:2957

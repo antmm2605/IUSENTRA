@@ -1,6 +1,6 @@
 # Conto corrente
 
-- ID: `ist-cc-conto-corrente` · materia: bancario e finanziario · revisione 6 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-conto-corrente` · materia: bancario e finanziario · revisione 7 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1823 c.c., art. 1824 c.c., art. 1825 c.c., art. 1826 c.c..
@@ -74,3 +74,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|78/2012, pronuncia:Corte di Cassazione — civile|13988/2026, pronuncia:Corte di Cassazione — civile|26003/2026, pronuncia:Corte di Cassazione — civile|26558/2026, pronuncia:Corte di Cassazione — civile|861/2026
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28803/2026
+- r7 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

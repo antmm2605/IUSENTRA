@@ -1,7 +1,7 @@
 # Effetti della divisione e garanzia delle quote
 
-- ID: `ist-cc-effetti-della-divisione-e-della-garanzia-delle-quote` · materia: successioni · revisione 8 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-effetti-della-divisione-e-della-garanzia-delle-quote` · materia: successioni · revisione 9 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 757 c.c., art. 758 c.c., art. 759 c.c., art. 760 c.c..
 
@@ -22,15 +22,13 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- Il compratore decade dal diritto alla garanzia, se non denunzia i vizi al venditore entro otto giorni dalla scoperta, salvo il diverso termine stabilito dalle parti o dalla legge. — _art. 1495 c.c._ (ancora letterale trovata nel testo vigente)
-- Il committente convenuto per il pagamento può sempre far valere la garanzia, purché le difformità o i vizi siano stati denunziati entro sessanta giorni dalla scoperta e prima che siano decorsi i due anni dalla consegna. — _art. 1667 c.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- È competente il giudice del luogo dell'aperta successione per le cause: 1) relative a petizione o divisione di eredità e per qualunque altra tra coeredi fino alla divisione; 2) relative alla rescissione della divisione e alla garanzia delle quote, purché proposte entro un biennio dalla divisione; 3) relative a crediti verso il defunto o legati dovuti dall'erede, purché proposte prima della divisione e in ogni caso entro un biennio dall'apertura della successione; 4) contro l'esecutore testamentario, purché proposte entro i termini indicati nel numero precedente. — _art. 22 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Tale norma si applica anche dopo lo scioglimento della società o del condominio, purché la domanda sia proposta entro un biennio dalla divisione. — _art. 23 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -50,7 +48,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 24/1966: disponibile solo la massima; fatti e motivazione non letti.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 20664/2026, Corte di Cassazione — civile, sez. 2, n. 18652/2026, Corte costituzionale, n. 15/2021, Corte costituzionale, n. 82/1957, Corte di Cassazione — civile, sez. 2, n. 12656/2023, Corte di Cassazione — civile, sez. 2, n. 19318/2025.
 
@@ -59,10 +57,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 758 c.c. (Garanzia tra coeredi) — testo vigente, aggiornamento archivio n.d., versione `fc3e1c810c33f7c1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art758
 - art. 759 c.c. (Evizione subita da un coerede) — testo vigente, aggiornamento archivio n.d., versione `469d426046a310d6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art759
 - art. 760 c.c. (Inesigibilità di crediti) — testo vigente, aggiornamento archivio n.d., versione `0536333a9beb8007` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art760
-- art. 1495 c.c. (Termini e condizioni per l'azione) — testo vigente, aggiornamento archivio n.d., versione `70cd3b0c5c23b82d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1495
-- art. 1667 c.c. (Difformità e vizi dell'opera) — testo vigente, aggiornamento archivio 29/04/2026, versione `f4267ba8c75bbdca` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1667
-- art. 22 c.p.c. (Foro per le cause ereditarie) — testo vigente, aggiornamento archivio n.d., versione `962baa0f18288c4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art22
-- art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
 - Corte di Cassazione — civile, sez. 2, n. 14268/2026 (testo integrale) — versione `f7d11f27951eb78f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026214268O&rows=1&wt=json
 - Corte costituzionale, n. 24/1966 (testo integrale) — versione `cc1:0a4f25e58c4f` — https://www.cortecostituzionale.it/scheda-pronuncia/1966/24
 
@@ -75,3 +69,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Effetti della divisione e della garanzia delle quote» → «Effetti della divisione e garanzia delle quote»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|15/2021, pronuncia:Corte costituzionale|82/1957, pronuncia:Corte di Cassazione — civile|14268/2026, pronuncia:Corte di Cassazione — civile|19318/2025
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14268/2026
+- r9 · 26/11/2026 10:59 · fonti cambiate: norma:cc:1495, norma:cc:1667, norma:cpc:22, norma:cpc:23

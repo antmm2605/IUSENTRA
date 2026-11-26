@@ -1,7 +1,7 @@
 # Astensione, ricusazione e responsabilità dei giudici
 
-- ID: `ist-cpc-astensione-della-ricusazione-e-della-responsabilita-dei-giudici` · materia: civile ordinario · revisione 9 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-astensione-della-ricusazione-e-della-responsabilita-dei-giudici` · materia: civile ordinario · revisione 10 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 51 c.p.c., art. 52 c.p.c., art. 53 c.p.c., art. 54 c.p.c..
 
@@ -19,8 +19,7 @@
 - art. 54 c.p.c., terzo comma: Corte cost. n. 78/2002 ha dichiarato «l'illegittimità costituzionale dell'art. 54, terzo comma, del codice di procedura civile (Ordinanza sulla ricusazione), nella parte in cui prevede che l'ordinanza, che dichiara inammissibile o rigetta la ricusazione, "condanna" la parte o il difensore che l'ha proposta ad una pena pecuniaria, anziché prevedere che "può condannare" la parte o il difensore medesimi ad una pena pecuniaria». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 54 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-- Il giudice non può rilevare d'ufficio la prescrizione non opposta. — _art. 2938 c.c._ (ancora letterale trovata nel testo vigente)
-- La prescrizione rimane sospesa: 1) tra i coniugi; 349 2) tra chi esercita la responsabilità genitoriale di cui all'articolo 316 o i poteri a essa inerenti e le persone che vi sono sottoposte; 3) tra il tutore e il minore o l'interdetto soggetti alla tutela, finché non sia stato reso e approvato il conto finale, salvo quanto è disposto dall'art. 387 per le azioni relative alla tutela; 4) tra il curatore e il minore emancipato o l'inabilitato; 5) tra l'erede e l'eredità accettata con beneficio d'inventario; 6) tra le persone i cui beni sono sottoposti per legge o per provvedimento del giudice all'amministrazione altrui e quelle da cui l'amministrazione è esercitata, finché non sia stato reso e approvato definitivamente il conto; 7) tra le persone giuridiche e i loro amministratori, finché sono in carica, per le azioni di responsabilità contro di essi; 8) tra il debitore che ha dolosamente  — _art. 2941 c.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - In ogni altro caso in cui esistono gravi ragioni di convenienza, il giudice può richiedere al capo dell'ufficio l'autorizzazione ad astenersi; quando l'astensione riguarda il capo dell'ufficio, l'autorizzazione è chiesta al capo dell'ufficio superiore. — _art. 51 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -45,7 +44,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 45/2023: disponibile solo la massima; fatti e motivazione non letti.
 - 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28678/2026, Corte di Cassazione — civile, sez. 5, n. 27336/2026, Corte di Cassazione — civile, sez. 5, n. 27337/2026, Corte costituzionale, n. 204/2024, Corte costituzionale, n. 91/2023, Corte di Cassazione — civile, sez. 2, n. 29110/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
@@ -55,8 +54,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 52 c.p.c. (Ricusazione del giudice) — testo vigente, aggiornamento archivio n.d., versione `9e1907340db60cef` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art52
 - art. 53 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio n.d., versione `3878ba011d7ae15d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art53
 - art. 54 c.p.c. (Ordinanza sulla ricusazione) — testo vigente, aggiornamento archivio n.d., versione `a2ae18430ea22dd9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art54
-- art. 2938 c.c. (Non rilevabilità d'ufficio) — testo vigente, aggiornamento archivio n.d., versione `32b6891035863c22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2938
-- art. 2941 c.c. (Sospensione per rapporti tra le parti) — testo vigente, aggiornamento archivio n.d., versione `c9c5b220bda92dae` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2941
 - Corte costituzionale, n. 45/2023 (testo integrale) — versione `cc1:934bd7f19cb6` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/45
 
 ## Cronologia delle revisioni
@@ -69,3 +66,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|122/1998, pronuncia:Corte costituzionale|460/2005, pronuncia:Corte costituzionale|91/2023, pronuncia:Corte di Cassazione — civile|27336/2026, pronuncia:Corte di Cassazione — civile|28678/2026
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2938, norma:cc:2941

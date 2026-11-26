@@ -1,6 +1,6 @@
 # L'esame preliminare del ricorso
 
-- ID: `ist-dlgs546-l-esame-preliminare-del-ricorso` · materia: tributario · revisione 6 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-dlgs546-l-esame-preliminare-del-ricorso` · materia: tributario · revisione 7 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 27 d.lgs. 546/1992, art. 28 d.lgs. 546/1992, art. 29 d.lgs. 546/1992.
@@ -77,3 +77,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs546:19, norma:dlgs546:2
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|189/2024, pronuncia:Corte di Cassazione — civile|24373/2026, pronuncia:Corte di Cassazione — civile|28504/2026, pronuncia:Corte di Cassazione — civile|28508/2026
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|2642/2026
+- r7 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Società in nome collettivo
 
-- ID: `ist-cc-societa-in-nome-collettivo` · materia: società e impresa · revisione 6 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-societa-in-nome-collettivo` · materia: società e impresa · revisione 7 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2291 c.c., art. 2292 c.c., art. 2293 c.c., art. 2294 c.c..
 
@@ -37,8 +37,7 @@
 - In caso di proroga tacita ciascun socio può sempre recedere dalla società, dando preavviso a norma dell'art. 2285, e il creditore particolare del socio può chiedere la liquidazione della quota del suo debitore a norma dell'art. 2270. — _art. 2307 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per le cause tra soci è competente il giudice del luogo dove ha sede la società; per le cause tra condomini , ovvero tra condomini e condominio, , il giudice del luogo dove si trovano i beni comuni o la maggior parte di essi. — _art. 23 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Anche per le controversie relative alla inosservanza degli obblighi di assistenza e di previdenza derivanti da contratti e accordi collettivi si osservano le disposizioni di cui al capo primo di questo titolo. Per le controversie di cui all'articolo 7, terzo comma, numero 3-bis), non si osservano le disposizioni di questo capo, né quelle di cui al capo primo di questo titolo . — _art. 442 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Tuttavia si presume che ciascun socio che agisce per la società abbia la rappresentanza sociale, anche in giudizio. — _art. 2297 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -58,7 +57,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 7 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 28912/2026, Corte di Cassazione — civile, sez. 1, n. 27889/2026, Corte costituzionale, n. 125/1998, Corte di Cassazione — civile, sez. 3, n. 28759/2026, Corte di Cassazione — civile, sez. 1, n. 27997/2026, Corte costituzionale, n. 86/2025.
 
 ## Fonti con versione
@@ -84,8 +83,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 2310 c.c. (Rappresentanza della società in liquidazione) — testo vigente, aggiornamento archivio n.d., versione `a01072b7dc7f68ca` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2310
 - art. 2311 c.c. (Bilancio finale di liquidazione e piano di riparto) — testo vigente, aggiornamento archivio n.d., versione `c6e2d3b801ef9cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2311
 - art. 2312 c.c. (Cancellazione della società) — testo vigente, aggiornamento archivio n.d., versione `456b10ed41b0ab46` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2312
-- art. 23 c.p.c. (Foro per le cause tra soci e tra condomini) — testo vigente, aggiornamento archivio n.d., versione `ed56557cb92efc89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art23
-- art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -94,3 +91,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:23, norma:cpc:442, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|125/1998, pronuncia:Corte di Cassazione — civile|27889/2026, pronuncia:Corte di Cassazione — civile|28912/2026, pronuncia:Corte di Cassazione — penale|31690/2024
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28759/2026
+- r7 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:23, norma:cpc:442

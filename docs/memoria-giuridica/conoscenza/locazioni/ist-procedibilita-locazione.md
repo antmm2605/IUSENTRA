@@ -2,10 +2,10 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda del primo rilascio graduale: generata dalle fonti e corretta dopo la revisione giuridica; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-procedibilita-locazione` · materia: locazioni · revisione 13 · ultimo controllo 26/11/2026 10:57
-- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-procedibilita-locazione` · materia: locazioni · revisione 15 · ultimo controllo 26/11/2026 11:00
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
-**Sintesi.** intimazione di sfratto per morosità con citazione per la convalida, senza mediazione preventiva; mediazione da avviare dopo il mutamento del rito, se il giudizio prosegue nel merito; Tribunale del luogo dell'immobile.
+**Sintesi.** Azioni ordinarie di locazione: la mediazione è condizione di procedibilità. Sfratto per morosità o per finita locazione: intimazione con citazione per la convalida senza mediazione preventiva; la mediazione va avviata dopo il mutamento del rito. Tribunale del luogo dell'immobile.
 
 ## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
 - Si dice anche: condizione di procedibilità · mediazione obbligatoria in materia di locazione · tentativo di conciliazione
@@ -15,8 +15,6 @@
 
 ## Presupposti
 - Il locatore può intimare lo sfratto per mancato pagamento del canone alle scadenze e citare il conduttore per la convalida; con lo stesso atto può chiedere l'ingiunzione per i canoni scaduti. — _art. 658 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Nella locazione abitativa il mancato pagamento del canone decorsi venti giorni dalla scadenza è motivo di risoluzione. — _art. 5 l. 392/1978_ (ancora letterale trovata nel testo vigente)
-- Il conduttore abitativo può sanare la morosità in udienza; il giudice può assegnare un termine non superiore a novanta giorni (termine di grazia). — _art. 55 l. 392/1978_ (ancora letterale trovata nel testo vigente)
 - La locazione è fra le materie di mediazione obbligatoria: per un'azione ordinaria (per esempio la sola risoluzione o il pagamento dei canoni con citazione) la mediazione è condizione di procedibilità della domanda. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 - La mediazione però non si applica al procedimento per convalida di sfratto fino al mutamento del rito previsto dall'art. 667 c.p.c.: l'intimazione di sfratto per morosità si notifica subito, senza mediazione preventiva. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 - Se il conduttore si oppone e il giudice dispone il mutamento del rito, la mediazione diventa condizione di procedibilità del giudizio di merito: il giudice che la rileva non esperita fissa l'udienza successiva dopo la durata della mediazione, e se la condizione manca la domanda è dichiarata improcedibile. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
@@ -30,8 +28,9 @@
 - Mancata mediazione obbligatoria: l'improcedibilità è eccepita dal convenuto, a pena di decadenza, o rilevata d'ufficio dal giudice non oltre la prima udienza. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-- L'interruzione si verifica anche se il giudice adito è incompetente. La prescrizione è inoltre interrotta da ogni altro atto che valga a costituire in mora il debitore e dall'atto notificato con il quale una parte, in presenza di compromesso o clausola compromissoria, dichiara la propria intenzione di promuovere il procedimento arbitrale, propone la domanda e procede, per quanto le spetta, alla nomina degli arbitri . — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
-- Si prescrivono in cinque anni: 1) le annualità delle rendite perpetue o vitalizie; 1-bis) il capitale nominale dei titoli di Stato emessi al portatore; 2) le annualità delle pensioni alimentari; 3) le pigioni delle case, i fitti dei beni rustici e ogni altro corrispettivo di locazioni; 4) gli interessi e, in generale, tutto ciò che deve pagarsi periodicamente ad anno o in termini più brevi; 5) le indennità spettanti per la cessazione del rapporto di lavoro. — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
+- Nella locazione abitativa il mancato pagamento del canone decorsi venti giorni dalla scadenza è motivo di risoluzione. — _art. 5 l. 392/1978_ (ancora letterale trovata nel testo vigente)
+- Il conduttore abitativo può sanare la morosità in udienza; il giudice può assegnare un termine non superiore a novanta giorni (termine di grazia). — _art. 55 l. 392/1978_ (ancora letterale trovata nel testo vigente)
+- Dal momento in cui la comunicazione della domanda di mediazione perviene alle parti, la domanda produce sulla prescrizione gli effetti della domanda giudiziale e impedisce la decadenza, per una sola volta. — _art. 8 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Per la morosità non serve alcun passaggio preventivo: si notifica l'intimazione di sfratto con citazione per la convalida davanti al Tribunale del luogo dell'immobile, chiedendo anche l'ingiunzione per i canoni. La mediazione andrà avviata solo se, dopo l'opposizione del conduttore, il giudizio prosegue con il mutamento del rito. — _art. 658 c.p.c.; art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
@@ -63,13 +62,13 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Fonti con versione
 - art. 658 c.p.c. (Intimazione di sfratto per morosità) — testo vigente, aggiornamento archivio 05/03/2026, versione `720ffdd98a2bb29a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art658
-- art. 5 l. 392/1978 (Inadempimento del conduttore) — testo vigente, aggiornamento archivio n.d., versione `707ef74e020da11a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art5
-- art. 55 l. 392/1978 (Termine per il pagamento dei canoni scaduti) — testo vigente, aggiornamento archivio n.d., versione `f73bb6aabb2fee78` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art55
 - art. 5 d.lgs. 28/2010 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c12928637f95f443` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art5!vig=2022-10-17
 - art. 5 d.lgs. 28/2010 (Condizione di procedibilità e rapporti con il processo) — testo vigente, aggiornamento archivio 19/06/2025, versione `0316e6a116391430` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art5
 - art. 3 d.l. 132/2014 (Improcedibilità) — testo vigente, aggiornamento archivio n.d., versione `71186d080e513109` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2014-09-12;132~art3
-- art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
-- art. 2948 c.c. (Prescrizione di cinque anni) — testo vigente, aggiornamento archivio 29/04/2026, versione `2a98b667c3d09a22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2948
+- art. 5 l. 392/1978 (Inadempimento del conduttore) — testo vigente, aggiornamento archivio n.d., versione `707ef74e020da11a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art5
+- art. 55 l. 392/1978 (Termine per il pagamento dei canoni scaduti) — testo vigente, aggiornamento archivio n.d., versione `f73bb6aabb2fee78` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art55
+- art. 8 d.lgs. 28/2010 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `6df9d7666472a6e6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art8!vig=2022-10-17
+- art. 8 d.lgs. 28/2010 (Procedimento) — testo vigente, aggiornamento archivio 19/06/2025, versione `5e15fd9c44cea6e9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art8
 - art. 661 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `bed85335f84f3c14` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art661
 - art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
 
@@ -87,3 +86,5 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r11 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|98/2014
 - r12 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|79/2020, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|16285/2026, pronuncia:Corte di Cassazione — civile|23658/2025
 - r13 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2943, norma:cc:2948
+- r15 · 26/11/2026 11:00 · fonti cambiate: norma:dlgs28:8

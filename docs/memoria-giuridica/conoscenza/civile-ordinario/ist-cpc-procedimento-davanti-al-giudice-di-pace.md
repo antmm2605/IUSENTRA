@@ -1,7 +1,7 @@
 # Procedimento davanti al giudice di pace
 
-- ID: `ist-cpc-procedimento-davanti-al-giudice-di-pace` · materia: civile ordinario · revisione 9 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-procedimento-davanti-al-giudice-di-pace` · materia: civile ordinario · revisione 10 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 311 c.p.c., art. 313 c.p.c., art. 316 c.p.c., art. 317 c.p.c..
 
@@ -21,7 +21,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- In caso di eccezionale e motivata urgenza, il presidente del tribunale, omessa la convocazione della società convenuta, provvede sull'istanza con decreto motivato, che deve altresì contenere la designazione del giudice per la trattazione della causa di merito e la fissazione, davanti al giudice designato, entro quindici giorni, dell'udienza per la conferma, modifica o revoca dei provvedimenti emanati con il decreto, nonché la fissazione del termine per la notificazione alla controparte del ricorso e del decreto. — _art. 2378 c.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
@@ -51,7 +51,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 447/2002: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 214/1991: disponibile solo la massima; fatti e motivazione non letti.
 - 31 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 15570/2026, Corte di Cassazione — civile, sez. 2, n. 15095/2026, Corte di Cassazione — civile, sez. 3, n. 28660/2025, Corte costituzionale, n. 153/2002, Corte di Cassazione — civile, sez. L, n. 5696/2026, Corte di Cassazione — civile, sez. 2, n. 32539/2025.
@@ -74,7 +74,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 321 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `e4ad1d2af1290d57` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art321!vig=2022-10-17
 - art. 321 c.p.c. (Decisione) — testo vigente, aggiornamento archivio n.d., versione `d5bad920dab591d9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art321
 - art. 322 c.p.c. (Conciliazione in sede non contenziosa) — testo vigente, aggiornamento archivio n.d., versione `6d57984a2e28658e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art322
-- art. 2378 c.c. (Procedimento d'impugnazione) — testo vigente, aggiornamento archivio n.d., versione `ee47e868079fdfd8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2378
 - Corte costituzionale, n. 206/2004 (testo integrale) — versione `cc1:9832515f882e` — https://www.cortecostituzionale.it/scheda-pronuncia/2004/206
 - Corte costituzionale, n. 447/2002 (testo integrale) — versione `cc1:76e574c59989` — https://www.cortecostituzionale.it/scheda-pronuncia/2002/447
 - Corte costituzionale, n. 214/1991 (testo integrale) — versione `cc1:c2d3b9f9cd41` — https://www.cortecostituzionale.it/scheda-pronuncia/1991/214
@@ -89,3 +88,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|153/2002, pronuncia:Corte costituzionale|206/2004, pronuncia:Corte costituzionale|447/2002, pronuncia:Corte di Cassazione — civile|15095/2026, pronuncia:Corte di Cassazione — civile|28660/2025, pronuncia:Corte di Cassazione — civile|32539/2025
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|206/2004, pronuncia:Corte costituzionale|214/1991, pronuncia:Corte costituzionale|447/2002
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2378

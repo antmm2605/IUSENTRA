@@ -1,7 +1,7 @@
 # Esecutorietà e notificazione delle sentenze
 
-- ID: `ist-cpc-esecutorieta-e-della-notificazione-delle-sentenze` · materia: civile ordinario · revisione 10 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-esecutorieta-e-della-notificazione-delle-sentenze` · materia: civile ordinario · revisione 11 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 282 c.p.c., art. 283 c.p.c., art. 285 c.p.c., art. 286 c.p.c..
 
@@ -27,7 +27,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - L'ordinanza è revocabile con la sentenza che definisce il giudizio. 173 173. — _art. 283 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Le sentenze di condanna di primo grado sono provvisoriamente esecutive. — _art. 447-bis c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -46,7 +46,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare.
 - 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 29312/2026, Corte di Cassazione — civile, sez. 2, n. 26306/2026, Corte costituzionale, n. 159/2023, Corte costituzionale, n. 241/2010, Corte costituzionale, n. 101/2006, Corte di Cassazione — civile, sez. 3, n. 28736/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -56,7 +56,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - art. 283 c.p.c. (Provvedimenti sull'esecuzione provvisoria in appello) — testo vigente, aggiornamento archivio n.d., versione `d613ab1793ed18f5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art283
 - art. 285 c.p.c. (Modo di notificazione della sentenza) — testo vigente, aggiornamento archivio n.d., versione `73ed26092d10b143` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art285
 - art. 286 c.p.c. (Notificazione nel caso d'interruzione) — testo vigente, aggiornamento archivio n.d., versione `b1b3449ed4deeb95` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art286
-- art. 447-bis c.p.c. (Norme applicabili alle controversie in materia di locazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `9313ab26e5e36132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art447bis
 - Corte di Cassazione — civile, sez. 1, n. 26102/2026 (testo integrale) — versione `eb91ca05fc90ba49` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026126102O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 25955/2026 (testo integrale) — versione `700382a612159a70` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026225955S&rows=1&wt=json
 
@@ -71,3 +70,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|101/2006, pronuncia:Corte costituzionale|105/2004, pronuncia:Corte costituzionale|57/1975, pronuncia:Corte di Cassazione — civile|26102/2026, pronuncia:Corte di Cassazione — civile|26563/2026
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25955/2026, pronuncia:Corte di Cassazione — civile|26102/2026
 - r10 · 26/11/2026 05:56 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:447bis

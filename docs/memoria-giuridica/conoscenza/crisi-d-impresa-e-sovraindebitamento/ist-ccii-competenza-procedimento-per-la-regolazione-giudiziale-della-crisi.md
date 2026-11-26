@@ -1,6 +1,6 @@
 # Competenza (procedimento per la regolazione giudiziale della crisi e insolvenza)
 
-- ID: `ist-ccii-competenza-procedimento-per-la-regolazione-giudiziale-della-crisi` · materia: crisi d'impresa e sovraindebitamento · revisione 8 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-ccii-competenza-procedimento-per-la-regolazione-giudiziale-della-crisi` · materia: crisi d'impresa e sovraindebitamento · revisione 9 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 27 d.lgs. 14/2019 (CCII), art. 28 d.lgs. 14/2019 (CCII), art. 29 d.lgs. 14/2019 (CCII), art. 30 d.lgs. 14/2019 (CCII).
@@ -75,3 +75,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Competenza (procedimento per la regolazione giudiziale della crisi e dell'insolvenza)» → «Competenza (procedimento per la regolazione giudiziale della crisi e insolvenza)»); ID invariato
 - r7 · 25/11/2026 13:40 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

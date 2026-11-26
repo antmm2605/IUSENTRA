@@ -1,6 +1,6 @@
 # Furto (c.p., art. 624)
 
-- ID: `ist-cp-furto` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cp-furto` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 11:00
 - Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 624 c.p..

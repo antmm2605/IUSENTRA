@@ -1,7 +1,7 @@
 # Procedimento per decreto
 
-- ID: `ist-cpp-procedimento-per-decreto` · materia: procedura penale · revisione 10 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-procedimento-per-decreto` · materia: procedura penale · revisione 11 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 459 c.p.p., art. 460 c.p.p., art. 461 c.p.p., art. 462 c.p.p..
 
@@ -41,8 +41,7 @@
 - Con il decreto di condanna il giudice applica la pena nella misura richiesta dal pubblico ministero indicando l'entità dell'eventuale diminuzione della pena stessa al di sotto del minimo edittale; ordina la confisca, nei casi previsti dall' articolo 240, secondo comma del codice penale , o la restituzione delle cose sequestrate; concede la sospensione condizionale della pena. — _art. 460 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Nelle controversie nelle quali è parte una Amministrazione dello Stato non si applicano le disposizioni dell'articolo 6 del regio decreto 30 ottobre 1933, n. 1611. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Le sezioni specializzate sono competenti in materia di: a) controversie di cui all' articolo 134 del decreto legislativo 10 febbraio 2005, n. 30, e successive modificazioni, ad esclusione delle azioni di merito e cautelari per le quali l'Accordo su un tribunale unificato dei brevetti, fatto a Bruxelles il 19 febbraio 2013, pubblicato nella Gazzetta Ufficiale dell'Unione europea C 175 del 20 giugno 2013, prevede la competenza esclusiva del tribunale unificato dei brevetti, fatto salvo il regime transitorio di cui all'articolo 83 del medesimo Accordo; b) controversie in materia di diritto d'autore e di diritti connessi al diritto d'autore; c) controversie di cui all' articolo 33, comma 2, della legge 10 ottobre 1990, n. 287; d) controversie relative alla violazione della normativa antitrust dell'Unione europea. d-bis) controversie di cui al titolo VIII-bis del libro quarto del codice di pr — _art. 3 d.lgs. 168/2003_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -64,7 +63,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 254/2011: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 225/1993: disponibile solo la massima; fatti e motivazione non letti.
 - 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 4, n. 39713/2026, Corte di Cassazione — penale, sez. 3, n. 28842/2026, Corte costituzionale, n. 155/2019, Corte costituzionale, n. 59/2019, Corte costituzionale, n. 23/2015, Corte di Cassazione — penale, sez. 1, n. 15048/2026.
@@ -76,8 +75,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 462 c.p.p. (Restituzione nel termine per proporre opposizione) — testo vigente, aggiornamento archivio n.d., versione `c6b6bce1ab82b4fb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art462
 - art. 463 c.p.p. (Opposizione proposta soltanto da alcuni interessati) — testo vigente, aggiornamento archivio n.d., versione `45007c76323044d3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art463
 - art. 464 c.p.p. (Giudizio conseguente all'opposizione) — testo vigente, aggiornamento archivio n.d., versione `af6de9386d011e55` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art464
-- art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
-- art. 3 d.lgs. 168/2003 (Competenza per materia delle sezioni specializzate) — testo vigente, aggiornamento archivio n.d., versione `e8dffe114b3924f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-27;168~art3
 - Corte di Cassazione — penale, sez. 5, n. 26847/2026 (testo integrale) — versione `0cd70cbf93d3f20d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026526847S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 4, n. 38564/2025 (testo integrale) — versione `3225fbaebb8246db` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025438564S&rows=1&wt=json
 - Corte costituzionale, n. 254/2011 (testo integrale) — versione `cc1:59288439f20a` — https://www.cortecostituzionale.it/scheda-pronuncia/2011/254
@@ -94,3 +91,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|225/1993, pronuncia:Corte costituzionale|254/2011, pronuncia:Corte costituzionale|3/2019, pronuncia:Corte di Cassazione — penale|26847/2026, pronuncia:Corte di Cassazione — penale|38564/2025, pronuncia:Corte di Cassazione — penale|39713/2026
 - r9 · 26/11/2026 05:56 · fonti cambiate: pronuncia:Corte costituzionale|3/2019
 - r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:413, norma:dlgs168:3

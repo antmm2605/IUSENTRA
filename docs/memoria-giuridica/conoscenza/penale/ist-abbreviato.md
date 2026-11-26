@@ -1,6 +1,6 @@
 # Giudizio abbreviato
 
-- ID: `ist-abbreviato` · materia: penale · revisione 13 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-abbreviato` · materia: penale · revisione 14 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di giudizio abbreviato (semplice o condizionato).
@@ -92,3 +92,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r11 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|208/2024, pronuncia:Corte costituzionale|127/2021
 - r12 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 26/11/2026 10:48 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

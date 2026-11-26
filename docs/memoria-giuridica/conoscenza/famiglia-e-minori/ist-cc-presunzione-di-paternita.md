@@ -1,6 +1,6 @@
 # Presunzione di paternità
 
-- ID: `ist-cc-presunzione-di-paternita` · materia: famiglia e minori · revisione 6 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-presunzione-di-paternita` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 231 c.c., art. 232 c.c., art. 234 c.c..
@@ -62,3 +62,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:473bis, norma:cpc:473bis12
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|155/2025, pronuncia:Corte costituzionale|162/2014
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

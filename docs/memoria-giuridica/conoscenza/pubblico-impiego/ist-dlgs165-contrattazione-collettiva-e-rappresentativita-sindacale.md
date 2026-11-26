@@ -1,7 +1,7 @@
 # Contrattazione collettiva e rappresentatività sindacale
 
-- ID: `ist-dlgs165-contrattazione-collettiva-e-rappresentativita-sindacale` · materia: pubblico impiego · revisione 9 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs165-contrattazione-collettiva-e-rappresentativita-sindacale` · materia: pubblico impiego · revisione 10 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 40 d.lgs. 165/2001, art. 40-bis d.lgs. 165/2001, art. 41 d.lgs. 165/2001, art. 42 d.lgs. 165/2001.
 
@@ -36,8 +36,7 @@
 - Nei casi di violazione dei vincoli e dei limiti di competenza imposti dalla contrattazione nazionale o dalle norme di legge, le clausole sono nulle, non possono essere applicate e sono sostituite ai sensi degli articoli 1339 e 1419, secondo comma, del codice civile . In caso di superamento di vincoli finanziari accertato da parte delle sezioni regionali di controllo della Corte dei conti, del Dipartimento della funzione pubblica o del Ministero dell'economia e delle finanze è fatto altresì obbligo di recupero nell'ambito della sessione negoziale successiva, con quote annuali e per un numero massimo di annualità corrispondente a quelle in cui si è verificato il superamento di tali vincoli. — _art. 40 d.lgs. 165/2001_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Per le cause nelle quali è parte un'amministrazione dello Stato è competente, a norma delle leggi speciali sulla rappresentanza e difesa dello Stato in giudizio e nei casi ivi previsti, il giudice del luogo dove ha sede l'ufficio dell'avvocatura dello Stato, nel cui distretto si trova il giudice che sarebbe competente secondo le norme ordinarie. — _art. 25 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Si osservano le disposizioni del presente capo nelle controversie relative a: 1) rapporti di lavoro subordinato privato, anche se non inerenti all'esercizio di una impresa; 2) rapporti di mezzadria, di colonia parziaria, di compartecipazione agraria, di affitto a coltivatore diretto, nonché rapporti derivanti da altri contratti agrari, salva la competenza delle sezioni specializzate agrarie; 3) rapporti di agenzia, di rappresentanza commerciale ed altri rapporti di collaborazione che si concretino in una prestazione di opera continuativa e coordinata, prevalentemente personale, anche se non a carattere subordinato . La collaborazione si intende coordinata quando, nel rispetto delle modalità di coordinamento stabilite di comune accordo dalle parti, il collaboratore organizza autonomamente l'attività lavorativa ; 4) rapporti di lavoro dei dipendenti di enti pubblici che svolgono esclusivam — _art. 409 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -60,7 +59,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 28604/2026, Corte di Cassazione — civile, sez. L, n. 27186/2026, Corte di Cassazione — civile, sez. L, n. 26990/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6869/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 8082/2024, CdS GIURISDIZIONALE - ROMA, sentenza n. 4526/2024.
 
 ## Fonti con versione
@@ -78,8 +77,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 49 d.lgs. 165/2001 (Interpretazione autentica dei contratti collettivi) — testo vigente, aggiornamento archivio 21/11/2026, versione `929c07fb9fadb84d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art49
 - art. 50 d.lgs. 165/2001 (Aspettative e permessi sindacali (Art.54, commi da 1 a 3 e 5 del d.lgs n.29 del 1993, come modificati prima dall'art.20 del d.lgs n.470 del 1993 poi dall'art.2 del decreto legge n.254 del 1996, convertito con modificazioni dalla legge n.365 del 1996, e, infine, dall'art.44, comma 5 del d.lgs n.80 del 1998) — testo vigente, aggiornamento archivio 21/11/2026, versione `508240ed12c4c9bf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art50
 - art. 50-bis d.lgs. 165/2001 (Personale delle rappresentanze diplomatiche e consolari e degli istituti italiani di cultura all'estero). 1. In considerazione di quanto disposto dall'articolo 42, comma 3-bis, le disposizioni di cui all'articolo 50 si applicano anche al personale in servizio presso le rappresentanze diplomatiche e consolari nonché presso gli istituti italiani di cultura all'estero, ancorchè assunto con contratto regolato dalla legge locale) — testo vigente, aggiornamento archivio 21/11/2026, versione `b15945eb8f4cb689` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art50bis
-- art. 25 c.p.c. (Foro della pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `30a8f38113304e11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art25
-- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - Corte costituzionale, n. 26/2024 (testo integrale) — versione `cc1:fbdd94ef2c93` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/26
 - INPS, delibera n. 0 del 29/10/2008 (documento di prassi) — versione `d21f976f47cd87f2` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2008.10.delibera-numero-0-del-29-10-2008_13153.html
 - INPS, messaggio n. 16603 del 21/07/2008 (documento di prassi) — versione `d7f02ed517292544` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2008.07.messaggio-numero-16603-del-21-07-2008_9269.html
@@ -94,3 +91,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:25, norma:cpc:409, norma:dlgs165:63
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202408082/2024, pronuncia:CdS GIURISDIZIONALE - ROMA|202506869/2025, pronuncia:Corte costituzionale|253/2022, pronuncia:Corte costituzionale|26/2024, pronuncia:Corte di Cassazione — civile|26990/2026, pronuncia:Corte di Cassazione — civile|28604/2026
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|26/2024, pronuncia:Corte costituzionale|155/2023
+- r10 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:25, norma:cpc:409

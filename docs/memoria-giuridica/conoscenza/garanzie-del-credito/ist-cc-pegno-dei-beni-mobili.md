@@ -1,7 +1,7 @@
 # Pegno dei beni mobili
 
-- ID: `ist-cc-pegno-dei-beni-mobili` · materia: garanzie del credito · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-pegno-dei-beni-mobili` · materia: garanzie del credito · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2786 c.c., art. 2787 c.c., art. 2788 c.c., art. 2789 c.c..
 
@@ -33,7 +33,7 @@
 - Il costituente può del pari, in caso di deterioramento o di diminuzione di valore della cosa data in pegno, domandare al giudice l'autorizzazione a venderla oppure chiedere la restituzione del pegno, offrendo altra garanzia reale che il giudice riconosca idonea. — _art. 2795 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Le lettere h), m), n) e o) del comma 2 non si applicano ai contratti aventi ad oggetto valori mobiliari, strumenti finanziari ed altri prodotti o servizi il cui prezzo è collegato alle fluttuazioni di un corso e di un indice di borsa o di un tasso di mercato finanziario non controllato dal professionista, nonché la compravendita di valuta estera, di assegni di viaggio o di vaglia postali internazionali emessi in valuta estera. — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -52,7 +52,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 7 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 26251/2026, Corte di Cassazione — civile, sez. 3, n. 29269/2026, Corte di Cassazione — civile, sez. 1, n. 24674/2026, Corte di Cassazione — penale, sez. 2, n. 13413/2026, Corte di Cassazione — civile, sez. 3, n. 2316/2026, Corte di Cassazione — civile, sez. 3, n. 29831/2024.
 
 ## Fonti con versione
@@ -70,7 +70,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2797 c.c. (Forme della vendita) — testo vigente, aggiornamento archivio n.d., versione `64b68f912d920c2b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2797
 - art. 2798 c.c. (Assegnazione della cosa in pagamento) — testo vigente, aggiornamento archivio n.d., versione `f5898374b0c5c1a9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2798
 - art. 2799 c.c. (Indivisibilità del pegno) — testo vigente, aggiornamento archivio n.d., versione `dbb31d70e1038ad0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2799
-- art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
 - Corte di Cassazione — civile, sez. 1, n. 6549/2023 (testo integrale) — versione `a349856b91aac80e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023106549O&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -81,3 +80,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24674/2026, pronuncia:Corte di Cassazione — civile|26251/2026, pronuncia:Corte di Cassazione — civile|29269/2026, pronuncia:Corte di Cassazione — civile|29831/2024, pronuncia:Corte di Cassazione — civile|6549/2023, pronuncia:Corte di Cassazione — penale|13413/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|6549/2023
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs206:33

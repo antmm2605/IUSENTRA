@@ -1,6 +1,6 @@
 # Opposizione di terzo all'esecuzione (art. 619)
 
-- ID: `ist-opposizione-terzo-esecuzione` · materia: esecuzione · revisione 10 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-opposizione-terzo-esecuzione` · materia: esecuzione · revisione 11 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso di opposizione di terzo al giudice dell'esecuzione prima della vendita o dell'assegnazione.
@@ -75,3 +75,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|114/2018, pronuncia:Corte costituzionale|198/1993, pronuncia:Corte costituzionale|73/2019, pronuncia:Corte di Cassazione — civile|26785/2026, pronuncia:Corte di Cassazione — civile|28260/2026
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|143/1967, pronuncia:Corte costituzionale|85/1973, pronuncia:Corte di Cassazione — civile|26785/2026, pronuncia:Corte di Cassazione — civile|26964/2026
 - r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

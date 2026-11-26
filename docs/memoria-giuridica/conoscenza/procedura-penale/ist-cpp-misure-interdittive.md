@@ -1,7 +1,7 @@
 # Misure interdittive
 
-- ID: `ist-cpp-misure-interdittive` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-misure-interdittive` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 287 c.p.p., art. 288 c.p.p., art. 289 c.p.p., art. 289-bis c.p.p..
 
@@ -23,8 +23,7 @@
 - Con il provvedimento che dispone il divieto di contrattare con la pubblica amministrazione, il giudice interdice temporaneamente all'imputato di concludere contratti con la pubblica amministrazione, salvo che per ottenere le prestazioni di un pubblico servizio. — _art. 289-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- La prescrizione rimane sospesa: 1) contro i minori non emancipati e gli interdetti per infermità di mente, per il tempo in cui non hanno rappresentante legale e per sei mesi successivi alla nomina del medesimo o alla cessazione dell'incapacità; 2) in tempo di guerra, contro i militari in servizio e gli appartenenti alle forze armate dello Stato e contro coloro che si trovano per ragioni di servizio al seguito delle forze stesse, per il tempo indicato dalle disposizioni delle leggi di guerra. — _art. 2942 c.c._ (ancora letterale trovata nel testo vigente)
-- Le autorità di vigilanza del mercato notificano le misure correttive intraprese, per i prodotti a rischio grave, tramite il sistema di allarme rapido "Safety Gate". Le misure correttive o altre azioni adottate per i prodotti di cui al primo periodo, anche in relazione ai prodotti notificati da altri Stati membri, nonché qualsiasi altra informazione pertinente, compresi i risultati di eventuali prove o analisi effettuate, devono essere notificati dalle autorità di vigilanza del mercato, senza indebito ritardo e, in ogni caso, entro quattro giorni lavorativi dall'adozione della misura intrapresa. — _art. 110 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
@@ -49,7 +48,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 31469/2026, Corte costituzionale, n. 406/2002, Corte costituzionale, n. 229/2000, Corte costituzionale, n. 206/1999, Corte di Cassazione — penale, sez. 2, n. 16998/2024, Corte di Cassazione — penale, sez. 2, n. 8994/2024.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -59,8 +58,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 289 c.p.p. (Sospensione dall'esercizio di un pubblico ufficio o servizio) — testo vigente, aggiornamento archivio n.d., versione `f9672701e3ea2b32` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art289
 - art. 289-bis c.p.p. (Divieto temporaneo di contrattare con la pubblica amministrazione) — testo vigente, aggiornamento archivio n.d., versione `4a07e202dfdf2648` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art289bis
 - art. 290 c.p.p. (Divieto temporaneo di esercitare determinate attività professionali o imprenditoriali) — testo vigente, aggiornamento archivio n.d., versione `3505a934c1fe24f2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art290
-- art. 2942 c.c. (Sospensione per la condizione del titolare) — testo vigente, aggiornamento archivio n.d., versione `09d95478c4c03f24` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2942
-- art. 110 d.lgs. 206/2005 (codice del consumo) (Sistema di allarme rapido "Safety Gate") — testo vigente, aggiornamento archivio n.d., versione `2f4264af0e035bee` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art110
 - Corte di Cassazione — penale, sez. 1, n. 33122/2026 (testo integrale) — versione `f245c9c0d5daad22` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026133122S&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -71,3 +68,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2942, norma:dlgs206:110, norma:cpp:173, norma:cpp:4, norma:cpp:568
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|206/1999, pronuncia:Corte di Cassazione — penale|31469/2026, pronuncia:Corte di Cassazione — penale|38347/2026, pronuncia:Corte di Cassazione — penale|42250/2023, pronuncia:Corte di Cassazione — penale|8994/2024
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|33122/2026
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2942, norma:dlgs206:110

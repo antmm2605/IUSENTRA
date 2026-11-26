@@ -1,6 +1,6 @@
 # Trasformazione (c.c., artt. 2498-2500-novies)
 
-- ID: `ist-cc-trasformazione` · materia: società e impresa · revisione 7 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-trasformazione` · materia: società e impresa · revisione 8 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2498 c.c., art. 2499 c.c., art. 2500 c.c., art. 2500-bis c.c..
@@ -76,3 +76,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Trasformazione» → «Trasformazione (c.c., artt. 2498-2500-novies)»); ID invariato
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|319/2000, pronuncia:Corte costituzionale|409/1992, pronuncia:Corte costituzionale|47/1995, pronuncia:Corte di Cassazione — civile|14000/2026, pronuncia:Corte di Cassazione — civile|32591/2022, pronuncia:Corte di Cassazione — penale|27586/2026
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

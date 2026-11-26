@@ -1,7 +1,7 @@
 # Assicurazione sulla vita
 
-- ID: `ist-cc-assicurazione-sulla-vita` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 10:57
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-assicurazione-sulla-vita` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 11:00
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1919 c.c., art. 1920 c.c., art. 1921 c.c., art. 1922 c.c..
 
@@ -37,7 +37,7 @@
 - Le somme dovute dall'assicuratore al contraente o al beneficiario non possono essere sottoposte ad azione esecutiva o cautelare. — _art. 1923 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Nei procedimenti relativi a controversie derivanti dall'applicazione delle norme riguardanti le assicurazioni sociali, gli infortuni sul lavoro, le malattie professionali, gli assegni familiari nonché ogni altra forma di previdenza e di assistenza obbligatorie, si osservano le disposizioni di cui al capo primo di questo titolo. — _art. 442 c.p.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -57,7 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 22135/2026, Corte di Cassazione — penale, sez. 6, n. 34306/2025, Corte di Cassazione — civile, sez. 3, n. 5303/2026, Corte costituzionale, n. 32/2024, Corte costituzionale, n. 16/1963, Corte costituzionale, n. 65/1962.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -71,7 +71,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1925 c.c. (Riscatto e riduzione della polizza) — testo vigente, aggiornamento archivio n.d., versione `04944fd166a9b892` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1925
 - art. 1926 c.c. (Cambiamento di professione dell'assicurato) — testo vigente, aggiornamento archivio n.d., versione `f806de35187bed6d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1926
 - art. 1927 c.c. (Suicidio dell'assicurato) — testo vigente, aggiornamento archivio n.d., versione `b6cfcbcceb408a3c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1927
-- art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
 - Corte di Cassazione — civile, sez. 3, n. 10382/2026 (testo integrale) — versione `b90b108b65c35e6f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026310382S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 6, n. 34306/2025 (testo integrale) — versione `dd5c28aae9c172ff` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025634306S&rows=1&wt=json
 
@@ -83,3 +82,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:442, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|32/2024, pronuncia:Corte costituzionale|65/1962, pronuncia:Corte di Cassazione — civile|25121/2025, pronuncia:Corte di Cassazione — civile|5303/2026, pronuncia:Corte di Cassazione — penale|34306/2025
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|34306/2025, pronuncia:Corte di Cassazione — civile|22135/2026
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:442

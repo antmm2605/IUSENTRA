@@ -1,6 +1,6 @@
 # Conferimenti (c.c., artt. 2342-2345)
 
-- ID: `ist-cc-conferimenti` · materia: società e impresa · revisione 7 · ultimo controllo 26/11/2026 10:57
+- ID: `ist-cc-conferimenti` · materia: società e impresa · revisione 8 · ultimo controllo 26/11/2026 11:00
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2342 c.c., art. 2343 c.c., art. 2343-bis c.c., art. 2343-ter c.c..
@@ -73,3 +73,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Conferimenti» → «Conferimenti (c.c., artt. 2342-2345)»); ID invariato
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10742/2024, pronuncia:Corte di Cassazione — civile|23258/2024, pronuncia:Corte di Cassazione — civile|31126/2023, pronuncia:Corte di Cassazione — civile|4034/2023, pronuncia:Corte di Cassazione — penale|19120/2026, pronuncia:Corte di Cassazione — penale|42447/2024
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

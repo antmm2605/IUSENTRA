@@ -1,6 +1,6 @@
 # Poteri del giudice
 
-- ID: `ist-cpc-poteri-del-giudice` · materia: civile ordinario · revisione 8 · ultimo controllo 26/11/2026 10:35
+- ID: `ist-cpc-poteri-del-giudice` · materia: civile ordinario · revisione 8 · ultimo controllo 26/11/2026 10:38
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 112 c.p.c., art. 113 c.p.c., art. 114 c.p.c., art. 115 c.p.c..

@@ -1,6 +1,6 @@
 # Misure interdittive
 
-- ID: `ist-cpp-misure-interdittive` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 10:35
+- ID: `ist-cpp-misure-interdittive` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 10:38
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 287 c.p.p., art. 288 c.p.p., art. 289 c.p.p., art. 289-bis c.p.p..

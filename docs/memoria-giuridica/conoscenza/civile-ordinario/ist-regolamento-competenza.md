@@ -1,6 +1,6 @@
 # Regolamento di competenza
 
-- ID: `ist-regolamento-competenza` · materia: civile ordinario · revisione 13 · ultimo controllo 26/11/2026 10:35
+- ID: `ist-regolamento-competenza` · materia: civile ordinario · revisione 13 · ultimo controllo 26/11/2026 10:38
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso alla Corte di cassazione per regolamento di competenza (in alternativa: riassunzione davanti al giudice indicato).

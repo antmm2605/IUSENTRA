@@ -1,6 +1,6 @@
 # Istruzione dibattimentale
 
-- ID: `ist-cpp-istruzione-dibattimentale` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 10:35
+- ID: `ist-cpp-istruzione-dibattimentale` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 10:38
 - Stato: lacune · fonti dirette: 25 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 496 c.p.p., art. 497 c.p.p., art. 498 c.p.p., art. 499 c.p.p..

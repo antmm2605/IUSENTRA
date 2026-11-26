@@ -1,6 +1,6 @@
 # Decreto ingiuntivo per retribuzioni
 
-- ID: `ist-di-retribuzioni` · materia: lavoro · revisione 21 · ultimo controllo 26/11/2026 10:35
+- ID: `ist-di-retribuzioni` · materia: lavoro · revisione 22 · ultimo controllo 26/11/2026 10:38
 - Stato: verificata · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per decreto ingiuntivo al tribunale in funzione di giudice del lavoro, con le buste paga; Tribunale in funzione di giudice del lavoro.
@@ -26,13 +26,13 @@
 - Prescrizione quinquennale degli interessi e, in generale, di tutto ciò che si paga periodicamente ad anno o in termini più brevi. — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
 - La prescrizione decorre dal giorno in cui il diritto può essere fatto valere. — _art. 2935 c.c._ (ancora letterale trovata nel testo vigente)
 - La prescrizione è interrotta dalla notificazione dell'atto che inizia il giudizio e da ogni atto che valga a costituire in mora il debitore. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
-- art. 2948 c.c., n. 4: Corte cost. n. 63/1966 ha dichiarato «l'illegittimità "costituzionale degli artt. 2948 n. 4, 2955, n. 2, e 2956, n. 1, del Codice civile limitatamente alla parte in cui consentono che la prescrizione del diritto alla retribuzione decorra durante il rapporto di lavoro». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2948 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Il decreto va notificato entro sessanta giorni dalla pronuncia (novanta se all'estero), altrimenti diventa inefficace. — _art. 644 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Il debitore può proporre opposizione entro quaranta giorni dalla notificazione. — _art. 641 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Le retribuzioni si prescrivono in cinque anni. — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
 - La sospensione feriale non si applica alle controversie di lavoro. — _art. 3 l. 742/1969_ (ancora letterale trovata nel testo vigente)
+- Retribuzioni: nel lavoro privato la prescrizione non decorre durante il rapporto di lavoro; i cinque anni decorrono dalla cessazione del rapporto (Corte cost. n. 63/1966, che ha dichiarato illegittimi gli artt. 2948 n. 4, 2955 n. 2 e 2956 n. 1 c.c. nella parte in cui consentono che la prescrizione del diritto alla retribuzione decorra durante il rapporto). Nel pubblico impiego contrattualizzato la prescrizione decorre invece in costanza di rapporto, da quando ciascun credito sorge (Cass. S.U. n. 36197/2023). — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Ricorso per decreto ingiuntivo al giudice competente per valore, oltre interessi e spese; richiesta di provvisoria esecuzione solo se ne ricorrono i presupposti. — _art. 633 c.p.c.; art. 637 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -127,7 +127,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Agenzia delle Entrate, circolare n. 2 del 14/03/2025 (documento di prassi) — versione `7a85dcc103416b24` — https://www.agenziaentrate.gov.it/portale/marzo-2025-circolari
 
 ## Cronologia delle revisioni
-- r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 24/11/2026 01:12 · fonti cambiate: norma:l742:3
 - r4 · 24/11/2026 04:04 · fonti cambiate: norma:cc:1218, norma:cc:2697, norma:cc:2935, norma:cc:2943, pronuncia:Corte costituzionale|54/2023, pronuncia:Corte costituzionale|78/2012, pronuncia:Corte costituzionale|137/1975, pronuncia:Corte costituzionale|410/2005, pronuncia:Corte costituzionale|50/2010
 - r5 · 24/11/2026 04:05 · fonti cambiate: pronuncia:Corte costituzionale|54/2023
@@ -147,3 +146,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r19 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|137/1975, pronuncia:Corte costituzionale|78/2012, pronuncia:Corte di Cassazione — civile|29147/2026
 - r20 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r21 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r22 · 26/11/2026 10:37 · contenuto delle regole cambiato con le stesse fonti

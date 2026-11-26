@@ -630,8 +630,9 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
             fonte = fonte_norma(chiave)
             if fonte is None:
                 continue
-            if not _cz.riguarda(x, commi_usati.get(chiave, set())):
-                continue   # colpisce un comma che la scheda non usa
+            if not _cz.riguarda(x, commi_usati.get(chiave, set())) or not _cz.pertinente_alla_materia(
+                    chiave, x["estremi"], ist.materia):
+                continue   # colpisce un comma che la scheda non usa, o una materia diversa
             if x["storica"]:
                 lacune.append(f"{fonte['citazione']}: {x['estremi']} riguarda un testo anteriore ({x['motivo_storica']}); non è "
                               f"riportata come regola attuale.")

@@ -1,6 +1,6 @@
 # Vendita e assegnazione
 
-- ID: `ist-cpc-vendita-e-dell-assegnazione` · materia: esecuzione · revisione 8 · ultimo controllo 26/11/2026 10:35
+- ID: `ist-cpc-vendita-e-dell-assegnazione` · materia: esecuzione · revisione 8 · ultimo controllo 26/11/2026 10:38
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 501 c.p.c., art. 502 c.p.c., art. 503 c.p.c., art. 504 c.p.c..

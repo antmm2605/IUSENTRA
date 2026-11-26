@@ -1,6 +1,6 @@
 # Restituzione del canone non registrato o in nero
 
-- ID: `ist-canone-nero` · materia: locazioni · revisione 17 · ultimo controllo 26/11/2026 10:35
+- ID: `ist-canone-nero` · materia: locazioni · revisione 19 · ultimo controllo 26/11/2026 10:38
 - Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** azione di restituzione entro sei mesi dalla riconsegna dell'immobile.
@@ -26,7 +26,6 @@
 - Prescrizione quinquennale dei canoni e di ogni altro corrispettivo di locazione. — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
 - La prescrizione decorre dal giorno in cui il diritto può essere fatto valere. — _art. 2935 c.c._ (ancora letterale trovata nel testo vigente)
 - La prescrizione è interrotta dalla notificazione dell'atto che inizia il giudizio e da ogni atto che valga a costituire in mora il debitore. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
-- art. 2948 c.c., n. 4: Corte cost. n. 63/1966 ha dichiarato «l'illegittimità "costituzionale degli artt. 2948 n. 4, 2955, n. 2, e 2956, n. 1, del Codice civile limitatamente alla parte in cui consentono che la prescrizione del diritto alla retribuzione decorra durante il rapporto di lavoro». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2948 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - È fatto carico al locatore di provvedere alla registrazione nel termine perentorio di trenta giorni, dandone documentata comunicazione, nei successivi sessanta giorni, al conduttore ed all'amministratore del condominio, anche ai fini dell'ottemperanza agli obblighi di tenuta dell'anagrafe condominiale di cui all'articolo 1130, numero 6), del codice civile. — _art. 13 l. 431/1998_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -107,3 +106,5 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r15 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|110/2009, pronuncia:Corte costituzionale|238/2017, pronuncia:Corte di Cassazione — civile|23567/2026, pronuncia:Corte di Cassazione — civile|24753/2026, pronuncia:Corte di Cassazione — civile|29674/2026
 - r16 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|128/2019
 - r17 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r18 · 26/11/2026 10:37 · contenuto delle regole cambiato con le stesse fonti
+- r19 · 26/11/2026 10:38 · contenuto delle regole cambiato con le stesse fonti

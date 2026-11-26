@@ -1,6 +1,6 @@
 # Comunione legale
 
-- ID: `ist-cc-comunione-legale` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 10:35
+- ID: `ist-cc-comunione-legale` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 10:38
 - Stato: verificata · fonti dirette: 25 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 177 c.c., art. 178 c.c., art. 179 c.c., art. 180 c.c..

@@ -1,7 +1,7 @@
 # Prescrizioni presuntive
 
-- ID: `ist-cc-prescrizioni-presuntive` · materia: prescrizione e decadenza · revisione 9 · ultimo controllo 26/11/2026 10:35
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-prescrizioni-presuntive` · materia: prescrizione e decadenza · revisione 10 · ultimo controllo 26/11/2026 10:38
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2954 c.c., art. 2955 c.c., art. 2956 c.c., art. 2957 c.c..
 
@@ -16,8 +16,7 @@
 - Anche alle persone designate in questo articolo può essere deferito il giuramento perché dichiarino se ritengono o sanno dove si trovano gli atti o le carte. — _art. 2961 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- art. 2955 c.c.: Corte cost. n. 63/1966 ha dichiarato «l'illegittimità "costituzionale degli artt. 2948 n. 4, 2955, n. 2, e 2956, n. 1, del Codice civile limitatamente alla parte in cui consentono che la prescrizione del diritto alla retribuzione decorra durante il rapporto di lavoro». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2955 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
-- art. 2956 c.c.: Corte cost. n. 63/1966 ha dichiarato «l'illegittimità "costituzionale degli artt. 2948 n. 4, 2955, n. 2, e 2956, n. 1, del Codice civile limitatamente alla parte in cui consentono che la prescrizione del diritto alla retribuzione decorra durante il rapporto di lavoro». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2956 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
 - Si prescrive in sei mesi il diritto degli albergatori e degli osti per l'alloggio e il vitto che somministrano, e si prescrive nello stesso termine il diritto di tutti coloro che danno alloggio con o senza pensione. — _art. 2954 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -25,6 +24,7 @@
 - Si prescrive in tre anni il diritto: 1) dei prestatori di lavoro, per le retribuzioni corrisposte a periodi superiori al mese; 9 2) dei professionisti, per il compenso dell'opera prestata e per il rimborso delle spese correlative; 3) dei notai, per gli atti del loro ministero; 4) degli insegnanti, per la retribuzione delle lezioni impartite a tempo più lungo di un mese. — _art. 2956 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il termine della prescrizione decorre dalla scadenza della retribuzione periodica o dal compimento della prestazione. — _art. 2957 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Per le competenze dovute agli avvocati, ai procuratori e ai patrocinatori legali il termine decorre dalla decisione della lite, dalla conciliazione delle parti o dalla revoca del mandato; per gli affari non terminati, la prescrizione decorre dall'ultima prestazione. — _art. 2957 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Retribuzioni: nel lavoro privato la prescrizione non decorre durante il rapporto di lavoro; i cinque anni decorrono dalla cessazione del rapporto (Corte cost. n. 63/1966, che ha dichiarato illegittimi gli artt. 2948 n. 4, 2955 n. 2 e 2956 n. 1 c.c. nella parte in cui consentono che la prescrizione del diritto alla retribuzione decorra durante il rapporto). Nel pubblico impiego contrattualizzato la prescrizione decorre invece in costanza di rapporto, da quando ciascun credito sorge (Cass. S.U. n. 36197/2023). — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
@@ -49,7 +49,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 28074/2025, Corte di Cassazione — civile, sez. 3, n. 34710/2024, Corte di Cassazione — civile, sez. L, n. 25530/2025, Corte di Cassazione — civile, sez. L, n. 19152/2025, Corte di Cassazione — civile, sez. 2, n. 9766/2025, Corte di Cassazione — civile, sez. 2, n. 28726/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -62,6 +62,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2959 c.c. (Ammissioni di colui che oppone la prescrizione) — testo vigente, aggiornamento archivio n.d., versione `32fabccc905d7cd8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2959
 - art. 2960 c.c. (Delazione di giuramento) — testo vigente, aggiornamento archivio n.d., versione `8244ef293502b268` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2960
 - art. 2961 c.c. (Restituzione di documenti) — testo vigente, aggiornamento archivio n.d., versione `120a852f93059d50` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2961
+- art. 2948 c.c. (Prescrizione di cinque anni) — testo vigente, aggiornamento archivio 29/04/2026, versione `2a98b667c3d09a22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2948
 - Corte di Cassazione — civile, sez. 2, n. 29530/2026 (testo integrale) — versione `2c19edfc49731c99` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229530O&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -74,3 +75,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14563/2026, pronuncia:Corte di Cassazione — civile|16984/2026, pronuncia:Corte di Cassazione — civile|28074/2025, pronuncia:Corte di Cassazione — civile|28726/2026, pronuncia:Corte di Cassazione — civile|29530/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29530/2026
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:37 · fonti cambiate: norma:cc:2948

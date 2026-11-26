@@ -1,6 +1,6 @@
 # TFR (trattamento di fine rapporto)
 
-- ID: `ist-tfr` · materia: lavoro · revisione 23 · ultimo controllo 26/11/2026 10:35
+- ID: `ist-tfr` · materia: lavoro · revisione 24 · ultimo controllo 26/11/2026 10:38
 - Stato: verificata · fonti dirette: 34 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** diffida, poi decreto ingiuntivo o ricorso al giudice del lavoro; con datore insolvente domanda al Fondo di garanzia INPS; Tribunale in funzione di giudice del lavoro.
@@ -30,12 +30,12 @@
 - La prescrizione è interrotta dalla notificazione dell'atto che inizia il giudizio e da ogni atto che valga a costituire in mora il debitore. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
 - Rinunce e transazioni del lavoratore su diritti inderogabili: invalide, ma l'impugnazione va proposta, a pena di decadenza, entro sei mesi dalla cessazione del rapporto o dalla rinuncia o transazione successiva. — _art. 2113 c.c._ (ancora letterale trovata nel testo vigente)
 - art. 2120 c.c., ottavo comma, n. 297: Corte cost. n. 142/1991 ha dichiarato «l'illegittimità costituzionale dell'ottavo comma, lett. b), dell'art. 2120, come novellato dall'art. 1, legge 29 maggio 1982, n. 297, ("Disciplina del trattamento di fine rapporto e norme in materia pensionistica"), nella parte in cui non prevede la possibilità di concessione dell'anticipazione in ipotesi di acquisto in itinere comprovato con mezzi idonei a dimostrarne l'effettività». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2120 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
-- art. 2948 c.c., n. 4: Corte cost. n. 63/1966 ha dichiarato «l'illegittimità "costituzionale degli artt. 2948 n. 4, 2955, n. 2, e 2956, n. 1, del Codice civile limitatamente alla parte in cui consentono che la prescrizione del diritto alla retribuzione decorra durante il rapporto di lavoro». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2948 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Il decreto va notificato entro sessanta giorni dalla pronuncia (novanta se all'estero), altrimenti diventa inefficace. — _art. 644 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Il debitore può proporre opposizione entro quaranta giorni dalla notificazione. — _art. 641 c.p.c._ (ancora letterale trovata nel testo vigente)
 - La sospensione feriale non si applica alle controversie di lavoro e di previdenza. — _art. 3 l. 742/1969_ (ancora letterale trovata nel testo vigente)
+- Retribuzioni: nel lavoro privato la prescrizione non decorre durante il rapporto di lavoro; i cinque anni decorrono dalla cessazione del rapporto (Corte cost. n. 63/1966, che ha dichiarato illegittimi gli artt. 2948 n. 4, 2955 n. 2 e 2956 n. 1 c.c. nella parte in cui consentono che la prescrizione del diritto alla retribuzione decorra durante il rapporto). Nel pubblico impiego contrattualizzato la prescrizione decorre invece in costanza di rapporto, da quando ciascun credito sorge (Cass. S.U. n. 36197/2023). — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Ricorso al Tribunale in funzione di giudice del lavoro nel rito del lavoro per la condanna del datore al pagamento delle differenze retributive, oltre interessi legali e rivalutazione monetaria. — _art. 414 c.p.c.; art. 429 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -129,7 +129,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - INPS, circolare n. 70 del 26/07/2023 (documento di prassi) — versione `fa1b6efe16d11a4c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2023.07.circolare-numero-70-del-26-07-2023_14230.html
 
 ## Cronologia delle revisioni
-- r4 · 24/11/2026 04:04 · fonti cambiate: norma:cc:2113, norma:cc:2697, norma:cc:2935, norma:cc:2943, pronuncia:Corte costituzionale|78/2012, pronuncia:Corte di Cassazione — civile|27991/2026
 - r5 · 24/11/2026 04:05 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27991/2026
 - r6 · 24/11/2026 04:13 · fonti cambiate: pronuncia:Corte costituzionale|78/2012
 - r7 · 24/11/2026 04:14 · fonti cambiate: pronuncia:Corte costituzionale|78/2012
@@ -149,3 +148,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r21 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|73/2024, pronuncia:Corte costituzionale|190/2023, pronuncia:Corte di Cassazione — civile|29147/2026
 - r22 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r23 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r24 · 26/11/2026 10:37 · contenuto delle regole cambiato con le stesse fonti

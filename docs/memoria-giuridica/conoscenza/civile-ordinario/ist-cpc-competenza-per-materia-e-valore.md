@@ -1,6 +1,6 @@
 # Competenza per materia e valore
 
-- ID: `ist-cpc-competenza-per-materia-e-valore` · materia: civile ordinario · revisione 6 · ultimo controllo 26/11/2026 10:35
+- ID: `ist-cpc-competenza-per-materia-e-valore` · materia: civile ordinario · revisione 6 · ultimo controllo 26/11/2026 10:38
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 7 c.p.c., art. 9 c.p.c., art. 10 c.p.c., art. 11 c.p.c..

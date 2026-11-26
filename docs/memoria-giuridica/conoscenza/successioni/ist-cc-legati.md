@@ -1,6 +1,6 @@
 # Legati (c.c., artt. 649-673)
 
-- ID: `ist-cc-legati` · materia: successioni · revisione 8 · ultimo controllo 26/11/2026 10:35
+- ID: `ist-cc-legati` · materia: successioni · revisione 8 · ultimo controllo 26/11/2026 10:38
 - Stato: verificata · fonti dirette: 27 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 649 c.c., art. 650 c.c., art. 651 c.c., art. 652 c.c..

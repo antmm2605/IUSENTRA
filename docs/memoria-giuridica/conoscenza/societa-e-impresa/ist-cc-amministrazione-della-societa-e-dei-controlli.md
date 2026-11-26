@@ -1,6 +1,6 @@
 # Amministrazione della società e controlli
 
-- ID: `ist-cc-amministrazione-della-societa-e-dei-controlli` · materia: società e impresa · revisione 8 · ultimo controllo 26/11/2026 10:35
+- ID: `ist-cc-amministrazione-della-societa-e-dei-controlli` · materia: società e impresa · revisione 8 · ultimo controllo 26/11/2026 10:38
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2475 c.c., art. 2475-bis c.c., art. 2475-ter c.c., art. 2476 c.c..

@@ -1,6 +1,6 @@
 # Prescrizioni brevi
 
-- ID: `ist-cc-prescrizioni-brevi` · materia: prescrizione e decadenza · revisione 9 · ultimo controllo 26/11/2026 10:35
+- ID: `ist-cc-prescrizioni-brevi` · materia: prescrizione e decadenza · revisione 10 · ultimo controllo 26/11/2026 10:38
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2947 c.c., art. 2948 c.c., art. 2949 c.c., art. 2950 c.c..
@@ -15,7 +15,6 @@
 - Si prescrivono in cinque anni i diritti che derivano dai rapporti sociali, se la società è iscritta nel registro delle imprese. — _art. 2949 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- art. 2948 c.c., n. 4: Corte cost. n. 63/1966 ha dichiarato «l'illegittimità "costituzionale degli artt. 2948 n. 4, 2955, n. 2, e 2956, n. 1, del Codice civile limitatamente alla parte in cui consentono che la prescrizione del diritto alla retribuzione decorra durante il rapporto di lavoro». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2948 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 2952 c.c., secondo comma: Corte cost. n. 32/2024 ha dichiarato «l'illegittimità costituzionale dell'art. 2952, secondo comma, del codice civile, nel testo introdotto dall'art. 3, comma 2-ter, del decreto-legge 28 agosto 2008, n. 134 (Disposizioni urgenti in materia di ristrutturazione di grandi imprese in crisi), convertito, con modificazioni, nella legge 27 ottobre 2008, n. 166, e antecedente a quello sostituito con l'art. 22, comma 14, del decreto-legge 18 ottobre 2012, n. 179 (Ulteriori misure urgenti per la crescita del Paese), convertito, con modificazioni, nella legge 17 dicembre 2012, n. 221, nella parte in cui non prevede l'esclusione, dal termine di prescrizione biennale, dei diritti che derivano dai contratti di assicurazione sulla vita, per i quali opera la prescrizione decennale». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2952 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
@@ -27,6 +26,7 @@
 - Si prescrive in un anno il diritto del mediatore al pagamento della provvigione. — _art. 2950 c.c._ (ancora letterale trovata nel testo vigente)
 - Si prescrivono in un anno i diritti derivanti dai contratti di spedizione e di trasporto (diciotto mesi se il trasporto ha inizio o termine fuori d'Europa). — _art. 2951 c.c._ (ancora letterale trovata nel testo vigente)
 - Gli altri diritti derivanti dal contratto di assicurazione si prescrivono in due anni dal fatto su cui il diritto si fonda (dieci anni per l'assicurazione sulla vita); le rate di premio in un anno. — _art. 2952 c.c._ (ancora letterale trovata nel testo vigente)
+- Retribuzioni: nel lavoro privato la prescrizione non decorre durante il rapporto di lavoro; i cinque anni decorrono dalla cessazione del rapporto (Corte cost. n. 63/1966, che ha dichiarato illegittimi gli artt. 2948 n. 4, 2955 n. 2 e 2956 n. 1 c.c. nella parte in cui consentono che la prescrizione del diritto alla retribuzione decorra durante il rapporto). Nel pubblico impiego contrattualizzato la prescrizione decorre invece in costanza di rapporto, da quando ciascun credito sorge (Cass. S.U. n. 36197/2023). — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - La disposizione del comma precedente si applica all'azione del riassicurato verso il riassicuratore per il pagamento dell'indennità. — _art. 2952 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -82,3 +82,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|143/2023, pronuncia:Corte costituzionale|324/2008, pronuncia:Corte costituzionale|57/2015, pronuncia:Corte di Cassazione — civile|28834/2026, pronuncia:Corte di Cassazione — civile|29573/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|115/2024, pronuncia:Corte costituzionale|365/1995, pronuncia:Corte costituzionale|190/2023
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:37 · contenuto delle regole cambiato con le stesse fonti

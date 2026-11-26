@@ -190,6 +190,10 @@ CORREZIONI: dict[str, Correzione] = {
            ("l431:2", "durata non inferiore a quattro anni"))),),
         togli_sinonimi=("rinnovazione tacita", "equo canone"),
         togli_situazioni=(r"rinnov|equo canone|disdetta",), motivo="revisione n. 68"),
+    # Seconda revisione, punto 2: nei crediti di lavoro privato la decorrenza ordinaria dell'art. 2935 c.c. non vale per
+    # le retribuzioni (vale la regola di Corte cost. n. 63/1966, scritta fra i termini).
+    **{k: Correzione(togli=(("*", r"^La prescrizione decorre dal giorno in cui il diritto può essere fatto valere"),),
+                     motivo="seconda revisione, punto 2") for k in ("ricorso_414", "differenze_retributive")},
     "cc_dichiarazione_giudiziale_della_paternita_e_della_maternita": Correzione(aggiungi=(
         A("giudice_rito", "L'azione si propone direttamente, senza giudizio di ammissibilità (l'art. 274 c.c. è stato "
                           "dichiarato illegittimo per intero), con il rito per le persone, i minorenni e le famiglie.",
@@ -293,6 +297,14 @@ def voce_costituzionale(chiave: str, x: dict, fonte: dict) -> dict:
 
 
 # Regole scritte da avvocato che sostituiscono la voce letterale: (norma, estremi della sentenza) → voci.
+_RETRIBUZIONI_63 = (
+    A("termini", "Retribuzioni: nel lavoro privato la prescrizione non decorre durante il rapporto di lavoro; i cinque anni "
+                 "decorrono dalla cessazione del rapporto (Corte cost. n. 63/1966, che ha dichiarato illegittimi gli artt. "
+                 "2948 n. 4, 2955 n. 2 e 2956 n. 1 c.c. nella parte in cui consentono che la prescrizione del diritto alla "
+                 "retribuzione decorra durante il rapporto). Nel pubblico impiego contrattualizzato la prescrizione decorre "
+                 "invece in costanza di rapporto, da quando ciascun credito sorge (Cass. S.U. n. 36197/2023).",
+      (("cc:2948", "consentono che la prescrizione del diritto alla retribuzione decorra durante il rapporto di lavoro"),)),
+)
 _ART6_180 = ("l604:6", "entro il successivo termine di centottanta giorni")
 REGOLE_COSTITUZIONALI: dict[tuple[str, str], tuple[Aggiunta, ...]] = {
     # Art. 6 l. 604/1966 (termini dell'impugnazione del licenziamento), dispositivi letti nelle note di Normattiva.
@@ -305,6 +317,8 @@ REGOLE_COSTITUZIONALI: dict[tuple[str, str], tuple[Aggiunta, ...]] = {
                      "espletarli, il ricorso al giudice va depositato a pena di decadenza entro sessanta giorni dal rifiuto o "
                      "dal mancato accordo.", (("l604:6", "entro sessanta giorni dal rifiuto o dal mancato accordo"),)),
     ),
+    # Prescrizione delle retribuzioni: Corte cost. n. 63/1966 sugli artt. 2948 n. 4, 2955 n. 2 e 2956 n. 1 c.c.
+    **{(k, "Corte cost. n. 63/1966"): _RETRIBUZIONI_63 for k in ("cc:2948", "cc:2955", "cc:2956")},
     ("l604:6", "Corte cost. n. 111/2025"): (
         A("termini", "Se quando riceve la comunicazione del licenziamento, o durante i sessanta giorni per impugnarlo, il "
                      "lavoratore è incapace di intendere o di volere, la previa impugnazione stragiudiziale non è richiesta: il "
@@ -314,6 +328,18 @@ REGOLE_COSTITUZIONALI: dict[tuple[str, str], tuple[Aggiunta, ...]] = {
           (("l604:6", "entro sessanta giorni dalla ricezione della sua comunicazione in forma scritta"), _ART6_180)),
     ),
 }
+
+
+# Pronunce che toccano una sola materia: fuori da quelle materie la scheda usa l'articolo per altro (l'art. 2948 n. 4
+# c.c. vale anche per canoni e interessi) e la regola sulle retribuzioni non la riguarda.
+SOLO_MATERIE: dict[tuple[str, str], frozenset[str]] = {
+    (k, "Corte cost. n. 63/1966"): frozenset({"lavoro", "pubblico impiego", "previdenza", "prescrizione e decadenza"})
+    for k in ("cc:2948", "cc:2955", "cc:2956")}
+
+
+def pertinente_alla_materia(chiave: str, estremi: str, materia: str) -> bool:
+    materie = SOLO_MATERIE.get((chiave, estremi))
+    return materie is None or materia in materie
 
 
 def regola_scritta(chiave: str, estremi: str) -> tuple[Aggiunta, ...]:

@@ -1,6 +1,6 @@
 # Oltraggio a pubblico ufficiale
 
-- ID: `ist-cp-oltraggio-a-pubblico-ufficiale` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 10:35
+- ID: `ist-cp-oltraggio-a-pubblico-ufficiale` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 10:38
 - Stato: verificata · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 341-bis c.p..

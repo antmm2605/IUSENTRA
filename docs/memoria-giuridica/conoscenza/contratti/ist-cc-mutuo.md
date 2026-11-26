@@ -1,6 +1,6 @@
 # Mutuo (c.c., artt. 1813-1822)
 
-- ID: `ist-cc-mutuo` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 10:35
+- ID: `ist-cc-mutuo` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 10:38
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1813 c.c., art. 1814 c.c., art. 1815 c.c., art. 1816 c.c..

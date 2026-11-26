@@ -51118,3 +51118,154 @@ rinominate: 0
 invariate: 779
 ritirate: 0
 schede: 781
+
+## [2026-11-26T10:37:17+01:00] aggiornamento | Differenze retributive e crediti di lavoro
+event_id: f269b40735a0eea99067
+scheda: ist-differenze-retributive
+status: completato
+revision: 16 -> 17
+motivo: fonti cambiate: norma:cc:2935
+fonti_tolte: norma:cc:2935
+
+## [2026-11-26T10:37:17+01:00] aggiornamento | TFR (trattamento di fine rapporto)
+event_id: d1700ab6bd4bb4650c22
+scheda: ist-tfr
+status: completato
+revision: 23 -> 24
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:37:17+01:00] aggiornamento | Ricorso nel rito del lavoro (art. 414)
+event_id: e44d6fe646590a892034
+scheda: ist-ricorso-414
+status: completato
+revision: 20 -> 21
+motivo: fonti cambiate: norma:cc:2935
+fonti_tolte: norma:cc:2935
+
+## [2026-11-26T10:37:17+01:00] aggiornamento | Decreto ingiuntivo per retribuzioni
+event_id: baa4751a4854847cedef
+scheda: ist-di-retribuzioni
+status: completato
+revision: 21 -> 22
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:37:17+01:00] aggiornamento | Ricorso del dipendente pubblico al giudice del lavoro (art. 63 d.lgs. 165/2001)
+event_id: 588caaa795623efa3066
+scheda: ist-ricorso-dipendente-pubblico
+status: completato
+revision: 22 -> 23
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:37:17+01:00] aggiornamento | Carta del docente per i supplenti
+event_id: 0b4aad920958fd253dd4
+scheda: ist-carta-docente
+status: completato
+revision: 21 -> 22
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:37:17+01:00] aggiornamento | Intimazione di sfratto per morosità e citazione per la convalida
+event_id: cdc7aede4b48c44ceda4
+scheda: ist-sfratto-morosita
+status: completato
+revision: 21 -> 22
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:37:17+01:00] aggiornamento | Opposizione alla convalida di sfratto e termine di grazia
+event_id: 29d9fdcb2d8a8dccb3c3
+scheda: ist-opposizione-convalida
+status: completato
+revision: 16 -> 17
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:37:17+01:00] aggiornamento | Aggiornamento ISTAT del canone
+event_id: b31cfa3289326af68075
+scheda: ist-aggiornamento-canone
+status: completato
+revision: 14 -> 15
+motivo: fonti cambiate: norma:ccii:272
+fonti_tolte: norma:ccii:272
+
+## [2026-11-26T10:37:17+01:00] aggiornamento | Restituzione del deposito cauzionale e cause di locazione
+event_id: 38f277f8eac91ed7dc60
+scheda: ist-deposito-cauzionale
+status: completato
+revision: 16 -> 17
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:37:17+01:00] aggiornamento | Restituzione del canone non registrato o in nero
+event_id: 14b90ecc91e7c89666be
+scheda: ist-canone-nero
+status: completato
+revision: 17 -> 18
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:37:17+01:00] aggiornamento | Prescrizioni brevi
+event_id: 5a575960c61f00ee0d48
+scheda: ist-cc-prescrizioni-brevi
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:37:17+01:00] aggiornamento | Prescrizioni presuntive
+event_id: 23d9814b715f48e7fc62
+scheda: ist-cc-prescrizioni-presuntive
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:cc:2948
+fonti_aggiunte: norma:cc:2948
+
+## [2026-11-26T10:37:17+01:00] controllo | passaggio di controllo
+event_id: 186de78347837b1f6504
+status: completato
+generate: 0
+aggiornate: 13
+rinominate: 0
+invariate: 768
+ritirate: 0
+schede: 781
+
+## [2026-11-26T10:38:46+01:00] aggiornamento | Intimazione di sfratto per morosità e citazione per la convalida
+event_id: 7d98202097cd681f4de4
+scheda: ist-sfratto-morosita
+status: completato
+revision: 22 -> 23
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:38:46+01:00] aggiornamento | Opposizione alla convalida di sfratto e termine di grazia
+event_id: 3dedb76c52877cc74336
+scheda: ist-opposizione-convalida
+status: completato
+revision: 17 -> 18
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:38:46+01:00] aggiornamento | Aggiornamento ISTAT del canone
+event_id: 01f52bf345b4d4c5bf66
+scheda: ist-aggiornamento-canone
+status: completato
+revision: 15 -> 16
+motivo: fonti cambiate: norma:ccii:272
+fonti_aggiunte: norma:ccii:272
+
+## [2026-11-26T10:38:46+01:00] aggiornamento | Restituzione del deposito cauzionale e cause di locazione
+event_id: 0fb97fb527afcb6c28cc
+scheda: ist-deposito-cauzionale
+status: completato
+revision: 17 -> 18
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:38:46+01:00] aggiornamento | Restituzione del canone non registrato o in nero
+event_id: 12fb95fc2c4fa4a34473
+scheda: ist-canone-nero
+status: completato
+revision: 18 -> 19
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:38:46+01:00] controllo | passaggio di controllo
+event_id: fb9993cd2acbe60ed530
+status: completato
+generate: 0
+aggiornate: 5
+rinominate: 0
+invariate: 776
+ritirate: 0
+schede: 781

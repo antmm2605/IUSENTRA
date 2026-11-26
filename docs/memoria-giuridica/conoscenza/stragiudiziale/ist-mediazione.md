@@ -1,6 +1,6 @@
 # Mediazione civile e commerciale (d.lgs. 28/2010)
 
-- ID: `ist-mediazione` · materia: stragiudiziale · revisione 17 · ultimo controllo 26/11/2026 10:35
+- ID: `ist-mediazione` · materia: stragiudiziale · revisione 17 · ultimo controllo 26/11/2026 10:38
 - Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di mediazione all'organismo competente.

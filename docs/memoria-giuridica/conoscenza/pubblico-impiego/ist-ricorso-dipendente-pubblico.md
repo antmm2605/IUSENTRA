@@ -1,6 +1,6 @@
 # Ricorso del dipendente pubblico al giudice del lavoro (art. 63 d.lgs. 165/2001)
 
-- ID: `ist-ricorso-dipendente-pubblico` · materia: pubblico impiego · revisione 22 · ultimo controllo 26/11/2026 10:35
+- ID: `ist-ricorso-dipendente-pubblico` · materia: pubblico impiego · revisione 23 · ultimo controllo 26/11/2026 10:38
 - Stato: verificata · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 414 c.p.c. al giudice del lavoro per la condanna dell'amministrazione al pagamento delle differenze; Tribunale in funzione di giudice del lavoro del luogo dell'ufficio al quale il dipendente è addetto.
@@ -26,12 +26,12 @@
 - La prescrizione decorre dal giorno in cui il diritto può essere fatto valere. — _art. 2935 c.c._ (ancora letterale trovata nel testo vigente)
 - La prescrizione è interrotta dalla notificazione dell'atto che inizia il giudizio e da ogni atto che valga a costituire in mora il debitore. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
 - art. 22 l. 724/1994, comma 36: Corte cost. n. 459/2000 ha dichiarato «l'illegittimita' costituzionale dell' art. 22, comma 36, della legge 23 dicembre 1994, n. 724 (Misure di razionalizzazione della finanza pubblica), limitatamente alle parole "e privati». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 22 l. 724/1994_ (dispositivo letto nelle note di aggiornamento di Normattiva (registro delle norme di Lex))
-- art. 2948 c.c., n. 4: Corte cost. n. 63/1966 ha dichiarato «l'illegittimità "costituzionale degli artt. 2948 n. 4, 2955, n. 2, e 2956, n. 1, del Codice civile limitatamente alla parte in cui consentono che la prescrizione del diritto alla retribuzione decorra durante il rapporto di lavoro». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2948 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 11 r.d. 1611/1933, terzo comma: Corte cost. n. 97/1967 ha dichiarato «l'illegittimità costituzionale del terzo comma dell'art. 11 del R.D. 30 ottobre 1933, n. 1611 , sulla rappresentanza e difesa in giudizio dello Stato, nei limiti in cui esclude la sanatoria della nullità di notificazione». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 11 r.d. 1611/1933_ (dispositivo letto nelle note di aggiornamento di Normattiva (registro delle norme di Lex))
 
 ## Termini
 - Prescrizione: i crediti retributivi, come tutto ciò che si paga periodicamente ad anno o in termini più brevi, si prescrivono in cinque anni da ciascuna scadenza; nessuna decadenza per il ricorso. — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
 - La sospensione feriale non si applica alle controversie di lavoro. — _art. 3 l. 742/1969_ (ancora letterale trovata nel testo vigente)
+- Retribuzioni: nel lavoro privato la prescrizione non decorre durante il rapporto di lavoro; i cinque anni decorrono dalla cessazione del rapporto (Corte cost. n. 63/1966, che ha dichiarato illegittimi gli artt. 2948 n. 4, 2955 n. 2 e 2956 n. 1 c.c. nella parte in cui consentono che la prescrizione del diritto alla retribuzione decorra durante il rapporto). Nel pubblico impiego contrattualizzato la prescrizione decorre invece in costanza di rapporto, da quando ciascun credito sorge (Cass. S.U. n. 36197/2023). — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Il trattamento economico fondamentale e accessorio è definito dai contratti collettivi e le amministrazioni devono garantire parità di trattamento contrattuale e trattamenti non inferiori a quelli dei contratti collettivi: le differenze non pagate si chiedono con ricorso al giudice del lavoro. — _art. 45 d.lgs. 165/2001; art. 63 d.lgs. 165/2001_ (ancora letterale trovata nel testo vigente)
@@ -132,7 +132,6 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - Corte di Cassazione — civile, sez. L, n. 28745/2026 (testo integrale) — versione `9060d3cb4b531dc7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28745O&rows=1&wt=json
 
 ## Cronologia delle revisioni
-- r3 · 24/11/2026 01:20 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 24/11/2026 04:04 · fonti cambiate: norma:cc:1218, norma:cc:2697, norma:cc:2935, norma:cc:2943
 - r5 · 24/11/2026 04:05 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cc:2934, norma:cc:2938, norma:cpc:112, norma:cpc:115, norma:cpc:116, norma:cpc:37, norma:cpc:416, norma:cpc:420, norma:cpc:421
@@ -152,3 +151,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r20 · 26/11/2026 05:55 · fonti cambiate: pronuncia:Corte costituzionale|81/2010
 - r21 · 26/11/2026 05:59 · fonti cambiate: pronuncia:Corte di Cassazione — civile|13227/2026
 - r22 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r23 · 26/11/2026 10:37 · contenuto delle regole cambiato con le stesse fonti

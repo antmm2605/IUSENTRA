@@ -1,6 +1,6 @@
 # Finalità e contenuti del concordato preventivo
 
-- ID: `ist-ccii-finalita-e-contenuti-del-concordato-preventivo` · materia: crisi d'impresa e sovraindebitamento · revisione 7 · ultimo controllo 26/11/2026 10:35
+- ID: `ist-ccii-finalita-e-contenuti-del-concordato-preventivo` · materia: crisi d'impresa e sovraindebitamento · revisione 7 · ultimo controllo 26/11/2026 10:38
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 84 d.lgs. 14/2019 (CCII), art. 85 d.lgs. 14/2019 (CCII), art. 86 d.lgs. 14/2019 (CCII), art. 87 d.lgs. 14/2019 (CCII).

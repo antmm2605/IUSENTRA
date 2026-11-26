@@ -1,6 +1,6 @@
 # Conferimenti e quote
 
-- ID: `ist-cc-conferimenti-e-delle-quote` · materia: società e impresa · revisione 8 · ultimo controllo 26/11/2026 10:35
+- ID: `ist-cc-conferimenti-e-delle-quote` · materia: società e impresa · revisione 8 · ultimo controllo 26/11/2026 10:38
 - Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2464 c.c., art. 2465 c.c., art. 2466 c.c., art. 2467 c.c..

@@ -1,6 +1,6 @@
 # Scissione delle società
 
-- ID: `ist-cc-scissione-delle-societa` · materia: società e impresa · revisione 7 · ultimo controllo 26/11/2026 10:35
+- ID: `ist-cc-scissione-delle-societa` · materia: società e impresa · revisione 7 · ultimo controllo 26/11/2026 10:38
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2506 c.c., art. 2506.1 c.c., art. 2506-bis c.c., art. 2506-ter c.c..

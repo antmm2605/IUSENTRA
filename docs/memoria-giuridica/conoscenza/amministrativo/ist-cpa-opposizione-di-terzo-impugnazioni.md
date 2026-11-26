@@ -1,6 +1,6 @@
 # Opposizione di terzo (impugnazioni)
 
-- ID: `ist-cpa-opposizione-di-terzo-impugnazioni` · materia: amministrativo · revisione 6 · ultimo controllo 26/11/2026 10:48
+- ID: `ist-cpa-opposizione-di-terzo-impugnazioni` · materia: amministrativo · revisione 6 · ultimo controllo 26/11/2026 10:50
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 108 c.p.a., art. 109 c.p.a..

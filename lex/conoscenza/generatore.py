@@ -96,6 +96,9 @@ def fonte_norma(chiave: str, *, comma: str = "", ancora: str = "") -> dict[str, 
     if n is None or t is None:
         return None
     abrogazione = _ABROGATO.search(t.testo[:400])
+    from .testo_norme import abrogazione_nelle_note
+
+    nota_abrogazione = abrogazione_nelle_note(chiave) if not abrogazione else ""
     anteriore = _anteriori().get(chiave)
     extra = {}
     if anteriore:
@@ -106,8 +109,12 @@ def fonte_norma(chiave: str, *, comma: str = "", ancora: str = "") -> dict[str, 
         extra["applicabile_dal"] = "01/01/2027"
     return {**extra, "tipo": "norma", "chiave": chiave, "citazione": n.citazione, "rubrica": n.rubrica, "comma": comma,
             "ancora": ancora, "url": t.url, "aggiornamento": t.aggiornamento, "origine": t.origine,
-            "vigente": t.vigente and not abrogazione, "stato": "abrogata" if abrogazione else "vigente",
-            "nota_abrogazione": " ".join(abrogazione.group(0).strip("() ").split()).capitalize() if abrogazione else "",
+            "vigente": t.vigente and not abrogazione and not nota_abrogazione,
+            "stato": "abrogata" if abrogazione or nota_abrogazione else "vigente",
+            # Abrogazione riportata solo nelle note di Normattiva (artt. 1, 3, 12-26 l. 392/1978 per le locazioni abitative).
+            "nota_abrogazione": (" ".join(abrogazione.group(0).strip("() ").split()).capitalize() if abrogazione
+                                 else "abrogazione riportata nelle note di Normattiva: " + nota_abrogazione
+                                 if nota_abrogazione else ""),
             "versione": hashlib.sha256(t.testo.encode()).hexdigest()[:16]}
 
 
@@ -472,6 +479,7 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
 
     # Norme di riferimento del catalogo dell'istituto: fonti dirette anche senza regola.
     riferimento = []
+    abrogate_note: list[dict[str, str]] = []
     for n in ist.norme:
         f = fonte_norma(n.chiave)
         if f is None:
@@ -483,6 +491,8 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
             # Una norma abrogata non è mai una norma di riferimento: si dichiara come storico.
             lacune.append(f"{f['citazione']} è abrogato ({f['nota_abrogazione'] or 'biblioteca: abrogato'}): non è usato come "
                           f"norma di riferimento; va tolto dal catalogo dell'istituto.")
+            abrogate_note.append({"citazione": f["citazione"], "abrogata_da": f["nota_abrogazione"] or "biblioteca: abrogato",
+                                  "decorrenza": "", "sede_vigente": ""})
             continue
         if n.nota_commi:
             f["comma_pertinente"], f["nota_commi"] = n.comma, n.nota_commi
@@ -499,7 +509,8 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
                           f"d.lgs. 175/2024): fino ad allora vale la norma corrispondente del d.lgs. 546/1992.")
         if n.stato_biblioteca and n.stato_biblioteca != "vigente" and not n.nota_commi:
             lacune.append(f"{f['citazione']}: in biblioteca «{n.stato_biblioteca}»; verificare il comma applicabile.")
-    abrogate = [dict(a) for a in ist.norme_abrogate]
+    abrogate = [dict(a) for a in ist.norme_abrogate] + [a for a in abrogate_note if all(
+        a["citazione"] != b.get("citazione") for b in ist.norme_abrogate)]
 
     # Termini dell'istituto: il nome e il significato delle sole regole proprie (una regola condivisa con altri istituti,
     # come il decreto ingiuntivo nella scheda del TFR, non rende pertinente un passaggio sul suo tema).

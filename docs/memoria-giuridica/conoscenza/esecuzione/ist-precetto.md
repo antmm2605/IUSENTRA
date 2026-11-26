@@ -1,6 +1,6 @@
 # Atto di precetto
 
-- ID: `ist-precetto` · materia: esecuzione · revisione 13 · ultimo controllo 26/11/2026 10:48
+- ID: `ist-precetto` · materia: esecuzione · revisione 13 · ultimo controllo 26/11/2026 10:50
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 480 c.p.c., art. 481 c.p.c., art. 479 c.p.c., art. 474 c.p.c..

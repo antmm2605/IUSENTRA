@@ -1,9 +1,9 @@
 # Negoziazione assistita per sinistri stradali
 
-- ID: `ist-negoziazione-sinistri` · materia: responsabilità civile · revisione 17 · ultimo controllo 26/11/2026 10:48
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-negoziazione-sinistri` · materia: responsabilità civile · revisione 18 · ultimo controllo 26/11/2026 10:50
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
-**Sintesi.** richiesta di risarcimento all'assicurazione, attesa dei termini, poi invito alla negoziazione assistita tramite avvocato; giudice di pace competente per territorio (luogo del sinistro o residenza del convenuto).
+**Sintesi.** Richiesta di risarcimento all'assicurazione, attesa dei termini, poi invito alla negoziazione assistita tramite avvocato; per la causa: giudice di pace fino a venticinquemila euro, tribunale oltre.
 
 ## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
 - Si dice anche: negoziazione assistita · negoziazione assistita obbligatoria · invito alla negoziazione · condizione di procedibilità
@@ -38,7 +38,7 @@
 - La mancata risposta all'invito entro trenta giorni o il rifiuto possono essere valutati dal giudice sulle spese. — _art. 4 d.l. 132/2014_ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Nei procedimenti relativi a controversie derivanti dall'applicazione delle norme riguardanti le assicurazioni sociali, gli infortuni sul lavoro, le malattie professionali, gli assegni familiari nonché ogni altra forma di previdenza e di assistenza obbligatorie, si osservano le disposizioni di cui al capo primo di questo titolo. — _art. 442 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Risarcimento del danno da circolazione di veicoli e natanti: è competente il giudice di pace se il valore della controversia non supera venticinquemila euro; oltre, il tribunale. — _art. 7 c.p.c.; art. 9 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 - Il conducente risarcisce il danno se non prova di aver fatto tutto il possibile per evitarlo; nello scontro fra veicoli si presume, fino a prova contraria, il concorso uguale dei conducenti. — _art. 2054 c.c._ (ancora letterale trovata nel testo vigente)
@@ -84,7 +84,9 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 2935 c.c. (Decorrenza della prescrizione) — testo vigente, aggiornamento archivio 29/04/2026, versione `2f938970c298cd9b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2935
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
 - art. 2054 c.c. (Circolazione di veicoli) — testo vigente, aggiornamento archivio n.d., versione `9bdfb41e3dc9636f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2054
-- art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
+- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
+- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
+- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -104,3 +106,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r15 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|111/2012, pronuncia:Corte costituzionale|162/2016, pronuncia:Corte di Cassazione — civile|2345/2026, pronuncia:Corte di Cassazione — civile|29113/2025, pronuncia:Corte di Cassazione — penale|25009/2026
 - r16 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24358/2026, pronuncia:Corte di Cassazione — civile|32152/2024
 - r17 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r18 · 26/11/2026 10:50 · fonti cambiate: norma:cpc:7, norma:cpc:9, norma:cpc:442

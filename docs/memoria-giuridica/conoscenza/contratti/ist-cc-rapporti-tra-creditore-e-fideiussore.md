@@ -1,6 +1,6 @@
 # Rapporti tra creditore e fideiussore
 
-- ID: `ist-cc-rapporti-tra-creditore-e-fideiussore` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 10:48
+- ID: `ist-cc-rapporti-tra-creditore-e-fideiussore` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 10:50
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1944 c.c., art. 1945 c.c., art. 1946 c.c., art. 1947 c.c..

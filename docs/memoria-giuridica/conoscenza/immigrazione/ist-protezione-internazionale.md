@@ -1,6 +1,6 @@
 # Ricorso contro il diniego di protezione internazionale
 
-- ID: `ist-protezione-internazionale` · materia: immigrazione · revisione 12 · ultimo controllo 26/11/2026 10:48
+- ID: `ist-protezione-internazionale` · materia: immigrazione · revisione 12 · ultimo controllo 26/11/2026 10:50
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso alla sezione specializzata immigrazione del tribunale ordinario.

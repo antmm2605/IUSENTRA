@@ -1,6 +1,6 @@
 # Impugnazione della delibera condominiale (art. 1137)
 
-- ID: `ist-delibera-condominio` · materia: diritti reali e condominio · revisione 15 · ultimo controllo 26/11/2026 10:48
+- ID: `ist-delibera-condominio` · materia: diritti reali e condominio · revisione 15 · ultimo controllo 26/11/2026 10:50
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1137 c.c., art. 71-quater disp. att. c.c., art. 5 d.lgs. 28/2010.

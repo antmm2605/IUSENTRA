@@ -1,6 +1,6 @@
 # Scioglimento del rapporto sociale limitatamente a un socio
 
-- ID: `ist-cc-scioglimento-del-rapporto-sociale-limitatamente-a-un-socio` · materia: società e impresa · revisione 7 · ultimo controllo 26/11/2026 10:48
+- ID: `ist-cc-scioglimento-del-rapporto-sociale-limitatamente-a-un-socio` · materia: società e impresa · revisione 7 · ultimo controllo 26/11/2026 10:50
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2284 c.c., art. 2285 c.c., art. 2286 c.c., art. 2287 c.c..

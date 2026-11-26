@@ -1,6 +1,6 @@
 # Sequestro conservativo e giudiziario
 
-- ID: `ist-sequestro` · materia: cautelare e urgenza · revisione 14 · ultimo controllo 26/11/2026 10:48
+- ID: `ist-sequestro` · materia: cautelare e urgenza · revisione 14 · ultimo controllo 26/11/2026 10:50
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per sequestro al giudice competente per il merito.

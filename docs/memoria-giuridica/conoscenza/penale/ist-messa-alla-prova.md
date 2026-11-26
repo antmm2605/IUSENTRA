@@ -1,6 +1,6 @@
 # Sospensione del procedimento con messa alla prova
 
-- ID: `ist-messa-alla-prova` · materia: penale · revisione 11 · ultimo controllo 26/11/2026 10:48
+- ID: `ist-messa-alla-prova` · materia: penale · revisione 11 · ultimo controllo 26/11/2026 10:50
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di sospensione con messa alla prova e programma predisposto con l'UEPE.

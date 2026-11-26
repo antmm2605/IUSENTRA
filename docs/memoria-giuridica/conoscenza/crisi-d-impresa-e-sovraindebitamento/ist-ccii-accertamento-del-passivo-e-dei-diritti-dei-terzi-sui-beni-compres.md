@@ -1,6 +1,6 @@
 # Accertamento del passivo e diritti dei terzi sui beni compresi nella liquidazione giudiziale
 
-- ID: `ist-ccii-accertamento-del-passivo-e-dei-diritti-dei-terzi-sui-beni-compres` · materia: crisi d'impresa e sovraindebitamento · revisione 7 · ultimo controllo 26/11/2026 10:48
+- ID: `ist-ccii-accertamento-del-passivo-e-dei-diritti-dei-terzi-sui-beni-compres` · materia: crisi d'impresa e sovraindebitamento · revisione 7 · ultimo controllo 26/11/2026 10:50
 - Stato: verificata · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 200 d.lgs. 14/2019 (CCII), art. 201 d.lgs. 14/2019 (CCII), art. 202 d.lgs. 14/2019 (CCII), art. 203 d.lgs. 14/2019 (CCII).

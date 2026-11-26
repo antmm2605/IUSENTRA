@@ -1,6 +1,6 @@
 # Definizioni agevolate (rottamazione)
 
-- ID: `ist-definizioni-agevolate` · materia: tributario · revisione 11 · ultimo controllo 26/11/2026 10:48
+- ID: `ist-definizioni-agevolate` · materia: tributario · revisione 11 · ultimo controllo 26/11/2026 10:50
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di adesione all'agente della riscossione e pagamento in unica soluzione o a rate.

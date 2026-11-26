@@ -1,6 +1,6 @@
 # Procedimento cautelare
 
-- ID: `ist-cpa-procedimento-cautelare` · materia: amministrativo · revisione 8 · ultimo controllo 26/11/2026 10:48
+- ID: `ist-cpa-procedimento-cautelare` · materia: amministrativo · revisione 8 · ultimo controllo 26/11/2026 10:50
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 55 c.p.a., art. 56 c.p.a., art. 57 c.p.a., art. 58 c.p.a..

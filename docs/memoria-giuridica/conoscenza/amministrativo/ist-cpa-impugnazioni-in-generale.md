@@ -1,6 +1,6 @@
 # Impugnazioni in generale
 
-- ID: `ist-cpa-impugnazioni-in-generale` · materia: amministrativo · revisione 7 · ultimo controllo 26/11/2026 10:48
+- ID: `ist-cpa-impugnazioni-in-generale` · materia: amministrativo · revisione 7 · ultimo controllo 26/11/2026 10:50
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 91 c.p.a., art. 92 c.p.a., art. 93 c.p.a., art. 94 c.p.a..

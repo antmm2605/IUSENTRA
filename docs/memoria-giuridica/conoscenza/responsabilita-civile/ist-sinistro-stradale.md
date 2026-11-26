@@ -1,9 +1,9 @@
 # Sinistro stradale: richiesta di risarcimento (art. 148 cod. ass.)
 
-- ID: `ist-sinistro-stradale` · materia: responsabilità civile · revisione 18 · ultimo controllo 26/11/2026 10:48
-- Stato: lacune · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-sinistro-stradale` · materia: responsabilità civile · revisione 19 · ultimo controllo 26/11/2026 10:50
+- Stato: verificata · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
-**Sintesi.** richiesta di risarcimento all'assicurazione (diretto o del responsabile), poi negoziazione assistita e causa; giudice di pace competente per territorio (luogo del sinistro o residenza del convenuto).
+**Sintesi.** Richiesta di risarcimento all'assicurazione (propria, con il risarcimento diretto, o del responsabile), poi negoziazione assistita e causa: giudice di pace fino a venticinquemila euro, tribunale oltre.
 
 ## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
 - Si dice anche: sinistro stradale · incidente stradale · richiesta di risarcimento all'assicurazione · risarcimento diretto · responsabilità del conducente
@@ -43,7 +43,7 @@
 - Nell'assicurazione della responsabilità civile l'assicuratore deve tenere indenne l'assicurato di quanto deve pagare al terzo; se il danneggiato cita l'assicurato, questi può chiamare in causa l'assicuratore. — _art. 1917 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- Risarcimento del danno da circolazione di veicoli e natanti: è competente il giudice di pace se il valore della controversia non supera venticinquemila euro; oltre, il tribunale. — _art. 7 c.p.c.; art. 9 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -79,7 +79,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 31 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28997/2026, Corte di Cassazione — civile, sez. 3, n. 28555/2026, Corte di Cassazione — civile, sez. 3, n. 23543/2026, Corte costituzionale, n. 159/2022, Corte costituzionale, n. 23/2010, Corte di Cassazione — civile, sez. 3, n. 32152/2024.
 - art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 - Voci di «giudice_rito» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
@@ -106,6 +106,9 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
 - art. 1913 c.c. (Avviso all'assicuratore in caso di sinistro) — testo vigente, aggiornamento archivio 29/04/2026, versione `0f66a60b3cee0cb1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1913
 - art. 1917 c.c. (Assicurazione della responsabilità civile) — testo vigente, aggiornamento archivio 29/04/2026, versione `2b26a2ec2f45584e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1917
+- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
+- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
+- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
 - art. 2697 c.c. (Onere della prova) — testo vigente, aggiornamento archivio 29/04/2026, versione `96cac2d7c8ce98b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2697
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
@@ -130,3 +133,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r16 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|111/2012, pronuncia:Corte costituzionale|159/2022, pronuncia:Corte costituzionale|162/2016, pronuncia:Corte di Cassazione — civile|29113/2025, pronuncia:Corte di Cassazione — penale|25009/2026
 - r17 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|16602/2025, pronuncia:Corte di Cassazione — civile|24358/2026, pronuncia:Corte di Cassazione — civile|32152/2024
 - r18 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r19 · 26/11/2026 10:50 · fonti cambiate: norma:cpc:7, norma:cpc:9

@@ -1,9 +1,9 @@
 # Foro del consumatore e competenza
 
-- ID: `ist-foro-consumatore` · materia: consumatori · revisione 13 · ultimo controllo 26/11/2026 10:48
+- ID: `ist-foro-consumatore` · materia: consumatori · revisione 14 · ultimo controllo 26/11/2026 10:50
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
-**Sintesi.** eccezione di incompetenza per territorio se la causa è proposta fuori dal foro del consumatore; Giudice di pace.
+**Sintesi.** Il consumatore agisce o è convenuto davanti al giudice del luogo della sua residenza o del suo domicilio (foro inderogabile); il giudice è il giudice di pace o il tribunale secondo il valore e la materia. Se la causa è proposta altrove: eccezione di incompetenza per territorio.
 
 ## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
 - Si dice anche: foro del consumatore · competenza territoriale del consumatore · clausola sul foro · giudice competente
@@ -83,3 +83,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r11 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2957, norma:cpc:9, norma:dlgs206:134, norma:cc:2934, norma:cc:2946, norma:dpr115:13, norma:dpr115:30
 - r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|97/2019, pronuncia:Corte di Cassazione — civile|27040/2026, pronuncia:Corte di Cassazione — civile|27601/2026, pronuncia:Corte di Cassazione — civile|27718/2026
 - r13 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 26/11/2026 10:50 · contenuto delle regole cambiato con le stesse fonti

@@ -1,9 +1,9 @@
 # Ricorso nel rito del lavoro (art. 414)
 
-- ID: `ist-ricorso-414` · materia: lavoro · revisione 21 · ultimo controllo 26/11/2026 10:48
+- ID: `ist-ricorso-414` · materia: lavoro · revisione 22 · ultimo controllo 26/11/2026 10:50
 - Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
-**Sintesi.** impugnazione stragiudiziale scritta (se non già fatta) e ricorso ex art. 414 c.p.c. al tribunale in funzione di giudice del lavoro del luogo di lavoro; Tribunale in funzione di giudice del lavoro.
+**Sintesi.** Ricorso depositato nella cancelleria del tribunale in funzione di giudice del lavoro, per le controversie di lavoro subordinato privato; foro del luogo in cui è sorto il rapporto o si trova l'azienda o la dipendenza a cui il lavoratore è addetto.
 
 ## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
 - Si dice anche: ricorso al giudice del lavoro · rito del lavoro · causa di lavoro
@@ -29,6 +29,7 @@
 - Il licenziamento va impugnato, a pena di decadenza, entro sessanta giorni dalla ricezione della sua comunicazione in forma scritta, con qualsiasi atto scritto anche extragiudiziale; poi entro centottanta giorni va depositato il ricorso o chiesta la conciliazione o l'arbitrato. La regola vale per tutti i casi di invalidità del licenziamento. — _art. 6 l. 604/1966; art. 32 l. 183/2010_ (ancora letterale trovata nel testo vigente)
 - La sospensione feriale non si applica comunque alle controversie di lavoro: l'art. 3 l. 742/1969 esclude le cause dell'art. 92 dell'ordinamento giudiziario e le controversie di lavoro e di previdenza, richiamate con la numerazione del codice di rito anteriore alla l. 533/1973 (oggi artt. 409 ss. c.p.c.). — _art. 3 l. 742/1969_ (ancora letterale trovata nel testo vigente)
 - La sospensione feriale non si applica alle controversie di lavoro e di previdenza. — _art. 3 l. 742/1969_ (ancora letterale trovata nel testo vigente)
+- Il ricorso e il decreto che fissa l'udienza si notificano al convenuto, a cura dell'attore, entro dieci giorni dalla pronuncia del decreto; fra la notificazione e l'udienza di discussione devono passare almeno trenta giorni. — _art. 415 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Retribuzioni: nel lavoro privato la prescrizione non decorre durante il rapporto di lavoro; i cinque anni decorrono dalla cessazione del rapporto (Corte cost. n. 63/1966, che ha dichiarato illegittimi gli artt. 2948 n. 4, 2955 n. 2 e 2956 n. 1 c.c. nella parte in cui consentono che la prescrizione del diritto alla retribuzione decorra durante il rapporto). Nel pubblico impiego contrattualizzato la prescrizione decorre invece in costanza di rapporto, da quando ciascun credito sorge (Cass. S.U. n. 36197/2023). — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
 - L'impugnazione stragiudiziale del licenziamento resta efficace anche se, entro i centottanta giorni, il lavoratore deposita un ricorso cautelare anteriore alla causa (artt. 669-bis, 669-ter e 700 c.p.c.): vale come il deposito del ricorso di merito o la richiesta di conciliazione o arbitrato (Corte cost. n. 212/2020, sull'art. 6, secondo comma, l. 604/1966). — _art. 6 l. 604/1966_ (ancora letterale trovata nel testo vigente)
 - Se la conciliazione o l'arbitrato richiesti sono rifiutati, o non si raggiunge l'accordo necessario per espletarli, il ricorso al giudice va depositato a pena di decadenza entro sessanta giorni dal rifiuto o dal mancato accordo. — _art. 6 l. 604/1966_ (ancora letterale trovata nel testo vigente)
@@ -90,7 +91,7 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
 - 44 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 29446/2026, Corte di Cassazione — civile, sez. 5, n. 29147/2026, Corte di Cassazione — civile, sez. L, n. 29047/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 1211/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 810/2025, Corte costituzionale, n. 200/2023.
-- Voci tolte da «eccezioni» dopo la revisione giuridica (seconda revisione, punto 2): non pertinenti o errate.
+- Voci tolte da «eccezioni» dopo la revisione giuridica (seconda revisione, punti 2 e 10): non pertinenti o errate.
 
 ## Fonti con versione
 - art. 414 c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `0e10ab5081c2b964` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art414
@@ -118,7 +119,6 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - Corte costituzionale, n. 67/2023 (testo integrale) — versione `cc1:8b337f2b8297` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/67
 
 ## Cronologia delle revisioni
-- r2 · 24/11/2026 01:07 · fonti cambiate: norma:cpc:415
 - r3 · 24/11/2026 01:12 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 24/11/2026 04:04 · fonti cambiate: norma:cc:2697, norma:cc:2935, norma:cc:2943, pronuncia:Corte di Cassazione — civile|27991/2026
 - r5 · 24/11/2026 04:05 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27991/2026
@@ -138,3 +138,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r19 · 26/11/2026 10:34 · contenuto delle regole cambiato con le stesse fonti
 - r20 · 26/11/2026 10:35 · contenuto delle regole cambiato con le stesse fonti
 - r21 · 26/11/2026 10:37 · fonti cambiate: norma:cc:2935
+- r22 · 26/11/2026 10:50 · contenuto delle regole cambiato con le stesse fonti

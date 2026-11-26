@@ -106,6 +106,14 @@ _TOGLI_DI_GENERICO = (("rimedi", r"giudice competente per valore"), ("giudice_ri
                       ("orientamenti", r"avvocati e procuratori|onorari professionali"),
                       ("*", r"^La prescrizione decorre dal giorno in cui il diritto può essere fatto valere"))
 
+_TOGLI_DECORRENZA = (("*", r"^La prescrizione decorre dal giorno in cui il diritto può essere fatto valere"),)
+_GIUDICE_SINISTRI = (
+    A("giudice_rito", "Risarcimento del danno da circolazione di veicoli e natanti: è competente il giudice di pace se il "
+                      "valore della controversia non supera venticinquemila euro; oltre, il tribunale.",
+      (("cpc:7", "purche' il valore della controversia non superi venticinquemila euro"),
+       ("cpc:9", "Il tribunale e' competente per tutte le cause che non sono di competenza di altro giudice"))),
+)
+
 CORREZIONI: dict[str, Correzione] = {
     # Seconda revisione, punto 5: foro esclusivo per gli enti previdenziali e giudice dell'ottemperanza.
     "esecuzione_contro_pa": Correzione(aggiungi=(
@@ -178,7 +186,10 @@ CORREZIONI: dict[str, Correzione] = {
                              "consumatore"),
            ("cpc:7", "beni mobili di valore non superiore a diecimila euro"),
            ("cpc:9", "Il tribunale e' competente per tutte le cause che non sono di competenza di altro giudice"))),),
-        togli=(("*", r"€\s?\d|Giudice di pace del luogo di residenza"),), motivo="revisione n. 27"),
+        togli=(("*", r"€\s?\d|Giudice di pace del luogo di residenza"),),
+        sintesi="Il consumatore agisce o è convenuto davanti al giudice del luogo della sua residenza o del suo domicilio "
+                "(foro inderogabile); il giudice è il giudice di pace o il tribunale secondo il valore e la materia. Se la "
+                "causa è proposta altrove: eccezione di incompetenza per territorio.", motivo="revisione n. 27"),
     "cc_mediazione": Correzione(aggiungi=(
         A("termini", "Il diritto del mediatore al pagamento della provvigione si prescrive in un anno.",
           (("cc:2950", "Si prescrive in un anno il diritto del mediatore al pagamento della provvigione"),)),),
@@ -257,11 +268,33 @@ CORREZIONI: dict[str, Correzione] = {
                       "abitative\""),
            ("l431:2", "durata non inferiore a quattro anni"))),),
         togli_sinonimi=("rinnovazione tacita", "equo canone"),
-        togli_situazioni=(r"rinnov|equo canone|disdetta",), motivo="revisione n. 68"),
+        togli_situazioni=(r"rinnov|equo canone|disdetta",),
+        sintesi="Locazioni abitative: durata, rinnovo e canone seguono la l. 431/1998. Della l. 392/1978 restano in vigore gli "
+                "artt. 2 e da 4 a 11 (sublocazione, recesso del conduttore, morosità, successione nel contratto, oneri "
+                "accessori, deposito cauzionale); gli artt. 1, 3 e da 12 a 26 sono abrogati per le locazioni abitative.",
+        motivo="revisione n. 68"),
     # Seconda revisione, punto 2: nei crediti di lavoro privato la decorrenza ordinaria dell'art. 2935 c.c. non vale per
     # le retribuzioni (vale la regola di Corte cost. n. 63/1966, scritta fra i termini).
-    **{k: Correzione(togli=(("*", r"^La prescrizione decorre dal giorno in cui il diritto può essere fatto valere"),),
-                     motivo="seconda revisione, punto 2") for k in ("ricorso_414", "differenze_retributive")},
+    "differenze_retributive": Correzione(togli=_TOGLI_DECORRENZA, motivo="seconda revisione, punto 2"),
+    "ricorso_414": Correzione(aggiungi=(
+        A("termini", "Il ricorso e il decreto che fissa l'udienza si notificano al convenuto, a cura dell'attore, entro dieci "
+                     "giorni dalla pronuncia del decreto; fra la notificazione e l'udienza di discussione devono passare "
+                     "almeno trenta giorni.",
+          (("cpc:415", "entro dieci giorni dalla data di pronuncia del decreto"),
+           ("cpc:415", "un termine non minore di trenta giorni"))),),
+        togli=_TOGLI_DECORRENZA,
+        sintesi="Ricorso depositato nella cancelleria del tribunale in funzione di giudice del lavoro, per le controversie di "
+                "lavoro subordinato privato; foro del luogo in cui è sorto il rapporto o si trova l'azienda o la dipendenza "
+                "a cui il lavoratore è addetto.", motivo="seconda revisione, punti 2 e 10"),
+    # Sinistri stradali: il giudice di pace solo fino a venticinquemila euro (art. 7 c.p.c.); l'art. 442 c.p.c. non c'entra.
+    "negoziazione_sinistri": Correzione(aggiungi=_GIUDICE_SINISTRI, togli=(("giudice_rito", r"assicurazioni sociali"),),
+        sintesi="Richiesta di risarcimento all'assicurazione, attesa dei termini, poi invito alla negoziazione assistita "
+                "tramite avvocato; per la causa: giudice di pace fino a venticinquemila euro, tribunale oltre.",
+        motivo="seconda revisione, §5"),
+    "sinistro_stradale": Correzione(aggiungi=_GIUDICE_SINISTRI,
+        sintesi="Richiesta di risarcimento all'assicurazione (propria, con il risarcimento diretto, o del responsabile), poi "
+                "negoziazione assistita e causa: giudice di pace fino a venticinquemila euro, tribunale oltre.",
+        motivo="seconda revisione, §5"),
     "cc_dichiarazione_giudiziale_della_paternita_e_della_maternita": Correzione(aggiungi=(
         A("giudice_rito", "L'azione si propone direttamente, senza giudizio di ammissibilità (l'art. 274 c.c. è stato "
                           "dichiarato illegittimo per intero), con il rito per le persone, i minorenni e le famiglie.",

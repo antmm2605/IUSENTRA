@@ -1,6 +1,6 @@
 # Delitti contro l'assistenza famigliare
 
-- ID: `ist-cp-delitti-contro-l-assistenza-famigliare` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 10:48
+- ID: `ist-cp-delitti-contro-l-assistenza-famigliare` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 10:50
 - Stato: completa con norme generali · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 570 c.p., art. 570-bis c.p., art. 570-ter c.p., art. 571 c.p..

@@ -51432,3 +51432,60 @@ rinominate: 0
 invariate: 776
 ritirate: 0
 schede: 781
+
+## [2026-11-26T10:50:58+01:00] aggiornamento | Sinistro stradale: richiesta di risarcimento (art. 148 cod. ass.)
+event_id: 41cb988a75d8003b54a6
+scheda: ist-sinistro-stradale
+status: completato
+revision: 18 -> 19
+motivo: fonti cambiate: norma:cpc:7, norma:cpc:9
+fonti_aggiunte: norma:cpc:7, norma:cpc:9
+
+## [2026-11-26T10:50:58+01:00] aggiornamento | Negoziazione assistita per sinistri stradali
+event_id: 42c5ba4189d86183b007
+scheda: ist-negoziazione-sinistri
+status: completato
+revision: 17 -> 18
+motivo: fonti cambiate: norma:cpc:7, norma:cpc:9, norma:cpc:442
+fonti_aggiunte: norma:cpc:7, norma:cpc:9
+fonti_tolte: norma:cpc:442
+
+## [2026-11-26T10:50:58+01:00] aggiornamento | Ricorso nel rito del lavoro (art. 414)
+event_id: 25dadcbe8fda82dddaac
+scheda: ist-ricorso-414
+status: completato
+revision: 21 -> 22
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:50:58+01:00] aggiornamento | Foro del consumatore e competenza
+event_id: 82d02c0a8b858436f564
+scheda: ist-foro-consumatore
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:50:58+01:00] aggiornamento | Locazione di immobili urbani adibiti ad uso di abitazione
+event_id: 16d67760ecf00ef5ec31
+scheda: ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-di-abitazione
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:l392:12, norma:l392:13, norma:l392:14, norma:l392:15, norma:l392:16, norma:l392:17, norma:l392:18, norma:l392:19, norma:l392:20, norma:l392:21, norma:l392:22, norma:l392:23, norma:l392:24, norma:l392:25, norma:l392:26, norma:l392:3
+fonti_tolte: norma:l392:12, norma:l392:13, norma:l392:14, norma:l392:15, norma:l392:16, norma:l392:17, norma:l392:18, norma:l392:19, norma:l392:20, norma:l392:21, norma:l392:22, norma:l392:23, norma:l392:24, norma:l392:25, norma:l392:26, norma:l392:3
+
+## [2026-11-26T10:50:58+01:00] aggiornamento | Disposizioni processuali
+event_id: 4ebedad5b471a9cc8d7e
+scheda: ist-l392-disposizioni-processuali
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:l392:54
+fonti_tolte: norma:l392:54
+
+## [2026-11-26T10:50:58+01:00] controllo | passaggio di controllo
+event_id: f010da289bf87e4e7d54
+status: completato
+generate: 0
+aggiornate: 6
+rinominate: 0
+invariate: 775
+ritirate: 0
+schede: 781

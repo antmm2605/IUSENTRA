@@ -1,6 +1,6 @@
 # Vendita di cose immobili
 
-- ID: `ist-cc-vendita-di-cose-immobili` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 10:48
+- ID: `ist-cc-vendita-di-cose-immobili` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 10:50
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1537 c.c., art. 1538 c.c., art. 1539 c.c., art. 1540 c.c..

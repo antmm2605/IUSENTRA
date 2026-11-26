@@ -18,6 +18,7 @@ import {
   loadGazzettaSommario,
   refreshGazzetta,
   type GazzettaAtto,
+  type GazzettaInteresse,
   type GazzettaPayload,
   type GazzettaQuery,
   type GazzettaStatoSerie,
@@ -93,6 +94,41 @@ function TestoAtto({ id }: { id: string }) {
 
 type Dettaglio = { vista: 'atto' | 'sommario'; atto: GazzettaAtto }
 
+/** Che cosa contiene la pagina: i testi completi degli atti utili allo studio e il criterio con cui si scelgono. */
+function RiquadroInteresse({ interesse, tutti, cambia }: { interesse: GazzettaInteresse; tutti: boolean; cambia: (tutti: boolean) => void }) {
+  return (
+    <section className="iu-gazzetta-interesse" aria-label="Che cosa contiene l’archivio">
+      <div className="iu-gazzetta-interesse__testa">
+        <p>
+          <strong>Testi completi degli atti utili allo studio: {interesse.usefulTexts.toLocaleString('it-IT')}</strong>
+          <span>
+            {' '}su {interesse.usefulActs.toLocaleString('it-IT')} atti utili; degli altri {interesse.otherActs.toLocaleString('it-IT')} atti resta il sommario
+            {interesse.otherTexts ? ` (${interesse.otherTexts.toLocaleString('it-IT')} testi già scaricati restano in archivio)` : ''}.
+          </span>
+        </p>
+        <label className="iu-gazzetta-interesse__tutti">
+          <input type="checkbox" checked={tutti} onChange={(evento) => cambia(evento.currentTarget.checked)} />
+          <span>Mostra anche gli atti non di interesse</span>
+        </label>
+      </div>
+      <details className="iu-gazzetta-interesse__criterio">
+        <summary>Quali atti sono utili allo studio</summary>
+        <div className="iu-gazzetta-interesse__colonne">
+          <div>
+            <h3>Entrano, con il testo completo</h3>
+            <ul>{interesse.criteria.included.map((voce) => <li key={voce}>{testo(voce)}</li>)}</ul>
+          </div>
+          <div>
+            <h3>Restano fuori: solo il sommario</h3>
+            <ul>{interesse.criteria.excluded.map((voce) => <li key={voce}>{testo(voce)}</li>)}</ul>
+          </div>
+        </div>
+        <p>La scelta si basa su serie, tipo di atto, ente emanante e titolo dichiarati dal sommario ufficiale. Gli atti rimasti fuori si cercano con «Mostra anche gli atti non di interesse» e si leggono sul sito della Gazzetta.</p>
+      </details>
+    </section>
+  )
+}
+
 function SommarioFascicolo({ atto, apriAtto }: { atto: GazzettaAtto; apriAtto: (atto: GazzettaAtto) => void }) {
   const [atti, setAtti] = useState<GazzettaAtto[] | null>(null)
   const [errore, setErrore] = useState('')
@@ -129,6 +165,7 @@ function RigaAtto({ atto, apri }: { atto: GazzettaAtto; apri: (dettaglio: Dettag
         <div className="iu-gazzetta-atto__etichette">
           <span className="iu-gazzetta-atto__tipo">{testo(atto.kindLabel)}</span>
           {atto.authority ? <span className="iu-gazzetta-atto__ente">{testo(atto.authority)}</span> : null}
+          {atto.ofInterest === false ? <span className="iu-gazzetta-atto__fuori" title={testo(atto.interestLabel || '')}>Non di interesse per lo studio</span> : null}
         </div>
         <h3>{testo(atto.title)}</h3>
         {atto.description ? <p>{testo(atto.description)}</p> : null}
@@ -211,7 +248,7 @@ export function GazzettaUfficialePage() {
   const pagine = Math.max(1, Math.ceil(dati.total / Math.max(1, dati.pageSize)))
   const serieInErrore = dati.sourceStates.filter((stato) => stato.checked && !stato.ok)
   const filtriAttivi = useMemo(
-    () => Boolean(query.q || query.serie || query.tipo || query.rubrica || query.ente || query.dal || query.al || query.numero),
+    () => Boolean(query.q || query.serie || query.tipo || query.rubrica || query.ente || query.dal || query.al || query.numero || query.tutti),
     [query],
   )
   const totaleSerie = dati.facets.series.reduce((somma, voce) => somma + voce.count, 0)
@@ -309,12 +346,20 @@ export function GazzettaUfficialePage() {
         </div>
       </section>
 
+      {dati.interest?.available ? <RiquadroInteresse interesse={dati.interest} tutti={query.tutti} cambia={(tutti) => cambia({ tutti })} /> : null}
+
       <div className="iu-gazzetta__corpo">
         <section className="iu-gazzetta__risultati" aria-label="Atti trovati">
           <header className="iu-gazzetta__intestazione-risultati">
             <strong>{dati.total.toLocaleString('it-IT')} {dati.total === 1 ? 'atto' : 'atti'}</strong>
             {dati.archive.total ? <span>Archivio: {dati.archive.total.toLocaleString('it-IT')} atti pubblicati dal {dataIt(dati.archive.from)} al {dataIt(dati.archive.to)}</span> : null}
           </header>
+          {dati.interest?.available && !query.tutti && dati.interest.hidden > 0 ? (
+            <p className="iu-gazzetta__nascosti" role="status">
+              {dati.interest.hidden === 1 ? 'Un atto non di interesse è nascosto' : `${dati.interest.hidden.toLocaleString('it-IT')} atti non di interesse sono nascosti`} con questi filtri.
+              {' '}<button type="button" onClick={() => cambia({ tutti: true })}>Mostra anche gli atti non di interesse</button>
+            </p>
+          ) : null}
           {caricamento && !dati.items.length ? (
             <div className="iu-gazzetta__caricamento" role="status"><span /><span /><span /></div>
           ) : dati.items.length ? (
@@ -325,7 +370,7 @@ export function GazzettaUfficialePage() {
             <div className="iu-gazzetta__vuoto">
               <FileText size={22} />
               <strong>{dati.archiveMissing ? 'Archivio non ancora disponibile' : 'Nessun atto con questi filtri'}</strong>
-              <span>{dati.archiveMissing ? 'Usa «Aggiorna ora» per leggere subito i sommari ufficiali.' : 'Togli un filtro o cambia la ricerca.'}</span>
+              <span>{dati.archiveMissing ? 'Usa «Aggiorna ora» per leggere subito i sommari ufficiali.' : dati.interest?.hidden ? 'Ci sono solo atti non di interesse: puoi mostrarli con il comando qui sopra.' : 'Togli un filtro o cambia la ricerca.'}</span>
             </div>
           )}
           {pagine > 1 ? (
@@ -338,7 +383,7 @@ export function GazzettaUfficialePage() {
         </section>
         <aside className="iu-gazzetta-stato" aria-label="Stato delle serie">
           <h2>Serie della Gazzetta Ufficiale</h2>
-          <p>Ogni ora il software legge l’elenco ufficiale degli ultimi 30 giorni e archivia i sommari dei fascicoli nuovi; in sfondo recupera l’archivio dal 01/01/2022 con il testo completo degli atti.</p>
+          <p>Ogni ora il software legge l’elenco ufficiale degli ultimi 30 giorni e archivia i sommari dei fascicoli nuovi; in sfondo recupera l’archivio dal 01/01/2022 con il testo completo degli atti utili allo studio.</p>
           <ul>{dati.sourceStates.map((stato) => <StatoSerie key={stato.id} stato={stato} />)}</ul>
         </aside>
       </div>
@@ -360,7 +405,9 @@ export function GazzettaUfficialePage() {
                   {collegamentoUfficiale(dettaglio.atto.officialUrl) ? <a href={collegamentoUfficiale(dettaglio.atto.officialUrl)} target="_blank" rel="noopener noreferrer">Atto sul sito ufficiale <ExternalLink size={14} /></a> : null}
                   <button type="button" onClick={() => setDettaglio({ ...dettaglio, vista: 'sommario' })}>Sommario del fascicolo</button>
                 </div>
-                {dettaglio.atto.hasText ? <TestoAtto id={dettaglio.atto.id} /> : <p>Il testo originale è in acquisizione. Puoi consultare l’atto sul sito ufficiale.</p>}
+                {dettaglio.atto.hasText ? <TestoAtto id={dettaglio.atto.id} /> : dettaglio.atto.ofInterest === false
+                  ? <p>Di questo atto l’archivio conserva solo il sommario, perché non rientra fra gli atti utili allo studio. Il testo si legge sul sito ufficiale.</p>
+                  : <p>Il testo originale è in acquisizione. Puoi consultare l’atto sul sito ufficiale.</p>}
               </>
             )}
           </div>

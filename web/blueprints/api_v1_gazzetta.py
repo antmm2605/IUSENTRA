@@ -1,7 +1,8 @@
 """API v1 UI della Gazzetta Ufficiale — /api/v1/ui/gazzetta-ufficiale...
 
 - ``GET  /gazzetta-ufficiale``: atti dei sommari ufficiali con ricerca, filtri (serie, tipo di atto, sezione,
-  ente emanante, intervallo di date, numero della Gazzetta), ordinamento e paginazione lato server;
+  ente emanante, intervallo di date, numero della Gazzetta), ordinamento e paginazione lato server; di base solo
+  gli atti utili a uno studio legale (``pct/gazzetta/interesse.py``), con ``tutti=1`` anche gli altri;
 - ``GET  /gazzetta-ufficiale/ultime``: le ultime 5 pubblicazioni di Serie generale e Corte costituzionale
   per la Panoramica;
 - ``GET  /gazzetta-ufficiale/atti/<id>/testo``: il testo completo dell'atto salvato nell'archivio, con la fonte;

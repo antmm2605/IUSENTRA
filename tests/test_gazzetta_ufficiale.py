@@ -243,32 +243,32 @@ def test_esito_di_riserva_recente_resta_valido_dopo_un_timeout(archivio: Archivi
 # --- archivio: ricerca, filtri, paginazione ---
 
 def test_ricerca_filtri_e_conteggi(archivio: ArchivioGazzetta):
-    tutti = archivio.cerca(Filtri())
+    tutti = archivio.cerca(Filtri(tutti=True))
     assert tutti["totale"] == 6 and tutti["in_archivio"] == 6
     assert [a["data_gu"] for a in tutti["atti"]] == sorted((a["data_gu"] for a in tutti["atti"]), reverse=True)
     assert tutti["atti"][0]["intestazione"] == "LEGGE 29 ottobre 2026, n. 201"  # ordine del sommario a parità di data
-    assert archivio.cerca(Filtri(q="PROSCIOGLIMENTO assoluzione"))["totale"] == 1
-    assert archivio.cerca(Filtri(q="26A05934"))["atti"][0]["tipo"] == "dm"
-    solo_corte = archivio.cerca(Filtri(serie=("S1",)))
+    assert archivio.cerca(Filtri(tutti=True, q="PROSCIOGLIMENTO assoluzione"))["totale"] == 1
+    assert archivio.cerca(Filtri(tutti=True, q="26A05934"))["atti"][0]["tipo"] == "dm"
+    solo_corte = archivio.cerca(Filtri(tutti=True, serie=("S1",)))
     assert solo_corte["totale"] == 2
     assert solo_corte["conteggi"]["serie"] == {"SG": 4, "S1": 2}  # i conteggi della serie ignorano il filtro serie
-    assert archivio.cerca(Filtri(tipo=("legge", "dm")))["totale"] == 2
-    assert archivio.cerca(Filtri(emittente="AGENZIA ITALIANA DEL FARMACO"))["totale"] == 1
-    assert archivio.cerca(Filtri(dal="2026-11-05", al="2026-11-08"))["totale"] == 1
-    assert archivio.cerca(Filtri(numero_gu="44"))["totale"] == 2
-    assert archivio.cerca(Filtri(rubrica="DECRETI PRESIDENZIALI"))["totale"] == 1
-    assert archivio.cerca(Filtri(ordine="meno_recenti"))["atti"][0]["data_gu"] == "2026-11-04"
+    assert archivio.cerca(Filtri(tutti=True, tipo=("legge", "dm")))["totale"] == 2
+    assert archivio.cerca(Filtri(tutti=True, emittente="AGENZIA ITALIANA DEL FARMACO"))["totale"] == 1
+    assert archivio.cerca(Filtri(tutti=True, dal="2026-11-05", al="2026-11-08"))["totale"] == 1
+    assert archivio.cerca(Filtri(tutti=True, numero_gu="44"))["totale"] == 2
+    assert archivio.cerca(Filtri(tutti=True, rubrica="DECRETI PRESIDENZIALI"))["totale"] == 1
+    assert archivio.cerca(Filtri(tutti=True, ordine="meno_recenti"))["atti"][0]["data_gu"] == "2026-11-04"
 
 
 def test_paginazione_lato_server(archivio: ArchivioGazzetta):
-    prima = archivio.cerca(Filtri(per_pagina=5, pagina=1))
-    seconda = archivio.cerca(Filtri(per_pagina=5, pagina=2))
+    prima = archivio.cerca(Filtri(tutti=True, per_pagina=5, pagina=1))
+    seconda = archivio.cerca(Filtri(tutti=True, per_pagina=5, pagina=2))
     assert len(prima["atti"]) == 5 and len(seconda["atti"]) == 1
     assert not {a["id"] for a in prima["atti"]} & {a["id"] for a in seconda["atti"]}
 
 
 def test_enti_piu_frequenti(archivio: ArchivioGazzetta):
-    assert ("AGENZIA ITALIANA DEL FARMACO", 1) in archivio.enti(Filtri())
+    assert ("AGENZIA ITALIANA DEL FARMACO", 1) in archivio.enti(Filtri(tutti=True))
 
 
 def test_fascicolo_riletto_sostituisce_gli_atti(archivio: ArchivioGazzetta):
@@ -307,24 +307,24 @@ def test_endpoint_archivio_assente_lo_dice_in_chiaro(tmp_path: Path):
 
 def test_endpoint_filtri_paginazione_e_voce(tmp_path: Path, archivio: ArchivioGazzetta):
     client = _client(tmp_path, db=archivio.percorso)
-    dati = client.get("/api/v1/ui/gazzetta-ufficiale?serie=SG&tipo=legge,dm&per_pagina=5&ordine=recenti").get_json()
+    dati = client.get("/api/v1/ui/gazzetta-ufficiale?tutti=1&serie=SG&tipo=legge,dm&per_pagina=5&ordine=recenti").get_json()
     assert dati["total"] == 2 and not dati["hasMore"]
     legge = dati["items"][0]
     assert legge["title"] == "LEGGE 29 ottobre 2026, n. 201"
     assert legge["seriesLabel"] == "Serie generale" and legge["issueNumber"] == "261" and legge["issueDate"] == "2026-11-09"
     assert legge["kindLabel"] == "Legge" and legge["officialUrl"].startswith("https://www.gazzettaufficiale.it/")
     assert {k["id"] for k in dati["facets"]["kinds"]} >= {"legge", "dm", "comunicato"}
-    pagina = client.get("/api/v1/ui/gazzetta-ufficiale?per_pagina=5&pagina=2").get_json()
+    pagina = client.get("/api/v1/ui/gazzetta-ufficiale?tutti=1&per_pagina=5&pagina=2").get_json()
     assert pagina["page"] == 2 and len(pagina["items"]) == 1
-    date = client.get("/api/v1/ui/gazzetta-ufficiale?dal=2026-11-08&al=2026-11-01").get_json()  # date invertite
+    date = client.get("/api/v1/ui/gazzetta-ufficiale?tutti=1&dal=2026-11-08&al=2026-11-01").get_json()  # date invertite
     assert date["total"] == 3  # S1 n. 44 del 04/11 e SG n. 260 del 07/11
-    sbagliati = client.get("/api/v1/ui/gazzetta-ufficiale?serie=XX&tipo=nessuno&dal=31/12/2026&per_pagina=9999").get_json()
+    sbagliati = client.get("/api/v1/ui/gazzetta-ufficiale?tutti=1&serie=XX&tipo=nessuno&dal=31/12/2026&per_pagina=9999").get_json()
     assert sbagliati["total"] == 6 and sbagliati["pageSize"] == 100
 
 
 def test_endpoint_ordina_leggi_decreti_e_comunicati_per_data(tmp_path: Path, archivio: ArchivioGazzetta):
     client = _client(tmp_path, db=archivio.percorso)
-    percorso = "/api/v1/ui/gazzetta-ufficiale?serie=SG&numero=261"
+    percorso = "/api/v1/ui/gazzetta-ufficiale?tutti=1&serie=SG&numero=261"
     pubblicazione = client.get(percorso + "&ordine=recenti").get_json()["items"]
     recenti = client.get(percorso).get_json()["items"]
     meno_recenti = client.get(percorso + "&ordine=data_atto_meno_recenti").get_json()["items"]
@@ -346,7 +346,7 @@ def test_endpoint_usa_la_pubblicazione_se_la_data_dell_atto_e_successiva(tmp_pat
     archivio.salva_fascicolo(fascicolo, atti)
 
     client = _client(tmp_path, db=archivio.percorso)
-    righe = client.get("/api/v1/ui/gazzetta-ufficiale?serie=SG").get_json()["items"]
+    righe = client.get("/api/v1/ui/gazzetta-ufficiale?tutti=1&serie=SG").get_json()["items"]
 
     assert [atto["issueNumber"] for atto in righe] == ["261", "261", "260", "261"]
     assert righe[2]["actDate"] == "2027-06-27"
@@ -355,7 +355,7 @@ def test_endpoint_usa_la_pubblicazione_se_la_data_dell_atto_e_successiva(tmp_pat
 def test_sommario_restituisce_solo_la_stessa_edizione_in_ordine(tmp_path: Path, archivio: ArchivioGazzetta):
     client = _client(tmp_path, db=archivio.percorso)
     base = "/api/v1/ui/gazzetta-ufficiale"
-    atti = client.get(f"{base}?serie=SG&numero=261&ordine=recenti").get_json()["items"]
+    atti = client.get(f"{base}?tutti=1&serie=SG&numero=261&ordine=recenti").get_json()["items"]
     percorso = f"{base}/atti/{atti[-1]['id']}/sommario"
 
     risposta = client.get(percorso)
@@ -369,7 +369,10 @@ def test_sommario_restituisce_solo_la_stessa_edizione_in_ordine(tmp_path: Path, 
 
 def test_endpoint_ultime_cinque_per_la_panoramica(tmp_path: Path, archivio: ArchivioGazzetta):
     dati = _client(tmp_path, db=archivio.percorso).get("/api/v1/ui/gazzetta-ufficiale/ultime").get_json()
-    assert len(dati["items"]) == 5
+    # Fra gli atti in evidenza solo quelli utili allo studio: il comunicato AIFA e la proroga dello stato di
+    # emergenza restano in archivio ma non compaiono.
+    assert len(dati["items"]) == 4 and all(voce["ofInterest"] for voce in dati["items"])
+    assert not {"Comunicato", "Delibera"} & {voce["kindLabel"] for voce in dati["items"]}
     assert dati["items"][0]["title"] == "LEGGE 29 ottobre 2026, n. 201"
     assert {voce["series"] for voce in dati["items"]} <= {"SG", "S1"}
 
@@ -421,4 +424,4 @@ def test_a_parita_di_data_prima_la_serie_generale(tmp_path: Path):
             [{**base, "id": f"id-{serie}", "serie": serie, "numero_gu": numero, "data_gu": "2026-11-09",
               "intestazione": serie, "tipo": "altro", "posizione": 0}],
         )
-    assert [a["serie"] for a in archivio.cerca(Filtri())["atti"]] == ["SG", "S2", "S5"]
+    assert [a["serie"] for a in archivio.cerca(Filtri(tutti=True))["atti"]] == ["SG", "S2", "S5"]

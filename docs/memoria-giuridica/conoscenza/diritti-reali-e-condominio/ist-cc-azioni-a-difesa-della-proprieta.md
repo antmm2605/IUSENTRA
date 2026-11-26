@@ -1,6 +1,6 @@
 # Azioni a difesa della proprietà
 
-- ID: `ist-cc-azioni-a-difesa-della-proprieta` · materia: diritti reali e condominio · revisione 7 · ultimo controllo 26/11/2026 10:46
+- ID: `ist-cc-azioni-a-difesa-della-proprieta` · materia: diritti reali e condominio · revisione 7 · ultimo controllo 26/11/2026 10:48
 - Stato: verificata · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 948 c.c., art. 949 c.c., art. 950 c.c., art. 951 c.c..

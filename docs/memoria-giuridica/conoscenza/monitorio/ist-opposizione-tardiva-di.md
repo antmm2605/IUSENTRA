@@ -1,6 +1,6 @@
 # Opposizione tardiva a decreto ingiuntivo (art. 650)
 
-- ID: `ist-opposizione-tardiva-di` · materia: monitorio · revisione 12 · ultimo controllo 26/11/2026 10:46
+- ID: `ist-opposizione-tardiva-di` · materia: monitorio · revisione 13 · ultimo controllo 26/11/2026 10:48
 - Stato: verificata · fonti dirette: 2 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** opposizione tardiva con atto di citazione davanti all'ufficio che ha emesso il decreto, provando l'incolpevole ignoranza.
@@ -18,7 +18,7 @@
 - art. 650 c.p.c.: Corte cost. n. 120/1976 ha dichiarato «l'illegittimità costituzionale dell'art. 650, comma primo, del codice di procedura civile nella parte in cui non consente la opposizione tardiva dell'intimato che, pur avendo avuto conoscenza del decreto ingiuntivo, non abbia potuto, per caso fortuito o forza maggiore, fare opposizione entro il termine fissato nel decreto». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 650 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-- Opposizione tardiva al più tardi entro 10 giorni, con la decorrenza indicata dalla norma citata (con sospensione feriale); la data si calcola dal fatto del fascicolo con il motore dei termini. — _art. 650 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Opposizione tardiva al più tardi entro 10 giorni, con la decorrenza indicata dalla norma citata (sospensione feriale da verificare: la regola non indica il modello del motore dei termini); la data si calcola dal fatto del fascicolo con il motore dei termini. — _art. 650 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - L'intimato può opporsi anche dopo il termine se prova di non aver avuto tempestiva conoscenza del decreto per irregolarità della notificazione o per caso fortuito o forza maggiore; l'esecutorietà può essere sospesa. — _art. 650 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -67,3 +67,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|153/2004, pronuncia:Corte di Cassazione — civile|27747/2026, pronuncia:Corte di Cassazione — civile|29583/2026
 - r11 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 26/11/2026 10:48 · contenuto delle regole cambiato con le stesse fonti

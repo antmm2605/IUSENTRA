@@ -1,6 +1,6 @@
 # Mora del creditore
 
-- ID: `ist-cc-mora-del-creditore` · materia: obbligazioni · revisione 7 · ultimo controllo 26/11/2026 10:46
+- ID: `ist-cc-mora-del-creditore` · materia: obbligazioni · revisione 7 · ultimo controllo 26/11/2026 10:48
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1206 c.c., art. 1207 c.c., art. 1208 c.c., art. 1209 c.c..

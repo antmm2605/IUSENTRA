@@ -1,6 +1,6 @@
 # Accettazione con beneficio d'inventario
 
-- ID: `ist-beneficio-inventario` · materia: successioni · revisione 10 · ultimo controllo 26/11/2026 10:46
+- ID: `ist-beneficio-inventario` · materia: successioni · revisione 10 · ultimo controllo 26/11/2026 10:48
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di accettazione con beneficio d'inventario davanti al notaio o al cancelliere e redazione dell'inventario.

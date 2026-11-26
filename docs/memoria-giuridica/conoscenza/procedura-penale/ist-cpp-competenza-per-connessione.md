@@ -1,6 +1,6 @@
 # Competenza per connessione
 
-- ID: `ist-cpp-competenza-per-connessione` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 10:46
+- ID: `ist-cpp-competenza-per-connessione` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 10:48
 - Stato: verificata · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 12 c.p.p., art. 13 c.p.p., art. 14 c.p.p., art. 15 c.p.p..

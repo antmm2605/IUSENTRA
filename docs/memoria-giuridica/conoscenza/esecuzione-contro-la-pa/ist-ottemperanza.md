@@ -1,6 +1,6 @@
 # Giudizio di ottemperanza
 
-- ID: `ist-ottemperanza` · materia: esecuzione contro la PA · revisione 9 · ultimo controllo 26/11/2026 10:46
+- ID: `ist-ottemperanza` · materia: esecuzione contro la PA · revisione 9 · ultimo controllo 26/11/2026 10:48
 - Stato: lacune · fonti dirette: 2 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per l'ottemperanza al giudice amministrativo, con nomina eventuale di un commissario ad acta.

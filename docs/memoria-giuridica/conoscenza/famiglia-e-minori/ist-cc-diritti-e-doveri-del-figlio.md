@@ -1,6 +1,6 @@
 # Diritti e doveri del figlio
 
-- ID: `ist-cc-diritti-e-doveri-del-figlio` · materia: famiglia e minori · revisione 9 · ultimo controllo 26/11/2026 10:46
+- ID: `ist-cc-diritti-e-doveri-del-figlio` · materia: famiglia e minori · revisione 9 · ultimo controllo 26/11/2026 10:48
 - Stato: verificata · fonti dirette: 27 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 315 c.c., art. 315-bis c.c., art. 316 c.c., art. 316-bis c.c..

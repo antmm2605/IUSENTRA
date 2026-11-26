@@ -20,7 +20,7 @@ export type Fonte = {
   testo_anteriore?: { stato: string; vigente_al: string; versione: string; url: string; decorrenza_letta: string }
   applicabile_dal?: string
 }
-export type Voce = { testo: string; fonti: Fonte[]; provenienza: string; verifica: string; etichetta?: string; orientamento?: string; calcolo?: { quantita: number; unita: string; calcolatore: string; sospensione_feriale: boolean } }
+export type Voce = { testo: string; fonti: Fonte[]; provenienza: string; verifica: string; etichetta?: string; orientamento?: string; calcolo?: { quantita: number; unita: string; calcolatore: string; sospensione_feriale: boolean | null } }
 export type Sezione = { stato: 'compilata' | 'mancante'; voci: Voce[]; motivo?: string }
 export type Strumento = { tipo: string; id: string; titolo: string; collegamento: string }
 export type Revisione = { revisione: number; data: string; motivo: string }

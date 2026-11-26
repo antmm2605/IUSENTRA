@@ -1,6 +1,6 @@
 # Consulente tecnico, custode e altri ausiliari del giudice
 
-- ID: `ist-cpc-consulente-tecnico-del-custode-e-degli-altri-ausiliari-del-giudice` · materia: civile ordinario · revisione 9 · ultimo controllo 26/11/2026 10:46
+- ID: `ist-cpc-consulente-tecnico-del-custode-e-degli-altri-ausiliari-del-giudice` · materia: civile ordinario · revisione 9 · ultimo controllo 26/11/2026 10:48
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 61 c.p.c., art. 62 c.p.c., art. 63 c.p.c., art. 64 c.p.c..

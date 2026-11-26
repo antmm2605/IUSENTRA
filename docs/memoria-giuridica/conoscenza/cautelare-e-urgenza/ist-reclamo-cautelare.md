@@ -1,6 +1,6 @@
 # Reclamo cautelare (art. 669-terdecies)
 
-- ID: `ist-reclamo-cautelare` · materia: cautelare e urgenza · revisione 7 · ultimo controllo 26/11/2026 10:46
+- ID: `ist-reclamo-cautelare` · materia: cautelare e urgenza · revisione 8 · ultimo controllo 26/11/2026 10:48
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** reclamo al collegio del tribunale (o ad altra sezione della corte d'appello).
@@ -19,7 +19,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
 - I procedimenti cautelari non godono della sospensione feriale dei termini. — _art. 3 l. 742/1969; art. 92 r.d. 12/1941 (ordinamento giudiziario)_ (ancora letterale trovata nel testo vigente)
-- Reclamo entro 15 giorni, con la decorrenza indicata dalla norma citata (con sospensione feriale); la data si calcola dal fatto del fascicolo con il motore dei termini. — _art. 669-terdecies c.p.c._ (ancora letterale trovata nel testo vigente)
+- Reclamo entro 15 giorni, con la decorrenza indicata dalla norma citata (senza sospensione feriale); la data si calcola dal fatto del fascicolo con il motore dei termini. — _art. 669-terdecies c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Contro l'ordinanza che concede o nega il provvedimento cautelare è ammesso reclamo entro quindici giorni dalla pronuncia in udienza o dalla comunicazione o notificazione se anteriore; il reclamo contro il giudice singolo si propone al collegio. — _art. 669-terdecies c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -65,3 +65,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:28, norma:dlgs168:3, norma:cpc:9
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:48 · contenuto delle regole cambiato con le stesse fonti

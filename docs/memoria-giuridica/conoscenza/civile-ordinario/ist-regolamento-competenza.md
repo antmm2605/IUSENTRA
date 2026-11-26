@@ -1,6 +1,6 @@
 # Regolamento di competenza
 
-- ID: `ist-regolamento-competenza` · materia: civile ordinario · revisione 13 · ultimo controllo 26/11/2026 10:46
+- ID: `ist-regolamento-competenza` · materia: civile ordinario · revisione 14 · ultimo controllo 26/11/2026 10:48
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso alla Corte di cassazione per regolamento di competenza (in alternativa: riassunzione davanti al giudice indicato).
@@ -22,7 +22,7 @@
 
 ## Termini
 - I termini sono sospesi dal 1° al 31 agosto. — _art. 1 l. 742/1969_ (ancora letterale trovata nel testo vigente)
-- Notifica del ricorso entro 30 giorni, con la decorrenza indicata dalla norma citata (con sospensione feriale); la data si calcola dal fatto del fascicolo con il motore dei termini. — _art. 47 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Notifica del ricorso entro 30 giorni, con la decorrenza indicata dalla norma citata (sospensione feriale da verificare: la regola non indica il modello del motore dei termini); la data si calcola dal fatto del fascicolo con il motore dei termini. — _art. 47 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - L'ordinanza che pronuncia sulla competenza senza decidere il merito e il provvedimento di sospensione per pregiudizialità si impugnano soltanto con regolamento di competenza. — _art. 42 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -91,3 +91,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r11 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|460/2005, pronuncia:Corte costituzionale|92/2026, pronuncia:Corte di Cassazione — civile|19345/2026, pronuncia:Corte di Cassazione — civile|27426/2026, pronuncia:Corte di Cassazione — civile|29647/2026
 - r12 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|92/2026, pronuncia:Corte costituzionale|163/2024, pronuncia:Corte costituzionale|236/2015, pronuncia:Corte costituzionale|241/2010, pronuncia:Corte costituzionale|449/2007, pronuncia:Corte di Cassazione — civile|28022/2026
 - r13 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 26/11/2026 10:48 · contenuto delle regole cambiato con le stesse fonti

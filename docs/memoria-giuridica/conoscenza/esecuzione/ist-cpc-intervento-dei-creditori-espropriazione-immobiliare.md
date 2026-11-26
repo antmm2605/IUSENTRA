@@ -1,6 +1,6 @@
 # Intervento dei creditori (espropriazione immobiliare)
 
-- ID: `ist-cpc-intervento-dei-creditori-espropriazione-immobiliare` · materia: esecuzione · revisione 6 · ultimo controllo 26/11/2026 10:46
+- ID: `ist-cpc-intervento-dei-creditori-espropriazione-immobiliare` · materia: esecuzione · revisione 6 · ultimo controllo 26/11/2026 10:48
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 564 c.p.c., art. 565 c.p.c., art. 566 c.p.c..

@@ -334,13 +334,31 @@ def _termine_calcolabile(s, regola: str) -> dict[str, Any] | None:
 
     if any(not contiene(r.chiave, r.ancora) for r in s.rif):
         return None
-    feriale = "con sospensione feriale" if s.sospensione_feriale and not s.sostanziale else "senza sospensione feriale"
+    # Sospensione feriale: la dice il modello del motore dei termini (che ha la norma dell'esclusione), mai il valore
+    # predefinito della regola. Senza modello vale solo l'esclusione dichiarata dalla regola; altrimenti resta da verificare.
+    sospesa = _sospensione_dal_motore(s.modello)
+    if sospesa is None:
+        sospesa = False if (s.sostanziale or not s.sospensione_feriale) else None
+    feriale = {True: "con sospensione feriale", False: "senza sospensione feriale",
+               None: "sospensione feriale da verificare: la regola non indica il modello del motore dei termini"}[sospesa]
     return {"testo": f"{s.descrizione[:1].upper()}{s.descrizione[1:]} {s.quantita} {s.unita}, con la decorrenza indicata dalla "
                      f"norma citata ({feriale}); la data si calcola dal fatto del fascicolo con il motore dei termini.",
             "fonti": fonti, "verifica": "ancora letterale trovata nel testo vigente", "provenienza": f"regola {regola}",
-            "calcolo": {"quantita": s.quantita, "unita": s.unita, "sospensione_feriale": bool(s.sospensione_feriale),
+            "calcolo": {"quantita": s.quantita, "unita": s.unita, "sospensione_feriale": sospesa,
                         "sostanziale": bool(s.sostanziale), "modello_motore": s.modello,
                         "calcolatore": "/scadenziario/calcola-termini"}}
+
+
+@lru_cache(maxsize=256)
+def _sospensione_dal_motore(codice: str) -> bool | None:
+    """Il modello del motore dei termini sospende il termine dal 1° al 31 agosto? ``None`` se il modello non esiste."""
+    if not codice:
+        return None
+    from lex.harness.termini import _modelli_harness
+    from pct.termini_processuali import DEFAULT_TEMPLATES
+
+    modello = _modelli_harness().get(codice) or next((t for t in DEFAULT_TEMPLATES if t.code == codice), None)
+    return None if modello is None else bool(modello.suspend_august)
 
 
 # --------------------------------------------------------------------------------------------- scheda

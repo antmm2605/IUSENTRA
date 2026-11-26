@@ -1,6 +1,6 @@
 # Impresa familiare
 
-- ID: `ist-cc-impresa-familiare` · materia: famiglia e minori · revisione 8 · ultimo controllo 26/11/2026 10:46
+- ID: `ist-cc-impresa-familiare` · materia: famiglia e minori · revisione 8 · ultimo controllo 26/11/2026 10:48
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 230-bis c.c., art. 230-ter c.c..

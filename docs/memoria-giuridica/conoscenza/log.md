@@ -51387,3 +51387,48 @@ rinominate: 0
 invariate: 780
 ritirate: 0
 schede: 781
+
+## [2026-11-26T10:48:21+01:00] aggiornamento | Regolamento di competenza
+event_id: 62d18e19a9214b7c8f36
+scheda: ist-regolamento-competenza
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:48:21+01:00] aggiornamento | Reclamo cautelare (art. 669-terdecies)
+event_id: 75d6350e77f24c52260d
+scheda: ist-reclamo-cautelare
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:48:21+01:00] aggiornamento | Opposizione tardiva a decreto ingiuntivo (art. 650)
+event_id: 053f357edd7d5ee69ce5
+scheda: ist-opposizione-tardiva-di
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:48:21+01:00] aggiornamento | Giudizio abbreviato
+event_id: 37cf865a6c9da1ac4e6a
+scheda: ist-abbreviato
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:48:21+01:00] aggiornamento | Ricorso al Prefetto contro il verbale (art. 203 cod. strada)
+event_id: 41f1fd51d6a2512c8628
+scheda: ist-ricorso-prefetto
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:48:21+01:00] controllo | passaggio di controllo
+event_id: 20e1e7e024aa14e614b6
+status: completato
+generate: 0
+aggiornate: 5
+rinominate: 0
+invariate: 776
+ritirate: 0
+schede: 781

@@ -1,6 +1,6 @@
 # Testamenti ordinari
 
-- ID: `ist-cc-testamenti-ordinari` · materia: successioni · revisione 7 · ultimo controllo 26/11/2026 10:46
+- ID: `ist-cc-testamenti-ordinari` · materia: successioni · revisione 7 · ultimo controllo 26/11/2026 10:48
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 601 c.c., art. 602 c.c., art. 603 c.c., art. 604 c.c..

@@ -1,6 +1,6 @@
 # Servitù volontarie
 
-- ID: `ist-cc-servitu-volontarie` · materia: diritti reali e condominio · revisione 7 · ultimo controllo 26/11/2026 10:46
+- ID: `ist-cc-servitu-volontarie` · materia: diritti reali e condominio · revisione 7 · ultimo controllo 26/11/2026 10:48
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1058 c.c., art. 1059 c.c., art. 1060 c.c..

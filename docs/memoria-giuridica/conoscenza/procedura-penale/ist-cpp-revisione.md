@@ -1,6 +1,6 @@
 # Revisione (c.p.p., artt. 629-647)
 
-- ID: `ist-cpp-revisione` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 10:46
+- ID: `ist-cpp-revisione` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 10:48
 - Stato: verificata · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 629 c.p.p., art. 629-bis c.p.p., art. 630 c.p.p., art. 631 c.p.p..

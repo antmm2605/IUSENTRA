@@ -759,3 +759,19 @@ def test_dieci_schede_del_rilascio_regole_della_seconda_revisione():
     # Punto 6: diciotto mesi e nove anni per alberghi e teatri.
     rimedi = " ".join(_voci("ist-sfratto-finita-locazione", "rimedi"))
     assert "alberghiere o teatrali" in rimedi and "diciotto mesi prima" in rimedi and "nove anni in nove anni" in rimedi
+
+
+def test_sospensione_feriale_letta_dal_motore_dei_termini():
+    """Seconda revisione, n. 16 e n. 135: il reclamo cautelare e il ricorso al prefetto non sono sospesi in agosto."""
+    assert generatore._sospensione_dal_motore("CIV_RECLAMO_CAUTELARE_669_TERDECIES") is False
+    assert generatore._sospensione_dal_motore("CDS_RICORSO_PREFETTO_60GG") is False
+    assert generatore._sospensione_dal_motore("CIV_APPELLO_BREVE") is True and generatore._sospensione_dal_motore("") is None
+    for ident in ("ist-reclamo-cautelare", "ist-ricorso-prefetto"):
+        calcoli = [v for v in consultazione.scheda(ident)["sezioni"]["termini"]["voci"] if v.get("calcolo")]
+        assert calcoli and all(v["calcolo"]["sospensione_feriale"] is False and "(senza sospensione feriale)" in v["testo"]
+                               for v in calcoli)
+    for s in consultazione.schede():
+        for v in s["sezioni"]["termini"]["voci"]:
+            c = v.get("calcolo")
+            if c and c["sospensione_feriale"] is True:
+                assert generatore._sospensione_dal_motore(c["modello_motore"]) is True, s["id"]

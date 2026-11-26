@@ -1,6 +1,6 @@
 # Ricorso al Prefetto contro il verbale (art. 203 cod. strada)
 
-- ID: `ist-ricorso-prefetto` · materia: violazioni amministrative · revisione 13 · ultimo controllo 26/11/2026 10:46
+- ID: `ist-ricorso-prefetto` · materia: violazioni amministrative · revisione 14 · ultimo controllo 26/11/2026 10:48
 - Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso al Prefetto entro sessanta giorni (in alternativa al giudice di pace entro trenta).
@@ -20,7 +20,7 @@
 - Non pagare e non proporre ricorso al prefetto: l'opposizione al giudice di pace è ammessa se non è stato effettuato il pagamento in misura ridotta, ed è inammissibile se è stato presentato prima ricorso al prefetto. — _art. 204-bis d.lgs. 285/1992 (codice della strada); art. 7 d.lgs. 150/2011_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-- Ricorso al Prefetto entro 60 giorni, con la decorrenza indicata dalla norma citata (con sospensione feriale); la data si calcola dal fatto del fascicolo con il motore dei termini. — _art. 203 d.lgs. 285/1992 (codice della strada)_ (ancora letterale trovata nel testo vigente)
+- Ricorso al Prefetto entro 60 giorni, con la decorrenza indicata dalla norma citata (senza sospensione feriale); la data si calcola dal fatto del fascicolo con il motore dei termini. — _art. 203 d.lgs. 285/1992 (codice della strada)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Entro sessanta giorni dalla contestazione o notificazione, se non si è pagato in misura ridotta, si può ricorrere al Prefetto del luogo della violazione tramite l'ufficio accertatore. — _art. 203 d.lgs. 285/1992 (codice della strada)_ (ancora letterale trovata nel testo vigente)
@@ -80,3 +80,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r11 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|2857/2026, pronuncia:Corte di Cassazione — civile|16210/2026
 - r12 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 26/11/2026 10:48 · contenuto delle regole cambiato con le stesse fonti

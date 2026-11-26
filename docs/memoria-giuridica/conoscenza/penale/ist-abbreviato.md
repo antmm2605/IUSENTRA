@@ -1,6 +1,6 @@
 # Giudizio abbreviato
 
-- ID: `ist-abbreviato` · materia: penale · revisione 12 · ultimo controllo 26/11/2026 10:46
+- ID: `ist-abbreviato` · materia: penale · revisione 13 · ultimo controllo 26/11/2026 10:48
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di giudizio abbreviato (semplice o condizionato).
@@ -30,7 +30,7 @@
 - art. 458 c.p.p.: Corte cost. n. 1/2015 ha dichiarato «l'illegittimità costituzionale dell'art. 458 del codice di procedura penale e dell'art. 1, comma 1, del decreto del Presidente della Repubblica 22 settembre 1988, n. 448 (Approvazione delle disposizioni sul processo penale a carico di imputati minorenni), nella parte in cui prevedono che, nel processo minorile, nel caso di giudizio abbreviato richiesto dall'imputato in seguito a un decreto di giudizio immediato, la composizione dell'organo giudicante sia quella monocratica del giudice per le indagini preliminari e non quella collegiale prevista dall'art. 50-bis, comma 2, del regio decreto 30 gennaio 1941, n. 12 (Ordinamento giudiziario)». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 458 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-- Richiesta di abbreviato entro 15 giorni, con la decorrenza indicata dalla norma citata (con sospensione feriale); la data si calcola dal fatto del fascicolo con il motore dei termini. — _art. 458 c.p.p._ (ancora letterale trovata nel testo vigente)
+- Richiesta di abbreviato entro 15 giorni, con la decorrenza indicata dalla norma citata (sospensione feriale da verificare: la regola non indica il modello del motore dei termini); la data si calcola dal fatto del fascicolo con il motore dei termini. — _art. 458 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - L'imputato può chiedere che il processo sia definito all'udienza preliminare allo stato degli atti, fino alle conclusioni; non è ammesso per i delitti puniti con l'ergastolo. — _art. 438 c.p.p._ (ancora letterale trovata nel testo vigente)
@@ -91,3 +91,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|208/2024, pronuncia:Corte costituzionale|83/2024, pronuncia:Corte costituzionale|87/2026, pronuncia:Corte di Cassazione — penale|32113/2026, pronuncia:Corte di Cassazione — penale|36365/2026
 - r11 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|208/2024, pronuncia:Corte costituzionale|127/2021
 - r12 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 26/11/2026 10:48 · contenuto delle regole cambiato con le stesse fonti

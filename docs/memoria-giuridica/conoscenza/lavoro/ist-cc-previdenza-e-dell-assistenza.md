@@ -1,6 +1,6 @@
 # Previdenza e assistenza
 
-- ID: `ist-cc-previdenza-e-dell-assistenza` · materia: lavoro · revisione 8 · ultimo controllo 26/11/2026 10:46
+- ID: `ist-cc-previdenza-e-dell-assistenza` · materia: lavoro · revisione 8 · ultimo controllo 26/11/2026 10:48
 - Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2114 c.c., art. 2115 c.c., art. 2116 c.c., art. 2117 c.c..

@@ -1,6 +1,6 @@
 # Ordine dei privilegi
 
-- ID: `ist-cc-ordine-dei-privilegi` · materia: garanzie del credito · revisione 7 · ultimo controllo 26/11/2026 10:46
+- ID: `ist-cc-ordine-dei-privilegi` · materia: garanzie del credito · revisione 7 · ultimo controllo 26/11/2026 10:48
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2777 c.c., art. 2778 c.c., art. 2779 c.c., art. 2780 c.c..

@@ -1,6 +1,6 @@
 # Petizione di eredità
 
-- ID: `ist-petizione-eredita` · materia: successioni · revisione 13 · ultimo controllo 26/11/2026 10:46
+- ID: `ist-petizione-eredita` · materia: successioni · revisione 13 · ultimo controllo 26/11/2026 10:48
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** citazione per petizione di eredità al tribunale del luogo di apertura della successione.

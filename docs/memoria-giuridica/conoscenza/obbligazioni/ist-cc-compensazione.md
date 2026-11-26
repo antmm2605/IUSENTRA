@@ -1,6 +1,6 @@
 # Compensazione (c.c., artt. 1241-1252)
 
-- ID: `ist-cc-compensazione` · materia: obbligazioni · revisione 8 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-compensazione` · materia: obbligazioni · revisione 8 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1241 c.c., art. 1242 c.c., art. 1243 c.c., art. 1244 c.c..

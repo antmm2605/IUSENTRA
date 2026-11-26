@@ -1,6 +1,6 @@
 # La decisione della controversia
 
-- ID: `ist-dlgs546-la-decisione-della-controversia` · materia: tributario · revisione 8 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-dlgs546-la-decisione-della-controversia` · materia: tributario · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 36 d.lgs. 546/1992, art. 37 d.lgs. 546/1992, art. 38 d.lgs. 546/1992.
@@ -52,7 +52,6 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
-- art. 38 d.lgs. 546/1992: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 525/2000); il testo va letto con le pronunce della Corte.
 - 7 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 29484/2026, Corte di Cassazione — civile, sez. 5, n. 29487/2026, Corte di Cassazione — civile, sez. 5, n. 29496/2026, Corte di Cassazione — civile, sez. 5, n. 27079/2026, Corte di Cassazione — civile, sez. 5, n. 29088/2026, Corte di Cassazione — civile, sez. 5, n. 27239/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -77,3 +76,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:22, norma:cpc:409, norma:dlgs546:2
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|525/2000, pronuncia:Corte di Cassazione — civile|29484/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27904/2026
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

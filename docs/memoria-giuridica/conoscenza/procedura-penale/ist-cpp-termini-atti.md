@@ -1,6 +1,6 @@
 # Termini (atti)
 
-- ID: `ist-cpp-termini-atti` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpp-termini-atti` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 172 c.p.p., art. 173 c.p.p., art. 174 c.p.p., art. 175 c.p.p..
@@ -59,6 +59,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 101/1993: disponibile solo la massima; fatti e motivazione non letti.
 - 21 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 27582/2026, Corte di Cassazione — penale, sez. 4, n. 26254/2026, Corte costituzionale, n. 232/1998, Corte costituzionale, n. 235/1996, Corte di Cassazione — penale, sez. 6, n. 32873/2026, Corte di Cassazione — penale, sez. 4, n. 14593/2026.
+- art. 175 c.p.p.: Corte cost. n. 317/2009 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 28 aprile 2014, n. 67, come modificata dalla L. 11 agosto 2014,…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 172 c.p.p. (Regole generali) — testo vigente, aggiornamento archivio n.d., versione `84d02dccbbb97496` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art172
@@ -79,3 +80,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|232/1998, pronuncia:Corte costituzionale|235/1996, pronuncia:Corte di Cassazione — penale|14593/2026, pronuncia:Corte di Cassazione — penale|27582/2026, pronuncia:Corte di Cassazione — penale|30795/2026
 - r7 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|101/1993
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|30795/2026, pronuncia:Corte di Cassazione — penale|32873/2026
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

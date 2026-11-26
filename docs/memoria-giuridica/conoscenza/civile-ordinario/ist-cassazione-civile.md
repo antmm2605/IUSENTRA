@@ -1,6 +1,6 @@
 # Ricorso per cassazione civile
 
-- ID: `ist-cassazione-civile` · materia: civile ordinario · revisione 12 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cassazione-civile` · materia: civile ordinario · revisione 13 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per cassazione sottoscritto da avvocato abilitato con procura speciale.
@@ -55,6 +55,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Prove e oneri, Questioni interpretative.
 - 30 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29676/2026, Corte di Cassazione — civile, sez. 2, n. 29539/2026, Corte di Cassazione — civile, sez. 2, n. 29575/2026, Corte costituzionale, n. 206/2026, Corte costituzionale, n. 200/2026, Corte costituzionale, n. 193/2026.
+- art. 1 l. 742/1969: Corte cost. n. 40/1985 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
+- art. 1 l. 742/1969: Corte cost. n. 255/1987 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
+- art. 1 l. 742/1969: Corte cost. n. 278/1987 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
+- art. 1 l. 742/1969: Corte cost. n. 49/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
+- art. 1 l. 742/1969: Corte cost. n. 380/1992 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 360 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `b70919a477b4f68f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art360!vig=2022-10-17
@@ -85,3 +90,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte costituzionale|193/2026, pronuncia:Corte costituzionale|200/2026, pronuncia:Corte di Cassazione — civile|29539/2026, pronuncia:Corte di Cassazione — civile|29575/2026, pronuncia:Corte di Cassazione — civile|29676/2026
 - r12 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte di Cassazione — civile|29351/2026, pronuncia:Corte costituzionale|359/1999, pronuncia:Corte costituzionale|403/1999, pronuncia:Corte di Cassazione — civile|28832/2026
+- r13 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

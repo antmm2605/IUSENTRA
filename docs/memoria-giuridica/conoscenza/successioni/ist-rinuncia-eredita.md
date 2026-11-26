@@ -1,6 +1,6 @@
 # Rinuncia all'eredità
 
-- ID: `ist-rinuncia-eredita` · materia: successioni · revisione 11 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-rinuncia-eredita` · materia: successioni · revisione 12 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di rinuncia davanti al notaio o al cancelliere del tribunale del luogo di apertura della successione.
@@ -17,6 +17,7 @@
 
 ## Eccezioni e tranelli
 - La rinunzia all'eredità deve farsi con dichiarazione, ricevuta da un notaio o dal cancelliere del tribunale del circondario in cui si è aperta la successione, e inserita nel registro delle successioni. 112a La rinunzia fatta gratuitamente a favore di tutti coloro ai quali si sarebbe devoluta la quota del rinunziante non ha effetto finché, a cura di alcuna delle parti, non siano osservate le forme indicate nel comma precedente. — _art. 519 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 467 c.c.: Corte cost. n. 79/1969 ha dichiarato «l'illegittimità costituzionale del presente articolo "limitatamente alla parte in cui esclude dalla rappresentazione il figlio naturale di chi, figlio o fratello del de cuius, non potendo o non volendo accettare, non lasci o non abbia discendenti legittimi». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 467 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Il diritto di accettare si prescrive in dieci anni dall'apertura della successione; chi è nel possesso di beni ereditari ha invece tre mesi per l'inventario, altrimenti è erede puro e semplice. — _art. 480 c.c.; art. 485 c.c._ (ancora letterale trovata nel testo vigente)
@@ -62,8 +63,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 480 c.c. (Prescrizione del diritto di accettare l'eredità) — testo vigente, aggiornamento archivio 29/04/2026, versione `1512d31b2d9be96a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art480
 - art. 525 c.c. (Revoca della rinunzia) — testo vigente, aggiornamento archivio n.d., versione `f9de5d2722e4cf5c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art525
 - art. 485 c.c. (Chiamato all'eredità che è nel possesso di beni) — testo vigente, aggiornamento archivio 29/04/2026, versione `e9995b00ed463c54` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art485
-- art. 521 c.c. (Retroattività della rinunzia) — testo vigente, aggiornamento archivio n.d., versione `35d8c247f327afee` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art521
 - art. 467 c.c. (Rappresentazione) — testo vigente, aggiornamento archivio n.d., versione `b5739492eefb866f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art467
+- art. 521 c.c. (Retroattività della rinunzia) — testo vigente, aggiornamento archivio n.d., versione `35d8c247f327afee` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art521
 - art. 476 c.c. (Accettazione tacita) — testo vigente, aggiornamento archivio n.d., versione `7366c224b666c7c3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art476
 - Corte di Cassazione — civile, sez. 5, n. 17656/2026 (testo integrale) — versione `20a4444a831919c0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026517656O&rows=1&wt=json
 - Corte di Cassazione — civile, sez. 2, n. 18652/2026 (testo integrale) — versione `e377aa889a2ba7a1` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026218652S&rows=1&wt=json
@@ -80,3 +81,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10832/2026, pronuncia:Corte di Cassazione — civile|17656/2026, pronuncia:Corte di Cassazione — civile|18000/2026, pronuncia:Corte di Cassazione — civile|18652/2026, pronuncia:Corte di Cassazione — civile|8579/2026
 - r11 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17656/2026, pronuncia:Corte di Cassazione — civile|18652/2026, pronuncia:Corte di Cassazione — civile|24651/2026
+- r12 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

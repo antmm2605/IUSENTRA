@@ -1,6 +1,6 @@
 # Intercettazioni di conversazioni o comunicazioni
 
-- ID: `ist-cpp-intercettazioni-di-conversazioni-o-comunicazioni` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpp-intercettazioni-di-conversazioni-o-comunicazioni` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 266 c.p.p., art. 266-bis c.p.p., art. 267 c.p.p., art. 268 c.p.p..
@@ -64,6 +64,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare.
 - Corte costituzionale, n. 47/2026: disponibile solo la massima; fatti e motivazione non letti.
 - 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 33635/2026, Corte costituzionale, n. 149/2008, Corte di Cassazione — penale, sez. 4, n. 36755/2026, Corte di Cassazione — penale, sez. 4, n. 27599/2026, Corte di Cassazione — penale, sez. 4, n. 21097/2026, Corte costituzionale, n. 170/2023.
+- art. 268 c.p.p.: Corte cost. n. 336/2008 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 29 dicembre 2017, n. 216 ha disposto (con l'art. 9, comma 1)…)); non è riportata come regola attuale.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -91,3 +92,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:23, norma:cpc:473bis, norma:cpp:4
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|1/2013, pronuncia:Corte costituzionale|149/2008, pronuncia:Corte costituzionale|157/2009, pronuncia:Corte costituzionale|170/2023, pronuncia:Corte di Cassazione — penale|33138/2026, pronuncia:Corte di Cassazione — penale|37218/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|20/2017, pronuncia:Corte costituzionale|47/2026
+- r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

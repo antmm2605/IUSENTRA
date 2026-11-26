@@ -1,6 +1,6 @@
 # Risoluzione per inadempimento
 
-- ID: `ist-risoluzione` · materia: contratti · revisione 16 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-risoluzione` · materia: contratti · revisione 17 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda giudiziale di risoluzione per inadempimento con risarcimento del danno (o diffida ad adempiere prima).
@@ -65,6 +65,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Questioni interpretative.
 - Corte costituzionale, n. 129/2024: disponibile solo la massima; fatti e motivazione non letti.
 - 31 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 29536/2026, Corte di Cassazione — civile, sez. 2, n. 29413/2026, Corte di Cassazione — civile, sez. 1, n. 29257/2026, Corte costituzionale, n. 29/2019, Corte costituzionale, n. 281/2004, Corte di Cassazione — civile, sez. 2, n. 29413/2026.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -113,3 +114,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r14 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|28983/2026
 - r15 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|109/2021, pronuncia:Corte costituzionale|129/2024, pronuncia:Corte costituzionale|79/2020, pronuncia:Corte di Cassazione — civile|29435/2026, pronuncia:Corte di Cassazione — civile|29536/2026
 - r16 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|109/2021, pronuncia:Corte costituzionale|129/2024, pronuncia:Corte costituzionale|192/2014
+- r17 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

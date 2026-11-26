@@ -1,6 +1,6 @@
 # Locazione di immobili urbani adibiti ad uso diverso da quello di abitazione
 
-- ID: `ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-diverso-da-quello-di` · materia: locazioni · revisione 8 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-diverso-da-quello-di` · materia: locazioni · revisione 10 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 27 l. 392/1978, art. 28 l. 392/1978, art. 29 l. 392/1978, art. 30 l. 392/1978.
@@ -22,8 +22,8 @@
 - Le disposizioni di cui all'articolo precedente non si applicano in caso di cessazione di rapporti di locazione relativi ad immobili utilizzati per lo svolgimento di attività che non comportino contatti diretti con il pubblico degli utenti e dei consumatori nonché destinati all'esercizio di attività professionali, ad attività di carattere transitorio, ed agli immobili complementari o interni a stazioni ferroviarie, porti, aeroporti, aree di servizio stradali o autostradali, alberghi e villaggi turistici. — _art. 35 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
 - Le norme del presente articolo non si applicano nelle ipotesi previste dall' articolo 732 del codice civile, per le quali la prelazione opera a favore dei coeredi, e nella ipotesi di trasferimento effettuato a favore del coniuge o dei parenti entro il secondo grado. — _art. 38 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
 - Le disposizioni di cui agli articoli 38, 39 e 40 non si applicano ai rapporti di locazione di cui all'articolo 35. — _art. 41 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 29 l. 392/1978: Corte cost. n. 348/1998 ha dichiarato «l'illegittimita' costituzionale "dell'art. 29, primo comma, lettera d), ultima parte, in relazione alla lettera c), ultima parte, della legge 27 luglio 1978, n. 392 (Disciplina delle locazioni di immobili urbani), nella parte in cui prevede che la scadenza, nel corso del processo, del termine per l'inizio dei lavori, indicato nella licenza o concessione, impedisce l'emanazione del provvedimento di rilascio». Il testo si legge con questa regola. — _art. 29 l. 392/1978_ (ancora letterale trovata nel testo vigente)
-- art. 34 l. 392/1978: Corte cost. n. 542/1989 ha dichiarato «l'illegittimita' costituzionale "dell' art. 34, della legge 27 luglio 1978, n. 392 (Disciplina delle locazioni di immobili urbani), nella parte in cui non prevede i provvedimenti della pubblica Amministrazione tra le cause di cessazione del rapporto di locazione che escludono il diritto del conduttore alla indennita' per la perdita dell'avviamento». Il testo si legge con questa regola. — _art. 34 l. 392/1978_ (ancora letterale trovata nel testo vigente)
+- art. 29 l. 392/1978, primo comma: Corte cost. n. 348/1998 ha dichiarato «l'illegittimità costituzionale "dell'art. 29, primo comma, lettera d), ultima parte, in relazione alla lettera c), ultima parte, della legge 27 luglio 1978, n. 392 (Disciplina delle locazioni di immobili urbani), nella parte in cui prevede che la scadenza, nel corso del processo, del termine per l'inizio dei lavori, indicato nella licenza o concessione, impedisce l'emanazione del provvedimento di rilascio». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 29 l. 392/1978_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 34 l. 392/1978: Corte cost. n. 542/1989 ha dichiarato «l'illegittimità costituzionale "dell'art. 34, della legge 27 luglio 1978, n. 392 (Disciplina delle locazioni di immobili urbani), nella parte in cui non prevede i provvedimenti della pubblica Amministrazione tra le cause di cessazione del rapporto di locazione che escludono il diritto del conduttore alla indennità per la perdita dell'avviamento». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 34 l. 392/1978_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Alla prima scadenza contrattuale, rispettivamente di sei o di nove anni, il locatore può esercitare la facoltà di diniego della rinnovazione soltanto per i motivi di cui all'articolo 29 con le modalità e i termini ivi previsti. — _art. 28 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -61,8 +61,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- art. 29 l. 392/1978: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 348/1998); il testo va letto con le pronunce della Corte.
-- art. 34 l. 392/1978: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 542/1989); il testo va letto con le pronunce della Corte.
 - 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 25718/2026, Corte di Cassazione — civile, sez. 3, n. 25727/2026, Corte di Cassazione — civile, sez. 1, n. 25448/2026, Corte costituzionale, n. 294/1994, Corte costituzionale, n. 562/1989, Corte di Cassazione — civile, sez. 1, n. 4346/2026.
 
 ## Fonti con versione
@@ -94,3 +92,5 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:21, norma:cpc:25, norma:cpc:447bis, pronuncia:Corte di Cassazione — civile|24465/2025
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|108/1986, pronuncia:Corte di Cassazione — civile|20768/2025, pronuncia:Corte di Cassazione — civile|25448/2026, pronuncia:Corte di Cassazione — civile|25718/2026, pronuncia:Corte di Cassazione — civile|4346/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|108/1986, pronuncia:Corte costituzionale|348/1998, pronuncia:Corte di Cassazione — civile|25727/2026
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

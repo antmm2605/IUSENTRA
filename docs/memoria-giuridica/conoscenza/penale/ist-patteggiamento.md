@@ -1,6 +1,6 @@
 # Applicazione della pena su richiesta (patteggiamento)
 
-- ID: `ist-patteggiamento` · materia: penale · revisione 10 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-patteggiamento` · materia: penale · revisione 11 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di applicazione della pena con il consenso del pubblico ministero.
@@ -19,8 +19,8 @@
 ## Eccezioni e tranelli
 - Se vi è costituzione di parte civile, il giudice non decide sulla relativa domanda; l'imputato è tuttavia condannato al pagamento delle spese sostenute dalla parte civile, salvo che ricorrano giusti motivi per la compensazione totale o parziale. — _art. 444 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Non si applica la disposizione dell'articolo 75, comma. — _art. 444 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 444 c.p.p.: Corte cost. n. 313/1990 ha dichiarato «l'illegittimita' costituzionale dell' art. 444, secondo comma, del codice di procedura penale 1988, nella parte in cui non prevede che, ai fini e nei limiti di cui all' art. 27, terzo comma, della Costituzione , il giudice possa valutare la congruita' della pena indicata dalle parti, rigettando la richiesta in ipotesi di sfavorevole valutazione». Il testo si legge con questa regola. — _art. 444 c.p.p._ (ancora letterale trovata nel testo vigente)
-- art. 444 c.p.p.: Corte cost. n. 443/1990 ha dichiarato «l'illegittimita' costituzionale dell'art. 444, secondo comma, secondo periodo, del codice di procedura penale , nella parte in cui non prevede che il giudice condanni l'imputato al pagamento delle spese processuali in favore della parte civile, salvo che ritenga di disporne, per giusti motivi, la compensazione totale o parziale». Il testo si legge con questa regola. — _art. 444 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 444 c.p.p., comma 2: Corte cost. n. 313/1990 ha dichiarato «l'illegittimità costituzionale dell'art. 444, secondo comma, del codice di procedura penale 1988, nella parte in cui non prevede che, ai fini e nei limiti di cui all'art. 27, terzo comma, della Costituzione, il giudice possa valutare la congruità della pena indicata dalle parti, rigettando la richiesta in ipotesi di sfavorevole valutazione». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 444 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 444 c.p.p., comma 2: Corte cost. n. 443/1990 ha dichiarato «l'illegittimità costituzionale dell'art. 444, secondo comma, secondo periodo, del codice di procedura penale, nella parte in cui non prevede che il giudice condanni l'imputato al pagamento delle spese processuali in favore della parte civile, salvo che ritenga di disporne, per giusti motivi, la compensazione totale o parziale». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 444 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Il reato è estinto, ove sia stata irrogata una pena detentiva non superiore a due anni soli o congiunti a pena pecuniaria, se nel termine di cinque anni, quando la sentenza concerne un delitto, ovvero di due anni, quando la sentenza concerne una contravvenzione, l'imputato non commette un delitto ovvero una contravvenzione della stessa indole. — _art. 445 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -77,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:23, norma:cpc:413, norma:cpp:4, norma:cpp:6, pronuncia:Corte di Cassazione — penale|40642/2026
 - r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|114/2026, pronuncia:Corte costituzionale|123/2026, pronuncia:Corte costituzionale|243/2022, pronuncia:Corte di Cassazione — penale|2072/2026, pronuncia:Corte di Cassazione — penale|40643/2026
 - r10 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|83/2024, pronuncia:Corte costituzionale|58/2001
+- r11 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

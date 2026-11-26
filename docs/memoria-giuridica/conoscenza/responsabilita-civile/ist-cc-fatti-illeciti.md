@@ -1,6 +1,6 @@
 # Fatti illeciti
 
-- ID: `ist-cc-fatti-illeciti` · materia: responsabilità civile · revisione 7 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-fatti-illeciti` · materia: responsabilità civile · revisione 8 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2043 c.c., art. 2044 c.c., art. 2045 c.c., art. 2046 c.c..
@@ -23,6 +23,7 @@
 - Ciascuno è responsabile del danno cagionato dalle cose che ha in custodia, salvo che provi il caso fortuito. — _art. 2051 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il proprietario di un animale o chi se ne serve per il tempo in cui lo ha in uso, è responsabile dei danni cagionati dall'animale, sia che fosse sotto la sua custodia, sia che fosse smarrito o fuggito, salvo che provi il caso fortuito. — _art. 2052 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il proprietario di un edificio o di altra costruzione è responsabile dei danni cagionati dalla loro rovina, salvo che provi che questa non è dovuta a difetto di manutenzione o a vizio di costruzione. — _art. 2053 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 2054 c.c., secondo comma: Corte cost. n. 205/1972 ha dichiarato «l'illegittimità costituzionale dell'art. 2054, secondo comma, del codice civile, limitatamente alla parte in cui nel caso di scontro fra veicoli esclude che la presunzione di egual concorso dei conducenti operi anche se uno dei veicoli non abbia riportato danni». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2054 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Il diritto al risarcimento del danno derivante da fatto illecito si prescrive in cinque anni dal giorno in cui il fatto si è verificato. — _art. 2947 c.c._ (ancora letterale trovata nel testo vigente)
@@ -40,7 +41,6 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 ## Prove e oneri
 - Nel caso di scontro tra veicoli si presume, fino a prova contraria, che ciascuno dei conducenti abbia concorso ugualmente a produrre il danno subito dai singoli veicoli. 29 Il proprietario del veicolo, o, in sua vece, l'usufruttuario o l'acquirente con patto di riservato dominio, è responsabile in solido col conducente, se non prova che la circolazione del veicolo è avvenuta contro la sua volontà. — _art. 2054 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nel dubbio, le singole colpe si presumono uguali. — _art. 2055 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 2054 c.c.: Corte cost. n. 205/1972 ha dichiarato «l'illegittimita' costituzionale dell' art. 2054, secondo comma, del codice civile , limitatamente alla parte in cui nel caso di scontro fra veicoli esclude che la presunzione di egual concorso dei conducenti operi anche se uno dei veicoli non abbia riportato danni». Il testo si legge con questa regola. — _art. 2054 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Documenti e dati da verificare
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
@@ -93,3 +93,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|2/2026, pronuncia:Corte costituzionale|63/2025, pronuncia:Corte costituzionale|96/2025, pronuncia:Corte di Cassazione — civile|29682/2026, pronuncia:Corte di Cassazione — penale|40573/2026, pronuncia:Corte di Cassazione — penale|40661/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|12/2016, pronuncia:Corte costituzionale|96/2025, pronuncia:Corte di Cassazione — civile|25670/2026
+- r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

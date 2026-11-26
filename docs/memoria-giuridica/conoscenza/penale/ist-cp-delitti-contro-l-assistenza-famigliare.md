@@ -1,6 +1,6 @@
 # Delitti contro l'assistenza famigliare
 
-- ID: `ist-cp-delitti-contro-l-assistenza-famigliare` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cp-delitti-contro-l-assistenza-famigliare` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 10:31
 - Stato: completa con norme generali · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 570 c.p., art. 570-bis c.p., art. 570-ter c.p., art. 571 c.p..
@@ -20,7 +20,10 @@
 
 ## Eccezioni e tranelli
 - Le disposizioni di questo articolo non si applicano se il fatto è preveduto come più grave reato da un'altra disposizione di legge. — _art. 570 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 574-bis c.p.: Corte cost. n. 102/2020 ha dichiarato «l'illegittimita' costituzionale dell' art. 574-bis, terzo comma, del codice penale , nella parte in cui prevede che la condanna pronunciata contro il genitore per il delitto di sottrazione e mantenimento di minore all'estero ai danni del figlio minore comporta la sospensione dell'esercizio della responsabilita' genitoriale, anziche' la possibilita' per il giudice di disporre la sospensione dall'esercizio della responsabilita' genitoriale». Il testo si legge con questa regola. — _art. 574-bis c.p._ (ancora letterale trovata nel testo vigente)
+- art. 573 c.p.: Corte cost. n. 9/1964 ha dichiarato «in applicazione dell'art. 27 della legge 11 marzo 1953, n. 87, la illegittimità costituzionale dell'art. 573 del Codice penale, in riferimento all'art. 29, secondo comma, della Costituzione, in quanto limita il diritto di querela al genitore esercente la patria potestà». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 573 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 574 c.p.: Corte cost. n. 9/1964 ha dichiarato «la illegittimità costituzionale dell'art. 574 del Codice penale, in riferimento all'art. 29, secondo comma, della Costituzione, in quanto limita il diritto di querela al genitore esercente la patria potestà». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 574 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 574-bis c.p., terzo comma: Corte cost. n. 102/2020 ha dichiarato «l'illegittimità costituzionale dell'art. 574-bis, terzo comma, del codice penale, nella parte in cui prevede che la condanna pronunciata contro il genitore per il delitto di sottrazione e mantenimento di minore all'estero ai danni del figlio minore comporta la sospensione dell'esercizio della responsabilità genitoriale, anziché la possibilità per il giudice di disporre la sospensione dall'esercizio della responsabilità genitoriale». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 574-bis c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 157 c.p., sesto comma: Corte cost. n. 143/2014 ha dichiarato «l'illegittimità costituzionale del sesto comma del presente articolo nella parte in cui prevede che i termini di cui ai precedenti commi del medesimo articolo sono raddoppiati per il reato di incendio colposo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 157 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - art. 570 c.p.: pena solo pecuniaria (delitto): tempo necessario a prescrivere 6 anni (art. 157, primo comma, c.p.), salvi gli effetti delle circostanze ad effetto speciale e degli atti interruttivi. — _art. 157 c.p._ (ancora letterale trovata nel testo vigente)
@@ -54,6 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 21 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 22961/2026, Corte di Cassazione — penale, sez. 7, n. 13965/2026, Corte costituzionale, n. 198/2026, Corte costituzionale, n. 96/2026, Corte costituzionale, n. 145/2020, Corte di Cassazione — penale, sez. 1, n. 31738/2026.
+- art. 157 c.p.: Corte cost. n. 275/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 5 dicembre 2005, n. 251, ha disposto (con l'art. 10, commmi 2 e…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 570 c.p. (Violazione degli obblighi di assistenza famigliare) — testo vigente, aggiornamento archivio n.d., versione `96f34330a280c2c4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art570
@@ -82,3 +86,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|145/2020, pronuncia:Corte costituzionale|198/2026, pronuncia:Corte costituzionale|96/2026, pronuncia:Corte di Cassazione — penale|13965/2026, pronuncia:Corte di Cassazione — penale|22961/2026, pronuncia:Corte di Cassazione — penale|871/2026
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|7/2026, pronuncia:Corte di Cassazione — penale|19922/2026
+- r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

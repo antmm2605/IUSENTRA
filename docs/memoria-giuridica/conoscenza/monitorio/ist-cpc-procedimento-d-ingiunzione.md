@@ -1,7 +1,7 @@
 # Procedimento d'ingiunzione
 
-- ID: `ist-cpc-procedimento-d-ingiunzione` · materia: monitorio · revisione 9 · ultimo controllo 26/11/2026 06:02
-- Stato: lacune · fonti dirette: 28 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-procedimento-d-ingiunzione` · materia: monitorio · revisione 11 · ultimo controllo 26/11/2026 10:31
+- Stato: verificata · fonti dirette: 28 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 633 c.p.c., art. 634 c.p.c., art. 635 c.p.c., art. 636 c.p.c..
 
@@ -20,7 +20,8 @@
 
 ## Eccezioni e tranelli
 - Restano salve le disposizioni delle leggi sulla riscossione delle entrate patrimoniali dello Stato e degli enti o istituti sopra indicati. — _art. 635 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 650 c.p.c.: Corte cost. n. 120/1976 ha dichiarato «l'illegittimita' costituzionale dell'art. 650, comma primo, del codice di procedura civile nella parte in cui non consente la opposizione tardiva dell'intimato che, pur avendo avuto conoscenza del decreto ingiuntivo, non abbia potuto, per caso fortuito o forza maggiore, fare opposizione entro il termine fissato nel decreto». Il testo si legge con questa regola. — _art. 650 c.p.c._ (ancora letterale trovata nel testo vigente)
+- art. 650 c.p.c.: Corte cost. n. 120/1976 ha dichiarato «l'illegittimità costituzionale dell'art. 650, comma primo, del codice di procedura civile nella parte in cui non consente la opposizione tardiva dell'intimato che, pur avendo avuto conoscenza del decreto ingiuntivo, non abbia potuto, per caso fortuito o forza maggiore, fare opposizione entro il termine fissato nel decreto». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 650 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 653 c.p.c., terzo comma: Corte cost. n. 303/1986 ha dichiarato «ai sensi dell'art. 27 della L. 11 marzo 1953, n. 87, l'illegittimità costituzionale dell'art. 653, comma 3, c.p.c. come sostituito dall'art. 3 della L. 10 maggio 1976, n. 358». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 653 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Se esistono le condizioni previste nell'articolo 633, il giudice, con decreto motivato da emettere entro trenta giorni dal deposito del ricorso , ingiunge all'altra parte di pagare la somma o di consegnare la cosa o la quantità di cose chieste o invece di queste la somma di cui all'articolo 639 nel termine di quaranta giorni, con l'espresso avvertimento che nello stesso termine può essere fatta opposizione a norma degli articoli seguenti e che, in mancanza di opposizione, si procederà a esecuzione forzata. 103 Quando concorrono giusti motivi, il termine può essere ridotto sino a dieci giorni oppure aumentato a sessanta. Se l'intimato risiede in uno degli altri Stati dell'Unione europea, il termine è di cinquanta giorni e può essere ridotto fino a venti giorni. — _art. 641 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -66,10 +67,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- art. 641 c.p.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 303/1986); il testo va letto con le pronunce della Corte.
 - Corte costituzionale, n. 295/1995: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 137/1975: disponibile solo la massima; fatti e motivazione non letti.
 - 63 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 29102/2026, Corte costituzionale, n. 96/2008, Corte costituzionale, n. 299/2003, Corte costituzionale, n. 65/1996, Corte di Cassazione — penale, sez. 3, n. 39356/2026, Corte costituzionale, n. 78/2012.
+- art. 641 c.p.c.: Corte cost. n. 303/1986 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 9 ottobre 2002, n. 231, ha disposto (con l'art. 11, comma 1)…)); non è riportata come regola attuale.
+- art. 648 c.p.c.: Corte cost. n. 137/1984 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 9 ottobre 2002, n. 231, ha disposto (con l'art. 11, comma 1)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 633 c.p.c. (Condizioni di ammissibilità) — testo vigente, aggiornamento archivio 05/03/2026, versione `650f7095d9bfba54` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art633
@@ -112,3 +114,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24031/2026, pronuncia:Corte costituzionale|545/2000, pronuncia:Corte costituzionale|65/1996, pronuncia:Corte costituzionale|96/2008, pronuncia:Corte di Cassazione — civile|11846/2025, pronuncia:Corte di Cassazione — civile|29102/2026, pronuncia:Corte di Cassazione — penale|39356/2026
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|137/1975, pronuncia:Corte costituzionale|295/1995, pronuncia:Corte di Cassazione — civile|29293/2026
+- r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

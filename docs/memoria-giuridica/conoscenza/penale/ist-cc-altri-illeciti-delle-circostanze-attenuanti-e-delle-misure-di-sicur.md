@@ -1,6 +1,6 @@
 # Altri illeciti, circostanze attenuanti e misure di sicurezza patrimoniali
 
-- ID: `ist-cc-altri-illeciti-delle-circostanze-attenuanti-e-delle-misure-di-sicur` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-altri-illeciti-delle-circostanze-attenuanti-e-delle-misure-di-sicur` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2632 c.c., art. 2633 c.c., art. 2634 c.c., art. 2635 c.c..
@@ -20,7 +20,7 @@
 
 ## Eccezioni e tranelli
 - . In deroga a quanto previsto dall'articolo 2641, terzo comma, nel caso di condanna per i delitti previsti dagli articoli 2635 e 2635-bis, è comunque ordinata la confisca anche nelle ipotesi previste dall'articolo 240, primo comma, del codice penale. — _art. 2635-quater c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 2641 c.c.: Corte cost. n. 7/2025 ha dichiarato «l'illegittimita' costituzionale dell' art. 2641, secondo comma, del codice civile , nella parte in cui prevede la confisca obbligatoria di una somma di denaro o beni di valore equivalente a quelli utilizzati per commettere il reato". Ha inoltre dichiarato "in via consequenziale, ai sensi dell' art. 27 della legge 11 marzo 1953, n. 87 (Norme sulla costituzione e sul funzionamento della Corte costituzionale), l'illegittimita' costituzionale dell' art. 2641, primo comma, cod. civ. , limitatamente alle parole «e dei beni utilizzati per commetterlo»». Il testo si legge con questa regola. — _art. 2641 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 2641 c.c., secondo comma: Corte cost. n. 7/2025 ha dichiarato «l'illegittimità costituzionale dell'art. 2641, secondo comma, del codice civile, nella parte in cui prevede la confisca obbligatoria di una somma di denaro o beni di valore equivalente a quelli utilizzati per commettere il reato". Ha inoltre dichiarato "in via consequenziale, ai sensi dell'art. 27 della legge 11 marzo 1953, n. 87 (Norme sulla costituzione e sul funzionamento della Corte costituzionale), l'illegittimità costituzionale dell'art. 2641, primo comma, cod. civ., limitatamente alle parole «e dei beni utilizzati per commetterlo»». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2641 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Il diritto al risarcimento del danno derivante da fatto illecito si prescrive in cinque anni dal giorno in cui il fatto si è verificato. — _art. 2947 c.c._ (ancora letterale trovata nel testo vigente)
@@ -82,3 +82,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Altri illeciti, delle circostanze attenuanti e delle misure di sicurezza patrimoniali» → «Altri illeciti, circostanze attenuanti e misure di sicurezza patrimoniali»); ID invariato
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|129/2026, pronuncia:Corte di Cassazione — penale|31061/2026, pronuncia:Corte di Cassazione — penale|32282/2023, pronuncia:Corte di Cassazione — penale|38636/2026
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

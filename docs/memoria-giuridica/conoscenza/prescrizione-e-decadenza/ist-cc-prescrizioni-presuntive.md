@@ -1,6 +1,6 @@
 # Prescrizioni presuntive
 
-- ID: `ist-cc-prescrizioni-presuntive` · materia: prescrizione e decadenza · revisione 8 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-prescrizioni-presuntive` · materia: prescrizione e decadenza · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2954 c.c., art. 2955 c.c., art. 2956 c.c., art. 2957 c.c..
@@ -16,7 +16,8 @@
 - Anche alle persone designate in questo articolo può essere deferito il giuramento perché dichiarino se ritengono o sanno dove si trovano gli atti o le carte. — _art. 2961 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 2955 c.c.: Corte cost. n. 63/1966 ha dichiarato «l'illegittimità "costituzionale degli artt. 2948 n. 4, 2955, n. 2, e 2956, n. 1, del Codice civile limitatamente alla parte in cui consentono che la prescrizione del diritto alla retribuzione decorra durante il rapporto di lavoro». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2955 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 2956 c.c.: Corte cost. n. 63/1966 ha dichiarato «l'illegittimità "costituzionale degli artt. 2948 n. 4, 2955, n. 2, e 2956, n. 1, del Codice civile limitatamente alla parte in cui consentono che la prescrizione del diritto alla retribuzione decorra durante il rapporto di lavoro». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2956 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Si prescrive in sei mesi il diritto degli albergatori e degli osti per l'alloggio e il vitto che somministrano, e si prescrive nello stesso termine il diritto di tutti coloro che danno alloggio con o senza pensione. — _art. 2954 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -48,9 +49,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- art. 2955 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 63/1966); il testo va letto con le pronunce della Corte.
-- art. 2956 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 63/1966); il testo va letto con le pronunce della Corte.
+- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 28074/2025, Corte di Cassazione — civile, sez. 3, n. 34710/2024, Corte di Cassazione — civile, sez. L, n. 25530/2025, Corte di Cassazione — civile, sez. L, n. 19152/2025, Corte di Cassazione — civile, sez. 2, n. 9766/2025, Corte di Cassazione — civile, sez. 2, n. 28726/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -74,3 +73,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|9766/2025
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14563/2026, pronuncia:Corte di Cassazione — civile|16984/2026, pronuncia:Corte di Cassazione — civile|28074/2025, pronuncia:Corte di Cassazione — civile|28726/2026, pronuncia:Corte di Cassazione — civile|29530/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29530/2026
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

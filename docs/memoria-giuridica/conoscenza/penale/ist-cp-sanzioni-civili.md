@@ -1,6 +1,6 @@
 # Sanzioni civili
 
-- ID: `ist-cp-sanzioni-civili` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cp-sanzioni-civili` · materia: penale · revisione 11 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 185 c.p., art. 186 c.p., art. 187 c.p., art. 188 c.p..
@@ -21,7 +21,7 @@
 ## Eccezioni e tranelli
 - Le disposizioni di questo articolo non si applicano per gli atti anteriori di un anno al commesso reato. — _art. 194 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'estinzione del reato o della pena non importa la estinzione delle obbligazioni civili derivanti dal reato, salvo che si tratti delle obbligazioni indicate nei due articoli precedenti. — _art. 198 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 188 c.p.: Corte cost. n. 98/1998 ha dichiarato «l'illegittimita' costituzionale del secondo comma del presente articolo nella parte in cui non prevede la non trasmissibilita' agli eredi dell'obbligo di rimborsare le spese del processo penale». Il testo si legge con questa regola. — _art. 188 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 188 c.p., secondo comma: Corte cost. n. 98/1998 ha dichiarato «l'illegittimità costituzionale del secondo comma del presente articolo nella parte in cui non prevede la non trasmissibilità agli eredi dell'obbligo di rimborsare le spese del processo penale». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 188 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Sul prezzo degli immobili ipotecati e dei mobili sequestrati a norma dei due articoli precedenti, e sulle somme versate a titolo di cauzione e non devolute alla Cassa delle ammende, sono pagate nell'ordine seguente: 1° le spese sostenute da un pubblico istituto sanitario, a titolo di cura e di alimenti per la persona offesa, durante l'infermità; 2° le somme dovute a titolo di risarcimento di danni e di spese processuali al danneggiato, purché il pagamento ne sia richiesto entro un anno dal giorno in cui la sentenza penale di condanna sia divenuta irrevocabile; 3° le spese anticipate dal difensore del condannato e la somma a lui dovuta a titolo di onorario; 4° le spese del procedimento; 5° le spese per il mantenimento del condannato negli stabilimenti di pena. — _art. 191 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -57,7 +57,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
-- art. 188 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 98/1998); il testo va letto con le pronunce della Corte.
 - Corte costituzionale, n. 167/1973: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 214/1992: disponibile solo la massima; fatti e motivazione non letti.
 - 20 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 38923/2026, Corte costituzionale, n. 108/2026, Corte costituzionale, n. 72/2026, Corte costituzionale, n. 182/2023, Corte di Cassazione — penale, sez. 3, n. 16684/2025, Corte costituzionale, n. 188/1996.
@@ -93,3 +92,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|108/2026, pronuncia:Corte costituzionale|182/2023, pronuncia:Corte costituzionale|443/1990, pronuncia:Corte costituzionale|72/2026, pronuncia:Corte di Cassazione — civile|25082/2026, pronuncia:Corte di Cassazione — penale|16684/2025
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|167/1973, pronuncia:Corte costituzionale|214/1992, pronuncia:Corte costituzionale|98/1998, pronuncia:Corte di Cassazione — penale|2942/2026
 - r9 · 26/11/2026 05:56 · fonti cambiate: pronuncia:Corte costituzionale|98/1998
+- r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

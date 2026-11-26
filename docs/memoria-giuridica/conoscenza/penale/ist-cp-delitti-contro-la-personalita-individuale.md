@@ -1,6 +1,6 @@
 # Delitti contro la personalità individuale
 
-- ID: `ist-cp-delitti-contro-la-personalita-individuale` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cp-delitti-contro-la-personalita-individuale` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 27 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 600 c.p., art. 600-bis c.p., art. 600-ter c.p., art. 600-quater c.p..
@@ -20,8 +20,8 @@
 ## Eccezioni e tranelli
 - Quando i delitti previsti dalla presente sezione sono commessi in danno di un minore degli anni diciotto, il colpevole non può invocare a propria scusa l'ignoranza dell'età della persona offesa, salvo che si tratti di ignoranza inevitabile . — _art. 602-quater c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Non si applicano le disposizioni dell'articolo 600-septies.1. — _art. 603-bis.1 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 600-ter c.p.: Corte cost. n. 91/2024 ha dichiarato «l'illegittimita' costituzionale dell' art. 600-ter, primo comma, numero 1), del codice penale , nella parte in cui non prevede, per il reato di produzione di materiale pornografico mediante l'utilizzazione di minori di anni diciotto, che nei casi di minore gravita' la pena da esso comminata e' diminuita in misura non eccedente i due terzi». Il testo si legge con questa regola. — _art. 600-ter c.p._ (ancora letterale trovata nel testo vigente)
-- art. 603 c.p.: Corte cost. n. 96/1981 ha dichiarato «l'illegittimita' costituzionale del presente articolo». L'articolo non si applica. — _art. 603 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 600-ter c.p., primo comma, n. 1: Corte cost. n. 91/2024 ha dichiarato «l'illegittimità costituzionale dell'art. 600-ter, primo comma, numero 1), del codice penale, nella parte in cui non prevede, per il reato di produzione di materiale pornografico mediante l'utilizzazione di minori di anni diciotto, che nei casi di minore gravità la pena da esso comminata è diminuita in misura non eccedente i due terzi». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 600-ter c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 603 c.p.: Corte cost. n. 96/1981 ha dichiarato l'illegittimità costituzionale dell'intero articolo. L'articolo non si applica. — _art. 603 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - La prescrizione rimane sospesa: 1) tra i coniugi; 349 2) tra chi esercita la responsabilità genitoriale di cui all'articolo 316 o i poteri a essa inerenti e le persone che vi sono sottoposte; 3) tra il tutore e il minore o l'interdetto soggetti alla tutela, finché non sia stato reso e approvato il conto finale, salvo quanto è disposto dall'art. 387 per le azioni relative alla tutela; 4) tra il curatore e il minore emancipato o l'inabilitato; 5) tra l'erede e l'eredità accettata con beneficio d'inventario; 6) tra le persone i cui beni sono sottoposti per legge o per provvedimento del giudice all'amministrazione altrui e quelle da cui l'amministrazione è esercitata, finché non sia stato reso e approvato definitivamente il conto; 7) tra le persone giuridiche e i loro amministratori, finché sono in carica, per le azioni di responsabilità contro di essi; 8) tra il debitore che ha dolosamente  — _art. 2941 c.c._ (ancora letterale trovata nel testo vigente)
@@ -54,7 +54,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- art. 603 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 96/1981); il testo va letto con le pronunce della Corte.
 - 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 20726/2024, Corte costituzionale, n. 24/2019, Corte costituzionale, n. 185/2015, Corte costituzionale, n. 163/2007, Corte di Cassazione — penale, sez. 1, n. 19036/2026, Corte di Cassazione — penale, sez. 3, n. 13312/2023.
 
 ## Fonti con versione
@@ -94,3 +93,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2941, norma:cc:2942, norma:cpc:22, norma:cpc:409, norma:cp:157, norma:cpp:4, norma:cpp:6
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|163/2007, pronuncia:Corte costituzionale|185/2015, pronuncia:Corte costituzionale|24/2019, pronuncia:Corte di Cassazione — penale|13312/2023, pronuncia:Corte di Cassazione — penale|19041/2026, pronuncia:Corte di Cassazione — penale|20726/2024
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|19041/2026
+- r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

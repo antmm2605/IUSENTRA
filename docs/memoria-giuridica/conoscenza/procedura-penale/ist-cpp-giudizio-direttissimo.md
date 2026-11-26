@@ -1,6 +1,6 @@
 # Giudizio direttissimo
 
-- ID: `ist-cpp-giudizio-direttissimo` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpp-giudizio-direttissimo` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 449 c.p.p., art. 450 c.p.p., art. 451 c.p.p., art. 452 c.p.p..
@@ -21,6 +21,8 @@
 ## Eccezioni e tranelli
 - Il pubblico ministero procede inoltre al giudizio direttissimo, salvo che ciò pregiudichi gravemente le indagini, nei confronti della persona che nel corso dell'interrogatorio ha reso confessione. — _art. 449 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando il reato per cui è richiesto il giudizio direttissimo risulta connesso con altri reati per i quali mancano le condizioni che giustificano la scelta di tale rito, si procede separatamente per gli altri reati e nei confronti degli altri imputati, salvo che ciò pregiudichi gravemente le indagini. — _art. 449 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 451 c.p.p., commi 5, 6: Corte cost. n. 243/2022 ha dichiarato «che "l'illegittimità costituzionale degli artt. 451, commi 5 e 6, e 558, commi 7 e 8, del codice di procedura penale, in quanto interpretati nel senso che la concessione del termine a difesa nel giudizio direttissimo preclude all'imputato di formulare, nella prima udienza successiva allo spirare del suddetto termine, la richiesta di giudizio abbreviato o di applicazione della pena su richiesta ai sensi dell'art. 444 cod. proc. pen». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 451 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 452 c.p.p., comma 2: Corte cost. n. 183/1990 ha dichiarato «l' illegittimità costituzionale dell'art. 452, comma 2, del codice di procedura penale del 1988, nella parte in cui non prevede che il pubblico ministero, quando non consente alla richiesta di trasformazione del giudizio direttissimo in giudizio abbreviato, debba enunciare le ragioni del suo dissenso e nella parte in cui non prevede che il giudice, quando, a giudizio direttissimo concluso, ritiene ingiustificato il dissenso del pubblico ministero, possa applicare all'imputato la riduzione di pena contemplata dall'art. 442, comma 2, dello stesso codice». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 452 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Quando una persona è stata arrestata in flagranza di un reato, il pubblico ministero, se ritiene di dover procedere, può presentare direttamente l'imputato in stato di arresto davanti al giudice del dibattimento, per la convalida e il contestuale giudizio, entro quarantotto ore dall'arresto. — _art. 449 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -75,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|229/2010, pronuncia:Corte costituzionale|353/2010, pronuncia:Corte costituzionale|98/2005, pronuncia:Corte di Cassazione — civile|5764/2026, pronuncia:Corte di Cassazione — penale|10071/2025, pronuncia:Corte di Cassazione — penale|18374/2024
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|442/1994
+- r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

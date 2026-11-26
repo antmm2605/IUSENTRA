@@ -1,7 +1,7 @@
 # Separazione personale (giudiziale e consensuale)
 
-- ID: `ist-separazione` · materia: famiglia e minori · revisione 17 · ultimo controllo 26/11/2026 06:02
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-separazione` · materia: famiglia e minori · revisione 18 · ultimo controllo 26/11/2026 10:31
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per separazione giudiziale (o congiunto per la consensuale) al tribunale; Tribunale.
 
@@ -20,7 +20,7 @@
 - Senza figli minori, maggiorenni incapaci, con handicap grave o non autosufficienti, i coniugi possono concludere l'accordo di separazione davanti al sindaco come ufficiale dello stato civile, con l'assistenza facoltativa di un avvocato e senza patti di trasferimento patrimoniale. — _art. 12 d.l. 132/2014_ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
-- art. 151 c.c.: Corte cost. n. 127/1968 ha dichiarato «l'illegittimita' costituzionale dell'art. 151, secondo comma, del Codice civile». Il testo si legge con questa regola. — _art. 151 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 158 c.c.: Corte cost. n. 186/1988 ha dichiarato «la illegittimità costituzionale dell'art. 158 del codice civile, nella parte in cui non prevede che il decreto di omologazione della separazione consensuale costituisce titolo per l'iscrizione dell'ipoteca giudiziale ai sensi dell'art. 2818 del codice civile». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 158 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Se intendono avvalersi della facoltà di sostituire l'udienza con il deposito di note scritte, devono farne richiesta nel ricorso, dichiarando di non volersi riconciliare e depositando i documenti di cui all'articolo 473-bis.12, terzo comma . 178 A seguito del deposito, il presidente fissa l'udienza per la comparizione delle parti davanti al giudice relatore e dispone la trasmissione degli atti al pubblico ministero, il quale esprime il proprio parere entro tre giorni prima della data dell'udienza. — _art. 473-bis.51 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -66,8 +66,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative.
-- art. 151 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 127/1968); il testo va letto con le pronunce della Corte.
 - 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 27890/2026, Corte costituzionale, n. 266/2014, Corte costituzionale, n. 1009/1988, Corte costituzionale, n. 6/1987, Corte di Cassazione — civile, sez. 1, n. 32587/2025, Corte di Cassazione — civile, sez. 1, n. 32211/2025.
+- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 151 c.c. (Separazione giudiziale) — testo vigente, aggiornamento archivio 29/04/2026, versione `36a8e7b216b18181` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art151
@@ -109,3 +109,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r15 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|6/1987, pronuncia:Corte costituzionale|71/2024, pronuncia:Corte di Cassazione — civile|23851/2023, pronuncia:Corte di Cassazione — civile|34143/2025, pronuncia:Corte di Cassazione — civile|3888/2023
 - r16 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|34143/2025, pronuncia:Corte costituzionale|1009/1988
 - r17 · 26/11/2026 05:56 · contenuto delle regole cambiato con le stesse fonti
+- r18 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

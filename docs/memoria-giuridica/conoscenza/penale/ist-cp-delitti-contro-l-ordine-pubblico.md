@@ -1,7 +1,7 @@
 # Delitti contro l'ordine pubblico
 
-- ID: `ist-cp-delitti-contro-l-ordine-pubblico` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 06:02
-- Stato: lacune · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-l-ordine-pubblico` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 10:31
+- Stato: completa con norme generali · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 414 c.p., art. 414-bis c.p., art. 415 c.p., art. 415-bis c.p..
 
@@ -20,7 +20,9 @@
 
 ## Eccezioni e tranelli
 - Nei casi previsti dal terzo comma non si applicano le disposizioni di cui al primo e secondo comma. Per i delitti aggravati dalla circostanza di cui al primo comma si procede sempre d'ufficio . — _art. 416-bis.1 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 415 c.p.: Corte cost. n. 108/1974 ha dichiarato «l'illegittimita' costituzionale della disposizione contenuta nell' art. 415 del codice penale , riguardante l'istigazione all'odio fra le classi sociali, nella parte in cui non specifica che tale istigazione deve essere attuata in modo pericoloso per la pubblica tranquillita'». Il testo si legge con questa regola. — _art. 415 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 415 c.p.: Corte cost. n. 108/1974 ha dichiarato «l'illegittimità costituzionale della disposizione contenuta nell'art. 415 del codice penale, riguardante l'istigazione all'odio fra le classi sociali, nella parte in cui non specifica che tale istigazione deve essere attuata in modo pericoloso per la pubblica tranquillità». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 415 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 419 c.p., n. 283: Corte cost. n. 175/1971 ha dichiarato «l'illegittimità costituzionale dell'art. 1 del D.P.R. 22 maggio 1970, n. 283 (che ha modificato il presente articolo) nella parte in cui esclude la rinunzia, con le conseguenze indicate in motivazione, all'applicazione dell'amnistia». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 419 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 157 c.p., sesto comma: Corte cost. n. 143/2014 ha dichiarato «l'illegittimità costituzionale del sesto comma del presente articolo nella parte in cui prevede che i termini di cui ai precedenti commi del medesimo articolo sono raddoppiati per il reato di incendio colposo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 157 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - art. 414 c.p.: pena solo pecuniaria (delitto): tempo necessario a prescrivere 6 anni (art. 157, primo comma, c.p.), salvi gli effetti delle circostanze ad effetto speciale e degli atti interruttivi. — _art. 157 c.p._ (ancora letterale trovata nel testo vigente)
@@ -51,9 +53,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- art. 419 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 175/1971); il testo va letto con le pronunce della Corte.
 - 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 23876/2026, Corte di Cassazione — penale, sez. 1, n. 10541/2026, Corte di Cassazione — penale, sez. 1, n. 8188/2026, Corte costituzionale, n. 286/2006, Corte costituzionale, n. 283/2003, Corte costituzionale, n. 126/1985.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte di Cassazione — penale, sez. 4, n. 18440/2026.
+- art. 157 c.p.: Corte cost. n. 275/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 5 dicembre 2005, n. 251, ha disposto (con l'art. 10, commmi 2 e…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 414 c.p. (Istigazione a delinquere) — testo vigente, aggiornamento archivio n.d., versione `7045eeb947de74ef` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art414
@@ -87,3 +89,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|126/1985, pronuncia:Corte costituzionale|286/2006, pronuncia:Corte di Cassazione — penale|10541/2026, pronuncia:Corte di Cassazione — penale|14953/2024, pronuncia:Corte di Cassazione — penale|17203/2025, pronuncia:Corte di Cassazione — penale|8188/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40435/2026
+- r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

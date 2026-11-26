@@ -1,6 +1,6 @@
 # Persone fisiche
 
-- ID: `ist-cc-persone-fisiche` · materia: persone ed enti · revisione 7 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-persone-fisiche` · materia: persone ed enti · revisione 8 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 c.c., art. 2 c.c., art. 4 c.c., art. 5 c.c..
@@ -51,7 +51,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- art. 5 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 162/2014, Corte cost. n. 96/2015); il testo va letto con le pronunce della Corte.
 - 2 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 135/2024, Corte di Cassazione — civile, sez. L, n. 28331/2026.
 - 2 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 142/2025, Corte costituzionale, n. 53/2025.
 
@@ -74,3 +73,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|135/2024
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Consulenza tecnica preventiva ai fini conciliativi (art. 696-bis)
 
-- ID: `ist-atp-conciliativo` · materia: stragiudiziale · revisione 7 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-atp-conciliativo` · materia: stragiudiziale · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per accertamento tecnico preventivo o per consulenza tecnica preventiva ai fini della composizione della lite.
@@ -49,6 +49,9 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28988/2026, Corte di Cassazione — civile, sez. 3, n. 28246/2026, Corte di Cassazione — civile, sez. 2, n. 27464/2026, Corte costituzionale, n. 222/2023, Corte costituzionale, n. 202/2023, Corte di Cassazione — civile, sez. 3, n. 28988/2026.
+- art. 696-bis c.p.c.: Corte cost. n. 222/2023 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 19 febbraio 2026, n. 19, ha disposto (con l'art. 17, comma 4)…)); non è riportata come regola attuale.
+- art. 696 c.p.c.: Corte cost. n. 471/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1…)); non è riportata come regola attuale.
+- art. 696 c.p.c.: Corte cost. n. 257/1996 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 696-bis c.p.c. (Consulenza tecnica preventiva ai fini della composizione della lite) — testo vigente, aggiornamento archivio n.d., versione `5844a312565fba53` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art696bis
@@ -65,3 +68,5 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2957, norma:tub:125, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|202/2023, pronuncia:Corte costituzionale|222/2023, pronuncia:Corte di Cassazione — civile|27464/2026, pronuncia:Corte di Cassazione — civile|27731/2026, pronuncia:Corte di Cassazione — civile|28988/2026
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

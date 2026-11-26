@@ -1,6 +1,6 @@
 # Delitti contro l'ambiente
 
-- ID: `ist-cp-delitti-contro-l-ambiente` · materia: penale · revisione 5 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cp-delitti-contro-l-ambiente` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 10:31
 - Stato: completa con norme generali · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 452-bis c.p., art. 452-bis.1 c.p., art. 452-ter c.p., art. 452-quater c.p..
@@ -21,6 +21,7 @@
 ## Eccezioni e tranelli
 - Nel caso di condanna o di applicazione della pena su richiesta delle parti, a norma dell'articolo 444 del codice di procedura penale, per i delitti previsti dagli articoli 452-bis, 452-quater, 452-sexies, 452-septies e 452-octies del presente codice, è sempre ordinata la confisca delle cose che costituiscono il prodotto o il profitto del reato o che servirono a commettere il reato, salvo che appartengano a persone estranee al reato. — _art. 452-undecies c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - È sempre ordinata la confisca delle cose che servirono a commettere il reato o che costituiscono il prodotto o il profitto del reato, salvo che appartengano a persone estranee al reato. — _art. 452-quaterdecies c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 157 c.p., sesto comma: Corte cost. n. 143/2014 ha dichiarato «l'illegittimità costituzionale del sesto comma del presente articolo nella parte in cui prevede che i termini di cui ai precedenti commi del medesimo articolo sono raddoppiati per il reato di incendio colposo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 157 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Ove il giudice, su richiesta dell'imputato, prima della dichiarazione di apertura del dibattimento di primo grado disponga la sospensione del procedimento per un tempo congruo, comunque non superiore a due anni e prorogabile per un periodo massimo di un ulteriore anno, al fine di consentire le attività di cui al comma precedente in corso di esecuzione, il corso della prescrizione è sospeso. — _art. 452-decies c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -54,6 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 5/2026: disponibile solo la massima; fatti e motivazione non letti.
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 3, n. 38764/2026, Corte di Cassazione — penale, sez. 3, n. 38765/2026, Corte di Cassazione — penale, sez. 3, n. 38767/2026, Corte costituzionale, n. 120/2026, Corte di Cassazione — penale, sez. 3, n. 22855/2026, Corte di Cassazione — penale, sez. 3, n. 17576/2026.
+- art. 157 c.p.: Corte cost. n. 275/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 5 dicembre 2005, n. 251, ha disposto (con l'art. 10, commmi 2 e…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 452-bis c.p. (Inquinamento ambientale) — testo vigente, aggiornamento archivio n.d., versione `e8f9ec6d12bf58ee` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art452bis
@@ -86,3 +88,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
 - r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|38/2025, pronuncia:Corte costituzionale|5/2026, pronuncia:Corte di Cassazione — penale|17576/2026, pronuncia:Corte di Cassazione — penale|22855/2026, pronuncia:Corte di Cassazione — penale|38764/2026, pronuncia:Corte di Cassazione — penale|38765/2026
 - r5 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|5/2026
+- r6 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

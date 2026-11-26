@@ -1,6 +1,6 @@
 # Astensione, ricusazione e responsabilità dei giudici
 
-- ID: `ist-cpc-astensione-della-ricusazione-e-della-responsabilita-dei-giudici` · materia: civile ordinario · revisione 8 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpc-astensione-della-ricusazione-e-della-responsabilita-dei-giudici` · materia: civile ordinario · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 51 c.p.c., art. 52 c.p.c., art. 53 c.p.c., art. 54 c.p.c..
@@ -16,7 +16,7 @@
 - Il ricorso, sottoscritto dalla parte o dal difensore, deve essere depositato ... due giorni prima dell'udienza, se al ricusante è noto il nome dei giudici che sono chiamati a trattare o decidere la causa, e prima dell'inizio della trattazione o discussione di questa nel caso contrario. 178 La ricusazione sospende il processo. — _art. 52 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 54 c.p.c., terzo comma: Corte cost. n. 78/2002 ha dichiarato «l'illegittimità costituzionale dell'art. 54, terzo comma, del codice di procedura civile (Ordinanza sulla ricusazione), nella parte in cui prevede che l'ordinanza, che dichiara inammissibile o rigetta la ricusazione, "condanna" la parte o il difensore che l'ha proposta ad una pena pecuniaria, anziché prevedere che "può condannare" la parte o il difensore medesimi ad una pena pecuniaria». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 54 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Il giudice non può rilevare d'ufficio la prescrizione non opposta. — _art. 2938 c.c._ (ancora letterale trovata nel testo vigente)
@@ -45,7 +45,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 45/2023: disponibile solo la massima; fatti e motivazione non letti.
 - 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28678/2026, Corte di Cassazione — civile, sez. 5, n. 27336/2026, Corte di Cassazione — civile, sez. 5, n. 27337/2026, Corte costituzionale, n. 204/2024, Corte costituzionale, n. 91/2023, Corte di Cassazione — civile, sez. 2, n. 29110/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
@@ -68,3 +68,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Astensione, della ricusazione e della responsabilità dei giudici» → «Astensione, ricusazione e responsabilità dei giudici»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|122/1998, pronuncia:Corte costituzionale|460/2005, pronuncia:Corte costituzionale|91/2023, pronuncia:Corte di Cassazione — civile|27336/2026, pronuncia:Corte di Cassazione — civile|28678/2026
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

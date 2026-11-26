@@ -1,6 +1,6 @@
 # Ricorso straordinario al Capo dello Stato
 
-- ID: `ist-ricorso-straordinario` · materia: amministrativo · revisione 11 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-ricorso-straordinario` · materia: amministrativo · revisione 12 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso straordinario al Presidente della Repubblica entro centoventi giorni, in alternativa al TAR.
@@ -16,7 +16,7 @@
 - I controinteressati, entro sessanta giorni dalla notificazione del ricorso, possono chiedere che sia deciso in sede giurisdizionale (trasposizione): il ricorrente che vuole insistere deve costituirsi davanti al giudice amministrativo entro sessanta giorni dal ricevimento dell'opposizione. — _art. 10 d.p.r. 1199/1971_ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 10 d.p.r. 1199/1971, primo comma: Corte cost. n. 148/1982 ha dichiarato «la illegittimita' costituzionale del primo comma dell'art. 10 del d.P.R. 24 novembre 1971, n. 1199 (Semplificazione dei procedimenti in materia di ricorsi amministrativi), nella parte in cui, ai fini dell'esercizio della facolta' di scelta ivi prevista, non equipara ai controinteressati l'ente pubblico, diverso dallo Stato, che ha emanato l'atto impugnato con ricorso straordinario al Presidente della Repubblica" e "la illegittimita' costituzionale dell'ultimo comma dell'art. 10 del d.P.R. 24 novembre 1971, n.1199 (Semplificazione dei procedimenti in materia di ricorsi amministrativi), nella parte in cui, ai fini della preclusione dell'impugnazione contro la decisione di accoglimento del ricorso straordinario, per effetto del mancato esercizio della facolta' di scelta, prevista dal primo comma dello stesso articolo non equipara ai controinteressati l'ente pubblico, diverso dallo stato, che ha emanato l'atto impugnato, al quale sia stato notificato il ricorso medesimo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 10 d.p.r. 1199/1971_ (dispositivo letto nelle note di aggiornamento di Normattiva (registro delle norme di Lex))
 
 ## Termini
 - (Termine - Presentazione) Il ricorso deve essere proposto nel termine di centoventi giorni dalla data della notificazione o della comunicazione dell'atto impugnato o da quando l'interessato ne abbia avuto piena conoscenza. — _art. 9 d.P.R. 1199/1971_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -44,7 +44,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Regola di Lex «ricorso_straordinario»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 20 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 26410/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6304/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 5491/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 5162/2025, Corte costituzionale, n. 427/1999, Corte costituzionale, n. 148/1982.
 
 ## Fonti con versione
@@ -64,3 +64,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202505162/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202605491/2026, pronuncia:Corte costituzionale|150/2026, pronuncia:Corte costituzionale|406/2007, pronuncia:Corte costituzionale|427/1999, pronuncia:Corte di Cassazione — civile|26410/2026
 - r11 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

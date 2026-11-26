@@ -1,0 +1,173 @@
+"""Dichiarazioni di illegittimità costituzionale delle norme del registro di Lex, lette nelle note di Normattiva.
+
+Uso:
+  python scripts/conoscenza_pronunce_costituzionali.py --db <codici_leggi.sqlite>
+
+Per ogni norma del registro (``lex.harness.norme.NORME``) si legge il testo della biblioteca di consultazione (se manca,
+quello del registro) e dalle note «AGGIORNAMENTO (n)» si ricavano, per ogni sentenza della Corte costituzionale:
+estremi, dispositivo letterale intero, parte colpita (commi e numeri), se colpisce l'intero articolo, e se il testo
+risulta modificato dal legislatore dopo la pronuncia (una nota di un atto legislativo con numero successivo, oppure
+l'articolo sostituito per intero dall'ultima modifica): in quel caso la pronuncia riguarda un testo anteriore e non è una
+regola attuale. Scrive ``lex/conoscenza/dati/pronunce_costituzionali.json``. Sola lettura della biblioteca, nessuna rete.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import re
+import sqlite3
+import sys
+from datetime import date
+from pathlib import Path
+
+RADICE = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(RADICE))
+os.environ.setdefault("LEX_HARNESS_ARCHIVIO_VIVO", "0")
+
+USCITA = RADICE / "lex" / "conoscenza" / "dati" / "pronunce_costituzionali.json"
+_NOTA = re.compile(r"AGGIORNAMENTO\s*\((\d+)\)\s*(.*?)(?=(?:<!\[CDATA\[)?\s*-{4,}|AGGIORNAMENTO\s*\(\d+\)|$)", re.S)
+_SENTENZA = re.compile(r"Corte\s+[Cc]ostituzionale,?\s+con\s+(?:la\s+)?sentenza\s+(?P<data>[^,(]{0,70}?)\s*,?\s*n\.\s*(?P<num>\d+)"
+                       r".{0,200}?ha\s+dichiarato\s*(?P<disp>.*)$", re.S)
+_ATTO_LEGISLATIVO = re.compile(r"^(?:Successivamente\s+)?(?:Il|La|L')\s*(?:D\.\s?L\.|D\.\s?Lgs\.|L\.|D\.\s?P\.\s?R\.|DECRETO-LEGGE|"
+                               r"LEGGE|DECRETO LEGISLATIVO)\s", re.I)
+_ORDINALI = {"primo": "1", "prima": "1", "secondo": "2", "seconda": "2", "terzo": "3", "terza": "3", "quarto": "4",
+             "quarta": "4", "quinto": "5", "quinta": "5", "sesto": "6", "sesta": "6", "settimo": "7", "ottavo": "8",
+             "nono": "9", "decimo": "10", "ultimo": "ultimo"}
+_PARZIALE = re.compile(r"\bcomm[ai]\b|\b(?:primo|second[oa]|terz[oa]|quart[oa]|quint[oa]|sest[oa]|settimo|ottavo|nono|decimo|"
+                       r"ultimo)\b|\bn\.\s*\d|\bnumer[oi]\b|\blett(?:era|\.)|nella parte|limitatamente|per la parte|in quanto|"
+                       r"combinato disposto|\bperiodo\b|\bcapoverso\b|\balinea\b", re.I)
+
+
+_MESI = {m: i + 1 for i, m in enumerate("gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre "
+                                         "dicembre".split())}
+_DATA = re.compile(r"(\d{1,2})°?\s+(" + "|".join(_MESI) + r")\s+(\d{4})", re.I)
+
+
+def _ultima_data(testo: str) -> str:
+    """Ultima data scritta per esteso («22 settembre - 14 ottobre 2020» → 2020-10-14)."""
+    trovate = [f"{int(a):04d}-{_MESI[m.lower()]:02d}-{int(g):02d}" for g, m, a in _DATA.findall(testo or "")]
+    return trovate[-1] if trovate else ""
+
+
+def _prima_data(testo: str) -> str:
+    m = _DATA.search(testo or "")
+    return f"{int(m.group(3)):04d}-{_MESI[m.group(2).lower()]:02d}-{int(m.group(1)):02d}" if m else ""
+
+
+def _oggetto(disp: str, numero_articolo: str) -> str:
+    """La parte del dispositivo che dice che cosa è colpito dell'articolo («dell'art. 6, secondo comma,»), senza il
+    richiamo all'art. 27 l. 87/1953 e senza gli altri atti citati."""
+    d = re.sub(r",?\s*(?:in via consequenziale,?\s*)?(?:ai sensi|a norma|in applicazione) dell['’ ]\s?art(?:icolo|\.)\s*27.{0,60}?n\.\s*87"
+               r"(?:\s*\([^)]*\))?,?", " ", disp, flags=re.I)
+    m = re.search(rf"presente articolo|\bart(?:icol[oi]|t?\.)\s*{re.escape(numero_articolo)}\b", d, re.I)
+    if not m:
+        return ""
+    prima = d[max(0, m.start() - 45):m.start()]
+    dopo = re.split(r"\(|nella parte|limitatamente|per la parte|in quanto|,?\s+del(?:la|lo|l['’])?\s+(?:legge|decreto|codice|d\.|l\.|r\.d|"
+                    r"testo|regio|cod\.|c\.)|,\s*\d{2,4}\b|\s+e\s+\d{2,4}\b", d[m.end():m.end() + 90], maxsplit=1, flags=re.I)[0]
+    return prima + " " + m.group(0) + " " + dopo
+
+
+def commi_colpiti(oggetto: str) -> tuple[list[str], list[str]]:
+    """(commi, numeri) colpiti: «comma 110», «commi 1 e 2», «secondo comma», «n. 4», «numero 7)»."""
+    commi: list[str] = []
+    for m in re.finditer(r"\bcomm[ai]\s+((?:\d+(?:-\w+)?(?:\s*,\s*|\s+e\s+)?)+)", oggetto, re.I):
+        commi += re.findall(r"\d+(?:-(?:bis|ter|quater|quinquies|sexies))?", m.group(1))
+    for m in re.finditer(r"\b(" + "|".join(_ORDINALI) + r")\s+(?:e\s+(" + "|".join(_ORDINALI) + r")\s+)?comma\b", oggetto, re.I):
+        commi += [_ORDINALI[x.lower()] for x in m.groups() if x]
+    numeri = re.findall(r"\b(?:n\.|numero)\s*(\d+)\)?", oggetto, re.I)
+    return list(dict.fromkeys(commi)), list(dict.fromkeys(numeri))
+
+
+def analizza(testo: str, numero_articolo: str) -> list[dict]:
+    """Le dichiarazioni di illegittimità nelle note del testo di un articolo."""
+    testo = " ".join((testo or "").split())
+    inizio = testo.find("AGGIORNAMENTO")
+    if inizio < 0:
+        return []
+    corpo, note = testo[:inizio], [(int(m.group(1)), m.group(2).strip()) for m in _NOTA.finditer(testo[inizio:])]
+    corpo = re.sub(r"\[AVVISO:[^\]]*\]", " ", corpo)
+    dentro = sum(len(x) for x in re.findall(r"\(\((.*?)\)\)", corpo))
+    sostituito = len(corpo) > 80 and dentro / max(len(corpo), 1) > 0.8
+    out: list[dict] = []
+    for n, nota in note:
+        m = _SENTENZA.search(nota)
+        if not m or "illegittimit" not in m.group("disp")[:400]:
+            continue
+        anno = re.search(r"(\d{4})\s*$", (m.group("data") or "").strip())
+        # Solo il dispositivo che riguarda l'articolo: se la nota prosegue con «Ha inoltre dichiarato», resta tutto.
+        disp = re.split(r"\s+(?:TITOLO|CAPO|SEZIONE|LIBRO)\s+[IVX]+\b", m.group("disp"))[0].strip().strip(".").strip()
+        estremi = f"Corte cost. n. {m.group('num')}" + (f"/{anno.group(1)}" if anno else "")
+        if any(x["estremi"] == estremi for x in out):
+            continue
+        decisa = _ultima_data(m.group("data"))
+        # Atti legislativi annotati sull'articolo con data successiva alla decisione: il testo è stato toccato dopo.
+        dopo = [x for _k, x in note if _ATTO_LEGISLATIVO.search(x) and decisa and _prima_data(x[:90]) > decisa]
+        oggetto = _oggetto(disp, numero_articolo)
+        commi, numeri = commi_colpiti(oggetto)
+        riguarda = bool(oggetto)
+        out.append({
+            "estremi": estremi, "anno": anno.group(1) if anno else "", "nota": n, "dispositivo": disp,
+            "data": decisa, "intero": riguarda and not _PARZIALE.search(oggetto) and not re.search(
+                r"nella\s?part[ei]|nelle\s?parti|limitatamente|per la parte|in quanto|combinato disposto|negli stessi limiti|norma "
+                r"desumibile|nel testo", disp, re.I),
+            "commi": commi, "numeri": numeri,
+            "storica": bool(dopo) or sostituito,
+            "motivo_storica": (f"il testo risulta modificato dopo la pronuncia ({dopo[0][:70].strip()}…)" if dopo else
+                               "l'articolo risulta sostituito per intero dall'ultima modifica" if sostituito else ""),
+        })
+    return out
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--db", type=Path, required=True)
+    a = ap.parse_args()
+    from lex.conoscenza.generatore import fonte_norma
+    from lex.harness.norme import NORME, testo_norma
+
+    conn = sqlite3.connect(f"file:{a.db}?mode=ro", uri=True)
+    documenti: dict[str, list[int]] = {}
+    for did, urn in conn.execute("SELECT id, urn FROM normative_documents ORDER BY vigenza DESC"):
+        documenti.setdefault(urn, []).append(did)
+    norme: dict[str, list[dict]] = {}
+    conteggi = {"norme": 0, "dalla_biblioteca": 0, "dal_registro": 0, "con_pronunce": 0, "pronunce": 0, "storiche": 0, "intere": 0}
+    for chiave in sorted(NORME):
+        conteggi["norme"] += 1
+        numero = chiave.split(":", 1)[1]
+        f = fonte_norma(chiave) or {}
+        m = re.search(r"N2Ls\?(urn:[^~!@]+)(?:~art([\w.-]+))?", f.get("url", ""))
+        testo, origine = "", ""
+        if m and m.group(1) in documenti and m.group(2):
+            for did in documenti[m.group(1)]:
+                r = conn.execute("SELECT article_text FROM normative_articles WHERE document_id=? AND article_number=? "
+                                 "ORDER BY length(article_text) DESC LIMIT 1", (did, m.group(2))).fetchone()
+                if r and len(r[0] or "") > len(testo):
+                    testo, origine = r[0], "biblioteca di consultazione"
+        t = testo_norma(chiave)
+        if t is not None and "AGGIORNAMENTO" in t.testo and "AGGIORNAMENTO" not in testo:
+            testo, origine = t.testo, "registro delle norme di Lex"
+        conteggi["dalla_biblioteca" if origine.startswith("biblioteca") else "dal_registro"] += bool(testo)
+        trovate = analizza(testo, re.sub(r"(bis|ter|quater|quinquies|sexies|septies|octies|novies|decies)$", r"-\1", numero)
+                           if not numero.isdigit() else numero) or analizza(testo, re.match(r"\d+", numero).group(0) if
+                                                                            re.match(r"\d+", numero) else numero)
+        if trovate:
+            for x in trovate:
+                x["origine"] = origine
+            norme[chiave] = trovate
+            conteggi["con_pronunce"] += 1
+            conteggi["pronunce"] += len(trovate)
+            conteggi["storiche"] += sum(x["storica"] for x in trovate)
+            conteggi["intere"] += sum(x["intero"] for x in trovate)
+    USCITA.write_text(json.dumps({
+        "metodo": "note di aggiornamento di Normattiva (biblioteca di consultazione; in mancanza, registro delle norme di Lex): "
+                  "dispositivo letterale intero, parte colpita, pronunce su testi poi modificati",
+        "letto_il": date.today().isoformat(), "conteggi": conteggi, "norme": norme}, ensure_ascii=False, indent=1) + "\n",
+        encoding="utf-8")
+    print(json.dumps(conteggi, ensure_ascii=False))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

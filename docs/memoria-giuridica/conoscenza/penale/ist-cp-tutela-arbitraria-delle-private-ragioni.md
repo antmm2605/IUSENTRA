@@ -1,6 +1,6 @@
 # Tutela arbitraria delle private ragioni
 
-- ID: `ist-cp-tutela-arbitraria-delle-private-ragioni` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cp-tutela-arbitraria-delle-private-ragioni` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 10:31
 - Stato: completa con norme generali · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 392 c.p., art. 393 c.p., art. 393-bis c.p..
@@ -18,6 +18,7 @@
 
 ## Eccezioni e tranelli
 - Non si applicano le disposizioni degli articoli 336, 337, 338, 339, 339-bis, 341-bis, 342 e 343 quando il pubblico ufficiale o l'incaricato di un pubblico servizio ovvero il pubblico impiegato abbia dato causa al fatto preveduto negli stessi articoli, eccedendo con atti arbitrari i limiti delle sue attribuzioni. — _art. 393-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 157 c.p., sesto comma: Corte cost. n. 143/2014 ha dichiarato «l'illegittimità costituzionale del sesto comma del presente articolo nella parte in cui prevede che i termini di cui ai precedenti commi del medesimo articolo sono raddoppiati per il reato di incendio colposo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 157 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - art. 392 c.p.: pena solo pecuniaria (delitto): tempo necessario a prescrivere 6 anni (art. 157, primo comma, c.p.), salvi gli effetti delle circostanze ad effetto speciale e degli atti interruttivi. — _art. 157 c.p._ (ancora letterale trovata nel testo vigente)
@@ -50,6 +51,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 39808/2026, Corte di Cassazione — penale, sez. 6, n. 36021/2026, Corte costituzionale, n. 216/2018, Corte costituzionale, n. 127/2017, Corte di Cassazione — penale, sez. 5, n. 40573/2026, Corte di Cassazione — penale, sez. 2, n. 40159/2026.
+- art. 157 c.p.: Corte cost. n. 275/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 5 dicembre 2005, n. 251, ha disposto (con l'art. 10, commmi 2 e…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 392 c.p. (Esercizio arbitrario delle proprie ragioni con violenza sulle cose) — testo vigente, aggiornamento archivio n.d., versione `a9cd4377a15db2f1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art392
@@ -69,3 +71,5 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|166/2024, pronuncia:Corte costituzionale|82/2022, pronuncia:Corte di Cassazione — penale|39187/2026, pronuncia:Corte di Cassazione — penale|39834/2026, pronuncia:Corte di Cassazione — penale|40573/2026
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Diniego o revoca del permesso di soggiorno ed espulsione
 
-- ID: `ist-permesso-soggiorno` · materia: immigrazione · revisione 12 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-permesso-soggiorno` · materia: immigrazione · revisione 14 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** opposizione al tribunale ordinario (sezione specializzata immigrazione), non ricorso al TAR.
@@ -51,8 +51,14 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Presupposti, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- art. 13 d.lgs. 286/1998: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 222/2004, Corte cost. n. 466/2005, Corte cost. n. 278/2008); il testo va letto con le pronunce della Corte.
 - 26 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 20412/2026, Corte di Cassazione — civile, sez. 1, n. 34931/2025, Corte di Cassazione — civile, sez. 1, n. 31883/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 10342/2025, Corte costituzionale, n. 54/2022, Corte costituzionale, n. 306/2008.
+- art. 5 d.lgs. 286/1998: Corte cost. n. 202/2013 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2013, n. 104, convertito con modificazioni dalla…)); non è riportata come regola attuale.
+- art. 5 d.lgs. 286/1998: Corte cost. n. 88/2023 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 13 giugno 2023, n. 69, convertito con modificazioni dalla L. 1…)); non è riportata come regola attuale.
+- art. 13 d.lgs. 286/1998: Corte cost. n. 222/2004 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 1 settembre 2011, n. 150 ha disposto (con l'art. 36, comma 1…)); non è riportata come regola attuale.
+- art. 13 d.lgs. 286/1998: Corte cost. n. 466/2005 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 1 settembre 2011, n. 150 ha disposto (con l'art. 36, comma 1…)); non è riportata come regola attuale.
+- art. 13 d.lgs. 286/1998: Corte cost. n. 278/2008 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 1 settembre 2011, n. 150 ha disposto (con l'art. 36, comma 1…)); non è riportata come regola attuale.
+- art. 13 d.lgs. 286/1998: Corte cost. n. 270/2019 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 13 giugno 2023, n. 69, convertito con modificazioni dalla L. 1…)); non è riportata come regola attuale.
+- art. 13 d.lgs. 286/1998: Corte cost. n. 278/2008 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 1 settembre 2011, n. 150 ha disposto (con l'art. 36, comma 1…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 5 d.lgs. 286/1998 (Permesso di soggiorno (Legge 6 marzo 1998, n. 40, art. 5)) — testo vigente, aggiornamento archivio n.d., versione `861e9ba3ef13d5cd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art5
@@ -79,3 +85,5 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r10 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2378, norma:cc:2957
 - r11 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202500916/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202501085/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202510342/2025, pronuncia:Corte costituzionale|19/2022, pronuncia:Corte di Cassazione — civile|20412/2026, pronuncia:Corte di Cassazione — penale|34755/2026
 - r12 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

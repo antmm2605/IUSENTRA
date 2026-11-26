@@ -1,6 +1,6 @@
 # Responsabilità delle parti per le spese e per i danni processuali
 
-- ID: `ist-cpc-responsabilita-delle-parti-per-le-spese-e-per-i-danni-processuali` · materia: civile ordinario · revisione 8 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpc-responsabilita-delle-parti-per-le-spese-e-per-i-danni-processuali` · materia: civile ordinario · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 91 c.p.c., art. 92 c.p.c., art. 93 c.p.c., art. 94 c.p.c..
@@ -19,7 +19,8 @@
 - In ogni caso, quando pronuncia sulle spese ai sensi dell'articolo 91, il giudice, anche d'ufficio, può altresì condannare la parte soccombente al pagamento, a favore della controparte, di una somma equitativamente determinata. — _art. 96 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 92 c.p.c., secondo comma: Corte cost. n. 77/2018 ha dichiarato «l'illegittimità costituzionale dell'art. 92, secondo comma, del codice di procedura civile, nel testo modificato dall'art. 13, comma 1, del decreto-legge 12 settembre 2014, n. 132 (Misure urgenti di degiurisdizionalizzazione ed altri interventi per la definizione dell'arretrato in materia di processo civile), convertito, con modificazioni, nella legge 10 novembre 2014, n. 162, nella parte in cui non prevede che il giudice possa compensare le spese tra le parti, parzialmente o per intero, anche qualora sussistano altre analoghe gravi ed eccezionali ragioni». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 92 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 98 c.p.c.: Corte cost. n. 67/1960 ha dichiarato l'illegittimità costituzionale dell'intero articolo. L'articolo non si applica. — _art. 98 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - La prescrizione rimane sospesa: 1) tra i coniugi; 349 2) tra chi esercita la responsabilità genitoriale di cui all'articolo 316 o i poteri a essa inerenti e le persone che vi sono sottoposte; 3) tra il tutore e il minore o l'interdetto soggetti alla tutela, finché non sia stato reso e approvato il conto finale, salvo quanto è disposto dall'art. 387 per le azioni relative alla tutela; 4) tra il curatore e il minore emancipato o l'inabilitato; 5) tra l'erede e l'eredità accettata con beneficio d'inventario; 6) tra le persone i cui beni sono sottoposti per legge o per provvedimento del giudice all'amministrazione altrui e quelle da cui l'amministrazione è esercitata, finché non sia stato reso e approvato definitivamente il conto; 7) tra le persone giuridiche e i loro amministratori, finché sono in carica, per le azioni di responsabilità contro di essi; 8) tra il debitore che ha dolosamente  — _art. 2941 c.c._ (ancora letterale trovata nel testo vigente)
@@ -53,7 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29585/2026, Corte di Cassazione — civile, sez. L, n. 29517/2026, Corte costituzionale, n. 64/2024, Corte costituzionale, n. 87/2021, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte costituzionale, n. 41/2020.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 268/2020.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
@@ -85,3 +86,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|128/2022, pronuncia:Corte costituzionale|130/1985, pronuncia:Corte costituzionale|132/1974, pronuncia:Corte costituzionale|64/2024, pronuncia:Corte di Cassazione — civile|23789/2026, pronuncia:Corte di Cassazione — civile|29585/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|139/2019, pronuncia:Corte costituzionale|64/2024, pronuncia:Corte di Cassazione — civile|23723/2026, pronuncia:Corte costituzionale|271/2017
 - r8 · 26/11/2026 05:56 · fonti cambiate: pronuncia:Corte costituzionale|64/2024
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

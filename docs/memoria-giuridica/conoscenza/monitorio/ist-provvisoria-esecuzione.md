@@ -1,6 +1,6 @@
 # Provvisoria esecuzione del decreto (artt. 642 e 648)
 
-- ID: `ist-provvisoria-esecuzione` · materia: monitorio · revisione 16 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-provvisoria-esecuzione` · materia: monitorio · revisione 18 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di citazione in opposizione a decreto ingiuntivo (artt. 641 e 645 c.p.c.).
@@ -64,6 +64,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
 - 46 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 29102/2026, Corte costituzionale, n. 96/2008, Corte costituzionale, n. 299/2003, Corte costituzionale, n. 65/1996, Corte di Cassazione — civile, sez. 3, n. 19040/2026, Corte di Cassazione — civile, sez. 2, n. 12660/2026.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 137/1975.
+- art. 648 c.p.c.: Corte cost. n. 137/1984 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 9 ottobre 2002, n. 231, ha disposto (con l'art. 11, comma 1)…)); non è riportata come regola attuale.
+- art. 641 c.p.c.: Corte cost. n. 303/1986 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 9 ottobre 2002, n. 231, ha disposto (con l'art. 11, comma 1)…)); non è riportata come regola attuale.
 - Voci di «rimedi» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 
 ## Fonti con versione
@@ -98,3 +100,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r14 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24031/2026, pronuncia:Corte costituzionale|96/2008, pronuncia:Corte di Cassazione — civile|12660/2026, pronuncia:Corte di Cassazione — civile|19040/2026, pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte di Cassazione — civile|29102/2026, pronuncia:Corte di Cassazione — civile|29281/2026
 - r16 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r17 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r18 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

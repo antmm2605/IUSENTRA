@@ -1,7 +1,7 @@
 # Ricorso per decreto ingiuntivo
 
-- ID: `ist-decreto-ingiuntivo` · materia: monitorio · revisione 19 · ultimo controllo 26/11/2026 06:02
-- Stato: lacune · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-decreto-ingiuntivo` · materia: monitorio · revisione 21 · ultimo controllo 26/11/2026 10:31
+- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per decreto ingiuntivo al giudice competente per valore.
 
@@ -65,9 +65,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative.
-- art. 641 c.p.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 303/1986); il testo va letto con le pronunce della Corte.
 - Corte costituzionale, n. 137/1975: disponibile solo la massima; fatti e motivazione non letti.
 - 41 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 29102/2026, Corte costituzionale, n. 96/2008, Corte costituzionale, n. 299/2003, Corte costituzionale, n. 65/1996, Corte di Cassazione — civile, sez. 3, n. 19040/2026, Corte di Cassazione — civile, sez. 2, n. 12660/2026.
+- art. 641 c.p.c.: Corte cost. n. 303/1986 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 9 ottobre 2002, n. 231, ha disposto (con l'art. 11, comma 1)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 633 c.p.c. (Condizioni di ammissibilità) — testo vigente, aggiornamento archivio 05/03/2026, versione `650f7095d9bfba54` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art633
@@ -90,7 +90,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Agenzia delle Entrate, circolare n. 2 del 14/03/2025 (documento di prassi) — versione `7a85dcc103416b24` — https://www.agenziaentrate.gov.it/portale/marzo-2025-circolari
 
 ## Cronologia delle revisioni
-- r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 24/11/2026 01:12 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 24/11/2026 04:04 · fonti cambiate: norma:cc:1218, norma:cc:2935, norma:cc:2943, norma:cc:2946, pronuncia:Corte costituzionale|78/2012, pronuncia:Corte costituzionale|137/1975, pronuncia:Corte costituzionale|410/2005, pronuncia:Corte costituzionale|50/2010
@@ -109,3 +108,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r17 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r18 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|137/1975, pronuncia:Corte costituzionale|410/2005, pronuncia:Corte costituzionale|96/2008, pronuncia:Corte di Cassazione — civile|12660/2026, pronuncia:Corte di Cassazione — civile|19040/2026, pronuncia:Corte di Cassazione — civile|29102/2026
 - r19 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|137/1975, pronuncia:Corte costituzionale|78/2012
+- r20 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r21 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

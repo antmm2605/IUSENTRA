@@ -1,6 +1,6 @@
 # Arresto in flagranza e fermo
 
-- ID: `ist-cpp-arresto-in-flagranza-e-fermo` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpp-arresto-in-flagranza-e-fermo` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 379 c.p.p., art. 380 c.p.p., art. 381 c.p.p., art. 382 c.p.p..
@@ -21,7 +21,7 @@
 ## Eccezioni e tranelli
 - Entro il medesimo termine trasmettono il relativo verbale, anche per via telematica, salvo che il pubblico ministero autorizzi una dilazione maggiore. — _art. 386 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice procede quindi all'interrogatorio dell'arrestato o del fermato, salvo che questi non abbia potuto o si sia rifiutato di comparire; sente in ogni caso il suo difensore. — _art. 391 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 380 c.p.p.: Corte cost. n. 54/1993 ha dichiarato «l'illegittimita' costituzionale della lettera e) del secondo comma del presente articolo "nella parte in cui prevede l'arresto obbligatorio in flagranza per il delitto di furto aggravato ai sensi dell'art. 625, primo comma, numero 2, prima ipotesi, nel caso in cui ricorra la circostanza attenuante prevista dall'art. 62, numero 4 dello stesso codice». Il testo si legge con questa regola. — _art. 380 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 380 c.p.p., comma 2: Corte cost. n. 54/1993 ha dichiarato «l'illegittimità costituzionale della lettera e) del secondo comma del presente articolo "nella parte in cui prevede l'arresto obbligatorio in flagranza per il delitto di furto aggravato ai sensi dell'art. 625, primo comma, numero 2, prima ipotesi, nel caso in cui ricorra la circostanza attenuante prevista dall'art. 62, numero 4 dello stesso codice». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 380 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - In questo caso, se la querela non è proposta nel termine di quarantotto ore dall'arresto oppure se l'avente diritto dichiara di rinunciarvi o rimette la querela proposta, l'arrestato è posto immediatamente in libertà. — _art. 380 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -57,7 +57,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- art. 380 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 54/1993); il testo va letto con le pronunce della Corte.
 - 28 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 23496/2025, Corte di Cassazione — penale, sez. 2, n. 22670/2024, Corte costituzionale, n. 308/1992, Corte costituzionale, n. 122/1966, Corte di Cassazione — penale, sez. 2, n. 36701/2026, Corte di Cassazione — penale, sez. 2, n. 16225/2026.
 
 ## Fonti con versione
@@ -86,3 +85,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|122/1966, pronuncia:Corte costituzionale|146/2026, pronuncia:Corte costituzionale|43/2024, pronuncia:Corte di Cassazione — penale|22670/2024, pronuncia:Corte di Cassazione — penale|23496/2025, pronuncia:Corte di Cassazione — penale|40695/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|16225/2026
+- r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

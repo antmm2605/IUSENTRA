@@ -1,6 +1,6 @@
 # Delitti contro la inviolabilità dei segreti
 
-- ID: `ist-cp-delitti-contro-la-inviolabilita-dei-segreti` · materia: penale · revisione 5 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cp-delitti-contro-la-inviolabilita-dei-segreti` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 10:31
 - Stato: completa con norme generali · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 616 c.p., art. 617 c.p., art. 617-bis c.p., art. 617-ter c.p..
@@ -19,6 +19,7 @@
 
 ## Eccezioni e tranelli
 - Salvo che il fatto costituisca più grave reato, la stessa pena si applica a chiunque rivela, mediante qualsiasi mezzo di informazione al pubblico, in tutto o in parte, il contenuto delle comunicazioni di cui al primo comma. — _art. 617-quater c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 157 c.p., sesto comma: Corte cost. n. 143/2014 ha dichiarato «l'illegittimità costituzionale del sesto comma del presente articolo nella parte in cui prevede che i termini di cui ai precedenti commi del medesimo articolo sono raddoppiati per il reato di incendio colposo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 157 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - art. 616 c.p.: pena massima di 3 anni (delitto): tempo necessario a prescrivere 6 anni (art. 157, primo comma, c.p.), salvi gli effetti delle circostanze ad effetto speciale e degli atti interruttivi. — _art. 157 c.p.; art. 616 c.p._ (ancora letterale trovata nel testo vigente)
@@ -51,6 +52,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 14 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 40662/2026, Corte di Cassazione — penale, sez. 1, n. 36184/2026, Corte di Cassazione — penale, sez. 1, n. 33273/2026, Corte di Cassazione — penale, sez. 5, n. 25185/2025, Corte di Cassazione — penale, sez. 7, n. 33343/2026, Corte di Cassazione — penale, sez. 2, n. 25063/2026.
+- art. 157 c.p.: Corte cost. n. 275/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 5 dicembre 2005, n. 251, ha disposto (con l'art. 10, commmi 2 e…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 616 c.p. (Violazione, sottrazione e soppressione di corrispondenza) — testo vigente, aggiornamento archivio n.d., versione `cb8d8b914c4d9b23` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art616
@@ -82,3 +84,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6
 - r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|12/2010, pronuncia:Corte di Cassazione — penale|19328/2026, pronuncia:Corte di Cassazione — penale|25063/2026, pronuncia:Corte di Cassazione — penale|25185/2025
 - r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

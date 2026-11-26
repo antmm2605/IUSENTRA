@@ -10,9 +10,11 @@ voci; una dichiarazione «nella parte in cui» si riporta accanto al testo come 
 """
 from __future__ import annotations
 
+import json
 import re
 from dataclasses import dataclass
 from functools import lru_cache
+from pathlib import Path
 
 from lex.harness.modello import Punto, Rif
 
@@ -31,6 +33,7 @@ class Correzione:
     togli: tuple[tuple[str, str], ...] = ()          # (sezione o «*», espressione sul testo della voce)
     togli_sinonimi: tuple[str, ...] = ()
     togli_situazioni: tuple[str, ...] = ()            # espressioni sul testo della situazione
+    sintesi: str = ""                                 # sintesi scritta da avvocato (sostituisce quella automatica)
     motivo: str = ""
 
 
@@ -205,45 +208,93 @@ def punti(c: Correzione) -> list[tuple[str, Punto, str]]:
 
 
 # --------------------------------------------------------------------------------------------- Corte costituzionale
-_SENTENZA = re.compile(
-    r"La Corte [Cc]ostituzionale,?\s+con (?:la )?sentenza\s+(?P<data>[^,(]{0,60}?)\s*,?\s*n\.\s*(?P<num>\d+)"
-    r"(?P<mezzo>[^;]{0,240}?)ha dichiarato\s*(?P<disp>[\"“]?\s*l'illegittimita'? costituzionale.{0,900}?)"
-    r"(?=\s*-{4,}|\s*AGGIORNAMENTO \(|$)", re.S)
+# Regola generale (seconda revisione giuridica, punto 7): ogni norma usata dalla scheda che ha una dichiarazione di
+# illegittimità costituzionale nelle note di Normattiva porta la regola che ne risulta, scritta come voce. La regola
+# vale solo per il COMMA (o numero) colpito, mai per tutto l'articolo: «L'articolo non si applica» si scrive solo se la
+# sentenza colpisce l'articolo intero. Una pronuncia su un testo poi modificato dal legislatore non è regola attuale.
+PRONUNCE = Path(__file__).with_name("dati") / "pronunce_costituzionali.json"
+ETICHETTA_COSTITUZIONALE = "Pronuncia della Corte costituzionale sul testo"
 
 
-@lru_cache(maxsize=4096)
+@lru_cache(maxsize=1)
+def _pronunce() -> dict[str, list[dict]]:
+    """Dichiarazioni lette nelle note (scripts/conoscenza_pronunce_costituzionali.py)."""
+    try:
+        return json.loads(PRONUNCE.read_text(encoding="utf-8")).get("norme", {})
+    except (OSError, ValueError):
+        return {}
+
+
+def pronunce(chiave: str) -> list[dict]:
+    """Tutte le dichiarazioni di illegittimità annotate sull'articolo, comprese quelle su un testo poi modificato."""
+    return list(_pronunce().get(chiave, []))
+
+
 def pronunce_costituzionali(chiave: str) -> tuple[tuple[str, str, bool], ...]:
-    """(estremi, dispositivo letterale, illegittimo per intero) per ogni dichiarazione di illegittimità nelle note."""
-    from lex.harness.norme import testo_norma
-
-    t = testo_norma(chiave)
-    if t is None:
-        return ()
-    out = []
-    for m in _SENTENZA.finditer(" ".join(t.testo.split())):
-        anno = re.search(r"(\d{4})\s*$", m.group("data") or "")
-        estremi = f"Corte cost. n. {m.group('num')}" + (f"/{anno.group(1)}" if anno else "")
-        disp = m.group("disp").strip(" .\"”")
-        intero = bool(re.search(r"costituzionale (?:del|dell'intero) presente articolo\s*$|costituzionale del presente "
-                                r"articolo\b(?!\s*,?\s*nella parte)", disp))
-        if all(e != estremi for e, _, _ in out):
-            out.append((estremi, disp[:600], intero))
-    return tuple(out)
+    """(estremi, dispositivo letterale, illegittimo per intero) delle sole pronunce che valgono per il testo di oggi."""
+    return tuple((x["estremi"], x["dispositivo"], bool(x["intero"])) for x in pronunce(chiave) if not x["storica"])
 
 
 def illegittimo_per_intero(chiave: str) -> str:
     return next((e for e, _d, intero in pronunce_costituzionali(chiave) if intero), "")
 
 
-def punti_costituzionali(chiave: str) -> list[tuple[str, Punto, str]]:
-    """La regola che risulta dalle sentenze della Corte costituzionale, con il dispositivo letterale delle note."""
-    from lex.harness.norme import NORME
+_ORDINALE = {"1": "primo", "2": "secondo", "3": "terzo", "4": "quarto", "5": "quinto", "6": "sesto", "7": "settimo",
+             "8": "ottavo", "9": "nono", "10": "decimo", "ultimo": "ultimo"}
 
-    out = []
-    for estremi, disp, intero in pronunce_costituzionali(chiave):
-        testo = (f"{NORME[chiave].citazione}: {estremi} ha dichiarato «{disp}»."
-                 + (" L'articolo non si applica." if intero else " Il testo si legge con questa regola."))
-        ancora = re.split(r"[\"“”]", disp)[-1] if '"' in disp or "“" in disp else disp
-        ancora = max((p.strip(" .,") for p in re.split(r"[\"“”]", disp)), key=len)[:400]
-        out.append(("eccezioni", Punto(testo, [Rif(chiave, ancora)]), "Pronuncia della Corte costituzionale sul testo"))
-    return out
+
+def parte_colpita(x: dict, numerati: bool) -> str:
+    """«comma 110», «primo comma», «n. 4»: la parte dell'articolo a cui la pronuncia si riferisce («» se non indicata)."""
+    parti = []
+    if x.get("commi"):
+        parti.append(("commi " if len(x["commi"]) > 1 else "comma ") + ", ".join(x["commi"]) if numerati else
+                     " e ".join(_ORDINALE.get(c, c) for c in x["commi"]) + " comma")
+    if x.get("numeri"):
+        parti.append("n. " + ", ".join(x["numeri"]))
+    return ", ".join(parti)
+
+
+def comma_dell_ancora(testo: str, ancora: str) -> str:
+    """Il numero del comma («121») in cui cade l'ancora, per gli articoli a commi numerati («121. Al fine di …»);
+    «» se i commi non sono numerati o l'ancora non si trova."""
+    from lex.harness.norme import normalizza
+
+    piano = normalizza(" ".join((testo or "").split()))
+    i = piano.find(normalizza(" ".join((ancora or "").split()))) if ancora else -1
+    if i < 0 or not re.search(r"\s1\.\s+\S.*\s2\.\s+\S", piano):
+        return ""
+    numeri = [m.group(1) for m in re.finditer(r"(?<!art\.)(?<!artt\.)(?<!n\.)(?<!articolo)(?<!comma)\s(\d{1,3}(?:-(?:bis|ter|quater|"
+                                              r"quinquies|sexies|septies|octies))?)\.\s+(?=[a-z(«\"“])", piano[:i + 1])]
+    return numeri[-1] if numeri else ""
+
+
+def riguarda(x: dict, commi_usati: set[str]) -> bool:
+    """La pronuncia tocca la parte dell'articolo che la scheda usa? Se la scheda usa commi noti e la pronuncia ne colpisce
+    altri, non la riguarda (art. 1 l. 107/2015: la carta del docente è ai commi 121-124, la sentenza n. 251/2017 al 110)."""
+    return not (x.get("commi") and commi_usati and not (set(x["commi"]) & commi_usati))
+
+
+def voce_costituzionale(chiave: str, x: dict, fonte: dict) -> dict:
+    """La voce con il dispositivo letterale intero, riferita alla sola parte colpita."""
+    from lex.harness.norme import NORME, testo_norma
+
+    t = testo_norma(chiave)
+    numerati = bool(t and re.search(r"(?:^|\s)2\.\s+[A-ZÈ]", " ".join(t.testo.split())))
+    cit, parte = NORME[chiave].citazione, parte_colpita(x, numerati)
+    disp = x["dispositivo"].strip(" .\"“”")
+    if x["intero"]:
+        testo = f"{cit}: {x['estremi']} ha dichiarato l'illegittimità costituzionale dell'intero articolo. L'articolo non si applica."
+    else:
+        testo = (f"{cit}{', ' + parte if parte else ''}: {x['estremi']} ha dichiarato «{disp}». La regola vale solo per la "
+                 f"parte indicata dalla sentenza; il resto dell'articolo resta in vigore.")
+    return {"testo": testo, "etichetta": ETICHETTA_COSTITUZIONALE, "fonti": [fonte],
+            "verifica": f"dispositivo letto nelle note di aggiornamento di Normattiva ({x.get('origine', 'testo vigente')})",
+            "provenienza": "dichiarazione di illegittimità costituzionale annotata sul testo vigente"}
+
+
+# Regole scritte da avvocato che sostituiscono la voce letterale: (norma, estremi della sentenza) → voci.
+REGOLE_COSTITUZIONALI: dict[tuple[str, str], tuple[Aggiunta, ...]] = {}
+
+
+def regola_scritta(chiave: str, estremi: str) -> tuple[Aggiunta, ...]:
+    return REGOLE_COSTITUZIONALI.get((chiave, estremi), ())

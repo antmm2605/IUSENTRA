@@ -1,6 +1,6 @@
 # Danno da cose in custodia (art. 2051) e insidia stradale
 
-- ID: `ist-cose-in-custodia` · materia: responsabilità civile · revisione 13 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cose-in-custodia` · materia: responsabilità civile · revisione 14 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di risarcimento al custode (ente proprietario della strada, esercente, condominio) e azione ex art. 2051 c.c.
@@ -60,6 +60,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Giudice e rito, Questioni interpretative.
 - 19 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28768/2026, Corte di Cassazione — civile, sez. 3, n. 28542/2026, Corte di Cassazione — civile, sez. 3, n. 28246/2026, Corte costituzionale, n. 178/2022, Corte costituzionale, n. 156/1999, Corte di Cassazione — civile, sez. 1, n. 28954/2026.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 96/2025.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -95,3 +96,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r11 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|156/1999, pronuncia:Corte di Cassazione — civile|28246/2026, pronuncia:Corte di Cassazione — civile|28768/2026, pronuncia:Corte di Cassazione — civile|29682/2026, pronuncia:Corte di Cassazione — penale|40573/2026, pronuncia:Corte di Cassazione — penale|40661/2026
 - r13 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|115/2024
+- r14 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

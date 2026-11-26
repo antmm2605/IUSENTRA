@@ -1,6 +1,6 @@
 # Opposizione di terzo all'esecuzione (art. 619)
 
-- ID: `ist-opposizione-terzo-esecuzione` · materia: esecuzione · revisione 9 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-opposizione-terzo-esecuzione` · materia: esecuzione · revisione 10 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso di opposizione di terzo al giudice dell'esecuzione prima della vendita o dell'assegnazione.
@@ -16,6 +16,7 @@ _Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
 
 ## Eccezioni e tranelli
 - Il terzo opponente non può provare con testimoni il suo diritto sui beni mobili pignorati nella casa o nell'azienda del debitore, tranne che l'esistenza del diritto stesso sia resa verosimile dalla professione o dal commercio esercitati dal terzo o dal debitore. — _art. 621 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 622 c.p.c.: Corte cost. n. 143/1967 ha dichiarato l'illegittimità costituzionale dell'intero articolo. L'articolo non si applica. — _art. 622 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Il giudice fissa con decreto l'udienza di comparizione delle parti davanti a sé e il termine perentorio per la notificazione del ricorso e del decreto. Se all'udienza le parti raggiungono un accordo il giudice ne dà atto con ordinanza, adottando ogni altra decisione idonea ad assicurare, se del caso, la prosecuzione del processo esecutivo ovvero ad estinguere il processo, statuendo altresì in questo caso anche sulle spese; altrimenti il giudice provvede ai sensi dell'articolo 616 tenuto conto della competenza per valore . — _art. 619 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -73,3 +74,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|114/2018, pronuncia:Corte costituzionale|198/1993, pronuncia:Corte costituzionale|73/2019, pronuncia:Corte di Cassazione — civile|26785/2026, pronuncia:Corte di Cassazione — civile|28260/2026
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|143/1967, pronuncia:Corte costituzionale|85/1973, pronuncia:Corte di Cassazione — civile|26785/2026, pronuncia:Corte di Cassazione — civile|26964/2026
+- r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

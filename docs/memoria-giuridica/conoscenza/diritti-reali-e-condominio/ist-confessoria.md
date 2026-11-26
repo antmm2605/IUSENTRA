@@ -1,6 +1,6 @@
 # Azione confessoria (servitù)
 
-- ID: `ist-confessoria` · materia: diritti reali e condominio · revisione 13 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-confessoria` · materia: diritti reali e condominio · revisione 14 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** citazione per l'accertamento della servitù, la cessazione degli impedimenti e la rimessione in pristino.
@@ -51,6 +51,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Termini, Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 27621/2026, Corte costituzionale, n. 272/2012, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 3, n. 29096/2026, Corte di Cassazione — civile, sez. 3, n. 28205/2026, Corte costituzionale, n. 97/2019.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 1079 c.c. (Accertamento della servitù) — testo vigente, aggiornamento archivio n.d., versione `339e31814b96e190` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1079
@@ -80,3 +81,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r11 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|272/2012
 - r13 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

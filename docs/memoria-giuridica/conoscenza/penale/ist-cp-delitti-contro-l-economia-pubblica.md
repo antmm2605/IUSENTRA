@@ -1,7 +1,7 @@
 # Delitti contro l'economia pubblica
 
-- ID: `ist-cp-delitti-contro-l-economia-pubblica` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 06:02
-- Stato: completa con norme generali · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-l-economia-pubblica` · materia: penale · revisione 10 · ultimo controllo 26/11/2026 10:31
+- Stato: lacune · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 499 c.p., art. 500 c.p., art. 501 c.p., art. 501-bis c.p..
 
@@ -19,11 +19,11 @@
 - art. 499 c.p.: il testo non prevede la querela: l'azione penale si esercita d'ufficio (art. 50, comma 2, c.p.p.). — _art. 50 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
-- art. 502 c.p.: Corte cost. n. 29/1960 ha dichiarato «l'illegittimita' costituzionale dell' art. 502, primo comma, del Codice penale , in riferimento agli artt. 39 e 40 della Costituzione e, in applicazione dell' art. 27 della legge 11 marzo 1953, n. 87 , ha dichiarato altresi' la illegittimita' costituzionale del secondo comma dello stesso art. 502 del Codice penale». Il testo si legge con questa regola. — _art. 502 c.p._ (ancora letterale trovata nel testo vigente)
-- art. 503 c.p.: Corte cost. n. 290/1974 ha dichiarato «l'illegittimita' costituzionale del presente articolo "nella parte in cui punisce anche lo sciopero politico che non sia diretto a sovvertire l'ordinamento costituzionale ovvero ad impedire o ostacolare il libero esercizio dei poteri legittimi nei quali si esprime la sovranita' popolare». L'articolo non si applica. — _art. 503 c.p._ (ancora letterale trovata nel testo vigente)
-- art. 504 c.p.: Corte cost. n. 165/1983 ha dichiarato «l'illegittimita' costituzionale dell' art. 504 cod. penale nella parte in cui punisce lo sciopero il quale ha lo scopo di costringere l'autorita' a dare o ad omettere un provvedimento o lo scopo di influire sulle deliberazioni di essa, a meno che non sia diretto a sovvertire l'ordinamento costituzionale ovvero ad impedire o ostacolare il libero esercizio dei poteri legittimi nei quali si esprime la sovranita' popolare». Il testo si legge con questa regola. — _art. 504 c.p._ (ancora letterale trovata nel testo vigente)
-- art. 506 c.p.: Corte cost. n. 222/1975 ha dichiarato «l'illegittimita' costituzionale del presente articolo "in relazione all' art. 505, del codice penale , nella parte in cui punisce la sospensione del lavoro effettuata per protesta dagli esercenti di piccole aziende industriali o commerciali che non hanno lavoratori alla loro dipendenza». L'articolo non si applica. — _art. 506 c.p._ (ancora letterale trovata nel testo vigente)
-- art. 507 c.p.: Corte cost. n. 84/1969 ha dichiarato «l'illegittimita' costituzionale "dell' art. 507 del Codice penale per la parte relativa all'ipotesi della propaganda e nei limiti di cui alla motivazione». Il testo si legge con questa regola. — _art. 507 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 503 c.p.: Corte cost. n. 290/1974 ha dichiarato «l'illegittimità costituzionale del presente articolo "nella parte in cui punisce anche lo sciopero politico che non sia diretto a sovvertire l'ordinamento costituzionale ovvero ad impedire o ostacolare il libero esercizio dei poteri legittimi nei quali si esprime la sovranità popolare». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 503 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 504 c.p.: Corte cost. n. 165/1983 ha dichiarato «l'illegittimità costituzionale dell'art. 504 cod. penale nella parte in cui punisce lo sciopero il quale ha lo scopo di costringere l'autorità a dare o ad omettere un provvedimento o lo scopo di influire sulle deliberazioni di essa, a meno che non sia diretto a sovvertire l'ordinamento costituzionale ovvero ad impedire o ostacolare il libero esercizio dei poteri legittimi nei quali si esprime la sovranità popolare». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 504 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 506 c.p.: Corte cost. n. 222/1975 ha dichiarato «l'illegittimità costituzionale del presente articolo "in relazione all'art. 505, del codice penale, nella parte in cui punisce la sospensione del lavoro effettuata per protesta dagli esercenti di piccole aziende industriali o commerciali che non hanno lavoratori alla loro dipendenza». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 506 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 507 c.p.: Corte cost. n. 84/1969 ha dichiarato «l'illegittimità costituzionale "dell'art. 507 del Codice penale per la parte relativa all'ipotesi della propaganda e nei limiti di cui alla motivazione». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 507 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 157 c.p., sesto comma: Corte cost. n. 143/2014 ha dichiarato «l'illegittimità costituzionale del sesto comma del presente articolo nella parte in cui prevede che i termini di cui ai precedenti commi del medesimo articolo sono raddoppiati per il reato di incendio colposo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 157 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - art. 499 c.p.: pena solo pecuniaria (delitto): tempo necessario a prescrivere 6 anni (art. 157, primo comma, c.p.), salvi gli effetti delle circostanze ad effetto speciale e degli atti interruttivi. — _art. 157 c.p._ (ancora letterale trovata nel testo vigente)
@@ -54,12 +54,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- art. 502 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 29/1960); il testo va letto con le pronunce della Corte.
-- art. 503 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 290/1974); il testo va letto con le pronunce della Corte.
-- art. 506 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 222/1975); il testo va letto con le pronunce della Corte.
-- art. 507 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 84/1969); il testo va letto con le pronunce della Corte.
 - Corte costituzionale, n. 141/1967: disponibile solo la massima; fatti e motivazione non letti.
 - 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 3, n. 35936/2025, Corte di Cassazione — penale, sez. 5, n. 27569/2025, Corte di Cassazione — penale, sez. 6, n. 6849/2025, Corte costituzionale, n. 161/2004, Corte costituzionale, n. 198/1987, Corte costituzionale, n. 73/1983.
+- art. 157 c.p.: Corte cost. n. 275/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 5 dicembre 2005, n. 251, ha disposto (con l'art. 10, commmi 2 e…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 499 c.p. (Distruzione di materie prime o di prodotti agricoli o industriali ovvero di mezzi di produzione) — testo vigente, aggiornamento archivio n.d., versione `80cf94c04ea71023` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art499
@@ -95,3 +92,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:50, norma:cpp:550, norma:cpp:4, norma:cpp:6
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|161/2004, pronuncia:Corte costituzionale|198/1987, pronuncia:Corte costituzionale|222/1975, pronuncia:Corte costituzionale|233/1983, pronuncia:Corte costituzionale|73/1983, pronuncia:Corte di Cassazione — penale|27569/2025
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|141/1967
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

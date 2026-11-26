@@ -1,7 +1,7 @@
 # Delitti di comune pericolo mediante violenza
 
-- ID: `ist-cp-delitti-di-comune-pericolo-mediante-violenza` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 06:02
-- Stato: lacune · fonti dirette: 28 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-di-comune-pericolo-mediante-violenza` · materia: penale · revisione 10 · ultimo controllo 26/11/2026 10:31
+- Stato: completa con norme generali · fonti dirette: 28 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 422 c.p., art. 423 c.p., art. 423-bis c.p., art. 423-ter c.p..
 
@@ -22,6 +22,7 @@
 - La condanna per il reato di cui all'articolo 423-bis, primo comma, importa altresì l'interdizione da cinque a dieci anni dall'assunzione di incarichi o dallo svolgimento di servizi nell'ambito della lotta attiva contro gli incedi boschivi nonché l'interdizione dai pubblici uffici e l'incapacità di contrattare con la pubblica amministrazione, salvo che per ottenere prestazioni di un pubblico servizio, per la durata di cinque anni . — _art. 423-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nel caso di condanna o di applicazione della pena su richiesta delle parti, a norma dell' articolo 444 del codice di procedura penale , per il delitto previsto dall'articolo 423-bis, primo comma, è sempre ordinata la confisca dei beni che costituiscono il prodotto o il profitto del reato e delle cose che servirono a commettere il reato, salvo che appartengano a persone estranee al reato. — _art. 423-quater c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La confisca non si applica nel caso in cui l'imputato abbia efficacemente provveduto al ripristino dello stato dei luoghi. — _art. 423-quater c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 423 c.p., n. 283: Corte cost. n. 175/1971 ha dichiarato «l'illegittimità costituzionale dell'art. 1 del D.P.R. 22 maggio 1970, n. 283 (che ha modificato il presente articolo) nella parte in cui esclude la rinunzia, con le conseguenze indicate in motivazione, all'applicazione dell'amnistia». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 423 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Se l'interruzione è avvenuta mediante uno degli atti indicati dai primi due commi dell'art. 2943, la prescrizione non corre fino al momento in cui passa in giudicato la sentenza che definisce il giudizio. — _art. 2945 c.c._ (ancora letterale trovata nel testo vigente)
@@ -52,7 +53,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- art. 423 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 175/1971); il testo va letto con le pronunce della Corte.
 - 25 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 28443/2026, Corte di Cassazione — penale, sez. 5, n. 29601/2025, Corte costituzionale, n. 2/2025, Corte costituzionale, n. 94/2023, Corte costituzionale, n. 22/2022, Corte di Cassazione — penale, sez. 1, n. 38615/2026.
 
 ## Fonti con versione
@@ -95,3 +95,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:20 · fonti cambiate: norma:cc:1669, norma:cc:2945, norma:cpp:5, norma:cpp:50, norma:cp:157, norma:cpp:4, norma:cpp:6
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|2/2025, pronuncia:Corte costituzionale|22/2022, pronuncia:Corte costituzionale|94/2023, pronuncia:Corte di Cassazione — penale|29601/2025, pronuncia:Corte di Cassazione — penale|34425/2026, pronuncia:Corte di Cassazione — penale|35470/2026
 - r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Abuso dei contratti a termine nella PA (art. 36 d.lgs. 165/2001)
 
-- ID: `ist-abuso-termine-pa` · materia: pubblico impiego · revisione 18 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-abuso-termine-pa` · materia: pubblico impiego · revisione 19 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 414 c.p.c. al giudice del lavoro per il risarcimento del danno da abuso (non per la conversione); Tribunale in funzione di giudice del lavoro del luogo dell'ufficio al quale il dipendente è addetto.
@@ -19,6 +19,7 @@
 - Rito del lavoro: il convenuto si costituisce almeno dieci giorni prima dell'udienza e propone nella memoria difensiva, a pena di decadenza, le domande riconvenzionali e le eccezioni processuali e di merito non rilevabili d'ufficio. — _art. 416 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Rito del lavoro: domande, eccezioni e conclusioni già formulate si possono modificare solo se ricorrono gravi motivi e con l'autorizzazione del giudice. — _art. 420 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Difetto di giurisdizione del giudice ordinario: verso la pubblica amministrazione è rilevato, anche d'ufficio, in qualunque stato e grado del processo; verso il giudice amministrativo o i giudici speciali è rilevato anche d'ufficio nel giudizio di primo grado e, nei giudizi di impugnazione, solo se oggetto di specifico motivo. Testo in vigore per i procedimenti instaurati dopo il 28/02/2023. — _art. 37 c.p.c._ (ancora letterale trovata nel testo vigente)
+- art. 11 r.d. 1611/1933, terzo comma: Corte cost. n. 97/1967 ha dichiarato «l'illegittimità costituzionale del terzo comma dell'art. 11 del R.D. 30 ottobre 1933, n. 1611 , sulla rappresentanza e difesa in giudizio dello Stato, nei limiti in cui esclude la sanatoria della nullità di notificazione». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 11 r.d. 1611/1933_ (dispositivo letto nelle note di aggiornamento di Normattiva (registro delle norme di Lex))
 
 ## Termini
 - La sospensione feriale non si applica alle controversie di lavoro. — _art. 3 l. 742/1969_ (ancora letterale trovata nel testo vigente)
@@ -78,13 +79,13 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 420 c.p.c. (Udienza di discussione della causa) — testo vigente, aggiornamento archivio n.d., versione `288cd4959fa66d5c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art420
 - art. 37 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `510bf49202afe7a8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art37!vig=2022-10-17
 - art. 37 c.p.c. (Difetto di giurisdizione) — testo vigente, aggiornamento archivio n.d., versione `f1bb0e5c6533e2d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art37
+- art. 11 r.d. 1611/1933 (Notificazioni alle Amministrazioni dello Stato) — testo vigente, aggiornamento archivio 23/11/2026, versione `acb9a3053a3dc4b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1933-10-30;1611~art11
 - art. 3 l. 742/1969 (Esclusioni) — testo vigente, aggiornamento archivio n.d., versione `261cf56a55f7c3a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art3
 - art. 63 d.lgs. 165/2001 (Controversie relative ai rapporti di lavoro) — testo vigente, aggiornamento archivio 11/11/2026, versione `de186351b585f541` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art63
 - art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
 - art. 414 c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `0e10ab5081c2b964` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art414
 - art. 417-bis c.p.c. (Difesa delle pubbliche amministrazioni) — testo vigente, aggiornamento archivio n.d., versione `4be8ad6c1a8ece93` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art417bis
 - art. 9 d.P.R. 115/2002 (Contributo unificato) — testo vigente, aggiornamento archivio 21/11/2026, versione `eef544e027a4f323` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2002-05-30;115~art9
-- art. 11 r.d. 1611/1933 (Notificazioni alle Amministrazioni dello Stato) — testo vigente, aggiornamento archivio 23/11/2026, versione `acb9a3053a3dc4b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1933-10-30;1611~art11
 - art. 2697 c.c. (Onere della prova) — testo vigente, aggiornamento archivio 29/04/2026, versione `96cac2d7c8ce98b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2697
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
@@ -111,3 +112,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r16 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r17 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|5/2022, pronuncia:Corte costituzionale|53/2023, pronuncia:Corte costituzionale|61/2023, pronuncia:Corte di Cassazione — civile|28873/2026, pronuncia:Corte di Cassazione — civile|7556/2026
 - r18 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28820/2026, pronuncia:Corte di Cassazione — civile|10418/2026, pronuncia:Corte di Cassazione — civile|13227/2026, pronuncia:Corte di Cassazione — civile|16640/2022, pronuncia:Corte di Cassazione — civile|18718/2024, pronuncia:Corte di Cassazione — civile|21012/2026, pronuncia:Corte di Cassazione — civile|22195/2026, pronuncia:Corte di Cassazione — civile|3324
+- r19 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

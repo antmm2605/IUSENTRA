@@ -1,6 +1,6 @@
 # Azione di manutenzione
 
-- ID: `ist-manutenzione` · materia: possessorio · revisione 11 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-manutenzione` · materia: possessorio · revisione 12 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per manutenzione nel possesso al tribunale del luogo.
@@ -16,7 +16,7 @@
 - Si applica l'articolo 669-novies, terzo comma . 113a 115 116. — _art. 703 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 705 c.p.c., primo comma: Corte cost. n. 25/1992 ha dichiarato «l'illegittimità costituzionale dell'art. 705, primo comma, cod. proc. civ., nella parte in cui subordina la proposizione del giudizio petitorio alla definizione della controversia possessoria e all'esecuzione della decisione nel caso che ne derivi o possa derivarne un pregiudizio irreparabile al convenuto». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 705 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Chi è stato molestato nel possesso di un immobile, di un diritto reale sopra un immobile o di un'universalità di mobili può, entro l'anno dalla turbativa, chiedere la manutenzione del possesso medesimo. — _art. 1170 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -48,7 +48,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Regola di Lex «pos_manutenzione»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 22030/2026, Corte di Cassazione — civile, sez. 2, n. 16622/2026, Corte costituzionale, n. 173/2011, Corte costituzionale, n. 419/1996, Corte di Cassazione — civile, sez. U, n. 27292/2026, Corte di Cassazione — civile, sez. 3, n. 28542/2026.
 
 ## Fonti con versione
@@ -69,3 +69,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 25/11/2026 13:31 · fonti cambiate: norma:cpc:704, norma:cpc:705, pronuncia:Corte di Cassazione — penale|25546/2026
 - r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|173/2011, pronuncia:Corte costituzionale|202/2023, pronuncia:Corte di Cassazione — civile|16622/2026, pronuncia:Corte di Cassazione — civile|22030/2026, pronuncia:Corte di Cassazione — civile|27292/2026, pronuncia:Corte di Cassazione — penale|25546/2026
 - r11 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

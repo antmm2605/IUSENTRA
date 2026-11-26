@@ -1,6 +1,6 @@
 # Ricorso al TAR (art. 29 c.p.a.)
 
-- ID: `ist-ricorso-tar` · materia: amministrativo · revisione 11 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-ricorso-tar` · materia: amministrativo · revisione 12 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 29 c.p.a., art. 41 c.p.a., art. 40 c.p.a..
@@ -51,6 +51,11 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 18 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 20981/2026, Corte di Cassazione — penale, sez. 1, n. 7566/2026, Corte di Cassazione — civile, sez. 3, n. 3656/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6842/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6269/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6174/2026.
+- art. 1 l. 742/1969: Corte cost. n. 40/1985 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
+- art. 1 l. 742/1969: Corte cost. n. 255/1987 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
+- art. 1 l. 742/1969: Corte cost. n. 278/1987 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
+- art. 1 l. 742/1969: Corte cost. n. 49/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
+- art. 1 l. 742/1969: Corte cost. n. 380/1992 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -75,3 +80,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202604368/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606174/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606842/2026, pronuncia:Corte costituzionale|148/2021, pronuncia:Corte di Cassazione — civile|3656/2026, pronuncia:Corte di Cassazione — civile|5839/2026
 - r11 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

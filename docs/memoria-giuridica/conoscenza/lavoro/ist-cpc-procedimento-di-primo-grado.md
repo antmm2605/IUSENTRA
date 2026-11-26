@@ -1,6 +1,6 @@
 # Procedimento di primo grado
 
-- ID: `ist-cpc-procedimento-di-primo-grado` · materia: lavoro · revisione 8 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpc-procedimento-di-primo-grado` · materia: lavoro · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 413 c.p.c., art. 414 c.p.c., art. 415 c.p.c., art. 416 c.p.c..
@@ -67,6 +67,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
 - 31 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 28948/2026, Corte di Cassazione — civile, sez. L, n. 28345/2026, Corte costituzionale, n. 54/2023, Corte costituzionale, n. 212/2020, Corte costituzionale, n. 66/2002, Corte di Cassazione — civile, sez. L, n. 29446/2026.
+- art. 419 c.p.c.: Corte cost. n. 193/1983 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 3 febbraio 1993, n. 29, come modificato dal D.Lgs. 31 marzo…)); non è riportata come regola attuale.
+- art. 426 c.p.c.: Corte cost. n. 14/1977 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
@@ -106,3 +108,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|212/2020, pronuncia:Corte costituzionale|66/2002, pronuncia:Corte di Cassazione — civile|28345/2026, pronuncia:Corte di Cassazione — civile|28948/2026, pronuncia:Corte di Cassazione — civile|29446/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|67/2023, pronuncia:Corte di Cassazione — civile|28745/2026, pronuncia:Corte di Cassazione — civile|29147/2026
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

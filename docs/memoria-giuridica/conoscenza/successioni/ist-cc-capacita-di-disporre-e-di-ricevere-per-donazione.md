@@ -1,6 +1,6 @@
 # Capacità di disporre e di ricevere per donazione
 
-- ID: `ist-cc-capacita-di-disporre-e-di-ricevere-per-donazione` · materia: successioni · revisione 7 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-capacita-di-disporre-e-di-ricevere-per-donazione` · materia: successioni · revisione 8 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 774 c.c., art. 775 c.c., art. 776 c.c., art. 777 c.c..
@@ -15,10 +15,9 @@
 - È del pari valida la donazione che ha per oggetto una cosa che un terzo determinerà tra più cose indicate dal donante o entro i limiti di valore dal donante stesso stabiliti. — _art. 778 c.c._ (ancora letterale trovata nel testo vigente)
 - Non possono fare donazione coloro che non hanno la piena capacità di disporre dei propri beni. — _art. 774 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il padre e il tutore non possono fare donazioni per la persona incapace da essi rappresentata. — _art. 777 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- I coniugi non possono, durante il matrimonio, farsi l'uno all'altro alcuna liberalità, salve quelle conformi agli usi. — _art. 781 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- art. 781 c.c.: Corte cost. n. 91/1973 ha dichiarato «l'illegittimita' costituzionale dell' articolo 781 del codice civile». Il testo si legge con questa regola. — _art. 781 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 781 c.c.: Corte cost. n. 91/1973 ha dichiarato l'illegittimità costituzionale dell'intero articolo. L'articolo non si applica. — _art. 781 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - L'azione si prescrive in cinque anni dal giorno in cui la donazione è stata fatta. — _art. 775 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -71,3 +70,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:447bis, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|111/2025, pronuncia:Corte di Cassazione — civile|10979/2024, pronuncia:Corte di Cassazione — civile|22384/2025, pronuncia:Corte di Cassazione — penale|18125/2026
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

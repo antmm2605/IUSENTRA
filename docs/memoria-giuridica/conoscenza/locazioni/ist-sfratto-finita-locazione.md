@@ -1,6 +1,6 @@
 # Licenza e sfratto per finita locazione
 
-- ID: `ist-sfratto-finita-locazione` · materia: locazioni · revisione 15 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-sfratto-finita-locazione` · materia: locazioni · revisione 16 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** intimazione di licenza (prima della scadenza) o di sfratto (dopo la scadenza) per finita locazione, con citazione per la convalida; Tribunale del luogo dell'immobile.
@@ -15,7 +15,7 @@
 - La mediazione obbligatoria non si applica al procedimento per convalida fino al mutamento del rito. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 29 l. 392/1978, primo comma: Corte cost. n. 348/1998 ha dichiarato «l'illegittimità costituzionale "dell'art. 29, primo comma, lettera d), ultima parte, in relazione alla lettera c), ultima parte, della legge 27 luglio 1978, n. 392 (Disciplina delle locazioni di immobili urbani), nella parte in cui prevede che la scadenza, nel corso del processo, del termine per l'inizio dei lavori, indicato nella licenza o concessione, impedisce l'emanazione del provvedimento di rilascio». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 29 l. 392/1978_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - I termini di validità della concessione o dell'autorizzazione decorrono dall'effettiva disponibilità a seguito del rilascio dell'immobile. — _art. 3 l. 431/1998_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -56,7 +56,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Regola di Lex «loc_disdetta»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 23 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 11406/2026, Corte di Cassazione — civile, sez. 3, n. 29253/2024, Corte di Cassazione — civile, sez. 3, n. 25286/2024, Corte costituzionale, n. 192/1995, Corte costituzionale, n. 286/1992, Corte costituzionale, n. 1080/1988.
 
 ## Fonti con versione
@@ -90,3 +90,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r13 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|1080/1988, pronuncia:Corte di Cassazione — civile|10800/2026, pronuncia:Corte di Cassazione — civile|2282/2026, pronuncia:Corte di Cassazione — civile|25286/2024, pronuncia:Corte di Cassazione — civile|29253/2024, pronuncia:Corte di Cassazione — civile|4346/2026
 - r14 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29253/2024, pronuncia:Corte costituzionale|348/1998, pronuncia:Corte di Cassazione — civile|25727/2026
 - r15 · 26/11/2026 05:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29253/2024
+- r16 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

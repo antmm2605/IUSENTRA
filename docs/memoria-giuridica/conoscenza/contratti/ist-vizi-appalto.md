@@ -1,6 +1,6 @@
 # Vizi e difformità nell'appalto
 
-- ID: `ist-vizi-appalto` · materia: contratti · revisione 14 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-vizi-appalto` · materia: contratti · revisione 15 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** azione di garanzia per vizi dell'appalto (artt. 1667-1668 c.c.): diffida interruttiva della prescrizione, accertamento tecnico preventivo e poi giudizio di merito per l'eliminazione dei vizi o la riduzione del prezzo.
@@ -55,6 +55,8 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Giudice e rito.
 - 23 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 29574/2026, Corte di Cassazione — civile, sez. L, n. 28751/2026, Corte di Cassazione — civile, sez. L, n. 28752/2026, Corte costituzionale, n. 7/2026, Corte costituzionale, n. 260/2021, Corte costituzionale, n. 1021/1988.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
+- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
 - Voci di «presupposti» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 
 ## Fonti con versione
@@ -91,3 +93,4 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 - r12 · 25/11/2026 13:40 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27842/2026
 - r14 · 26/11/2026 05:56 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Appello (impugnazioni)
 
-- ID: `ist-cpp-appello-impugnazioni` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 06:02
-- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-appello-impugnazioni` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 10:31
+- Stato: verificata · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 593 c.p.p., art. 593-bis c.p.p., art. 595 c.p.p., art. 596 c.p.p..
 
@@ -25,7 +25,7 @@
 - Salvo che la corte disponga altrimenti, l'udienza si svolge senza la partecipazione delle parti. — _art. 598-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il provvedimento è comunicato al procuratore generale e notificato ai difensori, salvo che ne sia stato dato avviso con il decreto di citazione di cui all'articolo 601. — _art. 598-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Non si applicano le ulteriori disposizioni di cui all'articolo 420-quater, nonché gli articoli 420-quinquies e 420-sexies. — _art. 598-ter c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 602 c.p.p.: Corte cost. n. 435/1990 ha dichiarato «l'illegittimita' costituzionale degli artt. 599, quarto e quinto comma , e 602, secondo comma, del codice di procedura penale , nella parte in cui consentono la definizione del procedimento nei modi ivi previsti anche al di fuori dei casi elencati nel primo comma dello stesso art. 599». Il testo si legge con questa regola. — _art. 602 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 593 c.p.p., n. 46: Corte cost. n. 26/2007 ha dichiarato «l'illegittimità costituzionale dell'art. 1 della L. 20 febbraio 2006, n. 46 "nella parte in cui, sostituendo l'art. 593 del codice di procedura penale, esclude che il pubblico ministero possa appellare contro le sentenze di proscioglimento, fatta eccezione per le ipotesi previste dall'art. 603, comma 2, del medesimo codice, se la nuova prova è decisiva». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 593 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - L'imputato che non ha proposto impugnazione può proporre appello incidentale entro quindici giorni da quello in cui ha ricevuto la notificazione prevista dall'articolo 584. — _art. 595 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -66,8 +66,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
-- art. 593 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 26/2007); il testo va letto con le pronunce della Corte.
 - 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 40378/2026, Corte di Cassazione — penale, sez. 4, n. 39902/2026, Corte di Cassazione — penale, sez. 2, n. 39669/2026, Corte costituzionale, n. 45/2024, Corte costituzionale, n. 166/2023, Corte costituzionale, n. 34/2020.
+- art. 602 c.p.p.: Corte cost. n. 435/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 10 ottobre 2022, n. 150 ha disposto (con l'art. 94, comma 2)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 593 c.p.p. (Casi di appello) — testo vigente, aggiornamento archivio n.d., versione `3092542ba73ababf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art593
@@ -97,3 +97,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|166/2023, pronuncia:Corte costituzionale|34/2020, pronuncia:Corte costituzionale|45/2024, pronuncia:Corte di Cassazione — penale|36879/2026, pronuncia:Corte di Cassazione — penale|38321/2026, pronuncia:Corte di Cassazione — penale|40378/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40491/2026
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

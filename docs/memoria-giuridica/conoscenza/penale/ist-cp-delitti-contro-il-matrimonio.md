@@ -1,6 +1,6 @@
 # Delitti contro il matrimonio
 
-- ID: `ist-cp-delitti-contro-il-matrimonio` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cp-delitti-contro-il-matrimonio` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: completa con norme generali · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 556 c.p., art. 557 c.p., art. 558 c.p., art. 558-bis c.p..
@@ -18,7 +18,12 @@
 - Chiunque, con violenza o minaccia, costringe una persona a contrarre matrimonio o unione civile è punito con la reclusione da uno a cinque anni. — _art. 558-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- art. 559 c.p.: Corte cost. n. 126/1968 ha dichiarato «l'illegittimita' costituzionale del primo e del secondo comma del presente articolo». Il testo si legge con questa regola. — _art. 559 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 559 c.p., secondo comma: Corte cost. n. 126/1968 ha dichiarato «l'illegittimità costituzionale del primo e del secondo comma del presente articolo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 559 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 559 c.p.: Corte cost. n. 147/1969 ha dichiarato «la illegittimità costituzionale dell'art. 559, comma terzo del Codice penale e, ai sensi dell'art. 27 della legge 11 marzo 1953, n. 87, la illegittimità costituzionale dell'art. 559, comma quarto del Codice penale». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 559 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 560 c.p.: Corte cost. n. 147/1969 ha dichiarato «la illegittimità costituzionale dell'art. 560, comma primo del Codice penale e, ai sensi dell'art. 27 della legge 11 marzo 1953, n. 87, la illegittimità costituzionale dell'articolo 560, commi secondo e terzo del Codice penale». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 560 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 561 c.p.: Corte cost. n. 147/1969 ha dichiarato l'illegittimità costituzionale dell'intero articolo. L'articolo non si applica. — _art. 561 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 562 c.p., primo comma: Corte cost. n. 147/1969 ha dichiarato «, ai sensi dell'art. 27 della legge 11 marzo 1953, n. 87, la illegittimità costituzionale dell'art. 562, primo comma del Codice penale, nella parte relativa alla perdita dell'autorità maritale per effetto della condanna per il delitto di concubinato, e dell'art. 562, commi secondo e terzo del Codice penale». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 562 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 563 c.p.: Corte cost. n. 147/1969 ha dichiarato l'illegittimità costituzionale dell'intero articolo. L'articolo non si applica. — _art. 563 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Il termine della prescrizione per il delitto preveduto dall'articolo precedente decorre dal giorno in cui è sciolto uno dei due matrimoni o è dichiarato nullo il secondo per bigamia. — _art. 557 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -51,7 +56,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- art. 559 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 126/1968); il testo va letto con le pronunce della Corte.
 - Corte costituzionale, n. 147/1969: disponibile solo la massima; fatti e motivazione non letti.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 463/1987, Corte di Cassazione — penale, sez. 5, n. 32192/2024, Corte costituzionale, n. 122/1969, Corte costituzionale, n. 59/1969, Corte costituzionale, n. 148/2024, Corte costituzionale, n. 103/1970.
 
@@ -80,3 +84,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:22, norma:cpc:409, norma:cpp:4, norma:cpp:6
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|148/2024
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|147/1969
+- r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

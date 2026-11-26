@@ -1,6 +1,6 @@
 # Appropriazione indebita
 
-- ID: `ist-cp-appropriazione-indebita` · materia: penale · revisione 5 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cp-appropriazione-indebita` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 10:31
 - Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 646 c.p..
@@ -14,7 +14,8 @@
 - Chiunque, per procurare a sé o ad altri un ingiusto profitto, si appropria il denaro o la cosa mobile altrui di cui abbia, a qualsiasi titolo, il possesso, è punito, a querela della persona offesa, con la reclusione fino a tre anni e con la multa fino a lire diecimila. 356 Se il fatto è commesso su cose possedute a titolo di deposito necessario, la pena è aumentata. — _art. 646 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- art. 646 c.p.: Corte cost. n. 46/2024 ha dichiarato «l'illegittimita' costituzionale dell' art. 646, primo comma, del codice penale , come modificato dall' art. 1, comma 1, lettera u), della legge 9 gennaio 2019, n. 3 (Misure per il contrasto dei reati contro la pubblica amministrazione, nonche' in materia di prescrizione del reato e in materia di trasparenza dei partiti e movimenti politici), nella parte in cui prevede la pena della reclusione «da due a cinque anni» anziche' «fino a cinque anni»». Il testo si legge con questa regola. — _art. 646 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 646 c.p., primo comma: Corte cost. n. 46/2024 ha dichiarato «l'illegittimità costituzionale dell'art. 646, primo comma, del codice penale, come modificato dall'art. 1, comma 1, lettera u), della legge 9 gennaio 2019, n. 3 (Misure per il contrasto dei reati contro la pubblica amministrazione, nonché in materia di prescrizione del reato e in materia di trasparenza dei partiti e movimenti politici), nella parte in cui prevede la pena della reclusione «da due a cinque anni» anziché «fino a cinque anni»». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 646 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 157 c.p., sesto comma: Corte cost. n. 143/2014 ha dichiarato «l'illegittimità costituzionale del sesto comma del presente articolo nella parte in cui prevede che i termini di cui ai precedenti commi del medesimo articolo sono raddoppiati per il reato di incendio colposo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 157 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - art. 646 c.p.: pena massima di 3 anni (delitto): tempo necessario a prescrivere 6 anni (art. 157, primo comma, c.p.), salvi gli effetti delle circostanze ad effetto speciale e degli atti interruttivi. — _art. 157 c.p.; art. 646 c.p._ (ancora letterale trovata nel testo vigente)
@@ -47,6 +48,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 39659/2026, Corte di Cassazione — penale, sez. 2, n. 39694/2026, Corte costituzionale, n. 46/2024, Corte costituzionale, n. 137/2020, Corte costituzionale, n. 277/2019.
+- art. 157 c.p.: Corte cost. n. 275/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 5 dicembre 2005, n. 251, ha disposto (con l'art. 10, commmi 2 e…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 646 c.p. (Appropriazione indebita) — testo vigente, aggiornamento archivio n.d., versione `7ac0f45925318305` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art646
@@ -63,3 +65,5 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:33ter, norma:cpp:550, norma:cp:124, norma:cpp:4, norma:cpp:6
 - r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|137/2020
 - r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

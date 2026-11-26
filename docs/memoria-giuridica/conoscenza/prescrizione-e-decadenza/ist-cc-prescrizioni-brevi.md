@@ -1,6 +1,6 @@
 # Prescrizioni brevi
 
-- ID: `ist-cc-prescrizioni-brevi` · materia: prescrizione e decadenza · revisione 8 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-prescrizioni-brevi` · materia: prescrizione e decadenza · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2947 c.c., art. 2948 c.c., art. 2949 c.c., art. 2950 c.c..
@@ -15,7 +15,8 @@
 - Si prescrivono in cinque anni i diritti che derivano dai rapporti sociali, se la società è iscritta nel registro delle imprese. — _art. 2949 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- art. 2952 c.c.: Corte cost. n. 32/2024 ha dichiarato «l'illegittimita' costituzionale dell' art. 2952, secondo comma, del codice civile , nel testo introdotto dall' art. 3, comma 2-ter, del decreto-legge 28 agosto 2008, n. 134 (Disposizioni urgenti in materia di ristrutturazione di grandi imprese in crisi), convertito, con modificazioni, nella legge 27 ottobre 2008, n. 166 , e antecedente a quello sostituito con l' art. 22, comma 14, del decreto-legge 18 ottobre 2012, n. 179 (Ulteriori misure urgenti per la crescita del Paese), convertito, con modificazioni, nella legge 17 dicembre 2012, n. 221 , nella parte in cui non prevede l'esclusione, dal t». Il testo si legge con questa regola. — _art. 2952 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 2948 c.c., n. 4: Corte cost. n. 63/1966 ha dichiarato «l'illegittimità "costituzionale degli artt. 2948 n. 4, 2955, n. 2, e 2956, n. 1, del Codice civile limitatamente alla parte in cui consentono che la prescrizione del diritto alla retribuzione decorra durante il rapporto di lavoro». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2948 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 2952 c.c., secondo comma: Corte cost. n. 32/2024 ha dichiarato «l'illegittimità costituzionale dell'art. 2952, secondo comma, del codice civile, nel testo introdotto dall'art. 3, comma 2-ter, del decreto-legge 28 agosto 2008, n. 134 (Disposizioni urgenti in materia di ristrutturazione di grandi imprese in crisi), convertito, con modificazioni, nella legge 27 ottobre 2008, n. 166, e antecedente a quello sostituito con l'art. 22, comma 14, del decreto-legge 18 ottobre 2012, n. 179 (Ulteriori misure urgenti per la crescita del Paese), convertito, con modificazioni, nella legge 17 dicembre 2012, n. 221, nella parte in cui non prevede l'esclusione, dal termine di prescrizione biennale, dei diritti che derivano dai contratti di assicurazione sulla vita, per i quali opera la prescrizione decennale». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2952 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Il diritto al risarcimento del danno derivante da fatto illecito si prescrive in cinque anni dal giorno in cui il fatto si è verificato. — _art. 2947 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -55,7 +56,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- art. 2948 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 63/1966); il testo va letto con le pronunce della Corte.
 - Corte costituzionale, n. 365/1995: disponibile solo la massima; fatti e motivazione non letti.
 - 26 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 29413/2026, Corte di Cassazione — civile, sez. 3, n. 28140/2026, Corte costituzionale, n. 57/2015, Corte costituzionale, n. 324/2008, Corte di Cassazione — civile, sez. L, n. 29573/2026, Corte di Cassazione — civile, sez. L, n. 28834/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
@@ -81,3 +81,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|143/2023, pronuncia:Corte costituzionale|324/2008, pronuncia:Corte costituzionale|57/2015, pronuncia:Corte di Cassazione — civile|28834/2026, pronuncia:Corte di Cassazione — civile|29573/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|115/2024, pronuncia:Corte costituzionale|365/1995, pronuncia:Corte costituzionale|190/2023
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

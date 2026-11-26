@@ -1,7 +1,7 @@
 # Differenze retributive e crediti di lavoro
 
-- ID: `ist-differenze-retributive` · materia: lavoro · revisione 15 · ultimo controllo 26/11/2026 06:02
-- Stato: lacune · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-differenze-retributive` · materia: lavoro · revisione 16 · ultimo controllo 26/11/2026 10:31
+- Stato: verificata · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 414 c.p.c. al giudice del lavoro (o decreto ingiuntivo con le buste paga); Tribunale in funzione di giudice del lavoro.
 
@@ -25,6 +25,7 @@
 - La prescrizione decorre dal giorno in cui il diritto può essere fatto valere. — _art. 2935 c.c._ (ancora letterale trovata nel testo vigente)
 - La prescrizione è interrotta dalla notificazione dell'atto che inizia il giudizio e da ogni atto che valga a costituire in mora il debitore. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
 - Rinunce e transazioni del lavoratore su diritti inderogabili: invalide, ma l'impugnazione va proposta, a pena di decadenza, entro sei mesi dalla cessazione del rapporto o dalla rinuncia o transazione successiva. — _art. 2113 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 2948 c.c., n. 4: Corte cost. n. 63/1966 ha dichiarato «l'illegittimità "costituzionale degli artt. 2948 n. 4, 2955, n. 2, e 2956, n. 1, del Codice civile limitatamente alla parte in cui consentono che la prescrizione del diritto alla retribuzione decorra durante il rapporto di lavoro». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2948 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - La sospensione feriale non si applica alle controversie di lavoro e di previdenza. — _art. 3 l. 742/1969_ (ancora letterale trovata nel testo vigente)
@@ -71,7 +72,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative.
-- art. 2948 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 63/1966); il testo va letto con le pronunce della Corte.
 - 33 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 29446/2026, Corte di Cassazione — civile, sez. 5, n. 29147/2026, Corte di Cassazione — civile, sez. L, n. 29047/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 1211/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 810/2025, Corte costituzionale, n. 200/2023.
 
 ## Fonti con versione
@@ -116,3 +116,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r13 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|190/2023, pronuncia:Corte costituzionale|155/2024, pronuncia:Corte costituzionale|266/2014, pronuncia:Corte costituzionale|444/2007, pronuncia:Corte di Cassazione — civile|27991/2026, pronuncia:Corte di Cassazione — civile|29446/2026
 - r15 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28745/2026, pronuncia:Corte costituzionale|190/2023, pronuncia:Corte di Cassazione — civile|29147/2026
+- r16 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

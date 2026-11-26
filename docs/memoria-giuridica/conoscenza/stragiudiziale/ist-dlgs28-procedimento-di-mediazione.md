@@ -1,6 +1,6 @@
 # Procedimento di mediazione
 
-- ID: `ist-dlgs28-procedimento-di-mediazione` · materia: stragiudiziale · revisione 9 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-dlgs28-procedimento-di-mediazione` · materia: stragiudiziale · revisione 10 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 3 d.lgs. 28/2010, art. 4 d.lgs. 28/2010, art. 5 d.lgs. 28/2010, art. 5-bis d.lgs. 28/2010.
@@ -22,7 +22,6 @@
 - Se il tentativo di conciliazione non risulta esperito, il giudice o l'arbitro, su eccezione di parte entro la prima udienza, provvede ai sensi dell'articolo 5, comma. — _art. 5-sexies d.lgs. 28/2010_ (frase esatta del testo vigente (ancora letterale controllata))
 - Al momento della nomina dell'esperto, le parti possono convenire la producibilità in giudizio della sua relazione, anche in deroga all'articolo. — _art. 8 d.lgs. 28/2010_ (frase esatta del testo vigente (ancora letterale controllata))
 - Al mediatore e ai suoi ausiliari è fatto divieto di assumere diritti o obblighi connessi, direttamente o indirettamente, con gli affari trattati, fatta eccezione per quelli strettamente inerenti alla prestazione dell'opera o del servizio; è fatto loro divieto di percepire compensi direttamente dalle parti. — _art. 14 d.lgs. 28/2010_ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 ha dichiarato «l'illegittimita' costituzionale dell'articolo 5, comma 1, del decreto legislativo 4 marzo 2010, n. 28 (Attuazione dell'articolo 60 della legge 18 giugno 2009, n. 69, in materia di mediazione finalizzata alla conciliazione delle controversie civili e commerciali)". Ha inoltre dichiarato "in via consequenziale, ai sensi dell'art. 27 della legge 11 marzo 1953, n. 87 (Norme sulla costituzione e sul funzionamento della Corte costituzionale), l'illegittimita' costituzionale: [...] b) dell'art. 5, comma 2, primo periodo, del detto decreto legislativo, limitatamente alle parole «Fermo quanto previsto ». Il testo si legge con questa regola. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - L'improcedibilità è eccepita dal convenuto, a pena di decadenza, o rilevata d'ufficio dal giudice non oltre la prima udienza. — _art. 5 d.lgs. 28/2010_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -60,6 +59,11 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 22 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 20170/2025, Corte costituzionale, n. 97/2019, Corte di Cassazione — civile, sez. 1, n. 28807/2026, Corte di Cassazione — civile, sez. 3, n. 14378/2026, Corte di Cassazione — civile, sez. 3, n. 9608/2026, Corte costituzionale, n. 156/2013.
+- art. 4 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
+- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
+- art. 7 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
+- art. 11 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
+- art. 13 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 3 d.lgs. 28/2010 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `a56c792728a60c81` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art3!vig=2022-10-17
@@ -113,3 +117,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|156/2013, pronuncia:Corte costituzionale|272/2012, pronuncia:Corte costituzionale|97/2019, pronuncia:Corte di Cassazione — civile|14378/2026, pronuncia:Corte di Cassazione — civile|20170/2025, pronuncia:Corte di Cassazione — civile|9608/2026
 - r8 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|98/2014
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|98/2014
+- r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

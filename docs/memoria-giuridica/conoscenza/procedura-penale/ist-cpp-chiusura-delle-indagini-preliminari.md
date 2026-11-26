@@ -1,6 +1,6 @@
 # Chiusura delle indagini preliminari
 
-- ID: `ist-cpp-chiusura-delle-indagini-preliminari` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpp-chiusura-delle-indagini-preliminari` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 405 c.p.p., art. 406 c.p.p., art. 407 c.p.p., art. 407-bis c.p.p..
@@ -21,7 +21,8 @@
 
 ## Eccezioni e tranelli
 - La disposizione di cui al primo periodo non si applica quando: a) il pubblico ministero ha formulato richiesta di differimento del deposito ai sensi del comma 2 e la stessa non è stata rigettata; b) è stata già presentata l'istanza di cui al comma 4. — _art. 415-ter c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 405 c.p.p.: Corte cost. n. 121/2009 ha dichiarato «l'illegittimita' costituzionale dell' art. 405, comma 1-bis, del codice di procedura penale , aggiunto dall' art. 3 della legge 20 febbraio 2006, n. 46 (Modifiche al codice di procedura penale , in materia di inappellabilita' delle sentenze di proscioglimento)». Il testo si legge con questa regola. — _art. 405 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 405 c.p.p., comma 1-bis: Corte cost. n. 121/2009 ha dichiarato «l'illegittimità costituzionale dell'art. 405, comma 1-bis, del codice di procedura penale, aggiunto dall'art. 3 della legge 20 febbraio 2006, n. 46 (Modifiche al codice di procedura penale, in materia di inappellabilità delle sentenze di proscioglimento)». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 405 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 406 c.p.p.: Corte cost. n. 174/1992 ha dichiarato «la illegittimità costituzionale: - dell'art. 406 primo nella parte in cui prevede che il giudice possa prorogare il termine per le indagini preliminari solo "prima della scadenza" del termine stesso. - Visto l'art. 27 della legge 11 marzo 1953 n. 87; Dichiara l'illegittimità costituzionale dell'art. 406, secondo comma, del codice di procedura penale nella parte in cui prevede che il giudice possa concedere ulteriori proroghe del termine per le indagini preliminari solo "prima della scadenza del termine prorogato». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 406 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Salvo quanto previsto dagli articoli 406 e 415- bis, il pubblico ministero conclude le indagini preliminari entro il termine di un anno dalla data in cui il nome della persona alla quale è attribuito il reato è iscritto nel registro delle notizie di reato. — _art. 405 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -63,7 +64,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
-- art. 405 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 121/2009); il testo va letto con le pronunce della Corte.
 - Corte costituzionale, n. 116/2023: disponibile solo la massima; fatti e motivazione non letti.
 - 34 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28870/2026, Corte di Cassazione — penale, sez. 6, n. 33635/2026, Corte di Cassazione — penale, sez. 5, n. 33008/2026, Corte costituzionale, n. 270/2019, Corte costituzionale, n. 184/2015, Corte costituzionale, n. 16/2013.
 
@@ -97,3 +97,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|16/2013, pronuncia:Corte costituzionale|184/2015, pronuncia:Corte costituzionale|270/2019, pronuncia:Corte di Cassazione — civile|28870/2026, pronuncia:Corte di Cassazione — penale|15129/2026, pronuncia:Corte di Cassazione — penale|33008/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|116/2023, pronuncia:Corte costituzionale|59/2026, pronuncia:Corte di Cassazione — penale|34289/2026, pronuncia:Corte di Cassazione — penale|9578/2025
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

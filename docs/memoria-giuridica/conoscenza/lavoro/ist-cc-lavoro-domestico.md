@@ -1,6 +1,6 @@
 # Lavoro domestico
 
-- ID: `ist-cc-lavoro-domestico` · materia: lavoro · revisione 7 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-lavoro-domestico` · materia: lavoro · revisione 8 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2240 c.c., art. 2241 c.c., art. 2242 c.c., art. 2243 c.c..
@@ -17,7 +17,7 @@
 - Il periodo di preavviso non può essere inferiore a otto giorni o, se l'anzianità di servizio è superiore a due anni, a quindici giorni. — _art. 2244 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- art. 2243 c.c.: Corte cost. n. 16/1969 ha dichiarato «l'illegittimita' costituzionale dell' art. 2243 del Codice civile , limitatamente all'inciso "dopo un anno di ininterrotto servizio». Il testo si legge con questa regola. — _art. 2243 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 2243 c.c.: Corte cost. n. 16/1969 ha dichiarato «l'illegittimità costituzionale dell'art. 2243 del Codice civile, limitatamente all'inciso "dopo un anno di ininterrotto servizio». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2243 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Il prestatore di lavoro, oltre al riposo settimanale secondo gli usi, ha diritto, dopo un anno di ininterrotto servizio, ad un periodo di ferie retribuito, che non può essere inferiore a otto giorni. — _art. 2243 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -85,3 +85,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:409
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|135/1969, pronuncia:Corte costituzionale|27/1976, pronuncia:Corte costituzionale|486/1988, pronuncia:Corte costituzionale|86/1994, pronuncia:Corte di Cassazione — civile|1265/2025, pronuncia:Corte di Cassazione — civile|15527/2025
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|135/1969, pronuncia:Corte costituzionale|16/1969, pronuncia:Corte di Cassazione — civile|1265/2025, pronuncia:Corte di Cassazione — civile|15527/2025
+- r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

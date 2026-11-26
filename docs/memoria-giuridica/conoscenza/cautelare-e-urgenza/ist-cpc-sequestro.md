@@ -1,6 +1,6 @@
 # Sequestro (c.p.c., artt. 670-687)
 
-- ID: `ist-cpc-sequestro` · materia: cautelare e urgenza · revisione 8 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpc-sequestro` · materia: cautelare e urgenza · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 670 c.p.c., art. 671 c.p.c., art. 675 c.p.c., art. 676 c.p.c..
@@ -54,6 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 237/1995: disponibile solo la massima; fatti e motivazione non letti.
 - 20 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 11417/2026, Corte di Cassazione — civile, sez. 3, n. 25967/2026, Corte di Cassazione — civile, sez. 5, n. 8420/2026, Corte costituzionale, n. 25/1992, Corte di Cassazione — civile, sez. 1, n. 8579/2026, Corte costituzionale, n. 154/2021.
+- art. 669-terdecies c.p.c.: Corte cost. n. 253/1994 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 670 c.p.c. (Sequestro giudiziario) — testo vigente, aggiornamento archivio n.d., versione `7f8bdd808f93f988` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art670
@@ -82,3 +83,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Sequestro» → «Sequestro (c.p.c., artt. 670-687)»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|258/1996, pronuncia:Corte costituzionale|99/1997, pronuncia:Corte di Cassazione — civile|11417/2026, pronuncia:Corte di Cassazione — civile|25967/2026, pronuncia:Corte di Cassazione — civile|825/2025, pronuncia:Corte di Cassazione — civile|8420/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|237/1995, pronuncia:Corte di Cassazione — penale|43389/2023
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

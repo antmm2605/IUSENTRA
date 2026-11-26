@@ -1,6 +1,6 @@
 # Opposizione al verbale davanti al giudice di pace (art. 204-bis cod. strada, art. 7 d.lgs. 150/2011)
 
-- ID: `ist-ricorso-gdp-cds` · materia: violazioni amministrative · revisione 11 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-ricorso-gdp-cds` · materia: violazioni amministrative · revisione 13 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 204-bis d.lgs. 285/1992 (cod. strada), art. 7 d.lgs. 150/2011.
@@ -18,7 +18,6 @@
 
 ## Eccezioni e tranelli
 - Non pagare e non proporre ricorso al prefetto: l'opposizione al giudice di pace è ammessa se non è stato effettuato il pagamento in misura ridotta, ed è inammissibile se è stato presentato prima ricorso al prefetto. — _art. 204-bis d.lgs. 285/1992 (codice della strada); art. 7 d.lgs. 150/2011_ (ancora letterale trovata nel testo vigente)
-- art. 204-bis d.lgs. 285/1992 (cod. strada): Corte cost. n. 114/2004 ha dichiarato «l'illegittimita' costituzionale del comma 3 del presente articolo». Il testo si legge con questa regola. — _art. 204-bis d.lgs. 285/1992 (cod. strada)_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Il ricorso è proposto, a pena di inammissibilità, entro trenta giorni dalla data di contestazione della violazione o di notificazione del verbale di accertamento, ovvero entro sessanta giorni se il ricorrente risiede all'estero e può essere depositato anche a mezzo del servizio postale. — _art. 7 d.lgs. 150/2011_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -50,8 +49,9 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- art. 204-bis d.lgs. 285/1992 (cod. strada): le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 114/2004); il testo va letto con le pronunce della Corte.
 - 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 2857/2026, Corte costituzionale, n. 462/2006, Corte costituzionale, n. 228/2006, Corte costituzionale, n. 149/2000, Corte di Cassazione — civile, sez. 3, n. 29409/2026, Corte di Cassazione — civile, sez. 2, n. 17694/2026.
+- art. 201 d.lgs. 285/1992 (codice della strada): Corte cost. n. 198/1996 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 29 luglio 2010, n. 120 ha disposto (con l'art. 36, comma 2) che…)); non è riportata come regola attuale.
+- art. 204-bis d.lgs. 285/1992 (codice della strada): Corte cost. n. 114/2004 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 1 settembre 2011, n. 150 ha disposto (con l'art. 36, commi 1…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 204-bis d.lgs. 285/1992 (cod. strada) (art. 204-bis d.lgs. 285/1992 (cod. strada)) — testo vigente, aggiornamento archivio 21/11/2026, versione `c97ff73abe25f3f3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art204bis
@@ -72,3 +72,5 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|149/2000, pronuncia:Corte costituzionale|228/2006, pronuncia:Corte di Cassazione — civile|17694/2026, pronuncia:Corte di Cassazione — civile|2857/2026, pronuncia:Corte di Cassazione — civile|29409/2026
 - r11 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

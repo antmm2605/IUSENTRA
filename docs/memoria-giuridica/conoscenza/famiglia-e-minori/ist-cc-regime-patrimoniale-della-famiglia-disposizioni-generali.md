@@ -1,6 +1,6 @@
 # Regime patrimoniale della famiglia: disposizioni generali
 
-- ID: `ist-cc-regime-patrimoniale-della-famiglia-disposizioni-generali` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-regime-patrimoniale-della-famiglia-disposizioni-generali` · materia: famiglia e minori · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 159 c.c., art. 160 c.c., art. 161 c.c., art. 162 c.c..
@@ -19,7 +19,7 @@
 - Le modifiche delle convenzioni matrimoniali, anteriori o successive al matrimonio, non hanno effetto se l'atto pubblico non è stipulato col consenso di tutte le persone che sono state parti nelle convenzioni medesime, o dei loro eredi. — _art. 163 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- art. 164 c.c.: Corte cost. n. 188/1970 ha dichiarato «l'illegittimita' costituzionale dell' art. 164, primo comma, del codice civile nella parte in cui non ammette i terzi a provare la simulazione delle convenzioni matrimoniali». Il testo si legge con questa regola. — _art. 164 c.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
 - Con la medesima periodicità, il debitore deposita una relazione sulla situazione economico-patrimoniale e finanziaria che, entro il giorno successivo, è iscritta nel registro delle imprese su richiesta del cancelliere; d) ordina al debitore il versamento, entro un termine perentorio non superiore a dieci giorni, di una somma per le spese della procedura, nella misura necessaria fino alla scadenza del termine fissato ai sensi del comma 1, lettera a). — _art. 44 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
@@ -52,11 +52,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 436/2001: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 111/1995: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 188/1970: disponibile solo la massima; fatti e motivazione non letti.
 - 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 15273/2026, Corte di Cassazione — civile, sez. 2, n. 10010/2026, Corte costituzionale, n. 62/1995, Corte costituzionale, n. 464/1989, Corte di Cassazione — civile, sez. L, n. 1898/2026, Corte di Cassazione — civile, sez. 3, n. 9355/2025.
+- art. 164 c.c.: Corte cost. n. 188/1970 riguarda un testo anteriore (l'articolo risulta sostituito per intero dall'ultima modifica); non è riportata come regola attuale.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -87,3 +88,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:44, norma:dlgs168:3, norma:dlgs206:47, norma:cc:2934
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|111/1995, pronuncia:Corte costituzionale|385/1988, pronuncia:Corte costituzionale|436/2001, pronuncia:Corte costituzionale|464/1989, pronuncia:Corte costituzionale|62/1995
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|111/1995, pronuncia:Corte costituzionale|188/1970, pronuncia:Corte costituzionale|436/2001, pronuncia:Corte di Cassazione — civile|14562/2026, pronuncia:Corte di Cassazione — civile|9355/2025
+- r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

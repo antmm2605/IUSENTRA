@@ -1,6 +1,6 @@
 # Revisione (c.p.p., artt. 629-647)
 
-- ID: `ist-cpp-revisione` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpp-revisione` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 629 c.p.p., art. 629-bis c.p.p., art. 630 c.p.p., art. 631 c.p.p..
@@ -19,7 +19,7 @@
 - In caso di rigetto della richiesta, il giudice condanna la parte privata che l'ha proposta al pagamento delle spese processuali e, se è stata disposta la sospensione, dispone che riprenda l'esecuzione della pena o della misura di sicurezza. — _art. 637 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- art. 630 c.p.p.: Corte cost. n. 113/2011 ha dichiarato «l'illegittimita' costituzionale dell' art. 630 del codice di procedura penale , nella parte in cui non prevede un diverso caso di revisione della sentenza o del decreto penale di condanna al fine di conseguire la riapertura del processo, quando cio' sia necessario, ai sensi dell'art. 46, paragrafo 1, della Convenzione per la salvaguardia dei diritti dell'uomo e delle liberta' fondamentali, per conformarsi ad una sentenza definitiva della Corte europea dei diritti dell'uomo». Il testo si legge con questa regola. — _art. 630 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 630 c.p.p.: Corte cost. n. 113/2011 ha dichiarato «l'illegittimità costituzionale dell'art. 630 del codice di procedura penale, nella parte in cui non prevede un diverso caso di revisione della sentenza o del decreto penale di condanna al fine di conseguire la riapertura del processo, quando ciò sia necessario, ai sensi dell'art. 46, paragrafo 1, della Convenzione per la salvaguardia dei diritti dell'uomo e delle libertà fondamentali, per conformarsi ad una sentenza definitiva della Corte europea dei diritti dell'uomo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 630 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - La richiesta è presentata alla corte di appello nel cui distretto ha sede il giudice che ha emesso il provvedimento, a pena di inammissibilità, personalmente dall'interessato o da un difensore munito di procura speciale entro trenta giorni dal momento dell'avvenuta conoscenza della sentenza. — _art. 629-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -90,3 +90,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Revisione» → «Revisione (c.p.p., artt. 629-647)»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|192/2023, pronuncia:Corte costituzionale|336/2009, pronuncia:Corte di Cassazione — penale|33037/2026, pronuncia:Corte di Cassazione — penale|37755/2026, pronuncia:Corte di Cassazione — penale|39108/2026, pronuncia:Corte di Cassazione — penale|39797/2026
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

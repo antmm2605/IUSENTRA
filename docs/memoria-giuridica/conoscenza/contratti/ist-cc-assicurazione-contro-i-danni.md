@@ -1,6 +1,6 @@
 # Assicurazione contro i danni
 
-- ID: `ist-cc-assicurazione-contro-i-danni` · materia: contratti · revisione 6 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-assicurazione-contro-i-danni` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1904 c.c., art. 1905 c.c., art. 1906 c.c., art. 1907 c.c..
@@ -23,7 +23,8 @@
 - Le spese fatte a questo scopo dall'assicurato sono a carico dell'assicuratore, in proporzione del valore assicurato rispetto a quello che la cosa aveva nel tempo del sinistro, anche se il loro ammontare, unitamente a quello del danno, supera la somma assicurata, e anche se non si è raggiunto lo scopo, salvo che l'assicuratore provi che le spese sono state fatte inconsideratamente. — _art. 1914 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'assicuratore risponde dei danni materiali direttamente derivati alle cose assicurate dai mezzi adoperati dall'assicurato per evitare o diminuire i danni del sinistro, salvo che egli provi che tali mezzi sono stati adoperati inconsideratamente. — _art. 1914 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Salvo il caso di dolo, la surrogazione non ha luogo se il danno è causato dai figli, ... dagli ascendenti, da altri parenti o da affini dell'assicurato stabilmente con lui conviventi o da domestici. L'assicurato è responsabile verso l'assicuratore del pregiudizio arrecato al diritto di surrogazione. — _art. 1916 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 1916 c.c.: Corte cost. n. 356/1991 ha dichiarato «l'illegittimita' costituzionale dell' art. 1916 del codice civile nella parte in cui consente all'assicuratore di avvalersi, nell'esercizio del diritto di surrogazione nei confronti del terzo responsabile, anche delle somme da questi dovute all'assicurato a titolo di risarcimento del danno biologico». Il testo si legge con questa regola. — _art. 1916 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 1916 c.c.: Corte cost. n. 117/1975 ha dichiarato «la illegittimità costituzionale dell'art. 1916, comma secondo, del codice civile, nella parte in cui non annovera, tra le persone nei confronti delle quali non è ammessa surrogazione, il coniuge dell'assicurato». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 1916 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 1916 c.c.: Corte cost. n. 356/1991 ha dichiarato «l'illegittimità costituzionale dell'art. 1916 del codice civile nella parte in cui consente all'assicuratore di avvalersi, nell'esercizio del diritto di surrogazione nei confronti del terzo responsabile, anche delle somme da questi dovute all'assicurato a titolo di risarcimento del danno biologico». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 1916 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - L'assicurato deve dare avviso del sinistro all'assicuratore o all'agente autorizzato a concludere il contratto, entro tre giorni da quello in cui il sinistro si è verificato o l'assicurato ne ha avuta conoscenza. — _art. 1913 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -88,3 +89,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:22, norma:cpc:409, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|100/2022, pronuncia:Corte di Cassazione — civile|18485/2026, pronuncia:Corte di Cassazione — civile|22135/2026, pronuncia:Corte di Cassazione — civile|31345/2022, pronuncia:Corte di Cassazione — civile|33402/2024
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|3487/2025
+- r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

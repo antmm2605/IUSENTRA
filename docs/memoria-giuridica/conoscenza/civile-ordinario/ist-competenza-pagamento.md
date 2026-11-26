@@ -1,6 +1,6 @@
 # Competenza per territorio nelle cause di pagamento
 
-- ID: `ist-competenza-pagamento` · materia: civile ordinario · revisione 13 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-competenza-pagamento` · materia: civile ordinario · revisione 14 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Tribunale.
@@ -52,6 +52,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Presupposti, Rimedi e forme, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29616/2026, Corte di Cassazione — civile, sez. 3, n. 29671/2026, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte costituzionale, n. 104/2020, Corte costituzionale, n. 78/2016, Corte costituzionale, n. 164/2010.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 - Voci di «presupposti» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 - Voci di «rimedi» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 - Voci di «giudice_rito» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
@@ -84,3 +85,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r11 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2957, norma:ccii:17, norma:cpc:10, norma:cpc:14, norma:cpc:152, norma:cpc:7, norma:cpc:9, norma:dpr115:13, norma:dpr115:30
 - r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|78/2016
 - r13 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Risarcimento del danno da inadempimento
 
-- ID: `ist-risarcimento-contrattuale` · materia: contratti · revisione 13 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-risarcimento-contrattuale` · materia: contratti · revisione 14 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di risarcimento del danno contrattuale.
@@ -63,6 +63,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Questioni interpretative.
 - Corte costituzionale, n. 427/1993: disponibile solo la massima; fatti e motivazione non letti.
 - 31 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 40661/2026, Corte di Cassazione — civile, sez. 3, n. 29540/2026, Corte costituzionale, n. 96/2024, Corte costituzionale, n. 203/2022, Corte costituzionale, n. 29/2019, Corte di Cassazione — civile, sez. 2, n. 29169/2026.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 1218 c.c. (Responsabilità del debitore) — testo vigente, aggiornamento archivio n.d., versione `c49340df4521815e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1218
@@ -109,3 +110,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r11 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|203/2022, pronuncia:Corte costituzionale|29/2019, pronuncia:Corte costituzionale|372/1994, pronuncia:Corte di Cassazione — civile|29101/2026, pronuncia:Corte di Cassazione — civile|29294/2026, pronuncia:Corte di Cassazione — penale|40661/2026
 - r13 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|427/1993, pronuncia:Corte di Cassazione — civile|29294/2026, pronuncia:Corte di Cassazione — civile|27716/2026
+- r14 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

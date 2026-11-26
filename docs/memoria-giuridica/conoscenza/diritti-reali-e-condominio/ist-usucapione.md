@@ -1,6 +1,6 @@
 # Usucapione
 
-- ID: `ist-usucapione` · materia: diritti reali e condominio · revisione 14 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-usucapione` · materia: diritti reali e condominio · revisione 15 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** mediazione obbligatoria e citazione per accertamento dell'usucapione (trascrizione della sentenza o del verbale).
@@ -18,7 +18,6 @@
 - L'incompetenza per materia, valore e territorio si eccepisce, a pena di decadenza, nella comparsa di risposta tempestivamente depositata; l'eccezione di incompetenza per territorio deve indicare il giudice competente. — _art. 38 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Il convenuto propone nella comparsa di risposta, a pena di decadenza, le domande riconvenzionali e le eccezioni processuali e di merito non rilevabili d'ufficio. — _art. 167 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Mancata mediazione obbligatoria: l'improcedibilità è eccepita dal convenuto, a pena di decadenza, o rilevata d'ufficio dal giudice non oltre la prima udienza. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
-- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 ha dichiarato «l'illegittimita' costituzionale dell'articolo 5, comma 1, del decreto legislativo 4 marzo 2010, n. 28 (Attuazione dell'articolo 60 della legge 18 giugno 2009, n. 69, in materia di mediazione finalizzata alla conciliazione delle controversie civili e commerciali)". Ha inoltre dichiarato "in via consequenziale, ai sensi dell'art. 27 della legge 11 marzo 1953, n. 87 (Norme sulla costituzione e sul funzionamento della Corte costituzionale), l'illegittimita' costituzionale: [...] b) dell'art. 5, comma 2, primo periodo, del detto decreto legislativo, limitatamente alle parole «Fermo quanto previsto ». Il testo si legge con questa regola. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Colui che acquista in buona fede da chi non è proprietario un immobile, in forza di un titolo che sia idoneo a trasferire la proprietà e che sia stato debitamente trascritto, ne compie l'usucapione in suo favore col decorso di dieci anni dalla data della trascrizione. — _art. 1159 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -57,6 +56,8 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 28284/2026, Corte costituzionale, n. 160/2024, Corte costituzionale, n. 103/1969, Corte di Cassazione — penale, sez. 2, n. 34560/2026, Corte di Cassazione — civile, sez. 2, n. 24684/2026, Corte costituzionale, n. 160/2024.
+- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 1158 c.c. (Usucapione dei beni immobili) — testo vigente, aggiornamento archivio n.d., versione `5f4798dbc5e6ae18` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1158
@@ -86,3 +87,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|103/1969, pronuncia:Corte costituzionale|160/2024, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|24684/2026
 - r13 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|98/2014
 - r14 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|98/2014
+- r15 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

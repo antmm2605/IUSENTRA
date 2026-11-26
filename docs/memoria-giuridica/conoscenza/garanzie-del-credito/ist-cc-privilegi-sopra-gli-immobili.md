@@ -1,6 +1,6 @@
 # Privilegi sopra gli immobili
 
-- ID: `ist-cc-privilegi-sopra-gli-immobili` · materia: garanzie del credito · revisione 8 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-privilegi-sopra-gli-immobili` · materia: garanzie del credito · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2770 c.c., art. 2772 c.c., art. 2774 c.c., art. 2775 c.c..
@@ -19,6 +19,7 @@
 ## Eccezioni e tranelli
 - Lo stesso privilegio, per quanto riguarda l'imposta di successione, non ha effetto a danno dei creditori del defunto che hanno iscritto la loro ipoteca nei tre mesi dalla morte di lui, né ha effetto a danno dei creditori che hanno esercitato il diritto di separazione dei beni del defunto da quelli dell'erede . — _art. 2772 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - I crediti indicati dagli articoli 2751 e 2751-bis, ad eccezione di quelli indicati al precedente comma, ed i crediti per contributi dovuti a istituti, enti o fondi speciali, compresi quelli sostitutivi o integrativi, che gestiscono forme di assicurazione obbligatoria per l'invalidità, la vecchiaia ed i superstiti, di cui all'articolo 2753, sono collocati sussidiariamente, in caso di infruttuosa esecuzione sui mobili, sul prezzo degli immobili, con preferenza rispetto ai crediti chirografari, ma dopo i crediti indicati al primo comma. — _art. 2776 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 2776 c.c.: Corte cost. n. 176/2017 ha dichiarato «l'illegittimità costituzionale dell'art. 23, comma 39, ultimo periodo del D.L. 6 luglio 2011, n. 98, convertito con modificazioni dalla L. 15 luglio 2011, n. 111». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2776 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Quando si tratta di edifici o di altre cose immobili destinate per loro natura a lunga durata, se, nel corso di dieci anni dal compimento, l'opera, per vizio del suolo o per difetto della costruzione, rovina in tutto o in parte, ovvero presenta evidente pericolo di rovina o gravi difetti, l'appaltatore è responsabile nei confronti del committente e dei suoi aventi causa, purché sia fatta la denunzia entro un anno dalla scoperta. — _art. 1669 c.c._ (ancora letterale trovata nel testo vigente)
@@ -51,7 +52,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- art. 2776 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 176/2017); il testo va letto con le pronunce della Corte.
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 21203/2026, Corte di Cassazione — civile, sez. 3, n. 19046/2026, Corte di Cassazione — civile, sez. 3, n. 19314/2024, Corte costituzionale, n. 344/2002, Corte costituzionale, n. 25/1984, Corte costituzionale, n. 51/1982.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -77,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cc:1669, norma:ccii:64bis, norma:cpc:21, norma:cpc:25, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|25/1984, pronuncia:Corte costituzionale|51/1982, pronuncia:Corte di Cassazione — civile|19314/2024, pronuncia:Corte di Cassazione — civile|22885/2026, pronuncia:Corte di Cassazione — civile|24023/2026, pronuncia:Corte di Cassazione — civile|30640/2024
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|18/2023
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

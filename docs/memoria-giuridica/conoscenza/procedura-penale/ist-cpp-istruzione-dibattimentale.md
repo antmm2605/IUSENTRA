@@ -1,6 +1,6 @@
 # Istruzione dibattimentale
 
-- ID: `ist-cpp-istruzione-dibattimentale` · materia: procedura penale · revisione 6 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpp-istruzione-dibattimentale` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 25 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 496 c.p.p., art. 497 c.p.p., art. 498 c.p.p., art. 499 c.p.p..
@@ -23,7 +23,8 @@
 - Salvo che la legge disponga diversamente, sulle opposizioni formulate nel corso dell'esame dei testimoni, dei periti, dei consulenti tecnici e delle parti private il presidente decide immediatamente e senza formalità. — _art. 504 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Resta salvo il diritto delle parti di concludere l'esame secondo l'ordine indicato negli articoli 498, commi 1 e 2, e 503, comma 2. — _art. 506 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice, se l'imputato è assente ovvero rifiuta di sottoporsi all'esame, dispone, a richiesta di parte, che sia data lettura dei verbali delle dichiarazioni rese dall'imputato al pubblico ministero o alla polizia giudiziaria su delega del pubblico ministero o al giudice nel corso delle indagini preliminari o nell'udienza preliminare, ma tali dichiarazioni non possono essere utilizzate nei confronti di altri senza il loro consenso salvo che ricorrano i presupposti di cui all'articolo 500, comma. — _art. 513 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 512 c.p.p.: Corte cost. n. 218/2020 ha dichiarato «l'illegittimita' costituzionale dell' art. 512, comma 1, del codice di procedura penale , nella parte in cui non prevede che, alle condizioni ivi stabilite, sia data lettura delle dichiarazioni rese al giudice per le indagini preliminari in sede di interrogatorio di garanzia dall'imputato di un reato collegato a norma dell'art. 371, comma 2, lettera b), che, avendo ricevuto l'avvertimento di cui all'art. 64, comma 3, lettera c), sia stato citato per essere sentito come testimone». Il testo si legge con questa regola. — _art. 512 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 498 c.p.p.: Corte cost. n. 283/1997 ha dichiarato «l' illegittimità costituzionale del presente articolo "nella parte in cui non consente, nel caso di testimone maggiorenne infermo di mente, che il presidente, sentite le parti, ove ritenga che l'esame del teste ad opera delle parti possa nuocere alla personalità del teste medesimo, ne conduca direttamente l'esame su domande e contestazioni proposte dalle parti». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 498 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 512 c.p.p., primo comma: Corte cost. n. 218/2020 ha dichiarato «l'illegittimità costituzionale dell'art. 512, comma 1, del codice di procedura penale, nella parte in cui non prevede che, alle condizioni ivi stabilite, sia data lettura delle dichiarazioni rese al giudice per le indagini preliminari in sede di interrogatorio di garanzia dall'imputato di un reato collegato a norma dell'art. 371, comma 2, lettera b), che, avendo ricevuto l'avvertimento di cui all'art. 64, comma 3, lettera c), sia stato citato per essere sentito come testimone». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 512 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Quando non è possibile provvedere in tale modo, il giudice pronuncia ordinanza con la quale, se è necessario, sospende il dibattimento e fissa la data della nuova udienza nel termine massimo di sessanta giorni. — _art. 508 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -60,6 +61,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte costituzionale, n. 197/2009: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 111/1970: disponibile solo la massima; fatti e motivazione non letti.
 - 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 33310/2025, Corte di Cassazione — penale, sez. 5, n. 26887/2024, Corte costituzionale, n. 92/2006, Corte di Cassazione — penale, sez. U, n. 9788/2025, Corte di Cassazione — penale, sez. U, n. 30016/2024, Corte di Cassazione — penale, sez. 4, n. 41198/2024.
+- art. 500 c.p.p.: Corte cost. n. 255/1992 riguarda un testo anteriore (l'articolo risulta sostituito per intero dall'ultima modifica); non è riportata come regola attuale.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -96,3 +98,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|149/1995, pronuncia:Corte costituzionale|500/2002, pronuncia:Corte costituzionale|58/2026, pronuncia:Corte di Cassazione — penale|30016/2024, pronuncia:Corte di Cassazione — penale|33310/2025, pronuncia:Corte di Cassazione — penale|41198/2024
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|111/1970, pronuncia:Corte costituzionale|197/2009, pronuncia:Corte di Cassazione — penale|29378/2026
+- r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

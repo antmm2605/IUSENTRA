@@ -1,6 +1,6 @@
 # Disconoscimento di paternità
 
-- ID: `ist-disconoscimento` · materia: famiglia e minori · revisione 14 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-disconoscimento` · materia: famiglia e minori · revisione 16 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per disconoscimento di paternità; tribunale della residenza abituale del minore.
@@ -18,8 +18,6 @@
 
 ## Eccezioni e tranelli
 - Il figlio minore è litisconsorte necessario: il ricorso va proposto anche nei suoi confronti, con la richiesta di nomina di un curatore speciale (art. 247 c.c.). — _art. 247 c.c._ (norme citate esistenti nel testo vigente; affermazione non ancorata parola per parola)
-- art. 244 c.c.: Corte cost. n. 134/1985 ha dichiarato «l'illegittimita' costituzionale "dell'art. 244, secondo comma, del codice civile, nella parte in cui non dispone, per il caso previsto dal n. 3 dell'art. 235 dello stesso codice, che il termine dell'azione di disconoscimento decorra dal giorno in cui il marito sia venuto a conoscenza dell'adulterio della moglie». Il testo si legge con questa regola. — _art. 244 c.c._ (ancora letterale trovata nel testo vigente)
-- art. 244 c.c.: Corte cost. n. 170/1999 ha dichiarato «l'illegittimita' costituzionale dell'art. 244, secondo comma, del codice civile, nella parte in cui non prevede che il termine per la proposizione dell'azione di disconoscimento della paternita', nell'ipotesi di impotenza solo di generare, contemplata dal numero 2) dell'art. 235 dello stesso codice, decorra per il marito dal giorno in cui esso sia venuto a conoscenza della propria impotenza di generare" e "in applicazione dell'art. 27 della legge 11 marzo 1953, n. 87, l'illegittimita' costituzionale dell'art. 244, primo comma, del codice civile, nella parte in cui non prevede che il termine pe». Il testo si legge con questa regola. — _art. 244 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - L'azione di disconoscimento della paternità da parte della madre deve essere proposta nel termine di sei mesi dalla nascita del figlio ovvero dal giorno in cui è venuta a conoscenza dell'impotenza di generare del marito al tempo del concepimento. — _art. 244 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -53,9 +51,10 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- art. 244 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 134/1985); il testo va letto con le pronunce della Corte.
 - 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 12245/2025, Corte costituzionale, n. 133/2021, Corte costituzionale, n. 7/2012, Corte costituzionale, n. 177/2022, Corte costituzionale, n. 133/2021, Corte costituzionale, n. 162/2014.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 322/2011.
+- art. 244 c.c.: Corte cost. n. 134/1985 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 28 dicembre 2013, n. 154 ha disposto (con l'art. 104, comma…)); non è riportata come regola attuale.
+- art. 244 c.c.: Corte cost. n. 170/1999 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 28 dicembre 2013, n. 154 ha disposto (con l'art. 104, comma…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 243-bis c.c. (Disconoscimento di paternità) — testo vigente, aggiornamento archivio 29/04/2026, versione `723d49d6d0cea8fe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art243bis
@@ -81,3 +80,5 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r12 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|133/2021, pronuncia:Corte costituzionale|177/2022, pronuncia:Corte costituzionale|379/2008
 - r14 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

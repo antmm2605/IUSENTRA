@@ -1,6 +1,6 @@
 # Procedimento (estradizione per l'estero)
 
-- ID: `ist-cpp-procedimento-estradizione-per-l-estero` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpp-procedimento-estradizione-per-l-estero` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 697 c.p.p., art. 698 c.p.p., art. 699 c.p.p., art. 700 c.p.p..
@@ -24,7 +24,7 @@
 - Salvo che si sia già provveduto a norma dell'articolo 717, il procuratore generale, ricevuta la domanda, dispone la comparizione davanti a sé dell'interessato e provvede alla sua identificazione. — _art. 703 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La sentenza contraria all'estradizione preclude la pronuncia di una successiva sentenza favorevole a seguito di un'ulteriore domanda presentata per i medesimi fatti dallo stesso stato, salvo che la domanda sia fondata su elementi che non siano già stati valutati dall'autorità giudiziaria. — _art. 707 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando l'estradizione di una persona da uno Stato terzo a un altro richiede il transito sul territorio italiano, il Ministro della giustizia lo autorizza, su domanda dello Stato richiedente l'estradizione, salvo che il transito non comprometta la sovranità, la sicurezza o altri interessi essenziali dello Stato. — _art. 712 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 698 c.p.p.: Corte cost. n. 223/1996 ha dichiarato «l'illegittimita' costituzionale del secondo comma del presente articolo». Il testo si legge con questa regola. — _art. 698 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 698 c.p.p., secondo comma: Corte cost. n. 223/1996 ha dichiarato «l'illegittimità costituzionale del secondo comma del presente articolo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 698 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Il Ministro della giustizia quando ritiene di dare corso alla domanda di estradizione, la trasmette entro trenta giorni dal ricevimento con i documenti che vi sono allegati al procuratore generale presso la corte di appello competente a norma dell'articolo 701, comma 4. — _art. 703 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -61,7 +61,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- art. 698 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 223/1996); il testo va letto con le pronunce della Corte.
 - 18 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 36023/2026, Corte di Cassazione — penale, sez. 6, n. 11761/2026, Corte costituzionale, n. 223/1996, Corte di Cassazione — penale, sez. 6, n. 26195/2025, Corte di Cassazione — penale, sez. 6, n. 19481/2025, Corte di Cassazione — penale, sez. 6, n. 3901/2025.
 
 ## Fonti con versione
@@ -93,3 +92,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|223/1996, pronuncia:Corte di Cassazione — penale|11761/2026, pronuncia:Corte di Cassazione — penale|29834/2025, pronuncia:Corte di Cassazione — penale|36023/2026, pronuncia:Corte di Cassazione — penale|8931/2025
 - r7 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|183/1983
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|9195/2026, pronuncia:Corte costituzionale|183/1983, pronuncia:Corte di Cassazione — penale|26195/2025
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

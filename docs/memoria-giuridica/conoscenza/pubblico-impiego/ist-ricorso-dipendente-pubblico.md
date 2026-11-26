@@ -1,6 +1,6 @@
 # Ricorso del dipendente pubblico al giudice del lavoro (art. 63 d.lgs. 165/2001)
 
-- ID: `ist-ricorso-dipendente-pubblico` · materia: pubblico impiego · revisione 21 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-ricorso-dipendente-pubblico` · materia: pubblico impiego · revisione 22 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 414 c.p.c. al giudice del lavoro per la condanna dell'amministrazione al pagamento delle differenze; Tribunale in funzione di giudice del lavoro del luogo dell'ufficio al quale il dipendente è addetto.
@@ -25,6 +25,9 @@
 - Prescrizione quinquennale degli interessi e, in generale, di tutto ciò che si paga periodicamente ad anno o in termini più brevi. — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
 - La prescrizione decorre dal giorno in cui il diritto può essere fatto valere. — _art. 2935 c.c._ (ancora letterale trovata nel testo vigente)
 - La prescrizione è interrotta dalla notificazione dell'atto che inizia il giudizio e da ogni atto che valga a costituire in mora il debitore. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 22 l. 724/1994, comma 36: Corte cost. n. 459/2000 ha dichiarato «l'illegittimita' costituzionale dell' art. 22, comma 36, della legge 23 dicembre 1994, n. 724 (Misure di razionalizzazione della finanza pubblica), limitatamente alle parole "e privati». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 22 l. 724/1994_ (dispositivo letto nelle note di aggiornamento di Normattiva (registro delle norme di Lex))
+- art. 2948 c.c., n. 4: Corte cost. n. 63/1966 ha dichiarato «l'illegittimità "costituzionale degli artt. 2948 n. 4, 2955, n. 2, e 2956, n. 1, del Codice civile limitatamente alla parte in cui consentono che la prescrizione del diritto alla retribuzione decorra durante il rapporto di lavoro». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2948 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 11 r.d. 1611/1933, terzo comma: Corte cost. n. 97/1967 ha dichiarato «l'illegittimità costituzionale del terzo comma dell'art. 11 del R.D. 30 ottobre 1933, n. 1611 , sulla rappresentanza e difesa in giudizio dello Stato, nei limiti in cui esclude la sanatoria della nullità di notificazione». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 11 r.d. 1611/1933_ (dispositivo letto nelle note di aggiornamento di Normattiva (registro delle norme di Lex))
 
 ## Termini
 - Prescrizione: i crediti retributivi, come tutto ciò che si paga periodicamente ad anno o in termini più brevi, si prescrivono in cinque anni da ciascuna scadenza; nessuna decadenza per il ricorso. — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
@@ -112,12 +115,12 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - art. 2948 c.c. (Prescrizione di cinque anni) — testo vigente, aggiornamento archivio 29/04/2026, versione `2a98b667c3d09a22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2948
 - art. 2935 c.c. (Decorrenza della prescrizione) — testo vigente, aggiornamento archivio 29/04/2026, versione `2f938970c298cd9b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2935
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
+- art. 11 r.d. 1611/1933 (Notificazioni alle Amministrazioni dello Stato) — testo vigente, aggiornamento archivio 23/11/2026, versione `acb9a3053a3dc4b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1933-10-30;1611~art11
 - art. 3 l. 742/1969 (Esclusioni) — testo vigente, aggiornamento archivio n.d., versione `261cf56a55f7c3a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art3
 - art. 45 d.lgs. 165/2001 (Trattamento economico) — testo vigente, aggiornamento archivio 21/11/2026, versione `b1a2356ad0f1ad00` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art45
 - art. 485 d.lgs. 297/1994 (Personale docente: riconoscimento del servizio non di ruolo) — testo vigente, aggiornamento archivio 23/11/2026, versione `9c3f1008097a14ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1994-04-16;297~art485
 - art. 417-bis c.p.c. (Difesa delle pubbliche amministrazioni) — testo vigente, aggiornamento archivio n.d., versione `4be8ad6c1a8ece93` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art417bis
 - art. 9 d.P.R. 115/2002 (Contributo unificato) — testo vigente, aggiornamento archivio 21/11/2026, versione `eef544e027a4f323` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2002-05-30;115~art9
-- art. 11 r.d. 1611/1933 (Notificazioni alle Amministrazioni dello Stato) — testo vigente, aggiornamento archivio 23/11/2026, versione `acb9a3053a3dc4b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1933-10-30;1611~art11
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - art. 2697 c.c. (Onere della prova) — testo vigente, aggiornamento archivio 29/04/2026, versione `96cac2d7c8ce98b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2697
 - art. 1218 c.c. (Responsabilità del debitore) — testo vigente, aggiornamento archivio n.d., versione `c49340df4521815e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1218
@@ -129,7 +132,6 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - Corte di Cassazione — civile, sez. L, n. 28745/2026 (testo integrale) — versione `9060d3cb4b531dc7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28745O&rows=1&wt=json
 
 ## Cronologia delle revisioni
-- r2 · 24/11/2026 01:07 · fonti cambiate: norma:rd1611:11
 - r3 · 24/11/2026 01:20 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 24/11/2026 04:04 · fonti cambiate: norma:cc:1218, norma:cc:2697, norma:cc:2935, norma:cc:2943
 - r5 · 24/11/2026 04:05 · contenuto delle regole cambiato con le stesse fonti
@@ -149,3 +151,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r19 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|81/2010, pronuncia:Corte di Cassazione — civile|28745/2026, pronuncia:Corte di Cassazione — civile|10418/2026, pronuncia:Corte di Cassazione — civile|13227/2026, pronuncia:Corte di Cassazione — civile|16640/2022, pronuncia:Corte di Cassazione — civile|18718/2024, pronuncia:Corte di Cassazione — civile|21012/2026, pronuncia:Corte di Cassazione — civile|22195/2026, pro
 - r20 · 26/11/2026 05:55 · fonti cambiate: pronuncia:Corte costituzionale|81/2010
 - r21 · 26/11/2026 05:59 · fonti cambiate: pronuncia:Corte di Cassazione — civile|13227/2026
+- r22 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

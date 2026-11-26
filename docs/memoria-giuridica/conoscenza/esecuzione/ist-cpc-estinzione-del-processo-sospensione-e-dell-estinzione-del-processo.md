@@ -1,6 +1,6 @@
 # Estinzione del processo (sospensione e estinzione del processo)
 
-- ID: `ist-cpc-estinzione-del-processo-sospensione-e-dell-estinzione-del-processo` · materia: esecuzione · revisione 8 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpc-estinzione-del-processo-sospensione-e-dell-estinzione-del-processo` · materia: esecuzione · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 629 c.p.c., art. 630 c.p.c., art. 631 c.p.c., art. 631-bis c.p.c..
@@ -19,6 +19,7 @@
 
 ## Eccezioni e tranelli
 - La disposizione di cui al presente articolo non si applica quando la pubblicità sul portale non è stata effettuata perché i sistemi informatici del dominio giustizia non sono funzionanti, a condizione che tale circostanza sia attestata a norma dell'articolo 161-quater delle disposizioni per l'attuazione del presente codice . — _art. 631-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 630 c.p.c., terzo comma: Corte cost. n. 45/2023 ha dichiarato «l'illegittimità costituzionale dell'art. 630, terzo comma, del codice di procedura civile, nella parte in cui stabilisce che, contro l'ordinanza che dichiara l'estinzione del processo esecutivo ovvero rigetta la relativa eccezione, è ammesso reclamo al collegio con l'osservanza delle forme di cui all'art. 178, commi quarto e quinto, cod. proc. civ., senza prevedere che del collegio non possa far parte il giudice che ha emanato il provvedimento reclamato». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 630 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Tuttavia, se il reato è estinto per causa diversa dalla prescrizione o è intervenuta sentenza irrevocabile nel giudizio penale, il diritto al risarcimento del danno si prescrive nei termini indicati dai primi due commi, con decorrenza dalla data di estinzione del reato o dalla data in cui la sentenza è divenuta irrevocabile. — _art. 2947 c.c._ (ancora letterale trovata nel testo vigente)
@@ -74,3 +75,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Estinzione del processo (sospensione e dell'estinzione del processo)» → «Estinzione del processo (sospensione e estinzione del processo)»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17397/2026, pronuncia:Corte di Cassazione — civile|27675/2026, pronuncia:Corte di Cassazione — civile|28021/2026, pronuncia:Corte di Cassazione — civile|28681/2026, pronuncia:Corte di Cassazione — civile|9319/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|45/2023, pronuncia:Corte costituzionale|481/1993
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

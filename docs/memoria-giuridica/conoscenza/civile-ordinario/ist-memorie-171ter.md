@@ -1,6 +1,6 @@
 # Memorie integrative art. 171-ter c.p.c.
 
-- ID: `ist-memorie-171ter` · materia: civile ordinario · revisione 12 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-memorie-171ter` · materia: civile ordinario · revisione 13 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** deposito delle memorie integrative a quaranta, venti e dieci giorni prima dell'udienza di prima comparizione.
@@ -49,6 +49,11 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 25839/2026, Corte di Cassazione — civile, sez. 2, n. 25841/2026, Corte costituzionale, n. 146/2025, Corte costituzionale, n. 96/2024, Corte costituzionale, n. 67/2023, Corte di Cassazione — civile, sez. 3, n. 29281/2026.
+- art. 1 l. 742/1969: Corte cost. n. 40/1985 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
+- art. 1 l. 742/1969: Corte cost. n. 255/1987 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
+- art. 1 l. 742/1969: Corte cost. n. 278/1987 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
+- art. 1 l. 742/1969: Corte cost. n. 49/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
+- art. 1 l. 742/1969: Corte cost. n. 380/1992 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -70,3 +75,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r10 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|146/2025, pronuncia:Corte costituzionale|96/2024, pronuncia:Corte di Cassazione — civile|25841/2026, pronuncia:Corte di Cassazione — civile|28754/2026, pronuncia:Corte di Cassazione — civile|29281/2026
 - r12 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

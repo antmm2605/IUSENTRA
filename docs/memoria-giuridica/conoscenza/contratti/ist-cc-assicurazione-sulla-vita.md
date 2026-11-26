@@ -1,6 +1,6 @@
 # Assicurazione sulla vita
 
-- ID: `ist-cc-assicurazione-sulla-vita` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-assicurazione-sulla-vita` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1919 c.c., art. 1920 c.c., art. 1921 c.c., art. 1922 c.c..

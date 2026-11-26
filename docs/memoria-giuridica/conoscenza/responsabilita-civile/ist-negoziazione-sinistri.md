@@ -1,6 +1,6 @@
 # Negoziazione assistita per sinistri stradali
 
-- ID: `ist-negoziazione-sinistri` · materia: responsabilità civile · revisione 16 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-negoziazione-sinistri` · materia: responsabilità civile · revisione 17 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di risarcimento all'assicurazione, attesa dei termini, poi invito alla negoziazione assistita tramite avvocato; giudice di pace competente per territorio (luogo del sinistro o residenza del convenuto).
@@ -27,6 +27,7 @@
 - Per il danno da circolazione dei veicoli il diritto al risarcimento si prescrive in due anni. — _art. 2947 c.c._ (ancora letterale trovata nel testo vigente)
 - La prescrizione decorre dal giorno in cui il diritto può essere fatto valere. — _art. 2935 c.c._ (ancora letterale trovata nel testo vigente)
 - La prescrizione è interrotta dalla notificazione dell'atto che inizia il giudizio e da ogni atto che valga a costituire in mora il debitore. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 2054 c.c., secondo comma: Corte cost. n. 205/1972 ha dichiarato «l'illegittimità costituzionale dell'art. 2054, secondo comma, del codice civile, limitatamente alla parte in cui nel caso di scontro fra veicoli esclude che la presunzione di egual concorso dei conducenti operi anche se uno dei veicoli non abbia riportato danni». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2054 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Il diritto al risarcimento dei danni da circolazione si prescrive in due anni. — _art. 2947 c.c._ (ancora letterale trovata nel testo vigente)
@@ -82,8 +83,8 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 2947 c.c. (Prescrizione del diritto al risarcimento del danno) — testo vigente, aggiornamento archivio 29/04/2026, versione `f792d4d582c83466` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2947
 - art. 2935 c.c. (Decorrenza della prescrizione) — testo vigente, aggiornamento archivio 29/04/2026, versione `2f938970c298cd9b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2935
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
-- art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
 - art. 2054 c.c. (Circolazione di veicoli) — testo vigente, aggiornamento archivio n.d., versione `9bdfb41e3dc9636f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2054
+- art. 442 c.p.c. (Controversie in materia di previdenza e di assistenza obbligatorie) — testo vigente, aggiornamento archivio 05/03/2026, versione `644451029812121f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art442
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -102,3 +103,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r14 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:442, norma:cpc:7
 - r15 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|111/2012, pronuncia:Corte costituzionale|162/2016, pronuncia:Corte di Cassazione — civile|2345/2026, pronuncia:Corte di Cassazione — civile|29113/2025, pronuncia:Corte di Cassazione — penale|25009/2026
 - r16 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24358/2026, pronuncia:Corte di Cassazione — civile|32152/2024
+- r17 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

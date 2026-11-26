@@ -1,6 +1,6 @@
 # Ricorso tributario di primo grado
 
-- ID: `ist-ricorso-tributario` · materia: tributario · revisione 11 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-ricorso-tributario` · materia: tributario · revisione 12 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 18 d.lgs. 546/1992, art. 21 d.lgs. 546/1992, art. 67 d.lgs. 175/2024 (TU giustizia tributaria).
@@ -52,6 +52,11 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - art. 67 d.lgs. 175/2024 (TU giustizia tributaria): testo unico della giustizia tributaria, si applica dal 1° gennaio 2027 (art. 131 d.lgs. 175/2024): fino ad allora vale la norma corrispondente del d.lgs. 546/1992.
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 29410/2026, Corte di Cassazione — civile, sez. 5, n. 29055/2026, Corte di Cassazione — civile, sez. 5, n. 28817/2026, Corte costituzionale, n. 128/2019, Corte costituzionale, n. 98/2014, Corte costituzionale, n. 55/2013.
+- art. 1 l. 742/1969: Corte cost. n. 40/1985 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
+- art. 1 l. 742/1969: Corte cost. n. 255/1987 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
+- art. 1 l. 742/1969: Corte cost. n. 278/1987 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
+- art. 1 l. 742/1969: Corte cost. n. 49/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
+- art. 1 l. 742/1969: Corte cost. n. 380/1992 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 18 d.lgs. 546/1992 (Il ricorso) — testo vigente, aggiornamento archivio 12/05/2026, versione `5dc3c967321cdeaa` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art18
@@ -73,3 +78,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|55/2013, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|28817/2026, pronuncia:Corte di Cassazione — civile|29088/2026, pronuncia:Corte di Cassazione — civile|29410/2026
 - r11 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

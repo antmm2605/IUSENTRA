@@ -1,7 +1,7 @@
 # Delitti contro il patrimonio mediante frode
 
-- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-frode` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 06:02
-- Stato: lacune · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-frode` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 10:31
+- Stato: verificata · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 640 c.p., art. 640-bis c.p., art. 640-ter c.p., art. 640-quater c.p..
 
@@ -19,7 +19,9 @@
 
 ## Eccezioni e tranelli
 - Nel caso di condanna o di applicazione della pena su richiesta delle parti, a norma dell' articolo 444 del codice di procedura penale , per uno dei delitti previsti dagli articoli 648-bis, 648-ter e 648-ter.1, è sempre ordinata la confisca dei beni che ne costituiscono il prodotto o il profitto, salvo che appartengano a persone estranee al reato. — _art. 648-quater c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 646 c.p.: Corte cost. n. 46/2024 ha dichiarato «l'illegittimita' costituzionale dell' art. 646, primo comma, del codice penale , come modificato dall' art. 1, comma 1, lettera u), della legge 9 gennaio 2019, n. 3 (Misure per il contrasto dei reati contro la pubblica amministrazione, nonche' in materia di prescrizione del reato e in materia di trasparenza dei partiti e movimenti politici), nella parte in cui prevede la pena della reclusione «da due a cinque anni» anziche' «fino a cinque anni»». Il testo si legge con questa regola. — _art. 646 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 640 c.p., secondo comma: Corte cost. n. 272/1997 ha dichiarato «l'illegittimità costituzionale dell'art. 1, comma 1, lettera c), n. 4 del D.P.R. 12 aprile 1990, n. 75 (che ha modificato il secondo comma del presente articolo) "nella parte in cui non prevede l'applicazione dell'amnistia per il delitto di truffa militare aggravata, previsto e punito dall'art. 234, secondo comma, del codice penale militare di pace, sempre che non ricorra la circostanza aggravante prevista dall'art. 61, n. 7, del codice penale». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 640 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 646 c.p., primo comma: Corte cost. n. 46/2024 ha dichiarato «l'illegittimità costituzionale dell'art. 646, primo comma, del codice penale, come modificato dall'art. 1, comma 1, lettera u), della legge 9 gennaio 2019, n. 3 (Misure per il contrasto dei reati contro la pubblica amministrazione, nonché in materia di prescrizione del reato e in materia di trasparenza dei partiti e movimenti politici), nella parte in cui prevede la pena della reclusione «da due a cinque anni» anziché «fino a cinque anni»». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 646 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 157 c.p., sesto comma: Corte cost. n. 143/2014 ha dichiarato «l'illegittimità costituzionale del sesto comma del presente articolo nella parte in cui prevede che i termini di cui ai precedenti commi del medesimo articolo sono raddoppiati per il reato di incendio colposo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 157 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - La prescrizione del reato di usura decorre dal giorno dell'ultima riscossione sia degli interessi che del capitale . — _art. 644-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -50,8 +52,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- art. 640 c.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 272/1997); il testo va letto con le pronunce della Corte.
 - 41 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 40584/2026, Corte di Cassazione — penale, sez. 1, n. 40457/2026, Corte di Cassazione — penale, sez. 1, n. 40468/2026, Corte costituzionale, n. 4/2023, Corte costituzionale, n. 184/2018, Corte costituzionale, n. 85/2011.
+- art. 157 c.p.: Corte cost. n. 275/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 5 dicembre 2005, n. 251, ha disposto (con l'art. 10, commmi 2 e…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 640 c.p. (Truffa) — testo vigente, aggiornamento archivio n.d., versione `6b4dfd54d655629d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art640
@@ -84,3 +86,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:550, norma:cpp:4, norma:cpp:6
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39655/2026, pronuncia:Corte costituzionale|184/2018, pronuncia:Corte costituzionale|4/2023, pronuncia:Corte costituzionale|85/2011, pronuncia:Corte di Cassazione — penale|40427/2026, pronuncia:Corte di Cassazione — penale|40468/2026, pronuncia:Corte di Cassazione — penale|40584/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40644/2026, pronuncia:Corte di Cassazione — penale|39655/2026
+- r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

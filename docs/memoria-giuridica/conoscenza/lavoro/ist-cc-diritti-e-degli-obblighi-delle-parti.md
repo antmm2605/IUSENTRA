@@ -1,6 +1,6 @@
 # Diritti e obblighi delle parti
 
-- ID: `ist-cc-diritti-e-degli-obblighi-delle-parti` · materia: lavoro · revisione 7 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-diritti-e-degli-obblighi-delle-parti` · materia: lavoro · revisione 8 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 25 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2099 c.c., art. 2100 c.c., art. 2101 c.c., art. 2102 c.c..
@@ -22,7 +22,9 @@
 ## Eccezioni e tranelli
 - Il cessionario è tenuto ad applicare i trattamenti economici e normativi previsti dai contratti collettivi nazionali, territoriali ed aziendali vigenti alla data del trasferimento, fino alla loro scadenza, salvo che siano sostituiti da altri contratti collettivi applicabili all'impresa del cessionario. — _art. 2112 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le disposizioni del presente articolo non si applicano alla conciliazione intervenuta ai sensi degli articoli 185, 410, 411, 412-ter e 412-quater del codice di procedura civile . — _art. 2113 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 2109 c.c.: Corte cost. n. 189/1980 ha dichiarato «l'illegittimita' costituzionale dell' art. 2109 cod. civ. nella parte in cui non prevede il diritto a ferie retribuite anche per il lavoratore assunto in prova in caso di recesso dal contratto durante il periodo di prova medesimo». Il testo si legge con questa regola. — _art. 2109 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 2109 c.c., secondo comma: Corte cost. n. 66/1963 ha dichiarato «la illegittimità costituzionale dell'art. 2109, secondo comma, del Codice civile, limitatamente all'inciso "dopo un anno di ininterrotto servizio", in riferimento all'art. 36, terzo comma, della Costituzione». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2109 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 2109 c.c.: Corte cost. n. 189/1980 ha dichiarato «l'illegittimità costituzionale dell'art. 2109 cod. civ. nella parte in cui non prevede il diritto a ferie retribuite anche per il lavoratore assunto in prova in caso di recesso dal contratto durante il periodo di prova medesimo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2109 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 2109 c.c.: Corte cost. n. 616/1987 ha dichiarato «la illegittimità costituzionale dell'art. 2109 cod. civ. nella parte in cui non prevede che la malattia insorta durante il periodo feriale ne sospenda il decorso». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2109 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Nel caso di assegnazione a mansioni superiori il lavoratore ha diritto al trattamento corrispondente all'attività svolta e l'assegnazione diviene definitiva, salvo diversa volontà del lavoratore, ove la medesima non abbia avuto luogo per ragioni sostitutive di altro lavoratore in servizio, dopo il periodo fissato dai contratti collettivi o, in mancanza, dopo sei mesi continuativi. — _art. 2103 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -105,3 +107,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Diritti e degli obblighi delle parti» → «Diritti e obblighi delle parti»); ID invariato
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|156/1971, pronuncia:Corte costituzionale|212/2020, pronuncia:Corte costituzionale|51/2015, pronuncia:Corte costituzionale|54/1967, pronuncia:Corte di Cassazione — civile|29099/2026, pronuncia:Corte di Cassazione — civile|29100/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|133/2023, pronuncia:Corte di Cassazione — civile|13704/2026
+- r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

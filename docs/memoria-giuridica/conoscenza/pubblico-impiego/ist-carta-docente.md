@@ -1,6 +1,6 @@
 # Carta del docente per i supplenti
 
-- ID: `ist-carta-docente` · materia: pubblico impiego · revisione 20 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-carta-docente` · materia: pubblico impiego · revisione 21 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 414 c.p.c. al giudice del lavoro per l'accertamento del diritto alla carta per gli anni scolastici indicati e la condanna del Ministero all'attribuzione o al risarcimento per equivalente; Tribunale in funzione di giudice del lavoro del luogo dell'ufficio al quale il dipendente è addetto.
@@ -18,8 +18,8 @@
 - Rito del lavoro: il convenuto si costituisce almeno dieci giorni prima dell'udienza e propone nella memoria difensiva, a pena di decadenza, le domande riconvenzionali e le eccezioni processuali e di merito non rilevabili d'ufficio. — _art. 416 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Rito del lavoro: domande, eccezioni e conclusioni già formulate si possono modificare solo se ricorrono gravi motivi e con l'autorizzazione del giudice. — _art. 420 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Difetto di giurisdizione del giudice ordinario: verso la pubblica amministrazione è rilevato, anche d'ufficio, in qualunque stato e grado del processo; verso il giudice amministrativo o i giudici speciali è rilevato anche d'ufficio nel giudizio di primo grado e, nei giudizi di impugnazione, solo se oggetto di specifico motivo. Testo in vigore per i procedimenti instaurati dopo il 28/02/2023. — _art. 37 c.p.c._ (ancora letterale trovata nel testo vigente)
-- art. 1 l. 107/2015: Corte cost. n. 284/2016 ha dichiarato «l'illegittimita' costituzionale "dell' art. 1, comma 153, della legge n. 107 del 2015 , nella parte in cui non prevede che il decreto del Ministro dell'istruzione che provvede alla ripartizione delle risorse sia adottato sentita la Conferenza unificata" e "dell'art. 1, comma 181, lettera e), n. 1.3), della legge n. 107 del 2015». Il testo si legge con questa regola. — _art. 1 l. 107/2015_ (ancora letterale trovata nel testo vigente)
-- art. 1 l. 107/2015: Corte cost. n. 251/2017 ha dichiarato «l'illegittimita' costituzionale del presente articolo, comma 110, ultimo periodo». L'articolo non si applica. — _art. 1 l. 107/2015_ (ancora letterale trovata nel testo vigente)
+- art. 2948 c.c., n. 4: Corte cost. n. 63/1966 ha dichiarato «l'illegittimità "costituzionale degli artt. 2948 n. 4, 2955, n. 2, e 2956, n. 1, del Codice civile limitatamente alla parte in cui consentono che la prescrizione del diritto alla retribuzione decorra durante il rapporto di lavoro». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2948 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 11 r.d. 1611/1933, terzo comma: Corte cost. n. 97/1967 ha dichiarato «l'illegittimità costituzionale del terzo comma dell'art. 11 del R.D. 30 ottobre 1933, n. 1611 , sulla rappresentanza e difesa in giudizio dello Stato, nei limiti in cui esclude la sanatoria della nullità di notificazione». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 11 r.d. 1611/1933_ (dispositivo letto nelle note di aggiornamento di Normattiva (registro delle norme di Lex))
 
 ## Termini
 - Prescrizione: i crediti retributivi, come tutto ciò che si paga periodicamente ad anno o in termini più brevi, si prescrivono in cinque anni da ciascuna scadenza; nessuna decadenza per il ricorso. — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
@@ -74,9 +74,10 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Avvertenza della regola pi_carta_docente non riportata (senza norma citata): «Prescrizione — Cass., sez. lav., n. 17494/2025 (dep. 29/06/2025): l'azione di adempimento si prescrive in cinque anni dalla data del conferi»
 - Avvertenza della regola pi_carta_docente non riportata (senza norma citata): «Corte di giustizia UE, ord. 18/05/2022, C-450/21: la clausola 4, punto 1, dell'accordo quadro sul lavoro a tempo determinato osta a riservar»
 - Avvertenza della regola pi_carta_docente non riportata (senza norma citata): «Questione aperta — Cass., sez. lav., ord. n. 24317/2026 (31/07/2026) ha rimesso nuove questioni alla Corte di giustizia sospendendo il giudi»
-- art. 1 l. 107/2015: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 284/2016, Corte cost. n. 251/2017); il testo va letto con le pronunce della Corte.
 - 18 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 29294/2026, Corte di Cassazione — civile, sez. L, n. 28818/2026, Corte di Cassazione — civile, sez. L, n. 28820/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 5490/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 3418/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 1831/2026.
 - Art. 37 c.p.c.: il testo citato è quello del d.lgs. 149/2022 (procedimenti instaurati dopo il 28/02/2023). Per i procedimenti pendenti a quella data vale il testo anteriore, registrato fra le fonti (vigente al 17/10/2022): il difetto di giurisdizione verso la pubblica amministrazione o i giudici speciali è rilevato, anche d'ufficio, «in qualunque stato e grado del processo», senza la regola dello specifico motivo. I limiti posti dalla giurisprudenza a quel testo (giudicato implicito) sono fra le questioni interpretative, dalle pronunce lette.
+- art. 1 l. 107/2015: Corte cost. n. 284/2016 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 luglio 2018, n. 86 , convertito con modificazioni dalla L.…)); non è riportata come regola attuale.
+- art. 1 l. 107/2015: Corte cost. n. 251/2017 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 luglio 2018, n. 86 , convertito con modificazioni dalla L.…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 63 d.lgs. 165/2001 (Controversie relative ai rapporti di lavoro) — testo vigente, aggiornamento archivio 11/11/2026, versione `de186351b585f541` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art63
@@ -87,12 +88,12 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 37 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `510bf49202afe7a8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art37!vig=2022-10-17
 - art. 37 c.p.c. (Difetto di giurisdizione) — testo vigente, aggiornamento archivio n.d., versione `f1bb0e5c6533e2d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art37
 - art. 2948 c.c. (Prescrizione di cinque anni) — testo vigente, aggiornamento archivio 29/04/2026, versione `2a98b667c3d09a22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2948
+- art. 11 r.d. 1611/1933 (Notificazioni alle Amministrazioni dello Stato) — testo vigente, aggiornamento archivio 23/11/2026, versione `acb9a3053a3dc4b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1933-10-30;1611~art11
 - art. 3 l. 742/1969 (Esclusioni) — testo vigente, aggiornamento archivio n.d., versione `261cf56a55f7c3a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art3
 - art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
 - art. 414 c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `0e10ab5081c2b964` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art414
 - art. 417-bis c.p.c. (Difesa delle pubbliche amministrazioni) — testo vigente, aggiornamento archivio n.d., versione `4be8ad6c1a8ece93` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art417bis
 - art. 9 d.P.R. 115/2002 (Contributo unificato) — testo vigente, aggiornamento archivio 21/11/2026, versione `eef544e027a4f323` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2002-05-30;115~art9
-- art. 11 r.d. 1611/1933 (Notificazioni alle Amministrazioni dello Stato) — testo vigente, aggiornamento archivio 23/11/2026, versione `acb9a3053a3dc4b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1933-10-30;1611~art11
 - art. 2697 c.c. (Onere della prova) — testo vigente, aggiornamento archivio 29/04/2026, versione `96cac2d7c8ce98b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2697
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
@@ -103,7 +104,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Agenzia delle Entrate, circolare n. 7 del 25/06/2021 (documento di prassi) — versione `6e3db7439cf213ee` — https://www.agenziaentrate.gov.it/portale/giugno-2021-circolari
 
 ## Cronologia delle revisioni
-- r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · fonti cambiate: norma:l107_2015:1, norma:rd1611:11, norma:l107:1
 - r3 · 24/11/2026 04:04 · fonti cambiate: norma:cc:2697
 - r4 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cpc:115, norma:cpc:116, norma:cpc:37, norma:cpc:416, norma:cpc:420, norma:cpc:421
@@ -123,3 +123,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r18 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|144/2025, pronuncia:Corte costituzionale|81/2010, pronuncia:Corte di Cassazione — civile|7556/2026
 - r19 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|81/2010, pronuncia:Corte di Cassazione — civile|10418/2026, pronuncia:Corte di Cassazione — civile|13227/2026, pronuncia:Corte di Cassazione — civile|16640/2022, pronuncia:Corte di Cassazione — civile|18718/2024, pronuncia:Corte di Cassazione — civile|21012/2026, pronuncia:Corte di Cassazione — civile|22195/2026, pronuncia:Corte di Cassazione — civile|33240/2025, pro
 - r20 · 26/11/2026 05:55 · fonti cambiate: pronuncia:Corte costituzionale|81/2010
+- r21 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

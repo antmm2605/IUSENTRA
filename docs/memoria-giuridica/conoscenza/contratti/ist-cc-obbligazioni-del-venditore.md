@@ -1,6 +1,6 @@
 # Obbligazioni del venditore
 
-- ID: `ist-cc-obbligazioni-del-venditore` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-obbligazioni-del-venditore` · materia: contratti · revisione 7 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1476 c.c., art. 1477 c.c., art. 1478 c.c., art. 1479 c.c..

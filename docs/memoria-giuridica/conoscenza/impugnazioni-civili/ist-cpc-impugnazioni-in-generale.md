@@ -1,6 +1,6 @@
 # Impugnazioni in generale
 
-- ID: `ist-cpc-impugnazioni-in-generale` · materia: impugnazioni civili · revisione 8 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpc-impugnazioni-in-generale` · materia: impugnazioni civili · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 323 c.p.c., art. 324 c.p.c., art. 325 c.p.c., art. 326 c.p.c..
@@ -18,6 +18,7 @@
 
 ## Eccezioni e tranelli
 - Questa disposizione non si applica quando la parte contumace dimostra di non aver avuto conoscenza del processo per nullità della citazione o della notificazione di essa, e per nullità della notificazione degli atti di cui all'articolo 292. — _art. 327 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 328 c.p.c.: Corte cost. n. 41/1986 ha dichiarato «l'illegittimità costituzionale dell'art. 328 c.p.c. nella parte in cui non prevede tra i motivi di interruzione del termine di cui all'art. 325 c.p.c. la morte la radiazione e la sospensione dall'albo del procuratore costituito, sopravvenute nel corso del termine stesso». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 328 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - I termini stabiliti nell'articolo 325 sono perentori e decorrono dalla notificazione della sentenza, sia per il soggetto notificante che per il destinatario della notificazione, dal momento in cui il relativo procedimento si perfeziona per il destinatario, tranne per i casi previsti nei numeri 1, 2, 3 e 6 dell'articolo 395 e negli articoli 397 e 404 secondo comma, riguardo ai quali il termine decorre dal giorno in cui è stato scoperto il dolo o la falsità o la collusione o è stato recuperato il documento o è passata in giudicato la sentenza di cui al numero 6 dell'articolo 395, o il pubblico ministero ha avuto conoscenza della sentenza. 173 Nel caso previsto nell'articolo 332, l'impugnazione proposta contro una parte fa decorrere nei confronti dello stesso soccombente il termine per proporla contro le altre parti. — _art. 326 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -94,3 +95,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:341, norma:cpc:360, norma:cpc:398, norma:cpc:9
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|212/2020, pronuncia:Corte costituzionale|75/2019, pronuncia:Corte costituzionale|89/2021, pronuncia:Corte di Cassazione — civile|28268/2026, pronuncia:Corte di Cassazione — civile|28276/2026, pronuncia:Corte di Cassazione — civile|28413/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|41/1986, pronuncia:Corte di Cassazione — civile|29351/2026
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

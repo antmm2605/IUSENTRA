@@ -1,6 +1,6 @@
 # Decisione sulle questioni civili
 
-- ID: `ist-cpp-decisione-sulle-questioni-civili` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpp-decisione-sulle-questioni-civili` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 538 c.p.p., art. 539 c.p.p., art. 540 c.p.p., art. 541 c.p.p..
@@ -19,7 +19,7 @@
 
 ## Eccezioni e tranelli
 - Nel caso di cui al comma 1, quando si procede per l'omicidio del coniuge, anche legalmente separato o divorziato, dell'altra parte dell'unione civile, anche se l'unione civile è cessata, o della persona che è o è stata legata da relazione affettiva anche senza stabile convivenza , il giudice, rilevata la presenza di figli della vittima minorenni o maggiorenni economicamente non autosufficienti, costituiti come parte civile, provvede, anche d'ufficio, all'assegnazione di una provvisionale in loro favore, in misura non inferiore al 50 per cento del presumibile danno, da liquidare in separato giudizio civile; nel caso vi siano beni dell'imputato già sottoposti a sequestro conservativo, in deroga all'articolo 320, comma 1, il sequestro si converte in pignoramento con la sentenza di condanna in primo grado, nei limiti della provvisionale accordata. — _art. 539 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 538 c.p.p.: Corte cost. n. 173/2022 ha dichiarato «l'illegittimita' costituzionale dell' art. 538 del codice di procedura penale , nella parte in cui non prevede che il giudice, quando pronuncia sentenza di proscioglimento per la particolare tenuita' del fatto, ai sensi dell' art. 131-bis del codice penale , decide sulla domanda per le restituzioni e il risarcimento del danno proposta dalla parte civile, a norma degli artt. 74 e seguenti cod. proc. pen». Il testo si legge con questa regola. — _art. 538 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 538 c.p.p.: Corte cost. n. 173/2022 ha dichiarato «l'illegittimità costituzionale dell'art. 538 del codice di procedura penale, nella parte in cui non prevede che il giudice, quando pronuncia sentenza di proscioglimento per la particolare tenuità del fatto, ai sensi dell'art. 131-bis del codice penale, decide sulla domanda per le restituzioni e il risarcimento del danno proposta dalla parte civile, a norma degli artt. 74 e seguenti cod. proc. pen». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 538 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Per le competenze dovute agli avvocati, ai procuratori e ai patrocinatori legali il termine decorre dalla decisione della lite, dalla conciliazione delle parti o dalla revoca del mandato; per gli affari non terminati, la prescrizione decorre dall'ultima prestazione. — _art. 2957 c.c._ (ancora letterale trovata nel testo vigente)
@@ -83,3 +83,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2957, norma:cpc:22, norma:dlgs206:66bis, norma:dlgs209:148, norma:cpp:173, norma:cpp:4
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|173/2022, pronuncia:Corte costituzionale|176/2019, pronuncia:Corte costituzionale|185/1994, pronuncia:Corte di Cassazione — civile|25298/2026, pronuncia:Corte di Cassazione — penale|38380/2026, pronuncia:Corte di Cassazione — penale|41752/2025
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|234/1976, pronuncia:Corte di Cassazione — civile|25298/2026, pronuncia:Corte di Cassazione — penale|33614/2026
+- r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

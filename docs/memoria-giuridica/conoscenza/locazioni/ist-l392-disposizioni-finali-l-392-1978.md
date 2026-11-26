@@ -1,6 +1,6 @@
 # Disposizioni finali (l. 392/1978)
 
-- ID: `ist-l392-disposizioni-finali-l-392-1978` · materia: locazioni · revisione 8 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-l392-disposizioni-finali-l-392-1978` · materia: locazioni · revisione 10 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 79 l. 392/1978, art. 80 l. 392/1978, art. 81 l. 392/1978, art. 82 l. 392/1978.
@@ -19,7 +19,7 @@
 
 ## Eccezioni e tranelli
 - In deroga alle disposizioni del primo comma, nei contratti di locazione di immobili adibiti ad uso diverso da quello di abitazione, anche se adibiti ad attività alberghiera, per i quali sia pattuito un canone annuo superiore ad euro 250.000, e che non siano riferiti a locali qualificati di interesse storico a seguito di provvedimento regionale o comunale, è facoltà delle parti concordare contrattualmente termini e condizioni in deroga alle disposizioni della presente legge. — _art. 79 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 80 l. 392/1978: Corte cost. n. 185/1988 ha dichiarato «l'illegittimita' costituzionale "dell' art. 80, primo comma, della legge 27 luglio 1978, n. 392 ("Disciplina delle locazioni di immobili urbani"), nella parte in cui dispone "e comunque entro un anno dal mutamento di destinazione». Il testo si legge con questa regola. — _art. 80 l. 392/1978_ (ancora letterale trovata nel testo vigente)
+- art. 80 l. 392/1978, primo comma: Corte cost. n. 185/1988 ha dichiarato «l'illegittimità costituzionale "dell'art. 80, primo comma, della legge 27 luglio 1978, n. 392 ("Disciplina delle locazioni di immobili urbani"), nella parte in cui dispone "e comunque entro un anno dal mutamento di destinazione». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 80 l. 392/1978_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Se il conduttore adibisce l'immobile ad un uso diverso da quello pattuito, il locatore può chiedere la risoluzione del contratto entro tre mesi dal momento in cui ne ha avuto conoscenza e comunque entro un anno dal mutamento di destinazione. 13 Decorso tale termine senza che la risoluzione sia stata chiesta, al contratto si applica il regime giuridico corrispondente all'uso effettivo dell'immobile. — _art. 80 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -49,7 +49,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- art. 80 l. 392/1978: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 185/1988); il testo va letto con le pronunce della Corte.
 - 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28152/2026, Corte di Cassazione — civile, sez. 3, n. 22689/2026, Corte di Cassazione — civile, sez. 3, n. 19369/2026, Corte costituzionale, n. 298/2003, Corte costituzionale, n. 287/2002, Corte di Cassazione — civile, sez. 3, n. 29676/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -70,3 +69,5 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:447bis
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|185/1988, pronuncia:Corte costituzionale|287/2002, pronuncia:Corte costituzionale|463/2000, pronuncia:Corte di Cassazione — civile|20782/2025, pronuncia:Corte di Cassazione — civile|28152/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|308/1987
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

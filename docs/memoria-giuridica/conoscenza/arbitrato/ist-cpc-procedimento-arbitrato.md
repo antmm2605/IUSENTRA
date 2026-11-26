@@ -1,6 +1,6 @@
 # Procedimento (arbitrato)
 
-- ID: `ist-cpc-procedimento-arbitrato` · materia: arbitrato · revisione 8 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpc-procedimento-arbitrato` · materia: arbitrato · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 816 c.p.c., art. 816-bis c.p.c., art. 816-bis.1 c.p.c., art. 816-ter c.p.c..
@@ -59,6 +59,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 26107/2024, Corte di Cassazione — civile, sez. 1, n. 26110/2024, Corte di Cassazione — civile, sez. 1, n. 13015/2026, Corte di Cassazione — civile, sez. 1, n. 9719/2026, Corte di Cassazione — civile, sez. 1, n. 8767/2023, Corte di Cassazione — civile, sez. 1, n. 31210/2022.
+- art. 819-ter c.p.c.: Corte cost. n. 223/2013 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1)…)); non è riportata come regola attuale.
+- art. 819-quater c.p.c.: Corte cost. n. 223/2013 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 816 c.p.c. (Sede dell'arbitrato) — testo vigente, aggiornamento archivio n.d., versione `657062fb435dd21f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art816
@@ -95,3 +97,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|13015/2026, pronuncia:Corte di Cassazione — civile|13542/2026, pronuncia:Corte di Cassazione — civile|163/2026, pronuncia:Corte di Cassazione — civile|1867/2023, pronuncia:Corte di Cassazione — civile|20853/2026, pronuncia:Corte di Cassazione — civile|31210/2022
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20853/2026
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

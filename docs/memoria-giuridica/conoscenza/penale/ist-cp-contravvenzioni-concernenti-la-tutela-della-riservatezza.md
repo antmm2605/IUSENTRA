@@ -1,6 +1,6 @@
 # Contravvenzioni concernenti la tutela della riservatezza
 
-- ID: `ist-cp-contravvenzioni-concernenti-la-tutela-della-riservatezza` · materia: penale · revisione 4 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cp-contravvenzioni-concernenti-la-tutela-della-riservatezza` · materia: penale · revisione 4 · ultimo controllo 26/11/2026 10:31
 - Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 734-bis c.p..

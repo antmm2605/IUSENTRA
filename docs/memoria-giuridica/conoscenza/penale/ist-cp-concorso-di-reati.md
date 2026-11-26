@@ -1,6 +1,6 @@
 # Concorso di reati
 
-- ID: `ist-cp-concorso-di-reati` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cp-concorso-di-reati` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 71 c.p., art. 72 c.p., art. 73 c.p., art. 74 c.p..
@@ -20,6 +20,7 @@
 ## Eccezioni e tranelli
 - Salvo che la legge stabilisca altrimenti, le pene della stessa specie concorrenti a norma dell'articolo 73 si considerano come pena unica per ogni effetto giuridico. — _art. 76 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le disposizioni degli articoli precedenti non si applicano quando la legge considera come elementi costitutivi, o come circostanze aggravanti di un solo reato, fatti che costituirebbero, per sé stessi, reato. — _art. 84 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 73 c.p., secondo comma: Corte cost. n. 168/1994 ha dichiarato «in applicazione dell'art. 27 della legge 11 marzo 1953, n. 87: [...] b) l'illegittimità costituzionale dell'art. 73, secondo comma, del codice penale, nella parte in cui, in caso di concorso di più delitti commessi da minore imputabile, per ciascuno dei quali deve infliggersi la pena della reclusione non inferiore a ventiquattro anni, prevede la pena dell'ergastolo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 73 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - In tale caso il tribunale pronuncia decreto con il quale: a) fissa un termine, decorrente dall'iscrizione di cui all'articolo 45, comma 2, compreso tra trenta e sessanta giorni e prorogabile su istanza del debitore in presenza di giustificati motivi comprovati dalla predisposizione di un progetto di regolazione della crisi e dell'insolvenza, fino a ulteriori sessanta giorni, entro il quale il debitore deposita la proposta di concordato preventivo con il piano, l'attestazione di veridicità dei dati e di fattibilità e la documentazione di cui all'articolo 39, commi 1 e 2, oppure chiede l'omologazione degli accordi di ristrutturazione dei debiti, con la documentazione di cui all'articolo 39, comma 1, oppure l'omologazione del piano di ristrutturazione di cui all'articolo 64-bis, con la documentazione di cui all'articolo 39, commi 1 e 2; b) nomina un commissario giudiziale, disponendo che qu — _art. 44 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
@@ -84,3 +85,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:44, norma:dlgs206:126
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|235/2013, pronuncia:Corte di Cassazione — penale|28298/2026, pronuncia:Corte di Cassazione — penale|28332/2026, pronuncia:Corte di Cassazione — penale|34752/2026, pronuncia:Corte di Cassazione — penale|37214/2026
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|386/1989, pronuncia:Corte costituzionale|509/1990, pronuncia:Corte di Cassazione — penale|37214/2026, pronuncia:Corte di Cassazione — penale|11786/2025
+- r7 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

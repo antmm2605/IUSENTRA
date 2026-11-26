@@ -1,6 +1,6 @@
 # Documenti (c.p.p., artt. 234-243)
 
-- ID: `ist-cpp-documenti` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpp-documenti` · materia: procedura penale · revisione 10 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 234 c.p.p., art. 234-bis c.p.p., art. 235 c.p.p., art. 236 c.p.p..
@@ -20,8 +20,8 @@
 
 ## Eccezioni e tranelli
 - I documenti che contengono dichiarazioni anonime non possono essere acquisiti né in alcun modo utilizzati, salvo che costituiscano corpo del reato o provengano comunque dall'imputato. — _art. 240 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 238 c.p.p.: Corte cost. n. 361/1998 ha dichiarato «l'illegittimita' costituzionale del presente articolo "nella parte in cui non prevede che, qualora in dibattimento la persona esaminata a norma dell' art. 210 del c.p.p. rifiuti o comunque ometta in tutto o in parte di rispondere su fatti concernenti la responsabilita' di altri gia' oggetto delle sue precedenti dichiarazioni, in mancanza di consenso dell'imputato alla utilizzazione si applica l' art. 500, commi 2-bis e 4, del codice di procedura penale». L'articolo non si applica. — _art. 238 c.p.p._ (ancora letterale trovata nel testo vigente)
-- art. 240 c.p.p.: Corte cost. n. 173/2009 ha dichiarato «l'illegittimita' costituzionale dei commi 4 e 5 del presente articolo nella parte in cui non prevedono per la disciplina del contraddittorio, l'applicazione dell'art. 401, commi 1 e 2, dello stesso codice. Ha dichiarato inoltre l'illegittimita' costituzionale del comma 6 del presente articolo, nella parte in cui non esclude dal divieto di fare riferimento al contenuto dei documenti, supporti e atti, nella redazione del verbale previsto dalla stessa norma, le circostanze inerenti l'attivita' di formazione, acquisizione e raccolta degli stessi documenti, supporti e atti». Il testo si legge con questa regola. — _art. 240 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 238 c.p.p.: Corte cost. n. 361/1998 ha dichiarato «l'illegittimità costituzionale del presente articolo "nella parte in cui non prevede che, qualora in dibattimento la persona esaminata a norma dell'art. 210 del c.p.p. rifiuti o comunque ometta in tutto o in parte di rispondere su fatti concernenti la responsabilità di altri già oggetto delle sue precedenti dichiarazioni, in mancanza di consenso dell'imputato alla utilizzazione si applica l'art. 500, commi 2-bis e 4, del codice di procedura penale». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 238 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 240 c.p.p., commi 4, 5: Corte cost. n. 173/2009 ha dichiarato «l'illegittimità costituzionale dei commi 4 e 5 del presente articolo nella parte in cui non prevedono per la disciplina del contraddittorio, l'applicazione dell'art. 401, commi 1 e 2, dello stesso codice. Ha dichiarato inoltre l'illegittimità costituzionale del comma 6 del presente articolo, nella parte in cui non esclude dal divieto di fare riferimento al contenuto dei documenti, supporti e atti, nella redazione del verbale previsto dalla stessa norma, le circostanze inerenti l'attività di formazione, acquisizione e raccolta degli stessi documenti, supporti e atti». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 240 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Il pubblico ministero, acquisiti i documenti, i supporti e gli atti di cui al comma 2, entro quarantotto ore, chiede al giudice per le indagini preliminari di disporne la distruzione. — _art. 240 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -54,8 +54,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- art. 238 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 361/1998); il testo va letto con le pronunce della Corte.
-- art. 240 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 173/2009); il testo va letto con le pronunce della Corte.
 - Corte costituzionale, n. 3/1972: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 205/2010: disponibile solo la massima; fatti e motivazione non letti.
 - 23 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 39481/2026, Corte di Cassazione — penale, sez. 1, n. 39310/2026, Corte costituzionale, n. 94/2026, Corte costituzionale, n. 58/2026, Corte di Cassazione — penale, sez. 6, n. 33635/2026, Corte di Cassazione — penale, sez. 1, n. 33327/2026.
@@ -89,3 +87,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:31 · titolo o materia cambiati («Documenti» → «Documenti (c.p.p., artt. 234-243)»); ID invariato
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|111/2026, pronuncia:Corte costituzionale|58/2026, pronuncia:Corte costituzionale|94/2026, pronuncia:Corte di Cassazione — penale|33327/2026, pronuncia:Corte di Cassazione — penale|33635/2026, pronuncia:Corte di Cassazione — penale|39310/2026
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|111/2026, pronuncia:Corte costituzionale|205/2010, pronuncia:Corte costituzionale|3/1972
+- r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

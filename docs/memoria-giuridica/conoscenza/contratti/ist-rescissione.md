@@ -1,6 +1,6 @@
 # Rescissione del contratto
 
-- ID: `ist-rescissione` · materia: contratti · revisione 13 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-rescissione` · materia: contratti · revisione 14 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di rescissione entro un anno dalla conclusione del contratto.
@@ -53,6 +53,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 14 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 15231/2026, Corte di Cassazione — civile, sez. 2, n. 10095/2026, Corte di Cassazione — civile, sez. 2, n. 1480/2025, Corte di Cassazione — penale, sez. 5, n. 38856/2026, Corte di Cassazione — civile, sez. 3, n. 24199/2026, Corte di Cassazione — civile, sez. 2, n. 19643/2026.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -85,3 +86,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r11 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:22, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|90/2024, pronuncia:Corte di Cassazione — civile|15231/2026, pronuncia:Corte di Cassazione — civile|16113/2025, pronuncia:Corte di Cassazione — civile|18666/2025, pronuncia:Corte di Cassazione — civile|6311/2024, pronuncia:Corte di Cassazione — penale|38856/2026
 - r13 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|19/2025
+- r14 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Impugnazioni (misure cautelari reali)
 
-- ID: `ist-cpp-impugnazioni-misure-cautelari-reali` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpp-impugnazioni-misure-cautelari-reali` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 324 c.p.p., art. 325 c.p.p..
@@ -47,7 +47,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- art. 324 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 140/2021); il testo va letto con le pronunce della Corte.
 - 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 3, n. 40501/2026, Corte di Cassazione — penale, sez. 3, n. 40502/2026, Corte di Cassazione — penale, sez. 2, n. 40426/2026, Corte costituzionale, n. 91/2023, Corte costituzionale, n. 263/2017, Corte di Cassazione — penale, sez. 1, n. 40701/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -63,3 +62,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|263/2017, pronuncia:Corte costituzionale|91/2023, pronuncia:Corte di Cassazione — penale|40501/2026, pronuncia:Corte di Cassazione — penale|40502/2026, pronuncia:Corte di Cassazione — penale|40604/2026, pronuncia:Corte di Cassazione — penale|40701/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40600/2026
+- r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

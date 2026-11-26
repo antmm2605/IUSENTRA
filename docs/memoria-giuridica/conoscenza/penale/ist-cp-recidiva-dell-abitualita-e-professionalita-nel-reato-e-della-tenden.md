@@ -1,6 +1,6 @@
 # Recidiva, abitualità e professionalità nel reato e tendenza a delinquere
 
-- ID: `ist-cp-recidiva-dell-abitualita-e-professionalita-nel-reato-e-della-tenden` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cp-recidiva-dell-abitualita-e-professionalita-nel-reato-e-della-tenden` · materia: penale · revisione 11 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 99 c.p., art. 101 c.p., art. 102 c.p., art. 103 c.p..
@@ -20,7 +20,7 @@
 ## Eccezioni e tranelli
 - Tale disposizione non si applica quando la causa estingue anche gli effetti penali. — _art. 106 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La disposizione di questo articolo non si applica se la inclinazione al delitto è originata dall'infermità preveduta dagli articoli 88 e 89. — _art. 108 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 99 c.p.: Corte cost. n. 185/2015 ha dichiarato «l'illegittimita' costituzionale dell' art. 99, quinto comma, del codice penale , come sostituito dall' art. 4 della legge 5 dicembre 2005, n. 251 (Modifiche al codice penale e alla legge 26 luglio 1975, n. 354 , in materia di attenuanti generiche, di recidiva, di giudizio di comparazione delle circostanze di reato per i recidivi, di usura e di prescrizione), limitatamente alle parole «e' obbligatorio e,»». Il testo si legge con questa regola. — _art. 99 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 99 c.p., quinto comma: Corte cost. n. 185/2015 ha dichiarato «l'illegittimità costituzionale dell'art. 99, quinto comma, del codice penale, come sostituito dall'art. 4 della legge 5 dicembre 2005, n. 251 (Modifiche al codice penale e alla legge 26 luglio 1975, n. 354, in materia di attenuanti generiche, di recidiva, di giudizio di comparazione delle circostanze di reato per i recidivi, di usura e di prescrizione), limitatamente alle parole «è obbligatorio e,»». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 99 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - È dichiarato delinquente abituale chi, dopo essere stato condannato alla reclusione in misura superiore complessivamente a cinque anni per tre delitti non colposi, della stessa indole, commessi entro dieci anni, e non contestualmente, riporta un'altra condanna per un delitto, non colposo, della stessa indole, e commesso entro i dieci anni successivi all'ultimo dei delitti precedenti. — _art. 102 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -82,3 +82,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:31 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39924/2026
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|154/2025, pronuncia:Corte costituzionale|73/1971, pronuncia:Corte costituzionale|74/2025, pronuncia:Corte di Cassazione — penale|36480/2026, pronuncia:Corte di Cassazione — penale|40415/2026, pronuncia:Corte di Cassazione — penale|40587/2026
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|154/2025, pronuncia:Corte costituzionale|94/2023, pronuncia:Corte di Cassazione — penale|36027/2026, pronuncia:Corte di Cassazione — penale|39924/2026
+- r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

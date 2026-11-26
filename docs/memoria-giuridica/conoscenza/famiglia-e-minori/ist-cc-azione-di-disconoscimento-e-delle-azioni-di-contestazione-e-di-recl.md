@@ -1,6 +1,6 @@
 # Azione di disconoscimento e azioni di contestazione e di reclamo dello stato di figlio
 
-- ID: `ist-cc-azione-di-disconoscimento-e-delle-azioni-di-contestazione-e-di-recl` · materia: famiglia e minori · revisione 9 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-azione-di-disconoscimento-e-delle-azioni-di-contestazione-e-di-recl` · materia: famiglia e minori · revisione 11 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 244 c.c., art. 245 c.c., art. 246 c.c., art. 247 c.c..
@@ -16,9 +16,7 @@
 - Il presunto padre, la madre ed il figlio sono litisconsorti necessari nel giudizio di disconoscimento. — _art. 247 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- art. 244 c.c.: Corte cost. n. 134/1985 ha dichiarato «l'illegittimita' costituzionale "dell'art. 244, secondo comma, del codice civile, nella parte in cui non dispone, per il caso previsto dal n. 3 dell'art. 235 dello stesso codice, che il termine dell'azione di disconoscimento decorra dal giorno in cui il marito sia venuto a conoscenza dell'adulterio della moglie». Il testo si legge con questa regola. — _art. 244 c.c._ (ancora letterale trovata nel testo vigente)
-- art. 244 c.c.: Corte cost. n. 170/1999 ha dichiarato «l'illegittimita' costituzionale dell'art. 244, secondo comma, del codice civile, nella parte in cui non prevede che il termine per la proposizione dell'azione di disconoscimento della paternita', nell'ipotesi di impotenza solo di generare, contemplata dal numero 2) dell'art. 235 dello stesso codice, decorra per il marito dal giorno in cui esso sia venuto a conoscenza della propria impotenza di generare" e "in applicazione dell'art. 27 della legge 11 marzo 1953, n. 87, l'illegittimita' costituzionale dell'art. 244, primo comma, del codice civile, nella parte in cui non prevede che il termine pe». Il testo si legge con questa regola. — _art. 244 c.c._ (ancora letterale trovata nel testo vigente)
-- art. 245 c.c.: Corte cost. n. 322/2011 ha dichiarato «l'illegittimita' costituzionale dell' articolo 245 del codice civile , nella parte in cui non prevede che la decorrenza del termine indicato nell' art. 244 cod. civ. e' sospesa anche nei confronti del soggetto che, sebbene non interdetto, versi in condizione di abituale grave infermita' di mente, che lo renda incapace di provvedere ai propri interessi, sino a che duri tale stato di incapacita' naturale». Il testo si legge con questa regola. — _art. 245 c.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
 - L'azione di disconoscimento della paternità da parte della madre deve essere proposta nel termine di sei mesi dalla nascita del figlio ovvero dal giorno in cui è venuta a conoscenza dell'impotenza di generare del marito al tempo del concepimento. — _art. 244 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -54,11 +52,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- art. 244 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 134/1985); il testo va letto con le pronunce della Corte.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 322/2011: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 322/2011: disponibile solo la massima; fatti e motivazione non letti.
 - 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 12245/2025, Corte costituzionale, n. 133/2021, Corte costituzionale, n. 7/2012, Corte di Cassazione — civile, sez. L, n. 17520/2024, Corte di Cassazione — civile, sez. 2, n. 37989/2022, Corte di Cassazione — civile, sez. 1, n. 545/2026.
+- art. 244 c.c.: Corte cost. n. 134/1985 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 28 dicembre 2013, n. 154 ha disposto (con l'art. 104, comma…)); non è riportata come regola attuale.
+- art. 244 c.c.: Corte cost. n. 170/1999 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 28 dicembre 2013, n. 154 ha disposto (con l'art. 104, comma…)); non è riportata come regola attuale.
+- art. 245 c.c.: Corte cost. n. 322/2011 riguarda un testo anteriore (l'articolo risulta sostituito per intero dall'ultima modifica); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 244 c.c. (Termini dell'azione di disconoscimento) — testo vigente, aggiornamento archivio 29/04/2026, versione `f882396eede90c1b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art244
@@ -79,3 +79,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:31 · titolo o materia cambiati («Azione di disconoscimento e delle azioni di contestazione e di reclamo dello stato di figlio» → «Azione di disconoscimento e azioni di contestazione e di reclamo dello stato di figlio»); ID invariato
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|133/2021, pronuncia:Corte costituzionale|177/2022, pronuncia:Corte costituzionale|322/2011, pronuncia:Corte costituzionale|379/2008
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|322/2011
+- r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Associazioni e fondazioni
 
-- ID: `ist-cc-associazioni-e-delle-fondazioni` · materia: persone ed enti · revisione 7 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-associazioni-e-delle-fondazioni` · materia: persone ed enti · revisione 8 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 14 c.c., art. 15 c.c., art. 16 c.c., art. 18 c.c..
@@ -23,6 +23,7 @@
 - Le limitazioni del potere di rappresentanza, che non risultano dal registro indicato nell'art. 33, non possono essere opposte ai terzi, salvo che si provi che essi ne erano a conoscenza. — _art. 19 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La qualità di associato non è trasmissibile, salvo che la trasmissione sia consentita dall'atto costitutivo o dallo statuto. — _art. 24 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le disposizioni del primo comma di questo articolo e dell'art. 26 non si applicano alle fondazioni destinate a vantaggio soltanto di una o più famiglie determinate. — _art. 28 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 19 c.c.: Corte cost. n. 254/2006 ha dichiarato «l'illegittimità costituzionale dell'art. 19, comma primo, delle disposizioni preliminari al codice civile». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 19 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - L'esclusione d'un associato non può essere deliberata dall'assemblea che per gravi motivi: l'associato può ricorrere all'autorità giudiziaria entro sei mesi dal giorno in cui gli è stata notificata la deliberazione. — _art. 24 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -85,3 +86,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:31 · titolo o materia cambiati («Associazioni e delle fondazioni» → «Associazioni e fondazioni»); ID invariato
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|86/2025
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

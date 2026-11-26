@@ -1,6 +1,6 @@
 # Misure coercitive
 
-- ID: `ist-cpp-misure-coercitive` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpp-misure-coercitive` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 280 c.p.p., art. 281 c.p.p., art. 282 c.p.p., art. 282-bis c.p.p..
@@ -24,7 +24,6 @@
 - Le disposizioni del presente articolo non si applicano nei procedimenti per i delitti di cui agli articoli 387-bis e 582, nelle ipotesi aggravate ai sensi degli articoli 576, primo comma, numeri 2, 5 e 5.1, e 577, primo comma, numero 1 , e secondo comma, del codice penale. — _art. 280 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice, qualora sussistano esigenze di tutela dell'incolumità della persona offesa o dei suoi prossimi congiunti, può inoltre prescrivere all'imputato di non avvicinarsi a luoghi determinati abitualmente frequentati dalla persona offesa, in particolare il luogo di lavoro, il domicilio della famiglia di origine o dei prossimi congiunti, salvo che la frequentazione sia necessaria per motivi di lavoro. — _art. 282-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Non possono essere, comunque, concessi gli arresti domiciliari a chi sia stato condannato per il reato di evasione nei cinque anni precedenti al fatto per il quale si procede, salvo che il giudice ritenga, sulla base di specifici elementi, che il fatto sia di lieve entità e che le esigenze cautelari possano essere soddisfatte con tale misura. — _art. 284 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 281 c.p.p.: Corte cost. n. 109/1994 ha dichiarato «l'illegittimita' costituzionale dell' art. 281, comma 2-bis, del codice di procedura penale». Il testo si legge con questa regola. — _art. 281 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Qualora si proceda per uno dei delitti previsti dagli articoli 570, 571, 572, 575, nell'ipotesi di delitto tentato, 582, limitatamente alle ipotesi procedibili d'ufficio o comunque aggravate, 583-quinquies, 600, 600-bis, 600-ter, 600-quater, 600-septies.1, 600-septies.2, 601, 602, 609-bis, 609-ter, 609-quater, 609-quinquies , 609-octies e 612, secondo comma, 612-bis, del codice penale , commesso in danno dei prossimi congiunti o del convivente, la misura può essere disposta anche al di fuori dei limiti di pena previsti dall'articolo 280 , con le modalità di controllo previste dall'articolo 275-bis e con la prescrizione di mantenere una determinata distanza, comunque non inferiore a mille metri, dalla casa familiare e da altri luoghi determinati abitualmente frequentati dalla persona offesa, salvo che la frequentazione sia necessaria per motivi di lavoro. — _art. 282-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -83,3 +82,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|109/1994, pronuncia:Corte costituzionale|137/2020, pronuncia:Corte costituzionale|41/2022, pronuncia:Corte costituzionale|57/1985, pronuncia:Corte costituzionale|57/2022, pronuncia:Corte di Cassazione — penale|44347/2024
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|109/1994
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

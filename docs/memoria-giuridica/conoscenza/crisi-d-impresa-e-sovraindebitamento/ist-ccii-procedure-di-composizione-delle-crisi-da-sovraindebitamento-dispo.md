@@ -1,6 +1,6 @@
 # Procedure di composizione delle crisi da sovraindebitamento: disposizioni di carattere generale
 
-- ID: `ist-ccii-procedure-di-composizione-delle-crisi-da-sovraindebitamento-dispo` · materia: crisi d'impresa e sovraindebitamento · revisione 7 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-ccii-procedure-di-composizione-delle-crisi-da-sovraindebitamento-dispo` · materia: crisi d'impresa e sovraindebitamento · revisione 7 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 65 d.lgs. 14/2019 (CCII), art. 66 d.lgs. 14/2019 (CCII).

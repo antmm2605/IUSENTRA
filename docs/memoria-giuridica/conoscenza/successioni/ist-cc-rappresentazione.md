@@ -1,6 +1,6 @@
 # Rappresentazione (c.c., artt. 467-469)
 
-- ID: `ist-cc-rappresentazione` · materia: successioni · revisione 9 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-rappresentazione` · materia: successioni · revisione 10 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 467 c.c., art. 468 c.c., art. 469 c.c..
@@ -12,14 +12,14 @@
 - «Siamo nipoti di più fratelli premorti e non sappiamo come si divide l'eredità.»
 
 ## Presupposti
+- La rappresentazione fa subentrare i discendenti ... nel luogo e nel grado del loro ascendente, in tutti i casi in cui questi non può o non vuole accettare l'eredità o il legato. — _art. 467 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Si ha rappresentazione nella successione testamentaria quando il testatore non ha provveduto per il caso in cui l'istituto non possa o non voglia accettare la eredità o il legato, e sempre che non si tratti di legato di usufrutto o di altro diritto di natura personale. — _art. 467 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La rappresentazione ha luogo, nella linea retta, a favore dei discendenti dei figli, legittimati e adottivi, nonché dei discendenti dei figli del defunto, e, nella linea collaterale, a favore dei discendenti dei fratelli e delle sorelle del defunto. 223 I discendenti possono succedere per rappresentazione anche se hanno rinunziato all'eredità della persona in luogo della quale subentrano, o sono incapaci o indegni di succedere rispetto a questa. — _art. 468 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La rappresentazione ha luogo in infinito, siano uguali o disuguali il grado dei discendenti e il loro numero in ciascuna stirpe. — _art. 469 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando vi è rappresentazione, la divisione si fa per stirpi. — _art. 469 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Se uno stipite ha prodotto più rami, la suddivisione avviene per stirpi anche in ciascun ramo, e per capi tra i membri del medesimo ramo. — _art. 469 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- art. 467 c.c.: Corte cost. n. 79/1969 ha dichiarato «l'illegittimita' costituzionale del presente articolo "limitatamente alla parte in cui esclude dalla rappresentazione il figlio naturale di chi, figlio o fratello del de cuius, non potendo o non volendo accettare, non lasci o non abbia discendenti legittimi». L'articolo non si applica. — _art. 467 c.c._ (ancora letterale trovata nel testo vigente)
-- art. 468 c.c.: Corte cost. n. 79/1969 ha dichiarato «l'illegittimita' costituzionale "dell' art. 468 del Codice civile , a norma dell' art. 27 della legge 11 marzo 1953, n. 87 , e negli stessi limiti di cui al predetto art. 467 del Codice civile». Il testo si legge con questa regola. — _art. 468 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 467 c.c.: Corte cost. n. 79/1969 ha dichiarato «l'illegittimità costituzionale del presente articolo "limitatamente alla parte in cui esclude dalla rappresentazione il figlio naturale di chi, figlio o fratello del de cuius, non potendo o non volendo accettare, non lasci o non abbia discendenti legittimi». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 467 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - La prescrizione rimane sospesa: 1) contro i minori non emancipati e gli interdetti per infermità di mente, per il tempo in cui non hanno rappresentante legale e per sei mesi successivi alla nomina del medesimo o alla cessazione dell'incapacità; 2) in tempo di guerra, contro i militari in servizio e gli appartenenti alle forze armate dello Stato e contro coloro che si trovano per ragioni di servizio al seguito delle forze stesse, per il tempo indicato dalle disposizioni delle leggi di guerra. — _art. 2942 c.c._ (ancora letterale trovata nel testo vigente)
@@ -50,9 +50,8 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- art. 467 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 79/1969); il testo va letto con le pronunce della Corte.
-- art. 468 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 79/1969); il testo va letto con le pronunce della Corte.
 - 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 8579/2026, Corte costituzionale, n. 15/2006, Corte costituzionale, n. 259/1993, Corte costituzionale, n. 71/1976, Corte di Cassazione — civile, sez. 2, n. 8191/2024, Corte costituzionale, n. 15/2006.
+- art. 468 c.c.: Corte cost. n. 79/1969 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 28 dicembre 2013, n. 154 ha disposto (con l'art. 68, comma 1…)); non è riportata come regola attuale.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -74,3 +73,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:31 · titolo o materia cambiati («Rappresentazione» → «Rappresentazione (c.c., artt. 467-469)»); ID invariato
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29146/2022, pronuncia:Corte di Cassazione — civile|5852/2025, pronuncia:Corte di Cassazione — civile|8191/2024, pronuncia:Corte di Cassazione — civile|8579/2026
 - r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

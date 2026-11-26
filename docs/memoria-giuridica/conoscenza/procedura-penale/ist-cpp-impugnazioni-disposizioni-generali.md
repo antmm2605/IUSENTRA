@@ -1,6 +1,6 @@
 # Impugnazioni: disposizioni generali (c.p.p., artt. 568-592)
 
-- ID: `ist-cpp-impugnazioni-disposizioni-generali` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpp-impugnazioni-disposizioni-generali` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 27 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 568 c.p.p., art. 569 c.p.p., art. 570 c.p.p., art. 571 c.p.p..
@@ -21,7 +21,7 @@
 
 ## Eccezioni e tranelli
 - La disposizione del comma 1 non si applica nei casi previsti dall'articolo 606 comma 1 lettere d) ed e). — _art. 569 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 568 c.p.p.: Corte cost. n. 111/2022 ha dichiarato «l'illegittimita' costituzionale dell' art. 568, comma 4, del codice di procedura penale , in quanto interpretato nel senso che e' inammissibile, per carenza di interesse ad impugnare, il ricorso per cassazione proposto avverso sentenza di appello che, in fase predibattimentale e senza alcuna forma di contraddittorio, abbia dichiarato non doversi procedere per intervenuta prescrizione del reato». Il testo si legge con questa regola. — _art. 568 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 568 c.p.p., comma 4: Corte cost. n. 111/2022 ha dichiarato «l'illegittimità costituzionale dell'art. 568, comma 4, del codice di procedura penale, in quanto interpretato nel senso che è inammissibile, per carenza di interesse ad impugnare, il ricorso per cassazione proposto avverso sentenza di appello che, in fase predibattimentale e senza alcuna forma di contraddittorio, abbia dichiarato non doversi procedere per intervenuta prescrizione del reato». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 568 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Tale disposizione non si applica se, entro quindici giorni dalla notificazione del ricorso, le parti che hanno proposto appello dichiarano tutte di rinunciarvi per proporre direttamente ricorso per cassazione. — _art. 569 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -103,3 +103,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Impugnazioni: disposizioni generali» → «Impugnazioni: disposizioni generali (c.p.p., artt. 568-592)»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|158/2026, pronuncia:Corte costituzionale|258/2010, pronuncia:Corte costituzionale|298/2008, pronuncia:Corte costituzionale|306/2013, pronuncia:Corte di Cassazione — penale|38181/2026, pronuncia:Corte di Cassazione — penale|40378/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|33614/2026, pronuncia:Corte di Cassazione — penale|40661/2026, pronuncia:Corte costituzionale|114/2016, pronuncia:Corte di Cassazione — penale|39081/2026
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

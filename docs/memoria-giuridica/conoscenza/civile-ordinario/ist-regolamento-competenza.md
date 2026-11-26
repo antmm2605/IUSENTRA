@@ -1,6 +1,6 @@
 # Regolamento di competenza
 
-- ID: `ist-regolamento-competenza` · materia: civile ordinario · revisione 12 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-regolamento-competenza` · materia: civile ordinario · revisione 13 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso alla Corte di cassazione per regolamento di competenza (in alternativa: riassunzione davanti al giudice indicato).
@@ -54,6 +54,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Prove e oneri, Questioni interpretative.
 - Corte costituzionale, n. 92/2026: disponibile solo la massima; fatti e motivazione non letti.
 - 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29647/2026, Corte di Cassazione — civile, sez. 3, n. 29649/2026, Corte di Cassazione — civile, sez. 5, n. 29491/2026, Corte costituzionale, n. 92/2026, Corte costituzionale, n. 50/2010, Corte costituzionale, n. 449/2007.
+- art. 1 l. 742/1969: Corte cost. n. 40/1985 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
+- art. 1 l. 742/1969: Corte cost. n. 255/1987 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
+- art. 1 l. 742/1969: Corte cost. n. 278/1987 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
+- art. 1 l. 742/1969: Corte cost. n. 49/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
+- art. 1 l. 742/1969: Corte cost. n. 380/1992 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 42 c.p.c. (Regolamento necessario di competenza) — testo vigente, aggiornamento archivio n.d., versione `4334630d2940b3cd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art42
@@ -85,3 +90,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|460/2005, pronuncia:Corte costituzionale|92/2026, pronuncia:Corte di Cassazione — civile|19345/2026, pronuncia:Corte di Cassazione — civile|27426/2026, pronuncia:Corte di Cassazione — civile|29647/2026
 - r12 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|92/2026, pronuncia:Corte costituzionale|163/2024, pronuncia:Corte costituzionale|236/2015, pronuncia:Corte costituzionale|241/2010, pronuncia:Corte costituzionale|449/2007, pronuncia:Corte di Cassazione — civile|28022/2026
+- r13 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

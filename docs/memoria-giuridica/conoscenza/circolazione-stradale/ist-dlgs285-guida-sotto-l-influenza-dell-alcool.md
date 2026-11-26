@@ -1,6 +1,6 @@
 # Guida sotto l'influenza dell'alcool
 
-- ID: `ist-dlgs285-guida-sotto-l-influenza-dell-alcool` · materia: circolazione stradale · revisione 6 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-dlgs285-guida-sotto-l-influenza-dell-alcool` · materia: circolazione stradale · revisione 7 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 1 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 186 d.lgs. 285/1992 (codice della strada).
@@ -23,7 +23,7 @@
 - Salvo che non sia disposto il sequestro ai sensi del comma 2, il veicolo, qualora non possa essere guidato da altra persona idonea, può essere fatto trasportare fino al luogo indicato dall'interessato o fino alla più vicina autorimessa e lasciato in consegna al proprietario o al gestore di essa con le normali garanzie per la custodia. — _art. 186 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
 - La condanna per il reato di cui al periodo che precede comporta la sanzione amministrativa accessoria della sospensione della patente di guida per un periodo da sei mesi a due anni e della confisca del veicolo con le stesse modalità e procedure previste dal comma 2, lettera c), salvo che il veicolo appartenga a persona estranea alla violazione. — _art. 186 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
 - In deroga a quanto previsto dall' articolo 54 del decreto legislativo n. 274 del 2000 , il lavoro di pubblica utilità ha una durata corrispondente a quella della sanzione detentiva irrogata e della conversione della pena pecuniaria ragguagliando 250 euro ad un giorno di lavoro di pubblica utilità. — _art. 186 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 186 d.lgs. 285/1992 (codice della strada): Corte cost. n. 196/2010 ha dichiarato «l'illegittimita' costituzionale, limitatamente alle parole «ai sensi dell' articolo 240, secondo comma, del codice penale », dell' articolo 186, comma 2, lettera c), del decreto legislativo 30 aprile 1992, n. 285 (Nuovo codice della strada ), come modificato dell' art. 4, comma 1, lettera b), del decreto-legge 23 maggio 2008, n. 92 (Misure urgenti in materia di sicurezza pubblica), convertito, con modificazioni, dall' art. 1, comma 1, della legge 24 luglio 2008, n. 125». Il testo si legge con questa regola. — _art. 186 d.lgs. 285/1992 (codice della strada)_ (ancora letterale trovata nel testo vigente)
+- art. 186 d.lgs. 285/1992 (codice della strada), comma 2: Corte cost. n. 196/2010 ha dichiarato «l'illegittimità costituzionale, limitatamente alle parole «ai sensi dell'articolo 240, secondo comma, del codice penale», dell'articolo 186, comma 2, lettera c), del decreto legislativo 30 aprile 1992, n. 285 (Nuovo codice della strada), come modificato dell'art. 4, comma 1, lettera b), del decreto-legge 23 maggio 2008, n. 92 (Misure urgenti in materia di sicurezza pubblica), convertito, con modificazioni, dall'art. 1, comma 1, della legge 24 luglio 2008, n. 125». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 186 d.lgs. 285/1992 (codice della strada)_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - L'ammenda prevista dal comma 2 è aumentata da un terzo alla metà quando il reato è commesso dopo le ore 22 e prima delle ore 7. 2-septies. — _art. 186 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -72,3 +72,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|173/2022
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

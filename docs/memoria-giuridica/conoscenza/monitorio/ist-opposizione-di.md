@@ -1,7 +1,7 @@
 # Opposizione a decreto ingiuntivo
 
-- ID: `ist-opposizione-di` · materia: monitorio · revisione 17 · ultimo controllo 26/11/2026 06:02
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-opposizione-di` · materia: monitorio · revisione 19 · ultimo controllo 26/11/2026 10:31
+- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di citazione in opposizione a decreto ingiuntivo (artt. 641 e 645 c.p.c.).
 
@@ -58,9 +58,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative.
-- art. 641 c.p.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 303/1986); il testo va letto con le pronunce della Corte.
 - 28 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29404/2026, Corte di Cassazione — civile, sez. 3, n. 29281/2026, Corte di Cassazione — civile, sez. 1, n. 29098/2026, Corte costituzionale, n. 92/2014, Corte costituzionale, n. 131/2013, Corte costituzionale, n. 35/2013.
 - Voci tolte da «eccezioni» dopo la revisione giuridica (revisione n. 73): non pertinenti o errate.
+- art. 641 c.p.c.: Corte cost. n. 303/1986 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 9 ottobre 2002, n. 231, ha disposto (con l'art. 11, comma 1)…)); non è riportata come regola attuale.
 - Voci di «rimedi» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 
 ## Fonti con versione
@@ -97,3 +97,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r15 · 25/11/2026 13:22 · contenuto delle regole cambiato con le stesse fonti
 - r16 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|131/2013, pronuncia:Corte costituzionale|92/2014, pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte di Cassazione — civile|29281/2026, pronuncia:Corte di Cassazione — civile|29404/2026
 - r17 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29293/2026
+- r18 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r19 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

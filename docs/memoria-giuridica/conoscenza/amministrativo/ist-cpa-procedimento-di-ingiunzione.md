@@ -1,6 +1,6 @@
 # Procedimento di ingiunzione
 
-- ID: `ist-cpa-procedimento-di-ingiunzione` · materia: amministrativo · revisione 6 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpa-procedimento-di-ingiunzione` · materia: amministrativo · revisione 7 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 118 c.p.a..
@@ -45,6 +45,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 32026/2022, Corte di Cassazione — civile, sez. U, n. 11252/2022, CdS GIURISDIZIONALE - ROMA, sentenza n. 6268/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 3774/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 3735/2026.
+- art. 641 c.p.c.: Corte cost. n. 303/1986 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 9 ottobre 2002, n. 231, ha disposto (con l'art. 11, comma 1)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 118 c.p.a. (Decreto ingiuntivo) — testo vigente, aggiornamento archivio 23/11/2026, versione `7116b7eb5ed61fd5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art118
@@ -57,3 +58,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:22 · fonti cambiate: norma:cpc:641
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202603735/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606268/2026, pronuncia:Corte di Cassazione — civile|11252/2022, pronuncia:Corte di Cassazione — civile|32026/2022
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

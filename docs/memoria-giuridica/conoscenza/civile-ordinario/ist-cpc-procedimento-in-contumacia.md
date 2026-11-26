@@ -1,6 +1,6 @@
 # Procedimento in contumacia
 
-- ID: `ist-cpc-procedimento-in-contumacia` · materia: civile ordinario · revisione 8 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpc-procedimento-in-contumacia` · materia: civile ordinario · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 290 c.p.c., art. 291 c.p.c., art. 292 c.p.c., art. 293 c.p.c..
@@ -52,6 +52,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte costituzionale, n. 185/1980: disponibile solo la massima; fatti e motivazione non letti.
 - 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 130/2004, Corte costituzionale, n. 353/1985, Corte di Cassazione — civile, sez. 1, n. 29600/2026, Corte di Cassazione — civile, sez. L, n. 29512/2026, Corte di Cassazione — civile, sez. L, n. 29572/2026, Corte costituzionale, n. 96/2024.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 276/2009.
+- art. 292 c.p.c.: Corte cost. n. 250/1986 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164, ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
+- art. 292 c.p.c.: Corte cost. n. 317/1989 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164, ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -73,3 +75,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:323
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|132/2018, pronuncia:Corte costituzionale|276/2009, pronuncia:Corte costituzionale|96/2024, pronuncia:Corte di Cassazione — civile|26102/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|185/1980, pronuncia:Corte di Cassazione — civile|29526/2026
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Appello penale
 
-- ID: `ist-appello-penale` · materia: penale · revisione 12 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-appello-penale` · materia: penale · revisione 13 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di appello con motivi specifici.
@@ -16,6 +16,7 @@
 
 ## Eccezioni e tranelli
 - Il pubblico ministero non può appellare contro le sentenze di proscioglimento per i reati di cui all'articolo 550, commi 1 e 2 . L'imputato può appellare contro le sentenze di proscioglimento emesse al termine del dibattimento, salvo che si tratti di sentenze di assoluzione perché il fatto non sussiste o perché l'imputato non lo ha commesso. — _art. 593 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 593 c.p.p., n. 46: Corte cost. n. 26/2007 ha dichiarato «l'illegittimità costituzionale dell'art. 1 della L. 20 febbraio 2006, n. 46 "nella parte in cui, sostituendo l'art. 593 del codice di procedura penale, esclude che il pubblico ministero possa appellare contro le sentenze di proscioglimento, fatta eccezione per le ipotesi previste dall'art. 603, comma 2, del medesimo codice, se la nuova prova è decisiva». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 593 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - I termini previsti dal comma 1 decorrono: a) dalla notificazione o comunicazione dell'avviso di deposito del provvedimento emesso in seguito a procedimento in camera di consiglio; b) dalla lettura del provvedimento in udienza, quando è redatta anche la motivazione, per tutte le parti che sono state o che debbono considerarsi presenti nel giudizio, anche se non sono presenti alla lettura; c) dalla scadenza del termine stabilito dalla legge o determinato dal giudice per il deposito della sentenza ovvero, nel caso previsto dall'articolo 548 comma 2, dal giorno in cui è stata eseguita la notificazione o la comunicazione dell'avviso di deposito; d) dal giorno in cui è stata eseguita la comunicazione dell'avviso di deposito con l'estratto del provvedimento, per il procuratore generale presso la corte di appello rispetto ai provvedimenti emessi in udienza da qualsiasi giudice della sua circoscr — _art. 585 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -49,7 +50,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Giudice e rito, Prove e oneri, Giurisprudenza che cita le norme (orientamenti da valutare).
-- art. 593 c.p.p.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 26/2007); il testo va letto con le pronunce della Corte.
 - 18 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 40606/2026, Corte di Cassazione — penale, sez. 6, n. 40014/2026, Corte di Cassazione — penale, sez. 7, n. 39848/2026, Corte costituzionale, n. 136/2026, Corte costituzionale, n. 113/2020, Corte costituzionale, n. 88/2010.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -71,3 +71,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r10 · 25/11/2026 13:20 · fonti cambiate: norma:cpp:4, norma:cpp:6
 - r11 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|113/2020, pronuncia:Corte costituzionale|136/2026, pronuncia:Corte costituzionale|166/2023, pronuncia:Corte costituzionale|34/2020, pronuncia:Corte costituzionale|45/2024, pronuncia:Corte di Cassazione — penale|40378/2026
 - r12 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Condizioni di procedibilità nelle cause di locazione
 
-- ID: `ist-procedibilita-locazione` · materia: locazioni · revisione 12 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-procedibilita-locazione` · materia: locazioni · revisione 13 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** intimazione di sfratto per morosità con citazione per la convalida, senza mediazione preventiva; mediazione da avviare dopo il mutamento del rito, se il giudizio prosegue nel merito; Tribunale del luogo dell'immobile.
@@ -57,6 +57,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 29 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 11406/2026, Corte di Cassazione — civile, sez. 3, n. 32869/2025, Corte di Cassazione — civile, sez. 3, n. 11802/2025, Corte costituzionale, n. 79/2020, Corte costituzionale, n. 3/1999, Corte costituzionale, n. 2/1992.
+- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 658 c.p.c. (Intimazione di sfratto per morosità) — testo vigente, aggiornamento archivio 05/03/2026, versione `720ffdd98a2bb29a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art658
@@ -83,3 +84,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23658/2025, pronuncia:Corte costituzionale|133/2016, pronuncia:Corte costituzionale|2/1992, pronuncia:Corte costituzionale|3/1999, pronuncia:Corte costituzionale|98/2014
 - r11 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|98/2014
 - r12 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|79/2020, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|16285/2026, pronuncia:Corte di Cassazione — civile|23658/2025
+- r13 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

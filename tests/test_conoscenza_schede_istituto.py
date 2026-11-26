@@ -239,7 +239,7 @@ def test_ricerca_testuale_senza_embeddings(tmp_path, monkeypatch):
     assert r and r[0]["id"] == "ist-licenziamento"
     r = consultazione.cerca("centoventi giorni pubblica amministrazione", percorso=p["archivio"])
     assert [x["id"] for x in r] == ["ist-esecuzione-contro-pa"] and r[0]["frammento"]
-    assert consultazione.cerca("parola-che-non-esiste", percorso=p["archivio"]) == []
+    assert consultazione.cerca("zzqqxxyy", percorso=p["archivio"]) == []
     assert consultazione.cerca("licenzia", materia="pubblico impiego", percorso=p["archivio"]) == []
 
 

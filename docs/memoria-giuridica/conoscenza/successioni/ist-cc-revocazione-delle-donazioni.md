@@ -1,6 +1,6 @@
 # Revocazione delle donazioni
 
-- ID: `ist-cc-revocazione-delle-donazioni` · materia: successioni · revisione 7 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-revocazione-delle-donazioni` · materia: successioni · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 800 c.c., art. 801 c.c., art. 802 c.c., art. 803 c.c..
@@ -17,7 +17,6 @@
 
 ## Eccezioni e tranelli
 - Questa disposizione non si applica alle liberalità previste dal secondo comma dell'art. 770 e a quelle che a norma dell'art. 742 non sono soggette a collazione. — _art. 809 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 803 c.c.: Corte cost. n. 250/2000 ha dichiarato «l'illegittimita' costituzionale dell' art. 803, primo comma, del codice civile , nella parte in cui prevede che - in caso di sopravvenienza di un figlio naturale - la donazione possa essere revocata solo se il riconoscimento del figlio sia intervenuto entro due anni dalla donazione». Il testo si legge con questa regola. — _art. 803 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - La domanda di revocazione per causa d'ingratitudine deve essere proposta dal donante o dai suoi eredi, contro il donatario o i suoi eredi, entro l'anno dal giorno in cui il donante è venuto a conoscenza del fatto che consente la revocazione. — _art. 802 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -53,6 +52,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 250/2000: disponibile solo la massima; fatti e motivazione non letti.
 - 14 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 24913/2026, Corte di Cassazione — civile, sez. 2, n. 24534/2026, Corte di Cassazione — civile, sez. 2, n. 16213/2026, Corte di Cassazione — civile, sez. 2, n. 24913/2026, Corte di Cassazione — civile, sez. 2, n. 9332/2026, Corte di Cassazione — civile, sez. 2, n. 10635/2025.
+- art. 803 c.c.: Corte cost. n. 250/2000 riguarda un testo anteriore (l'articolo risulta sostituito per intero dall'ultima modifica); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 800 c.c. (Cause di revocazione) — testo vigente, aggiornamento archivio n.d., versione `b21af0d4260b62b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art800
@@ -75,3 +75,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|250/2000, pronuncia:Corte di Cassazione — civile|16213/2026, pronuncia:Corte di Cassazione — civile|24913/2026, pronuncia:Corte di Cassazione — civile|32672/2024, pronuncia:Corte di Cassazione — civile|32692/2024, pronuncia:Corte di Cassazione — penale|7301/2023
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|250/2000
+- r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

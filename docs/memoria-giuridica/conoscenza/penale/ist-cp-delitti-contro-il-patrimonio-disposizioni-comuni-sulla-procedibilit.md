@@ -1,6 +1,6 @@
 # Delitti contro il patrimonio: disposizioni comuni sulla procedibilità
 
-- ID: `ist-cp-delitti-contro-il-patrimonio-disposizioni-comuni-sulla-procedibilit` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cp-delitti-contro-il-patrimonio-disposizioni-comuni-sulla-procedibilit` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 649-bis c.p..

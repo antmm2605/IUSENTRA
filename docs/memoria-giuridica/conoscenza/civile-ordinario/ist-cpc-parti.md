@@ -1,6 +1,6 @@
 # Parti (c.p.c., artt. 75-81)
 
-- ID: `ist-cpc-parti` · materia: civile ordinario · revisione 10 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpc-parti` · materia: civile ordinario · revisione 11 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 75 c.p.c., art. 76 c.p.c., art. 77 c.p.c., art. 78 c.p.c..
@@ -20,6 +20,7 @@
 
 ## Eccezioni e tranelli
 - Il procuratore generale e quello preposto a determinati affari non possono stare in giudizio per il preponente, quando questo potere non è stato loro conferito espressamente per iscritto, tranne che per gli atti urgenti e per le misure cautelari. — _art. 77 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 75 c.p.c.: Corte cost. n. 220/1986 ha dichiarato «l'illegittimità costituzionale degli artt. 75 e 300 c.p.c. nella parte in cui non prevedono, ove emerga una situazione di scomparsa del convenuto, la interruzione del processo e la segnalazione, ad opera del giudice, del caso al Pubblico Ministero perché promuova la nomina di un curatore, nei cui confronti debba l'attore riassumere il giudizio». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 75 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 _Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
@@ -78,3 +79,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 13:31 · titolo o materia cambiati («Parti» → «Parti (c.p.c., artt. 75-81)»); ID invariato
 - r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|168/2023, pronuncia:Corte costituzionale|301/2011, pronuncia:Corte costituzionale|310/2005, pronuncia:Corte costituzionale|468/1992, pronuncia:Corte di Cassazione — civile|27074/2026
 - r10 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|168/2023, pronuncia:Corte costituzionale|83/2011
+- r11 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

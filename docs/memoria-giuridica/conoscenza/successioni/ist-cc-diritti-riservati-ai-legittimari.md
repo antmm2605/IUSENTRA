@@ -1,6 +1,6 @@
 # Diritti riservati ai legittimari
 
-- ID: `ist-cc-diritti-riservati-ai-legittimari` · materia: successioni · revisione 8 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-diritti-riservati-ai-legittimari` · materia: successioni · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 536 c.c., art. 537 c.c., art. 538 c.c., art. 540 c.c..
@@ -22,8 +22,6 @@
 - A favore del coniuge è riservata la metà del patrimonio dell'altro coniuge, salve le disposizioni dell'articolo 542 per il caso di concorso con i figli. — _art. 540 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Questa disposizione non si applica quando il testatore ha espressamente attribuito al legittimario la facoltà di chiedere il supplemento. — _art. 551 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il legittimario che rinunzia all'eredità, quando non si ha rappresentazione, può sulla disponibile ritenere le donazioni o conseguire i legati a lui fatti; ma quando non vi è stata espressa dispensa dall'imputazione, se per integrare la legittima spettante agli eredi è necessario ridurre le disposizioni testamentarie o le donazioni, restano salve le assegnazioni, fatte dal testatore sulla disponibile, che non sarebbero soggette a riduzione se il legittimario accettasse l'eredità, e si riducono le donazioni e i legati fatti a quest'ultimo. — _art. 552 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 538 c.c.: Corte cost. n. 50/1973 ha dichiarato «l'illegittimita' costituzionale, "in applicazione dell' art. 27 della legge 11 marzo 1953, n. 87 , degli artt. 545 e 546 del codice civile e, conseguentemente, degli artt. 538, 539 e 540 dello stesso codice nelle parti in cui fanno richiamo ai predetti artt. 545 e 546». Il testo si legge con questa regola. — _art. 538 c.c._ (ancora letterale trovata nel testo vigente)
-- art. 540 c.c.: Corte cost. n. 50/1973 ha dichiarato «l'illegittimita' costituzionale, "in applicazione dell' art. 27 della legge 11 marzo 1953, n. 87 , degli artt. 545 e 546 del codice civile e, conseguentemente, degli artt. 538, 539 e 540 dello stesso codice nelle parti in cui fanno richiamo ai predetti artt. 545 e 546». Il testo si legge con questa regola. — _art. 540 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 _Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
@@ -52,9 +50,9 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- art. 538 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 50/1973); il testo va letto con le pronunce della Corte.
-- art. 540 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 50/1973); il testo va letto con le pronunce della Corte.
 - 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 15835/2026, Corte di Cassazione — civile, sez. 5, n. 6612/2026, Corte costituzionale, n. 15/2006, Corte di Cassazione — civile, sez. 2, n. 16283/2026, Corte di Cassazione — civile, sez. 2, n. 5108/2026, Corte costituzionale, n. 335/2009.
+- art. 538 c.c.: Corte cost. n. 50/1973 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 10 dicembre 2012, n. 219 ha disposto (con l'art. 1, comma 11) ch…)); non è riportata come regola attuale.
+- art. 540 c.c.: Corte cost. n. 50/1973 riguarda un testo anteriore (l'articolo risulta sostituito per intero dall'ultima modifica); non è riportata come regola attuale.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -79,3 +77,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|168/1984, pronuncia:Corte costituzionale|335/2009, pronuncia:Corte costituzionale|82/1974, pronuncia:Corte di Cassazione — civile|16283/2026, pronuncia:Corte di Cassazione — civile|5108/2026, pronuncia:Corte di Cassazione — civile|6612/2026
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Specie di pene, in generale
 
-- ID: `ist-cp-specie-di-pene-in-generale` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cp-specie-di-pene-in-generale` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 17 c.p., art. 18 c.p., art. 19 c.p., art. 20 c.p..
@@ -18,7 +18,7 @@
 - Salvo quanto previsto da particolari disposizioni di legge, le pene sostitutive della reclusione e dell'arresto sono disciplinate dal Capo III della legge 24 novembre 1981, n. 689, e sono le seguenti: 1) la semilibertà sostitutiva; 2) la detenzione domiciliare sostitutiva; 3) il lavoro di pubblica utilità sostitutivo; 4) la pena pecuniaria sostitutiva. — _art. 20-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- art. 17 c.p.: Corte cost. n. 168/1994 ha dichiarato «l'illegittimita' costituzionale degli artt. 17 e 22 del codice penale nella parte in cui non escludono l'applicazione della pena dell'ergastolo al minore imputabile». Il testo si legge con questa regola. — _art. 17 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 17 c.p.: Corte cost. n. 168/1994 ha dichiarato «l'illegittimità costituzionale degli artt. 17 e 22 del codice penale nella parte in cui non escludono l'applicazione della pena dell'ergastolo al minore imputabile». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 17 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Le pene accessorie per i delitti sono: 1) l'interdizione dai pubblici uffici; 2) l'interdizione da una professione o da un'arte; 3) l'interdizione legale; 4) l'interdizione dagli uffici direttivi delle persone giuridiche e delle imprese; 5) l'incapacità di contrattare con la pubblica amministrazione; 5-bis) l'estinzione del rapporto di impiego o di lavoro; 6) la decadenza o la sospensione dall'esercizio della responsabilità genitoriale . Le pene accessorie per le contravvenzioni sono: 1) la sospensione dall'esercizio di una professione o di un'arte; 2) la sospensione dagli uffici direttivi delle persone giuridiche e delle imprese. — _art. 19 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -66,3 +66,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|274/1983, pronuncia:Corte costituzionale|278/2020, pronuncia:Corte costituzionale|54/2026, pronuncia:Corte di Cassazione — civile|12239/2026, pronuncia:Corte di Cassazione — penale|23041/2026, pronuncia:Corte di Cassazione — penale|29390/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|278/2020
+- r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

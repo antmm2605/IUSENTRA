@@ -1,6 +1,6 @@
 # Mantenimento dei figli e del coniuge
 
-- ID: `ist-mantenimento` · materia: famiglia e minori · revisione 14 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-mantenimento` · materia: famiglia e minori · revisione 16 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di determinazione del contributo; per l'inadempimento, ordine di pagamento diretto al terzo e titolo esecutivo; Tribunale.
@@ -18,8 +18,9 @@
 - Mediazione e negoziazione assistita non sono condizioni di procedibilità per la separazione giudiziale: la materia non è fra quelle dell'art. 5, comma 1, d.lgs. 28/2010. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
-- art. 156 c.c.: Corte cost. n. 46/1966 ha dichiarato «l'illegittimita' costituzionale dell' art. 156, primo comma, del Codice civile , nella parte in cui pone a carico del marito, in regime di separazione consensuale senza colpa di nessuno dei coniugi, l'obbligo di somministrare alla moglie tutto cio' che e' necessario ai bisogni della vita, indipendentemente dalle condizioni economiche di costei». Il testo si legge con questa regola. — _art. 156 c.c._ (ancora letterale trovata nel testo vigente)
-- art. 156 c.c.: Corte cost. n. 99/1974 ha dichiarato «l'illegittimita' costituzionale dell' art. 156, primo comma, del codice civile nella parte in cui, disponendo che per i coniugi consensualmente separati perduri l'obbligo reciproco di fedelta', non limita quest'ultimo al dovere di astenersi da quei comportamenti che, per il concorso di determinate circostanze, siano idonei a costituire ingiuria grave all'altro coniuge». Il testo si legge con questa regola. — _art. 156 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 156 c.c., primo comma: Corte cost. n. 46/1966 ha dichiarato «l'illegittimità costituzionale dell'art. 156, primo comma, del Codice civile, nella parte in cui pone a carico del marito, in regime di separazione consensuale senza colpa di nessuno dei coniugi, l'obbligo di somministrare alla moglie tutto ciò che è necessario ai bisogni della vita, indipendentemente dalle condizioni economiche di costei». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 156 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 156 c.c., quinto comma: Corte cost. n. 128/1970 ha dichiarato «illegittimità costituzionale dell'art. 156, quinto comma, del codice civile, nella parte in cui esclude la pretesa della moglie a non usare il cognome del marito, in regime di separazione per colpa di quest'ultimo, nel caso che da quell'uso possa derivarle un pregiudizio». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 156 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 156 c.c., primo comma: Corte cost. n. 99/1974 ha dichiarato «l'illegittimità costituzionale dell'art. 156, primo comma, del codice civile nella parte in cui, disponendo che per i coniugi consensualmente separati perduri l'obbligo reciproco di fedeltà, non limita quest'ultimo al dovere di astenersi da quei comportamenti che, per il concorso di determinate circostanze, siano idonei a costituire ingiuria grave all'altro coniuge». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 156 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - La prescrizione rimane sospesa: 1) tra i coniugi; 349 2) tra chi esercita la responsabilità genitoriale di cui all'articolo 316 o i poteri a essa inerenti e le persone che vi sono sottoposte; 3) tra il tutore e il minore o l'interdetto soggetti alla tutela, finché non sia stato reso e approvato il conto finale, salvo quanto è disposto dall'art. 387 per le azioni relative alla tutela; 4) tra il curatore e il minore emancipato o l'inabilitato; 5) tra l'erede e l'eredità accettata con beneficio d'inventario; 6) tra le persone i cui beni sono sottoposti per legge o per provvedimento del giudice all'amministrazione altrui e quelle da cui l'amministrazione è esercitata, finché non sia stato reso e approvato definitivamente il conto; 7) tra le persone giuridiche e i loro amministratori, finché sono in carica, per le azioni di responsabilità contro di essi; 8) tra il debitore che ha dolosamente  — _art. 2941 c.c._ (ancora letterale trovata nel testo vigente)
@@ -64,6 +65,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Prove e oneri, Questioni interpretative.
 - 22 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 198/2026, Corte di Cassazione — civile, sez. 1, n. 12121/2025, Corte di Cassazione — civile, sez. 1, n. 32587/2025, Corte di Cassazione — civile, sez. 1, n. 32211/2025, Corte costituzionale, n. 68/2025, Corte costituzionale, n. 71/2024.
+- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 337-ter c.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `1380e26aab2dfcb7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art337ter!vig=2022-10-17
@@ -105,3 +107,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|198/2026, pronuncia:Corte costituzionale|68/2025, pronuncia:Corte costituzionale|71/2024, pronuncia:Corte di Cassazione — civile|12121/2025, pronuncia:Corte di Cassazione — civile|33389/2025, pronuncia:Corte di Cassazione — civile|34143/2025
 - r13 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|34143/2025
 - r14 · 26/11/2026 05:56 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

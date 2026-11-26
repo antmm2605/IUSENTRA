@@ -1,6 +1,6 @@
 # Capacità di ricevere per testamento
 
-- ID: `ist-cc-capacita-di-ricevere-per-testamento` · materia: successioni · revisione 6 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-capacita-di-ricevere-per-testamento` · materia: successioni · revisione 7 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 592 c.c., art. 594 c.c., art. 596 c.c., art. 597 c.c..
@@ -12,14 +12,15 @@
 - «Uno dei testimoni del testamento pubblico di mio zio è stato nominato erede.»
 
 ## Presupposti
-- Se vi sono discendenti legittimi, i figli , quando la filiazione è stata riconosciuta o dichiarata, non possono ricevere per testamento più di quanto avrebbero ricevuto se la successione si fosse devoluta in base alla legge. — _art. 592 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- I figli riconoscibili, quando la filiazione risulta nei modi indicati dall'art. 279, non possono ricevere più di quanto, secondo la disposizione del comma precedente, potrebbero conseguire se la filiazione fosse stata riconosciuta o dichiarata. — _art. 592 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Assegno ai figli non riconoscibili. — _art. 594 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se il genitore ha disposta in loro favore, essi possono rinunziare alla disposizione e chiedere l'assegno. — _art. 594 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Questa norma si applica anche al protutore, se il testamento è fatto nel tempo in cui egli sostituiva il tutore. — _art. 596 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Sono reputate persone interposte il padre, la madre, i discendenti e il coniuge della persona incapace, anche se chiamati congiuntamente con l'incapace. — _art. 599 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- art. 599 c.c.: Corte cost. n. 153/1979 ha dichiarato «l'illegittimita' costituzionale dell' art. 595 del codice civile nel testo abrogato dall' art. 196 della legge 19 maggio 1975, n. 151 e dell' art. 599 del codice civile nella parte in cui richiama il predetto art. 595». Il testo si legge con questa regola. — _art. 599 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 592 c.c.: Corte cost. n. 205/1970 ha dichiarato l'illegittimità costituzionale dell'intero articolo. L'articolo non si applica. — _art. 592 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 599 c.c.: Corte cost. n. 205/1970 ha dichiarato «, ai sensi dell'art. 27 della legge 11 marzo 1953, n. 87, l'illegittimità costituzionale dell'articolo 599 del codice civile, nella parte in cui si riferisce agli articoli 592 e 593 del presente codice». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 599 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 599 c.c., n. 151: Corte cost. n. 153/1979 ha dichiarato «l'illegittimità costituzionale dell'art. 595 del codice civile nel testo abrogato dall'art. 196 della legge 19 maggio 1975, n. 151 e dell'art. 599 del codice civile nella parte in cui richiama il predetto art. 595». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 599 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Se il professionista fornisce al consumatore le informazioni di cui al comma 1 del presente articolo entro dodici mesi dalla data di cui all'articolo 52, comma 2, il periodo di recesso termina quattordici giorni dopo il giorno in cui il consumatore riceve le informazioni. — _art. 53 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
@@ -73,3 +74,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:22, norma:dlgs206:53, norma:dlgs206:73, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|1174/2023, pronuncia:Corte di Cassazione — civile|2033/2023, pronuncia:Corte di Cassazione — civile|24593/2023
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

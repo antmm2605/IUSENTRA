@@ -1,6 +1,6 @@
 # Citazione diretta a giudizio
 
-- ID: `ist-cpp-citazione-diretta-a-giudizio` · materia: procedura penale · revisione 6 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpp-citazione-diretta-a-giudizio` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 550 c.p.p., art. 551 c.p.p., art. 552 c.p.p., art. 553 c.p.p..
@@ -18,8 +18,8 @@
 - Il pubblico ministero forma il fascicolo per il dibattimento e lo trasmette al giudice , unitamente al fascicolo del pubblico ministero e al decreto di citazione immediatamente dopo la notificazione. — _art. 553 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- art. 554 c.p.p.: Corte cost. n. 445/1990 ha dichiarato «l'illegittimita' costituzionale dell' art. 554, secondo comma, del codice di procedura penale , nella parte in cui non prevede che, di fronte ad una richiesta di archiviazione presentata per infondatezza della notizia di reato, il giudice per le indagini preliminari presso la pretura circondariale, se ritiene necessarie ulteriori indagini, le indichi con ordinanza al pubblico ministero, fissando il termine indispensabile per il loro compimento». Il testo si legge con questa regola. — _art. 554 c.p.p._ (ancora letterale trovata nel testo vigente)
-- art. 555 c.p.p.: Corte cost. n. 497/1995 ha dichiarato «l'illegittimita' costituzionale dell' art. 555, comma 2, del codice di procedura penale , nella parte in cui non prevede la nullita' del decreto di citazione a giudizio per mancanza o insufficiente indicazione del requisito previsto dal comma 1, lettera e)». Il testo si legge con questa regola. — _art. 555 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 553 c.p.p., secondo comma: Corte cost. n. 174/1992 ha dichiarato «la illegittimità costituzionale del secondo comma del presente articolo " nella parte in cui prevede che il giudice possa prorogare il termine per le indagini preliminari solo "prima della scadenza" del termine stesso». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 553 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 554 c.p.p., secondo comma: Corte cost. n. 445/1990 ha dichiarato «l'illegittimità costituzionale dell'art. 554, secondo comma, del codice di procedura penale, nella parte in cui non prevede che, di fronte ad una richiesta di archiviazione presentata per infondatezza della notizia di reato, il giudice per le indagini preliminari presso la pretura circondariale, se ritiene necessarie ulteriori indagini, le indichi con ordinanza al pubblico ministero, fissando il termine indispensabile per il loro compimento». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 554 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Qualora si proceda per taluni dei reati previsti dall' articolo 590, terzo comma, del codice penale e per i reati previsti dall'articolo 590-bis del medesimo codice, la data di comparizione di cui al comma 1, lettera d), è fissata non oltre novanta giorni dalla emissione del decreto. — _art. 552 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -61,6 +61,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 166/2024: disponibile solo la massima; fatti e motivazione non letti.
 - 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 4, n. 38771/2026, Corte di Cassazione — penale, sez. 6, n. 36935/2026, Corte costituzionale, n. 180/2026, Corte costituzionale, n. 48/2026, Corte costituzionale, n. 30/2026, Corte di Cassazione — penale, sez. 2, n. 16762/2023.
+- art. 555 c.p.p.: Corte cost. n. 497/1995 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 16 luglio 1997, n. 234 ha disposto (con l'art. 3, comma 1) che "…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
@@ -83,3 +84,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|180/2026, pronuncia:Corte costituzionale|30/2026, pronuncia:Corte di Cassazione — penale|16762/2023, pronuncia:Corte di Cassazione — penale|36935/2026, pronuncia:Corte di Cassazione — penale|37530/2026, pronuncia:Corte di Cassazione — penale|38771/2026
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|166/2024, pronuncia:Corte di Cassazione — penale|37530/2026, pronuncia:Corte costituzionale|183/2003
+- r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Sinistro stradale: richiesta di risarcimento (art. 148 cod. ass.)
 
-- ID: `ist-sinistro-stradale` · materia: responsabilità civile · revisione 17 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-sinistro-stradale` · materia: responsabilità civile · revisione 18 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di risarcimento all'assicurazione (diretto o del responsabile), poi negoziazione assistita e causa; giudice di pace competente per territorio (luogo del sinistro o residenza del convenuto).
@@ -30,6 +30,7 @@
 - Per il danno da circolazione dei veicoli il diritto al risarcimento si prescrive in due anni. — _art. 2947 c.c._ (ancora letterale trovata nel testo vigente)
 - La prescrizione decorre dal giorno in cui il diritto può essere fatto valere. — _art. 2935 c.c._ (ancora letterale trovata nel testo vigente)
 - La prescrizione è interrotta dalla notificazione dell'atto che inizia il giudizio e da ogni atto che valga a costituire in mora il debitore. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 2054 c.c., secondo comma: Corte cost. n. 205/1972 ha dichiarato «l'illegittimità costituzionale dell'art. 2054, secondo comma, del codice civile, limitatamente alla parte in cui nel caso di scontro fra veicoli esclude che la presunzione di egual concorso dei conducenti operi anche se uno dei veicoli non abbia riportato danni». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2054 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Prescrizione in due anni per i danni da circolazione (più lunga se il fatto è reato). — _art. 2947 c.c._ (ancora letterale trovata nel testo vigente)
@@ -50,7 +51,6 @@ _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e 
 - Le presunzioni semplici sono lasciate alla prudenza del giudice, che ammette solo presunzioni gravi, precise e concordanti; non sono ammesse dove la legge esclude la prova per testimoni. — _art. 2729 c.c._ (ancora letterale trovata nel testo vigente)
 - Il giudice pone a fondamento della decisione le prove proposte dalle parti e i fatti non specificamente contestati dalla parte costituita. — _art. 115 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Il giudice valuta le prove secondo prudente apprezzamento e può desumere argomenti di prova dal contegno delle parti nel processo. — _art. 116 c.p.c._ (ancora letterale trovata nel testo vigente)
-- art. 2054 c.c.: Corte cost. n. 205/1972 ha dichiarato «l'illegittimita' costituzionale dell' art. 2054, secondo comma, del codice civile , limitatamente alla parte in cui nel caso di scontro fra veicoli esclude che la presunzione di egual concorso dei conducenti operi anche se uno dei veicoli non abbia riportato danni». Il testo si legge con questa regola. — _art. 2054 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Documenti e dati da verificare
 - data di invio e ricezione della richiesta (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
@@ -81,6 +81,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 31 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28997/2026, Corte di Cassazione — civile, sez. 3, n. 28555/2026, Corte di Cassazione — civile, sez. 3, n. 23543/2026, Corte costituzionale, n. 159/2022, Corte costituzionale, n. 23/2010, Corte di Cassazione — civile, sez. 3, n. 32152/2024.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 - Voci di «giudice_rito» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 
 ## Fonti con versione
@@ -128,3 +129,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r15 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:7
 - r16 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|111/2012, pronuncia:Corte costituzionale|159/2022, pronuncia:Corte costituzionale|162/2016, pronuncia:Corte di Cassazione — civile|29113/2025, pronuncia:Corte di Cassazione — penale|25009/2026
 - r17 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|16602/2025, pronuncia:Corte di Cassazione — civile|24358/2026, pronuncia:Corte di Cassazione — civile|32152/2024
+- r18 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

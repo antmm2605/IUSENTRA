@@ -1,6 +1,6 @@
 # Revocazione della sentenza
 
-- ID: `ist-revocazione` · materia: civile ordinario · revisione 13 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-revocazione` · materia: civile ordinario · revisione 14 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** citazione per revocazione davanti allo stesso giudice che ha pronunciato la sentenza.
@@ -16,7 +16,9 @@
 - Davanti al giudice adito si osservano le norme stabilite per il procedimento davanti a lui, in quanto non derogate da quelle del presente capo. — _art. 400 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 395 c.p.c., n. 4: Corte cost. n. 558/1989 ha dichiarato «l'illegittimità costituzionale dell'art. 395, prima parte e numero 4, del codice di procedura civile, nella parte in cui non prevede la revocazione per errore di fatto avverso i provvedimenti di convalida di sfratto o licenza per finita locazione emessi in assenza o per mancata opposizione dell'intimato". Ha inoltre dichiarato, ex art. 27 della legge 11 marzo 1953, n. 87, "l'illegittimità costituzionale dell'art. 395, prima parte e numero 4, del codice di procedura civile, là dove non prevede la revocazione per errore di fatto per i provvedimenti di convalida di sfratto per morosità resi sui medesimi presupposti». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 395 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 395 c.p.c., n. 4: Corte cost. n. 36/1991 ha dichiarato «l'illegittimità costituzionale dell'art. 395, n. 4, codice di procedura civile, nella parte in cui non prevede la revocazione di sentenze della Corte di cassazione per errore di fatto nella lettura di atti interni al suo stesso giudizio». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 395 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 395 c.p.c., n. 1: Corte cost. n. 51/1995 ha dichiarato «l'illegittimità costituzionale dell'art. 395, prima parte e numero 1, c.p.c., nella parte in cui non prevede la revocazione avverso i provvedimenti di convalida di sfratto per morosità che siano l'effetto del dolo di una delle parti in danno dell'altra». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 395 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Termine: trenta giorni dalla notificazione della sentenza; per dolo, falsità, documenti ritrovati e dolo del giudice decorre dalla scoperta; per errore di fatto e contrasto di giudicati vale anche il termine lungo di sei mesi. — _art. 325 c.p.c.; art. 326 c.p.c.; art. 327 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -48,8 +50,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Questioni interpretative.
 - 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 29023/2026, Corte di Cassazione — civile, sez. 3, n. 28964/2026, Corte costituzionale, n. 189/2024, Corte costituzionale, n. 89/2021, Corte costituzionale, n. 93/2018, Corte di Cassazione — civile, sez. U, n. 24516/2026.
+- art. 1 l. 742/1969: Corte cost. n. 40/1985 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
+- art. 1 l. 742/1969: Corte cost. n. 255/1987 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
+- art. 1 l. 742/1969: Corte cost. n. 278/1987 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
+- art. 1 l. 742/1969: Corte cost. n. 49/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
+- art. 1 l. 742/1969: Corte cost. n. 380/1992 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 395 c.p.c. (Casi di revocazione) — testo vigente, aggiornamento archivio n.d., versione `89297d4b229c8dc4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art395
@@ -83,3 +90,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r11 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:9
 - r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24516/2026, pronuncia:Corte di Cassazione — civile|27999/2026, pronuncia:Corte di Cassazione — civile|28650/2026, pronuncia:Corte di Cassazione — civile|29023/2026
 - r13 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28911/2026, pronuncia:Corte costituzionale|189/2024, pronuncia:Corte di Cassazione — civile|19456/2026, pronuncia:Corte di Cassazione — civile|28964/2026
+- r14 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

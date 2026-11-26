@@ -1,6 +1,6 @@
 # Opposizione all'ordinanza-ingiunzione (l. 689/1981, art. 6 d.lgs. 150/2011)
 
-- ID: `ist-ordinanza-ingiunzione` · materia: violazioni amministrative · revisione 9 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-ordinanza-ingiunzione` · materia: violazioni amministrative · revisione 10 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso in opposizione all'ordinanza-ingiunzione (art. 22 l. 689/1981, art. 6 d.lgs. 150/2011) entro trenta giorni dalla notificazione; non è un'opposizione a decreto ingiuntivo.
@@ -49,6 +49,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 27426/2026, Corte di Cassazione — civile, sez. 3, n. 27788/2026, Corte di Cassazione — civile, sez. L, n. 26111/2026, Corte costituzionale, n. 266/2022, Corte costituzionale, n. 95/2022, Corte costituzionale, n. 189/2018.
+- art. 22 l. 689/1981: Corte cost. n. 62/1992 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 30 dicembre 1999, n.507 (in S.O. n.233 relativo alla G.U. 31…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 18 l. 689/1981 (Ordinanza-ingiunzione) — testo vigente, aggiornamento archivio n.d., versione `4c5daac30f42de32` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1981-11-24;689~art18
@@ -65,3 +66,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|189/2018, pronuncia:Corte costituzionale|95/2022, pronuncia:Corte di Cassazione — civile|26111/2026, pronuncia:Corte di Cassazione — civile|26119/2026, pronuncia:Corte di Cassazione — civile|27426/2026, pronuncia:Corte di Cassazione — civile|27788/2026
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|173/2020
+- r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

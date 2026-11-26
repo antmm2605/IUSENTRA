@@ -1,6 +1,6 @@
 # Prove della filiazione
 
-- ID: `ist-cc-prove-della-filiazione` · materia: famiglia e minori · revisione 6 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-prove-della-filiazione` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 236 c.c., art. 237 c.c., art. 238 c.c., art. 239 c.c..
@@ -18,7 +18,7 @@
 - Lo stato di figlio può essere contestato nei casi di cui al primo e secondo comma dell'articolo 239. — _art. 240 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- art. 237 c.c.: Corte cost. n. 286/2016 ha dichiarato «l'illegittimita' costituzionale della norma desumibile dagli artt. 237 , 262 e 299 del codice civile ; 72, primo comma, del regio decreto 9 luglio 1939, n. 1238 (Ordinamento dello stato civile); e 33 e 34 del d.P.R. 3 novembre 2000, n. 396 (Regolamento per la revisione e la semplificazione dell'ordinamento dello stato civile, a norma dell' articolo 2, comma 12, della L. 15 maggio 1997, n. 127 ), nella parte in cui non consente ai coniugi, di comune accordo, di trasmettere ai figli, al momento della nascita, anche il cognome materno». Il testo si legge con questa regola. — _art. 237 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 237 c.c.: Corte cost. n. 286/2016 ha dichiarato «l'illegittimità costituzionale della norma desumibile dagli artt. 237, 262 e 299 del codice civile; 72, primo comma, del regio decreto 9 luglio 1939, n. 1238 (Ordinamento dello stato civile); e 33 e 34 del d.P.R. 3 novembre 2000, n. 396 (Regolamento per la revisione e la semplificazione dell'ordinamento dello stato civile, a norma dell'articolo 2, comma 12, della L. 15 maggio 1997, n. 127), nella parte in cui non consente ai coniugi, di comune accordo, di trasmettere ai figli, al momento della nascita, anche il cognome materno». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 237 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 _Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
@@ -69,3 +69,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934, norma:cpc:473bis
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|133/2021, pronuncia:Corte costituzionale|177/2022, pronuncia:Corte costituzionale|61/2006
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

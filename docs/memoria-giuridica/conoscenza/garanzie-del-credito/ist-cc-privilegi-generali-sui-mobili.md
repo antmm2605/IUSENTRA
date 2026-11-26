@@ -1,6 +1,6 @@
 # Privilegi generali sui mobili
 
-- ID: `ist-cc-privilegi-generali-sui-mobili` · materia: garanzie del credito · revisione 8 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-privilegi-generali-sui-mobili` · materia: garanzie del credito · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2751 c.c., art. 2751-bis c.c., art. 2752 c.c., art. 2753 c.c..
@@ -19,11 +19,8 @@
 - Hanno pure privilegio generale sui mobili del datore di lavoro i crediti per i contributi dovuti a istituti ed enti per forme di tutela previdenziale e assistenziale diverse da quelle indicate dal precedente articolo, nonché gli accessori, limitatamente al cinquanta per cento del loro ammontare, relativi a tali crediti ed a quelli indicati dal precedente articolo . — _art. 2754 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- art. 2751-bis c.c.: Corte cost. n. 326/1983 ha dichiarato «l'illegittimita' costituzionale dell' art. 2751 bis n. 1 c.c. (sub art. 2 l. 29 luglio 1975, n. 426 ) nella parte in cui non munisce del privilegio generale istituito dall' art. 2 l. 426/1975 il credito del lavoratore subordinato per danni conseguenti ad infortunio sul lavoro, del quale sia responsabile il datore di lavoro, se e nei limiti in cui il creditore non sia soddisfatto dalla percezione delle indennita' previdenziali e assistenziali obbligatorie dovute al lavoratore subordinato in dipendenza dello stesso infortunio». Il testo si legge con questa regola. — _art. 2751-bis c.c._ (ancora letterale trovata nel testo vigente)
-- art. 2751-bis c.c.: Corte cost. n. 1/1998 ha dichiarato «l'illegittimita' costituzionale dell' art. 2751-bis, n. 2, del codice civile limitatamente alla parola "intellettuale». Il testo si legge con questa regola. — _art. 2751-bis c.c._ (ancora letterale trovata nel testo vigente)
-- art. 2751-bis c.c.: Corte cost. n. 220/2002 ha dichiarato «l'illegittimita' costituzionale dell' art. 2751-bis, numero 1, del codice civile nella parte in cui non munisce del privilegio generale sui mobili il credito del lavoratore subordinato per danni conseguenti a malattia professionale, della quale sia responsabile il datore di lavoro». Il testo si legge con questa regola. — _art. 2751-bis c.c._ (ancora letterale trovata nel testo vigente)
-- art. 2751-bis c.c.: Corte cost. n. 113/2004 ha dichiarato «l'illegittimita' costituzionale dell' art. 2751-bis, numero 1, del codice civile , nella parte in cui non munisce del privilegio generale sui mobili il credito del lavoratore subordinato per danni da demansionamento subiti a causa dell'illegittimo comportamento del datore di lavoro». Il testo si legge con questa regola. — _art. 2751-bis c.c._ (ancora letterale trovata nel testo vigente)
-- art. 2751-bis c.c.: Corte cost. n. 167/2022 ha dichiarato «l'illegittimita' costituzionale dell' art. 2751-bis, numero 3 ), e dell' art. 1, comma 474, della legge 27 dicembre 2017, n. 205 (che ha modificato il comma 1, numero 2) del presenete articolo) "nella parte in cui non prevedono, in favore dell'agente che svolga una prestazione di opera continuativa e coordinata, prevalentemente personale, il privilegio generale sui mobili esteso al credito di rivalsa per l'imposta sul valore aggiunto (IVA) sulle provvigioni dovute per l'ultimo anno di prestazione». Il testo si legge con questa regola. — _art. 2751-bis c.c._ (ancora letterale trovata nel testo vigente)
+- art. 2751-bis c.c., 474 comma, n. 3: Corte cost. n. 167/2022 ha dichiarato «l'illegittimità costituzionale dell'art. 2751-bis, numero 3), e dell'art. 1, comma 474, della legge 27 dicembre 2017, n. 205 (che ha modificato il comma 1, numero 2) del presenete articolo) "nella parte in cui non prevedono, in favore dell'agente che svolga una prestazione di opera continuativa e coordinata, prevalentemente personale, il privilegio generale sui mobili esteso al credito di rivalsa per l'imposta sul valore aggiunto (IVA) sulle provvigioni dovute per l'ultimo anno di prestazione». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2751-bis c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 2752 c.c.: Corte cost. n. 170/2013 ha dichiarato «l'illegittimità costituzionale dell'art. 23, comma 37, ultimo periodo del D.L. 6 luglio 2011, n. 98, convertito con modificazioni dalla L. 15 luglio 2011, n. 111, che dispone quanto segue: "La disposizione si osserva anche per i crediti sorti anteriormente all'entrata in vigore del presente decreto». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2752 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - In ogni caso i crediti assistiti dal privilegio di cui all' articolo 2751-bis, n. 1, del codice civile , sono soddisfatti in denaro integralmente entro trenta giorni dall'omologazione. — _art. 64-bis d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
@@ -57,13 +54,15 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- art. 2751-bis c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 167/2022); il testo va letto con le pronunce della Corte.
-- art. 2752 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 170/2013); il testo va letto con le pronunce della Corte.
 - Corte costituzionale, n. 1/2020: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 113/2004: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 526/1990: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 526/1990: disponibile solo la massima; fatti e motivazione non letti.
 - 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 35314/2023, Corte di Cassazione — civile, sez. 1, n. 19820/2023, Corte costituzionale, n. 55/1996, Corte costituzionale, n. 130/1973, Corte di Cassazione — civile, sez. U, n. 26356/2026, Corte di Cassazione — civile, sez. 3, n. 29266/2026.
+- art. 2751-bis c.c.: Corte cost. n. 326/1983 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 10 settembre 2003, n. 276, ha disposto (con l'art. 86, comma…)); non è riportata come regola attuale.
+- art. 2751-bis c.c.: Corte cost. n. 1/1998 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 10 settembre 2003, n. 276, ha disposto (con l'art. 86, comma…)); non è riportata come regola attuale.
+- art. 2751-bis c.c.: Corte cost. n. 220/2002 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 10 settembre 2003, n. 276, ha disposto (con l'art. 86, comma…)); non è riportata come regola attuale.
+- art. 2751-bis c.c.: Corte cost. n. 113/2004 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -89,3 +88,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:64bis, norma:dlgs206:33, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|55/1996, pronuncia:Corte costituzionale|80/2024, pronuncia:Corte costituzionale|90/2018, pronuncia:Corte di Cassazione — civile|26356/2026, pronuncia:Corte di Cassazione — civile|35314/2023, pronuncia:Corte di Cassazione — penale|8099/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|1/2020, pronuncia:Corte costituzionale|113/2004, pronuncia:Corte costituzionale|167/2022, pronuncia:Corte costituzionale|526/1990, pronuncia:Corte di Cassazione — civile|23357/2025
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

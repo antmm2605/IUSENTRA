@@ -1,6 +1,6 @@
 # Legge penale
 
-- ID: `ist-cp-legge-penale` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cp-legge-penale` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 c.p., art. 2 c.p., art. 3 c.p., art. 3-bis c.p..
@@ -24,9 +24,9 @@
 - La legge penale italiana obbliga tutti coloro che, cittadini o stranieri, si trovano nel territorio dello Stato, salve le eccezioni stabilite dal diritto pubblico interno o dal diritto internazionale. — _art. 3 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le navi e gli aeromobili italiani sono considerati come territorio dello Stato, ovunque si trovino, salvo che siano soggetti, secondo il diritto internazionale, a una legge territoriale straniera. — _art. 4 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Non è ammessa l'estradizione del cittadino, salvo che sia espressamente consentita nelle convenzioni internazionali. — _art. 13 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 2 c.p.: Corte cost. n. 51/1985 ha dichiarato «l'illegittimita' costituzionale dell' art. 2, comma quinto, c.p. nella parte in cui rende applicabili alle ipotesi da esso previste le disposizioni contenute nei Commi secondo e terzo dello stesso art. 2 c.p». Il testo si legge con questa regola. — _art. 2 c.p._ (ancora letterale trovata nel testo vigente)
-- art. 5 c.p.: Corte cost. n. 364/1988 ha dichiarato «l'illegittimita' costituzionale dell' art. 5 c.p. nella parte in cui non esclude dall'inescusabilita' dell'ignoranza della legge penale l'ignoranza inevitabile». Il testo si legge con questa regola. — _art. 5 c.p._ (ancora letterale trovata nel testo vigente)
-- art. 8 c.p.: Corte cost. n. 98/1998 ha dichiarato «l'illegittimita' costituzionale dell' art. 8, secondo comma, del codice penale , nella parte in cui non prevede la non trasmissibilita' agli eredi dell'obbligo di rimborsare le spese del processo penale». Il testo si legge con questa regola. — _art. 8 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 2 c.p.: Corte cost. n. 51/1985 ha dichiarato «l'illegittimità costituzionale dell'art. 2, comma quinto, c.p. nella parte in cui rende applicabili alle ipotesi da esso previste le disposizioni contenute nei Commi secondo e terzo dello stesso art. 2 c.p». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 5 c.p.: Corte cost. n. 364/1988 ha dichiarato «l'illegittimità costituzionale dell'art. 5 c.p. nella parte in cui non esclude dall'inescusabilità dell'ignoranza della legge penale l'ignoranza inevitabile». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 5 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 8 c.p., secondo comma: Corte cost. n. 98/1998 ha dichiarato «l'illegittimità costituzionale dell'art. 8, secondo comma, del codice penale, nella parte in cui non prevede la non trasmissibilità agli eredi dell'obbligo di rimborsare le spese del processo penale». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 8 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Le disposizioni di questo articolo si applicano altresì nei casi di decadenza e di mancata ratifica di un decreto-legge e nel caso di un decreto-legge convertito in legge con emendamenti. — _art. 2 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -85,3 +85,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:40 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

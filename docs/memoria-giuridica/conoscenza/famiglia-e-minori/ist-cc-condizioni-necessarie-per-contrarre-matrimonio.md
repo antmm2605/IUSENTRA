@@ -1,6 +1,6 @@
 # Condizioni necessarie per contrarre matrimonio
 
-- ID: `ist-cc-condizioni-necessarie-per-contrarre-matrimonio` · materia: famiglia e minori · revisione 6 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-condizioni-necessarie-per-contrarre-matrimonio` · materia: famiglia e minori · revisione 6 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 84 c.c., art. 85 c.c., art. 86 c.c., art. 87 c.c..

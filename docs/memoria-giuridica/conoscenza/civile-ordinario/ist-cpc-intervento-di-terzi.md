@@ -1,6 +1,6 @@
 # Intervento di terzi
 
-- ID: `ist-cpc-intervento-di-terzi` · materia: civile ordinario · revisione 8 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpc-intervento-di-terzi` · materia: civile ordinario · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 267 c.p.c., art. 268 c.p.c., art. 269 c.p.c., art. 270 c.p.c..
@@ -54,6 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 67/2023: disponibile solo la massima; fatti e motivazione non letti.
 - 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 14896/2026, Corte costituzionale, n. 193/1983, Corte di Cassazione — civile, sez. 3, n. 28017/2026, Corte di Cassazione — civile, sez. 1, n. 25835/2026, Corte costituzionale, n. 331/2008, Corte costituzionale, n. 215/2005.
+- art. 271 c.p.c.: Corte cost. n. 334/1997 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1)…)); non è riportata come regola attuale.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -78,3 +79,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:323
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|117/2003, pronuncia:Corte costituzionale|215/2005, pronuncia:Corte costituzionale|331/2008, pronuncia:Corte di Cassazione — civile|14896/2026, pronuncia:Corte di Cassazione — civile|25835/2026, pronuncia:Corte di Cassazione — civile|28017/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|67/2023, pronuncia:Corte costituzionale|193/1983
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

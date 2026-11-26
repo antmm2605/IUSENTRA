@@ -475,10 +475,6 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
             f["nota_abrogazione_note"] = nota_abr
             lacune.append(f"{f['citazione']}: le note di aggiornamento di Normattiva riportano l'abrogazione («{nota_abr}»); "
                           f"il testo resta stampato ma le sue frasi non sono riportate nella scheda.")
-        sentenze_cost = _illegittimita_nelle_note(n.chiave)
-        if sentenze_cost:
-            lacune.append(f"{f['citazione']}: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità "
-                          f"costituzionale ({', '.join(sentenze_cost)}); il testo va letto con le pronunce della Corte.")
         riferimento.append(f)
         if f.get("applicabile_dal"):
             lacune.append(f"{f['citazione']}: testo unico della giustizia tributaria, si applica dal 1° gennaio 2027 (art. 131 "
@@ -585,12 +581,11 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
             _aggiungi(sez[sezione], v, sez)
     # Correzioni della revisione giuridica (lex/conoscenza/correzioni.py) e regola risultante dalle sentenze della Corte
     # costituzionale riportate nelle note del testo vigente.
-    from .correzioni import correzione as _correzione, punti as _punti_corr, punti_costituzionali
+    from . import correzioni as _cz
+    from .correzioni import correzione as _correzione, punti as _punti_corr
 
     corr = _correzione(ist.id)
     da_aggiungere = list(_punti_corr(corr)) if corr else []
-    for chiave in chiavi_rif:
-        da_aggiungere += punti_costituzionali(chiave)
     # Termini perentori noti delle norme dell'istituto: si riportano sempre (lista chiusa, frase della norma).
     for chiave, ancora_t, testo_t in TERMINI_PERENTORI_NOTI:
         if chiave in chiavi_rif:
@@ -602,17 +597,66 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
                 sez[k][:] = [v for v in sez[k] if not re.search(rx, v["testo"], re.I)]
                 if len(sez[k]) < prima:
                     lacune.append(f"Voci tolte da «{k}» dopo la revisione giuridica ({corr.motivo}): non pertinenti o errate.")
-    for sezione, punto, etichetta in da_aggiungere:
-        _verifica_punto(punto)
-        if not punto.verificato:
-            lacune.append(f"Voce esclusa dal controllore: {punto.motivo}")
-            if etichetta == "Termine perentorio dell'istituto":
-                lacune.append("Affermazione esclusa dal controllore: termine perentorio noto non riportato")
-            continue
-        v = _voce_punto(punto, "regola dell'istituto con le parole della norma vigente")
-        if v:
-            v["etichetta"] = etichetta
-        _aggiungi(sez[sezione], v, sez)
+    def _aggiungi_regole(elenco) -> None:
+        for sezione, punto, etichetta in elenco:
+            _verifica_punto(punto)
+            if not punto.verificato:
+                lacune.append(f"Voce esclusa dal controllore: {punto.motivo}")
+                if etichetta == "Termine perentorio dell'istituto":
+                    lacune.append("Affermazione esclusa dal controllore: termine perentorio noto non riportato")
+                continue
+            v = _voce_punto(punto, "regola dell'istituto con le parole della norma vigente")
+            if v:
+                v["etichetta"] = etichetta
+            _aggiungi(sez[sezione], v, sez)
+
+    _aggiungi_regole(da_aggiungere)
+    # Corte costituzionale: per ogni norma usata dalla scheda (di riferimento o citata da una voce) la regola che risulta
+    # dalle dichiarazioni di illegittimità annotate sul testo, solo per il comma colpito (lex/conoscenza/correzioni.py).
+    from lex.harness.norme import testo_norma as _testo_norma
+
+    commi_usati: dict[str, set[str]] = {}
+    for lista in sez.values():
+        for v in lista:
+            for f in v["fonti"]:
+                if f.get("tipo") != "norma":
+                    continue
+                t_n = _testo_norma(f["chiave"])
+                c = str(f.get("comma") or "") or (_cz.comma_dell_ancora(t_n.testo, f.get("ancora", "")) if t_n else "")
+                commi_usati.setdefault(f["chiave"], set()).update({c} if c else set())
+    senza_regola_cost: list[str] = []
+    for chiave in list(dict.fromkeys(chiavi_rif + list(commi_usati))):
+        for x in _cz.pronunce(chiave):
+            fonte = fonte_norma(chiave)
+            if fonte is None:
+                continue
+            if not _cz.riguarda(x, commi_usati.get(chiave, set())):
+                continue   # colpisce un comma che la scheda non usa
+            if x["storica"]:
+                lacune.append(f"{fonte['citazione']}: {x['estremi']} riguarda un testo anteriore ({x['motivo_storica']}); non è "
+                              f"riportata come regola attuale.")
+                continue
+            scritte = _cz.regola_scritta(chiave, x["estremi"])
+            if scritte:
+                prima_n = sum(len(v) for v in sez.values())
+                _aggiungi_regole([(a.sezione, Punto(a.testo, [Rif(k, an) for k, an in a.rif]), a.etichetta) for a in scritte])
+                if sum(len(v) for v in sez.values()) == prima_n and not any(
+                        x["estremi"].split("n. ")[1] in v["testo"] for lst in sez.values() for v in lst):
+                    senza_regola_cost.append(f"{fonte['citazione']} ({x['estremi']})")
+                continue
+            _aggiungi(sez["eccezioni"], _cz.voce_costituzionale(chiave, x, fonte), sez)
+    if senza_regola_cost:
+        lacune.append("Affermazione esclusa: manca la regola che risulta dalla dichiarazione di illegittimità costituzionale di "
+                      + ", ".join(senza_regola_cost) + ".")
+    # Voci da togliere dopo la revisione giuridica: valgono anche per le voci aggiunte dai passi automatici qui sopra, non
+    # per le regole scritte dalla revisione stessa.
+    if corr:
+        for sezione, rx in corr.togli:
+            for k in ([sezione] if sezione != "*" else list(sez)):
+                prima = len(sez[k])
+                sez[k][:] = [v for v in sez[k] if v.get("etichetta") == _cz.Aggiunta.etichetta or not re.search(rx, v["testo"], re.I)]
+                if len(sez[k]) < prima and not any("Voci tolte da «" + k in x for x in lacune):
+                    lacune.append(f"Voci tolte da «{k}» dopo la revisione giuridica ({corr.motivo}): non pertinenti o errate.")
     # Dati di un caso concreto (importi, «la causa (€ …)») non entrano in una scheda generale.
     for k in list(sez):
         prima = len(sez[k])
@@ -731,7 +775,7 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
         lacune.insert(0, "Nessuna regola di Lex per questo istituto: la scheda riporta " + (
             "le norme di riferimento e le voci ancorate al loro testo." if any(sezioni[k]["voci"] for k, _ in SEZIONI)
             else "solo le norme di riferimento."))
-    sintesi = _sintesi(ist, rimedi_sintesi, giudici, riferimento)
+    sintesi = (corr.sintesi if corr and corr.sintesi else _sintesi(ist, rimedi_sintesi, giudici, riferimento))
     for f in fonti.values():
         if f.get("stato") == "abrogata":
             lacune.append(f"{f['citazione']} è citato come norma abrogata ({f['nota_abrogazione']}): vale per i fatti e i "
@@ -843,9 +887,9 @@ def stato_verifica(sezioni: dict[str, Any], lacune: list[str], ricerca: dict[str
 
 def _illegittimita_senza_regola(chiavi: list[str]) -> bool:
     """Un articolo dell'istituto ha nelle note una dichiarazione di illegittimità di cui non si è letto il dispositivo."""
-    from .correzioni import pronunce_costituzionali
+    from .correzioni import pronunce
 
-    return any(_illegittimita_nelle_note(k) and not pronunce_costituzionali(k) for k in chiavi)
+    return any(_illegittimita_nelle_note(k) and not pronunce(k) for k in chiavi)
 
 
 def testi_ricerca(scheda: dict[str, Any]) -> str:

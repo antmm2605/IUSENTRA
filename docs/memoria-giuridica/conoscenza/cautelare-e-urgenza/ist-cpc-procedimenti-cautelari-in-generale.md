@@ -1,6 +1,6 @@
 # Procedimenti cautelari in generale
 
-- ID: `ist-cpc-procedimenti-cautelari-in-generale` · materia: cautelare e urgenza · revisione 9 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpc-procedimenti-cautelari-in-generale` · materia: cautelare e urgenza · revisione 10 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 669-bis c.p.c., art. 669-ter c.p.c., art. 669-quater c.p.c., art. 669-quinquies c.p.c..
@@ -20,6 +20,9 @@
 
 ## Eccezioni e tranelli
 - Le disposizioni di cui al presente articolo e al primo comma dell'articolo 669-novies non si applicano ai provvedimenti di urgenza emessi ai sensi dell'articolo 700 e agli altri provvedimenti cautelari idonei ad anticipare gli effetti della sentenza di merito, previsti dal codice civile o da leggi speciali, nonché ai provvedimenti emessi a seguito di denunzia di nuova opera o di danno temuto ai sensi dell'articolo 688 e ai provvedimenti di sospensione dell'efficacia delle delibere assembleari adottati ai sensi dell'articolo 1137, quarto comma, del codice civile, ma ciascuna parte può iniziare il giudizio di merito. Il giudice, quando emette uno dei provvedimenti di cui al sesto comma prima dell'inizio della causa di merito, provvede sulle spese del procedimento cautelare. — _art. 669-octies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 669-quaterdecies c.p.c.: Corte cost. n. 144/2008 ha dichiarato «l'illegittimità costituzionale degli articoli 669-quaterdecies e 695 del codice di procedura civile, nella parte in cui non prevedono la reclamabilità del provvedimento di rigetto dell'istanza per l'assunzione preventiva dei mezzi di prova di cui agli articoli 692 e 696 dello stesso codice». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 669-quaterdecies c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 669-quaterdecies c.p.c.: Corte cost. n. 26/2010 ha dichiarato «l'illegittimità costituzionale dell'articolo 669-quaterdecies del codice di procedura civile, nella parte in cui, escludendo l'applicazione dell'articolo 669-quinquies dello stesso codice ai provvedimenti di cui all'art. 696 cod. proc. civ., impedisce, in caso di clausola compromissoria, di compromesso o di pendenza di giudizio arbitrale, la proposizione della domanda di accertamento tecnico preventivo al giudice che sarebbe competente a conoscere del merito». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 669-quaterdecies c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 669-quaterdecies c.p.c.: Corte cost. n. 202/2023 ha dichiarato «l'illegittimità costituzionale degli artt. 669-quaterdecies e 695 del codice di procedura civile, nella parte in cui non consentono di proporre il reclamo, previsto dall'art. 669-terdecies cod. proc. civ., avverso il provvedimento che rigetta il ricorso per la nomina del consulente tecnico preventivo ai fini della composizione della lite, di cui all'art. 696-bis del medesimo codice». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 669-quaterdecies c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - In tal caso fissa con lo stesso decreto, l'udienza di comparizione delle parti davanti a sé entro un termine non superiore a quindici giorni, assegnando all'istante un termine perentorio non superiore a otto giorni per la notificazione del ricorso e del decreto. — _art. 669-sexies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -61,6 +64,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 26/2010: disponibile solo la massima; fatti e motivazione non letti.
 - 25 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 15129/2026, Corte di Cassazione — civile, sez. 2, n. 17523/2026, Corte di Cassazione — civile, sez. L, n. 6152/2026, Corte costituzionale, n. 44/1998, Corte di Cassazione — civile, sez. 2, n. 31666/2025, Corte di Cassazione — civile, sez. 2, n. 25624/2024.
+- art. 669-terdecies c.p.c.: Corte cost. n. 253/1994 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1…)); non è riportata come regola attuale.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -94,3 +98,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|44/1998, pronuncia:Corte costituzionale|54/2023, pronuncia:Corte di Cassazione — civile|15129/2026, pronuncia:Corte di Cassazione — civile|17523/2026, pronuncia:Corte di Cassazione — civile|31666/2025, pronuncia:Corte di Cassazione — civile|6152/2026
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|26/2010, pronuncia:Corte costituzionale|54/2023
+- r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Procedimento e provvedimenti
 
-- ID: `ist-cpc-procedimento-e-dei-provvedimenti` · materia: impugnazioni civili · revisione 9 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpc-procedimento-e-dei-provvedimenti` · materia: impugnazioni civili · revisione 10 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 25 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 374 c.p.c., art. 375 c.p.c., art. 376 c.p.c., art. 377 c.p.c..
@@ -60,6 +60,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 32 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 27526/2026, Corte di Cassazione — civile, sez. U, n. 27527/2026, Corte di Cassazione — civile, sez. 1, n. 27718/2026, Corte costituzionale, n. 10/2023, Corte costituzionale, n. 30/2011, Corte di Cassazione — civile, sez. 1, n. 29374/2026.
+- art. 391-bis c.p.c.: Corte cost. n. 119/1996 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 31 agosto 2016, n. 168, convertito con modificazioni dalla L.…)); non è riportata come regola attuale.
+- art. 391-bis c.p.c.: Corte cost. n. 207/2009 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 31 agosto 2016, n. 168, convertito con modificazioni dalla L.…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 374 c.p.c. (Pronuncia a sezioni unite) — testo vigente, aggiornamento archivio n.d., versione `6890b3acb6878802` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art374
@@ -111,3 +113,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:31 · titolo o materia cambiati («Procedimento e dei provvedimenti» → «Procedimento e provvedimenti»); ID invariato
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte di Cassazione — civile|25250/2026, pronuncia:Corte di Cassazione — civile|27414/2026, pronuncia:Corte di Cassazione — civile|28964/2026, pronuncia:Corte di Cassazione — civile|29037/2026, pronuncia:Corte di Cassazione — civile|29374/2026
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte di Cassazione — civile|27414/2026, pronuncia:Corte di Cassazione — civile|2682/2026
+- r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

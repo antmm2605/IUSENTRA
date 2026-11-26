@@ -1,6 +1,6 @@
 # Opposizione di terzo
 
-- ID: `ist-opposizione-terzo` · materia: civile ordinario · revisione 13 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-opposizione-terzo` · materia: civile ordinario · revisione 15 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** citazione in opposizione di terzo davanti allo stesso giudice che ha pronunciato la sentenza.
@@ -15,7 +15,10 @@
 - Davanti al giudice adito si osservano le norme stabilite per il procedimento davanti a lui, in quanto non derogate da quelle del presente capo. — _art. 406 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 404 c.p.c.: Corte cost. n. 167/1984 ha dichiarato «l'illegittimità costituzionale dell'art. 404 c.p.c. nella parte in cui non ammette l'opposizione di terzo avverso la ordinanza di convalida di sfratto per finita locazione, emanata per la mancata comparizione dell'intimato o per la mancata opposizione dell'intimato pur comparso». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 404 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 404 c.p.c.: Corte cost. n. 237/1985 ha dichiarato «l'illegittimità costituzionale dell'art. 404 c.p.c. nella parte in cui non ammette l'opposizione di terzo avverso l'ordinanza di sfratto per morosità». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 404 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 404 c.p.c.: Corte cost. n. 1105/1988 ha dichiarato «l'illegittimità costituzionale dell'art. 404 c.p.c. nella parte in cui non ammette opposizione di terzo avverso l'ordinanza con la quale il Pretore dispone l'affrancazione del fondo ex art. 4, legge 22 luglio 1966, n. 607». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 404 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 404 c.p.c., primo comma: Corte cost. n. 192/1995 ha dichiarato «l'illegittimità costituzionale dell'art. 404, primo comma, del codice di procedura civile, nella parte in cui non ammette l'opposizione di terzo avverso l'ordinanza di convalida di licenza per finita locazione». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 404 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - L'opposizione ordinaria non ha termine; quella revocatoria (dolo o collusione) va proposta entro trenta giorni dalla scoperta. — _art. 325 c.p.c.; art. 326 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -46,7 +49,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29525/2026, Corte di Cassazione — civile, sez. 3, n. 29414/2026, Corte di Cassazione — civile, sez. 2, n. 26952/2026, Corte costituzionale, n. 98/2019, Corte costituzionale, n. 272/2012, Corte di Cassazione — civile, sez. 2, n. 30256/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -74,3 +77,5 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r11 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|272/2012, pronuncia:Corte di Cassazione — civile|1757/2026, pronuncia:Corte di Cassazione — civile|22364/2026, pronuncia:Corte di Cassazione — civile|26952/2026, pronuncia:Corte di Cassazione — civile|29414/2026, pronuncia:Corte di Cassazione — civile|30256/2025
 - r13 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

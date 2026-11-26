@@ -1,6 +1,6 @@
 # Società per azioni: disposizioni generali
 
-- ID: `ist-cc-societa-per-azioni-disposizioni-generali` · materia: società e impresa · revisione 6 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-societa-per-azioni-disposizioni-generali` · materia: società e impresa · revisione 6 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2325 c.c., art. 2325-bis c.c., art. 2325-ter c.c., art. 2326 c.c..

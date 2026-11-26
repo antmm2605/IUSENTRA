@@ -1,6 +1,6 @@
 # Domicilio e residenza
 
-- ID: `ist-cc-domicilio-e-della-residenza` · materia: persone ed enti · revisione 8 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-domicilio-e-della-residenza` · materia: persone ed enti · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 43 c.c., art. 44 c.c., art. 45 c.c., art. 46 c.c..
@@ -19,7 +19,7 @@
 - Se i genitori sono separati o il loro matrimonio è stato annullato o sciolto o ne sono cessati gli effetti civili o comunque non hanno la stessa residenza, il minore ha il domicilio del genitore con il quale convive. — _art. 45 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- art. 45 c.c.: Corte cost. n. 171/1976 ha dichiarato «l'illegittimita' costituzionale dell' art. 45 del codice civile , primo comma (nel testo anteriore alla sostituzione operata dall' art. 1 della legge 19 maggio 1975, n. 151 ), nella parte in cui, in caso di separazione di fatto dei coniugi ed ai fini della competenza per territorio nel giudizio di separazione, prevede che la moglie, la quale abbia fissato altrove la propria residenza, conservi legalmente il domicilio del marito». Il testo si legge con questa regola. — _art. 45 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 45 c.c.: Corte cost. n. 171/1976 ha dichiarato «l'illegittimità costituzionale dell'art. 45 del codice civile, primo comma (nel testo anteriore alla sostituzione operata dall'art. 1 della legge 19 maggio 1975, n. 151), nella parte in cui, in caso di separazione di fatto dei coniugi ed ai fini della competenza per territorio nel giudizio di separazione, prevede che la moglie, la quale abbia fissato altrove la propria residenza, conservi legalmente il domicilio del marito». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 45 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - L'OCC, entro sette giorni dal conferimento dell'incarico da parte del debitore, ne dà notizia all'agente della riscossione e agli uffici fiscali, anche degli enti locali, competenti sulla base dell'ultimo domicilio fiscale dell'istante. — _art. 269 d.lgs. 14/2019 (CCII)_ (ancora letterale trovata nel testo vigente)
@@ -74,3 +74,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Domicilio e della residenza» → «Domicilio e residenza»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|186/2020, pronuncia:Corte costituzionale|202/2022, pronuncia:Corte costituzionale|209/2022, pronuncia:Corte di Cassazione — civile|27646/2026, pronuncia:Corte di Cassazione — civile|27718/2026, pronuncia:Corte di Cassazione — civile|34894/2025
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|171/1976
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

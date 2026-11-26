@@ -1,6 +1,6 @@
 # Notizia di reato
 
-- ID: `ist-cpp-notizia-di-reato` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpp-notizia-di-reato` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 330 c.p.p., art. 331 c.p.p., art. 332 c.p.p., art. 333 c.p.p..

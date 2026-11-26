@@ -1,6 +1,6 @@
 # Ricorso e costituzione delle parti
 
-- ID: `ist-cpa-ricorso-e-costituzione-delle-parti` · materia: amministrativo · revisione 7 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpa-ricorso-e-costituzione-delle-parti` · materia: amministrativo · revisione 8 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 40 c.p.a., art. 41 c.p.a., art. 42 c.p.a., art. 43 c.p.a..
@@ -21,8 +21,8 @@
 ## Eccezioni e tranelli
 - La costituzione degli intimati sana la nullità della notificazione del ricorso, salvi i diritti acquisiti anteriormente alla comparizione, nonché le irregolarità di cui al comma. — _art. 44 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
 - Salvo quanto previsto dall'ultimo periodo del comma 2, alla ripartizione di cui al presente articolo non si applica l'articolo 15. — _art. 47 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 44 c.p.a.: Corte cost. n. 132/2018 ha dichiarato «l'illegittimita' costituzionale dell' art. 44, comma 3, del decreto legislativo 2 luglio 2010, n. 104 (Attuazione dell' articolo 44 della legge 18 giugno 2009, n. 69 , recante delega al governo per il riordino del processo amministrativo), limitatamente alle parole «salvi i diritti acquisiti anteriormente alla comparizione,»». Il testo si legge con questa regola. — _art. 44 c.p.a._ (ancora letterale trovata nel testo vigente)
-- art. 44 c.p.a.: Corte cost. n. 148/2021 ha dichiarato «l'illegittimita' costituzionale dell'art. 44, comma 4, dell'Allegato 1 ( codice del processo amministrativo ) al decreto legislativo 2 luglio 2010, n. 104 (Attuazione dell' articolo 44 della legge 18 giugno 2009, n. 69 , recante delega al governo per il riordino del processo amministrativo), limitatamente alle parole «, se ritiene che l'esito negativo della notificazione dipenda da causa non imputabile al notificante,»». Il testo si legge con questa regola. — _art. 44 c.p.a._ (ancora letterale trovata nel testo vigente)
+- art. 44 c.p.a., comma 3: Corte cost. n. 132/2018 ha dichiarato «l'illegittimità costituzionale dell'art. 44, comma 3, del decreto legislativo 2 luglio 2010, n. 104 (Attuazione dell'articolo 44 della legge 18 giugno 2009, n. 69, recante delega al governo per il riordino del processo amministrativo), limitatamente alle parole «salvi i diritti acquisiti anteriormente alla comparizione,»». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 44 c.p.a._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 44 c.p.a., comma 4: Corte cost. n. 148/2021 ha dichiarato «l'illegittimità costituzionale dell'art. 44, comma 4, dell'Allegato 1 (codice del processo amministrativo) al decreto legislativo 2 luglio 2010, n. 104 (Attuazione dell'articolo 44 della legge 18 giugno 2009, n. 69, recante delega al governo per il riordino del processo amministrativo), limitatamente alle parole «, se ritiene che l'esito negativo della notificazione dipenda da causa non imputabile al notificante,»». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 44 c.p.a._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Qualora sia proposta azione di annullamento il ricorso deve essere notificato, a pena di decadenza, alla pubblica amministrazione che ha emesso l'atto impugnato e ad almeno uno dei controinteressati che sia individuato nell'atto stesso entro il termine previsto dalla legge, decorrente dalla notificazione, comunicazione o piena conoscenza, ovvero, per gli atti di cui non sia richiesta la notificazione individuale, dal giorno in cui sia scaduto il termine della pubblicazione se questa sia prevista dalla legge o in base alla legge. — _art. 41 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -87,3 +87,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202507120/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202601973/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604366/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604368/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605395/2026, pronuncia:Corte di Cassazione — civile|5839/2026
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Impresa familiare
 
-- ID: `ist-cc-impresa-familiare` · materia: famiglia e minori · revisione 6 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-impresa-familiare` · materia: famiglia e minori · revisione 8 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 230-bis c.c., art. 230-ter c.c..
@@ -12,11 +12,12 @@
 - «Ho aiutato stabilmente il mio compagno nella sua attività senza essere sposati.»
 
 ## Presupposti
-- Al convivente di fatto che presti stabilmente la propria opera all'interno dell'impresa dell'altro convivente spetta una partecipazione agli utili dell'impresa familiare ed ai beni acquistati con essi nonché agli incrementi dell'azienda, anche in ordine all'avviamento, commisurata al lavoro prestato. — _art. 230-ter c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Le decisioni concernenti l'impiego degli utili e degli incrementi nonché quelle inerenti alla gestione straordinaria, agli indirizzi produttivi e alla cessazione dell'impresa sono adottate, a maggioranza, dai familiari che partecipano all'impresa stessa. — _art. 230-bis c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - Ai fini della disposizione di cui al primo comma si intende come familiare il coniuge, i parenti entro il terzo grado, gli affini entro il secondo; per impresa familiare quella cui collaborano il coniuge, i parenti entro il terzo grado, gli affini entro il secondo. 334 Il diritto di partecipazione di cui al primo comma è intrasferibile, salvo che il trasferimento avvenga a favore di familiari indicati nel comma precedente col consenso di tutti i partecipi. — _art. 230-bis c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 230-bis c.c.: Corte cost. n. 148/2024 ha dichiarato «l'illegittimita' costituzionale dell' art. 230-bis, terzo comma, del codice civile , nella parte in cui non prevede come familiare anche il «convivente di fatto» e come impresa familiare quella cui collabora anche il «convivente di fatto»». Il testo si legge con questa regola. — _art. 230-bis c.c._ (ancora letterale trovata nel testo vigente)
+- art. 230-bis c.c., terzo comma: Corte cost. n. 148/2024 ha dichiarato «l'illegittimità costituzionale dell'art. 230-bis, terzo comma, del codice civile, nella parte in cui non prevede come familiare anche il «convivente di fatto» e come impresa familiare quella cui collabora anche il «convivente di fatto»». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 230-bis c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 230-ter c.c.: Corte cost. n. 148/2024 ha dichiarato l'illegittimità costituzionale dell'intero articolo. L'articolo non si applica. — _art. 230-ter c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Si prescrivono in cinque anni i diritti che derivano dai rapporti sociali, se la società è iscritta nel registro delle imprese. — _art. 2949 c.c._ (ancora letterale trovata nel testo vigente)
@@ -71,3 +72,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2949, norma:cpc:409, norma:cpc:442, norma:dlgs209:149, norma:cc:2934, norma:cpc:473bis
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|148/2024, pronuncia:Corte costituzionale|202/2022, pronuncia:Corte di Cassazione — civile|16079/2025, pronuncia:Corte di Cassazione — civile|16891/2026, pronuncia:Corte di Cassazione — civile|24478/2026
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|148/2024, pronuncia:Corte di Cassazione — civile|24478/2026, pronuncia:Corte costituzionale|91/2026
+- r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

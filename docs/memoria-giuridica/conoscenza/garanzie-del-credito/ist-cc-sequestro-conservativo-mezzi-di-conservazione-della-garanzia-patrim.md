@@ -1,6 +1,6 @@
 # Sequestro conservativo (mezzi di conservazione della garanzia patrimoniale)
 
-- ID: `ist-cc-sequestro-conservativo-mezzi-di-conservazione-della-garanzia-patrim` · materia: garanzie del credito · revisione 6 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-sequestro-conservativo-mezzi-di-conservazione-della-garanzia-patrim` · materia: garanzie del credito · revisione 7 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2905 c.c., art. 2906 c.c..
@@ -48,6 +48,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 4663/2026, Corte di Cassazione — civile, sez. 5, n. 3790/2026, Corte costituzionale, n. 227/2001, Corte di Cassazione — civile, sez. 3, n. 25966/2026, Corte di Cassazione — civile, sez. 5, n. 8990/2023.
+- art. 669-terdecies c.p.c.: Corte cost. n. 253/1994 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 2905 c.c. (art. 2905 c.c.) — testo vigente, aggiornamento archivio n.d., versione `703049fdd6d3f341` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2905
@@ -66,3 +67,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:669bis, norma:cpc:669octies, norma:cpc:669terdecies, norma:cpc:671, norma:cpc:675, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|227/2001, pronuncia:Corte di Cassazione — civile|25966/2026, pronuncia:Corte di Cassazione — civile|4663/2026
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

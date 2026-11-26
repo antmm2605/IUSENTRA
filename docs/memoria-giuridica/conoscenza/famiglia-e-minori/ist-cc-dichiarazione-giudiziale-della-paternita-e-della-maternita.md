@@ -1,6 +1,6 @@
 # Dichiarazione giudiziale della paternità e maternità
 
-- ID: `ist-cc-dichiarazione-giudiziale-della-paternita-e-della-maternita` · materia: famiglia e minori · revisione 10 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-dichiarazione-giudiziale-della-paternita-e-della-maternita` · materia: famiglia e minori · revisione 12 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 269 c.c., art. 270 c.c., art. 273 c.c., art. 274 c.c..
@@ -19,9 +19,7 @@
 - La sentenza che dichiara la filiazione ... produce gli effetti del riconoscimento. — _art. 277 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- art. 274 c.c.: Corte cost. n. 70/1965 ha dichiarato «l'illegittimita' costituzionale del secondo comma dell'art. 274 del Codice civile per la parte in cui dispone che la decisione abbia luogo con decreto non motivato e non soggetto a reclamo, nonche' per la parte in cui esclude la necessita' che la decisione abbia luogo in contraddittorio e con assistenza dei difensori, in riferimento all' art. 24, secondo comma, della Costituzione " e, "sempre in riferimento all' art. 24, secondo comma, della Costituzione , l'illegittimita' costituzionale del terzo comma dell'art. 274 del Codice civile , per la parte in cui dispone la segretezza dell'inchiesta ». Il testo si legge con questa regola. — _art. 274 c.c._ (ancora letterale trovata nel testo vigente)
-- art. 274 c.c.: Corte cost. n. 50/2006 ha dichiarato «l'illegittimita' costituzionale del presente articolo». L'articolo non si applica. — _art. 274 c.c._ (ancora letterale trovata nel testo vigente)
-- art. 278 c.c.: Corte cost. n. 494/2002 ha dichiarato «l'illegittimita' costituzionale dell' art. 278, primo comma, del codice civile , nella parte in cui esclude la dichiarazione giudiziale della paternita' e della maternita' naturali e le relative indagini, nei casi in cui, a norma dell' art. 251, primo comma, del codice civile , il riconoscimento dei figli incestuosi e' vietato». Il testo si legge con questa regola. — _art. 278 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 274 c.c.: Corte cost. n. 50/2006 ha dichiarato l'illegittimità costituzionale dell'intero articolo. L'articolo non si applica. — _art. 274 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Se il figlio muore prima di avere iniziato l'azione, questa può essere promossa dai discendenti ... , entro due anni dalla morte. — _art. 270 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -56,9 +54,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
-- art. 274 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 50/2006); il testo va letto con le pronunce della Corte.
 - Corte costituzionale, n. 193/1987: disponibile solo la massima; fatti e motivazione non letti.
 - 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 33766/2025, Corte di Cassazione — civile, sez. 1, n. 28576/2025, Corte costituzionale, n. 155/2025, Corte costituzionale, n. 177/2022, Corte costituzionale, n. 272/2017, Corte di Cassazione — civile, sez. 1, n. 3539/2026.
+- art. 278 c.c.: Corte cost. n. 494/2002 riguarda un testo anteriore (l'articolo risulta sostituito per intero dall'ultima modifica); non è riportata come regola attuale.
+- art. 279 c.c.: Corte cost. n. 121/1974 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 19 maggio 1975, n. 151 ha disposto (con l'art. 232, comma 1) che…)); non è riportata come regola attuale.
+- Voci tolte da «eccezioni» dopo la revisione giuridica (revisione n. 47): non pertinenti o errate.
 
 ## Fonti con versione
 - art. 269 c.c. (Dichiarazione giudiziale di paternità e maternità) — testo vigente, aggiornamento archivio n.d., versione `429e00c9a3997a89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art269
@@ -85,3 +85,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 13:31 · titolo o materia cambiati («Dichiarazione giudiziale della paternità e della maternità» → «Dichiarazione giudiziale della paternità e maternità»); ID invariato
 - r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|155/2025, pronuncia:Corte costituzionale|177/2022, pronuncia:Corte costituzionale|319/2007, pronuncia:Corte costituzionale|80/2009, pronuncia:Corte di Cassazione — civile|28576/2025
 - r10 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|193/1987, pronuncia:Corte di Cassazione — civile|27341/2025
+- r11 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Sospensione del procedimento con messa alla prova
 
-- ID: `ist-messa-alla-prova` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-messa-alla-prova` · materia: penale · revisione 11 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di sospensione con messa alla prova e programma predisposto con l'UEPE.
@@ -16,8 +16,8 @@
 - Comporta altresì l'affidamento dell'imputato al servizio sociale, per lo svolgimento di un programma che può implicare, tra l'altro, attività di volontariato di rilievo sociale, ovvero l'osservanza di prescrizioni relative ai rapporti con il servizio sociale o con una struttura sanitaria, alla dimora, alla libertà di movimento, al divieto di frequentare determinati locali. — _art. 168-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- art. 168-bis c.p.: Corte cost. n. 174/2022 ha dichiarato «l'illegittimita' costituzionale dell' art. 168-bis, quarto comma, del codice penale , nella parte in cui non prevede che l'imputato possa essere ammesso alla sospensione del procedimento con messa alla prova nell'ipotesi in cui si proceda per reati connessi, ai sensi dell' art. 12, comma 1, lettera b), del codice di procedura penale , con altri reati per i quali tale beneficio sia gia' stato concesso». Il testo si legge con questa regola. — _art. 168-bis c.p._ (ancora letterale trovata nel testo vigente)
-- art. 168-bis c.p.: Corte cost. n. 90/2025 ha dichiarato «l'illegittimita' costituzionale dell' art. 168-bis, primo comma, del codice penale , nella parte in cui non consente la sospensione del procedimento con messa alla prova per il reato previsto dall' art. 73, comma 5, del decreto del Presidente della Repubblica 9 ottobre 1990, n. 309 (Testo unico delle leggi in materia di disciplina degli stupefacenti e sostanze psicotrope, prevenzione, cura e riabilitazione dei relativi stati di tossicodipendenza)». Il testo si legge con questa regola. — _art. 168-bis c.p._ (ancora letterale trovata nel testo vigente)
+- art. 168-bis c.p., quarto comma: Corte cost. n. 174/2022 ha dichiarato «l'illegittimità costituzionale dell'art. 168-bis, quarto comma, del codice penale, nella parte in cui non prevede che l'imputato possa essere ammesso alla sospensione del procedimento con messa alla prova nell'ipotesi in cui si proceda per reati connessi, ai sensi dell'art. 12, comma 1, lettera b), del codice di procedura penale, con altri reati per i quali tale beneficio sia già stato concesso». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 168-bis c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 168-bis c.p., primo comma: Corte cost. n. 90/2025 ha dichiarato «l'illegittimità costituzionale dell'art. 168-bis, primo comma, del codice penale, nella parte in cui non consente la sospensione del procedimento con messa alla prova per il reato previsto dall'art. 73, comma 5, del decreto del Presidente della Repubblica 9 ottobre 1990, n. 309 (Testo unico delle leggi in materia di disciplina degli stupefacenti e sostanze psicotrope, prevenzione, cura e riabilitazione dei relativi stati di tossicodipendenza)». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 168-bis c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - La comunicazione all'assicuratore della richiesta del terzo danneggiato o dell'azione da questo proposta sospende il corso della prescrizione finché il credito del danneggiato non sia divenuto liquido ed esigibile oppure il diritto del terzo danneggiato non sia prescritto. — _art. 2952 c.c._ (ancora letterale trovata nel testo vigente)
@@ -68,3 +68,5 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2952, norma:ccii:217, norma:cp:157, norma:cpp:4, norma:cpp:6
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|139/2020, pronuncia:Corte costituzionale|34/2026, pronuncia:Corte di Cassazione — penale|37308/2026, pronuncia:Corte di Cassazione — penale|38057/2026
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|146/2026
+- r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

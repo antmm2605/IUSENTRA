@@ -1,6 +1,6 @@
 # Prova per testimoni
 
-- ID: `ist-cpc-prova-per-testimoni` · materia: prove · revisione 7 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpc-prova-per-testimoni` · materia: prove · revisione 8 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 244 c.p.c., art. 245 c.p.c., art. 246 c.p.c., art. 247 c.p.c..
@@ -20,6 +20,10 @@
 
 ## Eccezioni e tranelli
 - La rinuncia fatta da una parte all'audizione dei testimoni da essa indicati non ha effetto se le altre non vi aderiscono e se il giudice non vi consente. — _art. 245 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 247 c.p.c.: Corte cost. n. 248/1974 ha dichiarato l'illegittimità costituzionale dell'intero articolo. L'articolo non si applica. — _art. 247 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 248 c.p.c.: Corte cost. n. 139/1975 ha dichiarato l'illegittimità costituzionale dell'intero articolo. L'articolo non si applica. — _art. 248 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 251 c.p.c., secondo comma: Corte cost. n. 117/1979 ha dichiarato «la illegittimità costituzionale dell'art. 251, secondo comma, del codice di procedura civile, nella parte in cui, dopo le parole "il giudice istruttore ammonisce il testimone sulla importanza religiosa..." e dopo le parole "consapevole della responsabilità che con il giuramento assumete davanti a Dio..." non è contenuto l'inciso "se credente"".251». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 251 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 251 c.p.c., secondo comma: Corte cost. n. 149/1995 ha dichiarato «l'illegittimità costituzionale dell'art. 251, secondo comma, del codice di procedura civile: a) nella parte in cui prevede che il giudice istruttore "ammonisce il testimone sull'importanza religiosa, se credente, e morale del giuramento e sulle", anziché stabilire che il giudice istruttore "avverte il testimone dell'obbligo di dire la verità e delle"; b) nella parte in cui prevede che il giudice istruttore "legge la formula: "Consapevole della responsabilità che con il giuramento assumete davanti a Dio, se credente, e agli uomini, giurate di dire la verità, null'altro che la verità", anziché stabilire che il giudice istruttore "lo invita a rendere la seguente dichiarazione: "Consapevole della responsabilità morale e giuridica che assumo con la mia deposizione, mi impegno a dire tutta la verità e a non nascondere nulla di quanto è a mia conoscenza"; c) nella parte in cui prevede: "Quindi il testimone, in piedi, presta il giuramento pronunciando le parole: "lo giuro». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 251 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 _Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
@@ -83,3 +87,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:152, norma:cpc:323
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|106/1973, pronuncia:Corte costituzionale|182/2021, pronuncia:Corte costituzionale|62/1995, pronuncia:Corte di Cassazione — civile|28228/2026, pronuncia:Corte di Cassazione — civile|32592/2025
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|139/1975, pronuncia:Corte costituzionale|62/1995, pronuncia:Corte di Cassazione — civile|28228/2026, pronuncia:Corte di Cassazione — civile|29283/2026
+- r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

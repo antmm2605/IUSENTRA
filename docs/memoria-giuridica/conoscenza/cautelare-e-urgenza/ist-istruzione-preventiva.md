@@ -1,6 +1,6 @@
 # Istruzione preventiva (testimoni a futura memoria, art. 692)
 
-- ID: `ist-istruzione-preventiva` · materia: cautelare e urgenza · revisione 10 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-istruzione-preventiva` · materia: cautelare e urgenza · revisione 11 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per assunzione di testimoni a futura memoria.
@@ -17,7 +17,8 @@
 - L'istanza di istruzione preventiva può anche essere proposta in corso di causa e durante l'interruzione o la sospensione del giudizio. — _art. 699 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 695 c.p.c.: Corte cost. n. 144/2008 ha dichiarato «l'illegittimità costituzionale degli articoli 669-quaterdecies e 695 del codice di procedura civile, nella parte in cui non prevedono la reclamabilità del provvedimento di rigetto dell'istanza per l'assunzione preventiva dei mezzi di prova di cui agli articoli 692 e 696 dello stesso codice». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 695 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 695 c.p.c.: Corte cost. n. 202/2023 ha dichiarato «l'illegittimità costituzionale degli artt. 669-quaterdecies e 695 del codice di procedura civile, nella parte in cui non consentono di proporre il reclamo, previsto dall'art. 669-terdecies cod. proc. civ., avverso il provvedimento che rigetta il ricorso per la nomina del consulente tecnico preventivo ai fini della composizione della lite, di cui all'art. 696-bis del medesimo codice». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 695 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Il presidente del tribunale o il conciliatore fissa, con decreto, l'udienza di comparizione e stabilisce il termine perentorio per la notificazione del decreto. — _art. 694 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -50,8 +51,11 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Regola di Lex «cau_istruzione_preventiva»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 20 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 243/2014, Corte costituzionale, n. 18/1986, Corte di Cassazione — civile, sez. U, n. 28587/2025, Corte di Cassazione — civile, sez. 2, n. 2130/2026, Corte costituzionale, n. 26/2010, Corte costituzionale, n. 144/2008.
+- art. 696 c.p.c.: Corte cost. n. 471/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1…)); non è riportata come regola attuale.
+- art. 696 c.p.c.: Corte cost. n. 257/1996 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1…)); non è riportata come regola attuale.
+- art. 696-bis c.p.c.: Corte cost. n. 222/2023 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 19 febbraio 2026, n. 19, ha disposto (con l'art. 17, comma 4)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 692 c.p.c. (Assunzione di testimoni) — testo vigente, aggiornamento archivio n.d., versione `f2e94d156ae5dc66` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art692
@@ -75,3 +79,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r8 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|144/2008, pronuncia:Corte costituzionale|18/1986, pronuncia:Corte costituzionale|26/2010, pronuncia:Corte di Cassazione — civile|28587/2025, pronuncia:Corte di Cassazione — civile|472/2025
 - r10 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

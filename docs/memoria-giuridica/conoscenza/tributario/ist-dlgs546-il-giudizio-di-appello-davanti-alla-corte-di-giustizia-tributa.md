@@ -1,6 +1,6 @@
 # Il giudizio di appello davanti alla corte di giustizia tributaria di secondo grado
 
-- ID: `ist-dlgs546-il-giudizio-di-appello-davanti-alla-corte-di-giustizia-tributa` · materia: tributario · revisione 7 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-dlgs546-il-giudizio-di-appello-davanti-alla-corte-di-giustizia-tributa` · materia: tributario · revisione 8 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 52 d.lgs. 546/1992, art. 53 d.lgs. 546/1992, art. 54 d.lgs. 546/1992, art. 55 d.lgs. 546/1992.
@@ -28,7 +28,6 @@
 - Dal 1° gennaio 2027 la disciplina dell'art. 59 d.lgs. 546/1992 è ripresa dall'art. 113 d.lgs. 175/2024 (TU giustizia tributaria) («Rimessione alla corte di giustizia tributaria di primo grado»); fino ad allora si applica il d.lgs. 546/1992. — _art. 131 d.lgs. 175/2024 (testo unico della giustizia tributaria); art. 113 d.lgs. 175/2024 (TU giustizia tributaria)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Dal 1° gennaio 2027 la disciplina dell'art. 60 d.lgs. 546/1992 è ripresa dall'art. 114 d.lgs. 175/2024 (TU giustizia tributaria) («Non riproponibilità dell'appello dichiarato inammissibile»); fino ad allora si applica il d.lgs. 546/1992. — _art. 131 d.lgs. 175/2024 (testo unico della giustizia tributaria); art. 114 d.lgs. 175/2024 (TU giustizia tributaria)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Dal 1° gennaio 2027 la disciplina dell'art. 61 d.lgs. 546/1992 è ripresa dall'art. 115 d.lgs. 175/2024 (TU giustizia tributaria) («Norme applicabili»); fino ad allora si applica il d.lgs. 546/1992. — _art. 131 d.lgs. 175/2024 (testo unico della giustizia tributaria); art. 115 d.lgs. 175/2024 (TU giustizia tributaria)_ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 58 d.lgs. 546/1992: Corte cost. n. 36/2025 ha dichiarato «l'illegittimita' costituzionale dell' art. 58, comma 3, del decreto legislativo 31 dicembre 1992, n. 546 (Disposizioni sul processo tributario in attuazione della delega al Governo contenuta nell' art. 30 della legge 30 dicembre 1991, n. 413 ), come introdotto dall'art. 1, comma 1, lettera bb), del decreto legislativo 30 dicembre 2023, n. 220 (Disposizioni in materia di contenzioso tributario), limitatamente alle parole «delle deleghe, delle procure e degli altri atti di conferimento di potere rilevanti ai fini della legittimita' della sottoscrizione degli atti,»». Il testo si legge con questa regola. — _art. 58 d.lgs. 546/1992_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Il presidente fissa con decreto la trattazione della istanza di sospensione per la prima camera di consiglio utile e comunque non oltre il trentesimo giorno dalla presentazione della medesima istanza, disponendo che ne sia data comunicazione alle parti almeno cinque giorni liberi prima . — _art. 52 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -106,3 +105,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs546:19
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|121/2016, pronuncia:Corte costituzionale|141/2011, pronuncia:Corte costituzionale|17/2011, pronuncia:Corte costituzionale|56/2009, pronuncia:Corte di Cassazione — civile|29043/2026, pronuncia:Corte di Cassazione — civile|29145/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|36/2025
+- r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

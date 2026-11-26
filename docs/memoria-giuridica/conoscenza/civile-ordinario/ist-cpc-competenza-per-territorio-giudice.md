@@ -1,6 +1,6 @@
 # Competenza per territorio (giudice)
 
-- ID: `ist-cpc-competenza-per-territorio-giudice` · materia: civile ordinario · revisione 7 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpc-competenza-per-territorio-giudice` · materia: civile ordinario · revisione 8 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 18 c.p.c., art. 19 c.p.c., art. 20 c.p.c., art. 21 c.p.c..
@@ -21,6 +21,8 @@
 ## Eccezioni e tranelli
 - Salvo che la legge disponga altrimenti, è competente il giudice del luogo in cui il convenuto ha la residenza o il domicilio, e, se questi sono sconosciuti, quello del luogo in cui il convenuto ha la dimora. — _art. 18 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Salvo che la legge disponga altrimenti, qualora sia convenuta una persona giuridica, è competente il giudice del luogo dove essa ha sede. — _art. 19 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 30-bis c.p.c.: Corte cost. n. 444/2002 ha dichiarato «l'illegittimità costituzionale dell'art. 30-bis del codice di procedura civile, nella parte in cui si applica ai processi di esecuzione forzata promossi da o contro magistrati in servizio nel distretto di corte d'appello comprendente l'ufficio giudiziario competente ai sensi dell'art. 26 del codice di procedura civile». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 30-bis c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 30-bis c.p.c., primo comma: Corte cost. n. 147/2004 ha dichiarato «l'illegittimità costituzionale dell'art. 30-bis, primo comma del codice di procedura civile, ad eccezione della parte relativa alle azioni civili concernenti le restituzioni e il risarcimento del danno da reato, di cui sia parte un magistrato, nei termini di cui all'art. 11 del codice di procedura penale». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 30-bis c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Per le competenze dovute agli avvocati, ai procuratori e ai patrocinatori legali il termine decorre dalla decisione della lite, dalla conciliazione delle parti o dalla revoca del mandato; per gli affari non terminati, la prescrizione decorre dall'ultima prestazione. — _art. 2957 c.c._ (ancora letterale trovata nel testo vigente)
@@ -89,3 +91,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2957, norma:ccii:17, norma:cpc:409, norma:cpc:413, norma:cpc:152, norma:cpc:9
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|194/2005, pronuncia:Corte di Cassazione — civile|27788/2026, pronuncia:Corte di Cassazione — civile|28286/2026, pronuncia:Corte di Cassazione — civile|29255/2026, pronuncia:Corte di Cassazione — civile|29421/2026, pronuncia:Corte di Cassazione — civile|29647/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23935/2026, pronuncia:Corte di Cassazione — civile|27788/2026, pronuncia:Corte costituzionale|161/2000
+- r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

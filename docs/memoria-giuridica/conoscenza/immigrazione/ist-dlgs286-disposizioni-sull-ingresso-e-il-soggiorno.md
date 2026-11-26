@@ -1,7 +1,7 @@
 # Disposizioni sull'ingresso e il soggiorno
 
-- ID: `ist-dlgs286-disposizioni-sull-ingresso-e-il-soggiorno` · materia: immigrazione · revisione 8 · ultimo controllo 26/11/2026 06:02
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs286-disposizioni-sull-ingresso-e-il-soggiorno` · materia: immigrazione · revisione 9 · ultimo controllo 26/11/2026 10:31
+- Stato: verificata · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 4 d.lgs. 286/1998, art. 4-bis d.lgs. 286/1998, art. 4-ter d.lgs. 286/1998, art. 5 d.lgs. 286/1998.
 
@@ -22,6 +22,8 @@
 - Fatta eccezione per i provvedimenti riguardanti attività sportive e ricreative a carattere temporaneo , per quelli inerenti all'accesso alle prestazioni sanitarie di cui all'articolo 35 e per quelli attinenti alle prestazioni scolastiche obbligatorie, i documenti inerenti al soggiorno di cui all'articolo 5, comma 8, devono essere esibiti agli uffici della pubblica amministrazione ai fini del rilascio di licenze, autorizzazioni, iscrizioni ed altri provvedimenti di interesse dello straniero comunque denominati. — _art. 6 d.lgs. 286/1998_ (frase esatta del testo vigente (ancora letterale controllata))
 - Esso non è valido per l'espatrio, salvo che sia diversamente disposto dalle convenzioni o dagli accordi internazionali. — _art. 6 d.lgs. 286/1998_ (frase esatta del testo vigente (ancora letterale controllata))
 - Le disposizioni del presente capo non si applicano ai componenti del sacro collegio e del corpo diplomatico e consolare. — _art. 8 d.lgs. 286/1998_ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 9 d.lgs. 286/1998: Corte cost. n. 306/2008 ha dichiarato «l'illegittimità costituzionale del comma 1, nella parte in cui esclude che l'indennità di accompagnamento, di cui all'art. 1 della legge 11 febbraio 1980, n. 18, possa essere attribuita agli stranieri extracomunitari soltanto perché essi non risultano in possesso dei requisiti di reddito già stabiliti per la carta di soggiorno ed ora previsti, per effetto del decreto legislativo 8 gennaio 2007, n. 3 (Attuazione della direttiva 2003/109/CE relativa allo status di cittadini di Paesi terzi soggiornanti di lungo periodo) per il permesso di soggiorno CE per soggiornanti di lungo periodo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 9 d.lgs. 286/1998_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 9 d.lgs. 286/1998, comma 1: Corte cost. n. 11/2009 ha dichiarato «l'illegittimità costituzionale del comma 1 del presente articolo 9, "nella parte in cui esclude che la pensione di inabilità, di cui all'art. 12 della legge 30 marzo 1971, n. 118 (Conversione in legge del d.l. 30 gennaio 1971, n. 5 e nuove norme in favore dei mutilati ed invalidi civili), possa essere attribuita agli stranieri extracomunitari soltanto perché essi non risultano in possesso dei requisiti di reddito già stabiliti per la carta di soggiorno ed ora previsti, per effetto del D.Lgs. n. 3 del 2007, per il permesso di soggiorno CE per soggiornanti di lungo periodo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 9 d.lgs. 286/1998_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Entro centottanta giorni dalla data di entrata in vigore del presente articolo, con regolamento, adottato ai sensi dell'articolo 17, comma 1, della legge 23 agosto 1988,n. 400, su proposta del Presidente del Consiglio dei ministri e del Ministro dell'interno, di concerto con il Ministro dell'istruzione, dell'università e della ricerca e il Ministro del lavoro, della salute e delle politiche sociali, sono stabiliti i criteri e le modalità per la sottoscrizione, da parte dello straniero, contestualmente alla presentazione della domanda di rilascio del permesso di soggiorno ai sensi dell'articolo 5, di un Accordo di integrazione, articolato per crediti, con l'impegno a sottoscrivere specifici obiettivi di integrazione, da conseguire nel periodo di validità del permesso di soggiorno. — _art. 4-bis d.lgs. 286/1998_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -58,8 +60,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- art. 9 d.lgs. 286/1998: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 306/2008, Corte cost. n. 11/2009); il testo va letto con le pronunce della Corte.
 - 28 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 31543/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 3819/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 3785/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 452/2026, Corte costituzionale, n. 43/2024, Corte costituzionale, n. 88/2023.
+- art. 4 d.lgs. 286/1998: Corte cost. n. 88/2023 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 13 giugno 2023, n. 69, convertito con modificazioni dalla L. 1…)); non è riportata come regola attuale.
+- art. 5 d.lgs. 286/1998: Corte cost. n. 202/2013 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2013, n. 104, convertito con modificazioni dalla…)); non è riportata come regola attuale.
+- art. 5 d.lgs. 286/1998: Corte cost. n. 88/2023 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 13 giugno 2023, n. 69, convertito con modificazioni dalla L. 1…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 4 d.lgs. 286/1998 (Ingresso nel territorio dello Stato (Legge 6 marzo 1998, n. 40, art. 4) — testo vigente, aggiornamento archivio n.d., versione `aa3aa00b42da499b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art4
@@ -84,3 +88,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|186/2020, pronuncia:Corte costituzionale|19/2022, pronuncia:Corte costituzionale|25/2025, pronuncia:Corte costituzionale|43/2024, pronuncia:Corte costituzionale|88/2023, pronuncia:Corte di Cassazione — civile|22869/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|22869/2026
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

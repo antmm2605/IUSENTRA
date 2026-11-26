@@ -1,6 +1,6 @@
 # Nullità del contratto
 
-- ID: `ist-nullita` · materia: contratti · revisione 13 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-nullita` · materia: contratti · revisione 14 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** azione di accertamento della nullità e di restituzione delle prestazioni.
@@ -54,6 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Giudice e rito, Questioni interpretative.
 - Corte costituzionale, n. 237/1992: disponibile solo la massima; fatti e motivazione non letti.
 - 19 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29656/2026, Corte costituzionale, n. 109/2026, Corte costituzionale, n. 128/2024, Corte di Cassazione — civile, sez. 1, n. 29299/2026, Corte di Cassazione — civile, sez. L, n. 29066/2026, Corte di Cassazione — civile, sez. 1, n. 28125/2026.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 1418 c.c. (Cause di nullità del contratto) — testo vigente, aggiornamento archivio n.d., versione `dbd86b41f2e17882` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1418
@@ -87,3 +88,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r11 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|128/2024, pronuncia:Corte costituzionale|212/2020, pronuncia:Corte di Cassazione — civile|27894/2026, pronuncia:Corte di Cassazione — civile|28125/2026, pronuncia:Corte di Cassazione — civile|29066/2026, pronuncia:Corte di Cassazione — civile|29656/2026
 - r13 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|22/2024, pronuncia:Corte costituzionale|237/1992, pronuncia:Corte costituzionale|109/2026, pronuncia:Corte costituzionale|50/2014
+- r14 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

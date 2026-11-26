@@ -1,6 +1,6 @@
 # Atto di citazione (rito ordinario di cognizione)
 
-- ID: `ist-citazione` · materia: civile ordinario · revisione 16 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-citazione` · materia: civile ordinario · revisione 18 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di citazione a udienza fissa notificato al convenuto, con iscrizione a ruolo.
@@ -56,6 +56,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative.
 - 58 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29666/2026, Corte di Cassazione — civile, sez. 2, n. 28134/2026, Corte di Cassazione — civile, sez. 3, n. 27736/2026, Corte costituzionale, n. 92/2019, Corte costituzionale, n. 97/2017, Corte costituzionale, n. 35/2013.
+- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
@@ -107,3 +109,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r14 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|97/2017, pronuncia:Corte di Cassazione — civile|23977/2026, pronuncia:Corte di Cassazione — civile|24297/2026, pronuncia:Corte di Cassazione — civile|25872/2026, pronuncia:Corte di Cassazione — civile|26018/2026, pronuncia:Corte di Cassazione — civile|28134/2026
 - r15 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|98/2014
 - r16 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29526/2026, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|28758/2026
+- r17 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r18 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Interruzione del processo
 
-- ID: `ist-cpc-interruzione-del-processo` · materia: civile ordinario · revisione 8 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cpc-interruzione-del-processo` · materia: civile ordinario · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 299 c.p.c., art. 300 c.p.c., art. 301 c.p.c., art. 302 c.p.c..
@@ -20,6 +20,9 @@
 
 ## Eccezioni e tranelli
 - Se prima della costituzione ... sopravviene la morte oppure la perdita della capacità di stare in giudizio di una delle parti o del suo rappresentante legale o la cessazione di tale rappresentanza, il processo è interrotto, salvo che coloro ai quali spetta di proseguirlo si costituiscano volontariamente, oppure l'altra parte provveda a citarli in riassunzione, osservati i termini di cui all'art. 163-bis. — _art. 299 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 300 c.p.c.: Corte cost. n. 220/1986 ha dichiarato «l'illegittimità costituzionale degli artt. 75 e 300 c.p.c. nella parte in cui non prevedono, ove emerga una situazione di scomparsa del convenuto, la interruzione del processo e la segnalazione, ad opera del giudice, del caso al Pubblico Ministero perché promuova la nomina di un curatore, nei cui confronti debba l'attore riassumere il giudizio». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 300 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 305 c.p.c.: Corte cost. n. 139/1967 ha dichiarato «l'illegittimità costituzionale dell'art. 305 del Codice di procedura civile per la parte in cui fa decorrere dalla data dell'interruzione del processo il termine per la sua prosecuzione e la sua riassunzione anche nei casi regolati dal precedente art. 301». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 305 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 305 c.p.c.: Corte cost. n. 159/1971 ha dichiarato «l'illegittimità costituzionale dell'art. 305 del codice di procedura civile nella parte in cui dispone che il termine utile per la prosecuzione o per la riassunzione del processo interrotto a sensi dell'art. 299 dello stesso codice decorre dall'interruzione anziché dalla data in cui le parti ne abbiano avuto conoscenza". Con la medesima sentenza ha inoltre dichiarato, in applicazione dell'art. 27 della legge 11 marzo 1953, n. 87, "l'illegittimità costituzionale del detto art. 305 nella parte in cui dispone che il termine utile per la prosecuzione o per la riassunzione del processo interrotto a sensi del precedente art. 300, comma terzo, decorre dall'interruzione anziché dalla data in cui le parti ne abbiano avuto conoscenza». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 305 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - In caso di morte della parte il ricorso deve contenere gli estremi della domanda, e la notificazione entro un anno dalla morte può essere fatta collettivamente e impersonalmente agli eredi, nell'ultimo domicilio del defunto. — _art. 303 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -75,3 +78,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|151/2000, pronuncia:Corte costituzionale|168/2023, pronuncia:Corte di Cassazione — civile|25636/2026, pronuncia:Corte di Cassazione — civile|28143/2026, pronuncia:Corte di Cassazione — civile|28147/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26102/2026, pronuncia:Corte di Cassazione — civile|28143/2026
 - r8 · 26/11/2026 05:56 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

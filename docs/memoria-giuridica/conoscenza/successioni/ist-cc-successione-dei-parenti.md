@@ -1,6 +1,6 @@
 # Successione dei parenti
 
-- ID: `ist-cc-successione-dei-parenti` · materia: successioni · revisione 8 · ultimo controllo 26/11/2026 06:02
+- ID: `ist-cc-successione-dei-parenti` · materia: successioni · revisione 9 · ultimo controllo 26/11/2026 10:31
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 566 c.c., art. 567 c.c., art. 568 c.c., art. 569 c.c..
@@ -20,7 +20,7 @@
 - Se però gli ascendenti non sono di eguale grado, l'eredità è devoluta al più vicino senza distinzione di linea. — _art. 569 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- art. 577 c.c.: Corte cost. n. 79/1969 ha dichiarato «l'illegittimita' costituzionale del presente articolo». L'articolo non si applica. — _art. 577 c.c._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
 - La prescrizione rimane sospesa: 1) contro i minori non emancipati e gli interdetti per infermità di mente, per il tempo in cui non hanno rappresentante legale e per sei mesi successivi alla nomina del medesimo o alla cessazione dell'incapacità; 2) in tempo di guerra, contro i militari in servizio e gli appartenenti alle forze armate dello Stato e contro coloro che si trovano per ragioni di servizio al seguito delle forze stesse, per il tempo indicato dalle disposizioni delle leggi di guerra. — _art. 2942 c.c._ (ancora letterale trovata nel testo vigente)
@@ -50,9 +50,9 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- art. 577 c.c.: le note di aggiornamento di Normattiva riportano la dichiarazione di illegittimità costituzionale (Corte cost. n. 79/1969); il testo va letto con le pronunce della Corte.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 26170/2026, Corte di Cassazione — civile, sez. 2, n. 19919/2024, Corte costituzionale, n. 82/1974, Corte di Cassazione — civile, sez. 3, n. 32799/2025, Corte di Cassazione — civile, sez. 2, n. 19420/2025, Corte di Cassazione — civile, sez. 2, n. 22651/2025.
+- art. 577 c.c.: Corte cost. n. 79/1969 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 19 maggio 1975, n. 151, ha disposto (con l'art. 184, comma 1) ch…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 566 c.c. (Successione dei figli) — testo vigente, aggiornamento archivio n.d., versione `a055b17f4a2eab22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art566
@@ -79,3 +79,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2942, norma:ccii:17, norma:cpc:22, norma:dlgs168:3, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|76/1977, pronuncia:Corte costituzionale|82/1974, pronuncia:Corte di Cassazione — civile|26170/2026, pronuncia:Corte di Cassazione — penale|7407/2025
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti

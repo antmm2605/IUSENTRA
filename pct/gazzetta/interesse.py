@@ -19,7 +19,9 @@ titolo. Mai il testo. Le regole si applicano in ordine e la prima che corrispond
    Gazzetta pubblica sotto «Leggi ed altri atti normativi» (regolamenti con d.P.R., d.P.C.M. e D.M. numerati).
 6. Serie generale, rettifiche ed errata-corrige: seguono la sorte dell'atto rettificato.
 7. Serie generale, atti minori, nell'ordine: mai l'AIFA; sempre la mancata conversione di un decreto-legge; mai le
-   ordinanze (protezione civile, commissari, contingibili); poi le esclusioni per materia (farmaci, cooperative e
+   ordinanze (protezione civile, commissari, contingibili); sempre i compensi degli ausiliari e dei professionisti
+   delle procedure (curatori, commissari, custodi, consulenti), anche se il titolo nomina l'amministrazione
+   straordinaria; poi le esclusioni per materia (farmaci, cooperative e
    liquidazioni, vini e DOP, varietà vegetali, onorificenze, consigli comunali, enti di culto, consolati, titoli di
    Stato e cambi, emergenze, bilanci e riparti di fondi, provvedimenti su singoli soggetti) e i titoli che cominciano
    come una nomina o un'autorizzazione; poi entrano gli atti il cui titolo tocca una materia precisa dello studio
@@ -40,7 +42,7 @@ import re
 from typing import Any, Mapping
 import unicodedata
 
-VERSIONE = 1
+VERSIONE = 2
 
 
 @dataclass(frozen=True)
@@ -180,6 +182,13 @@ _INIZIO_SINGOLO = re.compile(
     r"approvazione parziale|approvazione dello statuto|approvazione del nuovo statuto|approvazione della convenzione)\b"
 )
 
+# Compensi degli ausiliari e dei professionisti delle procedure: regola generale anche quando il titolo nomina
+# l'amministrazione straordinaria o la liquidazione coatta, quindi prevale sulle esclusioni per materia.
+_COMPENSI = (r"(?:liquidazione dei compensi|parametri per la liquidazione|compens[oi] (?:spettant[ei] )?"
+             r"(?:a[gi]?l?i? |dei |del |degli |per i |per gli )?(?:curator|custod|ausiliar|perit|consulent|"
+             r"amministratori giudiziari|commissari giudiziali|commissari liquidatori|commissari straordinari|difensor|"
+             r"professionist|arbitr|gestori della crisi|esperti|delegat))")
+
 # --- Materie dello studio (sul titolo normalizzato) ---------------------------------------------------------------
 # Espressioni precise: bastano da sole, qualunque sia l'ente, e prevalgono sulle esclusioni per materia.
 _MATERIE = _re(
@@ -193,9 +202,7 @@ _MATERIE = _re(
     r"mancata conversione", r"intercettazion", r"ordinamento penitenziario", r"casellario", r"mancato funzionamento",
     r"irregolare funzionamento", r"misure di prevenzione", r"documentazione antimafia", r"custodia dei beni",
     # professione
-    r"forense", r"avvocat", r"notaril", r"notariato", r"equo compenso", r"liquidazione dei compensi",
-    r"parametri per la liquidazione", r"compens[oi] (?:spettant[ei] )?(?:a[gi]?l?i? |dei |del |degli |per i |per gli )?"
-    r"(?:curator|custod|ausiliar|perit|consulent|amministratori giudiziari|commissari giudiziali|difensor|professionist|arbitr|gestori della crisi|esperti|delegat)",
+    r"forense", r"avvocat", r"notaril", r"notariato", r"equo compenso", _COMPENSI,
     # obbligazioni, tassi, rivalutazione, danno
     r"interess[ei] legal", r"saggio degli interessi", r"saggio di interesse", r"interessi di mora", r"ritardo nei pagamenti",
     r"tassi di interesse effettivi globali", r"tassi effettivi globali", r"usura", r"indic[ei] dei prezzi al consumo",
@@ -275,6 +282,7 @@ _AUTORITA_INTERNI = _re(r"contributo dovuto", r"contribuzione dovuta", r"oneri d
 _REGOLA_GENERALE = re.compile(r"^(?:regolamento|disposizioni|disciplina|norme|criteri|modalita|definizione dei criteri|"
                               r"definizione delle modalita|linee guida|modifiche al regolamento|modifica del regolamento)\b")
 _FORENSE = _re(r"forense", r"avvocat")
+_RE_COMPENSI = _re(_COMPENSI)
 _ORGANI_REGOLE = _re(r"regolament", r"norme integrative", r"legge costituzionale", r"statuto")
 _RUBRICHE_NORMATIVE = frozenset({"leggi ed altri atti normativi", "leggi costituzionali", "testi coordinati e aggiornati"})
 _TIPI_PRIMARI = frozenset({"legge", "decreto_legge", "decreto_legislativo", "testo_coordinato"})
@@ -335,6 +343,10 @@ def _atto_minore(ente: str, titolo: str, tipo: str, rubrica: str) -> Esito:
         return Esito(True, "giustizia", "mancata conversione di un decreto-legge")
     if tipo == "ordinanza":
         return Esito(False, "emergenze", "ordinanza di protezione civile, commissariale o contingibile")
+    compensi = _RE_COMPENSI.search(titolo)
+    if compensi and not _INIZIO_NOMINA.match(titolo):
+        return Esito(True, "giustizia" if _ENTI_GIUSTIZIA.search(ente) else "materie_studio",
+                     f"compensi nelle procedure: «{compensi.group(0)}»")
     forense = _FORENSE.search(titolo)
     for categoria, regola in _ESCLUSIONI:
         trovato = regola.search(titolo)

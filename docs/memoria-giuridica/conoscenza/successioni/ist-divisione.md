@@ -1,6 +1,6 @@
 # Divisione ereditaria (e scioglimento della comunione)
 
-- ID: `ist-divisione` · materia: successioni · revisione 16 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-divisione` · materia: successioni · revisione 17 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** mediazione obbligatoria e poi citazione per divisione giudiziale nei confronti di tutti i condividenti.
@@ -57,8 +57,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Giudice e rito, Questioni interpretative.
 - Corte costituzionale, n. 5/1957: disponibile solo la massima; fatti e motivazione non letti.
 - 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 26725/2026, Corte di Cassazione — civile, sez. 2, n. 25955/2026, Corte di Cassazione — civile, sez. 2, n. 24842/2026, Corte di Cassazione — civile, sez. 2, n. 26885/2026, Corte di Cassazione — civile, sez. 2, n. 26306/2026, Corte di Cassazione — civile, sez. 2, n. 25955/2026.
-- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
-- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
+- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 713 c.c. (Facoltà di domandare la divisione) — testo vigente, aggiornamento archivio n.d., versione `ae7e2d500f88de1e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art713
@@ -92,3 +92,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r14 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|5/1957, pronuncia:Corte costituzionale|98/2014
 - r15 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r16 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:22, norma:cpc:23
+- r17 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

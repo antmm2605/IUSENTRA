@@ -1,6 +1,6 @@
 # Responsabilità sanitaria (l. 24/2017)
 
-- ID: `ist-responsabilita-medica` · materia: responsabilità civile · revisione 17 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-responsabilita-medica` · materia: responsabilità civile · revisione 18 · ultimo controllo 26/11/2026 15:16
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per consulenza tecnica preventiva ex art. 696-bis c.p.c. (o mediazione), poi giudizio di merito.
@@ -24,6 +24,7 @@
 - Il diritto al risarcimento del danno da fatto illecito si prescrive in cinque anni dal giorno del fatto. — _art. 2947 c.c._ (ancora letterale trovata nel testo vigente)
 - La prescrizione decorre dal giorno in cui il diritto può essere fatto valere. — _art. 2935 c.c._ (ancora letterale trovata nel testo vigente)
 - La prescrizione è interrotta dalla notificazione dell'atto che inizia il giudizio e da ogni atto che valga a costituire in mora il debitore. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 696-bis c.p.c., primo comma: Corte cost. n. 222/2023 ha dichiarato «l'illegittimità costituzionale dell'art. 696-bis, primo comma, primo periodo, del codice di procedura civile nella parte in cui dopo le parole «da fatto illecito» non prevede «o da ogni altro atto o fatto idoneo a produrli in conformità dell'ordinamento giuridico»». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 696-bis c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Prescrizione: dieci anni verso la struttura (responsabilità contrattuale); cinque anni verso il medico che risponde da fatto illecito. — _art. 2946 c.c.; art. 2947 c.c._ (ancora letterale trovata nel testo vigente)
@@ -64,8 +65,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 18 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 1390/2026, Corte di Cassazione — civile, sez. 1, n. 1392/2026, Corte costituzionale, n. 170/2025, Corte costituzionale, n. 177/2024, Corte di Cassazione — civile, sez. 3, n. 33249/2025, Corte di Cassazione — civile, sez. 3, n. 31999/2025.
-- art. 696-bis c.p.c.: Corte cost. n. 222/2023 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 19 febbraio 2026, n. 19, ha disposto (con l'art. 17, comma 4)…)); non è riportata come regola attuale.
-- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 7 l. 24/2017 (Responsabilità civile della struttura e dell'esercente la professione sanitaria) — testo vigente, aggiornamento archivio n.d., versione `e9f98b46e60c08b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2017-03-08;24~art7
@@ -108,3 +108,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r15 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|87/2021
 - r16 · 26/11/2026 05:56 · fonti cambiate: pronuncia:Corte costituzionale|87/2021
 - r17 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r18 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Procedimento (arbitrato)
 
-- ID: `ist-cpc-procedimento-arbitrato` · materia: arbitrato · revisione 9 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-cpc-procedimento-arbitrato` · materia: arbitrato · revisione 10 · ultimo controllo 26/11/2026 15:16
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 816 c.p.c., art. 816-bis c.p.c., art. 816-bis.1 c.p.c., art. 816-ter c.p.c..
@@ -23,6 +23,7 @@
 - Gli arbitri sono competenti a conoscere dell'eccezione di compensazione, nei limiti del valore della domanda, anche se il controcredito non è compreso nell'ambito della convenzione di arbitrato. — _art. 817-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Resta salvo il disposto degli articoli 677 e seguenti in ordine all'esecuzione dei sequestri concessi dagli arbitri. — _art. 818-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Gli arbitri risolvono senza autorità di giudicato tutte le questioni rilevanti per la decisione della controversia, anche se vertono su materie che non possono essere oggetto di convenzione di arbitrato, salvo che debbano essere decise con efficacia di giudicato per legge. — _art. 819 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 819-ter c.p.c., secondo comma: Corte cost. n. 223/2013 ha dichiarato «l'illegittimità costituzionale dell'articolo 819-ter, secondo comma, del codice di procedura civile, nella parte in cui esclude l'applicabilità, ai rapporti tra arbitrato e processo, di regole corrispondenti all'articolo 50 del codice di procedura civile». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 819-ter c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Una volta disposta la sospensione, il procedimento si estingue se nessuna parte deposita presso gli arbitri istanza di prosecuzione entro il termine fissato dagli arbitri stessi o, in difetto, entro un anno dalla cessazione della causa di sospensione. — _art. 819-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -59,8 +60,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 26107/2024, Corte di Cassazione — civile, sez. 1, n. 26110/2024, Corte di Cassazione — civile, sez. 1, n. 13015/2026, Corte di Cassazione — civile, sez. 1, n. 9719/2026, Corte di Cassazione — civile, sez. 1, n. 8767/2023, Corte di Cassazione — civile, sez. 1, n. 31210/2022.
-- art. 819-ter c.p.c.: Corte cost. n. 223/2013 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1)…)); non è riportata come regola attuale.
-- art. 819-quater c.p.c.: Corte cost. n. 223/2013 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1)…)); non è riportata come regola attuale.
+- art. 819-quater c.p.c.: Corte cost. n. 223/2013 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 816 c.p.c. (Sede dell'arbitrato) — testo vigente, aggiornamento archivio n.d., versione `657062fb435dd21f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art816
@@ -98,3 +98,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|13015/2026, pronuncia:Corte di Cassazione — civile|13542/2026, pronuncia:Corte di Cassazione — civile|163/2026, pronuncia:Corte di Cassazione — civile|1867/2023, pronuncia:Corte di Cassazione — civile|20853/2026, pronuncia:Corte di Cassazione — civile|31210/2022
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|20853/2026
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

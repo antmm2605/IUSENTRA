@@ -1,6 +1,6 @@
 # Restituzione del canone non registrato o in nero
 
-- ID: `ist-canone-nero` · materia: locazioni · revisione 20 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-canone-nero` · materia: locazioni · revisione 21 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** azione di restituzione entro sei mesi dalla riconsegna dell'immobile.
@@ -66,7 +66,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 28 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29671/2026, Corte di Cassazione — civile, sez. 3, n. 29674/2026, Corte di Cassazione — civile, sez. 3, n. 29675/2026, Corte costituzionale, n. 238/2017, Corte costituzionale, n. 87/2017, Corte costituzionale, n. 110/2009.
-- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
+- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 13 l. 431/1998 (Patti contrari alla legge) — testo vigente, aggiornamento archivio n.d., versione `c5a5ba9c17162e30` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art13
@@ -89,7 +89,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
 
 ## Cronologia delle revisioni
-- r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 24/11/2026 01:12 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 24/11/2026 04:04 · fonti cambiate: norma:cc:2697, norma:cc:2935, norma:cc:2943, norma:cc:2948, pronuncia:Corte costituzionale|275/2000
@@ -109,3 +108,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r18 · 26/11/2026 10:37 · contenuto delle regole cambiato con le stesse fonti
 - r19 · 26/11/2026 10:38 · contenuto delle regole cambiato con le stesse fonti
 - r20 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r21 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Annullamento del contratto (vizi del consenso, incapacità)
 
-- ID: `ist-annullamento` · materia: contratti · revisione 15 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-annullamento` · materia: contratti · revisione 16 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di annullamento del contratto.
@@ -52,7 +52,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 26479/2026, Corte di Cassazione — civile, sez. L, n. 26183/2026, Corte di Cassazione — civile, sez. 1, n. 25047/2026, Corte di Cassazione — civile, sez. L, n. 24380/2026, Corte di Cassazione — penale, sez. 2, n. 21108/2026, Corte di Cassazione — civile, sez. 1, n. 29299/2026.
-- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 1427 c.c. (Errore, violenza e dolo) — testo vigente, aggiornamento archivio n.d., versione `6fc6dab9b48e7034` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1427
@@ -86,3 +86,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r13 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

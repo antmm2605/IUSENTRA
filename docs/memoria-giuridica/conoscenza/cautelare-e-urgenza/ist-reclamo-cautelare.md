@@ -1,6 +1,6 @@
 # Reclamo cautelare (art. 669-terdecies)
 
-- ID: `ist-reclamo-cautelare` · materia: cautelare e urgenza · revisione 9 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-reclamo-cautelare` · materia: cautelare e urgenza · revisione 10 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** reclamo al collegio del tribunale (o ad altra sezione della corte d'appello).
@@ -15,7 +15,7 @@
 _Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 669-terdecies c.p.c.: Corte cost. n. 253/1994 ha dichiarato «l'illegittimità costituzionale dell'art. 669-terdecies del codice di procedura civile, nella parte in cui non ammette il reclamo ivi previsto, anche avverso l'ordinanza con cui sia stata rigettata la domanda di provvedimento cautelare». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 669-terdecies c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - I procedimenti cautelari non godono della sospensione feriale dei termini. — _art. 3 l. 742/1969; art. 92 r.d. 12/1941 (ordinamento giudiziario)_ (ancora letterale trovata nel testo vigente)
@@ -46,8 +46,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- art. 669-terdecies c.p.c.: Corte cost. n. 253/1994 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1…)); non è riportata come regola attuale.
+- Sezioni senza fonte: Presupposti, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 
 ## Fonti con versione
 - art. 669-terdecies c.p.c. (Reclamo contro i provvedimenti cautelari) — testo vigente, aggiornamento archivio n.d., versione `92eb7670efd7bec7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669terdecies
@@ -64,3 +63,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 10:48 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:28, norma:dlgs168:3
+- r10 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

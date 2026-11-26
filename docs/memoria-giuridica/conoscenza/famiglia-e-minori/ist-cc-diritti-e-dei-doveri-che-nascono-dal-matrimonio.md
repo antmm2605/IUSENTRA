@@ -1,6 +1,6 @@
 # Diritti e doveri che nascono dal matrimonio
 
-- ID: `ist-cc-diritti-e-dei-doveri-che-nascono-dal-matrimonio` · materia: famiglia e minori · revisione 11 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-cc-diritti-e-dei-doveri-che-nascono-dal-matrimonio` · materia: famiglia e minori · revisione 12 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 143 c.c., art. 143-bis c.c., art. 144 c.c., art. 145 c.c..
@@ -52,7 +52,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte costituzionale, n. 134/2026: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 133/1970: disponibile solo la massima; fatti e motivazione non letti.
 - 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29089/2026, Corte di Cassazione — penale, sez. 3, n. 38758/2026, Corte di Cassazione — penale, sez. 1, n. 24021/2026, Corte costituzionale, n. 91/2026, Corte costituzionale, n. 209/2022, Corte costituzionale, n. 195/2026.
-- art. 145 c.c.: Corte cost. n. 133/1970 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1)…)); non è riportata come regola attuale.
+- art. 145 c.c.: Corte cost. n. 133/1970 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1)…)); non è riportata come regola attuale.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -79,3 +79,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|134/2026, pronuncia:Corte costituzionale|68/2025
 - r10 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:473bis
+- r12 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

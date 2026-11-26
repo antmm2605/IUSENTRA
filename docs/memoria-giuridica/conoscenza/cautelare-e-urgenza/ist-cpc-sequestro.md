@@ -1,6 +1,6 @@
 # Sequestro (c.p.c., artt. 670-687)
 
-- ID: `ist-cpc-sequestro` · materia: cautelare e urgenza · revisione 9 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-cpc-sequestro` · materia: cautelare e urgenza · revisione 10 · ultimo controllo 26/11/2026 15:16
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 670 c.p.c., art. 671 c.p.c., art. 675 c.p.c., art. 676 c.p.c..
@@ -20,7 +20,7 @@
 - Il sequestro conservativo si autorizza su istanza del creditore che ha fondato timore di perdere la garanzia del proprio credito. — _art. 671 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 669-terdecies c.p.c.: Corte cost. n. 253/1994 ha dichiarato «l'illegittimità costituzionale dell'art. 669-terdecies del codice di procedura civile, nella parte in cui non ammette il reclamo ivi previsto, anche avverso l'ordinanza con cui sia stata rigettata la domanda di provvedimento cautelare». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 669-terdecies c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Il provvedimento che autorizza il sequestro perde efficacia, se non è eseguito entro il termine di trenta giorni dalla pronuncia. — _art. 675 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -51,10 +51,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 237/1995: disponibile solo la massima; fatti e motivazione non letti.
 - 20 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 11417/2026, Corte di Cassazione — civile, sez. 3, n. 25967/2026, Corte di Cassazione — civile, sez. 5, n. 8420/2026, Corte costituzionale, n. 25/1992, Corte di Cassazione — civile, sez. 1, n. 8579/2026, Corte costituzionale, n. 154/2021.
-- art. 669-terdecies c.p.c.: Corte cost. n. 253/1994 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 670 c.p.c. (Sequestro giudiziario) — testo vigente, aggiornamento archivio n.d., versione `7f8bdd808f93f988` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art670
@@ -68,9 +67,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 685 c.p.c. (Vendita delle cose deteriorabili) — testo vigente, aggiornamento archivio n.d., versione `481b908024dbb0d1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art685
 - art. 686 c.p.c. (Conversione del sequestro conservativo in pignoramento) — testo vigente, aggiornamento archivio n.d., versione `b1a93f40d78697b7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art686
 - art. 687 c.p.c. (Casi speciali di sequestro) — testo vigente, aggiornamento archivio n.d., versione `0629783afb173e68` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art687
+- art. 669-terdecies c.p.c. (Reclamo contro i provvedimenti cautelari) — testo vigente, aggiornamento archivio n.d., versione `92eb7670efd7bec7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669terdecies
 - art. 669-octies c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `4de89fa541ef9aa8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669octies!vig=2022-10-17
 - art. 669-octies c.p.c. (Provvedimento di accoglimento) — testo vigente, aggiornamento archivio 05/03/2026, versione `ffd546d7e00fe088` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669octies
-- art. 669-terdecies c.p.c. (Reclamo contro i provvedimenti cautelari) — testo vigente, aggiornamento archivio n.d., versione `92eb7670efd7bec7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669terdecies
 - art. 669-bis c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `3a6217845747074c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669bis
 - Corte costituzionale, n. 237/1995 (testo integrale) — versione `cc1:dee366940809` — https://www.cortecostituzionale.it/scheda-pronuncia/1995/237
 
@@ -84,3 +83,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|258/1996, pronuncia:Corte costituzionale|99/1997, pronuncia:Corte di Cassazione — civile|11417/2026, pronuncia:Corte di Cassazione — civile|25967/2026, pronuncia:Corte di Cassazione — civile|825/2025, pronuncia:Corte di Cassazione — civile|8420/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|237/1995, pronuncia:Corte di Cassazione — penale|43389/2023
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

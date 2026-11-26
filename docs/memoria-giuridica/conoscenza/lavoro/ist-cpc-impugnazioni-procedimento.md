@@ -1,6 +1,6 @@
 # Impugnazioni (procedimento)
 
-- ID: `ist-cpc-impugnazioni-procedimento` · materia: lavoro · revisione 10 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-cpc-impugnazioni-procedimento` · materia: lavoro · revisione 11 · ultimo controllo 26/11/2026 15:16
 - Stato: verificata · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 433 c.p.c., art. 434 c.p.c., art. 435 c.p.c., art. 436 c.p.c..
@@ -19,7 +19,7 @@
 - Quando non provvede ai sensi dell'articolo 436-bis, il collegio, sentiti i difensori delle parti, pronuncia sentenza dando lettura del dispositivo nella stessa udienza. 173 Non sono ammesse nuove domande ed eccezioni. — _art. 437 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 435 c.p.c.: Corte cost. n. 15/1977 ha dichiarato «la illegittimità costituzionale dell'art. 435, comma secondo, del codice di procedura civile, come modificato dall'art. 1 della legge 11 agosto 1973, n. 533 (sul nuovo rito del lavoro), nella parte in cui non dispone che l'avvenuto deposito del decreto presidenziale di fissazione dell'udienza di discussione sia comunicato all'appellante e che da tale comunicazione decorra il termine per la notificazione all'appellato». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 435 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Per ciascuno dei motivi, a pena di inammissibilità, l'appello deve individuare lo specifico capo della decisione impugnato e in relazione a questo deve indicare: 1) le censure proposte alla ricostruzione dei fatti compiuta dal giudice di primo grado; 2) le violazioni di legge denunciate e la loro rilevanza ai fini della decisione impugnata. 178 Il ricorso deve essere depositato ... entro trenta giorni dalla notificazione della sentenza, oppure entro quaranta giorni nel caso in cui la notificazione abbia dovuto effettuarsi allo estero. — _art. 434 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -55,9 +55,8 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
+- Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
 - 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 20065/2026, Corte di Cassazione — civile, sez. 3, n. 18708/2026, Corte di Cassazione — civile, sez. L, n. 29273/2026, Corte costituzionale, n. 171/1975, Corte di Cassazione — civile, sez. L, n. 28347/2026, Corte di Cassazione — civile, sez. L, n. 25529/2026.
-- art. 435 c.p.c.: Corte cost. n. 15/1977 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 433 c.p.c. (Giudice d'appello) — testo vigente, aggiornamento archivio n.d., versione `21e5669851a68d51` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art433
@@ -87,3 +86,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|171/1975, pronuncia:Corte costituzionale|60/2010, pronuncia:Corte di Cassazione — civile|17921/2026, pronuncia:Corte di Cassazione — civile|20065/2026, pronuncia:Corte di Cassazione — civile|28347/2026, pronuncia:Corte di Cassazione — civile|29273/2026
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28409/2026
 - r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

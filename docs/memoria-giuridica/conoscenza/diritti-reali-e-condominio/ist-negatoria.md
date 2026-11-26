@@ -1,6 +1,6 @@
 # Azione negatoria
 
-- ID: `ist-negatoria` · materia: diritti reali e condominio · revisione 14 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-negatoria` · materia: diritti reali e condominio · revisione 15 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** citazione per accertamento dell'inesistenza del diritto e cessazione delle molestie.
@@ -51,7 +51,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Termini, Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 27620/2026, Corte di Cassazione — civile, sez. 2, n. 26801/2026, Corte costituzionale, n. 247/1974, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 3, n. 29096/2026, Corte di Cassazione — civile, sez. 3, n. 28205/2026.
-- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 949 c.c. (Azione negatoria) — testo vigente, aggiornamento archivio n.d., versione `13b8fcbdc83e3806` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art949
@@ -80,3 +80,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r12 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

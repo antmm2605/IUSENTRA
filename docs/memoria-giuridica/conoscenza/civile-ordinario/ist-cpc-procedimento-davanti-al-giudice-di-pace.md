@@ -1,6 +1,6 @@
 # Procedimento davanti al giudice di pace
 
-- ID: `ist-cpc-procedimento-davanti-al-giudice-di-pace` · materia: civile ordinario · revisione 10 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-cpc-procedimento-davanti-al-giudice-di-pace` · materia: civile ordinario · revisione 11 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 311 c.p.c., art. 313 c.p.c., art. 316 c.p.c., art. 317 c.p.c..
@@ -55,7 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte costituzionale, n. 447/2002: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 214/1991: disponibile solo la massima; fatti e motivazione non letti.
 - 31 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 15570/2026, Corte di Cassazione — civile, sez. 2, n. 15095/2026, Corte di Cassazione — civile, sez. 3, n. 28660/2025, Corte costituzionale, n. 153/2002, Corte di Cassazione — civile, sez. L, n. 5696/2026, Corte di Cassazione — civile, sez. 2, n. 32539/2025.
-- art. 313 c.p.c.: Corte cost. n. 214/1991 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1…)); non è riportata come regola attuale.
+- art. 313 c.p.c.: Corte cost. n. 214/1991 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1…)); non è riportata come regola attuale.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -89,3 +89,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|206/2004, pronuncia:Corte costituzionale|214/1991, pronuncia:Corte costituzionale|447/2002
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2378
+- r11 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

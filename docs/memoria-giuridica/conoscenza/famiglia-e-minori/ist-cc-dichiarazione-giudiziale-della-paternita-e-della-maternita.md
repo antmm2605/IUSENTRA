@@ -1,6 +1,6 @@
 # Dichiarazione giudiziale della paternità e maternità
 
-- ID: `ist-cc-dichiarazione-giudiziale-della-paternita-e-della-maternita` · materia: famiglia e minori · revisione 13 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-cc-dichiarazione-giudiziale-della-paternita-e-della-maternita` · materia: famiglia e minori · revisione 14 · ultimo controllo 26/11/2026 15:16
 - Stato: verificata · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 269 c.c., art. 270 c.c., art. 273 c.c., art. 274 c.c..
@@ -57,7 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte costituzionale, n. 193/1987: disponibile solo la massima; fatti e motivazione non letti.
 - 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 33766/2025, Corte di Cassazione — civile, sez. 1, n. 28576/2025, Corte costituzionale, n. 155/2025, Corte costituzionale, n. 177/2022, Corte costituzionale, n. 272/2017, Corte di Cassazione — civile, sez. 1, n. 3539/2026.
 - art. 278 c.c.: Corte cost. n. 494/2002 riguarda un testo anteriore (l'articolo risulta sostituito per intero dall'ultima modifica); non è riportata come regola attuale.
-- art. 279 c.c.: Corte cost. n. 121/1974 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 19 maggio 1975, n. 151 ha disposto (con l'art. 232, comma 1) che…)); non è riportata come regola attuale.
+- art. 279 c.c.: Corte cost. n. 121/1974 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (La L. 19 maggio 1975, n. 151 ha disposto (con l'art. 232, comma 1) che…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 269 c.c. (Dichiarazione giudiziale di paternità e maternità) — testo vigente, aggiornamento archivio n.d., versione `429e00c9a3997a89` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art269
@@ -87,3 +87,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r11 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 26/11/2026 11:07 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

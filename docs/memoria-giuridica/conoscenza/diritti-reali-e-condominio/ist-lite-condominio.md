@@ -1,6 +1,6 @@
 # Danni da parti comuni e liti condominiali
 
-- ID: `ist-lite-condominio` · materia: diritti reali e condominio · revisione 17 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-lite-condominio` · materia: diritti reali e condominio · revisione 18 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** partecipazione alla mediazione e costituzione in giudizio per il condominio, con notizia immediata all'assemblea quando la lite esce dalle attribuzioni dell'amministratore.
@@ -52,8 +52,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Giudice e rito, Questioni interpretative.
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 3, n. 29096/2026, Corte di Cassazione — civile, sez. 3, n. 28205/2026, Corte costituzionale, n. 97/2019, Corte costituzionale, n. 133/2016, Corte costituzionale, n. 98/2014.
-- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
-- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
+- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 1117 c.c. (art. 1117 c.c.) — testo vigente, aggiornamento archivio n.d., versione `b7fcdb49091a32d8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1117
@@ -88,3 +88,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r15 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29579/2026, pronuncia:Corte costituzionale|98/2014
 - r16 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r17 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:23
+- r18 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

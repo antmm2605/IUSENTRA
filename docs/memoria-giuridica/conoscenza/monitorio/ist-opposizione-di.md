@@ -1,6 +1,6 @@
 # Opposizione a decreto ingiuntivo
 
-- ID: `ist-opposizione-di` · materia: monitorio · revisione 19 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-opposizione-di` · materia: monitorio · revisione 20 · ultimo controllo 26/11/2026 15:16
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di citazione in opposizione a decreto ingiuntivo (artt. 641 e 645 c.p.c.).
@@ -17,6 +17,7 @@
 
 ## Eccezioni e tranelli
 - L'opponente (il debitore) è attore in senso formale: eccezioni e domande riconvenzionali vanno proposte nell'atto introduttivo dell'opposizione, notificato al ricorrente; la comparsa di risposta è dell'opposto. — _art. 645 c.p.c._ (ancora letterale trovata nel testo vigente)
+- art. 641 c.p.c., terzo comma, n. 358: Corte cost. n. 303/1986 ha dichiarato «l'illegittimità costituzionale dell'art. 2 della L. 10 maggio 1976, n. 358 (che ha modificato il comma 3 del presente articolo)». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 641 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Opposizione entro 40 giorni, con la decorrenza indicata dalla norma citata (con sospensione feriale); la data si calcola dal fatto del fascicolo con il motore dei termini. — _art. 641 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -60,7 +61,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Questioni interpretative.
 - 28 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29404/2026, Corte di Cassazione — civile, sez. 3, n. 29281/2026, Corte di Cassazione — civile, sez. 1, n. 29098/2026, Corte costituzionale, n. 92/2014, Corte costituzionale, n. 131/2013, Corte costituzionale, n. 35/2013.
 - Voci tolte da «eccezioni» dopo la revisione giuridica (revisione n. 73): non pertinenti o errate.
-- art. 641 c.p.c.: Corte cost. n. 303/1986 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 9 ottobre 2002, n. 231, ha disposto (con l'art. 11, comma 1)…)); non è riportata come regola attuale.
 - Voci di «rimedi» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 
 ## Fonti con versione
@@ -99,3 +99,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r17 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29293/2026
 - r18 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r19 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r20 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Intimazione di sfratto per morosità e citazione per la convalida
 
-- ID: `ist-sfratto-morosita` · materia: locazioni · revisione 23 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-sfratto-morosita` · materia: locazioni · revisione 24 · ultimo controllo 26/11/2026 15:16
 - Stato: verificata · fonti dirette: 39 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** intimazione di sfratto per morosità con contestuale citazione per la convalida e richiesta di ingiunzione per i canoni (art. 658 c.p.c.); nessun invito alla negoziazione assistita; Tribunale del luogo dell'immobile.
@@ -34,6 +34,7 @@
 - La prescrizione è interrotta dalla notificazione dell'atto che inizia il giudizio e da ogni atto che valga a costituire in mora il debitore. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
 - Eccezione di inadempimento: nei contratti a prestazioni corrispettive ciascuno può rifiutarsi di adempiere se l'altro non adempie, ma non se il rifiuto è contrario alla buona fede. — _art. 1460 c.c._ (ancora letterale trovata nel testo vigente)
 - Il contratto non si risolve se l'inadempimento ha scarsa importanza, avuto riguardo all'interesse dell'altra parte. — _art. 1455 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 668 c.p.c., primo comma: Corte cost. n. 89/1972 ha dichiarato «l'illegittimità costituzionale del primo comma dell'art. 668 del codice di procedura civile (opposizione dopo la convalida) limitatamente alla parte in cui non consente la tardiva opposizione all'intimato che, pur avendo avuto conoscenza della citazione, non sia potuto comparire all'udienza per caso fortuito o forza maggiore». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 668 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Durata della locazione commerciale: sei anni rinnovabili. — _art. 27 l. 392/1978_ (ancora letterale trovata nel testo vigente)
@@ -85,8 +86,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte costituzionale, n. 639/1987: disponibile solo la massima; fatti e motivazione non letti.
 - 76 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 11406/2026, Corte di Cassazione — civile, sez. 3, n. 32869/2025, Corte di Cassazione — civile, sez. 3, n. 11802/2025, Corte costituzionale, n. 79/2020, Corte costituzionale, n. 3/1999, Corte costituzionale, n. 2/1992.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28725/2023.
-- art. 668 c.p.c.: Corte cost. n. 89/1972 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1…)); non è riportata come regola attuale.
-- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
+- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 658 c.p.c. (Intimazione di sfratto per morosità) — testo vigente, aggiornamento archivio 05/03/2026, versione `720ffdd98a2bb29a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art658
@@ -133,7 +133,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. 1, n. 25889/2023 (testo integrale) — versione `8ca93da3d1f5b364` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2023125889S&rows=1&wt=json
 
 ## Cronologia delle revisioni
-- r4 · 24/11/2026 04:04 · fonti cambiate: norma:cc:1218, norma:cc:1455, norma:cc:2697, norma:cc:2935, norma:cc:2943, norma:cc:2948, pronuncia:Corte di Cassazione — civile|22105/2023
 - r5 · 24/11/2026 04:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cc:2934, norma:cc:2938, norma:cpc:112, norma:cpc:115, norma:cpc:116
 - r7 · 24/11/2026 04:26 · contenuto delle regole cambiato con le stesse fonti
@@ -153,3 +152,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r21 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r22 · 26/11/2026 10:37 · contenuto delle regole cambiato con le stesse fonti
 - r23 · 26/11/2026 10:38 · contenuto delle regole cambiato con le stesse fonti
+- r24 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

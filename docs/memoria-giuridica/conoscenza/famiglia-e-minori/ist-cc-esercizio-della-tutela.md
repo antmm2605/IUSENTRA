@@ -1,6 +1,6 @@
 # Esercizio della tutela
 
-- ID: `ist-cc-esercizio-della-tutela` · materia: famiglia e minori · revisione 8 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-cc-esercizio-della-tutela` · materia: famiglia e minori · revisione 8 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 357 c.c., art. 358 c.c., art. 360 c.c., art. 361 c.c..

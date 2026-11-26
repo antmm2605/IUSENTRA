@@ -1,6 +1,6 @@
 # Garanzia legale di conformità
 
-- ID: `ist-garanzia-conformita` · materia: consumatori · revisione 18 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-garanzia-conformita` · materia: consumatori · revisione 19 · ultimo controllo 26/11/2026 15:16
 - Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta scritta al venditore di riparazione o sostituzione gratuita; in subordine riduzione del prezzo o risoluzione del contratto.
@@ -68,7 +68,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 26202/2024, Corte di Cassazione — civile, sez. 3, n. 7911/2024, Corte di Cassazione — civile, sez. 2, n. 10445/2025, Corte di Cassazione — civile, sez. 2, n. 19979/2024, Corte di Cassazione — civile, sez. 3, n. 14390/2024, Corte di Cassazione — civile, sez. 3, n. 9352/2025.
-- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
+- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 128 d.lgs. 206/2005 (codice del consumo) ((( (Ambito di applicazione e definizioni). ))) — testo vigente, aggiornamento archivio n.d., versione `c9ec9ed01a293beb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art128
@@ -113,3 +113,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r16 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|98/2014
 - r17 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|14390/2024
 - r18 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r19 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

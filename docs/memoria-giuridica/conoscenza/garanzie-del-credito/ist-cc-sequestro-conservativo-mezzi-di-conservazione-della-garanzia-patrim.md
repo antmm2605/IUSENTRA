@@ -1,6 +1,6 @@
 # Sequestro conservativo (mezzi di conservazione della garanzia patrimoniale)
 
-- ID: `ist-cc-sequestro-conservativo-mezzi-di-conservazione-della-garanzia-patrim` · materia: garanzie del credito · revisione 7 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-cc-sequestro-conservativo-mezzi-di-conservazione-della-garanzia-patrim` · materia: garanzie del credito · revisione 8 · ultimo controllo 26/11/2026 15:16
 - Stato: verificata · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2905 c.c., art. 2906 c.c..
@@ -15,7 +15,7 @@
 - Il sequestro conservativo si autorizza su istanza del creditore che ha fondato timore di perdere la garanzia del proprio credito. — _art. 671 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 669-terdecies c.p.c.: Corte cost. n. 253/1994 ha dichiarato «l'illegittimità costituzionale dell'art. 669-terdecies del codice di procedura civile, nella parte in cui non ammette il reclamo ivi previsto, anche avverso l'ordinanza con cui sia stata rigettata la domanda di provvedimento cautelare». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 669-terdecies c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Se il provvedimento è concesso prima della causa, il giudizio di merito va iniziato nel termine perentorio fissato dal giudice, non superiore a sessanta giorni, o in mancanza entro sessanta giorni, a pena di inefficacia. — _art. 669-octies c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -46,18 +46,17 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 4663/2026, Corte di Cassazione — civile, sez. 5, n. 3790/2026, Corte costituzionale, n. 227/2001, Corte di Cassazione — civile, sez. 3, n. 25966/2026, Corte di Cassazione — civile, sez. 5, n. 8990/2023.
-- art. 669-terdecies c.p.c.: Corte cost. n. 253/1994 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 2905 c.c. (art. 2905 c.c.) — testo vigente, aggiornamento archivio n.d., versione `703049fdd6d3f341` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2905
 - art. 2906 c.c. (Effetti) — testo vigente, aggiornamento archivio n.d., versione `f562a55ee73fdf9f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2906
 - art. 671 c.p.c. (Sequestro conservativo) — testo vigente, aggiornamento archivio 05/03/2026, versione `f2d2a0674576a1f3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art671
+- art. 669-terdecies c.p.c. (Reclamo contro i provvedimenti cautelari) — testo vigente, aggiornamento archivio n.d., versione `92eb7670efd7bec7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669terdecies
 - art. 669-octies c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `4de89fa541ef9aa8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669octies!vig=2022-10-17
 - art. 669-octies c.p.c. (Provvedimento di accoglimento) — testo vigente, aggiornamento archivio 05/03/2026, versione `ffd546d7e00fe088` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669octies
 - art. 675 c.p.c. (Termine per l'esecuzione) — testo vigente, aggiornamento archivio 05/03/2026, versione `18289231a916778c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art675
-- art. 669-terdecies c.p.c. (Reclamo contro i provvedimenti cautelari) — testo vigente, aggiornamento archivio n.d., versione `92eb7670efd7bec7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669terdecies
 - art. 669-bis c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `3a6217845747074c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669bis
 
 ## Cronologia delle revisioni
@@ -68,3 +67,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|227/2001, pronuncia:Corte di Cassazione — civile|25966/2026, pronuncia:Corte di Cassazione — civile|4663/2026
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

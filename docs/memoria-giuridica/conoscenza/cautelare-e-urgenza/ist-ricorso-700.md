@@ -1,6 +1,6 @@
 # Provvedimento d'urgenza (art. 700 c.p.c.)
 
-- ID: `ist-ricorso-700` · materia: cautelare e urgenza · revisione 13 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-ricorso-700` · materia: cautelare e urgenza · revisione 14 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 700 c.p.c. al giudice competente per il merito.
@@ -16,6 +16,7 @@
 
 ## Eccezioni e tranelli
 - Le disposizioni di cui al presente articolo e al primo comma dell'articolo 669-novies non si applicano ai provvedimenti di urgenza emessi ai sensi dell'articolo 700 e agli altri provvedimenti cautelari idonei ad anticipare gli effetti della sentenza di merito, previsti dal codice civile o da leggi speciali, nonché ai provvedimenti emessi a seguito di denunzia di nuova opera o di danno temuto ai sensi dell'articolo 688 e ai provvedimenti di sospensione dell'efficacia delle delibere assembleari adottati ai sensi dell'articolo 1137, quarto comma, del codice civile, ma ciascuna parte può iniziare il giudizio di merito. Il giudice, quando emette uno dei provvedimenti di cui al sesto comma prima dell'inizio della causa di merito, provvede sulle spese del procedimento cautelare. — _art. 669-octies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 669-terdecies c.p.c.: Corte cost. n. 253/1994 ha dichiarato «l'illegittimità costituzionale dell'art. 669-terdecies del codice di procedura civile, nella parte in cui non ammette il reclamo ivi previsto, anche avverso l'ordinanza con cui sia stata rigettata la domanda di provvedimento cautelare». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 669-terdecies c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Il provvedimento d'urgenza anticipatorio resta efficace anche senza causa di merito; per gli altri, il merito va iniziato nel termine fissato dal giudice o, in mancanza, entro sessanta giorni. — _art. 669-octies c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -49,7 +50,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 28907/2026, Corte di Cassazione — civile, sez. 2, n. 28294/2026, Corte di Cassazione — civile, sez. 1, n. 27959/2026, Corte costituzionale, n. 101/2026, Corte costituzionale, n. 40/2026, Corte costituzionale, n. 132/2025.
-- art. 669-terdecies c.p.c.: Corte cost. n. 253/1994 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1…)); non è riportata come regola attuale.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -74,3 +74,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r11 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|26/2010, pronuncia:Corte costituzionale|44/1998, pronuncia:Corte di Cassazione — civile|14259/2026, pronuncia:Corte di Cassazione — civile|15129/2026, pronuncia:Corte di Cassazione — civile|6152/2026
 - r12 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

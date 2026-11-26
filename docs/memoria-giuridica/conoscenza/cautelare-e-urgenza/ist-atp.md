@@ -1,6 +1,6 @@
 # Accertamento tecnico preventivo e consulenza tecnica preventiva (artt. 696 e 696-bis)
 
-- ID: `ist-atp` · materia: cautelare e urgenza · revisione 10 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-atp` · materia: cautelare e urgenza · revisione 11 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per accertamento tecnico preventivo o per consulenza tecnica preventiva ai fini della composizione della lite.
@@ -15,7 +15,9 @@
 _Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 696 c.p.c., primo comma: Corte cost. n. 471/1990 ha dichiarato «l' illegittimità costituzionale dell'art. 696, primo comma, del codice di procedura civile, nella parte in cui non consente di disporre accertamento tecnico o ispezione giudiziale sulla persona dell'istante». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 696 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 696 c.p.c., primo comma: Corte cost. n. 257/1996 ha dichiarato «l'illegittimità costituzionale dell'art. 696, primo comma, del codice di procedura civile, nella parte in cui non prevede che il giudice possa disporre accertamento tecnico o ispezione giudiziale anche sulla persona nei cui confronti l'istanza è proposta, dopo averne acquisito il consenso». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 696 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 696-bis c.p.c., primo comma: Corte cost. n. 222/2023 ha dichiarato «l'illegittimità costituzionale dell'art. 696-bis, primo comma, primo periodo, del codice di procedura civile nella parte in cui dopo le parole «da fatto illecito» non prevede «o da ogni altro atto o fatto idoneo a produrli in conformità dell'ordinamento giuridico»». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 696-bis c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 _Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
@@ -46,11 +48,8 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Regola di Lex «cau_atp»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Presupposti, Termini, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28988/2026, Corte di Cassazione — civile, sez. 3, n. 28246/2026, Corte di Cassazione — civile, sez. 2, n. 27464/2026, Corte costituzionale, n. 222/2023, Corte costituzionale, n. 202/2023, Corte di Cassazione — civile, sez. 3, n. 28988/2026.
-- art. 696 c.p.c.: Corte cost. n. 471/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1…)); non è riportata come regola attuale.
-- art. 696 c.p.c.: Corte cost. n. 257/1996 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1…)); non è riportata come regola attuale.
-- art. 696-bis c.p.c.: Corte cost. n. 222/2023 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 19 febbraio 2026, n. 19, ha disposto (con l'art. 17, comma 4)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 696 c.p.c. (Accertamento tecnico e ispezione giudiziale) — testo vigente, aggiornamento archivio n.d., versione `cc6080ba28d25012` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art696
@@ -68,3 +67,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2960, norma:tub:125
+- r11 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Memorie integrative art. 171-ter c.p.c.
 
-- ID: `ist-memorie-171ter` · materia: civile ordinario · revisione 13 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-memorie-171ter` · materia: civile ordinario · revisione 14 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** deposito delle memorie integrative a quaranta, venti e dieci giorni prima dell'udienza di prima comparizione.
@@ -17,6 +17,11 @@
 
 ## Eccezioni e tranelli
 - I termini si calcolano a ritroso dalla data dell'udienza eventualmente differita con il decreto dell'art. 171-bis. — _art. 171-bis c.p.c._ (norme citate esistenti nel testo vigente; affermazione non ancorata parola per parola; art. 171-bis c.p.c.: atto dedotto dalle norme citate dalla stessa regola)
+- art. 1 l. 742/1969, n. 742: Corte cost. n. 40/1985 ha dichiarato «l'illegittimità costituzionale dell'art. 1 l. 7 ottobre 1969, n. 742 (Sospensione dei termini processuali nel periodo feriale) nella parte in cui non dispone che la sospensione ivi prevista si applica anche al termine di cui all'art. 51, commi primo e secondo, l. 25 giugno 1865, n. 2359». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 1 l. 742/1969_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 1 l. 742/1969: Corte cost. n. 255/1987 ha dichiarato «l'illegittimità costituzionale dell'art. 1 della legge 7 ottobre 1969, n. 742 ("Sospensione dei termini processuali in periodo feriale") nella parte in cui non dispone che la sospensione ivi prevista si applichi anche al termine di cui all'art. 19, comma primo, della legge 22 ottobre 1971, n. 865 ("Programmi e coordinamento dell'edilizia residenziale pubblica; norme sull'espropriazione per pubblica utilità; modifiche ed integrazioni alle leggi 17 agosto 1942, n. 1150; 18 aprile 1962, n. 167; 29 settembre 1964, n. 847; ed autorizzazione di spesa per interventi straordinari nel settore dell'edilizia residenziale, agevolata e convenzionata") nel testo sostituito dall'art. 14 della legge 28 gennaio 1977, n. 10 ("Norme per la edificabilità dei suoli")». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 1 l. 742/1969_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 1 l. 742/1969, primo comma: Corte cost. n. 278/1987 ha dichiarato «l'illegittimità costituzionale, in riferimento all'art. 3, primo comma, Cost., dell'art. 1 della legge 7 ottobre 1969, n. 742, nella parte in cui non prevede la sospensione dei termini processuali, nel periodo feriale, relativamente ai processi militari in tempo di pace». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 1 l. 742/1969_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 1 l. 742/1969: Corte cost. n. 49/1990 ha dichiarato «l'illegittimità costituzionale dell'art. 1 della legge 7 ottobre 1969, n. 742 (Sospensione dei termini processuali nel periodo feriale) nella parte in cui non dispone che la sospensione ivi prevista si applichi anche al termine di trenta giorni, di cui all'art. 1137 del codice civile, per l'impugnazione delle delibere dell'assemblea di condominio». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 1 l. 742/1969_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 1 l. 742/1969: Corte cost. n. 380/1992 ha dichiarato «l'illegittimità costituzionale , in relazione agli articoli 3 e 24 della Costituzione, dell'articolo 1 della legge 7 ottobre 1969, n. 742 (Sospensione dei termini processuali nel periodo feriale), nella parte in cui non dispone che l'istituto della sospensione dei termini si applichi anche a quello stabilito per ricorrere, avverso le delibere dei Consigli provinciali, al Consiglio nazionale degli architetti». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 1 l. 742/1969_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - I termini sono sospesi dal 1° al 31 agosto. — _art. 1 l. 742/1969_ (ancora letterale trovata nel testo vigente)
@@ -49,11 +54,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 25839/2026, Corte di Cassazione — civile, sez. 2, n. 25841/2026, Corte costituzionale, n. 146/2025, Corte costituzionale, n. 96/2024, Corte costituzionale, n. 67/2023, Corte di Cassazione — civile, sez. 3, n. 29281/2026.
-- art. 1 l. 742/1969: Corte cost. n. 40/1985 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
-- art. 1 l. 742/1969: Corte cost. n. 255/1987 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
-- art. 1 l. 742/1969: Corte cost. n. 278/1987 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
-- art. 1 l. 742/1969: Corte cost. n. 49/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
-- art. 1 l. 742/1969: Corte cost. n. 380/1992 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)); non è riportata come regola attuale.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -76,3 +76,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r11 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|146/2025, pronuncia:Corte costituzionale|96/2024, pronuncia:Corte di Cassazione — civile|25841/2026, pronuncia:Corte di Cassazione — civile|28754/2026, pronuncia:Corte di Cassazione — civile|29281/2026
 - r12 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

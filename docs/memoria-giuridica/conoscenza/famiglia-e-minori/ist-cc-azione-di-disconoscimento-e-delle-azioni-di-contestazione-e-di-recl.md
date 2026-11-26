@@ -1,6 +1,6 @@
 # Azione di disconoscimento e azioni di contestazione e di reclamo dello stato di figlio
 
-- ID: `ist-cc-azione-di-disconoscimento-e-delle-azioni-di-contestazione-e-di-recl` · materia: famiglia e minori · revisione 12 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-cc-azione-di-disconoscimento-e-delle-azioni-di-contestazione-e-di-recl` · materia: famiglia e minori · revisione 13 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 244 c.c., art. 245 c.c., art. 246 c.c., art. 247 c.c..
@@ -56,8 +56,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte costituzionale, n. 322/2011: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 322/2011: disponibile solo la massima; fatti e motivazione non letti.
 - 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 12245/2025, Corte costituzionale, n. 133/2021, Corte costituzionale, n. 7/2012, Corte di Cassazione — civile, sez. L, n. 17520/2024, Corte di Cassazione — civile, sez. 2, n. 37989/2022, Corte di Cassazione — civile, sez. 1, n. 545/2026.
-- art. 244 c.c.: Corte cost. n. 134/1985 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 28 dicembre 2013, n. 154 ha disposto (con l'art. 104, comma…)); non è riportata come regola attuale.
-- art. 244 c.c.: Corte cost. n. 170/1999 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 28 dicembre 2013, n. 154 ha disposto (con l'art. 104, comma…)); non è riportata come regola attuale.
+- art. 244 c.c.: Corte cost. n. 134/1985 riguarda un testo anteriore (l'articolo risulta sostituito per intero dall'ultima modifica); non è riportata come regola attuale.
+- art. 244 c.c.: Corte cost. n. 170/1999 riguarda un testo anteriore (l'articolo risulta sostituito per intero dall'ultima modifica); non è riportata come regola attuale.
 - art. 245 c.c.: Corte cost. n. 322/2011 riguarda un testo anteriore (l'articolo risulta sostituito per intero dall'ultima modifica); non è riportata come regola attuale.
 
 ## Fonti con versione
@@ -82,3 +82,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

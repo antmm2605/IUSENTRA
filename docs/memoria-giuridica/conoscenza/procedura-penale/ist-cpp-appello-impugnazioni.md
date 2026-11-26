@@ -1,6 +1,6 @@
 # Appello (impugnazioni)
 
-- ID: `ist-cpp-appello-impugnazioni` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-cpp-appello-impugnazioni` · materia: procedura penale · revisione 10 · ultimo controllo 26/11/2026 15:16
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 593 c.p.p., art. 593-bis c.p.p., art. 595 c.p.p., art. 596 c.p.p..
@@ -67,7 +67,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
 - 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 40378/2026, Corte di Cassazione — penale, sez. 4, n. 39902/2026, Corte di Cassazione — penale, sez. 2, n. 39669/2026, Corte costituzionale, n. 45/2024, Corte costituzionale, n. 166/2023, Corte costituzionale, n. 34/2020.
-- art. 602 c.p.p.: Corte cost. n. 435/1990 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 10 ottobre 2022, n. 150 ha disposto (con l'art. 94, comma 2)…)); non è riportata come regola attuale.
+- art. 602 c.p.p.: Corte cost. n. 435/1990 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 10 ottobre 2022, n. 150 ha disposto (con l'art. 94, comma 2)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 593 c.p.p. (Casi di appello) — testo vigente, aggiornamento archivio n.d., versione `3092542ba73ababf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art593
@@ -98,3 +98,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|166/2023, pronuncia:Corte costituzionale|34/2020, pronuncia:Corte costituzionale|45/2024, pronuncia:Corte di Cassazione — penale|36879/2026, pronuncia:Corte di Cassazione — penale|38321/2026, pronuncia:Corte di Cassazione — penale|40378/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40491/2026
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

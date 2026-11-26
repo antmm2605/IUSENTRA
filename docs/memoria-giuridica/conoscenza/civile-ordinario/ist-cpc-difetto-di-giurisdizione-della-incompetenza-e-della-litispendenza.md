@@ -1,6 +1,6 @@
 # Difetto di giurisdizione, incompetenza e litispendenza
 
-- ID: `ist-cpc-difetto-di-giurisdizione-della-incompetenza-e-della-litispendenza` · materia: civile ordinario · revisione 12 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-cpc-difetto-di-giurisdizione-della-incompetenza-e-della-litispendenza` · materia: civile ordinario · revisione 13 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 37 c.p.c., art. 38 c.p.c., art. 39 c.p.c., art. 40 c.p.c..
@@ -54,7 +54,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 32 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 22195/2026, Corte di Cassazione — civile, sez. U, n. 27528/2026, Corte di Cassazione — civile, sez. U, n. 18718/2024, Corte di Cassazione — civile, sez. U, n. 33846/2021, Corte di Cassazione — civile, sez. U, n. 38737/2021, Corte di Cassazione — civile, sez. 5, n. 10418/2026.
-- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -80,3 +80,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28023/2026, pronuncia:Corte di Cassazione — civile|10418/2026, pronuncia:Corte di Cassazione — civile|13227/2026, pronuncia:Corte di Cassazione — civile|18718/2024, pronuncia:Corte di Cassazione — civile|33240/2025, pronuncia:Corte di Cassazione — civile|33846/2021, pronuncia:Corte di Cassazione — civile|38737/2021
 - r11 · 26/11/2026 05:59 · fonti cambiate: pronuncia:Corte di Cassazione — civile|13227/2026
 - r12 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

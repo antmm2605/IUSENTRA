@@ -1,6 +1,6 @@
 # Disconoscimento di paternità
 
-- ID: `ist-disconoscimento` · materia: famiglia e minori · revisione 16 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-disconoscimento` · materia: famiglia e minori · revisione 17 · ultimo controllo 26/11/2026 15:16
 - Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per disconoscimento di paternità; tribunale della residenza abituale del minore.
@@ -53,8 +53,8 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Sezioni senza fonte: Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 12245/2025, Corte costituzionale, n. 133/2021, Corte costituzionale, n. 7/2012, Corte costituzionale, n. 177/2022, Corte costituzionale, n. 133/2021, Corte costituzionale, n. 162/2014.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 322/2011.
-- art. 244 c.c.: Corte cost. n. 134/1985 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 28 dicembre 2013, n. 154 ha disposto (con l'art. 104, comma…)); non è riportata come regola attuale.
-- art. 244 c.c.: Corte cost. n. 170/1999 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 28 dicembre 2013, n. 154 ha disposto (con l'art. 104, comma…)); non è riportata come regola attuale.
+- art. 244 c.c.: Corte cost. n. 134/1985 riguarda un testo anteriore (l'articolo risulta sostituito per intero dall'ultima modifica); non è riportata come regola attuale.
+- art. 244 c.c.: Corte cost. n. 170/1999 riguarda un testo anteriore (l'articolo risulta sostituito per intero dall'ultima modifica); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 243-bis c.c. (Disconoscimento di paternità) — testo vigente, aggiornamento archivio 29/04/2026, versione `723d49d6d0cea8fe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art243bis
@@ -82,3 +82,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r14 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r16 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r17 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

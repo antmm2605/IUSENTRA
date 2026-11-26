@@ -1,6 +1,6 @@
 # Impugnazione della delibera condominiale (art. 1137)
 
-- ID: `ist-delibera-condominio` · materia: diritti reali e condominio · revisione 16 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-delibera-condominio` · materia: diritti reali e condominio · revisione 17 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1137 c.c., art. 71-quater disp. att. c.c., art. 5 d.lgs. 28/2010.
@@ -52,8 +52,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
 - 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 28135/2026, Corte di Cassazione — civile, sez. 2, n. 28136/2026, Corte costituzionale, n. 52/2014, Corte costituzionale, n. 268/1993, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 3, n. 29096/2026.
-- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
-- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
+- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 1137 c.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c5a34de58d8757ce` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1137!vig=2022-10-17
@@ -91,3 +91,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r14 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28134/2026, pronuncia:Corte costituzionale|98/2014
 - r15 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r16 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:23, norma:cpc:447bis
+- r17 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

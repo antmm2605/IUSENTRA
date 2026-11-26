@@ -1,6 +1,6 @@
 # Reclamo e mediazione tributaria (istituto abrogato: oggi ricorso diretto)
 
-- ID: `ist-reclamo-mediazione-tributaria` · materia: tributario · revisione 13 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-reclamo-mediazione-tributaria` · materia: tributario · revisione 14 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso diretto alla Corte di giustizia tributaria di primo grado, senza reclamo-mediazione.
@@ -48,7 +48,7 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
 - 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 29410/2026, Corte di Cassazione — civile, sez. 5, n. 29055/2026, Corte di Cassazione — civile, sez. 5, n. 28817/2026, Corte costituzionale, n. 128/2019, Corte costituzionale, n. 98/2014, Corte costituzionale, n. 55/2013.
-- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
+- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
 - art. 17-bis d.lgs. 546/1992 è citato come norma abrogata (Articolo abrogato dal d.lgs. 30 dicembre 2023, n. 220): vale per i fatti e i giudizi anteriori secondo la disciplina transitoria, non come diritto vigente.
 
 ## Fonti con versione
@@ -74,3 +74,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r11 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|98/2014
 - r12 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:21, norma:dlgs206:141, norma:dlgs28:8
+- r14 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

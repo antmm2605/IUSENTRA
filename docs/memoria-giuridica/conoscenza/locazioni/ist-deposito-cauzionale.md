@@ -1,6 +1,6 @@
 # Restituzione del deposito cauzionale e cause di locazione
 
-- ID: `ist-deposito-cauzionale` · materia: locazioni · revisione 18 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-deposito-cauzionale` · materia: locazioni · revisione 19 · ultimo controllo 26/11/2026 15:16
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1590 c.c., art. 11 l. 392/1978, art. 447-bis c.p.c..
@@ -51,7 +51,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 20 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 3, n. 29096/2026, Corte di Cassazione — civile, sez. 3, n. 28205/2026, Corte costituzionale, n. 97/2019, Corte costituzionale, n. 133/2016, Corte costituzionale, n. 98/2014.
-- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
+- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 1590 c.c. (art. 1590 c.c.) — testo vigente, aggiornamento archivio n.d., versione `29b0130a75f2adb5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1590
@@ -90,3 +90,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r16 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r17 · 26/11/2026 10:37 · contenuto delle regole cambiato con le stesse fonti
 - r18 · 26/11/2026 10:38 · contenuto delle regole cambiato con le stesse fonti
+- r19 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

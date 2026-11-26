@@ -1,6 +1,6 @@
 # Usura bancaria
 
-- ID: `ist-usura` · materia: bancario e finanziario · revisione 15 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-usura` · materia: bancario e finanziario · revisione 16 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** azione di accertamento della nullità della clausola degli interessi e di ripetizione (mediazione preventiva obbligatoria).
@@ -61,8 +61,8 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Avvertenza della regola ban_usura non riportata (senza norma citata): «Usura sopravvenuta — Cass. SU n. 24675/2017, come riportata da Cass., sez. I, n. 404/2025 (dep. 08/01/2025): non rileva l'usura sopravvenuta»
 - Avvertenza della regola ban_usura non riportata (senza norma citata): «Interessi di mora — Cass., sez. III, n. 23433/2026 (dep. 17/07/2026), con Cass. n. 23424/2023 e n. 18540/2024: la disciplina antiusura si ap»
 - 20 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 40584/2026, Corte di Cassazione — penale, sez. 2, n. 40159/2026, Corte costituzionale, n. 20/2022, Corte costituzionale, n. 223/2015, Corte costituzionale, n. 285/2012, Corte di Cassazione — civile, sez. 2, n. 29030/2026.
-- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
-- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
+- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 644 c.p. (Usura) — testo vigente, aggiornamento archivio n.d., versione `2c996a81f88e560e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art644
@@ -100,3 +100,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r13 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:130
+- r16 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

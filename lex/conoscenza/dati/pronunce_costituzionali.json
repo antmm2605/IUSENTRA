@@ -7,7 +7,7 @@
   "dal_registro": 112,
   "con_pronunce": 330,
   "pronunce": 531,
-  "storiche": 137,
+  "storiche": 46,
   "intere": 19
  },
  "norme": {
@@ -24,6 +24,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -41,7 +42,8 @@
     ],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1)…)",
+    "richiamata_nel_testo": false,
+    "motivo_storica": "il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1)…)",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -58,6 +60,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -75,6 +78,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -90,6 +94,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -105,6 +110,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -120,6 +126,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -137,6 +144,7 @@
     ],
     "numeri": [],
     "storica": true,
+    "richiamata_nel_testo": false,
     "motivo_storica": "l'articolo risulta sostituito per intero dall'ultima modifica",
     "origine": "biblioteca di consultazione"
    }
@@ -152,6 +160,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -167,6 +176,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -180,6 +190,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -197,6 +208,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -214,6 +226,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -231,6 +244,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -244,6 +258,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -257,6 +272,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -273,8 +289,9 @@
      "1"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (La L. 29 maggio 1982, n. 297 ha disposto (con l'art. 4, comma 3) che \"…)",
+    "storica": false,
+    "richiamata_nel_testo": false,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -287,7 +304,8 @@
     "commi": [],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (La L. 29 maggio 1982, n. 297 ha disposto (con l'art. 4, comma 3) che \"…)",
+    "richiamata_nel_testo": false,
+    "motivo_storica": "il comma colpito risulta modificato dopo la pronuncia (La L. 29 maggio 1982, n. 297 ha disposto (con l'art. 4, comma 3) che \"…)",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -304,6 +322,7 @@
      "297"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -319,6 +338,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -334,6 +354,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -351,6 +372,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -366,6 +388,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -381,6 +404,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -398,7 +422,8 @@
     ],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 28 dicembre 2013, n. 154 ha disposto (con l'art. 104, comma…)",
+    "richiamata_nel_testo": false,
+    "motivo_storica": "l'articolo risulta sostituito per intero dall'ultima modifica",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -413,7 +438,8 @@
     ],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 28 dicembre 2013, n. 154 ha disposto (con l'art. 104, comma…)",
+    "richiamata_nel_testo": false,
+    "motivo_storica": "l'articolo risulta sostituito per intero dall'ultima modifica",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -428,6 +454,7 @@
     "commi": [],
     "numeri": [],
     "storica": true,
+    "richiamata_nel_testo": false,
     "motivo_storica": "l'articolo risulta sostituito per intero dall'ultima modifica",
     "origine": "biblioteca di consultazione"
    }
@@ -443,6 +470,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -458,6 +486,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -473,6 +502,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -488,6 +518,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -506,6 +537,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -523,6 +555,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -540,6 +573,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -553,6 +587,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -567,8 +602,9 @@
     "intero": false,
     "commi": [],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 10 settembre 2003, n. 276, ha disposto (con l'art. 86, comma…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -582,8 +618,9 @@
     "numeri": [
      "2"
     ],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 10 settembre 2003, n. 276, ha disposto (con l'art. 86, comma…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -597,8 +634,9 @@
     "numeri": [
      "1"
     ],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 10 settembre 2003, n. 276, ha disposto (con l'art. 86, comma…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -612,8 +650,9 @@
     "numeri": [
      "1"
     ],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -630,6 +669,7 @@
      "3"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -645,6 +685,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -660,6 +701,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -677,6 +719,7 @@
     ],
     "numeri": [],
     "storica": true,
+    "richiamata_nel_testo": false,
     "motivo_storica": "l'articolo risulta sostituito per intero dall'ultima modifica",
     "origine": "biblioteca di consultazione"
    }
@@ -692,7 +735,8 @@
     "commi": [],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (La L. 19 maggio 1975, n. 151 ha disposto (con l'art. 232, comma 1) che…)",
+    "richiamata_nel_testo": false,
+    "motivo_storica": "il comma colpito risulta modificato dopo la pronuncia (La L. 19 maggio 1975, n. 151 ha disposto (con l'art. 232, comma 1) che…)",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -707,6 +751,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -720,6 +765,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -737,6 +783,7 @@
      "7"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -752,6 +799,7 @@
      "7"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -769,6 +817,7 @@
      "7"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -786,6 +835,7 @@
      "1"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -803,6 +853,7 @@
      "4"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -820,6 +871,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -835,6 +887,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -850,6 +903,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -867,6 +921,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -882,6 +937,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -897,6 +953,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -912,6 +969,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -927,6 +985,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -942,6 +1001,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -956,8 +1016,9 @@
     "intero": false,
     "commi": [],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 28 dicembre 2013, n. 154 ha disposto (con l'art. 68, comma 1…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -972,7 +1033,8 @@
     "commi": [],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (La L. 10 dicembre 2012, n. 219 ha disposto (con l'art. 1, comma 11) ch…)",
+    "richiamata_nel_testo": false,
+    "motivo_storica": "il comma colpito risulta modificato dopo la pronuncia (La L. 10 dicembre 2012, n. 219 ha disposto (con l'art. 1, comma 11) ch…)",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -987,6 +1049,7 @@
     "commi": [],
     "numeri": [],
     "storica": true,
+    "richiamata_nel_testo": false,
     "motivo_storica": "l'articolo risulta sostituito per intero dall'ultima modifica",
     "origine": "biblioteca di consultazione"
    }
@@ -1002,6 +1065,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1016,8 +1080,9 @@
     "intero": true,
     "commi": [],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (La L. 19 maggio 1975, n. 151, ha disposto (con l'art. 184, comma 1) ch…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -1032,6 +1097,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1047,6 +1113,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -1062,6 +1129,7 @@
      "151"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1077,6 +1145,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1094,6 +1163,7 @@
     ],
     "numeri": [],
     "storica": true,
+    "richiamata_nel_testo": false,
     "motivo_storica": "l'articolo risulta sostituito per intero dall'ultima modifica",
     "origine": "biblioteca di consultazione"
    }
@@ -1111,7 +1181,8 @@
     ],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 1 settembre 2011, n. 150 ha disposto (con l'art. 36, commi 1…)",
+    "richiamata_nel_testo": false,
+    "motivo_storica": "l'articolo risulta sostituito per intero dall'ultima modifica",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -1128,6 +1199,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1143,6 +1215,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -1158,6 +1231,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -1175,6 +1249,7 @@
      "3"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -1192,6 +1267,7 @@
      "3"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1209,6 +1285,7 @@
     ],
     "numeri": [],
     "storica": true,
+    "richiamata_nel_testo": false,
     "motivo_storica": "l'articolo risulta sostituito per intero dall'ultima modifica",
     "origine": "biblioteca di consultazione"
    },
@@ -1222,6 +1299,7 @@
     "commi": [],
     "numeri": [],
     "storica": true,
+    "richiamata_nel_testo": false,
     "motivo_storica": "l'articolo risulta sostituito per intero dall'ultima modifica",
     "origine": "biblioteca di consultazione"
    }
@@ -1241,6 +1319,7 @@
      "3"
     ],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1256,6 +1335,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1273,6 +1353,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1288,6 +1369,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1303,7 +1385,8 @@
     "commi": [],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (La L. 5 dicembre 2005, n. 251, ha disposto (con l'art. 10, commmi 2 e…)",
+    "richiamata_nel_testo": false,
+    "motivo_storica": "il comma colpito risulta modificato dopo la pronuncia (La L. 5 dicembre 2005, n. 251, ha disposto (con l'art. 10, commmi 2 e…)",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -1318,6 +1401,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1334,8 +1418,9 @@
      "1"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (La L. 23 giugno 2017, n. 103, ha disposto (con l'art. 1, comma 15) che…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -1354,6 +1439,7 @@
      "1"
     ],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -1369,6 +1455,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -1384,6 +1471,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -1401,6 +1489,7 @@
      "1"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1418,6 +1507,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1433,6 +1523,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1450,6 +1541,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -1465,6 +1557,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1480,6 +1573,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -1495,6 +1589,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1510,6 +1605,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1527,6 +1623,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -1542,6 +1639,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -1557,6 +1655,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1574,6 +1673,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -1589,6 +1689,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -1604,6 +1705,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1621,6 +1723,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1636,6 +1739,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1655,6 +1759,7 @@
      "2"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1672,6 +1777,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -1685,6 +1791,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1702,6 +1809,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1719,6 +1827,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -1734,6 +1843,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1749,6 +1859,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1766,6 +1877,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -1779,6 +1891,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -1792,6 +1905,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1809,6 +1923,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1824,6 +1939,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1839,6 +1955,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1854,6 +1971,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1869,6 +1987,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1888,6 +2007,7 @@
      "5"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -1905,6 +2025,7 @@
      "5"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1922,6 +2043,7 @@
      "283"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1939,6 +2061,7 @@
      "283"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1956,6 +2079,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -1973,7 +2097,8 @@
      "283"
     ],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 6 settembre 2011, n. 159, come modificato dalla L. 17 ottobr…)",
+    "richiamata_nel_testo": false,
+    "motivo_storica": "il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 6 settembre 2011, n. 159, come modificato dalla L. 17 ottobr…)",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -1988,6 +2113,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2004,8 +2130,9 @@
     "numeri": [
      "283"
     ],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 6 settembre 2011, n. 159 ha disposto: -(con l'art. 71, comma…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -2022,6 +2149,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2039,6 +2167,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2055,8 +2184,9 @@
      "2"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (La L. 1 marzo 2001, n. 63 ha disposto (con l'art. 26, comma 1) che \"Ne…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -2071,6 +2201,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2086,6 +2217,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2104,6 +2236,7 @@
     ],
     "numeri": [],
     "storica": true,
+    "richiamata_nel_testo": false,
     "motivo_storica": "l'articolo risulta sostituito per intero dall'ultima modifica",
     "origine": "biblioteca di consultazione"
    }
@@ -2121,6 +2254,7 @@
     ],
     "numeri": [],
     "storica": true,
+    "richiamata_nel_testo": false,
     "motivo_storica": "l'articolo risulta sostituito per intero dall'ultima modifica",
     "origine": "biblioteca di consultazione"
    }
@@ -2136,6 +2270,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2151,6 +2286,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2168,6 +2304,7 @@
      "283"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2185,6 +2322,7 @@
      "283"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2200,6 +2338,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2215,6 +2354,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2230,6 +2370,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2245,6 +2386,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2260,6 +2402,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2277,6 +2420,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -2290,6 +2434,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2305,6 +2450,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2320,6 +2466,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2337,6 +2484,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2352,6 +2500,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2369,6 +2518,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2384,6 +2534,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -2397,6 +2548,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2412,6 +2564,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2427,6 +2580,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2444,6 +2598,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2461,6 +2616,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2476,6 +2632,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2493,6 +2650,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2510,6 +2668,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2529,6 +2688,7 @@
      "1"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2544,6 +2704,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2559,6 +2720,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2576,6 +2738,7 @@
      "11"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2593,6 +2756,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2612,6 +2776,7 @@
      "1"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2629,6 +2794,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -2644,6 +2810,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -2659,6 +2826,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2674,6 +2842,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2691,6 +2860,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2706,6 +2876,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2724,8 +2895,9 @@
     "numeri": [
      "2"
     ],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 6 settembre 2011, n. 159 ha disposto: - (con l'art. 71, comm…)",
+    "storica": false,
+    "richiamata_nel_testo": false,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -2742,6 +2914,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2759,6 +2932,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2774,6 +2948,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2791,6 +2966,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -2808,6 +2984,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -2823,6 +3000,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -2838,6 +3016,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -2853,6 +3032,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -2868,6 +3048,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -2883,6 +3064,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -2898,6 +3080,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -2913,6 +3096,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -2928,6 +3112,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -2943,6 +3128,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -2958,6 +3144,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -2973,6 +3160,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -2988,6 +3176,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -3003,6 +3192,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -3018,6 +3208,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -3033,6 +3224,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3048,6 +3240,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3063,6 +3256,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -3076,6 +3270,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3093,6 +3288,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3108,6 +3304,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3125,6 +3322,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3142,6 +3340,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3159,6 +3358,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3176,6 +3376,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -3191,6 +3392,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3206,6 +3408,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3221,6 +3424,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3236,6 +3440,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3253,6 +3458,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3269,8 +3475,9 @@
     "numeri": [
      "221"
     ],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1)…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -3284,8 +3491,9 @@
     "intero": false,
     "commi": [],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (La L. 28 dicembre 2005, n. 263 come modificata dal D.L. 30 dicembre 20…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -3302,6 +3510,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3317,6 +3526,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3332,6 +3542,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3349,6 +3560,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -3364,6 +3576,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3378,8 +3591,9 @@
     "intero": false,
     "commi": [],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1)…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -3393,8 +3607,9 @@
     "intero": false,
     "commi": [],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164, ha disposto (con l'art. 7, comma 1)…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -3408,8 +3623,9 @@
      "1"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164, ha disposto (con l'art. 7, comma 1)…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -3424,6 +3640,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3439,6 +3656,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3454,6 +3672,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -3467,6 +3686,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3482,6 +3702,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -3497,6 +3718,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3514,7 +3736,8 @@
     ],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1…)",
+    "richiamata_nel_testo": false,
+    "motivo_storica": "il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1…)",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -3529,6 +3752,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3544,7 +3768,8 @@
     "commi": [],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)",
+    "richiamata_nel_testo": false,
+    "motivo_storica": "il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -3558,8 +3783,9 @@
     "intero": false,
     "commi": [],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 31 agosto 2016, n. 168, convertito con modificazioni dalla L.…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -3574,7 +3800,8 @@
     ],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 31 agosto 2016, n. 168, convertito con modificazioni dalla L.…)",
+    "richiamata_nel_testo": false,
+    "motivo_storica": "il comma colpito risulta modificato dopo la pronuncia (Il D.L. 31 agosto 2016, n. 168, convertito con modificazioni dalla L.…)",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -3591,6 +3818,7 @@
      "4"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -3606,6 +3834,7 @@
      "4"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -3621,6 +3850,7 @@
      "1"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3636,6 +3866,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -3649,6 +3880,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -3662,6 +3894,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -3677,6 +3910,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3691,8 +3925,9 @@
     "intero": false,
     "commi": [],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 3 febbraio 1993, n. 29, come modificato dal D.Lgs. 31 marzo…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -3706,8 +3941,9 @@
     "intero": false,
     "commi": [],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -3721,8 +3957,9 @@
     "intero": false,
     "commi": [],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -3737,6 +3974,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -3750,6 +3988,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3767,6 +4006,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3782,6 +4022,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3799,6 +4040,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3817,8 +4059,9 @@
     "numeri": [
      "358"
     ],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 9 ottobre 2002, n. 231, ha disposto (con l'art. 11, comma 1)…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -3832,8 +4075,9 @@
     "intero": false,
     "commi": [],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 9 ottobre 2002, n. 231, ha disposto (con l'art. 11, comma 1)…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -3848,6 +4092,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3865,6 +4110,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3881,8 +4127,9 @@
      "1"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -3897,6 +4144,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -3910,6 +4158,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -3923,6 +4172,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3937,8 +4187,9 @@
     "intero": false,
     "commi": [],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -3953,6 +4204,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -3966,6 +4218,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -3982,8 +4235,9 @@
      "1"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -3997,8 +4251,9 @@
      "1"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -4014,8 +4269,9 @@
      "1"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 19 febbraio 2026, n. 19, ha disposto (con l'art. 17, comma 4)…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -4032,6 +4288,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -4046,8 +4303,9 @@
     "intero": false,
     "commi": [],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1)…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -4062,6 +4320,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -4077,6 +4336,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -4092,7 +4352,8 @@
     "commi": [],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1)…)",
+    "richiamata_nel_testo": false,
+    "motivo_storica": "il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1)…)",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -4108,8 +4369,9 @@
      "2"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1)…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -4126,6 +4388,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -4141,6 +4404,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -4158,7 +4422,8 @@
     ],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (La L. 2 dicembre 1998, n. 420 ha disposto (con l'art. 8, comma 1) che…)",
+    "richiamata_nel_testo": false,
+    "motivo_storica": "l'articolo risulta sostituito per intero dall'ultima modifica",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -4174,8 +4439,9 @@
      "3"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 29 dicembre 2017, n. 216 ha disposto (con l'art. 9, comma 1)…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -4192,6 +4458,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -4208,8 +4475,9 @@
      "2"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (La L. 28 aprile 2014, n. 67, come modificata dalla L. 11 agosto 2014,…)",
+    "storica": false,
+    "richiamata_nel_testo": false,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -4226,6 +4494,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -4241,6 +4510,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -4259,6 +4529,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -4274,6 +4545,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -4289,6 +4561,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -4306,6 +4579,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -4323,6 +4597,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -4340,6 +4615,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -4355,6 +4631,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -4370,6 +4647,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -4387,6 +4665,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -4402,6 +4681,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -4420,6 +4700,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -4434,8 +4715,9 @@
     "intero": false,
     "commi": [],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 29 dicembre 2017, n. 216 ha disposto (con l'art. 9, comma 1)…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -4452,6 +4734,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -4467,6 +4750,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -4482,6 +4766,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -4497,6 +4782,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -4512,6 +4798,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -4527,6 +4814,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -4542,6 +4830,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -4557,6 +4846,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -4574,6 +4864,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -4590,8 +4881,9 @@
      "3"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 29 dicembre 2017, n. 216 ha disposto (con l'art. 9, comma 1)…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -4607,8 +4899,9 @@
      "1"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (La L. 9 agosto 2024, n. 114, ha disposto (con l'art. 9, comma 1) che l…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -4622,8 +4915,9 @@
      "1"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (La L. 9 agosto 2024, n. 114, ha disposto (con l'art. 9, comma 1) che l…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -4640,6 +4934,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -4655,6 +4950,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -4670,6 +4966,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -4683,6 +4980,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -4699,8 +4997,9 @@
      "2"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 17 marzo 2020, n. 18, ha disposto (con l'art. 83, comma 4) che…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -4715,6 +5014,7 @@
      "27"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -4732,6 +5032,7 @@
      "27"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -4746,8 +5047,9 @@
     "intero": false,
     "commi": [],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D. Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -4759,8 +5061,9 @@
     "intero": false,
     "commi": [],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 17 marzo 2020, n. 18 ha disposto (con l'art. 83, comma 9) che…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -4777,6 +5080,7 @@
      "27"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -4792,6 +5096,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -4810,6 +5115,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -4825,6 +5131,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -4840,6 +5147,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -4853,6 +5161,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -4870,6 +5179,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -4889,6 +5199,7 @@
      "27"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -4905,8 +5216,9 @@
      "2"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 23 ottobre 1996, n. 553 convertito con modificazioni dalla L.…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -4920,8 +5232,9 @@
      "2"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 23 ottobre 1996, n. 553 convertito con modificazioni dalla L.…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -4935,8 +5248,9 @@
      "2"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 23 ottobre 1996, n. 553 convertito con modificazioni dalla L.…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -4950,8 +5264,9 @@
      "2"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 23 ottobre 1996, n. 553 convertito con modificazioni dalla L.…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -4965,8 +5280,9 @@
      "2"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 23 ottobre 1996, n. 553 convertito con modificazioni dalla L.…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -4978,8 +5294,9 @@
     "intero": false,
     "commi": [],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 23 ottobre 1996, n. 553 convertito con modificazioni dalla L.…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -4993,8 +5310,9 @@
      "2"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 23 ottobre 1996, n. 553 convertito con modificazioni dalla L.…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -5008,8 +5326,9 @@
      "2"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 23 ottobre 1996, n. 553 convertito con modificazioni dalla L.…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -5023,8 +5342,9 @@
      "2"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 23 ottobre 1996, n. 553 convertito con modificazioni dalla L.…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -5038,8 +5358,9 @@
      "2"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 23 ottobre 1996, n. 553 convertito con modificazioni dalla L.…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -5053,8 +5374,9 @@
      "2"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 23 ottobre 1996, n. 553 convertito con modificazioni dalla L.…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -5068,8 +5390,9 @@
      "2"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 23 ottobre 1996, n. 553 convertito con modificazioni dalla L.…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -5083,8 +5406,9 @@
      "2"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D. Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -5098,8 +5422,9 @@
      "2"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 24 maggio 1999, n. 145 convertito con modificazioni dalla L. 2…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -5114,6 +5439,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -5129,6 +5455,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -5144,6 +5471,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -5159,6 +5487,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -5174,6 +5503,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -5189,6 +5519,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -5204,6 +5535,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -5219,6 +5551,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -5234,6 +5567,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -5251,6 +5585,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -5266,6 +5601,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -5279,6 +5615,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -5296,6 +5633,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -5313,6 +5651,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -5328,6 +5667,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -5345,6 +5685,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -5360,6 +5701,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -5377,6 +5719,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -5394,6 +5737,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -5411,6 +5755,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -5428,6 +5773,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -5443,6 +5789,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -5458,6 +5805,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -5471,6 +5819,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -5486,6 +5835,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -5502,8 +5852,9 @@
      "2"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 24 novembre 2000, n. 341 convertito con modificazioni dalla L.…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -5517,8 +5868,9 @@
      "2"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 24 novembre 2000, n. 341 convertito con modificazioni dalla L.…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -5532,8 +5884,9 @@
      "2"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 24 novembre 2000, n. 341 convertito con modificazioni dalla L.…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -5548,6 +5901,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -5563,6 +5917,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -5582,6 +5937,7 @@
      "46"
     ],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -5597,6 +5953,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -5614,6 +5971,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -5629,6 +5987,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -5647,6 +6006,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -5664,6 +6024,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -5681,6 +6042,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -5699,6 +6061,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -5715,6 +6078,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -5730,6 +6094,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -5745,6 +6110,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -5758,6 +6124,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -5775,6 +6142,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -5792,6 +6160,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -5807,6 +6176,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -5824,6 +6194,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -5839,6 +6210,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -5854,6 +6226,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -5871,6 +6244,7 @@
     ],
     "numeri": [],
     "storica": true,
+    "richiamata_nel_testo": false,
     "motivo_storica": "l'articolo risulta sostituito per intero dall'ultima modifica",
     "origine": "biblioteca di consultazione"
    }
@@ -5886,6 +6260,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -5901,6 +6276,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -5919,6 +6295,7 @@
     ],
     "numeri": [],
     "storica": true,
+    "richiamata_nel_testo": false,
     "motivo_storica": "l'articolo risulta sostituito per intero dall'ultima modifica",
     "origine": "biblioteca di consultazione"
    }
@@ -5936,6 +6313,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -5952,8 +6330,9 @@
      "2"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (La L. 28 aprile 2014, n. 67, come modificata dalla L. 11 agosto 2014,…)",
+    "storica": false,
+    "richiamata_nel_testo": false,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -5967,8 +6346,9 @@
     "intero": false,
     "commi": [],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D. Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -5980,8 +6360,9 @@
     "intero": false,
     "commi": [],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D. Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -5994,6 +6375,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -6007,6 +6389,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -6020,6 +6403,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6034,8 +6418,9 @@
     "intero": false,
     "commi": [],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D. Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -6048,6 +6433,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -6061,6 +6447,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -6074,6 +6461,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -6087,6 +6475,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -6100,6 +6489,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -6113,6 +6503,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6130,6 +6521,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -6145,6 +6537,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6160,6 +6553,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6177,6 +6571,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6194,6 +6589,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6211,7 +6607,8 @@
     ],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (La L. 16 luglio 1997, n. 234 ha disposto (con l'art. 3, comma 1) che \"…)",
+    "richiamata_nel_testo": false,
+    "motivo_storica": "il comma colpito risulta modificato dopo la pronuncia (La L. 16 luglio 1997, n. 234 ha disposto (con l'art. 3, comma 1) che \"…)",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -6226,6 +6623,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6243,6 +6641,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6260,6 +6659,7 @@
      "46"
     ],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6275,7 +6675,8 @@
     "commi": [],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 10 ottobre 2022, n. 150 ha disposto (con l'art. 94, comma 2)…)",
+    "richiamata_nel_testo": false,
+    "motivo_storica": "il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 10 ottobre 2022, n. 150 ha disposto (con l'art. 94, comma 2)…)",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -6290,6 +6691,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6304,8 +6706,9 @@
     "intero": false,
     "commi": [],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (La L. 28 aprile 2014, n. 67, come modificata dalla L. 11 agosto 2014,…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -6318,6 +6721,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -6331,6 +6735,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6346,6 +6751,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6363,6 +6769,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6378,6 +6785,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -6391,6 +6799,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6408,6 +6817,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -6423,6 +6833,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -6438,6 +6849,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -6453,6 +6865,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -6468,6 +6881,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6485,6 +6899,7 @@
      "313"
     ],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -6498,6 +6913,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6515,6 +6931,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -6530,6 +6947,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -6545,6 +6963,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -6560,6 +6979,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6575,6 +6995,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6590,6 +7011,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -6605,6 +7027,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6620,6 +7043,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -6633,6 +7057,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6648,6 +7073,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6663,6 +7089,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6680,6 +7107,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6697,6 +7125,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -6712,6 +7141,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6729,6 +7159,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6746,6 +7177,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6761,6 +7193,7 @@
     "commi": [],
     "numeri": [],
     "storica": true,
+    "richiamata_nel_testo": false,
     "motivo_storica": "l'articolo risulta sostituito per intero dall'ultima modifica",
     "origine": "biblioteca di consultazione"
    }
@@ -6778,6 +7211,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6795,6 +7229,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6812,6 +7247,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -6825,6 +7261,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -6838,6 +7275,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -6851,6 +7289,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6867,8 +7306,9 @@
      "15"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 25 maggio 2017, n. 75 ha disposto (con l'art. 22, comma 12)…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -6885,6 +7325,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6902,6 +7343,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -6917,6 +7359,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6934,6 +7377,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6951,8 +7395,9 @@
      "9"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 28 marzo 2014, n. 47 , convertito con modificazioni dalla L. 2…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "registro delle norme di Lex"
    }
   ],
@@ -6969,6 +7414,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -6985,8 +7431,9 @@
      "13"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (La L. 27 dicembre 1997, n. 449 ha diposto (con l'art. 17, comma 25) ch…)",
+    "storica": false,
+    "richiamata_nel_testo": false,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -7003,7 +7450,8 @@
     ],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (La L. 15 luglio 2009, n. 94 ha disposto (con l'art. 3, comma 53) che \"…)",
+    "richiamata_nel_testo": false,
+    "motivo_storica": "il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 18 aprile 2011, n. 59 ha disposto (con l'art. 28, comma 1) c…)",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -7018,7 +7466,8 @@
     ],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (La L. 15 luglio 2009, n. 94 ha disposto (con l'art. 3, comma 53) che \"…)",
+    "richiamata_nel_testo": false,
+    "motivo_storica": "il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 18 aprile 2011, n. 59 ha disposto (con l'art. 28, comma 1) c…)",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -7033,7 +7482,8 @@
     ],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (La L. 15 luglio 2009, n. 94 ha disposto (con l'art. 3, comma 53) che \"…)",
+    "richiamata_nel_testo": false,
+    "motivo_storica": "il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 18 aprile 2011, n. 59 ha disposto (con l'art. 28, comma 1) c…)",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -7048,7 +7498,8 @@
     ],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (La L. 15 luglio 2009, n. 94 ha disposto (con l'art. 3, comma 53) che \"…)",
+    "richiamata_nel_testo": false,
+    "motivo_storica": "il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 18 aprile 2011, n. 59 ha disposto (con l'art. 28, comma 1) c…)",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -7064,6 +7515,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -7079,6 +7531,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -7094,6 +7547,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -7109,6 +7563,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -7126,8 +7581,9 @@
      "3"
     ],
     "numeri": [],
-    "storica": false,
-    "motivo_storica": "",
+    "storica": true,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "dichiarata dalla revisione giuridica: colpisce un testo poi riscritto",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -7142,7 +7598,8 @@
     "commi": [],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 27 giugno 2003, n. 151, convertito con modificazioni dalla L.…)",
+    "richiamata_nel_testo": true,
+    "motivo_storica": "dichiarata dalla revisione giuridica: colpisce un testo poi riscritto",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -7155,7 +7612,8 @@
     "commi": [],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 27 giugno 2003, n. 151, convertito con modificazioni dalla L.…)",
+    "richiamata_nel_testo": true,
+    "motivo_storica": "dichiarata dalla revisione giuridica: colpisce un testo poi riscritto",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -7170,7 +7628,8 @@
     ],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 27 giugno 2003, n. 151, convertito con modificazioni dalla L.…)",
+    "richiamata_nel_testo": true,
+    "motivo_storica": "dichiarata dalla revisione giuridica: colpisce un testo poi riscritto",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -7185,6 +7644,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -7202,6 +7662,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -7218,8 +7679,9 @@
      "4"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 18 aprile 2011, n. 59 ha disposto (con l'art. 28, comma 1) c…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -7236,6 +7698,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -7253,7 +7716,8 @@
     ],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (La L. 29 luglio 2010, n. 120 ha disposto (con l'art. 36, comma 2) che…)",
+    "richiamata_nel_testo": true,
+    "motivo_storica": "il comma colpito risulta modificato dopo la pronuncia (La L. 29 luglio 2010, n. 120 ha disposto (con l'art. 36, comma 2) che…)",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -7270,7 +7734,8 @@
     ],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 1 settembre 2011, n. 150 ha disposto (con l'art. 36, commi 1…)",
+    "richiamata_nel_testo": false,
+    "motivo_storica": "l'articolo risulta sostituito per intero dall'ultima modifica",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -7287,6 +7752,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -7304,6 +7770,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -7321,6 +7788,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -7338,6 +7806,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -7355,6 +7824,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -7372,6 +7842,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -7387,6 +7858,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -7403,8 +7875,9 @@
      "5-bis"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 1 settembre 2011, n. 150 ha disposto (con l'art. 36, comma 1…)",
+    "storica": false,
+    "richiamata_nel_testo": false,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -7418,8 +7891,9 @@
      "13-bis"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 1 settembre 2011, n. 150 ha disposto (con l'art. 36, comma 1…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -7433,8 +7907,9 @@
      "8"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 1 settembre 2011, n. 150 ha disposto (con l'art. 36, comma 1…)",
+    "storica": false,
+    "richiamata_nel_testo": false,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -7448,8 +7923,9 @@
      "3-quater"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 13 giugno 2023, n. 69, convertito con modificazioni dalla L. 1…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -7465,8 +7941,9 @@
      "5-quinquies"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 1 settembre 2011, n. 150 ha disposto (con l'art. 36, comma 1…)",
+    "storica": false,
+    "richiamata_nel_testo": false,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -7480,8 +7957,9 @@
      "5-quater"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 1 settembre 2011, n. 150 ha disposto (con l'art. 36, comma 1…)",
+    "storica": false,
+    "richiamata_nel_testo": false,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -7496,6 +7974,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -7513,8 +7992,9 @@
      "5"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 13 giugno 2023, n. 69, convertito con modificazioni dalla L. 1…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -7529,6 +8009,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -7544,6 +8025,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -7561,7 +8043,8 @@
     ],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)",
+    "richiamata_nel_testo": false,
+    "motivo_storica": "il comma colpito risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -7576,7 +8059,8 @@
     "commi": [],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)",
+    "richiamata_nel_testo": false,
+    "motivo_storica": "il comma colpito risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -7593,7 +8077,8 @@
     ],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)",
+    "richiamata_nel_testo": false,
+    "motivo_storica": "il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 10 ottobre 2022, n. 149, come modificato dalla L. 29 dicembr…)",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -7610,7 +8095,8 @@
     ],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)",
+    "richiamata_nel_testo": false,
+    "motivo_storica": "il comma colpito risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -7625,7 +8111,8 @@
     "commi": [],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)",
+    "richiamata_nel_testo": false,
+    "motivo_storica": "il comma colpito risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -7641,8 +8128,9 @@
      "5"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)",
+    "storica": false,
+    "richiamata_nel_testo": false,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -7659,6 +8147,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "registro delle norme di Lex"
    },
@@ -7674,6 +8163,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "registro delle norme di Lex"
    },
@@ -7689,6 +8179,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "registro delle norme di Lex"
    }
@@ -7706,8 +8197,9 @@
      "2"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (La L. 31 agosto 2022, n. 130 ha disposto (con l'art. 4, comma 1, lette…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -7724,6 +8216,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -7741,6 +8234,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -7758,6 +8252,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": false,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -7775,6 +8270,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -7792,6 +8288,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "registro delle norme di Lex"
    }
@@ -7808,8 +8305,9 @@
      "153"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 12 luglio 2018, n. 86 , convertito con modificazioni dalla L.…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "registro delle norme di Lex"
    },
    {
@@ -7823,8 +8321,9 @@
      "110"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 12 luglio 2018, n. 86 , convertito con modificazioni dalla L.…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "registro delle norme di Lex"
    }
   ],
@@ -7840,8 +8339,9 @@
      "153"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 12 luglio 2018, n. 86 , convertito con modificazioni dalla L.…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "registro delle norme di Lex"
    },
    {
@@ -7855,8 +8355,9 @@
      "110"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 12 luglio 2018, n. 86 , convertito con modificazioni dalla L.…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "registro delle norme di Lex"
    }
   ],
@@ -7873,6 +8374,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -7888,6 +8390,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -7902,8 +8405,9 @@
     "intero": false,
     "commi": [],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (La L. 28 giugno 2012, n. 92, ha disposto (con l'art. 1, comma 41) che…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -7918,8 +8422,9 @@
      "3"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (La L. 28 giugno 2012, n. 92, ha disposto (con l'art. 1, comma 41) che…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -7935,8 +8440,9 @@
      "5"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (La L. 9 dicembre 1998, n. 431 ha disposto (con l'art. 14 comma 4) l'ab…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -7952,8 +8458,9 @@
      "1"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (La L. 9 dicembre 1998, n. 431 ha disposto (con l'art. 14 comma 4) l'ab…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -7970,6 +8477,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -7985,6 +8493,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -8002,6 +8511,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -8019,6 +8529,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -8036,6 +8547,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -8051,6 +8563,7 @@
     "commi": [],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -8068,6 +8581,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
@@ -8083,6 +8597,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
@@ -8098,7 +8613,8 @@
     "commi": [],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 30 dicembre 1999, n.507 (in S.O. n.233 relativo alla G.U. 31…)",
+    "richiamata_nel_testo": false,
+    "motivo_storica": "il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 30 dicembre 1999, n.507 (in S.O. n.233 relativo alla G.U. 31…)",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -8115,6 +8631,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "registro delle norme di Lex"
    }
@@ -8131,8 +8648,9 @@
     "numeri": [
      "742"
     ],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -8144,8 +8662,9 @@
     "intero": false,
     "commi": [],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -8159,8 +8678,9 @@
      "1"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -8172,8 +8692,9 @@
     "intero": false,
     "commi": [],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -8185,8 +8706,9 @@
     "intero": false,
     "commi": [],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -8203,6 +8725,7 @@
     ],
     "numeri": [],
     "storica": false,
+    "richiamata_nel_testo": true,
     "motivo_storica": "",
     "origine": "registro delle norme di Lex"
    }
@@ -8218,7 +8741,8 @@
     "commi": [],
     "numeri": [],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 14 dicembre 2010, n. 218, nel modificare il D.Lgs. 13 agosto…)",
+    "richiamata_nel_testo": false,
+    "motivo_storica": "il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 14 dicembre 2010, n. 218, nel modificare il D.Lgs. 13 agosto…)",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -8235,7 +8759,8 @@
      "106"
     ],
     "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 dicembre 2025, n. 212 ha disposto (con l'art. 6, comma 2)…)",
+    "richiamata_nel_testo": true,
+    "motivo_storica": "il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 31 dicembre 2025, n. 212 ha disposto (con l'art. 6, comma 2)…)",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -8251,8 +8776,9 @@
      "5-bis"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 1 settembre 2011, n. 150 ha disposto (con l'art. 36, comma 1…)",
+    "storica": false,
+    "richiamata_nel_testo": false,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -8266,8 +8792,9 @@
      "13-bis"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 1 settembre 2011, n. 150 ha disposto (con l'art. 36, comma 1…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -8281,8 +8808,9 @@
      "8"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.Lgs. 1 settembre 2011, n. 150 ha disposto (con l'art. 36, comma 1…)",
+    "storica": false,
+    "richiamata_nel_testo": false,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -8296,8 +8824,9 @@
      "3-quater"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 13 giugno 2023, n. 69, convertito con modificazioni dalla L. 1…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -8313,8 +8842,9 @@
      "5"
     ],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2013, n. 104, convertito con modificazioni dalla…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    },
    {
@@ -8326,8 +8856,9 @@
     "intero": false,
     "commi": [],
     "numeri": [],
-    "storica": true,
-    "motivo_storica": "il testo risulta modificato dopo la pronuncia (Il D.L. 13 giugno 2023, n. 69, convertito con modificazioni dalla L. 1…)",
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ]

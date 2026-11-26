@@ -1,6 +1,6 @@
 # Conferimenti (c.c., artt. 2342-2345)
 
-- ID: `ist-cc-conferimenti` · materia: società e impresa · revisione 8 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-cc-conferimenti` · materia: società e impresa · revisione 8 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2342 c.c., art. 2343 c.c., art. 2343-bis c.c., art. 2343-ter c.c..

@@ -1,6 +1,6 @@
 # Comparsa di costituzione e risposta
 
-- ID: `ist-comparsa` · materia: civile ordinario · revisione 14 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-comparsa` · materia: civile ordinario · revisione 15 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 166 c.p.c., art. 167 c.p.c., art. 171-ter c.p.c..
@@ -52,7 +52,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
 - 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 28023/2026, Corte costituzionale, n. 174/2013, Corte costituzionale, n. 134/2009, Corte costituzionale, n. 57/2006, Corte di Cassazione — civile, sez. 2, n. 29577/2026, Corte costituzionale, n. 97/2017.
-- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 166 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d63b69086fa614a3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art166!vig=2022-10-17
@@ -83,3 +83,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r12 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29526/2026, pronuncia:Corte costituzionale|174/2013
 - r13 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:409, norma:dlgs168:3
+- r15 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Delitti contro il patrimonio mediante violenza alle cose o alle persone
 
-- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-violenza-alle-cose-o-alle-per` · materia: penale · revisione 10 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-violenza-alle-cose-o-alle-per` · materia: penale · revisione 11 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 624 c.p., art. 624-bis c.p., art. 625 c.p., art. 625-bis c.p..
@@ -28,6 +28,7 @@
 - art. 628 c.p., quinto comma: Corte cost. n. 130/2025 ha dichiarato «l'illegittimità costituzionale dell'art. 628, quinto comma, del codice penale, nella parte in cui non consente di ritenere equivalente o prevalente la circostanza attenuante prevista dall'art. 89 cod. pen., allorché concorra con l'aggravante di cui al terzo comma, numero 3-quater), dello stesso art. 628». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 628 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 629 c.p.: Corte cost. n. 120/2023 ha dichiarato «l'illegittimità costituzionale dell'art. 629 del codice penale, nella parte in cui non prevede che la pena da esso comminata è diminuita in misura non eccedente un terzo quando per la natura, la specie, i mezzi, le modalità o circostanze dell'azione, ovvero per la particolare tenuità del danno o del pericolo, il fatto risulti di lieve entità». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 629 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 630 c.p.: Corte cost. n. 68/2012 ha dichiarato «l'illegittimità costituzionale dell'articolo 630 del codice penale, nella parte in cui non prevede che la pena da esso comminata è diminuita quando per la natura, la specie, i mezzi, le modalità o circostanze dell'azione, ovvero per la particolare tenuità del danno o del pericolo, il fatto risulti di lieve entità». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 630 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 635 c.p., secondo comma, n. 2: Corte cost. n. 119/1970 ha dichiarato «la illegittimità costituzionale dell'art. 635, secondo comma, n. 2, del codice penale, nella parte in cui prevede come circostanza aggravante, e come causa di procedibilità d'ufficio, del reato di danneggiamento il fatto che tale reato sia commesso da lavoratori in occasione di uno sciopero o da datori di lavoro in occasione di serrata». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 635 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 _Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
@@ -58,7 +59,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 37 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 4, n. 40630/2026, Corte di Cassazione — penale, sez. 7, n. 40376/2026, Corte costituzionale, n. 96/2026, Corte costituzionale, n. 193/2025, Corte costituzionale, n. 171/2025, Corte di Cassazione — penale, sez. 4, n. 40632/2026.
 - Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
-- art. 635 c.p.: Corte cost. n. 119/1970 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 6 settembre 2011, n. 159 ha disposto: - (con l'art. 71, comm…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 624 c.p. (Furto) — testo vigente, aggiornamento archivio n.d., versione `751cab3c376fc2d9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art624
@@ -102,3 +102,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:550
+- r11 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

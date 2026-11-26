@@ -1,6 +1,6 @@
 # TFR (trattamento di fine rapporto)
 
-- ID: `ist-tfr` · materia: lavoro · revisione 26 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-tfr` · materia: lavoro · revisione 27 · ultimo controllo 26/11/2026 15:16
 - Stato: verificata · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** diffida, poi decreto ingiuntivo o ricorso al giudice del lavoro; con datore insolvente domanda al Fondo di garanzia INPS; Tribunale in funzione di giudice del lavoro.
@@ -27,7 +27,9 @@
 - Prescrizione quinquennale delle indennità spettanti per la cessazione del rapporto di lavoro. — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
 - La prescrizione è interrotta dalla notificazione dell'atto che inizia il giudizio e da ogni atto che valga a costituire in mora il debitore. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
 - Rinunce e transazioni del lavoratore su diritti inderogabili: invalide, ma l'impugnazione va proposta, a pena di decadenza, entro sei mesi dalla cessazione del rapporto o dalla rinuncia o transazione successiva. — _art. 2113 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 2120 c.c., primo comma: Corte cost. n. 75/1968 ha dichiarato «l'illegittimità costituzionale dell'art. 2120, primo Comma, del Codice civile, nella parte in cui, nel caso di cessazione del contratto di lavoro a tempo indeterminato, esclude il diritto del prestatore di lavoro ad un'indennità proporzionale agli anni di servizio, allorquando la cessazione stessa derivi dal licenziamento per colpa di lui o da dimissioni volontarie». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2120 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 2120 c.c., ottavo comma, n. 297: Corte cost. n. 142/1991 ha dichiarato «l'illegittimità costituzionale dell'ottavo comma, lett. b), dell'art. 2120, come novellato dall'art. 1, legge 29 maggio 1982, n. 297, ("Disciplina del trattamento di fine rapporto e norme in materia pensionistica"), nella parte in cui non prevede la possibilità di concessione dell'anticipazione in ipotesi di acquisto in itinere comprovato con mezzi idonei a dimostrarne l'effettività». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2120 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 641 c.p.c., terzo comma, n. 358: Corte cost. n. 303/1986 ha dichiarato «l'illegittimità costituzionale dell'art. 2 della L. 10 maggio 1976, n. 358 (che ha modificato il comma 3 del presente articolo)». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 641 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Il decreto va notificato entro sessanta giorni dalla pronuncia (novanta se all'estero), altrimenti diventa inefficace. — _art. 644 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -89,9 +91,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Voci tolte da «presupposti» dopo la revisione giuridica (seconda revisione, n. 141): non pertinenti o errate.
 - Voci tolte da «documenti» dopo la revisione giuridica (seconda revisione, n. 141): non pertinenti o errate.
 - Voci tolte da «eccezioni» dopo la revisione giuridica (seconda revisione, n. 141): non pertinenti o errate.
-- art. 2120 c.c.: Corte cost. n. 75/1968 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 29 maggio 1982, n. 297 ha disposto (con l'art. 4, comma 3) che "…)); non è riportata come regola attuale.
-- art. 2120 c.c.: Corte cost. n. 204/1971 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 29 maggio 1982, n. 297 ha disposto (con l'art. 4, comma 3) che "…)); non è riportata come regola attuale.
-- art. 641 c.p.c.: Corte cost. n. 303/1986 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 9 ottobre 2002, n. 231, ha disposto (con l'art. 11, comma 1)…)); non è riportata come regola attuale.
+- art. 2120 c.c.: Corte cost. n. 204/1971 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (La L. 29 maggio 1982, n. 297 ha disposto (con l'art. 4, comma 3) che "…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 2120 c.c. (Disciplina del trattamento di fine rapporto) — testo vigente, aggiornamento archivio 29/04/2026, versione `2f1c918000c14f0b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2120
@@ -110,8 +110,8 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
 - art. 2113 c.c. (Rinunzie e transazioni) — testo vigente, aggiornamento archivio n.d., versione `9a8d998cda986c85` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2113
-- art. 644 c.p.c. (Mancata notificazione del decreto) — testo vigente, aggiornamento archivio 05/03/2026, versione `5e162b8609e86369` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art644
 - art. 641 c.p.c. (Accoglimento della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `257353832d5720c4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art641
+- art. 644 c.p.c. (Mancata notificazione del decreto) — testo vigente, aggiornamento archivio 05/03/2026, versione `5e162b8609e86369` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art644
 - art. 3 l. 742/1969 (Esclusioni) — testo vigente, aggiornamento archivio n.d., versione `261cf56a55f7c3a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art3
 - art. 645 c.p.c. (Opposizione) — testo vigente, aggiornamento archivio 05/03/2026, versione `7ef93b76460dece9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art645
 - art. 414 c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `0e10ab5081c2b964` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art414
@@ -130,7 +130,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - INPS, circolare n. 70 del 26/07/2023 (documento di prassi) — versione `fa1b6efe16d11a4c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2023.07.circolare-numero-70-del-26-07-2023_14230.html
 
 ## Cronologia delle revisioni
-- r7 · 24/11/2026 04:14 · fonti cambiate: pronuncia:Corte costituzionale|78/2012
 - r8 · 24/11/2026 04:20 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 24/11/2026 04:21 · fonti cambiate: pronuncia:Corte costituzionale|78/2012
 - r10 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cc:2934, norma:cc:2938, norma:cpc:112, norma:cpc:115, norma:cpc:116, norma:cpc:416, norma:cpc:420, norma:cpc:421
@@ -150,3 +149,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r24 · 26/11/2026 10:37 · contenuto delle regole cambiato con le stesse fonti
 - r25 · 26/11/2026 10:40 · fonti cambiate: norma:cpc:645, norma:cc:2935, norma:cpc:634
 - r26 · 26/11/2026 10:53 · contenuto delle regole cambiato con le stesse fonti
+- r27 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

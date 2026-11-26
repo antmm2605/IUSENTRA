@@ -1,6 +1,6 @@
 # Anatocismo e ripetizione di indebito bancario
 
-- ID: `ist-anatocismo` · materia: bancario e finanziario · revisione 15 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-anatocismo` · materia: bancario e finanziario · revisione 16 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** mediazione e poi citazione per accertamento del saldo e ripetizione dell'indebito.
@@ -60,9 +60,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Giudice e rito, Questioni interpretative.
 - Corte costituzionale, n. 254/2008: disponibile solo la massima; fatti e motivazione non letti.
 - 22 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 29225/2026, Corte di Cassazione — civile, sez. 1, n. 28897/2026, Corte costituzionale, n. 341/2007, Corte costituzionale, n. 23/2002, Corte costituzionale, n. 129/2001, Corte di Cassazione — civile, sez. 3, n. 29666/2026.
-- art. 120 d.lgs. 385/1993 (TUB): Corte cost. n. 425/2000 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 14 dicembre 2010, n. 218, nel modificare il D.Lgs. 13 agosto…)); non è riportata come regola attuale.
-- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
-- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
+- art. 120 d.lgs. 385/1993 (TUB): Corte cost. n. 425/2000 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 14 dicembre 2010, n. 218, nel modificare il D.Lgs. 13 agosto…)); non è riportata come regola attuale.
+- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 120 d.lgs. 385/1993 (TUB) (Decorrenza delle valute e calcolo degli interessi) — testo vigente, aggiornamento archivio n.d., versione `a0cd7e5c334f1f6c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art120
@@ -101,3 +101,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r13 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|254/2008, pronuncia:Corte costituzionale|43/2025
 - r14 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

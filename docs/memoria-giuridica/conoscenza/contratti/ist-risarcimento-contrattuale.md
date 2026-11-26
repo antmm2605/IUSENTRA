@@ -1,6 +1,6 @@
 # Risarcimento del danno da inadempimento
 
-- ID: `ist-risarcimento-contrattuale` · materia: contratti · revisione 15 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-risarcimento-contrattuale` · materia: contratti · revisione 16 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 27 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di risarcimento del danno contrattuale.
@@ -63,7 +63,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Giudice e rito, Questioni interpretative.
 - Corte costituzionale, n. 427/1993: disponibile solo la massima; fatti e motivazione non letti.
 - 31 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 40661/2026, Corte di Cassazione — civile, sez. 3, n. 29540/2026, Corte costituzionale, n. 96/2024, Corte costituzionale, n. 203/2022, Corte costituzionale, n. 29/2019, Corte di Cassazione — civile, sez. 2, n. 29169/2026.
-- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 1218 c.c. (Responsabilità del debitore) — testo vigente, aggiornamento archivio n.d., versione `c49340df4521815e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1218
@@ -111,3 +111,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r13 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|427/1993, pronuncia:Corte di Cassazione — civile|29294/2026, pronuncia:Corte di Cassazione — civile|27716/2026
 - r14 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs206:33
+- r16 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

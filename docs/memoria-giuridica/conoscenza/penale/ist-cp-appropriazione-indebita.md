@@ -1,6 +1,6 @@
 # Appropriazione indebita
 
-- ID: `ist-cp-appropriazione-indebita` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-cp-appropriazione-indebita` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 646 c.p..

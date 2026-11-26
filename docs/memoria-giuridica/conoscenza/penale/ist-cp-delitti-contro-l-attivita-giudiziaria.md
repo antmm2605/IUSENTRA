@@ -1,6 +1,6 @@
 # Delitti contro l'attività giudiziaria
 
-- ID: `ist-cp-delitti-contro-l-attivita-giudiziaria` · materia: penale · revisione 10 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-cp-delitti-contro-l-attivita-giudiziaria` · materia: penale · revisione 11 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 34 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 361 c.p., art. 362 c.p., art. 363 c.p., art. 364 c.p..
@@ -22,6 +22,7 @@
 - Tale disposizione non si applica se si tratta di un reato punibile a querela della persona offesa né si applica ai responsabili delle comunità terapeutiche socio-riabilitative per fatti commessi da persone tossicodipendenti affidate per l'esecuzione del programma definito da un servizio pubblico . — _art. 362 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Questa disposizione non si applica quando il referto esporrebbe la persona assistita a procedimento penale. — _art. 365 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - art. 376 c.p., primo comma: Corte cost. n. 101/1999 ha dichiarato «l'illegittimità costituzionale dell'art. 376, primo comma, del codice penale nella parte in cui non prevede la ritrattazione come causa di non punibilità per chi, richiesto dalla polizia giudiziaria, delegata dal pubblico ministero a norma dell'art. 370 del codice di procedura penale, di fornire informazioni ai fini delle indagini, abbia reso dichiarazioni false ovvero in tutto o in parte reticenti». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 376 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 384 c.p., secondo comma: Corte cost. n. 416/1996 ha dichiarato «l'illegittimità costituzionale dell'art. 384, secondo comma, del codice penale, nella parte in cui non prevede l'esclusione della punibilità per false o reticenti informazioni assunte dalla polizia giudiziaria, fornite da chi avrebbe dovuto essere avvertito della facoltà di astenersi dal renderle, a norma dell'art. 199 del codice di procedura penale». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 384 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 384 c.p., secondo comma: Corte cost. n. 75/2009 ha dichiarato «l'illegittimità costituzionale dell'art. 384, secondo comma, del codice penale, nella parte in cui non prevede l'esclusione della punibilità per false o reticenti informazioni assunte dalla polizia giudiziaria, fornite da chi non avrebbe potuto essere obbligato a renderle o comunque a rispondere in quanto persona indagata per reato probatoriamente collegato - a norma dell'art. 371, comma 2, lettera b), codice di procedura penale - a quello, commesso da altri, cui le dichiarazioni stesse si riferiscono». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 384 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
@@ -56,7 +57,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte costituzionale, n. 301/1994: disponibile solo la massima; fatti e motivazione non letti.
 - 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 37778/2026, Corte di Cassazione — penale, sez. 4, n. 33543/2026, Corte di Cassazione — penale, sez. 3, n. 29212/2026, Corte costituzionale, n. 247/2011, Corte costituzionale, n. 280/2009, Corte di Cassazione — penale, sez. 6, n. 23474/2025.
 - Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
-- art. 384 c.p.: Corte cost. n. 416/1996 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 1 marzo 2001, n. 63 ha disposto (con l'art. 26, comma 1) che "Ne…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 361 c.p. (Omessa denuncia di reato da parte del pubblico ufficiale) — testo vigente, aggiornamento archivio n.d., versione `3eb9b6100581bcbb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art361
@@ -106,3 +106,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:550
+- r11 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

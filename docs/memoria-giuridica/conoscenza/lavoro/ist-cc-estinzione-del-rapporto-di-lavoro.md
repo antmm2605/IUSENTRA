@@ -1,6 +1,6 @@
 # Estinzione del rapporto di lavoro
 
-- ID: `ist-cc-estinzione-del-rapporto-di-lavoro` · materia: lavoro · revisione 9 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-cc-estinzione-del-rapporto-di-lavoro` · materia: lavoro · revisione 10 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2118 c.c., art. 2119 c.c., art. 2120 c.c., art. 2121 c.c..
@@ -18,6 +18,7 @@
 - Se è pattuita una durata maggiore, essa si riduce nella misura indicata dal comma precedente. — _art. 2125 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
+- art. 2120 c.c., primo comma: Corte cost. n. 75/1968 ha dichiarato «l'illegittimità costituzionale dell'art. 2120, primo Comma, del Codice civile, nella parte in cui, nel caso di cessazione del contratto di lavoro a tempo indeterminato, esclude il diritto del prestatore di lavoro ad un'indennità proporzionale agli anni di servizio, allorquando la cessazione stessa derivi dal licenziamento per colpa di lui o da dimissioni volontarie». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2120 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 2120 c.c., ottavo comma, n. 297: Corte cost. n. 142/1991 ha dichiarato «l'illegittimità costituzionale dell'ottavo comma, lett. b), dell'art. 2120, come novellato dall'art. 1, legge 29 maggio 1982, n. 297, ("Disciplina del trattamento di fine rapporto e norme in materia pensionistica"), nella parte in cui non prevede la possibilità di concessione dell'anticipazione in ipotesi di acquisto in itinere comprovato con mezzi idonei a dimostrarne l'effettività». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2120 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 2122 c.c.: Corte cost. n. 8/1972 ha dichiarato «l'illegittimità costituzionale dell'art. 2122, comma terzo, del codice civile, nella parte in cui esclude che il lavoratore subordinato, in mancanza delle persone indicate nel primo comma, possa disporre per testamento delle indennità di cui allo stesso articolo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2122 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
@@ -65,8 +66,7 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Corte costituzionale, n. 128/2024: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 458/2005: disponibile solo la massima; fatti e motivazione non letti.
 - 26 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 24671/2026, Corte di Cassazione — civile, sez. L, n. 24668/2026, Corte costituzionale, n. 141/2025, Corte costituzionale, n. 44/2024, Corte costituzionale, n. 194/2018, Corte di Cassazione — civile, sez. L, n. 29435/2026.
-- art. 2120 c.c.: Corte cost. n. 75/1968 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 29 maggio 1982, n. 297 ha disposto (con l'art. 4, comma 3) che "…)); non è riportata come regola attuale.
-- art. 2120 c.c.: Corte cost. n. 204/1971 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 29 maggio 1982, n. 297 ha disposto (con l'art. 4, comma 3) che "…)); non è riportata come regola attuale.
+- art. 2120 c.c.: Corte cost. n. 204/1971 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (La L. 29 maggio 1982, n. 297 ha disposto (con l'art. 4, comma 3) che "…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 2118 c.c. (Recesso dal contratto a tempo indeterminato) — testo vigente, aggiornamento archivio n.d., versione `b2567e830be5c65d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2118
@@ -98,3 +98,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|128/2024, pronuncia:Corte costituzionale|458/2005, pronuncia:Corte costituzionale|73/2024, pronuncia:Corte di Cassazione — civile|24615/2026, pronuncia:Corte costituzionale|99/2025
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2947, norma:cc:2948, norma:cpc:409, norma:cpc:413
+- r10 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

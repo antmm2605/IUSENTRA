@@ -1,6 +1,6 @@
 # Intervento di terzi
 
-- ID: `ist-cpc-intervento-di-terzi` · materia: civile ordinario · revisione 10 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-cpc-intervento-di-terzi` · materia: civile ordinario · revisione 11 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 267 c.p.c., art. 268 c.p.c., art. 269 c.p.c., art. 270 c.p.c..
@@ -18,6 +18,7 @@
 ## Eccezioni e tranelli
 - L'intervento può aver luogo sino al momento in cui il giudice fissa l'udienza di rimessione della causa in decisione. 173 Il terzo non può compiere atti che al momento dell'intervento non sono più consentiti ad alcuna altra parte, salvo che comparisca volontariamente per l'integrazione necessaria del contraddittorio. — _art. 268 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le questioni relative all'intervento sono decise dal collegio insieme col merito, salvo che il giudice istruttore disponga a norma dell'articolo 187 secondo comma. § 2 Della riunione dei procedimenti. — _art. 272 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 271 c.p.c.: Corte cost. n. 334/1997 ha dichiarato «l'illegittimità costituzionale dell'art. 271 del codice di procedura civile, nella parte in cui non prevede per il terzo chiamato in causa l'applicazione dell'art. 167, secondo comma, del medesimo codice». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 271 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Il convenuto che intenda chiamare un terzo in causa deve, a pena di decadenza, farne dichiarazione nella comparsa di risposta e contestualmente chiedere al giudice istruttore lo spostamento della prima udienza allo scopo di consentire la citazione del terzo nel rispetto dei termini dell'articolo 163-bis. — _art. 269 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -54,7 +55,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 67/2023: disponibile solo la massima; fatti e motivazione non letti.
 - 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 14896/2026, Corte costituzionale, n. 193/1983, Corte di Cassazione — civile, sez. 3, n. 28017/2026, Corte di Cassazione — civile, sez. 1, n. 25835/2026, Corte costituzionale, n. 331/2008, Corte costituzionale, n. 215/2005.
-- art. 271 c.p.c.: Corte cost. n. 334/1997 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1)…)); non è riportata come regola attuale.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -81,3 +81,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|67/2023, pronuncia:Corte costituzionale|193/1983
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

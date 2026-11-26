@@ -1,6 +1,6 @@
 # Rappresentazione (c.c., artt. 467-469)
 
-- ID: `ist-cc-rappresentazione` · materia: successioni · revisione 11 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-cc-rappresentazione` · materia: successioni · revisione 12 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 467 c.c., art. 468 c.c., art. 469 c.c..
@@ -20,6 +20,7 @@
 
 ## Eccezioni e tranelli
 - art. 467 c.c.: Corte cost. n. 79/1969 ha dichiarato «l'illegittimità costituzionale del presente articolo "limitatamente alla parte in cui esclude dalla rappresentazione il figlio naturale di chi, figlio o fratello del de cuius, non potendo o non volendo accettare, non lasci o non abbia discendenti legittimi». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 467 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 468 c.c.: Corte cost. n. 79/1969 ha dichiarato «l'illegittimità costituzionale "dell'art. 468 del Codice civile, a norma dell'art. 27 della legge 11 marzo 1953, n. 87, e negli stessi limiti di cui al predetto art. 467 del Codice civile». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 468 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 _Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
@@ -49,7 +50,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 8579/2026, Corte costituzionale, n. 15/2006, Corte costituzionale, n. 259/1993, Corte costituzionale, n. 71/1976, Corte di Cassazione — civile, sez. 2, n. 8191/2024, Corte costituzionale, n. 15/2006.
-- art. 468 c.c.: Corte cost. n. 79/1969 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 28 dicembre 2013, n. 154 ha disposto (con l'art. 68, comma 1…)); non è riportata come regola attuale.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -69,3 +69,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2942, norma:cpc:25, norma:cpc:409, norma:dlgs206:141quater
+- r12 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

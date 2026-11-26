@@ -1,6 +1,6 @@
 # Diritti riservati ai legittimari
 
-- ID: `ist-cc-diritti-riservati-ai-legittimari` · materia: successioni · revisione 10 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-cc-diritti-riservati-ai-legittimari` · materia: successioni · revisione 11 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 536 c.c., art. 537 c.c., art. 538 c.c., art. 540 c.c..
@@ -51,7 +51,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 15835/2026, Corte di Cassazione — civile, sez. 5, n. 6612/2026, Corte costituzionale, n. 15/2006, Corte di Cassazione — civile, sez. 2, n. 16283/2026, Corte di Cassazione — civile, sez. 2, n. 5108/2026, Corte costituzionale, n. 335/2009.
-- art. 538 c.c.: Corte cost. n. 50/1973 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 10 dicembre 2012, n. 219 ha disposto (con l'art. 1, comma 11) ch…)); non è riportata come regola attuale.
+- art. 538 c.c.: Corte cost. n. 50/1973 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (La L. 10 dicembre 2012, n. 219 ha disposto (con l'art. 1, comma 11) ch…)); non è riportata come regola attuale.
 - art. 540 c.c.: Corte cost. n. 50/1973 riguarda un testo anteriore (l'articolo risulta sostituito per intero dall'ultima modifica); non è riportata come regola attuale.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -79,3 +79,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

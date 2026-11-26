@@ -1,6 +1,6 @@
 # Termini (atti)
 
-- ID: `ist-cpp-termini-atti` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-cpp-termini-atti` · materia: procedura penale · revisione 10 · ultimo controllo 26/11/2026 15:16
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 172 c.p.p., art. 173 c.p.p., art. 174 c.p.p., art. 175 c.p.p..
@@ -19,7 +19,7 @@
 - Il prolungamento è di un giorno ogni cinquecento chilometri di distanza, quando è possibile l'uso dei mezzi pubblici di trasporto e di un giorno ogni cento chilometri negli altri casi. — _art. 174 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 175 c.p.p., comma 2: Corte cost. n. 317/2009 ha dichiarato «illegittimità costituzionale dell'art. 175, comma 2, del codice di procedura penale, nella parte in cui non consente la restituzione dell'imputato, che non abbia avuto effettiva conoscenza del procedimento o del provvedimento, nel termine per proporre impugnazione contro la sentenza contumaciale, nel concorso delle ulteriori condizioni indicate dalla legge, quando analoga impugnazione sia stata proposta in precedenza dal difensore dello stesso imputato». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 175 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Salvo che la legge disponga altrimenti, nel termine non si computa l'ora o il giorno in cui ne è iniziata la decorrenza; si computa l'ultima ora o l'ultimo giorno. — _art. 172 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -56,10 +56,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 101/1993: disponibile solo la massima; fatti e motivazione non letti.
 - 21 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 27582/2026, Corte di Cassazione — penale, sez. 4, n. 26254/2026, Corte costituzionale, n. 232/1998, Corte costituzionale, n. 235/1996, Corte di Cassazione — penale, sez. 6, n. 32873/2026, Corte di Cassazione — penale, sez. 4, n. 14593/2026.
-- art. 175 c.p.p.: Corte cost. n. 317/2009 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 28 aprile 2014, n. 67, come modificata dalla L. 11 agosto 2014,…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 172 c.p.p. (Regole generali) — testo vigente, aggiornamento archivio n.d., versione `84d02dccbbb97496` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art172
@@ -81,3 +80,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|101/1993
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|30795/2026, pronuncia:Corte di Cassazione — penale|32873/2026
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

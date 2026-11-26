@@ -1,6 +1,6 @@
 # Citazione diretta a giudizio
 
-- ID: `ist-cpp-citazione-diretta-a-giudizio` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-cpp-citazione-diretta-a-giudizio` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 15:16
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 550 c.p.p., art. 551 c.p.p., art. 552 c.p.p., art. 553 c.p.p..
@@ -61,7 +61,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 166/2024: disponibile solo la massima; fatti e motivazione non letti.
 - 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 4, n. 38771/2026, Corte di Cassazione — penale, sez. 6, n. 36935/2026, Corte costituzionale, n. 180/2026, Corte costituzionale, n. 48/2026, Corte costituzionale, n. 30/2026, Corte di Cassazione — penale, sez. 2, n. 16762/2023.
-- art. 555 c.p.p.: Corte cost. n. 497/1995 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 16 luglio 1997, n. 234 ha disposto (con l'art. 3, comma 1) che "…)); non è riportata come regola attuale.
+- art. 555 c.p.p.: Corte cost. n. 497/1995 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (La L. 16 luglio 1997, n. 234 ha disposto (con l'art. 3, comma 1) che "…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
@@ -86,3 +86,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|166/2024, pronuncia:Corte di Cassazione — penale|37530/2026, pronuncia:Corte costituzionale|183/2003
 - r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

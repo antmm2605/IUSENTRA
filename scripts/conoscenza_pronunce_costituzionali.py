@@ -6,9 +6,9 @@ Uso:
 Per ogni norma del registro (``lex.harness.norme.NORME``) si legge il testo della biblioteca di consultazione (se manca,
 quello del registro) e dalle note «AGGIORNAMENTO (n)» si ricavano, per ogni sentenza della Corte costituzionale:
 estremi, dispositivo letterale intero, parte colpita (commi e numeri), se colpisce l'intero articolo, e se il testo
-risulta modificato dal legislatore dopo la pronuncia (una nota di un atto legislativo con numero successivo, oppure
-l'articolo sostituito per intero dall'ultima modifica): in quel caso la pronuncia riguarda un testo anteriore e non è una
-regola attuale. Scrive ``lex/conoscenza/dati/pronunce_costituzionali.json``. Sola lettura della biblioteca, nessuna rete.
+risulta modificato dal legislatore dopo la pronuncia NELLO STESSO COMMA (una nota di un atto legislativo con data
+successiva, senza che il testo vigente porti ancora il richiamo alla nota della sentenza, oppure l'articolo sostituito per
+intero dall'ultima modifica): solo in quel caso la pronuncia riguarda un testo anteriore e non è una regola attuale. Scrive ``lex/conoscenza/dati/pronunce_costituzionali.json``. Sola lettura della biblioteca, nessuna rete.
 """
 from __future__ import annotations
 
@@ -80,7 +80,30 @@ def commi_colpiti(oggetto: str) -> tuple[list[str], list[str]]:
     return list(dict.fromkeys(commi)), list(dict.fromkeys(numeri))
 
 
-def analizza(testo: str, numero_articolo: str) -> list[dict]:
+# Pronunce dichiarate «su un testo anteriore» dalla revisione giuridica (terza revisione, §6): l'art. 130 cod. strada è
+# colpito solo in combinato con il vecchio art. 120, comma 1, riscritto dalla l. 94/2009.
+STORICHE_DICHIARATE: dict[str, set[tuple[str, str]]] = {
+    "dlgs285": {("130", "Corte cost. n. 354/1998"), ("130", "Corte cost. n. 427/2000"), ("130", "Corte cost. n. 251/2001"),
+                # Art. 126-bis, comma 2: il termine per comunicare i dati del conducente è stato riscritto (oggi sessanta giorni).
+                ("126-bis", "Corte cost. n. 27/2005")},
+}
+
+
+_IN_CIFRE = {"cinque": 5, "dieci": 10, "quindici": 15, "venti": 20, "trenta": 30, "quaranta": 40, "cinquanta": 50,
+             "sessanta": 60, "novanta": 90, "cento": 100, "centoventi": 120, "centocinquanta": 150, "centottanta": 180,
+             "trecentosessanta": 360, "due": 2, "tre": 3, "sei": 6, "dodici": 12, "diciotto": 18}
+
+
+def _numeri(t: str) -> str:
+    """«centocinquanta giorni» → «150 giorni», per confrontare i termini scritti in lettere e in cifre."""
+    return re.sub(r"\b(" + "|".join(sorted(_IN_CIFRE, key=len, reverse=True)) + r")\b", lambda m: str(_IN_CIFRE[m.group(1)]), t)
+
+
+def _senza_segni(t: str) -> str:
+    return " ".join(re.sub(r"[()\[\]«»\"“”']", " ", (t or "").lower()).split())
+
+
+def analizza(testo: str, numero_articolo: str, atto: str = "") -> list[dict]:
     """Le dichiarazioni di illegittimità nelle note del testo di un articolo."""
     testo = " ".join((testo or "").split())
     inizio = testo.find("AGGIORNAMENTO")
@@ -107,14 +130,38 @@ def analizza(testo: str, numero_articolo: str) -> list[dict]:
         oggetto = _oggetto(disp, numero_articolo)
         commi, numeri = commi_colpiti(oggetto)
         riguarda = bool(oggetto)
+        # Terza revisione, causa C-bis: la pronuncia è «storica» solo se la modifica successiva ha toccato LO STESSO comma.
+        # 1) Se il testo vigente porta ancora il richiamo alla nota della sentenza («(38)» accanto alla frase colpita), la
+        #    disposizione colpita c'è ancora: la sentenza vale. 2) Se la nota dell'atto successivo dice quali commi ha
+        #    toccato e non sono quelli colpiti, la sentenza vale. Nel dubbio la sentenza si riporta.
+        richiamata = bool(re.search(rf"\(\(?\s*{n}\s*\)\)?", corpo))
+        stesso_comma = []
+        for x in dopo:
+            toccati = commi_colpiti(x[:400])[0]
+            if not commi or not toccati or set(commi) & set(toccati):
+                stesso_comma.append(x)
+        # 3) Anche con il richiamo ancora nel testo, la sentenza è superata se parla di un termine («centocinquanta
+        #    giorni») o di parole («limitatamente alle parole …») che nel testo vigente non ci sono più.
+        piano_corpo = _numeri(_senza_segni(corpo))
+        termini_detti = set(re.findall(r"\b(\d+) (giorni|mesi|anni)\b", _numeri(_senza_segni(disp))))
+        termini_corpo = set(re.findall(r"\b(\d+) (giorni|mesi|anni)\b", piano_corpo))
+        # Il termine di cui parla la sentenza non c'è più e al suo posto, nella stessa unità, ce n'è un altro (150 → 90).
+        termine_scomparso = bool(stesso_comma) and any(
+            t not in termini_corpo and any(u == t[1] for _q, u in termini_corpo) for t in termini_detti)
+        parole = [w for w in re.findall(r"limitatamente all[ea] parol[ea]\s*[«\"“]([^»\"”]{8,160})", disp)]
+        parole_scomparse = bool(stesso_comma) and bool(parole) and all(_numeri(_senza_segni(w)) not in piano_corpo for w in parole)
+        dichiarata = (numero_articolo, estremi) in STORICHE_DICHIARATE.get(atto, set())
+        modificata = (bool(stesso_comma) and (not richiamata or termine_scomparso or parole_scomparse)) or dichiarata
         out.append({
             "estremi": estremi, "anno": anno.group(1) if anno else "", "nota": n, "dispositivo": disp,
             "data": decisa, "intero": riguarda and not _PARZIALE.search(oggetto) and not re.search(
                 r"nella\s?part[ei]|nelle\s?parti|limitatamente|per la parte|in quanto|combinato disposto|negli stessi limiti|norma "
                 r"desumibile|nel testo", disp, re.I),
             "commi": commi, "numeri": numeri,
-            "storica": bool(dopo) or sostituito,
-            "motivo_storica": (f"il testo risulta modificato dopo la pronuncia ({dopo[0][:70].strip()}…)" if dopo else
+            "storica": modificata or sostituito, "richiamata_nel_testo": richiamata,
+            "motivo_storica": (f"dichiarata dalla revisione giuridica: colpisce un testo poi riscritto" if dichiarata else
+                               f"il comma colpito risulta modificato dopo la pronuncia ({stesso_comma[0][:70].strip()}…)"
+                               if modificata else
                                "l'articolo risulta sostituito per intero dall'ultima modifica" if sostituito else ""),
         })
     return out
@@ -149,9 +196,10 @@ def main() -> int:
         if t is not None and "AGGIORNAMENTO" in t.testo and "AGGIORNAMENTO" not in testo:
             testo, origine = t.testo, "registro delle norme di Lex"
         conteggi["dalla_biblioteca" if origine.startswith("biblioteca") else "dal_registro"] += bool(testo)
+        atto = chiave.split(":", 1)[0]
         trovate = analizza(testo, re.sub(r"(bis|ter|quater|quinquies|sexies|septies|octies|novies|decies)$", r"-\1", numero)
-                           if not numero.isdigit() else numero) or analizza(testo, re.match(r"\d+", numero).group(0) if
-                                                                            re.match(r"\d+", numero) else numero)
+                           if not numero.isdigit() else numero, atto) or analizza(
+            testo, re.match(r"\d+", numero).group(0) if re.match(r"\d+", numero) else numero, atto)
         if trovate:
             for x in trovate:
                 x["origine"] = origine

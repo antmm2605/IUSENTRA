@@ -1,6 +1,6 @@
 # Reclamo al Garante privacy
 
-- ID: `ist-reclamo-garante` · materia: privacy · revisione 9 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-reclamo-garante` · materia: privacy · revisione 9 · ultimo controllo 26/11/2026 15:16
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** reclamo al Garante (in alternativa al ricorso al giudice per lo stesso oggetto).

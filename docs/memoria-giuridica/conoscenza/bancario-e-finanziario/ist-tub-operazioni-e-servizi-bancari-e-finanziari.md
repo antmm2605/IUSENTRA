@@ -1,6 +1,6 @@
 # Operazioni e servizi bancari e finanziari
 
-- ID: `ist-tub-operazioni-e-servizi-bancari-e-finanziari` · materia: bancario e finanziario · revisione 9 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-tub-operazioni-e-servizi-bancari-e-finanziari` · materia: bancario e finanziario · revisione 10 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 115 d.lgs. 385/1993 (TUB), art. 116 d.lgs. 385/1993 (TUB), art. 116-bis d.lgs. 385/1993 (TUB), art. 117 d.lgs. 385/1993 (TUB).
@@ -61,7 +61,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 256/1999, Corte di Cassazione — civile, sez. 1, n. 28503/2026, Corte costituzionale, n. 170/2023, Corte di Cassazione — civile, sez. 1, n. 29225/2026, Corte di Cassazione — civile, sez. 1, n. 28897/2026, Corte costituzionale, n. 341/2007.
-- art. 120 d.lgs. 385/1993 (TUB): Corte cost. n. 425/2000 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 14 dicembre 2010, n. 218, nel modificare il D.Lgs. 13 agosto…)); non è riportata come regola attuale.
+- art. 120 d.lgs. 385/1993 (TUB): Corte cost. n. 425/2000 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 14 dicembre 2010, n. 218, nel modificare il D.Lgs. 13 agosto…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 115 d.lgs. 385/1993 (TUB) (Ambito di applicazione) — testo vigente, aggiornamento archivio n.d., versione `c1a5dd7ce21fde4c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art115
@@ -88,3 +88,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|18741/2026
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs206:33
+- r10 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

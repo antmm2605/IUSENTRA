@@ -1,6 +1,6 @@
 # Credito ai consumatori
 
-- ID: `ist-tub-credito-ai-consumatori` · materia: bancario e finanziario · revisione 10 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-tub-credito-ai-consumatori` · materia: bancario e finanziario · revisione 11 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 121 d.lgs. 385/1993 (TUB), art. 122 d.lgs. 385/1993 (TUB), art. 122-bis d.lgs. 385/1993 (TUB), art. 123 d.lgs. 385/1993 (TUB).
@@ -61,7 +61,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 3 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 9543/2025, Corte di Cassazione — civile, sez. 1, n. 13328/2026, Corte costituzionale, n. 263/2022.
-- art. 125-sexies d.lgs. 385/1993 (TUB): Corte cost. n. 263/2022 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 dicembre 2025, n. 212 ha disposto (con l'art. 6, comma 2)…)); non è riportata come regola attuale.
+- art. 125-sexies d.lgs. 385/1993 (TUB): Corte cost. n. 263/2022 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 31 dicembre 2025, n. 212 ha disposto (con l'art. 6, comma 2)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 121 d.lgs. 385/1993 (TUB) (Definizioni) — testo vigente, aggiornamento archivio n.d., versione `99eec2b7996caade` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art121
@@ -100,3 +100,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|9543/2025
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:22, norma:dlgs206:66bis
+- r11 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

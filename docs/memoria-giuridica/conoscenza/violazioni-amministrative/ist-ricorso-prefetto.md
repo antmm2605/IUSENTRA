@@ -1,6 +1,6 @@
 # Ricorso al Prefetto contro il verbale (art. 203 cod. strada)
 
-- ID: `ist-ricorso-prefetto` · materia: violazioni amministrative · revisione 14 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-ricorso-prefetto` · materia: violazioni amministrative · revisione 15 · ultimo controllo 26/11/2026 15:16
 - Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso al Prefetto entro sessanta giorni (in alternativa al giudice di pace entro trenta).
@@ -54,8 +54,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative.
 - 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 2857/2026, Corte costituzionale, n. 462/2006, Corte costituzionale, n. 228/2006, Corte costituzionale, n. 149/2000, Corte di Cassazione — civile, sez. 3, n. 29409/2026, Corte di Cassazione — civile, sez. 2, n. 17694/2026.
-- art. 201 d.lgs. 285/1992 (codice della strada): Corte cost. n. 198/1996 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 29 luglio 2010, n. 120 ha disposto (con l'art. 36, comma 2) che…)); non è riportata come regola attuale.
-- art. 204-bis d.lgs. 285/1992 (codice della strada): Corte cost. n. 114/2004 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 1 settembre 2011, n. 150 ha disposto (con l'art. 36, commi 1…)); non è riportata come regola attuale.
+- art. 201 d.lgs. 285/1992 (codice della strada): Corte cost. n. 198/1996 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (La L. 29 luglio 2010, n. 120 ha disposto (con l'art. 36, comma 2) che…)); non è riportata come regola attuale.
+- art. 204-bis d.lgs. 285/1992 (codice della strada): Corte cost. n. 114/2004 riguarda un testo anteriore (l'articolo risulta sostituito per intero dall'ultima modifica); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 203 d.lgs. 285/1992 (cod. strada) (Ricorso al prefetto) — testo vigente, aggiornamento archivio 21/11/2026, versione `06a4c782126e7d7a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art203
@@ -81,3 +81,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r12 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 26/11/2026 10:48 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

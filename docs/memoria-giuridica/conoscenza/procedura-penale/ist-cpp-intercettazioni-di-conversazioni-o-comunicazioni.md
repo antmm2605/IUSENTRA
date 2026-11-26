@@ -1,6 +1,6 @@
 # Intercettazioni di conversazioni o comunicazioni
 
-- ID: `ist-cpp-intercettazioni-di-conversazioni-o-comunicazioni` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-cpp-intercettazioni-di-conversazioni-o-comunicazioni` · materia: procedura penale · revisione 10 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 266 c.p.p., art. 266-bis c.p.p., art. 267 c.p.p., art. 268 c.p.p..
@@ -24,6 +24,7 @@
 - I risultati delle intercettazioni non possono essere utilizzati in procedimenti diversi da quelli nei quali sono stati disposti, salvo che risultino rilevanti e indispensabili per l'accertamento di delitti per i quali è obbligatorio l'arresto in flagranza ... . — _art. 270 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Non possono essere utilizzate le intercettazioni relative a conversazioni o comunicazioni delle persone indicate nell'articolo 200 comma 1, quando hanno a oggetto fatti conosciuti per ragione del loro ministero, ufficio o professione, salvo che le stesse persone abbiano deposto sugli stessi fatti o li abbiano in altro modo divulgati. — _art. 271 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - In ogni stato e grado del processo il giudice dispone che la documentazione delle intercettazioni previste dai commi 1 , 1-bis e 2 sia distrutta, salvo che costituisca corpo del reato. — _art. 271 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 268 c.p.p.: Corte cost. n. 336/2008 ha dichiarato «la illegittimità costituzionale dell'art. 268 del codice di procedura penale, nella parte in cui non prevede che, dopo la notificazione o l'esecuzione dell'ordinanza che dispone una misura cautelare personale, il difensore possa ottenere la trasposizione su nastro magnetico delle registrazioni di conversazioni o comunicazioni intercettate, utilizzate ai fini dell'adozione del provvedimento cautelare, anche se non depositate». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 268 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Nei casi di urgenza, quando vi è fondato motivo di ritenere che dal ritardo possa derivare grave pregiudizio alle indagini, il pubblico ministero dispone l'intercettazione con decreto motivato, che va comunicato immediatamente e comunque non oltre le ventiquattro ore al giudice indicato nel comma. — _art. 267 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -63,7 +64,6 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare.
 - Corte costituzionale, n. 47/2026: disponibile solo la massima; fatti e motivazione non letti.
 - 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 33635/2026, Corte costituzionale, n. 149/2008, Corte di Cassazione — penale, sez. 4, n. 36755/2026, Corte di Cassazione — penale, sez. 4, n. 27599/2026, Corte di Cassazione — penale, sez. 4, n. 21097/2026, Corte costituzionale, n. 170/2023.
-- art. 268 c.p.p.: Corte cost. n. 336/2008 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 29 dicembre 2017, n. 216 ha disposto (con l'art. 9, comma 1)…)); non è riportata come regola attuale.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -90,3 +90,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|20/2017, pronuncia:Corte costituzionale|47/2026
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:23, norma:cpc:473bis
+- r10 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

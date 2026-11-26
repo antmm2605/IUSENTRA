@@ -1,6 +1,6 @@
 # Delitti dei privati contro la pubblica Amministrazione
 
-- ID: `ist-cp-delitti-dei-privati-contro-la-pubblica-amministrazione` · materia: penale · revisione 11 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-cp-delitti-dei-privati-contro-la-pubblica-amministrazione` · materia: penale · revisione 12 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 336 c.p., art. 337 c.p., art. 337-bis c.p., art. 338 c.p..
@@ -20,6 +20,7 @@
 ## Eccezioni e tranelli
 - Le disposizioni di cui al secondo comma si applicano anche, salvo che il fatto costituisca più grave reato, nel caso in cui la violenza o la minaccia sia commessa mediante il lancio o l'utilizzo di corpi contundenti o altri oggetti atti ad offendere, compresi gli artifici pirotecnici, in modo da creare pericolo alle persone. Le disposizioni del primo comma si applicano anche se la violenza o la minaccia è commessa al fine di impedire la realizzazione di infrastrutture destinate all'erogazione di energia, di servizi di trasporto, di telecomunicazioni o di altri servizi pubblici. — _art. 339 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Salvo che il fatto costituisca più grave reato, le pene stabilite per i delitti previsti dagli articoli 582, 610, 612 e 635 sono aumentate da un terzo alla metà se la condotta ha natura ritorsiva ed è commessa ai danni di un componente di un Corpo politico, amministrativo o giudiziario a causa del compimento di un atto nell'adempimento del mandato, delle funzioni o del servizio . — _art. 339-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 338 c.p., n. 283: Corte cost. n. 175/1971 ha dichiarato «l'illegittimità costituzionale dell'art. 1 del D.P.R. 22 maggio 1970, n. 283 (che ha modificato il presente articolo) nella parte in cui esclude la rinunzia, con le conseguenze indicate in motivazione, all'applicazione dell'amnistia». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 338 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 _Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
@@ -51,7 +52,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 35 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 40081/2026, Corte di Cassazione — penale, sez. 7, n. 39813/2026, Corte di Cassazione — penale, sez. 7, n. 39176/2026, Corte costituzionale, n. 180/2026, Corte costituzionale, n. 111/2026, Corte costituzionale, n. 172/2025.
 - Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
-- art. 338 c.p.: Corte cost. n. 175/1971 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 6 settembre 2011, n. 159 ha disposto: -(con l'art. 71, comma…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 336 c.p. (Violenza o minaccia a un pubblico ufficiale) — testo vigente, aggiornamento archivio n.d., versione `1e7bcaea13395827` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art336
@@ -91,3 +91,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:50
+- r12 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

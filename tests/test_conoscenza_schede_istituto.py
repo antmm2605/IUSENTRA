@@ -833,3 +833,21 @@ def test_terza_revisione_punti_del_rilascio():
     # Corte cost. 137/1984 sull'art. 648, secondo comma, c.p.c. vale ancora: non è «testo anteriore».
     s = consultazione.scheda("ist-di-retribuzioni")
     assert not any("137/1984 riguarda un testo anteriore" in x for x in s["lacune"])
+
+
+def test_testo_anteriore_solo_se_e_cambiato_lo_stesso_comma():
+    """Terza revisione, causa C-bis: una modifica di un altro comma non rende «storica» la sentenza."""
+    from lex.conoscenza import correzioni
+
+    def storica(chiave, numero):
+        return next(x["storica"] for x in correzioni._pronunce()[chiave] if x["estremi"].endswith(numero))
+
+    for chiave, numero in (("cpc:648", "137/1984"), ("cpc:668", "89/1972"), ("cpc:696bis", "222/2023"), ("cc:2751bis", "326/1983"),
+                           ("l742:1", "49/1990"), ("cpp:34", "496/1990"), ("l604:6", "212/2020")):
+        assert not storica(chiave, numero), (chiave, numero)
+    for chiave, numero in (("dlgs28:5", "272/2012"), ("dlgs285:201", "198/1996"), ("dlgs285:120", "354/1998"), ("cc:278", "494/2002"),
+                           ("dlgs285:130", "251/2001"), ("dlgs285:126bis", "27/2005")):
+        assert storica(chiave, numero), (chiave, numero)
+    assert not any("riguarda un testo anteriore" in x and ("137/1984" in x or "89/1972" in x or "222/2023" in x or "49/1990" in x)
+                   for s in consultazione.schede() for x in s["lacune"])
+    assert any("89/1972" in t for t in _voci("ist-sfratto-morosita"))

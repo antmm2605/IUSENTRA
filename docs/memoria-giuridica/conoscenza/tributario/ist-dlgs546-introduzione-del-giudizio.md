@@ -1,6 +1,6 @@
 # Introduzione del giudizio
 
-- ID: `ist-dlgs546-introduzione-del-giudizio` · materia: tributario · revisione 9 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-dlgs546-introduzione-del-giudizio` · materia: tributario · revisione 10 · ultimo controllo 26/11/2026 15:16
 - Stato: verificata · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 18 d.lgs. 546/1992, art. 19 d.lgs. 546/1992, art. 20 d.lgs. 546/1992, art. 21 d.lgs. 546/1992.
@@ -31,6 +31,7 @@
 - Dal 1° gennaio 2027 la disciplina dell'art. 24 d.lgs. 546/1992 è ripresa dall'art. 70 d.lgs. 175/2024 (TU giustizia tributaria) («Produzione di documenti e motivi aggiunti»); fino ad allora si applica il d.lgs. 546/1992. — _art. 131 d.lgs. 175/2024 (testo unico della giustizia tributaria); art. 70 d.lgs. 175/2024 (TU giustizia tributaria)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Dal 1° gennaio 2027 la disciplina dell'art. 25 d.lgs. 546/1992 è ripresa dall'art. 71 d.lgs. 175/2024 (TU giustizia tributaria) («Iscrizione del ricorso nel registro generale. Fascicolo d'ufficio del processo e fascicoli di parte»); fino ad allora si applica il d.lgs. 546/1992. — _art. 131 d.lgs. 175/2024 (testo unico della giustizia tributaria); art. 71 d.lgs. 175/2024 (TU giustizia tributaria)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Dal 1° gennaio 2027 la disciplina dell'art. 26 d.lgs. 546/1992 è ripresa dall'art. 73 d.lgs. 175/2024 (TU giustizia tributaria) («Assegnazione del ricorso»); fino ad allora si applica il d.lgs. 546/1992. — _art. 131 d.lgs. 175/2024 (testo unico della giustizia tributaria); art. 73 d.lgs. 175/2024 (TU giustizia tributaria)_ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 22 d.lgs. 546/1992, commi 1, 2: Corte cost. n. 520/2002 ha dichiarato «l'illegittimità costituzionale del presente articolo, commi 1 e 2, "nella parte in cui non consente, per il deposito degli atti ai fini della costituzione in giudizio, l'utilizzo del servizio postale». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 22 d.lgs. 546/1992_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Il ricorso deve essere proposto a pena di inammissibilità entro sessanta giorni dalla data di notificazione dell'atto impugnato. — _art. 21 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -79,7 +80,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 36/2025: disponibile solo la massima; fatti e motivazione non letti.
 - 30 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 29088/2026, Corte di Cassazione — civile, sez. 5, n. 28016/2026, Corte di Cassazione — civile, sez. 5, n. 27119/2026, Corte costituzionale, n. 98/2014, Corte costituzionale, n. 189/2000, Corte di Cassazione — civile, sez. U, n. 29466/2026.
-- art. 22 d.lgs. 546/1992: Corte cost. n. 520/2002 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 31 agosto 2022, n. 130 ha disposto (con l'art. 4, comma 1, lette…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 18 d.lgs. 546/1992 (Il ricorso) — testo vigente, aggiornamento archivio 12/05/2026, versione `5dc3c967321cdeaa` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-12-31;546~art18
@@ -119,3 +119,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|17/2011, pronuncia:Corte costituzionale|36/2025, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|29088/2026, pronuncia:Corte di Cassazione — civile|29290/2026, pronuncia:Corte di Cassazione — civile|29410/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|36/2025
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

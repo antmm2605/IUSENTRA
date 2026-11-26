@@ -1,6 +1,6 @@
 # Diniego o revoca del permesso di soggiorno ed espulsione
 
-- ID: `ist-permesso-soggiorno` · materia: immigrazione · revisione 16 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-permesso-soggiorno` · materia: immigrazione · revisione 17 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** opposizione al tribunale ordinario (sezione specializzata immigrazione), non ricorso al TAR.
@@ -17,6 +17,9 @@ _Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
 ## Eccezioni e tranelli
 - Il TAR non è il giudice di questi provvedimenti: la legge rimette l'opposizione all'autorità giudiziaria ordinaria, e un ricorso al TAR farebbe perdere tempo. — _art. 30 d.lgs. 286/1998_ (ancora letterale trovata nel testo vigente)
 - Per il diniego del permesso per motivi familiari è competente il giudice ordinario (art. 30, comma 6, TUI). — _art. 30 d.lgs. 286/1998_ (norme citate esistenti nel testo vigente; affermazione non ancorata parola per parola; art. 30 d.lgs. 286/1998: atto dedotto dalle norme citate dalla stessa regola)
+- art. 5 d.lgs. 286/1998, comma 5: Corte cost. n. 202/2013 ha dichiarato «l'illegittimità costituzionale dell'art. 5, comma 5, del decreto legislativo 25 luglio 1998 n. 286 (Disposizioni sull'ingresso, il soggiorno e l'allontanamento dal territorio dello Stato), nella parte in cui prevede che la valutazione discrezionale in esso stabilita si applichi solo allo straniero che «ha esercitato il diritto al ricongiungimento familiare» o al «familiare ricongiunto», e non anche allo straniero «che abbia legami familiari nel territorio dello Stato»». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 5 d.lgs. 286/1998_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 5 d.lgs. 286/1998: Corte cost. n. 88/2023 ha dichiarato «l'illegittimità costituzionale del combinato disposto degli artt. 4, comma 3, e 5, comma 5, del decreto legislativo 25 luglio 1998, n. 286 (Testo unico delle disposizioni concernenti la disciplina dell'immigrazione e norme sulla condizione dello straniero), nella parte in cui ricomprende, tra le ipotesi di condanna automaticamente ostative al rinnovo del permesso di soggiorno per lavoro, anche quelle, pur non definitive, per il reato di cui all'art. 73, comma 5, del decreto del Presidente della Repubblica 9 ottobre 1990, n. 309 (Testo unico delle leggi in materia di disciplina degli stupefacenti e sostanze psicotrope, prevenzione, cura e riabilitazione dei relativi stati di tossicodipendenza) e quelle definitive per il reato di cui all'art. 474, secondo comma, del codice penale, senza prevedere che l'autorità competente verifichi in concreto la pericolosità sociale del richiedente». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 5 d.lgs. 286/1998_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 13 d.lgs. 286/1998, comma 8: Corte cost. n. 278/2008 ha dichiarato «l'illegittimità costituzionale del comma 8 del presente articolo "nella parte in cui non consente l'utilizzo del servizio postale per la proposizione diretta, da parte dello straniero, del ricorso avverso il decreto prefettizio di espulsione, quando sia stata accertata l'identità del ricorrente in applicazione della normativa vigente». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 13 d.lgs. 286/1998_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 _Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
@@ -51,9 +54,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Presupposti, Termini, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 26 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 20412/2026, Corte di Cassazione — civile, sez. 1, n. 34931/2025, Corte di Cassazione — civile, sez. 1, n. 31883/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 10342/2025, Corte costituzionale, n. 54/2022, Corte costituzionale, n. 306/2008.
-- art. 5 d.lgs. 286/1998: Corte cost. n. 202/2013 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2013, n. 104, convertito con modificazioni dalla…)); non è riportata come regola attuale.
-- art. 5 d.lgs. 286/1998: Corte cost. n. 88/2023 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 13 giugno 2023, n. 69, convertito con modificazioni dalla L. 1…)); non è riportata come regola attuale.
-- art. 13 d.lgs. 286/1998: Corte cost. n. 278/2008 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 1 settembre 2011, n. 150 ha disposto (con l'art. 36, comma 1…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 5 d.lgs. 286/1998 (Permesso di soggiorno (Legge 6 marzo 1998, n. 40, art. 5)) — testo vigente, aggiornamento archivio n.d., versione `861e9ba3ef13d5cd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art5
@@ -82,3 +82,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r14 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 26/11/2026 10:42 · contenuto delle regole cambiato con le stesse fonti
 - r16 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2378, norma:cc:2957
+- r17 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Provvisoria esecuzione del decreto (artt. 642 e 648)
 
-- ID: `ist-provvisoria-esecuzione` · materia: monitorio · revisione 19 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-provvisoria-esecuzione` · materia: monitorio · revisione 20 · ultimo controllo 26/11/2026 15:16
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di citazione in opposizione a decreto ingiuntivo (artt. 641 e 645 c.p.c.).
@@ -21,6 +21,7 @@
 
 ## Eccezioni e tranelli
 - art. 648 c.p.c.: Corte cost. n. 137/1984 ha dichiarato «l'illegittimità costituzionale dell'art. 648 comma secondo c.p.c. nella parte in cui dispone che nel giudizio di opposizione il giudice istruttore, se la parte che ha chiesto l'esecuzione provvisoria del decreto d'ingiunzione offre cauzione per l'ammontare delle eventuali restituzioni, spese e danni, debba e non già possa concederla sol dopo aver delibato gli elementi probatori di cui all'art. 648 comma primo e la corrispondenza della offerta cauzione all'entità degli oggetti indicati nel comma secondo dello stesso art. 648». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 648 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 641 c.p.c., terzo comma, n. 358: Corte cost. n. 303/1986 ha dichiarato «l'illegittimità costituzionale dell'art. 2 della L. 10 maggio 1976, n. 358 (che ha modificato il comma 3 del presente articolo)». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 641 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Il decreto va notificato entro sessanta giorni dalla pronuncia (novanta se all'estero), altrimenti diventa inefficace. — _art. 644 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -64,7 +65,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Prove e oneri, Questioni interpretative.
 - 46 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 29102/2026, Corte costituzionale, n. 96/2008, Corte costituzionale, n. 299/2003, Corte costituzionale, n. 65/1996, Corte di Cassazione — civile, sez. 3, n. 19040/2026, Corte di Cassazione — civile, sez. 2, n. 12660/2026.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 137/1975.
-- art. 641 c.p.c.: Corte cost. n. 303/1986 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 9 ottobre 2002, n. 231, ha disposto (con l'art. 11, comma 1)…)); non è riportata come regola attuale.
 - Voci di «rimedi» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 
 ## Fonti con versione
@@ -102,3 +102,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r17 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r18 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r19 · 26/11/2026 15:09 · contenuto delle regole cambiato con le stesse fonti
+- r20 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

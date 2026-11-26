@@ -1,6 +1,6 @@
 # Procedimenti in camera di consiglio: disposizioni comuni ai procedimenti in camera di consiglio
 
-- ID: `ist-cpc-procedimenti-in-camera-di-consiglio-disposizioni-comuni-ai-procedi` · materia: civile ordinario · revisione 9 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-cpc-procedimenti-in-camera-di-consiglio-disposizioni-comuni-ai-procedi` · materia: civile ordinario · revisione 10 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 737 c.p.c., art. 738 c.p.c., art. 739 c.p.c., art. 740 c.p.c..
@@ -17,6 +17,7 @@
 - Le disposizioni del presente capo si applicano a tutti i procedimenti in camera di consiglio, ancorché non regolati dai capi precedenti o che non riguardino materia di famiglia o di stato delle persone. — _art. 742-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
+- art. 739 c.p.c.: Corte cost. n. 156/1986 ha dichiarato «l'illegittimità costituzionale degli artt. 739 e 741 c.p.c., nella parte in cui, disciplinando il reclamo avverso i decreti del giudice delegato di cui sub a), fanno decorrere il termine per il reclamo dal deposito del decreto in cancelleria, anziché dalla comunicazione eseguita con il rispetto delle vigenti disposizioni procedurali». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 739 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 741 c.p.c.: Corte cost. n. 156/1986 ha dichiarato «l'illegittimità costituzionale degli artt. 739 e 741 c.p.c., nella parte in cui, disciplinando il reclamo avverso i decreti del giudice delegato di cui sub a), fanno decorrere il termine per il reclamo dal deposito del decreto in cancelleria, anziché dalla comunicazione eseguita con il rispetto delle vigenti disposizioni procedurali». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 741 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
@@ -49,7 +50,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 157/1989: disponibile solo la massima; fatti e motivazione non letti.
 - 22 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 27379/2026, Corte di Cassazione — civile, sez. 1, n. 22936/2026, Corte costituzionale, n. 205/2025, Corte costituzionale, n. 39/2025, Corte costituzionale, n. 133/2021, Corte di Cassazione — civile, sez. 2, n. 4925/2026.
-- art. 739 c.p.c.: Corte cost. n. 156/1986 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1)…)); non è riportata come regola attuale.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -74,3 +74,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|133/2021, pronuncia:Corte costituzionale|205/2025, pronuncia:Corte costituzionale|39/2025, pronuncia:Corte costituzionale|59/1990, pronuncia:Corte di Cassazione — civile|22936/2026, pronuncia:Corte di Cassazione — penale|27379/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|157/1989, pronuncia:Corte di Cassazione — civile|22027/2023, pronuncia:Corte di Cassazione — civile|28293/2026
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

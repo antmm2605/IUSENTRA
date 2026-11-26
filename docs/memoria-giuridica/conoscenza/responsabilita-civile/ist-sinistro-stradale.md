@@ -1,6 +1,6 @@
 # Sinistro stradale: richiesta di risarcimento (art. 148 cod. ass.)
 
-- ID: `ist-sinistro-stradale` · materia: responsabilità civile · revisione 19 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-sinistro-stradale` · materia: responsabilità civile · revisione 20 · ultimo controllo 26/11/2026 15:16
 - Stato: verificata · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Richiesta di risarcimento all'assicurazione (propria, con il risarcimento diretto, o del responsabile), poi negoziazione assistita e causa: giudice di pace fino a venticinquemila euro, tribunale oltre.
@@ -81,7 +81,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 31 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28997/2026, Corte di Cassazione — civile, sez. 3, n. 28555/2026, Corte di Cassazione — civile, sez. 3, n. 23543/2026, Corte costituzionale, n. 159/2022, Corte costituzionale, n. 23/2010, Corte di Cassazione — civile, sez. 3, n. 32152/2024.
-- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 - Voci di «giudice_rito» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 
 ## Fonti con versione
@@ -134,3 +134,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r17 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|16602/2025, pronuncia:Corte di Cassazione — civile|24358/2026, pronuncia:Corte di Cassazione — civile|32152/2024
 - r18 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r19 · 26/11/2026 10:50 · fonti cambiate: norma:cpc:7, norma:cpc:9
+- r20 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

@@ -352,16 +352,10 @@ def _pronunce() -> dict[str, list[dict]]:
         return {}
 
 
-# Pronunce che il filtro automatico dà per «testo anteriore» ma che valgono ancora (terza revisione, §2.9): la frase
-# colpita dell'art. 648, secondo comma, c.p.c. è nel testo vigente; la modifica successiva ha toccato altro.
-SEMPRE_ATTUALI = frozenset({("cpc:648", "Corte cost. n. 137/1984")})
-
-
 def pronunce(chiave: str) -> list[dict]:
     """Le dichiarazioni di illegittimità annotate sull'articolo, comprese quelle su un testo poi modificato. Se una
     sentenza ha colpito l'articolo intero, le dichiarazioni parziali sullo stesso articolo non contano più."""
-    tutte = [({**x, "storica": False, "motivo_storica": ""} if (chiave, x["estremi"]) in SEMPRE_ATTUALI else x)
-             for x in _pronunce().get(chiave, [])]
+    tutte = list(_pronunce().get(chiave, []))
     intere = [x for x in tutte if x["intero"] and not x["storica"]]
     return intere or tutte
 

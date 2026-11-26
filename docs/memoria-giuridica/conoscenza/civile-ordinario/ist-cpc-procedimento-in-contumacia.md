@@ -1,6 +1,6 @@
 # Procedimento in contumacia
 
-- ID: `ist-cpc-procedimento-in-contumacia` · materia: civile ordinario · revisione 10 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-cpc-procedimento-in-contumacia` · materia: civile ordinario · revisione 11 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 290 c.p.c., art. 291 c.p.c., art. 292 c.p.c., art. 293 c.p.c..
@@ -18,7 +18,8 @@
 - Le disposizioni dei commi precedenti si applicano anche se il contumace che si costituisce intende svolgere, senza il consenso delle altre parti, attività difensive che producono ritardo nella rimessione al collegio della causa che sia già matura per la decisione rispetto alle parti già costituite . — _art. 294 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 292 c.p.c.: Corte cost. n. 250/1986 ha dichiarato «l'illegittimità costituzionale dell'art. 292 c.p.c. nella parte in cui non prevede la notificazione al contumace del verbale in cui si dà atto della produzione della scrittura privata nei procedimenti di cognizione ordinaria dinanzi al pretore e al conciliatore, di cui al Titolo II del libro II del codice di procedura civile». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 292 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 292 c.p.c., primo comma: Corte cost. n. 317/1989 ha dichiarato «l'illegittimità costituzionale dell'art. 292, primo comma, del codice di procedura civile, in relazione all'art. 215, n. 1, dello stesso codice, nella parte in cui non prevede la notificazione al contumace del verbale in cui si dà atto della produzione della scrittura privata non indicata in atti notificati in precedenza». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 292 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Se il convenuto non si costituisce e il giudice istruttore rileva un vizio che importi nullità nella notificazione della citazione, fissa all'attore un termine perentorio per rinnovarla. — _art. 291 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -48,12 +49,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Rimedi e forme, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 185/1980: disponibile solo la massima; fatti e motivazione non letti.
 - 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 130/2004, Corte costituzionale, n. 353/1985, Corte di Cassazione — civile, sez. 1, n. 29600/2026, Corte di Cassazione — civile, sez. L, n. 29512/2026, Corte di Cassazione — civile, sez. L, n. 29572/2026, Corte costituzionale, n. 96/2024.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 276/2009.
-- art. 292 c.p.c.: Corte cost. n. 250/1986 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164, ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
-- art. 292 c.p.c.: Corte cost. n. 317/1989 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164, ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -77,3 +76,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|185/1980, pronuncia:Corte di Cassazione — civile|29526/2026
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

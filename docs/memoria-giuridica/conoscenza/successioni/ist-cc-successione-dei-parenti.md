@@ -1,6 +1,6 @@
 # Successione dei parenti
 
-- ID: `ist-cc-successione-dei-parenti` · materia: successioni · revisione 10 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-cc-successione-dei-parenti` · materia: successioni · revisione 11 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 566 c.c., art. 567 c.c., art. 568 c.c., art. 569 c.c..
@@ -20,7 +20,7 @@
 - Se però gli ascendenti non sono di eguale grado, l'eredità è devoluta al più vicino senza distinzione di linea. — _art. 569 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 577 c.c.: Corte cost. n. 79/1969 ha dichiarato l'illegittimità costituzionale dell'intero articolo. L'articolo non si applica. — _art. 577 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 _Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
@@ -48,9 +48,8 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 26170/2026, Corte di Cassazione — civile, sez. 2, n. 19919/2024, Corte costituzionale, n. 82/1974, Corte di Cassazione — civile, sez. 3, n. 32799/2025, Corte di Cassazione — civile, sez. 2, n. 19420/2025, Corte di Cassazione — civile, sez. 2, n. 22651/2025.
-- art. 577 c.c.: Corte cost. n. 79/1969 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 19 maggio 1975, n. 151, ha disposto (con l'art. 184, comma 1) ch…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 566 c.c. (Successione dei figli) — testo vigente, aggiornamento archivio n.d., versione `a055b17f4a2eab22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art566
@@ -75,3 +74,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2942, norma:ccii:17, norma:cpc:22, norma:dlgs168:3
+- r11 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

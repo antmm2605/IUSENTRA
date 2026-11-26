@@ -1,6 +1,6 @@
 # Disciplina dell'offerta fuori sede e vigilanza sui consulenti finanziari
 
-- ID: `ist-tuf-disciplina-dell-offerta-fuori-sede-e-della-vigilanza-sui-consulent` · materia: bancario e finanziario · revisione 9 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-tuf-disciplina-dell-offerta-fuori-sede-e-della-vigilanza-sui-consulent` · materia: bancario e finanziario · revisione 9 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 30 d.lgs. 58/1998 (TUF), art. 30-bis d.lgs. 58/1998 (TUF), art. 31 d.lgs. 58/1998 (TUF), art. 31-bis d.lgs. 58/1998 (TUF).

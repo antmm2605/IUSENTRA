@@ -1,6 +1,6 @@
 # Delitti dei pubblici ufficiali contro la pubblica Amministrazione
 
-- ID: `ist-cp-delitti-dei-pubblici-ufficiali-contro-la-pubblica-amministrazione` · materia: penale · revisione 10 · ultimo controllo 26/11/2026 15:10
+- ID: `ist-cp-delitti-dei-pubblici-ufficiali-contro-la-pubblica-amministrazione` · materia: penale · revisione 11 · ultimo controllo 26/11/2026 15:16
 - Stato: lacune · fonti dirette: 34 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 314 c.p., art. 314-bis c.p., art. 316 c.p., art. 316-bis c.p..
@@ -57,7 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 34 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 40020/2026, Corte di Cassazione — penale, sez. 2, n. 39530/2026, Corte costituzionale, n. 190/2026, Corte costituzionale, n. 122/2026, Corte costituzionale, n. 230/2021, Corte di Cassazione — penale, sez. 6, n. 39080/2026.
 - Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
-- art. 314 c.p.: Corte cost. n. 175/1971 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 6 settembre 2011, n. 159, come modificato dalla L. 17 ottobr…)); non è riportata come regola attuale.
+- art. 314 c.p.: Corte cost. n. 175/1971 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 6 settembre 2011, n. 159, come modificato dalla L. 17 ottobr…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 314 c.p. (Peculato) — testo vigente, aggiornamento archivio n.d., versione `05313a0275a68aec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art314
@@ -106,3 +106,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33bis, norma:cpp:50
+- r11 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Contratti del consumatore in generale
 
-- ID: `ist-dlgs206-contratti-del-consumatore-in-generale` · materia: consumatori · revisione 8 · ultimo controllo 26/11/2026 11:01
+- ID: `ist-dlgs206-contratti-del-consumatore-in-generale` · materia: consumatori · revisione 8 · ultimo controllo 26/11/2026 11:07
 - Stato: verificata · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 33 d.lgs. 206/2005 (codice del consumo), art. 34 d.lgs. 206/2005 (codice del consumo), art. 35 d.lgs. 206/2005 (codice del consumo), art. 36 d.lgs. 206/2005 (codice del consumo).

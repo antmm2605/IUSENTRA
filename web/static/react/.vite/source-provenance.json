@@ -287,7 +287,7 @@
     "frontend/src/components/codiciLeggiGruppi.ts": "c14ebc1a95cfe2262b8ce8d87bf13fe796a57dd1f2c7e8eb1a785625dcd70320",
     "frontend/src/components/codiciLeggiResults.ts": "02f755099ba3070668649215d04ab350ea3e791672c18f9375930c93517cbfdd",
     "frontend/src/components/codiciLeggiSearch.ts": "d5d5a30990cd87c3454ee7b015b19cb11b965520a0585e5760c0a55dd2e3f4b8",
-    "frontend/src/components/conoscenzaDati.ts": "551145085829fc72c81068045eede355f82cfe5bc81e0df2f48ec563fe9a3540",
+    "frontend/src/components/conoscenzaDati.ts": "2139b2b16991b9254bb1859cffb515004bdbf2402747a69c7762959f4f536f6a",
     "frontend/src/components/contratti/BozzaAnteprima.tsx": "21fa3a1a349949a0c2621e9dfc2150c69ee2713da20acbca355ce679335d723b",
     "frontend/src/components/contratti/ContrattiCatalogo.tsx": "c891a6386029da561bbfe4900f67035b5e61ff892c8a447e0051cf8f52833108",
     "frontend/src/components/contratti/ContrattiNuovo.tsx": "ae4ab28eee680a6452b1c9ed3d0ae523f313e82d598bd2dc04b668055f4b3bb5",

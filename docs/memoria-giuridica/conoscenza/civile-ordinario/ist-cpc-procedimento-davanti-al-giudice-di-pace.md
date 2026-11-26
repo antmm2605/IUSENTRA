@@ -1,6 +1,6 @@
 # Procedimento davanti al giudice di pace
 
-- ID: `ist-cpc-procedimento-davanti-al-giudice-di-pace` · materia: civile ordinario · revisione 10 · ultimo controllo 26/11/2026 11:01
+- ID: `ist-cpc-procedimento-davanti-al-giudice-di-pace` · materia: civile ordinario · revisione 10 · ultimo controllo 26/11/2026 11:07
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 311 c.p.c., art. 313 c.p.c., art. 316 c.p.c., art. 317 c.p.c..

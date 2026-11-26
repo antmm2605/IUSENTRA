@@ -1,6 +1,6 @@
 # Risarcimento del danno da inadempimento
 
-- ID: `ist-risarcimento-contrattuale` · materia: contratti · revisione 15 · ultimo controllo 26/11/2026 11:01
+- ID: `ist-risarcimento-contrattuale` · materia: contratti · revisione 15 · ultimo controllo 26/11/2026 11:07
 - Stato: lacune · fonti dirette: 27 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di risarcimento del danno contrattuale.

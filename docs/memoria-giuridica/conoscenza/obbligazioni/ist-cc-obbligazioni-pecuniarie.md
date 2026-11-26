@@ -1,6 +1,6 @@
 # Obbligazioni pecuniarie
 
-- ID: `ist-cc-obbligazioni-pecuniarie` · materia: obbligazioni · revisione 7 · ultimo controllo 26/11/2026 11:01
+- ID: `ist-cc-obbligazioni-pecuniarie` · materia: obbligazioni · revisione 7 · ultimo controllo 26/11/2026 11:07
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1277 c.c., art. 1278 c.c., art. 1279 c.c., art. 1280 c.c..

@@ -1,6 +1,6 @@
 # Azione confessoria (servitù)
 
-- ID: `ist-confessoria` · materia: diritti reali e condominio · revisione 15 · ultimo controllo 26/11/2026 11:01
+- ID: `ist-confessoria` · materia: diritti reali e condominio · revisione 15 · ultimo controllo 26/11/2026 11:07
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** citazione per l'accertamento della servitù, la cessazione degli impedimenti e la rimessione in pristino.

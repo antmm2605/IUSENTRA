@@ -1,6 +1,6 @@
 # Revocazione della sentenza
 
-- ID: `ist-revocazione` · materia: civile ordinario · revisione 15 · ultimo controllo 26/11/2026 11:01
+- ID: `ist-revocazione` · materia: civile ordinario · revisione 15 · ultimo controllo 26/11/2026 11:07
 - Stato: lacune · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** citazione per revocazione davanti allo stesso giudice che ha pronunciato la sentenza.

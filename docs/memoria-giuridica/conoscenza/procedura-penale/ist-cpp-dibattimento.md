@@ -1,6 +1,6 @@
 # Dibattimento (c.p.p., artt. 559-567)
 
-- ID: `ist-cpp-dibattimento` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 11:01
+- ID: `ist-cpp-dibattimento` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 11:07
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 559 c.p.p., art. 560 c.p.p., art. 561 c.p.p., art. 562 c.p.p..

@@ -1,6 +1,6 @@
 # Azione di riduzione (lesione di legittima)
 
-- ID: `ist-riduzione` · materia: successioni · revisione 15 · ultimo controllo 26/11/2026 11:01
+- ID: `ist-riduzione` · materia: successioni · revisione 15 · ultimo controllo 26/11/2026 11:07
 - Stato: lacune · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** mediazione obbligatoria e citazione per riduzione delle disposizioni testamentarie e delle donazioni.

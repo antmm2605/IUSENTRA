@@ -1,6 +1,6 @@
 # Presunzione di paternità
 
-- ID: `ist-cc-presunzione-di-paternita` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 11:01
+- ID: `ist-cc-presunzione-di-paternita` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 11:07
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 231 c.c., art. 232 c.c., art. 234 c.c..

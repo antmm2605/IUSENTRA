@@ -1,6 +1,6 @@
 # Ricorso per cassazione civile
 
-- ID: `ist-cassazione-civile` · materia: civile ordinario · revisione 13 · ultimo controllo 26/11/2026 11:01
+- ID: `ist-cassazione-civile` · materia: civile ordinario · revisione 13 · ultimo controllo 26/11/2026 11:07
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per cassazione sottoscritto da avvocato abilitato con procura speciale.

@@ -1,6 +1,6 @@
 # Procedimento (liquidazione coatta amministrativa)
 
-- ID: `ist-ccii-procedimento-liquidazione-coatta-amministrativa` · materia: crisi d'impresa e sovraindebitamento · revisione 4 · ultimo controllo 26/11/2026 11:01
+- ID: `ist-ccii-procedimento-liquidazione-coatta-amministrativa` · materia: crisi d'impresa e sovraindebitamento · revisione 4 · ultimo controllo 26/11/2026 11:07
 - Stato: verificata · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 295 d.lgs. 14/2019 (CCII), art. 296 d.lgs. 14/2019 (CCII), art. 297 d.lgs. 14/2019 (CCII), art. 298 d.lgs. 14/2019 (CCII).

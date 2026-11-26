@@ -1,6 +1,6 @@
 # Credito immobiliare ai consumatori
 
-- ID: `ist-tub-credito-immobiliare-ai-consumatori` · materia: bancario e finanziario · revisione 5 · ultimo controllo 26/11/2026 11:01
+- ID: `ist-tub-credito-immobiliare-ai-consumatori` · materia: bancario e finanziario · revisione 5 · ultimo controllo 26/11/2026 11:07
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 120-quinquies d.lgs. 385/1993 (TUB), art. 120-sexies d.lgs. 385/1993 (TUB), art. 120-septies d.lgs. 385/1993 (TUB), art. 120-octies d.lgs. 385/1993 (TUB).

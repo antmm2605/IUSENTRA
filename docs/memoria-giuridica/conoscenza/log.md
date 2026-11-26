@@ -56290,3 +56290,29 @@ rinominate: 0
 invariate: 680
 ritirate: 0
 schede: 781
+
+## [2026-11-26T11:03:38+01:00] lint | controllo della wiki
+event_id: a1b7902f503071e2245c
+status: completato
+schede: 786
+senza_fonti: 0
+norma_abrogata: 0
+collegamento_rotto: 0
+riesame_scaduto: 0
+
+## [2026-11-26T11:07:16+01:00] aggiornamento | Dichiarazione giudiziale della paternità e maternità
+event_id: df389c2d433126189a71
+scheda: ist-cc-dichiarazione-giudiziale-della-paternita-e-della-maternita
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T11:07:16+01:00] controllo | passaggio di controllo
+event_id: 5b42f9419e3e5203cb0b
+status: completato
+generate: 0
+aggiornate: 1
+rinominate: 0
+invariate: 780
+ritirate: 0
+schede: 781

@@ -1,6 +1,6 @@
 # Sinistro stradale: richiesta di risarcimento (art. 148 cod. ass.)
 
-- ID: `ist-sinistro-stradale` · materia: responsabilità civile · revisione 19 · ultimo controllo 26/11/2026 11:01
+- ID: `ist-sinistro-stradale` · materia: responsabilità civile · revisione 19 · ultimo controllo 26/11/2026 11:07
 - Stato: verificata · fonti dirette: 26 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Richiesta di risarcimento all'assicurazione (propria, con il risarcimento diretto, o del responsabile), poi negoziazione assistita e causa: giudice di pace fino a venticinquemila euro, tribunale oltre.

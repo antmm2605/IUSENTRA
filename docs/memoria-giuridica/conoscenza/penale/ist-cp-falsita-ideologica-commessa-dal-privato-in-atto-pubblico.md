@@ -1,6 +1,6 @@
 # Falsità ideologica commessa dal privato in atto pubblico
 
-- ID: `ist-cp-falsita-ideologica-commessa-dal-privato-in-atto-pubblico` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 11:01
+- ID: `ist-cp-falsita-ideologica-commessa-dal-privato-in-atto-pubblico` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 11:07
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 483 c.p..

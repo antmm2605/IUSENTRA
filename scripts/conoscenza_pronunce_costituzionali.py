@@ -27,7 +27,7 @@ os.environ.setdefault("LEX_HARNESS_ARCHIVIO_VIVO", "0")
 
 USCITA = RADICE / "lex" / "conoscenza" / "dati" / "pronunce_costituzionali.json"
 _NOTA = re.compile(r"AGGIORNAMENTO\s*\((\d+)\)\s*(.*?)(?=(?:<!\[CDATA\[)?\s*-{4,}|AGGIORNAMENTO\s*\(\d+\)|$)", re.S)
-_SENTENZA = re.compile(r"Corte\s+[Cc]ostituzionale,?\s+con\s+(?:la\s+)?sentenza\s+(?P<data>[^,(]{0,70}?)\s*,?\s*n\.\s*(?P<num>\d+)"
+_SENTENZA = re.compile(r"Corte\s+[Cc]o\w{0,2}tituzionale,?\s+con\s+(?:la\s+)?sentenza\s+(?P<data>[^,(]{0,70}?)\s*,?\s*n\.\s*(?P<num>\d+)"
                        r".{0,200}?ha\s+dichiarato\s*(?P<disp>.*)$", re.S)
 _ATTO_LEGISLATIVO = re.compile(r"^(?:Successivamente\s+)?(?:Il|La|L')\s*(?:D\.\s?L\.|D\.\s?Lgs\.|L\.|D\.\s?P\.\s?R\.|DECRETO-LEGGE|"
                                r"LEGGE|DECRETO LEGISLATIVO)\s", re.I)

@@ -1,6 +1,6 @@
 # Pignoramento (espropriazione forzata in generale)
 
-- ID: `ist-cpc-pignoramento-espropriazione-forzata-in-generale` · materia: esecuzione · revisione 8 · ultimo controllo 26/11/2026 15:24
+- ID: `ist-cpc-pignoramento-espropriazione-forzata-in-generale` · materia: esecuzione · revisione 8 · ultimo controllo 26/11/2026 15:29
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 491 c.p.c., art. 492 c.p.c., art. 492-bis c.p.c., art. 493 c.p.c..

@@ -1,6 +1,6 @@
 # Nullità del contratto
 
-- ID: `ist-nullita` · materia: contratti · revisione 16 · ultimo controllo 26/11/2026 15:24
+- ID: `ist-nullita` · materia: contratti · revisione 16 · ultimo controllo 26/11/2026 15:29
 - Stato: lacune · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** azione di accertamento della nullità e di restituzione delle prestazioni.

@@ -5,8 +5,8 @@
   "norme": 7123,
   "dalla_biblioteca": 6939,
   "dal_registro": 112,
-  "con_pronunce": 330,
-  "pronunce": 531,
+  "con_pronunce": 332,
+  "pronunce": 533,
   "storiche": 46,
   "intere": 19
  },
@@ -3397,6 +3397,24 @@
     "origine": "biblioteca di consultazione"
    }
   ],
+  "cpc:113": [
+   {
+    "estremi": "Corte cost. n. 206/2004",
+    "anno": "2004",
+    "nota": 111,
+    "dispositivo": "\"l'illegittimità costituzionale dell'art. 113, secondo comma, del codice di procedura civile, nella parte in cui non prevede che il giudice di pace debba osservare i principi informatori della materia\"",
+    "data": "2004-07-06",
+    "intero": false,
+    "commi": [
+     "2"
+    ],
+    "numeri": [],
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
+    "origine": "biblioteca di consultazione"
+   }
+  ],
   "cpc:122": [
    {
     "estremi": "Corte cost. n. 62/1992",
@@ -3588,6 +3606,22 @@
     "nota": 86,
     "dispositivo": "\"l'illegittimità costituzionale dell'art. 271 del codice di procedura civile, nella parte in cui non prevede per il terzo chiamato in causa l'applicazione dell'art. 167, secondo comma, del medesimo codice\"",
     "data": "1997-07-23",
+    "intero": false,
+    "commi": [],
+    "numeri": [],
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
+    "origine": "biblioteca di consultazione"
+   }
+  ],
+  "cpc:287": [
+   {
+    "estremi": "Corte cost. n. 335/2004",
+    "anno": "2004",
+    "nota": 112,
+    "dispositivo": "\"l'illegittimità costituzionale dell'art. 287 del codice di procedura civile limitatamente alle parole \"contro le quali non sia stato proposto appello\".\"",
+    "data": "2004-11-10",
     "intero": false,
     "commi": [],
     "numeri": [],

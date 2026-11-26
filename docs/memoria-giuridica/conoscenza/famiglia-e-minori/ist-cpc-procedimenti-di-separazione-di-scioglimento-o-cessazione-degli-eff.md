@@ -1,6 +1,6 @@
 # Procedimenti di separazione, di scioglimento o cessazione degli effetti civili del matrimonio, di scioglimento dell'unione civile e di regolamentazione dell'esercizio della responsabilità genitoriale, nonchè di modifica delle relative condizioni
 
-- ID: `ist-cpc-procedimenti-di-separazione-di-scioglimento-o-cessazione-degli-eff` · materia: famiglia e minori · revisione 6 · ultimo controllo 26/11/2026 15:24
+- ID: `ist-cpc-procedimenti-di-separazione-di-scioglimento-o-cessazione-degli-eff` · materia: famiglia e minori · revisione 6 · ultimo controllo 26/11/2026 15:29
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis.47 c.p.c., art. 473-bis.48 c.p.c., art. 473-bis.49 c.p.c., art. 473-bis.50 c.p.c..

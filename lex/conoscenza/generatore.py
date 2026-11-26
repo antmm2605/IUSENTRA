@@ -701,6 +701,9 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
             mosse = [v for v in sez[da] if re.search(rx, v["testo"], re.I)]
             sez[da][:] = [v for v in sez[da] if v not in mosse]
             sez[a_sez][:0] = [v for v in mosse if all(v["testo"] != w["testo"] for w in sez[a_sez])]
+    if corr:
+        for k in corr.in_testa:
+            sez[k].sort(key=lambda v: v.get("etichetta") != _cz.Aggiunta.etichetta)   # ordinamento stabile
     # Segnaposto del caso concreto lasciati dalla regola («[luogo da completare]»): in una scheda generale si tolgono.
     for lista in sez.values():
         for v in lista:

@@ -878,3 +878,24 @@ def test_modifiche_non_ancora_in_vigore_non_date_per_vigenti():
     assert any("oggi «tribunale», dal 31 ottobre 2027 «giudice di pace»" in t for t in giudice)
     assert not any("dal giudice di pace del luogo in cui si è aperta la successione una proroga" in t
                    for t in _voci("ist-cc-beneficio-d-inventario"))
+
+
+def test_terza_revisione_errori_pieni_e_ancora_presenti():
+    alcol = _voci("ist-dlgs285-guida-sotto-l-influenza-dell-alcool", "presupposti")
+    assert any(t.startswith("Lettera a)") and "da tre a sei mesi" in t for t in alcol)
+    assert any(t.startswith("Lettera b)") and "da sei mesi a un anno" in t for t in alcol)
+    assert any(t.startswith("Lettera c)") and "da uno a due anni" in t for t in alcol)
+    assert not any("da tre a sei mesi; b)" in t or "ad un anno; c)" in t for t in alcol)        # frasi tagliate fra due lettere
+    depositi = consultazione.scheda("ist-cc-depositi-bancari")
+    assert any("triplo dell'assegno sociale" in t for t in _voci("ist-cc-depositi-bancari", "eccezioni"))
+    assert not any("assoggettabili a espropriazione forzata" in v["testo"] for v in depositi["sezioni"]["orientamenti"]["voci"])
+    assert any("comincia dalla data dell'atto interruttivo" in t for t in _voci("ist-cc-interruzione-della-prescrizione", "termini"))
+    minori = _voci("ist-cpc-disposizioni-relative-a-minori-interdetti-e-inabilitati", "giudice_rito")
+    assert minori and minori[0].startswith("Vendita dei beni del minore o dell'interdetto: oggi autorizza il giudice tutelare")
+    permesso = consultazione.scheda("ist-permesso-soggiorno")
+    assert permesso["sintesi"].startswith("Diniego, revoca o mancato rinnovo del permesso di soggiorno: ricorso al TAR")
+    assert not any(t.startswith("Il TAR non è il giudice di questi provvedimenti") for t in _voci("ist-permesso-soggiorno"))
+    correzione = consultazione.scheda("ist-cpc-correzione-delle-sentenze-e-delle-ordinanze")
+    assert any("anche se appellate" in t and "335/2004" in t for t in _voci(correzione["id"], "presupposti"))
+    assert not any("solo se contro le prime non sia stato proposto appello" in v["testo"]
+                   for v in correzione["sezioni"]["orientamenti"]["voci"])

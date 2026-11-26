@@ -1,6 +1,6 @@
 # Operazioni e servizi bancari e finanziari
 
-- ID: `ist-tub-operazioni-e-servizi-bancari-e-finanziari` · materia: bancario e finanziario · revisione 10 · ultimo controllo 26/11/2026 15:24
+- ID: `ist-tub-operazioni-e-servizi-bancari-e-finanziari` · materia: bancario e finanziario · revisione 10 · ultimo controllo 26/11/2026 15:29
 - Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 115 d.lgs. 385/1993 (TUB), art. 116 d.lgs. 385/1993 (TUB), art. 116-bis d.lgs. 385/1993 (TUB), art. 117 d.lgs. 385/1993 (TUB).

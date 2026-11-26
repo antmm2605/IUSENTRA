@@ -57287,3 +57287,83 @@ rinominate: 0
 invariate: 775
 ritirate: 0
 schede: 781
+
+## [2026-11-26T15:27:21+01:00] aggiornamento | Diniego o revoca del permesso di soggiorno ed espulsione
+event_id: e00c7f4755b1ec9c2bac
+scheda: ist-permesso-soggiorno
+status: completato
+revision: 17 -> 18
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:27:21+01:00] aggiornamento | Depositi bancari
+event_id: f4645b3d54f1e87f04cf
+scheda: ist-cc-depositi-bancari
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cpc:545, pronuncia:Corte costituzionale|12/2019, pronuncia:Corte costituzionale|85/2015
+fonti_aggiunte: norma:cpc:545
+fonti_tolte: pronuncia:Corte costituzionale|12/2019, pronuncia:Corte costituzionale|85/2015
+
+## [2026-11-26T15:27:21+01:00] aggiornamento | Interruzione della prescrizione
+event_id: 3be43c552b155a4fc376
+scheda: ist-cc-interruzione-della-prescrizione
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:27:21+01:00] aggiornamento | Poteri del giudice
+event_id: 778f1e913abfd4fc352b
+scheda: ist-cpc-poteri-del-giudice
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:27:21+01:00] aggiornamento | Correzione delle sentenze e ordinanze
+event_id: da376dfa6db7ed420231
+scheda: ist-cpc-correzione-delle-sentenze-e-delle-ordinanze
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: pronuncia:Corte costituzionale|393/1994
+fonti_tolte: pronuncia:Corte costituzionale|393/1994
+
+## [2026-11-26T15:27:21+01:00] aggiornamento | Disposizioni relative a minori interdetti e inabilitati
+event_id: d70e97089713cb368ca2
+scheda: ist-cpc-disposizioni-relative-a-minori-interdetti-e-inabilitati
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: norma:cc:320, norma:cc:374, norma:cc:376
+fonti_aggiunte: norma:cc:320, norma:cc:374, norma:cc:376
+
+## [2026-11-26T15:27:21+01:00] aggiornamento | Guida sotto l'influenza dell'alcool
+event_id: 79489546c4e9e779f463
+scheda: ist-dlgs285-guida-sotto-l-influenza-dell-alcool
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:27:21+01:00] controllo | passaggio di controllo
+event_id: 9e57fdcd9c870316195c
+status: completato
+generate: 0
+aggiornate: 7
+rinominate: 0
+invariate: 774
+ritirate: 0
+schede: 781
+
+## [2026-11-26T15:29:11+01:00] aggiornamento | Disposizioni relative a minori interdetti e inabilitati
+event_id: 2d03e700e35075aeb190
+scheda: ist-cpc-disposizioni-relative-a-minori-interdetti-e-inabilitati
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:29:11+01:00] controllo | passaggio di controllo
+event_id: 23fbfcd1bb4420e08e01
+status: completato
+generate: 0
+aggiornate: 1
+rinominate: 0
+invariate: 780
+ritirate: 0
+schede: 781

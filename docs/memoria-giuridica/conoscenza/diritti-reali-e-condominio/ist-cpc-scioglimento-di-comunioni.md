@@ -1,6 +1,6 @@
 # Scioglimento di comunioni
 
-- ID: `ist-cpc-scioglimento-di-comunioni` · materia: diritti reali e condominio · revisione 7 · ultimo controllo 26/11/2026 15:24
+- ID: `ist-cpc-scioglimento-di-comunioni` · materia: diritti reali e condominio · revisione 7 · ultimo controllo 26/11/2026 15:29
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 784 c.p.c., art. 785 c.p.c., art. 786 c.p.c., art. 787 c.p.c..

@@ -31,6 +31,7 @@ class Aggiunta:
 class Correzione:
     aggiungi: tuple[Aggiunta, ...] = ()
     togli: tuple[tuple[str, str], ...] = ()          # (sezione o «*», espressione sul testo della voce)
+    in_testa: tuple[str, ...] = ()                   # sezioni in cui le regole della revisione vanno per prime
     sposta: tuple[tuple[str, str, str], ...] = ()    # (dalla sezione, alla sezione, espressione sul testo della voce)
     togli_sinonimi: tuple[str, ...] = ()
     togli_situazioni: tuple[str, ...] = ()            # espressioni sul testo della situazione
@@ -297,6 +298,70 @@ CORREZIONI: dict[str, Correzione] = {
                 "finita locazione: intimazione con citazione per la convalida senza mediazione preventiva; la mediazione "
                 "va avviata dopo il mutamento del rito. Tribunale del luogo dell'immobile.",
         motivo="seconda revisione, §2.10"),
+    # ------------------------------------------------------------ terza revisione, punto 6 (errori pieni e ancora presenti)
+    "dlgs285_guida_sotto_l_influenza_dell_alcool": Correzione(aggiungi=(
+        A("presupposti", "Lettera a): tasso alcolemico superiore a 0,5 e non superiore a 0,8 g/l. Illecito amministrativo: "
+                         "sanzione da 543 a 2.170 euro e sospensione della patente da tre a sei mesi.",
+          (("dlgs285:186", "superiore a 0,5 e non superiore a 0,8 grammi per litro"),
+           ("dlgs285:186", "della sospensione della patente di guida da tre a sei mesi"))),
+        A("presupposti", "Lettera b): tasso superiore a 0,8 e non superiore a 1,5 g/l. Reato: ammenda da 800 a 3.200 euro e "
+                         "arresto fino a sei mesi; sospensione della patente da sei mesi a un anno.",
+          (("dlgs285:186", "superiore a 0,8 e non superiore a 1,5 grammi per litro"),
+           ("dlgs285:186", "della sospensione della patente di guida da sei mesi ad un anno"))),
+        A("presupposti", "Lettera c): tasso superiore a 1,5 g/l. Reato: ammenda da 1.500 a 6.000 euro e arresto da sei mesi a "
+                         "un anno; sospensione della patente da uno a due anni (raddoppiata se il veicolo è di persona estranea "
+                         "al reato); confisca del veicolo, salvo che appartenga a persona estranea al reato; revoca della "
+                         "patente in caso di recidiva nel biennio.",
+          (("dlgs285:186", "superiore a 1,5 grammi per litro"),
+           ("dlgs285:186", "della sospensione della patente di guida da uno a due anni"),
+           ("dlgs285:186", "e' sempre disposta la confisca del veicolo con il quale e' stato commesso il reato"))),),
+        togli=(("presupposti", r"da tre a sei mesi; b\)|da sei mesi ad un anno; c\)"),), motivo="terza revisione, art. 186 cod. strada"),
+    "cc_depositi_bancari": Correzione(aggiungi=(
+        A("eccezioni", "Stipendi e pensioni accreditati sul conto: le somme accreditate prima del pignoramento si pignorano solo "
+                       "per la parte che supera il triplo dell'assegno sociale; quelle accreditate alla data del pignoramento o "
+                       "dopo, nei limiti dei commi terzo, quarto, quinto e settimo dell'art. 545 c.p.c. Il pignoramento oltre i "
+                       "limiti è parzialmente inefficace e l'inefficacia è rilevata dal giudice anche d'ufficio.",
+          (("cpc:545", "per l'importo eccedente il triplo dell'assegno sociale"),
+           ("cpc:545", "nei limiti previsti dal terzo, quarto, quinto e settimo comma"),
+           ("cpc:545", "e' parzialmente inefficace"))),),
+        togli=(("orientamenti", r"assoggettabili a espropriazione forzata|sequestrabilità e pignorabilità"),),
+        motivo="terza revisione, art. 545 c.p.c."),
+    "cc_interruzione_della_prescrizione": Correzione(aggiungi=(
+        A("termini", "Se il processo si estingue, l'effetto interruttivo resta ma la sospensione no: il nuovo periodo di "
+                     "prescrizione comincia dalla data dell'atto interruttivo (la notifica dell'atto introduttivo), non dalla "
+                     "chiusura del giudizio. Il diritto può quindi essere già prescritto.",
+          (("cc:2945", "Se il processo si estingue, rimane fermo l'effetto interruttivo e il nuovo periodo di prescrizione "
+                       "comincia dalla data dell'atto interruttivo"),)),
+        A("termini", "Arbitrato: la prescrizione non corre dalla notificazione dell'atto con la domanda di arbitrato fino a "
+                     "quando il lodo non è più impugnabile o passa in giudicato la sentenza sull'impugnazione.",
+          (("cc:2945", "Nel caso di arbitrato la prescrizione non corre dal momento della notificazione dell'atto contenente "
+                       "la domanda di arbitrato"),))), motivo="terza revisione, art. 2945 c.c."),
+    "cpc_disposizioni_relative_a_minori_interdetti_e_inabilitati": Correzione(aggiungi=(
+        A("giudice_rito", "Vendita dei beni del minore o dell'interdetto: oggi autorizza il giudice tutelare, non il tribunale. I "
+                          "genitori non possono alienare i beni del figlio senza l'autorizzazione del giudice tutelare; il "
+                          "tutore non può alienare beni senza l'autorizzazione del giudice tutelare, che nell'autorizzare la "
+                          "vendita stabilisce se farla all'incanto o a trattative private e fissa il prezzo minimo.",
+          (("cc:320", "dopo autorizzazione del giudice tutelare"),
+           ("cc:374", "Il tutore non puo' senza l'autorizzazione del giudice tutelare"),
+           ("cc:376", "il giudice tutelare determina se debba farsi all'incanto o a trattative private"))),),
+        sposta=(("giudice_rito", "eccezioni", r"sentito il parere del giudice tutelare"),), in_testa=("giudice_rito",),
+        motivo="terza revisione, giudice tutelare"),
+    "permesso_soggiorno": Correzione(aggiungi=(
+        A("eccezioni", "Il giudice cambia secondo il provvedimento. Diniego, revoca o mancato rinnovo del permesso di soggiorno "
+                       "(art. 5 d.lgs. 286/1998): ricorso al TAR. Solo per il nulla osta al ricongiungimento, il permesso per "
+                       "motivi familiari e gli altri provvedimenti sull'unità familiare l'opposizione va al giudice ordinario: "
+                       "per questi un ricorso al TAR farebbe perdere tempo.",
+          (("dlgs286:6", "e' ammesso ricorso al tribunale amministrativo regionale competente"),
+           ("dlgs286:30", "l'interessato puo' proporre opposizione all'autorita' giudiziaria ordinaria"))),),
+        togli=(("eccezioni", r"^Il TAR non è il giudice di questi provvedimenti"),),
+        sintesi="Diniego, revoca o mancato rinnovo del permesso di soggiorno: ricorso al TAR. Diniego del nulla osta al "
+                "ricongiungimento o del permesso per motivi familiari: opposizione al tribunale ordinario (sezione "
+                "specializzata in materia di immigrazione). Decreto di espulsione del prefetto: ricorso al giudice di pace "
+                "entro venti giorni dalla notificazione (quaranta dall'estero).",
+        motivo="terza revisione, permesso di soggiorno"),
+    "cpc_correzione_delle_sentenze_e_delle_ordinanze": Correzione(
+        togli=(("orientamenti", r"solo se contro le prime non sia stato proposto appello"),),
+        motivo="terza revisione, art. 287 c.p.c."),
     "differenze_retributive": Correzione(togli=_TOGLI_DECORRENZA, motivo="seconda revisione, punto 2"),
     "ricorso_414": Correzione(aggiungi=(
         A("termini", "Il ricorso e il decreto che fissa l'udienza si notificano al convenuto, a cura dell'attore, entro dieci "
@@ -458,6 +523,14 @@ REGOLE_COSTITUZIONALI: dict[tuple[str, str], tuple[Aggiunta, ...]] = {
     # Art. 442 c.p.c.: interessi e maggior danno sui crediti previdenziali e assistenziali, letti con l'art. 16, comma 6,
     # l. 412/1991 (terza revisione, §2.5): oggi non c'è cumulo.
     **{("cpc:442", e): _ACCESSORI_PREVIDENZA for e in ("Corte cost. n. 156/1991", "Corte cost. n. 196/1993")},
+    # Art. 287 c.p.c.: il limite «contro le quali non sia stato proposto appello» è caduto (terza revisione, §5).
+    ("cpc:287", "Corte cost. n. 335/2004"): (
+        A("presupposti", "Le sentenze, anche se appellate, e le ordinanze non revocabili possono essere corrette, su ricorso di "
+                         "parte, dallo stesso giudice che le ha pronunciate, per omissioni o per errori materiali o di calcolo: "
+                         "il limite «contro le quali non sia stato proposto appello» è stato dichiarato illegittimo (Corte cost. "
+                         "n. 335/2004).",
+          (("cpc:287", "possono essere corrette, su ricorso di parte, dallo stesso giudice che le ha pronunciate"),)),
+    ),
     ("l604:6", "Corte cost. n. 111/2025"): (
         A("termini", "Se quando riceve la comunicazione del licenziamento, o durante i sessanta giorni per impugnarlo, il "
                      "lavoratore è incapace di intendere o di volere, la previa impugnazione stragiudiziale non è richiesta: il "

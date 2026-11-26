@@ -1,6 +1,6 @@
 # Proprietà edilizia
 
-- ID: `ist-cc-proprieta-edilizia` · materia: diritti reali e condominio · revisione 7 · ultimo controllo 26/11/2026 15:24
+- ID: `ist-cc-proprieta-edilizia` · materia: diritti reali e condominio · revisione 7 · ultimo controllo 26/11/2026 15:29
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 869 c.c., art. 870 c.c., art. 871 c.c., art. 872 c.c..

@@ -1,6 +1,6 @@
 # Documenti (c.p.p., artt. 234-243)
 
-- ID: `ist-cpp-documenti` · materia: procedura penale · revisione 11 · ultimo controllo 26/11/2026 15:24
+- ID: `ist-cpp-documenti` · materia: procedura penale · revisione 11 · ultimo controllo 26/11/2026 15:29
 - Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 234 c.p.p., art. 234-bis c.p.p., art. 235 c.p.p., art. 236 c.p.p..

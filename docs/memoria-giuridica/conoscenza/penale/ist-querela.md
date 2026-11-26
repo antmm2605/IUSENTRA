@@ -1,6 +1,6 @@
 # Querela
 
-- ID: `ist-querela` · materia: penale · revisione 12 · ultimo controllo 26/11/2026 15:24
+- ID: `ist-querela` · materia: penale · revisione 12 · ultimo controllo 26/11/2026 15:29
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** querela scritta o orale all'autorità giudiziaria o alla polizia giudiziaria entro tre mesi dalla notizia del fatto.

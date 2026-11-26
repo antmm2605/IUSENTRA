@@ -1,6 +1,6 @@
 # Titoli di credito: disposizioni generali
 
-- ID: `ist-cc-titoli-di-credito-disposizioni-generali` · materia: obbligazioni · revisione 8 · ultimo controllo 26/11/2026 15:24
+- ID: `ist-cc-titoli-di-credito-disposizioni-generali` · materia: obbligazioni · revisione 8 · ultimo controllo 26/11/2026 15:29
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1992 c.c., art. 1993 c.c., art. 1994 c.c., art. 1995 c.c..

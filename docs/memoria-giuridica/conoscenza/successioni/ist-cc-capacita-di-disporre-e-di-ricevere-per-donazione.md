@@ -1,6 +1,6 @@
 # Capacità di disporre e di ricevere per donazione
 
-- ID: `ist-cc-capacita-di-disporre-e-di-ricevere-per-donazione` · materia: successioni · revisione 9 · ultimo controllo 26/11/2026 15:24
+- ID: `ist-cc-capacita-di-disporre-e-di-ricevere-per-donazione` · materia: successioni · revisione 9 · ultimo controllo 26/11/2026 15:29
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 774 c.c., art. 775 c.c., art. 776 c.c., art. 777 c.c..

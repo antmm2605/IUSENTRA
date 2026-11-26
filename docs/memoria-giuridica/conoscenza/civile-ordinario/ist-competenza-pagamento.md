@@ -1,6 +1,6 @@
 # Competenza per territorio nelle cause di pagamento
 
-- ID: `ist-competenza-pagamento` · materia: civile ordinario · revisione 17 · ultimo controllo 26/11/2026 15:24
+- ID: `ist-competenza-pagamento` · materia: civile ordinario · revisione 17 · ultimo controllo 26/11/2026 15:29
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Tribunale.

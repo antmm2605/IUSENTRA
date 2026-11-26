@@ -1,6 +1,6 @@
 # Guida sotto l'influenza dell'alcool
 
-- ID: `ist-dlgs285-guida-sotto-l-influenza-dell-alcool` · materia: circolazione stradale · revisione 7 · ultimo controllo 26/11/2026 15:24
+- ID: `ist-dlgs285-guida-sotto-l-influenza-dell-alcool` · materia: circolazione stradale · revisione 8 · ultimo controllo 26/11/2026 15:29
 - Stato: verificata · fonti dirette: 1 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 186 d.lgs. 285/1992 (codice della strada).
@@ -13,9 +13,10 @@
 
 ## Presupposti
 - È vietato guidare in stato di ebbrezza in conseguenza dell'uso di bevande alcoliche. — _art. 186 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
-- All'accertamento della violazione consegue la sanzione amministrativa accessoria della sospensione della patente di guida da tre a sei mesi; b) con l'ammenda da euro 800 a euro 3.200 e l'arresto fino a sei mesi, qualora sia stato accertato un valore corrispondente ad un tasso alcolemico superiore a 0,8 e non superiore a 1,5 grammi per litro (g/l). — _art. 186 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
-- All'accertamento del reato consegue in ogni caso la sanzione amministrativa accessoria della sospensione della patente di guida da sei mesi ad un anno; c) con l'ammenda da euro 1.500 a euro 6.000, l'arresto da sei mesi ad un anno, qualora sia stato accertato un valore corrispondente ad un tasso alcolemico superiore a 1,5 grammi per litro (g/l). — _art. 186 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Se il veicolo appartiene a persona estranea al reato, la durata della sospensione della patente di guida è raddoppiata. — _art. 186 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
+- Lettera a): tasso alcolemico superiore a 0,5 e non superiore a 0,8 g/l. Illecito amministrativo: sanzione da 543 a 2.170 euro e sospensione della patente da tre a sei mesi. — _art. 186 d.lgs. 285/1992 (codice della strada)_ (ancora letterale trovata nel testo vigente)
+- Lettera b): tasso superiore a 0,8 e non superiore a 1,5 g/l. Reato: ammenda da 800 a 3.200 euro e arresto fino a sei mesi; sospensione della patente da sei mesi a un anno. — _art. 186 d.lgs. 285/1992 (codice della strada)_ (ancora letterale trovata nel testo vigente)
+- Lettera c): tasso superiore a 1,5 g/l. Reato: ammenda da 1.500 a 6.000 euro e arresto da sei mesi a un anno; sospensione della patente da uno a due anni (raddoppiata se il veicolo è di persona estranea al reato); confisca del veicolo, salvo che appartenga a persona estranea al reato; revoca della patente in caso di recidiva nel biennio. — _art. 186 d.lgs. 285/1992 (codice della strada)_ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 - Con la sentenza di condanna ovvero di applicazione della pena su richiesta delle parti, anche se è stata applicata la sospensione condizionale della pena, è sempre disposta la confisca del veicolo con il quale è stato commesso il reato, salvo che il veicolo stesso appartenga a persona estranea al reato. — _art. 186 d.lgs. 285/1992 (codice della strada)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -60,6 +61,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 38293/2026, Corte di Cassazione — penale, sez. 7, n. 38301/2026, Corte costituzionale, n. 166/2025, Corte costituzionale, n. 173/2022, Corte costituzionale, n. 16/2022.
+- Voci tolte da «presupposti» dopo la revisione giuridica (terza revisione, art. 186 cod. strada): non pertinenti o errate.
 - Voci di «presupposti» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 
 ## Fonti con versione
@@ -73,3 +75,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|173/2022
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 15:27 · contenuto delle regole cambiato con le stesse fonti

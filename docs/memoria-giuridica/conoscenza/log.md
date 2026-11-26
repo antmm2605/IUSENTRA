@@ -56316,3 +56316,76 @@ rinominate: 0
 invariate: 780
 ritirate: 0
 schede: 781
+
+## [2026-11-26T11:07:24+01:00] lint | controllo della wiki
+event_id: b0057cf37955160aecfd
+status: completato
+schede: 786
+senza_fonti: 0
+norma_abrogata: 0
+collegamento_rotto: 0
+riesame_scaduto: 0
+
+## [2026-11-26T15:09:35+01:00] aggiornamento | Provvisoria esecuzione del decreto (artt. 642 e 648)
+event_id: dcfacfa13035659d5a29
+scheda: ist-provvisoria-esecuzione
+status: completato
+revision: 18 -> 19
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:09:35+01:00] aggiornamento | Decreto ingiuntivo per retribuzioni
+event_id: 7695426e8c06ce4dd030
+scheda: ist-di-retribuzioni
+status: completato
+revision: 24 -> 25
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:09:35+01:00] aggiornamento | Controversie previdenziali (artt. 442-443 c.p.c.)
+event_id: 722e76f39b57ed5b39f6
+scheda: ist-ricorso-442
+status: completato
+revision: 15 -> 16
+motivo: fonti cambiate: norma:dl269:42, norma:l412:16
+fonti_aggiunte: norma:dl269:42, norma:l412:16
+
+## [2026-11-26T15:09:35+01:00] aggiornamento | Controversie in materia di previdenza e di assistenza obbligatorie
+event_id: 262ccff8e2d187bdfa2e
+scheda: ist-cpc-controversie-in-materia-di-previdenza-e-di-assistenza-obbligatorie
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:l412:16
+fonti_aggiunte: norma:l412:16
+
+## [2026-11-26T15:09:35+01:00] aggiornamento | Procedimento d'ingiunzione
+event_id: da91de339ef66b57916f
+scheda: ist-cpc-procedimento-d-ingiunzione
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:09:35+01:00] controllo | passaggio di controllo
+event_id: 8c5116364443cf891416
+status: completato
+generate: 0
+aggiornate: 5
+rinominate: 0
+invariate: 776
+ritirate: 0
+schede: 781
+
+## [2026-11-26T15:10:04+01:00] aggiornamento | Controversie previdenziali (artt. 442-443 c.p.c.)
+event_id: 4bbe938d08e84612beb4
+scheda: ist-ricorso-442
+status: completato
+revision: 16 -> 17
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:10:04+01:00] controllo | passaggio di controllo
+event_id: 706ea7698a3b8ec85c72
+status: completato
+generate: 0
+aggiornate: 1
+rinominate: 0
+invariate: 780
+ritirate: 0
+schede: 781

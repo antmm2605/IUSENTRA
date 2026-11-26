@@ -2,8 +2,8 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda del primo rilascio graduale: generata dalle fonti e corretta dopo la revisione giuridica; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-ricorso-442` · materia: previdenza · revisione 15 · ultimo controllo 26/11/2026 11:07
-- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ricorso-442` · materia: previdenza · revisione 17 · ultimo controllo 26/11/2026 15:10
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso al tribunale in funzione di giudice del lavoro del luogo di residenza, dopo il ricorso amministrativo.
 
@@ -20,8 +20,7 @@
 ## Eccezioni e tranelli
 - Rito del lavoro: il convenuto si costituisce almeno dieci giorni prima dell'udienza e propone nella memoria difensiva, a pena di decadenza, le domande riconvenzionali e le eccezioni processuali e di merito non rilevabili d'ufficio. — _art. 416 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Rito del lavoro: domande, eccezioni e conclusioni già formulate si possono modificare solo se ricorrono gravi motivi e con l'autorizzazione del giudice. — _art. 420 c.p.c._ (ancora letterale trovata nel testo vigente)
-- art. 442 c.p.c.: Corte cost. n. 156/1991 ha dichiarato «l'illegittimità costituzionale dell'art. 442 cod. proc. civ. nella parte in cui non prevede che il giudice, quando pronuncia sentenza di condanna al pagamento di somme di denaro per crediti relativi a prestazioni di previdenza sociale, deve determinare, oltre gli interessi nella misura legale, il maggior danno eventualmente subito dal titolare per la diminuzione del valore del suo credito, applicando l'indice dei prezzi calcolato dall'ISTAT per la scala mo- bile nel settore dell'industria e condannando al pagamento della somma relativa con decorrenza dal giorno in cui si sono verificate le condizioni legali di responsabilità dell'istituto o ente debitore per il ritardo dell'adempimento». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 442 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
-- art. 442 c.p.c.: Corte cost. n. 196/1993 ha dichiarato «l'illegittimità costituzionale dell'art. 442 cod. proc. civ. nella parte in cui non prevede, quando il giudice pronuncia sentenza di condanna al pagamento di somme di denaro per crediti relativi a prestazioni di assistenza sociale obbligatoria, il medesimo trattamento dei crediti relativi a prestazioni di previdenza sociale in ordine agli interessi legali e al risarcimento del maggior danno sofferto dal titolare per la diminuzione di valore del suo credito». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 442 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- Invalidità civile, cecità e sordità civile, handicap e disabilità: non si segue questa scheda. Non c'è ricorso amministrativo e la domanda al giudice (l'istanza di accertamento tecnico preventivo obbligatorio dell'art. 445-bis c.p.c.) va proposta, a pena di decadenza, entro sei mesi dalla comunicazione del provvedimento. — _art. 42 d.l. 269/2003_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - Decadenza: per i trattamenti pensionistici l'azione si propone entro tre anni dalla comunicazione della decisione del ricorso o dalla scadenza dei termini del procedimento; per le prestazioni temporanee entro un anno. — _art. 47 d.P.R. 639/1970_ (ancora letterale trovata nel testo vigente)
@@ -30,6 +29,7 @@
 ## Rimedi e forme
 - Le controversie di previdenza e assistenza obbligatorie seguono il rito del lavoro e sono di competenza del tribunale, in funzione di giudice del lavoro, nella cui circoscrizione ha la residenza l'attore. — _art. 442 c.p.c.; art. 444 c.p.c._ (ancora letterale trovata nel testo vigente)
 - La domanda è procedibile solo dopo il procedimento amministrativo, o decorsi 180 giorni dal ricorso amministrativo; se manca, il giudice sospende e assegna sessanta giorni per presentarlo. — _art. 443 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Accessori sui crediti previdenziali e assistenziali: il giudice riconosce gli interessi legali e il maggior danno da svalutazione (Corte cost. n. 156/1991 per la previdenza e n. 196/1993 per l'assistenza, sull'art. 442 c.p.c.), ma i due importi non si cumulano: l'importo dovuto a titolo di interesse è portato in detrazione dalle somme spettanti per il maggior danno (art. 16, comma 6, l. 412/1991). Spetta quindi la maggior somma fra interessi e rivalutazione. — _art. 16 l. 412/1991; art. 442 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
 - Se la controversia in materia di infortuni sul lavoro e malattie professionali riguarda gli addetti alla navigazione marittima o alla pesca marittima, è competente il tribunale, in funzione di giudice del lavoro, del luogo in cui ha sede l'ufficio del porto di iscrizione della nave. — _art. 444 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -71,8 +71,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 444 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `db19ec1abaaffa49` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art444
 - art. 416 c.p.c. (Costituzione del convenuto) — testo vigente, aggiornamento archivio 05/03/2026, versione `9d996db86d16b772` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art416
 - art. 420 c.p.c. (Udienza di discussione della causa) — testo vigente, aggiornamento archivio n.d., versione `288cd4959fa66d5c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art420
+- art. 42 d.l. 269/2003 (Disposizioni in materia di invalidità civile) — testo vigente, aggiornamento archivio n.d., versione `5975b7723b719b15` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2003-09-30;269~art42
 - art. 47 d.P.R. 639/1970 (Azione giudiziaria e decadenza) — testo vigente, aggiornamento archivio n.d., versione `5ac0253f553aca1a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1970-04-30;639~art47
 - art. 3 l. 742/1969 (Esclusioni) — testo vigente, aggiornamento archivio n.d., versione `261cf56a55f7c3a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art3
+- art. 16 l. 412/1991 (Disposizioni varie in materia previdenziale (comma 6: interessi e rivalutazione)) — testo vigente, aggiornamento archivio 23/11/2026, versione `4865fcf12899e02e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1991-12-30;412~art16
 - art. 2697 c.c. (Onere della prova) — testo vigente, aggiornamento archivio 29/04/2026, versione `96cac2d7c8ce98b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2697
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
@@ -98,3 +100,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r13 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|40/1993, pronuncia:Corte di Cassazione — civile|20059/2026
 - r14 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 26/11/2026 10:53 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 26/11/2026 15:09 · fonti cambiate: norma:dl269:42, norma:l412:16
+- r17 · 26/11/2026 15:10 · contenuto delle regole cambiato con le stesse fonti

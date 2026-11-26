@@ -1,7 +1,7 @@
 # Controversie in materia di previdenza e di assistenza obbligatorie
 
-- ID: `ist-cpc-controversie-in-materia-di-previdenza-e-di-assistenza-obbligatorie` · materia: previdenza · revisione 8 · ultimo controllo 26/11/2026 11:07
-- Stato: verificata · fonti dirette: 36 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-controversie-in-materia-di-previdenza-e-di-assistenza-obbligatorie` · materia: previdenza · revisione 9 · ultimo controllo 26/11/2026 15:10
+- Stato: verificata · fonti dirette: 37 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 442 c.p.c., art. 443 c.p.c., art. 444 c.p.c., art. 445 c.p.c..
 
@@ -20,8 +20,7 @@
 - Gli istituti di patronato e di assistenza sociale legalmente riconosciuti, possono, su istanza dell'assistito, in ogni grado del giudizio, rendere informazioni e osservazioni orali o scritte nella forma di cui all'articolo 425. — _art. 446 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- art. 442 c.p.c.: Corte cost. n. 156/1991 ha dichiarato «l'illegittimità costituzionale dell'art. 442 cod. proc. civ. nella parte in cui non prevede che il giudice, quando pronuncia sentenza di condanna al pagamento di somme di denaro per crediti relativi a prestazioni di previdenza sociale, deve determinare, oltre gli interessi nella misura legale, il maggior danno eventualmente subito dal titolare per la diminuzione del valore del suo credito, applicando l'indice dei prezzi calcolato dall'ISTAT per la scala mo- bile nel settore dell'industria e condannando al pagamento della somma relativa con decorrenza dal giorno in cui si sono verificate le condizioni legali di responsabilità dell'istituto o ente debitore per il ritardo dell'adempimento». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 442 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
-- art. 442 c.p.c.: Corte cost. n. 196/1993 ha dichiarato «l'illegittimità costituzionale dell'art. 442 cod. proc. civ. nella parte in cui non prevede, quando il giudice pronuncia sentenza di condanna al pagamento di somme di denaro per crediti relativi a prestazioni di assistenza sociale obbligatoria, il medesimo trattamento dei crediti relativi a prestazioni di previdenza sociale in ordine agli interessi legali e al risarcimento del maggior danno sofferto dal titolare per la diminuzione di valore del suo credito». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 442 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
 - La domanda relativa alle controversie in materia di previdenza e assistenza obbligatorie di cui al primo comma dell'articolo 442 non è procedibile se non quando siano esauriti i procedimenti prescritti dalle leggi speciali per la composizione in sede amministrativa o siano decorsi i termini ivi fissati per il compimento dei procedimenti stessi o siano, comunque, decorsi 180 giorni dalla data in cui è stato proposto il ricorso amministrativo. — _art. 443 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -32,6 +31,7 @@
 
 ## Rimedi e forme
 - Sono nulle le clausole di deroga alla competenza. Il giudice può disporre d'ufficio, in qualsiasi momento, l'ispezione della cosa e l'ammissione di ogni mezzo, di prova, ad eccezione del giuramento decisorio, nonché la richiesta di informazioni, sia scritte che orali, alle associazioni di categoria indicate dalle parti. — _art. 447-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Accessori sui crediti previdenziali e assistenziali: il giudice riconosce gli interessi legali e il maggior danno da svalutazione (Corte cost. n. 156/1991 per la previdenza e n. 196/1993 per l'assistenza, sull'art. 442 c.p.c.), ma i due importi non si cumulano: l'importo dovuto a titolo di interesse è portato in detrazione dalle somme spettanti per il maggior danno (art. 16, comma 6, l. 412/1991). Spetta quindi la maggior somma fra interessi e rivalutazione. — _art. 16 l. 412/1991; art. 442 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
 - Se la controversia in materia di infortuni sul lavoro e malattie professionali riguarda gli addetti alla navigazione marittima o alla pesca marittima, è competente il tribunale, in funzione di giudice del lavoro, del luogo in cui ha sede l'ufficio del porto di iscrizione della nave. — _art. 444 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -62,7 +62,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 40/1993: disponibile solo la massima; fatti e motivazione non letti.
 - 30 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 25565/2026, Corte di Cassazione — civile, sez. L, n. 25678/2026, Corte costituzionale, n. 158/2023, Corte costituzionale, n. 221/2019, Corte costituzionale, n. 243/2014, Corte di Cassazione — civile, sez. L, n. 29306/2026.
 
@@ -97,6 +97,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 467 c.p.c. (ARTICOLO NON PIÙ PREVISTO A SEGUITO DELLA SOSTITUZIONE DEL TITOLO IV DEL LIBRO II DISPOSTA DALLA L. 11 AGOSTO 1973, N. 533) — testo vigente, aggiornamento archivio n.d., versione `35e63528d4756b28` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art467
 - art. 468 c.p.c. (ARTICOLO NON PIÙ PREVISTO A SEGUITO DELLA SOSTITUZIONE DEL TITOLO IV DEL LIBRO II DISPOSTA DALLA L. 11 AGOSTO 1973, N. 533) — testo vigente, aggiornamento archivio n.d., versione `6ea660cb5bb658ad` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art468
 - art. 469 c.p.c. (ARTICOLO NON PIÙ PREVISTO A SEGUITO DELLA SOSTITUZIONE DEL TITOLO IV DEL LIBRO II DISPOSTA DALLA L. 11 AGOSTO 1973, N. 533) — testo vigente, aggiornamento archivio n.d., versione `bbd0c3838e2c7eca` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art469
+- art. 16 l. 412/1991 (Disposizioni varie in materia previdenziale (comma 6: interessi e rivalutazione)) — testo vigente, aggiornamento archivio 23/11/2026, versione `4865fcf12899e02e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1991-12-30;412~art16
 - Corte costituzionale, n. 40/1993 (testo integrale) — versione `cc1:c92730f561e1` — https://www.cortecostituzionale.it/scheda-pronuncia/1993/40
 - Corte di Cassazione — civile, sez. L, n. 20059/2026 (testo integrale) — versione `23f47dae6adeb465` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L20059O&rows=1&wt=json
 - INPS, circolare n. 32 del 10/02/2011 (documento di prassi) — versione `2a19059f86e9848c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2011.02.circolare-numero-32-del-10-02-2011_5613.html
@@ -113,3 +114,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|221/2019, pronuncia:Corte costituzionale|243/2014, pronuncia:Corte costituzionale|45/2021, pronuncia:Corte di Cassazione — civile|17415/2026, pronuncia:Corte di Cassazione — civile|25565/2026, pronuncia:Corte di Cassazione — civile|25678/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|40/1993, pronuncia:Corte di Cassazione — civile|20059/2026
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 15:09 · fonti cambiate: norma:l412:16

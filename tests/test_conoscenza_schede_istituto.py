@@ -458,8 +458,9 @@ def test_rilascio_graduale_solo_schede_indicate_con_dicitura(monkeypatch):
     assert all(s.get("tipo") != "pagina_di_norma" and s["regole"] for s in visibili)
     assert all(v["voto_prima_revisione"] >= 4 for v in elenco.values())
     # Il file dice il vero: voto dell'ultima revisione, errore trovato, e che le correzioni vanno ricontrollate.
-    assert all(v["voto"] >= 4 or (v["errori_pericolosi_seconda_revisione"] and "da ricontrollare" in v["stato"])
-               for v in elenco.values()) and "terzo seme" in consultazione.rilascio()["stato"]
+    assert all(v["voto"] >= 4 or "da ricontrollare" in v["stato"] for v in elenco.values())
+    assert all(v["voto"] == v["voto_terza_revisione"] for v in elenco.values())
+    assert "Terza revisione" in consultazione.rilascio()["stato"]
     assert {s["materia"] for s in visibili} <= {"pubblico impiego", "lavoro", "previdenza", "esecuzione contro la PA", "locazioni"}
     assert consultazione.scheda_visibile("ist-esecuzione-contro-pa")["rilascio"]["dicitura"]
     fuori = next(s["id"] for s in consultazione.schede() if s["id"] not in elenco)
@@ -821,3 +822,14 @@ def test_niente_calcoli_automatici_della_pena_nelle_pagine_penali():
     assert s["stato_verifica"] == "lacune" and s["sezioni"]["termini"]["stato"] == "mancante"
     assert s["sezioni"]["giudice_rito"]["stato"] == "mancante"
     assert any("non sono calcolati in automatico" in x for x in s["lacune"])
+
+
+def test_terza_revisione_punti_del_rilascio():
+    # Crediti previdenziali: interessi e rivalutazione non si cumulano (art. 16, comma 6, l. 412/1991).
+    rimedi = " ".join(_voci("ist-ricorso-442", "rimedi"))
+    assert "non si cumulano" in rimedi and "art. 16, comma 6, l. 412/1991" in rimedi
+    assert not any("ha dichiarato «" in t and ("156/1991" in t or "196/1993" in t) for t in _voci("ist-ricorso-442"))
+    assert any("445-bis" in t and "sei mesi" in t for t in _voci("ist-ricorso-442", "eccezioni"))
+    # Corte cost. 137/1984 sull'art. 648, secondo comma, c.p.c. vale ancora: non è «testo anteriore».
+    s = consultazione.scheda("ist-di-retribuzioni")
+    assert not any("137/1984 riguarda un testo anteriore" in x for x in s["lacune"])

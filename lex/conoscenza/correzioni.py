@@ -277,7 +277,15 @@ CORREZIONI: dict[str, Correzione] = {
     # Seconda revisione, punto 2: nei crediti di lavoro privato la decorrenza ordinaria dell'art. 2935 c.c. non vale per
     # le retribuzioni (vale la regola di Corte cost. n. 63/1966, scritta fra i termini).
     # Seconda revisione, punto 10: la decadenza dell'art. 47 d.P.R. 639/1970 è il termine che fa perdere la causa.
-    "ricorso_442": Correzione(sposta=(("rimedi", "termini", r"^Decadenza:"),), motivo="seconda revisione, punto 10"),
+    "ricorso_442": Correzione(aggiungi=(
+        A("eccezioni", "Invalidità civile, cecità e sordità civile, handicap e disabilità: non si segue questa scheda. Non "
+                       "c'è ricorso amministrativo e la domanda al giudice "
+                       "(l'istanza di accertamento tecnico preventivo obbligatorio dell'art. 445-bis c.p.c.) va proposta, a "
+                       "pena di decadenza, entro sei mesi dalla comunicazione del provvedimento.",
+          (("dl269:42", "entro e non oltre sei mesi dalla data di comunicazione all'interessato del provvedimento emanato in "
+                        "sede amministrativa"),
+           ("dl269:42", "non trovano applicazione le disposizioni in materia di ricorso amministrativo"))),),
+        sposta=(("rimedi", "termini", r"^Decadenza:"),), motivo="seconda revisione, punto 10; terza revisione, §2.5"),
     # Procedibilità nelle locazioni: i termini della morosità stanno fra i termini; effetto della domanda di mediazione.
     "procedibilita_locazione": Correzione(aggiungi=(
         A("termini", "Dal momento in cui la comunicazione della domanda di mediazione perviene alle parti, la domanda produce "
@@ -344,10 +352,16 @@ def _pronunce() -> dict[str, list[dict]]:
         return {}
 
 
+# Pronunce che il filtro automatico dà per «testo anteriore» ma che valgono ancora (terza revisione, §2.9): la frase
+# colpita dell'art. 648, secondo comma, c.p.c. è nel testo vigente; la modifica successiva ha toccato altro.
+SEMPRE_ATTUALI = frozenset({("cpc:648", "Corte cost. n. 137/1984")})
+
+
 def pronunce(chiave: str) -> list[dict]:
     """Le dichiarazioni di illegittimità annotate sull'articolo, comprese quelle su un testo poi modificato. Se una
     sentenza ha colpito l'articolo intero, le dichiarazioni parziali sullo stesso articolo non contano più."""
-    tutte = list(_pronunce().get(chiave, []))
+    tutte = [({**x, "storica": False, "motivo_storica": ""} if (chiave, x["estremi"]) in SEMPRE_ATTUALI else x)
+             for x in _pronunce().get(chiave, [])]
     intere = [x for x in tutte if x["intero"] and not x["storica"]]
     return intere or tutte
 
@@ -423,6 +437,16 @@ _RETRIBUZIONI_63 = (
                  "invece in costanza di rapporto, da quando ciascun credito sorge (Cass. S.U. n. 36197/2023).",
       (("cc:2948", "consentono che la prescrizione del diritto alla retribuzione decorra durante il rapporto di lavoro"),)),
 )
+_ACCESSORI_PREVIDENZA = (
+    A("rimedi", "Accessori sui crediti previdenziali e assistenziali: il giudice riconosce gli interessi legali e il maggior "
+                "danno da svalutazione (Corte cost. n. 156/1991 per la previdenza e n. 196/1993 per l'assistenza, sull'art. "
+                "442 c.p.c.), ma i due importi non si cumulano: l'importo dovuto a titolo di interesse è portato in detrazione "
+                "dalle somme spettanti per il maggior danno (art. 16, comma 6, l. 412/1991). Spetta quindi la maggior somma "
+                "fra interessi e rivalutazione.",
+      (("l412:16", "L'importo dovuto a titolo di interesse e' portato in detrazione dalle somme eventualmente spettanti a "
+                   "ristoro del maggior danno subito dal titolare della prestazione"),
+       ("cpc:442", "controversie derivanti dall'applicazione delle norme riguardanti le assicurazioni sociali"))),
+)
 _ART6_180 = ("l604:6", "entro il successivo termine di centottanta giorni")
 REGOLE_COSTITUZIONALI: dict[tuple[str, str], tuple[Aggiunta, ...]] = {
     # Art. 6 l. 604/1966 (termini dell'impugnazione del licenziamento), dispositivi letti nelle note di Normattiva.
@@ -437,6 +461,9 @@ REGOLE_COSTITUZIONALI: dict[tuple[str, str], tuple[Aggiunta, ...]] = {
     ),
     # Prescrizione delle retribuzioni: Corte cost. n. 63/1966 sugli artt. 2948 n. 4, 2955 n. 2 e 2956 n. 1 c.c.
     **{(k, "Corte cost. n. 63/1966"): _RETRIBUZIONI_63 for k in ("cc:2948", "cc:2955", "cc:2956")},
+    # Art. 442 c.p.c.: interessi e maggior danno sui crediti previdenziali e assistenziali, letti con l'art. 16, comma 6,
+    # l. 412/1991 (terza revisione, §2.5): oggi non c'è cumulo.
+    **{("cpc:442", e): _ACCESSORI_PREVIDENZA for e in ("Corte cost. n. 156/1991", "Corte cost. n. 196/1993")},
     ("l604:6", "Corte cost. n. 111/2025"): (
         A("termini", "Se quando riceve la comunicazione del licenziamento, o durante i sessanta giorni per impugnarlo, il "
                      "lavoratore è incapace di intendere o di volere, la previa impugnazione stragiudiziale non è richiesta: il "

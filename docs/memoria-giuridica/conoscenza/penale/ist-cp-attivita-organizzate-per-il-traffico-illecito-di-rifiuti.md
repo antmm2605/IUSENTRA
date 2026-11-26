@@ -1,6 +1,6 @@
 # Attività organizzate per il traffico illecito di rifiuti
 
-- ID: `ist-cp-attivita-organizzate-per-il-traffico-illecito-di-rifiuti` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 11:07
+- ID: `ist-cp-attivita-organizzate-per-il-traffico-illecito-di-rifiuti` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 15:10
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 452-quaterdecies c.p., art. 452-quinquiesdecies c.p., art. 452-sexiesdecies c.p..

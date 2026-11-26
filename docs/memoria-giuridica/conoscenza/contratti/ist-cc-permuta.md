@@ -1,6 +1,6 @@
 # Permuta (c.c., artt. 1552-1555)
 
-- ID: `ist-cc-permuta` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 11:07
+- ID: `ist-cc-permuta` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 15:10
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1552 c.c., art. 1553 c.c., art. 1554 c.c., art. 1555 c.c..

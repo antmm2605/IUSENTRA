@@ -1,6 +1,6 @@
 # Depositi bancari
 
-- ID: `ist-cc-depositi-bancari` · materia: bancario e finanziario · revisione 8 · ultimo controllo 26/11/2026 11:07
+- ID: `ist-cc-depositi-bancari` · materia: bancario e finanziario · revisione 8 · ultimo controllo 26/11/2026 15:10
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1834 c.c., art. 1835 c.c., art. 1836 c.c., art. 1838 c.c..

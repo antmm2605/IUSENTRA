@@ -1,6 +1,6 @@
 # Delitti contro l'attività giudiziaria
 
-- ID: `ist-cp-delitti-contro-l-attivita-giudiziaria` · materia: penale · revisione 10 · ultimo controllo 26/11/2026 11:07
+- ID: `ist-cp-delitti-contro-l-attivita-giudiziaria` · materia: penale · revisione 10 · ultimo controllo 26/11/2026 15:10
 - Stato: lacune · fonti dirette: 34 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 361 c.p., art. 362 c.p., art. 363 c.p., art. 364 c.p..

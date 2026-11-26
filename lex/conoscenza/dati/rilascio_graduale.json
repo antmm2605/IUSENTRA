@@ -5,64 +5,84 @@
  "schede": {
   "ist-esecuzione-contro-pa": {
    "voto_prima_revisione": 4,
-   "voto": 2,
+   "voto": 4,
    "errori_pericolosi_seconda_revisione": "giudice del pignoramento contro INPS e INAIL",
-   "stato": "errore pericoloso corretto il 26/11/2026, da ricontrollare"
+   "stato": "nessun errore pericoloso nella terza revisione",
+   "voto_seconda_revisione": 2,
+   "voto_terza_revisione": 4
   },
   "ist-licenziamento": {
    "voto_prima_revisione": 4,
-   "voto": 2,
+   "voto": 4,
    "errori_pericolosi_seconda_revisione": "Corte cost. 212/2020 e 111/2025 sull'art. 6 l. 604/1966",
-   "stato": "errore pericoloso corretto il 26/11/2026, da ricontrollare"
+   "stato": "nessun errore pericoloso nella terza revisione",
+   "voto_seconda_revisione": 2,
+   "voto_terza_revisione": 4
   },
   "ist-ricorso-414": {
    "voto_prima_revisione": 4,
-   "voto": 2,
+   "voto": 4,
    "errori_pericolosi_seconda_revisione": "art. 6 l. 604/1966 e prescrizione senza Corte cost. 63/1966",
-   "stato": "errore pericoloso corretto il 26/11/2026, da ricontrollare"
+   "stato": "nessun errore pericoloso nella terza revisione",
+   "voto_seconda_revisione": 2,
+   "voto_terza_revisione": 4
   },
   "ist-sfratto-finita-locazione": {
    "voto_prima_revisione": 4,
-   "voto": 2,
+   "voto": 4,
    "errori_pericolosi_seconda_revisione": "disdetta di alberghi e teatri",
-   "stato": "errore pericoloso corretto il 26/11/2026, da ricontrollare"
+   "stato": "nessun errore pericoloso nella terza revisione",
+   "voto_seconda_revisione": 2,
+   "voto_terza_revisione": 4
   },
   "ist-ricorso-442": {
    "voto_prima_revisione": 4,
-   "voto": 4,
+   "voto": 2,
    "errori_pericolosi_seconda_revisione": "",
-   "stato": "senza errori pericolosi nella seconda revisione"
+   "stato": "errore attenuato trovato dalla terza revisione (interessi e rivalutazione), corretto il 26/11/2026, da ricontrollare",
+   "voto_seconda_revisione": 4,
+   "voto_terza_revisione": 2
   },
   "ist-carta-docente": {
    "voto_prima_revisione": 4,
-   "voto": 2,
+   "voto": 4,
    "errori_pericolosi_seconda_revisione": "«L'articolo non si applica» riferito all'art. 1 l. 107/2015",
-   "stato": "errore pericoloso corretto il 26/11/2026, da ricontrollare"
+   "stato": "nessun errore pericoloso nella terza revisione",
+   "voto_seconda_revisione": 2,
+   "voto_terza_revisione": 4
   },
   "ist-ricorso-dipendente-pubblico": {
    "voto_prima_revisione": 4,
    "voto": 4,
    "errori_pericolosi_seconda_revisione": "",
-   "stato": "senza errori pericolosi nella seconda revisione"
+   "stato": "nessun errore pericoloso nella terza revisione",
+   "voto_seconda_revisione": 4,
+   "voto_terza_revisione": 4
   },
   "ist-differenze-retributive": {
    "voto_prima_revisione": 4,
-   "voto": 2,
+   "voto": 4,
    "errori_pericolosi_seconda_revisione": "prescrizione senza Corte cost. 63/1966",
-   "stato": "errore pericoloso corretto il 26/11/2026, da ricontrollare"
+   "stato": "nessun errore pericoloso nella terza revisione",
+   "voto_seconda_revisione": 2,
+   "voto_terza_revisione": 4
   },
   "ist-di-retribuzioni": {
    "voto_prima_revisione": 4,
-   "voto": 2,
+   "voto": 4,
    "errori_pericolosi_seconda_revisione": "giudice per valore e prescrizione senza Corte cost. 63/1966",
-   "stato": "errore pericoloso corretto il 26/11/2026, da ricontrollare"
+   "stato": "frase inesatta fra le lacune corretta il 26/11/2026; nessun errore pericoloso nella terza revisione",
+   "voto_seconda_revisione": 2,
+   "voto_terza_revisione": 4
   },
   "ist-procedibilita-locazione": {
    "voto_prima_revisione": 4,
    "voto": 4,
    "errori_pericolosi_seconda_revisione": "",
-   "stato": "senza errori pericolosi nella seconda revisione"
+   "stato": "nessun errore pericoloso nella terza revisione",
+   "voto_seconda_revisione": 4,
+   "voto_terza_revisione": 4
   }
  },
- "stato": "Seconda revisione (26/11/2026): 3 schede senza errori pericolosi (voto 4), 7 con errori pericolosi (voto 2; 9 errori, 6 cause). Gli errori sono stati corretti il 26/11/2026 dopo la revisione; le correzioni NON sono ancora state ricontrollate dal valutatore. Il rilascio resta solo in locale fino al controllo con il terzo seme."
+ "stato": "Terza revisione (26/11/2026): voto medio 3,8; 9 schede a voto 4 senza errori pericolosi; i 9 errori della seconda revisione sono corretti. Restava un errore attenuato in ist-ricorso-442 (interessi e rivalutazione dati come cumulabili) e una frase inesatta fra le lacune di ist-di-retribuzioni (Corte cost. 137/1984): corretti dopo la revisione, non ancora ricontrollati dal valutatore. Il rilascio resta solo in locale fino al via dell'avvocato."
 }

@@ -1,6 +1,6 @@
 # Trasformazione (c.c., artt. 2498-2500-novies)
 
-- ID: `ist-cc-trasformazione` · materia: società e impresa · revisione 8 · ultimo controllo 26/11/2026 11:07
+- ID: `ist-cc-trasformazione` · materia: società e impresa · revisione 8 · ultimo controllo 26/11/2026 15:10
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2498 c.c., art. 2499 c.c., art. 2500 c.c., art. 2500-bis c.c..

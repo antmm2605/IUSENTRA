@@ -1,6 +1,6 @@
 # Estinzione del rapporto di lavoro
 
-- ID: `ist-cc-estinzione-del-rapporto-di-lavoro` · materia: lavoro · revisione 7 · ultimo controllo 26/11/2026 05:59
+- ID: `ist-cc-estinzione-del-rapporto-di-lavoro` · materia: lavoro · revisione 7 · ultimo controllo 26/11/2026 06:02
 - Stato: verificata · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2118 c.c., art. 2119 c.c., art. 2120 c.c., art. 2121 c.c..

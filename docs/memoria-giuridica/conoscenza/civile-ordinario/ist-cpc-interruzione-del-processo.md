@@ -1,6 +1,6 @@
 # Interruzione del processo
 
-- ID: `ist-cpc-interruzione-del-processo` · materia: civile ordinario · revisione 8 · ultimo controllo 26/11/2026 05:59
+- ID: `ist-cpc-interruzione-del-processo` · materia: civile ordinario · revisione 8 · ultimo controllo 26/11/2026 06:02
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 299 c.p.c., art. 300 c.p.c., art. 301 c.p.c., art. 302 c.p.c..

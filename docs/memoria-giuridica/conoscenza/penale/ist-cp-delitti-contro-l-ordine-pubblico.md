@@ -1,6 +1,6 @@
 # Delitti contro l'ordine pubblico
 
-- ID: `ist-cp-delitti-contro-l-ordine-pubblico` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- ID: `ist-cp-delitti-contro-l-ordine-pubblico` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 06:02
 - Stato: lacune · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 414 c.p., art. 414-bis c.p., art. 415 c.p., art. 415-bis c.p..

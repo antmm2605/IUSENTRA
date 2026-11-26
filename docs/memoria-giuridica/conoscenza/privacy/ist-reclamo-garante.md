@@ -1,6 +1,6 @@
 # Reclamo al Garante privacy
 
-- ID: `ist-reclamo-garante` · materia: privacy · revisione 9 · ultimo controllo 26/11/2026 05:59
+- ID: `ist-reclamo-garante` · materia: privacy · revisione 9 · ultimo controllo 26/11/2026 06:02
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** reclamo al Garante (in alternativa al ricorso al giudice per lo stesso oggetto).
@@ -56,7 +56,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - 2 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 984/2026, Corte di Cassazione — civile, sez. 1, n. 12124/2025.
 
 ## Fonti con versione
-- art. 77 Reg. UE 2016/679 (Diritto di proporre reclamo all'autorità di controllo) — testo vigente, aggiornamento archivio n.d., versione `0a909aa17489905f` — 
+- art. 77 Reg. UE 2016/679 (Diritto di proporre reclamo all'autorità di controllo) — testo vigente, aggiornamento archivio n.d., versione `0a909aa17489905f`
 - art. 140-bis d.lgs. 196/2003 (Forme alternative di tutela) — testo vigente, aggiornamento archivio 21/11/2026, versione `f7e80cf5e516308f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art140bis
 - art. 141 d.lgs. 196/2003 (Reclamo al Garante) — testo vigente, aggiornamento archivio 21/11/2026, versione `4573b9be7ff869a1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art141
 - art. 142 d.lgs. 196/2003 (Proposizione del reclamo) — testo vigente, aggiornamento archivio 21/11/2026, versione `4d5254e2a4f7f810` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art142

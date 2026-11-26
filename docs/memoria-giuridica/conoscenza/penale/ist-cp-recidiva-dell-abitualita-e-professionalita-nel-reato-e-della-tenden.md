@@ -1,6 +1,6 @@
 # Recidiva, abitualità e professionalità nel reato e tendenza a delinquere
 
-- ID: `ist-cp-recidiva-dell-abitualita-e-professionalita-nel-reato-e-della-tenden` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 05:59
+- ID: `ist-cp-recidiva-dell-abitualita-e-professionalita-nel-reato-e-della-tenden` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 06:02
 - Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 99 c.p., art. 101 c.p., art. 102 c.p., art. 103 c.p..

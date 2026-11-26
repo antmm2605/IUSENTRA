@@ -1,6 +1,6 @@
 # Assenza e morte presunta
 
-- ID: `ist-cpc-assenza-e-morte-presunta` · materia: famiglia e minori · revisione 6 · ultimo controllo 26/11/2026 05:59
+- ID: `ist-cpc-assenza-e-morte-presunta` · materia: famiglia e minori · revisione 6 · ultimo controllo 26/11/2026 06:02
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis.59 c.p.c., art. 473-bis.60 c.p.c., art. 473-bis.61 c.p.c., art. 473-bis.62 c.p.c..

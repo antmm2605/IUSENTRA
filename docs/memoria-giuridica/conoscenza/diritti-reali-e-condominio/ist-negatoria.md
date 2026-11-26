@@ -1,6 +1,6 @@
 # Azione negatoria
 
-- ID: `ist-negatoria` · materia: diritti reali e condominio · revisione 12 · ultimo controllo 26/11/2026 05:59
+- ID: `ist-negatoria` · materia: diritti reali e condominio · revisione 12 · ultimo controllo 26/11/2026 06:02
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** citazione per accertamento dell'inesistenza del diritto e cessazione delle molestie.

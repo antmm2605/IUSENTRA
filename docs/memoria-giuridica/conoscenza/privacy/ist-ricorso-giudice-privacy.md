@@ -1,6 +1,6 @@
 # Ricorso al giudice per violazione dei dati personali
 
-- ID: `ist-ricorso-giudice-privacy` · materia: privacy · revisione 10 · ultimo controllo 26/11/2026 05:59
+- ID: `ist-ricorso-giudice-privacy` · materia: privacy · revisione 10 · ultimo controllo 26/11/2026 06:02
 - Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso al tribunale (rito del lavoro) del luogo del titolare o dell'interessato.
@@ -54,8 +54,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 13531/2026, Corte di Cassazione — civile, sez. L, n. 23566/2025, Corte di Cassazione — civile, sez. 2, n. 14385/2024, Corte costituzionale, n. 20/2019, Corte costituzionale, n. 266/2014.
 
 ## Fonti con versione
-- art. 79 Reg. UE 2016/679 (Ricorso giurisdizionale) — testo vigente, aggiornamento archivio n.d., versione `54190b13058105e8` — 
-- art. 82 Reg. UE 2016/679 (Diritto al risarcimento) — testo vigente, aggiornamento archivio n.d., versione `e9e84dff5c92b2ed` — 
+- art. 79 Reg. UE 2016/679 (Ricorso giurisdizionale) — testo vigente, aggiornamento archivio n.d., versione `54190b13058105e8`
+- art. 82 Reg. UE 2016/679 (Diritto al risarcimento) — testo vigente, aggiornamento archivio n.d., versione `e9e84dff5c92b2ed`
 - art. 152 d.lgs. 196/2003 (Autorità giudiziaria ordinaria) — testo vigente, aggiornamento archivio 21/11/2026, versione `0896b01850b9e75b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art152
 - art. 10 d.lgs. 150/2011 ((Delle controversie in materia di applicazione delle disposizioni in materia di protezione dei dati personali)) — testo vigente, aggiornamento archivio n.d., versione `8f7b677c2be2c8fd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2011-09-01;150~art10
 - Corte costituzionale, n. 164/2022 (testo integrale) — versione `cc1:3fa7fe33f116` — https://www.cortecostituzionale.it/scheda-pronuncia/2022/164

@@ -1,6 +1,6 @@
 # Violazione dei dati personali (data breach)
 
-- ID: `ist-data-breach` · materia: privacy · revisione 6 · ultimo controllo 26/11/2026 05:59
+- ID: `ist-data-breach` · materia: privacy · revisione 6 · ultimo controllo 26/11/2026 06:02
 - Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 4 Reg. UE 2016/679, art. 33 Reg. UE 2016/679, art. 34 Reg. UE 2016/679.
@@ -54,9 +54,9 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Sezioni senza fonte: Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 
 ## Fonti con versione
-- art. 4 Reg. UE 2016/679 (Definizioni (n. 12: violazione dei dati personali)) — testo vigente, aggiornamento archivio n.d., versione `c36c131809438b9d` — 
-- art. 33 Reg. UE 2016/679 (Notifica di una violazione dei dati personali all'autorità di controllo) — testo vigente, aggiornamento archivio n.d., versione `f5af0e5859b6969a` — 
-- art. 34 Reg. UE 2016/679 (Comunicazione di una violazione dei dati personali all'interessato) — testo vigente, aggiornamento archivio n.d., versione `0220d41930937f8a` — 
+- art. 4 Reg. UE 2016/679 (Definizioni (n. 12: violazione dei dati personali)) — testo vigente, aggiornamento archivio n.d., versione `c36c131809438b9d`
+- art. 33 Reg. UE 2016/679 (Notifica di una violazione dei dati personali all'autorità di controllo) — testo vigente, aggiornamento archivio n.d., versione `f5af0e5859b6969a`
+- art. 34 Reg. UE 2016/679 (Comunicazione di una violazione dei dati personali all'interessato) — testo vigente, aggiornamento archivio n.d., versione `0220d41930937f8a`
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis

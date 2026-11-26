@@ -1,6 +1,6 @@
 # Credito ai consumatori
 
-- ID: `ist-tub-credito-ai-consumatori` · materia: bancario e finanziario · revisione 8 · ultimo controllo 26/11/2026 05:59
+- ID: `ist-tub-credito-ai-consumatori` · materia: bancario e finanziario · revisione 8 · ultimo controllo 26/11/2026 06:02
 - Stato: lacune · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 121 d.lgs. 385/1993 (TUB), art. 122 d.lgs. 385/1993 (TUB), art. 122-bis d.lgs. 385/1993 (TUB), art. 123 d.lgs. 385/1993 (TUB).

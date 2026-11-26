@@ -113,8 +113,8 @@ export function gazzettaVuota(): GazzettaPayload {
   }
 }
 
-/** Ordinamenti scelti dall'avvocato; vuoto = automatico (per pertinenza se c'è una ricerca, altrimenti dalla più recente). */
-export const ORDINI_AMMESSI: readonly string[] = ['pertinenza', 'recenti', 'meno_recenti']
+/** Senza scelta esplicita: pertinenza nella ricerca, data dell'atto nell'elenco. */
+export const ORDINI_AMMESSI: readonly string[] = ['pertinenza', 'recenti', 'meno_recenti', 'data_atto_recenti', 'data_atto_meno_recenti']
 
 export function gazzettaQueryString(query: GazzettaQuery): string {
   const params = new URLSearchParams()
@@ -179,6 +179,10 @@ export function loadGazzettaUltime(signal?: AbortSignal): Promise<GazzettaUltime
 
 export function loadGazzettaTesto(id: string, signal?: AbortSignal): Promise<GazzettaTesto> {
   return leggi<GazzettaTesto>(`/api/v1/ui/gazzetta-ufficiale/atti/${encodeURIComponent(id)}/testo`, { signal })
+}
+
+export function loadGazzettaSommario(id: string, signal?: AbortSignal): Promise<{ items: GazzettaAtto[] }> {
+  return leggi(`/api/v1/ui/gazzetta-ufficiale/atti/${encodeURIComponent(id)}/sommario`, { signal })
 }
 
 export function refreshGazzetta(query: GazzettaQuery): Promise<GazzettaPayload> {

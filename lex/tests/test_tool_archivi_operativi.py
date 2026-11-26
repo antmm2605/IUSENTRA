@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import inspect
+from urllib.parse import urlsplit
 
 from lex.operational_knowledge.agents import DEFAULT_OPERATIONAL_AGENTS
 from lex.operational_knowledge.models import OperationalQueryContext
@@ -66,5 +67,70 @@ def test_cassazione_e_archivio(monkeypatch):
                                                ("archivio dello studio (Consulta e fonti pubbliche)", _Corpus())])
     tools = OperationalKnowledgeTools()
     r = tools.search_verified_cassazione("9449/2016", _contesto("ai.usa"))
-    assert r.ok and r.data[0]["numero"] == "9449" and r.data[0]["url"].startswith("https://www.italgiure")
+    assert r.ok and r.data[0]["numero"] == "9449" and urlsplit(r.data[0]["url"]).hostname == "www.italgiure.giustizia.it"
     assert tools.get_giurisprudenza_items("9449/2016", _contesto("ai.usa")).ok
+
+
+def test_archivi_dichiarano_indisponibilita_al_posto_di_risultati(monkeypatch):
+    from lex.harness import giurisprudenza
+
+    class ArchivioNonDisponibile:
+        def cerca(self, *args, **kwargs):
+            raise OSError("Archivio non disponibile")
+
+    tools = OperationalKnowledgeTools(repositories={"ricerca_studio": ArchivioNonDisponibile()})
+    assert not tools.search_studio_index("revocatoria", _contesto("ai.usa", "fascicoli.leggi")).ok
+    assert not tools.lookup_uffici_giudiziari("Milano", _contesto("ai.usa")).ok
+    monkeypatch.setattr("pct.uffici_giudiziari.get_gestore", ArchivioNonDisponibile)
+    assert not tools.lookup_uffici_giudiziari("Milano", _contesto("ai.usa", "telematico.leggi")).ok
+
+    monkeypatch.setattr(giurisprudenza, "archivi", lambda: [])
+    esito = tools.search_verified_cassazione("9449/2016", _contesto("ai.usa"))
+    assert not esito.data and any("non disponibile" in testo for testo in esito.coverage_gaps)
+
+
+def test_risoluzione_archivio_pec_usa_solo_alias_dello_studio(tmp_path):
+    import sqlite3
+
+    percorso = tmp_path / "ricevute.sqlite"
+    with sqlite3.connect(percorso) as conn:
+        conn.execute("CREATE TABLE legal_communications (tenant_id TEXT)")
+        conn.execute("CREATE TABLE pec_receipt_events (tenant_id TEXT)")
+        conn.executemany("INSERT INTO legal_communications VALUES (?)",
+                         [("studio-alfa",), ("archivio-alfa",), ("studio-beta",)])
+        conn.executemany("INSERT INTO pec_receipt_events VALUES (?)",
+                         [("archivio-alfa",), *[("studio-beta",)] * 6])
+    tools = OperationalKnowledgeTools()
+    risolvi = tools._resolve_sqlite_tenant_id
+    assert risolvi(percorso, "studio-alfa", ["archivio-alfa"]) == "archivio-alfa"
+    assert risolvi(percorso, "studio-alfa", []) == "studio-alfa"
+    assert risolvi(percorso, "studio-gamma", []) == "studio-gamma"
+    assert risolvi(tmp_path / "assente.sqlite", "", []) == "default"
+
+
+def test_alias_dello_studio_riconosce_la_chiave_storica_registrata(tmp_path, monkeypatch):
+    import json
+    from types import SimpleNamespace
+
+    from flask import Flask, g
+
+    monkeypatch.chdir(tmp_path)
+    directory = {
+        "users": {"prova": {"tenant_slug": "studio-alfa", "tenant_id": "alfa-legacy",
+                            "tenant_storage_key": "alfa-storage"}},
+        "emails": {"prova": {"tenant_slug": "studio-beta", "tenant_id": "beta-legacy"}},
+    }
+    (tmp_path / "tenant_user_directory.json").write_text(json.dumps(directory), encoding="utf-8")
+    root_corrotto = tmp_path / "radice-incompleta"
+    root_corrotto.mkdir()
+    (root_corrotto / "tenant_user_directory.json").write_text("{", encoding="utf-8")
+    app = Flask(__name__)
+    app.config.update(DATA_DIR=str(root_corrotto), RUNTIME_DATA_DIR=str(tmp_path),
+                      TENANTS_REGISTRY=str(tmp_path / "tenants.json"))
+    with app.app_context():
+        g.tenant_slug = "studio-alfa"
+        g.data_paths = {"PEC": str(tmp_path / "tenants" / "alfa-storage" / "pec.sqlite"), "VUOTO": ""}
+        context = SimpleNamespace(tenant_id="studio-alfa", user=SimpleNamespace(tenant_slug="studio-alfa"))
+        aliases = OperationalKnowledgeTools()._tenant_aliases(context)
+    assert aliases[0] == "studio-alfa"
+    assert set(aliases) == {"studio-alfa", "alfa-storage", "alfa-legacy"}

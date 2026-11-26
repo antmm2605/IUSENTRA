@@ -1,6 +1,6 @@
 # Ricorso contro il diniego di protezione internazionale
 
-- ID: `ist-protezione-internazionale` · materia: immigrazione · revisione 12 · ultimo controllo 26/11/2026 05:59
+- ID: `ist-protezione-internazionale` · materia: immigrazione · revisione 12 · ultimo controllo 26/11/2026 06:02
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso alla sezione specializzata immigrazione del tribunale ordinario.
@@ -68,9 +68,9 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 35-bis d.lgs. 25/2008 (Controversie in materia di protezione internazionale) — testo vigente, aggiornamento archivio 23/11/2026, versione `568e1397b0c798ac` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2008-01-28;25~art35bis
 - art. 2 d.lgs. 251/2007 (Definizioni) — testo vigente, aggiornamento archivio n.d., versione `49e0fa9123dc1388` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2007-11-19;251~art2
 - art. 17 d.l. 100/2026 (Disposizioni transitorie e applicazione) — testo vigente, aggiornamento archivio 24/11/2026, versione `a0a5e01c99272980` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-06-12;100~art17
-- art. 67 Reg. UE 2024/1348 (Diritto a un ricorso effettivo) — testo vigente, aggiornamento archivio n.d., versione `e3b2ff7e01aeb150` — 
+- art. 67 Reg. UE 2024/1348 (Diritto a un ricorso effettivo) — testo vigente, aggiornamento archivio n.d., versione `e3b2ff7e01aeb150`
 - art. 35-ter d.lgs. 25/2008 (Controversie nella procedura di frontiera) — testo vigente, aggiornamento archivio 23/11/2026, versione `7acca385143c5ca9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2008-01-28;25~art35ter
-- art. 68 Reg. UE 2024/1348 (Effetto sospensivo dell'impugnazione) — testo vigente, aggiornamento archivio n.d., versione `798541c6f8fad98d` — 
+- art. 68 Reg. UE 2024/1348 (Effetto sospensivo dell'impugnazione) — testo vigente, aggiornamento archivio n.d., versione `798541c6f8fad98d`
 - art. 35-bis d.lgs. 25/2008 (testo all'11/06/2026) (Controversie in materia di protezione internazionale (testo all'11/06/2026)) — testo vigente, aggiornamento archivio 11/06/2026, versione `a03e7ac961f66a3c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2008-01-28;25~art35bis!vig=2026-06-11
 - art. 35-ter d.lgs. 25/2008 (testo all'11/06/2026) (Procedura in frontiera (testo all'11/06/2026)) — testo vigente, aggiornamento archivio 11/06/2026, versione `105161236a9cdd6b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2008-01-28;25~art35ter!vig=2026-06-11
 

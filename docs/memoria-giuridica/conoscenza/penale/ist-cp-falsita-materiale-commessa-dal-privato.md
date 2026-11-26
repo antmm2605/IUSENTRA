@@ -1,6 +1,6 @@
 # Falsità materiale commessa dal privato
 
-- ID: `ist-cp-falsita-materiale-commessa-dal-privato` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 05:59
+- ID: `ist-cp-falsita-materiale-commessa-dal-privato` · materia: penale · revisione 6 · ultimo controllo 26/11/2026 06:02
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 482 c.p..

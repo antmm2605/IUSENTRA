@@ -1,6 +1,6 @@
 # Impiego di denaro, beni o utilità di provenienza illecita
 
-- ID: `ist-cp-impiego-di-denaro-beni-o-utilita-di-provenienza-illecita` · materia: penale · revisione 5 · ultimo controllo 26/11/2026 05:59
+- ID: `ist-cp-impiego-di-denaro-beni-o-utilita-di-provenienza-illecita` · materia: penale · revisione 5 · ultimo controllo 26/11/2026 06:02
 - Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 648-ter c.p..

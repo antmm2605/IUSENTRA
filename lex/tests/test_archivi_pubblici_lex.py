@@ -5,6 +5,8 @@ file quando mancano.
 """
 from __future__ import annotations
 
+from urllib.parse import urlsplit
+
 from lex.contracts import LexRequest
 from lex.retrieval import archivi_pubblici as ap
 from lex.retrieval.sources.archivi_pubblici import GazzettaSource, GiustiziaAmministrativaSource, PrassiSource
@@ -73,7 +75,7 @@ def test_adattatori_del_retrieval(tmp_path, monkeypatch):
     prassi = PrassiSource().search(["congedo parentale"], req("Circolare INPS sul congedo parentale"), {})
     assert prassi[0].source_type == "prassi" and prassi[0].official_url == "https://www.inps.it/circolare-45"
     gu = GazzettaSource().search(["mediazione"], req("Gazzetta: mediazione"), {})
-    assert gu[0].official_url.startswith("https://www.gazzettaufficiale.it")
+    assert urlsplit(gu[0].official_url).scheme == "https" and urlsplit(gu[0].official_url).hostname == "www.gazzettaufficiale.it"
     ga = GiustiziaAmministrativaSource().search(["x"], req("TAR Lazio n. 1234/2021"), {})
     assert ga and ga[0].source_type == "giurisprudenza" and "1234/2021" in ga[0].title
 
@@ -92,3 +94,20 @@ def test_la_mappa_aggiunge_gli_archivi(monkeypatch):
     assert "GazzettaSource" in fonti("Che decreti legislativi sono usciti in Gazzetta Ufficiale questo mese?")
     assert "GiustiziaAmministrativaSource" in fonti("Giurisprudenza del Consiglio di Stato sul soccorso istruttorio")
     assert fonti("TAR Lazio n. 3456/2019")[0] == "GiustiziaAmministrativaSource"
+
+
+def test_retrieval_archivi_pubblici_continua_se_un_archivio_non_risponde(monkeypatch):
+    from types import SimpleNamespace
+    from lex.retrieval.sources import archivi_pubblici as fonti
+
+    def non_disponibile(*args, **kwargs):
+        raise OSError("Archivio temporaneamente non disponibile")
+
+    domanda = SimpleNamespace(query="Agenzia delle Entrate")
+    for sorgente, metodo in (
+        (fonti.PrassiSource(), "cerca_prassi"),
+        (fonti.GazzettaSource(), "cerca_gazzetta"),
+        (fonti.GiustiziaAmministrativaSource(), "cerca_testi_ga"),
+    ):
+        monkeypatch.setattr(fonti, metodo, non_disponibile)
+        assert sorgente.search([], domanda, {}) == []

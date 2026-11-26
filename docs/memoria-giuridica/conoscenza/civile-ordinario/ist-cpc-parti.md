@@ -1,6 +1,6 @@
 # Parti (c.p.c., artt. 75-81)
 
-- ID: `ist-cpc-parti` · materia: civile ordinario · revisione 10 · ultimo controllo 26/11/2026 05:59
+- ID: `ist-cpc-parti` · materia: civile ordinario · revisione 10 · ultimo controllo 26/11/2026 06:02
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 75 c.p.c., art. 76 c.p.c., art. 77 c.p.c., art. 78 c.p.c..

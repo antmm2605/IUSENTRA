@@ -1,6 +1,6 @@
 # Testimonianza (c.p.p., artt. 194-207)
 
-- ID: `ist-cpp-testimonianza` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 05:59
+- ID: `ist-cpp-testimonianza` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 06:02
 - Stato: lacune · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 194 c.p.p., art. 195 c.p.p., art. 196 c.p.p., art. 197 c.p.p..

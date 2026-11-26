@@ -1,6 +1,6 @@
 # Regime patrimoniale della famiglia: disposizioni generali
 
-- ID: `ist-cc-regime-patrimoniale-della-famiglia-disposizioni-generali` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 05:59
+- ID: `ist-cc-regime-patrimoniale-della-famiglia-disposizioni-generali` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 06:02
 - Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 159 c.c., art. 160 c.c., art. 161 c.c., art. 162 c.c..

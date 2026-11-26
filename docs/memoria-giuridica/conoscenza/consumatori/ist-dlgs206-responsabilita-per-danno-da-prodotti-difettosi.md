@@ -1,6 +1,6 @@
 # Responsabilità per danno da prodotti difettosi
 
-- ID: `ist-dlgs206-responsabilita-per-danno-da-prodotti-difettosi` · materia: consumatori · revisione 6 · ultimo controllo 26/11/2026 05:59
+- ID: `ist-dlgs206-responsabilita-per-danno-da-prodotti-difettosi` · materia: consumatori · revisione 6 · ultimo controllo 26/11/2026 06:02
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 114 d.lgs. 206/2005 (codice del consumo), art. 115 d.lgs. 206/2005 (codice del consumo), art. 116 d.lgs. 206/2005 (codice del consumo), art. 117 d.lgs. 206/2005 (codice del consumo).

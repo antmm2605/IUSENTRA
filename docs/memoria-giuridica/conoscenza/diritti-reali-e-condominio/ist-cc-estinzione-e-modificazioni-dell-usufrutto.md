@@ -1,6 +1,6 @@
 # Estinzione e modificazioni dell'usufrutto
 
-- ID: `ist-cc-estinzione-e-modificazioni-dell-usufrutto` · materia: diritti reali e condominio · revisione 6 · ultimo controllo 26/11/2026 05:59
+- ID: `ist-cc-estinzione-e-modificazioni-dell-usufrutto` · materia: diritti reali e condominio · revisione 6 · ultimo controllo 26/11/2026 06:02
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1014 c.c., art. 1015 c.c., art. 1016 c.c., art. 1017 c.c..

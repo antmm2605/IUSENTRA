@@ -1,6 +1,6 @@
 # Restituzione del canone non registrato o in nero
 
-- ID: `ist-canone-nero` · materia: locazioni · revisione 16 · ultimo controllo 26/11/2026 05:59
+- ID: `ist-canone-nero` · materia: locazioni · revisione 16 · ultimo controllo 26/11/2026 06:02
 - Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** azione di restituzione entro sei mesi dalla riconsegna dell'immobile.

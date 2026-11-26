@@ -1,7 +1,7 @@
 # Impugnazione del licenziamento
 
-- ID: `ist-licenziamento` · materia: lavoro · revisione 16 · ultimo controllo 26/11/2026 05:59
-- Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-licenziamento` · materia: lavoro · revisione 17 · ultimo controllo 26/11/2026 06:02
+- Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** impugnazione stragiudiziale scritta (se non già fatta) e ricorso ex art. 414 c.p.c. al tribunale in funzione di giudice del lavoro del luogo di lavoro; Tribunale in funzione di giudice del lavoro.
 
@@ -56,7 +56,7 @@
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Tanto premesso in linea generale, va ribadito il principio,consolidato nella giurisprudenza di legittimità, secondo cui intema di competenza territoriale derogabile – per la qualesussistano più criteri concorrenti, quali quelli indicati nell'art.413, comma 2, c.p.c. – grava sul convenuto che eccepiscal'incompetenza del giudice adito (trattandosi di eccezione insenso proprio) l'onere di contestare specificamentel'applicabilità di ciascuno dei suddetti criteri e di fornire la provadelle circostanze di fatto dedotte a sostegno di talecontestazione. — _Corte di Cassazione — civile, sez. L, n. 28745/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
 - 604, può, in deroga alle previsioni di cui all'articolo 18, comma 10, della legge 20 maggio 1970, n. 300, revocare in ogni tempo il recesso purché contestualmente faccia richiesta del trattamento di cassa integrazione salariale, di cui agli articoli da 19 a 22-quinquies del decreto-legge 17 marzo 2020, n. — _INPS, messaggio n. 528 del 05/02/2021_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
@@ -70,8 +70,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Questioni interpretative.
+- Sezioni senza fonte: Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 40 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 29446/2026, Corte di Cassazione — civile, sez. 5, n. 29147/2026, Corte di Cassazione — civile, sez. L, n. 29047/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 1211/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 810/2025, Corte costituzionale, n. 200/2023.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte di Cassazione — civile, sez. L, n. 28745/2026.
 
 ## Fonti con versione
 - art. 6 l. 604/1966 (Impugnazione del licenziamento) — testo vigente, aggiornamento archivio n.d., versione `609a2c8f440e1260` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1966-07-15;604~art6
@@ -95,7 +96,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
 - art. 421 c.p.c. (Poteri istruttori del giudice) — testo vigente, aggiornamento archivio n.d., versione `c77b5ae539337563` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art421
-- Corte di Cassazione — civile, sez. L, n. 28745/2026 (testo integrale) — versione `9060d3cb4b531dc7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28745O&rows=1&wt=json
 - INPS, messaggio n. 528 del 05/02/2021 (documento di prassi) — versione `fbf9c95dc620166f` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2021.02.messaggio-numero-528-del-05-02-2021_11616.html
 - INPS, messaggio n. 20830 del 18/12/2012 (documento di prassi) — versione `c9dbaa1a48aefc7d` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2012.12.messaggio-numero-20830-del-18-12-2012_9573.html
 
@@ -116,3 +116,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r14 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28298/2026, pronuncia:Corte costituzionale|212/2020, pronuncia:Corte di Cassazione — civile|28345/2026, pronuncia:Corte di Cassazione — civile|28948/2026, pronuncia:Corte di Cassazione — civile|29047/2026, pronuncia:Corte di Cassazione — civile|29446/2026
 - r16 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28745/2026, pronuncia:Corte di Cassazione — civile|28298/2026, pronuncia:Corte di Cassazione — civile|29147/2026
+- r17 · 26/11/2026 06:02 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28745/2026

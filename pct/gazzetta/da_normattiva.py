@@ -15,6 +15,12 @@ Lettura incrementale (verifica del 24/11/2026 sull'8080): rileggere a ogni giro 
 redazionale si copiano nell'archivio della Gazzetta (``normattiva_edizioni``) a lotti, per identificativo crescente e
 con un tempo massimo; il cursore (``normattiva_cursore``) riparte da dove si era fermato. Se la biblioteca viene
 sostituita (altro file, o identificativi più bassi del cursore) l'indice si ricostruisce da capo.
+
+Il percorso e l'inode non bastano a riconoscere un file nuovo: ext4 riassegna subito l'inode di un file cancellato,
+quindi una biblioteca cancellata e ricreata può avere lo stesso inode (la CI del 25/11/2026 lo ha mostrato). Il cursore
+conserva nell'identità della biblioteca anche l'impronta dell'ultima edizione copiata (identificativo, nome del file ufficiale, data di redazione): se
+nella biblioteca quell'identificativo non porta più la stessa edizione, gli identificativi non valgono più e l'indice
+si ricostruisce. L'impronta non cambia quando la stessa biblioteca si allunga con edizioni nuove.
 """
 from __future__ import annotations
 
@@ -44,6 +50,14 @@ _SCHEMA_INDICE = (
 )
 
 
+def _impronta_edizione(conn: sqlite3.Connection, ident: int) -> str:
+    """L'impronta dell'edizione con questo identificativo nella biblioteca; vuota se l'identificativo non c'è."""
+    riga = conn.execute("SELECT id, xml_entry, redazione_id FROM normative_documents WHERE id = ?", (ident,)).fetchone()
+    if not riga:
+        return ""
+    return hashlib.sha256("|".join(str(v or "") for v in riga).encode("utf-8")).hexdigest()
+
+
 def _identita_biblioteca(percorso: Path) -> str:
     """Stesso file (percorso e inode): gli identificativi restano validi; un file nuovo riparte da capo."""
     stato = percorso.stat()
@@ -56,12 +70,22 @@ def aggiorna_indice(conn: sqlite3.Connection, gu: sqlite3.Connection, *, bibliot
     for istruzione in _SCHEMA_INDICE:
         gu.execute(istruzione)
     riga = gu.execute("SELECT biblioteca, ultimo_id FROM normattiva_cursore WHERE chiave='normattiva'").fetchone()
-    massimo = conn.execute("SELECT COALESCE(MAX(id), 0) FROM normative_documents").fetchone()[0]
-    ultimo = int(riga[1]) if riga and riga[0] == biblioteca else 0
-    ricostruito = not riga or riga[0] != biblioteca or ultimo > massimo
+    identita_salvata = str(riga[0]) if riga else ""
+    origine, _, impronta_salvata = identita_salvata.rpartition("|")
+    stessa_biblioteca = bool(riga and (identita_salvata == biblioteca or origine == biblioteca))
+    ultimo = int(riga[1]) if stessa_biblioteca else 0
+    if identita_salvata == biblioteca:
+        impronta_salvata = ""
+    impronta = _impronta_edizione(conn, ultimo) if ultimo else ""
+    edizione_cambiata = bool(ultimo and (not impronta or (impronta_salvata and impronta != impronta_salvata)))
+    ricostruito = not stessa_biblioteca or edizione_cambiata
     if ricostruito:
         gu.execute("DELETE FROM normattiva_edizioni")
+        gu.execute("DELETE FROM normattiva_cursore WHERE chiave='normattiva'")
         ultimo = 0
+    elif ultimo and not impronta_salvata:
+        # Mantiene le quattro colonne del cursore, così anche il lettore precedente può scriverlo.
+        gu.execute("UPDATE normattiva_cursore SET biblioteca=? WHERE chiave='normattiva'", (f"{biblioteca}|{impronta}",))
     nuove, completo = 0, False
     while True:
         if orologio() >= scadenza:
@@ -78,9 +102,10 @@ def aggiorna_indice(conn: sqlite3.Connection, gu: sqlite3.Connection, *, bibliot
                            (riga_doc[0], trovato.group(1), *riga_doc[1:]))
                 nuove += 1
         ultimo = int(righe[-1][0])
+        identita = f"{biblioteca}|{_impronta_edizione(conn, ultimo)}"
         gu.execute("INSERT INTO normattiva_cursore VALUES ('normattiva', ?, ?, ?) ON CONFLICT(chiave) DO UPDATE SET "
                    "biblioteca=excluded.biblioteca, ultimo_id=excluded.ultimo_id, aggiornato_il=excluded.aggiornato_il",
-                   (biblioteca, ultimo, quando))
+                   (identita, ultimo, quando))
         gu.commit()
     gu.commit()
     return {"edizioni_nuove": nuove, "indice_completo": completo, "indice_ricostruito": ricostruito}

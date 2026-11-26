@@ -1,6 +1,6 @@
 # Scritture contabili
 
-- ID: `ist-cc-scritture-contabili` · materia: società e impresa · revisione 6 · ultimo controllo 26/11/2026 05:59
+- ID: `ist-cc-scritture-contabili` · materia: società e impresa · revisione 6 · ultimo controllo 26/11/2026 06:02
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2214 c.c., art. 2215 c.c., art. 2215-bis c.c., art. 2216 c.c..

@@ -1,6 +1,6 @@
 # Esecuzione forzata in forma specifica
 
-- ID: `ist-cc-esecuzione-forzata-in-forma-specifica` · materia: esecuzione · revisione 7 · ultimo controllo 26/11/2026 05:59
+- ID: `ist-cc-esecuzione-forzata-in-forma-specifica` · materia: esecuzione · revisione 7 · ultimo controllo 26/11/2026 06:02
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2930 c.c., art. 2931 c.c., art. 2932 c.c., art. 2933 c.c..

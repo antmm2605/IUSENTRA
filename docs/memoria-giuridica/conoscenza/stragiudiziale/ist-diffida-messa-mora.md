@@ -1,6 +1,6 @@
 # Diffida e messa in mora
 
-- ID: `ist-diffida-messa-mora` · materia: stragiudiziale · revisione 14 · ultimo controllo 26/11/2026 05:59
+- ID: `ist-diffida-messa-mora` · materia: stragiudiziale · revisione 14 · ultimo controllo 26/11/2026 06:02
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** lettera di diffida e messa in mora via PEC o raccomandata, con termine per adempiere.

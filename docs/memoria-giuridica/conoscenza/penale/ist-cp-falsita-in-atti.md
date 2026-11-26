@@ -1,6 +1,6 @@
 # Falsità in atti
 
-- ID: `ist-cp-falsita-in-atti` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 05:59
+- ID: `ist-cp-falsita-in-atti` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 06:02
 - Stato: lacune · fonti dirette: 25 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 476 c.p., art. 477 c.p., art. 478 c.p., art. 479 c.p..

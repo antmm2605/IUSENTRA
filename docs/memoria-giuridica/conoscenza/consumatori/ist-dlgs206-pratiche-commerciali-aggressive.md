@@ -1,6 +1,6 @@
 # Pratiche commerciali aggressive
 
-- ID: `ist-dlgs206-pratiche-commerciali-aggressive` · materia: consumatori · revisione 6 · ultimo controllo 26/11/2026 05:59
+- ID: `ist-dlgs206-pratiche-commerciali-aggressive` · materia: consumatori · revisione 6 · ultimo controllo 26/11/2026 06:02
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 24 d.lgs. 206/2005 (codice del consumo), art. 25 d.lgs. 206/2005 (codice del consumo), art. 26 d.lgs. 206/2005 (codice del consumo).

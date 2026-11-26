@@ -1,6 +1,6 @@
 # Capacità di ricevere per testamento
 
-- ID: `ist-cc-capacita-di-ricevere-per-testamento` · materia: successioni · revisione 6 · ultimo controllo 26/11/2026 05:59
+- ID: `ist-cc-capacita-di-ricevere-per-testamento` · materia: successioni · revisione 6 · ultimo controllo 26/11/2026 06:02
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 592 c.c., art. 594 c.c., art. 596 c.c., art. 597 c.c..

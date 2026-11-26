@@ -1,6 +1,6 @@
 # Difensore (c.p.p., artt. 96-108)
 
-- ID: `ist-cpp-difensore` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 05:59
+- ID: `ist-cpp-difensore` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 06:02
 - Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 96 c.p.p., art. 97 c.p.p., art. 98 c.p.p., art. 99 c.p.p..

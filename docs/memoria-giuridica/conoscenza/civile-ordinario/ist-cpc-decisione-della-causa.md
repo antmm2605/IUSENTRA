@@ -1,6 +1,6 @@
 # Decisione della causa
 
-- ID: `ist-cpc-decisione-della-causa` · materia: civile ordinario · revisione 8 · ultimo controllo 26/11/2026 05:59
+- ID: `ist-cpc-decisione-della-causa` · materia: civile ordinario · revisione 8 · ultimo controllo 26/11/2026 06:02
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 275 c.p.c., art. 275-bis c.p.c., art. 276 c.p.c., art. 277 c.p.c..

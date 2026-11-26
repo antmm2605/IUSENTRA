@@ -16,7 +16,7 @@ Non si corregge e non si cancella nulla: le segnalazioni propongono l'azione.
 from __future__ import annotations
 
 import hashlib
-from datetime import datetime, timedelta
+from datetime import datetime
 from pathlib import Path
 from typing import Any
 

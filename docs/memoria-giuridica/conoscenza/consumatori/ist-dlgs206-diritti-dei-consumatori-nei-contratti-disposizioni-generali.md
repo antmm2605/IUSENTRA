@@ -1,6 +1,6 @@
 # Diritti dei consumatori nei contratti: disposizioni generali
 
-- ID: `ist-dlgs206-diritti-dei-consumatori-nei-contratti-disposizioni-generali` · materia: consumatori · revisione 7 · ultimo controllo 26/11/2026 10:38
+- ID: `ist-dlgs206-diritti-dei-consumatori-nei-contratti-disposizioni-generali` · materia: consumatori · revisione 7 · ultimo controllo 26/11/2026 10:40
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 65-ter d.lgs. 206/2005 (codice del consumo), art. 66 d.lgs. 206/2005 (codice del consumo), art. 66-bis d.lgs. 206/2005 (codice del consumo), art. 66-ter d.lgs. 206/2005 (codice del consumo).

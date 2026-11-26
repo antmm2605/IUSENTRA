@@ -1,7 +1,7 @@
 # TFR (trattamento di fine rapporto)
 
-- ID: `ist-tfr` · materia: lavoro · revisione 24 · ultimo controllo 26/11/2026 10:38
-- Stato: verificata · fonti dirette: 34 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-tfr` · materia: lavoro · revisione 25 · ultimo controllo 26/11/2026 10:40
+- Stato: verificata · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** diffida, poi decreto ingiuntivo o ricorso al giudice del lavoro; con datore insolvente domanda al Fondo di garanzia INPS; Tribunale in funzione di giudice del lavoro.
 
@@ -16,7 +16,6 @@
 - Prescrizione: si prescrivono in cinque anni le somme da pagare periodicamente ad anno o in termini più brevi, come le retribuzioni. — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
 - Il tentativo di conciliazione è facoltativo: chi intende agire «può promuovere» il tentativo previsto dall'art. 410 c.p.c.; mediazione e negoziazione assistita non sono condizioni di procedibilità per queste controversie. — _art. 410 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Il decreto ingiuntivo si chiede per un credito di una somma liquida di danaro di cui si dà prova scritta. — _art. 633 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Per i crediti di imprenditori relativi a somministrazioni di merci e di danaro o a prestazioni di servizi sono prova scritta anche gli estratti autentici delle scritture contabili. — _art. 634 c.p.c._ (ancora letterale trovata nel testo vigente)
 - L'esecuzione provvisoria si può chiedere, fra l'altro, se il credito è fondato su cambiale, assegno o atto ricevuto da notaio, o se c'è pericolo di grave pregiudizio nel ritardo. — _art. 642 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Né mediazione né negoziazione assistita sono condizioni di procedibilità del ricorso per decreto ingiuntivo: entrambe le discipline escludono i procedimenti per ingiunzione. — _art. 3 d.l. 132/2014; art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 
@@ -26,7 +25,6 @@
 - La prescrizione va eccepita dalla parte: il giudice non può rilevarla d'ufficio, come ogni eccezione riservata alle parti. — _art. 2938 c.c.; art. 112 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Ogni diritto si prescrive se non esercitato nel tempo di legge; non si prescrivono i diritti indisponibili e gli altri indicati dalla legge. — _art. 2934 c.c._ (ancora letterale trovata nel testo vigente)
 - Prescrizione quinquennale delle indennità spettanti per la cessazione del rapporto di lavoro. — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
-- La prescrizione decorre dal giorno in cui il diritto può essere fatto valere. — _art. 2935 c.c._ (ancora letterale trovata nel testo vigente)
 - La prescrizione è interrotta dalla notificazione dell'atto che inizia il giudizio e da ogni atto che valga a costituire in mora il debitore. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
 - Rinunce e transazioni del lavoratore su diritti inderogabili: invalide, ma l'impugnazione va proposta, a pena di decadenza, entro sei mesi dalla cessazione del rapporto o dalla rinuncia o transazione successiva. — _art. 2113 c.c._ (ancora letterale trovata nel testo vigente)
 - art. 2120 c.c., ottavo comma, n. 297: Corte cost. n. 142/1991 ha dichiarato «l'illegittimità costituzionale dell'ottavo comma, lett. b), dell'art. 2120, come novellato dall'art. 1, legge 29 maggio 1982, n. 297, ("Disciplina del trattamento di fine rapporto e norme in materia pensionistica"), nella parte in cui non prevede la possibilità di concessione dell'anticipazione in ipotesi di acquisto in itinere comprovato con mezzi idonei a dimostrarne l'effettività». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2120 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
@@ -35,11 +33,11 @@
 - Il decreto va notificato entro sessanta giorni dalla pronuncia (novanta se all'estero), altrimenti diventa inefficace. — _art. 644 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Il debitore può proporre opposizione entro quaranta giorni dalla notificazione. — _art. 641 c.p.c._ (ancora letterale trovata nel testo vigente)
 - La sospensione feriale non si applica alle controversie di lavoro e di previdenza. — _art. 3 l. 742/1969_ (ancora letterale trovata nel testo vigente)
+- L'opposizione al decreto ingiuntivo per crediti di lavoro segue il rito del lavoro: si propone con ricorso, che va depositato in cancelleria entro i quaranta giorni dalla notificazione del decreto. Notificare l'atto nel termine e depositarlo dopo non basta: il decreto diventa definitivo. — _art. 641 c.p.c.; art. 645 c.p.c.; art. 414 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Retribuzioni: nel lavoro privato la prescrizione non decorre durante il rapporto di lavoro; i cinque anni decorrono dalla cessazione del rapporto (Corte cost. n. 63/1966, che ha dichiarato illegittimi gli artt. 2948 n. 4, 2955 n. 2 e 2956 n. 1 c.c. nella parte in cui consentono che la prescrizione del diritto alla retribuzione decorra durante il rapporto). Nel pubblico impiego contrattualizzato la prescrizione decorre invece in costanza di rapporto, da quando ciascun credito sorge (Cass. S.U. n. 36197/2023). — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Ricorso al Tribunale in funzione di giudice del lavoro nel rito del lavoro per la condanna del datore al pagamento delle differenze retributive, oltre interessi legali e rivalutazione monetaria. — _art. 414 c.p.c.; art. 429 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Ricorso per decreto ingiuntivo al giudice competente per valore, oltre interessi e spese; richiesta di provvisoria esecuzione solo se ne ricorrono i presupposti. — _art. 633 c.p.c.; art. 637 c.p.c._ (ancora letterale trovata nel testo vigente)
 - In ogni caso di cessazione del rapporto di lavoro subordinato spetta il TFR: per ogni anno una quota pari alla retribuzione annua divisa per 13,5, rivalutata. — _art. 2120 c.c._ (ancora letterale trovata nel testo vigente)
 - Il diritto si prescrive in cinque anni dalla cessazione. — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
 
@@ -47,7 +45,7 @@
 - Giudice: il tribunale in funzione di giudice del lavoro, per le controversie relative a rapporti di lavoro subordinato privato. — _art. 409 c.p.c.; art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Foro: è competente il giudice nella cui circoscrizione è sorto il rapporto ovvero si trova l'azienda o la dipendenza alla quale è addetto il lavoratore [luogo da completare]. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Rito del lavoro: la domanda si propone con ricorso depositato nella cancelleria del giudice competente. — _art. 414 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Competente è il giudice di pace o il tribunale che sarebbe competente per la domanda proposta in via ordinaria. — _art. 637 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Per i crediti di lavoro il ricorso per decreto ingiuntivo va sempre al tribunale in funzione di giudice del lavoro, qualunque sia l'importo: per l'ingiunzione è competente il giudice che lo sarebbe per la domanda ordinaria, e le controversie di lavoro sono di competenza del tribunale in funzione di giudice del lavoro. Il valore non conta e il giudice di pace non è mai competente. — _art. 637 c.p.c.; art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -58,7 +56,6 @@
 - Rito del lavoro: il giudice può disporre d'ufficio, in qualsiasi momento, ogni mezzo di prova anche fuori dei limiti del codice civile, salvo il giuramento decisorio. — _art. 421 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Documenti e dati da verificare
-- importo del credito (fatture e somme già pagate) (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 - data di cessazione (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 - retribuzioni annue e anticipi (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 - eventuale procedura concorsuale del datore (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
@@ -87,6 +84,11 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Sezioni senza fonte: Giurisprudenza che cita le norme (orientamenti da valutare).
 - 56 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 29446/2026, Corte di Cassazione — civile, sez. 5, n. 29147/2026, Corte di Cassazione — civile, sez. L, n. 29047/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 1211/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 810/2025, Corte costituzionale, n. 200/2023.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 137/1975.
+- Voci tolte da «rimedi» dopo la revisione giuridica (seconda revisione, n. 141): non pertinenti o errate.
+- Voci tolte da «giudice_rito» dopo la revisione giuridica (seconda revisione, n. 141): non pertinenti o errate.
+- Voci tolte da «presupposti» dopo la revisione giuridica (seconda revisione, n. 141): non pertinenti o errate.
+- Voci tolte da «documenti» dopo la revisione giuridica (seconda revisione, n. 141): non pertinenti o errate.
+- Voci tolte da «eccezioni» dopo la revisione giuridica (seconda revisione, n. 141): non pertinenti o errate.
 - art. 2120 c.c.: Corte cost. n. 75/1968 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 29 maggio 1982, n. 297 ha disposto (con l'art. 4, comma 3) che "…)); non è riportata come regola attuale.
 - art. 2120 c.c.: Corte cost. n. 204/1971 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (La L. 29 maggio 1982, n. 297 ha disposto (con l'art. 4, comma 3) che "…)); non è riportata come regola attuale.
 - art. 641 c.p.c.: Corte cost. n. 303/1986 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 9 ottobre 2002, n. 231, ha disposto (con l'art. 11, comma 1)…)); non è riportata come regola attuale.
@@ -97,7 +99,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 429 c.p.c. (Pronuncia della sentenza) — testo vigente, aggiornamento archivio 05/03/2026, versione `bd356badf417fb65` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art429
 - art. 410 c.p.c. (Tentativo di conciliazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `5fd598e16753a87a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art410
 - art. 633 c.p.c. (Condizioni di ammissibilità) — testo vigente, aggiornamento archivio 05/03/2026, versione `650f7095d9bfba54` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art633
-- art. 634 c.p.c. (Prova scritta) — testo vigente, aggiornamento archivio 05/03/2026, versione `1c95e3d4a35eafef` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art634
 - art. 642 c.p.c. (Esecuzione provvisoria) — testo vigente, aggiornamento archivio 05/03/2026, versione `736050f30d4d71ef` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art642
 - art. 3 d.l. 132/2014 (Improcedibilità) — testo vigente, aggiornamento archivio n.d., versione `71186d080e513109` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2014-09-12;132~art3
 - art. 5 d.lgs. 28/2010 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c12928637f95f443` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art5!vig=2022-10-17
@@ -107,16 +108,16 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 2938 c.c. (Non rilevabilità d'ufficio) — testo vigente, aggiornamento archivio n.d., versione `32b6891035863c22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2938
 - art. 112 c.p.c. (Corrispondenza tra il chiesto e il pronunciato) — testo vigente, aggiornamento archivio n.d., versione `c96e9319aa0379db` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art112
 - art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2935 c.c. (Decorrenza della prescrizione) — testo vigente, aggiornamento archivio 29/04/2026, versione `2f938970c298cd9b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2935
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
 - art. 2113 c.c. (Rinunzie e transazioni) — testo vigente, aggiornamento archivio n.d., versione `9a8d998cda986c85` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2113
 - art. 644 c.p.c. (Mancata notificazione del decreto) — testo vigente, aggiornamento archivio 05/03/2026, versione `5e162b8609e86369` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art644
 - art. 641 c.p.c. (Accoglimento della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `257353832d5720c4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art641
 - art. 3 l. 742/1969 (Esclusioni) — testo vigente, aggiornamento archivio n.d., versione `261cf56a55f7c3a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art3
+- art. 645 c.p.c. (Opposizione) — testo vigente, aggiornamento archivio 05/03/2026, versione `7ef93b76460dece9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art645
 - art. 414 c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `0e10ab5081c2b964` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art414
-- art. 637 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `3798af16206abf88` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art637
 - art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
 - art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
+- art. 637 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `3798af16206abf88` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art637
 - art. 2697 c.c. (Onere della prova) — testo vigente, aggiornamento archivio 29/04/2026, versione `96cac2d7c8ce98b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2697
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
@@ -129,7 +130,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - INPS, circolare n. 70 del 26/07/2023 (documento di prassi) — versione `fa1b6efe16d11a4c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2023.07.circolare-numero-70-del-26-07-2023_14230.html
 
 ## Cronologia delle revisioni
-- r5 · 24/11/2026 04:05 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27991/2026
 - r6 · 24/11/2026 04:13 · fonti cambiate: pronuncia:Corte costituzionale|78/2012
 - r7 · 24/11/2026 04:14 · fonti cambiate: pronuncia:Corte costituzionale|78/2012
 - r8 · 24/11/2026 04:20 · contenuto delle regole cambiato con le stesse fonti
@@ -149,3 +149,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r22 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r23 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r24 · 26/11/2026 10:37 · contenuto delle regole cambiato con le stesse fonti
+- r25 · 26/11/2026 10:40 · fonti cambiate: norma:cpc:645, norma:cc:2935, norma:cpc:634

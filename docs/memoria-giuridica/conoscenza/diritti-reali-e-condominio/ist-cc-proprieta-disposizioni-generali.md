@@ -1,6 +1,6 @@
 # Proprietà: disposizioni generali (c.c., artt. 832-839)
 
-- ID: `ist-cc-proprieta-disposizioni-generali` · materia: diritti reali e condominio · revisione 8 · ultimo controllo 26/11/2026 10:38
+- ID: `ist-cc-proprieta-disposizioni-generali` · materia: diritti reali e condominio · revisione 8 · ultimo controllo 26/11/2026 10:40
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 832 c.c., art. 833 c.c., art. 834 c.c., art. 835 c.c..

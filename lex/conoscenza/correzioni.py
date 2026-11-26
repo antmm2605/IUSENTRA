@@ -85,7 +85,30 @@ _GARANTE = (
                          "luogo di residenza dell'interessato"))),
 )
 
+# Seconda revisione, punto 3: decreto ingiuntivo per crediti di lavoro (retribuzioni, TFR). La regola generica del
+# monitorio («giudice competente per valore», «giudice di pace o tribunale») non vale: la competenza è per materia.
+_DI_LAVORO = (
+    A("giudice_rito", "Per i crediti di lavoro il ricorso per decreto ingiuntivo va sempre al tribunale in funzione di giudice "
+                      "del lavoro, qualunque sia l'importo: per l'ingiunzione è competente il giudice che lo sarebbe per la "
+                      "domanda ordinaria, e le controversie di lavoro sono di competenza del tribunale in funzione di giudice "
+                      "del lavoro. Il valore non conta e il giudice di pace non è mai competente.",
+      (("cpc:637", "che sarebbe competente per la domanda proposta in via ordinaria"),
+       ("cpc:413", "sono in primo grado di competenza del tribunale in funzione di giudice del lavoro"))),
+    A("termini", "L'opposizione al decreto ingiuntivo per crediti di lavoro segue il rito del lavoro: si propone con ricorso, "
+                 "che va depositato in cancelleria entro i quaranta giorni dalla notificazione del decreto. Notificare l'atto "
+                 "nel termine e depositarlo dopo non basta: il decreto diventa definitivo.",
+      (("cpc:641", "nel termine di quaranta giorni"),
+       ("cpc:645", "il giudizio si svolge secondo le norme del processo di cognizione davanti al giudice adito"),
+       ("cpc:414", "La domanda si propone con ricorso"))),
+)
+_TOGLI_DI_GENERICO = (("rimedi", r"giudice competente per valore"), ("giudice_rito", r"giudice di pace o il tribunale che sarebbe"),
+                      ("presupposti", r"estratti autentici delle scritture contabili"), ("documenti", r"fatture"),
+                      ("orientamenti", r"avvocati e procuratori|onorari professionali"),
+                      ("*", r"^La prescrizione decorre dal giorno in cui il diritto può essere fatto valere"))
+
 CORREZIONI: dict[str, Correzione] = {
+    "di_retribuzioni": Correzione(aggiungi=_DI_LAVORO, togli=_TOGLI_DI_GENERICO, motivo="seconda revisione, punto 3"),
+    "tfr": Correzione(aggiungi=_DI_LAVORO, togli=_TOGLI_DI_GENERICO, motivo="seconda revisione, n. 141"),
     "cpa_procedimento_di_ingiunzione": Correzione(aggiungi=(
         A("presupposti", "Davanti al giudice amministrativo il decreto ingiuntivo si chiede nelle controversie di giurisdizione "
                          "esclusiva su diritti soggettivi di natura patrimoniale, con le norme del codice di procedura civile.",

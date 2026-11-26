@@ -1,6 +1,6 @@
 # Nullità del matrimonio
 
-- ID: `ist-cc-nullita-del-matrimonio` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 10:38
+- ID: `ist-cc-nullita-del-matrimonio` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 10:40
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 117 c.c., art. 119 c.c., art. 120 c.c., art. 122 c.c..

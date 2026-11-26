@@ -1,6 +1,6 @@
 # Esdebitazione (anche del debitore incapiente)
 
-- ID: `ist-esdebitazione` · materia: crisi d'impresa e sovraindebitamento · revisione 10 · ultimo controllo 26/11/2026 10:38
+- ID: `ist-esdebitazione` · materia: crisi d'impresa e sovraindebitamento · revisione 10 · ultimo controllo 26/11/2026 10:40
 - Stato: verificata · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza di esdebitazione al tribunale (per l'incapiente tramite l'OCC).

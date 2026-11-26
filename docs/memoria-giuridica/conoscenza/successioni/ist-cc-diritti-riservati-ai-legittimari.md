@@ -1,6 +1,6 @@
 # Diritti riservati ai legittimari
 
-- ID: `ist-cc-diritti-riservati-ai-legittimari` · materia: successioni · revisione 9 · ultimo controllo 26/11/2026 10:38
+- ID: `ist-cc-diritti-riservati-ai-legittimari` · materia: successioni · revisione 9 · ultimo controllo 26/11/2026 10:40
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 536 c.c., art. 537 c.c., art. 538 c.c., art. 540 c.c..

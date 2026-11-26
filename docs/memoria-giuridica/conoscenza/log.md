@@ -51269,3 +51269,31 @@ rinominate: 0
 invariate: 776
 ritirate: 0
 schede: 781
+
+## [2026-11-26T10:40:22+01:00] aggiornamento | TFR (trattamento di fine rapporto)
+event_id: 425e0b2616c03633d871
+scheda: ist-tfr
+status: completato
+revision: 24 -> 25
+motivo: fonti cambiate: norma:cpc:645, norma:cc:2935, norma:cpc:634
+fonti_aggiunte: norma:cpc:645
+fonti_tolte: norma:cc:2935, norma:cpc:634
+
+## [2026-11-26T10:40:22+01:00] aggiornamento | Decreto ingiuntivo per retribuzioni
+event_id: cf478faf56a6f9179a7b
+scheda: ist-di-retribuzioni
+status: completato
+revision: 22 -> 23
+motivo: fonti cambiate: norma:cpc:645, norma:cc:2935, pronuncia:Corte costituzionale|137/1975
+fonti_aggiunte: norma:cpc:645
+fonti_tolte: norma:cc:2935, pronuncia:Corte costituzionale|137/1975
+
+## [2026-11-26T10:40:22+01:00] controllo | passaggio di controllo
+event_id: 10731209a24d84162727
+status: completato
+generate: 0
+aggiornate: 2
+rinominate: 0
+invariate: 779
+ritirate: 0
+schede: 781

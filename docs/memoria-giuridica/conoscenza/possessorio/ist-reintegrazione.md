@@ -1,6 +1,6 @@
 # Azione di reintegrazione (spoglio)
 
-- ID: `ist-reintegrazione` · materia: possessorio · revisione 11 · ultimo controllo 26/11/2026 10:38
+- ID: `ist-reintegrazione` · materia: possessorio · revisione 11 · ultimo controllo 26/11/2026 10:40
 - Stato: verificata · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per reintegrazione nel possesso al tribunale del luogo.

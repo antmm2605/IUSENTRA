@@ -1,6 +1,6 @@
 # Delitti contro la inviolabilità dei segreti
 
-- ID: `ist-cp-delitti-contro-la-inviolabilita-dei-segreti` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 10:38
+- ID: `ist-cp-delitti-contro-la-inviolabilita-dei-segreti` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 10:40
 - Stato: completa con norme generali · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 616 c.p., art. 617 c.p., art. 617-bis c.p., art. 617-ter c.p..

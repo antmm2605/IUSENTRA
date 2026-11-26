@@ -1,6 +1,6 @@
 # Omicidio stradale o nautico
 
-- ID: `ist-cp-omicidio-stradale-o-nautico` · materia: penale · revisione 5 · ultimo controllo 26/11/2026 10:38
+- ID: `ist-cp-omicidio-stradale-o-nautico` · materia: penale · revisione 5 · ultimo controllo 26/11/2026 10:40
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 589-bis c.p..

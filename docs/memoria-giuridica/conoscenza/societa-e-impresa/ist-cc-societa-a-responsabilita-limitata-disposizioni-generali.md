@@ -1,6 +1,6 @@
 # Società a responsabilità limitata: disposizioni generali
 
-- ID: `ist-cc-societa-a-responsabilita-limitata-disposizioni-generali` · materia: società e impresa · revisione 6 · ultimo controllo 26/11/2026 10:38
+- ID: `ist-cc-societa-a-responsabilita-limitata-disposizioni-generali` · materia: società e impresa · revisione 6 · ultimo controllo 26/11/2026 10:40
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2462 c.c., art. 2463 c.c., art. 2463-bis c.c..

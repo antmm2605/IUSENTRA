@@ -1,6 +1,6 @@
 # Controversie previdenziali (artt. 442-443 c.p.c.)
 
-- ID: `ist-ricorso-442` · materia: previdenza · revisione 14 · ultimo controllo 26/11/2026 10:38
+- ID: `ist-ricorso-442` · materia: previdenza · revisione 14 · ultimo controllo 26/11/2026 10:40
 - Stato: lacune · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso al tribunale in funzione di giudice del lavoro del luogo di residenza, dopo il ricorso amministrativo.

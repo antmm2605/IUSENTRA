@@ -1,6 +1,6 @@
 # Tutela degli investitori
 
-- ID: `ist-tuf-tutela-degli-investitori` · materia: bancario e finanziario · revisione 5 · ultimo controllo 26/11/2026 15:16
+- ID: `ist-tuf-tutela-degli-investitori` · materia: bancario e finanziario · revisione 5 · ultimo controllo 26/11/2026 15:24
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 32-bis d.lgs. 58/1998 (TUF), art. 32-ter d.lgs. 58/1998 (TUF), art. 32-ter.1 d.lgs. 58/1998 (TUF).

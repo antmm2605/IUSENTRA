@@ -1,6 +1,6 @@
 # Poteri del giudice
 
-- ID: `ist-cpc-poteri-del-giudice` · materia: civile ordinario · revisione 9 · ultimo controllo 26/11/2026 15:16
+- ID: `ist-cpc-poteri-del-giudice` · materia: civile ordinario · revisione 10 · ultimo controllo 26/11/2026 15:24
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 112 c.p.c., art. 113 c.p.c., art. 114 c.p.c., art. 115 c.p.c..
@@ -20,6 +20,7 @@
 ## Eccezioni e tranelli
 - Salvi i casi previsti dalla legge, il giudice deve porre a fondamento della decisione le prove proposte dalle parti o dal pubblico ministero, nonché i fatti non specificatamente contestati dalla parte costituita. — _art. 115 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice deve valutare le prove secondo il suo prudente apprezzamento, salvo che la legge disponga altrimenti. — _art. 116 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 113 c.p.c.: le parole stampate nel testo fra doppie parentesi sono una modifica dell'art. 27 d.lgs. 116/2017 che entra in vigore il 31 ottobre 2027. Fino al 30 ottobre 2027 vale il testo anteriore: oggi «millecento», dal 31 ottobre 2027 «duemilacinquecento». — _art. 113 c.p.c._ (artt. 27 e 32, comma 3, d.lgs. 116/2017 (testo vigente: «Le disposizioni dell'articolo 27 entrano in vigore il 31 ottobre 2027»), letti nella biblioteca di consultazione)
 
 ## Termini
 _Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
@@ -73,3 +74,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|139/2019, pronuncia:Corte costituzionale|280/2012, pronuncia:Corte di Cassazione — civile|29005/2026, pronuncia:Corte di Cassazione — civile|29542/2026, pronuncia:Corte di Cassazione — civile|29645/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|157/2014
 - r9 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2941
+- r10 · 26/11/2026 15:22 · contenuto delle regole cambiato con le stesse fonti

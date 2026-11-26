@@ -57141,3 +57141,149 @@ rinominate: 0
 invariate: 675
 ritirate: 0
 schede: 781
+
+## [2026-11-26T15:22:03+01:00] aggiornamento | Pignoramento mobiliare presso il debitore
+event_id: f81c1fdd6920dcd20846
+scheda: ist-pignoramento-mobiliare
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:22:03+01:00] aggiornamento | Accettazione con beneficio d'inventario
+event_id: 900995d6101d68d5044e
+scheda: ist-beneficio-inventario
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:22:03+01:00] aggiornamento | Rinuncia all'eredità
+event_id: 151d72114e911a04bd1c
+scheda: ist-rinuncia-eredita
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:22:03+01:00] aggiornamento | Revoca giudiziale dell'amministratore di condominio
+event_id: bc96f473949902844a81
+scheda: ist-revoca-amministratore
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:22:03+01:00] aggiornamento | Beneficio d'inventario
+event_id: 115f9ae0b040c4cbc918
+scheda: ist-cc-beneficio-d-inventario
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:22:03+01:00] aggiornamento | Pubblicazione dei testamenti olografi e testamenti segreti
+event_id: a8f61e5c3c24c4f3a150
+scheda: ist-cc-pubblicazione-dei-testamenti-olografi-e-dei-testamenti-segreti
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:22:03+01:00] aggiornamento | Divisione: disposizioni generali (c.c., artt. 713-736)
+event_id: 0b7eda012d5783cabf7f
+scheda: ist-cc-divisione-disposizioni-generali
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:22:03+01:00] aggiornamento | Mora del creditore
+event_id: 9afe9b6c34ec71f342bb
+scheda: ist-cc-mora-del-creditore
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:22:03+01:00] aggiornamento | Vendita di cose mobili: disposizioni generali
+event_id: b9163bfbc4a755b7b73f
+scheda: ist-cc-vendita-di-cose-mobili-disposizioni-generali
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:22:03+01:00] aggiornamento | Competenza per materia e valore
+event_id: 4058740656eecd35f67a
+scheda: ist-cpc-competenza-per-materia-e-valore
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:22:03+01:00] aggiornamento | Poteri del giudice
+event_id: bed1740c5824d310b1c4
+scheda: ist-cpc-poteri-del-giudice
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:22:03+01:00] aggiornamento | Pignoramento (espropriazione mobiliare presso il debitore)
+event_id: 22723359bc8ff43061e5
+scheda: ist-cpc-pignoramento-espropriazione-mobiliare-presso-il-debitore
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:22:03+01:00] controllo | passaggio di controllo
+event_id: 3881306f707be5503f9f
+status: completato
+generate: 0
+aggiornate: 12
+rinominate: 0
+invariate: 769
+ritirate: 0
+schede: 781
+
+## [2026-11-26T15:24:13+01:00] aggiornamento | Accettazione con beneficio d'inventario
+event_id: bc3714a7259ce4383647
+scheda: ist-beneficio-inventario
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:24:13+01:00] aggiornamento | Divisione: disposizioni generali (c.c., artt. 713-736)
+event_id: e2d1cf9e51c4a781957e
+scheda: ist-cc-divisione-disposizioni-generali
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:24:13+01:00] aggiornamento | Mora del creditore
+event_id: 7e090d92845a19a87f52
+scheda: ist-cc-mora-del-creditore
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:24:13+01:00] aggiornamento | Vendita di cose mobili: disposizioni generali
+event_id: 65339a86a30e2bcde96a
+scheda: ist-cc-vendita-di-cose-mobili-disposizioni-generali
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:24:13+01:00] aggiornamento | Competenza per materia e valore
+event_id: ecd19cca1d0f93c869c2
+scheda: ist-cpc-competenza-per-materia-e-valore
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:24:13+01:00] aggiornamento | Pignoramento (espropriazione mobiliare presso il debitore)
+event_id: 30024d214307a839e420
+scheda: ist-cpc-pignoramento-espropriazione-mobiliare-presso-il-debitore
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:24:13+01:00] controllo | passaggio di controllo
+event_id: 02ef665e47ab0d151105
+status: completato
+generate: 0
+aggiornate: 6
+rinominate: 0
+invariate: 775
+ritirate: 0
+schede: 781

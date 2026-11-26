@@ -1,6 +1,6 @@
 # Atto di appello civile
 
-- ID: `ist-appello-civile` · materia: civile ordinario · revisione 15 · ultimo controllo 26/11/2026 15:16
+- ID: `ist-appello-civile` · materia: civile ordinario · revisione 15 · ultimo controllo 26/11/2026 15:24
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di citazione in appello con motivi specifici per capo.

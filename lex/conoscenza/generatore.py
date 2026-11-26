@@ -107,6 +107,10 @@ def fonte_norma(chiave: str, *, comma: str = "", ancora: str = "") -> dict[str, 
     if chiave.startswith(("tu175:", "dlgs175:")):
         # Testo unico della giustizia tributaria: vigente ma applicabile dal 1° gennaio 2027 (art. 131, testo vigente).
         extra["applicabile_dal"] = "01/01/2027"
+    from . import non_in_vigore
+
+    if non_in_vigore.modifiche(chiave):
+        extra["modifica_non_in_vigore"] = {"dal": non_in_vigore.IN_VIGORE_DAL.strftime("%d/%m/%Y"), "fonte": non_in_vigore.FONTE}
     return {**extra, "tipo": "norma", "chiave": chiave, "citazione": n.citazione, "rubrica": n.rubrica, "comma": comma,
             "ancora": ancora, "url": t.url, "aggiornamento": t.aggiornamento, "origine": t.origine,
             "vigente": t.vigente and not abrogazione and not nota_abrogazione,
@@ -785,6 +789,30 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
                            "tipo_testo": p.get("tipo_testo", ""), "data": p.get("data", ""), "versione": p.get("versione", ""),
                            "norma": chiave}]})
 
+    # Modifiche stampate nel testo ma non ancora in vigore (art. 27 d.lgs. 116/2017, dal 31 ottobre 2027): una voce che
+    # riporta le parole future («giudice di pace» nell'art. 485 c.c.) si toglie e si scrive la regola di oggi.
+    from . import non_in_vigore as _niv
+
+    rinviate: list[str] = []
+    for k in list(sez):
+        tieni = []
+        for v in sez[k]:
+            toccate = [f["chiave"] for f in v["fonti"] if f.get("tipo") == "norma" and _niv.modifiche(f["chiave"], oggi)]
+            if toccate and v.get("etichetta") not in (_cz.Aggiunta.etichetta, _niv.ETICHETTA) and any(
+                    _niv.dice_il_testo_futuro(c, v["testo"], oggi) for c in toccate):
+                rinviate += toccate
+                continue
+            tieni.append(v)
+        sez[k][:] = tieni
+    for chiave in dict.fromkeys(rinviate + [c for c in chiavi_rif if _niv.modifiche(c, oggi)]):
+        f_r = fonte_norma(chiave)
+        v_r = _niv.voce(chiave, f_r, oggi) if f_r else None
+        if v_r:
+            parole = " ".join(a + " " + b for a, b in _niv.modifiche(chiave, oggi))
+            _aggiungi(sez["giudice_rito" if re.search(r"giudice|tribunale|pretore|corte", parole) else "eccezioni"], v_r, sez)
+    if rinviate:
+        lacune.append("Voci tolte perché riportavano come vigenti parole che entrano in vigore il 31 ottobre 2027 (art. 27 "
+                      "d.lgs. 116/2017): " + ", ".join(dict.fromkeys(_NORME[c].citazione for c in rinviate if c in _NORME)) + ".")
     motivi = {
         "presupposti": "nessuna regola con inquadramento ancorato al testo vigente",
         "eccezioni": "nessuna avvertenza della regola con norma citata verificata",

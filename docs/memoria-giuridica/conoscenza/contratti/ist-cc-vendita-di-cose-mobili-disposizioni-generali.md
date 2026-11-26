@@ -1,7 +1,7 @@
 # Vendita di cose mobili: disposizioni generali
 
-- ID: `ist-cc-vendita-di-cose-mobili-disposizioni-generali` · materia: contratti · revisione 8 · ultimo controllo 26/11/2026 15:16
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-vendita-di-cose-mobili-disposizioni-generali` · materia: contratti · revisione 10 · ultimo controllo 26/11/2026 15:24
+- Stato: verificata · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1510 c.c., art. 1511 c.c., art. 1512 c.c., art. 1513 c.c..
 
@@ -16,7 +16,6 @@
 - In mancanza di patto o di uso contrario, la consegna della cosa deve avvenire nel luogo dove questa si trovava al tempo della vendita, se le parti ne erano a conoscenza, ovvero nel luogo dove il venditore aveva il suo domicilio o la sede dell'impresa. — _art. 1510 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Salvo patto o uso contrario, se la cosa venduta deve essere trasportata da un luogo all'altro, il venditore si libera dall'obbligo della consegna rimettendo la cosa al vettore o allo spedizioniere; le spese del trasporto sono a carico del compratore. — _art. 1510 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - In caso di divergenza sulla qualità o condizione della cosa, il venditore o il compratore possono chiederne la verifica nei modi stabiliti dall' art. 696 del codice di procedura civile . Il giudice, su istanza della parte interessata, può ordinare il deposito o il sequestro della cosa stessa, nonché la vendita per conto di chi spetta, determinandone le condizioni. — _art. 1513 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Se il compratore non si presenta per ricevere la cosa acquistata, il venditore può depositarla, per conto e a spese del compratore medesimo, in un locale di pubblico deposito, oppure in altro locale idoneo determinato dal giudice di pace del luogo in cui la consegna doveva essere fatta. 273 300 341 351 Il venditore deve dare al compratore pronta notizia del deposito eseguito. — _art. 1514 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se il compratore non adempie l'obbligazione di pagare il prezzo, il venditore può far vendere senza ritardo la cosa per conto e a spese di lui. — _art. 1515 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -31,13 +30,13 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Rimedi e forme
 - Il giudice, secondo le circostanze, può assegnare al venditore un termine per sostituire o riparare la cosa in modo da assicurarne il buon funzionamento, salvo il risarcimento dei danni. — _art. 1512 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Se la cosa ha un prezzo corrente, stabilito per atto della pubblica autorità o da norme corporative, ovvero risultante da listini di borsa o da mercuriali, la vendita può essere fatta senza incanto, al prezzo corrente, a mezzo delle persone indicate nel comma precedente o di un commissario nominato dal giudice di pace . In tal caso il venditore deve dare al compratore pronta notizia della vendita. 273 300 341 351 Il venditore ha diritto alla differenza tra il prezzo convenuto e il ricavo netto della vendita, oltre al risarcimento del maggior danno. — _art. 1515 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il compratore ha diritto alla differenza tra l'ammontare della spesa occorsa per l'acquisto e il prezzo convenuto, oltre al risarcimento del maggior danno. — _art. 1516 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La risoluzione ha luogo di diritto a favore del contraente che, prima della scadenza del termine stabilito, abbia offerto all'altro, nelle forme di uso, la consegna della cosa o il pagamento del prezzo, se l'altra parte non adempie la propria obbligazione. — _art. 1517 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La risoluzione di diritto ha luogo pure a favore del venditore, se, alla scadenza del termine stabilito per la consegna, il compratore, la cui obbligazione di pagare il prezzo non sia scaduta, non si presenta per ricevere la cosa preventivamente offerta, ovvero non l'accetta. — _art. 1517 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- art. 1514 c.c.: le parole stampate nel testo fra doppie parentesi sono una modifica dell'art. 27 d.lgs. 116/2017 che entra in vigore il 31 ottobre 2027. Fino al 30 ottobre 2027 vale il testo anteriore: oggi «tribunale», dal 31 ottobre 2027 «giudice di pace». — _art. 1514 c.c._ (artt. 27 e 32, comma 3, d.lgs. 116/2017 (testo vigente: «Le disposizioni dell'articolo 27 entrano in vigore il 31 ottobre 2027»), letti nella biblioteca di consultazione)
+- art. 1515 c.c.: le parole stampate nel testo fra doppie parentesi sono una modifica dell'art. 27 d.lgs. 116/2017 che entra in vigore il 31 ottobre 2027. Fino al 30 ottobre 2027 vale il testo anteriore: oggi «dal tribunale», dal 31 ottobre 2027 «dal giudice di pace». — _art. 1515 c.c._ (artt. 27 e 32, comma 3, d.lgs. 116/2017 (testo vigente: «Le disposizioni dell'articolo 27 entrano in vigore il 31 ottobre 2027»), letti nella biblioteca di consultazione)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -57,9 +56,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 465/1992: disponibile solo la massima; fatti e motivazione non letti.
 - 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 24013/2026, Corte di Cassazione — civile, sez. 1, n. 18165/2026, Corte di Cassazione — civile, sez. 2, n. 5156/2024, Corte di Cassazione — civile, sez. 2, n. 18198/2026, Corte di Cassazione — civile, sez. 2, n. 31720/2025, Corte di Cassazione — civile, sez. 1, n. 27765/2025.
+- Voci tolte perché riportavano come vigenti parole che entrano in vigore il 31 ottobre 2027 (art. 27 d.lgs. 116/2017): art. 1514 c.c., art. 1515 c.c..
 
 ## Fonti con versione
 - art. 1510 c.c. (Luogo della consegna) — testo vigente, aggiornamento archivio n.d., versione `2f959caed2925343` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1510
@@ -84,3 +84,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23775/2025, pronuncia:Corte di Cassazione — civile|3000/2024
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|465/1992, pronuncia:Corte di Cassazione — civile|23775/2025
 - r8 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs206:33
+- r9 · 26/11/2026 15:22 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 15:24 · contenuto delle regole cambiato con le stesse fonti

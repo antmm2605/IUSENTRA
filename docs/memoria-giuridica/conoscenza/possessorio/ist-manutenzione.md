@@ -1,6 +1,6 @@
 # Azione di manutenzione
 
-- ID: `ist-manutenzione` · materia: possessorio · revisione 12 · ultimo controllo 26/11/2026 15:16
+- ID: `ist-manutenzione` · materia: possessorio · revisione 12 · ultimo controllo 26/11/2026 15:24
 - Stato: verificata · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per manutenzione nel possesso al tribunale del luogo.

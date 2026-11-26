@@ -851,3 +851,30 @@ def test_testo_anteriore_solo_se_e_cambiato_lo_stesso_comma():
     assert not any("riguarda un testo anteriore" in x and ("137/1984" in x or "89/1972" in x or "222/2023" in x or "49/1990" in x)
                    for s in consultazione.schede() for x in s["lacune"])
     assert any("89/1972" in t for t in _voci("ist-sfratto-morosita"))
+
+
+def test_modifiche_non_ancora_in_vigore_non_date_per_vigenti():
+    """Terza revisione, causa F: l'art. 27 d.lgs. 116/2017 entra in vigore il 31 ottobre 2027 (art. 32, comma 3)."""
+    from datetime import date
+
+    from lex.conoscenza import non_in_vigore
+
+    assert non_in_vigore.attive(date(2026, 11, 26)) and not non_in_vigore.attive(date(2027, 10, 31))
+    assert non_in_vigore.dice_il_testo_futuro("cc:485", "può ottenere dal giudice di pace del luogo una proroga", date(2026, 11, 26))
+    assert not non_in_vigore.dice_il_testo_futuro("cc:485", "può ottenere dal giudice di pace una proroga", date(2027, 11, 1))
+    assert not non_in_vigore.dice_il_testo_futuro("cc:485", "deve fare l'inventario entro tre mesi", date(2026, 11, 26))
+    if not non_in_vigore.attive():
+        return
+    # Nessuna voce tratta da un articolo toccato riporta le parole future; al loro posto la regola di oggi.
+    for s in consultazione.schede():
+        for z in s["sezioni"].values():
+            for v in z["voci"]:
+                if v.get("etichetta") in (non_in_vigore.ETICHETTA, "Regola dell'istituto (revisione giuridica)"):
+                    continue
+                for f in v["fonti"]:
+                    if f.get("tipo") == "norma":
+                        assert not non_in_vigore.dice_il_testo_futuro(f["chiave"], v["testo"]), (s["id"], f["chiave"])
+    giudice = _voci("ist-cc-beneficio-d-inventario", "giudice_rito")
+    assert any("oggi «tribunale», dal 31 ottobre 2027 «giudice di pace»" in t for t in giudice)
+    assert not any("dal giudice di pace del luogo in cui si è aperta la successione una proroga" in t
+                   for t in _voci("ist-cc-beneficio-d-inventario"))

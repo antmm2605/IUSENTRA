@@ -1,6 +1,6 @@
 # Procedimento di ingiunzione
 
-- ID: `ist-cpa-procedimento-di-ingiunzione` · materia: amministrativo · revisione 8 · ultimo controllo 26/11/2026 15:16
+- ID: `ist-cpa-procedimento-di-ingiunzione` · materia: amministrativo · revisione 8 · ultimo controllo 26/11/2026 15:24
 - Stato: verificata · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 118 c.p.a..

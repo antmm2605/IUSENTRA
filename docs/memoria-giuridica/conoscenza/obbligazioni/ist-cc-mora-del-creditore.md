@@ -1,6 +1,6 @@
 # Mora del creditore
 
-- ID: `ist-cc-mora-del-creditore` · materia: obbligazioni · revisione 8 · ultimo controllo 26/11/2026 15:16
+- ID: `ist-cc-mora-del-creditore` · materia: obbligazioni · revisione 10 · ultimo controllo 26/11/2026 15:24
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1206 c.c., art. 1207 c.c., art. 1208 c.c., art. 1209 c.c..
@@ -28,7 +28,7 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 - Il debitore, dopo l'intimazione al creditore, può ottenere dal giudice la nomina di un sequestratario. — _art. 1216 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- art. 1211 c.c.: le parole stampate nel testo fra doppie parentesi sono una modifica dell'art. 27 d.lgs. 116/2017 che entra in vigore il 31 ottobre 2027. Fino al 30 ottobre 2027 vale il testo anteriore: oggi «tribunale», dal 31 ottobre 2027 «giudice di pace». — _art. 1211 c.c._ (artt. 27 e 32, comma 3, d.lgs. 116/2017 (testo vigente: «Le disposizioni dell'articolo 27 entrano in vigore il 31 ottobre 2027»), letti nella biblioteca di consultazione)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -47,7 +47,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 28751/2026, Corte di Cassazione — civile, sez. L, n. 28752/2026, Corte di Cassazione — civile, sez. L, n. 22651/2026, Corte costituzionale, n. 29/2019, Corte costituzionale, n. 379/2000, Corte di Cassazione — civile, sez. 3, n. 17802/2026.
 
 ## Fonti con versione
@@ -73,3 +73,5 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|379/2000, pronuncia:Corte di Cassazione — civile|17802/2026, pronuncia:Corte di Cassazione — civile|28751/2026, pronuncia:Corte di Cassazione — penale|20841/2026, pronuncia:Corte di Cassazione — penale|21089/2026, pronuncia:Corte di Cassazione — penale|31894/2026
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2939, norma:cc:2949, norma:cpc:22, norma:dlgs206:33
+- r9 · 26/11/2026 15:22 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 15:24 · contenuto delle regole cambiato con le stesse fonti

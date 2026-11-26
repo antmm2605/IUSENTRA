@@ -1,6 +1,6 @@
 # Ristrutturazione dei debiti del consumatore
 
-- ID: `ist-ristrutturazione-consumatore` · materia: crisi d'impresa e sovraindebitamento · revisione 10 · ultimo controllo 26/11/2026 15:16
+- ID: `ist-ristrutturazione-consumatore` · materia: crisi d'impresa e sovraindebitamento · revisione 10 · ultimo controllo 26/11/2026 15:24
 - Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di ristrutturazione dei debiti tramite l'OCC al tribunale.

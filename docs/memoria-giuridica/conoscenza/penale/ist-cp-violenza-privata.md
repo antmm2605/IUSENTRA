@@ -1,6 +1,6 @@
 # Violenza privata
 
-- ID: `ist-cp-violenza-privata` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 15:16
+- ID: `ist-cp-violenza-privata` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 15:24
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 610 c.p..

@@ -1,6 +1,6 @@
 # Appello (procedimento)
 
-- ID: `ist-cpc-appello-procedimento` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 15:16
+- ID: `ist-cpc-appello-procedimento` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 15:24
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis.30 c.p.c., art. 473-bis.31 c.p.c., art. 473-bis.32 c.p.c., art. 473-bis.33 c.p.c..

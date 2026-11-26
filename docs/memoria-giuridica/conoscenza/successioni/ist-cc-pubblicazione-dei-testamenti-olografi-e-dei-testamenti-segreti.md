@@ -1,6 +1,6 @@
 # Pubblicazione dei testamenti olografi e testamenti segreti
 
-- ID: `ist-cc-pubblicazione-dei-testamenti-olografi-e-dei-testamenti-segreti` · materia: successioni · revisione 9 · ultimo controllo 26/11/2026 15:16
+- ID: `ist-cc-pubblicazione-dei-testamenti-olografi-e-dei-testamenti-segreti` · materia: successioni · revisione 10 · ultimo controllo 26/11/2026 15:24
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 620 c.c., art. 621 c.c., art. 622 c.c., art. 623 c.c..
@@ -26,10 +26,9 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Chiunque crede di avervi interesse può chiedere, con ricorso al giudice di pace del luogo in cui si è aperta la successione, che sia fissato un termine per la presentazione. 273 300 341 351 Il notaio procede alla pubblicazione del testamento in presenza di due testimoni, redigendo nella forma degli atti pubblici un verbale nel quale descrive lo stato del testamento, ne riproduce il contenuto e fa menzione della sua apertura, se è stato presentato chiuso con sigillo. — _art. 620 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Per giustificati motivi, su istanza di chiunque vi ha interesse, il giudice di pace può disporre che periodi o frasi di carattere non patrimoniale siano cancellati dal testamento e omessi nelle copie che fossero richieste, salvo che l'autorità giudiziaria ordini il rilascio di copia integrale. 273 300 341 351. — _art. 620 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Chiunque crede di avervi interesse può chiedere, con ricorso al giudice di pace del luogo in cui si è aperta la successione, che sia fissato un termine per l'apertura e la pubblicazione. 273 300 341 351 Si applicano le disposizioni del terzo comma dell'articolo 620. — _art. 621 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il notaio deve trasmettere alla cancelleria del tribunale, nella cui giurisdizione si è aperta la successione, copia in carta libera dei verbali previsti dagli articoli 620 e 621 e del testamento pubblico. 112a. — _art. 622 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 620 c.c.: le parole stampate nel testo fra doppie parentesi sono una modifica dell'art. 27 d.lgs. 116/2017 che entra in vigore il 31 ottobre 2027. Fino al 30 ottobre 2027 vale il testo anteriore: oggi «tribunale del circondario», dal 31 ottobre 2027 «giudice di pace del luogo»; oggi «tribunale», dal 31 ottobre 2027 «giudice di pace». — _art. 620 c.c._ (artt. 27 e 32, comma 3, d.lgs. 116/2017 (testo vigente: «Le disposizioni dell'articolo 27 entrano in vigore il 31 ottobre 2027»), letti nella biblioteca di consultazione)
+- art. 621 c.c.: le parole stampate nel testo fra doppie parentesi sono una modifica dell'art. 27 d.lgs. 116/2017 che entra in vigore il 31 ottobre 2027. Fino al 30 ottobre 2027 vale il testo anteriore: oggi «tribunale del circondario», dal 31 ottobre 2027 «giudice di pace del luogo». — _art. 621 c.c._ (artt. 27 e 32, comma 3, d.lgs. 116/2017 (testo vigente: «Le disposizioni dell'articolo 27 entrano in vigore il 31 ottobre 2027»), letti nella biblioteca di consultazione)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -50,6 +49,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Termini, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 7679/2026, Corte di Cassazione — civile, sez. 1, n. 32996/2023, Corte di Cassazione — penale, sez. 5, n. 26409/2022, Corte costituzionale, n. 129/1987, Corte di Cassazione — civile, sez. 2, n. 16517/2024.
+- Voci tolte perché riportavano come vigenti parole che entrano in vigore il 31 ottobre 2027 (art. 27 d.lgs. 116/2017): art. 620 c.c., art. 621 c.c..
 
 ## Fonti con versione
 - art. 620 c.c. (Pubblicazione del testamento olografo) — testo vigente, aggiornamento archivio n.d., versione `52098197b9c892a3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art620
@@ -67,3 +67,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|129/1987, pronuncia:Corte di Cassazione — civile|16517/2024, pronuncia:Corte di Cassazione — civile|32996/2023
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2951, norma:ccii:17
+- r10 · 26/11/2026 15:22 · contenuto delle regole cambiato con le stesse fonti

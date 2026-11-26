@@ -1,6 +1,6 @@
 # Denuncia di nuova opera e di danno temuto
 
-- ID: `ist-nuova-opera` · materia: possessorio · revisione 10 · ultimo controllo 26/11/2026 15:16
+- ID: `ist-nuova-opera` · materia: possessorio · revisione 10 · ultimo controllo 26/11/2026 15:24
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per denuncia di nuova opera o di danno temuto al tribunale del luogo.

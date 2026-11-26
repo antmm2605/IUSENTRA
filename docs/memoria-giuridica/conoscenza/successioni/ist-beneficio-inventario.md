@@ -1,7 +1,7 @@
 # Accettazione con beneficio d'inventario
 
-- ID: `ist-beneficio-inventario` · materia: successioni · revisione 11 · ultimo controllo 26/11/2026 15:16
-- Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-beneficio-inventario` · materia: successioni · revisione 13 · ultimo controllo 26/11/2026 15:24
+- Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di accettazione con beneficio d'inventario davanti al notaio o al cancelliere e redazione dell'inventario.
 
@@ -28,7 +28,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Le eredità devolute a minori e interdetti si accettano solo con beneficio d'inventario. — _art. 471 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- art. 485 c.c.: le parole stampate nel testo fra doppie parentesi sono una modifica dell'art. 27 d.lgs. 116/2017 che entra in vigore il 31 ottobre 2027. Fino al 30 ottobre 2027 vale il testo anteriore: oggi «tribunale», dal 31 ottobre 2027 «giudice di pace». — _art. 485 c.c._ (artt. 27 e 32, comma 3, d.lgs. 116/2017 (testo vigente: «Le disposizioni dell'articolo 27 entrano in vigore il 31 ottobre 2027»), letti nella biblioteca di consultazione)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -52,7 +52,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Regola di Lex «suc_beneficio_inventario»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 22239/2026, Corte di Cassazione — civile, sez. 5, n. 20852/2026, Corte di Cassazione — civile, sez. 2, n. 22239/2026, Corte di Cassazione — civile, sez. 1, n. 21931/2026, Corte di Cassazione — civile, sez. 2, n. 21468/2026, Corte di Cassazione — civile, sez. 1, n. 21931/2026.
 
 ## Fonti con versione
@@ -75,3 +75,5 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14287/2026, pronuncia:Corte di Cassazione — civile|20852/2026, pronuncia:Corte di Cassazione — civile|21931/2026, pronuncia:Corte di Cassazione — civile|22239/2026
 - r10 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 26/11/2026 15:22 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 26/11/2026 15:24 · contenuto delle regole cambiato con le stesse fonti

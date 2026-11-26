@@ -1,6 +1,6 @@
 # Beneficio d'inventario
 
-- ID: `ist-cc-beneficio-d-inventario` · materia: successioni · revisione 7 · ultimo controllo 26/11/2026 15:16
+- ID: `ist-cc-beneficio-d-inventario` · materia: successioni · revisione 8 · ultimo controllo 26/11/2026 15:24
 - Stato: verificata · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 484 c.c., art. 485 c.c., art. 486 c.c., art. 487 c.c..
@@ -30,7 +30,6 @@
 - L'erede decade dal beneficio d'inventario, se aliena o sottopone a pegno o ipoteca beni ereditari, o transige relativamente a questi beni senza l'autorizzazione giudiziaria e senza osservare le forme prescritte dal codice di procedura civile . Per i beni mobili l'autorizzazione non è necessaria trascorsi cinque anni dalla dichiarazione di accettare con beneficio d'inventario. — _art. 493 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Se entro questo termine lo ha cominciato ma non è stato in grado di completarlo, può ottenere dal giudice di pace del luogo in cui si è aperta la successione una proroga che, salvo gravi circostanze, non deve eccedere i tre mesi. 273 300 341 Trascorso tale termine senza che l'inventario sia stato compiuto, il chiamato all'eredità è considerato erede puro e semplice. — _art. 485 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Qualora entro il termine indicato nell'art. 495 gli sia stata notificata opposizione da parte di creditori o di legatari, l'erede non può eseguire pagamenti, ma deve provvedere alla liquidazione dell'eredità nell'interesse di tutti i creditori e legatari. — _art. 498 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - I creditori e i legatari che non si sono presentati hanno azione contro l'erede solo nei limiti della somma che residua dopo il pagamento dei creditori e dei legatari collocati nello stato di graduazione. — _art. 502 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Anche quando non vi è opposizione di creditori o di legatari, l'erede può valersi della procedura di liquidazione prevista dagli articoli precedenti. — _art. 503 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -38,6 +37,7 @@
 
 ## Giudice e rito
 - Trascritta la dichiarazione di rilascio, il tribunale del luogo dell'aperta successione, su istanza dell'erede o di uno dei creditori o legatari, o anche d'ufficio, nomina un curatore, perché provveda alla liquidazione secondo le norme degli articoli 498 e seguenti. 112a Il decreto di nomina del curatore è iscritto nel registro delle successioni. — _art. 508 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 485 c.c.: le parole stampate nel testo fra doppie parentesi sono una modifica dell'art. 27 d.lgs. 116/2017 che entra in vigore il 31 ottobre 2027. Fino al 30 ottobre 2027 vale il testo anteriore: oggi «tribunale», dal 31 ottobre 2027 «giudice di pace». — _art. 485 c.c._ (artt. 27 e 32, comma 3, d.lgs. 116/2017 (testo vigente: «Le disposizioni dell'articolo 27 entrano in vigore il 31 ottobre 2027»), letti nella biblioteca di consultazione)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -58,6 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 22239/2026, Corte di Cassazione — civile, sez. 5, n. 20852/2026, Corte di Cassazione — civile, sez. 2, n. 22239/2026, Corte di Cassazione — civile, sez. 1, n. 21931/2026, Corte di Cassazione — civile, sez. 2, n. 21468/2026, Corte di Cassazione — civile, sez. 3, n. 9900/2026.
+- Voci tolte perché riportavano come vigenti parole che entrano in vigore il 31 ottobre 2027 (art. 27 d.lgs. 116/2017): art. 485 c.c..
 
 ## Fonti con versione
 - art. 484 c.c. (Accettazione col beneficio d'inventario) — testo vigente, aggiornamento archivio n.d., versione `a7feb73017c418ba` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art484
@@ -98,3 +99,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17382/2024, pronuncia:Corte di Cassazione — civile|20852/2026, pronuncia:Corte di Cassazione — civile|21931/2026, pronuncia:Corte di Cassazione — civile|22239/2026, pronuncia:Corte di Cassazione — civile|9900/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17382/2024
+- r8 · 26/11/2026 15:22 · contenuto delle regole cambiato con le stesse fonti

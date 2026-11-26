@@ -1,6 +1,6 @@
 # Azienda: disposizioni generali (c.c., artt. 2555-2562)
 
-- ID: `ist-cc-azienda-disposizioni-generali` · materia: società e impresa · revisione 9 · ultimo controllo 26/11/2026 15:16
+- ID: `ist-cc-azienda-disposizioni-generali` · materia: società e impresa · revisione 9 · ultimo controllo 26/11/2026 15:24
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2555 c.c., art. 2556 c.c., art. 2557 c.c., art. 2558 c.c..

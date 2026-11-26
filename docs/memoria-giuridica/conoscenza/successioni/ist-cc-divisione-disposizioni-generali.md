@@ -1,6 +1,6 @@
 # Divisione: disposizioni generali (c.c., artt. 713-736)
 
-- ID: `ist-cc-divisione-disposizioni-generali` · materia: successioni · revisione 8 · ultimo controllo 26/11/2026 15:16
+- ID: `ist-cc-divisione-disposizioni-generali` · materia: successioni · revisione 10 · ultimo controllo 26/11/2026 15:24
 - Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 713 c.c., art. 714 c.c., art. 715 c.c., art. 717 c.c..
@@ -34,7 +34,7 @@
 - La divisione nella quale il testatore non abbia compreso qualcuno dei legittimari o degli eredi istituiti è nulla. — _art. 735 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Se vi è contrasto nella scelta, la persona è determinata con decreto dal giudice di pace del luogo dell'aperta successione, su ricorso di alcuno degli interessati, sentiti gli altri. 273 300 341 351. — _art. 736 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 736 c.c.: le parole stampate nel testo fra doppie parentesi sono una modifica dell'art. 27 d.lgs. 116/2017 che entra in vigore il 31 ottobre 2027. Fino al 30 ottobre 2027 vale il testo anteriore: oggi «tribunale», dal 31 ottobre 2027 «giudice di pace». — _art. 736 c.c._ (artt. 27 e 32, comma 3, d.lgs. 116/2017 (testo vigente: «Le disposizioni dell'articolo 27 entrano in vigore il 31 ottobre 2027»), letti nella biblioteca di consultazione)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -57,6 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte costituzionale, n. 5/1957: disponibile solo la massima; fatti e motivazione non letti.
 - 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 26725/2026, Corte di Cassazione — civile, sez. 2, n. 25955/2026, Corte di Cassazione — civile, sez. 2, n. 24842/2026, Corte di Cassazione — civile, sez. 2, n. 30246/2023, Corte di Cassazione — civile, sez. 2, n. 16794/2023, Corte di Cassazione — civile, sez. 2, n. 28159/2022.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
+- Voci tolte perché riportavano come vigenti parole che entrano in vigore il 31 ottobre 2027 (art. 27 d.lgs. 116/2017): art. 736 c.c..
 
 ## Fonti con versione
 - art. 713 c.c. (Facoltà di domandare la divisione) — testo vigente, aggiornamento archivio n.d., versione `ae7e2d500f88de1e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art713
@@ -93,3 +94,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Divisione: disposizioni generali» → «Divisione: disposizioni generali (c.c., artt. 713-736)»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|103/1985, pronuncia:Corte costituzionale|191/1983, pronuncia:Corte di Cassazione — civile|25955/2026, pronuncia:Corte di Cassazione — civile|26885/2026, pronuncia:Corte di Cassazione — civile|36401/2022, pronuncia:Corte di Cassazione — civile|9384/2025
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|5/1957
+- r9 · 26/11/2026 15:22 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 15:24 · contenuto delle regole cambiato con le stesse fonti

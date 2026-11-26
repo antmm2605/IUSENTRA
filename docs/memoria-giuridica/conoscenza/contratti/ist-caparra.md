@@ -1,6 +1,6 @@
 # Caparra confirmatoria e preliminare
 
-- ID: `ist-caparra` · materia: contratti · revisione 14 · ultimo controllo 26/11/2026 10:40
+- ID: `ist-caparra` · materia: contratti · revisione 14 · ultimo controllo 26/11/2026 10:42
 - Stato: lacune · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1385 c.c., art. 1386 c.c., art. 1382 c.c., art. 1383 c.c..

@@ -1,6 +1,6 @@
 # Delitti contro l'eguaglianza
 
-- ID: `ist-cp-delitti-contro-l-eguaglianza` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 10:40
+- ID: `ist-cp-delitti-contro-l-eguaglianza` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 10:42
 - Stato: completa con norme generali · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 604-bis c.p., art. 604-ter c.p..

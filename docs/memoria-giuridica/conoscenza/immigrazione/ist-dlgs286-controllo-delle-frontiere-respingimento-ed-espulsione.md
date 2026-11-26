@@ -1,6 +1,6 @@
 # Controllo delle frontiere, respingimento ed espulsione
 
-- ID: `ist-dlgs286-controllo-delle-frontiere-respingimento-ed-espulsione` · materia: immigrazione · revisione 9 · ultimo controllo 26/11/2026 10:40
+- ID: `ist-dlgs286-controllo-delle-frontiere-respingimento-ed-espulsione` · materia: immigrazione · revisione 10 · ultimo controllo 26/11/2026 10:42
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 10 d.lgs. 286/1998, art. 10-bis d.lgs. 286/1998, art. 10-ter d.lgs. 286/1998, art. 10-quater d.lgs. 286/1998.
@@ -65,13 +65,9 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 30 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): CdS GIURISDIZIONALE - ROMA, sentenza n. 4346/2025, Corte costituzionale, n. 270/2019, Corte di Cassazione — penale, sez. 1, n. 34098/2026, Corte di Cassazione — penale, sez. 1, n. 31503/2026, Corte costituzionale, n. 81/2025, Corte costituzionale, n. 88/2024.
-- art. 13 d.lgs. 286/1998: Corte cost. n. 222/2004 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 1 settembre 2011, n. 150 ha disposto (con l'art. 36, comma 1…)); non è riportata come regola attuale.
-- art. 13 d.lgs. 286/1998: Corte cost. n. 466/2005 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 1 settembre 2011, n. 150 ha disposto (con l'art. 36, comma 1…)); non è riportata come regola attuale.
 - art. 13 d.lgs. 286/1998: Corte cost. n. 278/2008 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 1 settembre 2011, n. 150 ha disposto (con l'art. 36, comma 1…)); non è riportata come regola attuale.
-- art. 13 d.lgs. 286/1998: Corte cost. n. 270/2019 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 13 giugno 2023, n. 69, convertito con modificazioni dalla L. 1…)); non è riportata come regola attuale.
 - art. 14 d.lgs. 286/1998: Corte cost. n. 223/2004 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 1 settembre 2011, n. 150 ha disposto (con l'art. 36, comma 1…)); non è riportata come regola attuale.
 - art. 14 d.lgs. 286/1998: Corte cost. n. 359/2010 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 1 settembre 2011, n. 150 ha disposto (con l'art. 36, comma 1…)); non è riportata come regola attuale.
-- art. 13 d.lgs. 286/1998: Corte cost. n. 278/2008 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 1 settembre 2011, n. 150 ha disposto (con l'art. 36, comma 1…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 10 d.lgs. 286/1998 (Respingimento (Legge 6 marzo 1998, n. 40, art. 8) — testo vigente, aggiornamento archivio n.d., versione `f93af3d8085b4422` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art10
@@ -102,3 +98,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|270/2019, pronuncia:Corte costituzionale|81/2025, pronuncia:Corte costituzionale|88/2024, pronuncia:Corte di Cassazione — civile|10457/2026, pronuncia:Corte di Cassazione — penale|21276/2026, pronuncia:Corte di Cassazione — penale|34098/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202501615/2025
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:42 · contenuto delle regole cambiato con le stesse fonti

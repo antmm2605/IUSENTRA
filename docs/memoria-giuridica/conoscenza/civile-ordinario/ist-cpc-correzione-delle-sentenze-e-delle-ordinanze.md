@@ -1,6 +1,6 @@
 # Correzione delle sentenze e ordinanze
 
-- ID: `ist-cpc-correzione-delle-sentenze-e-delle-ordinanze` · materia: civile ordinario · revisione 7 · ultimo controllo 26/11/2026 10:40
+- ID: `ist-cpc-correzione-delle-sentenze-e-delle-ordinanze` · materia: civile ordinario · revisione 7 · ultimo controllo 26/11/2026 10:42
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 287 c.p.c., art. 288 c.p.c., art. 289 c.p.c..

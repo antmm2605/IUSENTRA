@@ -1,6 +1,6 @@
 # Concorrenza sleale
 
-- ID: `ist-cc-concorrenza-sleale` · materia: società e impresa · revisione 7 · ultimo controllo 26/11/2026 10:40
+- ID: `ist-cc-concorrenza-sleale` · materia: società e impresa · revisione 7 · ultimo controllo 26/11/2026 10:42
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2598 c.c., art. 2599 c.c., art. 2600 c.c., art. 2601 c.c..

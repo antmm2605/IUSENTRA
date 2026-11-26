@@ -1,6 +1,6 @@
 # Obbligazioni alternative
 
-- ID: `ist-cc-obbligazioni-alternative` · materia: obbligazioni · revisione 6 · ultimo controllo 26/11/2026 10:40
+- ID: `ist-cc-obbligazioni-alternative` · materia: obbligazioni · revisione 6 · ultimo controllo 26/11/2026 10:42
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1285 c.c., art. 1286 c.c., art. 1287 c.c., art. 1288 c.c..

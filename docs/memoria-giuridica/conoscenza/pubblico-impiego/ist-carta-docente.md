@@ -1,6 +1,6 @@
 # Carta del docente per i supplenti
 
-- ID: `ist-carta-docente` · materia: pubblico impiego · revisione 22 · ultimo controllo 26/11/2026 10:40
+- ID: `ist-carta-docente` · materia: pubblico impiego · revisione 23 · ultimo controllo 26/11/2026 10:42
 - Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 414 c.p.c. al giudice del lavoro per l'accertamento del diritto alla carta per gli anni scolastici indicati e la condanna del Ministero all'attribuzione o al risarcimento per equivalente; Tribunale in funzione di giudice del lavoro del luogo dell'ufficio al quale il dipendente è addetto.
@@ -76,8 +76,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Avvertenza della regola pi_carta_docente non riportata (senza norma citata): «Questione aperta — Cass., sez. lav., ord. n. 24317/2026 (31/07/2026) ha rimesso nuove questioni alla Corte di giustizia sospendendo il giudi»
 - 18 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 29294/2026, Corte di Cassazione — civile, sez. L, n. 28818/2026, Corte di Cassazione — civile, sez. L, n. 28820/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 5490/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 3418/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 1831/2026.
 - Art. 37 c.p.c.: il testo citato è quello del d.lgs. 149/2022 (procedimenti instaurati dopo il 28/02/2023). Per i procedimenti pendenti a quella data vale il testo anteriore, registrato fra le fonti (vigente al 17/10/2022): il difetto di giurisdizione verso la pubblica amministrazione o i giudici speciali è rilevato, anche d'ufficio, «in qualunque stato e grado del processo», senza la regola dello specifico motivo. I limiti posti dalla giurisprudenza a quel testo (giudicato implicito) sono fra le questioni interpretative, dalle pronunce lette.
-- art. 1 l. 107/2015: Corte cost. n. 284/2016 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 luglio 2018, n. 86 , convertito con modificazioni dalla L.…)); non è riportata come regola attuale.
-- art. 1 l. 107/2015: Corte cost. n. 251/2017 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 luglio 2018, n. 86 , convertito con modificazioni dalla L.…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 63 d.lgs. 165/2001 (Controversie relative ai rapporti di lavoro) — testo vigente, aggiornamento archivio 11/11/2026, versione `de186351b585f541` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art63
@@ -104,7 +102,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Agenzia delle Entrate, circolare n. 7 del 25/06/2021 (documento di prassi) — versione `6e3db7439cf213ee` — https://www.agenziaentrate.gov.it/portale/giugno-2021-circolari
 
 ## Cronologia delle revisioni
-- r3 · 24/11/2026 04:04 · fonti cambiate: norma:cc:2697
 - r4 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cpc:115, norma:cpc:116, norma:cpc:37, norma:cpc:416, norma:cpc:420, norma:cpc:421
 - r5 · 24/11/2026 04:26 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 24/11/2026 04:27 · contenuto delle regole cambiato con le stesse fonti
@@ -124,3 +121,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r20 · 26/11/2026 05:55 · fonti cambiate: pronuncia:Corte costituzionale|81/2010
 - r21 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r22 · 26/11/2026 10:37 · contenuto delle regole cambiato con le stesse fonti
+- r23 · 26/11/2026 10:42 · contenuto delle regole cambiato con le stesse fonti

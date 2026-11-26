@@ -613,7 +613,7 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
     _aggiungi_regole(da_aggiungere)
     # Corte costituzionale: per ogni norma usata dalla scheda (di riferimento o citata da una voce) la regola che risulta
     # dalle dichiarazioni di illegittimità annotate sul testo, solo per il comma colpito (lex/conoscenza/correzioni.py).
-    from lex.harness.norme import testo_norma as _testo_norma
+    from lex.harness.norme import NORME as _NORME, testo_norma as _testo_norma
 
     commi_usati: dict[str, set[str]] = {}
     for lista in sez.values():
@@ -625,12 +625,19 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
                 c = str(f.get("comma") or "") or (_cz.comma_dell_ancora(t_n.testo, f.get("ancora", "")) if t_n else "")
                 commi_usati.setdefault(f["chiave"], set()).update({c} if c else set())
     senza_regola_cost: list[str] = []
+    # La stessa norma può essere registrata con due chiavi («l107:1» e «l107_2015:1»): i commi usati e le pronunce già
+    # trattate si contano per citazione.
+    commi_cit: dict[str, set[str]] = {}
+    for k, cc in commi_usati.items():
+        commi_cit.setdefault(_NORME[k].citazione if k in _NORME else k, set()).update(cc)
+    trattate: set[tuple[str, str]] = set()
     for chiave in list(dict.fromkeys(chiavi_rif + list(commi_usati))):
         for x in _cz.pronunce(chiave):
             fonte = fonte_norma(chiave)
-            if fonte is None:
+            if fonte is None or (fonte["citazione"], x["estremi"]) in trattate:
                 continue
-            if not _cz.riguarda(x, commi_usati.get(chiave, set())) or not _cz.pertinente_alla_materia(
+            trattate.add((fonte["citazione"], x["estremi"]))
+            if not _cz.riguarda(x, commi_cit.get(fonte["citazione"], set())) or not _cz.pertinente_alla_materia(
                     chiave, x["estremi"], ist.materia):
                 continue   # colpisce un comma che la scheda non usa, o una materia diversa
             if x["storica"]:

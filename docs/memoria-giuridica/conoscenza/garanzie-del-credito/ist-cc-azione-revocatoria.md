@@ -1,6 +1,6 @@
 # Azione revocatoria
 
-- ID: `ist-cc-azione-revocatoria` · materia: garanzie del credito · revisione 7 · ultimo controllo 26/11/2026 10:40
+- ID: `ist-cc-azione-revocatoria` · materia: garanzie del credito · revisione 7 · ultimo controllo 26/11/2026 10:42
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2901 c.c., art. 2902 c.c., art. 2903 c.c., art. 2904 c.c..

@@ -1,6 +1,6 @@
 # Disposizioni relative a minori interdetti e inabilitati
 
-- ID: `ist-cpc-disposizioni-relative-a-minori-interdetti-e-inabilitati` · materia: famiglia e minori · revisione 6 · ultimo controllo 26/11/2026 10:40
+- ID: `ist-cpc-disposizioni-relative-a-minori-interdetti-e-inabilitati` · materia: famiglia e minori · revisione 6 · ultimo controllo 26/11/2026 10:42
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis.64 c.p.c., art. 473-bis.65 c.p.c., art. 473-bis.66 c.p.c..

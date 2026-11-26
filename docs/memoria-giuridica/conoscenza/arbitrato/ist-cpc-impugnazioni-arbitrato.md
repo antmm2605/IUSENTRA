@@ -1,6 +1,6 @@
 # Impugnazioni (arbitrato)
 
-- ID: `ist-cpc-impugnazioni-arbitrato` · materia: arbitrato · revisione 8 · ultimo controllo 26/11/2026 10:40
+- ID: `ist-cpc-impugnazioni-arbitrato` · materia: arbitrato · revisione 8 · ultimo controllo 26/11/2026 10:42
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 827 c.p.c., art. 828 c.p.c., art. 829 c.p.c., art. 830 c.p.c..

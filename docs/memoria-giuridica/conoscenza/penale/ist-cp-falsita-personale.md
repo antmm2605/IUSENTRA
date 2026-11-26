@@ -1,6 +1,6 @@
 # Falsità personale
 
-- ID: `ist-cp-falsita-personale` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 10:40
+- ID: `ist-cp-falsita-personale` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 10:42
 - Stato: completa con norme generali · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 494 c.p., art. 495 c.p., art. 495-bis c.p., art. 495-ter c.p..

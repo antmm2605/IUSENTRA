@@ -1,6 +1,6 @@
 # Diniego o revoca del permesso di soggiorno ed espulsione
 
-- ID: `ist-permesso-soggiorno` · materia: immigrazione · revisione 14 · ultimo controllo 26/11/2026 10:40
+- ID: `ist-permesso-soggiorno` · materia: immigrazione · revisione 15 · ultimo controllo 26/11/2026 10:42
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** opposizione al tribunale ordinario (sezione specializzata immigrazione), non ricorso al TAR.
@@ -54,10 +54,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - 26 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 20412/2026, Corte di Cassazione — civile, sez. 1, n. 34931/2025, Corte di Cassazione — civile, sez. 1, n. 31883/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 10342/2025, Corte costituzionale, n. 54/2022, Corte costituzionale, n. 306/2008.
 - art. 5 d.lgs. 286/1998: Corte cost. n. 202/2013 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 12 settembre 2013, n. 104, convertito con modificazioni dalla…)); non è riportata come regola attuale.
 - art. 5 d.lgs. 286/1998: Corte cost. n. 88/2023 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 13 giugno 2023, n. 69, convertito con modificazioni dalla L. 1…)); non è riportata come regola attuale.
-- art. 13 d.lgs. 286/1998: Corte cost. n. 222/2004 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 1 settembre 2011, n. 150 ha disposto (con l'art. 36, comma 1…)); non è riportata come regola attuale.
-- art. 13 d.lgs. 286/1998: Corte cost. n. 466/2005 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 1 settembre 2011, n. 150 ha disposto (con l'art. 36, comma 1…)); non è riportata come regola attuale.
-- art. 13 d.lgs. 286/1998: Corte cost. n. 278/2008 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 1 settembre 2011, n. 150 ha disposto (con l'art. 36, comma 1…)); non è riportata come regola attuale.
-- art. 13 d.lgs. 286/1998: Corte cost. n. 270/2019 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.L. 13 giugno 2023, n. 69, convertito con modificazioni dalla L. 1…)); non è riportata come regola attuale.
 - art. 13 d.lgs. 286/1998: Corte cost. n. 278/2008 riguarda un testo anteriore (il testo risulta modificato dopo la pronuncia (Il D.Lgs. 1 settembre 2011, n. 150 ha disposto (con l'art. 36, comma 1…)); non è riportata come regola attuale.
 
 ## Fonti con versione
@@ -87,3 +83,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r12 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 26/11/2026 10:42 · contenuto delle regole cambiato con le stesse fonti

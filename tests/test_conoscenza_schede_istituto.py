@@ -699,3 +699,55 @@ def test_data_instaurazione_campi_del_lettore_priorita_e_numero_di_ruolo():
     prima = applicabilita_scheda(scheda, data_instaurazione([fatto("numero_ruolo", "4593/2022")]))["cpc:167"]
     assert prima["versione"] == "anteriore"
     assert applicabilita_scheda(scheda, ambiguo)["cpc:167"]["versione"] == "entrambe"
+
+
+# ------------------------------------------------------------------------------------------------ seconda revisione
+def _voci(ident: str, sezione: str | None = None) -> list[str]:
+    s = consultazione.scheda(ident)
+    return [v["testo"] for k, z in s["sezioni"].items() if sezione in (None, k) for v in z["voci"]]
+
+
+def test_illegittimita_costituzionale_solo_sul_comma_colpito():
+    """Seconda revisione, punto 7: la regola vale per il comma colpito, mai per tutto l'articolo."""
+    from lex.conoscenza import correzioni
+
+    # Art. 1 l. 107/2015: le sentenze colpiscono i commi 153, 181 e 110; la carta del docente è al comma 121 (punto 4).
+    carta = _voci("ist-carta-docente")
+    assert not any("251/2017" in t or "284/2016" in t or "L'articolo non si applica" in t for t in carta)
+    assert not correzioni.riguarda({"commi": ["110"]}, {"121"}) and correzioni.riguarda({"commi": ["110"]}, set())
+    assert correzioni.riguarda({"commi": []}, {"121"})
+    # «L'articolo non si applica» solo se la sentenza colpisce l'articolo intero.
+    intere = {k for k in ("cc:274", "cc:592", "cc:781") if correzioni.illegittimo_per_intero(k)}
+    assert intere == {"cc:274", "cc:592", "cc:781"}
+    assert not correzioni.illegittimo_per_intero("cp:503") and not correzioni.illegittimo_per_intero("l107:1")
+    for s in consultazione.schede():
+        for z in s["sezioni"].values():
+            for v in z["voci"]:
+                if "L'articolo non si applica" in v["testo"]:
+                    assert "dell'intero articolo" in v["testo"], s["id"]
+    # Una pronuncia su un testo poi riscritto non è regola attuale (causa C): mediazione obbligatoria, art. 201 cod. strada.
+    assert all(x["storica"] for x in correzioni.pronunce("dlgs28:5"))
+    assert correzioni.pronunce("dlgs285:201")[0]["storica"] and not correzioni.pronunce("l604:6")[0]["storica"]
+    assert not any("272/2012 ha dichiarato" in t for t in _voci("ist-mediazione") + _voci("ist-delibera-condominio"))
+    assert any("272/2012 riguarda un testo anteriore" in x for x in consultazione.scheda("ist-mediazione")["lacune"])
+
+
+def test_dieci_schede_del_rilascio_regole_della_seconda_revisione():
+    # Punto 1: art. 6 l. 604/1966 con Corte cost. 212/2020 e 111/2025, fra i termini.
+    for ident in ("ist-licenziamento", "ist-ricorso-414"):
+        termini = " ".join(_voci(ident, "termini"))
+        assert "ricorso cautelare anteriore alla causa" in termini and "212/2020" in termini
+        assert "duecentoquaranta giorni" in termini and "111/2025" in termini
+        assert "sessanta giorni dal rifiuto o dal mancato accordo" in termini
+    # Punto 2: la prescrizione delle retribuzioni non decorre durante il rapporto di lavoro privato.
+    for ident in ("ist-ricorso-414", "ist-differenze-retributive", "ist-di-retribuzioni"):
+        assert any("non decorre durante il rapporto di lavoro" in t and "63/1966" in t for t in _voci(ident, "termini"))
+        assert not any(t.startswith("La prescrizione decorre dal giorno in cui il diritto può essere fatto valere")
+                       for t in _voci(ident))
+    assert not any("63/1966" in t for t in _voci("ist-sfratto-morosita"))     # canoni: la regola sulle retribuzioni non entra
+    # Punto 3: niente competenza per valore né giudice di pace nei crediti di lavoro; opposizione con ricorso depositato.
+    for ident in ("ist-di-retribuzioni", "ist-tfr"):
+        tutte = _voci(ident)
+        assert not any("giudice competente per valore" in t or "giudice di pace o il tribunale" in t for t in tutte)
+        assert any("sempre al tribunale in funzione di giudice del lavoro" in t for t in _voci(ident, "giudice_rito"))
+        assert any("ricorso, che va depositato in cancelleria entro i quaranta giorni" in t for t in _voci(ident, "termini"))

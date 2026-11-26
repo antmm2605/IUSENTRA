@@ -51297,3 +51297,34 @@ rinominate: 0
 invariate: 779
 ritirate: 0
 schede: 781
+
+## [2026-11-26T10:42:22+01:00] aggiornamento | Carta del docente per i supplenti
+event_id: 91e4e2afd57a023e9c4c
+scheda: ist-carta-docente
+status: completato
+revision: 22 -> 23
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:42:22+01:00] aggiornamento | Diniego o revoca del permesso di soggiorno ed espulsione
+event_id: 7d242bd1ef7ab0f270fc
+scheda: ist-permesso-soggiorno
+status: completato
+revision: 14 -> 15
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:42:22+01:00] aggiornamento | Controllo delle frontiere, respingimento ed espulsione
+event_id: b897ef194be0e9110498
+scheda: ist-dlgs286-controllo-delle-frontiere-respingimento-ed-espulsione
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:42:22+01:00] controllo | passaggio di controllo
+event_id: 69101c9a7958cab577f7
+status: completato
+generate: 0
+aggiornate: 3
+rinominate: 0
+invariate: 778
+ritirate: 0
+schede: 781

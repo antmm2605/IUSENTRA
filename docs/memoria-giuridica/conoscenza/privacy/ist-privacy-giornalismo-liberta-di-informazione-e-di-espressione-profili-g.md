@@ -1,6 +1,6 @@
 # Giornalismo, libertà di informazione e di espressione: profili generali
 
-- ID: `ist-privacy-giornalismo-liberta-di-informazione-e-di-espressione-profili-g` · materia: privacy · revisione 7 · ultimo controllo 26/11/2026 10:40
+- ID: `ist-privacy-giornalismo-liberta-di-informazione-e-di-espressione-profili-g` · materia: privacy · revisione 7 · ultimo controllo 26/11/2026 10:42
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 136 d.lgs. 196/2003, art. 137 d.lgs. 196/2003, art. 138 d.lgs. 196/2003.

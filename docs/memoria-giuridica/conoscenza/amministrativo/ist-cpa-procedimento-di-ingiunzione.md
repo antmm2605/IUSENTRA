@@ -1,6 +1,6 @@
 # Procedimento di ingiunzione
 
-- ID: `ist-cpa-procedimento-di-ingiunzione` · materia: amministrativo · revisione 8 · ultimo controllo 26/11/2026 15:44
+- ID: `ist-cpa-procedimento-di-ingiunzione` · materia: amministrativo · revisione 9 · ultimo controllo 26/11/2026 15:59
 - Stato: verificata · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 118 c.p.a..
@@ -14,7 +14,7 @@
 - Davanti al giudice amministrativo il decreto ingiuntivo si chiede nelle controversie di giurisdizione esclusiva su diritti soggettivi di natura patrimoniale, con le norme del codice di procedura civile. — _art. 118 c.p.a._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
-- art. 641 c.p.c., terzo comma, n. 358: Corte cost. n. 303/1986 ha dichiarato «l'illegittimità costituzionale dell'art. 2 della L. 10 maggio 1976, n. 358 (che ha modificato il comma 3 del presente articolo)». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 641 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 641 c.p.c., terzo comma: Corte cost. n. 303/1986 ha dichiarato «l'illegittimità costituzionale dell'art. 2 della L. 10 maggio 1976, n. 358 (che ha modificato il comma 3 del presente articolo)». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 641 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - L'opposizione al decreto si propone con ricorso nel termine di quaranta giorni dalla notificazione del decreto indicato nell'ingiunzione (non il termine di sessanta giorni dell'azione di annullamento). — _art. 118 c.p.a.; art. 641 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -59,3 +59,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 15:59 · contenuto delle regole cambiato con le stesse fonti

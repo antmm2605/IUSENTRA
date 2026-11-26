@@ -458,9 +458,7 @@ def test_rilascio_graduale_solo_schede_indicate_con_dicitura(monkeypatch):
     assert all(s.get("tipo") != "pagina_di_norma" and s["regole"] for s in visibili)
     assert all(v["voto_prima_revisione"] >= 4 for v in elenco.values())
     # Il file dice il vero: voto dell'ultima revisione, errore trovato, e che le correzioni vanno ricontrollate.
-    assert all(v["voto"] >= 4 or "da ricontrollare" in v["stato"] for v in elenco.values())
-    assert all(v["voto"] == v["voto_terza_revisione"] for v in elenco.values())
-    assert "Terza revisione" in consultazione.rilascio()["stato"]
+    assert all(v["voto"] == 4 for v in elenco.values()) and "senza errori pericolosi" in consultazione.rilascio()["stato"]
     assert {s["materia"] for s in visibili} <= {"pubblico impiego", "lavoro", "previdenza", "esecuzione contro la PA", "locazioni"}
     assert consultazione.scheda_visibile("ist-esecuzione-contro-pa")["rilascio"]["dicitura"]
     fuori = next(s["id"] for s in consultazione.schede() if s["id"] not in elenco)
@@ -861,6 +859,11 @@ def test_modifiche_non_ancora_in_vigore_non_date_per_vigenti():
 
     assert non_in_vigore.attive(date(2026, 11, 26)) and not non_in_vigore.attive(date(2027, 10, 31))
     assert non_in_vigore.dice_il_testo_futuro("cc:485", "può ottenere dal giudice di pace del luogo una proroga", date(2026, 11, 26))
+    assert non_in_vigore.dice_il_testo_futuro("dispattcc:64", "Contro il provvedimento del giudice di pace può essere proposto "
+                                              "reclamo in tribunale entro dieci giorni dalla notificazione", date(2026, 11, 26))
+    assert non_in_vigore.dice_il_testo_futuro("dispattcc:79", "Il giudice di pace provvede con decreto, sentito il creditore.",
+                                              date(2026, 11, 26))
+    assert len(non_in_vigore.modifiche("cpc:765", date(2026, 11, 26))) == 2
     assert not non_in_vigore.dice_il_testo_futuro("cc:485", "può ottenere dal giudice di pace una proroga", date(2027, 11, 1))
     assert not non_in_vigore.dice_il_testo_futuro("cc:485", "deve fare l'inventario entro tre mesi", date(2026, 11, 26))
     if not non_in_vigore.attive():
@@ -926,5 +929,8 @@ def test_scheda_con_errore_segnalato_non_e_verificata():
         assert any(x.startswith("Errore segnalato dalla revisione giuridica") for x in s["lacune"]), ident
     aperta = consultazione.scheda("ist-garanzia-conformita")
     assert any("non ancora corretto" in x for x in aperta["lacune"])
-    corretta = consultazione.scheda("ist-opposizione-di")
-    assert any("corretto il 26/11/2026 e non ancora ricontrollato" in x for x in corretta["lacune"])
+    # Un errore ricontrollato dal valutatore non blocca più: la scheda non lo riporta fra le lacune.
+    ricontrollata = consultazione.scheda("ist-opposizione-di")
+    assert all(e["stato"] == "ricontrollato" for e in segnalate["ist-opposizione-di"])
+    assert not any(x.startswith("Errore segnalato dalla revisione giuridica") for x in ricontrollata["lacune"])
+    assert sum(any(e["stato"] == "aperto" for e in v) for v in segnalate.values()) >= 1

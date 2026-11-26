@@ -1,7 +1,7 @@
 # Beneficio d'inventario
 
-- ID: `ist-cc-beneficio-d-inventario` · materia: successioni · revisione 9 · ultimo controllo 26/11/2026 15:44
-- Stato: lacune · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-beneficio-d-inventario` · materia: successioni · revisione 10 · ultimo controllo 26/11/2026 15:59
+- Stato: verificata · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 484 c.c., art. 485 c.c., art. 486 c.c., art. 487 c.c..
 
@@ -55,7 +55,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - nessuno
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, corretto il 26/11/2026 e non ancora ricontrollato dal valutatore (rimedi): La scheda dà come vigente la competenza del giudice di pace per la proroga del termine dell'inventario. La sostituzione «tribunale» con «giudice di pace» (art. 27 d.lgs. 116/2017) non è ancora in vigore: l'entrata in vigore è stata rinviata più volte, da ultimo al 31 ottobre 2027. Oggi la proroga si chiede al tribunale. Chi si fida presenta l'istanza al giudice sbagliato mentre corre il termine di
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 22239/2026, Corte di Cassazione — civile, sez. 5, n. 20852/2026, Corte di Cassazione — civile, sez. 2, n. 22239/2026, Corte di Cassazione — civile, sez. 1, n. 21931/2026, Corte di Cassazione — civile, sez. 2, n. 21468/2026, Corte di Cassazione — civile, sez. 3, n. 9900/2026.
@@ -102,3 +101,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17382/2024
 - r8 · 26/11/2026 15:22 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti

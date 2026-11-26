@@ -33,11 +33,17 @@ MODIFICHE: dict[str, tuple[tuple[str, str], ...]] = {
     "cpc:519": (("presidente del tribunale o da un giudice da lui delegato", _G),),
     "cpc:520": ((_T, _G),), "cpc:521bis": ((_T, _G),),
     "cpc:763": (("dal giudice", "dal giudice di pace"),), "cpc:764": (("al giudice", "al giudice di pace"),),
-    "cpc:765": ((_T, _G),), "cpc:769": ((_T, _G),),
+    # Art. 765, secondo comma: «tribunale» → «giudice di pace» e secondo periodo soppresso (ancora in vigore fino al rinvio).
+    "cpc:765": ((_T, _G), ("il secondo periodo del secondo comma, ancora in vigore", "periodo soppresso")),
+    "cpc:769": ((_T, _G),),
     "dispattcc:57bis": (("tribunale in composizione monocratica", _G),),
     "dispattcc:60bis": (("*", "*"),), "dispattcc:60ter": (("*", "*"),),
-    "dispattcc:64": (("il tribunale", "il giudice di pace"),),
-    "dispattcc:79": (("dal presidente del tribunale", "dal giudice di pace"),),
+    # Artt. 64 e 79 disp. att. c.c.: anche il secondo comma è sostituito (reclamo e forma del provvedimento).
+    "dispattcc:64": (("il tribunale", "il giudice di pace"),
+                     ("il secondo comma nel testo anteriore", "contro il provvedimento del giudice di pace può essere proposto "
+                                                               "reclamo in tribunale entro dieci giorni")),
+    "dispattcc:79": (("dal presidente del tribunale", "dal giudice di pace"),
+                     ("il secondo comma nel testo anteriore", "il giudice di pace provvede con decreto, sentito il creditore")),
     "dispattcc:77": (("pretore", _G),),
     "l108:17": (("presidente del tribunale", _G),),
     "dlgs150:13": (("la corte di appello", "il tribunale"),), "dlgs150_11:13": (("la corte di appello", "il tribunale"),),

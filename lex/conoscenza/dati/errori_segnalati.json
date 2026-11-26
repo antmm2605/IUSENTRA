@@ -10,8 +10,10 @@
     "classe": "affermazione sbagliata",
     "errore": "La voce riporta l'ambito dell'art. 696-bis com'era prima di Corte cost. n. 222/2023, senza avviso: oggi la consulenza preventiva è ammessa anche per i crediti nati da ogni altro atto o fatto idoneo a produrli (obblighi di legge, indebito, arricchimento, ecc.). Chi si fida esclude a torto il rimedio per questi crediti.",
     "regola_corretta": "Art. 696-bis, primo comma, c.p.c. come integrato da Corte cost. n. 222/2023: crediti da inadempimento contrattuale, da fatto illecito «o da ogni altro atto o fatto idoneo a produrli in conformità dell'ordinamento giuridico».",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-26"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-26",
+    "ricontrollato_il": "2026-11-26",
+    "ricontrollato_da": "valutatore indipendente, terza revisione (rilettura del 26/11/2026, commit e0d1f62c)"
    }
   ],
   "ist-cc-affitto-di-fondi-rustici": [
@@ -46,8 +48,10 @@
     "classe": "affermazione sbagliata",
     "errore": "La scheda dà come vigente la competenza del giudice di pace per la proroga del termine dell'inventario. La sostituzione «tribunale» con «giudice di pace» (art. 27 d.lgs. 116/2017) non è ancora in vigore: l'entrata in vigore è stata rinviata più volte, da ultimo al 31 ottobre 2027. Oggi la proroga si chiede al tribunale. Chi si fida presenta l'istanza al giudice sbagliato mentre corre il termine di tre mesi, scaduto il quale il chiamato nel possesso dei beni diventa erede puro e semplice. La scheda ha tolto dal testo proprio i numeri di nota (273, 300, 341, 351) che segnalano il rinvio.",
     "regola_corretta": "Fino al 30 ottobre 2027 la proroga del termine per l'inventario si chiede al tribunale del luogo dell'aperta successione (art. 485, primo comma, c.c. nel testo anteriore alla modifica dell'art. 27 d.lgs. 116/2017; art. 32, comma 3, d.lgs. 116/2017 come modificato dal d.l. 100/2026). Il giudice di pace sarà competente solo dal 31 ottobre 2027.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-26"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-26",
+    "ricontrollato_il": "2026-11-26",
+    "ricontrollato_da": "valutatore indipendente, terza revisione (rilettura del 26/11/2026, commit e0d1f62c)"
    }
   ],
   "ist-cc-depositi-bancari": [
@@ -58,8 +62,10 @@
     "classe": "affermazione sbagliata",
     "errore": "Orientamenti sulla piena pignorabilità di stipendi e pensioni accreditati sul conto, senza l'art. 545, ottavo comma, c.p.c.",
     "regola_corretta": "",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-26"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-26",
+    "ricontrollato_il": "2026-11-26",
+    "ricontrollato_da": "valutatore indipendente, terza revisione (rilettura del 26/11/2026, commit e0d1f62c)"
    }
   ],
   "ist-cc-interruzione-della-prescrizione": [
@@ -70,8 +76,10 @@
     "classe": "regola generale senza eccezione",
     "errore": "La regola è data da sola, senza il terzo comma dello stesso articolo che la rovescia quando il processo si estingue. La scheda propone proprio la situazione «Ho fatto causa anni fa, poi il giudizio si è chiuso: da quando ricomincia il conto?»: chi si fida crede che la prescrizione sia rimasta ferma per tutta la durata della causa, mentre in caso di estinzione il nuovo termine corre dalla data dell'atto introduttivo e può essere già compiuto. Il testo non è sbagliato in sé, ma l'omissione riguarda un caso tipico: peso attenuato.",
     "regola_corretta": "Art. 2945, terzo comma, c.c.: se il processo si estingue rimane fermo il solo effetto interruttivo istantaneo e il nuovo periodo di prescrizione comincia dalla data dell'atto interruttivo. Quarto comma: regola propria per l'arbitrato.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-26"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-26",
+    "ricontrollato_il": "2026-11-26",
+    "ricontrollato_da": "valutatore indipendente, terza revisione (rilettura del 26/11/2026, commit e0d1f62c)"
    }
   ],
   "ist-cc-locazione-disposizioni-generali": [
@@ -94,8 +102,10 @@
     "classe": "affermazione sbagliata",
     "errore": "Il n. 1 e il n. 2 dell'art. 2751-bis sono dati come regola completa senza le dichiarazioni di illegittimità annotate sul testo vigente. In più la riga delle LACUNE afferma: «art. 2751-bis c.c.: Corte cost. n. 326/1983 riguarda un testo anteriore (…); non è riportata come regola attuale» (lo stesso per n. 1/1998 e n. 220/2002). È falso: la modifica successiva richiamata (d.lgs. 276/2003, art. 86) riguarda solo il n. 5-ter. L'avvocato può ritenere privo di privilegio il credito del lavoratore per danni da infortunio o malattia professionale, o quello del prestatore d'opera non intellettuale, e chiederne l'ammissione al passivo in chirografo. Peso attenuato: casi circoscritti, e la n. 113/2004 compare fra gli orientamenti.",
     "regola_corretta": "Art. 2751-bis c.c. letto con le note: il privilegio del n. 1 copre anche i danni da infortunio sul lavoro di cui risponde il datore (Corte cost. 326/1983), da malattia professionale (220/2002) e da demansionamento (113/2004); nel n. 2 la parola «intellettuale» è stata dichiarata illegittima (Corte cost. 1/1998), sicché il privilegio spetta a ogni prestatore d'opera.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-26"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-26",
+    "ricontrollato_il": "2026-11-26",
+    "ricontrollato_da": "valutatore indipendente, terza revisione (rilettura del 26/11/2026, commit e0d1f62c)"
    }
   ],
   "ist-cc-tirocinio": [
@@ -128,8 +138,10 @@
     "classe": "affermazione sbagliata",
     "errore": "La sentenza (e la n. 196/1993 che la estende all'assistenza) è presentata come regola attuale con la formula «La regola vale…», cioè come diritto al cumulo di interessi e rivalutazione. Una legge successiva ha limitato quel cumulo: gli interessi si detraggono dal maggior danno. Chi si fida imposta la domanda e il conteggio degli accessori in modo sbagliato. Non fa perdere un termine: peso attenuato.",
     "regola_corretta": "Art. 16, comma 6, l. 412/1991: gli enti previdenziali devono gli interessi legali dalla scadenza del termine per provvedere sulla domanda; l'importo degli interessi è portato in detrazione dalle somme spettanti a ristoro del maggior danno da svalutazione (niente cumulo pieno).",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-26"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-26",
+    "ricontrollato_il": "2026-11-26",
+    "ricontrollato_da": "valutatore indipendente, terza revisione (rilettura del 26/11/2026, commit e0d1f62c)"
    }
   ],
   "ist-cpc-correzione-delle-sentenze-e-delle-ordinanze": [
@@ -140,8 +152,10 @@
     "classe": "affermazione sbagliata",
     "errore": "È la massima di una pronuncia del 1994 che descrive il testo dell'art. 287 prima della dichiarazione di illegittimità del 2004. Il limite «solo se non sia stato proposto appello» non esiste più. La scheda non riporta l'art. 287 fra le voci e mette Corte cost. n. 335/2004 solo fra i passaggi scartati nelle lacune, senza avviso. Chi si fida crede che una sentenza appellata non si possa correggere davanti al giudice che l'ha pronunciata e rinuncia al rimedio giusto.",
     "regola_corretta": "Art. 287 c.p.c. come risulta da Corte cost. n. 335/2004: le sentenze (anche se appellate) e le ordinanze non revocabili possono essere corrette, su ricorso di parte, dallo stesso giudice che le ha pronunciate, per omissioni o errori materiali o di calcolo.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-26"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-26",
+    "ricontrollato_il": "2026-11-26",
+    "ricontrollato_da": "valutatore indipendente, terza revisione (rilettura del 26/11/2026, commit e0d1f62c)"
    }
   ],
   "ist-cpc-disposizioni-relative-a-minori-interdetti-e-inabilitati": [
@@ -152,8 +166,10 @@
     "classe": "affermazione sbagliata",
     "errore": "Per la vendita dei beni del minore o dell'interdetto la scheda indica il tribunale; oggi autorizza il giudice tutelare (artt. 320, 374 e 376 c.c.).",
     "regola_corretta": "",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-26"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-26",
+    "ricontrollato_il": "2026-11-26",
+    "ricontrollato_da": "valutatore indipendente, terza revisione (rilettura del 26/11/2026, commit e0d1f62c)"
    }
   ],
   "ist-cpp-provvedimenti-sulla-giurisdizione-e-sulla-competenza": [
@@ -176,8 +192,10 @@
     "classe": "affermazione sbagliata",
     "errore": "La pronuncia riguarda il comma 2 nel testo del 2003, poi riscritto. La voce la chiude con «La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore» e riporta come regola «il proprietario del veicolo, entro trenta giorni dalla richiesta, deve fornire» i dati del conducente. Oggi il termine è diverso per durata e decorrenza. Chi si fida indica al cliente un termine e un punto di partenza non più vigenti (il rischio pratico è basso perché il termine vero è più lungo, per questo peso attenuato). Stesso meccanismo per Corte cost. n. 239/2003 sull'art. 130, comma 1, lett. b): la lettera b) vigente parla di revisione ex art. 128, non di condannati, eppure la sentenza è data come regola attuale (e la stessa scheda, nelle lacune, la dichiara superata per l'art. 120).",
     "regola_corretta": "Art. 126-bis, comma 2, c.d.s. vigente: il proprietario o altro obbligato in solido deve comunicare i dati del conducente entro sessanta giorni dalla data di notifica del verbale di contestazione.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-26"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-26",
+    "ricontrollato_il": "2026-11-26",
+    "ricontrollato_da": "valutatore indipendente, terza revisione (rilettura del 26/11/2026, commit e0d1f62c)"
    }
   ],
   "ist-dlgs285-guida-sotto-l-influenza-dell-alcool": [
@@ -188,8 +206,10 @@
     "classe": "affermazione sbagliata",
     "errore": "La frase è tagliata a cavallo di due lettere: la sospensione da sei mesi a un anno appartiene alla lettera b) (tasso da 0,8 a 1,5) ma nella voce resta attaccata alla lettera c) (tasso oltre 1,5). Lo stesso accade nella voce precedente («sospensione della patente di guida da tre a sei mesi; b) con l'ammenda da euro 800 a euro 3.200…»): la sospensione da tre a sei mesi è della lettera a) (illecito amministrativo da 0,5 a 0,8), non della b). La sospensione vera della lettera c), da uno a due anni, non compare in nessuna voce, e manca tutta la lettera a). Chi si fida indica al cliente una sospensione dimezzata e sbaglia la valutazione del caso (patteggiamento, lavoro di pubblica utilità, ricorso contro la sospensione).",
     "regola_corretta": "Art. 186, comma 2, c.d.s.: a) da 0,5 a 0,8 g/l sanzione amministrativa da 543 a 2.170 euro e sospensione da tre a sei mesi; b) da 0,8 a 1,5 g/l ammenda da 800 a 3.200 euro, arresto fino a sei mesi e sospensione da sei mesi a un anno; c) oltre 1,5 g/l ammenda da 1.500 a 6.000 euro, arresto da sei mesi a un anno e sospensione da uno a due anni.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-26"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-26",
+    "ricontrollato_il": "2026-11-26",
+    "ricontrollato_da": "valutatore indipendente, terza revisione (rilettura del 26/11/2026, commit e0d1f62c)"
    }
   ],
   "ist-dlgs286-disposizioni-sull-ingresso-e-il-soggiorno": [
@@ -200,8 +220,10 @@
     "classe": "affermazione sbagliata",
     "errore": "Le due dichiarazioni di illegittimità riguardano il comma 5 dell'art. 5 (e il comma 3 dell'art. 4), che è ancora quello giudicato: le leggi successive hanno cambiato altri commi. La scheda le dà per superate, e una delle sue situazioni tipo è proprio «rinnovo rifiutato per un vecchio precedente penale». Chi si fida può ritenere legittimo un diniego automatico che la Corte ha escluso. Il peso è attenuato perché la frase sta fra le lacune e perché l'orientamento riportato cita la sent. 88/2023 come diritto vivente.",
     "regola_corretta": "Art. 5, comma 5, e art. 4, comma 3, d.lgs. 286/1998 si leggono con Corte cost. n. 202/2013 (legami familiari da valutare anche senza ricongiungimento) e n. 88/2023 (niente automatismo per art. 73, comma 5, d.P.R. 309/1990 e art. 474, secondo comma, c.p. nel rinnovo del permesso di lavoro).",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-26"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-26",
+    "ricontrollato_il": "2026-11-26",
+    "ricontrollato_da": "valutatore indipendente, terza revisione (rilettura del 26/11/2026, commit e0d1f62c)"
    }
   ],
   "ist-garanzia-conformita": [
@@ -236,8 +258,10 @@
     "classe": "affermazione sbagliata",
     "errore": "La scheda dà l'atto di citazione come forma dell'opposizione senza eccezioni. Il testo vigente dell'art. 645 c.p.c. parla di «atto introduttivo» e prevede che il giudizio possa non svolgersi con il rito ordinario. Se il credito è di lavoro, di locazione, comodato o affitto d'azienda (artt. 409 e 447-bis c.p.c.) l'opposizione si propone con ricorso da depositare entro il termine: chi notifica una citazione entro i quaranta giorni e la deposita dopo rischia l'inammissibilità per tardività e il decreto diventa definitivo. La stessa affermazione è ripetuta nella sintesi e nei presupposti.",
     "regola_corretta": "L'opposizione si propone con l'atto introduttivo del rito applicabile alla causa: citazione nel rito ordinario, ricorso depositato entro il termine nel rito del lavoro e delle locazioni (art. 645 c.p.c. vigente; artt. 414 e 447-bis c.p.c.).",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-26"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-26",
+    "ricontrollato_il": "2026-11-26",
+    "ricontrollato_da": "valutatore indipendente, terza revisione (rilettura del 26/11/2026, commit e0d1f62c)"
    }
   ],
   "ist-opposizione-tardiva-di": [
@@ -248,8 +272,10 @@
     "classe": "affermazione sbagliata",
     "errore": "La scheda dà l'atto di citazione come forma dell'opposizione senza eccezioni. Il testo vigente dell'art. 645 c.p.c. parla di «atto introduttivo» e prevede che il giudizio possa non svolgersi con il rito ordinario. Se il credito è di lavoro, di locazione, comodato o affitto d'azienda (artt. 409 e 447-bis c.p.c.) l'opposizione si propone con ricorso da depositare entro il termine: chi notifica una citazione entro i quaranta giorni e la deposita dopo rischia l'inammissibilità per tardività e il decreto diventa definitivo. Nell'opposizione tardiva il rischio è maggiore perché il limite finale è di soli dieci giorni dal primo atto di esecuzione.",
     "regola_corretta": "L'opposizione si propone con l'atto introduttivo del rito applicabile alla causa: citazione nel rito ordinario, ricorso depositato entro il termine nel rito del lavoro e delle locazioni (art. 645 c.p.c. vigente; artt. 414 e 447-bis c.p.c.). L'art. 650 c.p.c. rinvia alle forme dell'opposizione ordinaria.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-26"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-26",
+    "ricontrollato_il": "2026-11-26",
+    "ricontrollato_da": "valutatore indipendente, terza revisione (rilettura del 26/11/2026, commit e0d1f62c)"
    }
   ],
   "ist-ordinanza-ingiunzione": [
@@ -272,8 +298,10 @@
     "classe": "affermazione sbagliata",
     "errore": "La scheda si intitola «Diniego o revoca del permesso di soggiorno ed espulsione» e ha come primo caso il mancato rinnovo per perdita del lavoro. Per questi provvedimenti (art. 5 TUI) il giudice è proprio il TAR; il giudice ordinario (tribunale, sezione specializzata) vale solo per i permessi per motivi familiari e il ricongiungimento. Per l'espulsione del prefetto il giudice è il giudice di pace, non il tribunale. La sintesi e la prima voce delle eccezioni dicono il contrario in modo generale e contraddicono le voci 3 e 4 dei rimedi della stessa scheda. Chi si fida della sintesi porta al tribunale ordinario un diniego di rinnovo per lavoro e lascia scadere il termine davanti al TAR, oppure porta l'espulsione al tribunale e perde i venti giorni davanti al giudice di pace.",
     "regola_corretta": "Diniego, revoca, mancato rinnovo del permesso (art. 5 TUI): ricorso al TAR (art. 6, comma 10, d.lgs. 286/1998). Solo diniego del nulla osta al ricongiungimento, del permesso per motivi familiari e provvedimenti sull'unità familiare: opposizione al tribunale sede della sezione specializzata (art. 30, comma 6, TUI; art. 20 d.lgs. 150/2011). Decreto di espulsione del prefetto: giudice di pace, venti giorni (quaranta dall'estero) (art. 13, comma 8, TUI; art. 18 d.lgs. 150/2011).",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-26"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-26",
+    "ricontrollato_il": "2026-11-26",
+    "ricontrollato_da": "valutatore indipendente, terza revisione (rilettura del 26/11/2026, commit e0d1f62c)"
    },
    {
     "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
@@ -282,8 +310,10 @@
     "classe": "affermazione sbagliata",
     "errore": "Le due sentenze colpiscono il comma 5 dell'art. 5, che nel testo vigente è rimasto quello giudicato dalla Corte: le modifiche successive hanno toccato altri commi. Dire che riguardano «un testo anteriore» fa credere superate due regole decisive proprio per i casi della scheda (revoca per vecchia denuncia; straniero con famiglia in Italia): valutazione dei legami familiari anche senza ricongiungimento formale; nessun automatismo ostativo al rinnovo del permesso di lavoro per le condanne dell'art. 73, comma 5, d.P.R. 309/1990 e dell'art. 474, secondo comma, c.p. L'avvocato rischia di non spendere il motivo di ricorso più forte.",
     "regola_corretta": "Art. 5, comma 5, d.lgs. 286/1998 va letto con Corte cost. n. 202/2013 e n. 88/2023 (questa anche sull'art. 4, comma 3), tuttora annotate sul comma vigente.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-26"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-26",
+    "ricontrollato_il": "2026-11-26",
+    "ricontrollato_da": "valutatore indipendente, terza revisione (rilettura del 26/11/2026, commit e0d1f62c)"
    }
   ],
   "ist-pignoramento-immobiliare": [
@@ -306,8 +336,10 @@
     "classe": "affermazione sbagliata",
     "errore": "La scheda dà l'atto di citazione come forma dell'opposizione senza eccezioni. Il testo vigente dell'art. 645 c.p.c. parla di «atto introduttivo» e prevede che il giudizio possa non svolgersi con il rito ordinario. Se il credito è di lavoro, di locazione, comodato o affitto d'azienda (artt. 409 e 447-bis c.p.c.) l'opposizione si propone con ricorso da depositare entro il termine: chi notifica una citazione entro i quaranta giorni e la deposita dopo rischia l'inammissibilità per tardività e il decreto diventa definitivo.",
     "regola_corretta": "L'opposizione si propone con l'atto introduttivo del rito applicabile alla causa: citazione nel rito ordinario, ricorso depositato entro il termine nel rito del lavoro e delle locazioni (art. 645 c.p.c. vigente; artt. 414 e 447-bis c.p.c.).",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-26"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-26",
+    "ricontrollato_il": "2026-11-26",
+    "ricontrollato_da": "valutatore indipendente, terza revisione (rilettura del 26/11/2026, commit e0d1f62c)"
    }
   ],
   "ist-ricorso-442": [
@@ -318,8 +350,10 @@
     "classe": "affermazione sbagliata",
     "errore": "Le due sentenze (interessi più rivalutazione sui crediti previdenziali e assistenziali) sono date come regola di oggi. Una legge successiva ha tolto il cumulo: gli interessi si detraggono dalla rivalutazione. Chi si fida chiede e conteggia accessori non dovuti. Non fa perdere termini né sbagliare giudice.",
     "regola_corretta": "Art. 16, comma 6, l. 412/1991: sugli importi dovuti dagli enti previdenziali gli interessi legali sono portati in detrazione dal maggior danno da svalutazione (niente cumulo).",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-26"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-26",
+    "ricontrollato_il": "2026-11-26",
+    "ricontrollato_da": "valutatore indipendente, terza revisione (rilettura del 26/11/2026, commit e0d1f62c)"
    }
   ],
   "ist-ricorso-700": [

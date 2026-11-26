@@ -2,7 +2,7 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda del primo rilascio graduale: generata dalle fonti e corretta dopo la revisione giuridica; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-differenze-retributive` · materia: lavoro · revisione 18 · ultimo controllo 26/11/2026 15:44
+- ID: `ist-differenze-retributive` · materia: lavoro · revisione 18 · ultimo controllo 26/11/2026 15:59
 - Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 414 c.p.c. al giudice del lavoro (o decreto ingiuntivo con le buste paga); Tribunale in funzione di giudice del lavoro.

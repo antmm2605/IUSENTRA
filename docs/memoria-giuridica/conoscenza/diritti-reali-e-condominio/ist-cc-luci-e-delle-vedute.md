@@ -1,6 +1,6 @@
 # Luci e vedute
 
-- ID: `ist-cc-luci-e-delle-vedute` · materia: diritti reali e condominio · revisione 10 · ultimo controllo 26/11/2026 15:44
+- ID: `ist-cc-luci-e-delle-vedute` · materia: diritti reali e condominio · revisione 10 · ultimo controllo 26/11/2026 15:59
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 900 c.c., art. 901 c.c., art. 902 c.c., art. 903 c.c..

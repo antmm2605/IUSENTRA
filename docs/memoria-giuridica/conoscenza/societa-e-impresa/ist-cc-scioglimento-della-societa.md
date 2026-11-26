@@ -1,6 +1,6 @@
 # Scioglimento della società
 
-- ID: `ist-cc-scioglimento-della-societa` · materia: società e impresa · revisione 6 · ultimo controllo 26/11/2026 15:44
+- ID: `ist-cc-scioglimento-della-societa` · materia: società e impresa · revisione 6 · ultimo controllo 26/11/2026 15:59
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2272 c.c., art. 2273 c.c., art. 2274 c.c., art. 2275 c.c..

@@ -37,11 +37,12 @@
   },
   "ist-ricorso-442": {
    "voto_prima_revisione": 4,
-   "voto": 2,
+   "voto": 4,
    "errori_pericolosi_seconda_revisione": "",
-   "stato": "errore attenuato trovato dalla terza revisione (interessi e rivalutazione), corretto il 26/11/2026, da ricontrollare",
+   "stato": "errore attenuato della terza revisione corretto il 26/11/2026 e ricontrollato dal valutatore",
    "voto_seconda_revisione": 4,
-   "voto_terza_revisione": 2
+   "voto_terza_revisione": 2,
+   "voto_dopo_rilettura": 4
   },
   "ist-carta-docente": {
    "voto_prima_revisione": 4,
@@ -71,7 +72,7 @@
    "voto_prima_revisione": 4,
    "voto": 4,
    "errori_pericolosi_seconda_revisione": "giudice per valore e prescrizione senza Corte cost. 63/1966",
-   "stato": "frase inesatta fra le lacune corretta il 26/11/2026; nessun errore pericoloso nella terza revisione",
+   "stato": "frase inesatta fra le lacune corretta il 26/11/2026 e ricontrollata dal valutatore",
    "voto_seconda_revisione": 2,
    "voto_terza_revisione": 4
   },
@@ -84,5 +85,5 @@
    "voto_terza_revisione": 4
   }
  },
- "stato": "Terza revisione (26/11/2026): voto medio 3,8; 9 schede a voto 4 senza errori pericolosi; i 9 errori della seconda revisione sono corretti. Restava un errore attenuato in ist-ricorso-442 (interessi e rivalutazione dati come cumulabili) e una frase inesatta fra le lacune di ist-di-retribuzioni (Corte cost. 137/1984): corretti dopo la revisione, non ancora ricontrollati dal valutatore. Il rilascio resta solo in locale fino al via dell'avvocato."
+ "stato": "Rilettura del valutatore dopo la terza revisione (26/11/2026): le 10 schede sono a voto 4, senza errori pericolosi; le correzioni sono state ricontrollate. Il rilascio resta con la dicitura «Da verificare da parte dell'avvocato» e solo in locale fino al via dell'avvocato."
 }

@@ -76,7 +76,10 @@ def commi_colpiti(oggetto: str) -> tuple[list[str], list[str]]:
         commi += re.findall(r"\d+(?:-(?:bis|ter|quater|quinquies|sexies))?", m.group(1))
     for m in re.finditer(r"\b(" + "|".join(_ORDINALI) + r")\s+(?:e\s+(" + "|".join(_ORDINALI) + r")\s+)?comma\b", oggetto, re.I):
         commi += [_ORDINALI[x.lower()] for x in m.groups() if x]
-    numeri = re.findall(r"\b(?:n\.|numero)\s*(\d+)\)?", oggetto, re.I)
+    # «n. 4» dopo l'articolo è il numero colpito; «10 maggio 1976, n. 358» è il numero di una legge e non conta.
+    senza_leggi = re.sub(r"\b(?:" + "|".join(_MESI) + r")\s+\d{4}\s*,?\s*n\.\s*\d+", " ", oggetto, flags=re.I)
+    senza_leggi = re.sub(r"\d{2,4}\s*,\s*n\.\s*\d+\s*(?=\()", " ", senza_leggi)   # anno tagliato: «76, n. 358 (che ha modificato…»
+    numeri = re.findall(r"\b(?:n\.|numero)\s*(\d+)\)?", senza_leggi, re.I)
     return list(dict.fromkeys(commi)), list(dict.fromkeys(numeri))
 
 

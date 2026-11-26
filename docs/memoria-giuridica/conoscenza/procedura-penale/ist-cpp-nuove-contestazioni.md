@@ -1,6 +1,6 @@
 # Nuove contestazioni
 
-- ID: `ist-cpp-nuove-contestazioni` · materia: procedura penale · revisione 10 · ultimo controllo 26/11/2026 15:44
+- ID: `ist-cpp-nuove-contestazioni` · materia: procedura penale · revisione 10 · ultimo controllo 26/11/2026 15:59
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 516 c.p.p., art. 517 c.p.p., art. 518 c.p.p., art. 519 c.p.p..

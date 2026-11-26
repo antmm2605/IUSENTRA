@@ -1,6 +1,6 @@
 # Possesso di buona fede di beni mobili
 
-- ID: `ist-cc-possesso-di-buona-fede-di-beni-mobili` · materia: possessorio · revisione 7 · ultimo controllo 26/11/2026 15:44
+- ID: `ist-cc-possesso-di-buona-fede-di-beni-mobili` · materia: possessorio · revisione 7 · ultimo controllo 26/11/2026 15:59
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1153 c.c., art. 1154 c.c., art. 1155 c.c., art. 1156 c.c..

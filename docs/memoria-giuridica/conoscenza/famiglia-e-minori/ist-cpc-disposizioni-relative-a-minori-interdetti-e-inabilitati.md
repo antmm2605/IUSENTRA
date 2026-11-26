@@ -1,6 +1,6 @@
 # Disposizioni relative a minori interdetti e inabilitati
 
-- ID: `ist-cpc-disposizioni-relative-a-minori-interdetti-e-inabilitati` · materia: famiglia e minori · revisione 10 · ultimo controllo 26/11/2026 15:44
+- ID: `ist-cpc-disposizioni-relative-a-minori-interdetti-e-inabilitati` · materia: famiglia e minori · revisione 11 · ultimo controllo 26/11/2026 15:59
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis.64 c.p.c., art. 473-bis.65 c.p.c., art. 473-bis.66 c.p.c..
@@ -44,7 +44,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - nessuno
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, corretto il 26/11/2026 e non ancora ricontrollato dal valutatore (giudice_rito): Per la vendita dei beni del minore o dell'interdetto la scheda indica il tribunale; oggi autorizza il giudice tutelare (artt. 320, 374 e 376 c.c.).
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
@@ -74,3 +73,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r8 · 26/11/2026 15:27 · fonti cambiate: norma:cc:320, norma:cc:374, norma:cc:376
 - r9 · 26/11/2026 15:29 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti

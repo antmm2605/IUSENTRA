@@ -1,6 +1,6 @@
 # Delitti di comune pericolo mediante violenza
 
-- ID: `ist-cp-delitti-di-comune-pericolo-mediante-violenza` · materia: penale · revisione 12 · ultimo controllo 26/11/2026 15:44
+- ID: `ist-cp-delitti-di-comune-pericolo-mediante-violenza` · materia: penale · revisione 13 · ultimo controllo 26/11/2026 15:59
 - Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 422 c.p., art. 423 c.p., art. 423-bis c.p., art. 423-ter c.p..
@@ -21,7 +21,7 @@
 - La condanna per il reato di cui all'articolo 423-bis, primo comma, importa altresì l'interdizione da cinque a dieci anni dall'assunzione di incarichi o dallo svolgimento di servizi nell'ambito della lotta attiva contro gli incedi boschivi nonché l'interdizione dai pubblici uffici e l'incapacità di contrattare con la pubblica amministrazione, salvo che per ottenere prestazioni di un pubblico servizio, per la durata di cinque anni . — _art. 423-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nel caso di condanna o di applicazione della pena su richiesta delle parti, a norma dell' articolo 444 del codice di procedura penale , per il delitto previsto dall'articolo 423-bis, primo comma, è sempre ordinata la confisca dei beni che costituiscono il prodotto o il profitto del reato e delle cose che servirono a commettere il reato, salvo che appartengano a persone estranee al reato. — _art. 423-quater c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La confisca non si applica nel caso in cui l'imputato abbia efficacemente provveduto al ripristino dello stato dei luoghi. — _art. 423-quater c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 423 c.p., n. 283: Corte cost. n. 175/1971 ha dichiarato «l'illegittimità costituzionale dell'art. 1 del D.P.R. 22 maggio 1970, n. 283 (che ha modificato il presente articolo) nella parte in cui esclude la rinunzia, con le conseguenze indicate in motivazione, all'applicazione dell'amnistia». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 423 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 423 c.p.: Corte cost. n. 175/1971 ha dichiarato «l'illegittimità costituzionale dell'art. 1 del D.P.R. 22 maggio 1970, n. 283 (che ha modificato il presente articolo) nella parte in cui esclude la rinunzia, con le conseguenze indicate in motivazione, all'applicazione dell'amnistia». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 423 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 _Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
@@ -93,3 +93,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 10:59 · fonti cambiate: norma:cc:1669, norma:cc:2945
 - r12 · 26/11/2026 11:01 · fonti cambiate: norma:cpp:5, norma:cpp:50
+- r13 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti

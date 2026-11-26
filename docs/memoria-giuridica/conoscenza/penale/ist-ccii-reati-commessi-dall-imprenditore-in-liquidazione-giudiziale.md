@@ -1,6 +1,6 @@
 # Reati commessi dall'imprenditore in liquidazione giudiziale
 
-- ID: `ist-ccii-reati-commessi-dall-imprenditore-in-liquidazione-giudiziale` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 15:44
+- ID: `ist-ccii-reati-commessi-dall-imprenditore-in-liquidazione-giudiziale` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 15:59
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 322 d.lgs. 14/2019 (CCII), art. 323 d.lgs. 14/2019 (CCII), art. 324 d.lgs. 14/2019 (CCII), art. 325 d.lgs. 14/2019 (CCII).

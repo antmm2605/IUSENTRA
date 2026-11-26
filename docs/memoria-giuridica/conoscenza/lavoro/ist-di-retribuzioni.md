@@ -2,7 +2,7 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda del primo rilascio graduale: generata dalle fonti e corretta dopo la revisione giuridica; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-di-retribuzioni` · materia: lavoro · revisione 26 · ultimo controllo 26/11/2026 15:44
+- ID: `ist-di-retribuzioni` · materia: lavoro · revisione 27 · ultimo controllo 26/11/2026 15:59
 - Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per decreto ingiuntivo al tribunale in funzione di giudice del lavoro, con le buste paga; Tribunale in funzione di giudice del lavoro.
@@ -26,7 +26,7 @@
 - Ogni diritto si prescrive se non esercitato nel tempo di legge; non si prescrivono i diritti indisponibili e gli altri indicati dalla legge. — _art. 2934 c.c._ (ancora letterale trovata nel testo vigente)
 - Prescrizione quinquennale degli interessi e, in generale, di tutto ciò che si paga periodicamente ad anno o in termini più brevi. — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
 - La prescrizione è interrotta dalla notificazione dell'atto che inizia il giudizio e da ogni atto che valga a costituire in mora il debitore. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
-- art. 641 c.p.c., terzo comma, n. 358: Corte cost. n. 303/1986 ha dichiarato «l'illegittimità costituzionale dell'art. 2 della L. 10 maggio 1976, n. 358 (che ha modificato il comma 3 del presente articolo)». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 641 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 641 c.p.c., terzo comma: Corte cost. n. 303/1986 ha dichiarato «l'illegittimità costituzionale dell'art. 2 della L. 10 maggio 1976, n. 358 (che ha modificato il comma 3 del presente articolo)». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 641 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 648 c.p.c.: Corte cost. n. 137/1984 ha dichiarato «l'illegittimità costituzionale dell'art. 648 comma secondo c.p.c. nella parte in cui dispone che nel giudizio di opposizione il giudice istruttore, se la parte che ha chiesto l'esecuzione provvisoria del decreto d'ingiunzione offre cauzione per l'ammontare delle eventuali restituzioni, spese e danni, debba e non già possa concederla sol dopo aver delibato gli elementi probatori di cui all'art. 648 comma primo e la corrispondenza della offerta cauzione all'entità degli oggetti indicati nel comma secondo dello stesso art. 648». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 648 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
@@ -127,7 +127,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Agenzia delle Entrate, circolare n. 2 del 14/03/2025 (documento di prassi) — versione `7a85dcc103416b24` — https://www.agenziaentrate.gov.it/portale/marzo-2025-circolari
 
 ## Cronologia delle revisioni
-- r7 · 24/11/2026 04:14 · fonti cambiate: pronuncia:Corte costituzionale|78/2012
 - r8 · 24/11/2026 04:20 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cc:2934, norma:cc:2938, norma:cpc:112, norma:cpc:115, norma:cpc:116
 - r10 · 24/11/2026 04:26 · contenuto delle regole cambiato con le stesse fonti
@@ -147,3 +146,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r24 · 26/11/2026 10:53 · contenuto delle regole cambiato con le stesse fonti
 - r25 · 26/11/2026 15:09 · contenuto delle regole cambiato con le stesse fonti
 - r26 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r27 · 26/11/2026 15:59 · contenuto delle regole cambiato con le stesse fonti

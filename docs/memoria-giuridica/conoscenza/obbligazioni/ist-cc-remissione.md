@@ -1,6 +1,6 @@
 # Remissione (c.c., artt. 1236-1240)
 
-- ID: `ist-cc-remissione` · materia: obbligazioni · revisione 8 · ultimo controllo 26/11/2026 15:44
+- ID: `ist-cc-remissione` · materia: obbligazioni · revisione 8 · ultimo controllo 26/11/2026 15:59
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1236 c.c., art. 1237 c.c., art. 1238 c.c., art. 1239 c.c..

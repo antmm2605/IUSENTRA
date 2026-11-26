@@ -1,6 +1,6 @@
 # Revoca giudiziale dell'amministratore di condominio
 
-- ID: `ist-revoca-amministratore` · materia: diritti reali e condominio · revisione 11 · ultimo controllo 26/11/2026 15:44
+- ID: `ist-revoca-amministratore` · materia: diritti reali e condominio · revisione 12 · ultimo controllo 26/11/2026 15:59
 - Stato: verificata · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per revoca giudiziale dell'amministratore (procedimento in camera di consiglio).
@@ -28,7 +28,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Giudice e rito
 - La competenza passa dal tribunale al giudice di pace con la riforma della magistratura onoraria, le cui modifiche alle disposizioni di attuazione del codice civile entrano in vigore il 31 ottobre 2027: fino al 30 ottobre 2027 il ricorso si propone al tribunale. — _art. 27 d.lgs. 116/2017; art. 32 d.lgs. 116/2017_ (ancora letterale trovata nel testo vigente)
-- art. 64 disp. att. c.c.: le parole stampate nel testo fra doppie parentesi sono una modifica dell'art. 27 d.lgs. 116/2017 che entra in vigore il 31 ottobre 2027. Fino al 30 ottobre 2027 vale il testo anteriore: oggi «il tribunale», dal 31 ottobre 2027 «il giudice di pace». — _art. 64 disp. att. c.c._ (artt. 27 e 32, comma 3, d.lgs. 116/2017 (testo vigente: «Le disposizioni dell'articolo 27 entrano in vigore il 31 ottobre 2027»), letti nella biblioteca di consultazione)
+- art. 64 disp. att. c.c.: le parole stampate nel testo fra doppie parentesi sono una modifica dell'art. 27 d.lgs. 116/2017 che entra in vigore il 31 ottobre 2027. Fino al 30 ottobre 2027 vale il testo anteriore: oggi «il tribunale», dal 31 ottobre 2027 «il giudice di pace»; oggi «il secondo comma nel testo anteriore», dal 31 ottobre 2027 «contro il provvedimento del giudice di pace può essere proposto reclamo in tribunale entro dieci giorni». — _art. 64 disp. att. c.c._ (artt. 27 e 32, comma 3, d.lgs. 116/2017 (testo vigente: «Le disposizioni dell'articolo 27 entrano in vigore il 31 ottobre 2027»), letti nella biblioteca di consultazione)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -71,3 +71,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|267/1974, pronuncia:Corte di Cassazione — civile|22005/2026
 - r10 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 15:22 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti

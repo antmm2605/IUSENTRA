@@ -1,7 +1,7 @@
 # Disposizioni sull'ingresso e il soggiorno
 
-- ID: `ist-dlgs286-disposizioni-sull-ingresso-e-il-soggiorno` · materia: immigrazione · revisione 11 · ultimo controllo 26/11/2026 15:44
-- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs286-disposizioni-sull-ingresso-e-il-soggiorno` · materia: immigrazione · revisione 12 · ultimo controllo 26/11/2026 15:59
+- Stato: verificata · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 4 d.lgs. 286/1998, art. 4-bis d.lgs. 286/1998, art. 4-ter d.lgs. 286/1998, art. 5 d.lgs. 286/1998.
 
@@ -61,7 +61,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - nessuno
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, corretto il 26/11/2026 e non ancora ricontrollato dal valutatore (LACUNE): Le due dichiarazioni di illegittimità riguardano il comma 5 dell'art. 5 (e il comma 3 dell'art. 4), che è ancora quello giudicato: le leggi successive hanno cambiato altri commi. La scheda le dà per superate, e una delle sue situazioni tipo è proprio «rinnovo rifiutato per un vecchio precedente penale». Chi si fida può ritenere legittimo un diniego automatico che la Corte ha escluso. Il peso è att
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 28 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 31543/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 3819/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 3785/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 452/2026, Corte costituzionale, n. 43/2024, Corte costituzionale, n. 88/2023.
@@ -92,3 +91,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti

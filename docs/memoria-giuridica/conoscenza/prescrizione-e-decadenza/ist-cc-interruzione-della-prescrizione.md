@@ -1,6 +1,6 @@
 # Interruzione della prescrizione
 
-- ID: `ist-cc-interruzione-della-prescrizione` · materia: prescrizione e decadenza · revisione 10 · ultimo controllo 26/11/2026 15:44
+- ID: `ist-cc-interruzione-della-prescrizione` · materia: prescrizione e decadenza · revisione 11 · ultimo controllo 26/11/2026 15:59
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2943 c.c., art. 2944 c.c., art. 2945 c.c..
@@ -48,7 +48,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - nessuno
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, corretto il 26/11/2026 e non ancora ricontrollato dal valutatore (termini): La regola è data da sola, senza il terzo comma dello stesso articolo che la rovescia quando il processo si estingue. La scheda propone proprio la situazione «Ho fatto causa anni fa, poi il giudizio si è chiuso: da quando ricomincia il conto?»: chi si fida crede che la prescrizione sia rimasta ferma per tutta la durata della causa, mentre in caso di estinzione il nuovo termine corre dalla data dell
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 29574/2026, Corte di Cassazione — civile, sez. L, n. 28751/2026, Corte di Cassazione — civile, sez. L, n. 28752/2026, Corte costituzionale, n. 7/2026, Corte costituzionale, n. 260/2021, Corte costituzionale, n. 1021/1988.
@@ -70,3 +69,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 15:27 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti

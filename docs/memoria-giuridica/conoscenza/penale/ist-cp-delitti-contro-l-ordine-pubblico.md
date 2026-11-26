@@ -1,6 +1,6 @@
 # Delitti contro l'ordine pubblico
 
-- ID: `ist-cp-delitti-contro-l-ordine-pubblico` · materia: penale · revisione 10 · ultimo controllo 26/11/2026 15:44
+- ID: `ist-cp-delitti-contro-l-ordine-pubblico` · materia: penale · revisione 11 · ultimo controllo 26/11/2026 15:59
 - Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 414 c.p., art. 414-bis c.p., art. 415 c.p., art. 415-bis c.p..
@@ -20,7 +20,7 @@
 ## Eccezioni e tranelli
 - Nei casi previsti dal terzo comma non si applicano le disposizioni di cui al primo e secondo comma. Per i delitti aggravati dalla circostanza di cui al primo comma si procede sempre d'ufficio . — _art. 416-bis.1 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - art. 415 c.p.: Corte cost. n. 108/1974 ha dichiarato «l'illegittimità costituzionale della disposizione contenuta nell'art. 415 del codice penale, riguardante l'istigazione all'odio fra le classi sociali, nella parte in cui non specifica che tale istigazione deve essere attuata in modo pericoloso per la pubblica tranquillità». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 415 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
-- art. 419 c.p., n. 283: Corte cost. n. 175/1971 ha dichiarato «l'illegittimità costituzionale dell'art. 1 del D.P.R. 22 maggio 1970, n. 283 (che ha modificato il presente articolo) nella parte in cui esclude la rinunzia, con le conseguenze indicate in motivazione, all'applicazione dell'amnistia». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 419 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 419 c.p.: Corte cost. n. 175/1971 ha dichiarato «l'illegittimità costituzionale dell'art. 1 del D.P.R. 22 maggio 1970, n. 283 (che ha modificato il presente articolo) nella parte in cui esclude la rinunzia, con le conseguenze indicate in motivazione, all'applicazione dell'amnistia». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 419 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 _Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
@@ -85,3 +85,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:50, norma:cpp:550
+- r11 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti

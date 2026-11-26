@@ -1,6 +1,6 @@
 # Estinzione del rapporto di lavoro
 
-- ID: `ist-cc-estinzione-del-rapporto-di-lavoro` · materia: lavoro · revisione 10 · ultimo controllo 26/11/2026 15:44
+- ID: `ist-cc-estinzione-del-rapporto-di-lavoro` · materia: lavoro · revisione 11 · ultimo controllo 26/11/2026 15:59
 - Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2118 c.c., art. 2119 c.c., art. 2120 c.c., art. 2121 c.c..
@@ -19,7 +19,7 @@
 
 ## Eccezioni e tranelli
 - art. 2120 c.c., primo comma: Corte cost. n. 75/1968 ha dichiarato «l'illegittimità costituzionale dell'art. 2120, primo Comma, del Codice civile, nella parte in cui, nel caso di cessazione del contratto di lavoro a tempo indeterminato, esclude il diritto del prestatore di lavoro ad un'indennità proporzionale agli anni di servizio, allorquando la cessazione stessa derivi dal licenziamento per colpa di lui o da dimissioni volontarie». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2120 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
-- art. 2120 c.c., ottavo comma, n. 297: Corte cost. n. 142/1991 ha dichiarato «l'illegittimità costituzionale dell'ottavo comma, lett. b), dell'art. 2120, come novellato dall'art. 1, legge 29 maggio 1982, n. 297, ("Disciplina del trattamento di fine rapporto e norme in materia pensionistica"), nella parte in cui non prevede la possibilità di concessione dell'anticipazione in ipotesi di acquisto in itinere comprovato con mezzi idonei a dimostrarne l'effettività». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2120 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 2120 c.c., ottavo comma: Corte cost. n. 142/1991 ha dichiarato «l'illegittimità costituzionale dell'ottavo comma, lett. b), dell'art. 2120, come novellato dall'art. 1, legge 29 maggio 1982, n. 297, ("Disciplina del trattamento di fine rapporto e norme in materia pensionistica"), nella parte in cui non prevede la possibilità di concessione dell'anticipazione in ipotesi di acquisto in itinere comprovato con mezzi idonei a dimostrarne l'effettività». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2120 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 2122 c.c.: Corte cost. n. 8/1972 ha dichiarato «l'illegittimità costituzionale dell'art. 2122, comma terzo, del codice civile, nella parte in cui esclude che il lavoratore subordinato, in mancanza delle persone indicate nel primo comma, possa disporre per testamento delle indennità di cui allo stesso articolo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2122 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
@@ -99,3 +99,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2947, norma:cc:2948, norma:cpc:409, norma:cpc:413
 - r10 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Delitti dei privati contro la pubblica Amministrazione
 
-- ID: `ist-cp-delitti-dei-privati-contro-la-pubblica-amministrazione` · materia: penale · revisione 12 · ultimo controllo 26/11/2026 15:44
+- ID: `ist-cp-delitti-dei-privati-contro-la-pubblica-amministrazione` · materia: penale · revisione 13 · ultimo controllo 26/11/2026 15:59
 - Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 336 c.p., art. 337 c.p., art. 337-bis c.p., art. 338 c.p..
@@ -20,7 +20,7 @@
 ## Eccezioni e tranelli
 - Le disposizioni di cui al secondo comma si applicano anche, salvo che il fatto costituisca più grave reato, nel caso in cui la violenza o la minaccia sia commessa mediante il lancio o l'utilizzo di corpi contundenti o altri oggetti atti ad offendere, compresi gli artifici pirotecnici, in modo da creare pericolo alle persone. Le disposizioni del primo comma si applicano anche se la violenza o la minaccia è commessa al fine di impedire la realizzazione di infrastrutture destinate all'erogazione di energia, di servizi di trasporto, di telecomunicazioni o di altri servizi pubblici. — _art. 339 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Salvo che il fatto costituisca più grave reato, le pene stabilite per i delitti previsti dagli articoli 582, 610, 612 e 635 sono aumentate da un terzo alla metà se la condotta ha natura ritorsiva ed è commessa ai danni di un componente di un Corpo politico, amministrativo o giudiziario a causa del compimento di un atto nell'adempimento del mandato, delle funzioni o del servizio . — _art. 339-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 338 c.p., n. 283: Corte cost. n. 175/1971 ha dichiarato «l'illegittimità costituzionale dell'art. 1 del D.P.R. 22 maggio 1970, n. 283 (che ha modificato il presente articolo) nella parte in cui esclude la rinunzia, con le conseguenze indicate in motivazione, all'applicazione dell'amnistia». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 338 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 338 c.p.: Corte cost. n. 175/1971 ha dichiarato «l'illegittimità costituzionale dell'art. 1 del D.P.R. 22 maggio 1970, n. 283 (che ha modificato il presente articolo) nella parte in cui esclude la rinunzia, con le conseguenze indicate in motivazione, all'applicazione dell'amnistia». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 338 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 _Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
@@ -92,3 +92,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r10 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:50
 - r12 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti

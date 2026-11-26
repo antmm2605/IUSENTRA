@@ -2,7 +2,7 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda del primo rilascio graduale: generata dalle fonti e corretta dopo la revisione giuridica; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-ricorso-442` · materia: previdenza · revisione 18 · ultimo controllo 26/11/2026 15:44
+- ID: `ist-ricorso-442` · materia: previdenza · revisione 19 · ultimo controllo 26/11/2026 15:59
 - Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: lacune) · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso al tribunale in funzione di giudice del lavoro del luogo di residenza, dopo il ricorso amministrativo.
@@ -60,7 +60,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, corretto il 26/11/2026 e non ancora ricontrollato dal valutatore (eccezioni): Le due sentenze (interessi più rivalutazione sui crediti previdenziali e assistenziali) sono date come regola di oggi. Una legge successiva ha tolto il cumulo: gli interessi si detraggono dalla rivalutazione. Chi si fida chiede e conteggia accessori non dovuti. Non fa perdere termini né sbagliare giudice.
 - Sezioni senza fonte: Questioni interpretative.
 - Corte costituzionale, n. 40/1993: disponibile solo la massima; fatti e motivazione non letti.
 - 20 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 25565/2026, Corte di Cassazione — civile, sez. L, n. 25678/2026, Corte costituzionale, n. 158/2023, Corte costituzionale, n. 221/2019, Corte costituzionale, n. 243/2014, Corte di Cassazione — civile, sez. L, n. 25963/2026.
@@ -104,3 +103,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r16 · 26/11/2026 15:09 · fonti cambiate: norma:dl269:42, norma:l412:16
 - r17 · 26/11/2026 15:10 · contenuto delle regole cambiato con le stesse fonti
 - r18 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
+- r19 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti

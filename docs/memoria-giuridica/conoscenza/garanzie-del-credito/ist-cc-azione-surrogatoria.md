@@ -1,6 +1,6 @@
 # Azione surrogatoria
 
-- ID: `ist-cc-azione-surrogatoria` · materia: garanzie del credito · revisione 7 · ultimo controllo 26/11/2026 15:44
+- ID: `ist-cc-azione-surrogatoria` · materia: garanzie del credito · revisione 7 · ultimo controllo 26/11/2026 15:59
 - Stato: lacune · fonti dirette: 1 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2900 c.c..

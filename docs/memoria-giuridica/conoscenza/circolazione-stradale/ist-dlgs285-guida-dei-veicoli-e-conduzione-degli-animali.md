@@ -1,7 +1,7 @@
 # Guida dei veicoli e conduzione degli animali
 
-- ID: `ist-dlgs285-guida-dei-veicoli-e-conduzione-degli-animali` · materia: circolazione stradale · revisione 10 · ultimo controllo 26/11/2026 15:44
-- Stato: lacune · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs285-guida-dei-veicoli-e-conduzione-degli-animali` · materia: circolazione stradale · revisione 11 · ultimo controllo 26/11/2026 15:59
+- Stato: verificata · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 115 d.lgs. 285/1992 (codice della strada), art. 116 d.lgs. 285/1992 (codice della strada), art. 116-bis d.lgs. 285/1992 (codice della strada), art. 117 d.lgs. 285/1992 (codice della strada).
 
@@ -67,7 +67,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - nessuno
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, corretto il 26/11/2026 e non ancora ricontrollato dal valutatore (eccezioni): La pronuncia riguarda il comma 2 nel testo del 2003, poi riscritto. La voce la chiude con «La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore» e riporta come regola «il proprietario del veicolo, entro trenta giorni dalla richiesta, deve fornire» i dati del conducente. Oggi il termine è diverso per durata e decorrenza. Chi si fida indica al cliente un t
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 4, n. 40011/2026, Corte di Cassazione — penale, sez. 7, n. 39010/2026, Corte di Cassazione — penale, sez. 7, n. 39038/2026, Corte costituzionale, n. 154/2025, Corte costituzionale, n. 183/2024, Corte costituzionale, n. 176/2007.
@@ -123,3 +122,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti

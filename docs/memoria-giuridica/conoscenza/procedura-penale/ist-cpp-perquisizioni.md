@@ -1,6 +1,6 @@
 # Perquisizioni (c.p.p., artt. 247-252-bis)
 
-- ID: `ist-cpp-perquisizioni` · materia: procedura penale · revisione 10 · ultimo controllo 26/11/2026 15:44
+- ID: `ist-cpp-perquisizioni` · materia: procedura penale · revisione 10 · ultimo controllo 26/11/2026 15:59
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 247 c.p.p., art. 248 c.p.p., art. 249 c.p.p., art. 250 c.p.p..

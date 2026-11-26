@@ -1,7 +1,7 @@
 # Guida sotto l'influenza dell'alcool
 
-- ID: `ist-dlgs285-guida-sotto-l-influenza-dell-alcool` · materia: circolazione stradale · revisione 9 · ultimo controllo 26/11/2026 15:44
-- Stato: lacune · fonti dirette: 1 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-dlgs285-guida-sotto-l-influenza-dell-alcool` · materia: circolazione stradale · revisione 10 · ultimo controllo 26/11/2026 15:59
+- Stato: verificata · fonti dirette: 1 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 186 d.lgs. 285/1992 (codice della strada).
 
@@ -58,7 +58,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - nessuno
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, corretto il 26/11/2026 e non ancora ricontrollato dal valutatore (presupposti): La frase è tagliata a cavallo di due lettere: la sospensione da sei mesi a un anno appartiene alla lettera b) (tasso da 0,8 a 1,5) ma nella voce resta attaccata alla lettera c) (tasso oltre 1,5). Lo stesso accade nella voce precedente («sospensione della patente di guida da tre a sei mesi; b) con l'ammenda da euro 800 a euro 3.200…»): la sospensione da tre a sei mesi è della lettera a) (illecito a
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 38293/2026, Corte di Cassazione — penale, sez. 7, n. 38301/2026, Corte costituzionale, n. 166/2025, Corte costituzionale, n. 173/2022, Corte costituzionale, n. 16/2022.
@@ -78,3 +77,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 15:27 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti

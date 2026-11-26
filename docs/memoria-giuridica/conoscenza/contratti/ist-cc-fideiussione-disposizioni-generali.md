@@ -1,6 +1,6 @@
 # Fideiussione: disposizioni generali (c.c., artt. 1936-1943)
 
-- ID: `ist-cc-fideiussione-disposizioni-generali` · materia: contratti · revisione 9 · ultimo controllo 26/11/2026 15:44
+- ID: `ist-cc-fideiussione-disposizioni-generali` · materia: contratti · revisione 9 · ultimo controllo 26/11/2026 15:59
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1936 c.c., art. 1937 c.c., art. 1938 c.c., art. 1939 c.c..

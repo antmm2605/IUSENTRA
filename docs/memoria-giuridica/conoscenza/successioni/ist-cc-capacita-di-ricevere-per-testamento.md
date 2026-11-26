@@ -1,6 +1,6 @@
 # Capacità di ricevere per testamento
 
-- ID: `ist-cc-capacita-di-ricevere-per-testamento` · materia: successioni · revisione 8 · ultimo controllo 26/11/2026 15:44
+- ID: `ist-cc-capacita-di-ricevere-per-testamento` · materia: successioni · revisione 9 · ultimo controllo 26/11/2026 15:59
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 592 c.c., art. 594 c.c., art. 596 c.c., art. 597 c.c..
@@ -20,7 +20,7 @@
 ## Eccezioni e tranelli
 - art. 592 c.c.: Corte cost. n. 205/1970 ha dichiarato l'illegittimità costituzionale dell'intero articolo. L'articolo non si applica. — _art. 592 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 599 c.c.: Corte cost. n. 205/1970 ha dichiarato «, ai sensi dell'art. 27 della legge 11 marzo 1953, n. 87, l'illegittimità costituzionale dell'articolo 599 del codice civile, nella parte in cui si riferisce agli articoli 592 e 593 del presente codice». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 599 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
-- art. 599 c.c., n. 151: Corte cost. n. 153/1979 ha dichiarato «l'illegittimità costituzionale dell'art. 595 del codice civile nel testo abrogato dall'art. 196 della legge 19 maggio 1975, n. 151 e dell'art. 599 del codice civile nella parte in cui richiama il predetto art. 595». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 599 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 599 c.c.: Corte cost. n. 153/1979 ha dichiarato «l'illegittimità costituzionale dell'art. 595 del codice civile nel testo abrogato dall'art. 196 della legge 19 maggio 1975, n. 151 e dell'art. 599 del codice civile nella parte in cui richiama il predetto art. 595». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 599 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 _Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
@@ -72,3 +72,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:22, norma:dlgs206:53, norma:dlgs206:73
+- r9 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti

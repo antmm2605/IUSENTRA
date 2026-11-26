@@ -1,6 +1,6 @@
 # Procedimento d'ingiunzione
 
-- ID: `ist-cpc-procedimento-d-ingiunzione` · materia: monitorio · revisione 13 · ultimo controllo 26/11/2026 15:44
+- ID: `ist-cpc-procedimento-d-ingiunzione` · materia: monitorio · revisione 14 · ultimo controllo 26/11/2026 15:59
 - Stato: verificata · fonti dirette: 28 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 633 c.p.c., art. 634 c.p.c., art. 635 c.p.c., art. 636 c.p.c..
@@ -20,7 +20,7 @@
 
 ## Eccezioni e tranelli
 - Restano salve le disposizioni delle leggi sulla riscossione delle entrate patrimoniali dello Stato e degli enti o istituti sopra indicati. — _art. 635 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 641 c.p.c., terzo comma, n. 358: Corte cost. n. 303/1986 ha dichiarato «l'illegittimità costituzionale dell'art. 2 della L. 10 maggio 1976, n. 358 (che ha modificato il comma 3 del presente articolo)». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 641 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 641 c.p.c., terzo comma: Corte cost. n. 303/1986 ha dichiarato «l'illegittimità costituzionale dell'art. 2 della L. 10 maggio 1976, n. 358 (che ha modificato il comma 3 del presente articolo)». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 641 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 648 c.p.c.: Corte cost. n. 137/1984 ha dichiarato «l'illegittimità costituzionale dell'art. 648 comma secondo c.p.c. nella parte in cui dispone che nel giudizio di opposizione il giudice istruttore, se la parte che ha chiesto l'esecuzione provvisoria del decreto d'ingiunzione offre cauzione per l'ammontare delle eventuali restituzioni, spese e danni, debba e non già possa concederla sol dopo aver delibato gli elementi probatori di cui all'art. 648 comma primo e la corrispondenza della offerta cauzione all'entità degli oggetti indicati nel comma secondo dello stesso art. 648». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 648 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 650 c.p.c.: Corte cost. n. 120/1976 ha dichiarato «l'illegittimità costituzionale dell'art. 650, comma primo, del codice di procedura civile nella parte in cui non consente la opposizione tardiva dell'intimato che, pur avendo avuto conoscenza del decreto ingiuntivo, non abbia potuto, per caso fortuito o forza maggiore, fare opposizione entro il termine fissato nel decreto». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 650 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 653 c.p.c., terzo comma: Corte cost. n. 303/1986 ha dichiarato «ai sensi dell'art. 27 della L. 11 marzo 1953, n. 87, l'illegittimità costituzionale dell'art. 653, comma 3, c.p.c. come sostituito dall'art. 3 della L. 10 maggio 1976, n. 358». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 653 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
@@ -118,3 +118,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r11 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 26/11/2026 15:09 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 26/11/2026 15:59 · contenuto delle regole cambiato con le stesse fonti

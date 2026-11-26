@@ -1,6 +1,6 @@
 # Disposizioni in materia di esdebitazione nella liquidazione giudiziale
 
-- ID: `ist-ccii-disposizioni-in-materia-di-esdebitazione-nella-liquidazione-giudi` · materia: crisi d'impresa e sovraindebitamento · revisione 7 · ultimo controllo 26/11/2026 10:50
+- ID: `ist-ccii-disposizioni-in-materia-di-esdebitazione-nella-liquidazione-giudi` · materia: crisi d'impresa e sovraindebitamento · revisione 7 · ultimo controllo 26/11/2026 10:57
 - Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 280 d.lgs. 14/2019 (CCII), art. 281 d.lgs. 14/2019 (CCII).

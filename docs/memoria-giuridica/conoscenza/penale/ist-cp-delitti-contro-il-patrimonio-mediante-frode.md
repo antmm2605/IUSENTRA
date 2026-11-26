@@ -1,6 +1,6 @@
 # Delitti contro il patrimonio mediante frode
 
-- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-frode` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 10:50
+- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-frode` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 10:57
 - Stato: verificata · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 640 c.p., art. 640-bis c.p., art. 640-ter c.p., art. 640-quater c.p..

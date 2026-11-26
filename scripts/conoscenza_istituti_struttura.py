@@ -38,6 +38,7 @@ sys.path.insert(0, str(RADICE))
 
 from lex.conoscenza.istituti import TASSONOMIA, slug  # noqa: E402
 from lex.conoscenza.struttura import carica as carica_struttura, rubrica_leggibile  # noqa: E402
+from lex.conoscenza.testo_norme import abrogazione_nelle_note  # noqa: E402
 
 USCITA_NORME = RADICE / "lex" / "harness" / "dati" / "norme_vigenti_istituti.json.gz"
 
@@ -513,14 +514,18 @@ def main() -> int:
             continue
         nuovi.append({"id": ident, "materia": c["materia"], "nome": nome_leggibile(c["nome"], c["atto"], c["articoli"]),
                       "regole": [],
+                      # Un articolo abrogato secondo le note di Normattiva (artt. 1, 3, 12-26 l. 392/1978 per le locazioni
+                      # abitative) non è norma di riferimento.
                       "norme": [{"chiave": k, "citazione": registro[k]["citazione"], "rubrica": registro[k]["rubrica"],
-                                 "stato_biblioteca": "vigente"} for k in c["norme"][:MASSIMO_NORME]],
+                                 "stato_biblioteca": "vigente"} for k in c["norme"][:MASSIMO_NORME]
+                                if not (abrogazione_nelle_note(k) and "abitazione" in c["nome"].lower())],
                       "origine": "struttura", "fonte_struttura": c["fonte"]})
     for i in esistenti:
         for c in fusi.get(i["id"], []):
             presenti = {n["chiave"] for n in i.get("norme", [])}
             for k in c["norme"]:
-                if k not in presenti and len(i["norme"]) < MASSIMO_NORME:
+                if k not in presenti and len(i["norme"]) < MASSIMO_NORME and k not in {
+                        a.get("chiave") for a in i.get("norme_abrogate", [])}:
                     i["norme"].append({"chiave": k, "citazione": registro[k]["citazione"], "rubrica": registro[k]["rubrica"],
                                        "stato_biblioteca": "vigente", "da_struttura": True})
                     presenti.add(k)

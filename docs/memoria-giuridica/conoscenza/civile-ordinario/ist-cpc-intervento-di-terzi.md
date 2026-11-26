@@ -1,6 +1,6 @@
 # Intervento di terzi
 
-- ID: `ist-cpc-intervento-di-terzi` · materia: civile ordinario · revisione 9 · ultimo controllo 26/11/2026 10:50
+- ID: `ist-cpc-intervento-di-terzi` · materia: civile ordinario · revisione 9 · ultimo controllo 26/11/2026 10:57
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 267 c.p.c., art. 268 c.p.c., art. 269 c.p.c., art. 270 c.p.c..

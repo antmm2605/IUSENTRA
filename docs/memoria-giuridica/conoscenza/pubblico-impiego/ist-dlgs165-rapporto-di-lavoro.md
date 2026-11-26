@@ -1,6 +1,6 @@
 # Rapporto di lavoro
 
-- ID: `ist-dlgs165-rapporto-di-lavoro` · materia: pubblico impiego · revisione 8 · ultimo controllo 26/11/2026 10:50
+- ID: `ist-dlgs165-rapporto-di-lavoro` · materia: pubblico impiego · revisione 8 · ultimo controllo 26/11/2026 10:57
 - Stato: verificata · fonti dirette: 25 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 51 d.lgs. 165/2001, art. 52 d.lgs. 165/2001, art. 53 d.lgs. 165/2001, art. 54 d.lgs. 165/2001.

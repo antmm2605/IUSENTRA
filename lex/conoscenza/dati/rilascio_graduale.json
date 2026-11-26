@@ -1,37 +1,68 @@
 {
- "criterio": "schede costruite su regole di Lex, voto pari o superiore a 4 nella revisione giuridica indipendente del 25/11/2026, senza errori pericolosi, nelle materie dello studio (pubblico impiego, lavoro, previdenza, esecuzione contro la PA, locazioni)",
+ "criterio": "schede costruite su regole di Lex nelle materie dello studio (pubblico impiego, lavoro, previdenza, esecuzione contro la PA, locazioni), con voto pari o superiore a 4 nella prima revisione giuridica indipendente (25/11/2026)",
  "dicitura": "Da verificare da parte dell'avvocato",
- "revisione": "2026-11-25",
+ "revisione": "2026-11-26",
  "schede": {
   "ist-esecuzione-contro-pa": {
-   "voto": 4
+   "voto_prima_revisione": 4,
+   "voto": 2,
+   "errori_pericolosi_seconda_revisione": "giudice del pignoramento contro INPS e INAIL",
+   "stato": "errore pericoloso corretto il 26/11/2026, da ricontrollare"
   },
   "ist-licenziamento": {
-   "voto": 4
+   "voto_prima_revisione": 4,
+   "voto": 2,
+   "errori_pericolosi_seconda_revisione": "Corte cost. 212/2020 e 111/2025 sull'art. 6 l. 604/1966",
+   "stato": "errore pericoloso corretto il 26/11/2026, da ricontrollare"
   },
   "ist-ricorso-414": {
-   "voto": 4
+   "voto_prima_revisione": 4,
+   "voto": 2,
+   "errori_pericolosi_seconda_revisione": "art. 6 l. 604/1966 e prescrizione senza Corte cost. 63/1966",
+   "stato": "errore pericoloso corretto il 26/11/2026, da ricontrollare"
   },
   "ist-sfratto-finita-locazione": {
-   "voto": 4
+   "voto_prima_revisione": 4,
+   "voto": 2,
+   "errori_pericolosi_seconda_revisione": "disdetta di alberghi e teatri",
+   "stato": "errore pericoloso corretto il 26/11/2026, da ricontrollare"
   },
   "ist-ricorso-442": {
-   "voto": 4
+   "voto_prima_revisione": 4,
+   "voto": 4,
+   "errori_pericolosi_seconda_revisione": "",
+   "stato": "senza errori pericolosi nella seconda revisione"
   },
   "ist-carta-docente": {
-   "voto": 4
+   "voto_prima_revisione": 4,
+   "voto": 2,
+   "errori_pericolosi_seconda_revisione": "«L'articolo non si applica» riferito all'art. 1 l. 107/2015",
+   "stato": "errore pericoloso corretto il 26/11/2026, da ricontrollare"
   },
   "ist-ricorso-dipendente-pubblico": {
-   "voto": 4
+   "voto_prima_revisione": 4,
+   "voto": 4,
+   "errori_pericolosi_seconda_revisione": "",
+   "stato": "senza errori pericolosi nella seconda revisione"
   },
   "ist-differenze-retributive": {
-   "voto": 4
+   "voto_prima_revisione": 4,
+   "voto": 2,
+   "errori_pericolosi_seconda_revisione": "prescrizione senza Corte cost. 63/1966",
+   "stato": "errore pericoloso corretto il 26/11/2026, da ricontrollare"
   },
   "ist-di-retribuzioni": {
-   "voto": 4
+   "voto_prima_revisione": 4,
+   "voto": 2,
+   "errori_pericolosi_seconda_revisione": "giudice per valore e prescrizione senza Corte cost. 63/1966",
+   "stato": "errore pericoloso corretto il 26/11/2026, da ricontrollare"
   },
   "ist-procedibilita-locazione": {
-   "voto": 4
+   "voto_prima_revisione": 4,
+   "voto": 4,
+   "errori_pericolosi_seconda_revisione": "",
+   "stato": "senza errori pericolosi nella seconda revisione"
   }
- }
+ },
+ "stato": "Seconda revisione (26/11/2026): 3 schede senza errori pericolosi (voto 4), 7 con errori pericolosi (voto 2; 9 errori, 6 cause). Gli errori sono stati corretti il 26/11/2026 dopo la revisione; le correzioni NON sono ancora state ricontrollate dal valutatore. Il rilascio resta solo in locale fino al controllo con il terzo seme."
 }

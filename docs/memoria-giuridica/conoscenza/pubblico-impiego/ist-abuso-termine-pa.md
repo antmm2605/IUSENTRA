@@ -1,6 +1,6 @@
 # Abuso dei contratti a termine nella PA (art. 36 d.lgs. 165/2001)
 
-- ID: `ist-abuso-termine-pa` · materia: pubblico impiego · revisione 19 · ultimo controllo 26/11/2026 10:50
+- ID: `ist-abuso-termine-pa` · materia: pubblico impiego · revisione 20 · ultimo controllo 26/11/2026 10:57
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 414 c.p.c. al giudice del lavoro per il risarcimento del danno da abuso (non per la conversione); Tribunale in funzione di giudice del lavoro del luogo dell'ufficio al quale il dipendente è addetto.
@@ -29,7 +29,7 @@
 
 ## Giudice e rito
 - Giurisdizione: le controversie sul rapporto di lavoro alle dipendenze delle pubbliche amministrazioni sono devolute al giudice ordinario in funzione di giudice del lavoro, anche quando vengono in questione atti amministrativi presupposti, che il giudice disapplica se illegittimi: non si ricorre al TAR. — _art. 63 d.lgs. 165/2001_ (ancora letterale trovata nel testo vigente)
-- Foro (art. 413, quinto comma, c.p.c.): è competente il giudice nella cui circoscrizione ha sede l'ufficio al quale il dipendente è addetto o era addetto al momento della cessazione del rapporto [ufficio di assegnazione da completare]; le clausole che derogano a questa competenza sono nulle. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Foro (art. 413, quinto comma, c.p.c.): è competente il giudice nella cui circoscrizione ha sede l'ufficio al quale il dipendente è addetto o era addetto al momento della cessazione del rapporto; le clausole che derogano a questa competenza sono nulle. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Rito del lavoro: ricorso depositato nella cancelleria del giudice competente. — _art. 414 c.p.c._ (ancora letterale trovata nel testo vigente)
 - In primo grado l'amministrazione può stare in giudizio avvalendosi direttamente di propri dipendenti; per le amministrazioni statali l'Avvocatura dello Stato può assumere la trattazione nelle questioni di massima o di notevole rilievo economico. — _art. 417-bis c.p.c._ (ancora letterale trovata nel testo vigente)
 - Contributo unificato: nelle controversie di pubblico impiego è dovuto (in misura ridotta) solo se il ricorrente ha un reddito imponibile superiore a tre volte il limite del patrocinio a spese dello Stato; altrimenti è esente. — _art. 9 d.P.R. 115/2002_ (ancora letterale trovata nel testo vigente)
@@ -113,3 +113,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r17 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|5/2022, pronuncia:Corte costituzionale|53/2023, pronuncia:Corte costituzionale|61/2023, pronuncia:Corte di Cassazione — civile|28873/2026, pronuncia:Corte di Cassazione — civile|7556/2026
 - r18 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28820/2026, pronuncia:Corte di Cassazione — civile|10418/2026, pronuncia:Corte di Cassazione — civile|13227/2026, pronuncia:Corte di Cassazione — civile|16640/2022, pronuncia:Corte di Cassazione — civile|18718/2024, pronuncia:Corte di Cassazione — civile|21012/2026, pronuncia:Corte di Cassazione — civile|22195/2026, pronuncia:Corte di Cassazione — civile|3324
 - r19 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r20 · 26/11/2026 10:53 · contenuto delle regole cambiato con le stesse fonti

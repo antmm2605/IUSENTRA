@@ -1,6 +1,6 @@
 # Affiliazione e affidamento
 
-- ID: `ist-cc-affiliazione-e-dell-affidamento` · materia: famiglia e minori · revisione 6 · ultimo controllo 26/11/2026 10:50
+- ID: `ist-cc-affiliazione-e-dell-affidamento` · materia: famiglia e minori · revisione 6 · ultimo controllo 26/11/2026 10:57
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 400 c.c., art. 401 c.c., art. 402 c.c., art. 403 c.c..

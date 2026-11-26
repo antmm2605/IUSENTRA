@@ -1,6 +1,6 @@
 # Azione di responsabilità contro gli amministratori
 
-- ID: `ist-responsabilita-amministratori` · materia: società e impresa · revisione 12 · ultimo controllo 26/11/2026 10:50
+- ID: `ist-responsabilita-amministratori` · materia: società e impresa · revisione 12 · ultimo controllo 26/11/2026 10:57
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** azione sociale di responsabilità (delibera assembleare o, nella s.r.l., anche del singolo socio); azione dei creditori sociali.

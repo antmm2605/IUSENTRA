@@ -1,6 +1,6 @@
 # Guida sotto l'influenza dell'alcool
 
-- ID: `ist-dlgs285-guida-sotto-l-influenza-dell-alcool` · materia: circolazione stradale · revisione 7 · ultimo controllo 26/11/2026 10:50
+- ID: `ist-dlgs285-guida-sotto-l-influenza-dell-alcool` · materia: circolazione stradale · revisione 7 · ultimo controllo 26/11/2026 10:57
 - Stato: verificata · fonti dirette: 1 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 186 d.lgs. 285/1992 (codice della strada).

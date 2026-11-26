@@ -56169,21 +56169,9 @@
    "regole": [],
    "norme": [
     {
-     "chiave": "l392:1",
-     "citazione": "art. 1 l. 392/1978",
-     "rubrica": "Durata della locazione",
-     "stato_biblioteca": "vigente"
-    },
-    {
      "chiave": "l392:2",
      "citazione": "art. 2 l. 392/1978",
      "rubrica": "Disciplina della sublocazione",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "l392:3",
-     "citazione": "art. 3 l. 392/1978",
-     "rubrica": "Rinnovazione tacita",
      "stato_biblioteca": "vigente"
     },
     {
@@ -56233,96 +56221,6 @@
      "citazione": "art. 11 l. 392/1978",
      "rubrica": "Deposito cauzionale",
      "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "l392:12",
-     "citazione": "art. 12 l. 392/1978",
-     "rubrica": "Equo canone degli immobili adibiti ad uso di abitazione",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "l392:13",
-     "citazione": "art. 13 l. 392/1978",
-     "rubrica": "Superficie convenzionale",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "l392:14",
-     "citazione": "art. 14 l. 392/1978",
-     "rubrica": "Costo base",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "l392:15",
-     "citazione": "art. 15 l. 392/1978",
-     "rubrica": "Coefficienti correttivi del costo base",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "l392:16",
-     "citazione": "art. 16 l. 392/1978",
-     "rubrica": "Tipologia",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "l392:17",
-     "citazione": "art. 17 l. 392/1978",
-     "rubrica": "Classe demografica dei comuni",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "l392:18",
-     "citazione": "art. 18 l. 392/1978",
-     "rubrica": "Ubicazione",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "l392:19",
-     "citazione": "art. 19 l. 392/1978",
-     "rubrica": "Livello di piano",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "l392:20",
-     "citazione": "art. 20 l. 392/1978",
-     "rubrica": "Vetusta",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "l392:21",
-     "citazione": "art. 21 l. 392/1978",
-     "rubrica": "Stato di conservazione e manutenzione",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "l392:22",
-     "citazione": "art. 22 l. 392/1978",
-     "rubrica": "Immobili ultimati dopo il 31 dicembre 1975",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "l392:23",
-     "citazione": "art. 23 l. 392/1978",
-     "rubrica": "Riparazioni straordinarie",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "l392:24",
-     "citazione": "art. 24 l. 392/1978",
-     "rubrica": "Aggiornamento del canone",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "l392:25",
-     "citazione": "art. 25 l. 392/1978",
-     "rubrica": "Adeguamento del canone",
-     "stato_biblioteca": "vigente"
-    },
-    {
-     "chiave": "l392:26",
-     "citazione": "art. 26 l. 392/1978",
-     "rubrica": "Ambito di applicazione",
-     "stato_biblioteca": "vigente"
     }
    ],
    "origine": "struttura",
@@ -56345,6 +56243,127 @@
     "Il mio inquilino ha subaffittato una stanza senza dirmi nulla.",
     "Devo trasferirmi per lavoro e vorrei lasciare l'appartamento prima della scadenza del contratto.",
     "Nessuno ha mandato disdetta e il contratto di affitto è scaduto: si è rinnovato?"
+   ],
+   "norme_abrogate": [
+    {
+     "chiave": "l392:1",
+     "citazione": "art. 1 l. 392/1978",
+     "abrogata_da": "art. 14, comma 4, l. 9 dicembre 1998, n. 431, limitatamente alle locazioni abitative (nota di Normattiva)",
+     "decorrenza": "secondo la disciplina transitoria dell'art. 14 l. 431/1998",
+     "sede_vigente": "l. 431/1998 (artt. 2 e 3) per durata, rinnovo e canone delle locazioni abitative"
+    },
+    {
+     "chiave": "l392:3",
+     "citazione": "art. 3 l. 392/1978",
+     "abrogata_da": "art. 14, comma 4, l. 9 dicembre 1998, n. 431, limitatamente alle locazioni abitative (nota di Normattiva)",
+     "decorrenza": "secondo la disciplina transitoria dell'art. 14 l. 431/1998",
+     "sede_vigente": "l. 431/1998 (artt. 2 e 3) per durata, rinnovo e canone delle locazioni abitative"
+    },
+    {
+     "chiave": "l392:12",
+     "citazione": "art. 12 l. 392/1978",
+     "abrogata_da": "art. 14, comma 4, l. 9 dicembre 1998, n. 431, limitatamente alle locazioni abitative (nota di Normattiva)",
+     "decorrenza": "secondo la disciplina transitoria dell'art. 14 l. 431/1998",
+     "sede_vigente": "l. 431/1998 (artt. 2 e 3) per durata, rinnovo e canone delle locazioni abitative"
+    },
+    {
+     "chiave": "l392:13",
+     "citazione": "art. 13 l. 392/1978",
+     "abrogata_da": "art. 14, comma 4, l. 9 dicembre 1998, n. 431, limitatamente alle locazioni abitative (nota di Normattiva)",
+     "decorrenza": "secondo la disciplina transitoria dell'art. 14 l. 431/1998",
+     "sede_vigente": "l. 431/1998 (artt. 2 e 3) per durata, rinnovo e canone delle locazioni abitative"
+    },
+    {
+     "chiave": "l392:14",
+     "citazione": "art. 14 l. 392/1978",
+     "abrogata_da": "art. 14, comma 4, l. 9 dicembre 1998, n. 431, limitatamente alle locazioni abitative (nota di Normattiva)",
+     "decorrenza": "secondo la disciplina transitoria dell'art. 14 l. 431/1998",
+     "sede_vigente": "l. 431/1998 (artt. 2 e 3) per durata, rinnovo e canone delle locazioni abitative"
+    },
+    {
+     "chiave": "l392:15",
+     "citazione": "art. 15 l. 392/1978",
+     "abrogata_da": "art. 14, comma 4, l. 9 dicembre 1998, n. 431, limitatamente alle locazioni abitative (nota di Normattiva)",
+     "decorrenza": "secondo la disciplina transitoria dell'art. 14 l. 431/1998",
+     "sede_vigente": "l. 431/1998 (artt. 2 e 3) per durata, rinnovo e canone delle locazioni abitative"
+    },
+    {
+     "chiave": "l392:16",
+     "citazione": "art. 16 l. 392/1978",
+     "abrogata_da": "art. 14, comma 4, l. 9 dicembre 1998, n. 431, limitatamente alle locazioni abitative (nota di Normattiva)",
+     "decorrenza": "secondo la disciplina transitoria dell'art. 14 l. 431/1998",
+     "sede_vigente": "l. 431/1998 (artt. 2 e 3) per durata, rinnovo e canone delle locazioni abitative"
+    },
+    {
+     "chiave": "l392:17",
+     "citazione": "art. 17 l. 392/1978",
+     "abrogata_da": "art. 14, comma 4, l. 9 dicembre 1998, n. 431, limitatamente alle locazioni abitative (nota di Normattiva)",
+     "decorrenza": "secondo la disciplina transitoria dell'art. 14 l. 431/1998",
+     "sede_vigente": "l. 431/1998 (artt. 2 e 3) per durata, rinnovo e canone delle locazioni abitative"
+    },
+    {
+     "chiave": "l392:18",
+     "citazione": "art. 18 l. 392/1978",
+     "abrogata_da": "art. 14, comma 4, l. 9 dicembre 1998, n. 431, limitatamente alle locazioni abitative (nota di Normattiva)",
+     "decorrenza": "secondo la disciplina transitoria dell'art. 14 l. 431/1998",
+     "sede_vigente": "l. 431/1998 (artt. 2 e 3) per durata, rinnovo e canone delle locazioni abitative"
+    },
+    {
+     "chiave": "l392:19",
+     "citazione": "art. 19 l. 392/1978",
+     "abrogata_da": "art. 14, comma 4, l. 9 dicembre 1998, n. 431, limitatamente alle locazioni abitative (nota di Normattiva)",
+     "decorrenza": "secondo la disciplina transitoria dell'art. 14 l. 431/1998",
+     "sede_vigente": "l. 431/1998 (artt. 2 e 3) per durata, rinnovo e canone delle locazioni abitative"
+    },
+    {
+     "chiave": "l392:20",
+     "citazione": "art. 20 l. 392/1978",
+     "abrogata_da": "art. 14, comma 4, l. 9 dicembre 1998, n. 431, limitatamente alle locazioni abitative (nota di Normattiva)",
+     "decorrenza": "secondo la disciplina transitoria dell'art. 14 l. 431/1998",
+     "sede_vigente": "l. 431/1998 (artt. 2 e 3) per durata, rinnovo e canone delle locazioni abitative"
+    },
+    {
+     "chiave": "l392:21",
+     "citazione": "art. 21 l. 392/1978",
+     "abrogata_da": "art. 14, comma 4, l. 9 dicembre 1998, n. 431, limitatamente alle locazioni abitative (nota di Normattiva)",
+     "decorrenza": "secondo la disciplina transitoria dell'art. 14 l. 431/1998",
+     "sede_vigente": "l. 431/1998 (artt. 2 e 3) per durata, rinnovo e canone delle locazioni abitative"
+    },
+    {
+     "chiave": "l392:22",
+     "citazione": "art. 22 l. 392/1978",
+     "abrogata_da": "art. 14, comma 4, l. 9 dicembre 1998, n. 431, limitatamente alle locazioni abitative (nota di Normattiva)",
+     "decorrenza": "secondo la disciplina transitoria dell'art. 14 l. 431/1998",
+     "sede_vigente": "l. 431/1998 (artt. 2 e 3) per durata, rinnovo e canone delle locazioni abitative"
+    },
+    {
+     "chiave": "l392:23",
+     "citazione": "art. 23 l. 392/1978",
+     "abrogata_da": "art. 14, comma 4, l. 9 dicembre 1998, n. 431, limitatamente alle locazioni abitative (nota di Normattiva)",
+     "decorrenza": "secondo la disciplina transitoria dell'art. 14 l. 431/1998",
+     "sede_vigente": "l. 431/1998 (artt. 2 e 3) per durata, rinnovo e canone delle locazioni abitative"
+    },
+    {
+     "chiave": "l392:24",
+     "citazione": "art. 24 l. 392/1978",
+     "abrogata_da": "art. 14, comma 4, l. 9 dicembre 1998, n. 431, limitatamente alle locazioni abitative (nota di Normattiva)",
+     "decorrenza": "secondo la disciplina transitoria dell'art. 14 l. 431/1998",
+     "sede_vigente": "l. 431/1998 (artt. 2 e 3) per durata, rinnovo e canone delle locazioni abitative"
+    },
+    {
+     "chiave": "l392:25",
+     "citazione": "art. 25 l. 392/1978",
+     "abrogata_da": "art. 14, comma 4, l. 9 dicembre 1998, n. 431, limitatamente alle locazioni abitative (nota di Normattiva)",
+     "decorrenza": "secondo la disciplina transitoria dell'art. 14 l. 431/1998",
+     "sede_vigente": "l. 431/1998 (artt. 2 e 3) per durata, rinnovo e canone delle locazioni abitative"
+    },
+    {
+     "chiave": "l392:26",
+     "citazione": "art. 26 l. 392/1978",
+     "abrogata_da": "art. 14, comma 4, l. 9 dicembre 1998, n. 431, limitatamente alle locazioni abitative (nota di Normattiva)",
+     "decorrenza": "secondo la disciplina transitoria dell'art. 14 l. 431/1998",
+     "sede_vigente": "l. 431/1998 (artt. 2 e 3) per durata, rinnovo e canone delle locazioni abitative"
+    }
    ]
   },
   {

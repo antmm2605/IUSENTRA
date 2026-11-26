@@ -1,6 +1,6 @@
 # Privilegi generali sui mobili
 
-- ID: `ist-cc-privilegi-generali-sui-mobili` · materia: garanzie del credito · revisione 9 · ultimo controllo 26/11/2026 10:50
+- ID: `ist-cc-privilegi-generali-sui-mobili` · materia: garanzie del credito · revisione 9 · ultimo controllo 26/11/2026 10:57
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2751 c.c., art. 2751-bis c.c., art. 2752 c.c., art. 2753 c.c..

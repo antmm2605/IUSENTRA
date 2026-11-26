@@ -1,6 +1,6 @@
 # Pagamento dell'indebito
 
-- ID: `ist-cc-pagamento-dell-indebito` · materia: obbligazioni · revisione 8 · ultimo controllo 26/11/2026 10:50
+- ID: `ist-cc-pagamento-dell-indebito` · materia: obbligazioni · revisione 8 · ultimo controllo 26/11/2026 10:57
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2033 c.c., art. 2034 c.c., art. 2035 c.c., art. 2036 c.c..

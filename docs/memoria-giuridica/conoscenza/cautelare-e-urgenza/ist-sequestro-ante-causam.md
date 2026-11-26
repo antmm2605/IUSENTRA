@@ -1,6 +1,6 @@
 # Sequestro ante causam: efficacia e inizio del giudizio di merito
 
-- ID: `ist-sequestro-ante-causam` · materia: cautelare e urgenza · revisione 11 · ultimo controllo 26/11/2026 10:50
+- ID: `ist-sequestro-ante-causam` · materia: cautelare e urgenza · revisione 12 · ultimo controllo 26/11/2026 10:57
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per sequestro conservativo ante causam al giudice competente per il merito; poi esecuzione entro trenta giorni e inizio del merito nel termine perentorio; Tribunale competente per territorio sul merito.
@@ -28,7 +28,7 @@ _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
 - Prima dell'inizio della causa di merito, la domanda si propone al giudice competente a conoscere del merito. — _art. 669-ter c.p.c._ (ancora letterale trovata nel testo vigente)
-- Foro generale della persona fisica: luogo di residenza o domicilio del convenuto ([residenza da completare]). L'art. 19 c.p.c. riguarda le persone giuridiche e qui non serve. — _art. 18 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Foro generale della persona fisica: luogo di residenza o domicilio del convenuto (). L'art. 19 c.p.c. riguarda le persone giuridiche e qui non serve. — _art. 18 c.p.c._ (ancora letterale trovata nel testo vigente)
 - In alternativa, per le cause su diritti di obbligazione, è competente anche il giudice del luogo in cui è sorta o deve eseguirsi l'obbligazione dedotta in giudizio. — _art. 20 c.p.c._ (ancora letterale trovata nel testo vigente)
 - La domanda cautelare si propone con ricorso. — _art. 669-bis c.p.c._ (ancora letterale trovata nel testo vigente)
 
@@ -81,3 +81,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:323
 - r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|162/2016, pronuncia:Corte costituzionale|258/1996, pronuncia:Corte costituzionale|99/1997
 - r11 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 26/11/2026 10:53 · contenuto delle regole cambiato con le stesse fonti

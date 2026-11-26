@@ -1,6 +1,6 @@
 # TFR (trattamento di fine rapporto)
 
-- ID: `ist-tfr` · materia: lavoro · revisione 25 · ultimo controllo 26/11/2026 10:50
+- ID: `ist-tfr` · materia: lavoro · revisione 26 · ultimo controllo 26/11/2026 10:57
 - Stato: verificata · fonti dirette: 33 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** diffida, poi decreto ingiuntivo o ricorso al giudice del lavoro; con datore insolvente domanda al Fondo di garanzia INPS; Tribunale in funzione di giudice del lavoro.
@@ -43,7 +43,7 @@
 
 ## Giudice e rito
 - Giudice: il tribunale in funzione di giudice del lavoro, per le controversie relative a rapporti di lavoro subordinato privato. — _art. 409 c.p.c.; art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Foro: è competente il giudice nella cui circoscrizione è sorto il rapporto ovvero si trova l'azienda o la dipendenza alla quale è addetto il lavoratore [luogo da completare]. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Foro: è competente il giudice nella cui circoscrizione è sorto il rapporto ovvero si trova l'azienda o la dipendenza alla quale è addetto il lavoratore. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Rito del lavoro: la domanda si propone con ricorso depositato nella cancelleria del giudice competente. — _art. 414 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Per i crediti di lavoro il ricorso per decreto ingiuntivo va sempre al tribunale in funzione di giudice del lavoro, qualunque sia l'importo: per l'ingiunzione è competente il giudice che lo sarebbe per la domanda ordinaria, e le controversie di lavoro sono di competenza del tribunale in funzione di giudice del lavoro. Il valore non conta e il giudice di pace non è mai competente. — _art. 637 c.p.c.; art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 
@@ -130,7 +130,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - INPS, circolare n. 70 del 26/07/2023 (documento di prassi) — versione `fa1b6efe16d11a4c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2023.07.circolare-numero-70-del-26-07-2023_14230.html
 
 ## Cronologia delle revisioni
-- r6 · 24/11/2026 04:13 · fonti cambiate: pronuncia:Corte costituzionale|78/2012
 - r7 · 24/11/2026 04:14 · fonti cambiate: pronuncia:Corte costituzionale|78/2012
 - r8 · 24/11/2026 04:20 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 24/11/2026 04:21 · fonti cambiate: pronuncia:Corte costituzionale|78/2012
@@ -150,3 +149,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r23 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r24 · 26/11/2026 10:37 · contenuto delle regole cambiato con le stesse fonti
 - r25 · 26/11/2026 10:40 · fonti cambiate: norma:cpc:645, norma:cc:2935, norma:cpc:634
+- r26 · 26/11/2026 10:53 · contenuto delle regole cambiato con le stesse fonti

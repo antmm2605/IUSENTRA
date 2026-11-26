@@ -1,6 +1,6 @@
 # Procedimento: disposizioni comuni al giudizio di primo grado (c.p.c., artt. 473-bis.11-473-bis.29)
 
-- ID: `ist-cpc-procedimento-disposizioni-comuni-al-giudizio-di-primo-grado` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 10:50
+- ID: `ist-cpc-procedimento-disposizioni-comuni-al-giudizio-di-primo-grado` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 10:57
 - Stato: verificata · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis.11 c.p.c., art. 473-bis.12 c.p.c., art. 473-bis.13 c.p.c., art. 473-bis.14 c.p.c..

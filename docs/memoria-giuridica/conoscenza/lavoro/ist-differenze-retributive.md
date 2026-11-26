@@ -1,7 +1,9 @@
 # Differenze retributive e crediti di lavoro
 
-- ID: `ist-differenze-retributive` · materia: lavoro · revisione 17 · ultimo controllo 26/11/2026 10:50
-- Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+> **Da verificare da parte dell'avvocato.** Scheda del primo rilascio graduale: generata dalle fonti e corretta dopo la revisione giuridica; prima di usarla in un atto va letta e confermata dall'avvocato.
+
+- ID: `ist-differenze-retributive` · materia: lavoro · revisione 18 · ultimo controllo 26/11/2026 10:57
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 414 c.p.c. al giudice del lavoro (o decreto ingiuntivo con le buste paga); Tribunale in funzione di giudice del lavoro.
 
@@ -36,7 +38,7 @@
 
 ## Giudice e rito
 - Giudice: il tribunale in funzione di giudice del lavoro, per le controversie relative a rapporti di lavoro subordinato privato. — _art. 409 c.p.c.; art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Foro: è competente il giudice nella cui circoscrizione è sorto il rapporto ovvero si trova l'azienda o la dipendenza alla quale è addetto il lavoratore [luogo da completare]. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Foro: è competente il giudice nella cui circoscrizione è sorto il rapporto ovvero si trova l'azienda o la dipendenza alla quale è addetto il lavoratore. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Rito del lavoro: la domanda si propone con ricorso depositato nella cancelleria del giudice competente. — _art. 414 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
@@ -59,9 +61,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Tanto premesso in linea generale, va ribadito il principio,consolidato nella giurisprudenza di legittimità, secondo cui intema di competenza territoriale derogabile – per la qualesussistano più criteri concorrenti, quali quelli indicati nell'art.413, comma 2, c.p.c. – grava sul convenuto che eccepiscal'incompetenza del giudice adito (trattandosi di eccezione insenso proprio) l'onere di contestare specificamentel'applicabilità di ciascuno dei suddetti criteri e di fornire la provadelle circostanze di fatto dedotte a sostegno di talecontestazione. — _Corte di Cassazione — civile, sez. L, n. 28745/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-- della prestazione, su richiesta del datore di lavoro, il Fondo di Tesoreria provvede all’erogazione diretta ai lavoratori della quota di TFR di sua competenza. Il diritto al TFR matura anno per anno, ma è esigibile solo al termine del rapporto di lavoro[31]. In via generale, il diritto al TFR è assoggettato al termine di prescrizione quinquennale (art. 2948 c.c.) che decorre dalla data di cessazione del rapporto di lavoro; quando è riconosciuto da provvedimento giurisdizionale passato in giudicato, invece, si prescrive in dieci anni (art 2953 c.c.). Quanto ai crediti di lavoro, si rinvia al successivo paragrafo 9 per l’individuazione delle retribuzioni che possono essere corrisposte dal Fondo di garanzia. — _INPS, circolare n. 70 del 26/07/2023_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - Regola di Lex «crediti_lavoro»
@@ -117,3 +116,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r15 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28745/2026, pronuncia:Corte costituzionale|190/2023, pronuncia:Corte di Cassazione — civile|29147/2026
 - r16 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r17 · 26/11/2026 10:37 · fonti cambiate: norma:cc:2935
+- r18 · 26/11/2026 10:53 · contenuto delle regole cambiato con le stesse fonti

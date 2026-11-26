@@ -1,7 +1,9 @@
 # Impugnazione del licenziamento
 
-- ID: `ist-licenziamento` · materia: lavoro · revisione 21 · ultimo controllo 26/11/2026 10:50
-- Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+> **Da verificare da parte dell'avvocato.** Scheda del primo rilascio graduale: generata dalle fonti e corretta dopo la revisione giuridica; prima di usarla in un atto va letta e confermata dall'avvocato.
+
+- ID: `ist-licenziamento` · materia: lavoro · revisione 22 · ultimo controllo 26/11/2026 10:57
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** impugnazione stragiudiziale scritta (se non già fatta) e ricorso ex art. 414 c.p.c. al tribunale in funzione di giudice del lavoro del luogo di lavoro; Tribunale in funzione di giudice del lavoro.
 
@@ -38,7 +40,7 @@
 
 ## Giudice e rito
 - Giudice: il tribunale in funzione di giudice del lavoro, per le controversie relative a rapporti di lavoro subordinato privato. — _art. 409 c.p.c.; art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Foro: è competente il giudice nella cui circoscrizione è sorto il rapporto ovvero si trova l'azienda o la dipendenza alla quale è addetto il lavoratore [luogo da completare]. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Foro: è competente il giudice nella cui circoscrizione è sorto il rapporto ovvero si trova l'azienda o la dipendenza alla quale è addetto il lavoratore. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Rito del lavoro: la domanda si propone con ricorso depositato nella cancelleria del giudice competente. — _art. 414 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Sulle controversie di lavoro decide il tribunale in funzione di giudice del lavoro. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 
@@ -62,10 +64,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-- 604, può, in deroga alle previsioni di cui all'articolo 18, comma 10, della legge 20 maggio 1970, n. 300, revocare in ogni tempo il recesso purché contestualmente faccia richiesta del trattamento di cassa integrazione salariale, di cui agli articoli da 19 a 22-quinquies del decreto-legge 17 marzo 2020, n. — _INPS, messaggio n. 528 del 05/02/2021_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- 1966, n.604, come modificato dall’art.1 comma 40 della legge n.92 del 2012, nelle ipotesi di licenziamento per giustificato motivo oggettivo ovvero determinato da ragioni inerenti all’attività produttiva, all’organizzazione del lavoro e al regolare funzionamento della stessa, disposto da datori di lavoro aventi il requisito dimensionale di cui all’art. 18, ottavo comma, della legge 20 maggio 1970, n. 300, come modificato dall’art. — _INPS, messaggio n. 20830 del 18/12/2012_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - Regola di Lex «impugnazione_licenziamento»
@@ -105,7 +103,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - INPS, messaggio n. 20830 del 18/12/2012 (documento di prassi) — versione `c9dbaa1a48aefc7d` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2012.12.messaggio-numero-20830-del-18-12-2012_9573.html
 
 ## Cronologia delle revisioni
-- r2 · 24/11/2026 01:07 · fonti cambiate: norma:cpc:441bis
 - r3 · 24/11/2026 04:04 · fonti cambiate: norma:cc:2697, norma:cc:2964, norma:l604:5, pronuncia:Corte di Cassazione — civile|28948/2026
 - r4 · 24/11/2026 04:05 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28948/2026
 - r5 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cpc:115, norma:cpc:116, norma:cpc:416, norma:cpc:420, norma:cpc:421
@@ -125,3 +122,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r19 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r20 · 26/11/2026 10:34 · contenuto delle regole cambiato con le stesse fonti
 - r21 · 26/11/2026 10:35 · contenuto delle regole cambiato con le stesse fonti
+- r22 · 26/11/2026 10:53 · contenuto delle regole cambiato con le stesse fonti

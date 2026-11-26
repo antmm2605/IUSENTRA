@@ -1,6 +1,6 @@
 # Apertura di credito bancario
 
-- ID: `ist-cc-apertura-di-credito-bancario` · materia: bancario e finanziario · revisione 6 · ultimo controllo 26/11/2026 10:50
+- ID: `ist-cc-apertura-di-credito-bancario` · materia: bancario e finanziario · revisione 6 · ultimo controllo 26/11/2026 10:57
 - Stato: verificata · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1842 c.c., art. 1843 c.c., art. 1844 c.c., art. 1845 c.c..

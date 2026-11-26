@@ -1,7 +1,9 @@
 # Decreto ingiuntivo per retribuzioni
 
-- ID: `ist-di-retribuzioni` · materia: lavoro · revisione 23 · ultimo controllo 26/11/2026 10:50
-- Stato: verificata · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+> **Da verificare da parte dell'avvocato.** Scheda del primo rilascio graduale: generata dalle fonti e corretta dopo la revisione giuridica; prima di usarla in un atto va letta e confermata dall'avvocato.
+
+- ID: `ist-di-retribuzioni` · materia: lavoro · revisione 24 · ultimo controllo 26/11/2026 10:57
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per decreto ingiuntivo al tribunale in funzione di giudice del lavoro, con le buste paga; Tribunale in funzione di giudice del lavoro.
 
@@ -44,7 +46,7 @@
 
 ## Giudice e rito
 - Giudice: il tribunale in funzione di giudice del lavoro, per le controversie relative a rapporti di lavoro subordinato privato. — _art. 409 c.p.c.; art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Foro: è competente il giudice nella cui circoscrizione è sorto il rapporto ovvero si trova l'azienda o la dipendenza alla quale è addetto il lavoratore [luogo da completare]. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Foro: è competente il giudice nella cui circoscrizione è sorto il rapporto ovvero si trova l'azienda o la dipendenza alla quale è addetto il lavoratore. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Rito del lavoro: la domanda si propone con ricorso depositato nella cancelleria del giudice competente. — _art. 414 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Per i crediti di lavoro il ricorso per decreto ingiuntivo va sempre al tribunale in funzione di giudice del lavoro, qualunque sia l'importo: per l'ingiunzione è competente il giudice che lo sarebbe per la domanda ordinaria, e le controversie di lavoro sono di competenza del tribunale in funzione di giudice del lavoro. Il valore non conta e il giudice di pace non è mai competente. — _art. 637 c.p.c.; art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 
@@ -68,9 +70,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Altrettanto è a dirsi della emanazione dell’ordinanza con la quale ilgiudice dell’opposizione ha disatteso l’eccezione di carenza digiurisdizione e ha concesso la provvisoria esecutorietà del decretoingiuntivo, atteso che è insegnamento di questa Corte (Sez. U20/06/2012 n. 10132) che l’ordinanza con la quale il giudicedell'opposizione a decreto ingiuntivo concede la provvisoriaesecuzione, ai sensi dell'art. 648 cod. proc. civ., non ha caratteredefinitivo e decisorio, potendo essere modificata e revocata dalgiudice che l'ha emessa ed è, pertanto, inidonea a contenere unastatuizione sulla giurisdizione sulla quale possa formarsi il giudicato;ne consegue che l'emissione di tale ordinanza non preclude l'istanzadi regolamento preventivo di giurisdizione.3. — _Corte di Cassazione — civile, sez. U, n. 24031/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-- «del Codice di procedura civile», sono inserite le seguenti: «, salvo quanto previsto dal comma 1.1»; 2) dopo il comma 1, è inserito il seguente: «1.1 Per i provvedimenti dell’autorità giudiziaria recanti condanna al pagamento di somme e valori e ad altre prestazioni o alla consegna di beni di qualsiasi natura, compresi i provvedimenti di cui all’articolo 633 del Codice di procedura civile, la registrazione è eseguita, in deroga alla previsione di cui all’articolo 16, comma 1, a prescindere dal pagamento dell’imposta. — _Agenzia delle Entrate, circolare n. 2 del 14/03/2025_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - Regola di Lex «decreto_ingiuntivo»
@@ -128,7 +127,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Agenzia delle Entrate, circolare n. 2 del 14/03/2025 (documento di prassi) — versione `7a85dcc103416b24` — https://www.agenziaentrate.gov.it/portale/marzo-2025-circolari
 
 ## Cronologia delle revisioni
-- r4 · 24/11/2026 04:04 · fonti cambiate: norma:cc:1218, norma:cc:2697, norma:cc:2935, norma:cc:2943, pronuncia:Corte costituzionale|54/2023, pronuncia:Corte costituzionale|78/2012, pronuncia:Corte costituzionale|137/1975, pronuncia:Corte costituzionale|410/2005, pronuncia:Corte costituzionale|50/2010
 - r5 · 24/11/2026 04:05 · fonti cambiate: pronuncia:Corte costituzionale|54/2023
 - r6 · 24/11/2026 04:13 · fonti cambiate: pronuncia:Corte costituzionale|78/2012
 - r7 · 24/11/2026 04:14 · fonti cambiate: pronuncia:Corte costituzionale|78/2012
@@ -148,3 +146,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r21 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r22 · 26/11/2026 10:37 · contenuto delle regole cambiato con le stesse fonti
 - r23 · 26/11/2026 10:40 · fonti cambiate: norma:cpc:645, norma:cc:2935, pronuncia:Corte costituzionale|137/1975
+- r24 · 26/11/2026 10:53 · contenuto delle regole cambiato con le stesse fonti

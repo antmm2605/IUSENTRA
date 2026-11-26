@@ -1,6 +1,6 @@
 # Foro del consumatore e competenza
 
-- ID: `ist-foro-consumatore` · materia: consumatori · revisione 14 · ultimo controllo 26/11/2026 10:50
+- ID: `ist-foro-consumatore` · materia: consumatori · revisione 14 · ultimo controllo 26/11/2026 10:57
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Il consumatore agisce o è convenuto davanti al giudice del luogo della sua residenza o del suo domicilio (foro inderogabile); il giudice è il giudice di pace o il tribunale secondo il valore e la materia. Se la causa è proposta altrove: eccezione di incompetenza per territorio.

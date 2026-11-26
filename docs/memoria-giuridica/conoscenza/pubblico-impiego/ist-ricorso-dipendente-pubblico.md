@@ -1,7 +1,9 @@
 # Ricorso del dipendente pubblico al giudice del lavoro (art. 63 d.lgs. 165/2001)
 
-- ID: `ist-ricorso-dipendente-pubblico` · materia: pubblico impiego · revisione 23 · ultimo controllo 26/11/2026 10:50
-- Stato: verificata · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+> **Da verificare da parte dell'avvocato.** Scheda del primo rilascio graduale: generata dalle fonti e corretta dopo la revisione giuridica; prima di usarla in un atto va letta e confermata dall'avvocato.
+
+- ID: `ist-ricorso-dipendente-pubblico` · materia: pubblico impiego · revisione 24 · ultimo controllo 26/11/2026 10:57
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 30 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 414 c.p.c. al giudice del lavoro per la condanna dell'amministrazione al pagamento delle differenze; Tribunale in funzione di giudice del lavoro del luogo dell'ufficio al quale il dipendente è addetto.
 
@@ -43,7 +45,7 @@
 
 ## Giudice e rito
 - Giurisdizione: le controversie sul rapporto di lavoro alle dipendenze delle pubbliche amministrazioni sono devolute al giudice ordinario in funzione di giudice del lavoro, anche quando vengono in questione atti amministrativi presupposti, che il giudice disapplica se illegittimi: non si ricorre al TAR. — _art. 63 d.lgs. 165/2001_ (ancora letterale trovata nel testo vigente)
-- Foro (art. 413, quinto comma, c.p.c.): è competente il giudice nella cui circoscrizione ha sede l'ufficio al quale il dipendente è addetto o era addetto al momento della cessazione del rapporto [ufficio di assegnazione da completare]; le clausole che derogano a questa competenza sono nulle. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Foro (art. 413, quinto comma, c.p.c.): è competente il giudice nella cui circoscrizione ha sede l'ufficio al quale il dipendente è addetto o era addetto al momento della cessazione del rapporto; le clausole che derogano a questa competenza sono nulle. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Rito del lavoro: ricorso depositato nella cancelleria del giudice competente. — _art. 414 c.p.c._ (ancora letterale trovata nel testo vigente)
 - In primo grado l'amministrazione può stare in giudizio avvalendosi direttamente di propri dipendenti; per le amministrazioni statali l'Avvocatura dello Stato può assumere la trattazione nelle questioni di massima o di notevole rilievo economico. — _art. 417-bis c.p.c._ (ancora letterale trovata nel testo vigente)
 - Contributo unificato: nelle controversie di pubblico impiego è dovuto (in misura ridotta) solo se il ricorrente ha un reddito imponibile superiore a tre volte il limite del patrocinio a spese dello Stato; altrimenti è esente. — _art. 9 d.P.R. 115/2002_ (ancora letterale trovata nel testo vigente)
@@ -76,9 +78,6 @@
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Tanto premesso in linea generale, va ribadito il principio,consolidato nella giurisprudenza di legittimità, secondo cui intema di competenza territoriale derogabile – per la qualesussistano più criteri concorrenti, quali quelli indicati nell'art.413, comma 2, c.p.c. – grava sul convenuto che eccepiscal'incompetenza del giudice adito (trattandosi di eccezione insenso proprio) l'onere di contestare specificamentel'applicabilità di ciascuno dei suddetti criteri e di fornire la provadelle circostanze di fatto dedotte a sostegno di talecontestazione. — _Corte di Cassazione — civile, sez. L, n. 28745/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-_Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «pi_differenze_retributive»
@@ -132,7 +131,6 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - Corte di Cassazione — civile, sez. L, n. 28745/2026 (testo integrale) — versione `9060d3cb4b531dc7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28745O&rows=1&wt=json
 
 ## Cronologia delle revisioni
-- r4 · 24/11/2026 04:04 · fonti cambiate: norma:cc:1218, norma:cc:2697, norma:cc:2935, norma:cc:2943
 - r5 · 24/11/2026 04:05 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cc:2934, norma:cc:2938, norma:cpc:112, norma:cpc:115, norma:cpc:116, norma:cpc:37, norma:cpc:416, norma:cpc:420, norma:cpc:421
 - r7 · 24/11/2026 04:26 · contenuto delle regole cambiato con le stesse fonti
@@ -152,3 +150,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r21 · 26/11/2026 05:59 · fonti cambiate: pronuncia:Corte di Cassazione — civile|13227/2026
 - r22 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r23 · 26/11/2026 10:37 · contenuto delle regole cambiato con le stesse fonti
+- r24 · 26/11/2026 10:53 · contenuto delle regole cambiato con le stesse fonti

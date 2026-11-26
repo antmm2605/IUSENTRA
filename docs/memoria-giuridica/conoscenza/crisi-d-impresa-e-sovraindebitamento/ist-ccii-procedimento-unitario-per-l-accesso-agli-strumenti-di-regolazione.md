@@ -1,6 +1,6 @@
 # Procedimento unitario per l'accesso agli strumenti di regolazione della crisi e insolvenza e alla liquidazione giudiziale
 
-- ID: `ist-ccii-procedimento-unitario-per-l-accesso-agli-strumenti-di-regolazione` · materia: crisi d'impresa e sovraindebitamento · revisione 8 · ultimo controllo 26/11/2026 10:50
+- ID: `ist-ccii-procedimento-unitario-per-l-accesso-agli-strumenti-di-regolazione` · materia: crisi d'impresa e sovraindebitamento · revisione 8 · ultimo controllo 26/11/2026 10:57
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 40 d.lgs. 14/2019 (CCII), art. 41 d.lgs. 14/2019 (CCII), art. 42 d.lgs. 14/2019 (CCII), art. 43 d.lgs. 14/2019 (CCII).

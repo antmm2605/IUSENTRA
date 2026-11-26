@@ -1,6 +1,6 @@
 # Giustizia riparativa
 
-- ID: `ist-giustizia-riparativa` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 10:50
+- ID: `ist-giustizia-riparativa` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 10:57
 - Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta all'autorità giudiziaria di invio al Centro per la giustizia riparativa.

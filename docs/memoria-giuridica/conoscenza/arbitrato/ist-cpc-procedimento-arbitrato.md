@@ -1,6 +1,6 @@
 # Procedimento (arbitrato)
 
-- ID: `ist-cpc-procedimento-arbitrato` · materia: arbitrato · revisione 9 · ultimo controllo 26/11/2026 10:50
+- ID: `ist-cpc-procedimento-arbitrato` · materia: arbitrato · revisione 9 · ultimo controllo 26/11/2026 10:57
 - Stato: verificata · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 816 c.p.c., art. 816-bis c.p.c., art. 816-bis.1 c.p.c., art. 816-ter c.p.c..

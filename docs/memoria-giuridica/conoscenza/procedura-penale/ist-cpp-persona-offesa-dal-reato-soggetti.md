@@ -1,6 +1,6 @@
 # Persona offesa dal reato (soggetti)
 
-- ID: `ist-cpp-persona-offesa-dal-reato-soggetti` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 10:50
+- ID: `ist-cpp-persona-offesa-dal-reato-soggetti` · materia: procedura penale · revisione 7 · ultimo controllo 26/11/2026 10:57
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 90 c.p.p., art. 90-bis c.p.p., art. 90-bis.1 c.p.p., art. 90-bis.2 c.p.p..

@@ -1,7 +1,9 @@
 # Ricorso nel rito del lavoro (art. 414)
 
-- ID: `ist-ricorso-414` · materia: lavoro · revisione 22 · ultimo controllo 26/11/2026 10:50
-- Stato: verificata · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+> **Da verificare da parte dell'avvocato.** Scheda del primo rilascio graduale: generata dalle fonti e corretta dopo la revisione giuridica; prima di usarla in un atto va letta e confermata dall'avvocato.
+
+- ID: `ist-ricorso-414` · materia: lavoro · revisione 23 · ultimo controllo 26/11/2026 10:57
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Ricorso depositato nella cancelleria del tribunale in funzione di giudice del lavoro, per le controversie di lavoro subordinato privato; foro del luogo in cui è sorto il rapporto o si trova l'azienda o la dipendenza a cui il lavoratore è addetto.
 
@@ -46,7 +48,7 @@
 
 ## Giudice e rito
 - Giudice: il tribunale in funzione di giudice del lavoro, per le controversie relative a rapporti di lavoro subordinato privato. — _art. 409 c.p.c.; art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Foro: è competente il giudice nella cui circoscrizione è sorto il rapporto ovvero si trova l'azienda o la dipendenza alla quale è addetto il lavoratore [luogo da completare]. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Foro: è competente il giudice nella cui circoscrizione è sorto il rapporto ovvero si trova l'azienda o la dipendenza alla quale è addetto il lavoratore. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Rito del lavoro: la domanda si propone con ricorso depositato nella cancelleria del giudice competente. — _art. 414 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Sulle controversie di lavoro decide il tribunale in funzione di giudice del lavoro. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 
@@ -74,9 +76,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Tanto premesso in linea generale, va ribadito il principio,consolidato nella giurisprudenza di legittimità, secondo cui intema di competenza territoriale derogabile – per la qualesussistano più criteri concorrenti, quali quelli indicati nell'art.413, comma 2, c.p.c. – grava sul convenuto che eccepiscal'incompetenza del giudice adito (trattandosi di eccezione insenso proprio) l'onere di contestare specificamentel'applicabilità di ciascuno dei suddetti criteri e di fornire la provadelle circostanze di fatto dedotte a sostegno di talecontestazione. — _Corte di Cassazione — civile, sez. L, n. 28745/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 - La giurisprudenza di legittimità ha, tuttavia, costantemente ritenuto - come viene ulteriormente evidenziato nell'ordinanza di rimessione - che la relativa richiesta dovesse essere formulata dal convenuto, a pena di decadenza, nella memoria ex art. 416 cod. proc. civ., in virtù delle peculiari esigenze di celerità che caratterizzano il processo del lavoro. — _Corte costituzionale, n. 67/2023_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-_Sezione mancante: nessun documento di prassi letto che cita le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «crediti_lavoro»
@@ -119,7 +118,6 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - Corte costituzionale, n. 67/2023 (testo integrale) — versione `cc1:8b337f2b8297` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/67
 
 ## Cronologia delle revisioni
-- r3 · 24/11/2026 01:12 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 24/11/2026 04:04 · fonti cambiate: norma:cc:2697, norma:cc:2935, norma:cc:2943, pronuncia:Corte di Cassazione — civile|27991/2026
 - r5 · 24/11/2026 04:05 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27991/2026
 - r6 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cc:2934, norma:cc:2938, norma:cpc:112, norma:cpc:115, norma:cpc:116, norma:cpc:416, norma:cpc:420, norma:cpc:421
@@ -139,3 +137,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r20 · 26/11/2026 10:35 · contenuto delle regole cambiato con le stesse fonti
 - r21 · 26/11/2026 10:37 · fonti cambiate: norma:cc:2935
 - r22 · 26/11/2026 10:50 · contenuto delle regole cambiato con le stesse fonti
+- r23 · 26/11/2026 10:53 · contenuto delle regole cambiato con le stesse fonti

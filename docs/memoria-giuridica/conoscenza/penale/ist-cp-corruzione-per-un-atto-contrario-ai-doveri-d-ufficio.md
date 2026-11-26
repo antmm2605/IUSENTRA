@@ -1,6 +1,6 @@
 # Corruzione per un atto contrario ai doveri d'ufficio
 
-- ID: `ist-cp-corruzione-per-un-atto-contrario-ai-doveri-d-ufficio` · materia: penale · revisione 5 · ultimo controllo 26/11/2026 10:50
+- ID: `ist-cp-corruzione-per-un-atto-contrario-ai-doveri-d-ufficio` · materia: penale · revisione 5 · ultimo controllo 26/11/2026 10:57
 - Stato: completa con norme generali · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 319 c.p., art. 319-bis c.p..

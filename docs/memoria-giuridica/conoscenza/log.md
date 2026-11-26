@@ -51489,3 +51489,115 @@ rinominate: 0
 invariate: 775
 ritirate: 0
 schede: 781
+
+## [2026-11-26T10:53:45+01:00] aggiornamento | Impugnazione del licenziamento
+event_id: f4a9fb80870ef6dbfa9b
+scheda: ist-licenziamento
+status: completato
+revision: 21 -> 22
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:53:45+01:00] aggiornamento | Differenze retributive e crediti di lavoro
+event_id: b3517d2c651dccba30db
+scheda: ist-differenze-retributive
+status: completato
+revision: 17 -> 18
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:53:45+01:00] aggiornamento | TFR (trattamento di fine rapporto)
+event_id: 9b6fb136971042b3fff0
+scheda: ist-tfr
+status: completato
+revision: 25 -> 26
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:53:45+01:00] aggiornamento | Ricorso nel rito del lavoro (art. 414)
+event_id: 12953ca38ab0a8abf403
+scheda: ist-ricorso-414
+status: completato
+revision: 22 -> 23
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:53:45+01:00] aggiornamento | Decreto ingiuntivo per retribuzioni
+event_id: 677235f35916fe5e0478
+scheda: ist-di-retribuzioni
+status: completato
+revision: 23 -> 24
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:53:45+01:00] aggiornamento | Ricorso del dipendente pubblico al giudice del lavoro (art. 63 d.lgs. 165/2001)
+event_id: 8cbb980ace5a60e58949
+scheda: ist-ricorso-dipendente-pubblico
+status: completato
+revision: 23 -> 24
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:53:45+01:00] aggiornamento | Carta del docente per i supplenti
+event_id: d5e6325b6c3809bebf86
+scheda: ist-carta-docente
+status: completato
+revision: 23 -> 24
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:53:45+01:00] aggiornamento | Abuso dei contratti a termine nella PA (art. 36 d.lgs. 165/2001)
+event_id: 8959bd90c6c4b57e8449
+scheda: ist-abuso-termine-pa
+status: completato
+revision: 19 -> 20
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:53:45+01:00] aggiornamento | Controversie previdenziali (artt. 442-443 c.p.c.)
+event_id: c36aaf5a534fe35f8fdc
+scheda: ist-ricorso-442
+status: completato
+revision: 14 -> 15
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:53:45+01:00] aggiornamento | Sequestro ante causam: efficacia e inizio del giudizio di merito
+event_id: 70f629185ec3362b2aea
+scheda: ist-sequestro-ante-causam
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:53:45+01:00] aggiornamento | Competenza per territorio nelle cause di pagamento
+event_id: 36326c0c018b71de0e07
+scheda: ist-competenza-pagamento
+status: completato
+revision: 14 -> 15
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:53:45+01:00] controllo | passaggio di controllo
+event_id: 24e3c17cb3d92e8c2b44
+status: completato
+generate: 0
+aggiornate: 11
+rinominate: 0
+invariate: 770
+ritirate: 0
+schede: 781
+
+## [2026-11-26T10:57:15+01:00] aggiornamento | Locazione di immobili urbani adibiti ad uso di abitazione
+event_id: c2e6654756ff53555fa9
+scheda: ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-di-abitazione
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:57:15+01:00] aggiornamento | Disposizioni processuali
+event_id: 7f026f9cb54df4b7a6ac
+scheda: ist-l392-disposizioni-processuali
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:l392:54
+fonti_aggiunte: norma:l392:54
+
+## [2026-11-26T10:57:15+01:00] controllo | passaggio di controllo
+event_id: 2ca6da2845be431472e5
+status: completato
+generate: 0
+aggiornate: 2
+rinominate: 0
+invariate: 779
+ritirate: 0
+schede: 781

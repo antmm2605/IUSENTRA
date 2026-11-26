@@ -1,9 +1,9 @@
 # Disposizioni processuali
 
-- ID: `ist-l392-disposizioni-processuali` · materia: locazioni · revisione 9 · ultimo controllo 26/11/2026 10:50
-- Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-l392-disposizioni-processuali` · materia: locazioni · revisione 10 · ultimo controllo 26/11/2026 10:57
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
-**Sintesi.** Norme di riferimento: art. 45 l. 392/1978, art. 55 l. 392/1978, art. 56 l. 392/1978, art. 57 l. 392/1978.
+**Sintesi.** Norme di riferimento: art. 45 l. 392/1978, art. 54 l. 392/1978, art. 55 l. 392/1978, art. 56 l. 392/1978.
 
 ## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
 - Si dice anche: sanatoria della morosità · termine di grazia · rilascio dell'immobile · nullità della clausola compromissoria sul canone
@@ -47,18 +47,16 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- art. 54 l. 392/1978 è abrogato (abrogazione riportata nelle note di Normattiva: AGGIORNAMENTO (25) La L. 9 dicembre 1998, n. 431 ha disposto (con l'art. 14 comma 4) l'abrogazione del presente articolo "limitatamente alle locazioni abitative"): non è usato come norma di riferimento; va tolto dal catalogo dell'istituto.
+- art. 54 l. 392/1978: le note di aggiornamento di Normattiva riportano l'abrogazione («AGGIORNAMENTO (25) La L. 9 dicembre 1998, n. 431 ha disposto (con l'art. 14 comma 4) l'abrogazione del presente articolo "limitatamente alle locazioni abitative"»); il testo resta stampato ma le sue frasi non sono riportate nella scheda.
 - 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 486/1987, Corte costituzionale, n. 236/1987, Corte di Cassazione — civile, sez. 3, n. 23658/2025, Corte di Cassazione — civile, sez. 3, n. 22327/2025, Corte di Cassazione — civile, sez. 3, n. 18538/2025, Corte costituzionale, n. 205/2021.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 45 l. 392/1978 (Ricorso al giudice) — testo vigente, aggiornamento archivio 21/11/2026, versione `28bfc4e9cbb009a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art45
+- art. 54 l. 392/1978 — ABROGATA IN PARTE (abrogazione riportata nelle note di Normattiva: AGGIORNAMENTO (25) La L. 9 dicembre 1998, n. 431 ha disposto (con l'art. 14 comma 4) l'abrogazione del presente articolo "limitatamente alle locazioni abitative"), versione `aeb2b7b34d3d62b9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art54
 - art. 55 l. 392/1978 (Termine per il pagamento dei canoni scaduti) — testo vigente, aggiornamento archivio n.d., versione `f73bb6aabb2fee78` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art55
 - art. 56 l. 392/1978 (Modalità per il rilascio) — testo vigente, aggiornamento archivio 21/11/2026, versione `79143dff6861ac22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art56
 - art. 57 l. 392/1978 (Esenzioni fiscali ed onorari professionali) Gli atti, i documenti ed i provvedimenti relativi alle controversie in materia di locazione il cui valore non eccede le lire 600.000, nonché i provvedimenti di cui all'articolo 44, sono esenti dall'imposta di bollo e di registro; negli stessi casi gli onorari di avvocato e procuratore sono ridotti alla metà. È abrogata ogni altra disposizione incompatibile con la presente legge) — testo vigente, aggiornamento archivio 21/11/2026, versione `8f9e2b418b98ab1a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art57
-
-## Norme abrogate (storico, non norme di riferimento)
-- art. 54 l. 392/1978: abrogato dal abrogazione riportata nelle note di Normattiva: AGGIORNAMENTO (25) La L. 9 dicembre 1998, n. 431 ha disposto (con l'art. 14 comma 4) l'abrogazione del presente articolo "limitatamente alle locazioni abitative"; decorrenza: ; sede vigente: 
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -70,3 +68,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|192/2014, pronuncia:Corte costituzionale|486/1987, pronuncia:Corte costituzionale|79/2020, pronuncia:Corte di Cassazione — civile|18538/2025, pronuncia:Corte di Cassazione — civile|22327/2025
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23658/2025
 - r9 · 26/11/2026 10:50 · fonti cambiate: norma:l392:54
+- r10 · 26/11/2026 10:57 · fonti cambiate: norma:l392:54

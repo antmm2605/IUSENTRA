@@ -1,7 +1,9 @@
 # Carta del docente per i supplenti
 
-- ID: `ist-carta-docente` · materia: pubblico impiego · revisione 23 · ultimo controllo 26/11/2026 10:50
-- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+> **Da verificare da parte dell'avvocato.** Scheda del primo rilascio graduale: generata dalle fonti e corretta dopo la revisione giuridica; prima di usarla in un atto va letta e confermata dall'avvocato.
+
+- ID: `ist-carta-docente` · materia: pubblico impiego · revisione 24 · ultimo controllo 26/11/2026 10:57
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 414 c.p.c. al giudice del lavoro per l'accertamento del diritto alla carta per gli anni scolastici indicati e la condanna del Ministero all'attribuzione o al risarcimento per equivalente; Tribunale in funzione di giudice del lavoro del luogo dell'ufficio al quale il dipendente è addetto.
 
@@ -31,7 +33,7 @@
 
 ## Giudice e rito
 - Giurisdizione: le controversie sul rapporto di lavoro alle dipendenze delle pubbliche amministrazioni sono devolute al giudice ordinario in funzione di giudice del lavoro, anche quando vengono in questione atti amministrativi presupposti, che il giudice disapplica se illegittimi: non si ricorre al TAR. — _art. 63 d.lgs. 165/2001_ (ancora letterale trovata nel testo vigente)
-- Foro (art. 413, quinto comma, c.p.c.): è competente il giudice nella cui circoscrizione ha sede l'ufficio al quale il dipendente è addetto o era addetto al momento della cessazione del rapporto [ufficio di assegnazione da completare]; le clausole che derogano a questa competenza sono nulle. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Foro (art. 413, quinto comma, c.p.c.): è competente il giudice nella cui circoscrizione ha sede l'ufficio al quale il dipendente è addetto o era addetto al momento della cessazione del rapporto; le clausole che derogano a questa competenza sono nulle. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Rito del lavoro: ricorso depositato nella cancelleria del giudice competente. — _art. 414 c.p.c._ (ancora letterale trovata nel testo vigente)
 - In primo grado l'amministrazione può stare in giudizio avvalendosi direttamente di propri dipendenti; per le amministrazioni statali l'Avvocatura dello Stato può assumere la trattazione nelle questioni di massima o di notevole rilievo economico. — _art. 417-bis c.p.c._ (ancora letterale trovata nel testo vigente)
 - Contributo unificato: nelle controversie di pubblico impiego è dovuto (in misura ridotta) solo se il ricorrente ha un reddito imponibile superiore a tre volte il limite del patrocinio a spese dello Stato; altrimenti è esente. — _art. 9 d.P.R. 115/2002_ (ancora letterale trovata nel testo vigente)
@@ -56,11 +58,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
-
-## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
-- 7) Art.1, commi 145-150, della legge 13 luglio 2015, n. 107 - Art.1, comma 231, della legge 28 dicembre 2015, n. — _Agenzia delle Entrate, circolare n. 15 del 19/06/2023_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- e-bis), del TUIR Aspetti generali Sono detraibili nella misura del 19 per cento le spese di istruzione diverse da quelle universitarie. L’art. 1, comma 151, della legge 13 luglio 2015, n. 107 (c.d. — _Agenzia delle Entrate, circolare n. 14 del 19/06/2023_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
-- L’art. 1, comma 151, della legge 13 luglio 2015, n. 107 (c.d. — _Agenzia delle Entrate, circolare n. 7 del 25/06/2021_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - Regola di Lex «pi_carta_docente»
@@ -102,7 +99,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Agenzia delle Entrate, circolare n. 7 del 25/06/2021 (documento di prassi) — versione `6e3db7439cf213ee` — https://www.agenziaentrate.gov.it/portale/giugno-2021-circolari
 
 ## Cronologia delle revisioni
-- r4 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cpc:115, norma:cpc:116, norma:cpc:37, norma:cpc:416, norma:cpc:420, norma:cpc:421
 - r5 · 24/11/2026 04:26 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 24/11/2026 04:27 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 24/11/2026 04:27 · contenuto delle regole cambiato con le stesse fonti
@@ -122,3 +118,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r21 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r22 · 26/11/2026 10:37 · contenuto delle regole cambiato con le stesse fonti
 - r23 · 26/11/2026 10:42 · contenuto delle regole cambiato con le stesse fonti
+- r24 · 26/11/2026 10:53 · contenuto delle regole cambiato con le stesse fonti

@@ -62,8 +62,11 @@ def _rilasciata(s: dict[str, Any]) -> dict[str, Any] | None:
     # Solo istituti veri costruiti su regole di Lex: una pagina di norma o una scheda ritirata non si rilascia mai.
     if s["id"] not in (r.get("schede") or {}) or s.get("tipo") == "pagina_di_norma" or not s.get("regole") or s.get("ritirata"):
         return None
-    return {**s, "rilascio": {"dicitura": r.get("dicitura", "Da verificare da parte dell'avvocato"),
-                              "voto_revisione": r["schede"][s["id"]].get("voto")}}
+    # Nel rilascio graduale la sezione «prassi» non si mostra: i passaggi delle circolari non sono ancora selezionati.
+    return {**s, "sezioni": {k: v for k, v in s["sezioni"].items() if k != "prassi"},
+            "rilascio": {"dicitura": r.get("dicitura", "Da verificare da parte dell'avvocato"),
+                         "voto_revisione": r["schede"][s["id"]].get("voto"),
+                         "revisione": r.get("revisione", ""), "stato": r["schede"][s["id"]].get("stato", "")}}
 
 
 def schede(percorso: Path | None = None, *, anche_ritirate: bool = False) -> list[dict[str, Any]]:

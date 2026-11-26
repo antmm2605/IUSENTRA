@@ -1,6 +1,6 @@
 # Contratto a favore di terzi
 
-- ID: `ist-cc-contratto-a-favore-di-terzi` · materia: contratti · revisione 6 · ultimo controllo 26/11/2026 10:50
+- ID: `ist-cc-contratto-a-favore-di-terzi` · materia: contratti · revisione 6 · ultimo controllo 26/11/2026 10:57
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1411 c.c., art. 1412 c.c., art. 1413 c.c..

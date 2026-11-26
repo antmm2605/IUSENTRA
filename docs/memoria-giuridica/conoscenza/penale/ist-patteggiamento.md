@@ -1,6 +1,6 @@
 # Applicazione della pena su richiesta (patteggiamento)
 
-- ID: `ist-patteggiamento` · materia: penale · revisione 11 · ultimo controllo 26/11/2026 10:50
+- ID: `ist-patteggiamento` · materia: penale · revisione 11 · ultimo controllo 26/11/2026 10:57
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di applicazione della pena con il consenso del pubblico ministero.

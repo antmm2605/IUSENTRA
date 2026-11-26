@@ -1,6 +1,6 @@
 # Sequestro (c.p.c., artt. 670-687)
 
-- ID: `ist-cpc-sequestro` · materia: cautelare e urgenza · revisione 9 · ultimo controllo 26/11/2026 10:50
+- ID: `ist-cpc-sequestro` · materia: cautelare e urgenza · revisione 9 · ultimo controllo 26/11/2026 10:57
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 670 c.p.c., art. 671 c.p.c., art. 675 c.p.c., art. 676 c.p.c..

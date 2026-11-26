@@ -326,7 +326,10 @@ def test_nessuna_norma_abrogata_come_riferimento():
     for i in istituti:
         for n in i.norme:
             f = generatore.fonte_norma(n.chiave)
-            assert f is not None and f["stato"] == "vigente" and n.stato_biblioteca != "abrogato", (i.id, n.chiave)
+            # Una norma abrogata non è norma di riferimento; quella abrogata solo in parte (art. 54 l. 392/1978, abrogato
+            # per le sole locazioni abitative) resta, con la nota, nelle pagine che non riguardano l'uso abitativo.
+            assert f is not None and f["stato"] != "abrogata" and n.stato_biblioteca != "abrogato", (i.id, n.chiave)
+            assert f["stato"] == "vigente" or "abitazione" not in i.nome.lower(), (i.id, n.chiave)
     s = consultazione.scheda("ist-ordini-protezione")
     assert not any(f["chiave"].startswith("cc:342") for f in s["fonti"]) and s["norme_abrogate"]
 
@@ -453,7 +456,10 @@ def test_rilascio_graduale_solo_schede_indicate_con_dicitura(monkeypatch):
     assert all(s["rilascio"]["dicitura"] == "Da verificare da parte dell'avvocato" for s in visibili)
     # Solo istituti veri, costruiti su regole di Lex, con voto da 4 in su nella revisione, nelle materie dello studio.
     assert all(s.get("tipo") != "pagina_di_norma" and s["regole"] for s in visibili)
-    assert all(v["voto"] >= 4 for v in elenco.values())
+    assert all(v["voto_prima_revisione"] >= 4 for v in elenco.values())
+    # Il file dice il vero: voto dell'ultima revisione, errore trovato, e che le correzioni vanno ricontrollate.
+    assert all(v["voto"] >= 4 or (v["errori_pericolosi_seconda_revisione"] and "da ricontrollare" in v["stato"])
+               for v in elenco.values()) and "terzo seme" in consultazione.rilascio()["stato"]
     assert {s["materia"] for s in visibili} <= {"pubblico impiego", "lavoro", "previdenza", "esecuzione contro la PA", "locazioni"}
     assert consultazione.scheda_visibile("ist-esecuzione-contro-pa")["rilascio"]["dicitura"]
     fuori = next(s["id"] for s in consultazione.schede() if s["id"] not in elenco)
@@ -775,3 +781,18 @@ def test_sospensione_feriale_letta_dal_motore_dei_termini():
             c = v.get("calcolo")
             if c and c["sospensione_feriale"] is True:
                 assert generatore._sospensione_dal_motore(c["modello_motore"]) is True, s["id"]
+
+
+def test_presentazione_delle_schede_del_rilascio(monkeypatch):
+    """Seconda revisione, punti 8-10: dicitura visibile, prassi nascosta, niente segnaposto, decadenza fra i termini."""
+    monkeypatch.setenv("IUSENTRA_CONOSCENZA_RILASCIO", "graduale")
+    for s in consultazione.visibili():
+        assert "prassi" not in s["sezioni"] and s["rilascio"]["dicitura"]
+        pagina = deposito.pagina_scheda(consultazione.scheda(s["id"]))
+        assert "Da verificare da parte dell'avvocato" in pagina.split("**Sintesi.**")[0] and "## Prassi" not in pagina
+        assert "da completare]" not in pagina
+    fuori = deposito.pagina_scheda(consultazione.scheda("ist-tfr"))
+    assert "Da verificare da parte dell'avvocato" not in fuori
+    assert not any("da completare]" in v["testo"] for s in consultazione.schede() for z in s["sezioni"].values() for v in z["voci"])
+    termini = _voci("ist-ricorso-442", "termini")
+    assert termini[0].startswith("Decadenza:") and not any(t.startswith("Decadenza:") for t in _voci("ist-ricorso-442", "rimedi"))

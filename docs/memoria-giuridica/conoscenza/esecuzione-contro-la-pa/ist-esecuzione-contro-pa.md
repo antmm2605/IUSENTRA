@@ -1,7 +1,9 @@
 # Esecuzione forzata contro la PA e ottemperanza del giudicato
 
-- ID: `ist-esecuzione-contro-pa` · materia: esecuzione contro la PA · revisione 14 · ultimo controllo 26/11/2026 10:50
-- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+> **Da verificare da parte dell'avvocato.** Scheda del primo rilascio graduale: generata dalle fonti e corretta dopo la revisione giuridica; prima di usarla in un atto va letta e confermata dall'avvocato.
+
+- ID: `ist-esecuzione-contro-pa` · materia: esecuzione contro la PA · revisione 14 · ultimo controllo 26/11/2026 10:57
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Notificare il titolo e attendere 120 giorni, poi precetto e pignoramento presso terzi (foro dell'Avvocatura dello Stato; contro INPS, INAIL e gli altri enti previdenziali, foro esclusivo del tribunale dell'ufficio che ha emesso il titolo); in alternativa, per le sentenze passate in giudicato, ricorso per ottemperanza al giudice amministrativo.
 

@@ -31,6 +31,7 @@ class Aggiunta:
 class Correzione:
     aggiungi: tuple[Aggiunta, ...] = ()
     togli: tuple[tuple[str, str], ...] = ()          # (sezione o «*», espressione sul testo della voce)
+    sposta: tuple[tuple[str, str, str], ...] = ()    # (dalla sezione, alla sezione, espressione sul testo della voce)
     togli_sinonimi: tuple[str, ...] = ()
     togli_situazioni: tuple[str, ...] = ()            # espressioni sul testo della situazione
     sintesi: str = ""                                 # sintesi scritta da avvocato (sostituisce quella automatica)
@@ -275,6 +276,8 @@ CORREZIONI: dict[str, Correzione] = {
         motivo="revisione n. 68"),
     # Seconda revisione, punto 2: nei crediti di lavoro privato la decorrenza ordinaria dell'art. 2935 c.c. non vale per
     # le retribuzioni (vale la regola di Corte cost. n. 63/1966, scritta fra i termini).
+    # Seconda revisione, punto 10: la decadenza dell'art. 47 d.P.R. 639/1970 è il termine che fa perdere la causa.
+    "ricorso_442": Correzione(sposta=(("rimedi", "termini", r"^Decadenza:"),), motivo="seconda revisione, punto 10"),
     "differenze_retributive": Correzione(togli=_TOGLI_DECORRENZA, motivo="seconda revisione, punto 2"),
     "ricorso_414": Correzione(aggiungi=(
         A("termini", "Il ricorso e il decreto che fissa l'udienza si notificano al convenuto, a cura dell'attore, entro dieci "

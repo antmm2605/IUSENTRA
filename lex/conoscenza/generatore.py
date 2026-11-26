@@ -110,7 +110,7 @@ def fonte_norma(chiave: str, *, comma: str = "", ancora: str = "") -> dict[str, 
     return {**extra, "tipo": "norma", "chiave": chiave, "citazione": n.citazione, "rubrica": n.rubrica, "comma": comma,
             "ancora": ancora, "url": t.url, "aggiornamento": t.aggiornamento, "origine": t.origine,
             "vigente": t.vigente and not abrogazione and not nota_abrogazione,
-            "stato": "abrogata" if abrogazione or nota_abrogazione else "vigente",
+            "stato": "abrogata" if abrogazione else "abrogata in parte" if nota_abrogazione else "vigente",
             # Abrogazione riportata solo nelle note di Normattiva (artt. 1, 3, 12-26 l. 392/1978 per le locazioni abitative).
             "nota_abrogazione": (" ".join(abrogazione.group(0).strip("() ").split()).capitalize() if abrogazione
                                  else "abrogazione riportata nelle note di Normattiva: " + nota_abrogazione
@@ -694,6 +694,15 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
                 sez[k][:] = [v for v in sez[k] if v.get("etichetta") == _cz.Aggiunta.etichetta or not re.search(rx, v["testo"], re.I)]
                 if len(sez[k]) < prima and not any("Voci tolte da «" + k in x for x in lacune):
                     lacune.append(f"Voci tolte da «{k}» dopo la revisione giuridica ({corr.motivo}): non pertinenti o errate.")
+    if corr:
+        for da, a_sez, rx in corr.sposta:
+            mosse = [v for v in sez[da] if re.search(rx, v["testo"], re.I)]
+            sez[da][:] = [v for v in sez[da] if v not in mosse]
+            sez[a_sez][:0] = [v for v in mosse if all(v["testo"] != w["testo"] for w in sez[a_sez])]
+    # Segnaposto del caso concreto lasciati dalla regola («[luogo da completare]»): in una scheda generale si tolgono.
+    for lista in sez.values():
+        for v in lista:
+            v["testo"] = re.sub(r"\s*\[[^\]\[]{0,60}da completare\]", "", v["testo"])
     # Dati di un caso concreto (importi, «la causa (€ …)») non entrano in una scheda generale.
     for k in list(sez):
         prima = len(sez[k])

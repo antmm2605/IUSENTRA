@@ -1,6 +1,6 @@
 # Competenza per territorio nelle cause di pagamento
 
-- ID: `ist-competenza-pagamento` · materia: civile ordinario · revisione 14 · ultimo controllo 26/11/2026 10:50
+- ID: `ist-competenza-pagamento` · materia: civile ordinario · revisione 15 · ultimo controllo 26/11/2026 10:57
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Tribunale.
@@ -27,7 +27,7 @@ _Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Foro generale della persona fisica: luogo di residenza o domicilio del convenuto ([residenza da completare]). L'art. 19 c.p.c. riguarda le persone giuridiche e qui non serve. — _art. 18 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Foro generale della persona fisica: luogo di residenza o domicilio del convenuto (). L'art. 19 c.p.c. riguarda le persone giuridiche e qui non serve. — _art. 18 c.p.c._ (ancora letterale trovata nel testo vigente)
 - In alternativa, per le cause su diritti di obbligazione, è competente anche il giudice del luogo in cui è sorta o deve eseguirsi l'obbligazione dedotta in giudizio. — _art. 20 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
@@ -86,3 +86,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|78/2016
 - r13 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 26/11/2026 10:53 · contenuto delle regole cambiato con le stesse fonti

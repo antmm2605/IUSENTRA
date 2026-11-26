@@ -1,6 +1,6 @@
 # Norme per il procedimento in materia di persone, minorenni e famiglie: disposizioni generali
 
-- ID: `ist-cpc-norme-per-il-procedimento-in-materia-di-persone-minorenni-e-famigl` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 15:31
+- ID: `ist-cpc-norme-per-il-procedimento-in-materia-di-persone-minorenni-e-famigl` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 15:44
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis c.p.c., art. 473-bis.1 c.p.c., art. 473-bis.2 c.p.c., art. 473-bis.3 c.p.c..

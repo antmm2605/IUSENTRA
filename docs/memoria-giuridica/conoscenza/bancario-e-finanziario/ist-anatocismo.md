@@ -1,6 +1,6 @@
 # Anatocismo e ripetizione di indebito bancario
 
-- ID: `ist-anatocismo` · materia: bancario e finanziario · revisione 16 · ultimo controllo 26/11/2026 15:31
+- ID: `ist-anatocismo` · materia: bancario e finanziario · revisione 16 · ultimo controllo 26/11/2026 15:44
 - Stato: lacune · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** mediazione e poi citazione per accertamento del saldo e ripetizione dell'indebito.

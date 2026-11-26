@@ -1,7 +1,7 @@
 # Garanzia legale di conformità
 
-- ID: `ist-garanzia-conformita` · materia: consumatori · revisione 19 · ultimo controllo 26/11/2026 15:31
-- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-garanzia-conformita` · materia: consumatori · revisione 20 · ultimo controllo 26/11/2026 15:44
+- Stato: lacune · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta scritta al venditore di riparazione o sostituzione gratuita; in subordine riduzione del prezzo o risoluzione del contratto.
 
@@ -66,6 +66,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
+- Errore segnalato dalla revisione giuridica, non ancora corretto (termini): È la regola generale data come risposta completa. Per i beni usati, caso tipico e indicato fra le situazioni della scheda («L'auto usata comprata dal concessionario ha un difetto al motore»), le parti possono ridurre sia i due anni sia i ventisei mesi fino a un anno, e nelle vendite di auto usate la clausola è frequente. Anche la voce dei documenti ripete «da essa decorrono i due anni e i ventisei Regola corretta indicata: Art. 133, comma 4, cod. consumo: per i beni usati le parti possono limitare la durata della responsabilità e il termine di prescrizione a un periodo non inferiore a un anno. Inoltre art. 133, comma 1-bis (contratti conclusi dal 31 luglio 2026): se il rimedio è la riparazione, il periodo di responsabilità è esteso una volta di dodici mesi.
 - Sezioni senza fonte: Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 26202/2024, Corte di Cassazione — civile, sez. 3, n. 7911/2024, Corte di Cassazione — civile, sez. 2, n. 10445/2025, Corte di Cassazione — civile, sez. 2, n. 19979/2024, Corte di Cassazione — civile, sez. 3, n. 14390/2024, Corte di Cassazione — civile, sez. 3, n. 9352/2025.
 - art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
@@ -114,3 +115,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r17 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|14390/2024
 - r18 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r19 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r20 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti

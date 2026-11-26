@@ -1,6 +1,6 @@
 # Assegni circolari e decreto ingiuntivo
 
-- ID: `ist-tub-assegni-circolari-e-decreto-ingiuntivo` · materia: bancario e finanziario · revisione 7 · ultimo controllo 26/11/2026 15:31
+- ID: `ist-tub-assegni-circolari-e-decreto-ingiuntivo` · materia: bancario e finanziario · revisione 7 · ultimo controllo 26/11/2026 15:44
 - Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 49 d.lgs. 385/1993 (TUB), art. 50 d.lgs. 385/1993 (TUB).

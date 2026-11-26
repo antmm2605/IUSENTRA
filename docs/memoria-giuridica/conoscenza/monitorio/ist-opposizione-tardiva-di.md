@@ -1,7 +1,7 @@
 # Opposizione tardiva a decreto ingiuntivo (art. 650)
 
-- ID: `ist-opposizione-tardiva-di` · materia: monitorio · revisione 14 · ultimo controllo 26/11/2026 15:31
-- Stato: verificata · fonti dirette: 2 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-opposizione-tardiva-di` · materia: monitorio · revisione 15 · ultimo controllo 26/11/2026 15:44
+- Stato: lacune · fonti dirette: 2 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** opposizione tardiva davanti all'ufficio che ha emesso il decreto, con l'atto introduttivo del rito applicabile (citazione nel rito ordinario, ricorso nel rito del lavoro e delle locazioni), provando l'incolpevole ignoranza.
 
@@ -47,6 +47,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
+- Errore segnalato dalla revisione giuridica, corretto il 26/11/2026 e non ancora ricontrollato dal valutatore (SINTESI): La scheda dà l'atto di citazione come forma dell'opposizione senza eccezioni. Il testo vigente dell'art. 645 c.p.c. parla di «atto introduttivo» e prevede che il giudizio possa non svolgersi con il rito ordinario. Se il credito è di lavoro, di locazione, comodato o affitto d'azienda (artt. 409 e 447-bis c.p.c.) l'opposizione si propone con ricorso da depositare entro il termine: chi notifica una c
 - Sezioni senza fonte: Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29583/2026, Corte di Cassazione — civile, sez. 3, n. 27747/2026, Corte costituzionale, n. 35/2013, Corte costituzionale, n. 229/2009, Corte costituzionale, n. 153/2004.
 
@@ -69,3 +70,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r12 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 26/11/2026 10:48 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 26/11/2026 15:31 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti

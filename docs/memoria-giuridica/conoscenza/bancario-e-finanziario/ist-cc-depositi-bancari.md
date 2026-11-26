@@ -1,6 +1,6 @@
 # Depositi bancari
 
-- ID: `ist-cc-depositi-bancari` · materia: bancario e finanziario · revisione 9 · ultimo controllo 26/11/2026 15:31
+- ID: `ist-cc-depositi-bancari` · materia: bancario e finanziario · revisione 10 · ultimo controllo 26/11/2026 15:44
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1834 c.c., art. 1835 c.c., art. 1836 c.c., art. 1838 c.c..
@@ -48,6 +48,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - nessuno
 
 ## Limiti e lacune dichiarate
+- Errore segnalato dalla revisione giuridica, corretto il 26/11/2026 e non ancora ricontrollato dal valutatore (orientamenti): Orientamenti sulla piena pignorabilità di stipendi e pensioni accreditati sul conto, senza l'art. 545, ottavo comma, c.p.c.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 21334/2026, Corte di Cassazione — penale, sez. 5, n. 22675/2026, Corte di Cassazione — civile, sez. 1, n. 18691/2026, Corte di Cassazione — penale, sez. U, n. 34036/2025, Corte di Cassazione — civile, sez. 1, n. 21334/2026, Corte di Cassazione — penale, sez. 6, n. 31605/2024.
@@ -71,3 +72,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|12/2019, pronuncia:Corte costituzionale|85/2015
 - r8 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:17, norma:ccii:44, norma:cpc:447bis
 - r9 · 26/11/2026 15:27 · fonti cambiate: norma:cpc:545, pronuncia:Corte costituzionale|12/2019, pronuncia:Corte costituzionale|85/2015
+- r10 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti

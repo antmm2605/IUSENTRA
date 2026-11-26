@@ -1,6 +1,6 @@
 # Provvedimento d'urgenza (art. 700 c.p.c.)
 
-- ID: `ist-ricorso-700` · materia: cautelare e urgenza · revisione 14 · ultimo controllo 26/11/2026 15:31
+- ID: `ist-ricorso-700` · materia: cautelare e urgenza · revisione 15 · ultimo controllo 26/11/2026 15:44
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 700 c.p.c. al giudice competente per il merito.
@@ -48,6 +48,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
+- Errore segnalato dalla revisione giuridica, non ancora corretto (rimedi): Regola generale senza l'eccezione scritta nello stesso articolo: se per il merito è competente il giudice di pace, il ricorso cautelare va al tribunale. Chi si fida (cause di piccolo valore, immissioni fra vicini: una delle situazioni della scheda riguarda proprio il vicino) deposita il ricorso d'urgenza al giudice di pace, se lo vede respingere per incompetenza e perde tempo in una materia urgent Regola corretta indicata: Art. 669-ter, secondo comma, c.p.c.: se competente per il merito è il giudice di pace (nel testo: «conciliatore»), la domanda cautelare si propone al tribunale.
 - Sezioni senza fonte: Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 28907/2026, Corte di Cassazione — civile, sez. 2, n. 28294/2026, Corte di Cassazione — civile, sez. 1, n. 27959/2026, Corte costituzionale, n. 101/2026, Corte costituzionale, n. 40/2026, Corte costituzionale, n. 132/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
@@ -75,3 +76,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r12 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti

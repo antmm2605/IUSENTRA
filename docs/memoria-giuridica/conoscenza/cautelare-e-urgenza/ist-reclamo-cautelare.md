@@ -1,6 +1,6 @@
 # Reclamo cautelare (art. 669-terdecies)
 
-- ID: `ist-reclamo-cautelare` · materia: cautelare e urgenza · revisione 10 · ultimo controllo 26/11/2026 15:31
+- ID: `ist-reclamo-cautelare` · materia: cautelare e urgenza · revisione 10 · ultimo controllo 26/11/2026 15:44
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** reclamo al collegio del tribunale (o ad altra sezione della corte d'appello).

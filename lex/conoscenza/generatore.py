@@ -849,6 +849,13 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
         if f.get("stato") == "abrogata":
             lacune.append(f"{f['citazione']} è citato come norma abrogata ({f['nota_abrogazione']}): vale per i fatti e i "
                           f"giudizi anteriori secondo la disciplina transitoria, non come diritto vigente.")
+    segnalati = [e for e in errori_segnalati().get(ist.id_scheda, []) if e.get("stato") != "ricontrollato"]
+    for e in reversed(segnalati):
+        lacune.insert(0, ("Errore segnalato dalla revisione giuridica, non ancora corretto" if e["stato"] == "aperto" else
+                          f"Errore segnalato dalla revisione giuridica, corretto il {_data_breve(e.get('corretto_il', ''))} e non "
+                          f"ancora ricontrollato dal valutatore") + f" ({e['sezione']}): {e['errore'][:400]}"
+                      + (f" Regola corretta indicata: {e['regola_corretta'][:400]}" if e["stato"] == "aperto" and
+                         e.get("regola_corretta") else ""))
     contenuto = {"sezioni": sezioni, "fonti": list(fonti.values()), "strumenti": strumenti, "lacune": lacune,
                  "sintesi": sintesi, "norme_abrogate": abrogate, "ricerca_speciale": ricerca}
     if ist.extra.get("sinonimi") or ist.extra.get("situazioni"):
@@ -868,11 +875,33 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
         "tipo": "pagina_di_norma" if ist.origine == "struttura" and not ist.regole else "istituto",
         "regole": list(ist.regole), "pipeline": PIPELINE, **contenuto,
         "fonti_dirette": len(fonti), "sezioni_compilate": len(sezioni) - len(mancanti),
-        "sezioni_mancanti": mancanti, "stato_verifica": stato_verifica(sezioni, lacune, ricerca, senza_nozione,
-                                                                         _illegittimita_senza_regola(chiavi_rif)),
+        # Una scheda con un errore segnalato dalla revisione giuridica non è «verificata» finché il valutatore non l'ha
+        # riletta (lex/conoscenza/dati/errori_segnalati.json): il controllo automatico dice solo che le frasi sono ancorate.
+        "sezioni_mancanti": mancanti, "stato_verifica": ("lacune" if segnalati else stato_verifica(
+            sezioni, lacune, ricerca, senza_nozione, _illegittimita_senza_regola(chiavi_rif))),
+        "errori_segnalati": segnalati,
         "dipendenze": {k: v.get("versione", "") for k, v in fonti.items()},
         "impronta": impronta(contenuto),
     }
+
+
+ERRORI_SEGNALATI = DATI / "errori_segnalati.json"
+
+
+@lru_cache(maxsize=1)
+def errori_segnalati() -> dict[str, list[dict[str, Any]]]:
+    """Errori pericolosi segnalati dalla revisione giuridica, per ID di scheda."""
+    try:
+        return json.loads(ERRORI_SEGNALATI.read_text(encoding="utf-8")).get("schede", {})
+    except (OSError, ValueError):
+        return {}
+
+
+def _data_breve(iso: str) -> str:
+    try:
+        return date.fromisoformat(iso).strftime("%d/%m/%Y")
+    except (TypeError, ValueError):
+        return iso
 
 
 def _illegittimita_nelle_note(chiave: str) -> list[str]:

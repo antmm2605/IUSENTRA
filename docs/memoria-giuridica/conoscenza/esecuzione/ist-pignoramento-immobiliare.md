@@ -1,6 +1,6 @@
 # Pignoramento immobiliare
 
-- ID: `ist-pignoramento-immobiliare` · materia: esecuzione · revisione 12 · ultimo controllo 26/11/2026 15:31
+- ID: `ist-pignoramento-immobiliare` · materia: esecuzione · revisione 13 · ultimo controllo 26/11/2026 15:44
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di pignoramento immobiliare notificato e trascritto, iscrizione a ruolo, istanza di vendita con la documentazione.
@@ -51,6 +51,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
+- Errore segnalato dalla revisione giuridica, non ancora corretto (orientamenti): La pronuncia del 2005 riguarda un testo dell'art. 567 poi riscritto (riforme del 2005, del 2015 e del 2022): le mappe censuarie e il certificato di destinazione urbanistica non sono più richiesti e l'«antinomia» non esiste più. Presentata come principio che «applica art. 567 c.p.c.», fa credere che il mancato deposito dei documenti sia sanzionato solo se la procedura non può svolgersi; chi si fida Regola corretta indicata: Art. 567, commi secondo e terzo, c.p.c.: estratto del catasto e certificati ventennali (o certificato notarile) entro il termine dell'art. 497 (quarantacinque giorni), prorogabile una sola volta per non più di quarantacinque giorni; in mancanza il giudice, anche d'ufficio, dichiara l'inefficacia del pignoramento, ordina la cancellazione della trascrizione e, se non vi sono altri beni, dichiara l'e
 - Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative.
 - Corte costituzionale, n. 379/2005: disponibile solo la massima; fatti e motivazione non letti.
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 13093/2026, Corte di Cassazione — civile, sez. 3, n. 2679/2026, Corte costituzionale, n. 87/2022, Corte costituzionale, n. 213/2021, Corte costituzionale, n. 128/2021, Corte di Cassazione — civile, sez. 3, n. 32817/2025.
@@ -79,3 +80,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|128/2021, pronuncia:Corte costituzionale|213/2021, pronuncia:Corte costituzionale|87/2022, pronuncia:Corte di Cassazione — civile|13093/2026, pronuncia:Corte di Cassazione — civile|28513/2025, pronuncia:Corte di Cassazione — civile|32817/2025
 - r11 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|379/2005, pronuncia:Corte di Cassazione — civile|12863/2026
 - r12 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:21, norma:cpc:25
+- r13 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti

@@ -57398,3 +57398,202 @@ rinominate: 0
 invariate: 778
 ritirate: 0
 schede: 781
+
+## [2026-11-26T15:44:00+01:00] aggiornamento | Provvedimento d'urgenza (art. 700 c.p.c.)
+event_id: 1467bd015b250cd13eed
+scheda: ist-ricorso-700
+status: completato
+revision: 14 -> 15
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:44:00+01:00] aggiornamento | Accertamento tecnico preventivo e consulenza tecnica preventiva (artt. 696 e 696-bis)
+event_id: b8bcb47bbbc365ea530a
+scheda: ist-atp
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:44:00+01:00] aggiornamento | Provvisoria esecuzione del decreto (artt. 642 e 648)
+event_id: 59329e1d717568fd3210
+scheda: ist-provvisoria-esecuzione
+status: completato
+revision: 21 -> 22
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:44:00+01:00] aggiornamento | Opposizione a decreto ingiuntivo
+event_id: ea5176025acbe2faa9e5
+scheda: ist-opposizione-di
+status: completato
+revision: 21 -> 22
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:44:00+01:00] aggiornamento | Opposizione tardiva a decreto ingiuntivo (art. 650)
+event_id: 6d0b98c3e2b01e03148d
+scheda: ist-opposizione-tardiva-di
+status: completato
+revision: 14 -> 15
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:44:00+01:00] aggiornamento | Pignoramento immobiliare
+event_id: 790edbf5ae147565d470
+scheda: ist-pignoramento-immobiliare
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:44:00+01:00] aggiornamento | Controversie previdenziali (artt. 442-443 c.p.c.)
+event_id: b77ab72379bbf11b2b15
+scheda: ist-ricorso-442
+status: completato
+revision: 17 -> 18
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:44:00+01:00] aggiornamento | Garanzia legale di conformità
+event_id: dc2b5b27cc920bf22bee
+scheda: ist-garanzia-conformita
+status: completato
+revision: 19 -> 20
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:44:00+01:00] aggiornamento | Ricorso al TAR (art. 29 c.p.a.)
+event_id: 74a86768bfa4427e56a4
+scheda: ist-ricorso-tar
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:44:00+01:00] aggiornamento | Opposizione all'ordinanza-ingiunzione (l. 689/1981, art. 6 d.lgs. 150/2011)
+event_id: a3b5544252c2857e254d
+scheda: ist-ordinanza-ingiunzione
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:44:00+01:00] aggiornamento | Diniego o revoca del permesso di soggiorno ed espulsione
+event_id: ff89fd9aebdd46900147
+scheda: ist-permesso-soggiorno
+status: completato
+revision: 18 -> 19
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:44:00+01:00] aggiornamento | Mediazione civile e commerciale (d.lgs. 28/2010)
+event_id: c8dd50d1363f1cecc953
+scheda: ist-mediazione
+status: completato
+revision: 18 -> 19
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:44:00+01:00] aggiornamento | Associazioni e fondazioni
+event_id: 412862ccb94897b6ac20
+scheda: ist-cc-associazioni-e-delle-fondazioni
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:44:00+01:00] aggiornamento | Beneficio d'inventario
+event_id: c55fbbbdfb940dce7f6b
+scheda: ist-cc-beneficio-d-inventario
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:44:00+01:00] aggiornamento | Locazione: disposizioni generali (c.c., artt. 1571-1606)
+event_id: a683b6daed3d0551e520
+scheda: ist-cc-locazione-disposizioni-generali
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:44:00+01:00] aggiornamento | Affitto di fondi rustici
+event_id: 25d0129dea036eb3f30d
+scheda: ist-cc-affitto-di-fondi-rustici
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:44:00+01:00] aggiornamento | Depositi bancari
+event_id: c0240b72a72d917250df
+scheda: ist-cc-depositi-bancari
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:44:00+01:00] aggiornamento | Tirocinio (c.c., artt. 2130-2134)
+event_id: 7f1ab2d48d9769eca3e8
+scheda: ist-cc-tirocinio
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:44:00+01:00] aggiornamento | Privilegi generali sui mobili
+event_id: be7786453025a3c7c841
+scheda: ist-cc-privilegi-generali-sui-mobili
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:44:00+01:00] aggiornamento | Interruzione della prescrizione
+event_id: 20789c05aeb9a3738116
+scheda: ist-cc-interruzione-della-prescrizione
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:44:00+01:00] aggiornamento | Correzione delle sentenze e ordinanze
+event_id: 664a22c3663f4d98a784
+scheda: ist-cpc-correzione-delle-sentenze-e-delle-ordinanze
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:44:00+01:00] aggiornamento | Controversie in materia di previdenza e di assistenza obbligatorie
+event_id: 9e250483b0af50723aa6
+scheda: ist-cpc-controversie-in-materia-di-previdenza-e-di-assistenza-obbligatorie
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:44:00+01:00] aggiornamento | Disposizioni relative a minori interdetti e inabilitati
+event_id: 82915615b8e0d1550624
+scheda: ist-cpc-disposizioni-relative-a-minori-interdetti-e-inabilitati
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:44:00+01:00] aggiornamento | Provvedimenti sulla giurisdizione e sulla competenza
+event_id: 47c6a8ef7537fafb5fc1
+scheda: ist-cpp-provvedimenti-sulla-giurisdizione-e-sulla-competenza
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:44:00+01:00] aggiornamento | Guida dei veicoli e conduzione degli animali
+event_id: 42d3b6f29fbe45586f93
+scheda: ist-dlgs285-guida-dei-veicoli-e-conduzione-degli-animali
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:44:00+01:00] aggiornamento | Guida sotto l'influenza dell'alcool
+event_id: 44502f16f4a7735ccd18
+scheda: ist-dlgs285-guida-sotto-l-influenza-dell-alcool
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:44:00+01:00] aggiornamento | Disposizioni sull'ingresso e il soggiorno
+event_id: f924e29f76d3f067b29a
+scheda: ist-dlgs286-disposizioni-sull-ingresso-e-il-soggiorno
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T15:44:00+01:00] controllo | passaggio di controllo
+event_id: d1b8cc285c3f3d510af0
+status: completato
+generate: 0
+aggiornate: 27
+rinominate: 0
+invariate: 754
+ritirate: 0
+schede: 781

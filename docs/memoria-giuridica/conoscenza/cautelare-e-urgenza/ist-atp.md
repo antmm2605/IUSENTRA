@@ -1,6 +1,6 @@
 # Accertamento tecnico preventivo e consulenza tecnica preventiva (artt. 696 e 696-bis)
 
-- ID: `ist-atp` · materia: cautelare e urgenza · revisione 11 · ultimo controllo 26/11/2026 15:31
+- ID: `ist-atp` · materia: cautelare e urgenza · revisione 12 · ultimo controllo 26/11/2026 15:44
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per accertamento tecnico preventivo o per consulenza tecnica preventiva ai fini della composizione della lite.
@@ -48,6 +48,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Regola di Lex «cau_atp»
 
 ## Limiti e lacune dichiarate
+- Errore segnalato dalla revisione giuridica, corretto il 26/11/2026 e non ancora ricontrollato dal valutatore (rimedi): La voce riporta l'ambito dell'art. 696-bis com'era prima di Corte cost. n. 222/2023, senza avviso: oggi la consulenza preventiva è ammessa anche per i crediti nati da ogni altro atto o fatto idoneo a produrli (obblighi di legge, indebito, arricchimento, ecc.). Chi si fida esclude a torto il rimedio per questi crediti.
 - Sezioni senza fonte: Presupposti, Termini, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28988/2026, Corte di Cassazione — civile, sez. 3, n. 28246/2026, Corte di Cassazione — civile, sez. 2, n. 27464/2026, Corte costituzionale, n. 222/2023, Corte costituzionale, n. 202/2023, Corte di Cassazione — civile, sez. 3, n. 28988/2026.
 
@@ -68,3 +69,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2960, norma:tub:125
 - r11 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti

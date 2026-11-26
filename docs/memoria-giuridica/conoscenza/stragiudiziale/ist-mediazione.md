@@ -1,7 +1,7 @@
 # Mediazione civile e commerciale (d.lgs. 28/2010)
 
-- ID: `ist-mediazione` · materia: stragiudiziale · revisione 18 · ultimo controllo 26/11/2026 15:31
-- Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-mediazione` · materia: stragiudiziale · revisione 19 · ultimo controllo 26/11/2026 15:44
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di mediazione all'organismo competente.
 
@@ -52,6 +52,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Procedura guidata: Mediazione civile obbligatoria — `/legal-skills/percorsi?percorso=mediazione_civile`
 
 ## Limiti e lacune dichiarate
+- Errore segnalato dalla revisione giuridica, non ancora corretto (rimedi): È la conclusione di una regola valutata senza i fatti del caso, scritta come regola generale della scheda: afferma che la mediazione non è condizione di procedibilità, mentre per le liti tipiche dell'istituto (e per le tre situazioni elencate: divisione ereditaria, condominio, contratto bancario) lo è. Chi si ferma alla conclusione avvia la causa senza mediazione e si espone all'eccezione di impro Regola corretta indicata: Art. 5, commi 1 e 2, d.lgs. 28/2010: nelle materie elencate chi agisce deve prima esperire la mediazione, che è condizione di procedibilità della domanda introduttiva; fuori da quelle materie non lo è (salvo mediazione demandata dal giudice o prevista da clausola).
 - Sezioni senza fonte: Prove e oneri, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 3, n. 29096/2026, Corte di Cassazione — civile, sez. 3, n. 28205/2026, Corte costituzionale, n. 97/2019, Corte costituzionale, n. 133/2016, Corte costituzionale, n. 98/2014.
 - art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
@@ -86,3 +87,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r16 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|98/2014
 - r17 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r18 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r19 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti

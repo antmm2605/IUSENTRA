@@ -1,6 +1,6 @@
 # Affitto di fondi rustici
 
-- ID: `ist-cc-affitto-di-fondi-rustici` · materia: locazioni · revisione 6 · ultimo controllo 26/11/2026 15:31
+- ID: `ist-cc-affitto-di-fondi-rustici` · materia: locazioni · revisione 7 · ultimo controllo 26/11/2026 15:44
 - Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1628 c.c., art. 1629 c.c., art. 1630 c.c., art. 1631 c.c..
@@ -51,6 +51,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - nessuno
 
 ## Limiti e lacune dichiarate
+- Errore segnalato dalla revisione giuridica, non ancora corretto (termini): La scheda riporta solo il codice civile (durata secondo le «norme corporative», disdetta con sei mesi di preavviso) e non nomina mai la legge speciale sui contratti agrari (l. 203/1982), che per l'affitto di fondo rustico fissa una durata minima legale e una disdetta con preavviso ben più lungo. Chi risponde alle situazioni indicate nella scheda («ho dato in affitto il terreno per due anni», «il p Regola corretta indicata: Affitto di fondo rustico: durata minima di quindici anni (art. 1 l. 203/1982) e disdetta almeno un anno prima della scadenza con raccomandata con avviso di ricevimento (art. 4 l. 203/1982); patti diversi solo con l'assistenza delle organizzazioni di categoria (art. 45). Giudice: sezione specializzata agraria, rito del lavoro, tentativo di conciliazione preventivo (art. 11 d.lgs. 150/2011).
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 1 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 109/1957.
@@ -82,3 +83,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|109/1957
 - r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:21, norma:cpc:409
+- r7 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti

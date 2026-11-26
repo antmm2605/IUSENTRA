@@ -912,3 +912,19 @@ def test_opposizione_a_decreto_ingiuntivo_con_l_atto_introduttivo_del_rito():
         testo = s["sintesi"] + " " + " ".join(_voci(ident))
         assert "con atto di citazione" not in testo and "atto di citazione in opposizione" not in testo, ident
         assert "rito del lavoro" in testo and "ricorso" in testo, ident
+
+
+def test_scheda_con_errore_segnalato_non_e_verificata():
+    """Terza revisione, punto 5 del giudizio: «verificata» non può stare su una scheda con un errore segnalato."""
+    segnalate = generatore.errori_segnalati()
+    assert len(segnalate) >= 25
+    for ident, errori in segnalate.items():
+        s = consultazione.scheda(ident)
+        if s is None or s.get("stato_ciclo") == "ritirata" or all(e["stato"] == "ricontrollato" for e in errori):
+            continue
+        assert s["stato_verifica"] == "lacune", ident
+        assert any(x.startswith("Errore segnalato dalla revisione giuridica") for x in s["lacune"]), ident
+    aperta = consultazione.scheda("ist-garanzia-conformita")
+    assert any("non ancora corretto" in x for x in aperta["lacune"])
+    corretta = consultazione.scheda("ist-opposizione-di")
+    assert any("corretto il 26/11/2026 e non ancora ricontrollato" in x for x in corretta["lacune"])

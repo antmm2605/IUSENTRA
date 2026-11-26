@@ -1,6 +1,6 @@
 # Correzione delle sentenze e ordinanze
 
-- ID: `ist-cpc-correzione-delle-sentenze-e-delle-ordinanze` · materia: civile ordinario · revisione 9 · ultimo controllo 26/11/2026 15:31
+- ID: `ist-cpc-correzione-delle-sentenze-e-delle-ordinanze` · materia: civile ordinario · revisione 10 · ultimo controllo 26/11/2026 15:44
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 287 c.p.c., art. 288 c.p.c., art. 289 c.p.c..
@@ -46,6 +46,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - nessuno
 
 ## Limiti e lacune dichiarate
+- Errore segnalato dalla revisione giuridica, corretto il 26/11/2026 e non ancora ricontrollato dal valutatore (orientamenti): È la massima di una pronuncia del 1994 che descrive il testo dell'art. 287 prima della dichiarazione di illegittimità del 2004. Il limite «solo se non sia stato proposto appello» non esiste più. La scheda non riporta l'art. 287 fra le voci e mette Corte cost. n. 335/2004 solo fra i passaggi scartati nelle lacune, senza avviso. Chi si fida crede che una sentenza appellata non si possa correggere da
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - Corte costituzionale, n. 393/1994: disponibile solo la massima; fatti e motivazione non letti.
@@ -67,3 +68,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|393/1994, pronuncia:Corte di Cassazione — civile|21778/2026
 - r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 15:27 · fonti cambiate: pronuncia:Corte costituzionale|393/1994
+- r10 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti

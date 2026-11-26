@@ -1,6 +1,6 @@
 # Locazione: disposizioni generali (c.c., artt. 1571-1606)
 
-- ID: `ist-cc-locazione-disposizioni-generali` · materia: locazioni · revisione 9 · ultimo controllo 26/11/2026 15:31
+- ID: `ist-cc-locazione-disposizioni-generali` · materia: locazioni · revisione 10 · ultimo controllo 26/11/2026 15:44
 - Stato: lacune · fonti dirette: 30 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1571 c.c., art. 1572 c.c., art. 1573 c.c., art. 1574 c.c..
@@ -54,6 +54,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - nessuno
 
 ## Limiti e lacune dichiarate
+- Errore segnalato dalla revisione giuridica, non ancora corretto (presupposti): La scheda indica fra le situazioni «Ho firmato un affitto senza scadenza: quanto dura?» e l'unica risposta che offre è l'art. 1574 c.c.: un anno per case e locali commerciali. Per gli immobili urbani, che sono il caso tipico, la regola è rovesciata dalle leggi speciali, che la scheda non nomina e non dichiara fra le lacune. Chi si fida considera scaduto dopo un anno un contratto che dura quattro o Regola corretta indicata: Locazione abitativa: durata non inferiore a quattro anni con rinnovo di altri quattro (art. 2, comma 1, l. 431/1998). Locazione a uso diverso: non meno di sei anni, nove per gli alberghi; la durata inferiore o non determinata si intende pattuita per la durata legale (art. 27 l. 392/1978). L'art. 1574 c.c. resta per le locazioni fuori dalle leggi speciali e per i beni mobili.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 20 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 28615/2026, Corte di Cassazione — civile, sez. L, n. 25368/2026, Corte di Cassazione — civile, sez. 5, n. 25213/2026, Corte di Cassazione — civile, sez. 2, n. 14482/2026, Corte di Cassazione — civile, sez. 3, n. 33390/2025, Corte di Cassazione — civile, sez. 3, n. 20130/2024.
@@ -100,3 +101,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14482/2026, pronuncia:Corte di Cassazione — civile|19350/2024, pronuncia:Corte di Cassazione — civile|25213/2026, pronuncia:Corte di Cassazione — civile|25768/2026, pronuncia:Corte di Cassazione — civile|28985/2026, pronuncia:Corte di Cassazione — civile|33390/2025
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25819/2026
 - r9 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2948, norma:cpc:21, norma:l392:40
+- r10 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Annullamento del contratto (vizi del consenso, incapacità)
 
-- ID: `ist-annullamento` · materia: contratti · revisione 16 · ultimo controllo 26/11/2026 15:31
+- ID: `ist-annullamento` · materia: contratti · revisione 16 · ultimo controllo 26/11/2026 15:44
 - Stato: lacune · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di annullamento del contratto.

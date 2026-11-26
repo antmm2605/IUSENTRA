@@ -1,0 +1,350 @@
+{
+ "descrizione": "Errori pericolosi segnalati dalla revisione giuridica indipendente, scheda per scheda. Una scheda con un errore «aperto» o «corretto_da_ricontrollare» non può avere lo stato «verificata»: lo riprende quando il valutatore l'ha riletta (stato «ricontrollato»). Le 10 schede del rilascio graduale sono seguite in rilascio_graduale.json.",
+ "aggiornato_il": "2026-11-26",
+ "schede": {
+  "ist-atp": [
+   {
+    "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
+    "sezione": "rimedi",
+    "peso": "attenuato",
+    "classe": "affermazione sbagliata",
+    "errore": "La voce riporta l'ambito dell'art. 696-bis com'era prima di Corte cost. n. 222/2023, senza avviso: oggi la consulenza preventiva è ammessa anche per i crediti nati da ogni altro atto o fatto idoneo a produrli (obblighi di legge, indebito, arricchimento, ecc.). Chi si fida esclude a torto il rimedio per questi crediti.",
+    "regola_corretta": "Art. 696-bis, primo comma, c.p.c. come integrato da Corte cost. n. 222/2023: crediti da inadempimento contrattuale, da fatto illecito «o da ogni altro atto o fatto idoneo a produrli in conformità dell'ordinamento giuridico».",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-26"
+   }
+  ],
+  "ist-cc-affitto-di-fondi-rustici": [
+   {
+    "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
+    "sezione": "termini",
+    "peso": "attenuato",
+    "classe": "regola generale senza eccezione",
+    "errore": "La scheda riporta solo il codice civile (durata secondo le «norme corporative», disdetta con sei mesi di preavviso) e non nomina mai la legge speciale sui contratti agrari (l. 203/1982), che per l'affitto di fondo rustico fissa una durata minima legale e una disdetta con preavviso ben più lungo. Chi risponde alle situazioni indicate nella scheda («ho dato in affitto il terreno per due anni», «il proprietario vuole riprendersi il fondo») con queste voci sbaglia durata e manda la disdetta fuori termine, con rinnovo del contratto. La lacuna sulla legge speciale non è dichiarata.",
+    "regola_corretta": "Affitto di fondo rustico: durata minima di quindici anni (art. 1 l. 203/1982) e disdetta almeno un anno prima della scadenza con raccomandata con avviso di ricevimento (art. 4 l. 203/1982); patti diversi solo con l'assistenza delle organizzazioni di categoria (art. 45). Giudice: sezione specializzata agraria, rito del lavoro, tentativo di conciliazione preventivo (art. 11 d.lgs. 150/2011).",
+    "stato": "aperto",
+    "corretto_il": ""
+   }
+  ],
+  "ist-cc-associazioni-e-delle-fondazioni": [
+   {
+    "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
+    "sezione": "eccezioni",
+    "peso": "attenuato",
+    "classe": "affermazione sbagliata",
+    "errore": "La sentenza n. 254/2006 riguarda l'art. 19 delle disposizioni preliminari (preleggi, rapporti patrimoniali fra coniugi, articolo abrogato dalla l. 218/1995), non l'art. 19 del codice civile sulle limitazioni del potere di rappresentanza. La scheda la attacca all'art. 19 c.c. e fa credere che questa regola sia in parte incostituzionale: chi si fida può ritenere caduta l'inopponibilità ai terzi delle limitazioni non iscritte nel registro. Il peso è attenuato perché la citazione stessa nomina le «disposizioni preliminari».",
+    "regola_corretta": "L'art. 19 c.c. è integralmente in vigore e non è stato toccato dalla Corte costituzionale: le limitazioni del potere di rappresentanza non risultanti dal registro non sono opponibili ai terzi, salvo prova della loro conoscenza.",
+    "stato": "aperto",
+    "corretto_il": ""
+   }
+  ],
+  "ist-cc-beneficio-d-inventario": [
+   {
+    "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
+    "sezione": "rimedi",
+    "peso": "pieno",
+    "classe": "affermazione sbagliata",
+    "errore": "La scheda dà come vigente la competenza del giudice di pace per la proroga del termine dell'inventario. La sostituzione «tribunale» con «giudice di pace» (art. 27 d.lgs. 116/2017) non è ancora in vigore: l'entrata in vigore è stata rinviata più volte, da ultimo al 31 ottobre 2027. Oggi la proroga si chiede al tribunale. Chi si fida presenta l'istanza al giudice sbagliato mentre corre il termine di tre mesi, scaduto il quale il chiamato nel possesso dei beni diventa erede puro e semplice. La scheda ha tolto dal testo proprio i numeri di nota (273, 300, 341, 351) che segnalano il rinvio.",
+    "regola_corretta": "Fino al 30 ottobre 2027 la proroga del termine per l'inventario si chiede al tribunale del luogo dell'aperta successione (art. 485, primo comma, c.c. nel testo anteriore alla modifica dell'art. 27 d.lgs. 116/2017; art. 32, comma 3, d.lgs. 116/2017 come modificato dal d.l. 100/2026). Il giudice di pace sarà competente solo dal 31 ottobre 2027.",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-26"
+   }
+  ],
+  "ist-cc-depositi-bancari": [
+   {
+    "revisione": "seconda revisione giuridica, ancora presente nella terza (§3)",
+    "sezione": "orientamenti",
+    "peso": "attenuato",
+    "classe": "affermazione sbagliata",
+    "errore": "Orientamenti sulla piena pignorabilità di stipendi e pensioni accreditati sul conto, senza l'art. 545, ottavo comma, c.p.c.",
+    "regola_corretta": "",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-26"
+   }
+  ],
+  "ist-cc-interruzione-della-prescrizione": [
+   {
+    "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
+    "sezione": "termini",
+    "peso": "attenuato",
+    "classe": "regola generale senza eccezione",
+    "errore": "La regola è data da sola, senza il terzo comma dello stesso articolo che la rovescia quando il processo si estingue. La scheda propone proprio la situazione «Ho fatto causa anni fa, poi il giudizio si è chiuso: da quando ricomincia il conto?»: chi si fida crede che la prescrizione sia rimasta ferma per tutta la durata della causa, mentre in caso di estinzione il nuovo termine corre dalla data dell'atto introduttivo e può essere già compiuto. Il testo non è sbagliato in sé, ma l'omissione riguarda un caso tipico: peso attenuato.",
+    "regola_corretta": "Art. 2945, terzo comma, c.c.: se il processo si estingue rimane fermo il solo effetto interruttivo istantaneo e il nuovo periodo di prescrizione comincia dalla data dell'atto interruttivo. Quarto comma: regola propria per l'arbitrato.",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-26"
+   }
+  ],
+  "ist-cc-locazione-disposizioni-generali": [
+   {
+    "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
+    "sezione": "presupposti",
+    "peso": "attenuato",
+    "classe": "regola generale senza eccezione",
+    "errore": "La scheda indica fra le situazioni «Ho firmato un affitto senza scadenza: quanto dura?» e l'unica risposta che offre è l'art. 1574 c.c.: un anno per case e locali commerciali. Per gli immobili urbani, che sono il caso tipico, la regola è rovesciata dalle leggi speciali, che la scheda non nomina e non dichiara fra le lacune. Chi si fida considera scaduto dopo un anno un contratto che dura quattro o sei anni e manda una disdetta inefficace o avvia un rilascio infondato.",
+    "regola_corretta": "Locazione abitativa: durata non inferiore a quattro anni con rinnovo di altri quattro (art. 2, comma 1, l. 431/1998). Locazione a uso diverso: non meno di sei anni, nove per gli alberghi; la durata inferiore o non determinata si intende pattuita per la durata legale (art. 27 l. 392/1978). L'art. 1574 c.c. resta per le locazioni fuori dalle leggi speciali e per i beni mobili.",
+    "stato": "aperto",
+    "corretto_il": ""
+   }
+  ],
+  "ist-cc-privilegi-generali-sui-mobili": [
+   {
+    "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
+    "sezione": "rimedi",
+    "peso": "attenuato",
+    "classe": "affermazione sbagliata",
+    "errore": "Il n. 1 e il n. 2 dell'art. 2751-bis sono dati come regola completa senza le dichiarazioni di illegittimità annotate sul testo vigente. In più la riga delle LACUNE afferma: «art. 2751-bis c.c.: Corte cost. n. 326/1983 riguarda un testo anteriore (…); non è riportata come regola attuale» (lo stesso per n. 1/1998 e n. 220/2002). È falso: la modifica successiva richiamata (d.lgs. 276/2003, art. 86) riguarda solo il n. 5-ter. L'avvocato può ritenere privo di privilegio il credito del lavoratore per danni da infortunio o malattia professionale, o quello del prestatore d'opera non intellettuale, e chiederne l'ammissione al passivo in chirografo. Peso attenuato: casi circoscritti, e la n. 113/2004 compare fra gli orientamenti.",
+    "regola_corretta": "Art. 2751-bis c.c. letto con le note: il privilegio del n. 1 copre anche i danni da infortunio sul lavoro di cui risponde il datore (Corte cost. 326/1983), da malattia professionale (220/2002) e da demansionamento (113/2004); nel n. 2 la parola «intellettuale» è stata dichiarata illegittima (Corte cost. 1/1998), sicché il privilegio spetta a ogni prestatore d'opera.",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-26"
+   }
+  ],
+  "ist-cc-tirocinio": [
+   {
+    "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
+    "sezione": "orientamenti",
+    "peso": "attenuato",
+    "classe": "affermazione sbagliata",
+    "errore": "È la premessa della sentenza, tagliata prima del punto decisivo: proprio con la sent. n. 14/1970 la Corte ha dichiarato illegittimo l'art. 10 della legge 604/1966 perché non comprendeva gli apprendisti, e con la n. 169/1973 ha esteso agli apprendisti le norme sui licenziamenti. Data come «principio di diritto», la voce dice il contrario del diritto vigente: chi si fida conclude che la legge sui licenziamenti non riguarda l'apprendista e può non impugnare il licenziamento nei sessanta giorni. Peso attenuato: la voce è fra gli orientamenti «non classificati» e parla dell'indennità di anzianità.",
+    "regola_corretta": "L'art. 10 della legge 604/1966 è illegittimo nella parte in cui esclude gli apprendisti (Corte cost. n. 14/1970 per l'indennità; n. 169/1973 per gli artt. 1-8 e 11-13 nel corso dell'apprendistato): la tutela contro il licenziamento vale anche per l'apprendista.",
+    "stato": "aperto",
+    "corretto_il": ""
+   }
+  ],
+  "ist-cpc-controversie-in-materia-di-previdenza-e-di-assistenza-obbligatorie": [
+   {
+    "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
+    "sezione": "termini",
+    "peso": "attenuato",
+    "classe": "regola generale senza eccezione",
+    "errore": "La regola generale dell'art. 443 c.p.c. è data come risposta completa, ma due delle tre situazioni della scheda riguardano l'invalidità civile e l'indennità di accompagnamento, dove il ricorso amministrativo non esiste più e la domanda giudiziale va proposta entro sei mesi a pena di decadenza. Chi si fida presenta un ricorso amministrativo e aspetta, e può perdere il termine semestrale. La scheda non cita mai l'art. 42 d.l. 269/2003 e tace anche la decadenza triennale e annuale dell'art. 47 d.P.R. 639/1970 per le altre prestazioni.",
+    "regola_corretta": "Art. 42, comma 3, d.l. 269/2003: per invalidità civile, cecità, sordità, handicap e disabilità non si applica il ricorso amministrativo; la domanda giudiziale (oggi l'istanza ex art. 445-bis c.p.c.) va proposta, a pena di decadenza, entro sei mesi dalla comunicazione del provvedimento. Per le prestazioni INPS: art. 47 d.P.R. 639/1970 (tre anni per le pensioni, un anno per le prestazioni temporanee).",
+    "stato": "aperto",
+    "corretto_il": ""
+   },
+   {
+    "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
+    "sezione": "eccezioni",
+    "peso": "attenuato",
+    "classe": "affermazione sbagliata",
+    "errore": "La sentenza (e la n. 196/1993 che la estende all'assistenza) è presentata come regola attuale con la formula «La regola vale…», cioè come diritto al cumulo di interessi e rivalutazione. Una legge successiva ha limitato quel cumulo: gli interessi si detraggono dal maggior danno. Chi si fida imposta la domanda e il conteggio degli accessori in modo sbagliato. Non fa perdere un termine: peso attenuato.",
+    "regola_corretta": "Art. 16, comma 6, l. 412/1991: gli enti previdenziali devono gli interessi legali dalla scadenza del termine per provvedere sulla domanda; l'importo degli interessi è portato in detrazione dalle somme spettanti a ristoro del maggior danno da svalutazione (niente cumulo pieno).",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-26"
+   }
+  ],
+  "ist-cpc-correzione-delle-sentenze-e-delle-ordinanze": [
+   {
+    "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
+    "sezione": "orientamenti",
+    "peso": "pieno",
+    "classe": "affermazione sbagliata",
+    "errore": "È la massima di una pronuncia del 1994 che descrive il testo dell'art. 287 prima della dichiarazione di illegittimità del 2004. Il limite «solo se non sia stato proposto appello» non esiste più. La scheda non riporta l'art. 287 fra le voci e mette Corte cost. n. 335/2004 solo fra i passaggi scartati nelle lacune, senza avviso. Chi si fida crede che una sentenza appellata non si possa correggere davanti al giudice che l'ha pronunciata e rinuncia al rimedio giusto.",
+    "regola_corretta": "Art. 287 c.p.c. come risulta da Corte cost. n. 335/2004: le sentenze (anche se appellate) e le ordinanze non revocabili possono essere corrette, su ricorso di parte, dallo stesso giudice che le ha pronunciate, per omissioni o errori materiali o di calcolo.",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-26"
+   }
+  ],
+  "ist-cpc-disposizioni-relative-a-minori-interdetti-e-inabilitati": [
+   {
+    "revisione": "seconda revisione giuridica, ancora presente nella terza (§3)",
+    "sezione": "giudice_rito",
+    "peso": "pieno",
+    "classe": "affermazione sbagliata",
+    "errore": "Per la vendita dei beni del minore o dell'interdetto la scheda indica il tribunale; oggi autorizza il giudice tutelare (artt. 320, 374 e 376 c.c.).",
+    "regola_corretta": "",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-26"
+   }
+  ],
+  "ist-cpp-provvedimenti-sulla-giurisdizione-e-sulla-competenza": [
+   {
+    "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
+    "sezione": "termini",
+    "peso": "attenuato",
+    "classe": "regola generale senza eccezione",
+    "errore": "La regola generale dell'art. 21 è data come completa (e l'orientamento della Corte cost. n. 280/1994 la spiega come sbarramento all'apertura del dibattimento). Dal 2023, nei processi a citazione diretta, che non hanno udienza preliminare e sono i più numerosi, l'eccezione va proposta nell'udienza predibattimentale e non può essere riproposta in dibattimento. Chi si fida della scheda e aspetta il dibattimento perde l'eccezione di incompetenza per territorio o per connessione. La frase è anche troncata (manca «1» dopo «comma»).",
+    "regola_corretta": "Art. 554-bis, comma 3, c.p.p.: nei procedimenti a citazione diretta le questioni dell'art. 491, commi 1 e 2, e quelle da proporre entro il termine dell'art. 491, comma 1 (fra cui l'incompetenza per territorio e per connessione, art. 21, commi 2 e 3) sono precluse se non proposte subito dopo il primo accertamento della costituzione delle parti nell'udienza predibattimentale, e non possono essere riproposte in dibattimento.",
+    "stato": "aperto",
+    "corretto_il": ""
+   }
+  ],
+  "ist-dlgs285-guida-dei-veicoli-e-conduzione-degli-animali": [
+   {
+    "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
+    "sezione": "eccezioni",
+    "peso": "attenuato",
+    "classe": "affermazione sbagliata",
+    "errore": "La pronuncia riguarda il comma 2 nel testo del 2003, poi riscritto. La voce la chiude con «La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore» e riporta come regola «il proprietario del veicolo, entro trenta giorni dalla richiesta, deve fornire» i dati del conducente. Oggi il termine è diverso per durata e decorrenza. Chi si fida indica al cliente un termine e un punto di partenza non più vigenti (il rischio pratico è basso perché il termine vero è più lungo, per questo peso attenuato). Stesso meccanismo per Corte cost. n. 239/2003 sull'art. 130, comma 1, lett. b): la lettera b) vigente parla di revisione ex art. 128, non di condannati, eppure la sentenza è data come regola attuale (e la stessa scheda, nelle lacune, la dichiara superata per l'art. 120).",
+    "regola_corretta": "Art. 126-bis, comma 2, c.d.s. vigente: il proprietario o altro obbligato in solido deve comunicare i dati del conducente entro sessanta giorni dalla data di notifica del verbale di contestazione.",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-26"
+   }
+  ],
+  "ist-dlgs285-guida-sotto-l-influenza-dell-alcool": [
+   {
+    "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
+    "sezione": "presupposti",
+    "peso": "pieno",
+    "classe": "affermazione sbagliata",
+    "errore": "La frase è tagliata a cavallo di due lettere: la sospensione da sei mesi a un anno appartiene alla lettera b) (tasso da 0,8 a 1,5) ma nella voce resta attaccata alla lettera c) (tasso oltre 1,5). Lo stesso accade nella voce precedente («sospensione della patente di guida da tre a sei mesi; b) con l'ammenda da euro 800 a euro 3.200…»): la sospensione da tre a sei mesi è della lettera a) (illecito amministrativo da 0,5 a 0,8), non della b). La sospensione vera della lettera c), da uno a due anni, non compare in nessuna voce, e manca tutta la lettera a). Chi si fida indica al cliente una sospensione dimezzata e sbaglia la valutazione del caso (patteggiamento, lavoro di pubblica utilità, ricorso contro la sospensione).",
+    "regola_corretta": "Art. 186, comma 2, c.d.s.: a) da 0,5 a 0,8 g/l sanzione amministrativa da 543 a 2.170 euro e sospensione da tre a sei mesi; b) da 0,8 a 1,5 g/l ammenda da 800 a 3.200 euro, arresto fino a sei mesi e sospensione da sei mesi a un anno; c) oltre 1,5 g/l ammenda da 1.500 a 6.000 euro, arresto da sei mesi a un anno e sospensione da uno a due anni.",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-26"
+   }
+  ],
+  "ist-dlgs286-disposizioni-sull-ingresso-e-il-soggiorno": [
+   {
+    "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
+    "sezione": "LACUNE",
+    "peso": "attenuato",
+    "classe": "affermazione sbagliata",
+    "errore": "Le due dichiarazioni di illegittimità riguardano il comma 5 dell'art. 5 (e il comma 3 dell'art. 4), che è ancora quello giudicato: le leggi successive hanno cambiato altri commi. La scheda le dà per superate, e una delle sue situazioni tipo è proprio «rinnovo rifiutato per un vecchio precedente penale». Chi si fida può ritenere legittimo un diniego automatico che la Corte ha escluso. Il peso è attenuato perché la frase sta fra le lacune e perché l'orientamento riportato cita la sent. 88/2023 come diritto vivente.",
+    "regola_corretta": "Art. 5, comma 5, e art. 4, comma 3, d.lgs. 286/1998 si leggono con Corte cost. n. 202/2013 (legami familiari da valutare anche senza ricongiungimento) e n. 88/2023 (niente automatismo per art. 73, comma 5, d.P.R. 309/1990 e art. 474, secondo comma, c.p. nel rinnovo del permesso di lavoro).",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-26"
+   }
+  ],
+  "ist-garanzia-conformita": [
+   {
+    "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
+    "sezione": "termini",
+    "peso": "attenuato",
+    "classe": "regola generale senza eccezione",
+    "errore": "È la regola generale data come risposta completa. Per i beni usati, caso tipico e indicato fra le situazioni della scheda («L'auto usata comprata dal concessionario ha un difetto al motore»), le parti possono ridurre sia i due anni sia i ventisei mesi fino a un anno, e nelle vendite di auto usate la clausola è frequente. Anche la voce dei documenti ripete «da essa decorrono i due anni e i ventisei mesi». Chi si fida può lasciare prescrivere l'azione contando su ventisei mesi. Peso attenuato perché la riduzione richiede un patto, che si vede leggendo il contratto.",
+    "regola_corretta": "Art. 133, comma 4, cod. consumo: per i beni usati le parti possono limitare la durata della responsabilità e il termine di prescrizione a un periodo non inferiore a un anno. Inoltre art. 133, comma 1-bis (contratti conclusi dal 31 luglio 2026): se il rimedio è la riparazione, il periodo di responsabilità è esteso una volta di dodici mesi.",
+    "stato": "aperto",
+    "corretto_il": ""
+   }
+  ],
+  "ist-mediazione": [
+   {
+    "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
+    "sezione": "rimedi",
+    "peso": "attenuato",
+    "classe": "affermazione sbagliata",
+    "errore": "È la conclusione di una regola valutata senza i fatti del caso, scritta come regola generale della scheda: afferma che la mediazione non è condizione di procedibilità, mentre per le liti tipiche dell'istituto (e per le tre situazioni elencate: divisione ereditaria, condominio, contratto bancario) lo è. Chi si ferma alla conclusione avvia la causa senza mediazione e si espone all'eccezione di improcedibilità e al rinvio. Peso attenuato perché la stessa voce elenca le materie obbligatorie e perché il vizio è sanabile su ordine del giudice.",
+    "regola_corretta": "Art. 5, commi 1 e 2, d.lgs. 28/2010: nelle materie elencate chi agisce deve prima esperire la mediazione, che è condizione di procedibilità della domanda introduttiva; fuori da quelle materie non lo è (salvo mediazione demandata dal giudice o prevista da clausola).",
+    "stato": "aperto",
+    "corretto_il": ""
+   }
+  ],
+  "ist-opposizione-di": [
+   {
+    "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
+    "sezione": "rimedi",
+    "peso": "attenuato",
+    "classe": "affermazione sbagliata",
+    "errore": "La scheda dà l'atto di citazione come forma dell'opposizione senza eccezioni. Il testo vigente dell'art. 645 c.p.c. parla di «atto introduttivo» e prevede che il giudizio possa non svolgersi con il rito ordinario. Se il credito è di lavoro, di locazione, comodato o affitto d'azienda (artt. 409 e 447-bis c.p.c.) l'opposizione si propone con ricorso da depositare entro il termine: chi notifica una citazione entro i quaranta giorni e la deposita dopo rischia l'inammissibilità per tardività e il decreto diventa definitivo. La stessa affermazione è ripetuta nella sintesi e nei presupposti.",
+    "regola_corretta": "L'opposizione si propone con l'atto introduttivo del rito applicabile alla causa: citazione nel rito ordinario, ricorso depositato entro il termine nel rito del lavoro e delle locazioni (art. 645 c.p.c. vigente; artt. 414 e 447-bis c.p.c.).",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-26"
+   }
+  ],
+  "ist-opposizione-tardiva-di": [
+   {
+    "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
+    "sezione": "SINTESI",
+    "peso": "attenuato",
+    "classe": "affermazione sbagliata",
+    "errore": "La scheda dà l'atto di citazione come forma dell'opposizione senza eccezioni. Il testo vigente dell'art. 645 c.p.c. parla di «atto introduttivo» e prevede che il giudizio possa non svolgersi con il rito ordinario. Se il credito è di lavoro, di locazione, comodato o affitto d'azienda (artt. 409 e 447-bis c.p.c.) l'opposizione si propone con ricorso da depositare entro il termine: chi notifica una citazione entro i quaranta giorni e la deposita dopo rischia l'inammissibilità per tardività e il decreto diventa definitivo. Nell'opposizione tardiva il rischio è maggiore perché il limite finale è di soli dieci giorni dal primo atto di esecuzione.",
+    "regola_corretta": "L'opposizione si propone con l'atto introduttivo del rito applicabile alla causa: citazione nel rito ordinario, ricorso depositato entro il termine nel rito del lavoro e delle locazioni (art. 645 c.p.c. vigente; artt. 414 e 447-bis c.p.c.). L'art. 650 c.p.c. rinvia alle forme dell'opposizione ordinaria.",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-26"
+   }
+  ],
+  "ist-ordinanza-ingiunzione": [
+   {
+    "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
+    "sezione": "giudice_rito",
+    "peso": "attenuato",
+    "classe": "regola generale senza eccezione",
+    "errore": "La regola «sanzione non solo pecuniaria = tribunale» è data senza la sua eccezione: per le violazioni del codice della strada, della legge sugli assegni (r.d. 1736/1933) e della l. 386/1990 resta competente il giudice di pace anche se è applicata una sanzione accessoria (sospensione della patente, divieto di emettere assegni). Sono proprio i casi più frequenti di ordinanza-ingiunzione del prefetto con sanzione accessoria: chi si fida della scheda propone l'opposizione al tribunale, giudice incompetente. Inoltre la legge guarda alla sanzione non pecuniaria «applicata», non a quella «prevista». Peso attenuato: riguarda solo queste materie e l'errore sul giudice porta a una dichiarazione di incompetenza, non alla perdita immediata del diritto.",
+    "regola_corretta": "Art. 6, comma 5, lett. c), d.lgs. 150/2011: tribunale quando è stata applicata una sanzione di natura diversa da quella pecuniaria, sola o congiunta, fatta eccezione per le violazioni previste dal r.d. 1736/1933, dalla l. 386/1990 e dal d.lgs. 285/1992, per le quali resta il giudice di pace (salvo che la sanzione pecuniaria superi 15.493 euro, lett. a e b).",
+    "stato": "aperto",
+    "corretto_il": ""
+   }
+  ],
+  "ist-permesso-soggiorno": [
+   {
+    "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
+    "sezione": "sintesi / eccezioni",
+    "peso": "pieno",
+    "classe": "affermazione sbagliata",
+    "errore": "La scheda si intitola «Diniego o revoca del permesso di soggiorno ed espulsione» e ha come primo caso il mancato rinnovo per perdita del lavoro. Per questi provvedimenti (art. 5 TUI) il giudice è proprio il TAR; il giudice ordinario (tribunale, sezione specializzata) vale solo per i permessi per motivi familiari e il ricongiungimento. Per l'espulsione del prefetto il giudice è il giudice di pace, non il tribunale. La sintesi e la prima voce delle eccezioni dicono il contrario in modo generale e contraddicono le voci 3 e 4 dei rimedi della stessa scheda. Chi si fida della sintesi porta al tribunale ordinario un diniego di rinnovo per lavoro e lascia scadere il termine davanti al TAR, oppure porta l'espulsione al tribunale e perde i venti giorni davanti al giudice di pace.",
+    "regola_corretta": "Diniego, revoca, mancato rinnovo del permesso (art. 5 TUI): ricorso al TAR (art. 6, comma 10, d.lgs. 286/1998). Solo diniego del nulla osta al ricongiungimento, del permesso per motivi familiari e provvedimenti sull'unità familiare: opposizione al tribunale sede della sezione specializzata (art. 30, comma 6, TUI; art. 20 d.lgs. 150/2011). Decreto di espulsione del prefetto: giudice di pace, venti giorni (quaranta dall'estero) (art. 13, comma 8, TUI; art. 18 d.lgs. 150/2011).",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-26"
+   },
+   {
+    "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
+    "sezione": "LACUNE",
+    "peso": "attenuato",
+    "classe": "affermazione sbagliata",
+    "errore": "Le due sentenze colpiscono il comma 5 dell'art. 5, che nel testo vigente è rimasto quello giudicato dalla Corte: le modifiche successive hanno toccato altri commi. Dire che riguardano «un testo anteriore» fa credere superate due regole decisive proprio per i casi della scheda (revoca per vecchia denuncia; straniero con famiglia in Italia): valutazione dei legami familiari anche senza ricongiungimento formale; nessun automatismo ostativo al rinnovo del permesso di lavoro per le condanne dell'art. 73, comma 5, d.P.R. 309/1990 e dell'art. 474, secondo comma, c.p. L'avvocato rischia di non spendere il motivo di ricorso più forte.",
+    "regola_corretta": "Art. 5, comma 5, d.lgs. 286/1998 va letto con Corte cost. n. 202/2013 e n. 88/2023 (questa anche sull'art. 4, comma 3), tuttora annotate sul comma vigente.",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-26"
+   }
+  ],
+  "ist-pignoramento-immobiliare": [
+   {
+    "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
+    "sezione": "orientamenti",
+    "peso": "attenuato",
+    "classe": "affermazione sbagliata",
+    "errore": "La pronuncia del 2005 riguarda un testo dell'art. 567 poi riscritto (riforme del 2005, del 2015 e del 2022): le mappe censuarie e il certificato di destinazione urbanistica non sono più richiesti e l'«antinomia» non esiste più. Presentata come principio che «applica art. 567 c.p.c.», fa credere che il mancato deposito dei documenti sia sanzionato solo se la procedura non può svolgersi; chi si fida può sottovalutare il termine e perdere il pignoramento. Peso attenuato: è fra gli orientamenti «non classificati» e la voce dei rimedi indica il termine corretto.",
+    "regola_corretta": "Art. 567, commi secondo e terzo, c.p.c.: estratto del catasto e certificati ventennali (o certificato notarile) entro il termine dell'art. 497 (quarantacinque giorni), prorogabile una sola volta per non più di quarantacinque giorni; in mancanza il giudice, anche d'ufficio, dichiara l'inefficacia del pignoramento, ordina la cancellazione della trascrizione e, se non vi sono altri beni, dichiara l'estinzione.",
+    "stato": "aperto",
+    "corretto_il": ""
+   }
+  ],
+  "ist-provvisoria-esecuzione": [
+   {
+    "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
+    "sezione": "presupposti",
+    "peso": "attenuato",
+    "classe": "affermazione sbagliata",
+    "errore": "La scheda dà l'atto di citazione come forma dell'opposizione senza eccezioni. Il testo vigente dell'art. 645 c.p.c. parla di «atto introduttivo» e prevede che il giudizio possa non svolgersi con il rito ordinario. Se il credito è di lavoro, di locazione, comodato o affitto d'azienda (artt. 409 e 447-bis c.p.c.) l'opposizione si propone con ricorso da depositare entro il termine: chi notifica una citazione entro i quaranta giorni e la deposita dopo rischia l'inammissibilità per tardività e il decreto diventa definitivo.",
+    "regola_corretta": "L'opposizione si propone con l'atto introduttivo del rito applicabile alla causa: citazione nel rito ordinario, ricorso depositato entro il termine nel rito del lavoro e delle locazioni (art. 645 c.p.c. vigente; artt. 414 e 447-bis c.p.c.).",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-26"
+   }
+  ],
+  "ist-ricorso-442": [
+   {
+    "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
+    "sezione": "eccezioni",
+    "peso": "attenuato",
+    "classe": "affermazione sbagliata",
+    "errore": "Le due sentenze (interessi più rivalutazione sui crediti previdenziali e assistenziali) sono date come regola di oggi. Una legge successiva ha tolto il cumulo: gli interessi si detraggono dalla rivalutazione. Chi si fida chiede e conteggia accessori non dovuti. Non fa perdere termini né sbagliare giudice.",
+    "regola_corretta": "Art. 16, comma 6, l. 412/1991: sugli importi dovuti dagli enti previdenziali gli interessi legali sono portati in detrazione dal maggior danno da svalutazione (niente cumulo).",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-26"
+   }
+  ],
+  "ist-ricorso-700": [
+   {
+    "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
+    "sezione": "rimedi",
+    "peso": "attenuato",
+    "classe": "regola generale senza eccezione",
+    "errore": "Regola generale senza l'eccezione scritta nello stesso articolo: se per il merito è competente il giudice di pace, il ricorso cautelare va al tribunale. Chi si fida (cause di piccolo valore, immissioni fra vicini: una delle situazioni della scheda riguarda proprio il vicino) deposita il ricorso d'urgenza al giudice di pace, se lo vede respingere per incompetenza e perde tempo in una materia urgente. La stessa formula è ripetuta nella sintesi e nei documenti.",
+    "regola_corretta": "Art. 669-ter, secondo comma, c.p.c.: se competente per il merito è il giudice di pace (nel testo: «conciliatore»), la domanda cautelare si propone al tribunale.",
+    "stato": "aperto",
+    "corretto_il": ""
+   }
+  ],
+  "ist-ricorso-tar": [
+   {
+    "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
+    "sezione": "termini",
+    "peso": "attenuato",
+    "classe": "regola generale senza eccezione",
+    "errore": "Regola generale data come completa. Nel processo amministrativo la sospensione feriale non vale per il procedimento cautelare, che accompagna di regola il ricorso al TAR: chi si fida può lasciare scadere in agosto i termini della fase cautelare (ad esempio l'appello cautelare, trenta giorni dalla notificazione dell'ordinanza o sessanta dalla pubblicazione, art. 62 c.p.a.; i depositi prima della camera di consiglio).",
+    "regola_corretta": "Art. 54, commi 2 e 3, c.p.a.: i termini processuali sono sospesi dal 1° al 31 agosto, ma la sospensione non si applica al procedimento cautelare.",
+    "stato": "aperto",
+    "corretto_il": ""
+   }
+  ]
+ }
+}

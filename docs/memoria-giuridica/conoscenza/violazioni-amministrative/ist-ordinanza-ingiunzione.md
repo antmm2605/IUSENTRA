@@ -1,7 +1,7 @@
 # Opposizione all'ordinanza-ingiunzione (l. 689/1981, art. 6 d.lgs. 150/2011)
 
-- ID: `ist-ordinanza-ingiunzione` · materia: violazioni amministrative · revisione 11 · ultimo controllo 26/11/2026 15:31
-- Stato: verificata · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ordinanza-ingiunzione` · materia: violazioni amministrative · revisione 12 · ultimo controllo 26/11/2026 15:44
+- Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso in opposizione all'ordinanza-ingiunzione (art. 22 l. 689/1981, art. 6 d.lgs. 150/2011) entro trenta giorni dalla notificazione; non è un'opposizione a decreto ingiuntivo.
 
@@ -47,6 +47,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Opposizione a verbale di violazione del codice della strada — `/template-atti?scheda=GDP_004`
 
 ## Limiti e lacune dichiarate
+- Errore segnalato dalla revisione giuridica, non ancora corretto (giudice_rito): La regola «sanzione non solo pecuniaria = tribunale» è data senza la sua eccezione: per le violazioni del codice della strada, della legge sugli assegni (r.d. 1736/1933) e della l. 386/1990 resta competente il giudice di pace anche se è applicata una sanzione accessoria (sospensione della patente, divieto di emettere assegni). Sono proprio i casi più frequenti di ordinanza-ingiunzione del prefetto Regola corretta indicata: Art. 6, comma 5, lett. c), d.lgs. 150/2011: tribunale quando è stata applicata una sanzione di natura diversa da quella pecuniaria, sola o congiunta, fatta eccezione per le violazioni previste dal r.d. 1736/1933, dalla l. 386/1990 e dal d.lgs. 285/1992, per le quali resta il giudice di pace (salvo che la sanzione pecuniaria superi 15.493 euro, lett. a e b).
 - Sezioni senza fonte: Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 27426/2026, Corte di Cassazione — civile, sez. 3, n. 27788/2026, Corte di Cassazione — civile, sez. L, n. 26111/2026, Corte costituzionale, n. 266/2022, Corte costituzionale, n. 95/2022, Corte costituzionale, n. 189/2018.
 - art. 22 l. 689/1981: Corte cost. n. 62/1992 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 30 dicembre 1999, n.507 (in S.O. n.233 relativo alla G.U. 31…)); non è riportata come regola attuale.
@@ -68,3 +69,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|173/2020
 - r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Privilegi generali sui mobili
 
-- ID: `ist-cc-privilegi-generali-sui-mobili` · materia: garanzie del credito · revisione 11 · ultimo controllo 26/11/2026 15:31
+- ID: `ist-cc-privilegi-generali-sui-mobili` · materia: garanzie del credito · revisione 12 · ultimo controllo 26/11/2026 15:44
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2751 c.c., art. 2751-bis c.c., art. 2752 c.c., art. 2753 c.c..
@@ -56,6 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - nessuno
 
 ## Limiti e lacune dichiarate
+- Errore segnalato dalla revisione giuridica, corretto il 26/11/2026 e non ancora ricontrollato dal valutatore (rimedi): Il n. 1 e il n. 2 dell'art. 2751-bis sono dati come regola completa senza le dichiarazioni di illegittimità annotate sul testo vigente. In più la riga delle LACUNE afferma: «art. 2751-bis c.c.: Corte cost. n. 326/1983 riguarda un testo anteriore (…); non è riportata come regola attuale» (lo stesso per n. 1/1998 e n. 220/2002). È falso: la modifica successiva richiamata (d.lgs. 276/2003, art. 86) r
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 1/2020: disponibile solo la massima; fatti e motivazione non letti.
@@ -89,3 +90,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:64bis, norma:dlgs206:33
 - r11 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti

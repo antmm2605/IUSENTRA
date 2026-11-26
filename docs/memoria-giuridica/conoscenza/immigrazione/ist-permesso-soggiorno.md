@@ -1,6 +1,6 @@
 # Diniego o revoca del permesso di soggiorno ed espulsione
 
-- ID: `ist-permesso-soggiorno` · materia: immigrazione · revisione 18 · ultimo controllo 26/11/2026 15:31
+- ID: `ist-permesso-soggiorno` · materia: immigrazione · revisione 19 · ultimo controllo 26/11/2026 15:44
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Diniego, revoca o mancato rinnovo del permesso di soggiorno: ricorso al TAR. Diniego del nulla osta al ricongiungimento o del permesso per motivi familiari: opposizione al tribunale ordinario (sezione specializzata in materia di immigrazione). Decreto di espulsione del prefetto: ricorso al giudice di pace entro venti giorni dalla notificazione (quaranta dall'estero).
@@ -52,6 +52,8 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Regola di Lex «imm_permesso_espulsione»
 
 ## Limiti e lacune dichiarate
+- Errore segnalato dalla revisione giuridica, corretto il 26/11/2026 e non ancora ricontrollato dal valutatore (sintesi / eccezioni): La scheda si intitola «Diniego o revoca del permesso di soggiorno ed espulsione» e ha come primo caso il mancato rinnovo per perdita del lavoro. Per questi provvedimenti (art. 5 TUI) il giudice è proprio il TAR; il giudice ordinario (tribunale, sezione specializzata) vale solo per i permessi per motivi familiari e il ricongiungimento. Per l'espulsione del prefetto il giudice è il giudice di pace, 
+- Errore segnalato dalla revisione giuridica, corretto il 26/11/2026 e non ancora ricontrollato dal valutatore (LACUNE): Le due sentenze colpiscono il comma 5 dell'art. 5, che nel testo vigente è rimasto quello giudicato dalla Corte: le modifiche successive hanno toccato altri commi. Dire che riguardano «un testo anteriore» fa credere superate due regole decisive proprio per i casi della scheda (revoca per vecchia denuncia; straniero con famiglia in Italia): valutazione dei legami familiari anche senza ricongiungime
 - Sezioni senza fonte: Presupposti, Termini, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 26 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 20412/2026, Corte di Cassazione — civile, sez. 1, n. 34931/2025, Corte di Cassazione — civile, sez. 1, n. 31883/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 10342/2025, Corte costituzionale, n. 54/2022, Corte costituzionale, n. 306/2008.
 - Voci tolte da «eccezioni» dopo la revisione giuridica (terza revisione, permesso di soggiorno): non pertinenti o errate.
@@ -85,3 +87,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r16 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2378, norma:cc:2957
 - r17 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
 - r18 · 26/11/2026 15:27 · contenuto delle regole cambiato con le stesse fonti
+- r19 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti

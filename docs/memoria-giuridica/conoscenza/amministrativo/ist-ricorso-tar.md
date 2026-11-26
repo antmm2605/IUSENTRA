@@ -1,6 +1,6 @@
 # Ricorso al TAR (art. 29 c.p.a.)
 
-- ID: `ist-ricorso-tar` · materia: amministrativo · revisione 13 · ultimo controllo 26/11/2026 15:31
+- ID: `ist-ricorso-tar` · materia: amministrativo · revisione 14 · ultimo controllo 26/11/2026 15:44
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 29 c.p.a., art. 41 c.p.a., art. 40 c.p.a..
@@ -54,6 +54,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
+- Errore segnalato dalla revisione giuridica, non ancora corretto (termini): Regola generale data come completa. Nel processo amministrativo la sospensione feriale non vale per il procedimento cautelare, che accompagna di regola il ricorso al TAR: chi si fida può lasciare scadere in agosto i termini della fase cautelare (ad esempio l'appello cautelare, trenta giorni dalla notificazione dell'ordinanza o sessanta dalla pubblicazione, art. 62 c.p.a.; i depositi prima della ca Regola corretta indicata: Art. 54, commi 2 e 3, c.p.a.: i termini processuali sono sospesi dal 1° al 31 agosto, ma la sospensione non si applica al procedimento cautelare.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 18 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 20981/2026, Corte di Cassazione — penale, sez. 1, n. 7566/2026, Corte di Cassazione — civile, sez. 3, n. 3656/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6842/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6269/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6174/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
@@ -82,3 +83,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r11 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti

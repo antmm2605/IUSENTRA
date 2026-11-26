@@ -1,6 +1,6 @@
 # Provvedimenti sulla giurisdizione e sulla competenza
 
-- ID: `ist-cpp-provvedimenti-sulla-giurisdizione-e-sulla-competenza` · materia: procedura penale · revisione 8 · ultimo controllo 26/11/2026 15:31
+- ID: `ist-cpp-provvedimenti-sulla-giurisdizione-e-sulla-competenza` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 15:44
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 20 c.p.p., art. 21 c.p.p., art. 22 c.p.p., art. 23 c.p.p..
@@ -61,6 +61,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - nessuno
 
 ## Limiti e lacune dichiarate
+- Errore segnalato dalla revisione giuridica, non ancora corretto (termini): La regola generale dell'art. 21 è data come completa (e l'orientamento della Corte cost. n. 280/1994 la spiega come sbarramento all'apertura del dibattimento). Dal 2023, nei processi a citazione diretta, che non hanno udienza preliminare e sono i più numerosi, l'eccezione va proposta nell'udienza predibattimentale e non può essere riproposta in dibattimento. Chi si fida della scheda e aspetta il d Regola corretta indicata: Art. 554-bis, comma 3, c.p.p.: nei procedimenti a citazione diretta le questioni dell'art. 491, commi 1 e 2, e quelle da proporre entro il termine dell'art. 491, comma 1 (fra cui l'incompetenza per territorio e per connessione, art. 21, commi 2 e 3) sono precluse se non proposte subito dopo il primo accertamento della costituzione delle parti nell'udienza predibattimentale, e non possono essere ri
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 280/1994: disponibile solo la massima; fatti e motivazione non letti.
@@ -90,3 +91,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|225/2023, pronuncia:Corte costituzionale|286/2008, pronuncia:Corte di Cassazione — penale|19641/2026, pronuncia:Corte di Cassazione — penale|28340/2026, pronuncia:Corte di Cassazione — penale|36808/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|280/1994, pronuncia:Corte costituzionale|70/1996, pronuncia:Corte di Cassazione — penale|32110/2026, pronuncia:Corte di Cassazione — penale|39366/2026
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti

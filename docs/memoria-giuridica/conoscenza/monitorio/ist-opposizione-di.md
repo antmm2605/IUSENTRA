@@ -1,7 +1,7 @@
 # Opposizione a decreto ingiuntivo
 
-- ID: `ist-opposizione-di` · materia: monitorio · revisione 21 · ultimo controllo 26/11/2026 15:31
-- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-opposizione-di` · materia: monitorio · revisione 22 · ultimo controllo 26/11/2026 15:44
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** opposizione a decreto ingiuntivo con l'atto introduttivo del rito applicabile: citazione nel rito ordinario, ricorso nel rito del lavoro e delle locazioni (artt. 641 e 645 c.p.c.).
 
@@ -58,6 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
+- Errore segnalato dalla revisione giuridica, corretto il 26/11/2026 e non ancora ricontrollato dal valutatore (rimedi): La scheda dà l'atto di citazione come forma dell'opposizione senza eccezioni. Il testo vigente dell'art. 645 c.p.c. parla di «atto introduttivo» e prevede che il giudizio possa non svolgersi con il rito ordinario. Se il credito è di lavoro, di locazione, comodato o affitto d'azienda (artt. 409 e 447-bis c.p.c.) l'opposizione si propone con ricorso da depositare entro il termine: chi notifica una c
 - Sezioni senza fonte: Questioni interpretative.
 - 28 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29404/2026, Corte di Cassazione — civile, sez. 3, n. 29281/2026, Corte di Cassazione — civile, sez. 1, n. 29098/2026, Corte costituzionale, n. 92/2014, Corte costituzionale, n. 131/2013, Corte costituzionale, n. 35/2013.
 - Voci tolte da «eccezioni» dopo la revisione giuridica (revisione n. 73): non pertinenti o errate.
@@ -80,7 +81,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. 1, n. 29293/2026 (testo integrale) — versione `a20bf30e8d3b35b5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129293O&rows=1&wt=json
 
 ## Cronologia delle revisioni
-- r2 · 24/11/2026 01:07 · fonti cambiate: norma:cpc:647
 - r3 · 24/11/2026 01:12 · fonti cambiate: norma:dlgs28:5bis
 - r4 · 24/11/2026 04:04 · fonti cambiate: norma:cc:1218, norma:cc:2697, norma:cpc:167, norma:cpc:38
 - r5 · 24/11/2026 04:20 · contenuto delle regole cambiato con le stesse fonti
@@ -100,3 +100,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r19 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r20 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
 - r21 · 26/11/2026 15:31 · contenuto delle regole cambiato con le stesse fonti
+- r22 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti

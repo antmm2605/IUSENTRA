@@ -1,6 +1,6 @@
 # Tirocinio (c.c., artt. 2130-2134)
 
-- ID: `ist-cc-tirocinio` · materia: lavoro · revisione 8 · ultimo controllo 26/11/2026 15:31
+- ID: `ist-cc-tirocinio` · materia: lavoro · revisione 9 · ultimo controllo 26/11/2026 15:44
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2130 c.c., art. 2131 c.c., art. 2132 c.c., art. 2133 c.c..
@@ -47,6 +47,7 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - nessuno
 
 ## Limiti e lacune dichiarate
+- Errore segnalato dalla revisione giuridica, non ancora corretto (orientamenti): È la premessa della sentenza, tagliata prima del punto decisivo: proprio con la sent. n. 14/1970 la Corte ha dichiarato illegittimo l'art. 10 della legge 604/1966 perché non comprendeva gli apprendisti, e con la n. 169/1973 ha esteso agli apprendisti le norme sui licenziamenti. Data come «principio di diritto», la voce dice il contrario del diritto vigente: chi si fida conclude che la legge sui li Regola corretta indicata: L'art. 10 della legge 604/1966 è illegittimo nella parte in cui esclude gli apprendisti (Corte cost. n. 14/1970 per l'indennità; n. 169/1973 per gli artt. 1-8 e 11-13 nel corso dell'apprendistato): la tutela contro il licenziamento vale anche per l'apprendista.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
 - Corte costituzionale, n. 14/1970: disponibile solo la massima; fatti e motivazione non letti.
@@ -70,3 +71,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|14/1970, pronuncia:Corte costituzionale|169/1973
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|14/1970
 - r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Titoli all'ordine
 
-- ID: `ist-cc-titoli-all-ordine` · materia: obbligazioni · revisione 6 · ultimo controllo 26/11/2026 15:31
+- ID: `ist-cc-titoli-all-ordine` · materia: obbligazioni · revisione 6 · ultimo controllo 26/11/2026 15:44
 - Stato: verificata · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2008 c.c., art. 2009 c.c., art. 2010 c.c., art. 2011 c.c..

@@ -1,6 +1,6 @@
 # Principi (d.lgs. 196/2003, artt. 2-ter-2-decies)
 
-- ID: `ist-privacy-principi` · materia: privacy · revisione 9 · ultimo controllo 26/11/2026 15:31
+- ID: `ist-privacy-principi` · materia: privacy · revisione 9 · ultimo controllo 26/11/2026 15:44
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2-ter d.lgs. 196/2003, art. 2-quater d.lgs. 196/2003, art. 2-quinquies d.lgs. 196/2003, art. 2-sexies d.lgs. 196/2003.

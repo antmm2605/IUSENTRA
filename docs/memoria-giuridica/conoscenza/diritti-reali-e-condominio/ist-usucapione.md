@@ -1,6 +1,6 @@
 # Usucapione
 
-- ID: `ist-usucapione` · materia: diritti reali e condominio · revisione 15 · ultimo controllo 26/11/2026 10:31
+- ID: `ist-usucapione` · materia: diritti reali e condominio · revisione 15 · ultimo controllo 26/11/2026 10:35
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** mediazione obbligatoria e citazione per accertamento dell'usucapione (trascrizione della sentenza o del verbale).

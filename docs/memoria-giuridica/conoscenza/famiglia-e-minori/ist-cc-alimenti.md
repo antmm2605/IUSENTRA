@@ -1,6 +1,6 @@
 # Alimenti (c.c., artt. 433-448-bis)
 
-- ID: `ist-cc-alimenti` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 10:31
+- ID: `ist-cc-alimenti` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 10:35
 - Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 433 c.c., art. 434 c.c., art. 436 c.c., art. 437 c.c..

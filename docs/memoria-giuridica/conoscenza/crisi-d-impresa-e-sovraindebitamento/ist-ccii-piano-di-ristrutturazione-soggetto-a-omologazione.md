@@ -1,6 +1,6 @@
 # Piano di ristrutturazione soggetto a omologazione
 
-- ID: `ist-ccii-piano-di-ristrutturazione-soggetto-a-omologazione` · materia: crisi d'impresa e sovraindebitamento · revisione 4 · ultimo controllo 26/11/2026 10:31
+- ID: `ist-ccii-piano-di-ristrutturazione-soggetto-a-omologazione` · materia: crisi d'impresa e sovraindebitamento · revisione 4 · ultimo controllo 26/11/2026 10:35
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 64-bis d.lgs. 14/2019 (CCII), art. 64-ter d.lgs. 14/2019 (CCII), art. 64-quater d.lgs. 14/2019 (CCII).

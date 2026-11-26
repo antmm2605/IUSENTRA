@@ -1,6 +1,6 @@
 # Promesse unilaterali
 
-- ID: `ist-cc-promesse-unilaterali` · materia: obbligazioni · revisione 7 · ultimo controllo 26/11/2026 10:31
+- ID: `ist-cc-promesse-unilaterali` · materia: obbligazioni · revisione 7 · ultimo controllo 26/11/2026 10:35
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1987 c.c., art. 1988 c.c., art. 1989 c.c., art. 1990 c.c..

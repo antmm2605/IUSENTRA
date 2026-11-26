@@ -1,6 +1,6 @@
 # Condizione nel contratto
 
-- ID: `ist-cc-condizione-nel-contratto` · materia: contratti · revisione 6 · ultimo controllo 26/11/2026 10:31
+- ID: `ist-cc-condizione-nel-contratto` · materia: contratti · revisione 6 · ultimo controllo 26/11/2026 10:35
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1353 c.c., art. 1354 c.c., art. 1355 c.c., art. 1356 c.c..

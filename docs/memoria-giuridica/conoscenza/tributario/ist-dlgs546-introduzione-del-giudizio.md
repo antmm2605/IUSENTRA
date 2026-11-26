@@ -1,6 +1,6 @@
 # Introduzione del giudizio
 
-- ID: `ist-dlgs546-introduzione-del-giudizio` · materia: tributario · revisione 9 · ultimo controllo 26/11/2026 10:31
+- ID: `ist-dlgs546-introduzione-del-giudizio` · materia: tributario · revisione 9 · ultimo controllo 26/11/2026 10:35
 - Stato: verificata · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 18 d.lgs. 546/1992, art. 19 d.lgs. 546/1992, art. 20 d.lgs. 546/1992, art. 21 d.lgs. 546/1992.

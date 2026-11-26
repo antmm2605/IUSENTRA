@@ -1,6 +1,6 @@
 # Minaccia (c.p., art. 612)
 
-- ID: `ist-cp-minaccia` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 10:31
+- ID: `ist-cp-minaccia` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 10:35
 - Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 612 c.p..

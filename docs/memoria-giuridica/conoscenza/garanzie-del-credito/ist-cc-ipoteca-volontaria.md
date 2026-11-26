@@ -1,6 +1,6 @@
 # Ipoteca volontaria
 
-- ID: `ist-cc-ipoteca-volontaria` · materia: garanzie del credito · revisione 6 · ultimo controllo 26/11/2026 10:31
+- ID: `ist-cc-ipoteca-volontaria` · materia: garanzie del credito · revisione 6 · ultimo controllo 26/11/2026 10:35
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2821 c.c., art. 2822 c.c., art. 2823 c.c., art. 2824 c.c..

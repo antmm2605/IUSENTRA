@@ -1,6 +1,6 @@
 # Invasione di terreni o edifici
 
-- ID: `ist-cp-invasione-di-terreni-o-edifici` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 10:31
+- ID: `ist-cp-invasione-di-terreni-o-edifici` · materia: penale · revisione 8 · ultimo controllo 26/11/2026 10:35
 - Stato: completa con norme generali · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 633 c.p..

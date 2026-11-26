@@ -1,6 +1,6 @@
 # Locazione: disposizioni generali (c.c., artt. 1571-1606)
 
-- ID: `ist-cc-locazione-disposizioni-generali` · materia: locazioni · revisione 8 · ultimo controllo 26/11/2026 10:31
+- ID: `ist-cc-locazione-disposizioni-generali` · materia: locazioni · revisione 8 · ultimo controllo 26/11/2026 10:35
 - Stato: verificata · fonti dirette: 33 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1571 c.c., art. 1572 c.c., art. 1573 c.c., art. 1574 c.c..

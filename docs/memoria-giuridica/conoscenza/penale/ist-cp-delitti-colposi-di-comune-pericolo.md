@@ -1,6 +1,6 @@
 # Delitti colposi di comune pericolo
 
-- ID: `ist-cp-delitti-colposi-di-comune-pericolo` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 10:31
+- ID: `ist-cp-delitti-colposi-di-comune-pericolo` · materia: penale · revisione 7 · ultimo controllo 26/11/2026 10:35
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 449 c.p., art. 450 c.p., art. 451 c.p., art. 452 c.p..

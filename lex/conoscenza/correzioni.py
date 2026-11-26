@@ -293,7 +293,27 @@ def voce_costituzionale(chiave: str, x: dict, fonte: dict) -> dict:
 
 
 # Regole scritte da avvocato che sostituiscono la voce letterale: (norma, estremi della sentenza) → voci.
-REGOLE_COSTITUZIONALI: dict[tuple[str, str], tuple[Aggiunta, ...]] = {}
+_ART6_180 = ("l604:6", "entro il successivo termine di centottanta giorni")
+REGOLE_COSTITUZIONALI: dict[tuple[str, str], tuple[Aggiunta, ...]] = {
+    # Art. 6 l. 604/1966 (termini dell'impugnazione del licenziamento), dispositivi letti nelle note di Normattiva.
+    ("l604:6", "Corte cost. n. 212/2020"): (
+        A("termini", "L'impugnazione stragiudiziale del licenziamento resta efficace anche se, entro i centottanta giorni, il "
+                     "lavoratore deposita un ricorso cautelare anteriore alla causa (artt. 669-bis, 669-ter e 700 c.p.c.): "
+                     "vale come il deposito del ricorso di merito o la richiesta di conciliazione o arbitrato (Corte cost. "
+                     "n. 212/2020, sull'art. 6, secondo comma, l. 604/1966).", (_ART6_180,)),
+        A("termini", "Se la conciliazione o l'arbitrato richiesti sono rifiutati, o non si raggiunge l'accordo necessario per "
+                     "espletarli, il ricorso al giudice va depositato a pena di decadenza entro sessanta giorni dal rifiuto o "
+                     "dal mancato accordo.", (("l604:6", "entro sessanta giorni dal rifiuto o dal mancato accordo"),)),
+    ),
+    ("l604:6", "Corte cost. n. 111/2025"): (
+        A("termini", "Se quando riceve la comunicazione del licenziamento, o durante i sessanta giorni per impugnarlo, il "
+                     "lavoratore è incapace di intendere o di volere, la previa impugnazione stragiudiziale non è richiesta: il "
+                     "licenziamento si impugna entro il termine complessivo di decadenza di duecentoquaranta giorni dalla "
+                     "ricezione della comunicazione, con il deposito del ricorso, anche cautelare, o con la richiesta di "
+                     "conciliazione o arbitrato (Corte cost. n. 111/2025, sull'art. 6, primo comma, l. 604/1966).",
+          (("l604:6", "entro sessanta giorni dalla ricezione della sua comunicazione in forma scritta"), _ART6_180)),
+    ),
+}
 
 
 def regola_scritta(chiave: str, estremi: str) -> tuple[Aggiunta, ...]:

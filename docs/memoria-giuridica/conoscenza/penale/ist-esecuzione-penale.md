@@ -1,6 +1,6 @@
 # Esecuzione penale e incidente di esecuzione
 
-- ID: `ist-esecuzione-penale` · materia: penale · revisione 12 · ultimo controllo 26/11/2026 10:31
+- ID: `ist-esecuzione-penale` · materia: penale · revisione 12 · ultimo controllo 26/11/2026 10:35
 - Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza al giudice dell'esecuzione (art. 666 c.p.p.) o al tribunale di sorveglianza per le misure alternative.

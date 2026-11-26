@@ -1,6 +1,6 @@
 # Interruzione della prescrizione
 
-- ID: `ist-cc-interruzione-della-prescrizione` · materia: prescrizione e decadenza · revisione 7 · ultimo controllo 26/11/2026 10:31
+- ID: `ist-cc-interruzione-della-prescrizione` · materia: prescrizione e decadenza · revisione 7 · ultimo controllo 26/11/2026 10:35
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2943 c.c., art. 2944 c.c., art. 2945 c.c..

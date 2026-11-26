@@ -1,6 +1,6 @@
 # Aggiornamento ISTAT del canone
 
-- ID: `ist-aggiornamento-canone` · materia: locazioni · revisione 14 · ultimo controllo 26/11/2026 10:31
+- ID: `ist-aggiornamento-canone` · materia: locazioni · revisione 14 · ultimo controllo 26/11/2026 10:35
 - Stato: lacune · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta scritta del locatore; contestazione delle somme non dovute.

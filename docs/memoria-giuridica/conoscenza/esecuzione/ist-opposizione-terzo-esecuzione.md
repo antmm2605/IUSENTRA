@@ -1,6 +1,6 @@
 # Opposizione di terzo all'esecuzione (art. 619)
 
-- ID: `ist-opposizione-terzo-esecuzione` · materia: esecuzione · revisione 10 · ultimo controllo 26/11/2026 10:31
+- ID: `ist-opposizione-terzo-esecuzione` · materia: esecuzione · revisione 10 · ultimo controllo 26/11/2026 10:35
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso di opposizione di terzo al giudice dell'esecuzione prima della vendita o dell'assegnazione.

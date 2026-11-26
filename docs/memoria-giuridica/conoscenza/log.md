@@ -51070,3 +51070,51 @@ rinominate: 0
 invariate: 690
 ritirate: 0
 schede: 781
+
+## [2026-11-26T10:34:24+01:00] aggiornamento | Impugnazione del licenziamento
+event_id: 2c20e3dd25163d1f62c5
+scheda: ist-licenziamento
+status: completato
+revision: 19 -> 20
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:34:24+01:00] aggiornamento | Ricorso nel rito del lavoro (art. 414)
+event_id: ee239afe8a153b95b870
+scheda: ist-ricorso-414
+status: completato
+revision: 18 -> 19
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:34:24+01:00] controllo | passaggio di controllo
+event_id: 5156d98751657513f15f
+status: completato
+generate: 0
+aggiornate: 2
+rinominate: 0
+invariate: 779
+ritirate: 0
+schede: 781
+
+## [2026-11-26T10:35:30+01:00] aggiornamento | Impugnazione del licenziamento
+event_id: 4b0ac2d3d106ada364d0
+scheda: ist-licenziamento
+status: completato
+revision: 20 -> 21
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:35:30+01:00] aggiornamento | Ricorso nel rito del lavoro (art. 414)
+event_id: 8f6e5a050545956077be
+scheda: ist-ricorso-414
+status: completato
+revision: 19 -> 20
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-26T10:35:30+01:00] controllo | passaggio di controllo
+event_id: e44817f29e4aa3a51ba8
+status: completato
+generate: 0
+aggiornate: 2
+rinominate: 0
+invariate: 779
+ritirate: 0
+schede: 781

@@ -1,6 +1,6 @@
 # Possesso: disposizioni generali (c.c., artt. 1140-1147)
 
-- ID: `ist-cc-possesso-disposizioni-generali` · materia: possessorio · revisione 8 · ultimo controllo 26/11/2026 10:31
+- ID: `ist-cc-possesso-disposizioni-generali` · materia: possessorio · revisione 8 · ultimo controllo 26/11/2026 10:35
 - Stato: verificata · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1140 c.c., art. 1141 c.c., art. 1142 c.c., art. 1143 c.c..

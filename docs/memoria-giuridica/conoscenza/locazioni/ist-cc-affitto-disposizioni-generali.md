@@ -1,6 +1,6 @@
 # Affitto: disposizioni generali (c.c., artt. 1615-1627)
 
-- ID: `ist-cc-affitto-disposizioni-generali` · materia: locazioni · revisione 7 · ultimo controllo 26/11/2026 10:31
+- ID: `ist-cc-affitto-disposizioni-generali` · materia: locazioni · revisione 7 · ultimo controllo 26/11/2026 10:35
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1615 c.c., art. 1616 c.c., art. 1617 c.c., art. 1618 c.c..

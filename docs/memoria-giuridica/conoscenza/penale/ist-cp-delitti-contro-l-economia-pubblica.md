@@ -1,6 +1,6 @@
 # Delitti contro l'economia pubblica
 
-- ID: `ist-cp-delitti-contro-l-economia-pubblica` · materia: penale · revisione 15 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-cp-delitti-contro-l-economia-pubblica` · materia: penale · revisione 15 · ultimo controllo 28/11/2026 18:26
 - Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 499 c.p., art. 500 c.p., art. 501 c.p., art. 501-bis c.p..

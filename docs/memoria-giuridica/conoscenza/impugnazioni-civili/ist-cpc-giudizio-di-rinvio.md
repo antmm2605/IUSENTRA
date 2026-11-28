@@ -1,6 +1,6 @@
 # Giudizio di rinvio
 
-- ID: `ist-cpc-giudizio-di-rinvio` · materia: impugnazioni civili · revisione 7 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-cpc-giudizio-di-rinvio` · materia: impugnazioni civili · revisione 7 · ultimo controllo 28/11/2026 18:26
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 392 c.p.c., art. 393 c.p.c., art. 394 c.p.c..

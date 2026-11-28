@@ -1,6 +1,6 @@
 # Circostanze del reato
 
-- ID: `ist-cp-circostanze-del-reato` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-cp-circostanze-del-reato` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 18:26
 - Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 59 c.p., art. 60 c.p., art. 61 c.p., art. 61-bis c.p..
@@ -43,6 +43,7 @@
 _Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
+- Attenuano il reato, quando non ne sono elementi costitutivi o circostanze attenuanti speciali, le circostanze seguenti: 1° l'avere agito per motivi di particolare valore morale o sociale; 2° l'aver reagito in stato di ira, determinato da un fatto ingiusto altrui; 3° l'avere agito per suggestione di una folla in tumulto, quando non si tratta di riunioni o assembramenti vietati dalla legge o dall'Autorità, e il colpevole non è delinquente o contravventore abituale o professionale, o delinquente per tendenza; 4) l'avere, nei delitti contro il patrimonio, o che comunque offendono il patrimonio, cagionato alla persona offesa dal reato un danno patrimoniale di speciale tenuità, ovvero, nei delitti determinati da motivi di lucro, l'avere agito per conseguire o l'avere comunque conseguito un lucro di speciale tenuità, quando anche l'evento dannoso o pericoloso sia di speciale tenuità; 5° l'essere concorso a determinare l'evento, insieme con l'azione o l'omissione del colpevole, il fatto doloso della persona offesa; 6° l'avere, prima del giudizio, riparato interamente il danno, mediante il risarcimento di esso, e, quando sia possibile, mediante le restituzioni; o l'essersi, prima del giudizio e fuori del caso preveduto nell'ultimo capoverso dell'articolo 56, adoperato spontaneamente ed efficacemente per elidere o attenuare le conseguenze dannose o pericolose del reato ; … — _art. 62 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Agli effetti della legge penale: 1° sono circostanze oggettive quelle che concernono la natura, la specie, i mezzi, l'oggetto, il tempo, il luogo e ogni altra modalità, dell'azione, la gravità del danno o del pericolo, ovvero le condizioni o le qualità personali dell'offeso; 2° sono circostanze soggettive quelle che concernono la intensità del dolo o il grado della colpa, o le condizioni e le qualità personali del colpevole, o i rapporti fra il colpevole e l'offeso, ovvero che sono inerenti alla persona del colpevole. — _art. 70 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
@@ -103,3 +104,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r11 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 28/11/2026 17:13 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

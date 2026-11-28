@@ -1,6 +1,6 @@
 # Appello penale
 
-- ID: `ist-appello-penale` · materia: penale · revisione 15 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-appello-penale` · materia: penale · revisione 16 · ultimo controllo 28/11/2026 18:26
 - Stato: verificata · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di appello con motivi specifici.
@@ -20,7 +20,7 @@
 - art. 593 c.p.p., n. 46: Corte cost. n. 26/2007 ha dichiarato «l'illegittimità costituzionale dell'art. 1 della L. 20 febbraio 2006, n. 46 "nella parte in cui, sostituendo l'art. 593 del codice di procedura penale, esclude che il pubblico ministero possa appellare contro le sentenze di proscioglimento, fatta eccezione per le ipotesi previste dall'art. 603, comma 2, del medesimo codice, se la nuova prova è decisiva». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 593 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-- I termini previsti dal comma 1 decorrono: a) dalla notificazione o comunicazione dell'avviso di deposito del provvedimento emesso in seguito a procedimento in camera di consiglio; b) dalla lettura del provvedimento in udienza, quando è redatta anche la motivazione, per tutte le parti che sono state o che debbono considerarsi presenti nel giudizio, anche se non sono presenti alla lettura; c) dalla scadenza del termine stabilito dalla legge o determinato dal giudice per il deposito della sentenza ovvero, nel caso previsto dall'articolo 548 comma 2, dal giorno in cui è stata eseguita la notificazione o la comunicazione dell'avviso di deposito; d) dal giorno in cui è stata eseguita la comunicazione dell'avviso di deposito con l'estratto del provvedimento, per il procuratore generale presso la corte di appello rispetto ai provvedimenti emessi in udienza da qualsiasi giudice della sua circoscr — _art. 585 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- I termini previsti dal comma 1 decorrono: a) dalla notificazione o comunicazione dell'avviso di deposito del provvedimento emesso in seguito a procedimento in camera di consiglio; b) dalla lettura del provvedimento in udienza, quando è redatta anche la motivazione, per tutte le parti che sono state o che debbono considerarsi presenti nel giudizio, anche se non sono presenti alla lettura; c) dalla scadenza del termine stabilito dalla legge o determinato dal giudice per il deposito della sentenza ovvero, nel caso previsto dall'articolo 548 comma 2, dal giorno in cui è stata eseguita la notificazione o la comunicazione dell'avviso di deposito; d) dal giorno in cui è stata eseguita la comunicazione dell'avviso di deposito con l'estratto del provvedimento, per il procuratore generale presso la corte di appello rispetto ai provvedimenti emessi in udienza da qualsiasi giudice della sua circoscrizione diverso dalla corte di appello. — _art. 585 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando la decorrenza è diversa per l'imputato e per il suo difensore, opera per entrambi il termine che scade per ultimo. — _art. 585 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
@@ -75,3 +75,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r13 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 28/11/2026 13:12 · fonti cambiate: norma:cpp:596
+- r16 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

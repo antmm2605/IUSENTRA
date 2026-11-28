@@ -1,6 +1,6 @@
 # Incompatibilità, astensione e ricusazione del giudice
 
-- ID: `ist-cpp-incompatibilita-astensione-e-ricusazione-del-giudice` · materia: procedura penale · revisione 12 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-cpp-incompatibilita-astensione-e-ricusazione-del-giudice` · materia: procedura penale · revisione 13 · ultimo controllo 28/11/2026 18:26
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 34 c.p.p., art. 35 c.p.p., art. 36 c.p.p., art. 37 c.p.p..
@@ -12,7 +12,7 @@
 - «Il giudice ha espresso in udienza un'opinione sulla mia colpevolezza prima della sentenza.»
 
 ## Presupposti
-- Il giudice ha l'obbligo di astenersi: a) se ha interesse nel procedimento o se alcuna delle parti private o un difensore è debitore o creditore di lui, del coniuge o dei figli; b) se è tutore, curatore, procuratore o datore di lavoro di una delle parti private ovvero se il difensore, procuratore o curatore di una di dette parti è prossimo congiunto di lui o del coniuge; c) se ha dato consigli o manifestato il suo parere sull'oggetto del procedimento fuori dell'esercizio delle funzioni giudiziarie; d) se vi è inimicizia grave fra lui o un suo prossimo congiunto e una delle parti private; e) se alcuno dei prossimi congiunti di lui o del coniuge è offeso o danneggiato dal reato o parte privata; f) se un prossimo congiunto di lui o del coniuge svolge o ha svolto funzioni di pubblico ministero; g) se si trova in taluna delle situazioni di incompatibilità stabilite dagli articoli 34 e 35 e dal — _art. 36 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il giudice ha l'obbligo di astenersi: a) se ha interesse nel procedimento o se alcuna delle parti private o un difensore è debitore o creditore di lui, del coniuge o dei figli; b) se è tutore, curatore, procuratore o datore di lavoro di una delle parti private ovvero se il difensore, procuratore o curatore di una di dette parti è prossimo congiunto di lui o del coniuge; c) se ha dato consigli o manifestato il suo parere sull'oggetto del procedimento fuori dell'esercizio delle funzioni giudiziarie; d) se vi è inimicizia grave fra lui o un suo prossimo congiunto e una delle parti private; e) se alcuno dei prossimi congiunti di lui o del coniuge è offeso o danneggiato dal reato o parte privata; f) se un prossimo congiunto di lui o del coniuge svolge o ha svolto funzioni di pubblico ministero; g) se si trova in taluna delle situazioni di incompatibilità stabilite dagli articoli 34 e 35 e dalle leggi di ordinamento giudiziario; h) se esistono altre gravi ragioni di convenienza. — _art. 36 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice può essere ricusato dalle parti: a) nei casi previsti dall'articolo 36 comma 1 lettere a), b), c), d), e), f), g); b) se nell'esercizio delle funzioni e prima che sia pronunciata sentenza, egli ha manifestato indebitamente il proprio convincimento sui fatti oggetto dell'imputazione. — _art. 37 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La dichiarazione di ricusazione può essere proposta, nell'udienza preliminare, fino a che non siano conclusi gli accertamenti relativi alla costituzione delle parti; nel giudizio, fino a che non sia scaduto il termine previsto dall'articolo 491 comma 1; in ogni altro caso, prima del compimento dell'atto da parte del giudice. — _art. 38 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se la causa è sorta o è divenuta nota durante l'udienza, la dichiarazione di ricusazione deve essere in ogni caso proposta prima del termine dell'udienza. — _art. 38 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -119,3 +119,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

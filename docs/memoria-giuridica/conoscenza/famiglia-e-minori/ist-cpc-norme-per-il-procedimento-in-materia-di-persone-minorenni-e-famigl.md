@@ -1,6 +1,6 @@
 # Norme per il procedimento in materia di persone, minorenni e famiglie: disposizioni generali
 
-- ID: `ist-cpc-norme-per-il-procedimento-in-materia-di-persone-minorenni-e-famigl` · materia: famiglia e minori · revisione 8 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-cpc-norme-per-il-procedimento-in-materia-di-persone-minorenni-e-famigl` · materia: famiglia e minori · revisione 9 · ultimo controllo 28/11/2026 18:26
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis c.p.c., art. 473-bis.1 c.p.c., art. 473-bis.2 c.p.c., art. 473-bis.3 c.p.c..
@@ -23,6 +23,7 @@
 - Davanti al tribunale per i minorenni, nei procedimenti aventi ad oggetto la responsabilità genitoriale possono essere delegati ai giudici onorari specifici adempimenti ad eccezione dell'ascolto del minore, dell'assunzione delle testimonianze e degli altri atti riservati al giudice. — _art. 473-bis.1 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
+- Sono in ogni caso esclusi i procedimenti di scioglimento della comunione legale, quelli volti alla dichiarazione di adottabilità, quelli di adozione di minori di età e quelli attribuiti alla competenza delle sezioni specializzate in materia di immigrazione, protezione internazionale e libera circolazione dei cittadini dell'Unione europea. Per quanto non disciplinato dal presente titolo, i procedimenti di cui al primo comma sono regolati dalle norme previste dai titoli I e III del libro secondo. Quando rileva che uno dei procedimenti previsti dal primo comma è promosso in forme diverse da quelle previste dal presente titolo, il giudice ordina il mutamento del rito e fissa l'udienza di cui all'articolo 473-bis.21 assegnando alle parti termini perentori per l'eventuale integrazione degli atti. . Quando rileva che una causa promossa nelle forme stabilite dal presente titolo riguarda un procedimento diverso da quelli previsti dal primo comma, il giudice, se la causa stessa rientra nella sua competenza, ordina il mutamento del rito dando le disposizioni per l'ulteriore corso del processo, altrimenti dichiara la propria incompetenza e fissa un termine perentorio per la riassunzione della causa con il rito per essa previsto. . I provvedimenti di cui al terzo e al quarto comma sono pronunciati non oltre la prima udienza. — _art. 473-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice nomina il tutore del minore quando dispone, anche con provvedimento temporaneo, la sospensione o la decadenza dalla responsabilità genitoriale di entrambi i genitori. — _art. 473-bis.7 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice provvede alla nomina del curatore speciale del minore, anche d'ufficio e a pena di nullità degli atti del procedimento: a) nei casi in cui il pubblico ministero abbia chiesto la decadenza dalla responsabilità genitoriale di entrambi i genitori, o in cui uno dei genitori abbia chiesto la decadenza dell'altro; b) in caso di adozione di provvedimenti ai sensi dell'articolo 403 del codice civile o di affidamento del minore ai sensi degli articoli 2 e seguenti della legge 4 maggio 1983, n. 184; c) nel caso in cui dai fatti emersi nel procedimento venga alla luce una situazione di pregiudizio per il minore tale da precluderne l'adeguata rappresentanza processuale da parte di entrambi i genitori; d) quando ne faccia richiesta il minore che abbia compiuto quattordici anni. — _art. 473-bis.8 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -89,3 +90,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:40 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|32211/2025
 - r8 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

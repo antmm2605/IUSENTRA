@@ -1,6 +1,6 @@
 # Privilegi generali sui mobili
 
-- ID: `ist-cc-privilegi-generali-sui-mobili` · materia: garanzie del credito · revisione 13 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-cc-privilegi-generali-sui-mobili` · materia: garanzie del credito · revisione 14 · ultimo controllo 28/11/2026 18:26
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2751 c.c., art. 2751-bis c.c., art. 2752 c.c., art. 2753 c.c..
@@ -30,7 +30,7 @@
 _Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
-- Hanno privilegio generale sui mobili i crediti riguardanti: 1) le retribuzioni dovute, sotto qualsiasi forma, ai prestatori di lavoro subordinato e tutte le indennità dovute per effetto della cessazione del rapporto di lavoro, nonché il credito del lavoratore per i danni conseguenti alla mancata corresponsione, da parte del datore di lavoro, dei contributi previdenziali ed assicurativi obbligatori ed il credito per il risarcimento del danno subito per effetto di un licenziamento inefficace, nullo o annullabile; 2) le retribuzioni dei professionisti, compresi il contributo integrativo da versare alla rispettiva cassa di previdenza ed assistenza e il credito di rivalsa per l'imposta sul valore aggiunto, e di ogni altro prestatore d'opera intellettuale dovute per gli ultimi due anni di prestazione; 3) le provvigioni derivanti dal rapporto di agenzia dovute per l'ultimo anno di prestazione e — _art. 2751-bis c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Hanno privilegio generale sui mobili i crediti riguardanti: 1) le retribuzioni dovute, sotto qualsiasi forma, ai prestatori di lavoro subordinato e tutte le indennità dovute per effetto della cessazione del rapporto di lavoro, nonché il credito del lavoratore per i danni conseguenti alla mancata corresponsione, da parte del datore di lavoro, dei contributi previdenziali ed assicurativi obbligatori ed il credito per il risarcimento del danno subito per effetto di un licenziamento inefficace, nullo o annullabile; 2) le retribuzioni dei professionisti, compresi il contributo integrativo da versare alla rispettiva cassa di previdenza ed assistenza e il credito di rivalsa per l'imposta sul valore aggiunto, e di ogni altro prestatore d'opera intellettuale dovute per gli ultimi due anni di prestazione; 3) le provvigioni derivanti dal rapporto di agenzia dovute per l'ultimo anno di prestazione e le indennità dovute per la cessazione del rapporto medesimo; 4) i crediti del coltivatore diretto, sia proprietario che affittuario, mezzadro, colono, soccidario o comunque compartecipante, per i corrispettivi della vendita dei prodotti, nonché i crediti del mezzadro o del colono indicati dall'articolo 2765; 5) i crediti dell'impresa artigiana, definita ai sensi delle disposizioni legislative vigenti, nonché delle società ed enti cooperativi di produzione e lavoro per i corrispettivi dei servizi prestati e della vendita dei manufatti; … — _art. 2751-bis c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
 _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
@@ -91,3 +91,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r11 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

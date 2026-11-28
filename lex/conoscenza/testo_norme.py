@@ -105,7 +105,9 @@ def frasi(chiave: str) -> list[Frase]:
                 continue
             if not leggibile.endswith((".", ":", ";")):
                 leggibile += "."
-            out.append(Frase(chiave, f, leggibile[:900], len(out)))
+            if len(leggibile) > 1500:   # elenco lunghissimo: si taglia a fine voce, e lo si dichiara con «…»
+                leggibile = leggibile[:1500].rsplit(";", 1)[0] + "; …"
+            out.append(Frase(chiave, f, leggibile, len(out)))
     return out
 
 

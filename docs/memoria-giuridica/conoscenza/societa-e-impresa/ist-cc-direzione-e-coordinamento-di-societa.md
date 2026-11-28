@@ -1,6 +1,6 @@
 # Direzione e coordinamento di società
 
-- ID: `ist-cc-direzione-e-coordinamento-di-societa` · materia: società e impresa · revisione 8 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-cc-direzione-e-coordinamento-di-societa` · materia: società e impresa · revisione 9 · ultimo controllo 28/11/2026 18:26
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2497 c.c., art. 2497-bis c.c., art. 2497-ter c.c., art. 2497-quater c.c..
@@ -27,7 +27,7 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 ## Rimedi e forme
 - Il socio ed il creditore sociale possono agire contro la società o l'ente che esercita l'attività di direzione e coordinamento, solo se non sono stati soddisfatti dalla società soggetta alla attività di direzione e coordinamento. — _art. 2497 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nel caso di fallimento, liquidazione coatta amministrativa e amministrazione straordinaria di società soggetta ad altrui direzione e coordinamento, l'azione spettante ai creditori di questa è esercitata dal curatore o dal commissario liquidatore o dal commissario straordinario. — _art. 2497 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Il socio di società soggetta ad attività di direzione e coordinamento può recedere: a) quando la società o l'ente che esercita attività di direzione e coordinamento ha deliberato una trasformazione che implica il mutamento del suo scopo sociale, ovvero ha deliberato una modifica del suo oggetto sociale consentendo l'esercizio di attività che alterino in modo sensibile e diretto le condizioni economiche e patrimoniali della società soggetta ad attività di direzione e coordinamento; b) quando a favore del socio sia stata pronunciata, con decisione esecutiva, condanna di chi esercita attività di direzione e coordinamento ai sensi dell'articolo 2497; in tal caso il diritto di recesso può essere esercitato soltanto per l'intera partecipazione del socio; c) all'inizio ed alla cessazione dell'attività di direzione e coordinamento, quando non si tratta di una società con azioni quotate in mercat — _art. 2497-quater c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il socio di società soggetta ad attività di direzione e coordinamento può recedere: a) quando la società o l'ente che esercita attività di direzione e coordinamento ha deliberato una trasformazione che implica il mutamento del suo scopo sociale, ovvero ha deliberato una modifica del suo oggetto sociale consentendo l'esercizio di attività che alterino in modo sensibile e diretto le condizioni economiche e patrimoniali della società soggetta ad attività di direzione e coordinamento; b) quando a favore del socio sia stata pronunciata, con decisione esecutiva, condanna di chi esercita attività di direzione e coordinamento ai sensi dell'articolo 2497; in tal caso il diritto di recesso può essere esercitato soltanto per l'intera partecipazione del socio; c) all'inizio ed alla cessazione dell'attività di direzione e coordinamento, quando non si tratta di una società con azioni quotate in mercati regolamentati e ne deriva un'alterazione delle condizioni di rischio dell'investimento e non venga promossa un'offerta pubblica di acquisto. — _art. 2497-quater c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
 _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
@@ -70,3 +70,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|2256/2024, pronuncia:Corte di Cassazione — civile|28117/2026, pronuncia:Corte di Cassazione — civile|9906/2026, pronuncia:Corte di Cassazione — civile|9907/2026, pronuncia:Corte di Cassazione — penale|38161/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|2629/2024
 - r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2378, norma:cc:2949, norma:cpc:23, norma:cpc:409
+- r9 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

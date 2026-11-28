@@ -2,7 +2,7 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda del primo rilascio graduale: generata dalle fonti e corretta dopo la revisione giuridica; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-esecuzione-contro-pa` · materia: esecuzione contro la PA · revisione 14 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-esecuzione-contro-pa` · materia: esecuzione contro la PA · revisione 15 · ultimo controllo 28/11/2026 18:26
 - Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Notificare il titolo e attendere 120 giorni, poi precetto e pignoramento presso terzi (foro dell'Avvocatura dello Stato; contro INPS, INAIL e gli altri enti previdenziali, foro esclusivo del tribunale dell'ufficio che ha emesso il titolo); in alternativa, per le sentenze passate in giudicato, ricorso per ottemperanza al giudice amministrativo.
@@ -18,7 +18,7 @@
 - Atti di precetto e pignoramento verso gli enti pubblici vanno notificati, a pena di nullità, presso la struttura territoriale dell'ente nella cui circoscrizione risiede il creditore. — _art. 14 d.l. 669/1996_ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
-- Il giudice, in caso di accoglimento del ricorso: a) ordina l'ottemperanza, prescrivendo le relative modalità, anche mediante la determinazione del contenuto del provvedimento amministrativo o l'emanazione dello stesso in luogo dell'amministrazione; b) dichiara nulli gli eventuali atti in violazione o elusione del giudicato; c) nel caso di ottemperanza di sentenze non passate in giudicato o di altri provvedimenti, determina le modalità esecutive, considerando inefficaci gli atti emessi in violazione o elusione e provvede di conseguenza, tenendo conto degli effetti che ne derivano; d) nomina, ove occorra, un commissario ad acta; e) salvo che ciò sia manifestamente iniquo, e se non sussistono altre ragioni ostative, fissa, su richiesta di parte, la somma di denaro dovuta dal resistente per ogni violazione o inosservanza successiva, ovvero per ogni ritardo nell'esecuzione del giudicato; tale — _art. 114 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
+_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
 - L'azione di ottemperanza si prescrive in dieci anni dal passaggio in giudicato della sentenza. — _art. 114 c.p.a._ (ancora letterale trovata nel testo vigente)
@@ -59,7 +59,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Questioni interpretative.
 - Corte costituzionale, n. 225/2018: disponibile solo la massima; fatti e motivazione non letti.
 - 34 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 14206/2026, Corte di Cassazione — civile, sez. 5, n. 13401/2026, Corte di Cassazione — civile, sez. L, n. 11181/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 5560/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 4590/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 4359/2026.
 - Voci tolte da «eccezioni» dopo la revisione giuridica (seconda revisione, punto 5): non pertinenti o errate.
@@ -91,3 +91,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r12 · 26/11/2026 10:43 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 26/11/2026 10:45 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 26/11/2026 10:46 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

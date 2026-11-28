@@ -1,6 +1,6 @@
 # Separazione personale (giudiziale e consensuale)
 
-- ID: `ist-separazione` · materia: famiglia e minori · revisione 20 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-separazione` · materia: famiglia e minori · revisione 21 · ultimo controllo 28/11/2026 18:26
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per separazione giudiziale (o congiunto per la consensuale) al tribunale; Tribunale.
@@ -40,7 +40,7 @@
 - Depositato il ricorso, il presidente fissa l'udienza di comparizione davanti al relatore e trasmette gli atti al pubblico ministero; l'udienza si può sostituire con note scritte se lo si chiede nel ricorso, dichiarando di non volersi riconciliare. — _art. 473-bis.51 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
-- La domanda si propone con ricorso che contiene: a) l'indicazione dell'ufficio giudiziario davanti al quale la domanda è proposta; b) il nome, il cognome, il luogo e la data di nascita, la cittadinanza, la residenza o il domicilio o la dimora e il codice fiscale dell'attore e del convenuto, nonché dei figli comuni delle parti se minorenni, maggiorenni economicamente non autosufficienti o portatori di handicap grave, e degli altri soggetti ai quali le domande o il procedimento si riferiscono; c) il nome, il cognome e il codice fiscale del procuratore, unitamente all'indicazione della procura; d) la determinazione dell'oggetto della domanda; e) la chiara e sintetica esposizione dei fatti e degli elementi di diritto sui quali la domanda si fonda, con le relative conclusioni; f) l'indicazione specifica dei mezzi di prova dei quali l'attore intende valersi e dei documenti che offre in comunica — _art. 473-bis.12 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La domanda si propone con ricorso che contiene: a) l'indicazione dell'ufficio giudiziario davanti al quale la domanda è proposta; b) il nome, il cognome, il luogo e la data di nascita, la cittadinanza, la residenza o il domicilio o la dimora e il codice fiscale dell'attore e del convenuto, nonché dei figli comuni delle parti se minorenni, maggiorenni economicamente non autosufficienti o portatori di handicap grave, e degli altri soggetti ai quali le domande o il procedimento si riferiscono; c) il nome, il cognome e il codice fiscale del procuratore, unitamente all'indicazione della procura; d) la determinazione dell'oggetto della domanda; e) la chiara e sintetica esposizione dei fatti e degli elementi di diritto sui quali la domanda si fonda, con le relative conclusioni; f) l'indicazione specifica dei mezzi di prova dei quali l'attore intende valersi e dei documenti che offre in comunicazione. — _art. 473-bis.12 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Documenti e dati da verificare
 - residenza dei coniugi e dei figli (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
@@ -92,7 +92,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte di Cassazione — civile, sez. 1, n. 34143/2025 (testo integrale) — versione `d90769a46a8da677` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025134143O&rows=1&wt=json
 
 ## Cronologia delle revisioni
-- r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · fonti cambiate: norma:cpc:473bis.51
 - r3 · 24/11/2026 01:12 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 24/11/2026 04:04 · fonti cambiate: pronuncia:Corte costituzionale|68/2025, pronuncia:Corte costituzionale|71/2024, pronuncia:Corte costituzionale|79/2022, pronuncia:Corte di Cassazione — civile|32211/2025
@@ -112,3 +111,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r18 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r19 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
 - r20 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti
+- r21 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

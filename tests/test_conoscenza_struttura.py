@@ -129,7 +129,8 @@ def test_stato_dice_la_verita_sulle_norme_generali():
             continue
         s = generatore.genera_scheda(i)
         generali = [k for k in ESSENZIALI if all(v.get("etichetta") == ETICHETTA_GENERALE for v in s["sezioni"][k]["voci"])]
-        attese = "lacune" if s["sezioni_mancanti"] and any(t in s["sezioni_mancanti"] for t in ("Presupposti", "Termini",
+        aperti = any(e["stato"] != "ricontrollato" for e in generatore.errori_segnalati().get(s["id"], []))
+        attese = "lacune" if aperti or s["sezioni_mancanti"] and any(t in s["sezioni_mancanti"] for t in ("Presupposti", "Termini",
                                                                                                 "Rimedi e forme", "Giudice e rito")) \
             else ("completa_norme_generali" if generali else "verificata")
         assert s["stato_verifica"] == attese, i.id

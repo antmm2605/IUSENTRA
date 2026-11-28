@@ -451,6 +451,198 @@
     "stato": "corretto_da_ricontrollare",
     "corretto_il": "2026-11-28"
    }
+  ],
+  "ist-annullamento": [
+   {
+    "revisione": "quarta revisione giuridica (28/11/2026)",
+    "sezione": "termini",
+    "peso": "attenuato",
+    "classe": "norma decisiva mancante",
+    "errore": "Manca la decorrenza dalla conclusione del contratto per l'incapacità naturale.",
+    "regola_corretta": "Artt. 428, terzo comma, e 1442, terzo comma, c.c.",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-28"
+   }
+  ],
+  "ist-cc-vizi-del-consenso": [
+   {
+    "revisione": "quarta revisione giuridica (28/11/2026)",
+    "sezione": "termini",
+    "peso": "attenuato",
+    "classe": "norma decisiva mancante",
+    "errore": "Voce comune con decorrenze dell'incapacità legale; manca il dolo incidente.",
+    "regola_corretta": "Art. 1442, secondo comma, per i vizi del consenso; art. 1440 c.c.: contratto valido, risarcimento.",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-28"
+   }
+  ],
+  "ist-cc-causa-del-contratto": [
+   {
+    "revisione": "quarta revisione giuridica (28/11/2026)",
+    "sezione": "eccezioni",
+    "peso": "attenuato",
+    "classe": "norma decisiva mancante",
+    "errore": "Per chi ha pagato per un favore illecito manca l'irripetibilità.",
+    "regola_corretta": "Art. 2035 c.c.",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-28"
+   }
+  ],
+  "ist-cc-cessione-del-contratto": [
+   {
+    "revisione": "quarta revisione giuridica (28/11/2026)",
+    "sezione": "eccezioni",
+    "peso": "attenuato",
+    "classe": "norma decisiva mancante",
+    "errore": "Consenso del ceduto senza l'eccezione del trasferimento d'azienda.",
+    "regola_corretta": "Art. 2558 c.c.: subentro senza consenso, recesso entro tre mesi per giusta causa.",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-28"
+   }
+  ],
+  "ist-cc-oggetto-del-contratto": [
+   {
+    "revisione": "quarta revisione giuridica (28/11/2026)",
+    "sezione": "eccezioni",
+    "peso": "attenuato",
+    "classe": "norma decisiva mancante",
+    "errore": "Nullità per mancata determinazione del terzo data senza il limite del mero arbitrio.",
+    "regola_corretta": "Art. 1349 c.c.: con l'equo apprezzamento decide il giudice.",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-28"
+   }
+  ],
+  "ist-cc-rapporti-tra-creditore-e-fideiussore": [
+   {
+    "revisione": "quarta revisione giuridica (28/11/2026)",
+    "sezione": "giudice_rito",
+    "peso": "attenuato",
+    "classe": "norma decisiva mancante",
+    "errore": "Fideiussione bancaria senza il dubbio sulla mediazione e sul fideiussore consumatore.",
+    "regola_corretta": "Art. 5 d.lgs. 28/2010 (contratti bancari) da verificare; fideiussore consumatore da verificare.",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-28"
+   }
+  ],
+  "ist-cc-estinzione-della-fideiussione": [
+   {
+    "revisione": "quarta revisione giuridica (28/11/2026)",
+    "sezione": "eccezioni",
+    "peso": "attenuato",
+    "classe": "norma decisiva mancante",
+    "errore": "Art. 1957 dato come garanzia certa, senza avvertire della deroga nei moduli bancari.",
+    "regola_corretta": "Leggere il contratto: clausola di deroga all'art. 1957 e sua validità (schema ABI) da verificare.",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-28"
+   }
+  ],
+  "ist-cc-forma-del-contratto": [
+   {
+    "revisione": "quarta revisione giuridica (28/11/2026)",
+    "sezione": "giudice_rito",
+    "peso": "attenuato",
+    "classe": "norma decisiva mancante",
+    "errore": "Per la rivendica dell'immobile foro generale e negoziazione.",
+    "regola_corretta": "Art. 21 c.p.c. (foro dell'immobile) e art. 5 d.lgs. 28/2010 (diritti reali, mediazione obbligatoria).",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-28"
+   }
+  ],
+  "ist-rescissione": [
+   {
+    "revisione": "quarta revisione giuridica (28/11/2026)",
+    "sezione": "termini",
+    "peso": "attenuato",
+    "classe": "norma decisiva mancante",
+    "errore": "Art. 1449 troncato.",
+    "regola_corretta": "Art. 1449 c.c.: se il fatto è reato vale l'art. 2947, ultimo comma; rescindibilità non opponibile in eccezione dopo la prescrizione.",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-28"
+   }
+  ],
+  "ist-risarcimento-contrattuale": [
+   {
+    "revisione": "quarta revisione giuridica (28/11/2026)",
+    "sezione": "rimedi",
+    "peso": "attenuato",
+    "classe": "norma decisiva mancante",
+    "errore": "Manca il limite del danno prevedibile; prescrizione decennale senza i termini brevi.",
+    "regola_corretta": "Art. 1225 c.c.; artt. 2951, 1667, 2226 c.c.",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-28"
+   }
+  ],
+  "ist-cc-assicurazione-contro-i-danni": [
+   {
+    "revisione": "quarta revisione giuridica (28/11/2026)",
+    "sezione": "eccezioni",
+    "peso": "difetto serio",
+    "classe": "norma decisiva mancante",
+    "errore": "Mancano gli artt. 1915 e 2952.",
+    "regola_corretta": "Art. 1915 c.c. (avviso e salvataggio); art. 2952 c.c. (due anni).",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-28"
+   }
+  ],
+  "ist-cc-assicurazione-disposizioni-generali": [
+   {
+    "revisione": "quarta revisione giuridica (28/11/2026)",
+    "sezione": "termini",
+    "peso": "difetto serio",
+    "classe": "norma decisiva mancante",
+    "errore": "Art. 1901 ridotto all'ultima frase; art. 1892 incompleto; manca l'art. 2952.",
+    "regola_corretta": "Artt. 1901, 1892 e 2952 c.c.",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-28"
+   }
+  ],
+  "ist-cc-assicurazione-sulla-vita": [
+   {
+    "revisione": "quarta revisione giuridica (28/11/2026)",
+    "sezione": "rimedi",
+    "peso": "difetto serio",
+    "classe": "norma decisiva mancante",
+    "errore": "Art. 1923 senza il secondo comma; mancano l'art. 1920, ultimo comma, e la prescrizione decennale.",
+    "regola_corretta": "Artt. 1920, 1923 e 2952, secondo periodo, c.c.",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-28"
+   }
+  ],
+  "ist-cc-comodato": [
+   {
+    "revisione": "quarta revisione giuridica (28/11/2026)",
+    "sezione": "rimedi",
+    "peso": "difetto serio",
+    "classe": "norma decisiva mancante",
+    "errore": "Mancano gli artt. 1804 e 1805.",
+    "regola_corretta": "Artt. 1804 e 1805 c.c.",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-28"
+   }
+  ],
+  "ist-cc-trasporto-di-cose": [
+   {
+    "revisione": "quarta revisione giuridica (28/11/2026)",
+    "sezione": "termini",
+    "peso": "difetto serio",
+    "classe": "norma decisiva mancante",
+    "errore": "Nessun termine di prescrizione; artt. 1698 e 1696 incompleti.",
+    "regola_corretta": "Art. 2951 c.c.; art. 1698 c.c. (regola dell'estinzione); art. 1696 c.c. (1 euro per chilogrammo).",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-28"
+   }
+  ],
+  "ist-cc-fideiussione-disposizioni-generali": [
+   {
+    "revisione": "quarta revisione giuridica (28/11/2026)",
+    "sezione": "giudice_rito",
+    "peso": "difetto serio",
+    "classe": "norma decisiva mancante",
+    "errore": "Sezione del giudice senza le voci comuni; importo massimo dell'art. 1938 non detto.",
+    "regola_corretta": "Voci comuni del giudice; art. 1938 c.c.",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-28"
+   }
   ]
  }
 }

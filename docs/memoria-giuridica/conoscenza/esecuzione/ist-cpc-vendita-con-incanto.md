@@ -1,6 +1,6 @@
 # Vendita con incanto
 
-- ID: `ist-cpc-vendita-con-incanto` · materia: esecuzione · revisione 10 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-cpc-vendita-con-incanto` · materia: esecuzione · revisione 11 · ultimo controllo 28/11/2026 18:26
 - Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 576 c.p.c., art. 577 c.p.c., art. 578 c.p.c., art. 579 c.p.c..
@@ -33,7 +33,7 @@
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Se non vi sono domande di assegnazione o se decide di non accoglierle, il giudice dell'esecuzione dispone l'amministrazione giudiziaria a norma degli articoli 592 e seguenti, oppure pronuncia nuova ordinanza ai sensi dell'articolo 576 perché si proceda a incanto , sempre che ritenga che la vendita con tale modalità possa aver luogo ad un prezzo superiore della metà rispetto al valore del bene, determinato a norma dell'articolo 568. Il giudice può altresì stabilire diverse condizioni di vendita e diverse forme di pubblicità, fissando un prezzo base inferiore al precedente fino al limite di un quarto (e, dopo il quarto tentativo di vendita andato deserto, fino al limite della metà . Il giudice, se stabilisce nuove condizioni di vendita o fissa un nuovo prezzo, assegna altresì un nuovo termine non inferiore a sessanta giorni, e non superiore a novanta, entro il quale possono essere proposte — _art. 591 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se non vi sono domande di assegnazione o se decide di non accoglierle, il giudice dell'esecuzione dispone l'amministrazione giudiziaria a norma degli articoli 592 e seguenti, oppure pronuncia nuova ordinanza ai sensi dell'articolo 576 perché si proceda a incanto , sempre che ritenga che la vendita con tale modalità possa aver luogo ad un prezzo superiore della metà rispetto al valore del bene, determinato a norma dell'articolo 568. Il giudice può altresì stabilire diverse condizioni di vendita e diverse forme di pubblicità, fissando un prezzo base inferiore al precedente fino al limite di un quarto (e, dopo il quarto tentativo di vendita andato deserto, fino al limite della metà . Il giudice, se stabilisce nuove condizioni di vendita o fissa un nuovo prezzo, assegna altresì un nuovo termine non inferiore a sessanta giorni, e non superiore a novanta, entro il quale possono essere proposte offerte d'acquisto ai sensi dell'articolo 571. Se al secondo tentativo la vendita non ha luogo per mancanza di offerte e vi sono domande di assegnazione, il giudice assegna il bene al creditore o ai creditori richiedenti, fissando il termine entro il quale l'assegnatario deve versare l'eventuale conguaglio. — _art. 591 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -88,3 +88,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

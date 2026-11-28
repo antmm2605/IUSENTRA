@@ -1,6 +1,6 @@
 # Decadenza (c.c., artt. 2964-2969)
 
-- ID: `ist-cc-decadenza` · materia: prescrizione e decadenza · revisione 8 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-cc-decadenza` · materia: prescrizione e decadenza · revisione 8 · ultimo controllo 28/11/2026 18:26
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2964 c.c., art. 2965 c.c., art. 2966 c.c., art. 2967 c.c..

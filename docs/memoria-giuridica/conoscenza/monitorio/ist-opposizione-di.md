@@ -1,6 +1,6 @@
 # Opposizione a decreto ingiuntivo
 
-- ID: `ist-opposizione-di` · materia: monitorio · revisione 24 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-opposizione-di` · materia: monitorio · revisione 24 · ultimo controllo 28/11/2026 18:26
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** opposizione a decreto ingiuntivo con l'atto introduttivo del rito applicabile: citazione nel rito ordinario, ricorso nel rito del lavoro e delle locazioni (artt. 641 e 645 c.p.c.).

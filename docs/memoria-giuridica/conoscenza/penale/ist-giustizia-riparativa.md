@@ -1,6 +1,6 @@
 # Giustizia riparativa
 
-- ID: `ist-giustizia-riparativa` · materia: penale · revisione 11 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-giustizia-riparativa` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 18:26
 - Stato: verificata · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta all'autorità giudiziaria di invio al Centro per la giustizia riparativa.
@@ -12,7 +12,7 @@
 - «Mio figlio ha commesso un reato e vorremmo un percorso che ripari il danno alla comunità.»
 
 ## Presupposti
-- Ai fini del presente decreto si intende per: a) giustizia riparativa: ogni programma che consente alla vittima del reato, alla persona indicata come autore dell'offesa e ad altri soggetti appartenenti alla comunità di partecipare liberamente, in modo consensuale, attivo e volontario, alla risoluzione delle questioni derivanti dal reato, con l'aiuto di un terzo imparziale, adeguatamente formato, denominato mediatore; b) vittima del reato: la persona fisica che ha subito direttamente dal reato qualunque danno patrimoniale o non patrimoniale, nonché il familiare della persona fisica la cui morte è stata causata dal reato e che ha subito un danno in conseguenza della morte di tale persona; c) persona indicata come autore dell'offesa: 1) la persona indicata come tale dalla vittima, anche prima della proposizione della querela; 2) la persona sottoposta alle indagini; 3) l'imputato; 4) la perso — _art. 42 d.lgs. 150/2022_ (ancora letterale trovata nel testo vigente)
+- Ai fini del presente decreto si intende per: a) giustizia riparativa: ogni programma che consente alla vittima del reato, alla persona indicata come autore dell'offesa e ad altri soggetti appartenenti alla comunità di partecipare liberamente, in modo consensuale, attivo e volontario, alla risoluzione delle questioni derivanti dal reato, con l'aiuto di un terzo imparziale, adeguatamente formato, denominato mediatore; b) vittima del reato: la persona fisica che ha subito direttamente dal reato qualunque danno patrimoniale o non patrimoniale, nonché il familiare della persona fisica la cui morte è stata causata dal reato e che ha subito un danno in conseguenza della morte di tale persona; c) persona indicata come autore dell'offesa: 1) la persona indicata come tale dalla vittima, anche prima della proposizione della querela; 2) la persona sottoposta alle indagini; 3) l'imputato; 4) la persona sottoposta a misura di sicurezza personale; 5) la persona condannata con pronuncia irrevocabile; 6) la persona nei cui confronti è stata emessa una sentenza di non luogo a procedere o di non doversi procedere, per difetto della condizione di procedibilità, anche ai sensi dell'articolo 344-bis del codice di procedura penale, o per intervenuta causa estintiva del reato; … — _art. 42 d.lgs. 150/2022_ (ancora letterale trovata nel testo vigente)
 - In ogni stato e grado del procedimento l'autorità giudiziaria può disporre, anche d'ufficio, l'invio dell'imputato e della vittima del reato di cui all'articolo 42, comma 1, lettera b), del decreto legislativo 10 ottobre 2022, n. 150 , al Centro per la giustizia riparativa di riferimento, per l'avvio di un programma di giustizia riparativa. — _art. 129-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - I programmi di giustizia riparativa disciplinati dal presente decreto sono accessibili senza preclusioni in relazione alla fattispecie di reato o alla sua gravità. — _art. 44 d.lgs. 150/2022_ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -69,3 +69,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs206:33
 - r11 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

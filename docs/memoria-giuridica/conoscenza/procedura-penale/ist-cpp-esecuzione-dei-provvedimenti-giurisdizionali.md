@@ -1,6 +1,6 @@
 # Esecuzione dei provvedimenti giurisdizionali
 
-- ID: `ist-cpp-esecuzione-dei-provvedimenti-giurisdizionali` · materia: procedura penale · revisione 9 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-cpp-esecuzione-dei-provvedimenti-giurisdizionali` · materia: procedura penale · revisione 9 · ultimo controllo 28/11/2026 18:26
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 655 c.p.p., art. 656 c.p.p., art. 657 c.p.p., art. 657-bis c.p.p..

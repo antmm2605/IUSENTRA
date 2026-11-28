@@ -1,6 +1,6 @@
 # Voto nel concordato preventivo
 
-- ID: `ist-ccii-voto-nel-concordato-preventivo` · materia: crisi d'impresa e sovraindebitamento · revisione 6 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-ccii-voto-nel-concordato-preventivo` · materia: crisi d'impresa e sovraindebitamento · revisione 6 · ultimo controllo 28/11/2026 18:26
 - Stato: verificata · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 107 d.lgs. 14/2019 (CCII), art. 108 d.lgs. 14/2019 (CCII), art. 109 d.lgs. 14/2019 (CCII), art. 110 d.lgs. 14/2019 (CCII).

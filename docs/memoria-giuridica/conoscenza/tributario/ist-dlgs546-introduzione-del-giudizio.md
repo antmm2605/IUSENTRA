@@ -1,6 +1,6 @@
 # Introduzione del giudizio
 
-- ID: `ist-dlgs546-introduzione-del-giudizio` · materia: tributario · revisione 10 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-dlgs546-introduzione-del-giudizio` · materia: tributario · revisione 11 · ultimo controllo 28/11/2026 18:26
 - Stato: verificata · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 18 d.lgs. 546/1992, art. 19 d.lgs. 546/1992, art. 20 d.lgs. 546/1992, art. 21 d.lgs. 546/1992.
@@ -41,7 +41,7 @@
 - L'ente impositore, l'agente della riscossione ed i soggetti iscritti all'albo di cui all'articolo 53 del decreto legislativo 15 dicembre 1997, n. 446 nei cui confronti è stato proposto il ricorso si costituiscono in giudizio entro sessanta giorni dal giorno in cui il ricorso è stato notificato, consegnato o ricevuto a mezzo del servizio postale. — _art. 23 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Il ricorso può essere proposto avverso: a) l'avviso di accertamento del tributo; b) l'avviso di liquidazione del tributo; c) il provvedimento che irroga le sanzioni; d) il ruolo e la cartella di pagamento; e) l'avviso di mora; e-bis) l'iscrizione di ipoteca sugli immobili di cui all' articolo 77 del decreto del Presidente della Repubblica 29 settembre 1973, n. 602 , e successive modificazioni; e-ter) il fermo di beni mobili registrati di cui all' articolo 86 del decreto del Presidente della Repubblica 29 settembre 1973, n. 602 , e successive modificazioni; f) gli atti relativi alle operazioni catastali indicate nell'art. 2, comma 2; g) il rifiuto espresso o tacito della restituzione di tributi, sanzioni pecuniarie ed interessi o altri accessori non dovuti; g-bis) il rifiuto espresso o tacito sull'istanza di autotutela nei casi previsti dall'articolo 10-quater della legge 27 luglio 2000,  — _art. 19 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
+- Il ricorso può essere proposto avverso: a) l'avviso di accertamento del tributo; b) l'avviso di liquidazione del tributo; c) il provvedimento che irroga le sanzioni; d) il ruolo e la cartella di pagamento; e) l'avviso di mora; e-bis) l'iscrizione di ipoteca sugli immobili di cui all' articolo 77 del decreto del Presidente della Repubblica 29 settembre 1973, n. 602 , e successive modificazioni; e-ter) il fermo di beni mobili registrati di cui all' articolo 86 del decreto del Presidente della Repubblica 29 settembre 1973, n. 602 , e successive modificazioni; f) gli atti relativi alle operazioni catastali indicate nell'art. 2, comma 2; g) il rifiuto espresso o tacito della restituzione di tributi, sanzioni pecuniarie ed interessi o altri accessori non dovuti; g-bis) il rifiuto espresso o tacito sull'istanza di autotutela nei casi previsti dall'articolo 10-quater della legge 27 luglio 2000, n. 212; g-ter) il rifiuto espresso sull'istanza di autotutela nei casi previsti dall'articolo 10-quinquies della legge 27 luglio 2000, n. 212; h) il diniego o la revoca di agevolazioni o il rigetto di domande di definizione agevolata di rapporti tributari; … — _art. 19 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 - Ognuno degli atti autonomamente impugnabili può essere impugnato solo per vizi propri. — _art. 19 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 - La mancata notificazione di atti autonomamente impugnabili, adottati precedentemente all'atto notificato, ne consente l'impugnazione unitamente a quest'ultimo. — _art. 19 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 - Le parti possono ottenere copia autentica degli atti e documenti contenuti nei fascicoli di parte e d'ufficio. — _art. 25 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -120,3 +120,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|36/2025
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

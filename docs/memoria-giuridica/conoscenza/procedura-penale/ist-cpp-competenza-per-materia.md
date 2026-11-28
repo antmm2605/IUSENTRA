@@ -1,6 +1,6 @@
 # Competenza per materia
 
-- ID: `ist-cpp-competenza-per-materia` · materia: procedura penale · revisione 5 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-cpp-competenza-per-materia` · materia: procedura penale · revisione 6 · ultimo controllo 28/11/2026 18:26
 - Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 5 c.p.p., art. 6 c.p.p..
@@ -23,7 +23,7 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- La corte di assise è competente: a) per i delitti per i quali la legge stabilisce la pena dell'ergastolo o della reclusione non inferiore nel massimo a ventiquattro anni, esclusi i delitti, comunque aggravati, di tentato omicidio, di rapina, di estorsione e di associazioni di tipo mafioso anche straniere, e i delitti, comunque aggravati, previsti dal decreto del Presidente della Repubblica 9 ottobre 1990, n. 309 ; b) per i delitti consumati previsti dagli articoli 579 , 580 , 584 del codice penale ; c) per ogni delitto doloso se dal fatto è derivata la morte di una o più persone, escluse le ipotesi previste dagli articoli 586 , 588 e 593 del codice penale . d) per i delitti previsti dalle leggi di attuazione della XII disposizione finale della Costituzione, dalla legge 9 ottobre 1967 n. 962 e nel titolo I del libro II del codice penale , sempre che per tali delitti sia stabilita la pena  — _art. 5 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- La corte di assise è competente: a) per i delitti per i quali la legge stabilisce la pena dell'ergastolo o della reclusione non inferiore nel massimo a ventiquattro anni, esclusi i delitti, comunque aggravati, di tentato omicidio, di rapina, di estorsione e di associazioni di tipo mafioso anche straniere, e i delitti, comunque aggravati, previsti dal decreto del Presidente della Repubblica 9 ottobre 1990, n. 309 ; b) per i delitti consumati previsti dagli articoli 579 , 580 , 584 del codice penale ; c) per ogni delitto doloso se dal fatto è derivata la morte di una o più persone, escluse le ipotesi previste dagli articoli 586 , 588 e 593 del codice penale . d) per i delitti previsti dalle leggi di attuazione della XII disposizione finale della Costituzione, dalla legge 9 ottobre 1967 n. 962 e nel titolo I del libro II del codice penale , sempre che per tali delitti sia stabilita la pena della reclusione non inferiore nel massimo a dieci anni. d-bis) per i delitti consumati o tentati di cui agli articoli 416, sesto comma, 600, 601, 602 del codice penale, nonché per i delitti con finalità di terrorismo sempre che per tali delitti sia stabilita la pena della reclusione non inferiore nel massimo a dieci anni . — _art. 5 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il tribunale è competente per i reati che non appartengono alla competenza della corte di assise o del giudice di pace . — _art. 6 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
@@ -55,3 +55,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2957, norma:ccii:17, norma:cpp:173, norma:cpp:568
 - r4 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2957, norma:ccii:17
+- r6 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

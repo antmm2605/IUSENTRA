@@ -1,6 +1,6 @@
 # Procedure di composizione delle crisi da sovraindebitamento: disposizioni di carattere generale
 
-- ID: `ist-ccii-procedure-di-composizione-delle-crisi-da-sovraindebitamento-dispo` · materia: crisi d'impresa e sovraindebitamento · revisione 8 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-ccii-procedure-di-composizione-delle-crisi-da-sovraindebitamento-dispo` · materia: crisi d'impresa e sovraindebitamento · revisione 9 · ultimo controllo 28/11/2026 18:26
 - Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 65 d.lgs. 14/2019 (CCII), art. 66 d.lgs. 14/2019 (CCII).
@@ -27,7 +27,7 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 - Nel caso in cui siano presentate più richieste di risoluzione della crisi da sovraindebitamento riguardanti membri della stessa famiglia, il giudice adotta i necessari provvedimenti per assicurarne il coordinamento. — _art. 66 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Ai fini della redazione delle relazioni da allegare alla domanda gli OCC possono accedere ai dati contenuti nell'anagrafe tributaria, compresa la sezione prevista dall' articolo 7, sesto comma, del decreto del Presidente della Repubblica 29 settembre 1973, n. 605 , nei sistemi di informazioni creditizie, nelle centrali rischi e nelle altre banche dati pubbliche, ivi compreso l'archivio centrale informatizzato di cui all' articolo 30-ter, comma 2, del decreto legislativo 13 agosto 2010, n. 141 , nel rispetto delle disposizioni contenute nel codice in materia di protezione dei dati personali , di cui al decreto legislativo 30 giugno 2003, n. 196 , e del codice di deontologia e di buona condotta per i sistemi informativi gestiti da soggetti privati in tema di crediti al consumo, affidabilità e puntualità nei pagamenti, approvato dal Garante per la protezione dei dati personali ai sensi dell — _art. 65 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
+- Ai fini della redazione delle relazioni da allegare alla domanda gli OCC possono accedere ai dati contenuti nell'anagrafe tributaria, compresa la sezione prevista dall' articolo 7, sesto comma, del decreto del Presidente della Repubblica 29 settembre 1973, n. 605 , nei sistemi di informazioni creditizie, nelle centrali rischi e nelle altre banche dati pubbliche, ivi compreso l'archivio centrale informatizzato di cui all' articolo 30-ter, comma 2, del decreto legislativo 13 agosto 2010, n. 141 , nel rispetto delle disposizioni contenute nel codice in materia di protezione dei dati personali , di cui al decreto legislativo 30 giugno 2003, n. 196 , e del codice di deontologia e di buona condotta per i sistemi informativi gestiti da soggetti privati in tema di crediti al consumo, affidabilità e puntualità nei pagamenti, approvato dal Garante per la protezione dei dati personali ai sensi dell' articolo 20 del decreto legislativo 10 agosto 2018, n. 101 . — _art. 65 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -65,3 +65,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r6 · 25/11/2026 13:40 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2943, norma:ccii:17
+- r9 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

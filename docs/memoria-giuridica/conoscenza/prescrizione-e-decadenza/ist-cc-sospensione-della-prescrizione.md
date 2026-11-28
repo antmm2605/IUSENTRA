@@ -1,6 +1,6 @@
 # Sospensione della prescrizione
 
-- ID: `ist-cc-sospensione-della-prescrizione` · materia: prescrizione e decadenza · revisione 9 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-cc-sospensione-della-prescrizione` · materia: prescrizione e decadenza · revisione 10 · ultimo controllo 28/11/2026 18:26
 - Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2941 c.c., art. 2942 c.c..
@@ -21,7 +21,7 @@ _Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
 - art. 2941 c.c., primo comma, n. 1: Corte cost. n. 7/2026 ha dichiarato «l'illegittimità costituzionale dell'art. 2941, primo comma, numero 1), del codice civile, nella parte in cui non prevede che la prescrizione rimane sospesa tra i conviventi di fatto». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2941 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-- La prescrizione rimane sospesa: 1) tra i coniugi; 2) tra chi esercita la responsabilità genitoriale di cui all'articolo 316 o i poteri a essa inerenti e le persone che vi sono sottoposte; 3) tra il tutore e il minore o l'interdetto soggetti alla tutela, finché non sia stato reso e approvato il conto finale, salvo quanto è disposto dall'art. 387 per le azioni relative alla tutela; 4) tra il curatore e il minore emancipato o l'inabilitato; 5) tra l'erede e l'eredità accettata con beneficio d'inventario; 6) tra le persone i cui beni sono sottoposti per legge o per provvedimento del giudice all'amministrazione altrui e quelle da cui l'amministrazione è esercitata, finché non sia stato reso e approvato definitivamente il conto; 7) tra le persone giuridiche e i loro amministratori, finché sono in carica, per le azioni di responsabilità contro di essi; 8) tra il debitore che ha dolosamente occu — _art. 2941 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La prescrizione rimane sospesa: 1) tra i coniugi; 2) tra chi esercita la responsabilità genitoriale di cui all'articolo 316 o i poteri a essa inerenti e le persone che vi sono sottoposte; 3) tra il tutore e il minore o l'interdetto soggetti alla tutela, finché non sia stato reso e approvato il conto finale, salvo quanto è disposto dall'art. 387 per le azioni relative alla tutela; 4) tra il curatore e il minore emancipato o l'inabilitato; 5) tra l'erede e l'eredità accettata con beneficio d'inventario; 6) tra le persone i cui beni sono sottoposti per legge o per provvedimento del giudice all'amministrazione altrui e quelle da cui l'amministrazione è esercitata, finché non sia stato reso e approvato definitivamente il conto; 7) tra le persone giuridiche e i loro amministratori, finché sono in carica, per le azioni di responsabilità contro di essi; 8) tra il debitore che ha dolosamente occultato l'esistenza del debito e il creditore, finché il dolo non sia stato scoperto. — _art. 2941 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La prescrizione rimane sospesa: 1) contro i minori non emancipati e gli interdetti per infermità di mente, per il tempo in cui non hanno rappresentante legale e per sei mesi successivi alla nomina del medesimo o alla cessazione dell'incapacità; 2) in tempo di guerra, contro i militari in servizio e gli appartenenti alle forze armate dello Stato e contro coloro che si trovano per ragioni di servizio al seguito delle forze stesse, per il tempo indicato dalle disposizioni delle leggi di guerra. — _art. 2942 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
@@ -64,3 +64,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Azione di riduzione (lesione di legittima)
 
-- ID: `ist-riduzione` · materia: successioni · revisione 16 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-riduzione` · materia: successioni · revisione 17 · ultimo controllo 28/11/2026 18:26
 - Stato: lacune · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** mediazione obbligatoria e citazione per riduzione delle disposizioni testamentarie e delle donazioni.
@@ -20,7 +20,7 @@
 - Mancata mediazione obbligatoria: l'improcedibilità è eccepita dal convenuto, a pena di decadenza, o rilevata d'ufficio dal giudice non oltre la prima udienza. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
+- Gli immobili restituiti in conseguenza della riduzione sono liberi da ogni peso o ipoteca di cui il legatario ... può averli gravati, salvo il disposto del n. 8 dell'art. 2652. I pesi e le ipoteche di cui il donatario ha gravato gli immobili restituiti in conseguenza della riduzione restano efficaci e il donatario è obbligato a compensare in denaro i legittimari in ragione del conseguente minor valore dei beni nei limiti in cui è necessario per integrare la quota ad essi riservata, salvo il disposto del numero 1) del primo comma dell'articolo 2652 . Le stesse disposizioni si applicano per i pesi e le garanzie di cui il donatario ha gravato i beni mobili iscritti in pubblici registri . Restano altresì efficaci i pesi e le garanzie di cui il donatario ha gravato i beni mobili non iscritti in pubblici registri restituiti in conseguenza della riduzione e il donatario è obbligato a compensare in denaro i legittimari in ragione del conseguente minor valore dei beni, nei limiti in cui è necessario per integrare la quota ad essi riservata . I frutti sono dovuti a decorrere dal giorno della domanda giudiziale. — _art. 561 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - Le disposizioni testamentarie eccedenti la quota disponibile sono soggette a riduzione; la riduzione può essere chiesta solo dai legittimari, dai loro eredi o aventi causa, che non possono rinunciarvi finché vive il donante. — _art. 554 c.c.; art. 557 c.c._ (ancora letterale trovata nel testo vigente)
@@ -51,7 +51,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Regola di Lex «suc_riduzione»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Termini, Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - Avvertenza della regola suc_riduzione non riportata (senza norma citata): «Giurisprudenza letta — Cass., sez. II, n. 8517/2025 (dep. 01/04/2025): l'azione di riduzione si prescrive in dieci anni; se la qualità di le»
 - Questione della regola suc_riduzione non riportata (senza norma citata): «Da verificare: la decorrenza ordinaria della prescrizione (Cass. SU n. 20644/2004, citata da Cass. n. 17749/2023) non ha un testo ufficiale »
 - 21 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 32592/2025, Corte di Cassazione — civile, sez. 2, n. 1431/2024, Corte di Cassazione — civile, sez. 3, n. 18058/2026, Corte di Cassazione — civile, sez. 2, n. 4949/2026, Corte di Cassazione — civile, sez. 2, n. 25955/2026, Corte di Cassazione — civile, sez. 2, n. 24242/2026.
@@ -97,3 +97,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r14 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs206:135vicies
 - r16 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r17 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

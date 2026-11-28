@@ -1,6 +1,6 @@
 # Divorzio (scioglimento e cessazione degli effetti civili)
 
-- ID: `ist-divorzio` · materia: famiglia e minori · revisione 17 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-divorzio` · materia: famiglia e minori · revisione 18 · ultimo controllo 28/11/2026 18:26
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per divorzio fondato sull'art. 3, n. 1, l. 898/1970 (senza separazione); Tribunale.
@@ -22,7 +22,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- L'eventuale interruzione della separazione deve essere eccepita dalla parte convenuta; nella separazione di fatto iniziatasi ai sensi del comma precedente, i cinque anni decorrono dalla cessazione effettiva della convivenza. c) il procedimento penale promosso per i delitti previsti dalle lettere b) e c) del numero 1) del presente articolo si è concluso con sentenza di non doversi procedere per estinzione del reato, quando il giudice competente a pronunciare lo scioglimento o la cessazione degli effetti civili del matrimonio ritiene che nei fatti commessi sussistano gli elementi costitutivi e le condizioni di punibilità dei delitti stessi; d) il procedimento penale per incesto si è concluso con sentenza di proscioglimento o di assoluzione che dichiari non punibile il fatto per mancanza di pubblico scandalo; e) l'altro coniuge, cittadino straniero, ha ottenuto all'estero l'annullamento o l — _art. 3 l. 898/1970_ (frase esatta del testo vigente (ancora letterale controllata))
+- L'eventuale interruzione della separazione deve essere eccepita dalla parte convenuta; nella separazione di fatto iniziatasi ai sensi del comma precedente, i cinque anni decorrono dalla cessazione effettiva della convivenza. c) il procedimento penale promosso per i delitti previsti dalle lettere b) e c) del numero 1) del presente articolo si è concluso con sentenza di non doversi procedere per estinzione del reato, quando il giudice competente a pronunciare lo scioglimento o la cessazione degli effetti civili del matrimonio ritiene che nei fatti commessi sussistano gli elementi costitutivi e le condizioni di punibilità dei delitti stessi; d) il procedimento penale per incesto si è concluso con sentenza di proscioglimento o di assoluzione che dichiari non punibile il fatto per mancanza di pubblico scandalo; e) l'altro coniuge, cittadino straniero, ha ottenuto all'estero l'annullamento o lo scioglimento del matrimonio o ha contratto all'estero nuovo matrimonio; f) il matrimonio non è stato consumato; g) è passata in giudicato sentenza di rettificazione di attribuzione di sesso a norma della legge 14 aprile 1982, n. — _art. 3 l. 898/1970_ (frase esatta del testo vigente (ancora letterale controllata))
 - La sentenza emessa all'esito dei procedimenti di cui al presente articolo contiene autonomi capi per le diverse domande e determina la decorrenza dei diversi contributi economici eventualmente previsti. — _art. 473-bis.49 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
@@ -99,3 +99,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r15 · 26/11/2026 05:56 · contenuto delle regole cambiato con le stesse fonti
 - r16 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r17 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r18 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

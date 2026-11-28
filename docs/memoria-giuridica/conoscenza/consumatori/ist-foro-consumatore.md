@@ -1,6 +1,6 @@
 # Foro del consumatore e competenza
 
-- ID: `ist-foro-consumatore` · materia: consumatori · revisione 15 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-foro-consumatore` · materia: consumatori · revisione 16 · ultimo controllo 28/11/2026 18:26
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Il consumatore agisce o è convenuto davanti al giudice del luogo della sua residenza o del suo domicilio (foro inderogabile); il giudice è il giudice di pace o il tribunale secondo il valore e la materia. Se la causa è proposta altrove: eccezione di incompetenza per territorio.
@@ -31,7 +31,7 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 - Il foro del consumatore fissa solo il luogo (residenza o domicilio del consumatore); il giudice si sceglie per valore e materia: giudice di pace fino a diecimila euro per le cause sui beni mobili, altrimenti il tribunale. — _art. 66-bis d.lgs. 206/2005 (codice del consumo); art. 7 c.p.c.; art. 9 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
-- Si presumono vessatorie fino a prova contraria le clausole che hanno per oggetto, o per effetto, di: a) escludere o limitare la responsabilità del professionista in caso di morte o danno alla persona del consumatore, risultante da un fatto o da un'omissione del professionista; b) escludere o limitare le azioni o i diritti del consumatore nei confronti del professionista o di un'altra parte in caso di inadempimento totale o parziale o di adempimento inesatto da parte del professionista; c) escludere o limitare l'opportunità da parte del consumatore della compensazione di un debito nei confronti del professionista con un credito vantato nei confronti di quest'ultimo; d) prevedere un impegno definitivo del consumatore mentre l'esecuzione della prestazione del professionista è subordinata ad una condizione il cui adempimento dipende unicamente dalla sua volontà; e) consentire al professionis — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
+- Si presumono vessatorie fino a prova contraria le clausole che hanno per oggetto, o per effetto, di: a) escludere o limitare la responsabilità del professionista in caso di morte o danno alla persona del consumatore, risultante da un fatto o da un'omissione del professionista; b) escludere o limitare le azioni o i diritti del consumatore nei confronti del professionista o di un'altra parte in caso di inadempimento totale o parziale o di adempimento inesatto da parte del professionista; c) escludere o limitare l'opportunità da parte del consumatore della compensazione di un debito nei confronti del professionista con un credito vantato nei confronti di quest'ultimo; d) prevedere un impegno definitivo del consumatore mentre l'esecuzione della prestazione del professionista è subordinata ad una condizione il cui adempimento dipende unicamente dalla sua volontà; e) consentire al professionista di trattenere una somma di denaro versata dal consumatore se quest'ultimo non conclude il contratto o recede da esso, senza prevedere il diritto del consumatore di esigere dal professionista il doppio della somma corrisposta se è quest'ultimo a non concludere il contratto oppure a recedere; f) imporre al consumatore, in caso di inadempimento o di ritardo nell'adempimento, il pagamento di una somma di denaro a titolo di risarcimento, clausola penale o altro titolo equivalente d'importo manifestamente eccessivo; … — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Documenti e dati da verificare
 - residenza del consumatore (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
@@ -82,3 +82,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r13 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 26/11/2026 10:50 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2957, norma:dlgs206:134
+- r16 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

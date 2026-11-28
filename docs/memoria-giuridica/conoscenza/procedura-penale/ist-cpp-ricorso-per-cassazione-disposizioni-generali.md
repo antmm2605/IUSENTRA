@@ -1,6 +1,6 @@
 # Ricorso per cassazione: disposizioni generali
 
-- ID: `ist-cpp-ricorso-per-cassazione-disposizioni-generali` · materia: procedura penale · revisione 6 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-cpp-ricorso-per-cassazione-disposizioni-generali` · materia: procedura penale · revisione 7 · ultimo controllo 28/11/2026 18:26
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 606 c.p.p., art. 607 c.p.p., art. 608 c.p.p., art. 609 c.p.p..
@@ -18,7 +18,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- Il ricorso per cassazione può essere proposto per i seguenti motivi: a) esercizio da parte del giudice di una potestà riservata dalla legge a organi legislativi o amministrativi ovvero non consentita ai pubblici poteri; b) inosservanza o erronea applicazione della legge penale o di altre norme giuridiche, di cui si deve tener conto nell'applicazione della legge penale; c) inosservanza delle norme processuali stabilite a pena di nullità, di inutilizzabilità, di inammissibilità o di decadenza; d) mancata assunzione di una prova decisiva, quando la parte ne ha fatto richiesta anche nel corso dell'istruzione dibattimentale limitatamente ai casi previsti dall'articolo 495, comma 2; e) mancanza, contraddittorietà o manifesta illogicità della motivazione, quando il vizio risulta dal testo del provvedimento impugnato ovvero da altri atti del processo specificamente indicati nei motivi di gravame — _art. 606 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il ricorso per cassazione può essere proposto per i seguenti motivi: a) esercizio da parte del giudice di una potestà riservata dalla legge a organi legislativi o amministrativi ovvero non consentita ai pubblici poteri; b) inosservanza o erronea applicazione della legge penale o di altre norme giuridiche, di cui si deve tener conto nell'applicazione della legge penale; c) inosservanza delle norme processuali stabilite a pena di nullità, di inutilizzabilità, di inammissibilità o di decadenza; d) mancata assunzione di una prova decisiva, quando la parte ne ha fatto richiesta anche nel corso dell'istruzione dibattimentale limitatamente ai casi previsti dall'articolo 495, comma 2; e) mancanza, contraddittorietà o manifesta illogicità della motivazione, quando il vizio risulta dal testo del provvedimento impugnato ovvero da altri atti del processo specificamente indicati nei motivi di gravame. — _art. 606 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - L'imputato può ricorrere per cassazione contro la sentenza di condanna o di proscioglimento ovvero contro la sentenza inappellabile di non luogo a procedere. — _art. 607 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -63,3 +63,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|193/2026, pronuncia:Corte costituzionale|205/2025, pronuncia:Corte costituzionale|206/2026, pronuncia:Corte di Cassazione — penale|22890/2026, pronuncia:Corte di Cassazione — penale|26775/2026, pronuncia:Corte di Cassazione — penale|40506/2026
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40560/2026
+- r7 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

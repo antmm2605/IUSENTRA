@@ -1092,7 +1092,9 @@ def test_lotto_4_contratti_sezioni_con_fonte_certa():
     from lex.conoscenza import contratti
 
     schede = [s for s in consultazione.schede() if s["materia"] == "contratti"]
-    assert sum(s["stato_verifica"] == "verificata" for s in schede) >= 40
+    # Dopo la quarta revisione le schede con un errore corretto restano «con lacune» finché il revisore non le ricontrolla.
+    aperti = {k for k, v in generatore.errori_segnalati().items() if any(e["stato"] != "ricontrollato" for e in v)}
+    assert sum(s["stato_verifica"] == "verificata" for s in schede) + sum(s["id"] in aperti for s in schede) >= 40
     for s in schede:
         assert not any("esclusa" in x for x in s["lacune"]), s["id"]
     # Mediazione: comodato e assicurazione sì; appalto no (dubbio dichiarato); negoziazione solo fuori dalla mediazione.
@@ -1141,3 +1143,25 @@ def test_revisione_4_contratti_errori_pieni():
     for ident in ("ist-cc-incapacita", "ist-vizi-appalto", "ist-cc-obbligazioni-del-venditore"):
         s = consultazione.scheda(ident)
         assert s["stato_verifica"] == "lacune" and any("non ancora ricontrollato" in x for x in s["lacune"]), ident
+
+
+def test_revisione_4_contratti_norme_decisive_e_foro_del_consumatore():
+    """Quarta revisione, attenuati e difetti seri: la scheda riporta la norma decisiva per la situazione che indica."""
+    attese = {
+        "ist-annullamento": "art. 428", "ist-cc-vizi-del-consenso": "Dolo incidente",
+        "ist-cc-causa-del-contratto": "buon costume non può ripetere", "ist-cc-cessione-del-contratto": "entro tre mesi",
+        "ist-cc-oggetto-del-contratto": "equo apprezzamento", "ist-cc-estinzione-della-fideiussione": "deroga all'art. 1957",
+        "ist-rescissione": "art. 2947", "ist-risarcimento-contrattuale": "danno che si poteva prevedere",
+        "ist-cc-assicurazione-contro-i-danni": "avviso del sinistro", "ist-cc-assicurazione-disposizioni-generali": "sospesa",
+        "ist-cc-assicurazione-sulla-vita": "diritto proprio", "ist-cc-trasporto-di-cose": "1 euro per ogni chilogrammo",
+        "ist-cc-comodato": "restituzione immediata", "ist-cc-fideiussione-disposizioni-generali": "importo massimo",
+        "ist-cc-forma-del-contratto": "luogo dove si trova l'immobile",
+    }
+    for ident, parole in attese.items():
+        testi = " ".join(_voci(ident))
+        assert parole.lower() in testi.lower(), (ident, parole)
+        s = consultazione.scheda(ident)
+        assert s["stato_verifica"] == "lacune" and not any("esclusa dal controllore" in x for x in s["lacune"]), ident
+    assert any("inderogabile" in t for t in _voci("ist-cc-mutuo", "giudice_rito"))
+    assert any("Giudice per valore" in t for t in _voci("ist-cc-fideiussione-disposizioni-generali", "giudice_rito"))
+    assert any("da verificare" in x or "va verificato" in x for x in consultazione.scheda("ist-cc-rapporti-tra-creditore-e-fideiussore")["lacune"])

@@ -1,6 +1,6 @@
 # Rinunzia all'eredità
 
-- ID: `ist-cc-rinunzia-all-eredita` · materia: successioni · revisione 9 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-cc-rinunzia-all-eredita` · materia: successioni · revisione 9 · ultimo controllo 28/11/2026 18:26
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 519 c.c., art. 520 c.c., art. 521 c.c., art. 522 c.c..

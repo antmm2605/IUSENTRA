@@ -1,6 +1,6 @@
 # Omicidio (c.p., artt. 575-576)
 
-- ID: `ist-cp-omicidio` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-cp-omicidio` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 18:26
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 575 c.p., art. 576 c.p..
@@ -12,7 +12,7 @@
 
 ## Presupposti
 - Chiunque cagiona la morte di un uomo è punito con la reclusione non inferiore ad anni ventuno. — _art. 575 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Si applica la pena dell'ergastolo se il fatto preveduto dall'articolo precedente è commesso: 1° col concorso di taluna delle circostanze indicate nel numero 2° dell'articolo 61; 2° contro l'ascendente o il discendente, quando concorre taluna delle circostanze indicate nei numeri 1° e 4° dell'articolo 61 o quando è adoperato un mezzo venefico o un altro mezzo insidioso ovvero quando vi è premeditazione; 3° dal latitante, per sottrarsi all'arresto, alla cattura o alla carcerazione ovvero per procurarsi i mezzi di sussistenza durante la latitanza; 4° dall'associato per delinquere, per sottrarsi all'arresto, alla cattura o alla carcerazione; 5) in occasione della commissione di taluno dei delitti previsti dagli articoli 572, 583-quinquies, 600-bis, 600-ter, 609-bis, 609-quater e 609-octies; 5.1) dall'autore del delitto previsto dall'articolo 612-bis nei confronti della stessa persona offesa; — _art. 576 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Si applica la pena dell'ergastolo se il fatto preveduto dall'articolo precedente è commesso: 1° col concorso di taluna delle circostanze indicate nel numero 2° dell'articolo 61; 2° contro l'ascendente o il discendente, quando concorre taluna delle circostanze indicate nei numeri 1° e 4° dell'articolo 61 o quando è adoperato un mezzo venefico o un altro mezzo insidioso ovvero quando vi è premeditazione; 3° dal latitante, per sottrarsi all'arresto, alla cattura o alla carcerazione ovvero per procurarsi i mezzi di sussistenza durante la latitanza; 4° dall'associato per delinquere, per sottrarsi all'arresto, alla cattura o alla carcerazione; 5) in occasione della commissione di taluno dei delitti previsti dagli articoli 572, 583-quinquies, 600-bis, 600-ter, 609-bis, 609-quater e 609-octies; 5.1) dall'autore del delitto previsto dall'articolo 612-bis nei confronti della stessa persona offesa; 5-bis) contro un ufficiale o agente di polizia giudiziaria, ovvero un ufficiale o agente di pubblica sicurezza, nell'atto o a causa dell'adempimento delle funzioni o del servizio. — _art. 576 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
@@ -69,3 +69,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r10 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 28/11/2026 17:13 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 28/11/2026 17:14 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

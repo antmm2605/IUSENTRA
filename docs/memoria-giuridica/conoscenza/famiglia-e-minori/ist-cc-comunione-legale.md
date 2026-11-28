@@ -1,6 +1,6 @@
 # Comunione legale
 
-- ID: `ist-cc-comunione-legale` · materia: famiglia e minori · revisione 8 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-cc-comunione-legale` · materia: famiglia e minori · revisione 9 · ultimo controllo 28/11/2026 18:26
 - Stato: lacune · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 177 c.c., art. 178 c.c., art. 179 c.c., art. 180 c.c..
@@ -26,7 +26,7 @@
 - Se l'atto non sia stato trascritto e quando il coniuge non ne abbia avuto conoscenza prima dello scioglimento della comunione l'azione non può essere proposta oltre l'anno dallo scioglimento stesso. — _art. 184 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Non costituiscono oggetto della comunione e sono beni personali del coniuge: a) i beni di cui, prima del matrimonio, il coniuge era proprietario o rispetto ai quali era titolare di un diritto reale di godimento; b) i beni acquisiti successivamente al matrimonio per effetto di donazione o successione, quando nell'atto di liberalità o nel testamento non è specificato che essi sono attribuiti alla comunione; c) i beni di uso strettamente personale di ciascun coniuge ed i loro accessori; d) i beni che servono all'esercizio della professione del coniuge, tranne quelli destinati alla conduzione di un'azienda facente parte della comunione; e) i beni ottenuti a titolo di risarcimento del danno nonché la pensione attinente alla perdita parziale o totale della capacità lavorativa; f) i beni acquisiti con il prezzo del trasferimento dei beni personali sopraelencati o col loro scambio, purché ciò si — _art. 179 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Non costituiscono oggetto della comunione e sono beni personali del coniuge: a) i beni di cui, prima del matrimonio, il coniuge era proprietario o rispetto ai quali era titolare di un diritto reale di godimento; b) i beni acquisiti successivamente al matrimonio per effetto di donazione o successione, quando nell'atto di liberalità o nel testamento non è specificato che essi sono attribuiti alla comunione; c) i beni di uso strettamente personale di ciascun coniuge ed i loro accessori; d) i beni che servono all'esercizio della professione del coniuge, tranne quelli destinati alla conduzione di un'azienda facente parte della comunione; e) i beni ottenuti a titolo di risarcimento del danno nonché la pensione attinente alla perdita parziale o totale della capacità lavorativa; f) i beni acquisiti con il prezzo del trasferimento dei beni personali sopraelencati o col loro scambio, purché ciò sia espressamente dichiarato all'atto dell'acquisto. — _art. 179 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se uno dei coniugi è minore o non può amministrare ovvero se ha male amministrato, l'altro coniuge può chiedere al giudice di escluderlo dall'amministrazione. — _art. 183 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il coniuge privato dell'amministrazione può chiedere al giudice di esservi reintegrato, se sono venuti meno i motivi che hanno determinato l'esclusione. — _art. 183 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Gli atti compiuti da un coniuge senza il necessario consenso dell'altro coniuge e da questo non convalidati sono annullabili se riguardano beni immobili o beni mobili elencati nell'articolo 2683. — _art. 184 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -90,3 +90,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|254/2006, pronuncia:Corte di Cassazione — civile|21412/2026, pronuncia:Corte di Cassazione — civile|24232/2026, pronuncia:Corte di Cassazione — civile|29302/2024
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11599/2026, pronuncia:Corte di Cassazione — civile|21412/2026, pronuncia:Corte costituzionale|76/1983, pronuncia:Corte di Cassazione — civile|15246/2026
 - r8 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:23, norma:cpc:473bis
+- r9 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

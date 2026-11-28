@@ -1,6 +1,6 @@
 # Astensione, ricusazione e responsabilità dei giudici
 
-- ID: `ist-cpc-astensione-della-ricusazione-e-della-responsabilita-dei-giudici` · materia: civile ordinario · revisione 11 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-cpc-astensione-della-ricusazione-e-della-responsabilita-dei-giudici` · materia: civile ordinario · revisione 12 · ultimo controllo 28/11/2026 18:26
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 51 c.p.c., art. 52 c.p.c., art. 53 c.p.c., art. 54 c.p.c..
@@ -12,7 +12,7 @@
 - «Ho saputo che il giudice ha rapporti di amicizia con la controparte.»
 
 ## Presupposti
-- Il giudice ha l'obbligo di astenersi: 1) se ha interesse nella causa o in altra vertente su identica questione di diritto; 2) se egli stesso o la moglie è parente fino al quarto grado o legato da vincoli di affiliazione, o è convivente o commensale abituale di una delle parti o di alcuno dei difensori; 3) se egli stesso o la moglie ha causa pendente o grave inimicizia o rapporti di credito o debito con una delle parti o alcuno dei suoi difensori; 4) se ha dato consiglio o prestato patrocinio nella causa, o ha deposto in essa come testimone, oppure ne ha conosciuto come magistrato in altro grado del processo o come arbitro o vi ha prestato assistenza come consulente tecnico; 5) se è tutore, curatore , amministratore di sostegno , procuratore, agente o datore di lavoro di una delle parti; se, inoltre, è amministratore o gerente di un ente, di un'associazione anche non riconosciuta, di un c — _art. 51 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il giudice ha l'obbligo di astenersi: 1) se ha interesse nella causa o in altra vertente su identica questione di diritto; 2) se egli stesso o la moglie è parente fino al quarto grado o legato da vincoli di affiliazione, o è convivente o commensale abituale di una delle parti o di alcuno dei difensori; 3) se egli stesso o la moglie ha causa pendente o grave inimicizia o rapporti di credito o debito con una delle parti o alcuno dei suoi difensori; 4) se ha dato consiglio o prestato patrocinio nella causa, o ha deposto in essa come testimone, oppure ne ha conosciuto come magistrato in altro grado del processo o come arbitro o vi ha prestato assistenza come consulente tecnico; 5) se è tutore, curatore , amministratore di sostegno , procuratore, agente o datore di lavoro di una delle parti; se, inoltre, è amministratore o gerente di un ente, di un'associazione anche non riconosciuta, di un comitato, di una società o stabilimento che ha interesse nella causa. — _art. 51 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il ricorso, sottoscritto dalla parte o dal difensore, deve essere depositato ... due giorni prima dell'udienza, se al ricusante è noto il nome dei giudici che sono chiamati a trattare o decidere la causa, e prima dell'inizio della trattazione o discussione di questa nel caso contrario. La ricusazione sospende il processo. — _art. 52 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -68,3 +68,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2938, norma:cc:2941
 - r11 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

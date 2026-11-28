@@ -1,6 +1,6 @@
 # Pubblicazione dei testamenti olografi e testamenti segreti
 
-- ID: `ist-cc-pubblicazione-dei-testamenti-olografi-e-dei-testamenti-segreti` · materia: successioni · revisione 11 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-cc-pubblicazione-dei-testamenti-olografi-e-dei-testamenti-segreti` · materia: successioni · revisione 11 · ultimo controllo 28/11/2026 18:26
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 620 c.c., art. 621 c.c., art. 622 c.c., art. 623 c.c..

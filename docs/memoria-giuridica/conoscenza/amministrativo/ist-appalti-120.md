@@ -1,6 +1,6 @@
 # Contenzioso sugli appalti pubblici (art. 120 c.p.a.)
 
-- ID: `ist-appalti-120` · materia: amministrativo · revisione 9 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-appalti-120` · materia: amministrativo · revisione 10 · ultimo controllo 28/11/2026 18:26
 - Stato: verificata · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso al TAR nel rito speciale degli appalti, entro trenta giorni, con eventuale istanza cautelare.
@@ -17,7 +17,7 @@
 - In tutti gli atti di parte va indicato il codice identificativo di gara (CIG). — _art. 120 c.p.a._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
-- La inefficacia del contratto prevista dal comma 1, lettere a) e b), non si applica quando la stazione appaltante o l'ente concedente ha seguito la seguente procedura: a) con atto motivato anteriore all'avvio della procedura di affidamento ha dichiarato che la procedura senza pubblicazione del bando o avviso con cui si indice una gara ... è consentita dal codice dei contratti pubblici , di cui al decreto legislativo di attuazione della legge n. 78 del 2022 ; b) rispettivamente per i contratti di rilevanza europea e per quelli sotto soglia, ha pubblicato nella Gazzetta ufficiale dell'Unione europea oppure nella Gazzetta Ufficiale della Repubblica italiana un avviso volontario per la trasparenza preventiva ai sensi dell' articolo 86 del codice dei contratti pubblici , di cui al decreto legislativo di attuazione della legge n. 78 del 2022 , in cui manifesta l'intenzione di concludere il cont — _art. 209 d.lgs. 36/2023_ (frase esatta del testo vigente (ancora letterale controllata))
+_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
 - Per l'impugnazione degli atti di cui al presente articolo il ricorso, principale o incidentale, e i motivi aggiunti, anche avverso atti diversi da quelli già impugnati, sono proposti nel termine di trenta giorni. — _art. 120 c.p.a._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -48,7 +48,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Ricorso al TAR di annullamento (anche concessioni e sanzioni di settore) — `/template-atti?scheda=AMM_001`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): CdS GIURISDIZIONALE - ROMA, sentenza n. 6153/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 4090/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 4071/2026, Corte di Cassazione — civile, sez. 5, n. 30388/2024, Corte costituzionale, n. 204/2021, Corte costituzionale, n. 271/2019.
 
 ## Fonti con versione
@@ -66,3 +66,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202604071/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202604090/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202606153/2026, pronuncia:Corte costituzionale|204/2021, pronuncia:Corte costituzionale|271/2019, pronuncia:Corte di Cassazione — civile|30388/2024
 - r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

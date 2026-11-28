@@ -46,7 +46,7 @@ VALORE = _g(
     ("cpc:9", "Il tribunale e' competente per tutte le cause che non sono di competenza di altro giudice"),
     ("cpc:9", "per ogni causa di valore indeterminabile"))
 FORO = _g(
-    "Foro: è competente il giudice del luogo di residenza o di domicilio del convenuto (della sede, se è una persona "
+    "Foro (salvo il consumatore, voce che segue): è competente il giudice del luogo di residenza o di domicilio del convenuto (della sede, se è una persona "
     "giuridica) e, per le cause relative a diritti di obbligazione, anche il giudice del luogo in cui l'obbligazione è sorta "
     "o deve eseguirsi. Le parti possono derogare alla competenza per territorio solo con atto scritto riferito ad affari "
     "determinati, e il foro scelto è esclusivo solo se lo dicono espressamente; nelle condizioni generali di contratto la "
@@ -60,8 +60,13 @@ FORO = _g(
     ("cc:1341", "se non sono specificamente approvate per iscritto"),
     ("cc:1341", "deroghe alla competenza dell'autorita' giudiziaria"))
 CONSUMATORE = _g(
-    "Contratto con un consumatore: si presume vessatoria, fino a prova contraria, la clausola che fissa il foro competente "
-    "in un luogo diverso dalla residenza o dal domicilio elettivo del consumatore.",
+    "Contratto con un consumatore: il foro dell'obbligazione e i fori convenzionali non valgono contro di lui. Per le "
+    "controversie sui diritti dei consumatori nei contratti (informazioni, contratti a distanza e negoziati fuori dei locali "
+    "commerciali, recesso) la competenza territoriale inderogabile è del giudice del luogo di residenza o di domicilio del "
+    "consumatore; negli altri contratti si presume vessatoria, fino a prova contraria, la clausola che fissa il foro in un "
+    "luogo diverso dalla sua residenza o dal suo domicilio elettivo.",
+    ("dlgs206:66bis", "la competenza territoriale inderogabile e' del giudice del luogo di residenza o di domicilio del "
+                      "consumatore"),
     ("dlgs206:33", "Si presumono vessatorie fino a prova contraria le clausole che hanno per oggetto, o per effetto, di"),
     ("dlgs206:33", "stabilire come sede del foro competente sulle controversie localita' diversa da quella di residenza o "
                    "domicilio elettivo del consumatore"))
@@ -146,6 +151,17 @@ COMODATO_IMMOBILI = (
 )
 
 _COMUNI = (VALORE, FORO, CONSUMATORE, RITO)
+# Schede la cui sezione «Giudice e rito» ha già voci che non riguardano il giudice (art. 1943 c.c., domicilio del
+# fideiussore): le voci comuni si scrivono lo stesso (quarta revisione).
+GIUDICE_SEMPRE = {"ist-cc-fideiussione-disposizioni-generali"}
+GIUDICE_DIRITTI_REALI = _g(
+    "Azione reale su un immobile (rivendica, accertamento della proprietà): è competente il giudice del luogo dove si trova "
+    "l'immobile e, trattandosi di diritti reali, prima della causa va esperita la mediazione obbligatoria (condizione di "
+    "procedibilità); la negoziazione assistita non serve.",
+    ("cpc:21", "Per le cause relative a diritti reali su beni immobili"),
+    ("cpc:21", "e' competente il giudice del luogo dove e' posto l'immobile o l'azienda"),
+    ("dlgs28:5", "in materia di condominio, diritti reali, divisione"),
+    ("dlgs28:5", "e' tenuto preliminarmente a esperire il procedimento di mediazione"))
 # Istituti dei contratti che hanno un giudice o un rito propri, o una condizione di procedibilità nominata dalla legge.
 GIUDICE_PROPRIO: dict[str, tuple[V, ...]] = {
     "ist-cc-contratto-di-agenzia": AGENZIA + _COMUNI,
@@ -155,6 +171,7 @@ GIUDICE_PROPRIO: dict[str, tuple[V, ...]] = {
     "ist-cc-assicurazione-sulla-vita": (MED_ASSICURAZIONE,) + _COMUNI,
     "ist-cc-somministrazione": (MED_SOMMINISTRAZIONE,) + _COMUNI,
     "ist-cc-mutuo": (MED_MUTUO,) + _COMUNI + (NEGOZIAZIONE,),
+    "ist-cc-forma-del-contratto": (GIUDICE_DIRITTI_REALI,) + _COMUNI + (NEGOZIAZIONE,),
 }
 # Nessuna voce: il giudice dipende da una disciplina che il registro non contiene o che va letta caso per caso.
 SENZA_GIUDICE: dict[str, str] = {
@@ -162,6 +179,11 @@ SENZA_GIUDICE: dict[str, str] = {
         "le garanzie degli acquirenti di immobili da costruire si fanno valere anche nella crisi del costruttore (codice "
         "della crisi d'impresa): giudice e rito dipendono dalla procedura e vanno letti sul caso",
 }
+_FIDEIUSSIONE_BANCARIA = (
+    "Giudice e rito: se la fideiussione data a una banca rientri fra i «contratti bancari» dell'art. 5 d.lgs. 28/2010 "
+    "(mediazione obbligatoria al posto della negoziazione assistita) va verificato; e se il fideiussore è una persona fisica "
+    "che garantisce per scopi estranei alla sua attività professionale va verificato se è consumatore (niente negoziazione "
+    "assistita, foro del consumatore).")
 LACUNE_GIUDICE: dict[str, str] = {
     "ist-cc-professioni-intellettuali":
         "Giudice e rito: per i compensi dell'avvocato c'è il rito speciale dell'art. 14 d.lgs. 150/2011, non presente nel "
@@ -174,6 +196,8 @@ LACUNE_GIUDICE: dict[str, str] = {
     "ist-cc-fideiussione-disposizioni-generali": "Giudice e rito: se la fideiussione a garanzia di un debito bancario rientri "
                                                  "fra i «contratti bancari» dell'art. 5 d.lgs. 28/2010 (mediazione "
                                                  "obbligatoria) va verificato.",
+    "ist-cc-rapporti-tra-creditore-e-fideiussore": _FIDEIUSSIONE_BANCARIA,
+    "ist-cc-estinzione-della-fideiussione": _FIDEIUSSIONE_BANCARIA,
 }
 
 # --------------------------------------------------------------------------------------------- termini, rimedi, presupposti
@@ -191,13 +215,12 @@ _NULLITA_AZIONE = _p(
                 "causa, l'illiceita' dei motivi nel caso indicato dall'art. 1345"),
     ("cc:1421", "la nullita' puo' essere fatta valere da chiunque vi ha interesse e puo' essere rilevata d'ufficio dal giudice"))
 _ANNULLAMENTO_5_ANNI = _p(
-    "termini", "Annullamento per incapacità o vizio del consenso: l'azione si prescrive in cinque anni, che decorrono da quando "
-               "è cessata la violenza, è stato scoperto l'errore o il dolo, è cessato lo stato di interdizione o di "
-               "inabilitazione o il minore è diventato maggiorenne. Chi è convenuto per l'esecuzione del contratto può opporre "
+    "termini", "Annullamento per vizio del consenso: l'azione si prescrive in cinque anni, che decorrono da quando è cessata la "
+               "violenza o è stato scoperto l'errore o il dolo. Chi è convenuto per l'esecuzione del contratto può opporre "
                "l'annullabilità anche dopo che l'azione si è prescritta.",
     ("cc:1442", "L'azione di annullamento si prescrive in cinque anni"),
-    ("cc:1442", "il termine decorre dal giorno in cui e' cessata la violenza, e' stato scoperto l'errore o il dolo, e' cessato "
-                "lo stato d'interdizione o d'inabilitazione, ovvero il minore ha raggiunto la maggiore eta'"),
+    ("cc:1442", "Quando l'annullabilita' dipende da vizio del consenso o da incapacita' legale, il termine decorre dal giorno "
+                "in cui e' cessata la violenza, e' stato scoperto l'errore o il dolo"),
     ("cc:1442", "L'annullabilita' puo' essere opposta dalla parte convenuta per l'esecuzione del contratto, anche se e' "
                 "prescritta l'azione per farla valere"))
 # Quarta revisione, errore pieno: per l'incapacità NATURALE (art. 428) il termine decorre dalla conclusione del contratto;
@@ -251,6 +274,164 @@ SEMPRE: dict[str, tuple[V, ...]] = {
                            "il bene e' stato consegnato esistesse gia' a tale data"),
            ("dlgs206:133", "Nel caso di beni usati le parti possono limitare la durata della responsabilita'"),
            ("dlgs206:133", "ad un periodo di tempo non inferiore ad un anno")),),
+    "ist-annullamento": (
+        _r("termini", "Incapacità d'intendere o di volere di chi non è interdetto (art. 428 c.c.): i cinque anni decorrono dal "
+                      "giorno in cui il contratto è stato concluso, non dalla guarigione; l'annullamento richiede il grave "
+                      "pregiudizio e la malafede dell'altro contraente.",
+           ("cc:428", "L'azione si prescrive nel termine di cinque anni dal giorno in cui l'atto o il contratto e' stato compiuto"),
+           ("cc:1442", "Negli altri casi il termine decorre dal giorno della conclusione del contratto"),
+           ("cc:428", "risulta la malafede dell'altro contraente")),),
+    "ist-cc-vizi-del-consenso": (
+        _r("rimedi", "Dolo incidente: se i raggiri non hanno determinato il consenso ma solo condizioni diverse, il contratto è "
+                     "valido e non si annulla; il contraente in mala fede risponde dei danni.",
+           ("cc:1440", "Se i raggiri non sono stati tali da determinare il consenso, il contratto e' valido, benche' senza di "
+                       "essi sarebbe stato concluso a condizioni diverse; ma il contraente in mala fede risponde dei danni")),),
+    "ist-cc-causa-del-contratto": (
+        _r("eccezioni", "Prestazione contraria al buon costume: chi ha pagato per uno scopo che, anche da parte sua, offende il "
+                        "buon costume non può ripetere quanto ha pagato, anche se il contratto è nullo.",
+           ("cc:2035", "Chi ha eseguito una prestazione per uno scopo che, anche da parte sua, costituisca offesa al buon "
+                       "costume non puo' ripetere quanto ha pagato")),),
+    "ist-cc-cessione-del-contratto": (
+        _r("eccezioni", "Trasferimento d'azienda: l'acquirente dell'azienda subentra nei contratti per l'esercizio dell'azienda "
+                        "che non hanno carattere personale senza il consenso dell'altro contraente, salvo patto diverso; il "
+                        "terzo contraente può recedere entro tre mesi dalla notizia del trasferimento, se c'è giusta causa.",
+           ("cc:2558", "l'acquirente dell'azienda subentra nei contratti stipulati per l'esercizio dell'azienda stessa che non "
+                       "abbiano carattere personale"),
+           ("cc:2558", "Il terzo contraente puo' tuttavia recedere dal contratto entro tre mesi dalla notizia del trasferimento, "
+                       "se sussiste una giusta causa")),),
+    "ist-cc-oggetto-del-contratto": (
+        _r("eccezioni", "Determinazione dell'oggetto rimessa a un terzo: se non risulta che le parti vollero il suo mero "
+                        "arbitrio, il terzo decide con equo apprezzamento e, se non decide o decide in modo manifestamente "
+                        "iniquo o erroneo, decide il giudice. Solo se la determinazione era rimessa al mero arbitrio del terzo "
+                        "e questi non la fa, senza accordo per sostituirlo, il contratto è nullo.",
+           ("cc:1349", "non risulta che le parti vollero rimettersi al suo mero arbitrio, il terzo deve procedere con equo "
+                       "apprezzamento"),
+           ("cc:1349", "Se manca la determinazione del terzo o se questa e' manifestamente iniqua o erronea, la determinazione "
+                       "e' fatta dal giudice"),
+           ("cc:1349", "Se manca la determinazione del terzo e le parti non si accordano per sostituirlo, il contratto e' "
+                       "nullo")),),
+    "ist-cc-estinzione-della-fideiussione": (
+        _r("eccezioni", "Termine dell'art. 1957 c.c.: prima di contarci va letto il contratto di fideiussione. I moduli bancari "
+                        "contengono spesso una clausola che deroga all'art. 1957; la sua validità (anche rispetto allo schema "
+                        "dell'ABI) è questione di giurisprudenza, da verificare sul caso.",
+           ("cc:1957", "purche' il creditore entro sei mesi abbia proposto le sue istanze contro il debitore")),),
+    "ist-rescissione": (
+        _r("termini", "Prescrizione della rescissione: un anno dalla conclusione del contratto; ma se il fatto costituisce "
+                      "reato si applica il termine più lungo dell'ultimo comma dell'art. 2947 c.c. A differenza "
+                      "dell'annullamento, la rescindibilità non si può opporre in via di eccezione quando l'azione è prescritta.",
+           ("cc:1449", "L'azione di rescissione si prescrive in un anno dalla conclusione del contratto; ma se il fatto "
+                       "costituisce reato, si applica l'ultimo comma dell'art. 2947"),
+           ("cc:1449", "La rescindibilita' del contratto non puo' essere opposta in via di eccezione quando l'azione e' "
+                       "prescritta")),),
+    "ist-risarcimento-contrattuale": (
+        _r("rimedi", "Limite del danno prevedibile: se l'inadempimento o il ritardo non dipende da dolo del debitore, il "
+                     "risarcimento è limitato al danno che si poteva prevedere quando è sorta l'obbligazione.",
+           ("cc:1225", "Se l'inadempimento o il ritardo non dipende da dolo del debitore, il risarcimento e' limitato al danno "
+                       "che poteva prevedersi nel tempo in cui e' sorta l'obbligazione")),
+        _r("termini", "Termini brevi da controllare prima della prescrizione decennale: trasporto e spedizione, un anno "
+                      "(diciotto mesi se il trasporto inizia o finisce fuori d'Europa); vizi dell'opera nell'appalto, denunzia "
+                      "entro sessanta giorni e azione entro due anni dalla consegna; vizi nel contratto d'opera, denunzia "
+                      "entro otto giorni e azione entro un anno dalla consegna.",
+           ("cc:2951", "Si prescrivono in un anno i diritti derivanti dal contratto di spedizione e dal contratto di trasporto"),
+           ("cc:2951", "La prescrizione si compie con il decorso di diciotto mesi se il trasporto ha inizio o termine fuori "
+                       "d'Europa"),
+           ("cc:1667", "L'azione contro l'appaltatore si prescrive in due anni dal giorno della consegna dell'opera"),
+           ("cc:2226", "Il committente deve, a pena di decadenza, denunziare le difformita' e i vizi occulti al prestatore "
+                       "d'opera entro otto giorni dalla scoperta"),
+           ("cc:2226", "L'azione si prescrive entro un anno dalla consegna")),),
+    "ist-cc-assicurazione-disposizioni-generali": (
+        _r("termini", "Mancato pagamento del premio: se non è pagato il premio o la prima rata, l'assicurazione resta sospesa "
+                      "fino alle ore ventiquattro del giorno del pagamento; per i premi successivi resta sospesa dalle ore "
+                      "ventiquattro del quindicesimo giorno dopo la scadenza. Il contratto è risolto di diritto se "
+                      "l'assicuratore non agisce per la riscossione entro sei mesi dalla scadenza (non vale per le "
+                      "assicurazioni sulla vita).",
+           ("cc:1901", "l'assicurazione resta sospesa fino alle ore ventiquattro del giorno in cui il contraente paga quanto e' "
+                       "da lui dovuto"),
+           ("cc:1901", "l'assicurazione resta sospesa dalle ore ventiquattro del quindicesimo giorno dopo quello della scadenza"),
+           ("cc:1901", "il contratto e' risoluto di diritto se l'assicuratore, nel termine di sei mesi dal giorno in cui il "
+                       "premio o la rata sono scaduti, non agisce per la riscossione"),
+           ("cc:1901", "La presente norma non si applica alle assicurazioni sulla vita")),
+        _r("termini", "Prescrizione: le rate di premio si prescrivono in un anno dalle singole scadenze; gli altri diritti dal "
+                      "contratto di assicurazione in due anni dal fatto su cui si fondano (dieci anni nell'assicurazione sulla "
+                      "vita); nella responsabilità civile il termine decorre dalla richiesta del terzo danneggiato o dalla sua "
+                      "azione.",
+           ("cc:2952", "Il diritto al pagamento delle rate di premio si prescrive in un anno dalle singole scadenze"),
+           ("cc:2952", "si prescrivono in due anni dal giorno in cui si e' verificato il fatto su cui il diritto si fonda"),
+           ("cc:2952", "ad esclusione del contratto di assicurazione sulla vita i cui diritti si prescrivono in dieci anni"),
+           ("cc:2952", "il termine decorre dal giorno in cui il terzo ha richiesto il risarcimento all'assicurato o ha "
+                       "promosso contro di questo l'azione")),
+        _r("eccezioni", "Dichiarazioni inesatte o reticenti: il contratto è annullabile solo se il contraente ha agito con dolo "
+                        "o colpa grave, e l'assicuratore decade se non dichiara di impugnare entro tre mesi da quando ha "
+                        "conosciuto l'inesattezza; se il sinistro avviene prima, non paga.",
+           ("cc:1892", "sono causa di annullamento del contratto quando il contraente ha agito con dolo o con colpa grave"),
+           ("cc:1892", "L'assicuratore decade dal diritto d'impugnare il contratto se, entro tre mesi dal giorno in cui ha "
+                       "conosciuto l'inesattezza della dichiarazione o la reticenza"),
+           ("cc:1892", "Se il sinistro si verifica prima che sia decorso il termine indicato dal comma precedente, egli non e' "
+                       "tenuto a pagare la somma assicurata")),),
+    "ist-cc-assicurazione-contro-i-danni": (
+        _r("eccezioni", "Avviso del sinistro e salvataggio: l'assicurato che non li adempie con dolo perde il diritto "
+                        "all'indennità; se li omette per colpa, l'assicuratore può ridurre l'indennità in ragione del "
+                        "pregiudizio sofferto.",
+           ("cc:1915", "L'assicurato che dolosamente non adempie l'obbligo dell'avviso o del salvataggio perde il diritto "
+                       "all'indennita'"),
+           ("cc:1915", "l'assicuratore ha diritto di ridurre l'indennita' in ragione del pregiudizio sofferto")),
+        _r("termini", "Prescrizione: i diritti dal contratto di assicurazione contro i danni si prescrivono in due anni dal "
+                      "fatto su cui si fondano; nella responsabilità civile dalla richiesta del terzo danneggiato o dalla sua "
+                      "azione; le rate di premio in un anno dalle singole scadenze.",
+           ("cc:2952", "si prescrivono in due anni dal giorno in cui si e' verificato il fatto su cui il diritto si fonda"),
+           ("cc:2952", "il termine decorre dal giorno in cui il terzo ha richiesto il risarcimento all'assicurato o ha "
+                       "promosso contro di questo l'azione"),
+           ("cc:2952", "Il diritto al pagamento delle rate di premio si prescrive in un anno dalle singole scadenze")),),
+    "ist-cc-assicurazione-sulla-vita": (
+        _r("termini", "Prescrizione: i diritti dal contratto di assicurazione sulla vita si prescrivono in dieci anni.",
+           ("cc:2952", "ad esclusione del contratto di assicurazione sulla vita i cui diritti si prescrivono in dieci anni")),
+        _r("rimedi", "Beneficiario: per effetto della designazione acquista un diritto proprio ai vantaggi dell'assicurazione "
+                     "(non entra nell'eredità del contraente). Le somme dovute dall'assicuratore non si pignorano né si "
+                     "sequestrano, ma per i premi pagati restano salve la revocatoria a favore dei creditori e la collazione, "
+                     "l'imputazione e la riduzione delle donazioni.",
+           ("cc:1920", "Per effetto della designazione il terzo acquista un diritto proprio ai vantaggi dell'assicurazione"),
+           ("cc:1923", "non possono essere sottoposte ad azione esecutiva o cautelare"),
+           ("cc:1923", "Sono salve, rispetto ai premi pagati, le disposizioni relative alla revocazione degli atti compiuti in "
+                       "pregiudizio dei creditori e quelle relative alla collazione, all'imputazione e alla riduzione delle "
+                       "donazioni")),),
+    "ist-cc-trasporto-di-cose": (
+        _r("termini", "Prescrizione: i diritti dal contratto di trasporto si prescrivono in un anno (diciotto mesi se il "
+                      "trasporto inizia o finisce fuori d'Europa), dalla riconsegna avvenuta o dovuta o, in caso di sinistro, "
+                      "dal sinistro. Il ricevimento delle cose senza riserve con il pagamento estingue le azioni, salvo dolo o "
+                      "colpa grave del vettore; restano le azioni per perdita parziale o avaria non riconoscibili alla "
+                      "riconsegna, se il danno è denunziato appena conosciuto e non oltre otto giorni dal ricevimento.",
+           ("cc:2951", "Si prescrivono in un anno i diritti derivanti dal contratto di spedizione e dal contratto di trasporto"),
+           ("cc:2951", "La prescrizione si compie con il decorso di diciotto mesi se il trasporto ha inizio o termine fuori "
+                       "d'Europa"),
+           ("cc:2951", "ovvero dal giorno in cui e' avvenuta o sarebbe dovuta avvenire la riconsegna della cosa al luogo di "
+                       "destinazione"),
+           ("cc:1698", "Il ricevimento senza riserve delle cose trasportate col pagamento di quanto e' dovuto al vettore "
+                       "estingue le azioni derivanti dal contratto, tranne il caso di dolo o colpa grave del vettore"),
+           ("cc:1698", "purche' in quest'ultimo caso il danno sia denunziato appena conosciuto e non oltre otto giorni dopo il "
+                       "ricevimento")),
+        _r("rimedi", "Limite del risarcimento per perdita o avaria: si calcola sul prezzo corrente delle cose nel luogo e nel "
+                     "tempo della riconsegna e, nei trasporti nazionali terrestri, non può superare 1 euro per ogni chilogrammo "
+                     "di peso lordo della merce perduta o avariata.",
+           ("cc:1696", "Il danno derivante da perdita o da avaria si calcola secondo il prezzo corrente delle cose trasportate "
+                       "nel luogo e nel tempo della riconsegna"),
+           ("cc:1696", "non puo' essere superiore a 1 euro per ogni chilogrammo di peso lordo della merce perduta o avariata "
+                       "nei trasporti nazionali terrestri")),),
+    "ist-cc-comodato": (
+        _r("rimedi", "Obblighi del comodatario: custodisce la cosa con la diligenza del buon padre di famiglia, la usa solo per "
+                     "l'uso del contratto o della natura della cosa e non la concede a terzi senza il consenso del comodante; "
+                     "se non li rispetta, il comodante può chiedere la restituzione immediata e il risarcimento. Chi usa la "
+                     "cosa per un uso diverso o per un tempo più lungo risponde anche della perdita per causa non imputabile, "
+                     "salvo provare che sarebbe perita comunque.",
+           ("cc:1804", "Il comodatario e' tenuto a custodire e a conservare la cosa con la diligenza del buon padre di famiglia"),
+           ("cc:1804", "Non puo' concedere a un terzo il godimento della cosa senza il consenso del comodante"),
+           ("cc:1804", "il comodante puo' chiedere l'immediata restituzione della cosa, oltre al risarcimento del danno"),
+           ("cc:1805", "Il comodatario che impiega la cosa per un uso diverso o per un tempo piu' lungo di quello a lui "
+                       "consentito, e' responsabile della perdita avvenuta per causa a lui non imputabile")),),
+    "ist-cc-fideiussione-disposizioni-generali": (
+        _r("presupposti", "Fideiussione per obbligazioni future: si può prestare anche per un'obbligazione condizionale o "
+                          "futura, ma in questo caso deve prevedere l'importo massimo garantito.",
+           ("cc:1938", "La fideiussione puo' essere prestata anche per un'obbligazione condizionale o futura con la previsione, "
+                       "in questo ultimo caso, dell'importo massimo garantito")),),
 }
 
 
@@ -515,7 +696,7 @@ def punti_contratti(id_scheda: str, vuote: set[str]) -> tuple[list[tuple[str, Pu
     """Voci (sezione, punto, etichetta) per le sezioni ancora vuote della scheda e lacune dichiarate."""
     voci: list[tuple[str, Punto, str]] = []
     lacune: list[str] = []
-    if "giudice_rito" in vuote:
+    if "giudice_rito" in vuote or id_scheda in GIUDICE_SEMPRE:
         if id_scheda in SENZA_GIUDICE:
             lacune.append(f"Giudice e rito non scritti: {SENZA_GIUDICE[id_scheda]}.")
         else:

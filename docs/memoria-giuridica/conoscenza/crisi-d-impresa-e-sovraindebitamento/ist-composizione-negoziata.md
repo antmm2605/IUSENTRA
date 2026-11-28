@@ -1,6 +1,6 @@
 # Composizione negoziata della crisi
 
-- ID: `ist-composizione-negoziata` · materia: crisi d'impresa e sovraindebitamento · revisione 7 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-composizione-negoziata` · materia: crisi d'impresa e sovraindebitamento · revisione 8 · ultimo controllo 28/11/2026 18:26
 - Stato: verificata · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza di nomina dell'esperto sulla piattaforma telematica della camera di commercio, con eventuali misure protettive.
@@ -20,7 +20,7 @@
 - Alla composizione negoziata non si applica l'articolo. — _art. 12 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- L'imprenditore, al momento della presentazione dell'istanza, inserisce nella piattaforma telematica: a) i bilanci approvati degli ultimi tre esercizi, se non già depositati presso l'ufficio del registro delle imprese, oppure, per gli imprenditori che non sono tenuti al deposito dei bilanci, le dichiarazioni dei redditi e dell'IVA degli ultimi tre periodi di imposta, nonché una situazione economico-patrimoniale e finanziaria aggiornata a non oltre sessanta giorni prima della presentazione dell'istanza; a-bis) in caso di mancata approvazione dei bilanci, i progetti di bilancio o una situazione economico-patrimoniale e finanziaria aggiornata a non oltre sessanta giorni prima della presentazione dell'istanza; b) un progetto di piano di risanamento redatto secondo le indicazioni della lista di controllo di cui all'articolo 13, comma 2, e una relazione chiara e sintetica sull'attività in concr — _art. 17 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
+- L'imprenditore, al momento della presentazione dell'istanza, inserisce nella piattaforma telematica: a) i bilanci approvati degli ultimi tre esercizi, se non già depositati presso l'ufficio del registro delle imprese, oppure, per gli imprenditori che non sono tenuti al deposito dei bilanci, le dichiarazioni dei redditi e dell'IVA degli ultimi tre periodi di imposta, nonché una situazione economico-patrimoniale e finanziaria aggiornata a non oltre sessanta giorni prima della presentazione dell'istanza; a-bis) in caso di mancata approvazione dei bilanci, i progetti di bilancio o una situazione economico-patrimoniale e finanziaria aggiornata a non oltre sessanta giorni prima della presentazione dell'istanza; b) un progetto di piano di risanamento redatto secondo le indicazioni della lista di controllo di cui all'articolo 13, comma 2, e una relazione chiara e sintetica sull'attività in concreto esercitata recante un piano finanziario per i successivi sei mesi e le iniziative che intende adottare; c) l'elenco dei creditori, con l'indicazione dei rispettivi crediti scaduti e a scadere e dell'esistenza di diritti reali e personali di garanzia; … — _art. 17 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 - L'esperto, verificati la propria indipendenza e il possesso delle competenze e della disponibilità di tempo necessarie per lo svolgimento dell'incarico, entro due giorni lavorativi dalla ricezione della nomina, comunica all'imprenditore l'accettazione e contestualmente inserisce nella piattaforma la dichiarazione di accettazione e una dichiarazione resa ai sensi dell' articolo 47 del decreto del Presidente della Repubblica n. 445 del 2000 , sul possesso dei requisiti di indipendenza di cui all'articolo 16, comma. — _art. 17 d.lgs. 14/2019 (CCII)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
@@ -67,3 +67,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

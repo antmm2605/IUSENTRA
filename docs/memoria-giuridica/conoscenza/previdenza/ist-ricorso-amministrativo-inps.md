@@ -1,6 +1,6 @@
 # Ricorso amministrativo INPS
 
-- ID: `ist-ricorso-amministrativo-inps` · materia: previdenza · revisione 11 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-ricorso-amministrativo-inps` · materia: previdenza · revisione 12 · ultimo controllo 28/11/2026 18:26
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso amministrativo al comitato provinciale dell'INPS entro novanta giorni dalla comunicazione del provvedimento.
@@ -13,7 +13,7 @@
 
 ## Presupposti
 - Esauriti i ricorsi in via amministrativa, può essere proposta l'azione dinanzi l'autorità giudiziaria ai sensi degli articoli 459 e seguenti del codice di procedura civile. — _art. 47 d.P.R. 639/1970_ (ancora letterale trovata nel testo vigente)
-- Il comitato provinciale decide in via definitiva i ricorsi avverso i provvedimenti dell'Istituto concernenti: a) le prestazioni dell'assicurazione obbligatoria per l'invalidità, la vecchiaia ed i superstiti dei lavoratori dipendenti e le prestazioni del Fondo di garanzia per il trattamento di fine rapporto; b) le prestazioni delle gestioni dei lavoratori autonomi, ivi comprese quelle relative ai trattamenti familiari di loro competenza; c) le prestazioni della gestione speciale di previdenza a favore dei dipendenti da imprese esercenti miniere, cave e torbiere con lavorazione, ancorchè parziale, in sotteraneo; d) le prestazioni dell'assicurazione obbligatoria contro la disoccupazione involontaria; e) la pensione sociale; f) le prestazioni economiche di malattia, ivi comprese quelle dell'assicurazione obbligatoria contro la tubercolosi, e per la maternità; g) i trattamenti familiari; h) l — _art. 46 l. 88/1989_ (frase esatta del testo vigente (ancora letterale controllata))
+- Il comitato provinciale decide in via definitiva i ricorsi avverso i provvedimenti dell'Istituto concernenti: a) le prestazioni dell'assicurazione obbligatoria per l'invalidità, la vecchiaia ed i superstiti dei lavoratori dipendenti e le prestazioni del Fondo di garanzia per il trattamento di fine rapporto; b) le prestazioni delle gestioni dei lavoratori autonomi, ivi comprese quelle relative ai trattamenti familiari di loro competenza; c) le prestazioni della gestione speciale di previdenza a favore dei dipendenti da imprese esercenti miniere, cave e torbiere con lavorazione, ancorchè parziale, in sotteraneo; d) le prestazioni dell'assicurazione obbligatoria contro la disoccupazione involontaria; e) la pensione sociale; f) le prestazioni economiche di malattia, ivi comprese quelle dell'assicurazione obbligatoria contro la tubercolosi, e per la maternità; g) i trattamenti familiari; h) l'assegno per congedo matrimoniale; i) il trattamento di richiamo alle armi degli impiegati ed operai privati. — _art. 46 l. 88/1989_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - I ricorsi concernenti le prestazioni indicate nel comma 1, ad eccezione di quelle di cui alle lettere b ) ed e), sono decisi da una speciale commissione del comitato provinciale composta dai membri di cui ai numeri 1 , 2 , 4 , 5 e 6 del primo comma dell'articolo 34 del decreto del Presidente della Repubblica 30 aprile 1970, n. 639 . come sostituito dall'articolo 44 della presente legge. — _art. 46 l. 88/1989_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -85,3 +85,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|192/2005, pronuncia:Corte costituzionale|40/1993, pronuncia:Corte costituzionale|69/2014, pronuncia:Corte di Cassazione — civile|17415/2026, pronuncia:Corte di Cassazione — civile|29553/2026, pronuncia:Corte di Cassazione — civile|29556/2026
 - r10 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|40/1993
 - r11 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:413, norma:dlgs168:3
+- r12 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

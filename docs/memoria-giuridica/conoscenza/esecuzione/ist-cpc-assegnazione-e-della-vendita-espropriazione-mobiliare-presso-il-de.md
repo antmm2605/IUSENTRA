@@ -1,6 +1,6 @@
 # Assegnazione e vendita (espropriazione mobiliare presso il debitore)
 
-- ID: `ist-cpc-assegnazione-e-della-vendita-espropriazione-mobiliare-presso-il-de` · materia: esecuzione · revisione 10 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-cpc-assegnazione-e-della-vendita-espropriazione-mobiliare-presso-il-de` · materia: esecuzione · revisione 11 · ultimo controllo 28/11/2026 18:26
 - Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 529 c.p.c., art. 530 c.p.c., art. 531 c.p.c., art. 532 c.p.c..
@@ -31,7 +31,7 @@
 - Chi è incaricato della vendita fa trasportare, quando occorre, le cose pignorate nel luogo stabilito per l'incanto, e può richiedere l'intervento della forza pubblica. — _art. 536 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Se non vi sono opposizioni o se su di esse si raggiunge l'accordo delle parti comparse, il giudice dell'esecuzione dispone con ordinanza l'assegnazione o la vendita. Se vi sono opposizioni il giudice dell'esecuzione le decide con sentenza e dispone con ordinanza l'assegnazione o la vendita. Qualora ricorra l'ipotesi prevista dal secondo comma dell'art. 525, e non siano intervenuti creditori fino alla presentazione del ricorso, il giudice dell'esecuzione provvederà con decreto per l'assegnazione o la vendita; altrimenti provvederà a norma dei commi precedenti, ma saranno sentiti soltanto i creditori intervenuti nel termine previsto dal secondo comma dell'art. 525. Il giudice dell'esecuzione stabilisce che il versamento della cauzione, la presentazione delle offerte, lo svolgimento della gara tra gli offerenti, ai sensi dell'articolo 532, nonché il pagamento del prezzo, siano effettuati co — _art. 530 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se non vi sono opposizioni o se su di esse si raggiunge l'accordo delle parti comparse, il giudice dell'esecuzione dispone con ordinanza l'assegnazione o la vendita. Se vi sono opposizioni il giudice dell'esecuzione le decide con sentenza e dispone con ordinanza l'assegnazione o la vendita. Qualora ricorra l'ipotesi prevista dal secondo comma dell'art. 525, e non siano intervenuti creditori fino alla presentazione del ricorso, il giudice dell'esecuzione provvederà con decreto per l'assegnazione o la vendita; … — _art. 530 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - In ogni caso fornisce prova di avere effettuato la pubblicità disposta dal giudice . Il compenso al commissionario è stabilito dal giudice dell'esecuzione con decreto. — _art. 533 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando, nel corso delle operazioni di vendita, insorgono difficoltà il professionista delegato o il commissionario possono rivolgersi al giudice dell'esecuzione, il quale provvede con decreto. — _art. 534-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il ricorso non sospende le operazioni di vendita, salvo che il giudice dell'esecuzione, concorrendo gravi motivi, disponga la sospensione. — _art. 534-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -92,3 +92,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|326/2000, pronuncia:Corte costituzionale|37/1973, pronuncia:Corte costituzionale|407/2000, pronuncia:Corte costituzionale|68/1994, pronuncia:Corte di Cassazione — civile|15678/2024, pronuncia:Corte di Cassazione — civile|29059/2025
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|194/1992, pronuncia:Corte costituzionale|37/1973
 - r10 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

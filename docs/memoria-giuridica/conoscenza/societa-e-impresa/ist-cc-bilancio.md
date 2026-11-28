@@ -1,6 +1,6 @@
 # Bilancio (c.c., artt. 2423-2435-ter)
 
-- ID: `ist-cc-bilancio` · materia: società e impresa · revisione 10 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-cc-bilancio` · materia: società e impresa · revisione 11 · ultimo controllo 28/11/2026 18:26
 - Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2423 c.c., art. 2423-bis c.c., art. 2423-ter c.c., art. 2424 c.c..
@@ -20,7 +20,7 @@
 ## Eccezioni e tranelli
 - Il bilancio deve essere redatto in unità di euro, senza cifre decimali, ad eccezione della nota integrativa che può essere redatta in migliaia di euro. — _art. 2423 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Salve le disposizioni di leggi speciali per le società che esercitano particolari attività, nello stato patrimoniale e nel conto economico devono essere iscritte separatamente, e nell'ordine indicato, le voci previste negli articoli 2424 e 2425. — _art. 2423-ter c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Eventuali modifiche dei criteri di ammortamento e dei coefficienti applicati devono essere motivate nella nota integrativa; 3) l'immobilizzazione che, alla data della chiusura dell'esercizio, risulti durevolmente di valore inferiore a quello determinato secondo i numeri 1) e 2) deve essere iscritta a tale minore valore . Il minor valore non può essere mantenuto nei successivi bilanci se sono venuti meno i motivi della rettifica effettuata ; questa disposizione non si applica a rettifiche di valore relative all'avviamento . Per le immobilizzazioni consistenti in partecipazioni in imprese controllate o collegate che risultino iscritte per un valore superiore a quello derivante dall'applicazione del criterio di valutazione previsto dal successivo numero 4) o, se non vi sia obbligo di redigere il bilancio consolidato, al valore corrispondente alla frazione di patrimonio netto risultante dall — _art. 2426 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Eventuali modifiche dei criteri di ammortamento e dei coefficienti applicati devono essere motivate nella nota integrativa; 3) l'immobilizzazione che, alla data della chiusura dell'esercizio, risulti durevolmente di valore inferiore a quello determinato secondo i numeri 1) e 2) deve essere iscritta a tale minore valore . Il minor valore non può essere mantenuto nei successivi bilanci se sono venuti meno i motivi della rettifica effettuata ; questa disposizione non si applica a rettifiche di valore relative all'avviamento . Per le immobilizzazioni consistenti in partecipazioni in imprese controllate o collegate che risultino iscritte per un valore superiore a quello derivante dall'applicazione del criterio di valutazione previsto dal successivo numero 4) o, se non vi sia obbligo di redigere il bilancio consolidato, al valore corrispondente alla frazione di patrimonio netto risultante dall'ultimo bilancio dell'impresa partecipata, la differenza dovrà essere motivata nella nota integrativa; … — _art. 2426 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Sono salve le disposizioni delle leggi speciali. — _art. 2430 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le società che redigono il bilancio in forma abbreviata, in deroga a quanto disposto dall'articolo 2426, hanno la facoltà di iscrivere i titoli al costo di acquisto, i crediti al valore di presumibile realizzo e i debiti al valore nominale. Le società che a norma del presente articolo redigono il bilancio in forma abbreviata devono redigerlo in forma ordinaria quando per il secondo esercizio consecutivo abbiano superato due dei limiti indicati nel primo comma. — _art. 2435-bis c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -95,3 +95,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|18954/2026
 - r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

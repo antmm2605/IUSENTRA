@@ -1,6 +1,6 @@
 # Rapina (c.p., art. 628)
 
-- ID: `ist-cp-rapina` · materia: penale · revisione 15 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-cp-rapina` · materia: penale · revisione 16 · ultimo controllo 28/11/2026 18:26
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 628 c.p..
@@ -11,7 +11,7 @@
 - «Hanno assaltato il mio negozio e portato via l'incasso.»
 
 ## Presupposti
-- Chiunque, per procurare a sé o ad altri un ingiusto profitto, mediante violenza alla persona o minaccia, s'impossessa della cosa mobile altrui, sottraendola a chi la detiene, è punito con la reclusione da cinque a dieci anni e con la multa da euro 927 a euro 2.500. Alla stessa pena soggiace chi adopera violenza o minaccia immediatamente dopo la sottrazione, per assicurare a sé o ad altri il possesso della cosa sottratta, o per procurare a sé o ad altri l'impunità. La pena è della reclusione da sei a venti anni e della multa da euro 2.000 a euro 4.000: 1) se la violenza o minaccia è commessa con armi o da persona travisata, o da più persone riunite; 2) se la violenza consiste nel porre taluno in stato di incapacità di volere o di agire. 3) se la violenza o minaccia è posta in essere da persona che fa parte dell'associazione di cui all'articolo 416-bis; 3-bis) se il fatto è commesso nei lu — _art. 628 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Chiunque, per procurare a sé o ad altri un ingiusto profitto, mediante violenza alla persona o minaccia, s'impossessa della cosa mobile altrui, sottraendola a chi la detiene, è punito con la reclusione da cinque a dieci anni e con la multa da euro 927 a euro 2.500. Alla stessa pena soggiace chi adopera violenza o minaccia immediatamente dopo la sottrazione, per assicurare a sé o ad altri il possesso della cosa sottratta, o per procurare a sé o ad altri l'impunità. La pena è della reclusione da sei a venti anni e della multa da euro 2.000 a euro 4.000: 1) se la violenza o minaccia è commessa con armi o da persona travisata, o da più persone riunite; 2) se la violenza consiste nel porre taluno in stato di incapacità di volere o di agire. 3) se la violenza o minaccia è posta in essere da persona che fa parte dell'associazione di cui all'articolo 416-bis; 3-bis) se il fatto è commesso nei luoghi di cui all'articolo 624-bis) o in luoghi tali da ostacolare la pubblica o privata difesa; 3-ter) se il fatto è commesso all'interno di mezzi di pubblico trasporto; 3-quater) se il fatto è commesso nei confronti di persona che si trovi nell'atto di fruire ovvero che abbia appena fruito dei servizi di istituti di credito, uffici postali o sportelli automatici adibiti al prelievo di denaro; 3-quinquies) se il fatto è commesso nei confronti di persona ultrasessantacinquenne. — _art. 628 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se concorrono due o più delle circostanze di cui al terzo comma del presente articolo, ovvero se una di tali circostanze concorre con altra fra quelle indicate nell'articolo 61, la pena è della reclusione da sette a venti anni e della multa da euro 2.500 a euro 4.000. — _art. 628 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -74,3 +74,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r13 · 28/11/2026 17:13 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 28/11/2026 17:14 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 28/11/2026 17:57 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

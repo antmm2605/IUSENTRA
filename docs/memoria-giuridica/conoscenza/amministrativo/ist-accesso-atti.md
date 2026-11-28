@@ -1,6 +1,6 @@
 # Accesso agli atti (l. 241/1990, art. 116 c.p.a.)
 
-- ID: `ist-accesso-atti` · materia: amministrativo · revisione 11 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-accesso-atti` · materia: amministrativo · revisione 12 · ultimo controllo 28/11/2026 18:26
 - Stato: verificata · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso al TAR nel rito dell'accesso, oppure richiesta di riesame al difensore civico o alla Commissione per l'accesso; TAR competente.
@@ -12,7 +12,7 @@
 - «L'ufficio mi ha negato l'accesso ai verbali che mi riguardano dicendo che sono riservati.»
 
 ## Presupposti
-- Ai fini del presente capo si intende: a) per "diritto di accesso", il diritto degli interessati di prendere visione e di estrarre copia di documenti amministrativi; b) per "interessati", tutti i soggetti privati, compresi quelli portatori di interessi pubblici o diffusi, che abbiano un interesse diretto, concreto e attuale, corrispondente ad una situazione giuridicamente tutelata e collegata al documento al quale è chiesto l'accesso; c) per "controinteressati", tutti i soggetti, individuati o facilmente individuabili in base alla natura del documento richiesto, che dall'esercizio dell'accesso vedrebbero compromesso il loro diritto alla riservatezza; d) per "documento amministrativo", ogni rappresentazione grafica, fotocinematografica, elettromagnetica o di qualunque altra specie del contenuto di atti, anche interni o non relativi ad uno specifico procedimento, detenuti da una pubblica am — _art. 22 l. 241/1990_ (frase esatta del testo vigente (ancora letterale controllata))
+- Ai fini del presente capo si intende: a) per "diritto di accesso", il diritto degli interessati di prendere visione e di estrarre copia di documenti amministrativi; b) per "interessati", tutti i soggetti privati, compresi quelli portatori di interessi pubblici o diffusi, che abbiano un interesse diretto, concreto e attuale, corrispondente ad una situazione giuridicamente tutelata e collegata al documento al quale è chiesto l'accesso; c) per "controinteressati", tutti i soggetti, individuati o facilmente individuabili in base alla natura del documento richiesto, che dall'esercizio dell'accesso vedrebbero compromesso il loro diritto alla riservatezza; d) per "documento amministrativo", ogni rappresentazione grafica, fotocinematografica, elettromagnetica o di qualunque altra specie del contenuto di atti, anche interni o non relativi ad uno specifico procedimento, detenuti da una pubblica amministrazione e concernenti attività di pubblico interesse, indipendentemente dalla natura pubblicistica o privatistica della loro disciplina sostanziale; e) per "pubblica amministrazione", tutti i soggetti di diritto pubblico e i soggetti di diritto privato limitatamente alla loro attività di pubblico interesse disciplinata dal diritto nazionale o comunitario. — _art. 22 l. 241/1990_ (frase esatta del testo vigente (ancora letterale controllata))
 - Il diritto di accesso è esercitabile fino a quando la pubblica amministrazione ha l'obbligo di detenere i documenti amministrativi ai quali si chiede di accedere. — _art. 22 l. 241/1990_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -68,3 +68,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202603767/2026, pronuncia:CdS GIURISDIZIONALE - ROMA|202605914/2026, pronuncia:Corte costituzionale|223/2002, pronuncia:Corte costituzionale|42/2023, pronuncia:Corte di Cassazione — civile|14535/2026, pronuncia:Corte di Cassazione — civile|6272/2026
 - r11 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

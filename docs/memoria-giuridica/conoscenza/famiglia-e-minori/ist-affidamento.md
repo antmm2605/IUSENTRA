@@ -1,6 +1,6 @@
 # Affidamento e collocamento dei figli (anche nati fuori dal matrimonio)
 
-- ID: `ist-affidamento` · materia: famiglia e minori · revisione 12 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-affidamento` · materia: famiglia e minori · revisione 13 · ultimo controllo 28/11/2026 18:26
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso al tribunale del luogo di residenza abituale del minore (rito unificato delle persone, dei minorenni e delle famiglie).
@@ -30,7 +30,7 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
-- La domanda si propone con ricorso che contiene: a) l'indicazione dell'ufficio giudiziario davanti al quale la domanda è proposta; b) il nome, il cognome, il luogo e la data di nascita, la cittadinanza, la residenza o il domicilio o la dimora e il codice fiscale dell'attore e del convenuto, nonché dei figli comuni delle parti se minorenni, maggiorenni economicamente non autosufficienti o portatori di handicap grave, e degli altri soggetti ai quali le domande o il procedimento si riferiscono; c) il nome, il cognome e il codice fiscale del procuratore, unitamente all'indicazione della procura; d) la determinazione dell'oggetto della domanda; e) la chiara e sintetica esposizione dei fatti e degli elementi di diritto sui quali la domanda si fonda, con le relative conclusioni; f) l'indicazione specifica dei mezzi di prova dei quali l'attore intende valersi e dei documenti che offre in comunica — _art. 473-bis.12 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La domanda si propone con ricorso che contiene: a) l'indicazione dell'ufficio giudiziario davanti al quale la domanda è proposta; b) il nome, il cognome, il luogo e la data di nascita, la cittadinanza, la residenza o il domicilio o la dimora e il codice fiscale dell'attore e del convenuto, nonché dei figli comuni delle parti se minorenni, maggiorenni economicamente non autosufficienti o portatori di handicap grave, e degli altri soggetti ai quali le domande o il procedimento si riferiscono; c) il nome, il cognome e il codice fiscale del procuratore, unitamente all'indicazione della procura; d) la determinazione dell'oggetto della domanda; e) la chiara e sintetica esposizione dei fatti e degli elementi di diritto sui quali la domanda si fonda, con le relative conclusioni; f) l'indicazione specifica dei mezzi di prova dei quali l'attore intende valersi e dei documenti che offre in comunicazione. — _art. 473-bis.12 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Documenti e dati da verificare
 - residenza abituale del minore (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
@@ -75,3 +75,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|34143/2025
 - r11 · 26/11/2026 05:56 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

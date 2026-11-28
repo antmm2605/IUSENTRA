@@ -1,7 +1,7 @@
 # Cessione del contratto
 
-- ID: `ist-cc-cessione-del-contratto` · materia: contratti · revisione 10 · ultimo controllo 28/11/2026 18:19
-- Stato: verificata · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-cessione-del-contratto` · materia: contratti · revisione 12 · ultimo controllo 28/11/2026 18:26
+- Stato: lacune · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1406 c.c., art. 1407 c.c., art. 1408 c.c., art. 1409 c.c..
 
@@ -20,6 +20,7 @@
 - Ciascuna parte può sostituire a sé un terzo nei rapporti di un contratto a prestazioni corrispettive non ancora eseguite, purché l'altra parte vi consenta. — _art. 1406 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
+- Trasferimento d'azienda: l'acquirente dell'azienda subentra nei contratti per l'esercizio dell'azienda che non hanno carattere personale senza il consenso dell'altro contraente, salvo patto diverso; il terzo contraente può recedere entro tre mesi dalla notizia del trasferimento, se c'è giusta causa. — _art. 2558 c.c._ (ancora letterale trovata nel testo vigente)
 - Il contraente ceduto può opporre al cessionario tutte le eccezioni derivanti dal contratto, ma non quelle fondate su altri rapporti col cedente, salvo che ne abbia fatto espressa riserva al momento in cui ha consentito alla sostituzione. — _art. 1409 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
@@ -30,8 +31,8 @@
 
 ## Giudice e rito
 - Giudice per valore: nelle cause sull'esistenza, la validità o la risoluzione del contratto il valore si determina sulla parte del rapporto che è in contestazione. Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, se la legge non le attribuisce a un altro giudice; per le altre, e per ogni causa di valore indeterminabile, è competente il tribunale. — _art. 12 c.p.c.; art. 7 c.p.c.; art. 9 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Foro: è competente il giudice del luogo di residenza o di domicilio del convenuto (della sede, se è una persona giuridica) e, per le cause relative a diritti di obbligazione, anche il giudice del luogo in cui l'obbligazione è sorta o deve eseguirsi. Le parti possono derogare alla competenza per territorio solo con atto scritto riferito ad affari determinati, e il foro scelto è esclusivo solo se lo dicono espressamente; nelle condizioni generali di contratto la deroga alla competenza non ha effetto se non è approvata specificamente per iscritto. — _art. 18 c.p.c.; art. 19 c.p.c.; art. 20 c.p.c.; art. 29 c.p.c.; art. 1341 c.c._ (ancora letterale trovata nel testo vigente)
-- Contratto con un consumatore: si presume vessatoria, fino a prova contraria, la clausola che fissa il foro competente in un luogo diverso dalla residenza o dal domicilio elettivo del consumatore. — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+- Foro (salvo il consumatore, voce che segue): è competente il giudice del luogo di residenza o di domicilio del convenuto (della sede, se è una persona giuridica) e, per le cause relative a diritti di obbligazione, anche il giudice del luogo in cui l'obbligazione è sorta o deve eseguirsi. Le parti possono derogare alla competenza per territorio solo con atto scritto riferito ad affari determinati, e il foro scelto è esclusivo solo se lo dicono espressamente; nelle condizioni generali di contratto la deroga alla competenza non ha effetto se non è approvata specificamente per iscritto. — _art. 18 c.p.c.; art. 19 c.p.c.; art. 20 c.p.c.; art. 29 c.p.c.; art. 1341 c.c._ (ancora letterale trovata nel testo vigente)
+- Contratto con un consumatore: il foro dell'obbligazione e i fori convenzionali non valgono contro di lui. Per le controversie sui diritti dei consumatori nei contratti (informazioni, contratti a distanza e negoziati fuori dei locali commerciali, recesso) la competenza territoriale inderogabile è del giudice del luogo di residenza o di domicilio del consumatore; negli altri contratti si presume vessatoria, fino a prova contraria, la clausola che fissa il foro in un luogo diverso dalla sua residenza o dal suo domicilio elettivo. — _art. 66-bis d.lgs. 206/2005 (codice del consumo); art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 - Rito: davanti al tribunale la domanda si propone con citazione; si introduce con il procedimento semplificato quando i fatti non sono controversi, la domanda si fonda su prova documentale, è di pronta soluzione o richiede un'istruzione non complessa (nelle cause del tribunale in composizione monocratica anche fuori di questi casi). Davanti al giudice di pace la domanda si propone nelle forme del procedimento semplificato. — _art. 163 c.p.c.; art. 281-decies c.p.c.; art. 316 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Prima della causa, negoziazione assistita: chi vuole chiedere in giudizio il pagamento, a qualsiasi titolo, di somme non superiori a cinquantamila euro deve invitare l'altra parte, tramite il suo avvocato, a una convenzione di negoziazione assistita; è condizione di procedibilità, eccepita dal convenuto a pena di decadenza o rilevata dal giudice non oltre la prima udienza. Non vale per i contratti fra professionisti e consumatori, per le materie della mediazione obbligatoria, per il decreto ingiuntivo e la sua opposizione, e quando la parte può stare in giudizio personalmente. — _art. 3 d.l. 132/2014_ (ancora letterale trovata nel testo vigente)
 
@@ -51,6 +52,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - nessuno
 
 ## Limiti e lacune dichiarate
+- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (eccezioni): Consenso del ceduto senza l'eccezione del trasferimento d'azienda.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28348/2026, Corte di Cassazione — civile, sez. 3, n. 28358/2026, Corte di Cassazione — civile, sez. 3, n. 28360/2026, Corte costituzionale, n. 99/2025, Corte costituzionale, n. 90/2018, Corte costituzionale, n. 95/2006.
@@ -61,6 +63,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1408 c.c. (Rapporti fra contraente ceduto e cedente) — testo vigente, aggiornamento archivio n.d., versione `9ed72c439b7e8d08` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1408
 - art. 1409 c.c. (Rapporti fra contraente ceduto e cessionario) — testo vigente, aggiornamento archivio n.d., versione `4f5214ad830fce70` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1409
 - art. 1410 c.c. (Rapporti fra cedente e cessionario) — testo vigente, aggiornamento archivio n.d., versione `0c2d64867fce5343` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1410
+- art. 2558 c.c. (Successione nei contratti) — testo vigente, aggiornamento archivio n.d., versione `23d13eb6cad223fe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2558
 - art. 12 c.p.c. (Cause relative a rapporti obbligatori, a locazioni e a divisioni) — testo vigente, aggiornamento archivio n.d., versione `1bd86e47e95380d1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art12
 - art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
@@ -70,6 +73,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 20 c.p.c. (Foro facoltativo per le cause relative a diritti di obbligazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `a85515452e1b2416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art20
 - art. 29 c.p.c. (Forma ed effetti dell'accordo delle parti) — testo vigente, aggiornamento archivio n.d., versione `630fa8834a6611df` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art29
 - art. 1341 c.c. (Condizioni generali di contratto) — testo vigente, aggiornamento archivio n.d., versione `81d9e1d6d82f724e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1341
+- art. 66-bis d.lgs. 206/2005 (codice del consumo) (Foro competente) — testo vigente, aggiornamento archivio 11/11/2026, versione `613f14b22deaf2a5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art66bis
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
@@ -91,3 +95,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 28/11/2026 17:32 · fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
 - r10 · 28/11/2026 17:34 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 28/11/2026 18:25 · fonti cambiate: norma:cc:2558, norma:dlgs206:66bis
+- r12 · 28/11/2026 18:26 · contenuto delle regole cambiato con le stesse fonti

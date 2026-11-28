@@ -1,6 +1,6 @@
 # Diritto di recesso del consumatore
 
-- ID: `ist-recesso-consumatore` · materia: consumatori · revisione 9 · ultimo controllo 28/11/2026 18:19
+- ID: `ist-recesso-consumatore` · materia: consumatori · revisione 10 · ultimo controllo 28/11/2026 18:26
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione esplicita di recesso (anche con il modulo tipo) entro il termine.
@@ -20,7 +20,7 @@
 - La disposizione di cui al presente comma non si applica ai contratti conclusi nel contesto di visite domiciliari da parte di un professionista, richieste da un consumatore e non organizzate dal medesimo in forma collettiva. — _art. 52 d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Fatto salvo l'articolo 53, il periodo di recesso di cui al comma 1 del presente articolo termina dopo quattrodici giorni, o, nei casi di cui al comma 1-bis, dopo trenta giorni a decorrere: a) nel caso dei contratti di servizi, dal giorno della conclusione del contratto; b) nel caso di contratti di vendita, dal giorno in cui il consumatore o un terzo, diverso dal vettore e designato dal consumatore, acquisisce il possesso fisico dei beni o: 1) nel caso di beni multipli ordinati dal consumatore mediante un solo ordine e consegnati separatamente, dal giorno in cui il consumatore o un terzo, diverso dal vettore e designato dal consumatore, acquisisce il possesso fisico dell'ultimo bene; 2) nel caso di consegna di un bene costituito da lotti o pezzi multipli, dal giorno in cui il consumatore o un terzo, diverso dal vettore e designato dal consumatore, acquisisce il possesso fisico dell'ultimo — _art. 52 d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
+- Fatto salvo l'articolo 53, il periodo di recesso di cui al comma 1 del presente articolo termina dopo quattrodici giorni, o, nei casi di cui al comma 1-bis, dopo trenta giorni a decorrere: a) nel caso dei contratti di servizi, dal giorno della conclusione del contratto; b) nel caso di contratti di vendita, dal giorno in cui il consumatore o un terzo, diverso dal vettore e designato dal consumatore, acquisisce il possesso fisico dei beni o: 1) nel caso di beni multipli ordinati dal consumatore mediante un solo ordine e consegnati separatamente, dal giorno in cui il consumatore o un terzo, diverso dal vettore e designato dal consumatore, acquisisce il possesso fisico dell'ultimo bene; 2) nel caso di consegna di un bene costituito da lotti o pezzi multipli, dal giorno in cui il consumatore o un terzo, diverso dal vettore e designato dal consumatore, acquisisce il possesso fisico dell'ultimo lotto o pezzo; 3) nel caso di contratti per la consegna periodica di beni durante un determinato periodo di tempo, dal giorno in cui il consumatore o un terzo, diverso dal vettore e designato dal consumatore, acquisisce il possesso fisico del primo bene; c) nel caso di contratti per la fornitura di acqua, gas o elettricità, quando non sono messi in vendita in un volume limitato o in quantità determinata, di teleriscaldamento o di contenuto digitale non fornito su un supporto materiale, dal giorno della conclusione del contratto. — _art. 52 d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
 - A meno che il professionista abbia offerto di ritirare egli stesso i beni, il consumatore restituisce i beni o li consegna al professionista o a un terzo autorizzato dal professionista a ricevere i beni, senza indebito ritardo e in ogni caso entro quattordici giorni dalla data in cui ha comunicato al professionista la sua decisione di recedere dal contratto ai sensi dell'articolo. — _art. 57 d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
@@ -68,3 +68,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:33, norma:dlgs206:66bis, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs206:33, norma:dlgs206:66bis
+- r10 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

@@ -1165,3 +1165,16 @@ def test_revisione_4_contratti_norme_decisive_e_foro_del_consumatore():
     assert any("inderogabile" in t for t in _voci("ist-cc-mutuo", "giudice_rito"))
     assert any("Giudice per valore" in t for t in _voci("ist-cc-fideiussione-disposizioni-generali", "giudice_rito"))
     assert any("da verificare" in x or "va verificato" in x for x in consultazione.scheda("ist-cc-rapporti-tra-creditore-e-fideiussore")["lacune"])
+
+
+def test_revisione_4_schede_corrette_restano_con_lacune():
+    """Quarta revisione, punto 4: ogni errore della quarta revisione è registrato «corretto_da_ricontrollare» e la sua
+    scheda resta «con lacune» finché il valutatore non la ricontrolla."""
+    quarta = {k: v for k, v in generatore.errori_segnalati().items()
+              if any(e.get("revisione", "").startswith("quarta") for e in v)}
+    assert len(quarta) == 20
+    for ident, errori in quarta.items():
+        assert all(e["stato"] == "corretto_da_ricontrollare" for e in errori if e["revisione"].startswith("quarta")), ident
+        s = consultazione.scheda(ident)
+        assert s["stato_verifica"] == "lacune", ident
+        assert any(x.startswith("Errore segnalato dalla revisione giuridica") for x in s["lacune"]), ident

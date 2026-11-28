@@ -49,6 +49,14 @@ def _schema_sql() -> str:
 
 _instances: Dict[str, "StudioDB"] = {}
 _instances_lock = threading.Lock()
+# Istanze già tolte dalla cache ma ancora in mano a chi le aveva prese (gestori di lunga vita): a ogni nuova
+# invalidazione dello stesso percorso si ritirano anche le loro connessioni. Riferimenti deboli: non le tengono in vita.
+_sostituite: Dict[str, "weakref.WeakSet[StudioDB]"] = {}
+# Connessioni di altri thread trovate con una transazione aperta al momento dell'invalidazione: si chiudono quando
+# la transazione finisce, quando il thread finisce oppure, al più tardi, dopo _ATTESA_TRANSAZIONE_S secondi.
+_in_attesa: list[tuple[sqlite3.Connection, weakref.ref, float, weakref.ref]] = []
+_in_attesa_lock = threading.Lock()
+_ATTESA_TRANSAZIONE_S = 30.0
 logger = logging.getLogger(__name__)
 _SQLITE_BUSY_TIMEOUT_MS = 30000
 _SQLITE_WRITE_ATTEMPTS = 8
@@ -58,6 +66,52 @@ class _Proprietario:
     """Segno di vita di un thread (o greenlet): vive nel suo threading.local e muore con lui."""
 
     __slots__ = ("__weakref__",)
+
+
+def _in_transazione(conn: sqlite3.Connection) -> bool:
+    try:
+        return bool(conn.in_transaction)
+    except sqlite3.Error:  # connessione già chiusa
+        return False
+
+
+def _chiudi_connessione(conn: sqlite3.Connection) -> None:
+    try:
+        conn.close()
+    except sqlite3.Error:
+        pass
+
+
+def _chiudi_rinviate() -> int:
+    """Chiude le connessioni rinviate la cui transazione è finita, il cui thread è finito o scadute."""
+    if not _in_attesa:
+        return 0
+    adesso = time.monotonic()
+    pronte: list[sqlite3.Connection] = []
+    with _in_attesa_lock:
+        restano = []
+        for voce in _in_attesa:
+            conn, proprietario, scadenza, istanza_ref = voce
+            if proprietario() is None or not _in_transazione(conn):
+                pronte.append(conn)
+            elif adesso >= scadenza:
+                # Il thread è vivo e la transazione non si è chiusa nel tempo concesso: si annulla (rollback di
+                # SQLite alla chiusura) e il thread, al prossimo uso, riceve un errore esplicito.
+                istanza = istanza_ref()
+                if istanza is not None:
+                    istanza._segna_interrotta(conn, proprietario)
+                logger.warning(
+                    "SQLite tenant %s: transazione ancora aperta %s s dopo l'invalidazione, annullata",
+                    getattr(istanza, "db_path", "?"),
+                    int(_ATTESA_TRANSAZIONE_S),
+                )
+                pronte.append(conn)
+            else:
+                restano.append(voce)
+        _in_attesa[:] = restano
+    for conn in pronte:
+        _chiudi_connessione(conn)
+    return len(pronte)
 
 
 def _is_locked_error(exc: BaseException) -> bool:
@@ -181,6 +235,11 @@ class StudioDB:
         # controlli operativi del mattino lasciavano aperti decine di studio.db temporanei già cancellati).
         self._connessioni: list[tuple[sqlite3.Connection, weakref.ref]] = []
         self._connessioni_lock = threading.Lock()
+        # Cresce a ogni ritiro delle connessioni (invalidate, chiudi_tutte): ogni thread confronta il numero con
+        # quello della propria connessione e, se è cambiato, la lascia e ne apre una nuova sul file attuale.
+        self._generazione = 0
+        # Connessioni chiuse d'autorità con la transazione ancora aperta: il loro thread deve saperlo.
+        self._interrotte: list[tuple[sqlite3.Connection, weakref.ref]] = []
         self._readonly_only = bool(readonly)
         self._existing_only = not initialize_schema
         if initialize_schema:
@@ -198,8 +257,16 @@ class StudioDB:
         except Exception:
             return False
 
-    def _registra_connessione(self, conn: sqlite3.Connection) -> sqlite3.Connection:
+    def _apri(self, fabbrica) -> sqlite3.Connection:
+        """Apre una connessione per il thread corrente e la registra con la generazione letta prima di aprirla."""
+        generazione = getattr(self, "_generazione", 0)
+        return self._registra_connessione(fabbrica(), generazione)
+
+    def _registra_connessione(self, conn: sqlite3.Connection, generazione: int | None = None) -> sqlite3.Connection:
         self._local._conn = conn
+        # Se nel frattempo c'è stata un'invalidazione la connessione nasce già superata: al prossimo uso si riapre.
+        self._local._gen = getattr(self, "_generazione", 0) if generazione is None else generazione
+        _chiudi_rinviate()
         elenco = getattr(self, "_connessioni", None)
         if elenco is not None:
             proprietario = getattr(self._local, "_proprietario", None)
@@ -229,33 +296,101 @@ class StudioDB:
     def _close_thread_connection(self) -> None:
         conn = getattr(self._local, "_conn", None)
         if conn is not None:
-            try:
-                conn.close()
-            except sqlite3.Error:
-                pass
+            _chiudi_connessione(conn)
             self._dimentica_connessione(conn)
         self._local._conn = None
 
-    def chiudi_tutte(self) -> int:
-        """Chiude le connessioni di tutti i thread (non solo del thread corrente); restituisce quante."""
+    def _segna_interrotta(self, conn: sqlite3.Connection, proprietario: weakref.ref) -> None:
+        with self._connessioni_lock:
+            self._interrotte[:] = [voce for voce in self._interrotte if voce[1]() is not None]
+            self._interrotte.append((conn, proprietario))
+
+    def _conn_del_thread(self) -> sqlite3.Connection | None:
+        """Connessione valida del thread corrente, oppure None se va aperta.
+
+        Una connessione ritirata (database invalidato o ``chiudi_tutte``) non si riusa: se ha ancora una
+        transazione aperta resta al suo thread fino a commit o rollback, poi si chiude e se ne apre una nuova
+        sul file attuale. Se la transazione è stata annullata d'autorità il thread riceve un errore esplicito,
+        così non prosegue a metà su una connessione nuova credendo salvata la prima parte.
+        """
+        local = self._local
+        conn = getattr(local, "_conn", None)
+        if conn is None or getattr(local, "_gen", 0) == getattr(self, "_generazione", 0):
+            return conn
+        if _in_transazione(conn):
+            return conn
+        local._conn = None
+        _chiudi_connessione(conn)
+        self._dimentica_connessione(conn)
+        with self._connessioni_lock:
+            interrotta = any(voce[0] is conn for voce in self._interrotte)
+            self._interrotte[:] = [voce for voce in self._interrotte if voce[0] is not conn]
+        if interrotta:
+            raise sqlite3.OperationalError(
+                f"Transazione annullata: il database {self.db_path} è stato sostituito o chiuso mentre era "
+                "aperta. Nessuna modifica della transazione è stata salvata: ripetere l'operazione."
+            )
+        return None
+
+    def _ritira_connessioni(self, *, rispetta_transazioni: bool) -> int:
+        """Ritira le connessioni di tutti i thread; restituisce quante ne ha chiuse subito.
+
+        Con ``rispetta_transazioni`` la connessione di un altro thread ancora vivo che ha una transazione aperta
+        non si chiude ora: passa fra le rinviate (vedi ``_chiudi_rinviate``). La connessione del thread che
+        chiama si chiude sempre subito: è lui a chiedere la chiusura.
+        """
         elenco = getattr(self, "_connessioni", None)
         if elenco is None:
             self.chiudi()
             return 0
         with self._connessioni_lock:
-            da_chiudere, elenco[:] = [voce[0] for voce in elenco], []
-        for conn in da_chiudere:
-            try:
-                conn.close()
-            except sqlite3.Error:
-                pass
+            self._generazione = getattr(self, "_generazione", 0) + 1
+            voci, elenco[:] = list(elenco), []
+        mia = getattr(self._local, "_conn", None)
+        chiuse = 0
+        rinviate = []
+        scadenza = time.monotonic() + _ATTESA_TRANSAZIONE_S
+        for conn, proprietario in voci:
+            if rispetta_transazioni and conn is not mia and proprietario() is not None and _in_transazione(conn):
+                rinviate.append((conn, proprietario, scadenza, weakref.ref(self)))
+                continue
+            if _in_transazione(conn):
+                if conn is mia:
+                    logger.warning(
+                        "SQLite tenant %s: chiuso con una transazione aperta nello stesso thread, annullata",
+                        self.db_path,
+                    )
+                elif proprietario() is not None:
+                    # Chiusura immediata chiesta in modo esplicito (chiudi_tutte): il thread deve saperlo.
+                    self._segna_interrotta(conn, proprietario)
+            _chiudi_connessione(conn)
+            chiuse += 1
+        if rinviate:
+            logger.warning(
+                "SQLite tenant %s: %s connessioni con transazione aperta, chiusura rinviata alla fine della transazione",
+                self.db_path,
+                len(rinviate),
+            )
+            with _in_attesa_lock:
+                _in_attesa.extend(rinviate)
+        if mia is not None and all(voce[0] is not mia for voce in voci):
+            # Già ritirata da un'altra invalidazione e rimasta fra le rinviate: chi chiama la chiude ora.
+            _chiudi_connessione(mia)
         self._local._conn = None
-        return len(da_chiudere)
+        return chiuse
+
+    def chiudi_tutte(self) -> int:
+        """Chiude subito le connessioni di tutti i thread (non solo del thread corrente); restituisce quante.
+
+        Chi ha ancora l'istanza in mano non resta con una connessione chiusa: al prossimo ``conn`` ne riceve una
+        nuova. Una transazione aperta in un altro thread viene annullata e quel thread riceve un errore esplicito.
+        """
+        return self._ritira_connessioni(rispetta_transazioni=False)
 
     def _conn_per_scrittura(self) -> sqlite3.Connection:
         if getattr(self, '_readonly_only', False):
             raise PermissionError("Connessione di consultazione: scrittura non consentita.")
-        conn = getattr(self._local, "_conn", None)
+        conn = self._conn_del_thread()
         if conn is not None and not self._conn_query_only(conn):
             return conn
         if conn is not None:
@@ -263,7 +398,7 @@ class StudioDB:
         last_error: sqlite3.OperationalError | None = None
         for attempt in range(8):
             try:
-                return self._registra_connessione(self._connect_writable())
+                return self._apri(self._connect_writable)
             except sqlite3.OperationalError as exc:
                 last_error = exc
                 message = str(exc).lower()
@@ -294,25 +429,52 @@ class StudioDB:
                     _instances[key] = cls(key)
         return _instances[key]
 
+    @staticmethod
+    def _togli_dalla_cache(chiavi: list[str]) -> tuple[int, list["StudioDB"]]:
+        """Toglie le chiavi dalla cache; restituisce quante istanze erano in cache e tutte quelle da ritirare."""
+        da_ritirare: list[StudioDB] = []
+        in_cache = 0
+        with _instances_lock:
+            for chiave in chiavi:
+                vecchie = _sostituite.get(chiave)
+                if vecchie is not None:
+                    da_ritirare.extend(vecchie)
+                istanza = _instances.pop(chiave, None)
+                if istanza is not None:
+                    in_cache += 1
+                    da_ritirare.append(istanza)
+                    if vecchie is None:
+                        vecchie = _sostituite[chiave] = weakref.WeakSet()
+                    vecchie.add(istanza)
+                elif vecchie is not None and not vecchie:
+                    del _sostituite[chiave]
+        return in_cache, da_ritirare
+
     @classmethod
     def invalidate(cls, db_path: str) -> None:
-        """Chiude e rimuove l'istanza cache per un database appena sostituito."""
-        key = str(resolve_sqlite_path(db_path))
-        with _instances_lock:
-            instance = _instances.pop(key, None)
-        if instance is not None:
-            instance.chiudi()
+        """Toglie dalla cache l'istanza di un database appena sostituito e ne ritira le connessioni di ogni thread.
+
+        Dopo la chiamata nessuna connessione della vecchia istanza resta usabile: quelle ferme si chiudono subito
+        (chi ne aveva una in mano riceve «Cannot operate on a closed database»), quelle di altri thread con una
+        transazione aperta si chiudono a transazione finita. Chi ha ancora l'istanza in mano riceve da ``conn``
+        una connessione nuova, aperta sul file attuale.
+        """
+        _, istanze = cls._togli_dalla_cache([str(resolve_sqlite_path(db_path))])
+        for istanza in istanze:
+            istanza._ritira_connessioni(rispetta_transazioni=True)
+        _chiudi_rinviate()
 
     @classmethod
     def invalidate_sotto(cls, cartella: str | Path) -> int:
-        """Chiude e toglie dalla cache tutti i database sotto ``cartella`` (cartelle temporanee dei controlli)."""
+        """Come ``invalidate`` per tutti i database sotto ``cartella`` (cartelle temporanee dei controlli)."""
         radice = Path(cartella).resolve()
         with _instances_lock:
-            chiavi = [k for k in _instances if Path(k) == radice or radice in Path(k).parents]
-            istanze = [_instances.pop(k) for k in chiavi]
+            chiavi = [k for k in {*_instances, *_sostituite} if Path(k) == radice or radice in Path(k).parents]
+        in_cache, istanze = cls._togli_dalla_cache(chiavi)
         for istanza in istanze:
-            istanza.chiudi_tutte()
-        return len(istanze)
+            istanza._ritira_connessioni(rispetta_transazioni=True)
+        _chiudi_rinviate()
+        return in_cache
 
     @classmethod
     def from_data_path(cls, any_data_file: str) -> "StudioDB":
@@ -335,10 +497,10 @@ class StudioDB:
     @property
     def conn(self) -> sqlite3.Connection:
         """Connessione per-thread. Apre e configura al primo accesso."""
-        if not hasattr(self._local, "_conn") or self._local._conn is None:
-            self._registra_connessione(
-                self._connect_readonly() if getattr(self, '_readonly_only', False) else self._connect())
-        return self._local._conn
+        conn = self._conn_del_thread()
+        if conn is None:
+            conn = self._apri(self._connect_readonly if getattr(self, '_readonly_only', False) else self._connect)
+        return conn
 
     def _connect(self) -> sqlite3.Connection:
         try:
@@ -496,9 +658,9 @@ class StudioDB:
             raise last_error
 
     def _ensure_schema_once(self) -> None:
-        conn = getattr(self._local, "_conn", None)
+        conn = self._conn_del_thread()
         if conn is None:
-            conn = self._registra_connessione(self._connect())
+            conn = self._apri(self._connect)
         conn.executescript(_schema_sql())
         from pct.transactional_outbox import ensure_outbox_schema
         ensure_outbox_schema(conn)

@@ -1,6 +1,6 @@
 # Rapina (c.p., art. 628)
 
-- ID: `ist-cp-rapina` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 17:35
+- ID: `ist-cp-rapina` · materia: penale · revisione 15 · ultimo controllo 28/11/2026 17:57
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 628 c.p..
@@ -47,7 +47,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- art. 628 c.p.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato con le parole vigenti riportate dalle note («e' punito con la reclusione da cinque a dieci anni e con la multa da euro 927 a euro 2.500», note (277) e (296): l. 23 giugno 2017, n. 103, art. 1, comma 8, lett. a) (da quattro a dieci anni, multa da euro 927 a euro 2.500) e l. 26 aprile 2019, n. 36, art. 6, comma 1, lett. a) («quattro» sostituita da «cinque»)).
+- art. 628 c.p.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato secondo le note («e' punito con la reclusione da cinque a dieci anni e con la multa da euro 927 a euro 2.500», note (277) e (296): l. 23 giugno 2017, n. 103, art. 1, comma 8, lett. a) (da quattro a dieci anni, multa da euro 927 a euro 2.500) e l. 26 aprile 2019, n. 36, art. 6, comma 1, lett. a) («quattro» sostituita da «cinque»)).
 - 4 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 4, n. 39570/2026, Corte costituzionale, n. 44/2026, Corte costituzionale, n. 45/2026, Corte costituzionale, n. 3/2026.
 - Sezione incompleta: competenza e rito non sono scritti per questi articoli. art. 628 c.p.: la Corte costituzionale è intervenuta sulla pena (Corte cost. n. 86/2024): va letta la pena risultante. Vanno letti sulla norma: la pena non si calcola in automatico.
 - Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
@@ -73,3 +73,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r12 · 28/11/2026 13:22 · fonti cambiate: norma:cp:628
 - r13 · 28/11/2026 17:13 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 28/11/2026 17:14 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 28/11/2026 17:57 · contenuto delle regole cambiato con le stesse fonti

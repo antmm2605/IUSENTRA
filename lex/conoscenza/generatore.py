@@ -512,9 +512,11 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
         cons = _cz_testo.norme_consolidate().get(n.chiave, {})
         if cons.get("stato") == "consolidata":
             f["consolidato"] = cons["modifiche"]
+            passi = cons["modifiche"]
             lacune.append(f"{f['citazione']}: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di "
-                          f"Lex il testo è aggiornato con le parole vigenti riportate dalle note ("
-                          + "; ".join(f"«{m['vigenti']}», {m['fonte']}" for m in cons["modifiche"]) + ").")
+                          f"Lex il testo è aggiornato secondo le note ("
+                          + "; poi ".join(f"«{m['vigenti']}», {m['fonte']}" for m in passi) + ")"
+                          + (f". Vigono le parole dell'ultimo passaggio: «{passi[-1]['vigenti']}»." if len(passi) > 1 else "."))
         if _cz_testo.testo_non_aggiornato(n.chiave):
             f["testo_non_aggiornato"] = True
             lacune.append(f"{f['citazione']}: la biblioteca avvisa che le note di Normattiva riportano modifiche che potrebbero "

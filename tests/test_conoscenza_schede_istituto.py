@@ -1010,7 +1010,7 @@ def test_articoli_stampati_senza_le_ultime_modifiche_consolidati_alla_fonte():
     cons = correzioni.norme_consolidate()
     assert sum(v["stato"] == "consolidata" for v in cons.values()) == 15 and cons["cp:646"]["modifiche"][0]["fonte"].startswith("nota (294)")
     for chiave, vigenti, stampate in (
-            ("cp:646", "con la reclusione da due a cinque anni e con la multa da euro 1.000 a euro 3.000", "reclusione fino a tre anni"),
+            ("cp:646", "con la reclusione fino a cinque anni e con la multa da euro 1.000 a euro 3.000", "reclusione fino a tre anni"),
             ("cp:628", "con la reclusione da cinque a dieci anni e con la multa da euro 927 a euro 2.500", "reclusione da tre a dieci anni"),
             ("cp:625", "della reclusione da due a sei anni e della multa da euro 927 a euro 1.500", "reclusione da uno a sei anni"),
             ("cp:639", "con la multa fino a euro 309", "multa fino a lire mille"),
@@ -1019,6 +1019,10 @@ def test_articoli_stampati_senza_le_ultime_modifiche_consolidati_alla_fonte():
         assert contiene(chiave, vigenti) and not correzioni.testo_non_aggiornato(chiave), chiave
         corpo = __import__("lex.harness.norme", fromlist=["testo_norma"]).testo_norma(chiave).testo.split("AGGIORNAMENTO")[0]
         assert stampate not in " ".join(corpo.split()), chiave
+    # Art. 646 c.p.: dopo la l. 3/2019 la Corte cost. n. 46/2024 ha sostituito «da due a cinque anni» con «fino a cinque anni».
+    corpo_646 = __import__("lex.harness.norme", fromlist=["testo_norma"]).testo_norma("cp:646").testo.split("AGGIORNAMENTO")[0]
+    assert "reclusione da due a cinque anni" not in " ".join(corpo_646.split())       # resta solo nella nota (294)
+    assert cons["cp:646"]["modifiche"][-1]["fonte"].startswith("nota (356)")
     assert not correzioni.testo_non_aggiornato("l689:22") and not correzioni.testo_non_aggiornato("tub:117")     # falsi allarmi
     # Casi dubbi: la nota non combacia con il testo stampato; nessuna frase copiata.
     for chiave in ("dlgs165:34bis", "dlgs285:121", "dlgs285:123"):

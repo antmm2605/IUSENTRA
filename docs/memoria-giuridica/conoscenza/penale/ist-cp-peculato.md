@@ -1,6 +1,6 @@
 # Peculato (c.p., art. 314)
 
-- ID: `ist-cp-peculato` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 17:35
+- ID: `ist-cp-peculato` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 17:57
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 314 c.p..

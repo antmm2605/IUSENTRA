@@ -1,6 +1,6 @@
 # Delitti contro l'autorità delle decisioni giudiziarie
 
-- ID: `ist-cp-delitti-contro-l-autorita-delle-decisioni-giudiziarie` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 17:35
+- ID: `ist-cp-delitti-contro-l-autorita-delle-decisioni-giudiziarie` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 17:57
 - Stato: lacune · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 385 c.p., art. 386 c.p., art. 387 c.p., art. 387-bis c.p..

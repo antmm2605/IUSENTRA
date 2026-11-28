@@ -1,6 +1,6 @@
 # Riconoscimento dei figli nati fuori dal matrimonio
 
-- ID: `ist-cc-riconoscimento-dei-figli-nati-fuori-dal-matrimonio` · materia: famiglia e minori · revisione 12 · ultimo controllo 28/11/2026 17:35
+- ID: `ist-cc-riconoscimento-dei-figli-nati-fuori-dal-matrimonio` · materia: famiglia e minori · revisione 13 · ultimo controllo 28/11/2026 17:57
 - Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 250 c.c., art. 251 c.c., art. 252 c.c., art. 253 c.c..
@@ -61,7 +61,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- art. 252 c.c.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato con le parole vigenti riportate dalle note («dell'altro coniuge convivente e degli altri figli che abbiano compiuto», nota (223): d.lgs. 28 dicembre 2013, n. 154, art. 23, comma 1, lett. c)).
+- art. 252 c.c.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato secondo le note («dell'altro coniuge convivente e degli altri figli che abbiano compiuto», nota (223): d.lgs. 28 dicembre 2013, n. 154, art. 23, comma 1, lett. c)).
 - Corte costituzionale, n. 494/2002: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 625/1987: disponibile solo la massima; fatti e motivazione non letti.
 - 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 155/2025, Corte costituzionale, n. 68/2025, Corte di Cassazione — civile, sez. 1, n. 8762/2023, Corte costituzionale, n. 32/2021, Corte di Cassazione — civile, sez. L, n. 18966/2025, Corte costituzionale, n. 335/2009.
@@ -101,3 +101,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 28/11/2026 13:22 · fonti cambiate: norma:cc:252
+- r13 · 28/11/2026 17:57 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Disposizioni generali. Cooperative a mutualità prevalente
 
-- ID: `ist-cc-disposizioni-generali-cooperative-a-mutualita-prevalente` · materia: società e impresa · revisione 9 · ultimo controllo 28/11/2026 17:35
+- ID: `ist-cc-disposizioni-generali-cooperative-a-mutualita-prevalente` · materia: società e impresa · revisione 9 · ultimo controllo 28/11/2026 17:57
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2511 c.c., art. 2512 c.c., art. 2513 c.c., art. 2514 c.c..

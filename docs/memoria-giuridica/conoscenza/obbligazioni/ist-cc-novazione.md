@@ -1,6 +1,6 @@
 # Novazione (c.c., artt. 1230-1235)
 
-- ID: `ist-cc-novazione` · materia: obbligazioni · revisione 9 · ultimo controllo 28/11/2026 17:35
+- ID: `ist-cc-novazione` · materia: obbligazioni · revisione 9 · ultimo controllo 28/11/2026 17:57
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1230 c.c., art. 1231 c.c., art. 1232 c.c., art. 1233 c.c..

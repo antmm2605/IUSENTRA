@@ -61115,3 +61115,106 @@ rinominate: 0
 invariate: 778
 ritirate: 0
 schede: 781
+
+## [2026-11-28T17:57:53+01:00] aggiornamento | Riconoscimento dei figli nati fuori dal matrimonio
+event_id: b6f3dbd122d13d88a079
+scheda: ist-cc-riconoscimento-dei-figli-nati-fuori-dal-matrimonio
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:57:53+01:00] aggiornamento | Tutore e protutore
+event_id: 4fc899a71462f59a6bb0
+scheda: ist-cc-tutore-e-del-protutore
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:57:53+01:00] aggiornamento | Affiliazione e affidamento
+event_id: 25fa079fe060ba769ea7
+scheda: ist-cc-affiliazione-e-dell-affidamento
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:57:53+01:00] aggiornamento | Interdizione, inabilitazione e incapacità naturale
+event_id: ba143e0738a55ed0ad3b
+scheda: ist-cc-interdizione-della-inabilitazione-e-della-incapacita-naturale
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:57:53+01:00] aggiornamento | Rappresentazione (c.c., artt. 467-469)
+event_id: 7a9e2db04cbed546bf8c
+scheda: ist-cc-rappresentazione
+status: completato
+revision: 14 -> 15
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:57:53+01:00] aggiornamento | Conferimenti e quote
+event_id: 37fc22b114aedf42cacd
+scheda: ist-cc-conferimenti-e-delle-quote
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:57:53+01:00] aggiornamento | Consulente tecnico, custode e altri ausiliari del giudice
+event_id: fee76fe20c8d3a4854e8
+scheda: ist-cpc-consulente-tecnico-del-custode-e-degli-altri-ausiliari-del-giudice
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:57:53+01:00] aggiornamento | Poteri del giudice
+event_id: 9532d7ef04108da30d42
+scheda: ist-cpc-poteri-del-giudice
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:57:53+01:00] aggiornamento | Delitti contro il patrimonio mediante violenza alle cose o alle persone
+event_id: 602cb6f8d480f9bbebe4
+scheda: ist-cp-delitti-contro-il-patrimonio-mediante-violenza-alle-cose-o-alle-per
+status: completato
+revision: 16 -> 17
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:57:53+01:00] aggiornamento | Furto in abitazione, furto con strappo e furto con destrezza in casi particolari
+event_id: edb2f9f7edaeac394885
+scheda: ist-cp-furto-in-abitazione-furto-con-strappo-e-furto-con-destrezza-in-casi
+status: completato
+revision: 14 -> 15
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:57:53+01:00] aggiornamento | Rapina (c.p., art. 628)
+event_id: d51c9a5dbf5eddae37ab
+scheda: ist-cp-rapina
+status: completato
+revision: 14 -> 15
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:57:53+01:00] aggiornamento | Delitti contro il patrimonio mediante frode
+event_id: ad7fa582aa4071a5a9d4
+scheda: ist-cp-delitti-contro-il-patrimonio-mediante-frode
+status: completato
+revision: 15 -> 16
+motivo: fonti cambiate: norma:cp:646
+fonti_cambiate: norma:cp:646
+
+## [2026-11-28T17:57:53+01:00] aggiornamento | Appropriazione indebita
+event_id: 074ccff9a2b00439b32b
+scheda: ist-cp-appropriazione-indebita
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:cp:646
+fonti_cambiate: norma:cp:646
+
+## [2026-11-28T17:57:53+01:00] controllo | passaggio di controllo
+event_id: bc99162a1988648d5e83
+status: completato
+generate: 0
+aggiornate: 13
+rinominate: 0
+invariate: 768
+ritirate: 0
+schede: 781

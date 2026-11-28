@@ -1,6 +1,6 @@
 # Poteri del giudice
 
-- ID: `ist-cpc-poteri-del-giudice` · materia: civile ordinario · revisione 13 · ultimo controllo 28/11/2026 17:35
+- ID: `ist-cpc-poteri-del-giudice` · materia: civile ordinario · revisione 14 · ultimo controllo 28/11/2026 17:57
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 112 c.p.c., art. 113 c.p.c., art. 114 c.p.c., art. 115 c.p.c..
@@ -50,7 +50,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- art. 118 c.p.c.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato con le parole vigenti riportate dalle note («pena pecuniaria da euro 250 a euro 1.500», nota (125): l. 18 giugno 2009, n. 69, art. 45, comma 15).
+- art. 118 c.p.c.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato secondo le note («pena pecuniaria da euro 250 a euro 1.500», nota (125): l. 18 giugno 2009, n. 69, art. 45, comma 15).
 - 23 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29645/2026, Corte di Cassazione — civile, sez. 3, n. 29656/2026, Corte costituzionale, n. 280/2012, Corte costituzionale, n. 9/2005, Corte di Cassazione — civile, sez. 2, n. 29087/2026, Corte costituzionale, n. 139/2019.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -80,3 +80,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r11 · 26/11/2026 15:27 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 28/11/2026 13:22 · fonti cambiate: norma:cpc:118
+- r14 · 28/11/2026 17:57 · contenuto delle regole cambiato con le stesse fonti

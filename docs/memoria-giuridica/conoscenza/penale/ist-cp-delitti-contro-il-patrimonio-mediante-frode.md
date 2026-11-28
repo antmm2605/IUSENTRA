@@ -1,6 +1,6 @@
 # Delitti contro il patrimonio mediante frode
 
-- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-frode` · materia: penale · revisione 15 · ultimo controllo 28/11/2026 17:35
+- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-frode` · materia: penale · revisione 16 · ultimo controllo 28/11/2026 17:57
 - Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 640 c.p., art. 640-bis c.p., art. 640-ter c.p., art. 640-quater c.p..
@@ -65,7 +65,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- art. 646 c.p.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato con le parole vigenti riportate dalle note («con la reclusione da due a cinque anni e con la multa da euro 1.000 a euro 3.000», nota (294): l. 9 gennaio 2019, n. 3, art. 1, comma 1, lett. u)).
+- art. 646 c.p.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato secondo le note («con la reclusione da due a cinque anni e con la multa da euro 1.000 a euro 3.000», nota (294): l. 9 gennaio 2019, n. 3, art. 1, comma 1, lett. u); poi «con la reclusione fino a cinque anni e con la multa da euro 1.000 a euro 3.000», nota (356): Corte cost. 22 marzo 2024, n. 46, illegittimo il primo comma «nella parte in cui prevede la pena della reclusione «da due a cinque anni» anziche' «fino a cinque anni»»). Vigono le parole dell'ultimo passaggio: «con la reclusione fino a cinque anni e con la multa da euro 1.000 a euro 3.000».
 - 41 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 40584/2026, Corte di Cassazione — penale, sez. 1, n. 40457/2026, Corte di Cassazione — penale, sez. 1, n. 40468/2026, Corte costituzionale, n. 4/2023, Corte costituzionale, n. 184/2018, Corte costituzionale, n. 85/2011.
 - Sezione incompleta: competenza e rito non sono scritti per questi articoli. art. 640-bis c.p., art. 640-quinquies c.p., art. 641 c.p., art. 648-bis c.p., art. 648-ter c.p., art. 648-ter.1 c.p.: la pena non si legge con certezza dal testo: rinvii, aumenti, più pene o testo non consolidato. Vanno letti sulla norma: la pena non si calcola in automatico.
 - Competenza dalla pena scritta solo in parte. art. 640-ter c.p.: altre ipotesi dell'articolo (aumenti, rinvii o pene in più frasi) non sono lette.
@@ -84,7 +84,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 644 c.p. (Usura) — testo vigente, aggiornamento archivio n.d., versione `2c996a81f88e560e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art644
 - art. 644-ter c.p. (Prescrizione del reato di usura) — testo vigente, aggiornamento archivio n.d., versione `674f9e367206a63b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art644ter
 - art. 645 c.p. (Frode in emigrazione) — testo vigente, aggiornamento archivio n.d., versione `453e3f8af21e3b06` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art645
-- art. 646 c.p. (Appropriazione indebita) — testo vigente, aggiornamento archivio n.d., versione `e2412a29c71debce` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art646
+- art. 646 c.p. (Appropriazione indebita) — testo vigente, aggiornamento archivio n.d., versione `b58720cec12aa8e0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art646
 - art. 648 c.p. (Ricettazione) — testo vigente, aggiornamento archivio n.d., versione `4da1df32f4b710ac` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art648
 - art. 648-bis c.p. (Riciclaggio) — testo vigente, aggiornamento archivio n.d., versione `a1b9af4508719f7a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art648bis
 - art. 648-ter c.p. (Impiego di denaro, beni o utilità di provenienza illecita) — testo vigente, aggiornamento archivio n.d., versione `8c2baed9c96d7c56` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art648ter
@@ -114,3 +114,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r13 · 28/11/2026 13:22 · fonti cambiate: norma:cp:646
 - r14 · 28/11/2026 17:13 · fonti cambiate: norma:cpp:33ter, norma:cpp:4, norma:cpp:6
 - r15 · 28/11/2026 17:14 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 28/11/2026 17:57 · fonti cambiate: norma:cp:646

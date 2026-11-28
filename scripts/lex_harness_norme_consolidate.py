@@ -17,6 +17,9 @@ aggiorna l'impronta. Tre esiti:
 - «gia_vigente»: l'avviso era un falso allarme, il testo stampato è quello vigente (verificato a mano);
 - «dubbia»: la nota non combacia con il testo stampato e il testo vigente non è certo: le frasi dell'articolo restano
   fuori dalle schede e la lacuna resta dichiarata.
+Se dopo la modifica legislativa una sentenza della Corte costituzionale ha sostituito le parole dello stesso comma (art.
+646 c.p.: Corte cost. n. 46/2024, «fino a cinque anni» anziché «da due a cinque anni»), la sentenza è un passaggio
+successivo della stessa voce e prevale.
 Lo script si può rilanciare: una sostituzione già applicata non si ripete.
 """
 from __future__ import annotations
@@ -61,7 +64,12 @@ CONSOLIDA: dict[str, list[tuple[str, str, str]]] = {
                 "nota (351): l. 22 gennaio 2024, n. 6, art. 4, comma 1, lett. a)")],
     "cp:646": [("con la reclusione fino a tre anni e con la multa fino a lire diecimila",
                 "con la reclusione da due a cinque anni e con la multa da euro 1.000 a euro 3.000",
-                "nota (294): l. 9 gennaio 2019, n. 3, art. 1, comma 1, lett. u)")],
+                "nota (294): l. 9 gennaio 2019, n. 3, art. 1, comma 1, lett. u)"),
+               # La sentenza sostitutiva successiva sullo stesso comma prevale sulla modifica legislativa.
+               ("con la reclusione da due a cinque anni e con la multa da euro 1.000 a euro 3.000",
+                "con la reclusione fino a cinque anni e con la multa da euro 1.000 a euro 3.000",
+                "nota (356): Corte cost. 22 marzo 2024, n. 46, illegittimo il primo comma «nella parte in cui prevede la "
+                "pena della reclusione «da due a cinque anni» anziche' «fino a cinque anni»»")],
     "cpc:118": [("pena pecuniaria non superiore a lire duemila", "pena pecuniaria da euro 250 a euro 1.500",
                  "nota (125): l. 18 giugno 2009, n. 69, art. 45, comma 15")],
     "cpc:67": [("pena pecuniaria non superiore a lire cinquemila", "pena pecuniaria da euro 250 a euro 500",
@@ -96,7 +104,8 @@ def main() -> int:
         taglio = re.search(r"-{4,}|AGGIORNAMENTO\s*\(", testo)
         corpo, note = (testo[:taglio.start()], testo[taglio.start():]) if taglio else (testo, "")
         fatte = []
-        for stampate, vigenti, fonte in modifiche:
+        for i, (stampate, vigenti, fonte) in enumerate(modifiche):
+            successive = [v for _s, v, _f in modifiche[i + 1:]]
             modello = re.compile(r"\s+".join(re.escape(p) for p in stampate.split()))
             if modello.search(corpo):
                 if len(modello.findall(corpo)) != 1 and chiave not in TUTTE_LE_OCCORRENZE:
@@ -104,7 +113,7 @@ def main() -> int:
                     continue
                 corpo = modello.sub(vigenti, corpo)
                 cambiate += 1
-            elif vigenti not in " ".join(corpo.split()):
+            elif vigenti not in " ".join(corpo.split()) and not any(v in " ".join(corpo.split()) for v in successive):
                 print(f"{chiave}: né le parole stampate né quelle vigenti sono nel testo, da rivedere")
                 continue
             fatte.append({"stampate": stampate, "vigenti": vigenti, "fonte": fonte})

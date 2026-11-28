@@ -1,6 +1,6 @@
 # Rimedi per l'esecuzione delle decisioni della Corte europea dei diritti dell'uomo
 
-- ID: `ist-cpp-rimedi-per-l-esecuzione-delle-decisioni-della-corte-europea-dei-di` · materia: procedura penale · revisione 6 · ultimo controllo 28/11/2026 17:35
+- ID: `ist-cpp-rimedi-per-l-esecuzione-delle-decisioni-della-corte-europea-dei-di` · materia: procedura penale · revisione 6 · ultimo controllo 28/11/2026 17:57
 - Stato: lacune · fonti dirette: 1 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 628-bis c.p.p..

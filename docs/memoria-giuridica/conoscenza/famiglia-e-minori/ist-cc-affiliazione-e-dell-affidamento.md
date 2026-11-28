@@ -1,6 +1,6 @@
 # Affiliazione e affidamento
 
-- ID: `ist-cc-affiliazione-e-dell-affidamento` · materia: famiglia e minori · revisione 9 · ultimo controllo 28/11/2026 17:35
+- ID: `ist-cc-affiliazione-e-dell-affidamento` · materia: famiglia e minori · revisione 10 · ultimo controllo 28/11/2026 17:57
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 400 c.c., art. 401 c.c., art. 402 c.c., art. 403 c.c..
@@ -50,7 +50,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- art. 401 c.c.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato con le parole vigenti riportate dalle note («figli di genitori che si trovino», nota (223): d.lgs. 28 dicembre 2013, n. 154, art. 61).
+- art. 401 c.c.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato secondo le note («figli di genitori che si trovino», nota (223): d.lgs. 28 dicembre 2013, n. 154, art. 61).
 - 3 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 32004/2025, Corte di Cassazione — civile, sez. 1, n. 31036/2023, Corte costituzionale, n. 179/2009.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -70,3 +70,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 28/11/2026 13:22 · fonti cambiate: norma:cc:401
+- r10 · 28/11/2026 17:57 · contenuto delle regole cambiato con le stesse fonti

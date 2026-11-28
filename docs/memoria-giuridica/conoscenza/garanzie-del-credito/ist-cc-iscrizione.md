@@ -1,6 +1,6 @@
 # Iscrizione (c.c., artt. 2827-2846)
 
-- ID: `ist-cc-iscrizione` · materia: garanzie del credito · revisione 9 · ultimo controllo 28/11/2026 17:35
+- ID: `ist-cc-iscrizione` · materia: garanzie del credito · revisione 9 · ultimo controllo 28/11/2026 17:57
 - Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2827 c.c., art. 2828 c.c., art. 2829 c.c., art. 2830 c.c..

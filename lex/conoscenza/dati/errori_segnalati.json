@@ -24,8 +24,10 @@
     "classe": "regola generale senza eccezione",
     "errore": "La scheda riporta solo il codice civile (durata secondo le «norme corporative», disdetta con sei mesi di preavviso) e non nomina mai la legge speciale sui contratti agrari (l. 203/1982), che per l'affitto di fondo rustico fissa una durata minima legale e una disdetta con preavviso ben più lungo. Chi risponde alle situazioni indicate nella scheda («ho dato in affitto il terreno per due anni», «il proprietario vuole riprendersi il fondo») con queste voci sbaglia durata e manda la disdetta fuori termine, con rinnovo del contratto. La lacuna sulla legge speciale non è dichiarata.",
     "regola_corretta": "Affitto di fondo rustico: durata minima di quindici anni (art. 1 l. 203/1982) e disdetta almeno un anno prima della scadenza con raccomandata con avviso di ricevimento (art. 4 l. 203/1982); patti diversi solo con l'assistenza delle organizzazioni di categoria (art. 45). Giudice: sezione specializzata agraria, rito del lavoro, tentativo di conciliazione preventivo (art. 11 d.lgs. 150/2011).",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione (rilettura del 28/11/2026, commit c1c7ae9c)"
    }
   ],
   "ist-cc-associazioni-e-delle-fondazioni": [
@@ -36,8 +38,10 @@
     "classe": "affermazione sbagliata",
     "errore": "La sentenza n. 254/2006 riguarda l'art. 19 delle disposizioni preliminari (preleggi, rapporti patrimoniali fra coniugi, articolo abrogato dalla l. 218/1995), non l'art. 19 del codice civile sulle limitazioni del potere di rappresentanza. La scheda la attacca all'art. 19 c.c. e fa credere che questa regola sia in parte incostituzionale: chi si fida può ritenere caduta l'inopponibilità ai terzi delle limitazioni non iscritte nel registro. Il peso è attenuato perché la citazione stessa nomina le «disposizioni preliminari».",
     "regola_corretta": "L'art. 19 c.c. è integralmente in vigore e non è stato toccato dalla Corte costituzionale: le limitazioni del potere di rappresentanza non risultanti dal registro non sono opponibili ai terzi, salvo prova della loro conoscenza.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione (rilettura del 28/11/2026, commit c1c7ae9c)"
    }
   ],
   "ist-cc-beneficio-d-inventario": [
@@ -90,8 +94,10 @@
     "classe": "regola generale senza eccezione",
     "errore": "La scheda indica fra le situazioni «Ho firmato un affitto senza scadenza: quanto dura?» e l'unica risposta che offre è l'art. 1574 c.c.: un anno per case e locali commerciali. Per gli immobili urbani, che sono il caso tipico, la regola è rovesciata dalle leggi speciali, che la scheda non nomina e non dichiara fra le lacune. Chi si fida considera scaduto dopo un anno un contratto che dura quattro o sei anni e manda una disdetta inefficace o avvia un rilascio infondato.",
     "regola_corretta": "Locazione abitativa: durata non inferiore a quattro anni con rinnovo di altri quattro (art. 2, comma 1, l. 431/1998). Locazione a uso diverso: non meno di sei anni, nove per gli alberghi; la durata inferiore o non determinata si intende pattuita per la durata legale (art. 27 l. 392/1978). L'art. 1574 c.c. resta per le locazioni fuori dalle leggi speciali e per i beni mobili.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione (rilettura del 28/11/2026, commit c1c7ae9c)"
    }
   ],
   "ist-cc-privilegi-generali-sui-mobili": [
@@ -116,8 +122,10 @@
     "classe": "affermazione sbagliata",
     "errore": "È la premessa della sentenza, tagliata prima del punto decisivo: proprio con la sent. n. 14/1970 la Corte ha dichiarato illegittimo l'art. 10 della legge 604/1966 perché non comprendeva gli apprendisti, e con la n. 169/1973 ha esteso agli apprendisti le norme sui licenziamenti. Data come «principio di diritto», la voce dice il contrario del diritto vigente: chi si fida conclude che la legge sui licenziamenti non riguarda l'apprendista e può non impugnare il licenziamento nei sessanta giorni. Peso attenuato: la voce è fra gli orientamenti «non classificati» e parla dell'indennità di anzianità.",
     "regola_corretta": "L'art. 10 della legge 604/1966 è illegittimo nella parte in cui esclude gli apprendisti (Corte cost. n. 14/1970 per l'indennità; n. 169/1973 per gli artt. 1-8 e 11-13 nel corso dell'apprendistato): la tutela contro il licenziamento vale anche per l'apprendista.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione (rilettura del 28/11/2026, commit c1c7ae9c)"
    }
   ],
   "ist-cpc-controversie-in-materia-di-previdenza-e-di-assistenza-obbligatorie": [
@@ -128,8 +136,10 @@
     "classe": "regola generale senza eccezione",
     "errore": "La regola generale dell'art. 443 c.p.c. è data come risposta completa, ma due delle tre situazioni della scheda riguardano l'invalidità civile e l'indennità di accompagnamento, dove il ricorso amministrativo non esiste più e la domanda giudiziale va proposta entro sei mesi a pena di decadenza. Chi si fida presenta un ricorso amministrativo e aspetta, e può perdere il termine semestrale. La scheda non cita mai l'art. 42 d.l. 269/2003 e tace anche la decadenza triennale e annuale dell'art. 47 d.P.R. 639/1970 per le altre prestazioni.",
     "regola_corretta": "Art. 42, comma 3, d.l. 269/2003: per invalidità civile, cecità, sordità, handicap e disabilità non si applica il ricorso amministrativo; la domanda giudiziale (oggi l'istanza ex art. 445-bis c.p.c.) va proposta, a pena di decadenza, entro sei mesi dalla comunicazione del provvedimento. Per le prestazioni INPS: art. 47 d.P.R. 639/1970 (tre anni per le pensioni, un anno per le prestazioni temporanee).",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione (rilettura del 28/11/2026, commit c1c7ae9c)"
    },
    {
     "revisione": "terza revisione giuridica (26/11/2026), campione del terzo seme",
@@ -180,8 +190,10 @@
     "classe": "regola generale senza eccezione",
     "errore": "La regola generale dell'art. 21 è data come completa (e l'orientamento della Corte cost. n. 280/1994 la spiega come sbarramento all'apertura del dibattimento). Dal 2023, nei processi a citazione diretta, che non hanno udienza preliminare e sono i più numerosi, l'eccezione va proposta nell'udienza predibattimentale e non può essere riproposta in dibattimento. Chi si fida della scheda e aspetta il dibattimento perde l'eccezione di incompetenza per territorio o per connessione. La frase è anche troncata (manca «1» dopo «comma»).",
     "regola_corretta": "Art. 554-bis, comma 3, c.p.p.: nei procedimenti a citazione diretta le questioni dell'art. 491, commi 1 e 2, e quelle da proporre entro il termine dell'art. 491, comma 1 (fra cui l'incompetenza per territorio e per connessione, art. 21, commi 2 e 3) sono precluse se non proposte subito dopo il primo accertamento della costituzione delle parti nell'udienza predibattimentale, e non possono essere riproposte in dibattimento.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione (rilettura del 28/11/2026, commit c1c7ae9c)"
    }
   ],
   "ist-dlgs285-guida-dei-veicoli-e-conduzione-degli-animali": [
@@ -234,8 +246,10 @@
     "classe": "regola generale senza eccezione",
     "errore": "È la regola generale data come risposta completa. Per i beni usati, caso tipico e indicato fra le situazioni della scheda («L'auto usata comprata dal concessionario ha un difetto al motore»), le parti possono ridurre sia i due anni sia i ventisei mesi fino a un anno, e nelle vendite di auto usate la clausola è frequente. Anche la voce dei documenti ripete «da essa decorrono i due anni e i ventisei mesi». Chi si fida può lasciare prescrivere l'azione contando su ventisei mesi. Peso attenuato perché la riduzione richiede un patto, che si vede leggendo il contratto.",
     "regola_corretta": "Art. 133, comma 4, cod. consumo: per i beni usati le parti possono limitare la durata della responsabilità e il termine di prescrizione a un periodo non inferiore a un anno. Inoltre art. 133, comma 1-bis (contratti conclusi dal 31 luglio 2026): se il rimedio è la riparazione, il periodo di responsabilità è esteso una volta di dodici mesi.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione (rilettura del 28/11/2026, commit c1c7ae9c)"
    }
   ],
   "ist-mediazione": [
@@ -246,8 +260,10 @@
     "classe": "affermazione sbagliata",
     "errore": "È la conclusione di una regola valutata senza i fatti del caso, scritta come regola generale della scheda: afferma che la mediazione non è condizione di procedibilità, mentre per le liti tipiche dell'istituto (e per le tre situazioni elencate: divisione ereditaria, condominio, contratto bancario) lo è. Chi si ferma alla conclusione avvia la causa senza mediazione e si espone all'eccezione di improcedibilità e al rinvio. Peso attenuato perché la stessa voce elenca le materie obbligatorie e perché il vizio è sanabile su ordine del giudice.",
     "regola_corretta": "Art. 5, commi 1 e 2, d.lgs. 28/2010: nelle materie elencate chi agisce deve prima esperire la mediazione, che è condizione di procedibilità della domanda introduttiva; fuori da quelle materie non lo è (salvo mediazione demandata dal giudice o prevista da clausola).",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione (rilettura del 28/11/2026, commit c1c7ae9c)"
    }
   ],
   "ist-opposizione-di": [
@@ -286,8 +302,10 @@
     "classe": "regola generale senza eccezione",
     "errore": "La regola «sanzione non solo pecuniaria = tribunale» è data senza la sua eccezione: per le violazioni del codice della strada, della legge sugli assegni (r.d. 1736/1933) e della l. 386/1990 resta competente il giudice di pace anche se è applicata una sanzione accessoria (sospensione della patente, divieto di emettere assegni). Sono proprio i casi più frequenti di ordinanza-ingiunzione del prefetto con sanzione accessoria: chi si fida della scheda propone l'opposizione al tribunale, giudice incompetente. Inoltre la legge guarda alla sanzione non pecuniaria «applicata», non a quella «prevista». Peso attenuato: riguarda solo queste materie e l'errore sul giudice porta a una dichiarazione di incompetenza, non alla perdita immediata del diritto.",
     "regola_corretta": "Art. 6, comma 5, lett. c), d.lgs. 150/2011: tribunale quando è stata applicata una sanzione di natura diversa da quella pecuniaria, sola o congiunta, fatta eccezione per le violazioni previste dal r.d. 1736/1933, dalla l. 386/1990 e dal d.lgs. 285/1992, per le quali resta il giudice di pace (salvo che la sanzione pecuniaria superi 15.493 euro, lett. a e b).",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione (rilettura del 28/11/2026, commit c1c7ae9c)"
    }
   ],
   "ist-permesso-soggiorno": [
@@ -324,8 +342,10 @@
     "classe": "affermazione sbagliata",
     "errore": "La pronuncia del 2005 riguarda un testo dell'art. 567 poi riscritto (riforme del 2005, del 2015 e del 2022): le mappe censuarie e il certificato di destinazione urbanistica non sono più richiesti e l'«antinomia» non esiste più. Presentata come principio che «applica art. 567 c.p.c.», fa credere che il mancato deposito dei documenti sia sanzionato solo se la procedura non può svolgersi; chi si fida può sottovalutare il termine e perdere il pignoramento. Peso attenuato: è fra gli orientamenti «non classificati» e la voce dei rimedi indica il termine corretto.",
     "regola_corretta": "Art. 567, commi secondo e terzo, c.p.c.: estratto del catasto e certificati ventennali (o certificato notarile) entro il termine dell'art. 497 (quarantacinque giorni), prorogabile una sola volta per non più di quarantacinque giorni; in mancanza il giudice, anche d'ufficio, dichiara l'inefficacia del pignoramento, ordina la cancellazione della trascrizione e, se non vi sono altri beni, dichiara l'estinzione.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione (rilettura del 28/11/2026, commit c1c7ae9c)"
    }
   ],
   "ist-provvisoria-esecuzione": [
@@ -364,8 +384,10 @@
     "classe": "regola generale senza eccezione",
     "errore": "Regola generale senza l'eccezione scritta nello stesso articolo: se per il merito è competente il giudice di pace, il ricorso cautelare va al tribunale. Chi si fida (cause di piccolo valore, immissioni fra vicini: una delle situazioni della scheda riguarda proprio il vicino) deposita il ricorso d'urgenza al giudice di pace, se lo vede respingere per incompetenza e perde tempo in una materia urgente. La stessa formula è ripetuta nella sintesi e nei documenti.",
     "regola_corretta": "Art. 669-ter, secondo comma, c.p.c.: se competente per il merito è il giudice di pace (nel testo: «conciliatore»), la domanda cautelare si propone al tribunale.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione (rilettura del 28/11/2026, commit c1c7ae9c)"
    }
   ],
   "ist-ricorso-tar": [
@@ -376,8 +398,10 @@
     "classe": "regola generale senza eccezione",
     "errore": "Regola generale data come completa. Nel processo amministrativo la sospensione feriale non vale per il procedimento cautelare, che accompagna di regola il ricorso al TAR: chi si fida può lasciare scadere in agosto i termini della fase cautelare (ad esempio l'appello cautelare, trenta giorni dalla notificazione dell'ordinanza o sessanta dalla pubblicazione, art. 62 c.p.a.; i depositi prima della camera di consiglio).",
     "regola_corretta": "Art. 54, commi 2 e 3, c.p.a.: i termini processuali sono sospesi dal 1° al 31 agosto, ma la sospensione non si applica al procedimento cautelare.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione (rilettura del 28/11/2026, commit c1c7ae9c)"
    }
   ]
  }

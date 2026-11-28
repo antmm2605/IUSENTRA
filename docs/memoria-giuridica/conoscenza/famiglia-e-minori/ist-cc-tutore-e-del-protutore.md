@@ -1,6 +1,6 @@
 # Tutore e protutore
 
-- ID: `ist-cc-tutore-e-del-protutore` · materia: famiglia e minori · revisione 11 · ultimo controllo 28/11/2026 17:35
+- ID: `ist-cc-tutore-e-del-protutore` · materia: famiglia e minori · revisione 12 · ultimo controllo 28/11/2026 17:57
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 345 c.c., art. 346 c.c., art. 347 c.c., art. 348 c.c..
@@ -53,9 +53,9 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- art. 348 c.c.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato con le parole vigenti riportate dalle note («responsabilita' genitoriale», nota (223): d.lgs. 28 dicembre 2013, n. 154 («potestà dei genitori» sostituita da «responsabilità genitoriale»), art. 57).
-- art. 350 c.c.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato con le parole vigenti riportate dalle note («responsabilita' genitoriale», nota (223): d.lgs. 28 dicembre 2013, n. 154 («potestà dei genitori» sostituita da «responsabilità genitoriale»), art. 58).
-- art. 356 c.c.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato con le parole vigenti riportate dalle note («responsabilita' genitoriale», nota (223): d.lgs. 28 dicembre 2013, n. 154 («potestà dei genitori» sostituita da «responsabilità genitoriale»), art. 59).
+- art. 348 c.c.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato secondo le note («responsabilita' genitoriale», nota (223): d.lgs. 28 dicembre 2013, n. 154 («potestà dei genitori» sostituita da «responsabilità genitoriale»), art. 57).
+- art. 350 c.c.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato secondo le note («responsabilita' genitoriale», nota (223): d.lgs. 28 dicembre 2013, n. 154 («potestà dei genitori» sostituita da «responsabilità genitoriale»), art. 58).
+- art. 356 c.c.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato secondo le note («responsabilita' genitoriale», nota (223): d.lgs. 28 dicembre 2013, n. 154 («potestà dei genitori» sostituita da «responsabilità genitoriale»), art. 59).
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 24027/2026, Corte di Cassazione — penale, sez. 2, n. 41751/2025, Corte di Cassazione — civile, sez. 2, n. 34532/2024, Corte di Cassazione — civile, sez. 3, n. 29006/2024, Corte costituzionale, n. 182/1988, Corte di Cassazione — civile, sez. 3, n. 32521/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -86,3 +86,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 28/11/2026 13:22 · fonti cambiate: norma:cc:348, norma:cc:350, norma:cc:356
+- r12 · 28/11/2026 17:57 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Furto in abitazione, furto con strappo e furto con destrezza in casi particolari
 
-- ID: `ist-cp-furto-in-abitazione-furto-con-strappo-e-furto-con-destrezza-in-casi` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 17:35
+- ID: `ist-cp-furto-in-abitazione-furto-con-strappo-e-furto-con-destrezza-in-casi` · materia: penale · revisione 15 · ultimo controllo 28/11/2026 17:57
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 624-bis c.p., art. 625 c.p., art. 625-bis c.p..
@@ -48,7 +48,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- art. 625 c.p.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato con le parole vigenti riportate dalle note («della reclusione da due a sei anni e della multa da euro 927 a euro 1.500», nota (277): l. 23 giugno 2017, n. 103, art. 1, comma 7).
+- art. 625 c.p.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato secondo le note («della reclusione da due a sei anni e della multa da euro 927 a euro 1.500», nota (277): l. 23 giugno 2017, n. 103, art. 1, comma 7).
 - 14 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 4, n. 40632/2026, Corte di Cassazione — penale, sez. 7, n. 40255/2026, Corte costituzionale, n. 130/2026, Corte costituzionale, n. 105/2026, Corte costituzionale, n. 72/2026, Corte di Cassazione — penale, sez. 4, n. 39710/2026.
 - Sezione incompleta: competenza e rito non sono scritti per questi articoli. art. 624-bis c.p.: la pena non si legge con certezza dal testo: rinvii, aumenti, più pene o testo non consolidato. Vanno letti sulla norma: la pena non si calcola in automatico.
 - Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
@@ -78,3 +78,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r12 · 28/11/2026 13:22 · fonti cambiate: norma:cp:625
 - r13 · 28/11/2026 17:13 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 28/11/2026 17:14 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 28/11/2026 17:57 · contenuto delle regole cambiato con le stesse fonti

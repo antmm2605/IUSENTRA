@@ -1,6 +1,6 @@
 # Conferimenti e quote
 
-- ID: `ist-cc-conferimenti-e-delle-quote` · materia: società e impresa · revisione 10 · ultimo controllo 28/11/2026 17:35
+- ID: `ist-cc-conferimenti-e-delle-quote` · materia: società e impresa · revisione 11 · ultimo controllo 28/11/2026 17:57
 - Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2464 c.c., art. 2465 c.c., art. 2466 c.c., art. 2467 c.c..
@@ -56,7 +56,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- art. 2465 c.c.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato con le parole vigenti riportate dalle note («di un revisore legale o di una societa' di revisione legali iscritti nell'apposito registro», nota (192): d.lgs. 27 gennaio 2010, n. 39, art. 37, comma 25).
+- art. 2465 c.c.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato secondo le note («di un revisore legale o di una societa' di revisione legali iscritti nell'apposito registro», nota (192): d.lgs. 27 gennaio 2010, n. 39, art. 37, comma 25).
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 23365/2026, Corte di Cassazione — civile, sez. 1, n. 19189/2026, Corte di Cassazione — civile, sez. 5, n. 15641/2026, Corte di Cassazione — civile, sez. 2, n. 23365/2026, Corte di Cassazione — civile, sez. 2, n. 22089/2026, Corte di Cassazione — civile, sez. 1, n. 17679/2026.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte di Cassazione — civile, sez. 2, n. 22089/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
@@ -89,3 +89,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|5590/2026, pronuncia:Corte di Cassazione — penale|38161/2026
 - r9 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 28/11/2026 13:22 · fonti cambiate: norma:cc:2465
+- r11 · 28/11/2026 17:57 · contenuto delle regole cambiato con le stesse fonti

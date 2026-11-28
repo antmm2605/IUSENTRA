@@ -8,7 +8,8 @@ Riusa l'acquisitore dei sommari (``acquisizione._leggi_fascicolo``) e aggiunge d
 Il recupero è a tratti: ogni tratto ha un tempo massimo e una pausa gentile fra una richiesta e l'altra; lo stato
 è nell'archivio (fascicoli letti, anni completati, testi salvati, errori con i tentativi), quindi il tratto successivo
 riprende da dove si era fermato. Ordine: prima i sommari (anno più recente, una serie alla volta a turno), poi i
-testi (Serie generale e Corte costituzionale, poi Unione europea e Regioni, poi Concorsi e Contratti; dai più recenti).
+testi dei soli atti utili a uno studio legale (``pct/gazzetta/interesse.py``: Serie generale e Corte costituzionale,
+poi Unione europea e Regioni; dai più recenti). Di concorsi, bandi, farmaci, cooperative e nomine resta il sommario.
 Un anno passato si dichiara completo solo quando tutti i suoi fascicoli sono in archivio; l'anno in corso si rilegge
 al più una volta al giorno.
 """
@@ -117,7 +118,7 @@ def recupera_testi(
     archivio: ArchivioGazzetta, *, adesso: datetime, scadenza: float, pausa: float,
     sessione_nuova: Callable[[], Any] = _sessione, dormi: Callable[[float], None] = time.sleep, lotto: int = 50,
 ) -> dict[str, Any]:
-    """Testi completi degli atti che ancora non l'hanno, in ordine di priorità."""
+    """Testi completi degli atti utili allo studio che ancora non l'hanno, in ordine di priorità."""
     quando = _iso(adesso)
     esito = {"testi_nuovi": 0, "errori": 0, "completo": False}
     while time.monotonic() < scadenza:

@@ -8,6 +8,12 @@ leggere, con i tentativi), `storico` (gli elenchi annuali dell'archivio ufficial
 pertinenza e frasi fra virgolette. Le ricerche e i filtri si fanno qui in SQL con paginazione: la pagina non
 carica mai l'intero archivio.
 
+Ogni atto porta la colonna ``interesse`` (1 = utile a uno studio legale) e la sua ``interesse_categoria``, calcolate
+dal criterio di ``pct/gazzetta/interesse.py`` quando il sommario entra in archivio e ricalcolate per tutti gli atti
+quando il criterio cambia versione (tabella ``criterio``). Il testo completo si scarica solo per gli atti utili
+(``atti_senza_testo``); le ricerche mostrano solo gli atti utili, salvo ``Filtri.tutti``. Nessun dato si cancella:
+i testi già scaricati degli atti non utili restano in archivio e nell'indice.
+
 L'archivio conserva tutto dal 01/01/2022 (``DATA_INIZIO_ARCHIVIO``, così c'è anche la riforma del processo civile
 del d.lgs. 149/2022, GU 17/10/2022): prima teneva solo due anni.
 """
@@ -22,6 +28,8 @@ import re
 import sqlite3
 from typing import Any, Iterable
 import zlib
+
+from pct.gazzetta import interesse as criterio
 
 CONSERVAZIONE_GIORNI = 730
 DATA_INIZIO_ARCHIVIO = "2022-01-01"
@@ -51,7 +59,9 @@ _SCHEMA = (
         url TEXT NOT NULL,
         url_sommario TEXT NOT NULL,
         testo_ricerca TEXT NOT NULL DEFAULT '',
-        acquisito_il TEXT NOT NULL
+        acquisito_il TEXT NOT NULL,
+        interesse INTEGER NOT NULL DEFAULT 1,
+        interesse_categoria TEXT NOT NULL DEFAULT ''
     )
     """,
     "CREATE INDEX IF NOT EXISTS atti_data ON atti (data_gu DESC, serie, posizione)",
@@ -100,6 +110,7 @@ _SCHEMA = (
         PRIMARY KEY (serie, anno)
     )
     """,
+    "CREATE TABLE IF NOT EXISTS criterio (chiave TEXT PRIMARY KEY, valore TEXT NOT NULL)",
     """
     CREATE TABLE IF NOT EXISTS serie_stato (
         serie TEXT PRIMARY KEY,
@@ -113,8 +124,9 @@ _SCHEMA = (
 _CAMPI = (
     "id", "serie", "numero_gu", "data_gu", "rubrica", "emittente", "intestazione", "tipo", "numero_atto",
     "data_atto", "descrizione", "codice_redazionale", "pagina", "posizione", "url", "url_sommario",
-    "testo_ricerca", "acquisito_il",
+    "testo_ricerca", "acquisito_il", "interesse", "interesse_categoria",
 )
+_INDICE_INTERESSE = "CREATE INDEX IF NOT EXISTS atti_interesse ON atti (interesse, data_gu DESC)"
 # A parità di data, le serie nell'ordine ufficiale (Generale, poi 1ª … 5ª Serie speciale) e gli atti nell'ordine del sommario.
 _ORDINE_SERIE = "CASE serie WHEN 'SG' THEN 0 WHEN 'S1' THEN 1 WHEN 'S2' THEN 2 WHEN 'S3' THEN 3 WHEN 'S4' THEN 4 ELSE 5 END"
 ORDINAMENTI = {
@@ -196,11 +208,14 @@ class Filtri:
     pagina: int = 1
     per_pagina: int = 25
     escludi: tuple[str, ...] = field(default_factory=tuple)  # dimensioni da non filtrare (per i conteggi)
+    tutti: bool = False  # «Mostra anche gli atti non di interesse»: di base si vedono solo gli atti utili allo studio
 
 
-def _condizioni(filtri: Filtri, *, senza: str = "", fts: bool = False) -> tuple[str, list[Any]]:
+def _condizioni(filtri: Filtri, *, senza: str = "", fts: bool = False, solo_utili: bool = False) -> tuple[str, list[Any]]:
     parti: list[str] = []
     valori: list[Any] = []
+    if solo_utili:
+        parti.append("interesse = 1")
     espressione = espressione_fts(filtri.q)[0] if fts else ""
     if espressione:
         parti.append("id IN (SELECT id FROM atti_fts WHERE atti_fts MATCH ?)")
@@ -245,6 +260,13 @@ class ArchivioGazzetta:
                 if "fonte" not in {r[1] for r in conn.execute("PRAGMA table_info(testi)")}:
                     # Da dove viene il testo: la pagina della Gazzetta o la biblioteca Normattiva (2.490.3).
                     conn.execute("ALTER TABLE testi ADD COLUMN fonte TEXT NOT NULL DEFAULT ''")
+                colonne = {r[1] for r in conn.execute("PRAGMA table_info(atti)")}
+                if "interesse" not in colonne:
+                    # Archivi nati prima del criterio di interesse: la colonna si aggiunge, i dati restano.
+                    conn.execute("ALTER TABLE atti ADD COLUMN interesse INTEGER NOT NULL DEFAULT 1")
+                    conn.execute("ALTER TABLE atti ADD COLUMN interesse_categoria TEXT NOT NULL DEFAULT ''")
+                conn.execute(_INDICE_INTERESSE)
+                self._allinea_interesse(conn)
                 if not conn.execute("SELECT 1 FROM sqlite_master WHERE name = 'atti_indicizzati'").fetchone():
                     # Indice creato senza il registro degli atti indicizzati: si ricostruisce da capo.
                     conn.execute("DELETE FROM atti_fts")
@@ -265,12 +287,55 @@ class ArchivioGazzetta:
         conn.row_factory = sqlite3.Row
         return conn
 
+    # --- interesse per lo studio legale ---
+    @staticmethod
+    def _allinea_interesse(conn: sqlite3.Connection) -> int:
+        """Ricalcola ``interesse`` di tutti gli atti quando il criterio ha cambiato versione; altrimenti non fa nulla."""
+        versione = conn.execute("SELECT valore FROM criterio WHERE chiave = 'versione'").fetchone()
+        if versione and str(versione[0]) == str(criterio.VERSIONE):
+            return 0
+        righe = conn.execute("SELECT id, serie, tipo, rubrica, emittente, intestazione, descrizione FROM atti").fetchall()
+        esiti = ((criterio.valuta(dict(riga)), riga["id"]) for riga in righe)
+        conn.executemany("UPDATE atti SET interesse = ?, interesse_categoria = ? WHERE id = ?",
+                         ((1 if esito.utile else 0, esito.categoria, ident) for esito, ident in esiti))
+        conn.execute("INSERT OR REPLACE INTO criterio (chiave, valore) VALUES ('versione', ?)", (str(criterio.VERSIONE),))
+        conn.commit()
+        return len(righe)
+
+    @staticmethod
+    def con_interesse(conn: sqlite3.Connection) -> bool:
+        """Falso solo per un archivio che il lavoro pianificato non ha ancora aggiornato al criterio di interesse."""
+        return "interesse" in {r[1] for r in conn.execute("PRAGMA table_info(atti)")}
+
+    def interesse_in_cifre(self) -> dict[str, Any]:
+        """Quanti atti e quanti testi completi sono utili allo studio e quanti no, per categoria del criterio."""
+        with closing(self._connetti()) as conn:
+            if not self.con_interesse(conn):
+                return {"disponibile": False, "atti_utili": 0, "atti_non_utili": 0, "testi_utili": 0, "testi_non_utili": 0,
+                        "categorie": {}}
+            testi = bool(conn.execute("SELECT 1 FROM sqlite_master WHERE name = 'testi'").fetchone())
+            con_testo = "SUM(EXISTS(SELECT 1 FROM testi t WHERE t.id = atti.id))" if testi else "0"
+            righe = conn.execute(
+                f"SELECT interesse, interesse_categoria, COUNT(*), {con_testo} FROM atti GROUP BY interesse, interesse_categoria"
+            ).fetchall()
+        cifre = {"disponibile": True, "atti_utili": 0, "atti_non_utili": 0, "testi_utili": 0, "testi_non_utili": 0, "categorie": {}}
+        for utile, categoria, atti, con in righe:
+            suffisso = "utili" if utile else "non_utili"
+            cifre[f"atti_{suffisso}"] += int(atti)
+            cifre[f"testi_{suffisso}"] += int(con or 0)
+            cifre["categorie"][str(categoria)] = {"utile": bool(utile), "atti": int(atti), "testi": int(con or 0)}
+        return cifre
+
     # --- scrittura (lavoro pianificato e pulsante «Aggiorna») ---
     def salva_fascicolo(
         self, fascicolo: dict[str, Any], atti: Iterable[dict[str, Any]], *, solo_se_nuovo: bool = False,
     ) -> int:
         """Sostituisce gli atti del fascicolo con quelli del sommario appena letto; restituisce quanti atti."""
-        righe = [{**atto, "testo_ricerca": testo_ricerca(atto)} for atto in atti]
+        righe = []
+        for atto in atti:
+            esito = criterio.valuta(atto)
+            righe.append({**atto, "testo_ricerca": testo_ricerca(atto), "interesse": 1 if esito.utile else 0,
+                          "interesse_categoria": esito.categoria})
         with closing(self._connetti()) as conn:
             if solo_se_nuovo:
                 conn.execute("BEGIN IMMEDIATE")
@@ -349,11 +414,12 @@ class ArchivioGazzetta:
             conn.commit()
 
     def atti_senza_testo(self, *, limite: int = 50, tentativi_massimi: int = 3, dal: str = DATA_INIZIO_ARCHIVIO) -> list[dict[str, Any]]:
-        """Gli atti ancora senza testo: prima Serie generale e Corte costituzionale, poi le altre; dai più recenti."""
+        """Gli atti utili allo studio ancora senza testo: prima Serie generale e Corte costituzionale, poi Unione
+        europea e Regioni; dai più recenti. Degli atti non utili (``interesse = 0``) resta solo il sommario."""
         with closing(self._connetti()) as conn:
             righe = conn.execute(
                 f"""SELECT a.id, a.serie, a.data_gu, a.url FROM atti a
-                    WHERE a.data_gu >= ? AND a.id NOT IN (SELECT id FROM testi)
+                    WHERE a.data_gu >= ? AND a.interesse = 1 AND a.id NOT IN (SELECT id FROM testi)
                       AND a.id NOT IN (SELECT id FROM testi_errori WHERE tentativi >= ?)
                     ORDER BY CASE a.serie WHEN 'SG' THEN 0 WHEN 'S1' THEN 0 WHEN 'S2' THEN 1 WHEN 'S3' THEN 1 ELSE 2 END,
                              a.data_gu DESC, {_ORDINE_SERIE}, a.posizione LIMIT ?""",
@@ -474,7 +540,8 @@ class ArchivioGazzetta:
         with closing(self._connetti()) as conn:
             fts = self.con_indice(conn)
             testi = bool(conn.execute("SELECT 1 FROM sqlite_master WHERE name = 'testi'").fetchone())
-            dove, valori = _condizioni(filtri, fts=fts)
+            solo_utili = not filtri.tutti and self.con_interesse(conn)
+            dove, valori = _condizioni(filtri, fts=fts, solo_utili=solo_utili)
             espressione, vicine = espressione_fts(filtri.q) if fts else ("", "")
             con_testo = "(SELECT 1 FROM testi t WHERE t.id = atti.id) AS con_testo" if testi else "0 AS con_testo"
             totale = conn.execute("SELECT COUNT(*) FROM atti" + dove, valori).fetchone()[0]
@@ -500,13 +567,19 @@ class ArchivioGazzetta:
                 ).fetchall()
             conteggi = {}
             for dimensione in ("serie", "tipo", "rubrica"):
-                dove_d, valori_d = _condizioni(filtri, senza=dimensione, fts=fts)
+                dove_d, valori_d = _condizioni(filtri, senza=dimensione, fts=fts, solo_utili=solo_utili)
                 conteggi[dimensione] = conn.execute(
                     f"SELECT {dimensione}, COUNT(*) FROM atti{dove_d} GROUP BY {dimensione}", valori_d
                 ).fetchall()
             date_estreme = conn.execute("SELECT MIN(data_gu), MAX(data_gu), COUNT(*) FROM atti").fetchone()
+            # Quanti atti la stessa ricerca troverebbe in più con «Mostra anche gli atti non di interesse».
+            nascosti = 0
+            if solo_utili:
+                dove_t, valori_t = _condizioni(filtri, fts=fts)
+                nascosti = conn.execute("SELECT COUNT(*) FROM atti" + dove_t, valori_t).fetchone()[0] - totale
         return {
             "totale": int(totale),
+            "nascosti": int(nascosti),
             "atti": [dict(riga) for riga in righe],
             "conteggi": {chiave: {str(r[0]): int(r[1]) for r in righe_d} for chiave, righe_d in conteggi.items()},
             "dal": date_estreme[0] or "",
@@ -517,7 +590,8 @@ class ArchivioGazzetta:
     def enti(self, filtri: Filtri, *, limite: int = 40) -> list[tuple[str, int]]:
         """Enti emananti più frequenti con gli altri filtri applicati (suggerimenti del campo «Ente»)."""
         with closing(self._connetti()) as conn:
-            dove, valori = _condizioni(Filtri(**{**filtri.__dict__, "emittente": ""}), fts=self.con_indice(conn))
+            dove, valori = _condizioni(Filtri(**{**filtri.__dict__, "emittente": ""}), fts=self.con_indice(conn),
+                                       solo_utili=not filtri.tutti and self.con_interesse(conn))
             dove = dove + (" AND " if dove else " WHERE ") + "emittente <> ''"
             righe = conn.execute(
                 f"SELECT emittente, COUNT(*) AS n FROM atti{dove} GROUP BY emittente ORDER BY n DESC, emittente LIMIT ?",

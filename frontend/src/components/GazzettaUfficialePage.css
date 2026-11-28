@@ -568,3 +568,110 @@
     grid-column: auto;
   }
 }
+
+/* Che cosa contiene l'archivio: testi completi degli atti utili allo studio e criterio di scelta. */
+.iu-gazzetta-interesse {
+  margin: 0 0 12px;
+  padding: 10px 14px;
+  border: 1px solid var(--iu-border);
+  border-radius: 10px;
+  background: #fff;
+  font-size: 0.88rem;
+  color: var(--iu-slate-600);
+}
+
+.iu-gazzetta-interesse__testa {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+
+.iu-gazzetta-interesse__testa p {
+  margin: 0;
+  min-width: 0;
+}
+
+.iu-gazzetta-interesse__testa strong {
+  color: #111827;
+}
+
+.iu-gazzetta-interesse__tutti {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  cursor: pointer;
+  color: #111827;
+}
+
+.iu-gazzetta-interesse__criterio {
+  margin-top: 6px;
+}
+
+.iu-gazzetta-interesse__criterio summary {
+  cursor: pointer;
+  color: var(--iu-blue-700);
+  font-weight: 600;
+}
+
+.iu-gazzetta-interesse__colonne {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 24px;
+  margin-top: 8px;
+}
+
+.iu-gazzetta-interesse__colonne h3 {
+  margin: 0 0 4px;
+  font-size: 0.88rem;
+  color: #111827;
+}
+
+.iu-gazzetta-interesse__colonne ul {
+  margin: 0;
+  padding-left: 18px;
+  list-style: disc;
+}
+
+.iu-gazzetta-interesse__colonne li {
+  margin: 2px 0;
+}
+
+.iu-gazzetta-interesse__criterio > p {
+  margin: 8px 0 0;
+}
+
+.iu-gazzetta__nascosti {
+  margin: 0;
+  padding: 8px 16px;
+  border-bottom: 1px solid var(--iu-border);
+  background: #f8fafc;
+  font-size: 0.85rem;
+  color: var(--iu-slate-600);
+}
+
+.iu-gazzetta__nascosti button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--iu-blue-700);
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.iu-gazzetta-atto__fuori {
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: #f1f5f9;
+  color: var(--iu-slate-600);
+  font-size: 0.78rem;
+}
+
+@media (max-width: 720px) {
+  .iu-gazzetta-interesse__colonne {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

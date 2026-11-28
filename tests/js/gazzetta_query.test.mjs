@@ -35,3 +35,10 @@ test('l’ordinamento automatico non va nell’indirizzo; pertinenza e date scel
     assert.equal(gazzettaQueryDaIndirizzo(indirizzo).ordine, ordine)
   }
 })
+
+test('«Mostra anche gli atti non di interesse» viaggia nell’indirizzo solo quando è acceso', () => {
+  assert.equal(gazzettaQueryString({ ...GAZZETTA_QUERY_INIZIALE, tutti: true }), '?tutti=1')
+  assert.equal(gazzettaQueryDaIndirizzo('?tutti=1').tutti, true)
+  assert.equal(gazzettaQueryDaIndirizzo('?tutti=si&q=farmaco').tutti, false)
+  assert.equal(GAZZETTA_QUERY_INIZIALE.tutti, false)
+})

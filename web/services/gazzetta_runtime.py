@@ -12,7 +12,7 @@ import re
 import threading
 from typing import Any, Mapping
 
-from pct.gazzetta import tipi
+from pct.gazzetta import interesse as criterio, tipi
 from pct.gazzetta.accenti import accenta, conosce_di_sistema
 from pct.gazzetta.archivio import ORDINAMENTI, ArchivioGazzetta, Filtri
 from pct.gazzetta.pianificazione import percorso_archivio
@@ -93,6 +93,8 @@ def filtri_richiesti(argomenti: Mapping[str, Any]) -> Filtri:
         ordine=ordine if ordine in ORDINAMENTI else ("pertinenza" if _testo(argomenti, "q") else "data_atto_recenti"),
         pagina=max(1, _intero(argomenti.get("pagina"), 1)),
         per_pagina=min(PER_PAGINA_MASSIMO, max(5, _intero(argomenti.get("per_pagina"), PER_PAGINA))),
+        # «Mostra anche gli atti non di interesse»: di base solo gli atti utili allo studio (``pct/gazzetta/interesse``).
+        tutti=_testo(argomenti, "tutti", 5).lower() in {"1", "true", "si", "sì"},
     )
 
 
@@ -121,6 +123,25 @@ def voce(atto: Mapping[str, Any]) -> dict[str, Any]:
         "page": atto.get("pagina") or "",
         "officialUrl": atto["url"],
         "hasText": bool(atto.get("con_testo")),
+        # Archivio non ancora aggiornato al criterio: l'atto si considera utile, come prima.
+        "ofInterest": bool(atto.get("interesse", 1)),
+        "interestLabel": criterio.CATEGORIE.get(str(atto.get("interesse_categoria") or ""), ("", True))[0],
+    }
+
+
+def interesse_dello_studio(archivio: ArchivioGazzetta | None, filtri: Filtri, nascosti: int = 0) -> dict[str, Any]:
+    """Che cosa contiene l'archivio per lo studio: testi completi degli atti utili, atti nascosti e il criterio in parole."""
+    cifre = archivio.interesse_in_cifre() if archivio is not None else {}
+    return {
+        "available": bool(cifre.get("disponibile")),
+        "showAll": bool(filtri.tutti),
+        "hidden": int(nascosti),
+        "usefulActs": int(cifre.get("atti_utili") or 0),
+        "otherActs": int(cifre.get("atti_non_utili") or 0),
+        "usefulTexts": int(cifre.get("testi_utili") or 0),
+        "otherTexts": int(cifre.get("testi_non_utili") or 0),
+        "criteria": {"included": list(criterio.CRITERIO_IN_BREVE["entrano"]),
+                     "excluded": list(criterio.CRITERIO_IN_BREVE["restano_fuori"])},
     }
 
 
@@ -144,7 +165,10 @@ def testo_dell_atto(archivio: ArchivioGazzetta | None, atto_id: str) -> dict[str
         "readAt": str(dati.get("testo_letto_il") or ""),
         # Da dove viene il testo: la pagina dell'atto sul sito della Gazzetta o la biblioteca Normattiva.
         "source": str(dati.get("fonte") or "Gazzetta Ufficiale, vista «originario»"),
-        "message": "" if testo else "Il testo di questo atto non è ancora stato acquisito: si legge sul sito ufficiale.",
+        "message": "" if testo else (
+            "Il testo di questo atto non è ancora stato acquisito: si legge sul sito ufficiale." if dati.get("interesse", 1)
+            else "Di questo atto l'archivio conserva solo il sommario, perché non rientra fra gli atti utili allo studio: "
+                 "il testo si legge sul sito ufficiale."),
     }
 
 
@@ -224,6 +248,7 @@ def _vuota(filtri: Filtri, messaggio: str) -> dict[str, Any]:
         },
         "sourceStates": stato_delle_serie(None),
         "archive": {"from": "", "to": "", "total": 0},
+        "interest": interesse_dello_studio(None, filtri),
         "kindsCatalog": [{"id": k, "label": v} for k, v in tipi.ETICHETTE.items()],
     }
 
@@ -245,12 +270,14 @@ def costruisci_vista(archivio: ArchivioGazzetta | None, filtri: Filtri) -> dict[
         "facets": _faccette(risultato, filtri, archivio.enti(filtri)),
         "sourceStates": stato_delle_serie(archivio),
         "archive": {"from": risultato["dal"], "to": risultato["al"], "total": risultato["in_archivio"]},
+        "interest": interesse_dello_studio(archivio, filtri, risultato.get("nascosti", 0)),
         "kindsCatalog": [{"id": k, "label": v} for k, v in tipi.ETICHETTE.items()],
     }
 
 
 def ultime_pubblicazioni(archivio: ArchivioGazzetta | None, quante: int = ULTIME_IN_PANORAMICA) -> dict[str, Any]:
-    """Le ultime pubblicazioni della Serie generale e della 1ª Serie speciale, nell'ordine del sommario."""
+    """Le ultime pubblicazioni utili allo studio della Serie generale e della 1ª Serie speciale, nell'ordine del
+    sommario: gli atti non di interesse (farmaci, cooperative, nomine…) non compaiono fra quelli in evidenza."""
     stati = stato_delle_serie(archivio)
     if archivio is None:
         return {"ok": True, "archiveMissing": True, "message": MESSAGGIO_ARCHIVIO_ASSENTE, "items": [], "sourceStates": stati}
@@ -293,5 +320,5 @@ def aggiorna_ora(config: Mapping[str, Any], *, adesso: datetime | None = None, e
 
 __all__ = [
     "MESSAGGIO_ARCHIVIO_ASSENTE", "aggiorna_ora", "archivio_in_lettura", "costruisci_vista", "filtri_richiesti",
-    "leggibile", "stato_delle_serie", "testo_dell_atto", "ultime_pubblicazioni", "voce",
+    "interesse_dello_studio", "leggibile", "stato_delle_serie", "testo_dell_atto", "ultime_pubblicazioni", "voce",
 ]

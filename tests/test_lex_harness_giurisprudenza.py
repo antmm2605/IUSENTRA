@@ -23,7 +23,7 @@ def test_estremi_da_tutti_gli_archivi():
 
     e = per_estremi("21568", "2017", sorgenti=lambda: [("Cassazione (SentenzeWeb)", _Corpus([RIGA])),
                                                        ("archivio dello studio", _Corpus([]))])
-    assert [p.estremi for p in e.pronunce] == ["Corte di Cassazione, sez. VI-2, n. 21568/2017 (dep. 2017-09-18)"]
+    assert [p.estremi for p in e.pronunce] == ["Corte di Cassazione, sez. VI-2, n. 21568/2017 (dep. 18/09/2017)"]
     assert "21568/2017" in sezione(e) and "massima" not in sezione(e)
 
 

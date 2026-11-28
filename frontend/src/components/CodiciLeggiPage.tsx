@@ -22,8 +22,9 @@ type VigenzaNelTempo = { stato: 'vigente_fino_al' | 'abrogato'; testo: string; d
 /** Parole vigenti prese dalle note di aggiornamento di Normattiva (lex/normativa/note_vigenti.py); data_atto già in gg/mm/aaaa. */
 type ModificaNota = { nota: string; atto: string; data_atto: string; tipo: string; stampate: string; vigenti: string; nel_testo_stampato?: boolean }
 type AggiornamentoNote = { etichetta: string; modifiche: ModificaNota[]; avvisi: { nota: string; testo: string }[] }
-type Comma = { numero: string; testo: string }
-type FullArticle = Article & { commi?: Comma[]; commi_stampati?: Comma[]; intestazione_lettura_stampata?: string; text_lettura_stampato?: string; aggiornamento_note?: AggiornamentoNote | null; intestazione_lettura?: string; text_lettura?: string; note_aggiornamento?: string; saggio_legale_vigente?: SaggioLegale | null; text: string; act_label: string; updated_at: string; source_url: string; source_label?: string; only_heading?: boolean; consolidated_at?: string; text_quality?: string; source_requested_at?: string; version_date_scope?: string; verified_as_of?: string; temporal_evidence?: { data: string; nota: string }; vigenza_nel_tempo?: VigenzaNelTempo | null }
+/** «note»: le note di aggiornamento richiamate nel comma; il richiamo «(294)» è tolto dal testo e resta come rimando. */
+type Comma = { numero: string; testo: string; note?: string[] }
+type FullArticle = Article & { note_elenco?: { numero: string; testo: string }[]; note_richiamate?: string[]; commi?: Comma[]; commi_stampati?: Comma[]; intestazione_lettura_stampata?: string; text_lettura_stampato?: string; aggiornamento_note?: AggiornamentoNote | null; intestazione_lettura?: string; text_lettura?: string; note_aggiornamento?: string; saggio_legale_vigente?: SaggioLegale | null; text: string; act_label: string; updated_at: string; source_url: string; source_label?: string; only_heading?: boolean; consolidated_at?: string; text_quality?: string; source_requested_at?: string; version_date_scope?: string; verified_as_of?: string; temporal_evidence?: { data: string; nota: string }; vigenza_nel_tempo?: VigenzaNelTempo | null }
 type Riscontro = { data: string; atti_richiesti: number; atti_esaminati?: number; atti_con_testo_verificato: number }
 type Vista = 'vigenti' | 'storico'
 type Results = { items: Article[]; total: number; act_id?: number; total_oltre?: boolean; avviso?: string }
@@ -58,6 +59,12 @@ export function CodiciLeggiPage() {
   const [selected, setSelected] = useState<FullArticle | null>(null)
   const [selectedId, setSelectedId] = useState(0)
   const [mostraStampato, setMostraStampato] = useState(false)
+  const [noteAperte, setNoteAperte] = useState(false)
+  function apriNota(numero: string) {
+    setNoteAperte(true)
+    window.requestAnimationFrame(() => document.getElementById(`nota-${numero}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' }))
+  }
+  const rimandi = (note?: string[]) => note?.length ? <span className="iu-li-normativa-rimandi">{note.map(n => <button key={n} type="button" onClick={() => apriNota(n)} aria-label={`Apri la nota di aggiornamento ${n}`}>nota {n}</button>)}</span> : null
   const [busy, setBusy] = useState(true)
   useBusyActivity(busy, 'Ricerca nelle fonti locali…')
   const [readerBusy, setReaderBusy] = useState(false)
@@ -92,7 +99,7 @@ export function CodiciLeggiPage() {
   useEffect(() => {
     if (!selectedId) return
     const controller = new AbortController()
-    setReaderBusy(true); setSelected(null); setReaderError(''); setMostraStampato(false)
+    setReaderBusy(true); setSelected(null); setReaderError(''); setMostraStampato(false); setNoteAperte(false)
     ensureJson<{ item: FullArticle }>(`${base}/articoli/${selectedId}`, { signal: controller.signal }).then(data => setSelected(data.item)).catch(() => { if (!controller.signal.aborted) setReaderError('Il testo non è disponibile. Riprova ad aprire l’articolo.') }).finally(() => { if (!controller.signal.aborted) setReaderBusy(false) })
     return () => controller.abort()
   }, [selectedId])
@@ -189,10 +196,10 @@ export function CodiciLeggiPage() {
               const vista = vistaArticolo(selected, mostraStampato)
               return vista.commi.length > 1 ? <div className="iu-li-normativa-text">
                 {vista.intestazione ? <p>{vista.intestazione}</p> : null}
-                <ol className="iu-li-normativa-commi" aria-label="Commi dell’articolo">{vista.commi.map((comma, indice) => <li key={`${indice}-${comma.numero}`}><span className="iu-li-normativa-comma-num">{comma.numero}.</span> {comma.testo}</li>)}</ol>
-              </div> : <div className="iu-li-normativa-text">{vista.testo}</div>
+                <ol className="iu-li-normativa-commi" aria-label="Commi dell’articolo">{vista.commi.map((comma, indice) => <li key={`${indice}-${comma.numero}`}><span className="iu-li-normativa-comma-num">{comma.numero}.</span> {comma.testo}{rimandi(comma.note)}</li>)}</ol>
+              </div> : <div className="iu-li-normativa-text">{vista.testo}{rimandi(selected.note_richiamate)}</div>
             })()}
-            {selected.note_aggiornamento ? <details className="iu-li-normativa-note"><summary>Note di aggiornamento di Normattiva</summary><p>{selected.note_aggiornamento}</p></details> : null}
+            {selected.note_aggiornamento ? <details className="iu-li-normativa-note" open={noteAperte} onToggle={e => setNoteAperte(e.currentTarget.open)}><summary>Note di aggiornamento di Normattiva</summary>{selected.note_elenco?.length ? selected.note_elenco.map(nota => <p key={nota.numero} id={`nota-${nota.numero}`}><strong>Nota {nota.numero}.</strong> {nota.testo}</p>) : <p>{selected.note_aggiornamento}</p>}</details> : null}
             <section className="iu-li-normativa-sentenze" aria-label="Sentenze sull’articolo" aria-busy={sentenzeBusy}>
               <h3>Sentenze sull’articolo</h3>
               {sentenzeBusy ? <p role="status">Ricerca nelle sentenze della Corte costituzionale e della Cassazione…</p> : sentenze ? <>

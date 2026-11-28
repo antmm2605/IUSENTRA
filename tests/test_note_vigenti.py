@@ -209,3 +209,26 @@ def test_norma_citata_nella_ricerca_legale_usa_le_parole_vigenti(tmp_path):
     scheda = norma_citata(db, estremi("art. 5 comma 1 legge 7/2019"))
     assert "Entro venti giorni" in scheda["officialContext"] and "dieci giorni" not in scheda["officialContext"]
     assert any(a.startswith("Testo aggiornato con la modifica della l. 9/2020 (nota 4)") for a in scheda["operationalChecks"])
+
+
+def test_richiami_tolti_dal_testo_e_rimandati_alla_nota():
+    from lex.normativa.presentazione_articolo import arricchisci, numera_commi, presenta
+
+    letto = presenta("Art. 1. Primo comma.(294) ((356)) Secondo (12) comma (7a).", {"294", "356"})
+    assert letto["testo"] == "Art. 1. Primo comma. Secondo (12) comma." and letto["richiami"] == ["294", "356"]
+    commi = numera_commi(["1. Primo.", "2. Secondo."], [["294"], []])
+    assert commi == [{"numero": "1", "testo": "Primo.", "note": ["294"]}, {"numero": "2", "testo": "Secondo."}]
+    voce = ARTICOLI["cp:646"]
+    item = arricchisci({"number": "646", "urn": voce["urn"], "text": voce["testo"]})
+    assert [n["numero"] for n in item["note_elenco"]][-2:] == ["294", "356"]
+    assert "(294)" not in item["text_lettura"] and "294" in item["note_richiamate"]
+
+
+def test_date_di_deposito_in_formato_italiano():
+    from lex.harness.giurisprudenza import Pronuncia
+    from web.services.normativa_sentenze import _estremi
+
+    assert Pronuncia("x", "Corte di Cassazione", "2", "40861", "2026", "2026-11-23").estremi == \
+        "Corte di Cassazione, sez. 2, n. 40861/2026 (dep. 23/11/2026)"
+    assert _estremi({"organo": "Corte costituzionale", "sezione": "", "numero": "46", "anno": "2024",
+                     "data": "2024-03-22"}) == "Corte costituzionale, n. 46/2024 (dep. 22/03/2024)"

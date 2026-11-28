@@ -1,6 +1,6 @@
 # Attuazione dei provvedimenti
 
-- ID: `ist-cpc-attuazione-dei-provvedimenti` · materia: famiglia e minori · revisione 6 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-attuazione-dei-provvedimenti` · materia: famiglia e minori · revisione 7 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis.36 c.p.c., art. 473-bis.37 c.p.c., art. 473-bis.38 c.p.c., art. 473-bis.39 c.p.c..
@@ -15,7 +15,7 @@
 - I provvedimenti, anche se temporanei, in materia di contributo economico in favore della prole o delle parti sono immediatamente esecutivi e costituiscono titolo per l'iscrizione dell'ipoteca giudiziale. — _art. 473-bis.36 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se il valore dei beni ipotecati eccede la cautela da somministrare, si applica il secondo comma dell'articolo. — _art. 473-bis.36 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice può imporre al soggetto obbligato di prestare idonea garanzia personale o reale, se esiste il pericolo che possa sottrarsi all'adempimento degli obblighi di contributo economico. — _art. 473-bis.36 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Per l'attuazione dei provvedimenti sull'affidamento del minore e per la soluzione delle controversie in ordine all'esercizio della responsabilità genitoriale , se pende un procedimento avente ad oggetto la titolarità o l'esercizio della stessa è competente il giudice del procedimento in corso, che provvede in composizione monocratica. 178 Se non pende un procedimento è competente, in composizione monocratica, il giudice che ha emesso il provvedimento da attuare o, in caso di trasferimento del minore, quello individuato ai sensi dell'articolo 473-bis.11, primo comma. — _art. 473-bis.38 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Per l'attuazione dei provvedimenti sull'affidamento del minore e per la soluzione delle controversie in ordine all'esercizio della responsabilità genitoriale , se pende un procedimento avente ad oggetto la titolarità o l'esercizio della stessa è competente il giudice del procedimento in corso, che provvede in composizione monocratica. Se non pende un procedimento è competente, in composizione monocratica, il giudice che ha emesso il provvedimento da attuare o, in caso di trasferimento del minore, quello individuato ai sensi dell'articolo 473-bis.11, primo comma. — _art. 473-bis.38 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - A seguito del ricorso il giudice, sentiti i genitori, coloro che esercitano la responsabilità genitoriale, il curatore e il curatore speciale, se nominati, e il pubblico ministero, tenta la conciliazione delle parti e in difetto pronuncia ordinanza con cui determina le modalità dell'attuazione e adotta i provvedimenti opportuni, avendo riguardo all'interesse superiore del minore. — _art. 473-bis.38 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -73,3 +73,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

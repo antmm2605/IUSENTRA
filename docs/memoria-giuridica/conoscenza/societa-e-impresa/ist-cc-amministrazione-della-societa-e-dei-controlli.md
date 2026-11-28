@@ -1,6 +1,6 @@
 # Amministrazione della società e controlli
 
-- ID: `ist-cc-amministrazione-della-societa-e-dei-controlli` · materia: società e impresa · revisione 8 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-amministrazione-della-societa-e-dei-controlli` · materia: società e impresa · revisione 9 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2475 c.c., art. 2475-bis c.c., art. 2475-ter c.c., art. 2476 c.c..
@@ -26,7 +26,7 @@
 ## Termini
 - Le decisioni adottate dal consiglio di amministrazione con il voto determinante di un amministratore in conflitto di interessi con la società, qualora le cagionino un danno patrimoniale, possono essere impugnate entro novanta giorni dagli amministratori e, ove esistenti, dai soggetti previsti dall'articolo 2477. — _art. 2475-ter c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'assemblea che approva il bilancio in cui vengono superati i limiti indicati al secondo comma deve provvedere, entro trenta giorni, alla nomina dell'organo di controllo o del revisore. — _art. 2477 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Il bilancio deve essere redatto con l'osservanza delle disposizioni di cui alla sezione IX, del capo V del presente libro. Esso è presentato ai soci entro il termine stabilito dall'atto costitutivo e comunque non superiore a centoventi giorni dalla chiusura dell'esercizio sociale, salva la possibilità di un maggior termine nei limiti ed alle condizioni previsti dal secondo comma dell'articolo 2364. 246 Entro trenta giorni dalla decisione dei soci di approvazione del bilancio deve essere depositata presso l'ufficio del registro delle imprese, a norma dell'articolo 2435, copia del bilancio approvato. — _art. 2478-bis c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il bilancio deve essere redatto con l'osservanza delle disposizioni di cui alla sezione IX, del capo V del presente libro. Esso è presentato ai soci entro il termine stabilito dall'atto costitutivo e comunque non superiore a centoventi giorni dalla chiusura dell'esercizio sociale, salva la possibilità di un maggior termine nei limiti ed alle condizioni previsti dal secondo comma dell'articolo 2364. Entro trenta giorni dalla decisione dei soci di approvazione del bilancio deve essere depositata presso l'ufficio del registro delle imprese, a norma dell'articolo 2435, copia del bilancio approvato. — _art. 2478-bis c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - I soci che non partecipano all'amministrazione hanno diritto di avere dagli amministratori notizie sullo svolgimento degli affari sociali e di consultare, anche tramite professionisti di loro fiducia, i libri sociali ed i documenti relativi all'amministrazione. — _art. 2476 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -77,3 +77,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Amministrazione della società e dei controlli» → «Amministrazione della società e controlli»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|116/2014, pronuncia:Corte costituzionale|481/2005, pronuncia:Corte di Cassazione — civile|1390/2026, pronuncia:Corte di Cassazione — civile|15798/2026, pronuncia:Corte di Cassazione — civile|21807/2026, pronuncia:Corte di Cassazione — civile|5540/2025
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

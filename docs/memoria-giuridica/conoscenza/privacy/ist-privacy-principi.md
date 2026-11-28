@@ -1,6 +1,6 @@
 # Principi (d.lgs. 196/2003, artt. 2-ter-2-decies)
 
-- ID: `ist-privacy-principi` · materia: privacy · revisione 9 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-privacy-principi` · materia: privacy · revisione 10 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2-ter d.lgs. 196/2003, art. 2-quater d.lgs. 196/2003, art. 2-quinquies d.lgs. 196/2003, art. 2-sexies d.lgs. 196/2003.
@@ -12,7 +12,7 @@
 - «Un'azienda tratta i miei precedenti penali per valutare l'assunzione.»
 
 ## Presupposti
-- La base giuridica prevista dall'articolo 6, paragrafo 3, lettera b), del regolamento è costituita ... da una norma di legge o ... di regolamento o da atti amministrativi generali . 49 1-bis. — _art. 2-ter d.lgs. 196/2003_ (frase esatta del testo vigente (ancora letterale controllata))
+- La base giuridica prevista dall'articolo 6, paragrafo 3, lettera b), del regolamento è costituita ... da una norma di legge o ... di regolamento o da atti amministrativi generali . 1-bis. — _art. 2-ter d.lgs. 196/2003_ (frase esatta del testo vigente (ancora letterale controllata))
 - Si intende per: a) "comunicazione", il dare conoscenza dei dati personali a uno o più soggetti determinati diversi dall'interessato, dal rappresentante del titolare nel territorio dell'Unione europea, dal responsabile o dal suo rappresentante nel territorio dell'Unione europea, dalle persone autorizzate, ai sensi dell'articolo 2-quaterdecies, al trattamento dei dati personali sotto l'autorità diretta del titolare o del responsabile, in qualunque forma, anche mediante la loro messa a disposizione, consultazione o mediante interconnessione; b) "diffusione", il dare conoscenza dei dati personali a soggetti indeterminati, in qualunque forma, anche mediante la loro messa a disposizione o consultazione. — _art. 2-ter d.lgs. 196/2003_ (frase esatta del testo vigente (ancora letterale controllata))
 - Il Garante promuove, nell'osservanza del principio di rappresentatività e tenendo conto delle raccomandazioni del Consiglio d'Europa sul trattamento dei dati personali, l'adozione di regole deontologiche per i trattamenti previsti dalle disposizioni di cui agli articoli 6, paragrafo 1, lettere c) ed e), 9, paragrafo 4, e al capo IX del Regolamento, ne verifica la conformità alle disposizioni vigenti, anche attraverso l'esame di osservazioni di soggetti interessati e contribuisce a garantirne la diffusione e il rispetto. — _art. 2-quater d.lgs. 196/2003_ (frase esatta del testo vigente (ancora letterale controllata))
 - In attuazione dell'articolo 8, paragrafo 1, del Regolamento, il minore che ha compiuto i quattordici anni può esprimere il consenso al trattamento dei propri dati personali in relazione all'offerta diretta di servizi della società dell'informazione. — _art. 2-quinquies d.lgs. 196/2003_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -71,3 +71,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15625/2026, pronuncia:Corte di Cassazione — civile|15626/2026, pronuncia:Corte di Cassazione — civile|34152/2024, pronuncia:Corte di Cassazione — civile|6067/2025
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:99
+- r10 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

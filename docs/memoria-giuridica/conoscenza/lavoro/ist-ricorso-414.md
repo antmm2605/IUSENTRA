@@ -2,7 +2,7 @@
 
 > **Da verificare da parte dell'avvocato.** Scheda del primo rilascio graduale: generata dalle fonti e corretta dopo la revisione giuridica; prima di usarla in un atto va letta e confermata dall'avvocato.
 
-- ID: `ist-ricorso-414` · materia: lavoro · revisione 23 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-ricorso-414` · materia: lavoro · revisione 23 · ultimo controllo 28/11/2026 18:08
 - Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Ricorso depositato nella cancelleria del tribunale in funzione di giudice del lavoro, per le controversie di lavoro subordinato privato; foro del luogo in cui è sorto il rapporto o si trova l'azienda o la dipendenza a cui il lavoratore è addetto.

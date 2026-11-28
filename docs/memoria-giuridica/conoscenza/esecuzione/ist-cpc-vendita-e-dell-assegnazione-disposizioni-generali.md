@@ -1,6 +1,6 @@
 # Vendita e assegnazione: disposizioni generali
 
-- ID: `ist-cpc-vendita-e-dell-assegnazione-disposizioni-generali` · materia: esecuzione · revisione 8 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-vendita-e-dell-assegnazione-disposizioni-generali` · materia: esecuzione · revisione 9 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 567 c.p.c., art. 568 c.p.c., art. 568-bis c.p.c., art. 569 c.p.c..
@@ -26,7 +26,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - L'offerta è irrevocabile, salvo che siano decorsi centoventi giorni dalla data del provvedimento di cui al secondo comma dell'articolo 569-bis ed essa non sia stata accolta. — _art. 568-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - A seguito dell'istanza di cui all'articolo 567 il giudice dell'esecuzione, entro quindici giorni dal deposito della documentazione di cui al secondo comma dell'articolo 567, nomina l'esperto che presta giuramento in cancelleria mediante sottoscrizione del verbale di accettazione e fissa l'udienza per la comparizione delle parti e dei creditori di cui all'articolo 498 che non siano intervenuti. — _art. 569 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Tra la data del provvedimento e la data fissata per l'udienza non possono decorrere più di novanta giorni. Salvo quanto disposto dagli articoli 565 e 566, non oltre trenta giorni prima dell'udienza, il creditore pignorante e i creditori già intervenuti ai sensi dell'articolo 499 depositano un atto, sottoscritto personalmente dal creditore e previamente notificato al debitore esecutato, nel quale è indicato l'ammontare del residuo credito per cui si procede, comprensivo degli interessi maturati, del criterio di calcolo di quelli in corso di maturazione e delle spese sostenute fino all'udienza. — _art. 569 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- In difetto, agli effetti della liquidazione della somma di cui al primo comma dell'articolo 495, il credito resta definitivamente fissato nell'importo indicato nell'atto di precetto o di intervento, maggiorato dei soli interessi al tasso legale e delle spese successive. 157 All'udienza le parti possono fare osservazioni circa il tempo e le modalità della vendita, e debbono proporre, a pena di decadenza, le opposizioni agli atti esecutivi, se non sono già decadute dal diritto di proporle. — _art. 569 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- In difetto, agli effetti della liquidazione della somma di cui al primo comma dell'articolo 495, il credito resta definitivamente fissato nell'importo indicato nell'atto di precetto o di intervento, maggiorato dei soli interessi al tasso legale e delle spese successive. All'udienza le parti possono fare osservazioni circa il tempo e le modalità della vendita, e debbono proporre, a pena di decadenza, le opposizioni agli atti esecutivi, se non sono già decadute dal diritto di proporle. — _art. 569 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - Decorso il termine di cui all'articolo 501, il creditore pignorante e ognuno dei creditori intervenuti muniti di titolo esecutivo possono chiedere la vendita dell'immobile pignorato. — _art. 567 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -79,3 +79,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Vendita e dell'assegnazione: disposizioni generali» → «Vendita e assegnazione: disposizioni generali»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|379/2005, pronuncia:Corte costituzionale|90/2019, pronuncia:Corte di Cassazione — civile|17397/2026, pronuncia:Corte di Cassazione — civile|25306/2026
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

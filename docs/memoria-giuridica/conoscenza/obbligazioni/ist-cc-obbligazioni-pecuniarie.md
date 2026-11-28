@@ -1,6 +1,6 @@
 # Obbligazioni pecuniarie
 
-- ID: `ist-cc-obbligazioni-pecuniarie` · materia: obbligazioni · revisione 7 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-obbligazioni-pecuniarie` · materia: obbligazioni · revisione 8 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1277 c.c., art. 1278 c.c., art. 1279 c.c., art. 1280 c.c..
@@ -26,7 +26,7 @@
 ## Termini
 - Se il credito ha per oggetto rimborso di spese fatte per cose da restituire, non decorrono interessi per il periodo di tempo in cui chi ha fatto le spese abbia goduto della cosa senza corrispettivo e senza essere tenuto a render conto del godimento. — _art. 1282 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il Ministro del tesoro, con proprio decreto pubblicato nella Gazzetta Ufficiale della Repubblica italiana non oltre il 15 dicembre dell'anno precedente a quello cui il saggio si riferisce, può modificarne annualmente la misura, sulla base del rendimento medio annuo lordo dei titoli di Stato di durata non superiore a dodici mesi e tenuto conto del tasso di inflazione registrato nell'anno. — _art. 1284 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Qualora entro il 15 dicembre non sia fissata una nuova misura del saggio, questo rimane invariato per l'anno successivo. 348 Allo stesso saggio si computano gli interessi convenzionali, se le parti non ne hanno determinato la misura. — _art. 1284 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Qualora entro il 15 dicembre non sia fissata una nuova misura del saggio, questo rimane invariato per l'anno successivo. Allo stesso saggio si computano gli interessi convenzionali, se le parti non ne hanno determinato la misura. — _art. 1284 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - Se la somma dovuta è determinata in una moneta non avente corso legale nello Stato, il debitore ha facoltà di pagare in moneta legale, al corso del cambio nel giorno della scadenza e nel luogo stabilito per il pagamento. — _art. 1278 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -80,3 +80,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|143/1997, pronuncia:Corte costituzionale|441/1991, pronuncia:Corte di Cassazione — civile|15799/2023, pronuncia:Corte di Cassazione — civile|5657/2023, pronuncia:Corte di Cassazione — penale|14647/2023
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|254/2008, pronuncia:Corte costituzionale|441/1991
 - r7 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

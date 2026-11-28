@@ -1,6 +1,6 @@
 # Espropriazione di beni indivisi
 
-- ID: `ist-cpc-espropriazione-di-beni-indivisi` · materia: esecuzione · revisione 8 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-espropriazione-di-beni-indivisi` · materia: esecuzione · revisione 9 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 599 c.p.c., art. 600 c.p.c., art. 601 c.p.c..
@@ -25,7 +25,7 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Il giudice dell'esecuzione, su istanza del creditore pignorante o dei comproprietari e sentiti tutti gli interessati, provvede, quando è possibile, alla separazione della quota in natura spettante al debitore. Se la separazione in natura non è chiesta o non è possibile, il giudice dispone che si proceda alla divisione a norma del codice civile, salvo che ritenga probabile la vendita della quota indivisa ad un prezzo pari o superiore al valore della stessa, determinato a norma dell'articolo 568 . 113a 115 116. — _art. 600 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il giudice dell'esecuzione, su istanza del creditore pignorante o dei comproprietari e sentiti tutti gli interessati, provvede, quando è possibile, alla separazione della quota in natura spettante al debitore. Se la separazione in natura non è chiesta o non è possibile, il giudice dispone che si proceda alla divisione a norma del codice civile, salvo che ritenga probabile la vendita della quota indivisa ad un prezzo pari o superiore al valore della stessa, determinato a norma dell'articolo 568 . — _art. 600 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -61,3 +61,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|436/2001, pronuncia:Corte di Cassazione — civile|16074/2026, pronuncia:Corte di Cassazione — civile|19694/2026, pronuncia:Corte di Cassazione — civile|2309/2026, pronuncia:Corte di Cassazione — civile|4523/2026, pronuncia:Corte di Cassazione — civile|4525/2026
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:62, norma:dlgs206:116
+- r9 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

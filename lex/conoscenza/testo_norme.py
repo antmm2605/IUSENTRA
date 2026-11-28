@@ -23,7 +23,8 @@ from .struttura import accenti
 
 MASSIMO_PER_SEZIONE = 5
 _NOTE = re.compile(r"-{5,}|<!\[CDATA\[|\bAGGIORNAMENTO\s*\(\d+|\[AVVISO:[^\]]*\]")
-_SEGNI = re.compile(r"\(\(|\)\)|\(\d{1,3}[a-z]?\)|\(\s*\d{1,3}\s*\)")
+# Prima il numero di nota fra doppie parentesi («((356))»): tolte le parentesi resterebbe un «356» nella frase.
+_SEGNI = re.compile(r"\(\(\s*\d{1,4}[a-z]?\s*\)\)|\(\(|\)\)|\(\d{1,3}[a-z]?\)|\(\s*\d{1,3}\s*\)")
 
 
 @dataclass(frozen=True)

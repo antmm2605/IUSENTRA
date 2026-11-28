@@ -1,6 +1,6 @@
 # Giuramento (prove)
 
-- ID: `ist-cc-giuramento-prove` · materia: prove · revisione 8 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-giuramento-prove` · materia: prove · revisione 9 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2736 c.c., art. 2737 c.c., art. 2738 c.c., art. 2739 c.c..
@@ -24,7 +24,7 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 ## Rimedi e forme
 - Se è stato prestato il giuramento deferito o riferito, l'altra parte non è ammessa a provare il contrario, né può chiedere la revocazione della sentenza qualora il giuramento sia stato dichiarato falso. — _art. 2738 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Può tuttavia domandare il risarcimento dei danni nel caso di condanna penale per falso giuramento. — _art. 2738 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Se la condanna penale non può essere pronunziata perché il reato è estinto, il giudice civile può conoscere del reato al solo fine del risarcimento. 103a In caso di litisconsorzio necessario, il giuramento prestato da alcuni soltanto dei litisconsorti è liberamente apprezzato dal giudice. — _art. 2738 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se la condanna penale non può essere pronunziata perché il reato è estinto, il giudice civile può conoscere del reato al solo fine del risarcimento. In caso di litisconsorzio necessario, il giuramento prestato da alcuni soltanto dei litisconsorti è liberamente apprezzato dal giudice. — _art. 2738 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
 _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
@@ -65,3 +65,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2960, norma:cpc:447bis
+- r9 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

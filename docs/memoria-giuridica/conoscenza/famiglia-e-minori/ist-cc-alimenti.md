@@ -1,6 +1,6 @@
 # Alimenti (c.c., artt. 433-448-bis)
 
-- ID: `ist-cc-alimenti` · materia: famiglia e minori · revisione 8 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-alimenti` · materia: famiglia e minori · revisione 9 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 433 c.c., art. 434 c.c., art. 436 c.c., art. 437 c.c..
@@ -20,7 +20,7 @@
 
 ## Eccezioni e tranelli
 - In caso di urgente necessità l'autorità giudiziaria può altresì porre temporaneamente l'obbligazione degli alimenti a carico di uno solo tra quelli che vi sono obbligati, salvo il regresso verso gli altri. — _art. 443 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Finché non sono determinati definitivamente il modo e la misura degli alimenti, il presidente del tribunale può, sentita l'altra parte, ordinare un assegno in via provvisoria ponendolo, nel caso di concorso di più obbligati, a carico anche di uno solo di essi, salvo il regresso verso gli altri. 112a. — _art. 446 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Finché non sono determinati definitivamente il modo e la misura degli alimenti, il presidente del tribunale può, sentita l'altra parte, ordinare un assegno in via provvisoria ponendolo, nel caso di concorso di più obbligati, a carico anche di uno solo di essi, salvo il regresso verso gli altri. — _art. 446 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
 - Gli alimenti sono dovuti dal giorno della domanda giudiziale o dal giorno della costituzione in mora dell'obbligato, quando questa costituzione sia entro sei mesi seguita dalla domanda giudiziale. — _art. 445 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -82,3 +82,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|195/2026, pronuncia:Corte costituzionale|349/1989, pronuncia:Corte di Cassazione — civile|25112/2026, pronuncia:Corte di Cassazione — civile|29111/2025, pronuncia:Corte di Cassazione — civile|34934/2023, pronuncia:Corte di Cassazione — penale|21682/2026
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

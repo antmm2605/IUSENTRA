@@ -1,6 +1,6 @@
 # Azione di disconoscimento e azioni di contestazione e di reclamo dello stato di figlio
 
-- ID: `ist-cc-azione-di-disconoscimento-e-delle-azioni-di-contestazione-e-di-recl` · materia: famiglia e minori · revisione 13 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-azione-di-disconoscimento-e-delle-azioni-di-contestazione-e-di-recl` · materia: famiglia e minori · revisione 14 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 244 c.c., art. 245 c.c., art. 246 c.c., art. 247 c.c..
@@ -26,7 +26,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Se la parte interessata a promuovere l'azione di disconoscimento di paternità si trova in stato di interdizione per infermità di mente ovvero versa in condizioni di abituale grave infermità di mente, che lo renda incapace di provvedere ai propri interessi, la decorrenza del termine indicato nell'articolo 244 è sospesa nei suoi confronti, sino a che duri lo stato di interdizione o durino le condizioni di abituale grave infermità di mente. — _art. 245 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Nei casi previsti dal primo e dal secondo comma l'azione non può essere, comunque, proposta oltre cinque anni dal giorno della nascita. 223 L'azione di disconoscimento della paternità può essere proposta dal figlio che ha raggiunto la maggiore età. — _art. 244 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nei casi previsti dal primo e dal secondo comma l'azione non può essere, comunque, proposta oltre cinque anni dal giorno della nascita. L'azione di disconoscimento della paternità può essere proposta dal figlio che ha raggiunto la maggiore età. — _art. 244 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'azione è imprescrittibile riguardo al figlio. — _art. 244 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'azione può essere altresì promossa da un curatore speciale nominato dal giudice, assunte sommarie informazioni, su istanza del figlio minore che ha compiuto i quattordici anni ovvero del pubblico ministero o dell'altro genitore, quando si tratti di figlio di età inferiore. — _art. 244 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando il figlio si trova in stato di interdizione ovvero versa in condizioni di abituale grave infermità di mente, che lo renda incapace di provvedere ai propri interessi, l'azione può essere altresì promossa da un curatore speciale nominato dal giudice, assunte sommarie informazioni, su istanza del pubblico ministero, del tutore, o dell'altro genitore. — _art. 245 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -83,3 +83,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r11 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

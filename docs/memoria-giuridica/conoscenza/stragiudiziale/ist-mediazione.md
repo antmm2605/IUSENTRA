@@ -1,7 +1,7 @@
 # Mediazione civile e commerciale (d.lgs. 28/2010)
 
-- ID: `ist-mediazione` · materia: stragiudiziale · revisione 22 · ultimo controllo 28/11/2026 17:57
-- Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-mediazione` · materia: stragiudiziale · revisione 23 · ultimo controllo 28/11/2026 18:08
+- Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di mediazione all'organismo competente.
 
@@ -52,7 +52,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Procedura guidata: Mediazione civile obbligatoria — `/legal-skills/percorsi?percorso=mediazione_civile`
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (rimedi): È la conclusione di una regola valutata senza i fatti del caso, scritta come regola generale della scheda: afferma che la mediazione non è condizione di procedibilità, mentre per le liti tipiche dell'istituto (e per le tre situazioni elencate: divisione ereditaria, condominio, contratto bancario) lo è. Chi si ferma alla conclusione avvia la causa senza mediazione e si espone all'eccezione di impro
 - Sezioni senza fonte: Prove e oneri, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 3, n. 29096/2026, Corte di Cassazione — civile, sez. 3, n. 28205/2026, Corte costituzionale, n. 97/2019, Corte costituzionale, n. 133/2016, Corte costituzionale, n. 98/2014.
 - art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
@@ -69,7 +68,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 12-bis d.lgs. 28/2010 (Conseguenze processuali della mancata partecipazione) — testo vigente, aggiornamento archivio n.d., versione `9e1770c73d60a132` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art12bis
 
 ## Cronologia delle revisioni
-- r3 · 24/11/2026 01:12 · fonti cambiate: norma:dlgs28:12bis, norma:dlgs28:6
 - r4 · 24/11/2026 01:20 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 24/11/2026 04:20 · fonti cambiate: pronuncia:Corte costituzionale|97/2019, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|28205/2026, pronuncia:Corte di Cassazione — civile|29096/2026, pronuncia:Corte di Cassazione — civile|29656/2026, pronuncia:Corte di Cassazione — civile|29672/2026
 - r6 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
@@ -89,3 +87,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r20 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti
 - r21 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti
 - r22 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti
+- r23 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

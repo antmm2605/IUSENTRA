@@ -1,6 +1,6 @@
 # Esecuzione per rilascio dell'immobile
 
-- ID: `ist-rilascio` · materia: locazioni · revisione 14 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-rilascio` · materia: locazioni · revisione 15 · ultimo controllo 28/11/2026 18:08
 - Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** precetto per rilascio, poi avviso di sloggio dell'ufficiale giudiziario almeno dieci giorni prima dell'accesso.
@@ -20,7 +20,7 @@
 - Salvo che i beni appartengano ad un soggetto diverso da colui che è tenuto al rilascio, l'eventuale eccedenza è utilizzata per il pagamento delle spese di esecuzione liquidate a norma dell'articolo 611. — _art. 609 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- L'esecuzione inizia con la notifica dell'avviso con il quale l'ufficiale giudiziario comunica almeno dieci giorni prima alla parte, che è tenuta a rilasciare l'immobile, il giorno e l'ora in cui procederà . 113a 115 116 Nel giorno e nell'ora stabiliti, l'ufficiale giudiziario, munito del titolo esecutivo e del precetto, si reca sul luogo dell'esecuzione e, facendo uso, quando occorre, dei poteri a lui consentiti dall'articolo 513, immette la parte istante o una persona da lei designata nel possesso dell'immobile, del quale le consegna le chiavi, ingiungendo agli eventuali detentori di riconoscere il nuovo possessore. — _art. 608 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'esecuzione inizia con la notifica dell'avviso con il quale l'ufficiale giudiziario comunica almeno dieci giorni prima alla parte, che è tenuta a rilasciare l'immobile, il giorno e l'ora in cui procederà . Nel giorno e nell'ora stabiliti, l'ufficiale giudiziario, munito del titolo esecutivo e del precetto, si reca sul luogo dell'esecuzione e, facendo uso, quando occorre, dei poteri a lui consentiti dall'articolo 513, immette la parte istante o una persona da lei designata nel possesso dell'immobile, del quale le consegna le chiavi, ingiungendo agli eventuali detentori di riconoscere il nuovo possessore. — _art. 608 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - Il precetto per il rilascio di immobili deve contenere anche la descrizione sommaria dei beni; se il titolo fissa il termine del rilascio, l'intimazione va fatta con riferimento a quel termine. — _art. 605 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -83,3 +83,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r12 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|607/1988, pronuncia:Corte costituzionale|793/1988, pronuncia:Corte di Cassazione — civile|19568/2026, pronuncia:Corte di Cassazione — civile|27670/2026, pronuncia:Corte di Cassazione — civile|27852/2025, pronuncia:Corte di Cassazione — civile|28734/2025
 - r14 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

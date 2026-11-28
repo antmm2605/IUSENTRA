@@ -1,6 +1,6 @@
 # Motivi aggiunti
 
-- ID: `ist-motivi-aggiunti` · materia: amministrativo · revisione 9 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-motivi-aggiunti` · materia: amministrativo · revisione 9 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 2 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** motivi aggiunti nel giudizio pendente, notificati alle parti costituite, nel termine del ricorso.

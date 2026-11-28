@@ -1,6 +1,6 @@
 # Locazione di immobili urbani adibiti ad uso di abitazione
 
-- ID: `ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-di-abitazione` · materia: locazioni · revisione 12 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-di-abitazione` · materia: locazioni · revisione 13 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Locazioni abitative: durata, rinnovo e canone seguono la l. 431/1998. Della l. 392/1978 restano in vigore gli artt. 2 e da 4 a 11 (sublocazione, recesso del conduttore, morosità, successione nel contratto, oneri accessori, deposito cauzionale); gli artt. 1, 3 e da 12 a 26 sono abrogati per le locazioni abitative.
@@ -13,7 +13,7 @@
 ## Presupposti
 - Il conduttore non può sublocare totalmente l'immobile, né può cedere ad altri il contratto senza il consenso del locatore. — _art. 2 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
 - È in facoltà delle parti consentire contrattualmente che il conduttore possa recedere in qualsiasi momento dal contratto dandone avviso al locatore, con lettera raccomandata, almeno sei mesi prima della data in cui il recesso deve avere esecuzione. — _art. 4 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
-- In caso di morte del conduttore, gli succedono nel contratto il coniuge, gli eredi ed i parenti ed affini con lui abitualmente conviventi. 14 In caso di separazione giudiziale, di scioglimento del matrimonio o di cessazione degli effetti civili dello stesso, nel contratto di locazione succede al conduttore l'altro coniuge, se il diritto di abitare nella casa familiare sia stato attribuito dal giudice a quest'ultimo. — _art. 6 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
+- In caso di morte del conduttore, gli succedono nel contratto il coniuge, gli eredi ed i parenti ed affini con lui abitualmente conviventi. In caso di separazione giudiziale, di scioglimento del matrimonio o di cessazione degli effetti civili dello stesso, nel contratto di locazione succede al conduttore l'altro coniuge, se il diritto di abitare nella casa familiare sia stato attribuito dal giudice a quest'ultimo. — _art. 6 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
 - In caso di separazione consensuale o di nullità matrimoniale al conduttore succede l'altro coniuge se tra i due si sia così convenuto. — _art. 6 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
 - Le spese di registrazione del contratto di locazione sono a carico del conduttore e del locatore in parti uguali. — _art. 8 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -102,3 +102,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r10 · 26/11/2026 10:50 · fonti cambiate: norma:l392:12, norma:l392:13, norma:l392:14, norma:l392:15, norma:l392:16, norma:l392:17, norma:l392:18, norma:l392:19, norma:l392:20, norma:l392:21, norma:l392:22, norma:l392:23, norma:l392:24, norma:l392:25, norma:l392:26, norma:l392:3
 - r11 · 26/11/2026 10:57 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:21, norma:cpc:25
+- r13 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

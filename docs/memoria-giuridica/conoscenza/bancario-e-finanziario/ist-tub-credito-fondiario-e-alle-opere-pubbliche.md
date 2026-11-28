@@ -1,6 +1,6 @@
 # Credito fondiario e alle opere pubbliche
 
-- ID: `ist-tub-credito-fondiario-e-alle-opere-pubbliche` · materia: bancario e finanziario · revisione 8 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-tub-credito-fondiario-e-alle-opere-pubbliche` · materia: bancario e finanziario · revisione 9 · ultimo controllo 28/11/2026 18:08
 - Stato: verificata · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 38 d.lgs. 385/1993 (TUB), art. 39 d.lgs. 385/1993 (TUB), art. 40 d.lgs. 385/1993 (TUB), art. 40-bis d.lgs. 385/1993 (TUB).
@@ -29,7 +29,7 @@
 - Decorso il termine di cui al comma 2 il conservatore, accertata la presenza della comunicazione di cui al medesimo comma e in mancanza della comunicazione di cui al comma 3, procede d'ufficio alla cancellazione dell'ipoteca entro il giorno successivo e fino all'avvenuta cancellazione rende comunque conoscibile ai terzi richiedenti la comunicazione di cui al comma. — _art. 40-bis d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Le ipoteche a garanzia dei finanziamenti non sono assoggettate alla revocatoria di cui all'articolo 166 del codice della crisi e dell'insolvenza quando siano state iscritte dieci giorni prima della pubblicazione della sentenza dichiarativa di fallimento. L'articolo 166 del codice della crisi e dell'insolvenza non si applica ai pagamenti effettuati dal debitore a fronte di crediti fondiari. 93 96 104. — _art. 39 d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
+- Le ipoteche a garanzia dei finanziamenti non sono assoggettate alla revocatoria di cui all'articolo 166 del codice della crisi e dell'insolvenza quando siano state iscritte dieci giorni prima della pubblicazione della sentenza dichiarativa di fallimento. L'articolo 166 del codice della crisi e dell'insolvenza non si applica ai pagamenti effettuati dal debitore a fronte di crediti fondiari. — _art. 39 d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 - I debitori, ogni volta che abbiano estinto la quinta parte del debito originario, hanno diritto a una riduzione proporzionale della somma iscritta. — _art. 39 d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 - In caso di edificio o complesso condominiale per il quale può ottenersi l'accatastamento delle singole porzioni che lo costituiscono, ancorchè in corso di costruzione, il debitore, il terzo acquirente, il promissario acquirente o l'assegnatario del bene ipotecato o di parte dello stesso, questi ultimi limitatamente alla porzione immobiliare da essi acquistata o promessa in acquisto o in assegnazione, hanno diritto alla suddivisione del finanziamento in quote e, correlativamente, al frazionamento dell'ipoteca a garanzia. — _art. 39 d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 - I debitori hanno facoltà di estinguere anticipatamente, in tutto o in parte, il proprio debito, corrispondendo alla banca esclusivamente un compenso onnicomprensivo per l'estinzione contrattualmente stabilito. — _art. 40 d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -75,3 +75,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23404/2024
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

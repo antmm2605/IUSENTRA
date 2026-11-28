@@ -1,6 +1,6 @@
 # Istruzione preventiva (testimoni a futura memoria, art. 692)
 
-- ID: `ist-istruzione-preventiva` · materia: cautelare e urgenza · revisione 12 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-istruzione-preventiva` · materia: cautelare e urgenza · revisione 13 · ultimo controllo 28/11/2026 18:08
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per assunzione di testimoni a futura memoria.
@@ -25,7 +25,7 @@
 
 ## Termini
 - Il presidente del tribunale o il conciliatore fissa, con decreto, l'udienza di comparizione e stabilisce il termine perentorio per la notificazione del decreto. — _art. 694 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- In caso d'eccezionale urgenza, il presidente del tribunale o il conciliatore può pronunciare i provvedimenti indicati negli articoli 694 e 695 con decreto, dispensando il ricorrente dalla notificazione alle altre parti; in tal caso può nominare un procuratore, che intervenga per le parti non presenti all'assunzione della prova. 90 Non oltre il giorno successivo, a cura del cancelliere, deve essere fatta notificazione immediata del decreto alle parti non presenti all'assunzione. — _art. 697 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- In caso d'eccezionale urgenza, il presidente del tribunale o il conciliatore può pronunciare i provvedimenti indicati negli articoli 694 e 695 con decreto, dispensando il ricorrente dalla notificazione alle altre parti; in tal caso può nominare un procuratore, che intervenga per le parti non presenti all'assunzione della prova. Non oltre il giorno successivo, a cura del cancelliere, deve essere fatta notificazione immediata del decreto alle parti non presenti all'assunzione. — _art. 697 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - Chi teme che manchino uno o più testimoni necessari in una causa da proporre può chiederne l'audizione a futura memoria. — _art. 692 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -33,7 +33,7 @@
 - La prova preventiva non pregiudica le questioni di ammissibilità e rilevanza nel merito. — _art. 698 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- In caso d'eccezionale urgenza, l'istanza può anche proporsi al tribunale del luogo in cui la prova deve essere assunta. 90 Il ricorso deve contenere l'indicazione dei motivi dell'urgenza e dei fatti sui quali debbono essere interrogati i testimoni, e l'esposizione sommaria delle domande o eccezioni alle quali la prova è preordinata. — _art. 693 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- In caso d'eccezionale urgenza, l'istanza può anche proporsi al tribunale del luogo in cui la prova deve essere assunta. Il ricorso deve contenere l'indicazione dei motivi dell'urgenza e dei fatti sui quali debbono essere interrogati i testimoni, e l'esposizione sommaria delle domande o eccezioni alle quali la prova è preordinata. — _art. 693 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 - Nell'assunzione preventiva dei mezzi di prova si applicano, in quanto possibile, gli articoli 191 e seguenti. — _art. 698 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -81,3 +81,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r10 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

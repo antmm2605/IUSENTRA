@@ -1,6 +1,6 @@
 # Procedimenti di separazione, di scioglimento o cessazione degli effetti civili del matrimonio, di scioglimento dell'unione civile e di regolamentazione dell'esercizio della responsabilità genitoriale, nonchè di modifica delle relative condizioni
 
-- ID: `ist-cpc-procedimenti-di-separazione-di-scioglimento-o-cessazione-degli-eff` · materia: famiglia e minori · revisione 6 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-procedimenti-di-separazione-di-scioglimento-o-cessazione-degli-eff` · materia: famiglia e minori · revisione 7 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis.47 c.p.c., art. 473-bis.48 c.p.c., art. 473-bis.49 c.p.c., art. 473-bis.50 c.p.c..
@@ -23,15 +23,15 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
 - La sentenza emessa all'esito dei procedimenti di cui al presente articolo contiene autonomi capi per le diverse domande e determina la decorrenza dei diversi contributi economici eventualmente previsti. — _art. 473-bis.49 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Se intendono avvalersi della facoltà di sostituire l'udienza con il deposito di note scritte, devono farne richiesta nel ricorso, dichiarando di non volersi riconciliare e depositando i documenti di cui all'articolo 473-bis.12, terzo comma . 178 A seguito del deposito, il presidente fissa l'udienza per la comparizione delle parti davanti al giudice relatore e dispone la trasmissione degli atti al pubblico ministero, il quale esprime il proprio parere entro tre giorni prima della data dell'udienza. — _art. 473-bis.51 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se intendono avvalersi della facoltà di sostituire l'udienza con il deposito di note scritte, devono farne richiesta nel ricorso, dichiarando di non volersi riconciliare e depositando i documenti di cui all'articolo 473-bis.12, terzo comma . A seguito del deposito, il presidente fissa l'udienza per la comparizione delle parti davanti al giudice relatore e dispone la trasmissione degli atti al pubblico ministero, il quale esprime il proprio parere entro tre giorni prima della data dell'udienza. — _art. 473-bis.51 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - Negli atti introduttivi del procedimento di separazione personale le parti possono proporre anche domanda di scioglimento o cessazione degli effetti civili del matrimonio e le domande a questa connesse. — _art. 473-bis.49 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- . 178 Per le domande di separazione personale dei coniugi, scioglimento o cessazione degli effetti civili del matrimonio, scioglimento dell'unione civile e regolamentazione dell'esercizio della responsabilità genitoriale nei confronti dei figli nati fuori dal matrimonio, nonché per quelle di modifica delle relative condizioni, è competente il tribunale individuato ai sensi dell'articolo 473-bis.11, primo comma. — _art. 473-bis.47 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- . Per le domande di separazione personale dei coniugi, scioglimento o cessazione degli effetti civili del matrimonio, scioglimento dell'unione civile e regolamentazione dell'esercizio della responsabilità genitoriale nei confronti dei figli nati fuori dal matrimonio, nonché per quelle di modifica delle relative condizioni, è competente il tribunale individuato ai sensi dell'articolo 473-bis.11, primo comma. — _art. 473-bis.47 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - In mancanza di figli minori, è competente il tribunale del luogo di residenza o di domicilio del convenuto. — _art. 473-bis.47 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- In caso di irreperibilità o residenza all'estero del convenuto, è competente il tribunale del luogo di residenza o di domicilio dell'attore o, nel caso in cui questo sia residente all'estero , qualunque tribunale della Repubblica. 178 . Il pubblico ministero può proporre impugnazione avverso la sentenza che definisce il giudizio, limitatamente agli interessi patrimoniali dei figli minori o legalmente incapaci. — _art. 473-bis.47 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- In caso di irreperibilità o residenza all'estero del convenuto, è competente il tribunale del luogo di residenza o di domicilio dell'attore o, nel caso in cui questo sia residente all'estero , qualunque tribunale della Repubblica. . Il pubblico ministero può proporre impugnazione avverso la sentenza che definisce il giudizio, limitatamente agli interessi patrimoniali dei figli minori o legalmente incapaci. — _art. 473-bis.47 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La domanda congiunta relativa ai procedimenti di cui all'articolo 473-bis.47 si propone con ricorso al tribunale del luogo di residenza o di domicilio dell'una o dell'altra parte. — _art. 473-bis.51 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
@@ -73,3 +73,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

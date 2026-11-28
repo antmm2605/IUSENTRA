@@ -1,6 +1,6 @@
 # Misure di coercizione indiretta
 
-- ID: `ist-cpc-misure-di-coercizione-indiretta` · materia: esecuzione · revisione 8 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-misure-di-coercizione-indiretta` · materia: esecuzione · revisione 9 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 614-bis c.p.c..
@@ -24,7 +24,7 @@
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Se non è stata richiesta nel processo di cognizione, ovvero il titolo esecutivo è diverso da un provvedimento di condanna, la somma di denaro dovuta dall'obbligato per ogni violazione o inosservanza o ritardo nell'esecuzione del provvedimento è determinata dal giudice dell'esecuzione, su ricorso dell'avente diritto, dopo la notificazione del precetto. Il provvedimento perde efficacia in caso di estinzione del processo esecutivo. Si applicano in quanto compatibili le disposizioni di cui all'articolo 612. 178 Il giudice determina l'ammontare della somma tenuto conto del valore della controversia, della natura della prestazione dovuta, del vantaggio per l'obbligato derivante dall'inadempimento, del danno quantificato o prevedibile e di ogni altra circostanza utile. — _art. 614-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se non è stata richiesta nel processo di cognizione, ovvero il titolo esecutivo è diverso da un provvedimento di condanna, la somma di denaro dovuta dall'obbligato per ogni violazione o inosservanza o ritardo nell'esecuzione del provvedimento è determinata dal giudice dell'esecuzione, su ricorso dell'avente diritto, dopo la notificazione del precetto. Il provvedimento perde efficacia in caso di estinzione del processo esecutivo. Si applicano in quanto compatibili le disposizioni di cui all'articolo 612. Il giudice determina l'ammontare della somma tenuto conto del valore della controversia, della natura della prestazione dovuta, del vantaggio per l'obbligato derivante dall'inadempimento, del danno quantificato o prevedibile e di ogni altra circostanza utile. — _art. 614-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -62,3 +62,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|15/2024, pronuncia:Corte costituzionale|159/2025, pronuncia:Corte di Cassazione — civile|29656/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|109/2026
 - r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

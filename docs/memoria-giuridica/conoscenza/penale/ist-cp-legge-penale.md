@@ -1,7 +1,7 @@
 # Legge penale
 
-- ID: `ist-cp-legge-penale` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 17:57
-- Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-legge-penale` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 18:08
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 c.p., art. 2 c.p., art. 3 c.p., art. 3-bis c.p..
 
@@ -21,7 +21,7 @@
 - art. 9 c.p.: Se si tratta di delitto per il quale è stabilita una pena restrittiva della libertà personale di minore durata, il colpevole è punito a richiesta del Ministro della giustizia, ovvero a istanza o a querela della persona offesa. — _art. 9 c.p._ (ancora letterale trovata nel testo vigente)
 - art. 9 c.p.: Nei casi preveduti dalle disposizioni precedenti, qualora si tratti di delitto commesso a danno delle Comunità europee, di uno Stato estero o di uno straniero, il colpevole è punito a richiesta del Ministro della giustizia, sempre che l'estradizione di lui non sia stata conceduta, ovvero non sia stata accettata dal Governo dello Stato in cui egli ha commesso il delitto. — _art. 9 c.p._ (ancora letterale trovata nel testo vigente)
 - art. 9 c.p.: Nei casi preveduti dalle disposizioni precedenti, la richiesta del Ministro della giustizia o l'istanza o la querela della persona offesa non sono necessarie per i delitti previsti dagli articoli 320, 321 , ... 346-bis , 648 e 648-ter.1 . — _art. 9 c.p._ (ancora letterale trovata nel testo vigente)
-- art. 10 c.p.: La richiesta del Ministro della giustizia o l'istanza o la querela della persona offesa non sono necessarie per i delitti previsti dagli articoli 317, 318, 319, 319-bis, 319-ter, 319-quater, 320, 321, 322 e 322-bis. 352. — _art. 10 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 10 c.p.: La richiesta del Ministro della giustizia o l'istanza o la querela della persona offesa non sono necessarie per i delitti previsti dagli articoli 317, 318, 319, 319-bis, 319-ter, 319-quater, 320, 321, 322 e 322-bis. — _art. 10 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 - Nessuno può essere punito per un fatto che, secondo una legge posteriore, non costituisce reato; e, se vi è stata condanna, ne cessano l'esecuzione e gli effetti penali. Se vi è stata condanna a pena detentiva e la legge posteriore prevede esclusivamente la pena pecuniaria, la pena detentiva inflitta si converte immediatamente nella corrispondente pena pecuniaria, ai sensi dell'articolo 135 . Se la legge del tempo in cui fu commesso il reato e le posteriori sono diverse, si applica quella le cui disposizioni sono più favorevoli al reo, salvo che sia stata pronunciata sentenza irrevocabile. — _art. 2 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -36,7 +36,6 @@
 ## Termini
 - Le disposizioni di questo articolo si applicano altresì nei casi di decadenza e di mancata ratifica di un decreto-legge e nel caso di un decreto-legge convertito in legge con emendamenti. — _art. 2 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Ogni qual volta la legge penale stabilisce un termine per il verificarsi di un effetto giuridico, il giorno della decorrenza non è computato nel termine. — _art. 14 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Querela (art. 8 c.p., art. 9 c.p., art. 10 c.p.): va proposta entro tre mesi dal giorno della notizia del fatto che costituisce il reato, salvo che la legge disponga altrimenti; non si può più proporre dopo la rinuncia espressa o tacita. — _art. 124 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Il reato si considera commesso nel territorio dello Stato, quando l'azione o l'omissione, che lo costituisce, è ivi avvenuta in tutto o in parte, ovvero si è ivi verificato l'evento che è la conseguenza dell'azione od omissione. — _art. 6 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -85,7 +84,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 14 c.p. (Computo e decorrenza dei termini) — testo vigente, aggiornamento archivio n.d., versione `c859359ed9bff83c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art14
 - art. 15 c.p. (Materia regolata da più leggi penali o da più disposizioni della medesima legge penale) — testo vigente, aggiornamento archivio n.d., versione `afea754b424c1b15` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art15
 - art. 16 c.p. (Leggi penali speciali) — testo vigente, aggiornamento archivio n.d., versione `9293ebe5bbfc5504` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art16
-- art. 124 c.p. (Termine per proporre la querela) — testo vigente, aggiornamento archivio 16/07/2026, versione `10c433c455251474` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art124
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -100,3 +98,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r10 · 28/11/2026 13:09 · fonti cambiate: norma:cp:124
 - r11 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 28/11/2026 17:13 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 28/11/2026 18:06 · fonti cambiate: norma:cp:124

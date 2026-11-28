@@ -1,6 +1,6 @@
 # Negoziazione assistita (d.l. 132/2014)
 
-- ID: `ist-negoziazione-assistita` · materia: stragiudiziale · revisione 14 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-negoziazione-assistita` · materia: stragiudiziale · revisione 14 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** invito a stipulare la convenzione di negoziazione assistita firmato dall'avvocato.

@@ -1,6 +1,6 @@
 # Esecutori testamentari
 
-- ID: `ist-cc-esecutori-testamentari` · materia: successioni · revisione 8 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-esecutori-testamentari` · materia: successioni · revisione 9 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 700 c.c., art. 701 c.c., art. 702 c.c., art. 703 c.c..
@@ -34,7 +34,7 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 - Su istanza di ogni interessato, l'autorità giudiziaria può esonerare l'esecutore testamentario dal suo ufficio per gravi irregolarità nell'adempimento dei suoi obblighi, per inidoneità all'ufficio o per aver commesso azione che ne menomi la fiducia. — _art. 710 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- L'accettazione della nomina di esecutore testamentario o la rinunzia alla stessa deve risultare da dichiarazione fatta nella cancelleria del tribunale nella cui giurisdizione si è aperta la successione, e deve essere annotata nel registro delle successioni. 112a L'accettazione non può essere sottoposta a condizione o a termine. — _art. 702 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'accettazione della nomina di esecutore testamentario o la rinunzia alla stessa deve risultare da dichiarazione fatta nella cancelleria del tribunale nella cui giurisdizione si è aperta la successione, e deve essere annotata nel registro delle successioni. L'accettazione non può essere sottoposta a condizione o a termine. — _art. 702 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -80,3 +80,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|1174/2023, pronuncia:Corte di Cassazione — civile|15272/2026, pronuncia:Corte di Cassazione — civile|16429/2025, pronuncia:Corte di Cassazione — civile|21803/2024
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2943, norma:ccii:130
+- r9 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

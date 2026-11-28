@@ -1,6 +1,6 @@
 # Procedimento davanti al giudice di pace
 
-- ID: `ist-cpc-procedimento-davanti-al-giudice-di-pace` · materia: civile ordinario · revisione 11 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-procedimento-davanti-al-giudice-di-pace` · materia: civile ordinario · revisione 12 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 311 c.p.c., art. 313 c.p.c., art. 316 c.p.c., art. 317 c.p.c..
@@ -27,9 +27,9 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Davanti al giudice di pace la domanda si propone nelle forme del procedimento semplificato di cognizione, in quanto compatibili. 173 La domanda si può anche proporre verbalmente. — _art. 316 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Davanti al giudice di pace le parti possono farsi rappresentare da persona munita di mandato scritto in calce alla citazione o in atto separato, salvo che il giudice ordini la loro comparizione personale. 173 Il mandato a rappresentare comprende sempre quello a transigere e a conciliare. — _art. 317 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- L'attore si costituisce depositando il ricorso o il processo verbale di cui all'articolo 316, secondo comma, e, quando occorre, la procura. Il convenuto si costituisce a norma dei commi terzo e quarto dell'articolo 281-undecies mediante deposito della comparsa di risposta e, quando occorre, della procura . 178 . Le parti che stanno in giudizio personalmente e che non hanno precedentemente dichiarato la residenza o eletto domicilio nel comune in cui ha sede l'ufficio del giudice di pace o indicato il proprio indirizzo di posta elettronica certificata o eletto un domicilio digitale speciale, devono farlo con dichiarazione ricevuta nel processo verbale. — _art. 319 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Davanti al giudice di pace la domanda si propone nelle forme del procedimento semplificato di cognizione, in quanto compatibili. La domanda si può anche proporre verbalmente. — _art. 316 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Davanti al giudice di pace le parti possono farsi rappresentare da persona munita di mandato scritto in calce alla citazione o in atto separato, salvo che il giudice ordini la loro comparizione personale. Il mandato a rappresentare comprende sempre quello a transigere e a conciliare. — _art. 317 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'attore si costituisce depositando il ricorso o il processo verbale di cui all'articolo 316, secondo comma, e, quando occorre, la procura. Il convenuto si costituisce a norma dei commi terzo e quarto dell'articolo 281-undecies mediante deposito della comparsa di risposta e, quando occorre, della procura . . Le parti che stanno in giudizio personalmente e che non hanno precedentemente dichiarato la residenza o eletto domicilio nel comune in cui ha sede l'ufficio del giudice di pace o indicato il proprio indirizzo di posta elettronica certificata o eletto un domicilio digitale speciale, devono farlo con dichiarazione ricevuta nel processo verbale. — _art. 319 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'istanza per la conciliazione in sede non contenziosa è proposta anche verbalmente al giudice di pace competente per territorio secondo le disposizioni della sezione III, capo I, titolo I, del libro primo. — _art. 322 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
@@ -90,3 +90,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2378
 - r11 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

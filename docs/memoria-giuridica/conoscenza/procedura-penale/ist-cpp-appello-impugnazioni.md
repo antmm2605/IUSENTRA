@@ -1,6 +1,6 @@
 # Appello (impugnazioni)
 
-- ID: `ist-cpp-appello-impugnazioni` · materia: procedura penale · revisione 10 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpp-appello-impugnazioni` · materia: procedura penale · revisione 11 · ultimo controllo 28/11/2026 18:08
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 593 c.p.p., art. 593-bis c.p.p., art. 595 c.p.p., art. 596 c.p.p..
@@ -42,9 +42,9 @@
 - Il responsabile civile e l'imputato possono chiedere con le stesse forme la revoca o la sospensione della provvisoria esecuzione. — _art. 600 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Sull'appello proposto contro le sentenze pronunciate dal tribunale decide la corte di appello. 90a. — _art. 596 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Sull'appello proposto contro le sentenze pronunciate dal tribunale decide la corte di appello. — _art. 596 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Sull'appello proposto contro le sentenze della corte di assise decide la corte di assise di appello. — _art. 596 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Salvo quanto previsto dall'articolo 428, sull'appello contro le sentenze pronunciate dal giudice per le indagini preliminari, decidono, rispettivamente, la corte di appello e la corte di assise di appello, a seconda che si tratti di reato di competenza del tribunale o della corte di assise. 90a. — _art. 596 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Salvo quanto previsto dall'articolo 428, sull'appello contro le sentenze pronunciate dal giudice per le indagini preliminari, decidono, rispettivamente, la corte di appello e la corte di assise di appello, a seconda che si tratti di reato di competenza del tribunale o della corte di assise. — _art. 596 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se annulla una sentenza del tribunale monocratico o di un giudice per le indagini preliminari, dispone la trasmissione degli atti al medesimo tribunale; tuttavia il giudice deve essere diverso da quello che ha pronunciato la sentenza annullata. — _art. 604 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
@@ -99,3 +99,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40491/2026
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

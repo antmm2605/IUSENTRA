@@ -1,6 +1,6 @@
 # Termini (atti)
 
-- ID: `ist-cpp-termini-atti` · materia: procedura penale · revisione 10 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpp-termini-atti` · materia: procedura penale · revisione 11 · ultimo controllo 28/11/2026 18:08
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 172 c.p.p., art. 173 c.p.p., art. 174 c.p.p., art. 175 c.p.p..
@@ -23,7 +23,7 @@
 
 ## Termini
 - Salvo che la legge disponga altrimenti, nel termine non si computa l'ora o il giorno in cui ne è iniziata la decorrenza; si computa l'ultima ora o l'ultimo giorno. — _art. 172 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Il termine per fare dichiarazioni, depositare documenti o compiere altri atti in un ufficio giudiziario con modalità telematiche si considera rispettato se l'accettazione da parte del sistema informatico avviene entro le ore 24 dell'ultimo giorno utile. 290 6-ter. — _art. 172 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il termine per fare dichiarazioni, depositare documenti o compiere altri atti in un ufficio giudiziario con modalità telematiche si considera rispettato se l'accettazione da parte del sistema informatico avviene entro le ore 24 dell'ultimo giorno utile. 6-ter. — _art. 172 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Salvo che non sia diversamente stabilito, i termini decorrenti dal deposito telematico, quando lo stesso è effettuato fuori dell'orario di ufficio stabilito dal regolamento, si computano dalla data della prima apertura immediatamente successiva dell'ufficio. — _art. 172 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - I termini si considerano stabiliti a pena di decadenza soltanto nei casi previsti dalla legge. — _art. 173 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - I termini stabiliti dalla legge a pena di decadenza non possono essere prorogati, salvo che la legge disponga altrimenti. — _art. 173 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -81,3 +81,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|30795/2026, pronuncia:Corte di Cassazione — penale|32873/2026
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

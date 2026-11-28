@@ -1,7 +1,7 @@
 # Garanzia legale di conformità
 
-- ID: `ist-garanzia-conformita` · materia: consumatori · revisione 23 · ultimo controllo 28/11/2026 17:57
-- Stato: lacune · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-garanzia-conformita` · materia: consumatori · revisione 24 · ultimo controllo 28/11/2026 18:08
+- Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta scritta al venditore di riparazione o sostituzione gratuita; in subordine riduzione del prezzo o risoluzione del contratto.
 
@@ -69,7 +69,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (termini): È la regola generale data come risposta completa. Per i beni usati, caso tipico e indicato fra le situazioni della scheda («L'auto usata comprata dal concessionario ha un difetto al motore»), le parti possono ridurre sia i due anni sia i ventisei mesi fino a un anno, e nelle vendite di auto usate la clausola è frequente. Anche la voce dei documenti ripete «da essa decorrono i due anni e i ventisei
 - Sezioni senza fonte: Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 26202/2024, Corte di Cassazione — civile, sez. 3, n. 7911/2024, Corte di Cassazione — civile, sez. 2, n. 10445/2025, Corte di Cassazione — civile, sez. 2, n. 19979/2024, Corte di Cassazione — civile, sez. 3, n. 14390/2024, Corte di Cassazione — civile, sez. 3, n. 9352/2025.
 - art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
@@ -99,7 +98,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
 
 ## Cronologia delle revisioni
-- r4 · 24/11/2026 04:04 · fonti cambiate: norma:cc:2697
 - r5 · 24/11/2026 04:20 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10445/2025, pronuncia:Corte di Cassazione — civile|14390/2024, pronuncia:Corte di Cassazione — civile|19979/2024, pronuncia:Corte di Cassazione — civile|21935/2026, pronuncia:Corte di Cassazione — civile|26202/2024, pronuncia:Corte di Cassazione — civile|26412/2026, pronuncia:Corte di Cassazione — civile|28758/2026
 - r6 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cpc:115, norma:cpc:116
 - r7 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
@@ -119,3 +117,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r21 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti
 - r22 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti
 - r23 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti
+- r24 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

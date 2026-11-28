@@ -1,6 +1,6 @@
 # Interdizione, inabilitazione e incapacità naturale
 
-- ID: `ist-cc-interdizione-della-inabilitazione-e-della-incapacita-naturale` · materia: famiglia e minori · revisione 11 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-interdizione-della-inabilitazione-e-della-incapacita-naturale` · materia: famiglia e minori · revisione 12 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 414 c.c., art. 415 c.c., art. 416 c.c., art. 417 c.c..
@@ -19,7 +19,7 @@
 - L'interdizione e l'inabilitazione possono essere promosse dalle persone indicate negli articoli 414 e 415, dal coniuge, dalla persona stabilmente convivente, dai parenti entro il quarto grado, dagli affini entro il secondo grado, dal tutore o curatore ovvero dal pubblico ministero. — _art. 417 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- L'interdizione e l'inabilitazione producono i loro effetti dal giorno della pubblicazione della sentenza, salvo il caso previsto dall'art. 416. — _art. 421 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'interdizione e l'inabilitazione producono i loro effetti dal giorno della pubblicazione della sentenza, salvo il caso previsto dall'art. — _art. 421 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nessuno è tenuto a continuare nella tutela dell'interdetto o nella curatela dell'inabilitato oltre dieci anni, ad eccezione del coniuge, della persona stabilmente convivente, degli ascendenti o dei discendenti. — _art. 426 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
@@ -29,7 +29,7 @@
 ## Rimedi e forme
 - Sono del pari annullabili gli atti compiuti dall'interdetto dopo la nomina del tutore provvisorio, qualora alla nomina segua la sentenza d'interdizione. — _art. 427 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando cessa la causa dell'interdizione o dell'inabilitazione, queste possono essere revocate su istanza del coniuge, dei parenti entro il quarto grado o degli affini entro il secondo grado, del tutore dell'interdetto, del curatore dell'inabilitato o su istanza del pubblico ministero. — _art. 429 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Alla sentenza di revoca dell'interdizione o dell'inabilitazione si applica l'art. 423. — _art. 430 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Alla sentenza di revoca dell'interdizione o dell'inabilitazione si applica l'art. — _art. 430 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La sentenza che revoca l'interdizione o l'inabilitazione produce i suoi effetti appena passata in giudicato. — _art. 431 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Tuttavia gli atti compiuti dopo la pubblicazione della sentenza di revoca non possono essere impugnati se non quando la revoca è esclusa con sentenza passata in giudicato. — _art. 431 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -93,3 +93,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 28/11/2026 13:22 · fonti cambiate: norma:cc:417
 - r11 · 28/11/2026 17:57 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

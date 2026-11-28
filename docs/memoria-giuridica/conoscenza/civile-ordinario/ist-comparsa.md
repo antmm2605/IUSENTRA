@@ -1,6 +1,6 @@
 # Comparsa di costituzione e risposta
 
-- ID: `ist-comparsa` · materia: civile ordinario · revisione 15 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-comparsa` · materia: civile ordinario · revisione 16 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 166 c.p.c., art. 167 c.p.c., art. 171-ter c.p.c..
@@ -21,7 +21,7 @@
 - Il convenuto propone nella comparsa di risposta, a pena di decadenza, le domande riconvenzionali e le eccezioni processuali e di merito non rilevabili d'ufficio. — _art. 167 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-- Nella comparsa di risposta il convenuto deve proporre tutte le sue difese prendendo posizione in modo chiaro e specifico sui fatti posti dall'attore a fondamento della domanda, indicare le proprie generalità e il codice fiscale, i mezzi di prova di cui intende valersi e i documenti che offre in comunicazione, formulare le conclusioni. 173 A pena di decadenza deve proporre le eventuali domande riconvenzionali e le eccezioni processuali e di merito che non siano rilevabili d'ufficio. — _art. 167 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nella comparsa di risposta il convenuto deve proporre tutte le sue difese prendendo posizione in modo chiaro e specifico sui fatti posti dall'attore a fondamento della domanda, indicare le proprie generalità e il codice fiscale, i mezzi di prova di cui intende valersi e i documenti che offre in comunicazione, formulare le conclusioni. A pena di decadenza deve proporre le eventuali domande riconvenzionali e le eccezioni processuali e di merito che non siano rilevabili d'ufficio. — _art. 167 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se è omesso o risulta assolutamente incerto l'oggetto o il titolo della domanda riconvenzionale, il giudice, rilevata la nullità, fissa al convenuto un termine perentorio per integrarla. — _art. 167 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
@@ -84,3 +84,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r13 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:409, norma:dlgs168:3
 - r15 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

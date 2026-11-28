@@ -1,6 +1,6 @@
 # Guida dei veicoli e conduzione degli animali
 
-- ID: `ist-dlgs285-guida-dei-veicoli-e-conduzione-degli-animali` · materia: circolazione stradale · revisione 12 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-dlgs285-guida-dei-veicoli-e-conduzione-degli-animali` · materia: circolazione stradale · revisione 12 · ultimo controllo 28/11/2026 18:08
 - Stato: verificata · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 115 d.lgs. 285/1992 (codice della strada), art. 116 d.lgs. 285/1992 (codice della strada), art. 116-bis d.lgs. 285/1992 (codice della strada), art. 117 d.lgs. 285/1992 (codice della strada).

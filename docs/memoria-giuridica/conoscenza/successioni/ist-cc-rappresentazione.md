@@ -1,6 +1,6 @@
 # Rappresentazione (c.c., artt. 467-469)
 
-- ID: `ist-cc-rappresentazione` · materia: successioni · revisione 15 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-rappresentazione` · materia: successioni · revisione 16 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 467 c.c., art. 468 c.c., art. 469 c.c..
@@ -14,7 +14,7 @@
 ## Presupposti
 - La rappresentazione fa subentrare i discendenti ... nel luogo e nel grado del loro ascendente, in tutti i casi in cui questi non può o non vuole accettare l'eredità o il legato. — _art. 467 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Si ha rappresentazione nella successione testamentaria quando il testatore non ha provveduto per il caso in cui l'istituto non possa o non voglia accettare la eredità o il legato, e sempre che non si tratti di legato di usufrutto o di altro diritto di natura personale. — _art. 467 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- La rappresentazione ha luogo, nella linea retta, a favore dei discendenti dei figli anche adottivi, e, nella linea collaterale, a favore dei discendenti dei fratelli e delle sorelle del defunto. 223 I discendenti possono succedere per rappresentazione anche se hanno rinunziato all'eredità della persona in luogo della quale subentrano, o sono incapaci o indegni di succedere rispetto a questa. — _art. 468 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La rappresentazione ha luogo, nella linea retta, a favore dei discendenti dei figli anche adottivi, e, nella linea collaterale, a favore dei discendenti dei fratelli e delle sorelle del defunto. I discendenti possono succedere per rappresentazione anche se hanno rinunziato all'eredità della persona in luogo della quale subentrano, o sono incapaci o indegni di succedere rispetto a questa. — _art. 468 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La rappresentazione ha luogo in infinito, siano uguali o disuguali il grado dei discendenti e il loro numero in ciascuna stirpe. — _art. 469 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando vi è rappresentazione, la divisione si fa per stirpi. — _art. 469 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -74,3 +74,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r13 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 28/11/2026 13:22 · fonti cambiate: norma:cc:468
 - r15 · 28/11/2026 17:57 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

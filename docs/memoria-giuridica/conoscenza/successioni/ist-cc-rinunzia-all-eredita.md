@@ -1,6 +1,6 @@
 # Rinunzia all'eredità
 
-- ID: `ist-cc-rinunzia-all-eredita` · materia: successioni · revisione 8 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-rinunzia-all-eredita` · materia: successioni · revisione 9 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 519 c.c., art. 520 c.c., art. 521 c.c., art. 522 c.c..
@@ -20,7 +20,7 @@
 - Fino a che il diritto di accettare l'eredità non è prescritto contro i chiamati che vi hanno rinunziato, questi possono sempre accettarla, se non è già stata acquistata da altro dei chiamati, senza pregiudizio delle ragioni acquistate da terzi sopra i beni dell'eredità. — _art. 525 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- La rinunzia all'eredità deve farsi con dichiarazione, ricevuta da un notaio o dal cancelliere del tribunale del circondario in cui si è aperta la successione, e inserita nel registro delle successioni. 112a La rinunzia fatta gratuitamente a favore di tutti coloro ai quali si sarebbe devoluta la quota del rinunziante non ha effetto finché, a cura di alcuna delle parti, non siano osservate le forme indicate nel comma precedente. — _art. 519 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La rinunzia all'eredità deve farsi con dichiarazione, ricevuta da un notaio o dal cancelliere del tribunale del circondario in cui si è aperta la successione, e inserita nel registro delle successioni. La rinunzia fatta gratuitamente a favore di tutti coloro ai quali si sarebbe devoluta la quota del rinunziante non ha effetto finché, a cura di alcuna delle parti, non siano osservate le forme indicate nel comma precedente. — _art. 519 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il rinunziante può tuttavia ritenere la donazione o domandare il legato a lui fatto sino alla concorrenza della porzione disponibile, salve le disposizioni degli articoli 551 e 552. — _art. 521 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nelle successioni legittime la parte di colui che rinunzia si accresce a coloro che avrebbero concorso col rinunziante, salvo il diritto di rappresentazione e salvo il disposto dell'ultimo comma dell'art. — _art. 522 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -80,3 +80,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10832/2026, pronuncia:Corte di Cassazione — civile|17656/2026, pronuncia:Corte di Cassazione — civile|18000/2026, pronuncia:Corte di Cassazione — civile|18652/2026, pronuncia:Corte di Cassazione — civile|20168/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17656/2026, pronuncia:Corte di Cassazione — civile|18652/2026, pronuncia:Corte di Cassazione — civile|29678/2026
 - r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

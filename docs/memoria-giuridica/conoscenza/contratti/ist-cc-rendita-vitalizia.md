@@ -1,6 +1,6 @@
 # Rendita vitalizia
 
-- ID: `ist-cc-rendita-vitalizia` · materia: contratti · revisione 8 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-rendita-vitalizia` · materia: contratti · revisione 8 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1872 c.c., art. 1873 c.c., art. 1874 c.c., art. 1875 c.c..

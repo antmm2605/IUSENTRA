@@ -1,6 +1,6 @@
 # Procedimenti collettivi
 
-- ID: `ist-cpc-procedimenti-collettivi` · materia: consumatori · revisione 5 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-procedimenti-collettivi` · materia: consumatori · revisione 6 · ultimo controllo 28/11/2026 18:08
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 840-bis c.p.c., art. 840-ter c.p.c., art. 840-quater c.p.c., art. 840-quinquies c.p.c..
@@ -21,8 +21,8 @@
 - Quando è nominato un consulente tecnico d'ufficio, l'obbligo di anticipare le spese e l'acconto sul compenso a quest'ultimo spettanti sono posti, salvo che sussistano specifici motivi, a carico del resistente; l'inottemperanza all'obbligo di anticipare l'acconto sul compenso a norma del presente comma non costituisce motivo di rinuncia all'incarico. — _art. 840-quinquies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Salvo che il fatto costituisca reato, alla parte o al terzo che distrugge prove rilevanti ai fini del giudizio il giudice applica una sanzione amministrativa pecuniaria da euro 10.000 a euro 100.000 che è devoluta a favore della Cassa delle ammende. — _art. 840-quinquies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le disposizioni dei commi precedenti non si applicano relativamente ai crediti riconosciuti, con il decreto di cui all'articolo 840-octies, quinto comma, in favore del rappresentante comune e degli avvocati di cui all'articolo 840-novies, sesto e settimo comma. — _art. 840-terdecies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Il rappresentante comune non può stare in giudizio senza l'autorizzazione del giudice delegato, salvo che per i procedimenti promossi per impugnare atti del giudice delegato o del tribunale. 159 160 163 162. — _art. 840-terdecies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Sono fatte salve le disposizioni previste in materia dalle leggi speciali . 159 160 163 162. — _art. 840-sexiesdecies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il rappresentante comune non può stare in giudizio senza l'autorizzazione del giudice delegato, salvo che per i procedimenti promossi per impugnare atti del giudice delegato o del tribunale. — _art. 840-terdecies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Sono fatte salve le disposizioni previste in materia dalle leggi speciali . — _art. 840-sexiesdecies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
 - Il ricorso, unitamente al decreto di fissazione dell'udienza, è pubblicato, a cura della cancelleria ed entro dieci giorni dal deposito del decreto, nell'area pubblica del portale dei servizi telematici gestito dal Ministero della giustizia, in modo da assicurare l'agevole reperibilità delle informazioni in esso contenute. — _art. 840-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -39,7 +39,7 @@
 - In ogni caso, resta fermo il diritto all'azione individuale, salvo quanto previsto all'articolo 840-undecies, nono comma. — _art. 840-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- 178 La domanda è dichiarata inammissibile: a) quando è manifestamente infondata; b) quando il tribunale non ravvisa omogeneità dei diritti individuali tutelabili ai sensi dell'articolo 840-bis; c) quando il ricorrente versa in stato di conflitto di interessi nei confronti del resistente; d) quando il ricorrente non appare in grado di curare adeguatamente i diritti individuali omogenei fatti valere in giudizio. — _art. 840-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La domanda è dichiarata inammissibile: a) quando è manifestamente infondata; b) quando il tribunale non ravvisa omogeneità dei diritti individuali tutelabili ai sensi dell'articolo 840-bis; c) quando il ricorrente versa in stato di conflitto di interessi nei confronti del resistente; d) quando il ricorrente non appare in grado di curare adeguatamente i diritti individuali omogenei fatti valere in giudizio. — _art. 840-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - In caso di accertamento dell'ammissibilità della domanda, la corte di appello trasmette gli atti al tribunale adito per la prosecuzione della causa. — _art. 840-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il reclamo avverso le ordinanze ammissive non sospende il procedimento davanti al tribunale. — _art. 840-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La domanda di cui al primo comma, a pena di inammissibilità, deve contenere: a) l'indicazione del tribunale e i dati relativi all'azione di classe a cui il soggetto chiede di aderire; b) i dati identificativi dell'aderente; c) l'indirizzo di posta elettronica certificata ovvero il servizio elettronico di recapito certificato qualificato dell'aderente o del suo difensore; d) la determinazione dell'oggetto della domanda; e) l'esposizione dei fatti costituenti le ragioni della domanda di adesione; f) l'indice dei documenti probatori eventualmente prodotti; g) la seguente attestazione: "Consapevole della responsabilità penale prevista dalle disposizioni in materia di dichiarazioni sostitutive, attesto che i dati e i fatti esposti nella domanda e nei documenti prodotti sono veritieri"; h) il conferimento al rappresentante comune degli aderenti, già nominato o che sarà nominato dal giudice, de — _art. 840-septies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -92,3 +92,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r3 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|89/2021
 - r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Distribuzione della somma ricavata (espropriazione mobiliare presso il debitore)
 
-- ID: `ist-cpc-distribuzione-della-somma-ricavata-espropriazione-mobiliare-presso` · materia: esecuzione · revisione 6 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-distribuzione-della-somma-ricavata-espropriazione-mobiliare-presso` · materia: esecuzione · revisione 7 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 541 c.p.c., art. 542 c.p.c..
@@ -20,7 +20,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 _Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
-- Se i creditori non raggiungono l'accordo di cui all'articolo precedente o il giudice dell'esecuzione non l'approva, ognuno di essi può chiedere che si proceda alla distribuzione della somma ricavata. 90 Il giudice dell'esecuzione, sentite le parti, distribuisce la somma ricavata a norma degli articoli 510 e seguenti e ordina il pagamento delle singole quote. — _art. 542 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se i creditori non raggiungono l'accordo di cui all'articolo precedente o il giudice dell'esecuzione non l'approva, ognuno di essi può chiedere che si proceda alla distribuzione della somma ricavata. Il giudice dell'esecuzione, sentite le parti, distribuisce la somma ricavata a norma degli articoli 510 e seguenti e ordina il pagamento delle singole quote. — _art. 542 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
 - Se i creditori concorrenti chiedono la distribuzione della somma ricavata secondo un piano concordato, il giudice dell'esecuzione, sentito il debitore, provvede in conformità. — _art. 541 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -56,3 +56,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:40 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs206:116
+- r7 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

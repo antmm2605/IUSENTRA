@@ -1,6 +1,6 @@
 # Procedimenti cautelari in generale
 
-- ID: `ist-cpc-procedimenti-cautelari-in-generale` · materia: cautelare e urgenza · revisione 11 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-procedimenti-cautelari-in-generale` · materia: cautelare e urgenza · revisione 12 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 669-bis c.p.c., art. 669-ter c.p.c., art. 669-quater c.p.c., art. 669-quinquies c.p.c..
@@ -40,7 +40,7 @@
 ## Giudice e rito
 - La domanda si propone con ricorso al giudice competente. — _art. 669-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Prima dell'inizio della causa di merito la domanda si propone al giudice competente a conoscere del merito. — _art. 669-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Se competente per la causa di merito è il conciliatore, la domanda si propone al tribunale. 90 Se il giudice italiano non è competente a conoscere la causa di merito, la domanda si propone al giudice, che sarebbe competente per materia o valore, del luogo in cui deve essere eseguito il provvedimento cautelare. — _art. 669-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se competente per la causa di merito è il conciliatore, la domanda si propone al tribunale. Se il giudice italiano non è competente a conoscere la causa di merito, la domanda si propone al giudice, che sarebbe competente per materia o valore, del luogo in cui deve essere eseguito il provvedimento cautelare. — _art. 669-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - A seguito della presentazione del ricorso il cancelliere forma il fascicolo d'ufficio e lo presenta senza ritardo al presidente del tribunale il quale designa il magistrato cui è affidata la trattazione del procedimento. — _art. 669-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se la causa pende davanti al tribunale la domanda si propone all'istruttore oppure, se questi non è ancora designato o il giudizio è sospeso o interrotto, al presidente, il quale provvede ai sensi dell'ultimo comma dell'articolo 669-ter. — _art. 669-quater c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -100,3 +100,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|26/2010, pronuncia:Corte costituzionale|54/2023
 - r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

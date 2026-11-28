@@ -1,6 +1,6 @@
 # Impresa familiare
 
-- ID: `ist-cc-impresa-familiare` · materia: famiglia e minori · revisione 9 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-impresa-familiare` · materia: famiglia e minori · revisione 10 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 230-bis c.c., art. 230-ter c.c..
@@ -15,7 +15,7 @@
 - Le decisioni concernenti l'impiego degli utili e degli incrementi nonché quelle inerenti alla gestione straordinaria, agli indirizzi produttivi e alla cessazione dell'impresa sono adottate, a maggioranza, dai familiari che partecipano all'impresa stessa. — _art. 230-bis c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- Ai fini della disposizione di cui al primo comma si intende come familiare il coniuge, i parenti entro il terzo grado, gli affini entro il secondo; per impresa familiare quella cui collaborano il coniuge, i parenti entro il terzo grado, gli affini entro il secondo. 334 Il diritto di partecipazione di cui al primo comma è intrasferibile, salvo che il trasferimento avvenga a favore di familiari indicati nel comma precedente col consenso di tutti i partecipi. — _art. 230-bis c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Ai fini della disposizione di cui al primo comma si intende come familiare il coniuge, i parenti entro il terzo grado, gli affini entro il secondo; per impresa familiare quella cui collaborano il coniuge, i parenti entro il terzo grado, gli affini entro il secondo. Il diritto di partecipazione di cui al primo comma è intrasferibile, salvo che il trasferimento avvenga a favore di familiari indicati nel comma precedente col consenso di tutti i partecipi. — _art. 230-bis c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - art. 230-bis c.c., terzo comma: Corte cost. n. 148/2024 ha dichiarato «l'illegittimità costituzionale dell'art. 230-bis, terzo comma, del codice civile, nella parte in cui non prevede come familiare anche il «convivente di fatto» e come impresa familiare quella cui collabora anche il «convivente di fatto»». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 230-bis c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 230-ter c.c.: Corte cost. n. 148/2024 ha dichiarato l'illegittimità costituzionale dell'intero articolo. L'articolo non si applica. — _art. 230-ter c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
@@ -69,3 +69,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2949, norma:cpc:409, norma:cpc:442, norma:dlgs209:149
+- r10 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

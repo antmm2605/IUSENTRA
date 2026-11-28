@@ -1,6 +1,6 @@
 # Eccessiva onerosità
 
-- ID: `ist-cc-eccessiva-onerosita` · materia: contratti · revisione 7 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-eccessiva-onerosita` · materia: contratti · revisione 7 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1467 c.c., art. 1468 c.c., art. 1469 c.c..

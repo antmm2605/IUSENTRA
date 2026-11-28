@@ -1,6 +1,6 @@
 # Rinuncia all'eredità
 
-- ID: `ist-rinuncia-eredita` · materia: successioni · revisione 14 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-rinuncia-eredita` · materia: successioni · revisione 15 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di rinuncia davanti al notaio o al cancelliere del tribunale del luogo di apertura della successione.
@@ -16,7 +16,7 @@
 - La rinuncia all'eredità si fa con dichiarazione davanti a notaio o al cancelliere, ma non produce effetti per chi è già erede puro e semplice; il termine decennale per accettare non è più rilevante. — _art. 519 c.c.; art. 480 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
-- La rinunzia all'eredità deve farsi con dichiarazione, ricevuta da un notaio o dal cancelliere del tribunale del circondario in cui si è aperta la successione, e inserita nel registro delle successioni. 112a La rinunzia fatta gratuitamente a favore di tutti coloro ai quali si sarebbe devoluta la quota del rinunziante non ha effetto finché, a cura di alcuna delle parti, non siano osservate le forme indicate nel comma precedente. — _art. 519 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La rinunzia all'eredità deve farsi con dichiarazione, ricevuta da un notaio o dal cancelliere del tribunale del circondario in cui si è aperta la successione, e inserita nel registro delle successioni. La rinunzia fatta gratuitamente a favore di tutti coloro ai quali si sarebbe devoluta la quota del rinunziante non ha effetto finché, a cura di alcuna delle parti, non siano osservate le forme indicate nel comma precedente. — _art. 519 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - art. 467 c.c.: Corte cost. n. 79/1969 ha dichiarato «l'illegittimità costituzionale del presente articolo "limitatamente alla parte in cui esclude dalla rappresentazione il figlio naturale di chi, figlio o fratello del de cuius, non potendo o non volendo accettare, non lasci o non abbia discendenti legittimi». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 467 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
@@ -84,3 +84,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r12 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 26/11/2026 15:22 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

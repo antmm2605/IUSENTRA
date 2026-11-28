@@ -1,7 +1,7 @@
 # Reato consumato e tentato
 
-- ID: `ist-cp-reato-consumato-e-tentato` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 17:57
-- Stato: lacune · fonti dirette: 25 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-reato-consumato-e-tentato` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 18:08
+- Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 39 c.p., art. 40 c.p., art. 41 c.p., art. 42 c.p..
 
@@ -25,7 +25,7 @@
 - Questa disposizione non si applica se l'autorizzazione è stabilita per le qualità o condizioni personali dell'autore della pubblicazione . — _art. 58-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Querela (art. 58-bis c.p.): va proposta entro tre mesi dal giorno della notizia del fatto che costituisce il reato, salvo che la legge disponga altrimenti; non si può più proporre dopo la rinuncia espressa o tacita. — _art. 124 c.p._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Nessuno può essere punito per un fatto preveduto dalla legge come reato, se l'evento dannoso o pericoloso, da cui dipende la esistenza del reato, non è conseguenza della sua azione od omissione. — _art. 40 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -55,7 +55,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 9/1972: disponibile solo la massima; fatti e motivazione non letti.
 - 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 25798/2026, Corte di Cassazione — penale, sez. 6, n. 23041/2026, Corte di Cassazione — penale, sez. 1, n. 21640/2026, Corte costituzionale, n. 322/2007, Corte costituzionale, n. 141/2001, Corte di Cassazione — civile, sez. 3, n. 29540/2026.
 - Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
@@ -84,7 +84,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 57-bis c.p. (Reati commessi col mezzo della stampa non periodica) — testo vigente, aggiornamento archivio n.d., versione `3d2f88b2bb06df18` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art57bis
 - art. 58 c.p. (Stampa clandestina) — testo vigente, aggiornamento archivio n.d., versione `4132ddf1f702259e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art58
 - art. 58-bis c.p. (Procedibilità per i reati commessi col mezzo della stampa) — testo vigente, aggiornamento archivio n.d., versione `b0fe4dca608fc101` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art58bis
-- art. 124 c.p. (Termine per proporre la querela) — testo vigente, aggiornamento archivio 16/07/2026, versione `10c433c455251474` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art124
 - Corte di Cassazione — civile, sez. L, n. 29436/2026 (testo integrale) — versione `7d11122133c54785` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29436O&rows=1&wt=json
 - Corte costituzionale, n. 9/1972 (massima) — versione `17f4bc54d07d5750` — https://www.cortecostituzionale.it/scheda-pronuncia/1972/9
 
@@ -101,3 +100,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 28/11/2026 13:09 · fonti cambiate: norma:cp:124
 - r11 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 28/11/2026 17:13 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 28/11/2026 18:06 · fonti cambiate: norma:cp:124

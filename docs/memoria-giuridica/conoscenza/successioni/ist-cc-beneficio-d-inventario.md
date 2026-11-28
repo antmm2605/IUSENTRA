@@ -1,6 +1,6 @@
 # Beneficio d'inventario
 
-- ID: `ist-cc-beneficio-d-inventario` · materia: successioni · revisione 10 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-beneficio-d-inventario` · materia: successioni · revisione 11 · ultimo controllo 28/11/2026 18:08
 - Stato: verificata · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 484 c.c., art. 485 c.c., art. 486 c.c., art. 487 c.c..
@@ -23,7 +23,7 @@
 - Trascorso un mese dalla trascrizione prevista nell'art. 484 o dall'annotazione disposta nello stesso articolo per il caso che l'inventario sia posteriore alla dichiarazione, l'erede, quando creditori o legatari non si oppongono ed egli non intende promuovere la liquidazione a norma dell'art. 503, paga i creditori e i legatari a misura che si presentano, salvi i loro diritti di poziorità. — _art. 495 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- L'accettazione col beneficio d'inventario si fa mediante dichiarazione, ricevuta da un notaio o dal cancelliere del tribunale del circondario in cui si è aperta la successione, e inserita nel registro delle successioni conservato nello stesso tribunale. 112a Entro un mese dall'inserzione, la dichiarazione deve essere trascritta, a cura del cancelliere, presso l'ufficio dei registri immobiliari del luogo in cui si è aperta la successione. — _art. 484 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'accettazione col beneficio d'inventario si fa mediante dichiarazione, ricevuta da un notaio o dal cancelliere del tribunale del circondario in cui si è aperta la successione, e inserita nel registro delle successioni conservato nello stesso tribunale. Entro un mese dall'inserzione, la dichiarazione deve essere trascritta, a cura del cancelliere, presso l'ufficio dei registri immobiliari del luogo in cui si è aperta la successione. — _art. 484 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se l'inventario è fatto dopo la dichiarazione, l'ufficiale pubblico che lo ha redatto deve, nel termine di un mese, far inserire nel registro l'annotazione della data in cui esso è stato compiuto. — _art. 484 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il chiamato all'eredità, quando a qualsiasi titolo è nel possesso di beni ereditari, deve fare l'inventario entro tre mesi dal giorno dell'apertura della successione o della notizia della devoluta eredità. — _art. 485 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando ha fatto la dichiarazione, deve compiere l'inventario nel termine di tre mesi dalla dichiarazione, salva la proroga accordata dall'autorità giudiziaria a norma dell'art. 485; in mancanza, è considerato erede puro e semplice. — _art. 487 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -36,7 +36,7 @@
 - Se vi sono più eredi con beneficio d'inventario, ciascuno può promuovere la liquidazione; ma deve convocare i propri coeredi davanti al notaio nel termine che questi ha stabilito per la dichiarazione dei crediti. — _art. 504 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Trascritta la dichiarazione di rilascio, il tribunale del luogo dell'aperta successione, su istanza dell'erede o di uno dei creditori o legatari, o anche d'ufficio, nomina un curatore, perché provveda alla liquidazione secondo le norme degli articoli 498 e seguenti. 112a Il decreto di nomina del curatore è iscritto nel registro delle successioni. — _art. 508 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Trascritta la dichiarazione di rilascio, il tribunale del luogo dell'aperta successione, su istanza dell'erede o di uno dei creditori o legatari, o anche d'ufficio, nomina un curatore, perché provveda alla liquidazione secondo le norme degli articoli 498 e seguenti. Il decreto di nomina del curatore è iscritto nel registro delle successioni. — _art. 508 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - art. 485 c.c.: le parole stampate nel testo fra doppie parentesi sono una modifica dell'art. 27 d.lgs. 116/2017 che entra in vigore il 31 ottobre 2027. Fino al 30 ottobre 2027 vale il testo anteriore: oggi «tribunale», dal 31 ottobre 2027 «giudice di pace». — _art. 485 c.c._ (artt. 27 e 32, comma 3, d.lgs. 116/2017 (testo vigente: «Le disposizioni dell'articolo 27 entrano in vigore il 31 ottobre 2027»), letti nella biblioteca di consultazione)
 
 ## Prove e oneri
@@ -102,3 +102,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 26/11/2026 15:22 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

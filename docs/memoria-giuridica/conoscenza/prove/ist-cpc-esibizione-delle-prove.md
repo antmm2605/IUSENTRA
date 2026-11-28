@@ -1,6 +1,6 @@
 # Esibizione delle prove
 
-- ID: `ist-cpc-esibizione-delle-prove` · materia: prove · revisione 9 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-esibizione-delle-prove` · materia: prove · revisione 10 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 210 c.p.c., art. 211 c.p.c., art. 212 c.p.c., art. 213 c.p.c..
@@ -13,7 +13,7 @@
 
 ## Presupposti
 - Se l'esibizione importa una spesa, questa deve essere in ogni caso anticipata dalla parte che ha proposta l'istanza di esibizione. — _art. 210 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Se la parte non adempie senza giustificato motivo all'ordine di esibizione, il giudice la condanna a una pena pecuniaria da euro 500 a euro 3.000 e può da questo comportamento desumere argomenti di prova a norma dell'articolo 116, secondo comma. 173 Se non adempie il terzo, il giudice lo condanna a una pena pecuniaria da euro 250 a euro 1.500. — _art. 210 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se la parte non adempie senza giustificato motivo all'ordine di esibizione, il giudice la condanna a una pena pecuniaria da euro 500 a euro 3.000 e può da questo comportamento desumere argomenti di prova a norma dell'articolo 116, secondo comma. Se non adempie il terzo, il giudice lo condanna a una pena pecuniaria da euro 250 a euro 1.500. — _art. 210 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice istruttore può disporre che, in sostituzione dell'originale, si esibisca una copia anche fotografica o un estratto autentico del documento. — _art. 212 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -69,3 +69,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|203/2022, pronuncia:Corte costituzionale|205/2021, pronuncia:Corte di Cassazione — civile|28086/2026, pronuncia:Corte di Cassazione — civile|28983/2026, pronuncia:Corte di Cassazione — civile|29106/2026, pronuncia:Corte di Cassazione — penale|7284/2022
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|35/2002
 - r9 · 26/11/2026 05:55 · fonti cambiate: pronuncia:Corte costituzionale|35/2002
+- r10 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

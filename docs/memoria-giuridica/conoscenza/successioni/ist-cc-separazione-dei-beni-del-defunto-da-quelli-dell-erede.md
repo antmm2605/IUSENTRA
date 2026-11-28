@@ -1,6 +1,6 @@
 # Separazione dei beni del defunto da quelli dell'erede
 
-- ID: `ist-cc-separazione-dei-beni-del-defunto-da-quelli-dell-erede` · materia: successioni · revisione 5 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-separazione-dei-beni-del-defunto-da-quelli-dell-erede` · materia: successioni · revisione 6 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 512 c.c., art. 513 c.c., art. 514 c.c., art. 515 c.c..
@@ -29,7 +29,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - I creditori e i legatari che hanno esercitato la separazione hanno diritto di soddisfarsi sui beni separati a preferenza dei creditori e dei legatari che non l'hanno esercitata, quando il valore della parte di patrimonio non separata sarebbe stato sufficiente a soddisfare i creditori e i legatari non separatisti. — _art. 514 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- La domanda si propone con ricorso al tribunale del luogo dell'aperta successione, il quale ordina l'inventario, se non è ancora fatto, e dà le disposizioni necessarie per la conservazione dei beni stessi. 112a Riguardo ai mobili già alienati dall'erede, il diritto alla separazione comprende soltanto il prezzo non ancora pagato. — _art. 517 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La domanda si propone con ricorso al tribunale del luogo dell'aperta successione, il quale ordina l'inventario, se non è ancora fatto, e dà le disposizioni necessarie per la conservazione dei beni stessi. Riguardo ai mobili già alienati dall'erede, il diritto alla separazione comprende soltanto il prezzo non ancora pagato. — _art. 517 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -67,3 +67,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r3 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|7031/2022
 - r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

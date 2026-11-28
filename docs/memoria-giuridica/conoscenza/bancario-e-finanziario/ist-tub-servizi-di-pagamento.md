@@ -1,6 +1,6 @@
 # Servizi di pagamento
 
-- ID: `ist-tub-servizi-di-pagamento` · materia: bancario e finanziario · revisione 6 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-tub-servizi-di-pagamento` · materia: bancario e finanziario · revisione 7 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 126-bis d.lgs. 385/1993 (TUB), art. 126-quater d.lgs. 385/1993 (TUB), art. 126-quinquies d.lgs. 385/1993 (TUB), art. 126-sexies d.lgs. 385/1993 (TUB).
@@ -19,7 +19,7 @@
 
 ## Eccezioni e tranelli
 - In deroga all'articolo 127, comma 1, le parti possono accordarsi nel senso che le previsioni del presente capo non si applicano, interamente o parzialmente, se l'utilizzatore di servizi di pagamento non è un consumatore, né una micro-impresa. Resta fermo in ogni caso quanto stabilito dal regolamento (UE) 2015/751 del Parlamento europeo e del Consiglio, del 29 aprile 2015, dal regolamento (UE) 2021/1230 del Parlamento europeo e del Consiglio, del 14 luglio 2021, e dal regolamento (UE) 2024/886 del Parlamento europeo e del Consiglio, del 13 marzo 2024 . — _art. 126-bis d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
-- Non si applica l'articolo 59-quater, comma 1, lettere a), b), d), e), f), g), s), t), v), z) e aa), del codice del consumo, di cui al decreto legislativo 6 settembre 2005, n. 206. — _art. 126-quater d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
+- Non si applica l'articolo 59-quater, comma 1, lettere a), b), d), e), f), g), s), t), v), z) e aa), del codice del consumo, di cui al decreto legislativo 6 settembre 2005, n. — _art. 126-quater d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 - I soggetti, diversi da un consumatore, che accettino in pagamento moneta elettronica possono regolare in via contrattuale con l'emittente di moneta elettronica le condizioni del rimborso loro spettante nei suoi confronti, anche in deroga al comma 1. — _art. 126-novies d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
@@ -68,3 +68,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs206:33
+- r7 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

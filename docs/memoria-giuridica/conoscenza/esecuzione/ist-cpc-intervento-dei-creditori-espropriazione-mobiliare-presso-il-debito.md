@@ -1,6 +1,6 @@
 # Intervento dei creditori (espropriazione mobiliare presso il debitore)
 
-- ID: `ist-cpc-intervento-dei-creditori-espropriazione-mobiliare-presso-il-debito` · materia: esecuzione · revisione 7 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-intervento-dei-creditori-espropriazione-mobiliare-presso-il-debito` · materia: esecuzione · revisione 8 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 525 c.p.c., art. 526 c.p.c., art. 528 c.p.c..
@@ -11,9 +11,9 @@
 - «Sono arrivato tardi nel pignoramento: prendo qualcosa del ricavato?»
 
 ## Presupposti
-- Di tale intervento il cancelliere dà notizia al creditore pignorante. Qualora il valore dei beni pignorati, determinato a norma dell'articolo 518, non superi 20.000 euro, l'intervento di cui al comma precedente deve aver luogo non oltre la data di presentazione del ricorso, prevista dall'articolo 529 . 113a 115 116. — _art. 525 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- I creditori intervenuti a norma dell'articolo 525 partecipano all'espropriazione dei mobili pignorati e, se muniti di titolo esecutivo, possono provocarne i singoli atti. 113a 115 116. — _art. 526 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- I creditori chirografari che intervengono successivamente ai termini di cui all'articolo 525, ma prima del provvedimento di distribuzione, concorrono alla distribuzione della parte della somma ricavata che sopravanza dopo soddisfatti i diritti del creditore pignorante, dei creditori privilegiati e di quelli intervenuti in precedenza . 113a 115 116 I creditori che hanno un diritto di prelazione sulle cose pignorate, anche se intervengono a norma del comma precedente, concorrono alla distribuzione della somma ricavata in ragione dei loro diritti di prelazione. — _art. 528 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Di tale intervento il cancelliere dà notizia al creditore pignorante. Qualora il valore dei beni pignorati, determinato a norma dell'articolo 518, non superi 20.000 euro, l'intervento di cui al comma precedente deve aver luogo non oltre la data di presentazione del ricorso, prevista dall'articolo 529 . — _art. 525 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- I creditori intervenuti a norma dell'articolo 525 partecipano all'espropriazione dei mobili pignorati e, se muniti di titolo esecutivo, possono provocarne i singoli atti. — _art. 526 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- I creditori chirografari che intervengono successivamente ai termini di cui all'articolo 525, ma prima del provvedimento di distribuzione, concorrono alla distribuzione della parte della somma ricavata che sopravanza dopo soddisfatti i diritti del creditore pignorante, dei creditori privilegiati e di quelli intervenuti in precedenza . I creditori che hanno un diritto di prelazione sulle cose pignorate, anche se intervengono a norma del comma precedente, concorrono alla distribuzione della somma ricavata in ragione dei loro diritti di prelazione. — _art. 528 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
@@ -61,3 +61,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25294/2023
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2939, norma:cc:2947, norma:cpc:22, norma:dlgs206:33
+- r8 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

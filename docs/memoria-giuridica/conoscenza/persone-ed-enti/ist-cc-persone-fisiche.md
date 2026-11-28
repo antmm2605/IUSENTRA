@@ -1,6 +1,6 @@
 # Persone fisiche
 
-- ID: `ist-cc-persone-fisiche` · materia: persone ed enti · revisione 9 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-persone-fisiche` · materia: persone ed enti · revisione 10 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 c.c., art. 2 c.c., art. 4 c.c., art. 5 c.c..
@@ -15,7 +15,7 @@
 - CODICE CIVILE Art. 1 . (Capacità giuridica). — _art. 1 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La maggiore età è fissata al compimento del diciottesimo anno. — _art. 2 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando un effetto giuridico dipende dalla sopravvivenza di una persona a un'altra e non consta quale di esse sia morta prima, tutte si considerano morte nello stesso momento. — _art. 4 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Gli atti di disposizione del proprio corpo sono vietati quando cagionino una diminuzione permanente della integrità fisica, o quando siano altrimenti contrari alla legge, all'ordine pubblico o al buon costume. 289a. — _art. 5 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Gli atti di disposizione del proprio corpo sono vietati quando cagionino una diminuzione permanente della integrità fisica, o quando siano altrimenti contrari alla legge, all'ordine pubblico o al buon costume. — _art. 5 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Non sono ammessi cambiamenti, aggiunte o rettifiche al nome, se non nei casi e con le formalità dalla legge indicati. — _art. 6 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -75,3 +75,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

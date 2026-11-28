@@ -1,6 +1,6 @@
 # Procedimento in contumacia
 
-- ID: `ist-cpc-procedimento-in-contumacia` · materia: civile ordinario · revisione 11 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-procedimento-in-contumacia` · materia: civile ordinario · revisione 12 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 290 c.p.c., art. 291 c.p.c., art. 292 c.p.c., art. 293 c.p.c..
@@ -13,8 +13,8 @@
 
 ## Presupposti
 - Nel dichiarare la contumacia dell'attore a norma dell'articolo 171 ultimo comma, il giudice istruttore, se il convenuto ne fa richiesta nella comparsa di risposta , ordina che sia proseguito il giudizio e dà le disposizioni previste nell'articolo 187, altrimenti dispone che la causa sia cancellata dal ruolo, e il processo si estingue. — _art. 290 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Se il convenuto non si costituisce neppure anteriormente alla pronuncia del decreto di cui all'articolo 171-bis, secondo e terzo comma, il giudice provvede a norma dell'art. 171, ultimo comma. 178 Se l'ordine di rinnovazione della citazione di cui al primo comma non è eseguito, il giudice ordina la cancellazione della causa dal ruolo e il processo si estingue a norma dell'art. 307, comma terzo. — _art. 291 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- La parte che è stata dichiarata contumace può costituirsi in ogni momento del procedimento fino al momento in cui il giudice fissa l'udienza di rimessione della causa in decisione . 178 La costituzione avviene mediante deposito di una comparsa, della procura e dei documenti ... . 178 In ogni caso il contumace che si costituisce può disconoscere, nella prima udienza o nel termine assegnatogli dal giudice istruttore, le scritture contro di lui prodotte. — _art. 293 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se il convenuto non si costituisce neppure anteriormente alla pronuncia del decreto di cui all'articolo 171-bis, secondo e terzo comma, il giudice provvede a norma dell'art. 171, ultimo comma. Se l'ordine di rinnovazione della citazione di cui al primo comma non è eseguito, il giudice ordina la cancellazione della causa dal ruolo e il processo si estingue a norma dell'art. 307, comma terzo. — _art. 291 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La parte che è stata dichiarata contumace può costituirsi in ogni momento del procedimento fino al momento in cui il giudice fissa l'udienza di rimessione della causa in decisione . La costituzione avviene mediante deposito di una comparsa, della procura e dei documenti ... . In ogni caso il contumace che si costituisce può disconoscere, nella prima udienza o nel termine assegnatogli dal giudice istruttore, le scritture contro di lui prodotte. — _art. 293 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le disposizioni dei commi precedenti si applicano anche se il contumace che si costituisce intende svolgere, senza il consenso delle altre parti, attività difensive che producono ritardo nella rimessione al collegio della causa che sia già matura per la decisione rispetto alle parti già costituite . — _art. 294 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -77,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Delitti colposi di comune pericolo
 
-- ID: `ist-cp-delitti-colposi-di-comune-pericolo` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cp-delitti-colposi-di-comune-pericolo` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 449 c.p., art. 450 c.p., art. 451 c.p., art. 452 c.p..
@@ -11,11 +11,11 @@
 - «Sono il responsabile di un cantiere e mi contestano di aver rimosso le protezioni contro gli infortuni.»
 
 ## Presupposti
-- Chiunque, al di fuori delle ipotesi previste nel secondo comma dell'articolo 423-bis, cagiona per colpa un incendio, o un altro disastro preveduto dal capo primo di questo titolo, è punito con la reclusione da uno a cinque anni. 172 La pena è raddoppiata se si tratta di disastro ferroviario o di naufragio o di sommersione di una nave adibita a trasporto di persone o di caduta di un aeromobile adibito a trasporto di persone. — _art. 449 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Chiunque, al di fuori delle ipotesi previste nel secondo comma dell'articolo 423-bis, cagiona per colpa un incendio, o un altro disastro preveduto dal capo primo di questo titolo, è punito con la reclusione da uno a cinque anni. La pena è raddoppiata se si tratta di disastro ferroviario o di naufragio o di sommersione di una nave adibita a trasporto di persone o di caduta di un aeromobile adibito a trasporto di persone. — _art. 449 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Chiunque, con la propria azione od omissione colposa, fa sorgere o persistere il pericolo di un disastro ferroviario, di un'inondazione, di un naufragio, o della sommersione di una nave o di un altro edificio natante, è punito con la reclusione fino a due anni. — _art. 450 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La reclusione non è inferiore a un anno se il colpevole ha trasgredito ad una particolare ingiunzione dell'Autorità diretta alla rimozione del pericolo. — _art. 450 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Chiunque, per colpa, omette di collocare, ovvero rimuove o rende inservibili apparecchi o altri mezzi destinati alla estinzione di un incendio, o al salvataggio o al soccorso contro disastri o infortuni sul lavoro, è punito con la reclusione fino a un anno o con la multa da lire mille a cinquemila. — _art. 451 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Chiunque commette, per colpa, alcuno dei fatti preveduti dagli articoli 438 e 439 è punito: 1° con la reclusione da tre a dodici anni, nei casi per i quali le dette disposizioni stabiliscono la pena di morte; 5 2° con la reclusione da uno a cinque anni, nei casi per i quali esse stabiliscono l'ergastolo; 3° con la reclusione da sei mesi a tre anni, nel caso in cui l'articolo 439 stabilisce la pena della reclusione. — _art. 452 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Chiunque commette, per colpa, alcuno dei fatti preveduti dagli articoli 438 e 439 è punito: 1° con la reclusione da tre a dodici anni, nei casi per i quali le dette disposizioni stabiliscono la pena di morte; 2° con la reclusione da uno a cinque anni, nei casi per i quali esse stabiliscono l'ergastolo; 3° con la reclusione da sei mesi a tre anni, nel caso in cui l'articolo 439 stabilisce la pena della reclusione. — _art. 452 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
@@ -84,3 +84,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 28/11/2026 13:09 · fonti cambiate: norma:cpp:33bis
 - r11 · 28/11/2026 17:13 · fonti cambiate: norma:cpp:33ter, norma:cpp:4, norma:cpp:550, norma:cpp:6
 - r12 · 28/11/2026 17:14 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

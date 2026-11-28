@@ -1,6 +1,6 @@
 # Appello nel rito del lavoro (art. 434)
 
-- ID: `ist-appello-lavoro` · materia: lavoro · revisione 15 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-appello-lavoro` · materia: lavoro · revisione 16 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso in appello alla corte d'appello in funzione di giudice del lavoro.
@@ -28,7 +28,7 @@
 - Se la sentenza non è notificata vale il termine lungo: sei mesi dalla pubblicazione (deposito) della sentenza. — _art. 327 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- L'appello contro le sentenze pronunciate nei processi relativi alle controversie previste nell'articolo 409 deve essere proposto con ricorso davanti alla corte di appello territorialmente competente in funzione di giudice del lavoro. 90 Ove l'esecuzione sia iniziata, prima della notificazione della sentenza, l'appello può essere proposto con riserva dei motivi che dovranno essere presentati nel termine di cui all'articolo 434. — _art. 433 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'appello contro le sentenze pronunciate nei processi relativi alle controversie previste nell'articolo 409 deve essere proposto con ricorso davanti alla corte di appello territorialmente competente in funzione di giudice del lavoro. Ove l'esecuzione sia iniziata, prima della notificazione della sentenza, l'appello può essere proposto con riserva dei motivi che dovranno essere presentati nel termine di cui all'articolo 434. — _art. 433 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 - Appello nel rito del lavoro: non sono ammessi nuovi mezzi di prova, salvo il giuramento estimatorio e salvo che il collegio, anche d'ufficio, li ritenga indispensabili per decidere. — _art. 437 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -84,3 +84,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r13 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|171/1975, pronuncia:Corte costituzionale|88/2018, pronuncia:Corte di Cassazione — civile|20065/2026, pronuncia:Corte di Cassazione — civile|29273/2026, pronuncia:Corte di Cassazione — civile|29493/2026
 - r15 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28409/2026, pronuncia:Corte di Cassazione — civile|29351/2026
+- r16 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

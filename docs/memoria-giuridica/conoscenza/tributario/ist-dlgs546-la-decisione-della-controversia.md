@@ -1,6 +1,6 @@
 # La decisione della controversia
 
-- ID: `ist-dlgs546-la-decisione-della-controversia` · materia: tributario · revisione 10 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-dlgs546-la-decisione-della-controversia` · materia: tributario · revisione 11 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 36 d.lgs. 546/1992, art. 37 d.lgs. 546/1992, art. 38 d.lgs. 546/1992.
@@ -25,7 +25,7 @@
 - Ciascuna parte può richiedere alla segreteria copie autentiche della sentenza e la segreteria è tenuta a rilasciarle entro cinque giorni dalla richiesta, previa corresponsione delle spese. — _art. 38 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- La sentenza deve contenere: 1) l'indicazione della composizione del collegio, delle parti e dei loro difensori se vi sono; 2) la concisa esposizione dello svolgimento del processo; 3) le richieste delle parti; 4) la succinta esposizione dei motivi in fatto e diritto di accoglimento o di rigetto, relativi alle questioni di merito ed alle questioni attinenti ai vizi di annullabilità o di nullità dell'atto ; 52 5) il dispositivo. — _art. 36 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
+- La sentenza deve contenere: 1) l'indicazione della composizione del collegio, delle parti e dei loro difensori se vi sono; 2) la concisa esposizione dello svolgimento del processo; 3) le richieste delle parti; 4) la succinta esposizione dei motivi in fatto e diritto di accoglimento o di rigetto, relativi alle questioni di merito ed alle questioni attinenti ai vizi di annullabilità o di nullità dell'atto ; 5) il dispositivo. — _art. 36 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
 _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
@@ -75,3 +75,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27904/2026
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:22, norma:cpc:409
+- r11 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

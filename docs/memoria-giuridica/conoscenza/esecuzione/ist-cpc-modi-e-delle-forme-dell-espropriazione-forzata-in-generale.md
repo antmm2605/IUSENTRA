@@ -1,6 +1,6 @@
 # Modi e forme dell'espropriazione forzata in generale
 
-- ID: `ist-cpc-modi-e-delle-forme-dell-espropriazione-forzata-in-generale` · materia: esecuzione · revisione 8 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-modi-e-delle-forme-dell-espropriazione-forzata-in-generale` · materia: esecuzione · revisione 9 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 483 c.p.c., art. 484 c.p.c., art. 485 c.p.c., art. 486 c.p.c..
@@ -16,7 +16,7 @@
 - L'espropriazione è diretta da un giudice. — _art. 484 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando la legge richiede o il giudice ritiene necessario che le parti ed eventualmente altri interessati siano sentiti, il giudice stesso fissa con decreto l'udienza alla quale il creditore pignorante, i creditori intervenuti, il debitore ed eventualmente gli altri interessati debbono comparire davanti a lui. — _art. 485 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se risulta o appare probabile che alcuna delle parti non sia comparsa per cause indipendenti dalla sua volontà, il giudice dell'esecuzione fissa una nuova udienza della quale il cancelliere dà comunicazione alla parte non comparsa. — _art. 485 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Il cancelliere forma per ogni procedimento d'espropriazione un fascicolo informatico , nel quale sono inseriti tutti gli atti compiuti dal giudice, dal cancelliere e dall'ufficiale giudiziario, e gli atti e documenti depositati dalle parti e dagli eventuali interessati. 178 Il creditore è obbligato a presentare l'originale del titolo esecutivo nella sua disponibilità, il duplicato informatico o la copia attestata conforme all'originale a ogni richiesta del giudice. — _art. 488 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il cancelliere forma per ogni procedimento d'espropriazione un fascicolo informatico , nel quale sono inseriti tutti gli atti compiuti dal giudice, dal cancelliere e dall'ufficiale giudiziario, e gli atti e documenti depositati dalle parti e dagli eventuali interessati. Il creditore è obbligato a presentare l'originale del titolo esecutivo nella sua disponibilità, il duplicato informatico o la copia attestata conforme all'originale a ogni richiesta del giudice. — _art. 488 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
@@ -72,3 +72,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|128/2021, pronuncia:Corte costituzionale|138/1981, pronuncia:Corte costituzionale|211/1976, pronuncia:Corte di Cassazione — civile|11698/2024, pronuncia:Corte di Cassazione — civile|26779/2026, pronuncia:Corte di Cassazione — civile|9228/2026
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:17, norma:dlgs206:119
+- r9 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Decisione della causa
 
-- ID: `ist-cpc-decisione-della-causa` · materia: civile ordinario · revisione 8 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-decisione-della-causa` · materia: civile ordinario · revisione 9 · ultimo controllo 28/11/2026 18:08
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 275 c.p.c., art. 275-bis c.p.c., art. 276 c.p.c., art. 277 c.p.c..
@@ -13,7 +13,7 @@
 
 ## Presupposti
 - Il giudice istruttore, quando ritiene che la causa può essere decisa a seguito di discussione orale, fissa udienza davanti al collegio e assegna alle parti termine, anteriore all'udienza, non superiore a trenta giorni per il deposito di note limitate alla precisazione delle conclusioni e un ulteriore termine non superiore a quindici giorni per note conclusionali. — _art. 275-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- In tal caso, la sentenza si intende pubblicata con la sottoscrizione da parte del presidente del verbale che la contiene ed è immediatamente depositata ... . 178 Se non provvede ai sensi del secondo comma, il collegio deposita la sentenza nei successivi sessanta giorni. — _art. 275-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- In tal caso, la sentenza si intende pubblicata con la sottoscrizione da parte del presidente del verbale che la contiene ed è immediatamente depositata ... . Se non provvede ai sensi del secondo comma, il collegio deposita la sentenza nei successivi sessanta giorni. — _art. 275-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La decisione è deliberata in segreto nella camera di consiglio. — _art. 276 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il primo a votare è il relatore, quindi l'altro giudice e infine il presidente. — _art. 276 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se intorno a una questione si prospettano più soluzioni e non si forma la maggioranza alla prima votazione, il presidente mette ai voti due delle soluzioni per escluderne una, quindi mette ai voti la non esclusa e quella eventualmente restante, e così successivamente finchè le soluzioni siano ridotte a due, sulle quali avviene la votazione definitiva. — _art. 276 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -75,3 +75,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|164/2017, pronuncia:Corte costituzionale|266/2014, pronuncia:Corte costituzionale|275/1998, pronuncia:Corte di Cassazione — civile|21874/2023, pronuncia:Corte di Cassazione — civile|21876/2023, pronuncia:Corte di Cassazione — civile|22567/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28375/2026
+- r9 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

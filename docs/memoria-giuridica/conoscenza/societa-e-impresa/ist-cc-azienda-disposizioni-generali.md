@@ -1,6 +1,6 @@
 # Azienda: disposizioni generali (c.c., artt. 2555-2562)
 
-- ID: `ist-cc-azienda-disposizioni-generali` · materia: società e impresa · revisione 9 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-azienda-disposizioni-generali` · materia: società e impresa · revisione 10 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2555 c.c., art. 2556 c.c., art. 2557 c.c., art. 2558 c.c..
@@ -22,7 +22,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- Per le imprese soggette a registrazione i contratti che hanno per oggetto il trasferimento della proprietà o il godimento dell'azienda devono essere provati per iscritto, salva l'osservanza delle forme stabilite dalla legge per il trasferimento dei singoli beni che compongono l'azienda o per la particolare natura del contratto. I contratti di cui al primo comma, in forma pubblica o per scrittura privata autenticata, devono essere depositati per l'iscrizione nel registro delle imprese, nel termine di trenta giorni, a cura del notaio rogante o autenticante . 92a. — _art. 2556 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Per le imprese soggette a registrazione i contratti che hanno per oggetto il trasferimento della proprietà o il godimento dell'azienda devono essere provati per iscritto, salva l'osservanza delle forme stabilite dalla legge per il trasferimento dei singoli beni che compongono l'azienda o per la particolare natura del contratto. I contratti di cui al primo comma, in forma pubblica o per scrittura privata autenticata, devono essere depositati per l'iscrizione nel registro delle imprese, nel termine di trenta giorni, a cura del notaio rogante o autenticante . — _art. 2556 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il terzo contraente può tuttavia recedere dal contratto entro tre mesi dalla notizia del trasferimento, se sussiste una giusta causa, salvo in questo caso la responsabilità dell'alienante. — _art. 2558 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
@@ -72,3 +72,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|227/2015, pronuncia:Corte di Cassazione — civile|28400/2026, pronuncia:Corte di Cassazione — civile|28408/2026, pronuncia:Corte di Cassazione — civile|28495/2026, pronuncia:Corte di Cassazione — civile|28859/2026, pronuncia:Corte di Cassazione — penale|31425/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27944/2026
 - r9 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:21
+- r10 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

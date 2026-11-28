@@ -1,6 +1,6 @@
 # Rateizzazione delle cartelle
 
-- ID: `ist-rateizzazione` · materia: tributario · revisione 10 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-rateizzazione` · materia: tributario · revisione 11 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di dilazione all'Agenzia delle entrate-Riscossione.
@@ -13,13 +13,13 @@
 
 ## Presupposti
 - Il debitore può chiedere che il piano di rateazione di cui ai commi 1 , 1.1 e 1-bis preveda, in luogo di rate costanti, rate variabili di importo crescente per ciascun anno. — _art. 19 d.P.R. 602/1973_ (ancora letterale trovata nel testo vigente)
-- Non può in nessun caso essere concessa la dilazione delle somme oggetto di verifica effettuata, ai sensi dell'articolo 48-bis, in qualunque momento antecedente alla data di accoglimento della richiesta di cui ai commi 1 e 1.1 . 131 1-quater.2. — _art. 19 d.P.R. 602/1973_ (frase esatta del testo vigente (ancora letterale controllata))
+- Non può in nessun caso essere concessa la dilazione delle somme oggetto di verifica effettuata, ai sensi dell'articolo 48-bis, in qualunque momento antecedente alla data di accoglimento della richiesta di cui ai commi 1 e 1.1 . 1-quater.2. — _art. 19 d.P.R. 602/1973_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- Su semplice richiesta del contribuente che dichiara di versare in temporanea situazione di obiettiva difficoltà economico-finanziaria, l'Agenzia delle entrate-Riscossione concede la ripartizione del pagamento delle somme iscritte a ruolo, di importo inferiore o pari a 120.000 euro, comprese in ciascuna richiesta di dilazione, fino a un massimo di: a) ottantaquattro rate mensili, per le richieste presentate negli anni 2025 e 2026; b) novantasei rate mensili, per le richieste presentate negli anni 2027 e 2028; c) centootto rate mensili, per le richieste presentate a decorrere dal 1° gennaio 2029. 131 1.1. Su richiesta del contribuente che documenta la temporanea situazione di obiettiva difficoltà economico-finanziaria, l'Agenzia delle entrate-Riscossione concede la ripartizione del pagamento delle somme iscritte a ruolo, comprese in ciascuna richiesta di dilazione: a) per le somme di impor — _art. 19 d.P.R. 602/1973_ (frase esatta del testo vigente (ancora letterale controllata))
+- Su semplice richiesta del contribuente che dichiara di versare in temporanea situazione di obiettiva difficoltà economico-finanziaria, l'Agenzia delle entrate-Riscossione concede la ripartizione del pagamento delle somme iscritte a ruolo, di importo inferiore o pari a 120.000 euro, comprese in ciascuna richiesta di dilazione, fino a un massimo di: a) ottantaquattro rate mensili, per le richieste presentate negli anni 2025 e 2026; b) novantasei rate mensili, per le richieste presentate negli anni 2027 e 2028; c) centootto rate mensili, per le richieste presentate a decorrere dal 1° gennaio 2029. 1.1. Su richiesta del contribuente che documenta la temporanea situazione di obiettiva difficoltà economico-finanziaria, l'Agenzia delle entrate-Riscossione concede la ripartizione del pagamento delle somme iscritte a ruolo, comprese in ciascuna richiesta di dilazione: a) per le somme di importo s — _art. 19 d.P.R. 602/1973_ (frase esatta del testo vigente (ancora letterale controllata))
 - In caso di comprovato peggioramento della situazione di cui ai commi 1 e 1.1 , la dilazione concessa può essere prorogata una sola volta, per il numero massimo di rate ivi previsto , a condizione che non sia intervenuta decadenza. — _art. 19 d.P.R. 602/1973_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
@@ -72,3 +72,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28730/2026
 - r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

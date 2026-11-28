@@ -1,6 +1,6 @@
 # Assegnazione e vendita (espropriazione presso terzi)
 
-- ID: `ist-cpc-assegnazione-e-della-vendita-espropriazione-presso-terzi` · materia: esecuzione · revisione 9 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-assegnazione-e-della-vendita-espropriazione-presso-terzi` · materia: esecuzione · revisione 10 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 552 c.p.c., art. 553 c.p.c., art. 554 c.p.c..
@@ -12,7 +12,7 @@
 - «Il terzo possiede beni del debitore e il giudice deve decidere a chi vanno.»
 
 ## Presupposti
-- Se il credito assegnato o venduto è garantito da pegno, il giudice dell'esecuzione dispone che la cosa data in pegno sia affidata all'assegnatario o aggiudicatario del credito oppure ad un terzo che designa, sentite le parti. 90 Se il credito assegnato o venduto è garantito da ipoteca, il provvedimento di assegnazione o l'atto di vendita va annotato nei libri fondiari. — _art. 554 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se il credito assegnato o venduto è garantito da pegno, il giudice dell'esecuzione dispone che la cosa data in pegno sia affidata all'assegnatario o aggiudicatario del credito oppure ad un terzo che designa, sentite le parti. Se il credito assegnato o venduto è garantito da ipoteca, il provvedimento di assegnazione o l'atto di vendita va annotato nei libri fondiari. — _art. 554 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
@@ -66,3 +66,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|65/2022, pronuncia:Corte di Cassazione — civile|18056/2025
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|12/2019
 - r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

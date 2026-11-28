@@ -1,6 +1,6 @@
 # Il giudizio di appello davanti alla corte di giustizia tributaria di secondo grado
 
-- ID: `ist-dlgs546-il-giudizio-di-appello-davanti-alla-corte-di-giustizia-tributa` · materia: tributario · revisione 9 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-dlgs546-il-giudizio-di-appello-davanti-alla-corte-di-giustizia-tributa` · materia: tributario · revisione 10 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 52 d.lgs. 546/1992, art. 53 d.lgs. 546/1992, art. 54 d.lgs. 546/1992, art. 55 d.lgs. 546/1992.
@@ -39,7 +39,7 @@ _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 - La sentenza della corte di giustizia tributaria di primo grado può essere appellata alla corte di giustizia tributaria di secondo grado competente a norma dell'articolo 4, comma. — _art. 52 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 - Il ricorso in appello contiene l'indicazione della corte di giustizia tributaria di primo e secondo grado a cui è diretto, dell'appellante e delle altre parti nei cui confronti è proposto, gli estremi della sentenza impugnata, l'esposizione sommaria dei fatti, l'oggetto della domanda ed i motivi specifici dell'impugnazione. — _art. 53 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 - Subito dopo il deposito del ricorso in appello, la segreteria della corte di giustizia tributaria di secondo grado chiede alla segreteria della commissione provinciale la trasmissione del fascicolo del processo, che deve contenere copia autentica della sentenza. — _art. 53 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
-- La corte di giustizia tributaria di secondo grado rimette la causa alla commissione provinciale che ha emesso la sentenza impugnata nei seguenti casi: 49 a) quando dichiara la competenza declinata o la giurisdizione negata dal primo giudice; b) quando riconosce che nel giudizio di primo grado il contraddittorio non è stato regolarmente costituito o integrato; c) quando riconosce che la sentenza impugnata, erroneamente giudicando, ha dichiarato estinto il processo in sede di reclamo contro il provvedimento presidenziale; d) quando riconosce che il collegio della corte di giustizia tributaria di primo grado non era legittimamente composto; e) quando manca la sottoscrizione della sentenza da parte del giudice di primo grado. — _art. 59 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
+- La corte di giustizia tributaria di secondo grado rimette la causa alla commissione provinciale che ha emesso la sentenza impugnata nei seguenti casi: a) quando dichiara la competenza declinata o la giurisdizione negata dal primo giudice; b) quando riconosce che nel giudizio di primo grado il contraddittorio non è stato regolarmente costituito o integrato; c) quando riconosce che la sentenza impugnata, erroneamente giudicando, ha dichiarato estinto il processo in sede di reclamo contro il provvedimento presidenziale; d) quando riconosce che il collegio della corte di giustizia tributaria di primo grado non era legittimamente composto; e) quando manca la sottoscrizione della sentenza da parte del giudice di primo grado. — _art. 59 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 - Al di fuori dei casi previsti al comma precedente la corte di giustizia tributaria di secondo grado decide nel merito previamente ordinando, ove occorra, la rinnovazione di atti nulli compiuti in primo grado. — _art. 59 d.lgs. 546/1992_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
@@ -107,3 +107,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|36/2025
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

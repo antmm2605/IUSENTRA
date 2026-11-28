@@ -1,6 +1,6 @@
 # Ricorso al TAR (art. 29 c.p.a.)
 
-- ID: `ist-ricorso-tar` · materia: amministrativo · revisione 18 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-ricorso-tar` · materia: amministrativo · revisione 19 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 29 c.p.a., art. 41 c.p.a., art. 40 c.p.a..
@@ -56,7 +56,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (termini): Regola generale data come completa. Nel processo amministrativo la sospensione feriale non vale per il procedimento cautelare, che accompagna di regola il ricorso al TAR: chi si fida può lasciare scadere in agosto i termini della fase cautelare (ad esempio l'appello cautelare, trenta giorni dalla notificazione dell'ordinanza o sessanta dalla pubblicazione, art. 62 c.p.a.; i depositi prima della ca
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 18 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 20981/2026, Corte di Cassazione — penale, sez. 1, n. 7566/2026, Corte di Cassazione — civile, sez. 3, n. 3656/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6842/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6269/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6174/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
@@ -92,3 +91,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r16 · 28/11/2026 12:59 · fonti cambiate: norma:cpa:54, norma:cpa:62
 - r17 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti
 - r18 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti
+- r19 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

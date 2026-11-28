@@ -1,6 +1,6 @@
 # Delitti di comune pericolo mediante violenza
 
-- ID: `ist-cp-delitti-di-comune-pericolo-mediante-violenza` · materia: penale · revisione 17 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cp-delitti-di-comune-pericolo-mediante-violenza` · materia: penale · revisione 18 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 422 c.p., art. 423 c.p., art. 423-bis c.p., art. 423-ter c.p..
@@ -13,7 +13,7 @@
 ## Presupposti
 - Chiunque, fuori dei casi preveduti dall'articolo 285, al fine di uccidere, compie atti tali da porre in pericolo la pubblica incolumità è punito, se dal fatto deriva la morte di più persone, con la morte. Se è cagionata la morte di una sola persona, si applica l'ergastolo. — _art. 422 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Chiunque cagiona un incendio è punito con la reclusione da tre a sette anni. — _art. 423 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- La disposizione precedente si applica anche nel caso d'incendio della cosa propria, se dal fatto deriva pericolo per la incolumità pubblica. 48 56. — _art. 423 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- La disposizione precedente si applica anche nel caso d'incendio della cosa propria, se dal fatto deriva pericolo per la incolumità pubblica. — _art. 423 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Chiunque, al di fuori dei casi di uso legittimo delle tecniche di controfuoco e di fuoco prescritto, cagiona un incendio su boschi, selve , foreste o zone di interfaccia urbano-rurale ovvero su vivai forestali destinati al rimboschimento, propri o altrui, è punito con la reclusione da sei a dieci anni. — _art. 423-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se l'incendio di cui al primo comma è cagionato per colpa, la pena è della reclusione da due a cinque anni. — _art. 423-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -121,3 +121,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r15 · 28/11/2026 17:13 · fonti cambiate: norma:cpp:33ter, norma:cpp:4, norma:cpp:550, norma:cpp:6
 - r16 · 28/11/2026 17:14 · contenuto delle regole cambiato con le stesse fonti
 - r17 · 28/11/2026 17:17 · contenuto delle regole cambiato con le stesse fonti
+- r18 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

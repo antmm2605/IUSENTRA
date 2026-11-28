@@ -1,6 +1,6 @@
 # Riesame e appello cautelare
 
-- ID: `ist-riesame` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-riesame` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 18:08
 - Stato: verificata · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di riesame al tribunale distrettuale (o appello cautelare ex art. 310 c.p.p.).

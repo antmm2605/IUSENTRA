@@ -1,6 +1,6 @@
 # Norme per il procedimento in materia di persone, minorenni e famiglie: disposizioni generali
 
-- ID: `ist-cpc-norme-per-il-procedimento-in-materia-di-persone-minorenni-e-famigl` · materia: famiglia e minori · revisione 7 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-norme-per-il-procedimento-in-materia-di-persone-minorenni-e-famigl` · materia: famiglia e minori · revisione 8 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis c.p.c., art. 473-bis.1 c.p.c., art. 473-bis.2 c.p.c., art. 473-bis.3 c.p.c..
@@ -27,7 +27,7 @@
 - Il giudice provvede alla nomina del curatore speciale del minore, anche d'ufficio e a pena di nullità degli atti del procedimento: a) nei casi in cui il pubblico ministero abbia chiesto la decadenza dalla responsabilità genitoriale di entrambi i genitori, o in cui uno dei genitori abbia chiesto la decadenza dell'altro; b) in caso di adozione di provvedimenti ai sensi dell'articolo 403 del codice civile o di affidamento del minore ai sensi degli articoli 2 e seguenti della legge 4 maggio 1983, n. 184; c) nel caso in cui dai fatti emersi nel procedimento venga alla luce una situazione di pregiudizio per il minore tale da precluderne l'adeguata rappresentanza processuale da parte di entrambi i genitori; d) quando ne faccia richiesta il minore che abbia compiuto quattordici anni. — _art. 473-bis.8 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- 178 . Le disposizioni del presente titolo si applicano ai procedimenti relativi allo stato delle persone, ai minorenni e alle famiglie attribuiti alla competenza del tribunale ordinario, del giudice tutelare e del tribunale per i minorenni nonché alle domande di risarcimento del danno conseguente a violazione dei doveri familiari, salvo che la legge disponga diversamente. — _art. 473-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- . Le disposizioni del presente titolo si applicano ai procedimenti relativi allo stato delle persone, ai minorenni e alle famiglie attribuiti alla competenza del tribunale ordinario, del giudice tutelare e del tribunale per i minorenni nonché alle domande di risarcimento del danno conseguente a violazione dei doveri familiari, salvo che la legge disponga diversamente. — _art. 473-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nell'esercizio dell'azione civile e al fine di adottare le relative determinazioni, il pubblico ministero può assumere informazioni, acquisire atti e svolgere accertamenti, anche avvalendosi della polizia giudiziaria e dei servizi sociali, sanitari e assistenziali. — _art. 473-bis.3 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Prima di procedere all'ascolto, il giudice indica i temi oggetto dell'adempimento ai genitori, agli esercenti la responsabilità genitoriale, ai rispettivi difensori e al curatore speciale, i quali possono proporre argomenti e temi di approfondimento e, su autorizzazione del giudice, partecipare all'ascolto. — _art. 473-bis.5 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -88,3 +88,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:40 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|32211/2025
+- r8 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

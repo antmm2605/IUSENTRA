@@ -1,6 +1,6 @@
 # Concorso di reati
 
-- ID: `ist-cp-concorso-di-reati` · materia: penale · revisione 11 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cp-concorso-di-reati` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 71 c.p., art. 72 c.p., art. 73 c.p., art. 74 c.p..
@@ -15,7 +15,7 @@
 - Al colpevole di più delitti, ciascuno dei quali importa la pena dell'ergastolo, si applica la detta pena con l'isolamento diurno da sei mesi a tre anni. — _art. 72 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nel caso di concorso di un delitto che importa, la pena dell'ergastolo, con uno o più delitti che importano pene detentive temporanee per un tempo complessivo superiore a cinque anni, si applica la pena dell'ergastolo con l'isolamento diurno per un periodo di tempo da due a diciotto mesi. — _art. 72 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se più reati importano pene temporanee detentive della stessa specie, si applica una pena unica, per un tempo eguale alla durata complessiva delle pene che si dovrebbero infliggere per i singoli reati. — _art. 73 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Quando concorrono più delitti, per ciascuno dei quali deve infliggersi la pena della reclusione non inferiore a ventiquattro anni, si applica l'ergastolo. 139 Le pene pecuniarie della stessa specie si applicano tutte per intero. — _art. 73 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Quando concorrono più delitti, per ciascuno dei quali deve infliggersi la pena della reclusione non inferiore a ventiquattro anni, si applica l'ergastolo. Le pene pecuniarie della stessa specie si applicano tutte per intero. — _art. 73 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - Salvo che la legge stabilisca altrimenti, le pene della stessa specie concorrenti a norma dell'articolo 73 si considerano come pena unica per ogni effetto giuridico. — _art. 76 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -89,3 +89,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 28/11/2026 17:13 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

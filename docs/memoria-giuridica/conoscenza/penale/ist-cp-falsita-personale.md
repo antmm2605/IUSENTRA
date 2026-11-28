@@ -1,6 +1,6 @@
 # Falsità personale
 
-- ID: `ist-cp-falsita-personale` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cp-falsita-personale` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 494 c.p., art. 495 c.p., art. 495-bis c.p., art. 495-ter c.p..
@@ -12,7 +12,7 @@
 
 ## Presupposti
 - Chiunque, al fine di procurare a sé o ad altri un vantaggio o di recare ad altri un danno, induce taluno in errore, sostituendo illegittimamente la propria all'altrui persona, o attribuendo a sé o ad altri un falso nome, o un falso stato, ovvero una qualità a cui la legge attribuisce effetti giuridici, è punito, se il fatto non costituisce un altro delitto contro la fede pubblica, con la reclusione fino a un anno. — _art. 494 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Chiunque dichiara o attesta falsamente al pubblico ufficiale l'identità, lo stato o altre qualità della propria o dell'altrui persona è punito con la reclusione da uno a sei anni. 336 La reclusione non è inferiore a due anni: 1) se si tratta di dichiarazioni in atti dello stato civile; 2) se la falsa dichiarazione sulla propria identità, sul proprio stato o sulle proprie qualità personali è resa all'autorità giudiziaria da un imputato o da una persona sottoposta ad indagini, ovvero se, per effetto della falsa dichiarazione, nel casellario giudiziale una decisione penale viene iscritta sotto falso nome. — _art. 495 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Chiunque dichiara o attesta falsamente al pubblico ufficiale l'identità, lo stato o altre qualità della propria o dell'altrui persona è punito con la reclusione da uno a sei anni. La reclusione non è inferiore a due anni: 1) se si tratta di dichiarazioni in atti dello stato civile; 2) se la falsa dichiarazione sulla propria identità, sul proprio stato o sulle proprie qualità personali è resa all'autorità giudiziaria da un imputato o da una persona sottoposta ad indagini, ovvero se, per effetto della falsa dichiarazione, nel casellario giudiziale una decisione penale viene iscritta sotto falso nome. — _art. 495 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Chiunque dichiara o attesta falsamente al soggetto che presta servizi di certificazione delle firme elettroniche l'identità o lo stato o altre qualità della propria o dell'altrui persona è punito con la reclusione fino ad un anno . — _art. 495-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Chiunque, al fine di impedire la propria o altrui identificazione, altera parti del proprio o dell'altrui corpo utili per consentire l'accertamento di identità o di altre qualità personali, è punito con la reclusione da uno a sei anni. — _art. 495-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il fatto è aggravato se commesso nell'esercizio di una professione sanitaria . — _art. 495-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -93,3 +93,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 28/11/2026 13:09 · fonti cambiate: norma:cpp:550
 - r11 · 28/11/2026 17:13 · fonti cambiate: norma:cpp:33ter, norma:cpp:4, norma:cpp:6
 - r12 · 28/11/2026 17:14 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

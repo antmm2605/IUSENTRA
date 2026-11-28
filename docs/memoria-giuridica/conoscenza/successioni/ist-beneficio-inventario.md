@@ -1,6 +1,6 @@
 # Accettazione con beneficio d'inventario
 
-- ID: `ist-beneficio-inventario` · materia: successioni · revisione 13 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-beneficio-inventario` · materia: successioni · revisione 14 · ultimo controllo 28/11/2026 18:08
 - Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di accettazione con beneficio d'inventario davanti al notaio o al cancelliere e redazione dell'inventario.
@@ -19,7 +19,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- L'accettazione col beneficio d'inventario si fa mediante dichiarazione, ricevuta da un notaio o dal cancelliere del tribunale del circondario in cui si è aperta la successione, e inserita nel registro delle successioni conservato nello stesso tribunale. 112a Entro un mese dall'inserzione, la dichiarazione deve essere trascritta, a cura del cancelliere, presso l'ufficio dei registri immobiliari del luogo in cui si è aperta la successione. — _art. 484 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'accettazione col beneficio d'inventario si fa mediante dichiarazione, ricevuta da un notaio o dal cancelliere del tribunale del circondario in cui si è aperta la successione, e inserita nel registro delle successioni conservato nello stesso tribunale. Entro un mese dall'inserzione, la dichiarazione deve essere trascritta, a cura del cancelliere, presso l'ufficio dei registri immobiliari del luogo in cui si è aperta la successione. — _art. 484 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se l'inventario è fatto dopo la dichiarazione, l'ufficiale pubblico che lo ha redatto deve, nel termine di un mese, far inserire nel registro l'annotazione della data in cui esso è stato compiuto. — _art. 484 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
@@ -77,3 +77,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r11 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 26/11/2026 15:22 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 26/11/2026 15:24 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

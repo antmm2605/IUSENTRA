@@ -1,6 +1,6 @@
 # Delitti contro l'autorità delle decisioni giudiziarie
 
-- ID: `ist-cp-delitti-contro-l-autorita-delle-decisioni-giudiziarie` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cp-delitti-contro-l-autorita-delle-decisioni-giudiziarie` · materia: penale · revisione 15 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 385 c.p., art. 386 c.p., art. 387 c.p., art. 387-bis c.p..
@@ -14,7 +14,7 @@
 - Chiunque, essendo legalmente arrestato o detenuto per un reato, evade, è punito con la reclusione da uno a tre anni . La pena è della reclusione da due a cinque anni se il colpevole commette il fatto usando violenza o minaccia verso le persone, ovvero mediante effrazione; ed è da tre a sei anni se la violenza o minaccia è commessa con armi o da più persone riunite. — _art. 385 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando l'evaso si costituisce in carcere prima della condanna, la pena è diminuita. — _art. 385 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Chiunque procura o agevola l'evasione di una persona legalmente arrestata o detenuta per un reato, è punito con la reclusione da sei mesi a cinque anni. — _art. 386 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Si applica la reclusione da tre a dieci anni se il fatto è commesso a favore di un condannato alla pena di morte o all'ergastolo. 5 La pena è aumentata se il colpevole, per commettere il fatto, adopera alcuno dei mezzi indicati nel primo capoverso dell'articolo precedente. — _art. 386 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Si applica la reclusione da tre a dieci anni se il fatto è commesso a favore di un condannato alla pena di morte o all'ergastolo. La pena è aumentata se il colpevole, per commettere il fatto, adopera alcuno dei mezzi indicati nel primo capoverso dell'articolo precedente. — _art. 386 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La pena è diminuita: 1° se il colpevole è un prossimo congiunto; 2° se il colpevole, nel termine di tre mesi dall'evasione, procura la cattura della persona evasa o la presentazione di lei all'Autorità. — _art. 386 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - art. 388 c.p.: Il colpevole è punito a querela della persona offesa. — _art. 388 c.p._ (ancora letterale trovata nel testo vigente)
 - art. 388-bis c.p.: Il reato è punibile a querela della persona offesa (lo dice la frase che fissa la pena). — _art. 388-bis c.p._ (ancora letterale trovata nel testo vigente)
@@ -104,3 +104,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r12 · 28/11/2026 17:13 · fonti cambiate: norma:cpp:33ter, norma:cpp:4, norma:cpp:6
 - r13 · 28/11/2026 17:14 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 28/11/2026 17:17 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

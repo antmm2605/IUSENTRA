@@ -1,6 +1,6 @@
 # Difetto di giurisdizione, incompetenza e litispendenza
 
-- ID: `ist-cpc-difetto-di-giurisdizione-della-incompetenza-e-della-litispendenza` · materia: civile ordinario · revisione 13 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-difetto-di-giurisdizione-della-incompetenza-e-della-litispendenza` · materia: civile ordinario · revisione 14 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 37 c.p.c., art. 38 c.p.c., art. 39 c.p.c., art. 40 c.p.c..
@@ -19,7 +19,7 @@
 
 ## Eccezioni e tranelli
 - L'eccezione di incompetenza per territorio si ha per non proposta se non contiene l'indicazione del giudice che la parte ritiene competente. — _art. 38 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- L'incompetenza per materia, quella per valore e quella per territorio nei casi previsti dall'articolo 28 sono rilevate d'ufficio con il decreto previsto dall'articolo 171-bis o, nei procedimenti ai quali non si applica l'articolo 171-bis, non oltre la prima udienza . 178 Le questioni di cui ai commi precedenti sono decise, ai soli fini della competenza, in base a quello che risulta dagli atti e, quando sia reso necessario dall'eccezione del convenuto o dal rilievo del giudice, assunte sommarie informazioni. — _art. 38 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'incompetenza per materia, quella per valore e quella per territorio nei casi previsti dall'articolo 28 sono rilevate d'ufficio con il decreto previsto dall'articolo 171-bis o, nei procedimenti ai quali non si applica l'articolo 171-bis, non oltre la prima udienza . Le questioni di cui ai commi precedenti sono decise, ai soli fini della competenza, in base a quello che risulta dagli atti e, quando sia reso necessario dall'eccezione del convenuto o dal rilievo del giudice, assunte sommarie informazioni. — _art. 38 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
 - L'incompetenza per materia, quella per valore e quella per territorio sono eccepite, a pena di decadenza, nella comparsa di risposta tempestivamente depositata. — _art. 38 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -81,3 +81,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r11 · 26/11/2026 05:59 · fonti cambiate: pronuncia:Corte di Cassazione — civile|13227/2026
 - r12 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

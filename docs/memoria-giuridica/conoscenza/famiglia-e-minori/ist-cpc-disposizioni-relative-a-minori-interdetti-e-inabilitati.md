@@ -1,6 +1,6 @@
 # Disposizioni relative a minori interdetti e inabilitati
 
-- ID: `ist-cpc-disposizioni-relative-a-minori-interdetti-e-inabilitati` · materia: famiglia e minori · revisione 11 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-disposizioni-relative-a-minori-interdetti-e-inabilitati` · materia: famiglia e minori · revisione 12 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 473-bis.64 c.p.c., art. 473-bis.65 c.p.c., art. 473-bis.66 c.p.c..
@@ -12,7 +12,7 @@
 - «All'asta del bene del minore non si è presentato nessuno: e adesso?»
 
 ## Presupposti
-- Se, nell'autorizzare la vendita di beni di minori, interdetti o inabilitati, il tribunale stabilisce che essa deve farsi ai pubblici incanti, designa per procedervi un ufficiale giudiziario del tribunale del luogo in cui si trovano i beni mobili, oppure un cancelliere dello stesso tribunale o un notaio del luogo in cui si trovano i beni immobili. 178 L'ufficiale designato per la vendita procede all'incanto con l'osservanza delle norme degli articoli 534 e seguenti, in quanto applicabili, e premesse le forme di pubblicità ordinate dal tribunale. — _art. 473-bis.65 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se, nell'autorizzare la vendita di beni di minori, interdetti o inabilitati, il tribunale stabilisce che essa deve farsi ai pubblici incanti, designa per procedervi un ufficiale giudiziario del tribunale del luogo in cui si trovano i beni mobili, oppure un cancelliere dello stesso tribunale o un notaio del luogo in cui si trovano i beni immobili. L'ufficiale designato per la vendita procede all'incanto con l'osservanza delle norme degli articoli 534 e seguenti, in quanto applicabili, e premesse le forme di pubblicità ordinate dal tribunale. — _art. 473-bis.65 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se al primo incanto non è fatta offerta superiore o uguale al prezzo fissato dal tribunale a norma dell'articolo 376, primo comma, del codice civile, l'ufficiale designato ne dà atto nel processo verbale e trasmette copia di questo al tribunale che ha autorizzato la vendita. — _art. 473-bis.66 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -74,3 +74,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 26/11/2026 15:29 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

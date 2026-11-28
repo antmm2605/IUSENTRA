@@ -1,6 +1,6 @@
 # Appropriazione indebita
 
-- ID: `ist-cp-appropriazione-indebita` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cp-appropriazione-indebita` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 18:08
 - Stato: completa con norme generali · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 646 c.p..
@@ -11,7 +11,7 @@
 - «Ho prestato l'auto a un amico e lui l'ha venduta.»
 
 ## Presupposti
-- Chiunque, per procurare a sé o ad altri un ingiusto profitto, si appropria il denaro o la cosa mobile altrui di cui abbia, a qualsiasi titolo, il possesso, è punito, a querela della persona offesa, con la reclusione fino a cinque anni e con la multa da euro 1.000 a euro 3.000. 356 Se il fatto è commesso su cose possedute a titolo di deposito necessario, la pena è aumentata. — _art. 646 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Chiunque, per procurare a sé o ad altri un ingiusto profitto, si appropria il denaro o la cosa mobile altrui di cui abbia, a qualsiasi titolo, il possesso, è punito, a querela della persona offesa, con la reclusione fino a cinque anni e con la multa da euro 1.000 a euro 3.000. Se il fatto è commesso su cose possedute a titolo di deposito necessario, la pena è aumentata. — _art. 646 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - art. 646 c.p.: Il reato è punibile a querela della persona offesa (lo dice la frase che fissa la pena). — _art. 646 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
@@ -72,3 +72,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r10 · 28/11/2026 13:12 · fonti cambiate: norma:cp:120
 - r11 · 28/11/2026 13:22 · fonti cambiate: norma:cp:646, norma:cp:120
 - r12 · 28/11/2026 17:57 · fonti cambiate: norma:cp:646
+- r13 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

@@ -104,12 +104,24 @@ def competenze_nominate() -> dict[str, tuple[tuple[str, str, str, str], ...]]:
 _QUERELA = re.compile(
     r"punibil\w* a querela|punit\w* a querela|perseguibil\w* a querela|procedibil\w* a querela|si procede a querela|"
     r"querela della persona offesa|si procede,? (?:(?:tuttavia|comunque|in ogni caso|altresi['’]?|altresì|sempre|pero['’]?),? )?d['’ ]\s?ufficio|"
-    r"termine per la proposizione della querela|la querela (?:e['’]|è) irrevocabile|remissione della querela|"
+    r"termine per la proposizione della querela|la querela (?:e['’]|è) (?:comunque )?irrevocabile|remissione della querela|"
     r"a richiesta del ministro|punibil\w* a richiesta|su richiesta del ministro", re.I)
 _INCRIMINA = re.compile(r"\b(?:e['’]|è|sono|sia|siano) punit[oaie]\b|\bsoggiac\w+ alla pena\b|\bsi applica(?:no)? la (?:pena|reclusione|"
                         r"multa|ammenda)\b|\bla pena (?:e['’]|è) (?:della|dell['’])", re.I)
 _PENA = re.compile(r"\breclusione\b|\bmulta\b|\barresto\b|\bammenda\b|\bergastolo\b|\beuro\b|\blire\b|€", re.I)
 _TERMINE_PROPRIO = re.compile(r"termine per la proposizione della querela|querela[^.]{0,80}\bentro\b|\bmesi\b[^.]{0,60}querela", re.I)
+
+
+# La frase dice che il reato DI QUESTO ARTICOLO è a querela («Il delitto è punibile a querela…», «è punito, a querela…»,
+# «Si procede a querela…»). Non lo dicono le frasi che nominano la querela di un altro reato («non si applicano se si tratta
+# di delitto punibile a querela»: artt. 361 e 362, omessa denuncia, procedibili d'ufficio) o che elencano «fatti
+# perseguibili a querela» di altri articoli (artt. 623-ter, 649-bis).
+_QUERELA_DEL_REATO = re.compile(r"(?:delitto|reato|fatto|contravvenzione) (?:e['’]|è) (?:punibile|punito|perseguibile|procedibile) "
+                                r"a querela|(?:e['’]|è|sono) punit[oaie],? a querela|\bsi procede a querela|"
+                                r"(?:e['’]|è) punibile a querela|(?:delitti|reati) [^.;]{0,120}sono (?:punibili|perseguibili) a querela",
+                                re.I)
+_QUERELA_DI_ALTRI = re.compile(r"non si applica|se si tratta di (?:un )?(?:delitto|reato)|non sono necessari|"
+                               r"per i fatti perseguibili a querela|occorre,? oltre", re.I)
 
 
 def frasi_procedibilita(chiave: str) -> list[tuple[str, str, bool]]:
@@ -135,8 +147,9 @@ def frasi_procedibilita(chiave: str) -> list[tuple[str, str, bool]]:
             out.append((m.group(0), "Il reato è punibile a querela della persona offesa (lo dice la frase che fissa la pena).", False))
             continue
         ancora = re.sub(r"^\(+|\)+$", "", grezza).strip()
-        leggibile = accenti(" ".join(_SEGNI.sub(" ", ancora).split())).strip(" ;,")
+        leggibile = accenti(" ".join(_SEGNI.sub(" ", grezza).split())).strip(" ;,")
         leggibile = re.sub(r"\s*\(+\s*\d+\w?\s*\)*\.?\s*$", "", leggibile).strip(" ;,")      # numero di nota in coda
+        leggibile = re.sub(r"(?<=[.;:])\s+\d{1,4}\.?$", "", leggibile).strip(" ;,")           # «… 322-bis. 352.»
         if leggibile and not leggibile.endswith("."):
             leggibile += "."
         out.append((ancora, leggibile, bool(_TERMINE_PROPRIO.search(leggibile))))
@@ -166,7 +179,7 @@ def punti_penali(chiavi: list[str]) -> tuple[list[tuple[str, Punto, str]], list[
             if termine:
                 termine_proprio.append(k)
                 voci.append(("termini", Punto(f"{cit}, termine della querela: {leggibile}", [Rif(k, ancora)]), ETICHETTA_PROCEDIBILITA))
-            if re.search(r"a querela", leggibile, re.I) and k not in a_querela:
+            if _QUERELA_DEL_REATO.search(leggibile) and not _QUERELA_DI_ALTRI.search(leggibile) and k not in a_querela:
                 a_querela.append(k)
         for norma, ancora, giudice, sede in competenze_nominate().get(k, ()):
             limite = re.sub(rf"^{_NUMERO}\s*,?\s*", "", ancora).strip()
@@ -176,6 +189,9 @@ def punti_penali(chiavi: list[str]) -> tuple[list[tuple[str, Punto, str]], list[
             if k not in con_competenza:
                 con_competenza.append(k)
     a_querela = [k for k in a_querela if k not in termine_proprio]      # chi ha un termine suo non segue i tre mesi
+    # Solo i reati dei libri II e III: le regole del libro I (artt. 8, 9, 10, 58-bis, 127, 152, 158) non hanno un termine di
+    # querela; gli elenchi di casi (artt. 623-ter, 649-bis) sono già fuori perché parlano dei «fatti perseguibili» di altri.
+    a_querela = [k for k in a_querela if (n := _numero_cp(k)) is not None and n[0] >= 241]
     if a_querela:
         nomi = ", ".join(NORME[k].citazione for k in a_querela)
         voci.append(("termini", Punto(
@@ -226,6 +242,10 @@ def punti_penali(chiavi: list[str]) -> tuple[list[tuple[str, Punto, str]], list[
                       + ". Vanno letti sulla norma: la pena non si calcola in automatico.")
     if parziali:
         lacune.append("Competenza dalla pena scritta solo in parte. " + _raggruppa(parziali) + ".")
+    if "cp:612bis" in articoli:
+        lacune.append("Atti persecutori (art. 612-bis c.p.): si procede d'ufficio anche quando il fatto è commesso da un "
+                      "soggetto già ammonito dal questore (art. 8, comma 4, d.l. 11/2009). La norma non è nel registro "
+                      "delle norme: va letta sul testo vigente.")
     lacune.append("Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità "
                   "d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere "
                   "prevista da un altro articolo dello stesso titolo: va verificato.")

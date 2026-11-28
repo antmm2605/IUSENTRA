@@ -1,6 +1,6 @@
 # Procedimenti in camera di consiglio: disposizioni comuni ai procedimenti in camera di consiglio
 
-- ID: `ist-cpc-procedimenti-in-camera-di-consiglio-disposizioni-comuni-ai-procedi` · materia: civile ordinario · revisione 10 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-procedimenti-in-camera-di-consiglio-disposizioni-comuni-ai-procedi` · materia: civile ordinario · revisione 11 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 737 c.p.c., art. 738 c.p.c., art. 739 c.p.c., art. 740 c.p.c..
@@ -13,7 +13,7 @@
 
 ## Presupposti
 - Il presidente nomina tra i componenti del collegio un relatore, che riferisce in camera di consiglio. — _art. 738 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Se deve essere sentito il pubblico ministero, gli atti sono a lui previamente comunicati ed egli deposita le sue conclusioni . 178 Il giudice può assumere informazioni. — _art. 738 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se deve essere sentito il pubblico ministero, gli atti sono a lui previamente comunicati ed egli deposita le sue conclusioni . Il giudice può assumere informazioni. — _art. 738 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le disposizioni del presente capo si applicano a tutti i procedimenti in camera di consiglio, ancorché non regolati dai capi precedenti o che non riguardino materia di famiglia o di stato delle persone. — _art. 742-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -75,3 +75,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|157/1989, pronuncia:Corte di Cassazione — civile|22027/2023, pronuncia:Corte di Cassazione — civile|28293/2026
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

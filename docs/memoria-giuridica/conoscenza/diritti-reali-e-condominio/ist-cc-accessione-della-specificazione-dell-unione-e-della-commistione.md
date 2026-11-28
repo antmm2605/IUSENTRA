@@ -1,6 +1,6 @@
 # Accessione, specificazione, unione e commistione
 
-- ID: `ist-cc-accessione-della-specificazione-dell-unione-e-della-commistione` · materia: diritti reali e condominio · revisione 9 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-accessione-della-specificazione-dell-unione-e-della-commistione` · materia: diritti reali e condominio · revisione 9 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 934 c.c., art. 935 c.c., art. 936 c.c., art. 937 c.c..

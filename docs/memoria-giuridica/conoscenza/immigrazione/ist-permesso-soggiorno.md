@@ -1,6 +1,6 @@
 # Diniego o revoca del permesso di soggiorno ed espulsione
 
-- ID: `ist-permesso-soggiorno` · materia: immigrazione · revisione 20 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-permesso-soggiorno` · materia: immigrazione · revisione 20 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Diniego, revoca o mancato rinnovo del permesso di soggiorno: ricorso al TAR. Diniego del nulla osta al ricongiungimento o del permesso per motivi familiari: opposizione al tribunale ordinario (sezione specializzata in materia di immigrazione). Decreto di espulsione del prefetto: ricorso al giudice di pace entro venti giorni dalla notificazione (quaranta dall'estero).

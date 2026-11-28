@@ -1,6 +1,6 @@
 # Nomina e indagini del consulente tecnico
 
-- ID: `ist-cpc-nomina-e-delle-indagini-del-consulente-tecnico` · materia: prove · revisione 10 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-nomina-e-delle-indagini-del-consulente-tecnico` · materia: prove · revisione 11 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 191 c.p.c., art. 192 c.p.c., art. 193 c.p.c., art. 194 c.p.c..
@@ -28,10 +28,10 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Nei casi previsti dagli articoli 61 e seguenti il giudice istruttore, con ordinanza ai sensi dell'articolo 183, quarto comma, o con altra successiva ordinanza, nomina un consulente, formula i quesiti e fissa l'udienza nella quale il consulente deve comparire. 173 Possono essere nominati più consulenti soltanto in caso di grave necessità o quando la legge espressamente lo dispone. — _art. 191 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Il consulente che non ritiene di accettare l'incarico o quello che, obbligato a prestare il suo ufficio, intende astenersi, deve farne denuncia o istanza al giudice che l'ha nominato almeno tre giorni prima dell'udienza di comparizione; nello stesso termine le parti debbono proporre le loro istanze di ricusazione, depositando ... ricorso al giudice istruttore. 178 Questi provvede con ordinanza non impugnabile. — _art. 192 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nei casi previsti dagli articoli 61 e seguenti il giudice istruttore, con ordinanza ai sensi dell'articolo 183, quarto comma, o con altra successiva ordinanza, nomina un consulente, formula i quesiti e fissa l'udienza nella quale il consulente deve comparire. Possono essere nominati più consulenti soltanto in caso di grave necessità o quando la legge espressamente lo dispone. — _art. 191 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il consulente che non ritiene di accettare l'incarico o quello che, obbligato a prestare il suo ufficio, intende astenersi, deve farne denuncia o istanza al giudice che l'ha nominato almeno tre giorni prima dell'udienza di comparizione; nello stesso termine le parti debbono proporre le loro istanze di ricusazione, depositando ... ricorso al giudice istruttore. Questi provvede con ordinanza non impugnabile. — _art. 192 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice istruttore attribuisce con decreto efficacia di titolo esecutivo al processo verbale. — _art. 199 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Il giudice istruttore, con l'ordinanza di nomina del consulente, assegna alle parti un termine entro il quale possono depositare la dichiarazione di nomina di un loro consulente tecnico . 178 Il consulente della parte, oltre ad assistere a norma dell'articolo 194 alle operazioni del consulente del giudice, partecipa all'udienza e alla camera di consiglio ogni volta che vi interviene il consulente del giudice, per chiarire e svolgere, con l'autorizzazione del presidente, le sue osservazioni sui risultati delle indagini tecniche. — _art. 201 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il giudice istruttore, con l'ordinanza di nomina del consulente, assegna alle parti un termine entro il quale possono depositare la dichiarazione di nomina di un loro consulente tecnico . Il consulente della parte, oltre ad assistere a norma dell'articolo 194 alle operazioni del consulente del giudice, partecipa all'udienza e alla camera di consiglio ogni volta che vi interviene il consulente del giudice, per chiarire e svolgere, con l'autorizzazione del presidente, le sue osservazioni sui risultati delle indagini tecniche. — _art. 201 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -81,3 +81,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|117/1979, pronuncia:Corte costituzionale|243/2014, pronuncia:Corte costituzionale|72/1964, pronuncia:Corte di Cassazione — civile|26987/2026, pronuncia:Corte di Cassazione — civile|2817/2026, pronuncia:Corte di Cassazione — civile|8580/2026
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26987/2026
 - r10 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2942, norma:cc:2943
+- r11 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Disposizioni di carattere umanitario
 
-- ID: `ist-dlgs286-disposizioni-di-carattere-umanitario` · materia: immigrazione · revisione 7 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-dlgs286-disposizioni-di-carattere-umanitario` · materia: immigrazione · revisione 7 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 18 d.lgs. 286/1998, art. 18-bis d.lgs. 286/1998, art. 18-ter d.lgs. 286/1998, art. 19 d.lgs. 286/1998.

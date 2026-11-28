@@ -1,6 +1,6 @@
 # Scioglimento della società
 
-- ID: `ist-cc-scioglimento-della-societa` · materia: società e impresa · revisione 6 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-scioglimento-della-societa` · materia: società e impresa · revisione 7 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2272 c.c., art. 2273 c.c., art. 2274 c.c., art. 2275 c.c..
@@ -22,7 +22,7 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- La società si scioglie: 1) per il decorso del termine; 2) per il conseguimento dell'oggetto sociale o per la sopravvenuta impossibilità di conseguirlo; 3) per la volontà di tutti i soci; 4) quando viene a mancare la pluralità dei soci, se nel termine di sei mesi questa non è ricostituita; 5) per le altre cause previste dal contratto sociale. 5-bis) per l'apertura della procedura di liquidazione controllata. 311 316. — _art. 2272 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La società si scioglie: 1) per il decorso del termine; 2) per il conseguimento dell'oggetto sociale o per la sopravvenuta impossibilità di conseguirlo; 3) per la volontà di tutti i soci; 4) quando viene a mancare la pluralità dei soci, se nel termine di sei mesi questa non è ricostituita; 5) per le altre cause previste dal contratto sociale. 5-bis) per l'apertura della procedura di liquidazione controllata. — _art. 2272 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - Se i fondi disponibili risultano insufficienti per il pagamento dei debiti sociali, i liquidatori possono chiedere ai soci i versamenti ancora dovuti sulle rispettive quote e, se occorre, le somme necessarie, nei limiti della rispettiva responsabilità e in proporzione della parte di ciascuno nelle perdite. — _art. 2280 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -74,3 +74,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|248/2026, pronuncia:Corte di Cassazione — civile|34336/2022
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

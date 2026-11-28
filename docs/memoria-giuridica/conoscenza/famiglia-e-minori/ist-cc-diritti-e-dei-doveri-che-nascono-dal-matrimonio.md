@@ -1,6 +1,6 @@
 # Diritti e doveri che nascono dal matrimonio
 
-- ID: `ist-cc-diritti-e-dei-doveri-che-nascono-dal-matrimonio` · materia: famiglia e minori · revisione 12 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-diritti-e-dei-doveri-che-nascono-dal-matrimonio` · materia: famiglia e minori · revisione 13 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 143 c.c., art. 143-bis c.c., art. 144 c.c., art. 145 c.c..
@@ -25,7 +25,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 _Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
-- In caso di disaccordo ciascuno dei coniugi può chiedere, senza formalità, l'intervento del giudice il quale, sentite le opinioni espresse dai coniugi e, dai figli conviventi che abbiano compiuto gli anni dodici o anche di età inferiore ove capaci di discernimento, tenta di raggiungere una soluzione concordata. 322 Ove questa non sia possibile e il disaccordo concerna la fissazione della residenza o altri affari essenziali, il giudice, qualora ne sia richiesto espressamente da uno o entrambi i coniugi, adotta la soluzione che ritiene più adeguata all'interesse dei figli e alle esigenze dell'unità e della vita della famiglia. 322 In caso di inadempimento all'obbligo di contribuire ai bisogni della famiglia previsto dall'articolo 143, il giudice, su istanza di chiunque vi ha interesse, provvede ai sensi dell'articolo 316-bis. — _art. 145 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- In caso di disaccordo ciascuno dei coniugi può chiedere, senza formalità, l'intervento del giudice il quale, sentite le opinioni espresse dai coniugi e, dai figli conviventi che abbiano compiuto gli anni dodici o anche di età inferiore ove capaci di discernimento, tenta di raggiungere una soluzione concordata. Ove questa non sia possibile e il disaccordo concerna la fissazione della residenza o altri affari essenziali, il giudice, qualora ne sia richiesto espressamente da uno o entrambi i coniugi, adotta la soluzione che ritiene più adeguata all'interesse dei figli e alle esigenze dell'unità e della vita della famiglia. In caso di inadempimento all'obbligo di contribuire ai bisogni della famiglia previsto dall'articolo 143, il giudice, su istanza di chiunque vi ha interesse, provvede ai sensi dell'articolo 316-bis. — _art. 145 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
 _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
@@ -80,3 +80,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:473bis
 - r12 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

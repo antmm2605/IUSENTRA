@@ -1,6 +1,6 @@
 # Esecuzione degli obblighi di fare e non fare; misure coercitive (artt. 612 e 614-bis)
 
-- ID: `ist-obblighi-fare` · materia: esecuzione · revisione 11 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-obblighi-fare` · materia: esecuzione · revisione 12 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** precetto e ricorso al giudice dell'esecuzione per le modalità dell'esecuzione; misura coercitiva per ogni giorno di ritardo.
@@ -26,8 +26,8 @@
 - Per gli obblighi diversi dal pagamento si può chiedere la somma dovuta per ogni violazione o ritardo: nel giudizio di cognizione o, se non chiesta, al giudice dell'esecuzione dopo il precetto. — _art. 614-bis c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Chi intende ottenere l'esecuzione forzata di una sentenza di condanna per violazione di un obbligo di fare o di non fare, dopo la notificazione del precetto, deve chiedere con ricorso al giudice dell'esecuzione che siano determinate le modalità dell'esecuzione. 90 Il giudice dell'esecuzione provvede sentita la parte obbligata. — _art. 612 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Se non è stata richiesta nel processo di cognizione, ovvero il titolo esecutivo è diverso da un provvedimento di condanna, la somma di denaro dovuta dall'obbligato per ogni violazione o inosservanza o ritardo nell'esecuzione del provvedimento è determinata dal giudice dell'esecuzione, su ricorso dell'avente diritto, dopo la notificazione del precetto. Il provvedimento perde efficacia in caso di estinzione del processo esecutivo. Si applicano in quanto compatibili le disposizioni di cui all'articolo 612. 178 Il giudice determina l'ammontare della somma tenuto conto del valore della controversia, della natura della prestazione dovuta, del vantaggio per l'obbligato derivante dall'inadempimento, del danno quantificato o prevedibile e di ogni altra circostanza utile. — _art. 614-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Chi intende ottenere l'esecuzione forzata di una sentenza di condanna per violazione di un obbligo di fare o di non fare, dopo la notificazione del precetto, deve chiedere con ricorso al giudice dell'esecuzione che siano determinate le modalità dell'esecuzione. Il giudice dell'esecuzione provvede sentita la parte obbligata. — _art. 612 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se non è stata richiesta nel processo di cognizione, ovvero il titolo esecutivo è diverso da un provvedimento di condanna, la somma di denaro dovuta dall'obbligato per ogni violazione o inosservanza o ritardo nell'esecuzione del provvedimento è determinata dal giudice dell'esecuzione, su ricorso dell'avente diritto, dopo la notificazione del precetto. Il provvedimento perde efficacia in caso di estinzione del processo esecutivo. Si applicano in quanto compatibili le disposizioni di cui all'articolo 612. Il giudice determina l'ammontare della somma tenuto conto del valore della controversia, della natura della prestazione dovuta, del vantaggio per l'obbligato derivante dall'inadempimento, del danno quantificato o prevedibile e di ogni altra circostanza utile. — _art. 614-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -77,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|159/2025, pronuncia:Corte costituzionale|194/1992, pronuncia:Corte di Cassazione — civile|24856/2026, pronuncia:Corte di Cassazione — civile|28262/2026, pronuncia:Corte di Cassazione — civile|29656/2026
 - r11 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|109/2026, pronuncia:Corte costituzionale|194/1992, pronuncia:Corte di Cassazione — civile|24856/2026, pronuncia:Corte costituzionale|444/2002
+- r12 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

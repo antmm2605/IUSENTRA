@@ -1,6 +1,6 @@
 # Fatti illeciti
 
-- ID: `ist-cc-fatti-illeciti` · materia: responsabilità civile · revisione 9 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-fatti-illeciti` · materia: responsabilità civile · revisione 10 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2043 c.c., art. 2044 c.c., art. 2045 c.c., art. 2046 c.c..
@@ -39,7 +39,7 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
-- Nel caso di scontro tra veicoli si presume, fino a prova contraria, che ciascuno dei conducenti abbia concorso ugualmente a produrre il danno subito dai singoli veicoli. 29 Il proprietario del veicolo, o, in sua vece, l'usufruttuario o l'acquirente con patto di riservato dominio, è responsabile in solido col conducente, se non prova che la circolazione del veicolo è avvenuta contro la sua volontà. — _art. 2054 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nel caso di scontro tra veicoli si presume, fino a prova contraria, che ciascuno dei conducenti abbia concorso ugualmente a produrre il danno subito dai singoli veicoli. Il proprietario del veicolo, o, in sua vece, l'usufruttuario o l'acquirente con patto di riservato dominio, è responsabile in solido col conducente, se non prova che la circolazione del veicolo è avvenuta contro la sua volontà. — _art. 2054 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nel dubbio, le singole colpe si presumono uguali. — _art. 2055 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Documenti e dati da verificare
@@ -94,3 +94,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|12/2016, pronuncia:Corte costituzionale|96/2025, pronuncia:Corte di Cassazione — civile|25670/2026
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2947
+- r10 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

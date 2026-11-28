@@ -1,6 +1,6 @@
 # Tirocinio (c.c., artt. 2130-2134)
 
-- ID: `ist-cc-tirocinio` · materia: lavoro · revisione 11 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-tirocinio` · materia: lavoro · revisione 12 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2130 c.c., art. 2131 c.c., art. 2132 c.c., art. 2133 c.c..
@@ -50,7 +50,6 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - nessuno
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (orientamenti): È la premessa della sentenza, tagliata prima del punto decisivo: proprio con la sent. n. 14/1970 la Corte ha dichiarato illegittimo l'art. 10 della legge 604/1966 perché non comprendeva gli apprendisti, e con la n. 169/1973 ha esteso agli apprendisti le norme sui licenziamenti. Data come «principio di diritto», la voce dice il contrario del diritto vigente: chi si fida conclude che la legge sui li
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare), Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS).
 - Corte costituzionale, n. 14/1970: disponibile solo la massima; fatti e motivazione non letti.
@@ -78,3 +77,4 @@ _Sezione mancante: nessun documento di prassi letto che cita le norme dell'istit
 - r9 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 28/11/2026 12:59 · fonti cambiate: norma:l604:10, pronuncia:Corte costituzionale|14/1970
 - r11 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

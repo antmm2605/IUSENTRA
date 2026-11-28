@@ -1,6 +1,6 @@
 # Esecuzione forzata di obblighi di fare e di non fare
 
-- ID: `ist-cpc-esecuzione-forzata-di-obblighi-di-fare-e-di-non-fare` · materia: esecuzione · revisione 7 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-esecuzione-forzata-di-obblighi-di-fare-e-di-non-fare` · materia: esecuzione · revisione 8 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 612 c.p.c., art. 613 c.p.c., art. 614 c.p.c..
@@ -24,9 +24,9 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Chi intende ottenere l'esecuzione forzata di una sentenza di condanna per violazione di un obbligo di fare o di non fare, dopo la notificazione del precetto, deve chiedere con ricorso al giudice dell'esecuzione che siano determinate le modalità dell'esecuzione. 90 Il giudice dell'esecuzione provvede sentita la parte obbligata. — _art. 612 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Chi intende ottenere l'esecuzione forzata di una sentenza di condanna per violazione di un obbligo di fare o di non fare, dopo la notificazione del precetto, deve chiedere con ricorso al giudice dell'esecuzione che siano determinate le modalità dell'esecuzione. Il giudice dell'esecuzione provvede sentita la parte obbligata. — _art. 612 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice dell'esecuzione provvede con decreto. — _art. 613 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Al termine dell'esecuzione o nel corso di essa, la parte istante presenta al giudice dell'esecuzione la nota delle spese anticipate vistata dall'ufficiale giudiziario, con domanda di decreto d'ingiunzione. 90 Il giudice dell'esecuzione, quando riconosce giustificate le spese denunciate, provvede con decreto a norma dell'articolo 642. — _art. 614 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Al termine dell'esecuzione o nel corso di essa, la parte istante presenta al giudice dell'esecuzione la nota delle spese anticipate vistata dall'ufficiale giudiziario, con domanda di decreto d'ingiunzione. Il giudice dell'esecuzione, quando riconosce giustificate le spese denunciate, provvede con decreto a norma dell'articolo 642. — _art. 614 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -66,3 +66,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|194/1992, pronuncia:Corte costituzionale|55/1982, pronuncia:Corte di Cassazione — civile|20855/2026, pronuncia:Corte di Cassazione — civile|24856/2026, pronuncia:Corte di Cassazione — civile|28262/2026, pronuncia:Corte di Cassazione — civile|4407/2025
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|194/1992, pronuncia:Corte di Cassazione — civile|24856/2026, pronuncia:Corte costituzionale|444/2002
 - r7 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs206:61, norma:dlgs209:148
+- r8 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

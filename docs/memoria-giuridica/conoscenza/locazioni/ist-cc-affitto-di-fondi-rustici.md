@@ -1,6 +1,6 @@
 # Affitto di fondi rustici
 
-- ID: `ist-cc-affitto-di-fondi-rustici` · materia: locazioni · revisione 9 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-affitto-di-fondi-rustici` · materia: locazioni · revisione 10 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1628 c.c., art. 1629 c.c., art. 1630 c.c., art. 1631 c.c..
@@ -30,7 +30,7 @@
 - L'affitto non cessa se prima della scadenza una delle parti non ha dato disdetta con preavviso di sei mesi. — _art. 1630 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Se, durante l'affitto convenuto per più anni, almeno la metà dei frutti di un anno non ancora separati perisce per caso fortuito, l'affittuario può domandare una riduzione del fitto, salvo che la perdita trovi compenso nei precedenti raccolti. 5a Qualora la perdita non trovi compenso nei precedenti raccolti, la riduzione è determinata alla fine dell'affitto, eseguito il conguaglio con i frutti raccolti in tutti gli anni decorsi. — _art. 1635 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se, durante l'affitto convenuto per più anni, almeno la metà dei frutti di un anno non ancora separati perisce per caso fortuito, l'affittuario può domandare una riduzione del fitto, salvo che la perdita trovi compenso nei precedenti raccolti. Qualora la perdita non trovi compenso nei precedenti raccolti, la riduzione è determinata alla fine dell'affitto, eseguito il conguaglio con i frutti raccolti in tutti gli anni decorsi. — _art. 1635 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - È nullo il patto col quale l'affittuario si assoggetta ai casi fortuiti straordinari. — _art. 1637 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - In caso di espropriazione per pubblico interesse o di occupazione temporanea del fondo locato, l'affittuario ha diritto di ottenere dal locatore la parte d'indennità a questo corrisposta per i frutti non percepiti o per il mancato raccolto. — _art. 1638 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -53,7 +53,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - nessuno
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (termini): La scheda riporta solo il codice civile (durata secondo le «norme corporative», disdetta con sei mesi di preavviso) e non nomina mai la legge speciale sui contratti agrari (l. 203/1982), che per l'affitto di fondo rustico fissa una durata minima legale e una disdetta con preavviso ben più lungo. Chi risponde alle situazioni indicate nella scheda («ho dato in affitto il terreno per due anni», «il p
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 1 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 109/1957.
@@ -93,3 +92,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 28/11/2026 12:59 · fonti cambiate: norma:dlgs150:11, norma:l203:1, norma:l203:22, norma:l203:4, norma:l203:45
 - r9 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

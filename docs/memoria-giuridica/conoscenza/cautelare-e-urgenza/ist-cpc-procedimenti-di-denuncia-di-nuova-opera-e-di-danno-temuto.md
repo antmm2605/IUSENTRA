@@ -1,6 +1,6 @@
 # Procedimenti di denuncia di nuova opera e di danno temuto
 
-- ID: `ist-cpc-procedimenti-di-denuncia-di-nuova-opera-e-di-danno-temuto` · materia: cautelare e urgenza · revisione 7 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-procedimenti-di-denuncia-di-nuova-opera-e-di-danno-temuto` · materia: cautelare e urgenza · revisione 8 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 688 c.p.c., art. 691 c.p.c..
@@ -12,7 +12,7 @@
 - «Il vicino ha continuato i lavori nonostante il divieto del giudice.»
 
 ## Presupposti
-- 90 Quando vi è causa pendente per il merito, la denuncia si propone a norma dell'articolo 669-quater. — _art. 688 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Quando vi è causa pendente per il merito, la denuncia si propone a norma dell'articolo 669-quater. — _art. 688 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se la parte alla quale è fatto divieto di compiere l'atto dannoso o di mutare lo stato di fatto contravviene all'ordine, il giudice, su ricorso della parte interessata, può disporre con ordinanza che le cose siano rimesse al pristino stato a spese del contravventore. — _art. 691 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -60,3 +60,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29706/2025
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2943, norma:ccii:17
+- r8 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

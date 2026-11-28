@@ -1,6 +1,6 @@
 # Assemblea (c.c., artt. 2363-2379-ter)
 
-- ID: `ist-cc-assemblea` · materia: società e impresa · revisione 8 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-assemblea` · materia: società e impresa · revisione 9 · ultimo controllo 28/11/2026 18:08
 - Stato: verificata · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2363 c.c., art. 2364 c.c., art. 2364-bis c.c., art. 2365 c.c..
@@ -15,7 +15,7 @@
 - Lo statuto delle società le cui azioni non sono ammesse alla gestione accentrata, può richiedere il preventivo deposito delle azioni presso la sede sociale o presso le banche indicate nell'avviso di convocazione, fissando il termine entro il quale debbono essere depositate ed eventualmente prevedendo che non possano essere ritirate prima che l'assemblea abbia avuto luogo. — _art. 2370 c.c._ (ancora letterale trovata nel testo vigente)
 - L'assemblea è convocata nel comune dove ha sede la società, se lo statuto non dispone diversamente. — _art. 2363 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'assemblea straordinaria delibera sulle modificazioni dello statuto, sulla nomina, sulla sostituzione e sui poteri dei liquidatori e su ogni altra materia espressamente attribuita dalla legge alla sua competenza. — _art. 2365 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- L'assemblea è convocata dall'amministratore unico, dal consiglio di amministrazione o dal consiglio di gestione mediante avviso contenente l'indicazione del giorno, dell'ora e del luogo dell'adunanza e l'elenco delle materie da trattare. 207 L'avviso deve essere pubblicato nella Gazzetta Ufficiale della Repubblica o in almeno un quotidiano indicato nello statuto almeno quindici giorni prima di quello fissato per l'assemblea. — _art. 2366 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'assemblea è convocata dall'amministratore unico, dal consiglio di amministrazione o dal consiglio di gestione mediante avviso contenente l'indicazione del giorno, dell'ora e del luogo dell'adunanza e l'elenco delle materie da trattare. L'avviso deve essere pubblicato nella Gazzetta Ufficiale della Repubblica o in almeno un quotidiano indicato nello statuto almeno quindici giorni prima di quello fissato per l'assemblea. — _art. 2366 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se i quotidiani indicati nello statuto hanno cessato le pubblicazioni, l'avviso deve essere pubblicato nella Gazzetta Ufficiale. — _art. 2366 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - In mancanza delle formalità previste per la convocazione, l'assemblea si reputa regolarmente costituita, quando è rappresentato l'intero capitale sociale e partecipa all'assemblea la maggioranza dei componenti degli organi amministrativi e di controllo. — _art. 2366 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -45,7 +45,7 @@
 - L'impugnazione è proposta con atto di citazione davanti al tribunale del luogo dove la società ha sede. — _art. 2378 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
-- Per le società ... che fanno ricorso al mercato del capitale di rischio, le modalità di pubblicazione dell'avviso sono definite dalle leggi speciali. 207 Lo statuto delle società che non fanno ricorso al mercato del capitale di rischio può, in deroga al comma precedente, consentire la convocazione mediante avviso comunicato ai soci con mezzi che garantiscano la prova dell'avvenuto ricevimento almeno otto giorni prima dell'assemblea. — _art. 2366 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Per le società ... che fanno ricorso al mercato del capitale di rischio, le modalità di pubblicazione dell'avviso sono definite dalle leggi speciali. Lo statuto delle società che non fanno ricorso al mercato del capitale di rischio può, in deroga al comma precedente, consentire la convocazione mediante avviso comunicato ai soci con mezzi che garantiscano la prova dell'avvenuto ricevimento almeno otto giorni prima dell'assemblea. — _art. 2366 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Documenti e dati da verificare
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
@@ -95,3 +95,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Assemblea» → «Assemblea (c.c., artt. 2363-2379-ter)»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|321/2007, pronuncia:Corte costituzionale|409/1992, pronuncia:Corte costituzionale|69/2009, pronuncia:Corte di Cassazione — civile|14547/2026, pronuncia:Corte di Cassazione — civile|15159/2026, pronuncia:Corte di Cassazione — civile|4346/2022
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

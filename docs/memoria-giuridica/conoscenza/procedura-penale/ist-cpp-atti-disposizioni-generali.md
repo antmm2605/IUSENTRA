@@ -1,6 +1,6 @@
 # Atti: disposizioni generali (c.p.p., artt. 109-124)
 
-- ID: `ist-cpp-atti-disposizioni-generali` · materia: procedura penale · revisione 8 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpp-atti-disposizioni-generali` · materia: procedura penale · revisione 9 · ultimo controllo 28/11/2026 18:08
 - Stato: verificata · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 109 c.p.p., art. 110 c.p.p., art. 111 c.p.p., art. 111-bis c.p.p..
@@ -40,7 +40,7 @@
 - Il ministro dell'interno, direttamente o a mezzo di un ufficiale di polizia giudiziaria o del personale della Direzione investigativa antimafia appositamente delegato, può ottenere dall'autorità giudiziaria competente, anche in deroga al divieto stabilito dall'articolo 329, copie di atti di procedimenti penali e informazioni scritte sul loro contenuto, ritenute indispensabili per la prevenzione dei delitti per i quali è obbligatorio l'arresto in flagranza. — _art. 118 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- A tal fine, il presidente della corte o del tribunale, anche di ufficio, ordina con decreto a chi detiene la copia di consegnarla alla cancelleria, salvo il diritto del detentore di avere gratuitamente un'altra copia autentica. 90a. — _art. 112 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- A tal fine, il presidente della corte o del tribunale, anche di ufficio, ordina con decreto a chi detiene la copia di consegnarla alla cancelleria, salvo il diritto del detentore di avere gratuitamente un'altra copia autentica. — _art. 112 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 - La capacità si presume sino a prova contraria; b) le persone sottoposte a misure di sicurezza detentive o a misure di prevenzione. — _art. 120 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -94,3 +94,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:31 · titolo o materia cambiati («Atti: disposizioni generali» → «Atti: disposizioni generali (c.p.p., artt. 109-124)»); ID invariato
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|254/2007, pronuncia:Corte costituzionale|337/2006, pronuncia:Corte costituzionale|406/1999, pronuncia:Corte di Cassazione — penale|21226/2026, pronuncia:Corte di Cassazione — penale|28464/2026
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

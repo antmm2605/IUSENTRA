@@ -1,6 +1,6 @@
 # Eredità giacente
 
-- ID: `ist-cc-eredita-giacente` · materia: successioni · revisione 8 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-eredita-giacente` · materia: successioni · revisione 9 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 528 c.c., art. 529 c.c., art. 530 c.c., art. 531 c.c..
@@ -12,7 +12,7 @@
 - «Sono stato nominato curatore di un'eredità e devo pagare i debiti del defunto.»
 
 ## Presupposti
-- Il curatore è tenuto a procedere all'inventario dell'eredità, a esercitarne e promuoverne le ragioni, a rispondere alle istanze proposte contro la medesima, ad amministrarla, a depositare presso le casse postali o presso un istituto di credito designato dal tribunale il danaro che si trova nell'eredità o si ritrae dalla vendita dei mobili o degli immobili, e, da ultimo, a rendere conto della propria amministrazione. 112a. — _art. 529 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il curatore è tenuto a procedere all'inventario dell'eredità, a esercitarne e promuoverne le ragioni, a rispondere alle istanze proposte contro la medesima, ad amministrarla, a depositare presso le casse postali o presso un istituto di credito designato dal tribunale il danaro che si trova nell'eredità o si ritrae dalla vendita dei mobili o degli immobili, e, da ultimo, a rendere conto della propria amministrazione. — _art. 529 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le disposizioni della sezione II del capo V di questo titolo, che riguardano l'inventario, l'amministrazione e il rendimento di conti da parte dell'erede con beneficio d'inventario, sono comuni al curatore dell'eredità giacente, esclusa la limitazione della responsabilità per colpa. — _art. 531 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il curatore cessa dalle sue funzioni quando l'eredità è stata accettata. — _art. 532 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -26,8 +26,8 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Quando il chiamato non ha accettato l'eredità e non è nel possesso di beni ereditari, il tribunale del circondario in cui si è aperta la successione, su istanza delle persone interessate o anche d'ufficio, nomina un curatore dell'eredità. 112a Il decreto di nomina del curatore, a cura del cancelliere, è pubblicato per estratto nel foglio degli annunzi legali della provincia e iscritto nel registro delle successioni. — _art. 528 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Il curatore può provvedere al pagamento dei debiti ereditari e dei legati, previa autorizzazione del tribunale. 112a Se però alcuno dei creditori o dei legatari fa opposizione, il curatore non può procedere ad alcun pagamento, ma deve provvedere alla liquidazione dell'eredità secondo le norme degli articoli 498 e seguenti. — _art. 530 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Quando il chiamato non ha accettato l'eredità e non è nel possesso di beni ereditari, il tribunale del circondario in cui si è aperta la successione, su istanza delle persone interessate o anche d'ufficio, nomina un curatore dell'eredità. Il decreto di nomina del curatore, a cura del cancelliere, è pubblicato per estratto nel foglio degli annunzi legali della provincia e iscritto nel registro delle successioni. — _art. 528 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il curatore può provvedere al pagamento dei debiti ereditari e dei legati, previa autorizzazione del tribunale. Se però alcuno dei creditori o dei legatari fa opposizione, il curatore non può procedere ad alcun pagamento, ma deve provvedere alla liquidazione dell'eredità secondo le norme degli articoli 498 e seguenti. — _art. 530 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -66,3 +66,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|83/2021, pronuncia:Corte di Cassazione — civile|11487/2023, pronuncia:Corte di Cassazione — civile|27081/2024, pronuncia:Corte di Cassazione — civile|27768/2026, pronuncia:Corte di Cassazione — civile|28869/2024, pronuncia:Corte di Cassazione — civile|5781/2026
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

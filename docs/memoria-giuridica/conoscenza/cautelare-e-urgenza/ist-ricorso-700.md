@@ -1,6 +1,6 @@
 # Provvedimento d'urgenza (art. 700 c.p.c.)
 
-- ID: `ist-ricorso-700` · materia: cautelare e urgenza · revisione 18 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-ricorso-700` · materia: cautelare e urgenza · revisione 19 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Ricorso ex art. 700 c.p.c. al giudice competente per il merito; se per il merito è competente il giudice di pace, al tribunale.
@@ -48,7 +48,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (rimedi): Regola generale senza l'eccezione scritta nello stesso articolo: se per il merito è competente il giudice di pace, il ricorso cautelare va al tribunale. Chi si fida (cause di piccolo valore, immissioni fra vicini: una delle situazioni della scheda riguarda proprio il vicino) deposita il ricorso d'urgenza al giudice di pace, se lo vede respingere per incompetenza e perde tempo in una materia urgent
 - Sezioni senza fonte: Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 28907/2026, Corte di Cassazione — civile, sez. 2, n. 28294/2026, Corte di Cassazione — civile, sez. 1, n. 27959/2026, Corte costituzionale, n. 101/2026, Corte costituzionale, n. 40/2026, Corte costituzionale, n. 132/2025.
 - Voci tolte da «documenti» dopo la revisione giuridica (terza revisione, art. 669-ter, secondo comma): non pertinenti o errate.
@@ -81,3 +80,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r16 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti
 - r17 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti
 - r18 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti
+- r19 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

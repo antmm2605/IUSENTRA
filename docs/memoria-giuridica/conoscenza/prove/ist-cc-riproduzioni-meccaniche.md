@@ -1,6 +1,6 @@
 # Riproduzioni meccaniche
 
-- ID: `ist-cc-riproduzioni-meccaniche` · materia: prove · revisione 5 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-riproduzioni-meccaniche` · materia: prove · revisione 6 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2712 c.c..
@@ -27,7 +27,7 @@ _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
-- Le riproduzioni fotografiche, informatiche o cinematografiche, le registrazioni fonografiche e, in genere, ogni altra rappresentazione meccanica di fatti e di cose formano piena prova dei fatti e delle cose rappresentate, se colui contro il quale sono prodotte non ne disconosce la conformità ai fatti o alle cose medesime. 196a. — _art. 2712 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Le riproduzioni fotografiche, informatiche o cinematografiche, le registrazioni fonografiche e, in genere, ogni altra rappresentazione meccanica di fatti e di cose formano piena prova dei fatti e delle cose rappresentate, se colui contro il quale sono prodotte non ne disconosce la conformità ai fatti o alle cose medesime. — _art. 2712 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Documenti e dati da verificare
 _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
@@ -56,3 +56,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29066/2026, pronuncia:Corte di Cassazione — civile|29596/2026
 - r4 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29066/2026
 - r5 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

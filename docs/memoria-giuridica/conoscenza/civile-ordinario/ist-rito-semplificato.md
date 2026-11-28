@@ -1,6 +1,6 @@
 # Procedimento semplificato di cognizione (art. 281-decies)
 
-- ID: `ist-rito-semplificato` · materia: civile ordinario · revisione 12 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-rito-semplificato` · materia: civile ordinario · revisione 13 · ultimo controllo 28/11/2026 18:08
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 281-decies c.p.c., art. 281-undecies c.p.c., art. 281-duodecies c.p.c., art. 281-terdecies c.p.c..
@@ -20,14 +20,14 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-- La domanda si propone con ricorso, sottoscritto a norma dell'articolo 125, che deve contenere le indicazioni di cui ai numeri 1), 2), 3), 3-bis), 4), 5), e 6) dell'articolo 163 e l'avvertimento che la costituzione oltre i termini di cui al secondo comma del presente articolo implica le decadenze di cui ai commi terzo e quarto, che la difesa tecnica mediante avvocato è obbligatoria in tutti i giudizi davanti al tribunale, fatta eccezione per i casi previsti dall'articolo 86 o da leggi speciali, e che la parte, sussistendone i presupposti di legge, può presentare istanza per l'ammissione al patrocinio a spese dello Stato . 178 Il giudice istruttore , entro cinque giorni dalla designazione, fissa con decreto l'udienza di comparizione delle parti assegnando il termine per la costituzione del convenuto, che deve avvenire non oltre dieci giorni prima dell'udienza. — _art. 281-undecies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La domanda si propone con ricorso, sottoscritto a norma dell'articolo 125, che deve contenere le indicazioni di cui ai numeri 1), 2), 3), 3-bis), 4), 5), e 6) dell'articolo 163 e l'avvertimento che la costituzione oltre i termini di cui al secondo comma del presente articolo implica le decadenze di cui ai commi terzo e quarto, che la difesa tecnica mediante avvocato è obbligatoria in tutti i giudizi davanti al tribunale, fatta eccezione per i casi previsti dall'articolo 86 o da leggi speciali, e che la parte, sussistendone i presupposti di legge, può presentare istanza per l'ammissione al patrocinio a spese dello Stato . Il giudice istruttore , entro cinque giorni dalla designazione, fissa con decreto l'udienza di comparizione delle parti assegnando il termine per la costituzione del convenuto, che deve avvenire non oltre dieci giorni prima dell'udienza. — _art. 281-undecies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - A pena di decadenza deve proporre le eventuali domande riconvenzionali e le eccezioni processuali e di merito che non sono rilevabili d'ufficio. — _art. 281-undecies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - Il procedimento semplificato di cognizione si usa quando i fatti di causa non sono controversi, oppure la domanda è fondata su prova documentale, è di pronta soluzione o richiede un'istruzione non complessa; nelle cause in cui il tribunale giudica in composizione monocratica la domanda può sempre essere proposta in questa forma. Si introduce con ricorso. — _art. 281-decies c.p.c.; art. 281-undecies c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Quando i fatti di causa non sono controversi, oppure quando la domanda è fondata su prova documentale, o è di pronta soluzione o richiede un'istruzione non complessa, il giudizio è introdotto nelle forme del procedimento semplificato. Nelle sole cause in cui il tribunale giudica in composizione monocratica, il giudizio può essere introdotto nelle forme del procedimento semplificato anche se non ricorrono i presupposti di cui al primo comma. 178 . Le disposizioni di cui al primo e al secondo comma si applicano anche alle opposizioni previste dagli articoli 615, primo comma, 617, primo comma, e 645. — _art. 281-decies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Quando i fatti di causa non sono controversi, oppure quando la domanda è fondata su prova documentale, o è di pronta soluzione o richiede un'istruzione non complessa, il giudizio è introdotto nelle forme del procedimento semplificato. Nelle sole cause in cui il tribunale giudica in composizione monocratica, il giudizio può essere introdotto nelle forme del procedimento semplificato anche se non ricorrono i presupposti di cui al primo comma. . Le disposizioni di cui al primo e al secondo comma si applicano anche alle opposizioni previste dagli articoli 615, primo comma, 617, primo comma, e 645. — _art. 281-decies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -77,3 +77,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r10 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Provvedimenti sulla giurisdizione e sulla competenza
 
-- ID: `ist-cpp-provvedimenti-sulla-giurisdizione-e-sulla-competenza` · materia: procedura penale · revisione 11 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpp-provvedimenti-sulla-giurisdizione-e-sulla-competenza` · materia: procedura penale · revisione 12 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 20 c.p.p., art. 21 c.p.p., art. 22 c.p.p., art. 23 c.p.p..
@@ -60,7 +60,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - nessuno
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (termini): La regola generale dell'art. 21 è data come completa (e l'orientamento della Corte cost. n. 280/1994 la spiega come sbarramento all'apertura del dibattimento). Dal 2023, nei processi a citazione diretta, che non hanno udienza preliminare e sono i più numerosi, l'eccezione va proposta nell'udienza predibattimentale e non può essere riproposta in dibattimento. Chi si fida della scheda e aspetta il d
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 280/1994: disponibile solo la massima; fatti e motivazione non letti.
@@ -95,3 +94,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 28/11/2026 12:59 · fonti cambiate: norma:cpp:554bis
 - r11 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

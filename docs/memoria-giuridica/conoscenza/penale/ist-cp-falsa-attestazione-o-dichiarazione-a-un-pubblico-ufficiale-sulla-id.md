@@ -1,6 +1,6 @@
 # Falsa attestazione o dichiarazione a un pubblico ufficiale sulla identità o su qualità personali proprie o di altri
 
-- ID: `ist-cp-falsa-attestazione-o-dichiarazione-a-un-pubblico-ufficiale-sulla-id` · materia: penale · revisione 9 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cp-falsa-attestazione-o-dichiarazione-a-un-pubblico-ufficiale-sulla-id` · materia: penale · revisione 10 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 495 c.p..
@@ -11,7 +11,7 @@
 - «Mi accusano di aver dichiarato al Comune qualità personali non vere.»
 
 ## Presupposti
-- Chiunque dichiara o attesta falsamente al pubblico ufficiale l'identità, lo stato o altre qualità della propria o dell'altrui persona è punito con la reclusione da uno a sei anni. 336 La reclusione non è inferiore a due anni: 1) se si tratta di dichiarazioni in atti dello stato civile; 2) se la falsa dichiarazione sulla propria identità, sul proprio stato o sulle proprie qualità personali è resa all'autorità giudiziaria da un imputato o da una persona sottoposta ad indagini, ovvero se, per effetto della falsa dichiarazione, nel casellario giudiziale una decisione penale viene iscritta sotto falso nome. — _art. 495 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Chiunque dichiara o attesta falsamente al pubblico ufficiale l'identità, lo stato o altre qualità della propria o dell'altrui persona è punito con la reclusione da uno a sei anni. La reclusione non è inferiore a due anni: 1) se si tratta di dichiarazioni in atti dello stato civile; 2) se la falsa dichiarazione sulla propria identità, sul proprio stato o sulle proprie qualità personali è resa all'autorità giudiziaria da un imputato o da una persona sottoposta ad indagini, ovvero se, per effetto della falsa dichiarazione, nel casellario giudiziale una decisione penale viene iscritta sotto falso nome. — _art. 495 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
@@ -66,3 +66,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2941, norma:cc:2943, norma:cpc:409, norma:cpc:413
 - r8 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 28/11/2026 13:09 · fonti cambiate: norma:cpp:550
+- r10 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

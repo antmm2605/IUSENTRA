@@ -1,6 +1,6 @@
 # Citazione diretta a giudizio
 
-- ID: `ist-cpp-citazione-diretta-a-giudizio` · materia: procedura penale · revisione 9 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpp-citazione-diretta-a-giudizio` · materia: procedura penale · revisione 10 · ultimo controllo 28/11/2026 18:08
 - Stato: verificata · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 550 c.p.p., art. 551 c.p.p., art. 552 c.p.p., art. 553 c.p.p..
@@ -36,7 +36,7 @@
 - Se non sussistono le condizioni per pronunciare sentenza di non luogo a procedere e in assenza di definizioni alternative di cui al comma 2, il giudice fissa per la prosecuzione del giudizio la data dell'udienza dibattimentale davanti ad un giudice diverso e dispone la restituzione del fascicolo del pubblico ministero. — _art. 554-ter c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Il decreto di citazione a giudizio contiene: a) le generalità dell'imputato o le altre indicazioni personali che valgono a identificarlo nonché le generalità delle altre parti private, con indicazione dei difensori; b) l'indicazione della persona offesa, qualora risulti identificata; c) l'enunciazione del fatto, in forma chiara e precisa, delle circostanze aggravanti e di quelle che possono comportare l'applicazione di misure di sicurezza, con l'identificazione dei relativi articoli di legge; d) l'indicazione del giudice competente per l'udienza di comparizione predibattimentale nonché del luogo, del giorno e dell'ora della comparizione, con l'avvertimento all'imputato che non comparendo sarà giudicato in assenza e potranno essere disposte, ove ne ricorrano le condizioni, le sanzioni e le misure, anche di confisca, previste dalla legge in relazione al reato per cui si procede; ; 310 e) l — _art. 552 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il decreto di citazione a giudizio contiene: a) le generalità dell'imputato o le altre indicazioni personali che valgono a identificarlo nonché le generalità delle altre parti private, con indicazione dei difensori; b) l'indicazione della persona offesa, qualora risulti identificata; c) l'enunciazione del fatto, in forma chiara e precisa, delle circostanze aggravanti e di quelle che possono comportare l'applicazione di misure di sicurezza, con l'identificazione dei relativi articoli di legge; d) l'indicazione del giudice competente per l'udienza di comparizione predibattimentale nonché del luogo, del giorno e dell'ora della comparizione, con l'avvertimento all'imputato che non comparendo sarà giudicato in assenza e potranno essere disposte, ove ne ricorrano le condizioni, le sanzioni e le misure, anche di confisca, previste dalla legge in relazione al reato per cui si procede; ; e) l'avv — _art. 552 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Sull'impugnazione la corte di appello decide in camera di consiglio con le forme previste dall'articolo 127. — _art. 554-quater c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Sull'impugnazione la Corte di cassazione decide in camera di consiglio con le forme previste dall'articolo 611. — _art. 554-quater c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -87,3 +87,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

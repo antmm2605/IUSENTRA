@@ -1,6 +1,6 @@
 # Difensori (c.p.c., artt. 82-87)
 
-- ID: `ist-cpc-difensori` · materia: civile ordinario · revisione 9 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-difensori` · materia: civile ordinario · revisione 10 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 82 c.p.c., art. 83 c.p.c., art. 84 c.p.c., art. 85 c.p.c..
@@ -12,7 +12,7 @@
 - «Il mio avvocato ha rinunciato al mandato a pochi giorni dall'udienza.»
 
 ## Presupposti
-- Davanti al giudice di pace le parti possono stare in giudizio personalmente nelle cause il cui valore non eccede lire un milione. 135 Negli altri casi, le parti non possono stare in giudizio se non col ministero o con l'assistenza di un difensore. — _art. 82 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Davanti al giudice di pace le parti possono stare in giudizio personalmente nelle cause il cui valore non eccede lire un milione. Negli altri casi, le parti non possono stare in giudizio se non col ministero o con l'assistenza di un difensore. — _art. 82 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando la parte sta in giudizio col ministero di un difensore, questi deve essere munito di procura. — _art. 83 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando la parte sta in giudizio col ministero del difensore, questi può compiere e ricevere, nell'interesse della parte stessa, tutti gli atti del processo che dalla legge non sono ad essa espressamente riservati. — _art. 84 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - In ogni caso non può compiere atti che importano disposizione del diritto in contesa, se non ne ha ricevuto espressamente il potere. — _art. 84 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -71,3 +71,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte costituzionale|157/2014, pronuncia:Corte costituzionale|205/2021, pronuncia:Corte costituzionale|82/1996, pronuncia:Corte di Cassazione — civile|32073/2025, pronuncia:Corte di Cassazione — civile|33921/2025
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|13/2022, pronuncia:Corte di Cassazione — civile|26602/2026
 - r9 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:207
+- r10 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

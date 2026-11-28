@@ -1,6 +1,6 @@
 # Locazione di immobili urbani adibiti ad uso diverso da quello di abitazione
 
-- ID: `ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-diverso-da-quello-di` · materia: locazioni · revisione 11 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-l392-locazione-di-immobili-urbani-adibiti-ad-uso-diverso-da-quello-di` · materia: locazioni · revisione 12 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 27 l. 392/1978, art. 28 l. 392/1978, art. 29 l. 392/1978, art. 30 l. 392/1978.
@@ -35,7 +35,7 @@
 ## Rimedi e forme
 - Indipendentemente dalle previsioni contrattuali il conduttore, qualora ricorrano gravi motivi, può recedere in qualsiasi momento dal contratto con preavviso di almeno sei mesi da comunicarsi con lettera raccomandata. — _art. 27 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
 - Nei casi suddetti il possesso della prescritta licenza o concessione è condizione per l'azione di rilascio; gli effetti del provvedimento di rilascio si risolvono se, prima della sua esecuzione, siano scaduti i termini della licenza o della concessione e quest'ultima non sia stata nuovamente disposta; d) ristrutturare l'immobile al fine di rendere la superficie dei locali adibiti alla vendita conforme a quanto previsto nell' articolo 12 della legge 11 giugno 1971, n. 426, e ai relativi piani comunali, sempre che le opere da effettuarsi rendano incompatibile la permanenza del conduttore nell'immobile. — _art. 29 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
-- Anche in tal caso il possesso della prescritta licenza o concessione è condizione per l'azione di rilascio; gli effetti del provvedimento di rilascio si risolvono alle condizioni previste nella precedente lettera c). 24 Per le locazioni di immobili adibiti all'esercizio di albergo, pensione o locanda, anche se ammobiliati, il locatore può negare la rinnovazione del contratto nelle ipotesi previste dall' articolo 7 della legge 2 marzo 1963, n. 191, modificato dall' articolo 4-bis del decreto-legge 27 giugno 1967, n. 460, convertito, con modificazioni, nella legge 28 luglio 1967, n. 628, qualora l'immobile sia oggetto di intervento sulla base di un programma comunale pluriennale di attuazione ai sensi delle leggi vigenti. — _art. 29 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
+- Anche in tal caso il possesso della prescritta licenza o concessione è condizione per l'azione di rilascio; gli effetti del provvedimento di rilascio si risolvono alle condizioni previste nella precedente lettera c). Per le locazioni di immobili adibiti all'esercizio di albergo, pensione o locanda, anche se ammobiliati, il locatore può negare la rinnovazione del contratto nelle ipotesi previste dall' articolo 7 della legge 2 marzo 1963, n. 191, modificato dall' articolo 4-bis del decreto-legge 27 giugno 1967, n. 460, convertito, con modificazioni, nella legge 28 luglio 1967, n. 628, qualora l'immobile sia oggetto di intervento sulla base di un programma comunale pluriennale di attuazione ai sensi delle leggi vigenti. — _art. 29 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
 - Nei casi suddetti il possesso della prescritta licenza o concessione è condizione per l'azione di rilascio. — _art. 29 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
 - Nel caso di opposizione del convenuto il giudice esperisce il tentativo di conciliazione. — _art. 30 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -92,3 +92,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:21, norma:cpc:25
+- r12 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

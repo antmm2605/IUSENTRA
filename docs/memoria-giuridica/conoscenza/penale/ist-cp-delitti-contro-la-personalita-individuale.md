@@ -1,6 +1,6 @@
 # Delitti contro la personalità individuale
 
-- ID: `ist-cp-delitti-contro-la-personalita-individuale` · materia: penale · revisione 16 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cp-delitti-contro-la-personalita-individuale` · materia: penale · revisione 17 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 28 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 600 c.p., art. 600-bis c.p., art. 600-ter c.p., art. 600-quater c.p..
@@ -15,7 +15,7 @@
 - La riduzione o il mantenimento nello stato di soggezione ha luogo quando la condotta è attuata mediante violenza, minaccia, inganno, abuso di autorità o approfittamento di una situazione di vulnerabilità, di inferiorità fisica o psichica o di una situazione di necessità, o mediante la promessa o la dazione di somme di denaro o di altri vantaggi a chi ha autorità sulla persona. — _art. 600 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - È punito con la reclusione da sei a dodici anni e con la multa da euro 15.000 a euro 150.000 chiunque: 1) recluta o induce alla prostituzione una persona di età inferiore agli anni diciotto; 2) favorisce, sfrutta, gestisce, organizza o controlla la prostituzione di una persona di età inferiore agli anni diciotto, ovvero altrimenti ne trae profitto. — _art. 600-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Salvo che il fatto costituisca più grave reato, chiunque compie atti sessuali con un minore di età compresa tra i quattordici e i diciotto anni, in cambio di un corrispettivo in denaro o altra utilità, anche solo promessi, è punito con la reclusione da uno a sei anni e con la multa da euro 1.500 a euro 6.000 . — _art. 600-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- È punito con la reclusione da sei a dodici anni e con la multa da euro 24.000 a euro 240.000 chiunque: 1) utilizzando minori di anni diciotto, realizza esibizioni o spettacoli pornografici ovvero produce materiale pornografico; 358 2) recluta o induce minori di anni diciotto a partecipare a esibizioni o spettacoli pornografici ovvero dai suddetti spettacoli trae altrimenti profitto. — _art. 600-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- È punito con la reclusione da sei a dodici anni e con la multa da euro 24.000 a euro 240.000 chiunque: 1) utilizzando minori di anni diciotto, realizza esibizioni o spettacoli pornografici ovvero produce materiale pornografico; 2) recluta o induce minori di anni diciotto a partecipare a esibizioni o spettacoli pornografici ovvero dai suddetti spettacoli trae altrimenti profitto. — _art. 600-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - Quando i delitti previsti dalla presente sezione sono commessi in danno di un minore degli anni diciotto, il colpevole non può invocare a propria scusa l'ignoranza dell'età della persona offesa, salvo che si tratti di ignoranza inevitabile . — _art. 602-quater c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -108,3 +108,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r14 · 28/11/2026 17:13 · fonti cambiate: norma:cpp:33ter, norma:cpp:4, norma:cpp:550, norma:cpp:6
 - r15 · 28/11/2026 17:14 · contenuto delle regole cambiato con le stesse fonti
 - r16 · 28/11/2026 17:17 · contenuto delle regole cambiato con le stesse fonti
+- r17 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Scioglimento di comunioni
 
-- ID: `ist-cpc-scioglimento-di-comunioni` · materia: diritti reali e condominio · revisione 7 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-scioglimento-di-comunioni` · materia: diritti reali e condominio · revisione 8 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 784 c.p.c., art. 785 c.p.c., art. 786 c.p.c., art. 787 c.p.c..
@@ -14,7 +14,7 @@
 ## Presupposti
 - Le domande di divisione ereditaria o di scioglimento di qualsiasi altra comunione debbono proporsi in confronto di tutti gli eredi o condomini e dei creditori opponenti se vi sono. — _art. 784 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le operazioni di divisione sono dirette dal giudice istruttore, il quale, anche nel corso di esse, può delegarne la direzione a un notaio. — _art. 786 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Si applicano gli articoli 570 e seguenti . 116 Quando le operazioni sono affidate a un professionista , questi provvede direttamente alla vendita, a norma delle disposizioni del presente articolo. — _art. 788 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Si applicano gli articoli 570 e seguenti . Quando le operazioni sono affidate a un professionista , questi provvede direttamente alla vendita, a norma delle disposizioni del presente articolo. — _art. 788 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le operazioni si svolgono alla presenza delle parti, assistite, se lo richiedono e a loro spese, dai propri procuratori. — _art. 790 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se nel corso delle operazioni sorgono contestazioni in ordine alle stesse, il notaio redige apposito processo verbale che trasmette al giudice istruttore. — _art. 790 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -28,13 +28,13 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Ciascuna delle parti o degli altri interessati può ricorrere al Tribunale nel termine perentorio di trenta giorni dalla ricezione dell'avviso per opporsi alla vendita di beni o contestare il progetto di divisione. — _art. 791-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Sull'opposizione il giudice procede secondo le disposizioni di cui al libro secondo, titolo I, capo III-quater ; non si applicano quelle di cui al primo comma dell'articolo 281-duodecies . Se l'opposizione è accolta il giudice dà le disposizioni necessarie per la prosecuzione delle operazioni divisionali e rimette le parti avanti al professionista incaricato. 178 Decorso il termine di cui al quarto comma senza che sia stata proposta opposizione, il professionista incaricato deposita ... il progetto con la prova degli avvisi effettuati. — _art. 791-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Sull'opposizione il giudice procede secondo le disposizioni di cui al libro secondo, titolo I, capo III-quater ; non si applicano quelle di cui al primo comma dell'articolo 281-duodecies . Se l'opposizione è accolta il giudice dà le disposizioni necessarie per la prosecuzione delle operazioni divisionali e rimette le parti avanti al professionista incaricato. Decorso il termine di cui al quarto comma senza che sia stata proposta opposizione, il professionista incaricato deposita ... il progetto con la prova degli avvisi effettuati. — _art. 791-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
 - Se non sorgono contestazioni sul diritto alla divisione, essa è disposta con ordinanza dal giudice istruttore; altrimenti questi provvede a norma dell'articolo 187. — _art. 785 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Quando occorre procedere alla vendita di mobili, censi o rendite, il giudice istruttore o il professionista delegato procede a norma degli articoli 534 e seguenti, se non sorge controversia sulla necessità della vendita. 116 Se sorge controversia, la vendita non può essere disposta se non con sentenza del collegio. — _art. 787 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Quando occorre procedere alla vendita di immobili, il giudice istruttore provvede con ordinanza a norma dell'articolo 569, terzo comma, se non sorge controversia sulla necessità della vendita . 116 Se sorge controversia, la vendita non può essere disposta se non con sentenza del collegio. La vendita si svolge davanti al giudice istruttore. — _art. 788 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Il giudice istruttore predispone un progetto di divisione ... e fissa con decreto l'udienza di discussione del progetto, ordinando la comparizione dei condividenti e dei creditori intervenuti. 178 Il decreto è comunicato alle parti. — _art. 789 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Quando occorre procedere alla vendita di mobili, censi o rendite, il giudice istruttore o il professionista delegato procede a norma degli articoli 534 e seguenti, se non sorge controversia sulla necessità della vendita. Se sorge controversia, la vendita non può essere disposta se non con sentenza del collegio. — _art. 787 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Quando occorre procedere alla vendita di immobili, il giudice istruttore provvede con ordinanza a norma dell'articolo 569, terzo comma, se non sorge controversia sulla necessità della vendita . Se sorge controversia, la vendita non può essere disposta se non con sentenza del collegio. La vendita si svolge davanti al giudice istruttore. — _art. 788 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il giudice istruttore predispone un progetto di divisione ... e fissa con decreto l'udienza di discussione del progetto, ordinando la comparizione dei condividenti e dei creditori intervenuti. Il decreto è comunicato alle parti. — _art. 789 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se non sorgono contestazioni, il giudice istruttore, con ordinanza non impugnabile, dichiara esecutivo il progetto, altrimenti provvede a norma dell'articolo 187. — _art. 789 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
@@ -78,3 +78,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|13302/2026, pronuncia:Corte costituzionale|276/2009, pronuncia:Corte di Cassazione — civile|16433/2026, pronuncia:Corte di Cassazione — civile|18878/2026, pronuncia:Corte di Cassazione — civile|24842/2026, pronuncia:Corte di Cassazione — civile|6228/2023
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|276/2009, pronuncia:Corte di Cassazione — civile|13302/2026
+- r8 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

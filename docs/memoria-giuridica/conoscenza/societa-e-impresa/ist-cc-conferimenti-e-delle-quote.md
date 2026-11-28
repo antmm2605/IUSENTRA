@@ -1,6 +1,6 @@
 # Conferimenti e quote
 
-- ID: `ist-cc-conferimenti-e-delle-quote` · materia: società e impresa · revisione 11 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-conferimenti-e-delle-quote` · materia: società e impresa · revisione 12 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2464 c.c., art. 2465 c.c., art. 2466 c.c., art. 2467 c.c..
@@ -22,7 +22,7 @@
 - Restano salve le disposizioni in materia di recesso per le società soggette ad attività di direzione e coordinamento. — _art. 2473 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Se il socio non esegue il conferimento nel termine prescritto, gli amministratori diffidano il socio moroso ad eseguirlo nel termine di trenta giorni. 147 Decorso inutilmente questo termine gli amministratori, qualora non ritengano utile promuovere azione per l'esecuzione dei conferimenti dovuti, possono vendere agli altri soci in proporzione della loro partecipazione la quota del socio moroso. — _art. 2466 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se il socio non esegue il conferimento nel termine prescritto, gli amministratori diffidano il socio moroso ad eseguirlo nel termine di trenta giorni. Decorso inutilmente questo termine gli amministratori, qualora non ritengano utile promuovere azione per l'esecuzione dei conferimenti dovuti, possono vendere agli altri soci in proporzione della loro partecipazione la quota del socio moroso. — _art. 2466 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'unico socio o colui che cessa di essere tale può provvedere alla pubblicità prevista nei commi precedenti. Le dichiarazioni degli amministratori previste dai commi quarto e quinto devono essere depositate entro trenta giorni dall'avvenuta variazione della compagine sociale . — _art. 2470 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se la partecipazione non è liberamente trasferibile e il creditore, il debitore e la società non si accordano sulla vendita della quota stessa, la vendita ha luogo all'incanto; ma la vendita è priva di effetto se, entro dieci giorni dall'aggiudicazione, la società presenta un altro acquirente che offra lo stesso prezzo. — _art. 2471 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il rimborso delle partecipazioni per cui è stato esercitato il diritto di recesso deve essere eseguito entro centottanta giorni dalla comunicazione del medesimo fatta alla società. — _art. 2473 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -90,3 +90,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 28/11/2026 13:22 · fonti cambiate: norma:cc:2465
 - r11 · 28/11/2026 17:57 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

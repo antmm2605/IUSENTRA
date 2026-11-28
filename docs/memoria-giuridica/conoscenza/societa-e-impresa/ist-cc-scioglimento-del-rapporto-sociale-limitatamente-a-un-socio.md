@@ -1,6 +1,6 @@
 # Scioglimento del rapporto sociale limitatamente a un socio
 
-- ID: `ist-cc-scioglimento-del-rapporto-sociale-limitatamente-a-un-socio` · materia: società e impresa · revisione 7 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-scioglimento-del-rapporto-sociale-limitatamente-a-un-socio` · materia: società e impresa · revisione 8 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2284 c.c., art. 2285 c.c., art. 2286 c.c., art. 2287 c.c..
@@ -16,7 +16,7 @@
 - Può inoltre recedere nei casi previsti nel contratto sociale ovvero quando sussiste una giusta causa. — _art. 2285 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'esclusione di un socio può avere luogo per gravi inadempienze delle obbligazioni che derivano dalla legge o dal contratto sociale, nonché per l'interdizione, l'inabilitazione del socio o per la sua condanna ad una pena che importa l'interdizione, anche temporanea, dai pubblici uffici. — _art. 2286 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Parimenti può essere escluso il socio che si è obbligato con il conferimento a trasferire la proprietà di una cosa, se questa è perita prima che la proprietà sia acquistata alla società. — _art. 2286 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- È escluso di diritto il socio nei confronti del quale è stata aperta o al quale è stata estesa la procedura di liquidazione giudiziale o di liquidazione controllata. 311 316 Parimenti è escluso di diritto il socio nei cui confronti un suo creditore particolare abbia ottenuto la liquidazione della quota a norma dell'art. 2270. — _art. 2288 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- È escluso di diritto il socio nei confronti del quale è stata aperta o al quale è stata estesa la procedura di liquidazione giudiziale o di liquidazione controllata. Parimenti è escluso di diritto il socio nei cui confronti un suo creditore particolare abbia ottenuto la liquidazione della quota a norma dell'art. 2270. — _art. 2288 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
@@ -74,3 +74,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|13030/2026, pronuncia:Corte di Cassazione — civile|15087/2025, pronuncia:Corte di Cassazione — civile|15479/2026, pronuncia:Corte di Cassazione — civile|24256/2026, pronuncia:Corte di Cassazione — civile|29036/2025, pronuncia:Corte di Cassazione — civile|29775/2023
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15087/2025, pronuncia:Corte di Cassazione — civile|29775/2023
+- r8 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

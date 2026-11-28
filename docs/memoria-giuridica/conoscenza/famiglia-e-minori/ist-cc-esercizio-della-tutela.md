@@ -1,6 +1,6 @@
 # Esercizio della tutela
 
-- ID: `ist-cc-esercizio-della-tutela` · materia: famiglia e minori · revisione 8 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-esercizio-della-tutela` · materia: famiglia e minori · revisione 9 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 357 c.c., art. 358 c.c., art. 360 c.c., art. 361 c.c..
@@ -16,7 +16,7 @@
 - Il minore deve rispetto e obbedienza al tutore. — _art. 358 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Prima che il tutore o il protutore abbia assunto le proprie funzioni, spetta al giudice tutelare di dare, sia d'ufficio sia su richiesta del pubblico ministero, di un parente o di un affine del minore, i provvedimenti urgenti che possono occorrere per la cura del minore o per conservare e amministrare il patrimonio. — _art. 361 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il tutore, nei dieci giorni successivi a quello in cui ha avuto legalmente notizia della sua nomina, deve procedere all'inventario dei beni del minore, nonostante qualsiasi dispensa. — _art. 362 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- L'inventario si fa col ministero del cancelliere del tribunale o di un notaio a ciò delegato dal giudice tutelare, con l'intervento del protutore e, se è possibile, anche del minore che abbia compiuto gli anni sedici, e con l'assistenza di due testimoni scelti preferibilmente fra i parenti o gli amici della famiglia. 112a Il giudice può consentire che l'inventario sia fatto senza ministero di cancelliere o di notaio, se il valore presumibile del patrimonio non eccede quindicimila lire. — _art. 363 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'inventario si fa col ministero del cancelliere del tribunale o di un notaio a ciò delegato dal giudice tutelare, con l'intervento del protutore e, se è possibile, anche del minore che abbia compiuto gli anni sedici, e con l'assistenza di due testimoni scelti preferibilmente fra i parenti o gli amici della famiglia. Il giudice può consentire che l'inventario sia fatto senza ministero di cancelliere o di notaio, se il valore presumibile del patrimonio non eccede quindicimila lire. — _art. 363 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - Il curatore deve anche comunicare al tutore copia dei conti periodici della sua amministrazione, salvo che il disponente lo abbia esonerato. — _art. 366 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -96,3 +96,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|102/2020, pronuncia:Corte costituzionale|182/1988, pronuncia:Corte costituzionale|76/2025, pronuncia:Corte costituzionale|83/2011
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|334/2008
+- r9 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Società per azioni: disposizioni generali
 
-- ID: `ist-cc-societa-per-azioni-disposizioni-generali` · materia: società e impresa · revisione 7 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-societa-per-azioni-disposizioni-generali` · materia: società e impresa · revisione 8 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2325 c.c., art. 2325-bis c.c., art. 2325-ter c.c., art. 2326 c.c..
@@ -21,7 +21,7 @@
 - Le disposizioni dei commi precedenti non si applicano agli strumenti finanziari emessi dalle banche diversi dalle azioni o dagli strumenti finanziari che permettono di acquisire o sottoscrivere azioni. — _art. 2325-ter c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Il notaio che ha ricevuto l'atto costitutivo deve depositarlo entro dieci giorni presso l'ufficio del registro delle imprese nella cui circoscrizione è stabilita la sede sociale, allegando i documenti comprovanti la sussistenza delle condizioni previste dall'articolo 2329. 279 Se il notaio o gli amministratori non provvedono al deposito nel termine indicato nel comma precedente, ciascun socio può provvedervi a spese della società. — _art. 2330 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il notaio che ha ricevuto l'atto costitutivo deve depositarlo entro dieci giorni presso l'ufficio del registro delle imprese nella cui circoscrizione è stabilita la sede sociale, allegando i documenti comprovanti la sussistenza delle condizioni previste dall'articolo 2329. Se il notaio o gli amministratori non provvedono al deposito nel termine indicato nel comma precedente, ciascun socio può provvedervi a spese della società. — _art. 2330 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se entro novanta giorni dalla stipulazione dell'atto costitutivo o dal rilascio delle autorizzazioni previste dal numero 3) dell'articolo 2329 l'iscrizione non ha avuto luogo, esse sono restituite ai sottoscrittori e l'atto costitutivo perde efficacia. — _art. 2331 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
@@ -71,3 +71,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|35/1992, pronuncia:Corte di Cassazione — civile|28416/2026, pronuncia:Corte di Cassazione — civile|4347/2022, pronuncia:Corte di Cassazione — civile|5420/2022, pronuncia:Corte di Cassazione — civile|9434/2023, pronuncia:Corte di Cassazione — penale|13299/2025
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:23, norma:dlgs168:3
+- r8 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

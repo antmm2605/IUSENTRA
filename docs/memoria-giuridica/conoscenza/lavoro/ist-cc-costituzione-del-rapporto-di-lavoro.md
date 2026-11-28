@@ -1,6 +1,6 @@
 # Costituzione del rapporto di lavoro
 
-- ID: `ist-cc-costituzione-del-rapporto-di-lavoro` · materia: lavoro · revisione 8 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-costituzione-del-rapporto-di-lavoro` · materia: lavoro · revisione 9 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2096 c.c., art. 2098 c.c..
@@ -12,7 +12,7 @@
 
 ## Presupposti
 - Salvo diversa disposizione delle norme corporative, l'assunzione del prestatore di lavoro per un periodo di prova deve risultare da atto scritto. — _art. 2096 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Se però la prova è stabilita per un tempo minimo necessario, la facoltà di recesso non può esercitarsi prima della scadenza del termine. 50 Compiuto il periodo di prova, l'assunzione diviene definitiva e il servizio prestato si computa nell'anzianità del prestatore di lavoro. — _art. 2096 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se però la prova è stabilita per un tempo minimo necessario, la facoltà di recesso non può esercitarsi prima della scadenza del termine. Compiuto il periodo di prova, l'assunzione diviene definitiva e il servizio prestato si computa nell'anzianità del prestatore di lavoro. — _art. 2096 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - art. 2096 c.c., terzo comma: Corte cost. n. 189/1980 ha dichiarato «l'illegittimità costituzionale dell'art. 2096, terzo comma, cod. civ. nella parte in cui non riconosce il diritto alla indennità di anzianità di cui agli artt. 2120 e 2121 stesso codice, al lavoratore assunto con patto di prova nel caso di recesso dal contratto durante il periodo di prova medesimo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2096 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
@@ -71,3 +71,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|172/1996, pronuncia:Corte di Cassazione — civile|28827/2026
 - r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:409, norma:cpc:413
+- r9 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

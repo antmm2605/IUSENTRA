@@ -1,6 +1,6 @@
 # Impugnazioni (arbitrato)
 
-- ID: `ist-cpc-impugnazioni-arbitrato` · materia: arbitrato · revisione 8 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-impugnazioni-arbitrato` · materia: arbitrato · revisione 9 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 827 c.p.c., art. 828 c.p.c., art. 829 c.p.c., art. 830 c.p.c..
@@ -18,7 +18,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
 - L'impugnazione per nullità si propone, nel termine di novanta giorni dalla notificazione del lodo, davanti alla corte d'appello nel cui distretto è la sede dell'arbitrato. — _art. 828 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- L'impugnazione non è più proponibile decorsi sei mesi dalla data dell'ultima sottoscrizione. 173 L'istanza per la correzione del lodo non sospende il termine per l'impugnazione; tuttavia il lodo può essere impugnato relativamente alle parti corrette nei termini ordinari, a decorrere dalla comunicazione dell'atto di correzione. — _art. 828 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'impugnazione non è più proponibile decorsi sei mesi dalla data dell'ultima sottoscrizione. L'istanza per la correzione del lodo non sospende il termine per l'impugnazione; tuttavia il lodo può essere impugnato relativamente alle parti corrette nei termini ordinari, a decorrere dalla comunicazione dell'atto di correzione. — _art. 828 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Impugnazione per nullità del lodo: novanta giorni dalla notificazione, davanti alla corte d'appello del distretto della sede dell'arbitrato. — _art. 828 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
@@ -77,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|35/1958, pronuncia:Corte costituzionale|49/2011, pronuncia:Corte costituzionale|80/1992, pronuncia:Corte di Cassazione — civile|21867/2026, pronuncia:Corte di Cassazione — civile|4417/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|80/1992, pronuncia:Corte di Cassazione — civile|12231/2026, pronuncia:Corte di Cassazione — civile|24391/2025
+- r9 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

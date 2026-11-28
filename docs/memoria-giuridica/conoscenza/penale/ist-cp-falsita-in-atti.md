@@ -1,7 +1,7 @@
 # Falsità in atti
 
-- ID: `ist-cp-falsita-in-atti` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 17:57
-- Stato: lacune · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-falsita-in-atti` · materia: penale · revisione 15 · ultimo controllo 28/11/2026 18:08
+- Stato: lacune · fonti dirette: 28 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 476 c.p., art. 477 c.p., art. 478 c.p., art. 479 c.p..
 
@@ -23,7 +23,7 @@
 - In caso di condanna o di applicazione della pena su richiesta delle parti a norma dell' articolo 444 del codice di procedura penale per il delitto di cui al primo comma è ordinata la confisca delle cose che servirono o furono destinate a commettere il reato, nonché del profitto o del prodotto, salvo che appartengano a persona estranea al reato, ovvero quando essa non è possibile, la confisca di beni, somme di denaro e altre utilità di cui il reo ha la disponibilità per un valore corrispondente a tale profitto o prodotto. — _art. 493-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- Querela (art. 493-bis c.p.): va proposta entro tre mesi dal giorno della notizia del fatto che costituisce il reato, salvo che la legge disponga altrimenti; non si può più proporre dopo la rinuncia espressa o tacita. — _art. 124 c.p._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Ogni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole. — _art. 185 c.p._ (ancora letterale trovata nel testo vigente)
@@ -57,7 +57,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 31 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 39424/2026, Corte di Cassazione — penale, sez. 7, n. 37036/2026, Corte costituzionale, n. 152/2022, Corte costituzionale, n. 349/2002, Corte costituzionale, n. 264/2002, Corte di Cassazione — penale, sez. 7, n. 32787/2026.
 - Sezione incompleta: competenza e rito non sono scritti per questi articoli. art. 480 c.p., art. 484 c.p., art. 491 c.p., art. 493-quater c.p.: la pena non si legge con certezza dal testo: rinvii, aumenti, più pene o testo non consolidato. Vanno letti sulla norma: la pena non si calcola in automatico.
 - Competenza dalla pena scritta solo in parte. art. 476 c.p., art. 478 c.p., art. 481 c.p., art. 483 c.p.: altre ipotesi dell'articolo (aumenti, rinvii o pene in più frasi) non sono lette.
@@ -85,7 +85,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 493-bis c.p. (Casi di perseguibilità a querela) — testo vigente, aggiornamento archivio n.d., versione `36d30f7ff3ef5f3d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art493bis
 - art. 493-ter c.p. (Indebito utilizzo e falsificazione di strumenti di pagamento diversi dai contanti) — testo vigente, aggiornamento archivio n.d., versione `be8815aecf2064e8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art493ter
 - art. 493-quater c.p. (Detenzione e diffusione di apparecchiature, dispositivi o programmi informatici diretti a commettere reati riguardanti strumenti di pagamento diversi dai contanti) — testo vigente, aggiornamento archivio n.d., versione `b04602cbbf3c7b59` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art493quater
-- art. 124 c.p. (Termine per proporre la querela) — testo vigente, aggiornamento archivio 16/07/2026, versione `10c433c455251474` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art124
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
@@ -110,3 +109,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r12 · 28/11/2026 17:13 · fonti cambiate: norma:cpp:33ter, norma:cpp:4, norma:cpp:6
 - r13 · 28/11/2026 17:14 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 28/11/2026 17:17 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 28/11/2026 18:06 · fonti cambiate: norma:cp:124

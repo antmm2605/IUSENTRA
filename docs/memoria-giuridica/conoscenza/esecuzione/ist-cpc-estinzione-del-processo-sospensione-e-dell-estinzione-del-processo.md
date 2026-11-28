@@ -1,6 +1,6 @@
 # Estinzione del processo (sospensione e estinzione del processo)
 
-- ID: `ist-cpc-estinzione-del-processo-sospensione-e-dell-estinzione-del-processo` · materia: esecuzione · revisione 10 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-estinzione-del-processo-sospensione-e-dell-estinzione-del-processo` · materia: esecuzione · revisione 11 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 629 c.p.c., art. 630 c.p.c., art. 631 c.p.c., art. 631-bis c.p.c..
@@ -28,7 +28,7 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
 
 ## Giudice e rito
-- Se nel corso del processo esecutivo nessuna delle parti si presenta all'udienza , fatta eccezione per quella in cui ha luogo la vendita, , il giudice dell'esecuzione fissa una udienza successiva di cui il cancelliere dà comunicazione alle parti. 115 116 Se nessuna delle parti si presenta alla nuova udienza, il giudice dichiara con ordinanza l'estinzione del processo esecutivo. — _art. 631 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se nel corso del processo esecutivo nessuna delle parti si presenta all'udienza , fatta eccezione per quella in cui ha luogo la vendita, , il giudice dell'esecuzione fissa una udienza successiva di cui il cancelliere dà comunicazione alle parti. Se nessuna delle parti si presenta alla nuova udienza, il giudice dichiara con ordinanza l'estinzione del processo esecutivo. — _art. 631 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Con la medesima ordinanza il giudice dell'esecuzione provvede alla liquidazione delle spese sostenute dalle parti, se richiesto, e alla liquidazione dei compensi spettanti all'eventuale delegato ai sensi dell'articolo 591- bis . Se l'estinzione del processo esecutivo si verifica prima dell'aggiudicazione o dell'assegnazione, essa rende inefficaci gli atti compiuti; se avviene dopo l'aggiudicazione o l'assegnazione, la somma ricavata è consegnata al debitore. — _art. 632 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
@@ -74,3 +74,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|45/2023, pronuncia:Corte costituzionale|481/1993
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2947, norma:ccii:43
+- r11 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

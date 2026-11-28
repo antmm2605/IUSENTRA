@@ -1,6 +1,6 @@
 # Diritti dei consumatori nei contratti
 
-- ID: `ist-dlgs206-diritti-dei-consumatori-nei-contratti` · materia: consumatori · revisione 6 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-dlgs206-diritti-dei-consumatori-nei-contratti` · materia: consumatori · revisione 7 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 45 d.lgs. 206/2005 (codice del consumo), art. 46 d.lgs. 206/2005 (codice del consumo), art. 47 d.lgs. 206/2005 (codice del consumo).
@@ -11,7 +11,7 @@
 - «Ho firmato un contratto a casa mia con un venditore porta a porta.»
 
 ## Presupposti
-- Ai fini delle Sezioni da I a IV del presente capo, si intende per: a) "consumatore": la persona fisica, di cui all'articolo 3, comma 1, lettera a); b) "professionista": il soggetto, di cui all'articolo 3, comma 1, lettera c); b-bis) "produttore": il fabbricante di un bene, l'importatore di un bene nel territorio dell'Unione europea o qualsiasi altra persona che si presenta come produttore apponendo sul bene il suo nome, marchio o altro segno distintivo; 57 c) "beni": 1) qualsiasi bene mobile materiale anche da assemblare, l'acqua, il gas e l'energia elettrica quando sono confezionati per la vendita in un volume delimitato o in quantità determinata; 2) qualsiasi bene mobile materiale che incorpora, o è interconnesso con, un contenuto digitale o un servizio digitale in modo tale che la mancanza di detto contenuto digitale o servizio digitale impedirebbe lo svolgimento delle funzioni propri — _art. 45 d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
+- Ai fini delle Sezioni da I a IV del presente capo, si intende per: a) "consumatore": la persona fisica, di cui all'articolo 3, comma 1, lettera a); b) "professionista": il soggetto, di cui all'articolo 3, comma 1, lettera c); b-bis) "produttore": il fabbricante di un bene, l'importatore di un bene nel territorio dell'Unione europea o qualsiasi altra persona che si presenta come produttore apponendo sul bene il suo nome, marchio o altro segno distintivo; c) "beni": 1) qualsiasi bene mobile materiale anche da assemblare, l'acqua, il gas e l'energia elettrica quando sono confezionati per la vendita in un volume delimitato o in quantità determinata; 2) qualsiasi bene mobile materiale che incorpora, o è interconnesso con, un contenuto digitale o un servizio digitale in modo tale che la mancanza di detto contenuto digitale o servizio digitale impedirebbe lo svolgimento delle funzioni proprie d — _art. 45 d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Le disposizioni delle sezioni da I a IV del presente capo si applicano, alle condizioni e nella misura stabilita in tali disposizioni, a qualsiasi contratto concluso tra un professionista e un consumatore di cui quest'ultimo paga o si impegna a pagare il prezzo. — _art. 46 d.lgs. 206/2005 (codice del consumo)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -58,3 +58,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|597/2022
 - r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs206:33, norma:dlgs206:66bis
+- r7 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Memorie integrative art. 171-ter c.p.c.
 
-- ID: `ist-memorie-171ter` · materia: civile ordinario · revisione 15 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-memorie-171ter` · materia: civile ordinario · revisione 16 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** deposito delle memorie integrative a quaranta, venti e dieci giorni prima dell'udienza di prima comparizione.
@@ -36,7 +36,7 @@
 - Il giudice istruttore provvede con decreto, che è comunicato alle parti costituite a cura della cancelleria. — _art. 171-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
-- Con la stessa memoria l'attore può chiedere di essere autorizzato a chiamare in causa un terzo, se l'esigenza è sorta a seguito delle difese svolte dal convenuto nella comparsa di risposta; 2) almeno venti giorni prima dell'udienza, replicare alle domande e alle eccezioni nuove o modificate dalle altre parti, proporre le eccezioni che sono conseguenza delle domande o delle eccezioni nuove da queste formulate nella memoria di cui al numero 1), nonché indicare i mezzi di prova ed effettuare le produzioni documentali; 178 3) almeno dieci giorni prima dell'udienza, replicare alle eccezioni nuove e indicare la prova contraria. — _art. 171-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Con la stessa memoria l'attore può chiedere di essere autorizzato a chiamare in causa un terzo, se l'esigenza è sorta a seguito delle difese svolte dal convenuto nella comparsa di risposta; 2) almeno venti giorni prima dell'udienza, replicare alle domande e alle eccezioni nuove o modificate dalle altre parti, proporre le eccezioni che sono conseguenza delle domande o delle eccezioni nuove da queste formulate nella memoria di cui al numero 1), nonché indicare i mezzi di prova ed effettuare le produzioni documentali; 3) almeno dieci giorni prima dell'udienza, replicare alle eccezioni nuove e indicare la prova contraria. — _art. 171-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Documenti e dati da verificare
 - data dell'udienza di prima comparizione (o differita con il decreto delle verifiche preliminari) (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
@@ -78,3 +78,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r13 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

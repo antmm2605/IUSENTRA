@@ -1,6 +1,6 @@
 # Locazione: disposizioni generali (c.c., artt. 1571-1606)
 
-- ID: `ist-cc-locazione-disposizioni-generali` · materia: locazioni · revisione 12 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-locazione-disposizioni-generali` · materia: locazioni · revisione 13 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 32 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1571 c.c., art. 1572 c.c., art. 1573 c.c., art. 1574 c.c..
@@ -55,7 +55,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - nessuno
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (presupposti): La scheda indica fra le situazioni «Ho firmato un affitto senza scadenza: quanto dura?» e l'unica risposta che offre è l'art. 1574 c.c.: un anno per case e locali commerciali. Per gli immobili urbani, che sono il caso tipico, la regola è rovesciata dalle leggi speciali, che la scheda non nomina e non dichiara fra le lacune. Chi si fida considera scaduto dopo un anno un contratto che dura quattro o
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 20 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 28615/2026, Corte di Cassazione — civile, sez. L, n. 25368/2026, Corte di Cassazione — civile, sez. 5, n. 25213/2026, Corte di Cassazione — civile, sez. 2, n. 14482/2026, Corte di Cassazione — civile, sez. 3, n. 33390/2025, Corte di Cassazione — civile, sez. 3, n. 20130/2024.
@@ -107,3 +106,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r10 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 28/11/2026 12:59 · fonti cambiate: norma:l392:27, norma:l431:2
 - r12 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

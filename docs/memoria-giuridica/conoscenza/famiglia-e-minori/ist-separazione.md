@@ -1,6 +1,6 @@
 # Separazione personale (giudiziale e consensuale)
 
-- ID: `ist-separazione` · materia: famiglia e minori · revisione 19 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-separazione` · materia: famiglia e minori · revisione 20 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per separazione giudiziale (o congiunto per la consensuale) al tribunale; Tribunale.
@@ -23,7 +23,7 @@
 - art. 158 c.c.: Corte cost. n. 186/1988 ha dichiarato «la illegittimità costituzionale dell'art. 158 del codice civile, nella parte in cui non prevede che il decreto di omologazione della separazione consensuale costituisce titolo per l'iscrizione dell'ipoteca giudiziale ai sensi dell'art. 2818 del codice civile». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 158 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-- Se intendono avvalersi della facoltà di sostituire l'udienza con il deposito di note scritte, devono farne richiesta nel ricorso, dichiarando di non volersi riconciliare e depositando i documenti di cui all'articolo 473-bis.12, terzo comma . 178 A seguito del deposito, il presidente fissa l'udienza per la comparizione delle parti davanti al giudice relatore e dispone la trasmissione degli atti al pubblico ministero, il quale esprime il proprio parere entro tre giorni prima della data dell'udienza. — _art. 473-bis.51 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se intendono avvalersi della facoltà di sostituire l'udienza con il deposito di note scritte, devono farne richiesta nel ricorso, dichiarando di non volersi riconciliare e depositando i documenti di cui all'articolo 473-bis.12, terzo comma . A seguito del deposito, il presidente fissa l'udienza per la comparizione delle parti davanti al giudice relatore e dispone la trasmissione degli atti al pubblico ministero, il quale esprime il proprio parere entro tre giorni prima della data dell'udienza. — _art. 473-bis.51 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se vi è stato trasferimento del minore non autorizzato e non è decorso un anno, è competente il tribunale del luogo dell'ultima residenza abituale del minore prima del trasferimento. — _art. 473-bis.11 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
@@ -111,3 +111,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r17 · 26/11/2026 05:56 · contenuto delle regole cambiato con le stesse fonti
 - r18 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r19 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r20 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

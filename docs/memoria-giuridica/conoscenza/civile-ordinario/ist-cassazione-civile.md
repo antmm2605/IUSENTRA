@@ -1,6 +1,6 @@
 # Ricorso per cassazione civile
 
-- ID: `ist-cassazione-civile` · materia: civile ordinario · revisione 15 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cassazione-civile` · materia: civile ordinario · revisione 16 · ultimo controllo 28/11/2026 18:08
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per cassazione sottoscritto da avvocato abilitato con procura speciale.
@@ -17,7 +17,7 @@
 - Il ricorso è diretto alla corte e sottoscritto, a pena d'inammissibilità, da un avvocato iscritto nell'apposito albo, munito di procura speciale. — _art. 365 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- Tale disposizione non si applica relativamente alle cause di cui all'articolo 70, primo comma. 173 Le disposizioni di cui al primo, al terzo e al quarto comma si applicano alle sentenze ed ai provvedimenti diversi dalla sentenza contro i quali è ammesso il ricorso per cassazione per violazione di legge. — _art. 360 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Tale disposizione non si applica relativamente alle cause di cui all'articolo 70, primo comma. Le disposizioni di cui al primo, al terzo e al quarto comma si applicano alle sentenze ed ai provvedimenti diversi dalla sentenza contro i quali è ammesso il ricorso per cassazione per violazione di legge. — _art. 360 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Questa disposizione non si applica quando la parte contumace dimostra di non aver avuto conoscenza del processo per nullità della citazione o della notificazione di essa, e per nullità della notificazione degli atti di cui all'articolo 292. — _art. 327 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - art. 1 l. 742/1969: Corte cost. n. 40/1985 ha dichiarato «l'illegittimità costituzionale dell'art. 1 l. 7 ottobre 1969, n. 742 (Sospensione dei termini processuali nel periodo feriale) nella parte in cui non dispone che la sospensione ivi prevista si applica anche al termine di cui all'art. 51, commi primo e secondo, l. 25 giugno 1865, n. 2359». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 1 l. 742/1969_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 1 l. 742/1969: Corte cost. n. 255/1987 ha dichiarato «l'illegittimità costituzionale dell'art. 1 della legge 7 ottobre 1969, n. 742 ("Sospensione dei termini processuali in periodo feriale") nella parte in cui non dispone che la sospensione ivi prevista si applichi anche al termine di cui all'art. 19, comma primo, della legge 22 ottobre 1971, n. 865 ("Programmi e coordinamento dell'edilizia residenziale pubblica; norme sull'espropriazione per pubblica utilità; modifiche ed integrazioni alle leggi 17 agosto 1942, n. 1150; 18 aprile 1962, n. 167; 29 settembre 1964, n. 847; ed autorizzazione di spesa per interventi straordinari nel settore dell'edilizia residenziale, agevolata e convenzionata") nel testo sostituito dall'art. 14 della legge 28 gennaio 1977, n. 10 ("Norme per la edificabilità dei suoli")». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 1 l. 742/1969_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
@@ -93,3 +93,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r13 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

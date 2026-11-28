@@ -1,6 +1,6 @@
 # Intervento di terzi
 
-- ID: `ist-cpc-intervento-di-terzi` · materia: civile ordinario · revisione 11 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-intervento-di-terzi` · materia: civile ordinario · revisione 12 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 267 c.p.c., art. 268 c.p.c., art. 269 c.p.c., art. 270 c.p.c..
@@ -12,18 +12,18 @@
 - «Il giudice ha ordinato di chiamare in causa anche il condominio.»
 
 ## Presupposti
-- Per intervenire nel processo a norma dell'articolo 105, il terzo deve costituirsi depositando una comparsa formata a norma dell'articolo 167 con i documenti e la procura. 173 Il cancelliere dà notizia dell'intervento alle altre parti. — _art. 267 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Per intervenire nel processo a norma dell'articolo 105, il terzo deve costituirsi depositando una comparsa formata a norma dell'articolo 167 con i documenti e la procura. Il cancelliere dà notizia dell'intervento alle altre parti. — _art. 267 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La chiamata di un terzo nel processo a norma dell'art. 107 può essere ordinata in ogni momento dal giudice istruttore per una udienza che all'uopo egli fissa. — _art. 270 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-- L'intervento può aver luogo sino al momento in cui il giudice fissa l'udienza di rimessione della causa in decisione. 173 Il terzo non può compiere atti che al momento dell'intervento non sono più consentiti ad alcuna altra parte, salvo che comparisca volontariamente per l'integrazione necessaria del contraddittorio. — _art. 268 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'intervento può aver luogo sino al momento in cui il giudice fissa l'udienza di rimessione della causa in decisione. Il terzo non può compiere atti che al momento dell'intervento non sono più consentiti ad alcuna altra parte, salvo che comparisca volontariamente per l'integrazione necessaria del contraddittorio. — _art. 268 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le questioni relative all'intervento sono decise dal collegio insieme col merito, salvo che il giudice istruttore disponga a norma dell'articolo 187 secondo comma. § 2 Della riunione dei procedimenti. — _art. 272 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - art. 271 c.p.c.: Corte cost. n. 334/1997 ha dichiarato «l'illegittimità costituzionale dell'art. 271 del codice di procedura civile, nella parte in cui non prevede per il terzo chiamato in causa l'applicazione dell'art. 167, secondo comma, del medesimo codice». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 271 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Il convenuto che intenda chiamare un terzo in causa deve, a pena di decadenza, farne dichiarazione nella comparsa di risposta e contestualmente chiedere al giudice istruttore lo spostamento della prima udienza allo scopo di consentire la citazione del terzo nel rispetto dei termini dell'articolo 163-bis. — _art. 269 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- La citazione è notificata al terzo a cura del convenuto. 173 Ove, a seguito delle difese svolte dal convenuto nella comparsa di risposta, sia sorto l'interesse dell'attore a chiamare in causa un terzo, l'attore deve, a pena di decadenza, chiederne l'autorizzazione al giudice istruttore nella memoria di cui all'articolo 171-ter, primo comma, numero. — _art. 269 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- La citazione è notificata al terzo a cura dell'attore entro il termine perentorio stabilito dal giudice. 173 La parte che chiama in causa il terzo deve depositare la citazione notificata entro il termine previsto dall'articolo 165, e il terzo deve costituirsi a norma dell'articolo 166. — _art. 269 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La citazione è notificata al terzo a cura del convenuto. Ove, a seguito delle difese svolte dal convenuto nella comparsa di risposta, sia sorto l'interesse dell'attore a chiamare in causa un terzo, l'attore deve, a pena di decadenza, chiederne l'autorizzazione al giudice istruttore nella memoria di cui all'articolo 171-ter, primo comma, numero. — _art. 269 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La citazione è notificata al terzo a cura dell'attore entro il termine perentorio stabilito dal giudice. La parte che chiama in causa il terzo deve depositare la citazione notificata entro il termine previsto dall'articolo 165, e il terzo deve costituirsi a norma dell'articolo 166. — _art. 269 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nell'ipotesi prevista dal terzo comma restano ferme per le parti le preclusioni maturate anteriormente alla chiamata in causa del terzo e i termini indicati dall'articolo 171-ter decorrono nuovamente rispetto all'udienza fissata per la citazione del terzo. — _art. 269 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
@@ -82,3 +82,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Resistenza a un pubblico ufficiale
 
-- ID: `ist-cp-resistenza-a-un-pubblico-ufficiale` · materia: penale · revisione 9 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cp-resistenza-a-un-pubblico-ufficiale` · materia: penale · revisione 9 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 337 c.p..

@@ -1,6 +1,6 @@
 # Competenza per connessione
 
-- ID: `ist-cpp-competenza-per-connessione` · materia: procedura penale · revisione 8 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpp-competenza-per-connessione` · materia: procedura penale · revisione 9 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 12 c.p.p., art. 13 c.p.p., art. 14 c.p.p., art. 15 c.p.p..
@@ -28,7 +28,7 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 
 ## Giudice e rito
 - Se alcuni dei procedimenti connessi appartengono alla competenza di un giudice ordinario e altri a quella della Corte costituzionale, è competente per tutti quest'ultima. — _art. 13 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Se alcuni dei procedimenti connessi appartengono alla competenza della corte di assise ed altri a quella del tribunale, è competente per tutti la corte di assise. 90a. — _art. 15 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se alcuni dei procedimenti connessi appartengono alla competenza della corte di assise ed altri a quella del tribunale, è competente per tutti la corte di assise. — _art. 15 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La competenza per territorio per i procedimenti connessi rispetto ai quali più giudici sono ugualmente competenti per materia appartiene al giudice competente per il reato più grave e, in caso di pari gravità, al giudice competente per il primo reato. — _art. 16 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
@@ -67,3 +67,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|157/2025, pronuncia:Corte costituzionale|204/2001, pronuncia:Corte costituzionale|225/2023, pronuncia:Corte di Cassazione — penale|39538/2026, pronuncia:Corte di Cassazione — penale|45785/2024
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|68/2009
 - r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2957, norma:ccii:17
+- r9 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

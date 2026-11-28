@@ -1,6 +1,6 @@
 # Esecutorietà e notificazione delle sentenze
 
-- ID: `ist-cpc-esecutorieta-e-della-notificazione-delle-sentenze` · materia: civile ordinario · revisione 11 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-esecutorieta-e-della-notificazione-delle-sentenze` · materia: civile ordinario · revisione 12 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 282 c.p.c., art. 283 c.p.c., art. 285 c.p.c., art. 286 c.p.c..
@@ -23,8 +23,8 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - La notificazione della sentenza, al fine della decorrenza del termine per l'impugnazione, si fa, su istanza di parte, a norma dell'articolo 170 ... . — _art. 285 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
-- Il giudice d'appello, su istanza di parte proposta con l'impugnazione principale o con quella incidentale, sospende in tutto o in parte l'efficacia esecutiva o l'esecuzione della sentenza impugnata, con o senza cauzione, se l'impugnazione appare manifestamente fondata o se dall'esecuzione della sentenza può derivare un pregiudizio grave e irreparabile, pur quando la condanna ha ad oggetto il pagamento di una somma di denaro, anche in relazione alla possibilità di insolvenza di una delle parti. 173 L'istanza di cui al primo comma può essere proposta o riproposta nel corso del giudizio di appello se si verificano mutamenti nelle circostanze, che devono essere specificamente indicati nel ricorso, a pena di inammissibilità. 173 Se l'istanza prevista dal primo e dal secondo comma è inammissibile o manifestamente infondata il giudice, con ordinanza non impugnabile, può condannare la parte che  — _art. 283 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- L'ordinanza è revocabile con la sentenza che definisce il giudizio. 173 173. — _art. 283 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il giudice d'appello, su istanza di parte proposta con l'impugnazione principale o con quella incidentale, sospende in tutto o in parte l'efficacia esecutiva o l'esecuzione della sentenza impugnata, con o senza cauzione, se l'impugnazione appare manifestamente fondata o se dall'esecuzione della sentenza può derivare un pregiudizio grave e irreparabile, pur quando la condanna ha ad oggetto il pagamento di una somma di denaro, anche in relazione alla possibilità di insolvenza di una delle parti. L'istanza di cui al primo comma può essere proposta o riproposta nel corso del giudizio di appello se si verificano mutamenti nelle circostanze, che devono essere specificamente indicati nel ricorso, a pena di inammissibilità. Se l'istanza prevista dal primo e dal secondo comma è inammissibile o manifestamente infondata il giudice, con ordinanza non impugnabile, può condannare la parte che l'ha pro — _art. 283 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'ordinanza è revocabile con la sentenza che definisce il giudizio. — _art. 283 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
 _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
@@ -71,3 +71,4 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25955/2026, pronuncia:Corte di Cassazione — civile|26102/2026
 - r10 · 26/11/2026 05:56 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:447bis
+- r12 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

@@ -3,6 +3,7 @@ annotazioni che sopravvivono, ricerca senza embeddings, viste index.md/log.md, A
 from __future__ import annotations
 
 import json
+import re
 import sqlite3
 from dataclasses import replace
 from urllib.parse import urlsplit
@@ -930,7 +931,7 @@ def test_scheda_con_errore_segnalato_non_e_verificata():
         assert s["stato_verifica"] == "lacune", ident
         assert any(x.startswith("Errore segnalato dalla revisione giuridica") for x in s["lacune"]), ident
     # Corretto ma non ancora riletto dal valutatore: resta «con lacune» e lo dichiara.
-    corretta = consultazione.scheda("ist-garanzia-conformita")
+    corretta = consultazione.scheda("ist-cp-delitti-contro-l-attivita-giudiziaria")
     assert any("corretto il 28/11/2026 e non ancora ricontrollato" in x for x in corretta["lacune"])
     # Un errore ricontrollato dal valutatore non blocca più: la scheda non lo riporta fra le lacune.
     assert all(e["stato"] == "ricontrollato" for e in segnalate["ist-opposizione-di"])
@@ -1113,3 +1114,17 @@ def test_lotto_4_contratti_sezioni_con_fonte_certa():
     assert consultazione.scheda("ist-ccii-garanzie-in-favore-degli-acquirenti-di-immobili-da-costruire")[
         "sezioni"]["giudice_rito"]["stato"] == "mancante"
     assert set(contratti.SENZA_GIUDICE) <= {s["id"] for s in schede}
+
+
+def test_revisione_4_querela_solo_per_il_reato_dell_articolo():
+    """Quarta revisione, E-P1: «a querela» in una frase in negativo (artt. 361 e 362, omessa denuncia) non rende il reato
+    procedibile a querela; le regole del libro I e gli elenchi di casi non hanno un termine di querela."""
+    gruppi = " ".join(t for s in consultazione.schede() if s["materia"] == "penale"
+                      for t in _voci(s["id"], "termini") if t.startswith("Querela ("))
+    for art in ("361", "362", "8", "9", "10", "58-bis", "127", "152", "158", "623-ter", "649-bis"):
+        assert f"art. {art} c.p." not in gruppi, art
+    assert "art. 610 c.p." in gruppi and "art. 646 c.p." in gruppi and "art. 617-quater c.p." in gruppi
+    pres = " ".join(_voci("ist-cp-delitti-contro-la-liberta-morale", "presupposti"))
+    assert "querela è comunque irrevocabile" in pres
+    assert any("d.l. 11/2009" in x for x in consultazione.scheda("ist-cp-delitti-contro-la-liberta-morale")["lacune"])
+    assert not any(re.search(r"322-bis\. 352", t) for t in _voci("ist-cp-legge-penale"))

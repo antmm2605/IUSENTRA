@@ -1,6 +1,6 @@
 # Successione del coniuge
 
-- ID: `ist-cc-successione-del-coniuge` · materia: successioni · revisione 8 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-successione-del-coniuge` · materia: successioni · revisione 8 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 581 c.c., art. 582 c.c., art. 583 c.c., art. 584 c.c..

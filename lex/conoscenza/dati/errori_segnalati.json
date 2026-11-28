@@ -403,6 +403,18 @@
     "ricontrollato_il": "2026-11-28",
     "ricontrollato_da": "valutatore indipendente, quarta revisione (rilettura del 28/11/2026, commit c1c7ae9c)"
    }
+  ],
+  "ist-cp-delitti-contro-l-attivita-giudiziaria": [
+   {
+    "revisione": "quarta revisione giuridica (28/11/2026)",
+    "sezione": "termini",
+    "peso": "attenuato",
+    "classe": "affermazione sbagliata",
+    "errore": "«Querela (art. 361 c.p., art. 362 c.p.): va proposta entro tre mesi…»: l'omessa denuncia è procedibile d'ufficio; le frasi lette riguardano il reato non denunciato.",
+    "regola_corretta": "Artt. 361 e 362 c.p. procedibili d'ufficio (art. 50 c.p.p.); una frase in negativo sulla querela di un altro reato non prova la querela.",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-28"
+   }
   ]
  }
 }

@@ -1,6 +1,6 @@
 # Querela di falso
 
-- ID: `ist-cpc-querela-di-falso` · materia: prove · revisione 9 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-querela-di-falso` · materia: prove · revisione 10 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 221 c.p.c., art. 222 c.p.c., art. 223 c.p.c., art. 224 c.p.c..
@@ -25,10 +25,10 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 _Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
-- Il tribunale, con la sentenza che rigetta la querela di falso, ordina la restituzione del documento e dispone che, a cura del cancelliere, sia fatta menzione della sentenza sull'originale o sulla copia che ne tiene luogo; condanna inoltre la parte querelante a una pena pecuniaria non inferiore a lire mille e non superiore a lire diecimila. 173 Con la sentenza che accerta la falsità il tribunale, anche d'ufficio, dà le disposizioni di cui all'articolo 537 del codice di procedura penale. — _art. 226 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il tribunale, con la sentenza che rigetta la querela di falso, ordina la restituzione del documento e dispone che, a cura del cancelliere, sia fatta menzione della sentenza sull'originale o sulla copia che ne tiene luogo; condanna inoltre la parte querelante a una pena pecuniaria non inferiore a lire mille e non superiore a lire diecimila. Con la sentenza che accerta la falsità il tribunale, anche d'ufficio, dà le disposizioni di cui all'articolo 537 del codice di procedura penale. — _art. 226 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-- Sulla querela di falso pronuncia il tribunale in composizione monocratica. 173 Il giudice può trattenere la causa in decisione sulla querela indipendentemente dal merito. — _art. 225 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Sulla querela di falso pronuncia il tribunale in composizione monocratica. Il giudice può trattenere la causa in decisione sulla querela indipendentemente dal merito. — _art. 225 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -72,3 +72,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10428/2026, pronuncia:Corte di Cassazione — civile|12254/2026, pronuncia:Corte di Cassazione — civile|12614/2026, pronuncia:Corte di Cassazione — civile|20134/2026, pronuncia:Corte di Cassazione — civile|25658/2026, pronuncia:Corte di Cassazione — civile|6474/2026
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs209:148
+- r10 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

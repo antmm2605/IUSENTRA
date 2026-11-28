@@ -1,6 +1,6 @@
 # Procedimento davanti al tribunale in composizione monocratica
 
-- ID: `ist-cpc-procedimento-davanti-al-tribunale-in-composizione-monocratica` · materia: civile ordinario · revisione 9 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-procedimento-davanti-al-tribunale-in-composizione-monocratica` · materia: civile ordinario · revisione 10 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 281-bis c.p.c., art. 281-ter c.p.c., art. 281-quater c.p.c., art. 281-quinquies c.p.c..
@@ -12,7 +12,7 @@
 - «Il giudice ha fissato l'udienza di rimessione in decisione e ci ha dato i termini per le note.»
 
 ## Presupposti
-- In tal caso, la sentenza si intende pubblicata con la sottoscrizione da parte del giudice del verbale che la contiene ed è immediatamente depositata ... . 178 Al termine della discussione orale il giudice, se non provvede ai sensi del primo comma, deposita la sentenza nei successivi trenta giorni. — _art. 281-sexies c.p.c._ (ancora letterale trovata nel testo vigente)
+- In tal caso, la sentenza si intende pubblicata con la sottoscrizione da parte del giudice del verbale che la contiene ed è immediatamente depositata ... . Al termine della discussione orale il giudice, se non provvede ai sensi del primo comma, deposita la sentenza nei successivi trenta giorni. — _art. 281-sexies c.p.c._ (ancora letterale trovata nel testo vigente)
 - Nel procedimento davanti al tribunale in composizione monocratica si osservano, in quanto applicabili, le disposizioni dei capi precedenti, ove non derogate dalle disposizioni del presente capo. — _art. 281-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice può disporre d'ufficio la prova testimoniale formulandone i capitoli, quando le parti nella esposizione dei fatti si sono riferite a persone che appaiono in grado di conoscere la verità. — _art. 281-ter c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le cause nelle quali il tribunale giudica in composizione monocratica sono decise, con tutti i poteri del collegio, dal giudice designato a norma dell'articolo 168-bis o dell'articolo 484, secondo comma. — _art. 281-quater c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -71,3 +71,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|69/2003, pronuncia:Corte di Cassazione — civile|18151/2024, pronuncia:Corte di Cassazione — civile|22140/2025, pronuncia:Corte di Cassazione — civile|24325/2024, pronuncia:Corte di Cassazione — civile|28660/2025
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

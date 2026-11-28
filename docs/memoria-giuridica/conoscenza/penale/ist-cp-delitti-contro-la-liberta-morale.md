@@ -1,6 +1,6 @@
 # Delitti contro la libertà morale
 
-- ID: `ist-cp-delitti-contro-la-liberta-morale` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cp-delitti-contro-la-liberta-morale` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 610 c.p., art. 611 c.p., art. 612 c.p., art. 612-bis c.p..
@@ -23,6 +23,7 @@
 - art. 612-bis c.p.: Il delitto è punito a querela della persona offesa. — _art. 612-bis c.p._ (ancora letterale trovata nel testo vigente)
 - art. 612-bis c.p.: Il termine per la proposizione della querela è di sei mesi. — _art. 612-bis c.p._ (ancora letterale trovata nel testo vigente)
 - art. 612-bis c.p.: La remissione della querela può essere soltanto processuale. — _art. 612-bis c.p._ (ancora letterale trovata nel testo vigente)
+- art. 612-bis c.p.: La querela è comunque irrevocabile se il fatto è stato commesso mediante minacce reiterate nei modi di cui all'articolo 612, secondo comma. — _art. 612-bis c.p._ (ancora letterale trovata nel testo vigente)
 - art. 612-bis c.p.: Si procede tuttavia d'ufficio se il fatto è commesso nei confronti di un minore o di una persona con disabilità di cui all' articolo 3 della legge 5 febbraio 1992, n. 104 , nonché quando il fatto è connesso con altro delitto per il quale si deve procedere d'ufficio. — _art. 612-bis c.p._ (ancora letterale trovata nel testo vigente)
 - art. 612-ter c.p.: Il delitto è punito a querela della persona offesa. — _art. 612-ter c.p._ (ancora letterale trovata nel testo vigente)
 - art. 612-ter c.p.: Il termine per la proposizione della querela è di sei mesi. — _art. 612-ter c.p._ (ancora letterale trovata nel testo vigente)
@@ -76,6 +77,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - 21 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 40374/2026, Corte di Cassazione — penale, sez. 7, n. 38456/2026, Corte costituzionale, n. 151/2023, Corte costituzionale, n. 28/2022, Corte costituzionale, n. 248/2020, Corte di Cassazione — penale, sez. 7, n. 37601/2026.
 - Sezione incompleta: competenza e rito non sono scritti per questi articoli. art. 612-bis c.p., art. 613-bis c.p.: la pena non si legge con certezza dal testo: rinvii, aumenti, più pene o testo non consolidato. Vanno letti sulla norma: la pena non si calcola in automatico.
 - Competenza dalla pena scritta solo in parte. art. 613 c.p.: altre ipotesi dell'articolo (aumenti, rinvii o pene in più frasi) non sono lette.
+- Atti persecutori (art. 612-bis c.p.): si procede d'ufficio anche quando il fatto è commesso da un soggetto già ammonito dal questore (art. 8, comma 4, d.l. 11/2009). La norma non è nel registro delle norme: va letta sul testo vigente.
 - Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
 - Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
@@ -113,3 +115,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r11 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 28/11/2026 17:13 · fonti cambiate: norma:cpp:4, norma:cpp:6
 - r13 · 28/11/2026 17:14 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

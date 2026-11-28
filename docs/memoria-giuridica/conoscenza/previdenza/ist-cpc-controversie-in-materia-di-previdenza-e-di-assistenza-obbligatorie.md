@@ -1,7 +1,7 @@
 # Controversie in materia di previdenza e di assistenza obbligatorie
 
-- ID: `ist-cpc-controversie-in-materia-di-previdenza-e-di-assistenza-obbligatorie` · materia: previdenza · revisione 13 · ultimo controllo 28/11/2026 17:57
-- Stato: lacune · fonti dirette: 39 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-controversie-in-materia-di-previdenza-e-di-assistenza-obbligatorie` · materia: previdenza · revisione 14 · ultimo controllo 28/11/2026 18:08
+- Stato: verificata · fonti dirette: 39 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 442 c.p.c., art. 443 c.p.c., art. 444 c.p.c., art. 445 c.p.c..
 
@@ -63,7 +63,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - nessuno
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (termini): La regola generale dell'art. 443 c.p.c. è data come risposta completa, ma due delle tre situazioni della scheda riguardano l'invalidità civile e l'indennità di accompagnamento, dove il ricorso amministrativo non esiste più e la domanda giudiziale va proposta entro sei mesi a pena di decadenza. Chi si fida presenta un ricorso amministrativo e aspetta, e può perdere il termine semestrale. La scheda 
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 40/1993: disponibile solo la massima; fatti e motivazione non letti.
@@ -124,3 +123,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r11 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 28/11/2026 12:59 · fonti cambiate: norma:dl269:42, norma:dpr639:47
 - r13 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

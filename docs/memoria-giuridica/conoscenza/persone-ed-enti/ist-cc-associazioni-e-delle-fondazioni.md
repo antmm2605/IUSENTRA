@@ -1,6 +1,6 @@
 # Associazioni e fondazioni
 
-- ID: `ist-cc-associazioni-e-delle-fondazioni` · materia: persone ed enti · revisione 11 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-associazioni-e-delle-fondazioni` · materia: persone ed enti · revisione 12 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 14 c.c., art. 15 c.c., art. 16 c.c., art. 18 c.c..
@@ -51,7 +51,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - nessuno
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (eccezioni): La sentenza n. 254/2006 riguarda l'art. 19 delle disposizioni preliminari (preleggi, rapporti patrimoniali fra coniugi, articolo abrogato dalla l. 218/1995), non l'art. 19 del codice civile sulle limitazioni del potere di rappresentanza. La scheda la attacca all'art. 19 c.c. e fa credere che questa regola sia in parte incostituzionale: chi si fida può ritenere caduta l'inopponibilità ai terzi dell
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 19690/2026, Corte di Cassazione — civile, sez. L, n. 21657/2026, Corte di Cassazione — civile, sez. L, n. 21658/2026, Corte di Cassazione — civile, sez. L, n. 21475/2026, Corte di Cassazione — civile, sez. 1, n. 9372/2026, Corte costituzionale, n. 86/2025.
@@ -90,3 +89,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

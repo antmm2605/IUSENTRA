@@ -1,6 +1,6 @@
 # Incompatibilità, astensione e ricusazione del giudice
 
-- ID: `ist-cpp-incompatibilita-astensione-e-ricusazione-del-giudice` · materia: procedura penale · revisione 11 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpp-incompatibilita-astensione-e-ricusazione-del-giudice` · materia: procedura penale · revisione 12 · ultimo controllo 28/11/2026 18:08
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 34 c.p.p., art. 35 c.p.p., art. 36 c.p.p., art. 37 c.p.p..
@@ -58,9 +58,9 @@
 
 ## Giudice e rito
 - La dichiarazione di astensione è presentata al presidente della corte o del tribunale che decide con decreto senza formalità di procedura. — _art. 36 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Sulla dichiarazione di astensione del presidente del tribunale decide il presidente della corte di appello; su quella del presidente della corte di appello decide il presidente della corte di cassazione. 90a. — _art. 36 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Sulla dichiarazione di astensione del presidente del tribunale decide il presidente della corte di appello; su quella del presidente della corte di appello decide il presidente della corte di cassazione. — _art. 36 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La dichiarazione contenente l'indicazione dei motivi e delle prove è proposta con atto scritto ed è presentata, assieme ai documenti, nella cancelleria del giudice competente a decidere. — _art. 38 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Sulla ricusazione di un giudice del tribunale o della corte di assise o della corte di assise di appello decide la corte di appello; su quella di un giudice della corte di appello decide una sezione della corte stessa, diversa da quella a cui appartiene il giudice ricusato. 90a. — _art. 40 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Sulla ricusazione di un giudice del tribunale o della corte di assise o della corte di assise di appello decide la corte di appello; su quella di un giudice della corte di appello decide una sezione della corte stessa, diversa da quella a cui appartiene il giudice ricusato. — _art. 40 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Sulla ricusazione di un giudice della corte di cassazione decide una sezione della corte, diversa da quella a cui appartiene il giudice ricusato. — _art. 40 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
@@ -118,3 +118,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 26/11/2026 05:56 · fonti cambiate: pronuncia:Corte costituzionale|1/1965
 - r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

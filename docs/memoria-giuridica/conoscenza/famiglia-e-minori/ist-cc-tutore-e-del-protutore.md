@@ -1,6 +1,6 @@
 # Tutore e protutore
 
-- ID: `ist-cc-tutore-e-del-protutore` · materia: famiglia e minori · revisione 12 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-tutore-e-del-protutore` · materia: famiglia e minori · revisione 13 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 345 c.c., art. 346 c.c., art. 347 c.c., art. 348 c.c..
@@ -27,7 +27,7 @@
 - Il cancelliere, entro quindici giorni dalla pubblicazione o dal deposito in cancelleria, deve dare notizia al giudice tutelare delle decisioni dalle quali derivi l'apertura di una tutela. — _art. 345 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - I parenti entro il terzo grado devono denunziare al giudice tutelare il fatto da cui deriva l'apertura della tutela entro dieci giorni da quello in cui ne hanno avuto notizia. — _art. 345 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La denunzia deve essere fatta anche dalla persona designata quale tutore o protutore entro dieci giorni da quello in cui ha avuto notizia della designazione. — _art. 345 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- La designazione può essere fatta per testamento, per atto pubblico o per scrittura privata autenticata. 223 Se manca la designazione ovvero se gravi motivi si oppongono alla nomina della persona designata, la scelta del tutore avviene preferibilmente tra gli ascendenti o tra gli altri prossimi parenti o affini del minore, i quali, in quanto sia opportuno, devono essere sentiti. Il giudice, prima di procedere alla nomina del tutore, dispone l'ascolto del minore che abbia compiuto gli anni dodici e anche di età inferiore ove capace di discernimento . In ogni caso la scelta deve cadere su persona idonea all'ufficio, di ineccepibile condotta, la quale dia affidamento di educare e istruire il minore conformemente a quanto è prescritto nell'art. — _art. 348 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La designazione può essere fatta per testamento, per atto pubblico o per scrittura privata autenticata. Se manca la designazione ovvero se gravi motivi si oppongono alla nomina della persona designata, la scelta del tutore avviene preferibilmente tra gli ascendenti o tra gli altri prossimi parenti o affini del minore, i quali, in quanto sia opportuno, devono essere sentiti. Il giudice, prima di procedere alla nomina del tutore, dispone l'ascolto del minore che abbia compiuto gli anni dodici e anche di età inferiore ove capace di discernimento . In ogni caso la scelta deve cadere su persona idonea all'ufficio, di ineccepibile condotta, la quale dia affidamento di educare e istruire il minore conformemente a quanto è prescritto nell'art. — _art. 348 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
@@ -87,3 +87,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r10 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 28/11/2026 13:22 · fonti cambiate: norma:cc:348, norma:cc:350, norma:cc:356
 - r12 · 28/11/2026 17:57 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

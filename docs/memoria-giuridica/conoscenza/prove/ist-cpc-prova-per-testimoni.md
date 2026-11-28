@@ -1,6 +1,6 @@
 # Prova per testimoni
 
-- ID: `ist-cpc-prova-per-testimoni` · materia: prove · revisione 9 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-prova-per-testimoni` · materia: prove · revisione 10 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 244 c.p.c., art. 245 c.p.c., art. 246 c.p.c., art. 247 c.p.c..
@@ -16,7 +16,7 @@
 - Non possono essere assunte come testimoni le persone aventi nella causa un interesse che potrebbe legittimare la loro partecipazione al giudizio. — _art. 246 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Si applicano all'audizione dei testimoni le disposizioni degli articoli 200, 201 e 202 del codice di procedura penale relative alla facoltà d'astensione dei testimoni. — _art. 249 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'ufficiale giudiziario, su richiesta della parte interessata, intima ai testimoni ammessi dal giudice istruttore di comparire nel luogo, nel giorno e nell'ora fissati, indicando il giudice che assume la prova e la causa nella quale debbono essere sentiti. — _art. 250 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- L'intimazione di cui al primo comma, se non è eseguita in mani proprie del destinatario o mediante servizio postale o posta elettronica certificata all'indirizzo risultante da pubblici elenchi , è effettuata in busta chiusa e sigillata. 178 L'intimazione al testimone ammesso su richiesta delle parti private a comparire in udienza può essere effettuata dal difensore attraverso l'invio di copia dell'atto mediante lettera raccomandata con avviso di ricevimento o a mezzo posta elettronica certificata all'indirizzo risultante da pubblici elenchi . 178 . Il difensore deposita copia dell'atto inviato e dell'avviso di ricevimento o la ricevuta di avvenuta consegna. — _art. 250 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'intimazione di cui al primo comma, se non è eseguita in mani proprie del destinatario o mediante servizio postale o posta elettronica certificata all'indirizzo risultante da pubblici elenchi , è effettuata in busta chiusa e sigillata. L'intimazione al testimone ammesso su richiesta delle parti private a comparire in udienza può essere effettuata dal difensore attraverso l'invio di copia dell'atto mediante lettera raccomandata con avviso di ricevimento o a mezzo posta elettronica certificata all'indirizzo risultante da pubblici elenchi . . Il difensore deposita copia dell'atto inviato e dell'avviso di ricevimento o la ricevuta di avvenuta consegna. — _art. 250 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - La rinuncia fatta da una parte all'audizione dei testimoni da essa indicati non ha effetto se le altre non vi aderiscono e se il giudice non vi consente. — _art. 245 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -89,3 +89,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|139/1975, pronuncia:Corte costituzionale|62/1995, pronuncia:Corte di Cassazione — civile|28228/2026, pronuncia:Corte di Cassazione — civile|29283/2026
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

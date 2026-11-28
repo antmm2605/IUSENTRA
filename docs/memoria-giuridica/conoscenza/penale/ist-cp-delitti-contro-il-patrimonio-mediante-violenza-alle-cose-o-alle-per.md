@@ -1,6 +1,6 @@
 # Delitti contro il patrimonio mediante violenza alle cose o alle persone
 
-- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-violenza-alle-cose-o-alle-per` · materia: penale · revisione 17 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-violenza-alle-cose-o-alle-per` · materia: penale · revisione 19 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 36 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 624 c.p., art. 624-bis c.p., art. 625 c.p., art. 625-bis c.p..
@@ -29,7 +29,7 @@
 - art. 635 c.p.: Nei casi previsti dal primo comma , nonché dal secondo comma, numero 1), limitatamente ai fatti commessi su cose esposte per necessità o per consuetudine o per destinazione alla pubblica fede, ai sensi dell'articolo 625, primo comma, numero 7), il delitto è punibile a querela della persona offesa. — _art. 635 c.p._ (ancora letterale trovata nel testo vigente)
 - art. 635 c.p.: Si procede tuttavia d'ufficio se il fatto è commesso in occasione del delitto previsto dall'articolo 331 ovvero se la persona offesa è incapace, per età o per infermità. — _art. 635 c.p._ (ancora letterale trovata nel testo vigente)
 - art. 635-bis c.p.: Il reato è punibile a querela della persona offesa (lo dice la frase che fissa la pena). — _art. 635-bis c.p._ (ancora letterale trovata nel testo vigente)
-- art. 636 c.p.: Il delitto è punibile a querela della persona offesa. 233. — _art. 636 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 636 c.p.: Il delitto è punibile a querela della persona offesa. — _art. 636 c.p._ (ancora letterale trovata nel testo vigente)
 - art. 637 c.p.: Il reato è punibile a querela della persona offesa (lo dice la frase che fissa la pena). — _art. 637 c.p._ (ancora letterale trovata nel testo vigente)
 - art. 639 c.p.: Il reato è punibile a querela della persona offesa (lo dice la frase che fissa la pena). — _art. 639 c.p._ (ancora letterale trovata nel testo vigente)
 - art. 639 c.p.: Nei casi previsti dal secondo comma si procede d'ufficio. — _art. 639 c.p._ (ancora letterale trovata nel testo vigente)
@@ -156,3 +156,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r15 · 28/11/2026 17:13 · fonti cambiate: norma:cpp:33bis, norma:cpp:33ter, norma:cpp:4, norma:cpp:6
 - r16 · 28/11/2026 17:14 · contenuto delle regole cambiato con le stesse fonti
 - r17 · 28/11/2026 17:57 · contenuto delle regole cambiato con le stesse fonti
+- r18 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti
+- r19 · 28/11/2026 18:07 · contenuto delle regole cambiato con le stesse fonti

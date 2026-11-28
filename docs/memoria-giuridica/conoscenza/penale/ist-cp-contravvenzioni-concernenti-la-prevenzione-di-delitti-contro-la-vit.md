@@ -1,6 +1,6 @@
 # Contravvenzioni concernenti la prevenzione di delitti contro la vita e l'incolumità individuale
 
-- ID: `ist-cp-contravvenzioni-concernenti-la-prevenzione-di-delitti-contro-la-vit` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cp-contravvenzioni-concernenti-la-prevenzione-di-delitti-contro-la-vit` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 695 c.p., art. 696 c.p., art. 697 c.p., art. 698 c.p..
@@ -11,7 +11,7 @@
 - «La prefettura mi ha ordinato di consegnare le armi e non l'ho fatto in tempo.»
 
 ## Presupposti
-- Chiunque, senza la licenza dell'Autorità, fabbrica o introduce nello Stato, o esporta, o pone comunque in vendita armi, ovvero ne fa raccolta per ragioni di commercio o d'industria, è punito con l'arresto fino a un anno e con l'ammenda fino a lire diecimila. 233 Non si applica la pena dell'arresto, qualora si tratti di collezioni di armi artistiche, rare o antiche. — _art. 695 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Chiunque, senza la licenza dell'Autorità, fabbrica o introduce nello Stato, o esporta, o pone comunque in vendita armi, ovvero ne fa raccolta per ragioni di commercio o d'industria, è punito con l'arresto fino a un anno e con l'ammenda fino a lire diecimila. Non si applica la pena dell'arresto, qualora si tratti di collezioni di armi artistiche, rare o antiche. — _art. 695 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Chiunque esercita la vendita ambulante di armi è punito con l'arresto fino a un anno e con l'ammenda fino a lire diecimila. — _art. 696 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Chiunque detiene armi o caricatori soggetti a denuncia ai sensi dell'articolo 38 del testo unico di cui al regio decreto 18 giugno 1931, n. 773, e successive modificazioni, o munizioni senza averne fatto denuncia all'Autorità, quando la denuncia è richiesta, è punito con l'arresto fino a quattro mesi o con l'ammenda fino a lire tremila. — _art. 697 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Chiunque, avendo notizia che in un luogo da lui abitato si trovano armi o munizioni, omette di farne denuncia all'autorità, è punito con l'arresto fino a due mesi o con l'ammenda fino a lire cinquecentomila. — _art. 697 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -88,3 +88,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r10 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 28/11/2026 17:13 · fonti cambiate: norma:cpp:33ter, norma:cpp:4, norma:cpp:550, norma:cpp:6
 - r12 · 28/11/2026 17:14 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

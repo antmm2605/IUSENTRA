@@ -1,6 +1,6 @@
 # Arbitri (c.p.c., artt. 809-815)
 
-- ID: `ist-cpc-arbitri` · materia: arbitrato · revisione 9 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-arbitri` · materia: arbitrato · revisione 10 · ultimo controllo 28/11/2026 18:08
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 809 c.p.c., art. 810 c.p.c., art. 811 c.p.c., art. 812 c.p.c..
@@ -22,7 +22,7 @@
 - Tuttavia, se l'istanza è accolta, l'attività compiuta dall'arbitro ricusato o con il suo concorso è inefficace. — _art. 815 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-- In caso di omessa dichiarazione o di omessa indicazione di circostanze che legittimano la ricusazione, la parte può richiedere, entro dieci giorni dalla accettazione o dalla scoperta delle circostanze, la decadenza dell'arbitro nei modi e con le forme di cui all'articolo 813-bis. 173 Agli arbitri non compete la qualifica di pubblico ufficiale o di incaricato di un pubblico servizio. — _art. 813 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- In caso di omessa dichiarazione o di omessa indicazione di circostanze che legittimano la ricusazione, la parte può richiedere, entro dieci giorni dalla accettazione o dalla scoperta delle circostanze, la decadenza dell'arbitro nei modi e con le forme di cui all'articolo 813-bis. Agli arbitri non compete la qualifica di pubblico ufficiale o di incaricato di un pubblico servizio. — _art. 813 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - In mancanza, decorso il termine di quindici giorni da apposita diffida comunicata per mezzo di lettera raccomandata all'arbitro per ottenere l'atto, ciascuna delle parti può proporre ricorso al presidente del tribunale a norma dell'articolo 810, secondo comma. — _art. 813-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il presidente, sentiti gli arbitri e le parti, provvede con ordinanza non impugnabile e, se accerta l'omissione o il ritardo, dichiara la decadenza dell'arbitro e provvede alla sua sostituzione. — _art. 813-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La ricusazione è proposta mediante ricorso al presidente del tribunale indicato nell'articolo 810, secondo comma, entro il termine perentorio di dieci giorni dalla notificazione della nomina o dalla sopravvenuta conoscenza della causa di ricusazione. — _art. 815 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -84,3 +84,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:31 · titolo o materia cambiati («Arbitri» → «Arbitri (c.p.c., artt. 809-815)»); ID invariato
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|204/1982, pronuncia:Corte costituzionale|250/2016, pronuncia:Corte di Cassazione — civile|11406/2026, pronuncia:Corte di Cassazione — civile|12600/2025, pronuncia:Corte di Cassazione — civile|12689/2022
 - r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|1183/2025, pronuncia:Corte di Cassazione — penale|22004/2023
+- r10 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

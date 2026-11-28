@@ -1,6 +1,6 @@
 # Estinzione delle ipoteche
 
-- ID: `ist-cc-estinzione-delle-ipoteche` · materia: garanzie del credito · revisione 6 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-estinzione-delle-ipoteche` · materia: garanzie del credito · revisione 6 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2878 c.c., art. 2879 c.c., art. 2880 c.c., art. 2881 c.c..

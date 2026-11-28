@@ -1,6 +1,6 @@
 # Prescrizioni presuntive
 
-- ID: `ist-cc-prescrizioni-presuntive` · materia: prescrizione e decadenza · revisione 11 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cc-prescrizioni-presuntive` · materia: prescrizione e decadenza · revisione 12 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2954 c.c., art. 2955 c.c., art. 2956 c.c., art. 2957 c.c..
@@ -20,8 +20,8 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
 - Si prescrive in sei mesi il diritto degli albergatori e degli osti per l'alloggio e il vitto che somministrano, e si prescrive nello stesso termine il diritto di tutti coloro che danno alloggio con o senza pensione. — _art. 2954 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Si prescrive in un anno il diritto: 1) degli insegnanti, per la retribuzione delle lezioni che impartiscono a mesi o a giorni o a ore; 2) dei prestatori di lavoro, per le retribuzioni corrisposte a periodi non superiori al mese; 9 3) di coloro che tengono convitto o casa di educazione e d'istruzione, per il prezzo della pensione e dell'istruzione; 4) degli ufficiali giudiziari, per il compenso degli atti compiuti nella loro qualità; 5) dei commercianti, per il prezzo delle merci vendute a chi non ne fa commercio; 6) dei farmacisti, per il prezzo dei medicinali. — _art. 2955 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Si prescrive in tre anni il diritto: 1) dei prestatori di lavoro, per le retribuzioni corrisposte a periodi superiori al mese; 9 2) dei professionisti, per il compenso dell'opera prestata e per il rimborso delle spese correlative; 3) dei notai, per gli atti del loro ministero; 4) degli insegnanti, per la retribuzione delle lezioni impartite a tempo più lungo di un mese. — _art. 2956 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Si prescrive in un anno il diritto: 1) degli insegnanti, per la retribuzione delle lezioni che impartiscono a mesi o a giorni o a ore; 2) dei prestatori di lavoro, per le retribuzioni corrisposte a periodi non superiori al mese; 3) di coloro che tengono convitto o casa di educazione e d'istruzione, per il prezzo della pensione e dell'istruzione; 4) degli ufficiali giudiziari, per il compenso degli atti compiuti nella loro qualità; 5) dei commercianti, per il prezzo delle merci vendute a chi non ne fa commercio; 6) dei farmacisti, per il prezzo dei medicinali. — _art. 2955 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Si prescrive in tre anni il diritto: 1) dei prestatori di lavoro, per le retribuzioni corrisposte a periodi superiori al mese; 2) dei professionisti, per il compenso dell'opera prestata e per il rimborso delle spese correlative; 3) dei notai, per gli atti del loro ministero; 4) degli insegnanti, per la retribuzione delle lezioni impartite a tempo più lungo di un mese. — _art. 2956 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il termine della prescrizione decorre dalla scadenza della retribuzione periodica o dal compimento della prestazione. — _art. 2957 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Per le competenze dovute agli avvocati, ai procuratori e ai patrocinatori legali il termine decorre dalla decisione della lite, dalla conciliazione delle parti o dalla revoca del mandato; per gli affari non terminati, la prescrizione decorre dall'ultima prestazione. — _art. 2957 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Retribuzioni: nel lavoro privato la prescrizione non decorre durante il rapporto di lavoro; i cinque anni decorrono dalla cessazione del rapporto (Corte cost. n. 63/1966, che ha dichiarato illegittimi gli artt. 2948 n. 4, 2955 n. 2 e 2956 n. 1 c.c. nella parte in cui consentono che la prescrizione del diritto alla retribuzione decorra durante il rapporto). Nel pubblico impiego contrattualizzato la prescrizione decorre invece in costanza di rapporto, da quando ciascun credito sorge (Cass. S.U. n. 36197/2023). — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
@@ -77,3 +77,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:37 · fonti cambiate: norma:cc:2948
 - r11 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

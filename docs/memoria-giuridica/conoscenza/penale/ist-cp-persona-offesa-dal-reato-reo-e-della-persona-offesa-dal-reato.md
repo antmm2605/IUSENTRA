@@ -1,6 +1,6 @@
 # Persona offesa dal reato (reo e persona offesa dal reato)
 
-- ID: `ist-cp-persona-offesa-dal-reato-reo-e-della-persona-offesa-dal-reato` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cp-persona-offesa-dal-reato-reo-e-della-persona-offesa-dal-reato` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 120 c.p., art. 121 c.p., art. 122 c.p., art. 123 c.p..
@@ -26,7 +26,6 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Salvo che la legge disponga altrimenti, il diritto di querela non può essere esercitato, decorsi tre mesi dal giorno della notizia del fatto che costituisce il reato. — _art. 124 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando la punibilità di un reato dipende dalla richiesta dell'Autorità, la richiesta non può essere più proposta, decorsi tre mesi dal giorno in cui l'Autorità ha avuto notizia del fatto che costituisce il reato. — _art. 128 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando la punibilità di un reato commesso all'estero dipende dalla presenza del colpevole nel territorio dello Stato, la richiesta non può essere più proposta, decorsi tre anni dal giorno in cui il colpevole si trova nel territorio dello Stato. — _art. 128 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Querela (art. 127 c.p.): va proposta entro tre mesi dal giorno della notizia del fatto che costituisce il reato, salvo che la legge disponga altrimenti; non si può più proporre dopo la rinuncia espressa o tacita. — _art. 124 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Ogni persona offesa da un reato per cui non debba procedersi d'ufficio o dietro richiesta o istanza ha diritto di querela. — _art. 120 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -91,3 +90,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r11 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

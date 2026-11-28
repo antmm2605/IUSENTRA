@@ -1,7 +1,7 @@
 # Delitti contro l'attività giudiziaria
 
-- ID: `ist-cp-delitti-contro-l-attivita-giudiziaria` · materia: penale · revisione 15 · ultimo controllo 28/11/2026 17:57
-- Stato: lacune · fonti dirette: 39 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-l-attivita-giudiziaria` · materia: penale · revisione 17 · ultimo controllo 28/11/2026 18:08
+- Stato: lacune · fonti dirette: 38 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 361 c.p., art. 362 c.p., art. 363 c.p., art. 364 c.p..
 
@@ -28,7 +28,7 @@
 - art. 384 c.p., secondo comma: Corte cost. n. 75/2009 ha dichiarato «l'illegittimità costituzionale dell'art. 384, secondo comma, del codice penale, nella parte in cui non prevede l'esclusione della punibilità per false o reticenti informazioni assunte dalla polizia giudiziaria, fornite da chi non avrebbe potuto essere obbligato a renderle o comunque a rispondere in quanto persona indagata per reato probatoriamente collegato - a norma dell'art. 371, comma 2, lettera b), codice di procedura penale - a quello, commesso da altri, cui le dichiarazioni stesse si riferiscono». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 384 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-- Querela (art. 361 c.p., art. 362 c.p.): va proposta entro tre mesi dal giorno della notizia del fatto che costituisce il reato, salvo che la legge disponga altrimenti; non si può più proporre dopo la rinuncia espressa o tacita. — _art. 124 c.p._ (ancora letterale trovata nel testo vigente)
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Ogni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole. — _art. 185 c.p._ (ancora letterale trovata nel testo vigente)
@@ -71,8 +71,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - nessuno
 
 ## Limiti e lacune dichiarate
+- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (termini): «Querela (art. 361 c.p., art. 362 c.p.): va proposta entro tre mesi…»: l'omessa denuncia è procedibile d'ufficio; le frasi lette riguardano il reato non denunciato.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 301/1994: disponibile solo la massima; fatti e motivazione non letti.
 - 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 37778/2026, Corte di Cassazione — penale, sez. 4, n. 33543/2026, Corte di Cassazione — penale, sez. 3, n. 29212/2026, Corte costituzionale, n. 247/2011, Corte costituzionale, n. 280/2009, Corte di Cassazione — penale, sez. 6, n. 23474/2025.
 - Sezione incompleta: competenza e rito non sono scritti per questi articoli. art. 363 c.p., art. 364 c.p., art. 375 c.p., art. 379 c.p., art. 380 c.p., art. 381 c.p., art. 382 c.p., art. 383-bis c.p.: la pena non si legge con certezza dal testo: rinvii, aumenti, più pene o testo non consolidato; art. 374 c.p.: la frase della pena «e' punito, qualora il fatto non sia preveduto come reato da una particolare disposizione di legge, con la reclusione da uno a cinque anni» non si ancora al testo vigente (segni di modifica o note). Vanno letti sulla norma: la pena non si calcola in automatico.
@@ -112,7 +113,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 383 c.p. (Interdizione dai pubblici uffici) — testo vigente, aggiornamento archivio n.d., versione `f84263a4a60a4398` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art383
 - art. 383-bis c.p. (Circostanze aggravanti per il caso di condanna) — testo vigente, aggiornamento archivio n.d., versione `f89afc910dd8f6c1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art383bis
 - art. 384 c.p. (Casi di non punibilità) — testo vigente, aggiornamento archivio n.d., versione `33bbc7c22a37b5b7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art384
-- art. 124 c.p. (Termine per proporre la querela) — testo vigente, aggiornamento archivio 16/07/2026, versione `10c433c455251474` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art124
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
@@ -138,3 +138,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r13 · 28/11/2026 17:13 · fonti cambiate: norma:cpp:33ter, norma:cpp:4, norma:cpp:6
 - r14 · 28/11/2026 17:14 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 28/11/2026 17:17 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 28/11/2026 18:06 · fonti cambiate: norma:cp:124
+- r17 · 28/11/2026 18:08 · contenuto delle regole cambiato con le stesse fonti

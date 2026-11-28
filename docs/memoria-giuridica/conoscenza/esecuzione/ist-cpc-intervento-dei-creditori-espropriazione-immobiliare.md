@@ -1,6 +1,6 @@
 # Intervento dei creditori (espropriazione immobiliare)
 
-- ID: `ist-cpc-intervento-dei-creditori-espropriazione-immobiliare` · materia: esecuzione · revisione 7 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-intervento-dei-creditori-espropriazione-immobiliare` · materia: esecuzione · revisione 8 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 564 c.p.c., art. 565 c.p.c., art. 566 c.p.c..
@@ -11,9 +11,9 @@
 - «Sono un creditore ipotecario arrivato dopo l'udienza per la vendita.»
 
 ## Presupposti
-- I creditori intervenuti non oltre la prima udienza fissata per l'autorizzazione della vendita partecipano all'espropriazione dell'immobile pignorato e, se muniti di titolo esecutivo, possono provocarne i singoli atti . 113a 115 116. — _art. 564 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- I creditori chirografari che intervengono oltre l'udienza indicata nell'articolo 564 ma prima di quella prevista nell'articolo 596, concorrono alla distribuzione di quella parte della somma ricavata che sopravanza dopo soddisfatti i diritti del creditore pignorante e di quelli intervenuti in precedenza e a norma dell'articolo seguente. 113a 115 116. — _art. 565 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- I creditori iscritti e i privilegiati che intervengono oltre l'udienza indicata nell'articolo 564 ma prima di quella prevista nell'articolo 596, concorrono alla distribuzione della somma ricavata in ragione dei loro diritti di prelazione, e, quando sono muniti di titolo esecutivo, possono provocare atti dell'espropriazione. 113a 115 116. — _art. 566 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- I creditori intervenuti non oltre la prima udienza fissata per l'autorizzazione della vendita partecipano all'espropriazione dell'immobile pignorato e, se muniti di titolo esecutivo, possono provocarne i singoli atti . — _art. 564 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- I creditori chirografari che intervengono oltre l'udienza indicata nell'articolo 564 ma prima di quella prevista nell'articolo 596, concorrono alla distribuzione di quella parte della somma ricavata che sopravanza dopo soddisfatti i diritti del creditore pignorante e di quelli intervenuti in precedenza e a norma dell'articolo seguente. — _art. 565 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- I creditori iscritti e i privilegiati che intervengono oltre l'udienza indicata nell'articolo 564 ma prima di quella prevista nell'articolo 596, concorrono alla distribuzione della somma ricavata in ragione dei loro diritti di prelazione, e, quando sono muniti di titolo esecutivo, possono provocare atti dell'espropriazione. — _art. 566 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
@@ -61,3 +61,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|11698/2024, pronuncia:Corte di Cassazione — civile|17195/2025, pronuncia:Corte di Cassazione — civile|17647/2025, pronuncia:Corte di Cassazione — civile|23766/2025
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2939, norma:cc:2947, norma:cpc:22, norma:dlgs206:33
+- r8 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

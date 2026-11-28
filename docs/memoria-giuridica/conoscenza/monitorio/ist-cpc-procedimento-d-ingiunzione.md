@@ -1,6 +1,6 @@
 # Procedimento d'ingiunzione
 
-- ID: `ist-cpc-procedimento-d-ingiunzione` · materia: monitorio · revisione 14 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpc-procedimento-d-ingiunzione` · materia: monitorio · revisione 15 · ultimo controllo 28/11/2026 18:08
 - Stato: verificata · fonti dirette: 28 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 633 c.p.c., art. 634 c.p.c., art. 635 c.p.c., art. 636 c.p.c..
@@ -26,7 +26,7 @@
 - art. 653 c.p.c., terzo comma: Corte cost. n. 303/1986 ha dichiarato «ai sensi dell'art. 27 della L. 11 marzo 1953, n. 87, l'illegittimità costituzionale dell'art. 653, comma 3, c.p.c. come sostituito dall'art. 3 della L. 10 maggio 1976, n. 358». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 653 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-- Se esistono le condizioni previste nell'articolo 633, il giudice, con decreto motivato da emettere entro trenta giorni dal deposito del ricorso , ingiunge all'altra parte di pagare la somma o di consegnare la cosa o la quantità di cose chieste o invece di queste la somma di cui all'articolo 639 nel termine di quaranta giorni, con l'espresso avvertimento che nello stesso termine può essere fatta opposizione a norma degli articoli seguenti e che, in mancanza di opposizione, si procederà a esecuzione forzata. 103 Quando concorrono giusti motivi, il termine può essere ridotto sino a dieci giorni oppure aumentato a sessanta. Se l'intimato risiede in uno degli altri Stati dell'Unione europea, il termine è di cinquanta giorni e può essere ridotto fino a venti giorni. — _art. 641 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se esistono le condizioni previste nell'articolo 633, il giudice, con decreto motivato da emettere entro trenta giorni dal deposito del ricorso , ingiunge all'altra parte di pagare la somma o di consegnare la cosa o la quantità di cose chieste o invece di queste la somma di cui all'articolo 639 nel termine di quaranta giorni, con l'espresso avvertimento che nello stesso termine può essere fatta opposizione a norma degli articoli seguenti e che, in mancanza di opposizione, si procederà a esecuzione forzata. Quando concorrono giusti motivi, il termine può essere ridotto sino a dieci giorni oppure aumentato a sessanta. Se l'intimato risiede in uno degli altri Stati dell'Unione europea, il termine è di cinquanta giorni e può essere ridotto fino a venti giorni. — _art. 641 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il decreto d'ingiunzione diventa inefficace qualora la notificazione non sia eseguita nel termine di sessanta giorni dalla pronuncia, se deve avvenire nel territorio del Regno escluse le province libiche, e di novanta giorni negli altri casi; ma la domanda può essere riproposta. — _art. 644 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando si svolge nelle forme del rito ordinario, l'anticipazione di cui all'articolo 163-bis, secondo comma, deve essere disposta fissando l'udienza per la comparizione delle parti non oltre trenta giorni dalla scadenza del termine minimo a comparire. — _art. 645 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando il decreto è stato pronunciato per crediti dipendenti da rapporti individuali di lavoro, entro cinque giorni dalla notificazione l'atto di opposizione deve essere denunciato a norma dell'art. 430 all'associazione sindacale legalmente riconosciuta alla quale appartiene l'opponente. — _art. 646 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -119,3 +119,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r12 · 26/11/2026 15:09 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 26/11/2026 15:59 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

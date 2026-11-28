@@ -1,6 +1,6 @@
 # Recidiva, abitualità e professionalità nel reato e tendenza a delinquere
 
-- ID: `ist-cp-recidiva-dell-abitualita-e-professionalita-nel-reato-e-della-tenden` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cp-recidiva-dell-abitualita-e-professionalita-nel-reato-e-della-tenden` · materia: penale · revisione 15 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 99 c.p., art. 101 c.p., art. 102 c.p., art. 103 c.p..
@@ -14,7 +14,7 @@
 - Chi, dopo essere stato condannato per un delitto non colposo, ne commette un altro, può essere sottoposto ad un aumento di un terzo della pena da infliggere per il nuovo delitto non colposo. — _art. 99 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La pena può essere aumentata fino alla metà: 1) se il nuovo delitto non colposo è della stessa indole; 2) se il nuovo delitto non colposo è stato commesso nei cinque anni dalla condanna precedente; 3) se il nuovo delitto non colposo è stato commesso durante o dopo l'esecuzione della pena, ovvero durante il tempo in cui il condannato si sottrae volontariamente all'esecuzione della pena. — _art. 99 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se il recidivo commette un altro delitto non colposo, l'aumento della pena, nel caso di cui al primo comma, è della metà e, nei casi previsti dal secondo comma, è di due terzi. — _art. 99 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Se si tratta di uno dei delitti indicati all' articolo 407, comma 2, lettera a), del codice di procedura penale , l'aumento della pena per la recidiva è obbligatorio e, nei casi indicati al secondo comma, non può essere inferiore ad un terzo della pena da infliggere per il nuovo delitto. 261 In nessun caso l'aumento di pena per effetto della recidiva può superare il cumulo delle pene risultante dalle condanne precedenti alla commissione del nuovo delitto non colposo. — _art. 99 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se si tratta di uno dei delitti indicati all' articolo 407, comma 2, lettera a), del codice di procedura penale , l'aumento della pena per la recidiva è obbligatorio e, nei casi indicati al secondo comma, non può essere inferiore ad un terzo della pena da infliggere per il nuovo delitto. In nessun caso l'aumento di pena per effetto della recidiva può superare il cumulo delle pene risultante dalle condanne precedenti alla commissione del nuovo delitto non colposo. — _art. 99 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Agli effetti della legge penale, sono considerati reati della stessa indole non soltanto quelli che violano una stessa disposizione di legge, ma anche quelli che, pure essendo preveduti da disposizioni diverse di questo codice ovvero da leggi diverse, nondimeno, per la natura dei fatti che li costituiscono o dei motivi che li determinarono, presentano, nei casi concreti, caratteri fondamentali comuni. — _art. 101 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -86,3 +86,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r12 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:442, norma:dlgs206:33
 - r13 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

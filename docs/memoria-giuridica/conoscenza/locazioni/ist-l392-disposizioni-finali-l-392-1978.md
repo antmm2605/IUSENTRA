@@ -1,6 +1,6 @@
 # Disposizioni finali (l. 392/1978)
 
-- ID: `ist-l392-disposizioni-finali-l-392-1978` · materia: locazioni · revisione 11 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-l392-disposizioni-finali-l-392-1978` · materia: locazioni · revisione 12 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 79 l. 392/1978, art. 80 l. 392/1978, art. 81 l. 392/1978, art. 82 l. 392/1978.
@@ -22,7 +22,7 @@
 - art. 80 l. 392/1978, primo comma: Corte cost. n. 185/1988 ha dichiarato «l'illegittimità costituzionale "dell'art. 80, primo comma, della legge 27 luglio 1978, n. 392 ("Disciplina delle locazioni di immobili urbani"), nella parte in cui dispone "e comunque entro un anno dal mutamento di destinazione». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 80 l. 392/1978_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-- Se il conduttore adibisce l'immobile ad un uso diverso da quello pattuito, il locatore può chiedere la risoluzione del contratto entro tre mesi dal momento in cui ne ha avuto conoscenza e comunque entro un anno dal mutamento di destinazione. 13 Decorso tale termine senza che la risoluzione sia stata chiesta, al contratto si applica il regime giuridico corrispondente all'uso effettivo dell'immobile. — _art. 80 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
+- Se il conduttore adibisce l'immobile ad un uso diverso da quello pattuito, il locatore può chiedere la risoluzione del contratto entro tre mesi dal momento in cui ne ha avuto conoscenza e comunque entro un anno dal mutamento di destinazione. Decorso tale termine senza che la risoluzione sia stata chiesta, al contratto si applica il regime giuridico corrispondente all'uso effettivo dell'immobile. — _art. 80 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - È nulla ogni pattuizione diretta a limitare la durata legale del contratto o ad attribuire al locatore un canone maggiore rispetto a quello previsto dagli articoli precedenti ovvero ad attribuirgli altro vantaggio in contrasto con le disposizioni della presente legge. — _art. 79 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -72,3 +72,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

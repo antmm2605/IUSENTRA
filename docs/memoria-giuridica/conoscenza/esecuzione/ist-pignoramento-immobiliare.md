@@ -1,6 +1,6 @@
 # Pignoramento immobiliare
 
-- ID: `ist-pignoramento-immobiliare` · materia: esecuzione · revisione 15 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-pignoramento-immobiliare` · materia: esecuzione · revisione 16 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di pignoramento immobiliare notificato e trascritto, iscrizione a ruolo, istanza di vendita con la documentazione.
@@ -51,7 +51,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (orientamenti): La pronuncia del 2005 riguarda un testo dell'art. 567 poi riscritto (riforme del 2005, del 2015 e del 2022): le mappe censuarie e il certificato di destinazione urbanistica non sono più richiesti e l'«antinomia» non esiste più. Presentata come principio che «applica art. 567 c.p.c.», fa credere che il mancato deposito dei documenti sia sanzionato solo se la procedura non può svolgersi; chi si fida
 - Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative.
 - Corte costituzionale, n. 379/2005: disponibile solo la massima; fatti e motivazione non letti.
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 13093/2026, Corte di Cassazione — civile, sez. 3, n. 2679/2026, Corte costituzionale, n. 87/2022, Corte costituzionale, n. 213/2021, Corte costituzionale, n. 128/2021, Corte di Cassazione — civile, sez. 3, n. 32817/2025.
@@ -83,3 +82,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r13 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 28/11/2026 12:59 · fonti cambiate: pronuncia:Corte costituzionale|379/2005
 - r15 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

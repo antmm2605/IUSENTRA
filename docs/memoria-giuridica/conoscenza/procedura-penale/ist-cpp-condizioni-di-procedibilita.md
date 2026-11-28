@@ -1,6 +1,6 @@
 # Condizioni di procedibilità
 
-- ID: `ist-cpp-condizioni-di-procedibilita` · materia: procedura penale · revisione 7 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cpp-condizioni-di-procedibilita` · materia: procedura penale · revisione 8 · ultimo controllo 28/11/2026 18:08
 - Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 336 c.p.p., art. 337 c.p.p., art. 338 c.p.p., art. 339 c.p.p..
@@ -25,7 +25,7 @@
 
 ## Termini
 - Nel caso previsto dall' articolo 121 del codice penale , il termine per la presentazione della querela decorre dal giorno in cui è notificato al curatore speciale il provvedimento di nomina. — _art. 338 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- La richiesta deve, comunque, essere presentata entro trenta giorni dalla iscrizione nel registro delle notizie di reato del nome della persona per la quale è necessaria l'autorizzazione. 90a. — _art. 344 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- La richiesta deve, comunque, essere presentata entro trenta giorni dalla iscrizione nel registro delle notizie di reato del nome della persona per la quale è necessaria l'autorizzazione. — _art. 344 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La mancata definizione del giudizio di appello entro il termine di due anni costituisce causa di improcedibilità dell'azione penale. — _art. 344-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La mancata definizione del giudizio di cassazione entro il termine di un anno costituisce causa di improcedibilità dell'azione penale. — _art. 344-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - I termini di cui ai commi 1 e 2 del presente articolo decorrono dal novantesimo giorno successivo alla scadenza del termine previsto dall'articolo 544, come eventualmente prorogato ai sensi dell'articolo 154 delle norme di attuazione, di coordinamento e transitorie del presente codice, per il deposito della motivazione della sentenza. — _art. 344-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -86,3 +86,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|115/2004, pronuncia:Corte costituzionale|161/2004, pronuncia:Corte costituzionale|287/1995, pronuncia:Corte di Cassazione — penale|38104/2026, pronuncia:Corte di Cassazione — penale|40274/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|287/1995
+- r8 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

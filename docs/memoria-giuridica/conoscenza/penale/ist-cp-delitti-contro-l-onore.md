@@ -1,6 +1,6 @@
 # Delitti contro l'onore
 
-- ID: `ist-cp-delitti-contro-l-onore` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 17:57
+- ID: `ist-cp-delitti-contro-l-onore` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 18:08
 - Stato: verificata · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 595 c.p., art. 596 c.p., art. 596-bis c.p., art. 597 c.p..
@@ -87,3 +87,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:50, norma:cpp:550
 - r11 · 28/11/2026 13:09 · fonti cambiate: norma:cp:124, norma:dlgs274:4
 - r12 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 28/11/2026 18:06 · fonti cambiate: norma:cp:124
+- r14 · 28/11/2026 18:07 · fonti cambiate: norma:cp:124

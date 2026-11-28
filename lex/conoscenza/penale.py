@@ -528,9 +528,14 @@ def competenza_dalla_pena(chiave: str) -> tuple[list[tuple[Punto, str]], str]:
         return [], "delitto che l'art. 5, comma 1, lett. a), c.p.p. esclude dalla corte di assise «comunque aggravato»"
     voci: list[tuple[Punto, str]] = []
     motivi: list[str] = []
+    # Ipotesi con la morte come conseguenza di un delitto doloso (anche se la frase non è stata letta per altri motivi,
+    # come le due pene dell'art. 591, terzo comma): corte di assise per l'art. 5, comma 1, lett. c), c.p.p.
+    if any(_MORTE.search(f) and not _COLPOSO.search(f) and (_PENA.search(f) or re.search(r"\bpena\b", f, re.I))
+           for f in _frasi(corpo) if f != base.frase):
+        motivi.append("l'ipotesi in cui dal fatto deriva la morte è della corte di assise per l'art. 5, comma 1, lett. c), "
+                      "c.p.p. (delitto doloso da cui è derivata la morte): la sua pena non è riportata")
     for c in cs:
         if c is not base and _MORTE.search(c.frase) and not _COLPOSO.search(c.frase):
-            motivi.append("un'ipotesi con la morte come conseguenza (art. 5, comma 1, lett. c), c.p.p.) non è letta")
             continue
         g = giudice_dalla_cornice(c)
         if g is None:
@@ -545,7 +550,9 @@ def competenza_dalla_pena(chiave: str) -> tuple[list[tuple[Punto, str]], str]:
             testa = f"{cit}, {c.ipotesi}, nella frase che comincia «{inizio} …» («{detta}»)"
         else:
             testa = f"{cit}, {c.ipotesi} («{detta}»)"
-        punto = Punto(f"{testa}: {ragionamento}.", _rif_pena(chiave, c) + rif)
+        avviso = (" L'importo è stampato in lire: quello vigente in euro risulta dalle leggi di conversione e di adeguamento "
+                  "delle pene pecuniarie e va letto sul testo, non è riportato qui." if re.search(r"\blire\b", detta, re.I) else "")
+        punto = Punto(f"{testa}: {ragionamento}.{avviso}", _rif_pena(chiave, c) + rif)
         _verifica_punto(punto)
         if not punto.verificato:          # la frase della pena porta segni di modifica o note: non si ancora, non si scrive
             motivi.append(f"la frase della pena «{c.ancora}» non si ancora al testo vigente (segni di modifica o note)")

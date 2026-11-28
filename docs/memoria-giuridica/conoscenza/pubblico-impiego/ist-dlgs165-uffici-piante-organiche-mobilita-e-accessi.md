@@ -1,6 +1,6 @@
 # Uffici, piante organiche, mobilità e accessi
 
-- ID: `ist-dlgs165-uffici-piante-organiche-mobilita-e-accessi` · materia: pubblico impiego · revisione 10 · ultimo controllo 28/11/2026 18:26
+- ID: `ist-dlgs165-uffici-piante-organiche-mobilita-e-accessi` · materia: pubblico impiego · revisione 10 · ultimo controllo 28/11/2026 18:36
 - Stato: lacune · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 29-bis d.lgs. 165/2001, art. 30 d.lgs. 165/2001, art. 31 d.lgs. 165/2001, art. 32 d.lgs. 165/2001.

@@ -1,6 +1,6 @@
 # Lesione personale
 
-- ID: `ist-cp-lesione-personale` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 18:26
+- ID: `ist-cp-lesione-personale` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 18:36
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 582 c.p., art. 583 c.p..

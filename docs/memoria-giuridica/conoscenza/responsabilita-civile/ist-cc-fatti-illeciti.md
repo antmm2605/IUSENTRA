@@ -1,6 +1,6 @@
 # Fatti illeciti
 
-- ID: `ist-cc-fatti-illeciti` · materia: responsabilità civile · revisione 10 · ultimo controllo 28/11/2026 18:26
+- ID: `ist-cc-fatti-illeciti` · materia: responsabilità civile · revisione 10 · ultimo controllo 28/11/2026 18:36
 - Stato: lacune · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2043 c.c., art. 2044 c.c., art. 2045 c.c., art. 2046 c.c..

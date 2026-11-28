@@ -1,6 +1,6 @@
 # Detenzione abusiva di armi
 
-- ID: `ist-cp-detenzione-abusiva-di-armi` · materia: penale · revisione 10 · ultimo controllo 28/11/2026 18:26
+- ID: `ist-cp-detenzione-abusiva-di-armi` · materia: penale · revisione 11 · ultimo controllo 28/11/2026 18:36
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 697 c.p..
@@ -25,8 +25,8 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 - L'azione civile per le restituzioni e per il risarcimento del danno di cui all' articolo 185 del codice penale può essere esercitata nel processo penale dal soggetto al quale il reato ha recato danno. — _art. 74 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- art. 697 c.p., fatto base («e' punito con l'arresto fino a quattro mesi o con l'ammenda fino a lire tremila»): pena: arresto o ammenda, quindi contravvenzione → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione monocratica; citazione diretta: sì. — _art. 697 c.p.; art. 550 c.p.p.; art. 33-ter c.p.p.; art. 6 c.p.p._ (ancora letterale trovata nel testo vigente)
-- art. 697 c.p., altra ipotesi dell'articolo con pena propria, nella frase che comincia «Chiunque, avendo notizia che in un luogo da lui abitato si trovano armi o …» («e' punito con l'arresto fino a due mesi o con l'ammenda fino a lire cinquecentomila»): pena: arresto o ammenda, quindi contravvenzione → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione monocratica; citazione diretta: sì. — _art. 697 c.p.; art. 550 c.p.p.; art. 33-ter c.p.p.; art. 6 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 697 c.p., fatto base («e' punito con l'arresto fino a quattro mesi o con l'ammenda fino a lire tremila»): pena: arresto o ammenda, quindi contravvenzione → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione monocratica; citazione diretta: sì. L'importo è stampato in lire: quello vigente in euro risulta dalle leggi di conversione e di adeguamento delle pene pecuniarie e va letto sul testo, non è riportato qui. — _art. 697 c.p.; art. 550 c.p.p.; art. 33-ter c.p.p.; art. 6 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 697 c.p., altra ipotesi dell'articolo con pena propria, nella frase che comincia «Chiunque, avendo notizia che in un luogo da lui abitato si trovano armi o …» («e' punito con l'arresto fino a due mesi o con l'ammenda fino a lire cinquecentomila»): pena: arresto o ammenda, quindi contravvenzione → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione monocratica; citazione diretta: sì. L'importo è stampato in lire: quello vigente in euro risulta dalle leggi di conversione e di adeguamento delle pene pecuniarie e va letto sul testo, non è riportato qui. — _art. 697 c.p.; art. 550 c.p.p.; art. 33-ter c.p.p.; art. 6 c.p.p._ (ancora letterale trovata nel testo vigente)
 - Competenza dalla pena: conta la pena stabilita dalla legge per il reato, consumato o tentato; non si tiene conto della continuazione, della recidiva e delle circostanze, salvo le aggravanti con pena di specie diversa e quelle a effetto speciale. Se ne è contestata una (anche prevista da un altro articolo), giudice e rito vanno riletti su quella pena. — _art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
@@ -71,3 +71,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r8 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:50, norma:cpp:550
 - r9 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 28/11/2026 17:13 · fonti cambiate: norma:cpp:33ter, norma:cpp:4, norma:cpp:550, norma:cpp:6
+- r11 · 28/11/2026 18:36 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Danni da parti comuni e liti condominiali
 
-- ID: `ist-lite-condominio` · materia: diritti reali e condominio · revisione 18 · ultimo controllo 28/11/2026 18:26
+- ID: `ist-lite-condominio` · materia: diritti reali e condominio · revisione 18 · ultimo controllo 28/11/2026 18:36
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** partecipazione alla mediazione e costituzione in giudizio per il condominio, con notizia immediata all'assemblea quando la lite esce dalle attribuzioni dell'amministratore.

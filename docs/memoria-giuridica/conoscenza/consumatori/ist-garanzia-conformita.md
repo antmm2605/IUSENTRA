@@ -1,6 +1,6 @@
 # Garanzia legale di conformità
 
-- ID: `ist-garanzia-conformita` · materia: consumatori · revisione 24 · ultimo controllo 28/11/2026 18:26
+- ID: `ist-garanzia-conformita` · materia: consumatori · revisione 25 · ultimo controllo 28/11/2026 18:36
 - Stato: verificata · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta scritta al venditore di riparazione o sostituzione gratuita; in subordine riduzione del prezzo o risoluzione del contratto.
@@ -47,7 +47,6 @@
 - Il giudice valuta le prove secondo prudente apprezzamento e può desumere argomenti di prova dal contegno delle parti nel processo. — _art. 116 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Documenti e dati da verificare
-- data di consegna del bene (da essa decorrono i due anni e i ventisei mesi) (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 - conferma che l'acquirente ha comprato come consumatore (fuori dall'attività professionale) (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 - prova dell'acquisto (scontrino o fattura) (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 - data di consegna (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
@@ -71,6 +70,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 26202/2024, Corte di Cassazione — civile, sez. 3, n. 7911/2024, Corte di Cassazione — civile, sez. 2, n. 10445/2025, Corte di Cassazione — civile, sez. 2, n. 19979/2024, Corte di Cassazione — civile, sez. 3, n. 14390/2024, Corte di Cassazione — civile, sez. 3, n. 9352/2025.
+- Voci tolte da «documenti» dopo la revisione giuridica (terza revisione, beni usati): non pertinenti o errate.
 - art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
 
 ## Fonti con versione
@@ -98,7 +98,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
 
 ## Cronologia delle revisioni
-- r5 · 24/11/2026 04:20 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10445/2025, pronuncia:Corte di Cassazione — civile|14390/2024, pronuncia:Corte di Cassazione — civile|19979/2024, pronuncia:Corte di Cassazione — civile|21935/2026, pronuncia:Corte di Cassazione — civile|26202/2024, pronuncia:Corte di Cassazione — civile|26412/2026, pronuncia:Corte di Cassazione — civile|28758/2026
 - r6 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cpc:115, norma:cpc:116
 - r7 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 24/11/2026 04:46 · fonti cambiate: pronuncia:Corte costituzionale|266/2019, pronuncia:Corte di Cassazione — civile|28758/2026
@@ -118,3 +117,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r22 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti
 - r23 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti
 - r24 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti
+- r25 · 28/11/2026 18:36 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Delitti contro la vita e l'incolumità individuale
 
-- ID: `ist-cp-delitti-contro-la-vita-e-l-incolumita-individuale` · materia: penale · revisione 15 · ultimo controllo 28/11/2026 18:26
+- ID: `ist-cp-delitti-contro-la-vita-e-l-incolumita-individuale` · materia: penale · revisione 16 · ultimo controllo 28/11/2026 18:36
 - Stato: lacune · fonti dirette: 41 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 575 c.p., art. 576 c.p., art. 577 c.p., art. 577-bis c.p..
@@ -86,7 +86,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 38 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 120/2026, Corte costituzionale, n. 203/2025, Corte costituzionale, n. 151/2025, Corte costituzionale, n. 203/2025, Corte costituzionale, n. 197/2023, Corte costituzionale, n. 214/2021.
 - Sezione incompleta: competenza e rito non sono scritti per questi articoli. art. 575 c.p., art. 576 c.p., art. 577 c.p., art. 577-bis c.p., art. 583 c.p., art. 583-quater c.p., art. 586-bis c.p.: la pena non si legge con certezza dal testo: rinvii, aumenti, più pene o testo non consolidato; art. 578 c.p.: la morte è evento del fatto: per i delitti dolosi conta l'art. 5, comma 1, lett. c), c.p.p. (corte di assise), da leggere sulla norma; art. 583-quinquies c.p.: la Corte costituzionale è intervenuta sulla pena (Corte cost. n. 83/2025): va letta la pena risultante. Vanno letti sulla norma: la pena non si calcola in automatico.
-- Competenza dalla pena scritta solo in parte. art. 583-bis c.p., art. 589 c.p., art. 589-bis c.p., art. 591 c.p.: altre ipotesi dell'articolo (aumenti, rinvii o pene in più frasi) non sono lette.
+- Competenza dalla pena scritta solo in parte. art. 583-bis c.p.: altre ipotesi dell'articolo (aumenti, rinvii o pene in più frasi) non sono lette; art. 589 c.p., art. 589-bis c.p., art. 591 c.p.: l'ipotesi in cui dal fatto deriva la morte è della corte di assise per l'art. 5, comma 1, lett. c), c.p.p. (delitto doloso da cui è derivata la morte): la sua pena non è riportata; altre ipotesi dell'articolo (aumenti, rinvii o pene in più frasi) non sono lette.
 - Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
 - Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
@@ -149,3 +149,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r13 · 28/11/2026 17:14 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 28/11/2026 17:17 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 28/11/2026 18:36 · contenuto delle regole cambiato con le stesse fonti

@@ -406,6 +406,8 @@ CORREZIONI: dict[str, Correzione] = {
                      "mesi: vale per i contratti conclusi dal 31 luglio 2026.",
           (("dlgs206:133", "il periodo di responsabilita' e' esteso una volta di dodici mesi"),
            ("dlgs206:133", "si applica ai contratti conclusi a decorrere dal 31 luglio 2026"))),),
+        # Quarta revisione: fra i dati da raccogliere non va l'affermazione sui termini (è nelle voci dei termini).
+        togli=(("documenti", r"da essa decorrono i due anni e i ventisei mesi"),),
         motivo="terza revisione, beni usati"),
     "pignoramento_immobiliare": Correzione(aggiungi=(
         A("termini", "Estratto del catasto e certificati delle iscrizioni e trascrizioni dei venti anni anteriori (o certificato "
@@ -443,7 +445,15 @@ CORREZIONI: dict[str, Correzione] = {
                          "di sei anni, nove per alberghi e teatri; se la durata pattuita è inferiore o manca, vale quella di "
                          "legge (art. 27 l. 392/1978). L'art. 1574 c.c. resta per le locazioni fuori dalle leggi speciali.",
           (("l431:2", "di durata non inferiore a quattro anni"), ("l392:27", "non puo' essere inferiore a sei anni"),
-           ("l392:27", "la locazione si intende pattuita per la durata rispettivamente prevista nei commi precedenti"))),),
+           ("l392:27", "la locazione si intende pattuita per la durata rispettivamente prevista nei commi precedenti"))),
+        A("presupposti", "Abitazioni a canone concordato: in alternativa al quattro più quattro, le parti possono stipulare sulla "
+                         "base degli accordi locali fra le organizzazioni della proprietà e dei conduttori; la durata non può "
+                         "essere inferiore a tre anni (salvi i contratti transitori dell'art. 5) e, alla prima scadenza, senza "
+                         "accordo sul rinnovo il contratto è prorogato di diritto per due anni.",
+          (("l431:2", "In alternativa a quanto previsto dal comma 1, le parti possono stipulare contratti di locazione"),
+           ("l431:2", "I contratti di locazione stipulati ai sensi del comma 3 non possono avere durata inferiore ai tre anni, "
+                      "ad eccezione di quelli di cui all'articolo 5"),
+           ("l431:2", "il contratto è prorogato di diritto per due anni"))),),
         in_testa=("presupposti",), motivo="terza revisione, durata delle locazioni urbane"),
     "cpc_controversie_in_materia_di_previdenza_e_di_assistenza_obbligatorie": Correzione(aggiungi=(
         _INVALIDITA_CIVILE,
@@ -480,12 +490,16 @@ CORREZIONI: dict[str, Correzione] = {
         A("giudice_rito", "Va al tribunale quando la violazione riguarda tutela del lavoro, igiene e prevenzione degli "
                           "infortuni, previdenza e assistenza obbligatoria, ambiente, igiene degli alimenti e delle bevande, "
                           "materia valutaria e antiriciclaggio; quando è prevista una sanzione pecuniaria superiore nel massimo "
-                          "a 15.493 euro; quando è stata applicata una sanzione diversa da quella pecuniaria, sola o congiunta. "
+                          "a 15.493 euro, o quando, per una sanzione proporzionale senza limite massimo, è stata applicata una "
+                          "sanzione superiore a 15.493 euro; quando è stata applicata una sanzione diversa da quella pecuniaria, "
+                          "sola o congiunta. "
                           "Eccezione: per le violazioni del codice della strada, della legge sugli assegni (r.d. 1736/1933) e "
                           "della l. 386/1990 resta il giudice di pace anche se è applicata una sanzione accessoria.",
           (("dlgs150:6", "L'opposizione si propone davanti al tribunale quando la sanzione e' stata applicata per una violazione "
                          "concernente disposizioni in materia"),
            ("dlgs150:6", "se per la violazione e' prevista una sanzione pecuniaria superiore nel massimo a 15.493 euro"),
+           ("dlgs150:6", "sanzione pecuniaria proporzionale senza previsione di un limite massimo, e' stata applicata una "
+                         "sanzione superiore a 15.493 euro"),
            ("dlgs150:6", "fatta eccezione per le violazioni previste dal regio decreto 21 dicembre 1933, n. 1736, dalla legge "
                          "15 dicembre 1990, n. 386 e dal decreto legislativo 30 aprile 1992, n. 285"))),),
         togli=(("giudice_rito", r"^Va invece al tribunale per le violazioni"),),

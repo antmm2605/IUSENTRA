@@ -1,6 +1,6 @@
 # Delitti contro l'assistenza famigliare
 
-- ID: `ist-cp-delitti-contro-l-assistenza-famigliare` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 18:26
+- ID: `ist-cp-delitti-contro-l-assistenza-famigliare` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 18:36
 - Stato: lacune · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 570 c.p., art. 570-bis c.p., art. 570-ter c.p., art. 571 c.p..
@@ -64,7 +64,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 21 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 22961/2026, Corte di Cassazione — penale, sez. 7, n. 13965/2026, Corte costituzionale, n. 198/2026, Corte costituzionale, n. 96/2026, Corte costituzionale, n. 145/2020, Corte di Cassazione — penale, sez. 1, n. 31738/2026.
 - Sezione incompleta: competenza e rito non sono scritti per questi articoli. art. 574 c.p.: la pena non si legge con certezza dal testo: rinvii, aumenti, più pene o testo non consolidato. Vanno letti sulla norma: la pena non si calcola in automatico.
-- Competenza dalla pena scritta solo in parte. art. 570 c.p., art. 571 c.p., art. 573 c.p., art. 574-bis c.p.: altre ipotesi dell'articolo (aumenti, rinvii o pene in più frasi) non sono lette.
+- Competenza dalla pena scritta solo in parte. art. 570 c.p., art. 573 c.p., art. 574-bis c.p.: altre ipotesi dell'articolo (aumenti, rinvii o pene in più frasi) non sono lette; art. 571 c.p.: l'ipotesi in cui dal fatto deriva la morte è della corte di assise per l'art. 5, comma 1, lett. c), c.p.p. (delitto doloso da cui è derivata la morte): la sua pena non è riportata; altre ipotesi dell'articolo (aumenti, rinvii o pene in più frasi) non sono lette.
 - Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
 - Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
@@ -104,3 +104,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r11 · 28/11/2026 17:13 · fonti cambiate: norma:cpp:4, norma:cpp:550, norma:cpp:6
 - r12 · 28/11/2026 17:14 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 28/11/2026 17:17 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 28/11/2026 18:36 · contenuto delle regole cambiato con le stesse fonti

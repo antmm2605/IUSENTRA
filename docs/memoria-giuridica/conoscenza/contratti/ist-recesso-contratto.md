@@ -1,6 +1,6 @@
 # Recesso dal contratto
 
-- ID: `ist-recesso-contratto` · materia: contratti · revisione 16 · ultimo controllo 28/11/2026 18:26
+- ID: `ist-recesso-contratto` · materia: contratti · revisione 16 · ultimo controllo 28/11/2026 18:36
 - Stato: verificata · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di recesso alla controparte, nei limiti pattuiti.

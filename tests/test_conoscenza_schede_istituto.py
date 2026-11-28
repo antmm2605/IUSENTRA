@@ -1178,3 +1178,15 @@ def test_revisione_4_schede_corrette_restano_con_lacune():
         s = consultazione.scheda(ident)
         assert s["stato_verifica"] == "lacune", ident
         assert any(x.startswith("Errore segnalato dalla revisione giuridica") for x in s["lacune"]), ident
+
+
+def test_revisione_4_difetti_minori():
+    """Quarta revisione, difetti minori dei lotti 1 e 3."""
+    from lex.conoscenza import penale
+
+    assert not any("da essa decorrono" in t for t in _voci("ist-garanzia-conformita", "documenti"))
+    assert any("proporzionale senza limite massimo" in t for t in _voci("ist-ordinanza-ingiunzione", "giudice_rito"))
+    assert any("canone concordato" in t and "tre anni" in t for t in _voci("ist-cc-locazione-disposizioni-generali"))
+    assert "lett. c)" in penale.competenza_dalla_pena("cp:591")[1]
+    multa = penale.competenza_dalla_pena("cp:365")[0][0][0].testo
+    assert "stampato in lire" in multa and "euro" in multa

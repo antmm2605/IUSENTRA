@@ -1,6 +1,6 @@
 # Esecutori testamentari
 
-- ID: `ist-cc-esecutori-testamentari` · materia: successioni · revisione 9 · ultimo controllo 28/11/2026 18:26
+- ID: `ist-cc-esecutori-testamentari` · materia: successioni · revisione 9 · ultimo controllo 28/11/2026 18:36
 - Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 700 c.c., art. 701 c.c., art. 702 c.c., art. 703 c.c..

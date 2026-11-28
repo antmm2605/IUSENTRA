@@ -1,6 +1,6 @@
 # Nomina e indagini del consulente tecnico
 
-- ID: `ist-cpc-nomina-e-delle-indagini-del-consulente-tecnico` · materia: prove · revisione 11 · ultimo controllo 28/11/2026 18:26
+- ID: `ist-cpc-nomina-e-delle-indagini-del-consulente-tecnico` · materia: prove · revisione 11 · ultimo controllo 28/11/2026 18:36
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 191 c.p.c., art. 192 c.p.c., art. 193 c.p.c., art. 194 c.p.c..

@@ -1,6 +1,6 @@
 # Riunione dei procedimenti
 
-- ID: `ist-cpc-riunione-dei-procedimenti` · materia: civile ordinario · revisione 7 · ultimo controllo 28/11/2026 18:26
+- ID: `ist-cpc-riunione-dei-procedimenti` · materia: civile ordinario · revisione 7 · ultimo controllo 28/11/2026 18:36
 - Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 273 c.p.c., art. 274 c.p.c..

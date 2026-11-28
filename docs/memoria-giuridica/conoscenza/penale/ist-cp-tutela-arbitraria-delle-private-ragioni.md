@@ -1,6 +1,6 @@
 # Tutela arbitraria delle private ragioni
 
-- ID: `ist-cp-tutela-arbitraria-delle-private-ragioni` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 18:26
+- ID: `ist-cp-tutela-arbitraria-delle-private-ragioni` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 18:36
 - Stato: completa con norme generali · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 392 c.p., art. 393 c.p., art. 393-bis c.p..
@@ -29,7 +29,7 @@
 - Ogni persona offesa da un reato per cui non debba procedersi d'ufficio o dietro richiesta o istanza ha diritto di querela. — _art. 120 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- art. 392 c.p., fatto base («e' punito, a querela della persona offesa, con la multa fino a lire cinquemila»): pena: sola multa → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione monocratica; citazione diretta: sì. — _art. 392 c.p.; art. 550 c.p.p.; art. 33-ter c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 392 c.p., fatto base («e' punito, a querela della persona offesa, con la multa fino a lire cinquemila»): pena: sola multa → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione monocratica; citazione diretta: sì. L'importo è stampato in lire: quello vigente in euro risulta dalle leggi di conversione e di adeguamento delle pene pecuniarie e va letto sul testo, non è riportato qui. — _art. 392 c.p.; art. 550 c.p.p.; art. 33-ter c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
 - art. 393 c.p., fatto base («e' punito, a querela dell'offeso, con la reclusione fino a un anno»): pena massima: reclusione fino a un anno, non superiore nel massimo a quattro anni → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione monocratica; citazione diretta: sì. — _art. 393 c.p.; art. 550 c.p.p.; art. 33-ter c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
 - Competenza dalla pena: conta la pena stabilita dalla legge per il reato, consumato o tentato; non si tiene conto della continuazione, della recidiva e delle circostanze, salvo le aggravanti con pena di specie diversa e quelle a effetto speciale. Se ne è contestata una (anche prevista da un altro articolo), giudice e rito vanno riletti su quella pena. — _art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
 
@@ -83,3 +83,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r11 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 28/11/2026 17:13 · fonti cambiate: norma:cpp:33ter, norma:cpp:4, norma:cpp:550, norma:cpp:6
 - r13 · 28/11/2026 17:14 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 28/11/2026 18:36 · contenuto delle regole cambiato con le stesse fonti

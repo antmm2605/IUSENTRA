@@ -1,6 +1,6 @@
 # Ripartizione dell'attivo
 
-- ID: `ist-ccii-ripartizione-dell-attivo` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 28/11/2026 18:26
+- ID: `ist-ccii-ripartizione-dell-attivo` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 28/11/2026 18:36
 - Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 220 d.lgs. 14/2019 (CCII), art. 221 d.lgs. 14/2019 (CCII), art. 222 d.lgs. 14/2019 (CCII), art. 223 d.lgs. 14/2019 (CCII).

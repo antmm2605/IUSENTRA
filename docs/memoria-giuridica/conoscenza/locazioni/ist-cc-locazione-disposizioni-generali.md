@@ -1,6 +1,6 @@
 # Locazione: disposizioni generali (c.c., artt. 1571-1606)
 
-- ID: `ist-cc-locazione-disposizioni-generali` · materia: locazioni · revisione 13 · ultimo controllo 28/11/2026 18:26
+- ID: `ist-cc-locazione-disposizioni-generali` · materia: locazioni · revisione 14 · ultimo controllo 28/11/2026 18:36
 - Stato: lacune · fonti dirette: 32 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1571 c.c., art. 1572 c.c., art. 1573 c.c., art. 1574 c.c..
@@ -13,6 +13,7 @@
 
 ## Presupposti
 - Durata delle locazioni di immobili urbani: valgono le leggi speciali, non l'anno dell'art. 1574 c.c. Abitazioni: non meno di quattro anni, rinnovati per altri quattro (l. 431/1998). Uso diverso: non meno di sei anni, nove per alberghi e teatri; se la durata pattuita è inferiore o manca, vale quella di legge (art. 27 l. 392/1978). L'art. 1574 c.c. resta per le locazioni fuori dalle leggi speciali. — _art. 2 l. 431/1998; art. 27 l. 392/1978_ (ancora letterale trovata nel testo vigente)
+- Abitazioni a canone concordato: in alternativa al quattro più quattro, le parti possono stipulare sulla base degli accordi locali fra le organizzazioni della proprietà e dei conduttori; la durata non può essere inferiore a tre anni (salvi i contratti transitori dell'art. 5) e, alla prima scadenza, senza accordo sul rinnovo il contratto è prorogato di diritto per due anni. — _art. 2 l. 431/1998_ (ancora letterale trovata nel testo vigente)
 - La locazione è il contratto col quale una parte si obbliga a far godere all'altra una cosa mobile o immobile per un dato tempo, verso un determinato corrispettivo. — _art. 1571 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il contratto di locazione per una durata superiore a nove anni è atto eccedente l'ordinaria amministrazione. — _art. 1572 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Salvo diverse norme di legge, la locazione non può stipularsi per un tempo eccedente i trenta anni. — _art. 1573 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -107,3 +108,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r11 · 28/11/2026 12:59 · fonti cambiate: norma:l392:27, norma:l431:2
 - r12 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 28/11/2026 18:36 · contenuto delle regole cambiato con le stesse fonti

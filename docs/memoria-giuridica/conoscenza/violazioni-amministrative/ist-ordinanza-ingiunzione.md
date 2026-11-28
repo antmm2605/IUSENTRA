@@ -1,6 +1,6 @@
 # Opposizione all'ordinanza-ingiunzione (l. 689/1981, art. 6 d.lgs. 150/2011)
 
-- ID: `ist-ordinanza-ingiunzione` · materia: violazioni amministrative · revisione 17 · ultimo controllo 28/11/2026 18:26
+- ID: `ist-ordinanza-ingiunzione` · materia: violazioni amministrative · revisione 18 · ultimo controllo 28/11/2026 18:36
 - Stato: verificata · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso in opposizione all'ordinanza-ingiunzione (art. 22 l. 689/1981, art. 6 d.lgs. 150/2011) entro trenta giorni dalla notificazione; non è un'opposizione a decreto ingiuntivo.
@@ -27,7 +27,7 @@
 
 ## Giudice e rito
 - È competente il giudice del luogo in cui è stata commessa la violazione; di regola il giudice di pace. — _art. 6 d.lgs. 150/2011_ (ancora letterale trovata nel testo vigente)
-- Va al tribunale quando la violazione riguarda tutela del lavoro, igiene e prevenzione degli infortuni, previdenza e assistenza obbligatoria, ambiente, igiene degli alimenti e delle bevande, materia valutaria e antiriciclaggio; quando è prevista una sanzione pecuniaria superiore nel massimo a 15.493 euro; quando è stata applicata una sanzione diversa da quella pecuniaria, sola o congiunta. Eccezione: per le violazioni del codice della strada, della legge sugli assegni (r.d. 1736/1933) e della l. 386/1990 resta il giudice di pace anche se è applicata una sanzione accessoria. — _art. 6 d.lgs. 150/2011_ (ancora letterale trovata nel testo vigente)
+- Va al tribunale quando la violazione riguarda tutela del lavoro, igiene e prevenzione degli infortuni, previdenza e assistenza obbligatoria, ambiente, igiene degli alimenti e delle bevande, materia valutaria e antiriciclaggio; quando è prevista una sanzione pecuniaria superiore nel massimo a 15.493 euro, o quando, per una sanzione proporzionale senza limite massimo, è stata applicata una sanzione superiore a 15.493 euro; quando è stata applicata una sanzione diversa da quella pecuniaria, sola o congiunta. Eccezione: per le violazioni del codice della strada, della legge sugli assegni (r.d. 1736/1933) e della l. 386/1990 resta il giudice di pace anche se è applicata una sanzione accessoria. — _art. 6 d.lgs. 150/2011_ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -75,3 +75,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r15 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
 - r16 · 28/11/2026 13:22 · contenuto delle regole cambiato con le stesse fonti
 - r17 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti
+- r18 · 28/11/2026 18:36 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Cessione del contratto
 
-- ID: `ist-cc-cessione-del-contratto` · materia: contratti · revisione 12 · ultimo controllo 28/11/2026 18:26
+- ID: `ist-cc-cessione-del-contratto` · materia: contratti · revisione 12 · ultimo controllo 28/11/2026 18:36
 - Stato: lacune · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1406 c.c., art. 1407 c.c., art. 1408 c.c., art. 1409 c.c..

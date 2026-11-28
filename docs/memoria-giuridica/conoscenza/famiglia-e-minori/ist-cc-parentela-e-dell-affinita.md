@@ -1,6 +1,6 @@
 # Parentela e affinità
 
-- ID: `ist-cc-parentela-e-dell-affinita` · materia: famiglia e minori · revisione 9 · ultimo controllo 28/11/2026 18:26
+- ID: `ist-cc-parentela-e-dell-affinita` · materia: famiglia e minori · revisione 9 · ultimo controllo 28/11/2026 18:36
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 74 c.c., art. 75 c.c., art. 76 c.c., art. 77 c.c..

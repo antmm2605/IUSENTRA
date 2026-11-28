@@ -1,6 +1,6 @@
 # Procedimento di mediazione
 
-- ID: `ist-dlgs28-procedimento-di-mediazione` · materia: stragiudiziale · revisione 12 · ultimo controllo 28/11/2026 18:26
+- ID: `ist-dlgs28-procedimento-di-mediazione` · materia: stragiudiziale · revisione 12 · ultimo controllo 28/11/2026 18:36
 - Stato: verificata · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 3 d.lgs. 28/2010, art. 4 d.lgs. 28/2010, art. 5 d.lgs. 28/2010, art. 5-bis d.lgs. 28/2010.

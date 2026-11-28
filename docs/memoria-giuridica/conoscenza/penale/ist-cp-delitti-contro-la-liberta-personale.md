@@ -1,6 +1,6 @@
 # Delitti contro la libertà personale
 
-- ID: `ist-cp-delitti-contro-la-liberta-personale` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 18:26
+- ID: `ist-cp-delitti-contro-la-liberta-personale` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 18:36
 - Stato: lacune · fonti dirette: 30 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 605 c.p., art. 606 c.p., art. 607 c.p., art. 608 c.p..
@@ -73,7 +73,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte costituzionale, n. 387/1987: disponibile solo la massima; fatti e motivazione non letti.
 - 22 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 34104/2026, Corte costituzionale, n. 130/2026, Corte costituzionale, n. 9/2025, Corte di Cassazione — penale, sez. 3, n. 36749/2026, Corte di Cassazione — penale, sez. 3, n. 27312/2026, Corte di Cassazione — penale, sez. 3, n. 17651/2026.
 - Sezione incompleta: competenza e rito non sono scritti per questi articoli. art. 609-octies c.p.: la Corte costituzionale è intervenuta sulla pena (Corte cost. n. 202/2025): va letta la pena risultante. Vanno letti sulla norma: la pena non si calcola in automatico.
-- Competenza dalla pena scritta solo in parte. art. 605 c.p., art. 608 c.p., art. 609-quinquies c.p., art. 609-undecies c.p.: altre ipotesi dell'articolo (aumenti, rinvii o pene in più frasi) non sono lette.
+- Competenza dalla pena scritta solo in parte. art. 605 c.p.: l'ipotesi in cui dal fatto deriva la morte è della corte di assise per l'art. 5, comma 1, lett. c), c.p.p. (delitto doloso da cui è derivata la morte): la sua pena non è riportata; altre ipotesi dell'articolo (aumenti, rinvii o pene in più frasi) non sono lette; art. 608 c.p., art. 609-quinquies c.p., art. 609-undecies c.p.: altre ipotesi dell'articolo (aumenti, rinvii o pene in più frasi) non sono lette.
 - Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
 - Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
@@ -122,3 +122,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 28/11/2026 17:13 · fonti cambiate: norma:cpp:33ter, norma:cpp:4, norma:cpp:550, norma:cpp:6
 - r11 · 28/11/2026 17:14 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 28/11/2026 17:17 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 28/11/2026 18:36 · contenuto delle regole cambiato con le stesse fonti

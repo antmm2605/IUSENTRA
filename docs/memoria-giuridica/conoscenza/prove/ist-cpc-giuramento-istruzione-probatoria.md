@@ -1,6 +1,6 @@
 # Giuramento (istruzione probatoria)
 
-- ID: `ist-cpc-giuramento-istruzione-probatoria` · materia: prove · revisione 9 · ultimo controllo 28/11/2026 18:26
+- ID: `ist-cpc-giuramento-istruzione-probatoria` · materia: prove · revisione 9 · ultimo controllo 28/11/2026 18:36
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 233 c.p.c., art. 234 c.p.c., art. 235 c.p.c., art. 236 c.p.c..

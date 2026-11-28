@@ -63783,3 +63783,118 @@ rinominate: 0
 invariate: 765
 ritirate: 0
 schede: 781
+
+## [2026-11-28T18:36:35+01:00] aggiornamento | Garanzia legale di conformità
+event_id: d5a4d38f8630a3f57c14
+scheda: ist-garanzia-conformita
+status: completato
+revision: 24 -> 25
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:36:35+01:00] aggiornamento | Opposizione all'ordinanza-ingiunzione (l. 689/1981, art. 6 d.lgs. 150/2011)
+event_id: 0774d57aaab570e6b235
+scheda: ist-ordinanza-ingiunzione
+status: completato
+revision: 17 -> 18
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:36:35+01:00] aggiornamento | Locazione: disposizioni generali (c.c., artt. 1571-1606)
+event_id: a0002366849ea41c1490
+scheda: ist-cc-locazione-disposizioni-generali
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:36:35+01:00] aggiornamento | Delitti contro l'attività giudiziaria
+event_id: ac88ee0c0a88974fab67
+scheda: ist-cp-delitti-contro-l-attivita-giudiziaria
+status: completato
+revision: 17 -> 18
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:36:35+01:00] aggiornamento | Delitti contro l'autorità delle decisioni giudiziarie
+event_id: 9025b26bea1fb3593ca9
+scheda: ist-cp-delitti-contro-l-autorita-delle-decisioni-giudiziarie
+status: completato
+revision: 15 -> 16
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:36:35+01:00] aggiornamento | Tutela arbitraria delle private ragioni
+event_id: 43c183dd0cffa309dea2
+scheda: ist-cp-tutela-arbitraria-delle-private-ragioni
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:36:35+01:00] aggiornamento | Delitti contro l'ordine pubblico
+event_id: b1a32d7684e0333801d7
+scheda: ist-cp-delitti-contro-l-ordine-pubblico
+status: completato
+revision: 15 -> 16
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:36:35+01:00] aggiornamento | Delitti di comune pericolo mediante frode
+event_id: ddb3a3fd818c2fde88a1
+scheda: ist-cp-delitti-di-comune-pericolo-mediante-frode
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:36:35+01:00] aggiornamento | Delitti contro l'assistenza famigliare
+event_id: cb4c1d2cbe4369bb1a13
+scheda: ist-cp-delitti-contro-l-assistenza-famigliare
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:36:35+01:00] aggiornamento | Delitti contro la vita e l'incolumità individuale
+event_id: 87daf79ad1be7bd3e630
+scheda: ist-cp-delitti-contro-la-vita-e-l-incolumita-individuale
+status: completato
+revision: 15 -> 16
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:36:35+01:00] aggiornamento | Omicidio colposo
+event_id: 9452958adf54e22511f8
+scheda: ist-cp-omicidio-colposo
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:36:35+01:00] aggiornamento | Omicidio stradale o nautico
+event_id: 563207a9335f268a9bf3
+scheda: ist-cp-omicidio-stradale-o-nautico
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:36:35+01:00] aggiornamento | Delitti contro la libertà personale
+event_id: 290de5c3b372f751bae2
+scheda: ist-cp-delitti-contro-la-liberta-personale
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:36:35+01:00] aggiornamento | Contravvenzioni concernenti la prevenzione di delitti contro la vita e l'incolumità individuale
+event_id: 6c905876b54af7fd551b
+scheda: ist-cp-contravvenzioni-concernenti-la-prevenzione-di-delitti-contro-la-vit
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:36:35+01:00] aggiornamento | Detenzione abusiva di armi
+event_id: 83778bbaf1369b6c66fb
+scheda: ist-cp-detenzione-abusiva-di-armi
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:36:35+01:00] controllo | passaggio di controllo
+event_id: a6fb2962f6eff483d2b9
+status: completato
+generate: 0
+aggiornate: 15
+rinominate: 0
+invariate: 766
+ritirate: 0
+schede: 781

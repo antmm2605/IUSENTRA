@@ -1,6 +1,6 @@
 # Atto pubblico
 
-- ID: `ist-cc-atto-pubblico` · materia: prove · revisione 7 · ultimo controllo 28/11/2026 18:26
+- ID: `ist-cc-atto-pubblico` · materia: prove · revisione 7 · ultimo controllo 28/11/2026 18:36
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2699 c.c., art. 2700 c.c., art. 2701 c.c..

@@ -1,6 +1,6 @@
 # Delitti contro l'autorità delle decisioni giudiziarie
 
-- ID: `ist-cp-delitti-contro-l-autorita-delle-decisioni-giudiziarie` · materia: penale · revisione 15 · ultimo controllo 28/11/2026 18:26
+- ID: `ist-cp-delitti-contro-l-autorita-delle-decisioni-giudiziarie` · materia: penale · revisione 16 · ultimo controllo 28/11/2026 18:36
 - Stato: lacune · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 385 c.p., art. 386 c.p., art. 387 c.p., art. 387-bis c.p..
@@ -39,7 +39,7 @@
 - art. 388-bis c.p., fatto base («e' punito, a querela della persona offesa, con la reclusione fino a sei mesi …, o con la multa»): pena massima: reclusione fino a sei mesi, non superiore nel massimo a quattro anni → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione monocratica; citazione diretta: sì. — _art. 388-bis c.p.; art. 550 c.p.p.; art. 33-ter c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
 - art. 389 c.p., fatto base («e' punito con la reclusione da due a sei mesi»): pena massima: reclusione fino a sei mesi, non superiore nel massimo a quattro anni → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione monocratica; citazione diretta: sì. — _art. 389 c.p.; art. 550 c.p.p.; art. 33-ter c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
 - art. 391 c.p., fatto base («e' punito con la reclusione fino a due anni»): pena massima: reclusione fino a due anni, non superiore nel massimo a quattro anni → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione monocratica; citazione diretta: sì. — _art. 391 c.p.; art. 550 c.p.p.; art. 33-ter c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
-- art. 391 c.p., altra ipotesi dell'articolo con pena propria, nella frase che comincia «Se l'evasione avviene per colpa di chi, per ragione del suo ufficio, ha la …» («e' punito con la multa fino a lire diecimila»): pena: sola multa → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione monocratica; citazione diretta: sì. — _art. 391 c.p.; art. 550 c.p.p.; art. 33-ter c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 391 c.p., altra ipotesi dell'articolo con pena propria, nella frase che comincia «Se l'evasione avviene per colpa di chi, per ragione del suo ufficio, ha la …» («e' punito con la multa fino a lire diecimila»): pena: sola multa → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione monocratica; citazione diretta: sì. L'importo è stampato in lire: quello vigente in euro risulta dalle leggi di conversione e di adeguamento delle pene pecuniarie e va letto sul testo, non è riportato qui. — _art. 391 c.p.; art. 550 c.p.p.; art. 33-ter c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
 - art. 391-bis c.p., fatto base («e' punito con la reclusione da due a sei anni»): pena massima: reclusione fino a sei anni, superiore a quattro anni e non a dieci → artt. 6 e 33-ter, comma 2, c.p.p. → tribunale in composizione monocratica; citazione diretta: no (art. 550, comma 1, solo fino a quattro anni nel massimo): si procede con udienza preliminare. — _art. 391-bis c.p.; art. 33-ter c.p.p.; art. 550 c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
 - Competenza dalla pena: conta la pena stabilita dalla legge per il reato, consumato o tentato; non si tiene conto della continuazione, della recidiva e delle circostanze, salvo le aggravanti con pena di specie diversa e quelle a effetto speciale. Se ne è contestata una (anche prevista da un altro articolo), giudice e rito vanno riletti su quella pena. — _art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
 
@@ -105,3 +105,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r13 · 28/11/2026 17:14 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 28/11/2026 17:17 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 28/11/2026 18:36 · contenuto delle regole cambiato con le stesse fonti

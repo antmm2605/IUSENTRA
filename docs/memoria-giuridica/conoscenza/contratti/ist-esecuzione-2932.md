@@ -1,6 +1,6 @@
 # Esecuzione in forma specifica dell'obbligo di concludere il contratto (art. 2932)
 
-- ID: `ist-esecuzione-2932` · materia: contratti · revisione 23 · ultimo controllo 28/11/2026 18:54
+- ID: `ist-esecuzione-2932` · materia: contratti · revisione 23 · ultimo controllo 28/11/2026 19:00
 - Stato: verificata · fonti dirette: 32 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** citazione ex art. 2932 c.c. con trascrizione della domanda (mediazione obbligatoria se diritti reali).

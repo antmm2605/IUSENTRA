@@ -1,6 +1,6 @@
 # Somministrazione (c.c., artt. 1559-1570)
 
-- ID: `ist-cc-somministrazione` · materia: contratti · revisione 12 · ultimo controllo 28/11/2026 18:54
+- ID: `ist-cc-somministrazione` · materia: contratti · revisione 12 · ultimo controllo 28/11/2026 19:00
 - Stato: verificata · fonti dirette: 27 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1559 c.c., art. 1560 c.c., art. 1561 c.c., art. 1562 c.c..

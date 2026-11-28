@@ -1,6 +1,6 @@
 # Delitti di comune pericolo mediante frode
 
-- ID: `ist-cp-delitti-di-comune-pericolo-mediante-frode` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 18:54
+- ID: `ist-cp-delitti-di-comune-pericolo-mediante-frode` · materia: penale · revisione 15 · ultimo controllo 28/11/2026 19:00
 - Stato: lacune · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 438 c.p., art. 439 c.p., art. 440 c.p., art. 441 c.p..
@@ -29,7 +29,7 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 
 ## Giudice e rito
 - art. 440 c.p.: tribunale in composizione collegiale. Lo dice art. 33-bis, comma 1, lett. c), c.p.p., che nomina l'articolo. — _art. 33-bis c.p.p._ (ancora letterale trovata nel testo vigente)
-- art. 438 c.p., fatto base («e' punito con l'ergastolo»): pena: ergastolo → art. 5, comma 1, lett. a), c.p.p. → corte di assise; citazione diretta: no. — _art. 438 c.p.; art. 5 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 438 c.p., fatto base («e' punito con l'ergastolo»): pena: ergastolo → art. 5, comma 1, lett. a), c.p.p. → corte di assise; citazione diretta: no. Per il delitto tentato la pena è la reclusione non inferiore a dodici anni (art. 56 c.p.) e la competenza resta della corte di assise, tranne il tentato omicidio, che la stessa lett. a) esclude. — _art. 438 c.p.; art. 5 c.p.p.; art. 4 c.p.p.; art. 56 c.p._ (ancora letterale trovata nel testo vigente)
 - art. 445 c.p., fatto base («e' punito con la reclusione da sei mesi a due anni …, e con la multa»): pena massima: reclusione fino a due anni, non superiore nel massimo a quattro anni → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione monocratica; citazione diretta: sì. — _art. 445 c.p.; art. 550 c.p.p.; art. 33-ter c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
 - Competenza dalla pena: conta la pena stabilita dalla legge per il reato, consumato o tentato; non si tiene conto della continuazione, della recidiva e delle circostanze, salvo le aggravanti con pena di specie diversa e quelle a effetto speciale. Se ne è contestata una (anche prevista da un altro articolo), giudice e rito vanno riletti su quella pena. Per il delitto tentato la pena è quella del delitto diminuita da un terzo a due terzi (art. 56 c.p.) e giudice e rito si leggono su di essa, salvo che la norma di attribuzione comprenda espressamente il tentativo (art. 33-bis, comma 2, c.p.p.: «anche nell'ipotesi del tentativo»). — _art. 4 c.p.p.; art. 56 c.p.; art. 33-bis c.p.p._ (ancora letterale trovata nel testo vigente)
 
@@ -75,10 +75,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 33-bis c.p.p. (Attribuzioni del tribunale in composizione collegiale) — testo vigente, aggiornamento archivio n.d., versione `04b875a9eb484889` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33bis
 - art. 5 c.p.p. (Competenza della corte di assise) — testo vigente, aggiornamento archivio n.d., versione `ff911e9c8c323d1e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art5
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
+- art. 56 c.p. (Delitto tentato) — testo vigente, aggiornamento archivio n.d., versione `4229589bd70f366d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art56
 - art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
 - art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
-- art. 56 c.p. (Delitto tentato) — testo vigente, aggiornamento archivio n.d., versione `4229589bd70f366d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art56
 - Corte di Cassazione — penale, sez. 1, n. 39460/2026 (testo integrale) — versione `9746c16772192011` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026139460S&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -96,3 +96,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r12 · 28/11/2026 17:17 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 28/11/2026 18:36 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 28/11/2026 18:47 · fonti cambiate: norma:cp:56
+- r15 · 28/11/2026 19:00 · contenuto delle regole cambiato con le stesse fonti

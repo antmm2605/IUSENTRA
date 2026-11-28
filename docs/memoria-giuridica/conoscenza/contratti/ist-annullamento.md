@@ -1,7 +1,7 @@
 # Annullamento del contratto (vizi del consenso, incapacità)
 
-- ID: `ist-annullamento` · materia: contratti · revisione 21 · ultimo controllo 28/11/2026 18:54
-- Stato: lacune · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-annullamento` · materia: contratti · revisione 22 · ultimo controllo 28/11/2026 19:00
+- Stato: verificata · fonti dirette: 29 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di annullamento del contratto.
 
@@ -55,7 +55,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (termini): Manca la decorrenza dalla conclusione del contratto per l'incapacità naturale.
 - Sezioni senza fonte: Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 26479/2026, Corte di Cassazione — civile, sez. L, n. 26183/2026, Corte di Cassazione — civile, sez. 1, n. 25047/2026, Corte di Cassazione — civile, sez. L, n. 24380/2026, Corte di Cassazione — penale, sez. 2, n. 21108/2026, Corte di Cassazione — civile, sez. 1, n. 29299/2026.
 - art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
@@ -97,7 +96,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
 
 ## Cronologia delle revisioni
-- r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 24/11/2026 04:04 · fonti cambiate: norma:cc:2697, norma:cpc:167, norma:cpc:38
 - r4 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cpc:115, norma:cpc:116
 - r5 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
@@ -117,3 +115,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r19 · 28/11/2026 18:26 · contenuto delle regole cambiato con le stesse fonti
 - r20 · 28/11/2026 18:47 · fonti cambiate: norma:dlgs206:34
 - r21 · 28/11/2026 18:54 · contenuto delle regole cambiato con le stesse fonti
+- r22 · 28/11/2026 19:00 · contenuto delle regole cambiato con le stesse fonti

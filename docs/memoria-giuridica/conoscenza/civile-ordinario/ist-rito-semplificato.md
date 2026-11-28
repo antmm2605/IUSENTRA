@@ -1,6 +1,6 @@
 # Procedimento semplificato di cognizione (art. 281-decies)
 
-- ID: `ist-rito-semplificato` · materia: civile ordinario · revisione 13 · ultimo controllo 28/11/2026 18:54
+- ID: `ist-rito-semplificato` · materia: civile ordinario · revisione 13 · ultimo controllo 28/11/2026 19:00
 - Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 281-decies c.p.c., art. 281-undecies c.p.c., art. 281-duodecies c.p.c., art. 281-terdecies c.p.c..

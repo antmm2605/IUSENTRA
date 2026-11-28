@@ -65140,3 +65140,48 @@ rinominate: 0
 invariate: 724
 ritirate: 0
 schede: 781
+
+## [2026-11-28T19:00:25+01:00] aggiornamento | Annullamento del contratto (vizi del consenso, incapacità)
+event_id: aed43932f52d2b387aa8
+scheda: ist-annullamento
+status: completato
+revision: 21 -> 22
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T19:00:25+01:00] aggiornamento | Delitti di comune pericolo mediante frode
+event_id: 33571bf27ff671fe39f2
+scheda: ist-cp-delitti-di-comune-pericolo-mediante-frode
+status: completato
+revision: 14 -> 15
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T19:00:25+01:00] aggiornamento | Delitti contro la vita e l'incolumità individuale
+event_id: 57532bf39f8a098529d1
+scheda: ist-cp-delitti-contro-la-vita-e-l-incolumita-individuale
+status: completato
+revision: 18 -> 19
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T19:00:25+01:00] aggiornamento | Omicidio colposo
+event_id: 43226ee2e511ee74deca
+scheda: ist-cp-omicidio-colposo
+status: completato
+revision: 15 -> 16
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T19:00:25+01:00] aggiornamento | Omicidio stradale o nautico
+event_id: 96b07f2e5210f4ca0255
+scheda: ist-cp-omicidio-stradale-o-nautico
+status: completato
+revision: 14 -> 15
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T19:00:25+01:00] controllo | passaggio di controllo
+event_id: 1d28ec96922810aab56b
+status: completato
+generate: 0
+aggiornate: 5
+rinominate: 0
+invariate: 776
+ritirate: 0
+schede: 781

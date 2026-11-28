@@ -1,6 +1,6 @@
 # Esecuzione degli obblighi di fare e non fare; misure coercitive (artt. 612 e 614-bis)
 
-- ID: `ist-obblighi-fare` · materia: esecuzione · revisione 12 · ultimo controllo 28/11/2026 18:54
+- ID: `ist-obblighi-fare` · materia: esecuzione · revisione 12 · ultimo controllo 28/11/2026 19:00
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** precetto e ricorso al giudice dell'esecuzione per le modalità dell'esecuzione; misura coercitiva per ogni giorno di ritardo.

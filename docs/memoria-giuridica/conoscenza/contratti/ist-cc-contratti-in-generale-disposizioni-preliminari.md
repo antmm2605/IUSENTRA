@@ -1,6 +1,6 @@
 # Contratti in generale: disposizioni preliminari
 
-- ID: `ist-cc-contratti-in-generale-disposizioni-preliminari` · materia: contratti · revisione 13 · ultimo controllo 28/11/2026 18:54
+- ID: `ist-cc-contratti-in-generale-disposizioni-preliminari` · materia: contratti · revisione 13 · ultimo controllo 28/11/2026 19:00
 - Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1321 c.c., art. 1322 c.c., art. 1323 c.c., art. 1324 c.c..

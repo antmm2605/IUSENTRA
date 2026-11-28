@@ -1,6 +1,6 @@
 # Estinzione delle misure
 
-- ID: `ist-cpp-estinzione-delle-misure` · materia: procedura penale · revisione 11 · ultimo controllo 28/11/2026 18:54
+- ID: `ist-cpp-estinzione-delle-misure` · materia: procedura penale · revisione 11 · ultimo controllo 28/11/2026 19:00
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 299 c.p.p., art. 300 c.p.p., art. 301 c.p.p., art. 302 c.p.p..

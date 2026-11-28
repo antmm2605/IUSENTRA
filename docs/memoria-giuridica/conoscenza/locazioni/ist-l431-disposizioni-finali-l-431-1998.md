@@ -1,6 +1,6 @@
 # Disposizioni finali (l. 431/1998)
 
-- ID: `ist-l431-disposizioni-finali-l-431-1998` · materia: locazioni · revisione 7 · ultimo controllo 28/11/2026 18:54
+- ID: `ist-l431-disposizioni-finali-l-431-1998` · materia: locazioni · revisione 7 · ultimo controllo 28/11/2026 19:00
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 12 l. 431/1998, art. 13 l. 431/1998, art. 14 l. 431/1998, art. 15 l. 431/1998.

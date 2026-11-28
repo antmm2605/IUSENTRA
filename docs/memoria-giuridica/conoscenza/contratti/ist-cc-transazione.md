@@ -1,6 +1,6 @@
 # Transazione (c.c., artt. 1965-1976)
 
-- ID: `ist-cc-transazione` · materia: contratti · revisione 14 · ultimo controllo 28/11/2026 18:54
+- ID: `ist-cc-transazione` · materia: contratti · revisione 14 · ultimo controllo 28/11/2026 19:00
 - Stato: lacune · fonti dirette: 27 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1965 c.c., art. 1966 c.c., art. 1967 c.c., art. 1968 c.c..

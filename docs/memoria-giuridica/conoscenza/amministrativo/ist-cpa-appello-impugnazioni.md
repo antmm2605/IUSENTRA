@@ -1,6 +1,6 @@
 # Appello (impugnazioni)
 
-- ID: `ist-cpa-appello-impugnazioni` · materia: amministrativo · revisione 7 · ultimo controllo 28/11/2026 18:54
+- ID: `ist-cpa-appello-impugnazioni` · materia: amministrativo · revisione 7 · ultimo controllo 28/11/2026 19:00
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 100 c.p.a., art. 101 c.p.a., art. 102 c.p.a., art. 103 c.p.a..

@@ -1,6 +1,6 @@
 # Trattazione della causa
 
-- ID: `ist-cpc-trattazione-della-causa` · materia: civile ordinario · revisione 9 · ultimo controllo 28/11/2026 18:54
+- ID: `ist-cpc-trattazione-della-causa` · materia: civile ordinario · revisione 9 · ultimo controllo 28/11/2026 19:00
 - Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 180 c.p.c., art. 181 c.p.c., art. 182 c.p.c., art. 183 c.p.c..

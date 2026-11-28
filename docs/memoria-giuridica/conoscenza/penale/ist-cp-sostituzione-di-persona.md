@@ -1,6 +1,6 @@
 # Sostituzione di persona
 
-- ID: `ist-cp-sostituzione-di-persona` · materia: penale · revisione 10 · ultimo controllo 28/11/2026 18:54
+- ID: `ist-cp-sostituzione-di-persona` · materia: penale · revisione 10 · ultimo controllo 28/11/2026 19:00
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 494 c.p..

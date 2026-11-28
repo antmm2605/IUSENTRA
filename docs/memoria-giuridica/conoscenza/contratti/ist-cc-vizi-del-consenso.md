@@ -1,6 +1,6 @@
 # Vizi del consenso
 
-- ID: `ist-cc-vizi-del-consenso` · materia: contratti · revisione 13 · ultimo controllo 28/11/2026 18:54
+- ID: `ist-cc-vizi-del-consenso` · materia: contratti · revisione 13 · ultimo controllo 28/11/2026 19:00
 - Stato: verificata · fonti dirette: 30 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1427 c.c., art. 1428 c.c., art. 1429 c.c., art. 1430 c.c..

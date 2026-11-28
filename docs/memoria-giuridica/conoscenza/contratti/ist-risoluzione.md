@@ -1,6 +1,6 @@
 # Risoluzione per inadempimento
 
-- ID: `ist-risoluzione` · materia: contratti · revisione 24 · ultimo controllo 28/11/2026 18:54
+- ID: `ist-risoluzione` · materia: contratti · revisione 24 · ultimo controllo 28/11/2026 19:00
 - Stato: verificata · fonti dirette: 40 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda giudiziale di risoluzione per inadempimento con risarcimento del danno (o diffida ad adempiere prima).

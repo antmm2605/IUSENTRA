@@ -1,6 +1,6 @@
 # Delitti contro la vita e l'incolumità individuale
 
-- ID: `ist-cp-delitti-contro-la-vita-e-l-incolumita-individuale` · materia: penale · revisione 18 · ultimo controllo 28/11/2026 18:54
+- ID: `ist-cp-delitti-contro-la-vita-e-l-incolumita-individuale` · materia: penale · revisione 19 · ultimo controllo 28/11/2026 19:00
 - Stato: lacune · fonti dirette: 42 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 575 c.p., art. 576 c.p., art. 577 c.p., art. 577-bis c.p..
@@ -82,7 +82,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - nessuno
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (giudice_rito): E-P2: la lacuna attribuiva alla corte d'assise (art. 5, lett. c, c.p.p.) le ipotesi con la morte degli artt. 589 e 589-bis, colposi.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 38 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 120/2026, Corte costituzionale, n. 203/2025, Corte costituzionale, n. 151/2025, Corte costituzionale, n. 203/2025, Corte costituzionale, n. 197/2023, Corte costituzionale, n. 214/2021.
@@ -154,3 +153,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r16 · 28/11/2026 18:36 · contenuto delle regole cambiato con le stesse fonti
 - r17 · 28/11/2026 18:47 · fonti cambiate: norma:cp:56
 - r18 · 28/11/2026 18:52 · contenuto delle regole cambiato con le stesse fonti
+- r19 · 28/11/2026 19:00 · contenuto delle regole cambiato con le stesse fonti

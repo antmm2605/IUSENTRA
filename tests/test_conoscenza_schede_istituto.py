@@ -931,8 +931,9 @@ def test_scheda_con_errore_segnalato_non_e_verificata():
         assert s["stato_verifica"] == "lacune", ident
         assert any(x.startswith("Errore segnalato dalla revisione giuridica") for x in s["lacune"]), ident
     # Corretto ma non ancora riletto dal valutatore: resta «con lacune» e lo dichiara.
-    corretta = consultazione.scheda("ist-cp-omicidio-colposo")
-    assert any("corretto il 28/11/2026 e non ancora ricontrollato" in x for x in corretta["lacune"])
+    for ident, errori in segnalate.items():
+        if any(e["stato"] == "corretto_da_ricontrollare" for e in errori) and consultazione.scheda(ident):
+            assert any("non ancora ricontrollato" in x for x in consultazione.scheda(ident)["lacune"]), ident
     # Un errore ricontrollato dal valutatore non blocca più: la scheda non lo riporta fra le lacune.
     assert all(e["stato"] == "ricontrollato" for e in segnalate["ist-opposizione-di"])
     assert not any(x.startswith("Errore segnalato dalla revisione giuridica")
@@ -1212,3 +1213,12 @@ def test_revisione_4_seconda_rilettura():
     assert any("trattativa individuale" in v for v in _voci("ist-cc-mutuo", "giudice_rito"))
     assert any("art. 56" in v for s in consultazione.schede() if s["materia"] == "penale" for v in _voci(s["id"], "giudice_rito"))
     assert any("senza dolo o colpa grave" in v for v in _voci("ist-cc-assicurazione-disposizioni-generali", "eccezioni"))
+
+
+def test_tentativo_dei_delitti_puniti_con_l_ergastolo():
+    """Art. 56 c.p.: il tentativo di un delitto punito con l'ergastolo è punito con la reclusione non inferiore a dodici
+    anni; resta la corte di assise, salvo il tentato omicidio escluso dall'art. 5, lett. a), c.p.p."""
+    from lex.conoscenza import penale
+
+    t = penale.competenza_dalla_pena("cp:438")[0][0][0].testo
+    assert "non inferiore a dodici anni" in t and "tranne il tentato omicidio" in t

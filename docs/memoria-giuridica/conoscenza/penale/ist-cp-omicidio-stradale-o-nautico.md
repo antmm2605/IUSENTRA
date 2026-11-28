@@ -1,6 +1,6 @@
 # Omicidio stradale o nautico
 
-- ID: `ist-cp-omicidio-stradale-o-nautico` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 18:54
+- ID: `ist-cp-omicidio-stradale-o-nautico` · materia: penale · revisione 15 · ultimo controllo 28/11/2026 19:00
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 589-bis c.p..
@@ -48,7 +48,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - nessuno
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (giudice_rito): E-P2: la lacuna attribuiva alla corte d'assise (art. 5, lett. c, c.p.p.) le ipotesi con la morte dell'art. 589-bis, che è colposo.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 40267/2026, Corte di Cassazione — penale, sez. 4, n. 40004/2026, Corte di Cassazione — penale, sez. 4, n. 39526/2026, Corte costituzionale, n. 32/2026, Corte costituzionale, n. 195/2023, Corte costituzionale, n. 146/2023.
@@ -82,3 +81,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r12 · 28/11/2026 18:36 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 28/11/2026 18:47 · fonti cambiate: norma:cp:56
 - r14 · 28/11/2026 18:52 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 28/11/2026 19:00 · contenuto delle regole cambiato con le stesse fonti

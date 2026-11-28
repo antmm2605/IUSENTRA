@@ -1,6 +1,6 @@
 # Altri diritti del consumatore
 
-- ID: `ist-dlgs206-altri-diritti-del-consumatore` · materia: consumatori · revisione 7 · ultimo controllo 28/11/2026 18:54
+- ID: `ist-dlgs206-altri-diritti-del-consumatore` · materia: consumatori · revisione 7 · ultimo controllo 28/11/2026 19:00
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 60 d.lgs. 206/2005 (codice del consumo), art. 61 d.lgs. 206/2005 (codice del consumo), art. 62 d.lgs. 206/2005 (codice del consumo), art. 63 d.lgs. 206/2005 (codice del consumo).

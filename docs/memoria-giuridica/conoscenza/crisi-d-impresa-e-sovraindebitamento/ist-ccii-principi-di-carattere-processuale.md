@@ -1,6 +1,6 @@
 # Principi di carattere processuale
 
-- ID: `ist-ccii-principi-di-carattere-processuale` · materia: crisi d'impresa e sovraindebitamento · revisione 8 · ultimo controllo 28/11/2026 18:54
+- ID: `ist-ccii-principi-di-carattere-processuale` · materia: crisi d'impresa e sovraindebitamento · revisione 8 · ultimo controllo 28/11/2026 19:00
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 7 d.lgs. 14/2019 (CCII), art. 8 d.lgs. 14/2019 (CCII), art. 9 d.lgs. 14/2019 (CCII), art. 10 d.lgs. 14/2019 (CCII).

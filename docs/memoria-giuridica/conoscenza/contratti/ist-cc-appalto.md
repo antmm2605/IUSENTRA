@@ -1,6 +1,6 @@
 # Appalto (c.c., artt. 1655-1677-bis)
 
-- ID: `ist-cc-appalto` · materia: contratti · revisione 15 · ultimo controllo 28/11/2026 18:54
+- ID: `ist-cc-appalto` · materia: contratti · revisione 15 · ultimo controllo 28/11/2026 19:00
 - Stato: verificata · fonti dirette: 41 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1655 c.c., art. 1656 c.c., art. 1657 c.c., art. 1658 c.c..

@@ -450,8 +450,12 @@ _MONO = Rif("cpp:33ter", "in tutti i casi non previsti dall'articolo 33-bis")
 def giudice_dalla_cornice(c: Cornice) -> tuple[str, list[Rif]] | None:
     """Il ragionamento scritto: pena massima → norma del c.p.p. → giudice e rito. ``None`` se la cornice non basta."""
     if c.specie == "ergastolo":
-        return ("pena: ergastolo → art. 5, comma 1, lett. a), c.p.p. → corte di assise; citazione diretta: no",
-                [Rif("cpp:5", "per i delitti per i quali la legge stabilisce la pena dell'ergastolo"), _ART4])
+        return ("pena: ergastolo → art. 5, comma 1, lett. a), c.p.p. → corte di assise; citazione diretta: no. Per il "
+                "delitto tentato la pena è la reclusione non inferiore a dodici anni (art. 56 c.p.) e la competenza resta "
+                "della corte di assise, tranne il tentato omicidio, che la stessa lett. a) esclude",
+                [Rif("cpp:5", "per i delitti per i quali la legge stabilisce la pena dell'ergastolo"), _ART4,
+                 Rif("cp:56", "con la reclusione non inferiore a dodici anni, se la pena stabilita e' l'ergastolo"),
+                 Rif("cpp:5", "esclusi i delitti, comunque aggravati, di tentato omicidio")])
     if c.specie in ("arresto", "ammenda"):
         return ("pena: arresto o ammenda, quindi contravvenzione → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → "
                 "tribunale in composizione monocratica; citazione diretta: sì",

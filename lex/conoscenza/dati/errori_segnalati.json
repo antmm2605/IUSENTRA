@@ -468,8 +468,10 @@
     "classe": "norma decisiva mancante",
     "errore": "Manca la decorrenza dalla conclusione del contratto per l'incapacità naturale.",
     "regola_corretta": "Artt. 428, terzo comma, e 1442, terzo comma, c.c.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione, rilettura finale (28/11/2026, commit fbf1eb85)"
    }
   ],
   "ist-cc-vizi-del-consenso": [
@@ -690,8 +692,10 @@
     "classe": "affermazione sbagliata",
     "errore": "E-P2: la lacuna attribuiva alla corte d'assise (art. 5, lett. c, c.p.p.) le ipotesi con la morte dell'art. 589, che è colposo.",
     "regola_corretta": "Art. 5, comma 1, lett. c), c.p.p.: solo delitti dolosi; il controllo guarda il delitto dell'articolo.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione, rilettura finale (28/11/2026, commit fbf1eb85)"
    }
   ],
   "ist-cp-omicidio-stradale-o-nautico": [
@@ -702,8 +706,10 @@
     "classe": "affermazione sbagliata",
     "errore": "E-P2: la lacuna attribuiva alla corte d'assise (art. 5, lett. c, c.p.p.) le ipotesi con la morte dell'art. 589-bis, che è colposo.",
     "regola_corretta": "Art. 5, comma 1, lett. c), c.p.p.: solo delitti dolosi; il controllo guarda il delitto dell'articolo.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione, rilettura finale (28/11/2026, commit fbf1eb85)"
    }
   ],
   "ist-cp-delitti-contro-la-vita-e-l-incolumita-individuale": [
@@ -714,8 +720,10 @@
     "classe": "affermazione sbagliata",
     "errore": "E-P2: la lacuna attribuiva alla corte d'assise (art. 5, lett. c, c.p.p.) le ipotesi con la morte degli artt. 589 e 589-bis, colposi.",
     "regola_corretta": "Art. 5, comma 1, lett. c), c.p.p.: solo delitti dolosi; resta l'art. 591 (doloso).",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione, rilettura finale (28/11/2026, commit fbf1eb85)"
    }
   ]
  }

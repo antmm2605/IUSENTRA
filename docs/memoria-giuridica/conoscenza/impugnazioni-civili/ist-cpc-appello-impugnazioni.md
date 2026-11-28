@@ -1,6 +1,6 @@
 # Appello (impugnazioni)
 
-- ID: `ist-cpc-appello-impugnazioni` · materia: impugnazioni civili · revisione 9 · ultimo controllo 28/11/2026 18:54
+- ID: `ist-cpc-appello-impugnazioni` · materia: impugnazioni civili · revisione 9 · ultimo controllo 28/11/2026 19:00
 - Stato: verificata · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 339 c.p.c., art. 340 c.p.c., art. 341 c.p.c., art. 342 c.p.c..

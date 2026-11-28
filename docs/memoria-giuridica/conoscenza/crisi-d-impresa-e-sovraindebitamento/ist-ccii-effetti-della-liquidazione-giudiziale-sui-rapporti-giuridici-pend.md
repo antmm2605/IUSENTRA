@@ -1,6 +1,6 @@
 # Effetti della liquidazione giudiziale sui rapporti giuridici pendenti
 
-- ID: `ist-ccii-effetti-della-liquidazione-giudiziale-sui-rapporti-giuridici-pend` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 28/11/2026 18:54
+- ID: `ist-ccii-effetti-della-liquidazione-giudiziale-sui-rapporti-giuridici-pend` · materia: crisi d'impresa e sovraindebitamento · revisione 5 · ultimo controllo 28/11/2026 19:00
 - Stato: lacune · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 172 d.lgs. 14/2019 (CCII), art. 173 d.lgs. 14/2019 (CCII), art. 174 d.lgs. 14/2019 (CCII), art. 175 d.lgs. 14/2019 (CCII).

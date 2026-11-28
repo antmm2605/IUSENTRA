@@ -328,6 +328,9 @@ CI_TEST_SUITES: dict[str, tuple[Path, ...]] = {
         REPO_ROOT / "tests" / "test_telematico_repository.py",
         REPO_ROOT / "tests" / "test_telematico_workflow.py",
         REPO_ROOT / "tests" / "test_telematico_resilience.py",
+        # 12 test, quanti gli shard: la divisione è per posizione in ordine alfabetico, quindi ogni shard ne
+        # riceve uno e tutti gli altri test restano nello shard di prima.
+        REPO_ROOT / "tests" / "test_storage_invalidazione_connessioni.py",
     ),
     "e2e-smoke": (
         REPO_ROOT / "tests" / "e2e" / "test_studio_reale_flow.py",

@@ -1,7 +1,7 @@
 # Incapacità (c.c., artt. 1425-1426)
 
-- ID: `ist-cc-incapacita` · materia: contratti · revisione 8 · ultimo controllo 28/11/2026 18:15
-- Stato: verificata · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-incapacita` · materia: contratti · revisione 10 · ultimo controllo 28/11/2026 18:19
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1425 c.c., art. 1426 c.c..
 
@@ -18,7 +18,7 @@
 - Il contratto non è annullabile se il minore ha occultato con raggiri la sua minore età; la semplice dichiarazione di essere maggiorenne non impedisce l'impugnazione. — _art. 1426 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-- Annullamento per incapacità o vizio del consenso: l'azione si prescrive in cinque anni, che decorrono da quando è cessata la violenza, è stato scoperto l'errore o il dolo, è cessato lo stato di interdizione o di inabilitazione o il minore è diventato maggiorenne. Chi è convenuto per l'esecuzione del contratto può opporre l'annullabilità anche dopo che l'azione si è prescritta. — _art. 1442 c.c._ (ancora letterale trovata nel testo vigente)
+- Annullamento per incapacità: l'azione si prescrive in cinque anni. Per l'incapacità legale (interdetto, inabilitato, minore) i cinque anni decorrono da quando è cessato lo stato di interdizione o di inabilitazione o il minore è diventato maggiorenne. Per l'incapacità d'intendere o di volere di chi non è interdetto (art. 428 c.c.) decorrono invece dal giorno in cui il contratto è stato concluso, anche se la persona è ancora malata. Chi è convenuto per l'esecuzione del contratto può opporre l'annullabilità anche dopo che l'azione si è prescritta. — _art. 1442 c.c.; art. 428 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Il contratto è annullabile se una delle parti era legalmente incapace di contrattare. — _art. 1425 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -48,6 +48,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - nessuno
 
 ## Limiti e lacune dichiarate
+- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (termini): Decorrenza dei cinque anni data dalla cessazione dello stato di incapacità anche per l'incapacità naturale: chi conta dalla guarigione lascia prescrivere l'azione.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 1 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 24435/2025.
@@ -56,6 +57,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 1425 c.c. (Incapacità delle parti) — testo vigente, aggiornamento archivio n.d., versione `3ab729cf571a401c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1425
 - art. 1426 c.c. (Raggiri usati dal minore) — testo vigente, aggiornamento archivio n.d., versione `09cabdc9ec73c49a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1426
 - art. 1442 c.c. (Prescrizione dell'azione di annullamento) — testo vigente, aggiornamento archivio n.d., versione `f3a403da76fceb88` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1442
+- art. 428 c.c. (Atti compiuti da persona incapace d'intendere o di volere) — testo vigente, aggiornamento archivio n.d., versione `8f087722aa01c0fc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art428
 - art. 12 c.p.c. (Cause relative a rapporti obbligatori, a locazioni e a divisioni) — testo vigente, aggiornamento archivio n.d., versione `1bd86e47e95380d1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art12
 - art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
@@ -83,3 +85,5 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 28/11/2026 17:32 · fonti cambiate: norma:cc:1341, norma:cc:1442, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+- r9 · 28/11/2026 18:19 · fonti cambiate: norma:cc:428
+- r10 · 28/11/2026 18:19 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Astensione, ricusazione e responsabilità dei giudici
 
-- ID: `ist-cpc-astensione-della-ricusazione-e-della-responsabilita-dei-giudici` · materia: civile ordinario · revisione 11 · ultimo controllo 28/11/2026 18:15
+- ID: `ist-cpc-astensione-della-ricusazione-e-della-responsabilita-dei-giudici` · materia: civile ordinario · revisione 11 · ultimo controllo 28/11/2026 18:19
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 51 c.p.c., art. 52 c.p.c., art. 53 c.p.c., art. 54 c.p.c..

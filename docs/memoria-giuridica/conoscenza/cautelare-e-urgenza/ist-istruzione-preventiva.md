@@ -1,6 +1,6 @@
 # Istruzione preventiva (testimoni a futura memoria, art. 692)
 
-- ID: `ist-istruzione-preventiva` · materia: cautelare e urgenza · revisione 13 · ultimo controllo 28/11/2026 18:15
+- ID: `ist-istruzione-preventiva` · materia: cautelare e urgenza · revisione 13 · ultimo controllo 28/11/2026 18:19
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per assunzione di testimoni a futura memoria.

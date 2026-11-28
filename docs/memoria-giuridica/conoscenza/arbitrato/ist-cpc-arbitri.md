@@ -1,6 +1,6 @@
 # Arbitri (c.p.c., artt. 809-815)
 
-- ID: `ist-cpc-arbitri` · materia: arbitrato · revisione 10 · ultimo controllo 28/11/2026 18:15
+- ID: `ist-cpc-arbitri` · materia: arbitrato · revisione 10 · ultimo controllo 28/11/2026 18:19
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 809 c.p.c., art. 810 c.p.c., art. 811 c.p.c., art. 812 c.p.c..

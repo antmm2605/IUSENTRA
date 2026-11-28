@@ -1,6 +1,6 @@
 # Delitti contro la personalità individuale
 
-- ID: `ist-cp-delitti-contro-la-personalita-individuale` · materia: penale · revisione 17 · ultimo controllo 28/11/2026 18:15
+- ID: `ist-cp-delitti-contro-la-personalita-individuale` · materia: penale · revisione 17 · ultimo controllo 28/11/2026 18:19
 - Stato: lacune · fonti dirette: 28 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 600 c.p., art. 600-bis c.p., art. 600-ter c.p., art. 600-quater c.p..

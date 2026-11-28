@@ -1,6 +1,6 @@
 # Impossibilità sopravvenuta
 
-- ID: `ist-cc-impossibilita-sopravvenuta` · materia: contratti · revisione 10 · ultimo controllo 28/11/2026 18:15
+- ID: `ist-cc-impossibilita-sopravvenuta` · materia: contratti · revisione 10 · ultimo controllo 28/11/2026 18:19
 - Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1463 c.c., art. 1464 c.c., art. 1465 c.c., art. 1466 c.c..

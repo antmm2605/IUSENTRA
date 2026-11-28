@@ -1,6 +1,6 @@
 # Atti introduttivi
 
-- ID: `ist-cpp-atti-introduttivi` · materia: procedura penale · revisione 8 · ultimo controllo 28/11/2026 18:15
+- ID: `ist-cpp-atti-introduttivi` · materia: procedura penale · revisione 8 · ultimo controllo 28/11/2026 18:19
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 484 c.p.p., art. 489 c.p.p., art. 490 c.p.p., art. 491 c.p.p..

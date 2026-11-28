@@ -1,6 +1,6 @@
 # Forma del contratto
 
-- ID: `ist-cc-forma-del-contratto` · materia: contratti · revisione 9 · ultimo controllo 28/11/2026 18:15
+- ID: `ist-cc-forma-del-contratto` · materia: contratti · revisione 9 · ultimo controllo 28/11/2026 18:19
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1350 c.c., art. 1351 c.c., art. 1352 c.c..

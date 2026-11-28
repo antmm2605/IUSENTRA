@@ -1,7 +1,7 @@
 # Obbligazioni del venditore
 
-- ID: `ist-cc-obbligazioni-del-venditore` · materia: contratti · revisione 9 · ultimo controllo 28/11/2026 18:15
-- Stato: verificata · fonti dirette: 37 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-obbligazioni-del-venditore` · materia: contratti · revisione 11 · ultimo controllo 28/11/2026 18:19
+- Stato: lacune · fonti dirette: 39 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1476 c.c., art. 1477 c.c., art. 1478 c.c., art. 1479 c.c..
 
@@ -25,6 +25,7 @@
 - Il patto con cui si esclude o si limita la garanzia non ha effetto, se il venditore ha in mala fede taciuto al compratore i vizi della cosa. — _art. 1490 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
+- Compratore consumatore e venditore professionista: non valgono gli otto giorni e l'anno dell'art. 1495 c.c., ma il codice del consumo. Il venditore risponde dei difetti di conformità che si manifestano entro due anni dalla consegna; l'azione si prescrive in ventisei mesi dalla consegna; il difetto che si manifesta entro un anno si presume già esistente alla consegna, salvo prova contraria. Per i beni usati le parti possono ridurre i termini, non sotto un anno (vedi la scheda sulla garanzia di conformità). — _art. 133 d.lgs. 206/2005 (codice del consumo); art. 135 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 - Il compratore decade dal diritto alla garanzia, se non denunzia i vizi al venditore entro otto giorni dalla scoperta, salvo il diverso termine stabilito dalle parti o dalla legge. — _art. 1495 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'azione si prescrive, in ogni caso, in un anno dalla consegna; ma il compratore, che sia convenuto per l'esecuzione del contratto, può sempre far valere la garanzia, purché il vizio della cosa sia stato denunziato entro otto giorni dalla scoperta e prima del decorso dell'anno dalla consegna. — _art. 1495 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Tuttavia il diritto di ottenere la risoluzione è soggetto alla decadenza e alla prescrizione stabilite dall'art. 1495. — _art. 1497 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -61,6 +62,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - nessuno
 
 ## Limiti e lacune dichiarate
+- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (termini): Otto giorni e un anno dell'art. 1495 dati anche al compratore consumatore.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29538/2026, Corte di Cassazione — civile, sez. 2, n. 26486/2026, Corte di Cassazione — civile, sez. 2, n. 27621/2026, Corte di Cassazione — civile, sez. 2, n. 16919/2026, Corte di Cassazione — civile, sez. 2, n. 16630/2026, Corte di Cassazione — civile, sez. 2, n. 29268/2026.
@@ -88,6 +90,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1495 c.c. (Termini e condizioni per l'azione) — testo vigente, aggiornamento archivio n.d., versione `70cd3b0c5c23b82d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1495
 - art. 1496 c.c. (Vendita di animali) — testo vigente, aggiornamento archivio n.d., versione `9917257502e6b28b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1496
 - art. 1497 c.c. (Mancanza di qualità) — testo vigente, aggiornamento archivio n.d., versione `8772bc620240e628` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1497
+- art. 133 d.lgs. 206/2005 (codice del consumo) (Termini) — testo vigente, aggiornamento archivio 11/11/2026, versione `6f6c72b871a2e608` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art133
+- art. 135 d.lgs. 206/2005 (codice del consumo) (Onere della prova) — testo vigente, aggiornamento archivio 11/11/2026, versione `cedfd1c0e3506f94` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art135
 - art. 12 c.p.c. (Cause relative a rapporti obbligatori, a locazioni e a divisioni) — testo vigente, aggiornamento archivio n.d., versione `1bd86e47e95380d1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art12
 - art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
@@ -118,3 +122,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15632/2026, pronuncia:Corte di Cassazione — civile|25139/2026
 - r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 28/11/2026 17:32 · fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+- r10 · 28/11/2026 18:19 · fonti cambiate: norma:dlgs206:133, norma:dlgs206:135
+- r11 · 28/11/2026 18:19 · contenuto delle regole cambiato con le stesse fonti

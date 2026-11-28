@@ -684,6 +684,10 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
             _aggiungi(sez[sezione], v, sez)
 
     _aggiungi_regole(da_aggiungere)
+    if ist.materia == "contratti":
+        # La norma decisiva scritta dalla revisione giuridica va in testa alla sezione (ordinamento stabile).
+        for k in sez:
+            sez[k].sort(key=lambda v: v.get("etichetta") != _cz.Aggiunta.etichetta)
     # Corte costituzionale: per ogni norma usata dalla scheda (di riferimento o citata da una voce) la regola che risulta
     # dalle dichiarazioni di illegittimità annotate sul testo, solo per il comma colpito (lex/conoscenza/correzioni.py).
     from lex.harness.norme import NORME as _NORME, testo_norma as _testo_norma

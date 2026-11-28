@@ -1,7 +1,7 @@
 # Vizi e difformità nell'appalto
 
-- ID: `ist-vizi-appalto` · materia: contratti · revisione 18 · ultimo controllo 28/11/2026 18:15
-- Stato: verificata · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-vizi-appalto` · materia: contratti · revisione 20 · ultimo controllo 28/11/2026 18:19
+- Stato: lacune · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** azione di garanzia per vizi dell'appalto (artt. 1667-1668 c.c.): diffida interruttiva della prescrizione, accertamento tecnico preventivo e poi giudizio di merito per l'eliminazione dei vizi o la riduzione del prezzo.
 
@@ -22,6 +22,7 @@
 - Eccezione di inadempimento: nei contratti a prestazioni corrispettive ciascuno può rifiutarsi di adempiere se l'altro non adempie, ma non se il rifiuto è contrario alla buona fede. — _art. 1460 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
+- Rovina e gravi difetti di edifici e di altri immobili di lunga durata: l'appaltatore risponde verso il committente e i suoi aventi causa se la rovina, il pericolo di rovina o i gravi difetti si manifestano nei dieci anni dal compimento dell'opera, purché la denunzia sia fatta entro un anno dalla scoperta; il diritto si prescrive in un anno dalla denunzia. Per le altre difformità e vizi restano i sessanta giorni e i due anni dell'art. 1667 c.c. — _art. 1669 c.c.; art. 1667 c.c._ (ancora letterale trovata nel testo vigente)
 - Il committente deve, a pena di decadenza, denunziare all'appaltatore le difformità o i vizi entro sessanta giorni dalla scoperta. — _art. 1667 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'azione contro l'appaltatore si prescrive in due anni dal giorno della consegna dell'opera. — _art. 1667 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -57,6 +58,7 @@
 - Atto di citazione ordinario — `/template-atti?scheda=CIV_ORD_001`
 
 ## Limiti e lacune dichiarate
+- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (termini): Per crepe e gravi difetti di un edificio la scheda dava solo i termini dell'art. 1667 (sessanta giorni, due anni dalla consegna).
 - 23 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 29574/2026, Corte di Cassazione — civile, sez. L, n. 28751/2026, Corte di Cassazione — civile, sez. L, n. 28752/2026, Corte costituzionale, n. 7/2026, Corte costituzionale, n. 260/2021, Corte costituzionale, n. 1021/1988.
 - Giudice e rito: se il contratto d'«opera» nominato dall'art. 5 d.lgs. 28/2010 (mediazione obbligatoria) comprenda l'appalto va verificato.
 - art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
@@ -118,3 +120,5 @@
 - r16 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
 - r17 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
 - r18 · 28/11/2026 17:32 · fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+- r19 · 28/11/2026 18:19 · contenuto delle regole cambiato con le stesse fonti
+- r20 · 28/11/2026 18:19 · contenuto delle regole cambiato con le stesse fonti

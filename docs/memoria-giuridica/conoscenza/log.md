@@ -62375,3 +62375,67 @@ rinominate: 0
 invariate: 780
 ritirate: 0
 schede: 781
+
+## [2026-11-28T18:19:05+01:00] aggiornamento | Vizi e difformità nell'appalto
+event_id: c66a9573f6239e7c257b
+scheda: ist-vizi-appalto
+status: completato
+revision: 18 -> 19
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:19:05+01:00] aggiornamento | Incapacità (c.c., artt. 1425-1426)
+event_id: 9af31ce3e1845e4ab942
+scheda: ist-cc-incapacita
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cc:428
+fonti_aggiunte: norma:cc:428
+
+## [2026-11-28T18:19:05+01:00] aggiornamento | Obbligazioni del venditore
+event_id: c5241c8c6fe030dafdee
+scheda: ist-cc-obbligazioni-del-venditore
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:dlgs206:133, norma:dlgs206:135
+fonti_aggiunte: norma:dlgs206:133, norma:dlgs206:135
+
+## [2026-11-28T18:19:05+01:00] controllo | passaggio di controllo
+event_id: 09b660a3af2d56d12a5a
+status: completato
+generate: 0
+aggiornate: 3
+rinominate: 0
+invariate: 778
+ritirate: 0
+schede: 781
+
+## [2026-11-28T18:19:41+01:00] aggiornamento | Vizi e difformità nell'appalto
+event_id: 8152efcca911e9a84086
+scheda: ist-vizi-appalto
+status: completato
+revision: 19 -> 20
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:19:41+01:00] aggiornamento | Incapacità (c.c., artt. 1425-1426)
+event_id: 1b3f675721a1875b1665
+scheda: ist-cc-incapacita
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:19:41+01:00] aggiornamento | Obbligazioni del venditore
+event_id: 24f9163196b49e1f563b
+scheda: ist-cc-obbligazioni-del-venditore
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:19:41+01:00] controllo | passaggio di controllo
+event_id: c444512d11d107fc6a12
+status: completato
+generate: 0
+aggiornate: 3
+rinominate: 0
+invariate: 778
+ritirate: 0
+schede: 781

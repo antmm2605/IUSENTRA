@@ -1,6 +1,6 @@
 # Remissione della querela
 
-- ID: `ist-remissione-querela` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 18:15
+- ID: `ist-remissione-querela` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 18:19
 - Stato: verificata · fonti dirette: 2 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di remissione all'autorità procedente (o a un ufficiale di polizia giudiziaria) e accettazione del querelato.

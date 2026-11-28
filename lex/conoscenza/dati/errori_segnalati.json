@@ -415,6 +415,42 @@
     "stato": "corretto_da_ricontrollare",
     "corretto_il": "2026-11-28"
    }
+  ],
+  "ist-cc-incapacita": [
+   {
+    "revisione": "quarta revisione giuridica (28/11/2026)",
+    "sezione": "termini",
+    "peso": "pieno",
+    "classe": "affermazione sbagliata",
+    "errore": "Decorrenza dei cinque anni data dalla cessazione dello stato di incapacità anche per l'incapacità naturale: chi conta dalla guarigione lascia prescrivere l'azione.",
+    "regola_corretta": "Artt. 428, terzo comma, e 1442, terzo comma, c.c.: per l'incapacità naturale cinque anni dalla conclusione del contratto; le decorrenze dell'art. 1442, secondo comma, valgono per vizio del consenso e incapacità legale.",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-28"
+   }
+  ],
+  "ist-vizi-appalto": [
+   {
+    "revisione": "quarta revisione giuridica (28/11/2026)",
+    "sezione": "termini",
+    "peso": "pieno",
+    "classe": "norma decisiva mancante",
+    "errore": "Per crepe e gravi difetti di un edificio la scheda dava solo i termini dell'art. 1667 (sessanta giorni, due anni dalla consegna).",
+    "regola_corretta": "Art. 1669 c.c.: dieci anni dal compimento, denunzia entro un anno dalla scoperta, prescrizione in un anno dalla denunzia, anche per gli aventi causa; accanto all'art. 1667.",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-28"
+   }
+  ],
+  "ist-cc-obbligazioni-del-venditore": [
+   {
+    "revisione": "quarta revisione giuridica (28/11/2026)",
+    "sezione": "termini",
+    "peso": "pieno",
+    "classe": "norma decisiva mancante",
+    "errore": "Otto giorni e un anno dell'art. 1495 dati anche al compratore consumatore.",
+    "regola_corretta": "Artt. 133 e 135 cod. consumo: responsabilità per i difetti che si manifestano entro due anni dalla consegna, prescrizione in ventisei mesi, presunzione entro un anno; usato non sotto un anno.",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-28"
+   }
   ]
  }
 }

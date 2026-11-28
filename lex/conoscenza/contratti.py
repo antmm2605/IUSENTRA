@@ -200,6 +200,60 @@ _ANNULLAMENTO_5_ANNI = _p(
                 "lo stato d'interdizione o d'inabilitazione, ovvero il minore ha raggiunto la maggiore eta'"),
     ("cc:1442", "L'annullabilita' puo' essere opposta dalla parte convenuta per l'esecuzione del contratto, anche se e' "
                 "prescritta l'azione per farla valere"))
+# Quarta revisione, errore pieno: per l'incapacità NATURALE (art. 428) il termine decorre dalla conclusione del contratto;
+# le decorrenze del secondo comma dell'art. 1442 valgono solo per il vizio del consenso e l'incapacità legale.
+_ANNULLAMENTO_INCAPACITA = _p(
+    "termini", "Annullamento per incapacità: l'azione si prescrive in cinque anni. Per l'incapacità legale (interdetto, "
+               "inabilitato, minore) i cinque anni decorrono da quando è cessato lo stato di interdizione o di inabilitazione o "
+               "il minore è diventato maggiorenne. Per l'incapacità d'intendere o di volere di chi non è interdetto (art. 428 "
+               "c.c.) decorrono invece dal giorno in cui il contratto è stato concluso, anche se la persona è ancora malata. "
+               "Chi è convenuto per l'esecuzione del contratto può opporre l'annullabilità anche dopo che l'azione si è "
+               "prescritta.",
+    ("cc:1442", "L'azione di annullamento si prescrive in cinque anni"),
+    ("cc:1442", "e' cessato lo stato d'interdizione o d'inabilitazione, ovvero il minore ha raggiunto la maggiore eta'"),
+    ("cc:1442", "Negli altri casi il termine decorre dal giorno della conclusione del contratto"),
+    ("cc:428", "L'azione si prescrive nel termine di cinque anni dal giorno in cui l'atto o il contratto e' stato compiuto"),
+    ("cc:1442", "L'annullabilita' puo' essere opposta dalla parte convenuta per l'esecuzione del contratto, anche se e' "
+                "prescritta l'azione per farla valere"))
+ETICHETTA_REVISIONE = "Regola dell'istituto (revisione giuridica)"
+
+
+def _r(sezione: str, testo: str, *rif: tuple[str, str]) -> V:
+    return (sezione, testo, rif, ETICHETTA_REVISIONE)
+
+
+# Voci che entrano sempre, anche se la sezione ha già voci: è la norma decisiva per la situazione che la scheda indica
+# (quarta revisione giuridica). Vanno in testa alla sezione.
+SEMPRE: dict[str, tuple[V, ...]] = {
+    "ist-vizi-appalto": (
+        _r("termini", "Rovina e gravi difetti di edifici e di altri immobili di lunga durata: l'appaltatore risponde verso il "
+                      "committente e i suoi aventi causa se la rovina, il pericolo di rovina o i gravi difetti si manifestano nei "
+                      "dieci anni dal compimento dell'opera, purché la denunzia sia fatta entro un anno dalla scoperta; il "
+                      "diritto si prescrive in un anno dalla denunzia. Per le altre difformità e vizi restano i sessanta giorni e "
+                      "i due anni dell'art. 1667 c.c.",
+           ("cc:1669", "se, nel corso di dieci anni dal compimento, l'opera, per vizio del suolo o per difetto della costruzione, "
+                       "rovina in tutto o in parte, ovvero presenta evidente pericolo di rovina o gravi difetti"),
+           ("cc:1669", "l'appaltatore e' responsabile nei confronti del committente e dei suoi aventi causa, purche' sia fatta "
+                       "la denunzia entro un anno dalla scoperta"),
+           ("cc:1669", "Il diritto del committente si prescrive in un anno dalla denunzia"),
+           ("cc:1667", "L'azione contro l'appaltatore si prescrive in due anni dal giorno della consegna dell'opera")),),
+    "ist-cc-obbligazioni-del-venditore": (
+        _r("termini", "Compratore consumatore e venditore professionista: non valgono gli otto giorni e l'anno dell'art. 1495 "
+                      "c.c., ma il codice del consumo. Il venditore risponde dei difetti di conformità che si manifestano entro "
+                      "due anni dalla consegna; l'azione si prescrive in ventisei mesi dalla consegna; il difetto che si "
+                      "manifesta entro un anno si presume già esistente alla consegna, salvo prova contraria. Per i beni usati "
+                      "le parti possono ridurre i termini, non sotto un anno (vedi la scheda sulla garanzia di conformità).",
+           ("dlgs206:133", "Il venditore e' responsabile nei confronti del consumatore di qualsiasi difetto di conformita' "
+                           "esistente al momento della consegna del bene"),
+           ("dlgs206:133", "che si manifesta entro due anni da tale momento"),
+           ("dlgs206:133", "si prescrive, in ogni caso, nel termine di ventisei mesi dalla consegna del bene"),
+           ("dlgs206:135", "si presume che qualsiasi difetto di conformita' che si manifesta entro un anno dal momento in cui "
+                           "il bene e' stato consegnato esistesse gia' a tale data"),
+           ("dlgs206:133", "Nel caso di beni usati le parti possono limitare la durata della responsabilita'"),
+           ("dlgs206:133", "ad un periodo di tempo non inferiore ad un anno")),),
+}
+
+
 _FIDEIUSSIONE_SEI_MESI = _p(
     "termini", "Scadenza dell'obbligazione principale: il fideiussore resta obbligato solo se il creditore, entro sei mesi, ha "
                "proposto le sue istanze contro il debitore e le ha continuate con diligenza; se la fideiussione è limitata allo "
@@ -301,7 +355,7 @@ PROPRIE: dict[str, tuple[V, ...]] = {
            ("cc:1425", "Il contratto e' annullabile se una delle parti era legalmente incapace di contrattare"),
            ("cc:1425", "quando ricorrono le condizioni stabilite dall'art. 428, il contratto stipulato da persona incapace "
                        "d'intendere o di volere")),
-        _ANNULLAMENTO_5_ANNI,
+        _ANNULLAMENTO_INCAPACITA,
         _p("eccezioni", "Il contratto non è annullabile se il minore ha occultato con raggiri la sua minore età; la semplice "
                         "dichiarazione di essere maggiorenne non impedisce l'impugnazione.",
            ("cc:1426", "Il contratto non e' annullabile, se il minore ha con raggiri occultato la sua minore eta'"),
@@ -472,6 +526,8 @@ def punti_contratti(id_scheda: str, vuote: set[str]) -> tuple[list[tuple[str, Pu
     for sezione, testo, rif, etichetta in PROPRIE.get(id_scheda, ()):
         if sezione in vuote:
             voci.append((sezione, Punto(testo, [Rif(k, a) for k, a in rif]), etichetta))
+    for sezione, testo, rif, etichetta in SEMPRE.get(id_scheda, ()):
+        voci.append((sezione, Punto(testo, [Rif(k, a) for k, a in rif]), etichetta))
     if id_scheda in NOZIONI and ("presupposti" in vuote or "presupposti_senza_nozione" in vuote):
         testo, rif = NOZIONI[id_scheda]
         voci.append(("presupposti", Punto(testo, [Rif(k, a) for k, a in rif]), ETICHETTA_NOZIONE))

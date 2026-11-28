@@ -1,6 +1,6 @@
 # Ipoteche: disposizioni generali (c.c., artt. 2808-2816)
 
-- ID: `ist-cc-ipoteche-disposizioni-generali` · materia: garanzie del credito · revisione 9 · ultimo controllo 28/11/2026 18:15
+- ID: `ist-cc-ipoteche-disposizioni-generali` · materia: garanzie del credito · revisione 9 · ultimo controllo 28/11/2026 18:19
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2808 c.c., art. 2809 c.c., art. 2810 c.c., art. 2811 c.c..

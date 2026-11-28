@@ -1,6 +1,6 @@
 # Atti: disposizioni generali (c.p.p., artt. 109-124)
 
-- ID: `ist-cpp-atti-disposizioni-generali` · materia: procedura penale · revisione 9 · ultimo controllo 28/11/2026 18:15
+- ID: `ist-cpp-atti-disposizioni-generali` · materia: procedura penale · revisione 9 · ultimo controllo 28/11/2026 18:19
 - Stato: verificata · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 109 c.p.p., art. 110 c.p.p., art. 111 c.p.p., art. 111-bis c.p.p..

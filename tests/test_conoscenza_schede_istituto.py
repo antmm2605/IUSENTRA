@@ -1128,3 +1128,16 @@ def test_revisione_4_querela_solo_per_il_reato_dell_articolo():
     assert "querela è comunque irrevocabile" in pres
     assert "già ammonito dal questore" in pres and "art. 8, comma 4, d.l. 11/2009" in pres
     assert not any(re.search(r"322-bis\. 352", t) for t in _voci("ist-cp-legge-penale"))
+
+
+def test_revisione_4_contratti_errori_pieni():
+    """Quarta revisione, errori pieni del lotto contratti: la norma decisiva per la situazione della scheda."""
+    t = " ".join(_voci("ist-cc-incapacita", "termini"))
+    assert "art. 428" in t and "dal giorno in cui il contratto è stato concluso" in t
+    t = _voci("ist-vizi-appalto", "termini")
+    assert "dieci anni dal compimento" in t[0] and "un anno dalla denunzia" in t[0]
+    t = _voci("ist-cc-obbligazioni-del-venditore", "termini")
+    assert "ventisei mesi" in t[0] and "due anni dalla consegna" in t[0]
+    for ident in ("ist-cc-incapacita", "ist-vizi-appalto", "ist-cc-obbligazioni-del-venditore"):
+        s = consultazione.scheda(ident)
+        assert s["stato_verifica"] == "lacune" and any("non ancora ricontrollato" in x for x in s["lacune"]), ident

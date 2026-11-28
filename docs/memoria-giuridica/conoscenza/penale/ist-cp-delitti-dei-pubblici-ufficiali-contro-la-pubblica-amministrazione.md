@@ -1,6 +1,6 @@
 # Delitti dei pubblici ufficiali contro la pubblica Amministrazione
 
-- ID: `ist-cp-delitti-dei-pubblici-ufficiali-contro-la-pubblica-amministrazione` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 18:15
+- ID: `ist-cp-delitti-dei-pubblici-ufficiali-contro-la-pubblica-amministrazione` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 18:19
 - Stato: lacune · fonti dirette: 39 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 314 c.p., art. 314-bis c.p., art. 316 c.p., art. 316-bis c.p..

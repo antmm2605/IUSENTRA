@@ -1,6 +1,6 @@
 # Giurisdizione (d.lgs. 165/2001, artt. 63-66)
 
-- ID: `ist-dlgs165-giurisdizione` · materia: pubblico impiego · revisione 9 · ultimo controllo 28/11/2026 18:15
+- ID: `ist-dlgs165-giurisdizione` · materia: pubblico impiego · revisione 9 · ultimo controllo 28/11/2026 18:19
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 63 d.lgs. 165/2001, art. 63-bis d.lgs. 165/2001, art. 64 d.lgs. 165/2001.

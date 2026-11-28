@@ -1,6 +1,6 @@
 # Rapporto di lavoro: disposizioni finali
 
-- ID: `ist-cc-rapporto-di-lavoro-disposizioni-finali` · materia: lavoro · revisione 8 · ultimo controllo 28/11/2026 18:15
+- ID: `ist-cc-rapporto-di-lavoro-disposizioni-finali` · materia: lavoro · revisione 8 · ultimo controllo 28/11/2026 18:19
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2126 c.c., art. 2127 c.c., art. 2128 c.c., art. 2129 c.c..

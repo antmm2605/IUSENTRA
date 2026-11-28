@@ -1,6 +1,6 @@
 # Usufrutto: disposizioni generali (c.c., artt. 978-980)
 
-- ID: `ist-cc-usufrutto-disposizioni-generali` · materia: diritti reali e condominio · revisione 9 · ultimo controllo 28/11/2026 18:08
+- ID: `ist-cc-usufrutto-disposizioni-generali` · materia: diritti reali e condominio · revisione 9 · ultimo controllo 28/11/2026 18:15
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 978 c.c., art. 979 c.c., art. 980 c.c..

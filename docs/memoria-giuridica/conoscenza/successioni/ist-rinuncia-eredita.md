@@ -1,6 +1,6 @@
 # Rinuncia all'eredità
 
-- ID: `ist-rinuncia-eredita` · materia: successioni · revisione 15 · ultimo controllo 28/11/2026 18:08
+- ID: `ist-rinuncia-eredita` · materia: successioni · revisione 15 · ultimo controllo 28/11/2026 18:15
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di rinuncia davanti al notaio o al cancelliere del tribunale del luogo di apertura della successione.

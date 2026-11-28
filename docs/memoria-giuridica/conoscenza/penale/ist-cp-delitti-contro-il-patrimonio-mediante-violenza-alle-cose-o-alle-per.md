@@ -1,6 +1,6 @@
 # Delitti contro il patrimonio mediante violenza alle cose o alle persone
 
-- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-violenza-alle-cose-o-alle-per` · materia: penale · revisione 19 · ultimo controllo 28/11/2026 18:08
+- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-violenza-alle-cose-o-alle-per` · materia: penale · revisione 19 · ultimo controllo 28/11/2026 18:15
 - Stato: lacune · fonti dirette: 36 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 624 c.p., art. 624-bis c.p., art. 625 c.p., art. 625-bis c.p..

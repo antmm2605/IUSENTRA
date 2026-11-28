@@ -1,6 +1,6 @@
 # Patto di famiglia
 
-- ID: `ist-cc-patto-di-famiglia` · materia: successioni · revisione 8 · ultimo controllo 28/11/2026 18:08
+- ID: `ist-cc-patto-di-famiglia` · materia: successioni · revisione 8 · ultimo controllo 28/11/2026 18:15
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 768-bis c.c., art. 768-ter c.c., art. 768-quater c.c., art. 768-quinquies c.c..

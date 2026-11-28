@@ -1,6 +1,6 @@
 # Servizi di comunicazione elettronica
 
-- ID: `ist-privacy-servizi-di-comunicazione-elettronica` · materia: privacy · revisione 6 · ultimo controllo 28/11/2026 18:08
+- ID: `ist-privacy-servizi-di-comunicazione-elettronica` · materia: privacy · revisione 6 · ultimo controllo 28/11/2026 18:15
 - Stato: verificata · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 121 d.lgs. 196/2003, art. 122 d.lgs. 196/2003, art. 123 d.lgs. 196/2003, art. 124 d.lgs. 196/2003.

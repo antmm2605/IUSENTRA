@@ -1,6 +1,6 @@
 # Delitti contro la pubblica amministrazione: disposizioni comuni ai capi precedenti
 
-- ID: `ist-cp-delitti-contro-la-pubblica-amministrazione-disposizioni-comuni-ai-c` · materia: penale · revisione 10 · ultimo controllo 28/11/2026 18:08
+- ID: `ist-cp-delitti-contro-la-pubblica-amministrazione-disposizioni-comuni-ai-c` · materia: penale · revisione 10 · ultimo controllo 28/11/2026 18:15
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 357 c.p., art. 358 c.p., art. 359 c.p., art. 360 c.p..

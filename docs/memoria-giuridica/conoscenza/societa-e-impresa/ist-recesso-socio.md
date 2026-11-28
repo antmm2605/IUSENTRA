@@ -1,6 +1,6 @@
 # Recesso del socio
 
-- ID: `ist-recesso-socio` · materia: società e impresa · revisione 12 · ultimo controllo 28/11/2026 18:08
+- ID: `ist-recesso-socio` · materia: società e impresa · revisione 12 · ultimo controllo 28/11/2026 18:15
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di recesso nelle forme e nei termini di legge o di statuto.

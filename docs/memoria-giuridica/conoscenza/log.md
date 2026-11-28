@@ -62357,3 +62357,21 @@ rinominate: 0
 invariate: 780
 ritirate: 0
 schede: 781
+
+## [2026-11-28T18:15:05+01:00] aggiornamento | Delitti contro la libertà morale
+event_id: e9b4e5d32359fb1f6091
+scheda: ist-cp-delitti-contro-la-liberta-morale
+status: completato
+revision: 14 -> 15
+motivo: fonti cambiate: norma:dl11_2009:8
+fonti_aggiunte: norma:dl11_2009:8
+
+## [2026-11-28T18:15:05+01:00] controllo | passaggio di controllo
+event_id: 28e555e3127210d51cfb
+status: completato
+generate: 0
+aggiornate: 1
+rinominate: 0
+invariate: 780
+ritirate: 0
+schede: 781

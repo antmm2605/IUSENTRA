@@ -36,6 +36,9 @@ AGGIUNTE: dict[str, tuple[str, str, str, str, str]] = {
                    "Delle controversie agrarie"),
     # Apprendisti e legge sui licenziamenti (Corte cost. 14/1970 e 169/1973).
     "l604:10": ("urn:nir:stato:legge:1966-07-15;604", "10", "art. 10 l. 604/1966", "art. 10 l. 604/1966", "Ambito di applicazione"),
+    # Atti persecutori: ammonimento del questore e procedibilità d'ufficio per il soggetto ammonito (quarta revisione).
+    "dl11_2009:8": ("urn:nir:stato:decreto.legge:2009-02-23;11", "8", "art. 8 d.l. 11/2009", "art. 8 d.l. 11/2009",
+                    "Ammonimento"),
 }
 
 

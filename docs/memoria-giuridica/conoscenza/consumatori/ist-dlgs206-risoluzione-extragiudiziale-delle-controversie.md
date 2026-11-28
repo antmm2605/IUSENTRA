@@ -1,6 +1,6 @@
 # Risoluzione extragiudiziale delle controversie
 
-- ID: `ist-dlgs206-risoluzione-extragiudiziale-delle-controversie` · materia: consumatori · revisione 4 · ultimo controllo 28/11/2026 18:08
+- ID: `ist-dlgs206-risoluzione-extragiudiziale-delle-controversie` · materia: consumatori · revisione 4 · ultimo controllo 28/11/2026 18:15
 - Stato: verificata · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 141 d.lgs. 206/2005 (codice del consumo), art. 141-bis d.lgs. 206/2005 (codice del consumo), art. 141-ter d.lgs. 206/2005 (codice del consumo), art. 141-quater d.lgs. 206/2005 (codice del consumo).

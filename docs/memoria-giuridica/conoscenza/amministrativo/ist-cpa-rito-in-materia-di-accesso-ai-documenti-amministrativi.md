@@ -1,6 +1,6 @@
 # Rito in materia di accesso ai documenti amministrativi
 
-- ID: `ist-cpa-rito-in-materia-di-accesso-ai-documenti-amministrativi` · materia: amministrativo · revisione 7 · ultimo controllo 28/11/2026 18:08
+- ID: `ist-cpa-rito-in-materia-di-accesso-ai-documenti-amministrativi` · materia: amministrativo · revisione 7 · ultimo controllo 28/11/2026 18:15
 - Stato: lacune · fonti dirette: 1 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 116 c.p.a..

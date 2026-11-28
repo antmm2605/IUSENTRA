@@ -242,10 +242,17 @@ def punti_penali(chiavi: list[str]) -> tuple[list[tuple[str, Punto, str]], list[
                       + ". Vanno letti sulla norma: la pena non si calcola in automatico.")
     if parziali:
         lacune.append("Competenza dalla pena scritta solo in parte. " + _raggruppa(parziali) + ".")
-    if "cp:612bis" in articoli:
-        lacune.append("Atti persecutori (art. 612-bis c.p.): si procede d'ufficio anche quando il fatto è commesso da un "
-                      "soggetto già ammonito dal questore (art. 8, comma 4, d.l. 11/2009). La norma non è nel registro "
-                      "delle norme: va letta sul testo vigente.")
+    ammoniti = [NORME[k].citazione for k in ("cp:612bis", "cp:612ter") if k in articoli]
+    if ammoniti:
+        # Legge speciale sulla procedibilità (quarta revisione): l'ammonimento del questore rende il reato procedibile
+        # d'ufficio, anche verso una persona offesa diversa.
+        voci.append(("presupposti", Punto(
+            f"{', '.join(ammoniti)}: si procede d'ufficio quando il fatto è commesso da un soggetto già ammonito dal questore, "
+            "anche se la persona offesa è diversa da quella per la cui tutela è stato adottato l'ammonimento (art. 8, comma 4, "
+            "d.l. 11/2009). Fino a quando non è proposta querela, la persona offesa può chiedere al questore l'ammonimento.",
+            [Rif("dl11_2009:8", "Si procede d'ufficio per i delitti previsti dagli articoli 612-bis e 612-ter quando il fatto "
+                                "e' commesso da soggetto ammonito ai sensi del presente articolo"),
+             Rif("dl11_2009:8", "Fino a quando non e' proposta querela per")]), ETICHETTA_PROCEDIBILITA))
     lacune.append("Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità "
                   "d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere "
                   "prevista da un altro articolo dello stesso titolo: va verificato.")

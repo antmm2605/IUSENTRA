@@ -1,6 +1,6 @@
 # Rimessione in termini (art. 153 c.p.c.)
 
-- ID: `ist-rimessione-termini` · materia: civile ordinario · revisione 8 · ultimo controllo 28/11/2026 18:08
+- ID: `ist-rimessione-termini` · materia: civile ordinario · revisione 8 · ultimo controllo 28/11/2026 18:15
 - Stato: lacune · fonti dirette: 2 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** istanza di rimessione in termini al giudice, con la prova della causa non imputabile, appena cessato l'impedimento.

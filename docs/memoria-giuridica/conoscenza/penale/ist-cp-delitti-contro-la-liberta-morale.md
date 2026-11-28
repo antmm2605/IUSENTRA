@@ -1,7 +1,7 @@
 # Delitti contro la libertà morale
 
-- ID: `ist-cp-delitti-contro-la-liberta-morale` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 18:08
-- Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-la-liberta-morale` · materia: penale · revisione 15 · ultimo controllo 28/11/2026 18:15
+- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 610 c.p., art. 611 c.p., art. 612 c.p., art. 612-bis c.p..
 
@@ -31,6 +31,7 @@
 - art. 612-ter c.p.: Si procede tuttavia d'ufficio nei casi di cui al quarto comma, nonché quando il fatto è connesso con altro delitto per il quale si deve procedere d'ufficio. — _art. 612-ter c.p._ (ancora letterale trovata nel testo vigente)
 - art. 612-quater c.p.: Il delitto è punibile a querela della persona offesa. — _art. 612-quater c.p._ (ancora letterale trovata nel testo vigente)
 - art. 612-quater c.p.: Si procede tuttavia d'ufficio se il fatto è connesso con altro delitto per il quale si deve procedere d'ufficio ovvero se è commesso nei confronti di persona incapace, per età o per infermità, o di una pubblica autorità a causa delle funzioni esercitate . — _art. 612-quater c.p._ (ancora letterale trovata nel testo vigente)
+- art. 612-bis c.p., art. 612-ter c.p.: si procede d'ufficio quando il fatto è commesso da un soggetto già ammonito dal questore, anche se la persona offesa è diversa da quella per la cui tutela è stato adottato l'ammonimento (art. 8, comma 4, d.l. 11/2009). Fino a quando non è proposta querela, la persona offesa può chiedere al questore l'ammonimento. — _art. 8 d.l. 11/2009_ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 - Il comma precedente non si applica nel caso di sofferenze risultanti unicamente dall'esecuzione di legittime misure privative o limitative di diritti. — _art. 613-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -77,7 +78,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - 21 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 40374/2026, Corte di Cassazione — penale, sez. 7, n. 38456/2026, Corte costituzionale, n. 151/2023, Corte costituzionale, n. 28/2022, Corte costituzionale, n. 248/2020, Corte di Cassazione — penale, sez. 7, n. 37601/2026.
 - Sezione incompleta: competenza e rito non sono scritti per questi articoli. art. 612-bis c.p., art. 613-bis c.p.: la pena non si legge con certezza dal testo: rinvii, aumenti, più pene o testo non consolidato. Vanno letti sulla norma: la pena non si calcola in automatico.
 - Competenza dalla pena scritta solo in parte. art. 613 c.p.: altre ipotesi dell'articolo (aumenti, rinvii o pene in più frasi) non sono lette.
-- Atti persecutori (art. 612-bis c.p.): si procede d'ufficio anche quando il fatto è commesso da un soggetto già ammonito dal questore (art. 8, comma 4, d.l. 11/2009). La norma non è nel registro delle norme: va letta sul testo vigente.
 - Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
 - Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
@@ -91,6 +91,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 613 c.p. (Stato di incapacità procurato mediante violenza) — testo vigente, aggiornamento archivio n.d., versione `a360c910501ceddb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art613
 - art. 613-bis c.p. (Tortura) — testo vigente, aggiornamento archivio n.d., versione `1beea0fca6a36ca4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art613bis
 - art. 613-ter c.p. (Istigazione del pubblico ufficiale a commettere tortura) — testo vigente, aggiornamento archivio n.d., versione `339e78b3b390d939` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art613ter
+- art. 8 d.l. 11/2009 (Ammonimento) — testo vigente, aggiornamento archivio 09/12/2023, versione `acc0c4bc94c29164` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2009-02-23;11~art8
 - art. 4 d.lgs. 274/2000 (Competenza per materia) — testo vigente, aggiornamento archivio n.d., versione `e708c73eaf78ff76` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2000-08-28;274~art4
 - art. 124 c.p. (Termine per proporre la querela) — testo vigente, aggiornamento archivio 16/07/2026, versione `10c433c455251474` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art124
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
@@ -116,3 +117,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r12 · 28/11/2026 17:13 · fonti cambiate: norma:cpp:4, norma:cpp:6
 - r13 · 28/11/2026 17:14 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 28/11/2026 18:15 · fonti cambiate: norma:dl11_2009:8

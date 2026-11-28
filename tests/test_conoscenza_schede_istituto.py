@@ -1126,5 +1126,5 @@ def test_revisione_4_querela_solo_per_il_reato_dell_articolo():
     assert "art. 610 c.p." in gruppi and "art. 646 c.p." in gruppi and "art. 617-quater c.p." in gruppi
     pres = " ".join(_voci("ist-cp-delitti-contro-la-liberta-morale", "presupposti"))
     assert "querela è comunque irrevocabile" in pres
-    assert any("d.l. 11/2009" in x for x in consultazione.scheda("ist-cp-delitti-contro-la-liberta-morale")["lacune"])
+    assert "già ammonito dal questore" in pres and "art. 8, comma 4, d.l. 11/2009" in pres
     assert not any(re.search(r"322-bis\. 352", t) for t in _voci("ist-cp-legge-penale"))

@@ -1,6 +1,6 @@
 # Effetti del pignoramento
 
-- ID: `ist-cc-effetti-del-pignoramento` · materia: esecuzione · revisione 8 · ultimo controllo 28/11/2026 18:08
+- ID: `ist-cc-effetti-del-pignoramento` · materia: esecuzione · revisione 8 · ultimo controllo 28/11/2026 18:15
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2912 c.c., art. 2913 c.c., art. 2914 c.c., art. 2915 c.c..

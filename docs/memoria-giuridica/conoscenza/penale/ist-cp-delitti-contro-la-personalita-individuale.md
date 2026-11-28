@@ -1,7 +1,7 @@
 # Delitti contro la personalità individuale
 
-- ID: `ist-cp-delitti-contro-la-personalita-individuale` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 13:22
-- Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-la-personalita-individuale` · materia: penale · revisione 16 · ultimo controllo 28/11/2026 17:19
+- Stato: lacune · fonti dirette: 28 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 600 c.p., art. 600-bis c.p., art. 600-ter c.p., art. 600-quater c.p..
 
@@ -34,6 +34,8 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 ## Giudice e rito
 - art. 600 c.p.: corte di assise, per il delitto consumato o tentato. Lo dice art. 5, comma 1, lett. d-bis), c.p.p., che nomina l'articolo. — _art. 5 c.p.p._ (ancora letterale trovata nel testo vigente)
 - art. 601 c.p.: corte di assise, per il delitto consumato o tentato. Lo dice art. 5, comma 1, lett. d-bis), c.p.p., che nomina l'articolo. — _art. 5 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 600-octies c.p., altra ipotesi dell'articolo con pena propria, nella frase che comincia «Chiunque induca un terzo all'accattonaggio, organizzi l'altrui accattonaggio, se ne avvalga o comunque lo …» («e' punito con la reclusione da due a sei anni»): pena massima: reclusione fino a sei anni, superiore a quattro anni e non a dieci → artt. 6 e 33-ter, comma 2, c.p.p. → tribunale in composizione monocratica; citazione diretta: no (art. 550, comma 1, solo fino a quattro anni nel massimo): si procede con udienza preliminare. — _art. 600-octies c.p.; art. 33-ter c.p.p.; art. 550 c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
+- Competenza dalla pena: conta la pena stabilita dalla legge per il reato, consumato o tentato; non si tiene conto della continuazione, della recidiva e delle circostanze, salvo le aggravanti con pena di specie diversa e quelle a effetto speciale. Se ne è contestata una (anche prevista da un altro articolo), giudice e rito vanno riletti su quella pena. — _art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -54,7 +56,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 20726/2024, Corte costituzionale, n. 24/2019, Corte costituzionale, n. 185/2015, Corte costituzionale, n. 163/2007, Corte di Cassazione — penale, sez. 1, n. 19036/2026, Corte di Cassazione — penale, sez. 3, n. 13312/2023.
-- Sezione incompleta: competenza e rito sono scritti solo per gli articoli che la legge nomina per numero (art. 600 c.p., art. 601 c.p.). Per gli altri 9 articoli dipendono dalla pena (artt. 5, 6, 33-bis, comma 2, e 550, comma 1, c.p.p.) e vanno letti sulla norma: la pena non si calcola in automatico.
+- Sezione incompleta: competenza e rito non sono scritti per questi articoli. art. 600-bis c.p., art. 600-ter c.p., art. 600-quater c.p., art. 600-quinquies c.p.: l'art. 33-bis, comma 1, lett. c), c.p.p. attribuisce al collegiale i delitti da 600-bis a 600-sexies puniti con reclusione non inferiore nel massimo a cinque anni: va letto ipotesi per ipotesi; art. 601.1 c.p., art. 601-bis c.p., art. 603-bis c.p.: la pena non si legge con certezza dal testo: rinvii, aumenti, più pene o testo non consolidato. Vanno letti sulla norma: la pena non si calcola in automatico.
+- Competenza dalla pena scritta solo in parte. art. 600-octies c.p.: la frase della pena «e' punito con la reclusione da uno a cinque anni» non si ancora al testo vigente (segni di modifica o note); altre ipotesi dell'articolo (aumenti, rinvii o pene in più frasi) non sono lette.
 - Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
 - Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
@@ -82,6 +85,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 603-ter c.p. (Pene accessorie) — testo vigente, aggiornamento archivio n.d., versione `4aca1747fb5f6c62` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art603ter
 - art. 604 c.p. (Fatto commesso all'estero) — testo vigente, aggiornamento archivio n.d., versione `9d192237e319f6e2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art604
 - art. 5 c.p.p. (Competenza della corte di assise) — testo vigente, aggiornamento archivio n.d., versione `ff911e9c8c323d1e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art5
+- art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
+- art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
+- art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
+- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - Corte di Cassazione — penale, sez. 1, n. 19041/2026 (testo integrale) — versione `54e5b14c5a5bfcac` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026119041S&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -98,3 +105,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r11 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 28/11/2026 13:09 · fonti cambiate: norma:cpp:5
 - r13 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 28/11/2026 17:13 · fonti cambiate: norma:cpp:33ter, norma:cpp:4, norma:cpp:550, norma:cpp:6
+- r15 · 28/11/2026 17:14 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 28/11/2026 17:17 · contenuto delle regole cambiato con le stesse fonti

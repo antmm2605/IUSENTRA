@@ -1,6 +1,6 @@
 # Sicurezza dei prodotti
 
-- ID: `ist-dlgs206-sicurezza-dei-prodotti` · materia: consumatori · revisione 7 · ultimo controllo 28/11/2026 13:22
+- ID: `ist-dlgs206-sicurezza-dei-prodotti` · materia: consumatori · revisione 7 · ultimo controllo 28/11/2026 17:19
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 102 d.lgs. 206/2005 (codice del consumo), art. 103 d.lgs. 206/2005 (codice del consumo), art. 104 d.lgs. 206/2005 (codice del consumo), art. 106 d.lgs. 206/2005 (codice del consumo).

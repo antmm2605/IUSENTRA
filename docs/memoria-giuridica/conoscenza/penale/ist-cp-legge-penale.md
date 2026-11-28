@@ -1,6 +1,6 @@
 # Legge penale
 
-- ID: `ist-cp-legge-penale` · materia: penale · revisione 11 · ultimo controllo 28/11/2026 13:22
+- ID: `ist-cp-legge-penale` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 17:19
 - Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 c.p., art. 2 c.p., art. 3 c.p., art. 3-bis c.p..
@@ -64,7 +64,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 2 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 162/2026, Corte costituzionale, n. 73/2026.
-- Sezione incompleta: competenza e rito sono scritti solo per gli articoli che la legge nomina per numero. Per gli altri 5 articoli dipendono dalla pena (artt. 5, 6, 33-bis, comma 2, e 550, comma 1, c.p.p.) e vanno letti sulla norma: la pena non si calcola in automatico.
 - Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
 - Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
@@ -100,3 +99,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 28/11/2026 13:09 · fonti cambiate: norma:cp:124
 - r11 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 17:13 · contenuto delle regole cambiato con le stesse fonti

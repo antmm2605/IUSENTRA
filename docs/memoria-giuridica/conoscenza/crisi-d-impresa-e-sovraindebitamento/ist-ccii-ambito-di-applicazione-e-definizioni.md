@@ -1,6 +1,6 @@
 # Ambito di applicazione e definizioni
 
-- ID: `ist-ccii-ambito-di-applicazione-e-definizioni` · materia: crisi d'impresa e sovraindebitamento · revisione 8 · ultimo controllo 28/11/2026 13:22
+- ID: `ist-ccii-ambito-di-applicazione-e-definizioni` · materia: crisi d'impresa e sovraindebitamento · revisione 8 · ultimo controllo 28/11/2026 17:19
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1 d.lgs. 14/2019 (CCII), art. 2 d.lgs. 14/2019 (CCII).

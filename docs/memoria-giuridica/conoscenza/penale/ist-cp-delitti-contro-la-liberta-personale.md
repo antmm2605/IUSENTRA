@@ -1,7 +1,7 @@
 # Delitti contro la libertà personale
 
-- ID: `ist-cp-delitti-contro-la-liberta-personale` · materia: penale · revisione 9 · ultimo controllo 28/11/2026 13:22
-- Stato: lacune · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-la-liberta-personale` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 17:19
+- Stato: lacune · fonti dirette: 30 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 605 c.p., art. 606 c.p., art. 607 c.p., art. 608 c.p..
 
@@ -38,6 +38,15 @@
 ## Giudice e rito
 - art. 609-bis c.p.: tribunale in composizione collegiale. Lo dice art. 33-bis, comma 1, lett. c), c.p.p., che nomina l'articolo. — _art. 33-bis c.p.p._ (ancora letterale trovata nel testo vigente)
 - art. 609-quater c.p.: tribunale in composizione collegiale. Lo dice art. 33-bis, comma 1, lett. c), c.p.p., che nomina l'articolo. — _art. 33-bis c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 605 c.p., fatto base («e' punito con la reclusione da sei mesi a otto anni»): pena massima: reclusione fino a otto anni, superiore a quattro anni e non a dieci → artt. 6 e 33-ter, comma 2, c.p.p. → tribunale in composizione monocratica; citazione diretta: no (art. 550, comma 1, solo fino a quattro anni nel massimo): si procede con udienza preliminare. — _art. 605 c.p.; art. 33-ter c.p.p.; art. 550 c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 605 c.p., ipotesi con pena propria (aggravata o diversa) («La pena e' della reclusione da uno a dieci anni, se il fatto e' commesso: 1° in danno di un ascendente, di un discendente o del coniuge; 2° da un pubblico ufficiale, con abuso dei poteri inerenti alle sue funzioni»): pena massima: reclusione fino a dieci anni, superiore a quattro anni e non a dieci → artt. 6 e 33-ter, comma 2, c.p.p. → tribunale in composizione monocratica; citazione diretta: no (art. 550, comma 1, solo fino a quattro anni nel massimo): si procede con udienza preliminare. — _art. 605 c.p.; art. 33-ter c.p.p.; art. 550 c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 606 c.p., fatto base («e' punito con la reclusione fino a tre anni»): pena massima: reclusione fino a tre anni, non superiore nel massimo a quattro anni → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione monocratica; citazione diretta: sì. — _art. 606 c.p.; art. 550 c.p.p.; art. 33-ter c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 607 c.p., fatto base («e' punito con la reclusione fino a tre anni»): pena massima: reclusione fino a tre anni, non superiore nel massimo a quattro anni → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione monocratica; citazione diretta: sì. — _art. 607 c.p.; art. 550 c.p.p.; art. 33-ter c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 608 c.p., fatto base («e' punito con la reclusione fino a trenta mesi»): pena massima: reclusione fino a trenta mesi, non superiore nel massimo a quattro anni → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione monocratica; citazione diretta: sì. — _art. 608 c.p.; art. 550 c.p.p.; art. 33-ter c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 609 c.p., fatto base («e' punito con la reclusione fino ad un anno»): pena massima: reclusione fino a un anno, non superiore nel massimo a quattro anni → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione monocratica; citazione diretta: sì. — _art. 609 c.p.; art. 550 c.p.p.; art. 33-ter c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 609-quinquies c.p., fatto base («e' punito con la reclusione da uno a cinque anni»): pena massima: reclusione fino a cinque anni, superiore a quattro anni e non a dieci → artt. 6 e 33-ter, comma 2, c.p.p. → tribunale in composizione monocratica; citazione diretta: no (art. 550, comma 1, solo fino a quattro anni nel massimo): si procede con udienza preliminare. — _art. 609-quinquies c.p.; art. 33-ter c.p.p.; art. 550 c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 609-undecies c.p., fatto base («e' punito, se il fatto non costituisce piu' grave reato, con la reclusione da uno a tre anni»): pena massima: reclusione fino a tre anni, non superiore nel massimo a quattro anni → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione monocratica; citazione diretta: sì. — _art. 609-undecies c.p.; art. 550 c.p.p.; art. 33-ter c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
+- Competenza dalla pena: conta la pena stabilita dalla legge per il reato, consumato o tentato; non si tiene conto della continuazione, della recidiva e delle circostanze, salvo le aggravanti con pena di specie diversa e quelle a effetto speciale. Se ne è contestata una (anche prevista da un altro articolo), giudice e rito vanno riletti su quella pena. — _art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -63,7 +72,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 387/1987: disponibile solo la massima; fatti e motivazione non letti.
 - 22 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 34104/2026, Corte costituzionale, n. 130/2026, Corte costituzionale, n. 9/2025, Corte di Cassazione — penale, sez. 3, n. 36749/2026, Corte di Cassazione — penale, sez. 3, n. 27312/2026, Corte di Cassazione — penale, sez. 3, n. 17651/2026.
-- Sezione incompleta: competenza e rito sono scritti solo per gli articoli che la legge nomina per numero (art. 609-bis c.p., art. 609-quater c.p.). Per gli altri 8 articoli dipendono dalla pena (artt. 5, 6, 33-bis, comma 2, e 550, comma 1, c.p.p.) e vanno letti sulla norma: la pena non si calcola in automatico.
+- Sezione incompleta: competenza e rito non sono scritti per questi articoli. art. 609-octies c.p.: la Corte costituzionale è intervenuta sulla pena (Corte cost. n. 202/2025): va letta la pena risultante. Vanno letti sulla norma: la pena non si calcola in automatico.
+- Competenza dalla pena scritta solo in parte. art. 605 c.p., art. 608 c.p., art. 609-quinquies c.p., art. 609-undecies c.p.: altre ipotesi dell'articolo (aumenti, rinvii o pene in più frasi) non sono lette.
 - Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
 - Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
@@ -89,6 +99,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
 - art. 33-bis c.p.p. (Attribuzioni del tribunale in composizione collegiale) — testo vigente, aggiornamento archivio n.d., versione `04b875a9eb484889` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33bis
+- art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
+- art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
+- art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
+- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - Corte di Cassazione — penale, sez. 1, n. 36838/2026 (testo integrale) — versione `9d23ee5d04218124` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026136838S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 33410/2026 (testo integrale) — versione `95428c1470730b9b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026533410S&rows=1&wt=json
 - Corte costituzionale, n. 113/2025 (testo integrale) — versione `cc1:a5bf8910b802` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/113
@@ -105,3 +119,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33ter
 - r9 · 28/11/2026 13:09 · fonti cambiate: norma:cp:124, norma:cpp:33bis
+- r10 · 28/11/2026 17:13 · fonti cambiate: norma:cpp:33ter, norma:cpp:4, norma:cpp:550, norma:cpp:6
+- r11 · 28/11/2026 17:14 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 17:17 · contenuto delle regole cambiato con le stesse fonti

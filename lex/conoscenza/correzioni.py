@@ -689,8 +689,27 @@ def pronunce_costituzionali(chiave: str) -> tuple[tuple[str, str, bool], ...]:
     return tuple((x["estremi"], x["dispositivo"], bool(x["intero"])) for x in pronunce(chiave) if not x["storica"])
 
 
+# Articoli di cui ogni comma è stato dichiarato illegittimo, ma da più sentenze o da una sentenza che li elenca uno per
+# uno: nessuna nota li dice «interi», eppure dell'articolo non resta nulla (dispositivi letti nelle note di Normattiva).
+ILLEGITTIMI_PER_SOMMA: dict[str, str] = {
+    # Adulterio: primo e secondo comma (n. 126/1968), terzo e quarto comma (n. 147/1969); l'articolo ha quattro commi.
+    "cp:559": "Corte cost. n. 126/1968 e n. 147/1969",
+    # Concubinato: commi primo, secondo e terzo (n. 147/1969); l'articolo ha tre commi.
+    "cp:560": "Corte cost. n. 147/1969",
+}
+
+
+# Articoli di cui non resta una frase applicabile, anche se nessuna sentenza li ha colpiti per intero: le loro frasi non si
+# copiano nelle schede (la pronuncia resta annotata).
+SENZA_FRASI_APPLICABILI: dict[str, str] = {
+    # Primo comma illegittimo nella parte sulla perdita dell'autorità maritale (Corte cost. n. 147/1969); il secondo comma
+    # riguarda solo la condanna per adulterio o concubinato, i cui artt. 559 e 560 sono stati dichiarati illegittimi.
+    "cp:562": "Corte cost. n. 126/1968 e n. 147/1969",
+}
+
+
 def illegittimo_per_intero(chiave: str) -> str:
-    return next((e for e, _d, intero in pronunce_costituzionali(chiave) if intero), "")
+    return next((e for e, _d, intero in pronunce_costituzionali(chiave) if intero), "") or ILLEGITTIMI_PER_SOMMA.get(chiave, "")
 
 
 _ORDINALE = {"1": "primo", "2": "secondo", "3": "terzo", "4": "quarto", "5": "quinto", "6": "sesto", "7": "settimo",
@@ -738,6 +757,9 @@ def voce_costituzionale(chiave: str, x: dict, fonte: dict) -> dict:
     disp = x["dispositivo"].strip(" .\"“”")
     if x["intero"]:
         testo = f"{cit}: {x['estremi']} ha dichiarato l'illegittimità costituzionale dell'intero articolo. L'articolo non si applica."
+    elif chiave in ILLEGITTIMI_PER_SOMMA:
+        testo = (f"{cit}{', ' + parte if parte else ''}: {x['estremi']} ha dichiarato «{disp}». Con le dichiarazioni di "
+                 f"{ILLEGITTIMI_PER_SOMMA[chiave]} sono illegittimi tutti i commi: l'articolo non si applica.")
     else:
         testo = (f"{cit}{', ' + parte if parte else ''}: {x['estremi']} ha dichiarato «{disp}». La regola vale solo per la "
                  f"parte indicata dalla sentenza; il resto dell'articolo resta in vigore.")

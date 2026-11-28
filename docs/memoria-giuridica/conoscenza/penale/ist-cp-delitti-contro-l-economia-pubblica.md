@@ -1,7 +1,7 @@
 # Delitti contro l'economia pubblica
 
-- ID: `ist-cp-delitti-contro-l-economia-pubblica` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 13:22
-- Stato: lacune · fonti dirette: 20 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-l-economia-pubblica` · materia: penale · revisione 15 · ultimo controllo 28/11/2026 17:19
+- Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 499 c.p., art. 500 c.p., art. 501 c.p., art. 501-bis c.p..
 
@@ -32,6 +32,11 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 
 ## Giudice e rito
 - art. 512-bis c.p.: tribunale in composizione collegiale. Lo dice art. 33-bis, comma 1, lett. o), c.p.p., che nomina l'articolo. — _art. 33-bis c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 500 c.p., fatto base («e' punito con la reclusione da uno a cinque anni»): pena massima: reclusione fino a cinque anni, superiore a quattro anni e non a dieci → artt. 6 e 33-ter, comma 2, c.p.p. → tribunale in composizione monocratica; citazione diretta: no (art. 550, comma 1, solo fino a quattro anni nel massimo): si procede con udienza preliminare. — _art. 500 c.p.; art. 33-ter c.p.p.; art. 550 c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 501 c.p., fatto base («e' punito con la reclusione fino a tre anni …, e con la multa»): pena massima: reclusione fino a tre anni, non superiore nel massimo a quattro anni → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione monocratica; citazione diretta: sì. — _art. 501 c.p.; art. 550 c.p.p.; art. 33-ter c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 501-bis c.p., fatto base («e' punito con la reclusione da sei mesi a tre anni …, e con la multa»): pena massima: reclusione fino a tre anni, non superiore nel massimo a quattro anni → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione monocratica; citazione diretta: sì. — _art. 501-bis c.p.; art. 550 c.p.p.; art. 33-ter c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 507 c.p., fatto base («e' punito con la reclusione fino a tre anni»): pena massima: reclusione fino a tre anni, non superiore nel massimo a quattro anni → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione monocratica; citazione diretta: sì. — _art. 507 c.p.; art. 550 c.p.p.; art. 33-ter c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
+- Competenza dalla pena: conta la pena stabilita dalla legge per il reato, consumato o tentato; non si tiene conto della continuazione, della recidiva e delle circostanze, salvo le aggravanti con pena di specie diversa e quelle a effetto speciale. Se ne è contestata una (anche prevista da un altro articolo), giudice e rito vanno riletti su quella pena. — _art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -53,7 +58,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 141/1967: disponibile solo la massima; fatti e motivazione non letti.
 - 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 3, n. 35936/2025, Corte di Cassazione — penale, sez. 5, n. 27569/2025, Corte di Cassazione — penale, sez. 6, n. 6849/2025, Corte costituzionale, n. 161/2004, Corte costituzionale, n. 198/1987, Corte costituzionale, n. 73/1983.
-- Sezione incompleta: competenza e rito sono scritti solo per gli articoli che la legge nomina per numero (art. 512-bis c.p.). Per gli altri 10 articoli dipendono dalla pena (artt. 5, 6, 33-bis, comma 2, e 550, comma 1, c.p.p.) e vanno letti sulla norma: la pena non si calcola in automatico.
+- Sezione incompleta: competenza e rito non sono scritti per questi articoli. art. 499 c.p., art. 502 c.p., art. 503 c.p., art. 504 c.p., art. 508 c.p., art. 509 c.p.: la pena non si legge con certezza dal testo: rinvii, aumenti, più pene o testo non consolidato. Vanno letti sulla norma: la pena non si calcola in automatico.
+- Competenza dalla pena scritta solo in parte. art. 500 c.p., art. 501 c.p., art. 501-bis c.p., art. 507 c.p.: altre ipotesi dell'articolo (aumenti, rinvii o pene in più frasi) non sono lette.
 - Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
 - Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
@@ -77,6 +83,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 33-bis c.p.p. (Attribuzioni del tribunale in composizione collegiale) — testo vigente, aggiornamento archivio n.d., versione `04b875a9eb484889` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33bis
+- art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
+- art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
+- art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
+- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - Corte costituzionale, n. 141/1967 (testo integrale) — versione `cc1:82926d52df8d` — https://www.cortecostituzionale.it/scheda-pronuncia/1967/141
 
 ## Cronologia delle revisioni
@@ -92,3 +102,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:50, norma:cpp:550
 - r12 · 28/11/2026 13:09 · fonti cambiate: norma:cpp:33bis
+- r13 · 28/11/2026 17:13 · fonti cambiate: norma:cpp:33ter, norma:cpp:4, norma:cpp:550, norma:cpp:6
+- r14 · 28/11/2026 17:14 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 28/11/2026 17:17 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Usucapione (c.c., artt. 1158-1167)
 
-- ID: `ist-cc-usucapione` · materia: possessorio · revisione 9 · ultimo controllo 28/11/2026 13:22
+- ID: `ist-cc-usucapione` · materia: possessorio · revisione 9 · ultimo controllo 28/11/2026 17:19
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1158 c.c., art. 1159 c.c., art. 1159-bis c.c., art. 1160 c.c..

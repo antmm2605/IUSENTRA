@@ -1,7 +1,7 @@
 # Delitti contro il matrimonio
 
-- ID: `ist-cp-delitti-contro-il-matrimonio` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 13:22
-- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-il-matrimonio` · materia: penale · revisione 16 · ultimo controllo 28/11/2026 17:19
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 556 c.p., art. 557 c.p., art. 558 c.p., art. 558-bis c.p..
 
@@ -16,30 +16,26 @@
 - Se il matrimonio, contratto precedentemente dal bigamo, è dichiarato nullo, ovvero è annullato il secondo matrimonio per causa diversa dalla bigamia, il reato è estinto, anche rispetto a coloro che sono concorsi nel reato, e, se vi è stata condanna, ne cessano l'esecuzione e gli effetti penali. — _art. 556 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Chiunque, nel contrarre matrimonio avente effetti civili, con mezzi fraudolenti occulta all'altro coniuge l'esistenza di un impedimento che non sia quello derivante da un precedente matrimonio è punito, se il matrimonio è annullato a causa dell'impedimento occultato, con la reclusione fino a un anno ovvero con la multa da lire duemila a diecimila. — _art. 558 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Chiunque, con violenza o minaccia, costringe una persona a contrarre matrimonio o unione civile è punito con la reclusione da uno a cinque anni. — _art. 558-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 559 c.p.: Il delitto è punibile a querela del marito. 46. — _art. 559 c.p._ (ancora letterale trovata nel testo vigente)
-- art. 560 c.p.: Il delitto è punibile a querela della moglie. 46. — _art. 560 c.p._ (ancora letterale trovata nel testo vigente)
-- art. 563 c.p.: Nei casi preveduti dagli articoli 559 e 560 la remissione della querela, anche se intervenuta dopo la condanna, estingue il reato. — _art. 563 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
-- art. 559 c.p., secondo comma: Corte cost. n. 126/1968 ha dichiarato «l'illegittimità costituzionale del primo e del secondo comma del presente articolo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 559 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
-- art. 559 c.p.: Corte cost. n. 147/1969 ha dichiarato «la illegittimità costituzionale dell'art. 559, comma terzo del Codice penale e, ai sensi dell'art. 27 della legge 11 marzo 1953, n. 87, la illegittimità costituzionale dell'art. 559, comma quarto del Codice penale». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 559 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
-- art. 560 c.p.: Corte cost. n. 147/1969 ha dichiarato «la illegittimità costituzionale dell'art. 560, comma primo del Codice penale e, ai sensi dell'art. 27 della legge 11 marzo 1953, n. 87, la illegittimità costituzionale dell'articolo 560, commi secondo e terzo del Codice penale». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 560 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 559 c.p., secondo comma: Corte cost. n. 126/1968 ha dichiarato «l'illegittimità costituzionale del primo e del secondo comma del presente articolo». Con le dichiarazioni di Corte cost. n. 126/1968 e n. 147/1969 sono illegittimi tutti i commi: l'articolo non si applica. — _art. 559 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 559 c.p.: Corte cost. n. 147/1969 ha dichiarato «la illegittimità costituzionale dell'art. 559, comma terzo del Codice penale e, ai sensi dell'art. 27 della legge 11 marzo 1953, n. 87, la illegittimità costituzionale dell'art. 559, comma quarto del Codice penale». Con le dichiarazioni di Corte cost. n. 126/1968 e n. 147/1969 sono illegittimi tutti i commi: l'articolo non si applica. — _art. 559 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 560 c.p.: Corte cost. n. 147/1969 ha dichiarato «la illegittimità costituzionale dell'art. 560, comma primo del Codice penale e, ai sensi dell'art. 27 della legge 11 marzo 1953, n. 87, la illegittimità costituzionale dell'articolo 560, commi secondo e terzo del Codice penale». Con le dichiarazioni di Corte cost. n. 147/1969 sono illegittimi tutti i commi: l'articolo non si applica. — _art. 560 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 561 c.p.: Corte cost. n. 147/1969 ha dichiarato l'illegittimità costituzionale dell'intero articolo. L'articolo non si applica. — _art. 561 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 562 c.p., primo comma: Corte cost. n. 147/1969 ha dichiarato «, ai sensi dell'art. 27 della legge 11 marzo 1953, n. 87, la illegittimità costituzionale dell'art. 562, primo comma del Codice penale, nella parte relativa alla perdita dell'autorità maritale per effetto della condanna per il delitto di concubinato, e dell'art. 562, commi secondo e terzo del Codice penale». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 562 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 563 c.p.: Corte cost. n. 147/1969 ha dichiarato l'illegittimità costituzionale dell'intero articolo. L'articolo non si applica. — _art. 563 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Il termine della prescrizione per il delitto preveduto dall'articolo precedente decorre dal giorno in cui è sciolto uno dei due matrimoni o è dichiarato nullo il secondo per bigamia. — _art. 557 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- La condanna per alcuno dei delitti preveduti dagli articoli 556 e 560 importa la perdita dell'autorità maritale. 46 Con la sentenza di condanna per adulterio o per concubinato il giudice può, sull'istanza del coniuge offeso, ordinare i provvedimenti temporanei di indole civile, che ritenga urgenti nell'interesse del coniuge offeso e della prole. 46 Tali provvedimenti sono immediatamente eseguibili, ma cessano di aver effetto se, entro tre mesi dalla sentenza di condanna, divenuta irrevocabile, non è presentata dinanzi al giudice civile domanda di separazione personale. — _art. 562 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Querela (art. 559 c.p., art. 560 c.p., art. 563 c.p.): va proposta entro tre mesi dal giorno della notizia del fatto che costituisce il reato, salvo che la legge disponga altrimenti; non si può più proporre dopo la rinuncia espressa o tacita. — _art. 124 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Ogni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole. — _art. 185 c.p._ (ancora letterale trovata nel testo vigente)
 - L'azione civile per le restituzioni e per il risarcimento del danno di cui all' articolo 185 del codice penale può essere esercitata nel processo penale dal soggetto al quale il reato ha recato danno. — _art. 74 c.p.p._ (ancora letterale trovata nel testo vigente)
-- Ogni persona offesa da un reato per cui non debba procedersi d'ufficio o dietro richiesta o istanza ha diritto di querela. — _art. 120 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
 - art. 556 c.p.: citazione diretta a giudizio, nel procedimento davanti al tribunale in composizione monocratica. Lo dice art. 550, comma 2, c.p.p., che nomina l'articolo. — _art. 550 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 558-bis c.p., fatto base («e' punito con la reclusione da uno a cinque anni»): pena massima: reclusione fino a cinque anni, superiore a quattro anni e non a dieci → artt. 6 e 33-ter, comma 2, c.p.p. → tribunale in composizione monocratica; citazione diretta: no (art. 550, comma 1, solo fino a quattro anni nel massimo): si procede con udienza preliminare. — _art. 558-bis c.p.; art. 33-ter c.p.p.; art. 550 c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
+- Competenza dalla pena: conta la pena stabilita dalla legge per il reato, consumato o tentato; non si tiene conto della continuazione, della recidiva e delle circostanze, salvo le aggravanti con pena di specie diversa e quelle a effetto speciale. Se ne è contestata una (anche prevista da un altro articolo), giudice e rito vanno riletti su quella pena. — _art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -61,7 +57,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 147/1969: disponibile solo la massima; fatti e motivazione non letti.
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 463/1987, Corte di Cassazione — penale, sez. 5, n. 32192/2024, Corte costituzionale, n. 122/1969, Corte costituzionale, n. 59/1969, Corte costituzionale, n. 148/2024, Corte costituzionale, n. 103/1970.
-- Sezione incompleta: competenza e rito sono scritti solo per gli articoli che la legge nomina per numero (art. 556 c.p.). Per gli altri 4 articoli dipendono dalla pena (artt. 5, 6, 33-bis, comma 2, e 550, comma 1, c.p.p.) e vanno letti sulla norma: la pena non si calcola in automatico.
+- Sezione incompleta: competenza e rito non sono scritti per questi articoli. art. 558 c.p.: la pena non si legge con certezza dal testo: rinvii, aumenti, più pene o testo non consolidato. Vanno letti sulla norma: la pena non si calcola in automatico.
+- Competenza dalla pena scritta solo in parte. art. 558-bis c.p.: altre ipotesi dell'articolo (aumenti, rinvii o pene in più frasi) non sono lette.
 - Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
 - Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
@@ -75,11 +72,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 561 c.p. (Casi di non punibilità. Circostanza attenuante) — testo vigente, aggiornamento archivio n.d., versione `0e39dc19be80d7e3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art561
 - art. 562 c.p. (Pena accessoria e sanzione civile) — testo vigente, aggiornamento archivio n.d., versione `11bfee8d47a674e8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art562
 - art. 563 c.p. (Estinzione del reato) — testo vigente, aggiornamento archivio n.d., versione `b5661b6ea9e27aeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art563
-- art. 124 c.p. (Termine per proporre la querela) — testo vigente, aggiornamento archivio 16/07/2026, versione `10c433c455251474` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art124
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
-- art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
 - art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
+- art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
+- art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
+- art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - Corte costituzionale, n. 147/1969 (testo integrale) — versione `cc1:92540a5d4918` — https://www.cortecostituzionale.it/scheda-pronuncia/1969/147
 
 ## Cronologia delle revisioni
@@ -96,3 +94,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r11 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 28/11/2026 13:09 · fonti cambiate: norma:cp:124, norma:cpp:550
 - r13 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 28/11/2026 17:13 · fonti cambiate: norma:cpp:33ter, norma:cpp:4, norma:cpp:6, norma:cp:120, norma:cp:124
+- r15 · 28/11/2026 17:14 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 28/11/2026 17:19 · contenuto delle regole cambiato con le stesse fonti

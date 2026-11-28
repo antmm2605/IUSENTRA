@@ -1,6 +1,6 @@
 # Procedimento e provvedimenti
 
-- ID: `ist-cpc-procedimento-e-dei-provvedimenti` · materia: impugnazioni civili · revisione 11 · ultimo controllo 28/11/2026 13:22
+- ID: `ist-cpc-procedimento-e-dei-provvedimenti` · materia: impugnazioni civili · revisione 11 · ultimo controllo 28/11/2026 17:19
 - Stato: verificata · fonti dirette: 25 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 374 c.p.c., art. 375 c.p.c., art. 376 c.p.c., art. 377 c.p.c..

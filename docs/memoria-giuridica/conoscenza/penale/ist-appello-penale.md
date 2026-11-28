@@ -1,6 +1,6 @@
 # Appello penale
 
-- ID: `ist-appello-penale` · materia: penale · revisione 15 · ultimo controllo 28/11/2026 13:22
+- ID: `ist-appello-penale` · materia: penale · revisione 15 · ultimo controllo 28/11/2026 17:19
 - Stato: verificata · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di appello con motivi specifici.

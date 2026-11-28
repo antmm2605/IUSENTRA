@@ -12,8 +12,12 @@ che il testo dice in modo espresso:
   33-bis, comma 1, lett. c, l, o), tribunale monocratico (art. 33-ter, comma 1-bis), corte di assise (art. 5, lett. b e
   d-bis). La voce riporta le parole dell'elenco, con le limitazioni che l'elenco stesso pone.
 
-Per gli articoli non nominati la competenza dipende dalla pena (artt. 5, 6, 33-bis, comma 2, e 550, comma 1, c.p.p.) e non
-si scrive: resta lacuna dichiarata. Gli intervalli («da 600-bis a 600-sexies») e i rinvii a un capo intero non si leggono.
+Per gli articoli non nominati la competenza si legge dalla pena scritta nell'articolo (artt. 4, 5, 6, 33-bis, 33-ter e 550
+c.p.p.), solo quando il testo dà una pena unica e chiara per il fatto base; le ipotesi con pena propria sono voci separate.
+Il ragionamento è scritto: «pena massima → norma del c.p.p. → giudice; citazione diretta sì/no». Restano lacuna dichiarata:
+rinvii, aumenti, più pene nella stessa frase, testi non consolidati, delitti contro la personalità dello Stato o con finalità
+di terrorismo, la morte come evento di un delitto doloso (art. 5, lett. c), l'intervallo «da 600-bis a 600-sexies».
+I delitti del capo I del titolo II (artt. 314-335) sono del collegiale per l'art. 33-bis, comma 1, lett. b).
 """
 from __future__ import annotations
 
@@ -149,7 +153,11 @@ def punti_penali(chiavi: list[str]) -> tuple[list[tuple[str, Punto, str]], list[
     voci: list[tuple[str, Punto, str]] = []
     a_querela: list[str] = []
     con_competenza: list[str] = []
-    articoli = [k for k in articoli if "ABROGAT" not in _corpo(k)[:300].upper()]
+    from .correzioni import illegittimo_per_intero
+
+    # Articoli abrogati o dichiarati illegittimi per intero (anche per somma di più sentenze): niente procedibilità,
+    # querela o giudice, perché il reato non c'è più.
+    articoli = [k for k in articoli if "ABROGAT" not in _corpo(k)[:300].upper() and not illegittimo_per_intero(k)]
     termine_proprio: list[str] = []
     for k in articoli:
         cit = NORME[k].citazione
@@ -179,13 +187,343 @@ def punti_penali(chiavi: list[str]) -> tuple[list[tuple[str, Punto, str]], list[
     lacune = []
     # Solo gli articoli che puniscono un fatto hanno un giudice: definizioni, circostanze e regole comuni non contano.
     reati = [k for k in articoli if _INCRIMINA.search(_corpo(k))]
-    senza = [NORME[k].citazione for k in reati if k not in con_competenza]
+    # La competenza riguarda i reati dei libri II e III (dall'art. 241): le regole del libro I non hanno un giudice proprio.
+    reati = [k for k in reati if (n := _numero_cp(k)) is None or n[0] >= 241]
+    # Articoli non nominati: la competenza si legge dalla pena scritta nell'articolo (artt. 4, 5, 6, 33-bis, 33-ter e 550
+    # c.p.p.), solo se la cornice è chiara. Nessun calcolo della pena concreta.
+    dalla_pena: list[str] = []
+    senza: list[tuple[str, str]] = []
+    parziali: list[tuple[str, str]] = []
+    for k in reati:
+        if k in con_competenza:
+            continue
+        voci_k, motivo = competenza_dalla_pena(k)
+        for punto, etichetta in voci_k:
+            voci.append(("giudice_rito", punto, etichetta))
+        if voci_k:
+            dalla_pena.append(k)
+            if motivo:
+                parziali.append((NORME[k].citazione, motivo))
+        else:
+            senza.append((NORME[k].citazione, motivo))
+    if dalla_pena:
+        voci.append(("giudice_rito", Punto(
+            "Competenza dalla pena: conta la pena stabilita dalla legge per il reato, consumato o tentato; non si tiene conto "
+            "della continuazione, della recidiva e delle circostanze, salvo le aggravanti con pena di specie diversa e quelle "
+            "a effetto speciale. Se ne è contestata una (anche prevista da un altro articolo), giudice e rito vanno riletti "
+            "su quella pena.",
+            [_ART4, Rif("cpp:4", "fatta eccezione delle circostanze aggravanti per le quali la legge stabilisce una pena di "
+                                 "specie diversa da quella ordinaria del reato e di quelle ad effetto speciale")]),
+            "Regola per leggere la competenza dalla pena (art. 4 c.p.p.)"))
+    def _raggruppa(coppie: list[tuple[str, str]]) -> str:
+        gruppi: dict[str, list[str]] = {}
+        for c, m in coppie:
+            gruppi.setdefault(m, []).append(c)
+        return "; ".join(f"{', '.join(cc)}: {m}" for m, cc in gruppi.items())
+
     if senza:
-        lacune.append("Sezione incompleta: competenza e rito sono scritti solo per gli articoli che la legge nomina per numero"
-                      + (" (" + ", ".join(NORME[k].citazione for k in con_competenza) + ")" if con_competenza else "")
-                      + f". Per gli altri {len(senza)} articoli dipendono dalla pena (artt. 5, 6, 33-bis, comma 2, e 550, comma 1, "
-                        "c.p.p.) e vanno letti sulla norma: la pena non si calcola in automatico.")
+        lacune.append("Sezione incompleta: competenza e rito non sono scritti per questi articoli. " + _raggruppa(senza)
+                      + ". Vanno letti sulla norma: la pena non si calcola in automatico.")
+    if parziali:
+        lacune.append("Competenza dalla pena scritta solo in parte. " + _raggruppa(parziali) + ".")
     lacune.append("Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità "
                   "d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere "
                   "prevista da un altro articolo dello stesso titolo: va verificato.")
     return voci, lacune
+
+
+# --------------------------------------------------------------------------------------------- cornice edittale
+# Competenza che dipende dalla pena (artt. 4, 5, 6, 33-bis, 33-ter e 550 c.p.p.). Non si calcola nessuna pena: si LEGGE la
+# cornice scritta nell'articolo, e solo quando la frase è una di queste forme chiuse:
+#   «… è punito con la reclusione da A a B anni [e/o con la multa …]», «… fino a B anni», «… con la multa …»,
+#   «… con l'arresto … [e/o con l'ammenda …]», «… con l'ammenda …», «… con l'ergastolo», «La pena è della reclusione da A a B …».
+# Rinvii ad altre pene, minimi senza massimo («non inferiore a»), aumenti oltre la regola ordinaria, elenchi per lettere,
+# testi non consolidati: nessuna lettura, la lacuna resta dichiarata.
+ETICHETTA_CORNICE = "Competenza dalla pena scritta nell'articolo"
+_UNITA = {"uno": 1, "un": 1, "una": 1, "due": 2, "tre": 3, "quattro": 4, "cinque": 5, "sei": 6, "sette": 7, "otto": 8, "nove": 9,
+          "dieci": 10, "undici": 11, "dodici": 12, "tredici": 13, "quattordici": 14, "quindici": 15, "sedici": 16,
+          "diciassette": 17, "diciotto": 18, "diciannove": 19, "venti": 20, "ventuno": 21, "ventidue": 22, "ventitre": 23,
+          "ventiquattro": 24, "venticinque": 25, "ventisei": 26, "ventisette": 27, "ventotto": 28, "ventinove": 29, "trenta": 30}
+_N = r"(?:\d{1,2}|" + "|".join(sorted(_UNITA, key=len, reverse=True)) + r")"
+_T = r"(?:anni|anno|mesi|mese|giorni)"
+_DURATA = (rf"(?:da (?P<a>{_N})(?: (?P<ua>{_T}))? ad? (?P<b>{_N}) (?P<ub>{_T})|fino ad? (?P<f>{_N}) (?P<uf>{_T}))")
+_PECUNIARIA = r"(?:[^.;:]{0,120})"
+_PENA_BASE = re.compile(
+    rf"(?:e['’]|è|sono) punit[oaie](?:,[^,]{{0,140}},)? con (?:"
+    rf"(?P<erg>l['’]\s?ergastolo)"
+    rf"|la reclusione {_DURATA}(?: (?P<cong>e|o) (?:con |della |)(?:la )?multa{_PECUNIARIA})?"
+    rf"|(?P<multa>la multa){_PECUNIARIA}"
+    rf"|l['’]\s?arresto (?:da {_N}(?: {_T})? ad? {_N} {_T}|fino ad? {_N} {_T})(?: (?:e|o) (?:con )?l['’]\s?ammenda{_PECUNIARIA})?(?P<arr>)"
+    rf"|(?P<amm>l['’]\s?ammenda){_PECUNIARIA}"
+    rf")\s*$", re.I)
+_PENA_PROPRIA = re.compile(rf"^(?:La pena|Si applica la pena) (?:e['’]|è )?\s?della reclusione {_DURATA}(?: e (?:della |)(?:multa){_PECUNIARIA})?"
+                           rf"(?P<cond>[,:]? ?(?:se|quando|qualora|nei casi|ove)\b.*)?$", re.I)
+# «Se il fatto è commesso …, la pena è della reclusione da A a B anni [e della multa …]»: ipotesi con pena propria con la
+# condizione in testa. Niente elenchi («: 1° …»), niente seconde pene nella stessa frase.
+_PENA_PROPRIA_SE = re.compile(rf"^(?:Se|Quando|Qualora|Nei casi|Nel caso)\b[^:;]{{5,300}}?,? la pena (?:e['’]|è) della reclusione {_DURATA}"
+                              rf"(?: e (?:della )?multa[^.;:]{{0,120}})?$", re.I)
+_DUBBIO = re.compile(r"non inferiore|pen[ae] (?:stabilit|previst)[ae] (?:dall|nell|per)|stabilit[ae] dall['’ ]\s?articolo|"
+                     r"aumentat[ae] (?:fino |da |della |di |dalla |del )|raddoppiat|triplicat|diminuit[ae] (?:fino|da|della|di)|"
+                     r"si applicano le pene|le pene (?:stabilit|previst)|soggiace alle pene|rispettivamente", re.I)
+
+
+def _anni(numero: str, unita: str) -> float:
+    n = int(numero) if numero.isdigit() else _UNITA[numero.lower()]
+    u = (unita or "anni").lower()
+    return n if u.startswith("ann") else n / 12 if u.startswith("mes") else n / 365
+
+
+def _massimo(m: re.Match) -> float | None:
+    d = m.groupdict()
+    if d.get("b"):
+        return _anni(d["b"], d["ub"])
+    if d.get("f"):
+        return _anni(d["f"], d["uf"])
+    return None
+
+
+def _durata_detta(m: re.Match) -> str:
+    d = m.groupdict()
+    return (f"{d['b']} {d['ub']}" if d.get("b") else f"{d['f']} {d['uf']}").lower()
+
+
+def _frasi(corpo: str) -> list[str]:
+    out = []
+    for f in re.split(r"(?<=[a-zàèéìòù'’)\d])\s?\.(?:\s*\)+)?\s*(?:\(\(?\d+\w?\)\)?\s*)*(?=\(*[A-ZÈ])", corpo):
+        f = re.sub(r"^Art\.\s*\S+\.?\s*", "", f.strip())
+        f = re.sub(r"^\(*[^()]{0,160}\)+\.?\s*(?=\(*[A-ZÈ])", "", f).strip()
+        f = re.sub(r"\(\(|\)\)", "", f)                                  # segni di modifica
+        f = re.sub(r"\s*\(\s*\d+\w?\s*\)", "", f).strip(" .")              # numeri di nota
+        if f:
+            out.append(" ".join(f.split()))
+    return out
+
+
+@dataclass(frozen=True)
+class Cornice:
+    ipotesi: str          # «fatto base» o «ipotesi con pena propria»
+    ancora: str           # frase letterale dell'articolo che fissa la pena
+    specie: str           # ergastolo | reclusione | multa | arresto | ammenda
+    massimo: float | None  # anni di reclusione nel massimo
+    detta: str            # la durata massima come è scritta («tre anni»)
+    frase: str = ""       # frase intera dell'articolo (serve a riconoscere la morte come evento)
+
+
+def cornici(chiave: str) -> tuple[list[Cornice], bool]:
+    """(cornici lette con certezza, c'è almeno un'ipotesi dell'articolo la cui pena NON si legge con certezza)."""
+    from .correzioni import testo_non_aggiornato
+
+    corpo = _corpo(chiave)
+    if not corpo or testo_non_aggiornato(chiave) or re.search(r"\b[a-z]\)\s+con (?:la|l['’])", corpo):
+        return [], True      # testo dubbio, o pene per lettere a), b), c): non si legge
+    trovate: list[Cornice] = []
+    dubbio = False
+    for f in _frasi(corpo):
+        incrimina = re.search(r"(?:e['’]|è|sono) punit[oaie]\b", f, re.I)
+        propria = _PENA_PROPRIA.search(f) or _PENA_PROPRIA_SE.search(f)
+        if not incrimina and not propria:
+            # Una frase che nomina una pena e non è letta («Se il fatto è commesso …, la pena è …») lascia un dubbio. Non
+            # lo lascia l'aumento o la diminuzione senza misura («La pena è aumentata se …»): è la circostanza comune
+            # (art. 64 c.p., fino a un terzo), che per l'art. 4 c.p.p. non conta.
+            comune = re.match(r"(?:La pena|Le pene) (?:e['’]|è|sono) (?:aumentat|diminuit)[ae](?: se| quando| qualora| nei casi| per| ove|$)", f, re.I)
+            if (_PENA.search(f) or _DUBBIO.search(f) or re.search(r"\bpen[ae]\b", f, re.I)) and not (comune and not _DUBBIO.search(f)):
+                dubbio = True
+            continue
+        m = _PENA_BASE.search(f) if incrimina and not _DUBBIO.search(f) else None
+        if not trovate and not m:
+            # La prima frase che fissa una pena è il fatto base: se non si legge (o è un'ipotesi senza il fatto base
+            # davanti), nessuna frase successiva può prenderne il posto.
+            return [], True
+        if _DUBBIO.search(f):
+            dubbio = True
+            continue
+        if m:
+            specie = ("ergastolo" if m.group("erg") else "multa" if m.group("multa") else "ammenda" if m.group("amm") else
+                      "arresto" if m.group("arr") is not None and "arresto" in m.group(0).lower() else "reclusione")
+            massimo = _massimo(m) if specie == "reclusione" else None
+            trovate.append(Cornice("fatto base" if not any(c.ipotesi == "fatto base" for c in trovate) else
+                                   "altra ipotesi dell'articolo con pena propria", m.group(0).strip(), specie, massimo,
+                                   _durata_detta(m) if specie == "reclusione" else "", f))
+        elif propria:
+            ancora = re.split(r"\.\s", propria.group(0).strip())[0].strip(" .")
+            # Due pene nella stessa frase («… da uno a sei anni se …, ed è da tre a otto anni se …»): non si legge.
+            if len(re.findall(rf"\bda {_N}(?: {_T})? ad? {_N} {_T}", ancora, re.I)) > 1:
+                dubbio = True
+                continue
+            trovate.append(Cornice("ipotesi con pena propria (aggravata o diversa)", ancora, "reclusione",
+                                   _massimo(propria), _durata_detta(propria), f))
+        else:
+            dubbio = True
+    if not any(c.ipotesi == "fatto base" for c in trovate):
+        return [], True
+    return trovate, dubbio
+
+
+_MORTE = re.compile(r"\bmorte\b(?<!pena di morte)", re.I)
+_COLPOSO = re.compile(r"\bper colpa\b|\bcolpos", re.I)
+# Capo I del titolo II del libro II (artt. 314-335): tribunale collegiale per l'art. 33-bis, comma 1, lett. b), c.p.p.,
+# esclusi gli artt. 329, 331 primo comma, 332, 334 e 335.
+_ESCLUSI_33BIS_B = {"cp:329", "cp:332", "cp:334", "cp:335"}
+# Delitti che l'art. 5, lett. a), c.p.p. esclude dalla corte di assise «comunque aggravati».
+_ESCLUSI_ART5_A = {"cp:628", "cp:629", "cp:416bis"}
+
+
+def _numero_cp(chiave: str) -> tuple[int, str] | None:
+    m = re.fullmatch(rf"cp:(\d{{1,3}})({_SUFFISSI})?(\d*)", chiave)
+    return (int(m.group(1)), (m.group(2) or "") + (m.group(3) or "")) if m else None
+
+
+def _taglia_pecuniaria(ancora: str) -> str:
+    """La frase della pena fino alla pena detentiva: gli importi in lire del testo non servono alla competenza."""
+    return re.split(r"\s+(?:e|o) (?:con )?(?:la |della )?multa\b", ancora, maxsplit=1)[0].strip(" ,")
+
+
+_CONDIZIONE = re.compile(r"\s((?:se|quando|qualora|nei casi|ove)\b.*)$", re.I)
+_CONDIZIONE_IN_TESTA = re.compile(r"^(?:Se|Quando|Qualora|Nei casi|Nel caso)\b", re.I)
+
+
+def _condizione(c: Cornice) -> str:
+    """La condizione dell'ipotesi con pena propria («se il fatto è commesso …»), parole dell'articolo."""
+    if _CONDIZIONE_IN_TESTA.match(c.ancora):
+        return ""                      # la condizione apre la frase ed è già nelle parole riportate
+    m = _CONDIZIONE.search(c.ancora) if c.ipotesi.startswith("ipotesi con pena propria") else None
+    return m.group(1).strip(" ,") if m else ""
+
+
+def _rif_pena(chiave: str, c: Cornice) -> list[Rif]:
+    rif = [Rif(chiave, _taglia_pecuniaria(c.ancora) if c.specie == "reclusione" else c.ancora)]
+    cond = _condizione(c)
+    if cond and cond not in rif[0].ancora:
+        rif.append(Rif(chiave, cond))
+    return rif
+
+
+def _frase_detta(c: Cornice) -> str:
+    """La frase della pena come si legge nella voce: senza gli importi in lire, con la condizione dell'ipotesi."""
+    if c.specie != "reclusione":
+        return c.ancora
+    detta = _taglia_pecuniaria(c.ancora)
+    if detta != c.ancora:
+        detta += " …, o con la multa" if re.search(r"\so (?:con )?(?:la )?multa", c.ancora) else " …, e con la multa"
+        cond = _condizione(c)
+        if cond and cond not in detta:
+            detta += f" …, {cond}"
+    return detta
+
+
+_ART4 = Rif("cpp:4", "Per determinare la competenza si ha riguardo alla pena stabilita dalla legge per ciascun reato")
+_ART6 = Rif("cpp:6", "Il tribunale e' competente per i reati che non appartengono alla competenza della corte di assise")
+_MONO = Rif("cpp:33ter", "in tutti i casi non previsti dall'articolo 33-bis")
+
+
+def giudice_dalla_cornice(c: Cornice) -> tuple[str, list[Rif]] | None:
+    """Il ragionamento scritto: pena massima → norma del c.p.p. → giudice e rito. ``None`` se la cornice non basta."""
+    if c.specie == "ergastolo":
+        return ("pena: ergastolo → art. 5, comma 1, lett. a), c.p.p. → corte di assise; citazione diretta: no",
+                [Rif("cpp:5", "per i delitti per i quali la legge stabilisce la pena dell'ergastolo"), _ART4])
+    if c.specie in ("arresto", "ammenda"):
+        return ("pena: arresto o ammenda, quindi contravvenzione → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → "
+                "tribunale in composizione monocratica; citazione diretta: sì",
+                [Rif("cpp:550", "quando si tratta di contravvenzioni"), _MONO, _ART6])
+    if c.specie == "multa":
+        return ("pena: sola multa → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione "
+                "monocratica; citazione diretta: sì",
+                [Rif("cpp:550", "o con la multa, sola o congiunta alla predetta pena detentiva"), _MONO, _ART6, _ART4])
+    if c.massimo is None:
+        return None
+    pena = f"pena massima: reclusione fino a {c.detta}"
+    if c.massimo >= 24:
+        return (f"{pena}, non inferiore nel massimo a ventiquattro anni → art. 5, comma 1, lett. a), c.p.p. → corte di "
+                "assise; citazione diretta: no",
+                [Rif("cpp:5", "reclusione non inferiore nel massimo a ventiquattro anni"), _ART4])
+    if c.massimo > 10:
+        return (f"{pena}, superiore nel massimo a dieci anni → artt. 6 e 33-bis, comma 2, c.p.p. → tribunale in "
+                "composizione collegiale; citazione diretta: no (oltre quattro anni nel massimo, art. 550, comma 1)",
+                [Rif("cpp:33bis", "i delitti puniti con la pena della reclusione superiore nel massimo a dieci anni"),
+                 Rif("cpp:550", "delitti puniti con la pena della reclusione non superiore nel massimo a quattro anni"),
+                 _ART6, _ART4])
+    if c.massimo > 4:
+        return (f"{pena}, superiore a quattro anni e non a dieci → artt. 6 e 33-ter, comma 2, c.p.p. → tribunale in "
+                "composizione monocratica; citazione diretta: no (art. 550, comma 1, solo fino a quattro anni nel "
+                "massimo): si procede con udienza preliminare",
+                [_MONO, Rif("cpp:550", "delitti puniti con la pena della reclusione non superiore nel massimo a quattro anni"),
+                 _ART6, _ART4])
+    return (f"{pena}, non superiore nel massimo a quattro anni → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → "
+            "tribunale in composizione monocratica; citazione diretta: sì",
+            [Rif("cpp:550", "delitti puniti con la pena della reclusione non superiore nel massimo a quattro anni"), _MONO,
+             _ART6, _ART4])
+
+
+def competenza_dalla_pena(chiave: str) -> tuple[list[tuple[Punto, str]], str]:
+    """Voci (punto, etichetta) della competenza letta dalla pena scritta nell'articolo e, se resta un dubbio, il motivo
+    della lacuna (stringa vuota se tutte le ipotesi dell'articolo sono lette)."""
+    from lex.harness.controllo import _verifica_punto
+    from lex.harness.norme import NORME
+
+    cit = NORME[chiave].citazione
+    num = _numero_cp(chiave)
+    corpo = _corpo(chiave)
+    if num and 241 <= num[0] <= 313:
+        return [], ("delitto contro la personalità dello Stato: contano anche l'art. 5, comma 1, lett. d), e l'art. "
+                    "33-bis, comma 1, lett. a), c.p.p. (rinvio all'art. 407), da leggere sulla norma")
+    if re.search(r"finalit[aà]['’]? di terrorismo", corpo, re.I):
+        return [], "finalità di terrorismo: contano l'art. 5, comma 1, lett. d-bis), e l'art. 33-bis, comma 1, lett. a), c.p.p."
+    if num and 314 <= num[0] <= 335 and chiave not in _ESCLUSI_33BIS_B:
+        if chiave == "cp:331":
+            return [], ("l'art. 33-bis, comma 1, lett. b), c.p.p. esclude dal collegiale solo il primo comma dell'art. 331: "
+                        "il giudice va letto comma per comma")
+        return [(Punto(
+            f"{cit}: delitto del capo I del titolo II del libro II del codice penale (delitti dei pubblici ufficiali contro "
+            "la pubblica amministrazione) → art. 33-bis, comma 1, lett. b), c.p.p. → tribunale in composizione collegiale, "
+            "qualunque sia la pena; citazione diretta: no (è del solo procedimento monocratico, art. 550 c.p.p.).",
+            [Rif("cpp:33bis", "delitti previsti dal capo I dei titolo II del libro II del codice penale")]),
+            "Competenza del capo del codice (art. 33-bis, lett. b, c.p.p.)")], ""
+    if num and chiave in {"cp:600bis", "cp:600ter", "cp:600quater", "cp:600quinquies", "cp:600sexies"} | {
+            f"cp:600quater{x}" for x in ("1",)}:
+        return [], ("l'art. 33-bis, comma 1, lett. c), c.p.p. attribuisce al collegiale i delitti da 600-bis a 600-sexies "
+                    "puniti con reclusione non inferiore nel massimo a cinque anni: va letto ipotesi per ipotesi")
+    from .correzioni import illegittimo_per_intero, pronunce_costituzionali
+
+    if illegittimo_per_intero(chiave):
+        return [], f"articolo dichiarato illegittimo per intero ({illegittimo_per_intero(chiave)})"
+    sulla_pena = [e for e, d, _i in pronunce_costituzionali(chiave)
+                  if re.search(r"\bpena\b|reclusione|multa|arresto|ammenda|punit|minimo|massimo", d, re.I)]
+    if sulla_pena:
+        return [], f"la Corte costituzionale è intervenuta sulla pena ({', '.join(sulla_pena)}): va letta la pena risultante"
+    cs, dubbio = cornici(chiave)
+    if not cs:
+        return [], "la pena non si legge con certezza dal testo: rinvii, aumenti, più pene o testo non consolidato"
+    base = cs[0]
+    if _MORTE.search(base.frase) and not _COLPOSO.search(base.frase):
+        return [], ("la morte è evento del fatto: per i delitti dolosi conta l'art. 5, comma 1, lett. c), c.p.p. (corte di "
+                    "assise), da leggere sulla norma")
+    if base.massimo is not None and base.massimo >= 24 and chiave in _ESCLUSI_ART5_A:
+        return [], "delitto che l'art. 5, comma 1, lett. a), c.p.p. esclude dalla corte di assise «comunque aggravato»"
+    voci: list[tuple[Punto, str]] = []
+    motivi: list[str] = []
+    for c in cs:
+        if c is not base and _MORTE.search(c.frase) and not _COLPOSO.search(c.frase):
+            motivi.append("un'ipotesi con la morte come conseguenza (art. 5, comma 1, lett. c), c.p.p.) non è letta")
+            continue
+        g = giudice_dalla_cornice(c)
+        if g is None:
+            dubbio = True
+            continue
+        ragionamento, rif = g
+        detta = _frase_detta(c)
+        if c is base:
+            testa = f"{cit}, fatto base («{detta}»)"
+        elif c.ipotesi.startswith("altra ipotesi"):
+            inizio = " ".join(c.frase.split()[:14])
+            testa = f"{cit}, {c.ipotesi}, nella frase che comincia «{inizio} …» («{detta}»)"
+        else:
+            testa = f"{cit}, {c.ipotesi} («{detta}»)"
+        punto = Punto(f"{testa}: {ragionamento}.", _rif_pena(chiave, c) + rif)
+        _verifica_punto(punto)
+        if not punto.verificato:          # la frase della pena porta segni di modifica o note: non si ancora, non si scrive
+            motivi.append(f"la frase della pena «{c.ancora}» non si ancora al testo vigente (segni di modifica o note)")
+            continue
+        voci.append((punto, ETICHETTA_CORNICE))
+    if dubbio:
+        motivi.append("altre ipotesi dell'articolo (aumenti, rinvii o pene in più frasi) non sono lette")
+    return voci, "; ".join(motivi)

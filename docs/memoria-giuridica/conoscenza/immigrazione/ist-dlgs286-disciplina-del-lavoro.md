@@ -1,6 +1,6 @@
 # Disciplina del lavoro
 
-- ID: `ist-dlgs286-disciplina-del-lavoro` · materia: immigrazione · revisione 8 · ultimo controllo 28/11/2026 13:22
+- ID: `ist-dlgs286-disciplina-del-lavoro` · materia: immigrazione · revisione 8 · ultimo controllo 28/11/2026 17:19
 - Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 21 d.lgs. 286/1998, art. 22 d.lgs. 286/1998, art. 23 d.lgs. 286/1998, art. 24 d.lgs. 286/1998.

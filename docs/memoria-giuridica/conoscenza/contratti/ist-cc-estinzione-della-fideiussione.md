@@ -1,6 +1,6 @@
 # Estinzione della fideiussione
 
-- ID: `ist-cc-estinzione-della-fideiussione` · materia: contratti · revisione 8 · ultimo controllo 28/11/2026 13:22
+- ID: `ist-cc-estinzione-della-fideiussione` · materia: contratti · revisione 8 · ultimo controllo 28/11/2026 17:19
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1955 c.c., art. 1956 c.c., art. 1957 c.c..

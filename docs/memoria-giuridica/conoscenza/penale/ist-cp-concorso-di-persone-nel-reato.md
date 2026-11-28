@@ -1,6 +1,6 @@
 # Concorso di persone nel reato
 
-- ID: `ist-cp-concorso-di-persone-nel-reato` · materia: penale · revisione 11 · ultimo controllo 28/11/2026 13:22
+- ID: `ist-cp-concorso-di-persone-nel-reato` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 17:19
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 110 c.p., art. 111 c.p., art. 112 c.p., art. 113 c.p..
@@ -51,7 +51,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 40639/2026, Corte costituzionale, n. 177/2026, Corte costituzionale, n. 202/2025, Corte costituzionale, n. 106/2024, Corte di Cassazione — civile, sez. 5, n. 29452/2026, Corte di Cassazione — penale, sez. 3, n. 38200/2026.
-- Sezione incompleta: competenza e rito sono scritti solo per gli articoli che la legge nomina per numero. Per gli altri 1 articoli dipendono dalla pena (artt. 5, 6, 33-bis, comma 2, e 550, comma 1, c.p.p.) e vanno letti sulla norma: la pena non si calcola in automatico.
 - Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
 - Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
@@ -79,3 +78,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:44, norma:dlgs206:126
 - r10 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 17:13 · contenuto delle regole cambiato con le stesse fonti

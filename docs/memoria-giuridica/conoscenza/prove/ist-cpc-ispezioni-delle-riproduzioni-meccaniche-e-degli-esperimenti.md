@@ -1,6 +1,6 @@
 # Ispezioni, riproduzioni meccaniche e esperimenti
 
-- ID: `ist-cpc-ispezioni-delle-riproduzioni-meccaniche-e-degli-esperimenti` · materia: prove · revisione 8 · ultimo controllo 28/11/2026 13:22
+- ID: `ist-cpc-ispezioni-delle-riproduzioni-meccaniche-e-degli-esperimenti` · materia: prove · revisione 8 · ultimo controllo 28/11/2026 17:19
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 258 c.p.c., art. 259 c.p.c., art. 260 c.p.c., art. 261 c.p.c..

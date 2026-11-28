@@ -1028,3 +1028,54 @@ def test_articoli_stampati_senza_le_ultime_modifiche_consolidati_alla_fonte():
             for v in z["voci"]:
                 if v.get("verifica", "").startswith("frase esatta"):
                     assert not any(correzioni.testo_non_aggiornato(f["chiave"]) for f in v["fonti"] if f.get("tipo") == "norma"), s["id"]
+
+
+def test_lotto_3_competenza_dalla_cornice_edittale():
+    """Competenza dalla pena scritta nell'articolo (artt. 4, 5, 6, 33-bis, 33-ter e 550 c.p.p.): solo cornici chiare, con il
+    ragionamento scritto; nessuna pena concreta calcolata; i casi dubbi restano lacuna dichiarata."""
+    from lex.conoscenza import penale
+    from lex.conoscenza.correzioni import illegittimo_per_intero
+
+    def testi(chiave):
+        return [p.testo for p, _e in penale.competenza_dalla_pena(chiave)[0]]
+
+    # Fino a quattro anni: monocratico con citazione diretta (art. 610 c.p., reclusione fino a quattro anni).
+    t = testi("cp:610")
+    assert len(t) == 1 and "pena massima: reclusione fino a quattro anni" in t[0] and "citazione diretta: sì" in t[0]
+    # Oltre quattro e fino a dieci: monocratico, udienza preliminare; le ipotesi con pena propria sono voci separate.
+    t = testi("cp:589")
+    assert "fatto base" in t[0] and "monocratica" in t[0] and "citazione diretta: no" in t[0]
+    assert any("infortuni sul lavoro" in x and "fino a sette anni" in x for x in t)
+    assert any("arte sanitaria" in x and "fino a dieci anni" in x and "monocratica" in x for x in t)   # dieci non è «oltre dieci»
+    # Oltre dieci: collegiale (art. 33-bis, comma 2).
+    assert any("collegiale" in x and "33-bis, comma 2" in x for x in testi("cp:419"))
+    # Capo I del titolo II: collegiale qualunque sia la pena (lett. b), salvo le eccezioni dell'elenco.
+    assert "lett. b)" in testi("cp:318")[0] and "collegiale" in testi("cp:318")[0]
+    assert "monocratica" in testi("cp:329")[0]
+    assert testi("cp:331") == [] and "primo comma" in penale.competenza_dalla_pena("cp:331")[1]
+    # Ergastolo: corte di assise; contravvenzioni e sola multa: citazione diretta.
+    assert "corte di assise" in testi("cp:438")[0]
+    assert "contravvenzione" in testi("cp:734bis")[0] and "sola multa" in testi("cp:365")[0]
+    # Dubbi: morte come evento di un delitto doloso (art. 5, lett. c), pena toccata dalla Corte costituzionale, prima frase
+    # della pena non leggibile, «non inferiore a» senza massimo, intervallo 600-bis/600-sexies, titolo I.
+    for chiave in ("cp:578", "cp:630", "cp:437bis", "cp:575", "cp:600ter", "cp:388"):
+        voci, motivo = penale.competenza_dalla_pena(chiave)
+        assert voci == [] and motivo, chiave
+    assert "lett. c)" in penale.competenza_dalla_pena("cp:578")[1]
+    # Articoli dichiarati illegittimi per somma di sentenze: niente procedibilità, querela o giudice.
+    assert illegittimo_per_intero("cp:559") and illegittimo_per_intero("cp:560")
+    s = consultazione.scheda("ist-cp-delitti-contro-il-matrimonio")
+    assert not any(t.startswith(("art. 559 c.p.:", "art. 560 c.p.:", "art. 563 c.p.:")) and "querela" in t
+                   for t in _voci("ist-cp-delitti-contro-il-matrimonio", "presupposti"))
+    assert not any(t.startswith("Querela (") for t in _voci("ist-cp-delitti-contro-il-matrimonio", "termini"))
+    assert not any("autorità maritale" in t for t in _voci("ist-cp-delitti-contro-il-matrimonio", "termini"))
+    assert not any("resta in vigore" in t for t in _voci("ist-cp-delitti-contro-il-matrimonio") if "art. 559" in t)
+    assert any(x.startswith("Sezione incompleta") for x in s["lacune"])                   # art. 558 c.p.: pena non letta
+    # Ogni voce scrive il ragionamento fino al rito; nessuna pena concreta calcolata.
+    for sc in consultazione.schede():
+        if sc["materia"] != "penale":
+            continue
+        for v in sc["sezioni"]["giudice_rito"]["voci"]:
+            if v.get("etichetta") == penale.ETICHETTA_CORNICE:
+                assert "→" in v["testo"] and "citazione diretta:" in v["testo"], sc["id"]
+                assert "pena concreta" not in v["testo"] and "pena massima di" not in v["testo"], sc["id"]

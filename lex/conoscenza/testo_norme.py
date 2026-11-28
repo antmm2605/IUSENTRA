@@ -78,9 +78,9 @@ def frasi(chiave: str) -> list[Frase]:
     t = testo_norma(chiave)
     if t is None or not t.vigente or abrogazione_nelle_note(chiave):
         return []
-    from .correzioni import illegittimo_per_intero
+    from .correzioni import SENZA_FRASI_APPLICABILI, illegittimo_per_intero
 
-    if illegittimo_per_intero(chiave):
+    if illegittimo_per_intero(chiave) or chiave in SENZA_FRASI_APPLICABILI:
         return []
     from .correzioni import testo_non_aggiornato
 

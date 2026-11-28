@@ -1,7 +1,7 @@
 # Fideiussione: disposizioni generali (c.c., artt. 1936-1943)
 
-- ID: `ist-cc-fideiussione-disposizioni-generali` · materia: contratti · revisione 9 · ultimo controllo 28/11/2026 17:19
-- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-fideiussione-disposizioni-generali` · materia: contratti · revisione 11 · ultimo controllo 28/11/2026 17:35
+- Stato: verificata · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1936 c.c., art. 1937 c.c., art. 1938 c.c., art. 1939 c.c..
 
@@ -16,16 +16,17 @@
 - La volontà di prestare fideiussione deve essere espressa. — _art. 1937 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La fideiussione può essere prestata anche per un'obbligazione condizionale o futura con la previsione, in questo ultimo caso, dell'importo massimo garantito . — _art. 1938 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La fideiussione può essere prestata così per il debitore principale, come per il suo fideiussore. — _art. 1940 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- È fideiussore chi, obbligandosi personalmente verso il creditore, garantisce l'adempimento di un'obbligazione altrui; la fideiussione è efficace anche se il debitore non ne ha conoscenza. — _art. 1936 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 - La fideiussione non è valida se non è valida l'obbligazione principale, salvo che sia prestata per un'obbligazione assunta da un incapace. — _art. 1939 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando il fideiussore è divenuto insolvente, deve esserne dato un altro, tranne che la fideiussione sia stata prestata dalla persona voluta dal creditore. — _art. 1943 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
+- Scadenza dell'obbligazione principale: il fideiussore resta obbligato solo se il creditore, entro sei mesi, ha proposto le sue istanze contro il debitore e le ha continuate con diligenza; se la fideiussione è limitata allo stesso termine dell'obbligazione principale, l'istanza va proposta entro due mesi. L'istanza contro il debitore interrompe la prescrizione anche contro il fideiussore. — _art. 1957 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
-_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
+- Il fideiussore è obbligato in solido con il debitore: il creditore può chiedergli il pagamento senza prima escutere il debitore, salvo che le parti abbiano pattuito il beneficio dell'escussione. Il fideiussore che ha pagato ha regresso contro il debitore principale ed è surrogato nei diritti del creditore. — _art. 1944 c.c.; art. 1950 c.c.; art. 1949 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
 - Il debitore obbligato a dare un fideiussore deve presentare persona capace, che possieda beni sufficienti a garantire l'obbligazione e che abbia o elegga domicilio nella giurisdizione della corte di appello in cui la fideiussione si deve prestare. — _art. 1943 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -47,10 +48,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Termini, Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 204/1997: disponibile solo la massima; fatti e motivazione non letti.
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28744/2026, Corte costituzionale, n. 128/1990, Corte di Cassazione — civile, sez. 3, n. 23369/2026, Corte di Cassazione — civile, sez. 3, n. 22172/2026, Corte di Cassazione — civile, sez. 3, n. 21404/2026, Corte di Cassazione — civile, sez. 1, n. 28799/2026.
-- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 1936 c.c. (Nozione) — testo vigente, aggiornamento archivio n.d., versione `20ca560d976a8e4f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1936
@@ -61,6 +61,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1941 c.c. (Limiti della fideiussione) — testo vigente, aggiornamento archivio n.d., versione `c68332bbf0b91b50` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1941
 - art. 1942 c.c. (Estensione della fideiussione) — testo vigente, aggiornamento archivio n.d., versione `fe4a2e3ba1ecd766` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1942
 - art. 1943 c.c. (Obbligazione di prestare fideiussione) — testo vigente, aggiornamento archivio n.d., versione `b13df8b22f8296fb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1943
+- art. 1957 c.c. (Scadenza dell'obbligazione principale) — testo vigente, aggiornamento archivio n.d., versione `5e195140090a59b3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1957
+- art. 1944 c.c. (Obbligazione del fideiussore) — testo vigente, aggiornamento archivio n.d., versione `509c8b1ddd690657` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1944
+- art. 1950 c.c. (Regresso contro il debitore principale) — testo vigente, aggiornamento archivio n.d., versione `a83cd061091d1085` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1950
+- art. 1949 c.c. (Surrogazione del fideiussore nei diritti del creditore) — testo vigente, aggiornamento archivio n.d., versione `25d397cb6614d79c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1949
 - Corte costituzionale, n. 204/1997 (testo integrale) — versione `cc1:6683ec97f33a` — https://www.cortecostituzionale.it/scheda-pronuncia/1997/204
 
 ## Cronologia delle revisioni
@@ -73,3 +77,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|128/1990, pronuncia:Corte di Cassazione — civile|16263/2026, pronuncia:Corte di Cassazione — civile|22172/2026, pronuncia:Corte di Cassazione — civile|23369/2026, pronuncia:Corte di Cassazione — civile|28023/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|204/1997
 - r9 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:385
+- r10 · 28/11/2026 17:32 · fonti cambiate: norma:cc:1944, norma:cc:1949, norma:cc:1950, norma:cc:1957
+- r11 · 28/11/2026 17:34 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Garanzie in favore degli acquirenti di immobili da costruire
 
-- ID: `ist-ccii-garanzie-in-favore-degli-acquirenti-di-immobili-da-costruire` · materia: contratti · revisione 5 · ultimo controllo 28/11/2026 17:19
+- ID: `ist-ccii-garanzie-in-favore-degli-acquirenti-di-immobili-da-costruire` · materia: contratti · revisione 6 · ultimo controllo 28/11/2026 17:35
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 385 d.lgs. 14/2019 (CCII), art. 386 d.lgs. 14/2019 (CCII), art. 387 d.lgs. 14/2019 (CCII), art. 388 d.lgs. 14/2019 (CCII).
@@ -56,6 +56,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Giudice e rito non scritti: le garanzie degli acquirenti di immobili da costruire si fanno valere anche nella crisi del costruttore (codice della crisi d'impresa): giudice e rito dipendono dalla procedura e vanno letti sul caso.
 
 ## Fonti con versione
 - art. 385 d.lgs. 14/2019 (CCII) (Modifiche all'articolo 3 del decreto legislativo n. 122 del 2005) — testo vigente, aggiornamento archivio 21/11/2026, versione `4a97c803ab51da13` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art385
@@ -69,3 +70,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:21, norma:cpc:22, norma:cpc:163, norma:cpc:7, norma:cpc:9
 - r4 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:21, norma:cpc:22
+- r6 · 28/11/2026 17:32 · contenuto delle regole cambiato con le stesse fonti

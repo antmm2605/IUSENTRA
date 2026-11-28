@@ -1,6 +1,6 @@
 # Turbata libertà degli incanti
 
-- ID: `ist-cp-turbata-liberta-degli-incanti` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 17:19
+- ID: `ist-cp-turbata-liberta-degli-incanti` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 17:35
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 353 c.p..

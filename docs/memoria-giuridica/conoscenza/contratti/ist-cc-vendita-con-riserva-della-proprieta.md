@@ -1,6 +1,6 @@
 # Vendita con riserva della proprietà
 
-- ID: `ist-cc-vendita-con-riserva-della-proprieta` · materia: contratti · revisione 7 · ultimo controllo 28/11/2026 17:19
+- ID: `ist-cc-vendita-con-riserva-della-proprieta` · materia: contratti · revisione 9 · ultimo controllo 28/11/2026 17:35
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1523 c.c., art. 1524 c.c., art. 1525 c.c., art. 1526 c.c..
@@ -14,6 +14,7 @@
 ## Presupposti
 - Nella vendita a rate con riserva della proprietà, il compratore acquista la proprietà della cosa col pagamento dell'ultima rata di prezzo, ma assume i rischi dal momento della consegna. — _art. 1523 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La riserva della proprietà è opponibile ai creditori del compratore, solo se risulta da atto scritto avente data certa anteriore al pignoramento. — _art. 1524 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nella vendita a rate con riserva della proprietà, il compratore acquista la proprietà con il pagamento dell'ultima rata, ma assume i rischi dalla consegna. — _art. 1523 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 - Sono salve le disposizioni relative ai beni mobili iscritti in pubblici registri. — _art. 1524 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -48,7 +49,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 7 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 26628/2026, Corte di Cassazione — civile, sez. 2, n. 17495/2026, Corte di Cassazione — civile, sez. 1, n. 7158/2026, Corte di Cassazione — civile, sez. 2, n. 28260/2024, Corte di Cassazione — civile, sez. 2, n. 29159/2026, Corte di Cassazione — civile, sez. 3, n. 28739/2026.
-- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 1523 c.c. (Passaggio della proprietà e dei rischi) — testo vigente, aggiornamento archivio n.d., versione `0dbb8d256726ce11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1523
@@ -64,3 +64,5 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17495/2026, pronuncia:Corte di Cassazione — civile|28260/2024, pronuncia:Corte di Cassazione — civile|28739/2026, pronuncia:Corte di Cassazione — civile|29159/2026
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 26/11/2026 10:59 · fonti cambiate: norma:cc:1495, norma:cc:2943
+- r8 · 28/11/2026 17:32 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 28/11/2026 17:34 · contenuto delle regole cambiato con le stesse fonti

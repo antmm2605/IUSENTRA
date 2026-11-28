@@ -1,6 +1,6 @@
 # Contratti di locazione stipulati in base ad accordi definiti in sede locale
 
-- ID: `ist-l431-contratti-di-locazione-stipulati-in-base-ad-accordi-definiti-in-s` · materia: locazioni · revisione 8 · ultimo controllo 28/11/2026 17:19
+- ID: `ist-l431-contratti-di-locazione-stipulati-in-base-ad-accordi-definiti-in-s` · materia: locazioni · revisione 8 · ultimo controllo 28/11/2026 17:35
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 4 l. 431/1998, art. 4-bis l. 431/1998, art. 5 l. 431/1998.

@@ -1,7 +1,7 @@
 # Assicurazione sulla vita
 
-- ID: `ist-cc-assicurazione-sulla-vita` · materia: contratti · revisione 8 · ultimo controllo 28/11/2026 17:19
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-assicurazione-sulla-vita` · materia: contratti · revisione 10 · ultimo controllo 28/11/2026 17:35
+- Stato: verificata · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1919 c.c., art. 1920 c.c., art. 1921 c.c., art. 1922 c.c..
 
@@ -17,6 +17,7 @@
 - È valida l'assicurazione sulla vita a favore di un terzo. — _art. 1920 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le polizze di assicurazione devono regolare i diritti di riscatto e di riduzione della somma assicurata, in modo tale che l'assicurato sia in grado, in ogni momento, di conoscere quale sarebbe il valore di riscatto o di riduzione dell'assicurazione. — _art. 1925 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - I cambiamenti di professione o di attività dell'assicurato non fanno cessare gli effetti dell'assicurazione, qualora non aggravino il rischio in modo tale che, se il nuovo stato di cose fosse esistito al tempo del contratto, l'assicuratore non avrebbe consentito l'assicurazione. — _art. 1926 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'assicurazione può essere stipulata sulla vita propria o di un terzo; quella per il caso di morte di un terzo non è valida senza il consenso di questi (o del suo legale rappresentante), da provare per iscritto. — _art. 1919 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 - La designazione del beneficiario, anche se irrevocabile, non ha effetto qualora il beneficiario attenti alla vita dell'assicurato. — _art. 1922 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -37,7 +38,11 @@
 - Le somme dovute dall'assicuratore al contraente o al beneficiario non possono essere sottoposte ad azione esecutiva o cautelare. — _art. 1923 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- Prima della causa, mediazione obbligatoria: per le controversie in materia di contratti assicurativi chi vuole agire in giudizio deve prima esperire il procedimento di mediazione. È condizione di procedibilità della domanda, eccepita dal convenuto a pena di decadenza o rilevata d'ufficio dal giudice non oltre la prima udienza; non vale nel procedimento per decreto ingiuntivo (fino alla pronuncia sulla provvisoria esecuzione) e non impedisce i provvedimenti urgenti e cautelari. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
+- Giudice per valore: nelle cause sull'esistenza, la validità o la risoluzione del contratto il valore si determina sulla parte del rapporto che è in contestazione. Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, se la legge non le attribuisce a un altro giudice; per le altre, e per ogni causa di valore indeterminabile, è competente il tribunale. — _art. 12 c.p.c.; art. 7 c.p.c.; art. 9 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Foro: è competente il giudice del luogo di residenza o di domicilio del convenuto (della sede, se è una persona giuridica) e, per le cause relative a diritti di obbligazione, anche il giudice del luogo in cui l'obbligazione è sorta o deve eseguirsi. Le parti possono derogare alla competenza per territorio solo con atto scritto riferito ad affari determinati, e il foro scelto è esclusivo solo se lo dicono espressamente; nelle condizioni generali di contratto la deroga alla competenza non ha effetto se non è approvata specificamente per iscritto. — _art. 18 c.p.c.; art. 19 c.p.c.; art. 20 c.p.c.; art. 29 c.p.c.; art. 1341 c.c._ (ancora letterale trovata nel testo vigente)
+- Contratto con un consumatore: si presume vessatoria, fino a prova contraria, la clausola che fissa il foro competente in un luogo diverso dalla residenza o dal domicilio elettivo del consumatore. — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+- Rito: davanti al tribunale la domanda si propone con citazione; si introduce con il procedimento semplificato quando i fatti non sono controversi, la domanda si fonda su prova documentale, è di pronta soluzione o richiede un'istruzione non complessa (nelle cause del tribunale in composizione monocratica anche fuori di questi casi). Davanti al giudice di pace la domanda si propone nelle forme del procedimento semplificato. — _art. 163 c.p.c.; art. 281-decies c.p.c.; art. 316 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -57,9 +62,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 22135/2026, Corte di Cassazione — penale, sez. 6, n. 34306/2025, Corte di Cassazione — civile, sez. 3, n. 5303/2026, Corte costituzionale, n. 32/2024, Corte costituzionale, n. 16/1963, Corte costituzionale, n. 65/1962.
-- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
+- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 1919 c.c. (Assicurazione sulla vita propria o di un terzo) — testo vigente, aggiornamento archivio n.d., versione `58609039f7fe2fba` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1919
@@ -71,6 +76,24 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1925 c.c. (Riscatto e riduzione della polizza) — testo vigente, aggiornamento archivio n.d., versione `04944fd166a9b892` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1925
 - art. 1926 c.c. (Cambiamento di professione dell'assicurato) — testo vigente, aggiornamento archivio n.d., versione `f806de35187bed6d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1926
 - art. 1927 c.c. (Suicidio dell'assicurato) — testo vigente, aggiornamento archivio n.d., versione `b6cfcbcceb408a3c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1927
+- art. 5 d.lgs. 28/2010 — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c12928637f95f443` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art5!vig=2022-10-17
+- art. 5 d.lgs. 28/2010 (Condizione di procedibilità e rapporti con il processo) — testo vigente, aggiornamento archivio 19/06/2025, versione `0316e6a116391430` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-03-04;28~art5
+- art. 12 c.p.c. (Cause relative a rapporti obbligatori, a locazioni e a divisioni) — testo vigente, aggiornamento archivio n.d., versione `1bd86e47e95380d1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art12
+- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
+- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
+- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
+- art. 18 c.p.c. (Foro generale delle persone fisiche) — testo vigente, aggiornamento archivio 05/03/2026, versione `edfe283095fec60d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art18
+- art. 19 c.p.c. (Foro generale delle persone giuridiche) — testo vigente, aggiornamento archivio 05/03/2026, versione `6e47040a165f07b9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art19
+- art. 20 c.p.c. (Foro facoltativo per le cause relative a diritti di obbligazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `a85515452e1b2416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art20
+- art. 29 c.p.c. (Forma ed effetti dell'accordo delle parti) — testo vigente, aggiornamento archivio n.d., versione `630fa8834a6611df` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art29
+- art. 1341 c.c. (Condizioni generali di contratto) — testo vigente, aggiornamento archivio n.d., versione `81d9e1d6d82f724e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1341
+- art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
+- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
+- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 281-decies c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
+- art. 281-decies c.p.c. (Procedimento semplificato di cognizione) — testo vigente, aggiornamento archivio 05/03/2026, versione `fa60b5d07f29aa5c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art281decies
+- art. 316 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `a111bbc33b8695c7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art316!vig=2022-10-17
+- art. 316 c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio n.d., versione `089cfa7242d499d5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art316
 - Corte di Cassazione — civile, sez. 3, n. 10382/2026 (testo integrale) — versione `b90b108b65c35e6f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026310382S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 6, n. 34306/2025 (testo integrale) — versione `dd5c28aae9c172ff` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2025634306S&rows=1&wt=json
 
@@ -83,3 +106,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|32/2024, pronuncia:Corte costituzionale|65/1962, pronuncia:Corte di Cassazione — civile|25121/2025, pronuncia:Corte di Cassazione — civile|5303/2026, pronuncia:Corte di Cassazione — penale|34306/2025
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|34306/2025, pronuncia:Corte di Cassazione — civile|22135/2026
 - r8 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:442
+- r9 · 28/11/2026 17:32 · fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dlgs206:33, norma:dlgs28:5
+- r10 · 28/11/2026 17:34 · contenuto delle regole cambiato con le stesse fonti

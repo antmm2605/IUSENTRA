@@ -1,6 +1,6 @@
 # Opposizione alla richiesta di archiviazione
 
-- ID: `ist-opposizione-archiviazione` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 17:19
+- ID: `ist-opposizione-archiviazione` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 17:35
 - Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** opposizione motivata al GIP con indicazione delle investigazioni suppletive e dei relativi elementi di prova.

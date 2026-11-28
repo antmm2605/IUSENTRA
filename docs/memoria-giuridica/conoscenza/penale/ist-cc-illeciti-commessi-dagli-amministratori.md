@@ -1,6 +1,6 @@
 # Illeciti commessi dagli amministratori
 
-- ID: `ist-cc-illeciti-commessi-dagli-amministratori` · materia: penale · revisione 10 · ultimo controllo 28/11/2026 17:19
+- ID: `ist-cc-illeciti-commessi-dagli-amministratori` · materia: penale · revisione 10 · ultimo controllo 28/11/2026 17:35
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2626 c.c., art. 2627 c.c., art. 2628 c.c., art. 2629 c.c..

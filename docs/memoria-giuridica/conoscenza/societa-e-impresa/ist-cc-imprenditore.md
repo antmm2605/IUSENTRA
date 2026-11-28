@@ -1,6 +1,6 @@
 # Imprenditore (c.c., artt. 2082-2093)
 
-- ID: `ist-cc-imprenditore` · materia: società e impresa · revisione 8 · ultimo controllo 28/11/2026 17:19
+- ID: `ist-cc-imprenditore` · materia: società e impresa · revisione 8 · ultimo controllo 28/11/2026 17:35
 - Stato: lacune · fonti dirette: 16 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2082 c.c., art. 2083 c.c., art. 2084 c.c., art. 2085 c.c..

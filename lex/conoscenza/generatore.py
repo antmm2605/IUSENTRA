@@ -644,6 +644,19 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
 
     corr = _correzione(ist.id)
     da_aggiungere = list(_punti_corr(corr)) if corr else []
+    if ist.materia == "contratti":
+        # Completamento del lotto contratti: giudice e rito delle cause sul contratto, termini, rimedi e presupposti
+        # scritti sul testo vigente, solo nelle sezioni ancora vuote (lex/conoscenza/contratti.py).
+        from .contratti import punti_contratti
+
+        from .testo_norme import ETICHETTA_NON_SINTESI as _NON_SINTESI
+
+        vuote_c = {k for k in sez if not sez[k]}
+        if sez["presupposti"] and all(v.get("etichetta") == _NON_SINTESI for v in sez["presupposti"]):
+            vuote_c.add("presupposti_senza_nozione")
+        voci_c, lacune_c = punti_contratti(ist.id_scheda, vuote_c)
+        da_aggiungere += voci_c
+        lacune += lacune_c
     # Termini perentori noti delle norme dell'istituto: si riportano sempre (lista chiusa, frase della norma).
     for chiave, ancora_t, testo_t in TERMINI_PERENTORI_NOTI:
         if chiave in chiavi_rif:

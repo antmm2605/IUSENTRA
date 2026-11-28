@@ -1,7 +1,7 @@
 # Professioni intellettuali
 
-- ID: `ist-cc-professioni-intellettuali` · materia: contratti · revisione 8 · ultimo controllo 28/11/2026 17:19
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-professioni-intellettuali` · materia: contratti · revisione 9 · ultimo controllo 28/11/2026 17:35
+- Stato: verificata · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2229 c.c., art. 2230 c.c., art. 2231 c.c., art. 2232 c.c..
 
@@ -24,7 +24,7 @@
 - La cancellazione dall'albo o elenco risolve il contratto in corso, salvo il diritto del prestatore d'opera al rimborso delle spese incontrate e a un compenso adeguato all'utilità del lavoro compiuto. — _art. 2231 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
+- Compenso del professionista: si prescrive in tre anni (prescrizione presuntiva); l'eccezione è rigettata se chi la oppone ha ammesso in giudizio che l'obbligazione non è stata estinta. — _art. 2956 c.c.; art. 2959 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Quando l'esercizio di un'attività professionale è condizionato all'iscrizione in un albo o elenco, la prestazione eseguita da chi non è iscritto non gli dà azione per il pagamento della retribuzione. — _art. 2231 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -34,7 +34,11 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 - In tal caso egli ha diritto al rimborso delle spese fatte e al compenso per l'opera svolta, da determinarsi con riguardo al risultato utile che ne sia derivato al cliente. — _art. 2237 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- Giudice per valore: nelle cause sull'esistenza, la validità o la risoluzione del contratto il valore si determina sulla parte del rapporto che è in contestazione. Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, se la legge non le attribuisce a un altro giudice; per le altre, e per ogni causa di valore indeterminabile, è competente il tribunale. — _art. 12 c.p.c.; art. 7 c.p.c.; art. 9 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Foro: è competente il giudice del luogo di residenza o di domicilio del convenuto (della sede, se è una persona giuridica) e, per le cause relative a diritti di obbligazione, anche il giudice del luogo in cui l'obbligazione è sorta o deve eseguirsi. Le parti possono derogare alla competenza per territorio solo con atto scritto riferito ad affari determinati, e il foro scelto è esclusivo solo se lo dicono espressamente; nelle condizioni generali di contratto la deroga alla competenza non ha effetto se non è approvata specificamente per iscritto. — _art. 18 c.p.c.; art. 19 c.p.c.; art. 20 c.p.c.; art. 29 c.p.c.; art. 1341 c.c._ (ancora letterale trovata nel testo vigente)
+- Contratto con un consumatore: si presume vessatoria, fino a prova contraria, la clausola che fissa il foro competente in un luogo diverso dalla residenza o dal domicilio elettivo del consumatore. — _art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+- Rito: davanti al tribunale la domanda si propone con citazione; si introduce con il procedimento semplificato quando i fatti non sono controversi, la domanda si fonda su prova documentale, è di pronta soluzione o richiede un'istruzione non complessa (nelle cause del tribunale in composizione monocratica anche fuori di questi casi). Davanti al giudice di pace la domanda si propone nelle forme del procedimento semplificato. — _art. 163 c.p.c.; art. 281-decies c.p.c.; art. 316 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Prima della causa, negoziazione assistita: chi vuole chiedere in giudizio il pagamento, a qualsiasi titolo, di somme non superiori a cinquantamila euro deve invitare l'altra parte, tramite il suo avvocato, a una convenzione di negoziazione assistita; è condizione di procedibilità, eccepita dal convenuto a pena di decadenza o rilevata dal giudice non oltre la prima udienza. Non vale per i contratti fra professionisti e consumatori, per le materie della mediazione obbligatoria, per il decreto ingiuntivo e la sua opposizione, e quando la parte può stare in giudizio personalmente. — _art. 3 d.l. 132/2014_ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -53,9 +57,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 144/1995: disponibile solo la massima; fatti e motivazione non letti.
 - 22 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 27464/2026, Corte di Cassazione — civile, sez. L, n. 26761/2026, Corte di Cassazione — civile, sez. L, n. 26653/2026, Corte costituzionale, n. 138/2009, Corte costituzionale, n. 443/2007, Corte di Cassazione — civile, sez. 2, n. 17643/2026.
+- Giudice e rito: per i compensi dell'avvocato c'è il rito speciale dell'art. 14 d.lgs. 150/2011, non presente nel registro delle norme; se la «opera» dell'art. 5 d.lgs. 28/2010 (mediazione obbligatoria) comprenda la prestazione d'opera intellettuale va verificato.
 
 ## Fonti con versione
 - art. 2229 c.c. (Esercizio delle professioni intellettuali) — testo vigente, aggiornamento archivio n.d., versione `dab473c0155ec96f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2229
@@ -68,6 +73,25 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2236 c.c. (Responsabilità del prestatore d'opera) — testo vigente, aggiornamento archivio n.d., versione `b0f9ce6f48f8d302` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2236
 - art. 2237 c.c. (Recesso) — testo vigente, aggiornamento archivio n.d., versione `ead09dab8ad5594f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2237
 - art. 2238 c.c. (Rinvio) — testo vigente, aggiornamento archivio n.d., versione `2a4fc7d478668fde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2238
+- art. 2956 c.c. (Prescrizione di tre anni) — testo vigente, aggiornamento archivio n.d., versione `012d272ba1d33faa` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2956
+- art. 2959 c.c. (Ammissioni di colui che oppone la prescrizione) — testo vigente, aggiornamento archivio n.d., versione `32fabccc905d7cd8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2959
+- art. 12 c.p.c. (Cause relative a rapporti obbligatori, a locazioni e a divisioni) — testo vigente, aggiornamento archivio n.d., versione `1bd86e47e95380d1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art12
+- art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
+- art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
+- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
+- art. 18 c.p.c. (Foro generale delle persone fisiche) — testo vigente, aggiornamento archivio 05/03/2026, versione `edfe283095fec60d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art18
+- art. 19 c.p.c. (Foro generale delle persone giuridiche) — testo vigente, aggiornamento archivio 05/03/2026, versione `6e47040a165f07b9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art19
+- art. 20 c.p.c. (Foro facoltativo per le cause relative a diritti di obbligazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `a85515452e1b2416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art20
+- art. 29 c.p.c. (Forma ed effetti dell'accordo delle parti) — testo vigente, aggiornamento archivio n.d., versione `630fa8834a6611df` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art29
+- art. 1341 c.c. (Condizioni generali di contratto) — testo vigente, aggiornamento archivio n.d., versione `81d9e1d6d82f724e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1341
+- art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
+- art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
+- art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
+- art. 281-decies c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
+- art. 281-decies c.p.c. (Procedimento semplificato di cognizione) — testo vigente, aggiornamento archivio 05/03/2026, versione `fa60b5d07f29aa5c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art281decies
+- art. 316 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `a111bbc33b8695c7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art316!vig=2022-10-17
+- art. 316 c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio n.d., versione `089cfa7242d499d5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art316
+- art. 3 d.l. 132/2014 (Improcedibilità) — testo vigente, aggiornamento archivio n.d., versione `71186d080e513109` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2014-09-12;132~art3
 - Corte costituzionale, n. 144/1995 (testo integrale) — versione `cc1:b3f1c3a658cb` — https://www.cortecostituzionale.it/scheda-pronuncia/1995/144
 
 ## Cronologia delle revisioni
@@ -79,3 +103,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|138/2009, pronuncia:Corte costituzionale|144/1995, pronuncia:Corte costituzionale|443/2007, pronuncia:Corte di Cassazione — civile|16396/2026, pronuncia:Corte di Cassazione — civile|18947/2026, pronuncia:Corte di Cassazione — civile|27464/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|144/1995, pronuncia:Corte costituzionale|184/2024
 - r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2956, norma:cpc:442, norma:dlgs206:33, norma:dlgs206:53
+- r9 · 28/11/2026 17:32 · fonti cambiate: norma:cc:1341, norma:cc:2956, norma:cc:2959, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33

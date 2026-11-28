@@ -60355,3 +60355,763 @@ rinominate: 0
 invariate: 780
 ritirate: 0
 schede: 781
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Risoluzione per inadempimento
+event_id: 00980d250a08b3c35a4a
+scheda: ist-risoluzione
+status: completato
+revision: 19 -> 20
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Caparra confirmatoria e preliminare
+event_id: 9dcedfe920e7a5293ef5
+scheda: ist-caparra
+status: completato
+revision: 16 -> 17
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Rescissione del contratto
+event_id: 3c1b4386c0b27567e83e
+scheda: ist-rescissione
+status: completato
+revision: 16 -> 17
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Annullamento del contratto (vizi del consenso, incapacità)
+event_id: 1f608f416d4cbd7bafee
+scheda: ist-annullamento
+status: completato
+revision: 16 -> 17
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Nullità del contratto
+event_id: a1598cef274470c6f486
+scheda: ist-nullita
+status: completato
+revision: 16 -> 17
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Esecuzione in forma specifica dell'obbligo di concludere il contratto (art. 2932)
+event_id: 837838f823a966ffa84a
+scheda: ist-esecuzione-2932
+status: completato
+revision: 19 -> 20
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Recesso dal contratto
+event_id: 138e1ef69ef8455fa8f8
+scheda: ist-recesso-contratto
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Risarcimento del danno da inadempimento
+event_id: 02451ec278b2700091e0
+scheda: ist-risarcimento-contrattuale
+status: completato
+revision: 16 -> 17
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Diffida ad adempiere (art. 1454)
+event_id: 2d94be7707c3cf96cf57
+scheda: ist-diffida-1454
+status: completato
+revision: 15 -> 16
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Vizi e difformità nell'appalto
+event_id: ec71eacaf43d0e29dc51
+scheda: ist-vizi-appalto
+status: completato
+revision: 17 -> 18
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Contratti in generale: disposizioni preliminari
+event_id: 6b9e486e7899539804f8
+scheda: ist-cc-contratti-in-generale-disposizioni-preliminari
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Requisiti del contratto
+event_id: c30bfb712fd8f63f374e
+scheda: ist-cc-requisiti-del-contratto
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: norma:cc:1341, norma:cc:1418, norma:cc:1421, norma:cc:1422, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cc:1418, norma:cc:1421, norma:cc:1422, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Accordo delle parti
+event_id: 08cfa7d09ff74a9ea3f1
+scheda: ist-cc-accordo-delle-parti
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Causa del contratto
+event_id: 85d5b17a2e05d545ef1c
+scheda: ist-cc-causa-del-contratto
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:cc:1341, norma:cc:1418, norma:cc:1421, norma:cc:1422, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cc:1418, norma:cc:1421, norma:cc:1422, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Oggetto del contratto
+event_id: 72f825e33e14017d7ca9
+scheda: ist-cc-oggetto-del-contratto
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cc:1341, norma:cc:1422, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cc:1422, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Forma del contratto
+event_id: b9afd33c0b3cb35ae7b8
+scheda: ist-cc-forma-del-contratto
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: norma:cc:1341, norma:cc:1422, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cc:1422, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Condizione nel contratto
+event_id: 427f7116b1642c418a0d
+scheda: ist-cc-condizione-nel-contratto
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Interpretazione del contratto
+event_id: 148e66cb3257f3abf325
+scheda: ist-cc-interpretazione-del-contratto
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Effetti del contratto: disposizioni generali
+event_id: 9dd77d95f1b4a4e6f326
+scheda: ist-cc-effetti-del-contratto-disposizioni-generali
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Rappresentanza (contratti in generale)
+event_id: 0c44b33cfce82463efc8
+scheda: ist-cc-rappresentanza-contratti-in-generale
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cc:1341, norma:cc:1442, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cc:1442, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Contratto per persona da nominare
+event_id: a202f469fde539b5eeb2
+scheda: ist-cc-contratto-per-persona-da-nominare
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Cessione del contratto
+event_id: d5b6d0099d516491eab2
+scheda: ist-cc-cessione-del-contratto
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Contratto a favore di terzi
+event_id: 6ca0b064d04ca5bba7e6
+scheda: ist-cc-contratto-a-favore-di-terzi
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Simulazione (c.c., artt. 1414-1417)
+event_id: d256aba972dc0a896f93
+scheda: ist-cc-simulazione
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Incapacità (c.c., artt. 1425-1426)
+event_id: c3a503dd7682109a5d5e
+scheda: ist-cc-incapacita
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: norma:cc:1341, norma:cc:1442, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cc:1442, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Vizi del consenso
+event_id: 6747bdabec15bffcf1ab
+scheda: ist-cc-vizi-del-consenso
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cc:1341, norma:cc:1442, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cc:1442, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Impossibilità sopravvenuta
+event_id: 08e84650807f750e1f58
+scheda: ist-cc-impossibilita-sopravvenuta
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Eccessiva onerosità
+event_id: e4350b7c9050d7e393cb
+scheda: ist-cc-eccessiva-onerosita
+status: completato
+revision: 5 -> 6
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Vendita: disposizioni generali (c.c., artt. 1470-1475)
+event_id: 880138bf546a38c3a853
+scheda: ist-cc-vendita-disposizioni-generali
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Obbligazioni del venditore
+event_id: a380449e3c6e4fe54a49
+scheda: ist-cc-obbligazioni-del-venditore
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Obbligazioni del compratore
+event_id: 8509489d9986df64f7cb
+scheda: ist-cc-obbligazioni-del-compratore
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: norma:cc:1341, norma:cc:1453, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cc:1453, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Vendita di cose mobili: disposizioni generali
+event_id: c25fc349d6fc152a02db
+scheda: ist-cc-vendita-di-cose-mobili-disposizioni-generali
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Vendita con riserva della proprietà
+event_id: 36e94776c455b21a4a37
+scheda: ist-cc-vendita-con-riserva-della-proprieta
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Vendita di cose immobili
+event_id: c4d5b368658249208de0
+scheda: ist-cc-vendita-di-cose-immobili
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Permuta (c.c., artt. 1552-1555)
+event_id: 924ce94e64a6d0d6ea14
+scheda: ist-cc-permuta
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Somministrazione (c.c., artt. 1559-1570)
+event_id: 2b56f999473d0b04393e
+scheda: ist-cc-somministrazione
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dlgs206:33, norma:dlgs28:5
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dlgs206:33, norma:dlgs28:5
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Appalto (c.c., artt. 1655-1677-bis)
+event_id: 4b94adcdd8b5edfd044f
+scheda: ist-cc-appalto
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Trasporto di cose
+event_id: a8f5ccdab1282ab2d68f
+scheda: ist-cc-trasporto-di-cose
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Mandato: disposizioni generali (c.c., artt. 1703-1709)
+event_id: 471b05c82bba85151a6c
+scheda: ist-cc-mandato-disposizioni-generali
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Obbligazioni del mandatario
+event_id: 10aa742e7de26c4565e2
+scheda: ist-cc-obbligazioni-del-mandatario
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Obbligazioni del mandante
+event_id: 916168cee99e556876ab
+scheda: ist-cc-obbligazioni-del-mandante
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Estinzione del mandato
+event_id: 55abec39468bd224c09f
+scheda: ist-cc-estinzione-del-mandato
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Contratto di agenzia
+event_id: 5a51ae483095efe7c3b3
+scheda: ist-cc-contratto-di-agenzia
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:409, norma:cpc:413, norma:cpc:414, norma:cpc:7, norma:cpc:9, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:409, norma:cpc:413, norma:cpc:414, norma:cpc:7, norma:cpc:9, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Mediazione (c.c., artt. 1754-1765)
+event_id: d5d7a73b768c0028be72
+scheda: ist-cc-mediazione
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Deposito in generale
+event_id: 1eaa56e2e6185d4a3d15
+scheda: ist-cc-deposito-in-generale
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Comodato (c.c., artt. 1803-1812)
+event_id: f73df55f710cf8706124
+scheda: ist-cc-comodato
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:21, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:447bis, norma:cpc:7, norma:cpc:9, norma:dlgs206:33, norma:dlgs28:5
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:21, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:447bis, norma:cpc:7, norma:cpc:9, norma:dlgs206:33, norma:dlgs28:5
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Mutuo (c.c., artt. 1813-1822)
+event_id: 557c777c0d1676127c73
+scheda: ist-cc-mutuo
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33, norma:dlgs28:5
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33, norma:dlgs28:5
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Rendita vitalizia
+event_id: b7a1ad23951256028a46
+scheda: ist-cc-rendita-vitalizia
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Assicurazione: disposizioni generali (c.c., artt. 1882-1903)
+event_id: 955738ac90df6ec97ed7
+scheda: ist-cc-assicurazione-disposizioni-generali
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dlgs206:33, norma:dlgs28:5
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dlgs206:33, norma:dlgs28:5
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Assicurazione contro i danni
+event_id: e6f3e8fa267926ce28f1
+scheda: ist-cc-assicurazione-contro-i-danni
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dlgs206:33, norma:dlgs28:5
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dlgs206:33, norma:dlgs28:5
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Assicurazione sulla vita
+event_id: 2b3e111f197afcf0de71
+scheda: ist-cc-assicurazione-sulla-vita
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dlgs206:33, norma:dlgs28:5
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dlgs206:33, norma:dlgs28:5
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Fideiussione: disposizioni generali (c.c., artt. 1936-1943)
+event_id: b805cc99c6a168c06225
+scheda: ist-cc-fideiussione-disposizioni-generali
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:cc:1944, norma:cc:1949, norma:cc:1950, norma:cc:1957
+fonti_aggiunte: norma:cc:1944, norma:cc:1949, norma:cc:1950, norma:cc:1957
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Rapporti tra creditore e fideiussore
+event_id: 09d23faf4c6520fcb5d4
+scheda: ist-cc-rapporti-tra-creditore-e-fideiussore
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cc:1341, norma:cc:1957, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cc:1957, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Rapporti tra fideiussore e debitore principale
+event_id: c62028aaa6d116b40185
+scheda: ist-cc-rapporti-tra-fideiussore-e-debitore-principale
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Estinzione della fideiussione
+event_id: 87ce26c3e12208d8977b
+scheda: ist-cc-estinzione-della-fideiussione
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Transazione (c.c., artt. 1965-1976)
+event_id: 8bf0489b08b35bf64278
+scheda: ist-cc-transazione
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Cessione dei beni ai creditori
+event_id: 3324dc111715c376ee33
+scheda: ist-cc-cessione-dei-beni-ai-creditori
+status: completato
+revision: 6 -> 7
+motivo: fonti cambiate: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Professioni intellettuali
+event_id: cfe9272286222b731ed2
+scheda: ist-cc-professioni-intellettuali
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cc:1341, norma:cc:2956, norma:cc:2959, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+fonti_aggiunte: norma:cc:1341, norma:cc:2956, norma:cc:2959, norma:cpc:12, norma:cpc:163, norma:cpc:18, norma:cpc:19, norma:cpc:20, norma:cpc:281decies, norma:cpc:29, norma:cpc:316, norma:cpc:7, norma:cpc:9, norma:dl132:3, norma:dlgs206:33
+
+## [2026-11-28T17:32:43+01:00] aggiornamento | Garanzie in favore degli acquirenti di immobili da costruire
+event_id: 8d2be2d6d3303dd827cd
+scheda: ist-ccii-garanzie-in-favore-degli-acquirenti-di-immobili-da-costruire
+status: completato
+revision: 5 -> 6
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:32:43+01:00] controllo | passaggio di controllo
+event_id: c3f3030d803adf69548d
+status: completato
+generate: 0
+aggiornate: 59
+rinominate: 0
+invariate: 722
+ritirate: 0
+schede: 781
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Risoluzione per inadempimento
+event_id: ba7464605c20126a093a
+scheda: ist-risoluzione
+status: completato
+revision: 20 -> 21
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Caparra confirmatoria e preliminare
+event_id: a9967b74b1987169d3ec
+scheda: ist-caparra
+status: completato
+revision: 17 -> 18
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Rescissione del contratto
+event_id: 3f9c2948ba5c2e085de8
+scheda: ist-rescissione
+status: completato
+revision: 17 -> 18
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Recesso dal contratto
+event_id: 9740943ac9a5eacdc64d
+scheda: ist-recesso-contratto
+status: completato
+revision: 14 -> 15
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Diffida ad adempiere (art. 1454)
+event_id: 831477332ec39e874d1f
+scheda: ist-diffida-1454
+status: completato
+revision: 16 -> 17
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Contratti in generale: disposizioni preliminari
+event_id: bfed47476095e8071a9d
+scheda: ist-cc-contratti-in-generale-disposizioni-preliminari
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Forma del contratto
+event_id: eef47ff2cf421295609e
+scheda: ist-cc-forma-del-contratto
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Condizione nel contratto
+event_id: 003690807ac85208044f
+scheda: ist-cc-condizione-nel-contratto
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Interpretazione del contratto
+event_id: c09f7e0cf9cc090325ed
+scheda: ist-cc-interpretazione-del-contratto
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Effetti del contratto: disposizioni generali
+event_id: f53b7bb6533bc3375ad1
+scheda: ist-cc-effetti-del-contratto-disposizioni-generali
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Rappresentanza (contratti in generale)
+event_id: 163f06da7f5ca4751548
+scheda: ist-cc-rappresentanza-contratti-in-generale
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Contratto per persona da nominare
+event_id: 0bcbe4d312c8581039a3
+scheda: ist-cc-contratto-per-persona-da-nominare
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Cessione del contratto
+event_id: 236e4b5140118cb7ecd9
+scheda: ist-cc-cessione-del-contratto
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Contratto a favore di terzi
+event_id: a792895b493ec699c360
+scheda: ist-cc-contratto-a-favore-di-terzi
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Simulazione (c.c., artt. 1414-1417)
+event_id: 2d37860a7e3c9ffaac56
+scheda: ist-cc-simulazione
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Impossibilità sopravvenuta
+event_id: f685c59edb4723a9da12
+scheda: ist-cc-impossibilita-sopravvenuta
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Eccessiva onerosità
+event_id: 7357f26ba6af1a981790
+scheda: ist-cc-eccessiva-onerosita
+status: completato
+revision: 6 -> 7
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Vendita: disposizioni generali (c.c., artt. 1470-1475)
+event_id: 168550a1726365cd1452
+scheda: ist-cc-vendita-disposizioni-generali
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Obbligazioni del compratore
+event_id: 823d9ffeb6d85d6cf476
+scheda: ist-cc-obbligazioni-del-compratore
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Vendita con riserva della proprietà
+event_id: 5a8dc3de63a5069dc9bb
+scheda: ist-cc-vendita-con-riserva-della-proprieta
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Vendita di cose immobili
+event_id: f86d1b58c8f86233ab92
+scheda: ist-cc-vendita-di-cose-immobili
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Permuta (c.c., artt. 1552-1555)
+event_id: d7996a1c6c8e441d5dff
+scheda: ist-cc-permuta
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Mandato: disposizioni generali (c.c., artt. 1703-1709)
+event_id: 095a9328a1b18c4a0fb4
+scheda: ist-cc-mandato-disposizioni-generali
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Obbligazioni del mandatario
+event_id: ee6bbce4cc378a13b37f
+scheda: ist-cc-obbligazioni-del-mandatario
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Obbligazioni del mandante
+event_id: 38270f1decdf2244133f
+scheda: ist-cc-obbligazioni-del-mandante
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Estinzione del mandato
+event_id: 3698328077f46a219ace
+scheda: ist-cc-estinzione-del-mandato
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Mediazione (c.c., artt. 1754-1765)
+event_id: 1686b354a65f6704f2c6
+scheda: ist-cc-mediazione
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Rendita vitalizia
+event_id: 466f2454d01c9d35c535
+scheda: ist-cc-rendita-vitalizia
+status: completato
+revision: 7 -> 8
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Assicurazione sulla vita
+event_id: a813bce877a7c1f4a376
+scheda: ist-cc-assicurazione-sulla-vita
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Fideiussione: disposizioni generali (c.c., artt. 1936-1943)
+event_id: 56f4643a7f9daeb7a97e
+scheda: ist-cc-fideiussione-disposizioni-generali
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Rapporti tra creditore e fideiussore
+event_id: 6413b984c71b94564d4b
+scheda: ist-cc-rapporti-tra-creditore-e-fideiussore
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Rapporti tra fideiussore e debitore principale
+event_id: e1db83b91e7376e65366
+scheda: ist-cc-rapporti-tra-fideiussore-e-debitore-principale
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Estinzione della fideiussione
+event_id: 00e3ea47b33ea6b69ab1
+scheda: ist-cc-estinzione-della-fideiussione
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] aggiornamento | Transazione (c.c., artt. 1965-1976)
+event_id: e0ef7eb24b2f4ea19549
+scheda: ist-cc-transazione
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:34:28+01:00] controllo | passaggio di controllo
+event_id: 38437110925b829c6d77
+status: completato
+generate: 0
+aggiornate: 34
+rinominate: 0
+invariate: 747
+ritirate: 0
+schede: 781
+
+## [2026-11-28T17:35:09+01:00] aggiornamento | Contratti in generale: disposizioni preliminari
+event_id: 3616abe8b9b15b7864b3
+scheda: ist-cc-contratti-in-generale-disposizioni-preliminari
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:35:09+01:00] aggiornamento | Causa del contratto
+event_id: 1fb16f51f2113b6ce7eb
+scheda: ist-cc-causa-del-contratto
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T17:35:09+01:00] aggiornamento | Oggetto del contratto
+event_id: 22fea533b254ed9dd30a
+scheda: ist-cc-oggetto-del-contratto
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:cc:1418
+fonti_aggiunte: norma:cc:1418
+
+## [2026-11-28T17:35:09+01:00] controllo | passaggio di controllo
+event_id: ac7017525976fd5ef1e2
+status: completato
+generate: 0
+aggiornate: 3
+rinominate: 0
+invariate: 778
+ritirate: 0
+schede: 781

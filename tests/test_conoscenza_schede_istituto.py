@@ -1079,3 +1079,33 @@ def test_lotto_3_competenza_dalla_cornice_edittale():
             if v.get("etichetta") == penale.ETICHETTA_CORNICE:
                 assert "→" in v["testo"] and "citazione diretta:" in v["testo"], sc["id"]
                 assert "pena concreta" not in v["testo"] and "pena massima di" not in v["testo"], sc["id"]
+
+
+def test_lotto_4_contratti_sezioni_con_fonte_certa():
+    """Contratti: giudice e rito delle cause sul contratto, termini, rimedi e nozioni scritti sul testo vigente, solo nelle
+    sezioni vuote; mediazione obbligatoria solo per i contratti che l'art. 5 d.lgs. 28/2010 nomina; dubbi dichiarati."""
+    from lex.conoscenza import contratti
+
+    schede = [s for s in consultazione.schede() if s["materia"] == "contratti"]
+    assert sum(s["stato_verifica"] == "verificata" for s in schede) >= 40
+    for s in schede:
+        assert not any("esclusa" in x for x in s["lacune"]), s["id"]
+    # Mediazione: comodato e assicurazione sì; appalto no (dubbio dichiarato); negoziazione solo fuori dalla mediazione.
+    g = " ".join(_voci("ist-cc-comodato", "giudice_rito"))
+    assert "mediazione obbligatoria" in g and "447-bis" in g and "negoziazione assistita" not in g
+    assert "mediazione obbligatoria" in " ".join(_voci("ist-cc-assicurazione-contro-i-danni", "giudice_rito"))
+    g = " ".join(_voci("ist-cc-appalto", "giudice_rito"))
+    assert "Prima della causa, mediazione obbligatoria" not in g and "negoziazione assistita" in g
+    assert any("comprenda l'appalto" in x for x in consultazione.scheda("ist-cc-appalto")["lacune"])
+    # Agenzia: rito del lavoro, foro del domicilio dell'agente.
+    g = " ".join(_voci("ist-cc-contratto-di-agenzia", "giudice_rito"))
+    assert "giudice del lavoro" in g and "domicilio dell'agente" in g
+    # Termini propri letti dal testo: cinque anni per l'annullamento, sei mesi per la fideiussione, quindici giorni.
+    assert any("cinque anni" in t for t in _voci("ist-cc-vizi-del-consenso", "termini"))
+    assert any("entro sei mesi" in t for t in _voci("ist-cc-fideiussione-disposizioni-generali", "termini"))
+    assert any("quindici giorni" in t for t in _voci("ist-diffida-1454", "termini"))
+    # Dove la legge non dà un termine proprio la sezione resta mancante (nessuna prescrizione generica).
+    assert consultazione.scheda("ist-cc-simulazione")["sezioni"]["termini"]["stato"] == "mancante"
+    assert consultazione.scheda("ist-ccii-garanzie-in-favore-degli-acquirenti-di-immobili-da-costruire")[
+        "sezioni"]["giudice_rito"]["stato"] == "mancante"
+    assert set(contratti.SENZA_GIUDICE) <= {s["id"] for s in schede}

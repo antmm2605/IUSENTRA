@@ -1,6 +1,6 @@
 # Estinzione del reato
 
-- ID: `ist-cp-estinzione-del-reato` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 17:19
+- ID: `ist-cp-estinzione-del-reato` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 17:35
 - Stato: lacune · fonti dirette: 28 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 150 c.p., art. 151 c.p., art. 152 c.p., art. 153 c.p..

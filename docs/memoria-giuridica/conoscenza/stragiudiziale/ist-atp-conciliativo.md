@@ -1,6 +1,6 @@
 # Consulenza tecnica preventiva ai fini conciliativi (art. 696-bis)
 
-- ID: `ist-atp-conciliativo` · materia: stragiudiziale · revisione 11 · ultimo controllo 28/11/2026 17:19
+- ID: `ist-atp-conciliativo` · materia: stragiudiziale · revisione 11 · ultimo controllo 28/11/2026 17:35
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per accertamento tecnico preventivo o per consulenza tecnica preventiva ai fini della composizione della lite.

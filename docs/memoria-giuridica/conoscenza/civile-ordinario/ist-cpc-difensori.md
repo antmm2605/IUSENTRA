@@ -1,6 +1,6 @@
 # Difensori (c.p.c., artt. 82-87)
 
-- ID: `ist-cpc-difensori` · materia: civile ordinario · revisione 9 · ultimo controllo 28/11/2026 17:19
+- ID: `ist-cpc-difensori` · materia: civile ordinario · revisione 9 · ultimo controllo 28/11/2026 17:35
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 82 c.p.c., art. 83 c.p.c., art. 84 c.p.c., art. 85 c.p.c..

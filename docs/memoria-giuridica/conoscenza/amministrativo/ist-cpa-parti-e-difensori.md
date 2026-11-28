@@ -1,6 +1,6 @@
 # Parti e difensori
 
-- ID: `ist-cpa-parti-e-difensori` · materia: amministrativo · revisione 7 · ultimo controllo 28/11/2026 17:19
+- ID: `ist-cpa-parti-e-difensori` · materia: amministrativo · revisione 7 · ultimo controllo 28/11/2026 17:35
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 22 c.p.a., art. 23 c.p.a., art. 24 c.p.a., art. 25 c.p.a..

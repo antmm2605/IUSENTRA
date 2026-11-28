@@ -1,6 +1,6 @@
 # Opposizione tardiva a decreto ingiuntivo (art. 650)
 
-- ID: `ist-opposizione-tardiva-di` · materia: monitorio · revisione 16 · ultimo controllo 28/11/2026 17:19
+- ID: `ist-opposizione-tardiva-di` · materia: monitorio · revisione 16 · ultimo controllo 28/11/2026 17:35
 - Stato: verificata · fonti dirette: 2 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** opposizione tardiva davanti all'ufficio che ha emesso il decreto, con l'atto introduttivo del rito applicabile (citazione nel rito ordinario, ricorso nel rito del lavoro e delle locazioni), provando l'incolpevole ignoranza.

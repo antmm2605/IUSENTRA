@@ -1,6 +1,6 @@
 # Persone giuridiche: disposizioni generali
 
-- ID: `ist-cc-persone-giuridiche-disposizioni-generali` · materia: persone ed enti · revisione 7 · ultimo controllo 28/11/2026 17:19
+- ID: `ist-cc-persone-giuridiche-disposizioni-generali` · materia: persone ed enti · revisione 7 · ultimo controllo 28/11/2026 17:35
 - Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 11 c.c., art. 13 c.c..

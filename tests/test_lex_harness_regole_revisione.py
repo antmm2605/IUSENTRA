@@ -56,17 +56,36 @@ def test_ricorso_700_non_scatta_nei_casi_vicini(frase):
 
 
 # ------------------------------------------------------------------ garanzia di conformità: beni usati
-def test_garanzia_di_conformita_avverte_sempre_dei_beni_usati():
-    generale = risposta("La lavatrice comprata in negozio ha un difetto: quali rimedi ha il consumatore e in che termini?")
-    _pulita(generale)
-    assert generale.regola in ("garanzia_conformita", "cons_garanzia")
-    if generale.regola == "garanzia_conformita":
-        assert "Se il bene è usato" in generale.testo and "non inferiore a un anno" in generale.testo
-    usato = risposta("L'auto usata comprata dal concessionario come consumatore ha un difetto al motore: cosa posso chiedere?")
-    _pulita(usato)
-    assert usato.regola in ("garanzia_conformita", "cons_garanzia")
-    if usato.regola == "garanzia_conformita":
-        assert "Per i beni usati le parti possono limitare" in usato.testo and "Se il bene è usato" not in usato.testo
+AVVISO_USATO = "non inferiore a un anno"
+
+
+@pytest.mark.parametrize("frase", [
+    "La lavatrice comprata in negozio ha un difetto: quali rimedi ha il consumatore e in che termini?",
+    "Il telefono acquistato da consumatore si è rotto dopo otto mesi: garanzia legale?",
+    "L'auto usata comprata dal concessionario come consumatore ha un difetto al motore: cosa posso chiedere?",
+])
+def test_garanzia_di_conformita_avverte_sempre_dei_beni_usati(frase):
+    """Qualunque delle due regole gemelle risponda, l'avviso sui beni usati (art. 133, comma 4, cod. consumo) c'è."""
+    r = risposta(frase)
+    _pulita(r)
+    assert r.regola in ("garanzia_conformita", "cons_garanzia")
+    assert "usat" in r.testo and (AVVISO_USATO in r.testo or "non meno di un anno" in r.testo), r.regola
+
+
+def test_le_due_regole_gemelle_della_garanzia_danno_lo_stesso_avviso():
+    """Le due regole, eseguite sulla stessa domanda generica, portano la stessa frase sui beni usati, ancorata all'art. 133."""
+    from datetime import date
+
+    from lex.conoscenza import generatore
+
+    frase = "Se il bene è usato, le parti possono aver limitato la responsabilità del venditore e la prescrizione fino a un " \
+            "periodo non inferiore a un anno: va letto il contratto."
+    for nome in ("garanzia_conformita", "cons_garanzia"):
+        esito = generatore._esegui_regola(nome, ["Garanzia legale di conformità", "Il prodotto comprato ha un difetto."], date(2026, 11, 28))
+        assert esito.analisi is not None, (nome, esito.errore)
+        punti = [p for p in esito.analisi.punti() if p.testo == frase]
+        assert punti, nome
+        assert all(r.chiave == "dlgs206:133" for r in punti[0].rif) and not any(frase in t for t in esito.tolte), nome
 
 
 def test_garanzia_di_conformita_non_scatta_per_la_vendita_fra_imprese():

@@ -367,6 +367,11 @@ GARANZIA = Scheda(
         p("Il consumatore ha diritto al ripristino della conformità (riparazione o sostituzione), o alla riduzione del prezzo o "
           "alla risoluzione alle condizioni di legge.", R("dlgs206:135bis", "riparazione e sostituzione")),
     ],
+    # Stesso avviso della regola garanzia_conformita (consumo.py): la stessa domanda non deve avere risposte diverse.
+    termini=[p("Se il bene è usato, le parti possono aver limitato la responsabilità del venditore e la prescrizione fino a un "
+               "periodo non inferiore a un anno: va letto il contratto.",
+               R("dlgs206:133", "Nel caso di beni usati le parti possono limitare la durata della responsabilita'"),
+               R("dlgs206:133", "non inferiore ad un anno"))],
     dati=["data di consegna", "difetto e quando si è manifestato", "richieste già fatte al venditore"],
 )
 

@@ -1,0 +1,301 @@
+{
+ "fonte": "Catalogo della biblioteca normativa (testi vigenti Normattiva e raccolta «Codici e leggi») letto il 28/11/2026 dal container 8080",
+ "atti": [
+  {
+   "chiave": "cost",
+   "numero": null,
+   "data_atto": "1947-12-27",
+   "tipo": "Costituzione",
+   "titolo": "Costituzione 1947-12-27 — COSTITUZIONE DELLA REPUBBLICA ITALIANA",
+   "urn": "urn:nir:stato:costituzione:1947-12-27"
+  },
+  {
+   "chiave": "cc",
+   "numero": "262",
+   "data_atto": "1942-03-16",
+   "tipo": "Regio decreto",
+   "titolo": "R.D. 262/1942 — Approvazione del testo del Codice civile",
+   "urn": "urn:nir:stato:regio.decreto:1942-03-16;262"
+  },
+  {
+   "chiave": "cpc",
+   "numero": "1443",
+   "data_atto": "1940-10-28",
+   "tipo": "Regio decreto",
+   "titolo": "R.D. 1443/1940 — Codice di procedura civile",
+   "urn": "urn:nir:stato:regio.decreto:1940-10-28;1443"
+  },
+  {
+   "chiave": "cp",
+   "numero": "1398",
+   "data_atto": "1930-10-19",
+   "tipo": "Regio decreto",
+   "titolo": "R.D. 1398/1930 — Approvazione del testo definitivo del Codice Penale",
+   "urn": "urn:nir:stato:regio.decreto:1930-10-19;1398"
+  },
+  {
+   "chiave": "cpp",
+   "numero": "447",
+   "data_atto": "1988-09-22",
+   "tipo": "D.P.R.",
+   "titolo": "Decreto del presidente della repubblica 447/1988 — Approvazione del codice di procedura penale",
+   "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447"
+  },
+  {
+   "chiave": "cds",
+   "numero": "285",
+   "data_atto": "1992-04-30",
+   "tipo": "Decreto legislativo",
+   "titolo": "Decreto legislativo 285/1992 — Nuovo codice della strada",
+   "urn": "urn:nir:stato:decreto.legislativo:1992-04-30;285"
+  },
+  {
+   "chiave": "tusl",
+   "numero": "81",
+   "data_atto": "2008-04-09",
+   "tipo": "Decreto legislativo",
+   "titolo": "Decreto legislativo 81/2008 — Attuazione dell'articolo 1 della legge 3 agosto 2007, n. 123, in materia di tutela della salute e della sicurezza nei…",
+   "urn": "urn:nir:stato:decreto.legislativo:2008-04-09;81"
+  },
+  {
+   "chiave": "tub",
+   "numero": "385",
+   "data_atto": "1993-09-01",
+   "tipo": "Decreto legislativo",
+   "titolo": "Decreto legislativo 385/1993 — Testo unico delle leggi in materia bancaria e creditizia",
+   "urn": "urn:nir:stato:decreto.legislativo:1993-09-01;385"
+  },
+  {
+   "chiave": "tuf",
+   "numero": "58",
+   "data_atto": "1998-02-24",
+   "tipo": "Decreto legislativo",
+   "titolo": "Decreto legislativo 58/1998 — Testo unico delle disposizioni in materia di intermediazione finanziaria, ai sensi degli articoli 8 e 21 della legge…",
+   "urn": "urn:nir:stato:decreto.legislativo:1998-02-24;58"
+  },
+  {
+   "chiave": "tue",
+   "numero": "380",
+   "data_atto": "2001-06-06",
+   "tipo": "D.P.R.",
+   "titolo": "Decreto del presidente della repubblica 380/2001 — Testo unico delle disposizioni legislative e regolamentari in materia edilizia. (Testo A)",
+   "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2001-06-06;380"
+  },
+  {
+   "chiave": "consumo",
+   "numero": "206",
+   "data_atto": "2005-09-06",
+   "tipo": "Decreto legislativo",
+   "titolo": "Decreto legislativo 206/2005 — Codice del consumo, a norma dell'articolo 7 della legge 29 luglio 2003, n. 229",
+   "urn": "urn:nir:stato:decreto.legislativo:2005-09-06;206"
+  },
+  {
+   "chiave": "privacy",
+   "numero": "196",
+   "data_atto": "2003-06-30",
+   "tipo": "Decreto legislativo",
+   "titolo": "Decreto legislativo 196/2003 — Codice in materia di protezione dei dati personali ((, recante disposizioni per l'adeguamento dell'ordinamento nazio…",
+   "urn": "urn:nir:stato:decreto.legislativo:2003-06-30;196"
+  },
+  {
+   "chiave": "appalti",
+   "numero": "36",
+   "data_atto": "2023-03-31",
+   "tipo": "Decreto legislativo",
+   "titolo": "Decreto legislativo 36/2023 — Codice dei contratti pubblici in attuazione dell'articolo 1 della legge 21 giugno 2022, n. 78, recante delega al Gove…",
+   "urn": "urn:nir:stato:decreto.legislativo:2023-03-31;36"
+  },
+  {
+   "chiave": "ccii",
+   "numero": "14",
+   "data_atto": "2019-01-12",
+   "tipo": "Decreto legislativo",
+   "titolo": "Decreto legislativo 14/2019 — Codice della crisi d'impresa e dell'insolvenza in attuazione della legge 19 ottobre 2017, n. 155",
+   "urn": "urn:nir:stato:decreto.legislativo:2019-01-12;14"
+  },
+  {
+   "chiave": "cpa",
+   "numero": "104",
+   "data_atto": "2010-07-02",
+   "tipo": "Decreto legislativo",
+   "titolo": "Decreto legislativo 104/2010 — Attuazione dell'articolo 44 della legge 18 giugno 2009, n. 69, recante delega al governo per il riordino del process…",
+   "urn": "urn:nir:stato:decreto.legislativo:2010-07-02;104"
+  },
+  {
+   "chiave": "tui",
+   "numero": "286",
+   "data_atto": "1998-07-25",
+   "tipo": "Decreto legislativo",
+   "titolo": "Decreto legislativo 286/1998 — Testo unico delle disposizioni concernenti la disciplina dell'immigrazione e norme sulla condizione dello straniero",
+   "urn": "urn:nir:stato:decreto.legislativo:1998-07-25;286"
+  },
+  {
+   "chiave": "stupefacenti",
+   "numero": "309",
+   "data_atto": "1990-10-09",
+   "tipo": "D.P.R.",
+   "titolo": "Decreto del presidente della repubblica 309/1990 — Testo unico delle leggi in materia di disciplina degli stupefacenti e sostanze psicotrope, preve…",
+   "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1990-10-09;309"
+  },
+  {
+   "chiave": "navigazione",
+   "numero": "327",
+   "data_atto": "1942-03-30",
+   "tipo": "Regio decreto",
+   "titolo": "R.D. 327/1942 — Approvazione del testo definitivo del Codice della navigazione",
+   "urn": "urn:nir:stato:regio.decreto:1942-03-30;327"
+  },
+  {
+   "chiave": "assicurazioni",
+   "numero": "209",
+   "data_atto": "2005-09-07",
+   "tipo": "Decreto legislativo",
+   "titolo": "Decreto legislativo 209/2005 — Codice delle assicurazioni private",
+   "urn": "urn:nir:stato:decreto.legislativo:2005-09-07;209"
+  },
+  {
+   "chiave": "riti",
+   "numero": "150",
+   "data_atto": "2011-09-01",
+   "tipo": "Decreto legislativo",
+   "titolo": "Decreto legislativo 150/2011 — Disposizioni complementari al codice di procedura civile in materia di riduzione e semplificazione dei procedimenti…",
+   "urn": "urn:nir:stato:decreto.legislativo:2011-09-01;150"
+  },
+  {
+   "chiave": "cad",
+   "numero": "82",
+   "data_atto": "2005-03-07",
+   "tipo": "Decreto legislativo",
+   "titolo": "Decreto legislativo 82/2005 — Codice dell'amministrazione digitale",
+   "urn": "urn:nir:stato:decreto.legislativo:2005-03-07;82"
+  },
+  {
+   "chiave": "tuir",
+   "numero": "917",
+   "data_atto": "1986-12-22",
+   "tipo": "D.P.R.",
+   "titolo": "Decreto del presidente della repubblica 917/1986 — Approvazione del testo unico delle imposte sui redditi",
+   "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1986-12-22;917"
+  },
+  {
+   "chiave": "ambiente",
+   "numero": "152",
+   "data_atto": "2006-04-03",
+   "tipo": "Decreto legislativo",
+   "titolo": "Decreto legislativo 152/2006 — Norme in materia ambientale",
+   "urn": "urn:nir:stato:decreto.legislativo:2006-04-03;152"
+  },
+  {
+   "chiave": "fallimentare",
+   "numero": "267",
+   "data_atto": "1942-03-16",
+   "tipo": "Regio decreto",
+   "titolo": "R.D. 267/1942 — Disciplina del fallimento, del concordato preventivo, dell'amministrazione controllata e della liquidazione coatta amministrativa",
+   "urn": "urn:nir:stato:regio.decreto:1942-03-16;267"
+  },
+  {
+   "chiave": "statuto",
+   "numero": "300",
+   "data_atto": "1970-05-20",
+   "tipo": "Legge",
+   "titolo": "Legge 300/1970 — Norme sulla tutela della liberta' e dignita' dei lavoratori, della liberta' sindacale e dell'attivita' sindacale, nei luoghi di la…",
+   "urn": "urn:nir:stato:legge:1970-05-20;300"
+  },
+  {
+   "chiave": "antimafia",
+   "numero": "159",
+   "data_atto": "2011-09-06",
+   "tipo": "Decreto legislativo",
+   "titolo": "Decreto legislativo 159/2011 — Codice delle leggi antimafia e delle misure di prevenzione, nonche' nuove disposizioni in materia di documentazione…",
+   "urn": "urn:nir:stato:decreto.legislativo:2011-09-06;159"
+  },
+  {
+   "chiave": "spese_giustizia",
+   "numero": "115",
+   "data_atto": "2002-05-30",
+   "tipo": "D.P.R.",
+   "titolo": "Decreto del presidente della repubblica 115/2002 — Testo unico delle disposizioni legislative e regolamentari in materia di spese di giustizia. (Te…",
+   "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2002-05-30;115"
+  },
+  {
+   "chiave": "tuel",
+   "numero": "267",
+   "data_atto": "2000-08-18",
+   "tipo": "Decreto legislativo",
+   "titolo": "Decreto legislativo 267/2000 — Testo unico delle leggi sull'ordinamento degli enti locali",
+   "urn": "urn:nir:stato:decreto.legislativo:2000-08-18;267"
+  },
+  {
+   "chiave": "enti_231",
+   "numero": "231",
+   "data_atto": "2001-06-08",
+   "tipo": "Decreto legislativo",
+   "titolo": "Decreto legislativo 231/2001 — Disciplina della responsabilita' amministrativa delle persone giuridiche, delle societa' e delle associazioni anche…",
+   "urn": "urn:nir:stato:decreto.legislativo:2001-06-08;231"
+  },
+  {
+   "chiave": "locazioni",
+   "numero": "431",
+   "data_atto": "1998-12-09",
+   "tipo": "Legge",
+   "titolo": "Legge 431/1998 — Disciplina delle locazioni e del rilascio degli immobili adibiti ad uso abitativo",
+   "urn": "urn:nir:stato:legge:1998-12-09;431"
+  },
+  {
+   "chiave": "equo_canone",
+   "numero": "392",
+   "data_atto": "1978-07-27",
+   "tipo": "Legge",
+   "titolo": "Legge 392/1978 — Disciplina delle locazioni di immobili urbani",
+   "urn": "urn:nir:stato:legge:1978-07-27;392"
+  },
+  {
+   "chiave": "iva",
+   "numero": "633",
+   "data_atto": "1972-10-26",
+   "tipo": "D.P.R.",
+   "titolo": "Decreto del presidente della repubblica 633/1972 — Istituzione e disciplina dell'imposta sul valore aggiunto",
+   "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1972-10-26;633"
+  },
+  {
+   "chiave": "accertamento",
+   "numero": "600",
+   "data_atto": "1973-09-29",
+   "tipo": "D.P.R.",
+   "titolo": "Decreto del presidente della repubblica 600/1973 — Disposizioni comuni in materia di accertamento delle imposte sui redditi",
+   "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1973-09-29;600"
+  },
+  {
+   "chiave": "procedimento",
+   "numero": "241",
+   "data_atto": "1990-08-07",
+   "tipo": "Legge",
+   "titolo": "Legge 241/1990 — Nuove norme in materia di procedimento amministrativo e di diritto di accesso ai documenti amministrativi",
+   "urn": "urn:nir:stato:legge:1990-08-07;241"
+  },
+  {
+   "chiave": "documentazione",
+   "numero": "445",
+   "data_atto": "2000-12-28",
+   "tipo": "D.P.R.",
+   "titolo": "Decreto del presidente della repubblica 445/2000 — Testo unico delle disposizioni legislative e regolamentari in materia di documentazione amminist…",
+   "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2000-12-28;445"
+  },
+  {
+   "chiave": "mediazione",
+   "numero": "28",
+   "data_atto": "2010-03-04",
+   "tipo": "Decreto legislativo",
+   "titolo": "Decreto legislativo 28/2010 — Attuazione dell'articolo 60 della legge 18 giugno 2009, n. 69, in materia di mediazione finalizzata alla conciliazion…",
+   "urn": "urn:nir:stato:decreto.legislativo:2010-03-04;28"
+  },
+  {
+   "chiave": "cdf",
+   "numero": null,
+   "data_atto": "2014-01-31",
+   "tipo": "Codice deontologico",
+   "titolo": "Codice deontologico forense",
+   "urn": "urn:cnf:codice.deontologico:2014-01-31"
+  }
+ ]
+}

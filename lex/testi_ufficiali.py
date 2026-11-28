@@ -182,6 +182,12 @@ def riconosci_articolo(domanda: str) -> RichiestaArticolo | None:
             s = re.escape(_norm(sinonimo))
             if re.match(rf"\s*(?:,\s*)?(?:comma \d+\s*,?\s*)?(?:del(?:la|l')?\s+)?{s}(?![a-z])", coda):
                 return RichiestaArticolo(numero, chiave, codice.etichetta, codice.urn)
+    noto = _atto_noto_dopo_articolo(coda)
+    if noto is not None:
+        # Codici e testi unici chiamati con il nome dell'uso forense (codice della strada, TUSL, TUB...): stesso elenco
+        # della ricerca unica (lex/ricerca_unica/nomi_atti.py), così Lex e la pagina riconoscono gli stessi atti.
+        return RichiestaArticolo(numero, chiave, f"{noto.nome} ({noto.sigla})" if noto.sigla != noto.nome else noto.nome,
+                                 noto.urn)
     for modello, parte_urn, sigla in TIPI_ATTO:
         ml = re.match(rf"\s*(?:,\s*)?(?:comma \d+\s*,?\s*)?(?:del(?:la|l')?\s+|della\s+)?(?:{modello})\s*(?:n\.?\s*)?(\d{{1,5}})\s*(?:/|,?\s*del)\s*(\d{{4}}|\d{{2}})\b", coda)
         if ml:
@@ -190,6 +196,16 @@ def riconosci_articolo(domanda: str) -> RichiestaArticolo | None:
                 anno = ("19" if int(anno) > 30 else "20") + anno
             return RichiestaArticolo(numero, chiave, f"{sigla} {ml.group(1)}/{anno}", "", (parte_urn, anno, ml.group(1)))
     return None
+
+
+def _atto_noto_dopo_articolo(coda: str):
+    """L'atto noto nominato subito dopo il numero dell'articolo («art. 186 del codice della strada»)."""
+    from lex.ricerca_unica.nomi_atti import normalizza, trova_nomi
+
+    testo = normalizza(coda)
+    testo = re.sub(r"^(?:comma \d+ )?(?:del |della |dello |dell |d )?", "", testo)
+    nomi = trova_nomi(testo)
+    return nomi[0][0] if nomi and nomi[0][1][0] == 0 else None
 
 
 def _connessione(percorso: str | Path) -> sqlite3.Connection | None:
@@ -386,6 +402,9 @@ def risposta_articolo(domanda: str, percorso_db: str | Path, *, runtime_catalog:
     richiesta = riconosci_articolo(domanda)
     if richiesta is None:
         return None
+    unica = _articolo_dalla_ricerca_unica(domanda, richiesta)
+    if unica is not None:
+        return unica
     diagnostics = []
     trovato = None
     if runtime_catalog:
@@ -461,6 +480,51 @@ def risposta_articolo(domanda: str, percorso_db: str | Path, *, runtime_catalog:
         "fonti": [{"title": f"Normattiva — {richiesta.citazione}", "url": collegamento}],
         "tipo": "testo_articolo",
     }
+
+
+def _articolo_dalla_ricerca_unica(domanda: str, richiesta: RichiestaArticolo) -> dict[str, Any] | None:
+    """Il testo vigente dalla biblioteca, con la stessa ricerca della pagina «Cerca norme, sentenze e prassi».
+
+    La ricerca unica (``lex.ricerca_unica``) legge i testi vigenti Normattiva della biblioteca con le note di
+    aggiornamento consolidate; se non trova l'articolo Lex prosegue con gli archivi di prima.
+    """
+    try:
+        from lex.ricerca_unica import cerca
+
+        esito = cerca(domanda, ["norme"], con_testo=True, tempo=4)
+    except Exception:
+        return None
+    for r in (esito.get("gruppi", {}).get("norme", {}).get("risultati") or []):
+        dettagli = r.get("dettagli") or {}
+        testo = str(dettagli.get("testo_vigente") or "").strip()
+        if dettagli.get("genere") != "articolo" or not testo or chiave_articolo(str(dettagli.get("numero") or "")) != richiesta.chiave:
+            continue
+        collegamento = r.get("link_ufficiale") or richiesta.collegamento(str(dettagli.get("urn") or ""))
+        citazione = f"art. {dettagli['numero']} {r.get('estremi') or richiesta.etichetta_atto}"
+        verificato = dettagli.get("testo_verificato_al") or ""
+        righe = [
+            f"**{citazione[0].upper()}{citazione[1:]}**" + (f" — {dettagli['rubrica']}" if dettagli.get("rubrica") else "")
+            + " — testo dalla biblioteca normativa di IUSENTRA (testi vigenti Normattiva"
+            + (f", verificato al {verificato}" if verificato else "") + "):",
+            "",
+            _blocco_citato(testo),
+            "",
+            f"Fonte ufficiale: {collegamento}",
+            f"Fonti della biblioteca: {', '.join(f['nome'] for f in r.get('fonti') or [])}.",
+        ]
+        if dettagli.get("aggiornato_con_note"):
+            righe.append("Il testo riporta le parole vigenti indicate nelle note di aggiornamento di Normattiva.")
+        righe.extend(f"**Attenzione:** {avviso}" for avviso in dettagli.get("avvisi_note") or [])
+        note = " ".join(str(dettagli.get("note_aggiornamento") or "").split())
+        if note:
+            if not dettagli.get("aggiornato_con_note"):
+                righe.append("**Attenzione:** Normattiva riporta note di aggiornamento che possono modificare il testo "
+                             "stampato (sostituzioni, abrogazioni, pronunce della Corte costituzionale): leggile prima di citarlo.")
+            righe.append("Note di aggiornamento di Normattiva: " + (note[:1500] + "…" if len(note) > 1500 else note))
+        righe.append("Prima di citarlo in un atto verifica sulla fonte ufficiale le modifiche successive alla verifica.")
+        return {"testo": "\n".join(righe), "fonti": [{"title": f"Normattiva — {citazione}", "url": collegamento}],
+                "tipo": "testo_articolo"}
+    return None
 
 
 _ORGANI_AMMINISTRATIVI = {"consiglio di stato", "cga", "tar"}

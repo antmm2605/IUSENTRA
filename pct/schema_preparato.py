@@ -3,7 +3,7 @@
 Alcuni archivi eseguono ``CREATE TABLE IF NOT EXISTS`` (e lo script completo dello
 schema) a ogni costruzione dell'oggetto, cioè a ogni richiesta: è una scrittura con
 commit anche quando non cambia nulla. Nel collaudo del 21/11/2026 la pagina
-«Cerca norme e sentenze» ne pagava 2 s a vuoto e, con lo scheduler al lavoro, molto
+«Cerca norme, sentenze e prassi» ne pagava 2 s a vuoto e, con lo scheduler al lavoro, molto
 di più per l'attesa dei lock. Lo schema si riprepara se il file è stato sostituito
 (identità diversa) o non esiste più.
 """

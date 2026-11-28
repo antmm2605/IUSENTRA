@@ -1927,7 +1927,7 @@ for (const label of [
   'Atti da modello',
   'Importa pratica da PST',
   'Statistiche',
-  'Cerca norme e sentenze',
+  'Cerca norme, sentenze e prassi',
   'Archivio sentenze per corte',
   'Strumenti Forensi',
   'Strumenti Operativi',

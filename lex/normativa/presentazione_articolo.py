@@ -22,8 +22,9 @@ from datetime import date
 
 _NOTE = re.compile(r"\s*-{5,}\s*(?=AGGIORNAMENTO\b)")
 _ID_NOTA = re.compile(r"AGGIORNAMENTO\s*\((\d{1,4}[a-z]?)\)")
-_RICHIAMO_DOPPIO = re.compile(r"\s?\(\(\d{1,4}[a-z]?\)\)")
+_RICHIAMO_DOPPIO = re.compile(r"\s?\(\((\d{1,4}[a-z]?)\)\)")
 _RICHIAMO = re.compile(r"\s?\((\d{1,4}[a-z]?)\)")
+_RICHIAMI = re.compile(_RICHIAMO_DOPPIO.pattern + "|" + _RICHIAMO.pattern)
 _MODIFICA = re.compile(r"\(\((?!\d{1,4}[a-z]?\)\))(.+?)\)\)", re.DOTALL)
 _VIRGOLETTE = re.compile(r"(«[^»]*»|“[^”]*”|\"[^\"]*\")")
 _ACUTE = {"perche": "perché", "poiche": "poiché", "affinche": "affinché", "benche": "benché", "finche": "finché",
@@ -57,17 +58,38 @@ def _accenti(testo: str) -> str:
     return "".join(p if _VIRGOLETTE.fullmatch(p) else fuori_virgolette(p) for p in _VIRGOLETTE.split(testo))
 
 
-def presenta(testo: str) -> dict[str, str]:
+def presenta(testo: str, note_presenti: set[str] | None = None) -> dict:
+    """Corpo da leggere, note a parte e richiami tolti dal testo («richiami», in ordine, per il rimando alla nota).
+
+    ``note_presenti``: i numeri delle note dell'articolo, quando si presenta un comma (che non ha le note in coda).
+    """
     testo = str(testo or "")
     parti = _NOTE.split(testo, maxsplit=1)
     corpo, note = parti[0], (parti[1].strip() if len(parti) > 1 else "")
-    note_presenti = set(_ID_NOTA.findall(note))
-    corpo = _RICHIAMO_DOPPIO.sub("", corpo)
-    corpo = _RICHIAMO.sub(lambda m: "" if (m.group(1) in note_presenti or m.group(1)[-1].isalpha()) else m.group(0), corpo)
+    note_presenti = set(_ID_NOTA.findall(note)) | set(note_presenti or ())
+    richiami: list[str] = []
+
+    def togli(numero: str, originale: str, sempre: bool) -> str:
+        if not (sempre or numero in note_presenti or numero[-1].isalpha()):
+            return originale
+        if numero in note_presenti and numero not in richiami:
+            richiami.append(numero)
+        return ""
+
+    # Una sola passata, così i richiami restano nell'ordine del testo.
+    corpo = _RICHIAMI.sub(lambda m: togli(m.group(1), m.group(0), True) if m.group(1) else togli(m.group(2), m.group(0), False),
+                          corpo)
     corpo = _MODIFICA.sub(lambda m: m.group(1), corpo)
     corpo = _accenti(" ".join(corpo.split()))
     corpo = re.sub(r"\s+([.,;:])", r"\1", corpo)
-    return {"testo": corpo, "note": note}
+    return {"testo": corpo, "note": note, "richiami": richiami}
+
+
+def elenco_note(testo: str) -> list[dict[str, str]]:
+    """Le note di aggiornamento una per una, per il rimando dal comma alla nota."""
+    from lex.normativa.note_vigenti import note
+
+    return [{"numero": numero, "testo": corpo} for numero, corpo in note(testo)[1]]
 
 
 def saggio_legale_vigente(oggi: date | None = None) -> dict[str, str] | None:
@@ -90,33 +112,70 @@ _CODICE_CIVILE = "urn:nir:stato:regio.decreto:1942-03-16;262"
 _NUMERO_PROPRIO = re.compile(r"^(?:\(\()?\s*(\d{1,3}(?:[\s-]*(?:bis|ter|quater|quinquies|sexies|septies|octies|novies|decies))?)\.\s+")
 
 
-def numera_commi(commi: list[str]) -> list[dict[str, str]]:
-    """Il numero del comma: quello scritto nella legge («3-bis.») se c'è, altrimenti la posizione (codici)."""
+def numera_commi(commi: list[str], richiami: list[list[str]] | None = None) -> list[dict]:
+    """Il numero del comma: quello scritto nella legge («3-bis.») se c'è, altrimenti la posizione (codici).
+
+    ``richiami``: per ogni comma, le note richiamate nel testo («note»), mostrate come rimando cliccabile.
+    """
     uscita = []
     for posizione, testo in enumerate(commi, 1):
         proprio = _NUMERO_PROPRIO.match(testo)
         if proprio:
-            uscita.append({"numero": proprio.group(1).replace(" ", ""), "testo": testo[proprio.end():].strip()
-                           if not testo.startswith("((") else "((" + testo[proprio.end():].strip()})
+            voce = {"numero": proprio.group(1).replace(" ", ""), "testo": testo[proprio.end():].strip()
+                    if not testo.startswith("((") else "((" + testo[proprio.end():].strip()}
         else:
-            uscita.append({"numero": str(posizione), "testo": testo})
+            voce = {"numero": str(posizione), "testo": testo}
+        if richiami and richiami[posizione - 1]:
+            voce["note"] = richiami[posizione - 1]
+        uscita.append(voce)
     return uscita
 
 
 def arricchisci(item: dict) -> dict:
-    """Aggiunge la lettura preparata all'articolo restituito dall'archivio (il testo originale resta in «text»)."""
-    lettura = presenta(item.get("text") or "")
-    item["text_lettura"], item["note_aggiornamento"] = lettura["testo"], lettura["note"]
-    # Commi numerati solo dalla struttura dell'XML ufficiale e solo se il testo archiviato è lo stesso.
-    from lex.normativa.commi import commi_articolo, intestazione_articolo
+    """Aggiunge la lettura preparata all'articolo restituito dall'archivio (il testo originale resta in «text»).
 
-    commi = commi_articolo(item.get("text") or "", str(item.get("data_atto") or ""), str(item.get("numero") or ""),
-                           str(item.get("number") or ""))
+    Se le note di aggiornamento dicono in modo univoco quali parole cambiano e il testo stampato non le riporta, la
+    lettura mostra le parole vigenti (``lex/normativa/note_vigenti.py``) e conserva il testo stampato a parte
+    («text_lettura_stampato», «commi_stampati»); «aggiornamento_note» dice quale modifica e quale nota. Negli altri
+    casi «aggiornamento_note.avvisi» invita a leggere la nota.
+    """
+    from lex.normativa.commi import commi_articolo, intestazione_articolo
+    from lex.normativa.note_vigenti import consolida, consolida_commi
+
+    testo = item.get("text") or ""
+    estremi = (str(item.get("data_atto") or ""), str(item.get("numero") or ""), str(item.get("number") or ""))
+    numero_articolo, urn = str(item.get("number") or ""), str(item.get("urn") or "")
+    # Commi numerati solo dalla struttura dell'XML ufficiale e solo se il testo archiviato è lo stesso.
+    commi = commi_articolo(testo, *estremi)
     if commi:
-        item["commi"] = numera_commi([presenta(comma)["testo"] for comma in commi])
-        item["intestazione_lettura"] = presenta(intestazione_articolo(
-            item.get("text") or "", str(item.get("data_atto") or ""), str(item.get("numero") or ""),
-            str(item.get("number") or "")))["testo"]
+        intestazione = intestazione_articolo(testo, *estremi)
+        esito, intestazione_vigente, commi_vigenti = consolida_commi(testo, intestazione, commi, numero_articolo, urn)
+    else:
+        esito = consolida(testo, numero_articolo, urn)
+    lettura = presenta(esito.testo)
+    item["text_lettura"], item["note_aggiornamento"] = lettura["testo"], lettura["note"]
+    # Richiami «(294)» tolti dal testo letto: restano come rimando alla nota («note_richiamate», «commi[].note»).
+    item["note_elenco"] = elenco_note(testo)
+    numeri_note = {nota["numero"] for nota in item["note_elenco"]}
+    item["note_richiamate"] = lettura["richiami"]
+
+    def commi_letti(parti: list[str]) -> list[dict]:
+        letti = [presenta(comma, numeri_note) for comma in parti]
+        return numera_commi([c["testo"] for c in letti], [c["richiami"] for c in letti])
+
+    if commi:
+        item["commi"] = commi_letti(commi_vigenti)
+        item["intestazione_lettura"] = presenta(intestazione_vigente, numeri_note)["testo"]
+    if esito.modifiche:
+        item["text_lettura_stampato"] = presenta(testo)["testo"]
+        if commi:
+            item["commi_stampati"] = commi_letti(commi)
+            item["intestazione_lettura_stampata"] = presenta(intestazione, numeri_note)["testo"]
+    aggiornamento = esito.come_dict() if (esito.modifiche or esito.avvisi) else None
+    for modifica in (aggiornamento or {}).get("modifiche", []):
+        # Le parole citate si leggono come il testo: accenti al posto degli apostrofi di Normattiva.
+        modifica["stampate"], modifica["vigenti"] = presenta(modifica["stampate"])["testo"], presenta(modifica["vigenti"])["testo"]
+    item["aggiornamento_note"] = aggiornamento
     # Vigente oggi e abrogato da una data futura (testi unici tributari dal 01/01/2027): la scheda lo dice.
     from lex.normativa.abrogazioni_differite import nota_articolo
 

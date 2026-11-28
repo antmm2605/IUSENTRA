@@ -88,7 +88,9 @@ def _dal_vivo(chiave: str, estremi: str) -> list[dict[str, Any]]:
 
 def _estremi(p: Mapping[str, Any]) -> str:
     sezione = f", sez. {p['sezione']}" if p.get("sezione") else ""
-    data = f" (dep. {p['data']})" if p.get("data") else ""
+    from lex.harness.giurisprudenza import data_italiana
+
+    data = f" (dep. {data_italiana(p['data'])})" if p.get("data") else ""
     return f"{p['organo']}{sezione}, n. {p['numero']}/{p['anno']}{data}"
 
 

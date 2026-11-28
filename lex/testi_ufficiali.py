@@ -268,8 +268,9 @@ def testo_articolo(percorso_db: str | Path, richiesta: RichiestaArticolo, *, doc
             # Il R.D. 262/1942 contiene anche le preleggi (artt. 1-31): l'articolo del
             # codice civile è l'ultimo con quel numero.
             scelto = articoli[-1] if richiesta.urn == _URN_CODICE_CIVILE else articoli[0]
+            stampato = str(scelto["article_text"]).strip()
             return {
-                "testo": str(scelto["article_text"]).strip(),
+                **_con_parole_vigenti(stampato, richiesta.numero, documento["urn"] or richiesta.urn),
                 "urn": documento["urn"] or richiesta.urn,
                 "titolo_atto": documento["titolo"] or "",
                 "vigenza": documento["vigenza"] or "",
@@ -345,6 +346,38 @@ def trova_sentenza(sentenze: Iterable[dict[str, Any]], richiesta: RichiestaSente
     return None
 
 
+def _con_parole_vigenti(stampato: str, numero: str, urn: str) -> dict[str, Any]:
+    """Il testo con le parole vigenti che le note di aggiornamento indicano con certezza; lo stampato resta a parte."""
+    from lex.normativa.note_vigenti import consolida
+
+    esito = consolida(stampato, numero, urn)
+    return {"testo": esito.testo, "testo_stampato": stampato,
+            "aggiornamento_note": esito.come_dict() if (esito.modifiche or esito.avvisi) else None}
+
+
+def _righe_aggiornamento(aggiornamento: dict[str, Any] | None) -> list[str]:
+    """Le righe che dicono quali parole vengono dalle note e quali note leggere (date in gg/mm/aaaa)."""
+    if not aggiornamento:
+        return []
+    righe = []
+    if aggiornamento.get("etichetta"):
+        righe.append(aggiornamento["etichetta"] + ".")
+        for modifica in aggiornamento["modifiche"]:
+            data = f" del {modifica['data_atto']}" if modifica.get("data_atto") else ""
+            if modifica["tipo"] == "soppressione":
+                cambio = f"soppresse le parole «{modifica['stampate']}», ancora stampate su Normattiva"
+            elif modifica["tipo"].startswith("inserimento"):
+                cambio = f"inserite le parole «{modifica['vigenti']}», che il testo stampato su Normattiva non riporta"
+            elif modifica.get("nel_testo_stampato", True):
+                cambio = (f"il testo stampato su Normattiva dice «{modifica['stampate']}», il testo vigente "
+                          f"«{modifica['vigenti']}»")
+            else:
+                cambio = f"le parole «{modifica['stampate']}» della modifica precedente diventano «{modifica['vigenti']}»"
+            righe.append(f"- Nota {modifica['nota']}, {modifica['atto']}{data}: {cambio}.")
+    righe.extend(avviso["testo"] for avviso in aggiornamento.get("avvisi") or [])
+    return righe
+
+
 def _blocco_citato(testo: str) -> str:
     return "\n".join("> " + riga if riga.strip() else ">" for riga in str(testo).splitlines())
 
@@ -392,7 +425,7 @@ def risposta_articolo(domanda: str, percorso_db: str | Path, *, runtime_catalog:
         recovered=recupera_nel_comando(domanda)
         if recovered is not None:
             article=recovered["articolo"];doc=article["provenienza_archivio"]
-            trovato={"urn":doc.get("urn") or "","testo":article["testo"],
+            trovato={"urn":doc.get("urn") or "",**_con_parole_vigenti(article["testo"],richiesta.numero,doc.get("urn") or ""),
                      "importato_il":doc.get("imported_at") or "",
                      "vigenza":"versione richiesta al "+recovered["data_riferimento"]}
     if trovato is None:
@@ -413,6 +446,7 @@ def risposta_articolo(domanda: str, percorso_db: str | Path, *, runtime_catalog:
         "",
         _blocco_citato(trovato["testo"]),
         "",
+        *_righe_aggiornamento(trovato.get("aggiornamento_note")),
         f"Fonte ufficiale: {collegamento}",
     ]
     if trovato["vigenza"]:

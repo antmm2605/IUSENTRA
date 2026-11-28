@@ -232,6 +232,15 @@ def norma_citata(db: Path, e: Mapping[str, str]) -> dict[str, Any] | None:
                     break
         if articolo is None:
             return None
+        # Parole vigenti dalle note di aggiornamento, quando la modifica è certa (lex/normativa/note_vigenti.py).
+        from lex.normativa.note_vigenti import consolida
+
+        try:
+            urn = (conn.execute("SELECT urn FROM normative_documents WHERE id=?", (documento["id"],)).fetchone() or [""])[0]
+        except sqlite3.OperationalError:
+            urn = ""  # archivio senza URN: valgono solo le note univoche, non le sostituzioni verificate a mano
+        aggiornamento = consolida(str(articolo["article_text"] or ""), str(articolo["article_number"] or ""), str(urn or ""))
+        articolo = dict(articolo, article_text=aggiornamento.testo)
         comma = testo_del_comma(articolo["article_text"], e["comma"]) if e["comma"] else ""
         if e["comma"] and not comma:
             # Atti con commi non numerati: il comma si legge dai capoversi dell'XML ufficiale da cui è stato importato.
@@ -259,6 +268,12 @@ def norma_citata(db: Path, e: Mapping[str, str]) -> dict[str, Any] | None:
         avvisi.append(f"Articolo e comma individuati dalle parole della domanda nel testo {_di(e)} {estremi_atto}: verificare che siano quelli cercati.")
     if e["comma"] and not comma:
         avvisi.append(f"Comma {e['comma']} non individuato nel testo: si mostra l'articolo intero.")
+    if aggiornamento.modifiche and e.get("comma_da_xml"):
+        note_lette = ", ".join(sorted({m.nota for m in aggiornamento.modifiche}))
+        avvisi.append(f"Il comma letto dall'XML ufficiale riporta il testo stampato: leggi la nota {note_lette} per le parole vigenti.")
+    elif aggiornamento.modifiche:
+        avvisi.append(aggiornamento.etichetta() + ": il testo stampato su Normattiva riporta ancora le parole anteriori.")
+    avvisi.extend(avviso["testo"] for avviso in aggiornamento.avvisi)
     estratto = testo[:640]
     return {
         "id": (chunk[0] if chunk else "") or f"norma-citata:{documento['id']}:{articolo['id']}",

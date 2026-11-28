@@ -58,6 +58,7 @@ export function NormativaVoceCard({ voce, fascicoloId }: { voce: NormativaVoce; 
           {stato === 'errore' ? <p className="iu-fas-normativa__nota" role="alert">Il testo non è disponibile nell’archivio di IUSENTRA: aprilo su {voce.fonte}.</p> : null}
           {testo ? <>
             <small>Testo dall’archivio Normattiva di IUSENTRA, versione {testo.versione}{testo.importatoIl && !testo.versione.includes(testo.importatoIl) ? ` (importato il ${testo.importatoIl})` : ''}. Prima di citarlo verifica le modifiche successive su {voce.fonte}.</small>
+            {testo.aggiornamento ? <p className="iu-fas-normativa__nota" role="note">{testo.aggiornamento}</p> : null}
             <div className="iu-fas-normativa__corpo">{testo.testo}</div>
           </> : null}
         </div>

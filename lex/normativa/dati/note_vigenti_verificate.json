@@ -1,0 +1,87 @@
+{
+ "descrizione": "Sostituzioni verificate a mano sul testo di Normattiva il 28/11/2026, per le note di aggiornamento le cui parole «stampate» non coincidono alla lettera con il testo stampato (es. «patria potestà» stampata, «potestà dei genitori» nella nota del d.lgs. 154/2013). Origine: scripts/lex_harness_norme_consolidate.py del registro delle norme di Lex; lette in lex/normativa/note_vigenti.py. Le altre note si consolidano in automatico solo se univoche.",
+ "letto_il": "2026-11-28",
+ "voci": [
+  {
+   "urn": "urn:nir:stato:regio.decreto:1942-03-16;262",
+   "articolo": "2465",
+   "nota": "192",
+   "stampate": "di un esperto o di una societa' di revisione iscritti nel registro dei revisori contabili o di una societa' di revisione iscritta nell'apposito registro albo",
+   "vigenti": "di un revisore legale o di una societa' di revisione legali iscritti nell'apposito registro",
+   "ovunque": false,
+   "fonte": "nota (192): d.lgs. 27 gennaio 2010, n. 39, art. 37, comma 25"
+  },
+  {
+   "urn": "urn:nir:stato:regio.decreto:1942-03-16;262",
+   "articolo": "252",
+   "nota": "223",
+   "stampate": "dell'altro coniuge e dei figli che abbiano compiuto",
+   "vigenti": "dell'altro coniuge convivente e degli altri figli che abbiano compiuto",
+   "ovunque": false,
+   "fonte": "nota (223): d.lgs. 28 dicembre 2013, n. 154, art. 23, comma 1, lett. c)"
+  },
+  {
+   "urn": "urn:nir:stato:regio.decreto:1942-03-16;262",
+   "articolo": "343",
+   "nota": "223",
+   "stampate": "patria potesta'",
+   "vigenti": "responsabilita' genitoriale",
+   "ovunque": false,
+   "fonte": "nota (223): d.lgs. 28 dicembre 2013, n. 154 («potestà dei genitori» sostituita da «responsabilità genitoriale»), art. 56"
+  },
+  {
+   "urn": "urn:nir:stato:regio.decreto:1942-03-16;262",
+   "articolo": "348",
+   "nota": "223",
+   "stampate": "patria potesta'",
+   "vigenti": "responsabilita' genitoriale",
+   "ovunque": false,
+   "fonte": "nota (223): d.lgs. 28 dicembre 2013, n. 154 («potestà dei genitori» sostituita da «responsabilità genitoriale»), art. 57"
+  },
+  {
+   "urn": "urn:nir:stato:regio.decreto:1942-03-16;262",
+   "articolo": "350",
+   "nota": "223",
+   "stampate": "patria potesta'",
+   "vigenti": "responsabilita' genitoriale",
+   "ovunque": true,
+   "fonte": "nota (223): d.lgs. 28 dicembre 2013, n. 154 («potestà dei genitori» sostituita da «responsabilità genitoriale»), art. 58"
+  },
+  {
+   "urn": "urn:nir:stato:regio.decreto:1942-03-16;262",
+   "articolo": "356",
+   "nota": "223",
+   "stampate": "patria potesta'",
+   "vigenti": "responsabilita' genitoriale",
+   "ovunque": false,
+   "fonte": "nota (223): d.lgs. 28 dicembre 2013, n. 154 («potestà dei genitori» sostituita da «responsabilità genitoriale»), art. 59"
+  },
+  {
+   "urn": "urn:nir:stato:regio.decreto:1942-03-16;262",
+   "articolo": "417",
+   "nota": "223",
+   "stampate": "patria potesta'",
+   "vigenti": "responsabilita' genitoriale",
+   "ovunque": false,
+   "fonte": "nota (223): d.lgs. 28 dicembre 2013, n. 154 («potestà dei genitori» sostituita da «responsabilità genitoriale»), art. 63"
+  },
+  {
+   "urn": "urn:nir:stato:regio.decreto:1942-03-16;262",
+   "articolo": "401",
+   "nota": "223",
+   "stampate": "figli riconosciuti dalla sola madre che si trovi",
+   "vigenti": "figli di genitori che si trovino",
+   "ovunque": false,
+   "fonte": "nota (223): d.lgs. 28 dicembre 2013, n. 154, art. 61"
+  },
+  {
+   "urn": "urn:nir:stato:regio.decreto:1942-03-16;262",
+   "articolo": "468",
+   "nota": "223",
+   "stampate": "dei discendenti dei figli, legittimati e adottivi, nonche' dei discendenti dei figli del defunto, e,",
+   "vigenti": "dei discendenti dei figli anche adottivi, e,",
+   "ovunque": false,
+   "fonte": "nota (223): d.lgs. 28 dicembre 2013, n. 154, art. 68"
+  }
+ ]
+}

@@ -31,6 +31,13 @@ def _esecutore_limitato():
 _ESECUTORE_LIMITATO = _esecutore_limitato()
 
 
+def data_italiana(valore: str) -> str:
+    """La data di deposito come la legge l'avvocato (gg/mm/aaaa); un valore non riconosciuto resta com'è."""
+    from pct.formatting import format_date_it
+
+    return format_date_it(valore) or str(valore)
+
+
 @dataclass
 class Pronuncia:
     archivio: str
@@ -45,7 +52,7 @@ class Pronuncia:
     @property
     def estremi(self) -> str:
         sez = f", sez. {self.sezione}" if self.sezione else ""
-        return f"{self.organo}{sez}, n. {self.numero}/{self.anno}" + (f" (dep. {self.data})" if self.data else "")
+        return f"{self.organo}{sez}, n. {self.numero}/{self.anno}" + (f" (dep. {data_italiana(self.data)})" if self.data else "")
 
 
 @dataclass

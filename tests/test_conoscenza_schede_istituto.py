@@ -927,10 +927,38 @@ def test_scheda_con_errore_segnalato_non_e_verificata():
             continue
         assert s["stato_verifica"] == "lacune", ident
         assert any(x.startswith("Errore segnalato dalla revisione giuridica") for x in s["lacune"]), ident
-    aperta = consultazione.scheda("ist-garanzia-conformita")
-    assert any("non ancora corretto" in x for x in aperta["lacune"])
+    # Corretto ma non ancora riletto dal valutatore: resta «con lacune» e lo dichiara.
+    corretta = consultazione.scheda("ist-garanzia-conformita")
+    assert any("corretto il 28/11/2026 e non ancora ricontrollato" in x for x in corretta["lacune"])
     # Un errore ricontrollato dal valutatore non blocca più: la scheda non lo riporta fra le lacune.
-    ricontrollata = consultazione.scheda("ist-opposizione-di")
     assert all(e["stato"] == "ricontrollato" for e in segnalate["ist-opposizione-di"])
-    assert not any(x.startswith("Errore segnalato dalla revisione giuridica") for x in ricontrollata["lacune"])
-    assert sum(any(e["stato"] == "aperto" for e in v) for v in segnalate.values()) >= 1
+    assert not any(x.startswith("Errore segnalato dalla revisione giuridica")
+                   for x in consultazione.scheda("ist-opposizione-di")["lacune"])
+
+
+def test_lotto_1_dodici_errori_aperti_corretti_sul_testo_vigente():
+    def ha(ident, sezione, *parole):
+        testi = _voci(ident, sezione)
+        assert any(all(p in t for p in parole) for t in testi), (ident, sezione, parole)
+
+    ha("ist-ricorso-tar", "termini", "non si applica al procedimento cautelare", "appello cautelare")
+    ha("ist-ricorso-700", "giudice_rito", "giudice di pace", "al tribunale")
+    ha("ist-garanzia-conformita", "termini", "Beni usati", "non inferiore a un anno")
+    ha("ist-pignoramento-immobiliare", "termini", "quarantacinque giorni", "inefficacia del pignoramento")
+    assert not any("antinomia" in t for t in _voci("ist-pignoramento-immobiliare", "orientamenti"))
+    ha("ist-cc-tirocinio", "eccezioni", "vale anche per gli apprendisti", "169/1973")
+    assert not any("La formulazione dell'art. 10 della legge n. 604" in t for t in _voci("ist-cc-tirocinio"))
+    ha("ist-cc-affitto-di-fondi-rustici", "termini", "quindici anni", "almeno un anno prima della scadenza")
+    ha("ist-cc-affitto-di-fondi-rustici", "giudice_rito", "sezioni specializzate agrarie", "rito del lavoro")
+    ha("ist-cc-locazione-disposizioni-generali", "presupposti", "quattro anni", "sei anni")
+    assert not any("254/2006" in t for t in _voci("ist-cc-associazioni-e-delle-fondazioni"))
+    ha("ist-cpc-controversie-in-materia-di-previdenza-e-di-assistenza-obbligatorie", "termini", "sei mesi", "445-bis")
+    ha("ist-cpc-controversie-in-materia-di-previdenza-e-di-assistenza-obbligatorie", "termini", "tre anni", "un anno")
+    ha("ist-cpp-provvedimenti-sulla-giurisdizione-e-sulla-competenza", "termini", "udienza predibattimentale", "precluse")
+    ha("ist-mediazione", "presupposti", "condizione di procedibilità", "condominio")
+    assert not any(t.startswith("Mediazione: la domanda non rientra fra le materie") for t in _voci("ist-mediazione"))
+    ha("ist-ordinanza-ingiunzione", "giudice_rito", "codice della strada", "resta il giudice di pace")
+    # Le norme aggiunte al registro: l. 203/1982 da Normattiva, art. 10 l. 604/1966 e art. 11 d.lgs. 150/2011 dalla biblioteca.
+    from lex.harness.norme import contiene
+
+    assert contiene("l203:1", "hanno la durata minima di quindici anni") and contiene("dlgs150:11", "sezioni specializzate agrarie")

@@ -1,6 +1,6 @@
 # Associazioni e fondazioni
 
-- ID: `ist-cc-associazioni-e-delle-fondazioni` · materia: persone ed enti · revisione 9 · ultimo controllo 26/11/2026 15:59
+- ID: `ist-cc-associazioni-e-delle-fondazioni` · materia: persone ed enti · revisione 11 · ultimo controllo 28/11/2026 12:59
 - Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 14 c.c., art. 15 c.c., art. 16 c.c., art. 18 c.c..
@@ -23,7 +23,6 @@
 - Le limitazioni del potere di rappresentanza, che non risultano dal registro indicato nell'art. 33, non possono essere opposte ai terzi, salvo che si provi che essi ne erano a conoscenza. — _art. 19 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La qualità di associato non è trasmissibile, salvo che la trasmissione sia consentita dall'atto costitutivo o dallo statuto. — _art. 24 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le disposizioni del primo comma di questo articolo e dell'art. 26 non si applicano alle fondazioni destinate a vantaggio soltanto di una o più famiglie determinate. — _art. 28 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- art. 19 c.c.: Corte cost. n. 254/2006 ha dichiarato «l'illegittimità costituzionale dell'art. 19, comma primo, delle disposizioni preliminari al codice civile». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 19 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - L'esclusione d'un associato non può essere deliberata dall'assemblea che per gravi motivi: l'associato può ricorrere all'autorità giudiziaria entro sei mesi dal giorno in cui gli è stata notificata la deliberazione. — _art. 24 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -52,7 +51,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - nessuno
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, non ancora corretto (eccezioni): La sentenza n. 254/2006 riguarda l'art. 19 delle disposizioni preliminari (preleggi, rapporti patrimoniali fra coniugi, articolo abrogato dalla l. 218/1995), non l'art. 19 del codice civile sulle limitazioni del potere di rappresentanza. La scheda la attacca all'art. 19 c.c. e fa credere che questa regola sia in parte incostituzionale: chi si fida può ritenere caduta l'inopponibilità ai terzi dell Regola corretta indicata: L'art. 19 c.c. è integralmente in vigore e non è stato toccato dalla Corte costituzionale: le limitazioni del potere di rappresentanza non risultanti dal registro non sono opponibili ai terzi, salvo prova della loro conoscenza.
+- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (eccezioni): La sentenza n. 254/2006 riguarda l'art. 19 delle disposizioni preliminari (preleggi, rapporti patrimoniali fra coniugi, articolo abrogato dalla l. 218/1995), non l'art. 19 del codice civile sulle limitazioni del potere di rappresentanza. La scheda la attacca all'art. 19 c.c. e fa credere che questa regola sia in parte incostituzionale: chi si fida può ritenere caduta l'inopponibilità ai terzi dell
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 19690/2026, Corte di Cassazione — civile, sez. L, n. 21657/2026, Corte di Cassazione — civile, sez. L, n. 21658/2026, Corte di Cassazione — civile, sez. L, n. 21475/2026, Corte di Cassazione — civile, sez. 1, n. 9372/2026, Corte costituzionale, n. 86/2025.
@@ -89,3 +88,5 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti

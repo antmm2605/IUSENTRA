@@ -1,7 +1,7 @@
 # Pignoramento immobiliare
 
-- ID: `ist-pignoramento-immobiliare` · materia: esecuzione · revisione 13 · ultimo controllo 26/11/2026 15:59
-- Stato: lacune · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-pignoramento-immobiliare` · materia: esecuzione · revisione 15 · ultimo controllo 28/11/2026 12:59
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di pignoramento immobiliare notificato e trascritto, iscrizione a ruolo, istanza di vendita con la documentazione.
 
@@ -21,6 +21,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 ## Termini
 - Il precetto perde efficacia se entro novanta giorni dalla notificazione non è iniziata l'esecuzione. — _art. 481 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Il pignoramento perde efficacia se entro quarantacinque giorni dal compimento non è chiesta l'assegnazione o la vendita. — _art. 497 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Estratto del catasto e certificati delle iscrizioni e trascrizioni dei venti anni anteriori (o certificato notarile) vanno depositati entro il termine dell'art. 497 (quarantacinque giorni); il termine si proroga una sola volta, per giusti motivi, per non più di altri quarantacinque giorni. Se la documentazione manca, il giudice dichiara anche d'ufficio l'inefficacia del pignoramento per quell'immobile. — _art. 567 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Il pignoramento immobiliare si esegue con la notificazione al debitore e la successiva trascrizione di un atto che indica esattamente i beni e i diritti immobiliari. — _art. 555 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -44,17 +45,17 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
 - Come questa Corte ha già precisato, esistono specifici criteri legali diidentificazione degli immobili nell’ambito della disciplina della pubblicitàimmobiliare (art. 2826 c.c.; artt. 2659 n. 4, 2660 n. 5, 2839 n. 7; art.2645-bis c.c.), occasionalmente richiamati in altri settori dell’ordinamento(art. 555 c.p.c.; art. 6, n. 1, d.lgs. n. 122/2005) ed è prescritto l’impiegodi criteri legali parzialmente coincidenti per la redazione degli atti pubblicinotarili (art. 51, n. 6, l.n.; art. 775, n. 1, c.p.c.), sebbene essi nonabbiano valore generale per ogni altro settore (Cass. 8 ottobre 2024, n.26265, in tema di immobili da costruire). — _Corte di Cassazione — civile, sez. 1, n. 12863/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
-- L’antinomia esistente nell’art. 567, commi secondo e quarto, cod. proc. civ. - che, da un lato prevede la necessità, a pena di estinzione, della produzione di una documentazione comprensiva di mappe censuarie e certificato di destinazione urbanistica e, dall’altro, della sufficienza, per evitare l’estinzione, di una certificazione notarile che non comprende né le mappe né il certificato di destinazione urbanistica - può essere ricomposta valutando se l’estinzione dichiarabile d’ufficio possa ragionevolmente essere disposta solo se dalla omessa produzione di documenti discendesse la impossibilità per la procedura esecutiva di svolgersi. — _Corte costituzionale, n. 379/2005_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - Regola di Lex «es_pignoramento_immobiliare»
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, non ancora corretto (orientamenti): La pronuncia del 2005 riguarda un testo dell'art. 567 poi riscritto (riforme del 2005, del 2015 e del 2022): le mappe censuarie e il certificato di destinazione urbanistica non sono più richiesti e l'«antinomia» non esiste più. Presentata come principio che «applica art. 567 c.p.c.», fa credere che il mancato deposito dei documenti sia sanzionato solo se la procedura non può svolgersi; chi si fida Regola corretta indicata: Art. 567, commi secondo e terzo, c.p.c.: estratto del catasto e certificati ventennali (o certificato notarile) entro il termine dell'art. 497 (quarantacinque giorni), prorogabile una sola volta per non più di quarantacinque giorni; in mancanza il giudice, anche d'ufficio, dichiara l'inefficacia del pignoramento, ordina la cancellazione della trascrizione e, se non vi sono altri beni, dichiara l'e
+- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (orientamenti): La pronuncia del 2005 riguarda un testo dell'art. 567 poi riscritto (riforme del 2005, del 2015 e del 2022): le mappe censuarie e il certificato di destinazione urbanistica non sono più richiesti e l'«antinomia» non esiste più. Presentata come principio che «applica art. 567 c.p.c.», fa credere che il mancato deposito dei documenti sia sanzionato solo se la procedura non può svolgersi; chi si fida
 - Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative.
 - Corte costituzionale, n. 379/2005: disponibile solo la massima; fatti e motivazione non letti.
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 13093/2026, Corte di Cassazione — civile, sez. 3, n. 2679/2026, Corte costituzionale, n. 87/2022, Corte costituzionale, n. 213/2021, Corte costituzionale, n. 128/2021, Corte di Cassazione — civile, sez. 3, n. 32817/2025.
+- Voci tolte da «orientamenti» dopo la revisione giuridica (terza revisione, art. 567 c.p.c.): non pertinenti o errate.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -65,7 +66,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 481 c.p.c. (Cessazione dell'efficacia del precetto) — testo vigente, aggiornamento archivio 05/03/2026, versione `b51670fb94010269` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art481
 - art. 497 c.p.c. (Cessazione dell'efficacia del pignoramento) — testo vigente, aggiornamento archivio n.d., versione `0243d50b16d61f1d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art497
 - Corte di Cassazione — civile, sez. 1, n. 12863/2026 (testo integrale) — versione `5bf71aebbcac3c12` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026112863O&rows=1&wt=json
-- Corte costituzionale, n. 379/2005 (testo integrale) — versione `cc1:800f5da855dc` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/379
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -81,3 +81,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r11 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|379/2005, pronuncia:Corte di Cassazione — civile|12863/2026
 - r12 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:21, norma:cpc:25
 - r13 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 28/11/2026 12:59 · fonti cambiate: pronuncia:Corte costituzionale|379/2005
+- r15 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti

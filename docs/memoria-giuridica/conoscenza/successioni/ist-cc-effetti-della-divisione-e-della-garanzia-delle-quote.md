@@ -1,6 +1,6 @@
 # Effetti della divisione e garanzia delle quote
 
-- ID: `ist-cc-effetti-della-divisione-e-della-garanzia-delle-quote` · materia: successioni · revisione 9 · ultimo controllo 26/11/2026 15:59
+- ID: `ist-cc-effetti-della-divisione-e-della-garanzia-delle-quote` · materia: successioni · revisione 9 · ultimo controllo 28/11/2026 12:59
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 757 c.c., art. 758 c.c., art. 759 c.c., art. 760 c.c..

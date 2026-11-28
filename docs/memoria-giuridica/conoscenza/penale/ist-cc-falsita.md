@@ -1,6 +1,6 @@
 # Falsità (c.c., artt. 2621-2625)
 
-- ID: `ist-cc-falsita` · materia: penale · revisione 9 · ultimo controllo 26/11/2026 15:59
+- ID: `ist-cc-falsita` · materia: penale · revisione 9 · ultimo controllo 28/11/2026 12:59
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2621 c.c., art. 2621-bis c.c., art. 2621-ter c.c., art. 2622 c.c..

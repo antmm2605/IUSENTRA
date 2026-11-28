@@ -1,12 +1,12 @@
 {
  "metodo": "note di aggiornamento di Normattiva (biblioteca di consultazione; in mancanza, registro delle norme di Lex): dispositivo letterale intero, parte colpita, pronunce su testi poi modificati",
- "letto_il": "2026-11-26",
+ "letto_il": "2026-11-28",
  "conteggi": {
-  "norme": 7123,
-  "dalla_biblioteca": 6939,
+  "norme": 7129,
+  "dalla_biblioteca": 6941,
   "dal_registro": 112,
   "con_pronunce": 332,
-  "pronunce": 533,
+  "pronunce": 537,
   "storiche": 46,
   "intere": 19
  },
@@ -146,22 +146,6 @@
     "storica": true,
     "richiamata_nel_testo": false,
     "motivo_storica": "l'articolo risulta sostituito per intero dall'ultima modifica",
-    "origine": "biblioteca di consultazione"
-   }
-  ],
-  "cc:19": [
-   {
-    "estremi": "Corte cost. n. 254/2006",
-    "anno": "2006",
-    "nota": 167,
-    "dispositivo": "\"l'illegittimità costituzionale dell'art. 19, comma primo, delle disposizioni preliminari al codice civile\"",
-    "data": "2006-07-04",
-    "intero": false,
-    "commi": [],
-    "numeri": [],
-    "storica": false,
-    "richiamata_nel_testo": false,
-    "motivo_storica": "",
     "origine": "biblioteca di consultazione"
    }
   ],
@@ -8570,6 +8554,78 @@
     "dispositivo": "la illegittimità costituzionale del presente articolo 7",
     "data": "2001-10-05",
     "intero": true,
+    "commi": [],
+    "numeri": [],
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
+    "origine": "biblioteca di consultazione"
+   }
+  ],
+  "l604:10": [
+   {
+    "estremi": "Corte cost. n. 14/1970",
+    "anno": "1970",
+    "nota": 1,
+    "dispositivo": "\"l'illegittimità costituzionale dell'art. 10 della legge 15 luglio 1966, n. 604 (contenente norme sui licenziamenti individuali) nella parte in cui non comprende gli apprendisti tra i beneficiari della indennità dovuta ai sensi dell'art. 9 della stessa legge\"",
+    "data": "1970-02-04",
+    "intero": false,
+    "commi": [],
+    "numeri": [],
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
+    "origine": "biblioteca di consultazione"
+   },
+   {
+    "estremi": "Corte cost. n. 169/1973",
+    "anno": "1973",
+    "nota": 3,
+    "dispositivo": "\"l'illegittimità costituzionale dell'art. 10 della legge 15 luglio 1966, n. 604 (norme sui licenziamenti individuali), nella parte in cui esclude gli apprendisti dall'applicabilità nei loro confronti degli artt. l, 2, 3, 4, 5, 6, 7, 8 e 11, 12, 13 della medesima legge, nel corso del rapporto di apprendistato\"",
+    "data": "1973-11-28",
+    "intero": false,
+    "commi": [],
+    "numeri": [],
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
+    "origine": "biblioteca di consultazione"
+   },
+   {
+    "estremi": "Corte cost. n. 189/1980",
+    "anno": "1980",
+    "nota": 5,
+    "dispositivo": "\"l'illegittimità costituzionale dell'art. 10 della legge 15 luglio 1966, n. 604 nella parte in cui esclude il diritto del prestatore di lavoro, che riveste la qualifica di impiegato o di operaio a sensi dell'art. 2095 cod. civ., a percepire l'indennità di anzianità di cui all'art. 9 della medesima legge 604 del 1966, quando assunto in prova è licenziato durante il periodo di prova medesimo\"",
+    "data": "1980-12-22",
+    "intero": false,
+    "commi": [],
+    "numeri": [],
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
+    "origine": "biblioteca di consultazione"
+   },
+   {
+    "estremi": "Corte cost. n. 96/1987",
+    "anno": "1987",
+    "nota": 7,
+    "dispositivo": "\"la illegittimità costituzionale dell'art. 10 della l. 15 luglio 1966, n. 604 (Norme sui licenziamenti individuali), nella parte in cui non prevede l'applicabilità della legge stessa al personale marittimo navigante delle imprese di navigazione\"",
+    "data": "1987-04-03",
+    "intero": false,
+    "commi": [],
+    "numeri": [],
+    "storica": false,
+    "richiamata_nel_testo": true,
+    "motivo_storica": "",
+    "origine": "biblioteca di consultazione"
+   },
+   {
+    "estremi": "Corte cost. n. 41/1991",
+    "anno": "1991",
+    "nota": 9,
+    "dispositivo": "\"l'illegittimità costituzionale dell'art. 10 della legge 15 luglio 1966, n. 604 (Norme sui licenziamenti individuali), nella parte in cui non prevede l'applicabilità della legge stessa al personale navigante delle imprese di navigazione (aerea)\"",
+    "data": "1991-01-31",
+    "intero": false,
     "commi": [],
     "numeri": [],
     "storica": false,

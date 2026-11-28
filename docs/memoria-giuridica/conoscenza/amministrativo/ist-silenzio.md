@@ -1,6 +1,6 @@
 # Ricorso avverso il silenzio della PA
 
-- ID: `ist-silenzio` · materia: amministrativo · revisione 11 · ultimo controllo 26/11/2026 15:59
+- ID: `ist-silenzio` · materia: amministrativo · revisione 11 · ultimo controllo 28/11/2026 12:59
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso al TAR avverso il silenzio, per l'accertamento dell'obbligo di provvedere.

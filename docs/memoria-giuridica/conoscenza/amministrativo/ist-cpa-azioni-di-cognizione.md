@@ -1,6 +1,6 @@
 # Azioni di cognizione
 
-- ID: `ist-cpa-azioni-di-cognizione` · materia: amministrativo · revisione 7 · ultimo controllo 26/11/2026 15:59
+- ID: `ist-cpa-azioni-di-cognizione` · materia: amministrativo · revisione 7 · ultimo controllo 28/11/2026 12:59
 - Stato: verificata · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 29 c.p.a., art. 30 c.p.a., art. 31 c.p.a., art. 32 c.p.a..

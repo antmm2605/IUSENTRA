@@ -1,7 +1,7 @@
 # Locazione: disposizioni generali (c.c., artt. 1571-1606)
 
-- ID: `ist-cc-locazione-disposizioni-generali` · materia: locazioni · revisione 10 · ultimo controllo 26/11/2026 15:59
-- Stato: lacune · fonti dirette: 30 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-locazione-disposizioni-generali` · materia: locazioni · revisione 12 · ultimo controllo 28/11/2026 12:59
+- Stato: lacune · fonti dirette: 32 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1571 c.c., art. 1572 c.c., art. 1573 c.c., art. 1574 c.c..
 
@@ -12,6 +12,7 @@
 - «Ho firmato un affitto senza scadenza: quanto dura?»
 
 ## Presupposti
+- Durata delle locazioni di immobili urbani: valgono le leggi speciali, non l'anno dell'art. 1574 c.c. Abitazioni: non meno di quattro anni, rinnovati per altri quattro (l. 431/1998). Uso diverso: non meno di sei anni, nove per alberghi e teatri; se la durata pattuita è inferiore o manca, vale quella di legge (art. 27 l. 392/1978). L'art. 1574 c.c. resta per le locazioni fuori dalle leggi speciali. — _art. 2 l. 431/1998; art. 27 l. 392/1978_ (ancora letterale trovata nel testo vigente)
 - La locazione è il contratto col quale una parte si obbliga a far godere all'altra una cosa mobile o immobile per un dato tempo, verso un determinato corrispettivo. — _art. 1571 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il contratto di locazione per una durata superiore a nove anni è atto eccedente l'ordinaria amministrazione. — _art. 1572 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Salvo diverse norme di legge, la locazione non può stipularsi per un tempo eccedente i trenta anni. — _art. 1573 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -54,7 +55,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - nessuno
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, non ancora corretto (presupposti): La scheda indica fra le situazioni «Ho firmato un affitto senza scadenza: quanto dura?» e l'unica risposta che offre è l'art. 1574 c.c.: un anno per case e locali commerciali. Per gli immobili urbani, che sono il caso tipico, la regola è rovesciata dalle leggi speciali, che la scheda non nomina e non dichiara fra le lacune. Chi si fida considera scaduto dopo un anno un contratto che dura quattro o Regola corretta indicata: Locazione abitativa: durata non inferiore a quattro anni con rinnovo di altri quattro (art. 2, comma 1, l. 431/1998). Locazione a uso diverso: non meno di sei anni, nove per gli alberghi; la durata inferiore o non determinata si intende pattuita per la durata legale (art. 27 l. 392/1978). L'art. 1574 c.c. resta per le locazioni fuori dalle leggi speciali e per i beni mobili.
+- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (presupposti): La scheda indica fra le situazioni «Ho firmato un affitto senza scadenza: quanto dura?» e l'unica risposta che offre è l'art. 1574 c.c.: un anno per case e locali commerciali. Per gli immobili urbani, che sono il caso tipico, la regola è rovesciata dalle leggi speciali, che la scheda non nomina e non dichiara fra le lacune. Chi si fida considera scaduto dopo un anno un contratto che dura quattro o
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 20 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 28615/2026, Corte di Cassazione — civile, sez. L, n. 25368/2026, Corte di Cassazione — civile, sez. 5, n. 25213/2026, Corte di Cassazione — civile, sez. 2, n. 14482/2026, Corte di Cassazione — civile, sez. 3, n. 33390/2025, Corte di Cassazione — civile, sez. 3, n. 20130/2024.
@@ -90,6 +91,8 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 1598 c.c. (Garanzie della locazione) — testo vigente, aggiornamento archivio n.d., versione `cf3845c858deff73` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1598
 - art. 1599 c.c. (Trasferimento a titolo particolare della cosa locata) — testo vigente, aggiornamento archivio n.d., versione `8c967dea54544a2e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1599
 - art. 1600 c.c. (Detenzione anteriore al trasferimento) — testo vigente, aggiornamento archivio n.d., versione `6e661216a9b2cc65` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1600
+- art. 2 l. 431/1998 (Modalità di stipula e di rinnovo dei contratti di locazione) — testo vigente, aggiornamento archivio n.d., versione `aefccdf5f933a88d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art2
+- art. 27 l. 392/1978 (Durata della locazione non abitativa) — testo vigente, aggiornamento archivio n.d., versione `9c738325e9dc4a12` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art27
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -102,3 +105,5 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|25819/2026
 - r9 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2948, norma:cpc:21, norma:l392:40
 - r10 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 28/11/2026 12:59 · fonti cambiate: norma:l392:27, norma:l431:2
+- r12 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti

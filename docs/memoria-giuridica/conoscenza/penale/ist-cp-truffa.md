@@ -1,6 +1,6 @@
 # Truffa (c.p., art. 640)
 
-- ID: `ist-cp-truffa` · materia: penale · revisione 10 · ultimo controllo 26/11/2026 15:59
+- ID: `ist-cp-truffa` · materia: penale · revisione 10 · ultimo controllo 28/11/2026 12:59
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 640 c.p..

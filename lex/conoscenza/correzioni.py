@@ -40,6 +40,21 @@ class Correzione:
 
 
 A = Aggiunta
+_APPRENDISTI = A(
+    "eccezioni", "Licenziamento dell'apprendista: la legge sui licenziamenti individuali vale anche per gli apprendisti. L'art. "
+                 "10 l. 604/1966 è stato dichiarato illegittimo nella parte in cui non li comprende fra i beneficiari "
+                 "dell'indennità dell'art. 9 (Corte cost. n. 14/1970) e nella parte in cui li esclude dagli artt. 1-8 e 11-13 "
+                 "nel corso del rapporto di apprendistato (Corte cost. n. 169/1973): anche l'apprendista impugna il "
+                 "licenziamento nei termini dell'art. 6.",
+    (("l604:10", "non comprende gli apprendisti tra i beneficiari della indennità"),
+     ("l604:10", "esclude gli apprendisti dall'applicabilità nei loro confronti")))
+_INVALIDITA_CIVILE = A(
+    "termini", "Invalidità civile, cecità e sordità civile, handicap e disabilità: non c'è ricorso amministrativo e la domanda "
+               "al giudice (l'istanza di accertamento tecnico preventivo obbligatorio dell'art. 445-bis c.p.c.) va proposta, a "
+               "pena di decadenza, entro sei mesi dalla comunicazione del provvedimento.",
+    (("dl269:42", "entro e non oltre sei mesi dalla data di comunicazione all'interessato del provvedimento emanato in sede "
+                  "amministrativa"),
+     ("dl269:42", "non trovano applicazione le disposizioni in materia di ricorso amministrativo")))
 _CAUTELARE = (
     A("rimedi", "Contro l'ordinanza che concede o nega il provvedimento cautelare si propone reclamo al collegio nel termine "
                 "perentorio di quindici giorni dalla pronuncia in udienza o dalla comunicazione o notificazione, se anteriore; "
@@ -362,6 +377,119 @@ CORREZIONI: dict[str, Correzione] = {
     "cpc_correzione_delle_sentenze_e_delle_ordinanze": Correzione(
         togli=(("orientamenti", r"solo se contro le prime non sia stato proposto appello"),),
         motivo="terza revisione, art. 287 c.p.c."),
+    # ------------------------------------------------------------ completamento della wiki, lotto 1: i 12 errori aperti
+    "ricorso_tar": Correzione(aggiungi=(
+        A("termini", "La sospensione feriale (1°-31 agosto) non si applica al procedimento cautelare: i termini della fase "
+                     "cautelare corrono anche in agosto, compreso l'appello cautelare al Consiglio di Stato (trenta giorni "
+                     "dalla notificazione dell'ordinanza o sessanta dalla pubblicazione).",
+          (("cpa:54", "La sospensione dei termini prevista dal comma 2 non si applica al procedimento cautelare"),
+           ("cpa:62", "nel termine di trenta giorni dalla notificazione dell'ordinanza, ovvero di sessanta giorni dalla sua "
+                      "pubblicazione"))),), motivo="terza revisione, sospensione feriale e fase cautelare"),
+    "ricorso_700": Correzione(aggiungi=(
+        A("giudice_rito", "Prima della causa la domanda cautelare si propone al giudice competente per il merito; ma se per il "
+                          "merito è competente il giudice di pace (nel testo: «conciliatore»), il ricorso d'urgenza si propone "
+                          "al tribunale.",
+          (("cpc:669ter", "la domanda si propone al giudice competente a conoscere del merito"),
+           ("cpc:669ter", "Se competente per la causa di merito e' il conciliatore, la domanda si propone al tribunale"))),),
+        togli=(("documenti", r"^giudice competente per il merito$"),
+               ("rimedi", r"^Prima della causa la domanda si propone al giudice competente per il merito\.$")),
+        in_testa=("giudice_rito",),
+        sintesi="Ricorso ex art. 700 c.p.c. al giudice competente per il merito; se per il merito è competente il giudice di "
+                "pace, al tribunale.", motivo="terza revisione, art. 669-ter, secondo comma"),
+    "garanzia_conformita": Correzione(aggiungi=(
+        A("termini", "Beni usati: le parti possono ridurre la durata della responsabilità del venditore (due anni) e il "
+                     "termine di prescrizione (ventisei mesi) fino a un periodo non inferiore a un anno; va letto il contratto, "
+                     "perché nelle vendite di usato la clausola è frequente.",
+          (("dlgs206:133", "Nel caso di beni usati le parti possono limitare la durata della responsabilita'"),
+           ("dlgs206:133", "ad un periodo di tempo non inferiore ad un anno"))),
+        A("termini", "Se il difetto è rimediato con la riparazione, il periodo di responsabilità è esteso una volta di dodici "
+                     "mesi: vale per i contratti conclusi dal 31 luglio 2026.",
+          (("dlgs206:133", "il periodo di responsabilita' e' esteso una volta di dodici mesi"),
+           ("dlgs206:133", "si applica ai contratti conclusi a decorrere dal 31 luglio 2026"))),),
+        motivo="terza revisione, beni usati"),
+    "pignoramento_immobiliare": Correzione(aggiungi=(
+        A("termini", "Estratto del catasto e certificati delle iscrizioni e trascrizioni dei venti anni anteriori (o certificato "
+                     "notarile) vanno depositati entro il termine dell'art. 497 (quarantacinque giorni); il termine si proroga "
+                     "una sola volta, per giusti motivi, per non più di altri quarantacinque giorni. Se la documentazione "
+                     "manca, il giudice dichiara anche d'ufficio l'inefficacia del pignoramento per quell'immobile.",
+          (("cpc:567", "entro il termine previsto dall'articolo 497"),
+           ("cpc:567", "può essere prorogato una sola volta"),
+           ("cpc:567", "dichiara l'inefficacia del pignoramento relativamente all'immobile per il quale non è stata depositata "
+                       "la prescritta documentazione"))),),
+        togli=(("orientamenti", r"antinomia esistente nell.art\. 567"),), motivo="terza revisione, art. 567 c.p.c."),
+    "cc_tirocinio": Correzione(aggiungi=(_APPRENDISTI,),
+                               togli=(("orientamenti", r"La formulazione dell.art\. 10 della legge n\. 604"),),
+                               motivo="terza revisione, apprendisti"),
+    "cc_affitto_di_fondi_rustici": Correzione(aggiungi=(
+        A("termini", "Legge speciale sui contratti agrari (l. 203/1982): l'affitto di fondo rustico ha la durata minima di "
+                     "quindici anni, sia a coltivatore diretto sia a conduttore non coltivatore diretto; senza disdetta si "
+                     "rinnova tacitamente. La disdetta va comunicata almeno un anno prima della scadenza, con lettera "
+                     "raccomandata con avviso di ricevimento. Il preavviso di sei mesi del codice civile non basta.",
+          (("l203:1", "hanno la durata minima di quindici anni"), ("l203:22", "e' di quindici anni"),
+           ("l203:4", "La disdetta deve essere comunicata almeno un anno prima della scadenza del contratto, mediante lettera "
+                      "raccomandata con avviso di ricevimento"))),
+        A("eccezioni", "Patti diversi dalla legge sui contratti agrari sono validi solo se stipulati con l'assistenza delle "
+                       "organizzazioni professionali agricole, o come transazioni davanti al giudice.",
+          (("l203:45", "con l'assistenza delle rispettive organizzazioni professionali agricole"),)),
+        A("giudice_rito", "Controversie sui contratti agrari: sezioni specializzate agrarie, rito del lavoro. Prima della causa "
+                          "va data comunicazione, con raccomandata con avviso di ricevimento, all'altra parte e all'ispettorato "
+                          "provinciale dell'agricoltura, per il tentativo di conciliazione.",
+          (("dlgs150:11", "sono regolate dal rito del lavoro"), ("dlgs150:11", "Sono competenti le sezioni specializzate agrarie"),
+           ("dlgs150:11", "è tenuto a darne preventiva comunicazione")))),
+        in_testa=("termini",), motivo="terza revisione, l. 203/1982"),
+    "cc_locazione_disposizioni_generali": Correzione(aggiungi=(
+        A("presupposti", "Durata delle locazioni di immobili urbani: valgono le leggi speciali, non l'anno dell'art. 1574 c.c. "
+                         "Abitazioni: non meno di quattro anni, rinnovati per altri quattro (l. 431/1998). Uso diverso: non meno "
+                         "di sei anni, nove per alberghi e teatri; se la durata pattuita è inferiore o manca, vale quella di "
+                         "legge (art. 27 l. 392/1978). L'art. 1574 c.c. resta per le locazioni fuori dalle leggi speciali.",
+          (("l431:2", "di durata non inferiore a quattro anni"), ("l392:27", "non puo' essere inferiore a sei anni"),
+           ("l392:27", "la locazione si intende pattuita per la durata rispettivamente prevista nei commi precedenti"))),),
+        in_testa=("presupposti",), motivo="terza revisione, durata delle locazioni urbane"),
+    "cpc_controversie_in_materia_di_previdenza_e_di_assistenza_obbligatorie": Correzione(aggiungi=(
+        _INVALIDITA_CIVILE,
+        A("termini", "Prestazioni dell'INPS: l'azione giudiziaria si propone, a pena di decadenza, entro tre anni per i "
+                     "trattamenti pensionistici e entro un anno per le prestazioni temporanee, dalla comunicazione della "
+                     "decisione sul ricorso amministrativo o dalla scadenza dei termini del procedimento.",
+          (("dpr639:47", "a pena di decadenza, entro il termine di tre anni"), ("dpr639:47", "entro il termine di un anno")))),
+        in_testa=("termini",), motivo="terza revisione, decadenze previdenziali"),
+    "cpp_provvedimenti_sulla_giurisdizione_e_sulla_competenza": Correzione(aggiungi=(
+        A("termini", "L'incompetenza per territorio e quella per connessione vanno eccepite, a pena di decadenza, prima della "
+                     "conclusione dell'udienza preliminare o, se manca, entro il termine dell'art. 491, comma 1. Nei "
+                     "procedimenti a citazione diretta la sede è l'udienza predibattimentale: le questioni non proposte subito "
+                     "dopo il primo accertamento della costituzione delle parti sono precluse e non si possono riproporre in "
+                     "dibattimento.",
+          (("cpp:21", "prima della conclusione dell'udienza preliminare o, se questa manchi, entro il termine previsto "
+                      "dall'articolo 491 comma 1"),
+           ("cpp:554bis", "sono precluse se non proposte subito dopo compiuto, per la prima volta, l'accertamento della "
+                          "costituzione delle parti"),
+           ("cpp:554bis", "Esse non possono essere riproposte nell'udienza dibattimentale"))),),
+        togli=(("termini", r"dall'articolo 491 comma\.$"),), in_testa=("termini",),
+        motivo="terza revisione, udienza predibattimentale"),
+    "mediazione": Correzione(aggiungi=(
+        A("presupposti", "Nelle materie dell'art. 5, comma 1, d.lgs. 28/2010 (condominio, diritti reali, divisione, successioni "
+                         "ereditarie, patti di famiglia, locazione, comodato, affitto di aziende, risarcimento del danno da "
+                         "responsabilità medica e sanitaria e da diffamazione, contratti assicurativi, bancari e finanziari, "
+                         "associazione in partecipazione, consorzio, franchising, opera, rete, somministrazione, società di "
+                         "persone e subfornitura) chi agisce deve prima esperire la mediazione, che è condizione di "
+                         "procedibilità della domanda. Fuori da queste materie non lo è.",
+          (("dlgs28:5", "e' tenuto preliminarmente a esperire il procedimento di mediazione"),
+           ("dlgs28:5", "l'esperimento del procedimento di mediazione e' condizione di procedibilita' della domanda"))),),
+        togli=(("rimedi", r"^Mediazione: la domanda non rientra fra le materie"),), in_testa=("presupposti",),
+        motivo="terza revisione, regola eseguita senza i fatti"),
+    "ordinanza_ingiunzione": Correzione(aggiungi=(
+        A("giudice_rito", "Va al tribunale quando la violazione riguarda tutela del lavoro, igiene e prevenzione degli "
+                          "infortuni, previdenza e assistenza obbligatoria, ambiente, igiene degli alimenti e delle bevande, "
+                          "materia valutaria e antiriciclaggio; quando è prevista una sanzione pecuniaria superiore nel massimo "
+                          "a 15.493 euro; quando è stata applicata una sanzione diversa da quella pecuniaria, sola o congiunta. "
+                          "Eccezione: per le violazioni del codice della strada, della legge sugli assegni (r.d. 1736/1933) e "
+                          "della l. 386/1990 resta il giudice di pace anche se è applicata una sanzione accessoria.",
+          (("dlgs150:6", "L'opposizione si propone davanti al tribunale quando la sanzione e' stata applicata per una violazione "
+                         "concernente disposizioni in materia"),
+           ("dlgs150:6", "se per la violazione e' prevista una sanzione pecuniaria superiore nel massimo a 15.493 euro"),
+           ("dlgs150:6", "fatta eccezione per le violazioni previste dal regio decreto 21 dicembre 1933, n. 1736, dalla legge "
+                         "15 dicembre 1990, n. 386 e dal decreto legislativo 30 aprile 1992, n. 285"))),),
+        togli=(("giudice_rito", r"^Va invece al tribunale per le violazioni"),),
+        motivo="terza revisione, eccezione del codice della strada"),
     "differenze_retributive": Correzione(togli=_TOGLI_DECORRENZA, motivo="seconda revisione, punto 2"),
     "ricorso_414": Correzione(aggiungi=(
         A("termini", "Il ricorso e il decreto che fissa l'udienza si notificano al convenuto, a cura dell'attore, entro dieci "
@@ -531,6 +659,8 @@ REGOLE_COSTITUZIONALI: dict[tuple[str, str], tuple[Aggiunta, ...]] = {
                          "n. 335/2004).",
           (("cpc:287", "possono essere corrette, su ricorso di parte, dallo stesso giudice che le ha pronunciate"),)),
     ),
+    # Art. 10 l. 604/1966: la legge sui licenziamenti vale anche per gli apprendisti.
+    **{("l604:10", e): (_APPRENDISTI,) for e in ("Corte cost. n. 14/1970", "Corte cost. n. 169/1973")},
     ("l604:6", "Corte cost. n. 111/2025"): (
         A("termini", "Se quando riceve la comunicazione del licenziamento, o durante i sessanta giorni per impugnarlo, il "
                      "lavoratore è incapace di intendere o di volere, la previa impugnazione stragiudiziale non è richiesta: il "

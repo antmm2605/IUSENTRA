@@ -1,6 +1,6 @@
 # Pratiche commerciali ingannevoli
 
-- ID: `ist-dlgs206-pratiche-commerciali-ingannevoli` · materia: consumatori · revisione 6 · ultimo controllo 26/11/2026 15:59
+- ID: `ist-dlgs206-pratiche-commerciali-ingannevoli` · materia: consumatori · revisione 6 · ultimo controllo 28/11/2026 12:59
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 21 d.lgs. 206/2005 (codice del consumo), art. 22 d.lgs. 206/2005 (codice del consumo), art. 22-bis d.lgs. 206/2005 (codice del consumo), art. 23 d.lgs. 206/2005 (codice del consumo).

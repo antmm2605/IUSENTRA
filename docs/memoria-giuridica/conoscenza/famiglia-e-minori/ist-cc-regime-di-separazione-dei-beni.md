@@ -1,6 +1,6 @@
 # Regime di separazione dei beni
 
-- ID: `ist-cc-regime-di-separazione-dei-beni` · materia: famiglia e minori · revisione 7 · ultimo controllo 26/11/2026 15:59
+- ID: `ist-cc-regime-di-separazione-dei-beni` · materia: famiglia e minori · revisione 7 · ultimo controllo 28/11/2026 12:59
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 215 c.c., art. 217 c.c., art. 218 c.c., art. 219 c.c..

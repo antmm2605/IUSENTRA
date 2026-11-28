@@ -1,6 +1,6 @@
 # Beni immobili e mobili
 
-- ID: `ist-cc-beni-immobili-e-mobili` · materia: diritti reali e condominio · revisione 7 · ultimo controllo 26/11/2026 15:59
+- ID: `ist-cc-beni-immobili-e-mobili` · materia: diritti reali e condominio · revisione 7 · ultimo controllo 28/11/2026 12:59
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 812 c.c., art. 813 c.c., art. 814 c.c., art. 815 c.c..

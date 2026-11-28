@@ -57906,3 +57906,208 @@ rinominate: 0
 invariate: 774
 ritirate: 0
 schede: 781
+
+## [2026-11-26T15:59:19+01:00] lint | controllo della wiki
+event_id: 187616ebc7dd7476e04f
+status: completato
+schede: 786
+senza_fonti: 0
+norma_abrogata: 0
+collegamento_rotto: 0
+riesame_scaduto: 0
+
+## [2026-11-28T12:59:13+01:00] aggiornamento | Provvedimento d'urgenza (art. 700 c.p.c.)
+event_id: d37f31bff707cdf96a78
+scheda: ist-ricorso-700
+status: completato
+revision: 15 -> 16
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T12:59:13+01:00] aggiornamento | Pignoramento immobiliare
+event_id: f8584fc937e20673973b
+scheda: ist-pignoramento-immobiliare
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: pronuncia:Corte costituzionale|379/2005
+fonti_tolte: pronuncia:Corte costituzionale|379/2005
+
+## [2026-11-28T12:59:13+01:00] aggiornamento | Garanzia legale di conformità
+event_id: 385edc82b2b04216bc3c
+scheda: ist-garanzia-conformita
+status: completato
+revision: 20 -> 21
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T12:59:13+01:00] aggiornamento | Ricorso al TAR (art. 29 c.p.a.)
+event_id: 012b02e11b11c4aadf55
+scheda: ist-ricorso-tar
+status: completato
+revision: 15 -> 16
+motivo: fonti cambiate: norma:cpa:54, norma:cpa:62
+fonti_aggiunte: norma:cpa:54, norma:cpa:62
+
+## [2026-11-28T12:59:13+01:00] aggiornamento | Opposizione all'ordinanza-ingiunzione (l. 689/1981, art. 6 d.lgs. 150/2011)
+event_id: 7140819cf910acab695b
+scheda: ist-ordinanza-ingiunzione
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T12:59:13+01:00] aggiornamento | Mediazione civile e commerciale (d.lgs. 28/2010)
+event_id: b06cc9241f0271bfd2f5
+scheda: ist-mediazione
+status: completato
+revision: 19 -> 20
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T12:59:13+01:00] aggiornamento | Associazioni e fondazioni
+event_id: 6a9874d3422132e17044
+scheda: ist-cc-associazioni-e-delle-fondazioni
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T12:59:13+01:00] aggiornamento | Locazione: disposizioni generali (c.c., artt. 1571-1606)
+event_id: 28d334956d6e29bc5fdc
+scheda: ist-cc-locazione-disposizioni-generali
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:l392:27, norma:l431:2
+fonti_aggiunte: norma:l392:27, norma:l431:2
+
+## [2026-11-28T12:59:13+01:00] aggiornamento | Affitto di fondi rustici
+event_id: 2086dc271fb2ee48bc0b
+scheda: ist-cc-affitto-di-fondi-rustici
+status: completato
+revision: 7 -> 8
+motivo: fonti cambiate: norma:dlgs150:11, norma:l203:1, norma:l203:22, norma:l203:4, norma:l203:45
+fonti_aggiunte: norma:dlgs150:11, norma:l203:1, norma:l203:22, norma:l203:4, norma:l203:45
+
+## [2026-11-28T12:59:13+01:00] aggiornamento | Tirocinio (c.c., artt. 2130-2134)
+event_id: 69444d10ecc3232f2c4e
+scheda: ist-cc-tirocinio
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:l604:10, pronuncia:Corte costituzionale|14/1970
+fonti_aggiunte: norma:l604:10
+fonti_tolte: pronuncia:Corte costituzionale|14/1970
+
+## [2026-11-28T12:59:13+01:00] aggiornamento | Controversie in materia di previdenza e di assistenza obbligatorie
+event_id: dc8509cfc8b619fa67bc
+scheda: ist-cpc-controversie-in-materia-di-previdenza-e-di-assistenza-obbligatorie
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:dl269:42, norma:dpr639:47
+fonti_aggiunte: norma:dl269:42, norma:dpr639:47
+
+## [2026-11-28T12:59:13+01:00] aggiornamento | Provvedimenti sulla giurisdizione e sulla competenza
+event_id: b15371656507a2a33813
+scheda: ist-cpp-provvedimenti-sulla-giurisdizione-e-sulla-competenza
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:cpp:554bis
+fonti_aggiunte: norma:cpp:554bis
+
+## [2026-11-28T12:59:13+01:00] controllo | passaggio di controllo
+event_id: c1cda8ad28c29bafba40
+status: completato
+generate: 0
+aggiornate: 12
+rinominate: 0
+invariate: 769
+ritirate: 0
+schede: 781
+
+## [2026-11-28T12:59:54+01:00] aggiornamento | Provvedimento d'urgenza (art. 700 c.p.c.)
+event_id: d4d4abaa8622fc899c7d
+scheda: ist-ricorso-700
+status: completato
+revision: 16 -> 17
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T12:59:54+01:00] aggiornamento | Pignoramento immobiliare
+event_id: cfd187ddedf7aabe9cb4
+scheda: ist-pignoramento-immobiliare
+status: completato
+revision: 14 -> 15
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T12:59:54+01:00] aggiornamento | Garanzia legale di conformità
+event_id: d0850bd3a8fbfda074d7
+scheda: ist-garanzia-conformita
+status: completato
+revision: 21 -> 22
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T12:59:54+01:00] aggiornamento | Ricorso al TAR (art. 29 c.p.a.)
+event_id: 22863526c5319248823e
+scheda: ist-ricorso-tar
+status: completato
+revision: 16 -> 17
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T12:59:54+01:00] aggiornamento | Opposizione all'ordinanza-ingiunzione (l. 689/1981, art. 6 d.lgs. 150/2011)
+event_id: 2e812260b504f97b3b0d
+scheda: ist-ordinanza-ingiunzione
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T12:59:54+01:00] aggiornamento | Mediazione civile e commerciale (d.lgs. 28/2010)
+event_id: 400823dd904d0032d33a
+scheda: ist-mediazione
+status: completato
+revision: 20 -> 21
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T12:59:54+01:00] aggiornamento | Associazioni e fondazioni
+event_id: b56af7aad20cf20b0ea5
+scheda: ist-cc-associazioni-e-delle-fondazioni
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T12:59:54+01:00] aggiornamento | Locazione: disposizioni generali (c.c., artt. 1571-1606)
+event_id: 5a8b24665e0d58087060
+scheda: ist-cc-locazione-disposizioni-generali
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T12:59:54+01:00] aggiornamento | Affitto di fondi rustici
+event_id: 01c7bc403725c6cc1db8
+scheda: ist-cc-affitto-di-fondi-rustici
+status: completato
+revision: 8 -> 9
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T12:59:54+01:00] aggiornamento | Tirocinio (c.c., artt. 2130-2134)
+event_id: 20cdaed836bdadeaad04
+scheda: ist-cc-tirocinio
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T12:59:54+01:00] aggiornamento | Controversie in materia di previdenza e di assistenza obbligatorie
+event_id: f368ac733911c38a9161
+scheda: ist-cpc-controversie-in-materia-di-previdenza-e-di-assistenza-obbligatorie
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T12:59:54+01:00] aggiornamento | Provvedimenti sulla giurisdizione e sulla competenza
+event_id: d9bba4f3308cf62f057b
+scheda: ist-cpp-provvedimenti-sulla-giurisdizione-e-sulla-competenza
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T12:59:54+01:00] controllo | passaggio di controllo
+event_id: 6c6b403404df4d5c755c
+status: completato
+generate: 0
+aggiornate: 12
+rinominate: 0
+invariate: 769
+ritirate: 0
+schede: 781

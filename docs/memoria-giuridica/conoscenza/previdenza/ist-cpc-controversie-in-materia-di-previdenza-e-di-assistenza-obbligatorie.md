@@ -1,7 +1,7 @@
 # Controversie in materia di previdenza e di assistenza obbligatorie
 
-- ID: `ist-cpc-controversie-in-materia-di-previdenza-e-di-assistenza-obbligatorie` · materia: previdenza · revisione 11 · ultimo controllo 26/11/2026 15:59
-- Stato: lacune · fonti dirette: 37 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpc-controversie-in-materia-di-previdenza-e-di-assistenza-obbligatorie` · materia: previdenza · revisione 13 · ultimo controllo 28/11/2026 12:59
+- Stato: lacune · fonti dirette: 39 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 442 c.p.c., art. 443 c.p.c., art. 444 c.p.c., art. 445 c.p.c..
 
@@ -23,6 +23,8 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
+- Invalidità civile, cecità e sordità civile, handicap e disabilità: non c'è ricorso amministrativo e la domanda al giudice (l'istanza di accertamento tecnico preventivo obbligatorio dell'art. 445-bis c.p.c.) va proposta, a pena di decadenza, entro sei mesi dalla comunicazione del provvedimento. — _art. 42 d.l. 269/2003_ (ancora letterale trovata nel testo vigente)
+- Prestazioni dell'INPS: l'azione giudiziaria si propone, a pena di decadenza, entro tre anni per i trattamenti pensionistici e entro un anno per le prestazioni temporanee, dalla comunicazione della decisione sul ricorso amministrativo o dalla scadenza dei termini del procedimento. — _art. 47 d.P.R. 639/1970_ (ancora letterale trovata nel testo vigente)
 - La domanda relativa alle controversie in materia di previdenza e assistenza obbligatorie di cui al primo comma dell'articolo 442 non è procedibile se non quando siano esauriti i procedimenti prescritti dalle leggi speciali per la composizione in sede amministrativa o siano decorsi i termini ivi fissati per il compimento dei procedimenti stessi o siano, comunque, decorsi 180 giorni dalla data in cui è stato proposto il ricorso amministrativo. — _art. 443 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se il giudice nella prima udienza di discussione rileva l'improcedibilità della domanda a norma del comma precedente, sospende il giudizio e fissa all'attore un termine perentorio di sessanta giorni per la presentazione del ricorso in sede amministrativa. — _art. 443 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il processo deve essere riassunto, a cura dell'attore, nel termine perentorio di 180 giorni che decorre dalla cessazione della causa della sospensione. — _art. 443 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -61,7 +63,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - nessuno
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, non ancora corretto (termini): La regola generale dell'art. 443 c.p.c. è data come risposta completa, ma due delle tre situazioni della scheda riguardano l'invalidità civile e l'indennità di accompagnamento, dove il ricorso amministrativo non esiste più e la domanda giudiziale va proposta entro sei mesi a pena di decadenza. Chi si fida presenta un ricorso amministrativo e aspetta, e può perdere il termine semestrale. La scheda  Regola corretta indicata: Art. 42, comma 3, d.l. 269/2003: per invalidità civile, cecità, sordità, handicap e disabilità non si applica il ricorso amministrativo; la domanda giudiziale (oggi l'istanza ex art. 445-bis c.p.c.) va proposta, a pena di decadenza, entro sei mesi dalla comunicazione del provvedimento. Per le prestazioni INPS: art. 47 d.P.R. 639/1970 (tre anni per le pensioni, un anno per le prestazioni temporanee
+- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (termini): La regola generale dell'art. 443 c.p.c. è data come risposta completa, ma due delle tre situazioni della scheda riguardano l'invalidità civile e l'indennità di accompagnamento, dove il ricorso amministrativo non esiste più e la domanda giudiziale va proposta entro sei mesi a pena di decadenza. Chi si fida presenta un ricorso amministrativo e aspetta, e può perdere il termine semestrale. La scheda 
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 40/1993: disponibile solo la massima; fatti e motivazione non letti.
@@ -98,6 +100,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 467 c.p.c. (ARTICOLO NON PIÙ PREVISTO A SEGUITO DELLA SOSTITUZIONE DEL TITOLO IV DEL LIBRO II DISPOSTA DALLA L. 11 AGOSTO 1973, N. 533) — testo vigente, aggiornamento archivio n.d., versione `35e63528d4756b28` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art467
 - art. 468 c.p.c. (ARTICOLO NON PIÙ PREVISTO A SEGUITO DELLA SOSTITUZIONE DEL TITOLO IV DEL LIBRO II DISPOSTA DALLA L. 11 AGOSTO 1973, N. 533) — testo vigente, aggiornamento archivio n.d., versione `6ea660cb5bb658ad` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art468
 - art. 469 c.p.c. (ARTICOLO NON PIÙ PREVISTO A SEGUITO DELLA SOSTITUZIONE DEL TITOLO IV DEL LIBRO II DISPOSTA DALLA L. 11 AGOSTO 1973, N. 533) — testo vigente, aggiornamento archivio n.d., versione `bbd0c3838e2c7eca` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art469
+- art. 42 d.l. 269/2003 (Disposizioni in materia di invalidità civile) — testo vigente, aggiornamento archivio n.d., versione `5975b7723b719b15` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2003-09-30;269~art42
+- art. 47 d.P.R. 639/1970 (Azione giudiziaria e decadenza) — testo vigente, aggiornamento archivio n.d., versione `5ac0253f553aca1a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1970-04-30;639~art47
 - art. 16 l. 412/1991 (Disposizioni varie in materia previdenziale (comma 6: interessi e rivalutazione)) — testo vigente, aggiornamento archivio 23/11/2026, versione `4865fcf12899e02e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1991-12-30;412~art16
 - Corte costituzionale, n. 40/1993 (testo integrale) — versione `cc1:c92730f561e1` — https://www.cortecostituzionale.it/scheda-pronuncia/1993/40
 - Corte di Cassazione — civile, sez. L, n. 20059/2026 (testo integrale) — versione `23f47dae6adeb465` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L20059O&rows=1&wt=json
@@ -118,3 +122,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 26/11/2026 15:09 · fonti cambiate: norma:l412:16
 - r10 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 12:59 · fonti cambiate: norma:dl269:42, norma:dpr639:47
+- r13 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Garanzia legale di conformità
 
-- ID: `ist-garanzia-conformita` · materia: consumatori · revisione 20 · ultimo controllo 26/11/2026 15:59
+- ID: `ist-garanzia-conformita` · materia: consumatori · revisione 22 · ultimo controllo 28/11/2026 12:59
 - Stato: lacune · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta scritta al venditore di riparazione o sostituzione gratuita; in subordine riduzione del prezzo o risoluzione del contratto.
@@ -24,6 +24,8 @@
 
 ## Termini
 - Responsabilità del venditore per i difetti che si manifestano entro due anni dalla consegna; prescrizione dell'azione in ventisei mesi dalla consegna. — _art. 133 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+- Beni usati: le parti possono ridurre la durata della responsabilità del venditore (due anni) e il termine di prescrizione (ventisei mesi) fino a un periodo non inferiore a un anno; va letto il contratto, perché nelle vendite di usato la clausola è frequente. — _art. 133 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+- Se il difetto è rimediato con la riparazione, il periodo di responsabilità è esteso una volta di dodici mesi: vale per i contratti conclusi dal 31 luglio 2026. — _art. 133 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Il consumatore sceglie fra riparazione e sostituzione, salvo che il rimedio scelto sia impossibile o sproporzionato; sono gratuite, entro un tempo ragionevole e senza notevoli inconvenienti. — _art. 135-bis d.lgs. 206/2005 (codice del consumo); art. 135-ter d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
@@ -66,7 +68,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, non ancora corretto (termini): È la regola generale data come risposta completa. Per i beni usati, caso tipico e indicato fra le situazioni della scheda («L'auto usata comprata dal concessionario ha un difetto al motore»), le parti possono ridurre sia i due anni sia i ventisei mesi fino a un anno, e nelle vendite di auto usate la clausola è frequente. Anche la voce dei documenti ripete «da essa decorrono i due anni e i ventisei Regola corretta indicata: Art. 133, comma 4, cod. consumo: per i beni usati le parti possono limitare la durata della responsabilità e il termine di prescrizione a un periodo non inferiore a un anno. Inoltre art. 133, comma 1-bis (contratti conclusi dal 31 luglio 2026): se il rimedio è la riparazione, il periodo di responsabilità è esteso una volta di dodici mesi.
+- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (termini): È la regola generale data come risposta completa. Per i beni usati, caso tipico e indicato fra le situazioni della scheda («L'auto usata comprata dal concessionario ha un difetto al motore»), le parti possono ridurre sia i due anni sia i ventisei mesi fino a un anno, e nelle vendite di auto usate la clausola è frequente. Anche la voce dei documenti ripete «da essa decorrono i due anni e i ventisei
 - Sezioni senza fonte: Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 26202/2024, Corte di Cassazione — civile, sez. 3, n. 7911/2024, Corte di Cassazione — civile, sez. 2, n. 10445/2025, Corte di Cassazione — civile, sez. 2, n. 19979/2024, Corte di Cassazione — civile, sez. 3, n. 14390/2024, Corte di Cassazione — civile, sez. 3, n. 9352/2025.
 - art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
@@ -96,8 +98,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
 
 ## Cronologia delle revisioni
-- r1 · 24/11/2026 00:20 · prima generazione
-- r2 · 24/11/2026 01:07 · fonti cambiate: norma:codcons:128, norma:codcons:133, norma:codcons:135, norma:dlgs206:128, norma:dlgs206:133, norma:dlgs206:135
 - r3 · 24/11/2026 01:12 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 24/11/2026 04:04 · fonti cambiate: norma:cc:2697
 - r5 · 24/11/2026 04:20 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10445/2025, pronuncia:Corte di Cassazione — civile|14390/2024, pronuncia:Corte di Cassazione — civile|19979/2024, pronuncia:Corte di Cassazione — civile|21935/2026, pronuncia:Corte di Cassazione — civile|26202/2024, pronuncia:Corte di Cassazione — civile|26412/2026, pronuncia:Corte di Cassazione — civile|28758/2026
@@ -116,3 +116,5 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r18 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r19 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
 - r20 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
+- r21 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti
+- r22 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Affitto di fondi rustici
 
-- ID: `ist-cc-affitto-di-fondi-rustici` · materia: locazioni · revisione 7 · ultimo controllo 26/11/2026 15:59
-- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-affitto-di-fondi-rustici` · materia: locazioni · revisione 9 · ultimo controllo 28/11/2026 12:59
+- Stato: lacune · fonti dirette: 22 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1628 c.c., art. 1629 c.c., art. 1630 c.c., art. 1631 c.c..
 
@@ -23,8 +23,10 @@
 - Sono salve le diverse disposizioni delle norme corporative o le diverse pattuizioni delle parti. — _art. 1640 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando il bestiame da lavoro o da allevamento, costituente la dotazione del fondo, è stato in tutto o in parte fornito dal locatore, si osservano le disposizioni degli articoli seguenti, salve le norme corporative o i patti diversi. — _art. 1641 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Sono salve le disposizioni delle norme corporative e i patti diversi. — _art. 1645 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Patti diversi dalla legge sui contratti agrari sono validi solo se stipulati con l'assistenza delle organizzazioni professionali agricole, o come transazioni davanti al giudice. — _art. 45 l. 203/1982_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
+- Legge speciale sui contratti agrari (l. 203/1982): l'affitto di fondo rustico ha la durata minima di quindici anni, sia a coltivatore diretto sia a conduttore non coltivatore diretto; senza disdetta si rinnova tacitamente. La disdetta va comunicata almeno un anno prima della scadenza, con lettera raccomandata con avviso di ricevimento. Il preavviso di sei mesi del codice civile non basta. — _art. 1 l. 203/1982; art. 22 l. 203/1982; art. 4 l. 203/1982_ (ancora letterale trovata nel testo vigente)
 - L'affitto non cessa se prima della scadenza una delle parti non ha dato disdetta con preavviso di sei mesi. — _art. 1630 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
@@ -33,7 +35,7 @@
 - In caso di espropriazione per pubblico interesse o di occupazione temporanea del fondo locato, l'affittuario ha diritto di ottenere dal locatore la parte d'indennità a questo corrisposta per i frutti non percepiti o per il mancato raccolto. — _art. 1638 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- Controversie sui contratti agrari: sezioni specializzate agrarie, rito del lavoro. Prima della causa va data comunicazione, con raccomandata con avviso di ricevimento, all'altra parte e all'ispettorato provinciale dell'agricoltura, per il tentativo di conciliazione. — _art. 11 d.lgs. 150/2011_ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -51,9 +53,9 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - nessuno
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, non ancora corretto (termini): La scheda riporta solo il codice civile (durata secondo le «norme corporative», disdetta con sei mesi di preavviso) e non nomina mai la legge speciale sui contratti agrari (l. 203/1982), che per l'affitto di fondo rustico fissa una durata minima legale e una disdetta con preavviso ben più lungo. Chi risponde alle situazioni indicate nella scheda («ho dato in affitto il terreno per due anni», «il p Regola corretta indicata: Affitto di fondo rustico: durata minima di quindici anni (art. 1 l. 203/1982) e disdetta almeno un anno prima della scadenza con raccomandata con avviso di ricevimento (art. 4 l. 203/1982); patti diversi solo con l'assistenza delle organizzazioni di categoria (art. 45). Giudice: sezione specializzata agraria, rito del lavoro, tentativo di conciliazione preventivo (art. 11 d.lgs. 150/2011).
+- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (termini): La scheda riporta solo il codice civile (durata secondo le «norme corporative», disdetta con sei mesi di preavviso) e non nomina mai la legge speciale sui contratti agrari (l. 203/1982), che per l'affitto di fondo rustico fissa una durata minima legale e una disdetta con preavviso ben più lungo. Chi risponde alle situazioni indicate nella scheda («ho dato in affitto il terreno per due anni», «il p
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 1 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 109/1957.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -75,6 +77,11 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 1644 c.c. (Accrescimenti e frutti del bestiame) — testo vigente, aggiornamento archivio n.d., versione `ec5838d61e9bba7d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1644
 - art. 1645 c.c. (Riconsegna del bestiame) — testo vigente, aggiornamento archivio n.d., versione `f04dc788b17f043f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1645
 - art. 1646 c.c. (Rapporti fra gli affittuari uscente e subentrante) — testo vigente, aggiornamento archivio n.d., versione `df70b83cbbe1ee4a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1646
+- art. 45 l. 203/1982 (Efficacia degli accordi) — testo vigente, aggiornamento archivio 01/01/2018, versione `a7094b4cf2636f31` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1982-05-03;203~art45
+- art. 1 l. 203/1982 (Affitto a coltivatore diretto) — testo vigente, aggiornamento archivio 01/01/2018, versione `52fa96a2af63f816` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1982-05-03;203~art1
+- art. 22 l. 203/1982 (Durata dei contratti di affitto a conduttore non coltivatore diretto) — testo vigente, aggiornamento archivio 01/01/2018, versione `74b4e079ce00439e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1982-05-03;203~art22
+- art. 4 l. 203/1982 (Rinnovazione tacita) — testo vigente, aggiornamento archivio 01/01/2018, versione `04f3007727c26d97` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1982-05-03;203~art4
+- art. 11 d.lgs. 150/2011 (Delle controversie agrarie) — testo vigente, aggiornamento archivio n.d., versione `660e8435f1015ee2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2011-09-01;150~art11
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -84,3 +91,5 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:21, norma:cpc:409
 - r7 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 28/11/2026 12:59 · fonti cambiate: norma:dlgs150:11, norma:l203:1, norma:l203:22, norma:l203:4, norma:l203:45
+- r9 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti

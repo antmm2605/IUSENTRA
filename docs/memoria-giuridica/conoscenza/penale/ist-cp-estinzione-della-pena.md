@@ -1,6 +1,6 @@
 # Estinzione della pena
 
-- ID: `ist-cp-estinzione-della-pena` · materia: penale · revisione 12 · ultimo controllo 26/11/2026 15:59
+- ID: `ist-cp-estinzione-della-pena` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 12:59
 - Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 171 c.p., art. 172 c.p., art. 173 c.p., art. 174 c.p..

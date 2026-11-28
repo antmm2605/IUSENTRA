@@ -130,6 +130,11 @@ def analizza(testo: str, numero_articolo: str, atto: str = "") -> list[dict]:
         decisa = _ultima_data(m.group("data"))
         # Atti legislativi annotati sull'articolo con data successiva alla decisione: il testo è stato toccato dopo.
         dopo = [x for _k, x in note if _ATTO_LEGISLATIVO.search(x) and decisa and _prima_data(x[:90]) > decisa]
+        # Stesso numero di articolo di un ALTRO testo: l'art. 19 delle disposizioni preliminari non è l'art. 19 del codice.
+        if atto in ("cc", "cpc", "cp", "cpp") and re.search(
+                rf"\bart(?:icolo|\.)\s*{re.escape(numero_articolo)}\b[^.;]{{0,40}}?(?:disposizioni preliminari|disposizioni sulla legge|"
+                r"disposizioni (?:di|per l['’])\s?attuazione|disp\.\s?att|preleggi)", disp, re.I):
+            continue
         oggetto = _oggetto(disp, numero_articolo)
         commi, numeri = commi_colpiti(oggetto)
         riguarda = bool(oggetto)

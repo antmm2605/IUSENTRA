@@ -1,7 +1,7 @@
 # Ricorso al TAR (art. 29 c.p.a.)
 
-- ID: `ist-ricorso-tar` · materia: amministrativo · revisione 15 · ultimo controllo 26/11/2026 15:59
-- Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ricorso-tar` · materia: amministrativo · revisione 17 · ultimo controllo 28/11/2026 12:59
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 29 c.p.a., art. 41 c.p.a., art. 40 c.p.a..
 
@@ -27,6 +27,7 @@
 
 ## Termini
 - La sospensione feriale dei termini (1-31 agosto) si applica anche ai termini del processo amministrativo. — _art. 1 l. 742/1969_ (ancora letterale trovata nel testo vigente)
+- La sospensione feriale (1°-31 agosto) non si applica al procedimento cautelare: i termini della fase cautelare corrono anche in agosto, compreso l'appello cautelare al Consiglio di Stato (trenta giorni dalla notificazione dell'ordinanza o sessanta dalla pubblicazione). — _art. 54 c.p.a.; art. 62 c.p.a._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - L'azione di annullamento davanti al TAR si propone nel termine di decadenza di sessanta giorni, che decorre dalla notificazione, comunicazione o piena conoscenza del provvedimento. — _art. 29 c.p.a.; art. 41 c.p.a._ (ancora letterale trovata nel testo vigente)
@@ -54,7 +55,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, non ancora corretto (termini): Regola generale data come completa. Nel processo amministrativo la sospensione feriale non vale per il procedimento cautelare, che accompagna di regola il ricorso al TAR: chi si fida può lasciare scadere in agosto i termini della fase cautelare (ad esempio l'appello cautelare, trenta giorni dalla notificazione dell'ordinanza o sessanta dalla pubblicazione, art. 62 c.p.a.; i depositi prima della ca Regola corretta indicata: Art. 54, commi 2 e 3, c.p.a.: i termini processuali sono sospesi dal 1° al 31 agosto, ma la sospensione non si applica al procedimento cautelare.
+- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (termini): Regola generale data come completa. Nel processo amministrativo la sospensione feriale non vale per il procedimento cautelare, che accompagna di regola il ricorso al TAR: chi si fida può lasciare scadere in agosto i termini della fase cautelare (ad esempio l'appello cautelare, trenta giorni dalla notificazione dell'ordinanza o sessanta dalla pubblicazione, art. 62 c.p.a.; i depositi prima della ca
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 18 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 20981/2026, Corte di Cassazione — penale, sez. 1, n. 7566/2026, Corte di Cassazione — civile, sez. 3, n. 3656/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6842/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6269/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 6174/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
@@ -68,6 +69,8 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 31 c.p.a. (Azione avverso il silenzio e declaratoria di nullità) — testo vigente, aggiornamento archivio 12/12/2025, versione `e524ff92f123c5ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art31
 - art. 116 c.p.a. (Rito in materia di accesso ai documenti amministrativi) — testo vigente, aggiornamento archivio 23/11/2026, versione `9f35fc588a356789` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art116
 - art. 1 l. 742/1969 (Sospensione dei termini nel periodo feriale) — testo vigente, aggiornamento archivio n.d., versione `d2f33fde36c6cab2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art1
+- art. 54 c.p.a. (Deposito tardivo di memorie e documenti e sospensione dei termini) — testo vigente, aggiornamento archivio 23/11/2026, versione `f33feb754f85abae` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art54
+- art. 62 c.p.a. (Appello cautelare) — testo vigente, aggiornamento archivio 23/11/2026, versione `6cd503233b134b42` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art62
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -85,3 +88,5 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r13 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 28/11/2026 12:59 · fonti cambiate: norma:cpa:54, norma:cpa:62
+- r17 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti

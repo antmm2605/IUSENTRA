@@ -1,6 +1,6 @@
 # Amministrazione e controllo: disposizioni generali
 
-- ID: `ist-cc-amministrazione-e-del-controllo-disposizioni-generali` · materia: società e impresa · revisione 8 · ultimo controllo 26/11/2026 15:59
+- ID: `ist-cc-amministrazione-e-del-controllo-disposizioni-generali` · materia: società e impresa · revisione 8 · ultimo controllo 28/11/2026 12:59
 - Stato: verificata · fonti dirette: 31 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2380 c.c., art. 2380-bis c.c., art. 2381 c.c., art. 2381-bis c.c..

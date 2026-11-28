@@ -1,7 +1,7 @@
 # Provvedimenti sulla giurisdizione e sulla competenza
 
-- ID: `ist-cpp-provvedimenti-sulla-giurisdizione-e-sulla-competenza` · materia: procedura penale · revisione 9 · ultimo controllo 26/11/2026 15:59
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cpp-provvedimenti-sulla-giurisdizione-e-sulla-competenza` · materia: procedura penale · revisione 11 · ultimo controllo 28/11/2026 12:59
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 20 c.p.p., art. 21 c.p.p., art. 22 c.p.p., art. 23 c.p.p..
 
@@ -28,9 +28,8 @@
 - art. 24 c.p.p., comma 1: Corte cost. n. 70/1996 ha dichiarato «in applicazione dell'art. 27 della legge 11 marzo 1953, n. 87 - l'illegittimità costituzionale dell'art. 24, primo comma, del codice di procedura penale, nella parte in cui dispone che, a seguito dell'annullamento della sentenza di primo grado per incompetenza per territorio, gli atti sono trasmessi al giudice competente anziché al pubblico ministero presso quest'ultimo». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 24 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-- L'incompetenza per territorio è rilevata o eccepita, a pena di decadenza, prima della conclusione dell'udienza preliminare o, se questa manchi, entro il termine previsto dall'articolo 491 comma. — _art. 21 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'incompetenza per territorio e quella per connessione vanno eccepite, a pena di decadenza, prima della conclusione dell'udienza preliminare o, se manca, entro il termine dell'art. 491, comma 1. Nei procedimenti a citazione diretta la sede è l'udienza predibattimentale: le questioni non proposte subito dopo il primo accertamento della costituzione delle parti sono precluse e non si possono riproporre in dibattimento. — _art. 21 c.p.p.; art. 554-bis c.p.p._ (ancora letterale trovata nel testo vigente)
 - L'incompetenza derivante da connessione è rilevata o eccepita, a pena di decadenza, entro i termini previsti dal comma 2. — _art. 21 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Se il reato appartiene alla cognizione di un giudice di competenza inferiore, l'incompetenza è rilevata o eccepita, a pena di decadenza, entro il termine stabilito dall'articolo 491 comma. — _art. 23 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il termine previsto dall'articolo 27 decorre dalla comunicazione effettuata a norma del comma 4. — _art. 24-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le misure cautelari disposte dal giudice che, contestualmente o successivamente, si dichiara incompetente per qualsiasi causa cessano di avere effetto se, entro venti giorni dalla ordinanza di trasmissione degli atti, il giudice competente non provvede a norma degli articoli 292, 317 e 321. — _art. 27 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -61,12 +60,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - nessuno
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, non ancora corretto (termini): La regola generale dell'art. 21 è data come completa (e l'orientamento della Corte cost. n. 280/1994 la spiega come sbarramento all'apertura del dibattimento). Dal 2023, nei processi a citazione diretta, che non hanno udienza preliminare e sono i più numerosi, l'eccezione va proposta nell'udienza predibattimentale e non può essere riproposta in dibattimento. Chi si fida della scheda e aspetta il d Regola corretta indicata: Art. 554-bis, comma 3, c.p.p.: nei procedimenti a citazione diretta le questioni dell'art. 491, commi 1 e 2, e quelle da proporre entro il termine dell'art. 491, comma 1 (fra cui l'incompetenza per territorio e per connessione, art. 21, commi 2 e 3) sono precluse se non proposte subito dopo il primo accertamento della costituzione delle parti nell'udienza predibattimentale, e non possono essere ri
+- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (termini): La regola generale dell'art. 21 è data come completa (e l'orientamento della Corte cost. n. 280/1994 la spiega come sbarramento all'apertura del dibattimento). Dal 2023, nei processi a citazione diretta, che non hanno udienza preliminare e sono i più numerosi, l'eccezione va proposta nell'udienza predibattimentale e non può essere riproposta in dibattimento. Chi si fida della scheda e aspetta il d
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 280/1994: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 70/1996: disponibile solo la massima; fatti e motivazione non letti.
 - 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 36695/2026, Corte di Cassazione — penale, sez. 6, n. 33633/2026, Corte di Cassazione — penale, sez. 2, n. 32110/2026, Corte costituzionale, n. 286/2008, Corte costituzionale, n. 536/1988, Corte costituzionale, n. 370/1988.
+- Voci tolte da «termini» dopo la revisione giuridica (terza revisione, udienza predibattimentale): non pertinenti o errate.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -79,6 +79,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 25 c.p.p. (Effetti delle decisioni della corte di cassazione sulla giurisdizione e sulla competenza) — testo vigente, aggiornamento archivio n.d., versione `d9f3b2123a50837b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art25
 - art. 26 c.p.p. (Prove acquisite dal giudice incompetente) — testo vigente, aggiornamento archivio n.d., versione `4d215811cd153ffc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art26
 - art. 27 c.p.p. (Misure cautelari disposte dal giudice incompetente) — testo vigente, aggiornamento archivio n.d., versione `128fc678e6372827` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art27
+- art. 554-bis c.p.p. (Udienza di comparizione predibattimentale a seguito di citazione diretta) — testo vigente, aggiornamento archivio n.d., versione `0f76f3c834c44bae` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art554bis
 - Corte costituzionale, n. 280/1994 (testo integrale) — versione `cc1:a944c02ae673` — https://www.cortecostituzionale.it/scheda-pronuncia/1994/280
 - Corte costituzionale, n. 70/1996 (testo integrale) — versione `cc1:cf36c4dca9fa` — https://www.cortecostituzionale.it/scheda-pronuncia/1996/70
 
@@ -92,3 +93,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|280/1994, pronuncia:Corte costituzionale|70/1996, pronuncia:Corte di Cassazione — penale|32110/2026, pronuncia:Corte di Cassazione — penale|39366/2026
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 28/11/2026 12:59 · fonti cambiate: norma:cpp:554bis
+- r11 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti

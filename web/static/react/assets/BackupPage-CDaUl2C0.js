@@ -1,0 +1,1 @@
+import{in as e}from"./lettura-fascicolo-DtL56QNU.js";import{t}from"./ImpostazioniPage-CjCogbf-.js";var n=e();function r(){return(0,n.jsx)(t,{})}export{r as BackupPage};

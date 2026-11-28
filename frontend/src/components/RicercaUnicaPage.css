@@ -1,0 +1,57 @@
+/* «Cerca norme, sentenze e prassi»: casella unica, schede per tipo di fonte, voci compatte (RicercaUnicaPage.tsx). */
+.iu-ru-pagina { display: grid; gap: var(--iu-od-space-3); }
+.iu-ru-casella { display: grid; gap: var(--iu-od-space-2); padding: var(--iu-od-space-4); border: 1px solid var(--iu-od-border); border-radius: var(--iu-od-source-card-radius); background: var(--iu-od-surface); }
+.iu-ru-casella > label { font-weight: 600; }
+.iu-ru-riga { display: flex; gap: var(--iu-od-space-2); }
+.iu-ru-riga input { flex: 1 1 auto; min-width: 0; min-height: var(--iu-touch-target, 44px); padding: 0 var(--iu-od-space-3); font-size: 1.05rem; border: 1px solid var(--iu-od-border); border-radius: var(--iu-od-radius-2, 8px); background: var(--iu-od-surface); color: var(--iu-od-text); }
+.iu-ru-riga input:focus-visible, .iu-ru-articoli input:focus-visible { outline: 2px solid var(--iu-od-focus, #1d4ed8); outline-offset: 1px; }
+.iu-ru-esempi { display: flex; flex-wrap: wrap; align-items: center; gap: var(--iu-od-space-1) var(--iu-od-space-2); color: var(--iu-od-muted); font-size: var(--iu-od-source-meta-size, 0.875rem); }
+.iu-ru-esempi button { border: 1px solid var(--iu-od-border); border-radius: 999px; background: var(--iu-od-surface-soft); color: var(--iu-od-text); padding: 2px 10px; cursor: pointer; }
+.iu-ru-lettura { margin: 0; color: var(--iu-od-text); }
+.iu-ru-schede { display: flex; flex-wrap: wrap; gap: var(--iu-od-space-1); border-bottom: 1px solid var(--iu-od-border); }
+.iu-ru-schede button { border: 0; border-bottom: 3px solid transparent; background: none; color: var(--iu-od-muted); padding: var(--iu-od-space-2) var(--iu-od-space-3); font-weight: 600; cursor: pointer; min-height: var(--iu-touch-target, 44px); }
+.iu-ru-schede button[aria-selected="true"] { color: var(--iu-od-text); border-bottom-color: var(--iu-od-accent, #1d4ed8); }
+.iu-ru-conta { display: inline-block; min-width: 1.6em; margin-left: 4px; padding: 0 6px; border-radius: 999px; background: var(--iu-od-surface-soft); font-size: 0.8em; text-align: center; }
+.iu-ru-filtri { display: flex; flex-wrap: wrap; align-items: end; gap: var(--iu-od-space-3); }
+.iu-ru-filtri label { display: grid; gap: 2px; font-size: var(--iu-od-source-meta-size, 0.875rem); color: var(--iu-od-muted); }
+.iu-ru-filtri select { min-height: 36px; border: 1px solid var(--iu-od-border); border-radius: var(--iu-od-radius-2, 8px); background: var(--iu-od-surface); color: var(--iu-od-text); padding: 0 var(--iu-od-space-2); }
+.iu-ru-risultati { display: grid; gap: var(--iu-od-space-4); }
+.iu-ru-gruppo { display: grid; gap: var(--iu-od-space-2); }
+.iu-ru-gruppo > header { display: flex; align-items: baseline; gap: var(--iu-od-space-2); }
+.iu-ru-gruppo > header h2 { margin: 0; font-size: 1.1rem; }
+.iu-ru-voci { display: grid; gap: var(--iu-od-space-2); }
+.iu-ru-voce { display: grid; gap: var(--iu-od-space-1); padding: var(--iu-od-space-3); border: 1px solid var(--iu-od-border); border-radius: var(--iu-od-source-card-radius); background: var(--iu-od-surface); }
+.iu-ru-voce--articolo { border-color: var(--iu-od-accent, #1d4ed8); }
+.iu-ru-voce > header { display: flex; align-items: flex-start; gap: var(--iu-od-space-2); }
+.iu-ru-voce > header > div { flex: 1 1 auto; min-width: 0; }
+.iu-ru-voce h3 { margin: 0; font-size: 1rem; overflow-wrap: anywhere; }
+.iu-ru-estremi, .iu-ru-fonti, .iu-ru-piccolo { margin: 0; color: var(--iu-od-muted); font-size: var(--iu-od-source-meta-size, 0.875rem); }
+.iu-ru-brano { margin: 0; color: var(--iu-od-text); overflow-wrap: anywhere; }
+.iu-ru-azioni { display: flex; flex-wrap: wrap; align-items: center; gap: var(--iu-od-space-2); }
+.iu-ru-avviso { margin: 0; padding: var(--iu-od-space-2) var(--iu-od-space-3); border: 1px solid var(--iu-od-warning, #9a6a00); border-radius: 6px; background: var(--iu-od-surface-soft); }
+.iu-ru-attesa { margin: 0; color: var(--iu-od-muted); }
+.iu-ru-vuoto { margin: 0; color: var(--iu-od-muted); }
+.iu-ru-guida { padding: var(--iu-od-space-3) var(--iu-od-space-4); border: 1px dashed var(--iu-od-border); border-radius: var(--iu-od-source-card-radius); }
+.iu-ru-guida h2 { margin: 0 0 var(--iu-od-space-2); font-size: 1rem; }
+.iu-ru-guida ul { margin: 0; padding-left: 1.2rem; display: grid; gap: var(--iu-od-space-1); }
+.iu-ru-articoli { display: grid; gap: var(--iu-od-space-2); padding-top: var(--iu-od-space-2); border-top: 1px solid var(--iu-od-border); }
+.iu-ru-articoli > label { font-weight: 600; }
+.iu-ru-articoli input { min-height: 40px; padding: 0 var(--iu-od-space-3); border: 1px solid var(--iu-od-border); border-radius: var(--iu-od-radius-2, 8px); background: var(--iu-od-surface); color: var(--iu-od-text); }
+.iu-ru-elenco-articoli { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; max-height: 32rem; overflow-y: auto; }
+.iu-ru-elenco-articoli button { display: flex; gap: var(--iu-od-space-3); width: 100%; text-align: left; border: 0; border-radius: 6px; background: none; color: var(--iu-od-text); padding: var(--iu-od-space-1) var(--iu-od-space-2); cursor: pointer; }
+.iu-ru-elenco-articoli button:hover, .iu-ru-elenco-articoli button[aria-expanded="true"] { background: var(--iu-od-surface-soft); }
+.iu-ru-numero { flex: 0 0 7.5rem; font-weight: 600; }
+.iu-ru-testo { display: grid; gap: var(--iu-od-space-2); padding: var(--iu-od-space-3); border-radius: 6px; background: var(--iu-od-surface-soft); }
+.iu-ru-testo p { margin: 0; }
+.iu-ru-testo-continuo { white-space: pre-line; }
+.iu-ru-commi { margin: 0; padding-left: 0; list-style: none; display: grid; gap: var(--iu-od-space-1); }
+.iu-ru-comma { font-weight: 600; }
+.iu-ru-nota { font-weight: 600; }
+@media (max-width: 640px) {
+  .iu-ru-riga { flex-direction: column; }
+  .iu-ru-numero { flex-basis: 5.5rem; }
+  .iu-ru-schede { flex-wrap: nowrap; overflow-x: auto; }
+  .iu-ru-schede button { flex: 0 0 auto; white-space: nowrap; padding: var(--iu-od-space-2); }
+}
+.iu-ru-note summary { cursor: pointer; font-weight: 600; color: var(--iu-od-warning, #9a6a00); }
+.iu-ru-note p { margin-top: var(--iu-od-space-2); white-space: pre-line; font-size: var(--iu-od-source-meta-size, 0.875rem); }

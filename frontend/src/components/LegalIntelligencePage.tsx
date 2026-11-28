@@ -83,7 +83,7 @@ function currentView(): LegalIntelligenceView {
 function pageTitle(view: LegalIntelligenceView) {
   if (view === 'news') return 'Aggiornamenti legali'
   if (view === 'mediazione') return 'Registro Mediazione'
-  if (view === 'ricerca-legale') return 'Cerca norme e sentenze'
+  if (view === 'ricerca-legale') return 'Cerca norme, sentenze e prassi'
   return 'Osservatorio Legale'
 }
 function pageSubtitle(view: LegalIntelligenceView) {

@@ -1,4 +1,4 @@
-"""Corte costituzionale e giustizia amministrativa nella ricerca «Cerca norme e sentenze».
+"""Corte costituzionale e giustizia amministrativa nella ricerca «Cerca norme, sentenze e prassi».
 
 Le due fonti erano già nel software ma la ricerca non le consultava:
 - pronunce e massime della Corte costituzionale, nell'archivio giurisprudenza dello studio (open data della Corte,

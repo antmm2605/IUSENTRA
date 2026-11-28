@@ -222,13 +222,14 @@ APPLICATION_DATA_FLOW_AREAS: dict[str, DataFlowArea] = {
             ("Scrivi su foglio bianco", "/template-atti/editor"),
             ("Atti da modello", "/redazione-atti"),
             ("Statistiche", "/statistiche/"),
-            ("Cerca norme e sentenze", "/ricerca-legale"),
+            ("Cerca norme, sentenze e prassi", "/ricerca-legale"),
+            ("Sfoglia codici e leggi", "/ricerca-legale/codici"),
             ("Procedure guidate", "/legal-skills"),
             ("Lavori automatici di Lex", "/workflow-agents"),
-            ("Archivio sentenze per corte", "/giurisprudenza/"),
             # «Utility» raccoglie strumenti forensi e operativi: la voce resta
             # attiva anche su /strumenti-operativi (frontend/src/App.tsx).
             ("Calcolatori (interessi, CU, onorari)", "/strumenti-legali/"),
+            ("Lex, l’assistente", "/lex-operativo"),
         ),
         api_routes=(
             "/api/v1/ui/studio",

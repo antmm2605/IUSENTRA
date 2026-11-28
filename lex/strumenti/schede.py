@@ -311,6 +311,23 @@ SCHEDE: tuple[Scheda, ...] = (
         adattatori=("PrassiSource",), dati_dello_studio=False, tempo_tipico="0,05-0,5 s (FTS SQLite)",
     ),
     Scheda(
+        "ricerca_unica", "Ricerca unica in tutte le fonti", "fonti_pubbliche",
+        "La stessa casella della pagina «Cerca norme, sentenze e prassi»: riconosce codici e leggi da nome e sigla "
+        "(codice della strada, c.p.c., TUSL, 81/08), gli estremi (art. 2051 c.c.), corte e anno, e restituisce norme "
+        "(con il testo vigente), sentenze, prassi, Gazzetta, schede di istituto e modelli d'atto senza doppioni, "
+        "ognuno con fonte e collegamento ufficiale.",
+        {"cerca": _CERCA,
+         "tipi": {"tipo": "testo", "obbligatorio": False,
+                  "descrizione": "norme, sentenze, prassi, gazzetta, schede, modelli (separati da virgola)"},
+         "corte": {"tipo": "scelta", "obbligatorio": False, "valori": ["cassazione", "consulta", "amministrativa", "merito"],
+                   "descrizione": "corte"},
+         "anno": {"tipo": "intero", "obbligatorio": False, "descrizione": "anno"}},
+        ("lex.ricerca_unica:cerca", "lex.ricerca_unica:articoli_dell_atto", "lex.ricerca_unica.norme:testo_vigente"),
+        "Trova l'art. 186 del codice della strada e le sentenze sulla guida in stato di ebbrezza.",
+        (r"\bin tutte le fonti\b", r"\bcodice della strada\b", r"\btesto unico\b", r"\btusl\b"),
+        dati_dello_studio=False, tempo_tipico="0,3-2 s (ogni gruppo di fonti ha un tempo massimo di 2 s)",
+    ),
+    Scheda(
         "gazzetta_ufficiale", "Gazzetta Ufficiale", "fonti_pubbliche",
         "I sommari ufficiali delle sei serie della Gazzetta Ufficiale con i testi degli atti: ricerca per parole, "
         "serie, tipo di atto, emittente e periodo.",

@@ -497,3 +497,48 @@ def normativa_visualizza():
         return jsonify(ok=False, message=str(exc)), 404
     except (OSError, sqlite3.Error):
         return jsonify(ok=False, message="Archivio non disponibile. Riprova fra poco."), 503
+
+
+@api_v1_ricerca_legale.get("/cerca")
+@_richiedi_auth
+def ricerca_unica():
+    """Casella unica «Cerca norme, sentenze e prassi»: lo stesso motore di Lex (``lex.ricerca_unica.cerca``).
+
+    ``tipi`` (separati da virgola) limita i gruppi: la pagina chiede prima ``norme`` (risposta immediata) e poi gli
+    altri. ``corte``, ``anno`` ed ``ente`` sono i filtri delle schede.
+    """
+    denied = _permesso_normativa()
+    if denied is not None:
+        return denied
+    from lex.ricerca_unica import TIPI, cerca, prepara
+
+    domanda = str(request.args.get("q", "") or "")[:300].strip()
+    prepara(dict(current_app.config))
+    if not domanda:
+        return jsonify(ok=True, domanda="", gruppi={}, interpretazione=None, tipi=[], tempi={})
+    tipi = [t for t in str(request.args.get("tipi", "") or "").split(",") if t in TIPI] or None
+    filtri = {nome: str(request.args.get(nome, "") or "")[:40] for nome in ("corte", "anno", "ente")}
+    if filtri["anno"] and not filtri["anno"].isdigit():
+        filtri["anno"] = ""
+    try:
+        esito = cerca(domanda, tipi, filtri, config=dict(current_app.config))
+    except (OSError, sqlite3.Error) as exc:
+        return _archivio_non_disponibile(exc, "La ricerca non è disponibile in questo momento. Riprova fra poco.")
+    risposta = jsonify(esito)
+    risposta.headers["Cache-Control"] = "private, no-store"
+    return risposta
+
+
+@api_v1_ricerca_legale.get("/normativa/atti/<int:act_id>/indice")
+@_richiedi_auth
+def normativa_indice_atto(act_id: int):
+    """Tutti gli articoli di un atto con la rubrica («Sfoglia gli articoli»), filtrabili per numero o parola."""
+    denied = _permesso_normativa()
+    if denied is not None:
+        return denied
+    from lex.ricerca_unica import articoli_dell_atto
+
+    try:
+        return jsonify(articoli_dell_atto(act_id, str(request.args.get("filtro", "") or "")[:120]))
+    except (OSError, sqlite3.Error) as exc:
+        return _archivio_non_disponibile(exc, "L'elenco degli articoli non è disponibile in questo momento.")

@@ -1,4 +1,4 @@
-"""Pertinenza di «Cerca norme e sentenze» sugli estremi (collaudo 21/11/2026)."""
+"""Pertinenza di «Cerca norme, sentenze e prassi» sugli estremi (collaudo 21/11/2026)."""
 from web.services import react_legal_intelligence_bridge as bridge
 from web.services.ricerca_legale_sentenza_citata import estremi_sentenza, filtra
 

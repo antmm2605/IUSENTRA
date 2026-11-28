@@ -1390,7 +1390,7 @@ def costruisci_tracker_fascicoli(fascicoli: Iterable[Any]) -> Dict[str, Dict[str
 
 # Ultima sincronizzazione dei cataloghi per archivio: (impronta delle righe, stato del file).
 # Ogni GestioneLegalIntelligence() riscriveva cataloghi ed esportazioni JSON anche a righe
-# identiche: una scrittura SQLite a ogni apertura di «Cerca norme e sentenze», in contesa con
+# identiche: una scrittura SQLite a ogni apertura di «Cerca norme, sentenze e prassi», in contesa con
 # scheduler e altri worker (collaudo 21/11/2026, pagina iniziale fino a 56 s).
 _SINCRONIZZAZIONI: Dict[str, tuple] = {}
 

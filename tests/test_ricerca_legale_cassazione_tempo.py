@@ -1,4 +1,4 @@
-"""«Cerca norme e sentenze»: l'archivio Cassazione lento non ferma la ricerca (collaudo 21/11/2026, 91 s)."""
+"""«Cerca norme, sentenze e prassi»: l'archivio Cassazione lento non ferma la ricerca (collaudo 21/11/2026, 91 s)."""
 import time
 
 import pytest

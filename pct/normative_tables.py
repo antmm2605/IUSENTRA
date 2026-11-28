@@ -1092,7 +1092,7 @@ def _valori_predefiniti_canonici() -> Dict[str, Dict[str, Any]]:
     """Solo i «defaults» delle tabelle canoniche, calcolati una volta per processo.
 
     get_table() ricostruiva tutte le definizioni (13.398 riferimenti) a ogni tabella letta:
-    87 volte per aprire «Cerca norme e sentenze», circa 1 s di calcolo a vuoto.
+    87 volte per aprire «Cerca norme, sentenze e prassi», circa 1 s di calcolo a vuoto.
     Le definizioni sono costanti del codice; il chiamante riceve una copia.
     """
     return {table_id: dict(definition.get("defaults") or {})

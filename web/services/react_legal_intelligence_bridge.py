@@ -3927,7 +3927,7 @@ def _empty_payload(source: str, message: str, legacy_contract: str) -> dict[str,
         "sections": [],
         "records": [],
         "actions": [
-            _action("dashboard", "Cerca norme e sentenze", "/ricerca-legale", "primary"),
+            _action("dashboard", "Cerca norme, sentenze e prassi", "/ricerca-legale", "primary"),
             _action("news", "News legali", "/ricerca-legale/news", "neutral"),
             _action("mediazione", "Registro mediazione", "/ricerca-legale/mediazione", "neutral"),
         ],
@@ -4461,7 +4461,7 @@ def build_react_legal_intelligence_payload(
         ],
         "records": records,
         "actions": [
-            _action("dashboard", "Cerca norme e sentenze", "/ricerca-legale", "primary"),
+            _action("dashboard", "Cerca norme, sentenze e prassi", "/ricerca-legale", "primary"),
             _action("news", "News legali", "/ricerca-legale/news", "primary"),
             _action("mediazione", "Registro mediazione", "/ricerca-legale/mediazione", "neutral"),
             _action("giurisprudenza", "Archivio giurisprudenza", "/giurisprudenza", "neutral"),

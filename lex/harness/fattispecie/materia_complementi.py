@@ -54,11 +54,16 @@ OPPOSIZIONE_DI = Scheda(
     esclusi=(r"tardiv|(?:\b(?:art\w*\.?|ex)\s*650\b|\b650\s*(?:c\.?\s?p\.?\s?c\b|c\.?\s?p\.?\s?p\b|c\.?\s?c\b|c\.?\s?p\b|cpc\b|cpp\b))|ordinanza.ingiunzione|\(creditore|provvisori|decreto (?:di|del) (?:espulsione|giudizio)|"
              r"decreto (?:del )?ministero|decreto cautelare"), punteggio=6,
     capito="Ingiunto che vuole contestare il decreto ingiuntivo notificato.",
-    rimedio="atto di citazione in opposizione davanti all'ufficio che ha emesso il decreto, entro quaranta giorni dalla notifica",
+    # Art. 645 c.p.c. dopo il d.lgs. 164/2024: «atto introduttivo» del rito applicabile, non la citazione come forma unica.
+    rimedio=("opposizione davanti all'ufficio che ha emesso il decreto, entro quaranta giorni dalla notifica, con l'atto "
+             "introduttivo del rito applicabile (citazione nel rito ordinario, ricorso nel rito del lavoro e delle locazioni)"),
     conclusione=[
-        p("L'opposizione si propone davanti all'ufficio giudiziario al quale appartiene il giudice che ha emesso il decreto, con "
-          "atto di citazione notificato al ricorrente nel termine indicato nel decreto.",
-          R("cpc:645", "davanti all'ufficio giudiziario al quale appartiene il giudice che ha emesso il decreto")),
+        p("L'opposizione si propone davanti all'ufficio giudiziario al quale appartiene il giudice che ha emesso il decreto, nel "
+          "termine indicato nel decreto, con l'atto introduttivo del rito che regola la causa: citazione notificata al "
+          "ricorrente nel rito ordinario; ricorso, da depositare entro lo stesso termine, nel rito del lavoro e in quello delle "
+          "locazioni.",
+          R("cpc:645", "davanti all'ufficio giudiziario al quale appartiene il giudice che ha emesso il decreto"),
+          R("cpc:645", "il giudizio si svolge secondo le norme del processo di cognizione davanti al giudice adito")),
         p("Il termine ordinario è di quaranta giorni dalla notificazione.", R("cpc:641", "quaranta giorni")),
         p("Nelle materie di mediazione obbligatoria l'onere di avviare la mediazione nel giudizio di opposizione grava su chi "
           "ha chiesto il decreto ingiuntivo.", R("dlgs28:5bis", "grava sulla parte che ha proposto ricorso per decreto ingiuntivo")),
@@ -362,6 +367,11 @@ GARANZIA = Scheda(
         p("Il consumatore ha diritto al ripristino della conformità (riparazione o sostituzione), o alla riduzione del prezzo o "
           "alla risoluzione alle condizioni di legge.", R("dlgs206:135bis", "riparazione e sostituzione")),
     ],
+    # Stesso avviso della regola garanzia_conformita (consumo.py): la stessa domanda non deve avere risposte diverse.
+    termini=[p("Se il bene è usato, le parti possono aver limitato la responsabilità del venditore e la prescrizione fino a un "
+               "periodo non inferiore a un anno: va letto il contratto.",
+               R("dlgs206:133", "Nel caso di beni usati le parti possono limitare la durata della responsabilita'"),
+               R("dlgs206:133", "non inferiore ad un anno"))],
     dati=["data di consegna", "difetto e quando si è manifestato", "richieste già fatte al venditore"],
 )
 

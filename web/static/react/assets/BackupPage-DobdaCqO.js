@@ -1,0 +1,1 @@
+import{in as e}from"./lettura-fascicolo-Bsm89s85.js";import{t}from"./ImpostazioniPage-CIw0sV5l.js";var n=e();function r(){return(0,n.jsx)(t,{})}export{r as BackupPage};

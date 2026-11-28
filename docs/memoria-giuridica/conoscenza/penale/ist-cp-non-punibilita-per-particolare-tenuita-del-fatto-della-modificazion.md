@@ -1,0 +1,89 @@
+# Non punibilità per particolare tenuità del fatto. Della modificazione e applicazione della pena
+
+- ID: `ist-cp-non-punibilita-per-particolare-tenuita-del-fatto-della-modificazion` · materia: penale · revisione 11 · ultimo controllo 28/11/2026 19:00
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 131-bis c.p., art. 132 c.p., art. 133 c.p., art. 133-bis c.p..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: particolare tenuità del fatto · non punibilità per tenuità · commisurazione della pena · gravità del reato
+- «Mi contestano un fatto di valore minimo, commesso una sola volta: rischio comunque la condanna?»
+- «Il giudice deve decidere la pena: contano la mia situazione economica e il mio comportamento dopo il fatto?»
+
+## Presupposti
+- Nei reati per i quali è prevista la pena detentiva non superiore nel minimo a due anni, ovvero la pena pecuniaria, sola o congiunta alla predetta pena, la punibilità è esclusa quando, per le modalità della condotta e per l'esiguità del danno o del pericolo, valutate ai sensi dell'articolo 133, primo comma, anche in considerazione della condotta susseguente al reato, l'offesa è di particolare tenuità e il comportamento risulta non abituale. — _art. 131-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'offesa non può essere ritenuta di particolare tenuità, ai sensi del primo comma, quando l'autore ha agito per motivi abietti o futili, o con crudeltà, anche in danno di animali, o ha adoperato sevizie o, ancora, ha profittato delle condizioni di minorata difesa della vittima, anche in riferimento all'età della stessa ovvero quando la condotta ha cagionato o da essa sono derivate, quali conseguenze non volute, la morte o le lesioni gravissime di una persona. — _art. 131-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- La disposizione del primo comma si applica anche quando la legge prevede la particolare tenuità del danno o del pericolo come circostanza attenuante. — _art. 131-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nei limiti fissati dalla legge, il giudice applica la pena discrezionalmente; esso deve indicare i motivi che giustificano l'uso di tal potere discrezionale. — _art. 132 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nella determinazione dell'ammontare della multa o dell'ammenda il giudice deve tenere conto, oltre che dei criteri indicati dall'articolo precedente, anche delle condizioni economiche e patrimoniali del reo. — _art. 133-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+- Ai fini della determinazione della pena detentiva prevista nel primo comma non si tiene conto delle circostanze, ad eccezione di quelle per le quali la legge stabilisce una pena di specie diversa da quella ordinaria del reato e di quelle ad effetto speciale. — _art. 131-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nell'aumento o nella diminuzione della pena non si possono oltrepassare i limiti stabiliti per ciascuna specie di pena, salvi i casi espressamente determinati dalla legge. — _art. 132 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 131-bis c.p.: Corte cost. n. 156/2020 ha dichiarato «l'illegittimità costituzionale dell'art. 131-bis del codice penale, inserito dall'art. 1, comma 2, del decreto legislativo 16 marzo 2015, n. 28, recante «Disposizioni in materia di non punibilità per particolare tenuità del fatto, a norma dell'articolo 1, comma 1, lettera m), della legge 28 aprile 2014, n. 67», nellaparte in cui non consente l'applicazione della causa di non punibilità per particolare tenuità del fatto ai reati per i quali non è previsto un minimo edittale di pena detentiva». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 131-bis c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 131-bis c.p., terzo comma: Corte cost. n. 172/2025 ha dichiarato «l'illegittimità costituzionale dell'art. 131-bis, terzo comma, del codice penale, nella parte in cui si riferisce agli artt. 336 e 337 dello stesso codice». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 131-bis c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 131-bis c.p., terzo comma, n. 3: Corte cost. n. 5/2026 ha dichiarato «l'illegittimità costituzionale dell'art. 131-bis, terzo comma, numero 3), del codice penale, nella parte in cui prevede che l'offesa non può essere ritenuta di particolare tenuità quando si procede per il delitto previsto dall'art. 423-bis, secondo comma, cod. pen». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 131-bis c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 131-bis c.p., terzo comma, n. 3: Corte cost. n. 44/2026 ha dichiarato «l'illegittimità costituzionale dell'art. 131-bis, terzo comma, numero 3), del codice penale, nella parte in cui prevede che l'offesa non può essere ritenuta di particolare tenuità quando si procede per il delitto tentato previsto dall'art. 629, primo comma, cod. pen». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 131-bis c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+
+## Termini
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
+
+## Rimedi e forme
+- Nell'esercizio del potere discrezionale indicato nell'articolo precedente, il giudice deve tener conto della gravità del reato, desunta: 1° dalla natura, dalla specie, dai mezzi, dall'oggetto, dal tempo, dal luogo e da ogni altra modalità dell'azione; 2° dalla gravità del danno o del pericolo cagionato alla persona offesa dal reato; 3° dalla intensità del dolo o dal grado della colpa. — _art. 133 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Giudice e rito
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+- Inoltre, con riferimento agli aumenti per la continuazione, va ribadito che, coerentemente con le coordinate ermeneutiche tracciate da Sez. U, n. 47127 del 24/06/2021, Pizzone, Rv. 282269, il giudice di merito, nel calcolare l'incremento sanzionatorio in modo distinto per ciascuno dei reati satellite, non è tenuto a rendere una motivazione specifica e dettagliata qualora individui aumenti di esigua entità, essendo in tal caso escluso in radice ogni abuso del potere discrezionale conferito dall'art. 132 cod. pen. — _Corte di Cassazione — penale, sez. 6, n. 40016/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Secondo la giurisprudenza di legittimità, l’onere motivazionale relativo agliincrementi applicati per la continuazione va rapportato alla loro concretaconsistenza: aumenti contenuti non richiedono una puntuale illustrazione deisingoli criteri di quantificazione, essendo sufficiente che non emerga un usoarbitrario del potere discrezionale attribuito al giudice dall’art. 132 cod. pen. — _Corte di Cassazione — penale, sez. 5, n. 40182/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 26 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 40669/2026, Corte di Cassazione — penale, sez. 7, n. 40651/2026, Corte di Cassazione — penale, sez. 7, n. 40718/2026, Corte costituzionale, n. 206/2026, Corte costituzionale, n. 186/2026, Corte costituzionale, n. 96/2026.
+- Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
+- Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
+- art. 136 c.p.: Corte cost. n. 149/1971 riguarda un testo anteriore (l'articolo risulta sostituito per intero dall'ultima modifica); non è riportata come regola attuale.
+- art. 136 c.p.: Corte cost. n. 131/1979 riguarda un testo anteriore (l'articolo risulta sostituito per intero dall'ultima modifica); non è riportata come regola attuale.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
+
+## Fonti con versione
+- art. 131-bis c.p. (Esclusione della punibilità per particolare tenuità del fatto) — testo vigente, aggiornamento archivio n.d., versione `19673a5484cc6a2a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art131bis
+- art. 132 c.p. (Potere discrezionale del giudice nell'applicazione della pena: limiti) — testo vigente, aggiornamento archivio n.d., versione `d2a75ac60bfda69f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art132
+- art. 133 c.p. (Gravità del reato: valutazione agli effetti della pena) — testo vigente, aggiornamento archivio n.d., versione `9bf57feb9178b900` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art133
+- art. 133-bis c.p. (Condizioni economiche e patrimoniali del reo; valutazione agli effetti della pena pecuniaria) — testo vigente, aggiornamento archivio n.d., versione `2f034833388fa586` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art133bis
+- art. 133-ter c.p. (Pagamento rateale della multa o dell'ammenda) — testo vigente, aggiornamento archivio n.d., versione `a30ea20707bbaba4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art133ter
+- art. 134 c.p. (Computo delle pene) — testo vigente, aggiornamento archivio n.d., versione `a898797e5cbe84d9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art134
+- art. 135 c.p. (Ragguaglio fra pene pecuniarie e pene detentive) — testo vigente, aggiornamento archivio n.d., versione `ba03c678f5e92465` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art135
+- art. 136 c.p. (Conversione delle pene pecuniarie non eseguite) — testo vigente, aggiornamento archivio n.d., versione `6a660f3e71af1dd0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art136
+- art. 137 c.p. (Carcerazione preventiva) — testo vigente, aggiornamento archivio n.d., versione `12ce7cd4f40bc7ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art137
+- art. 138 c.p. (Pena e carcerazione preventiva per reati commessi all'estero) — testo vigente, aggiornamento archivio n.d., versione `04d18d02b3fd06a5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art138
+- art. 139 c.p. (Computo delle pene accessorie) — testo vigente, aggiornamento archivio n.d., versione `e69e8b40c21898a4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art139
+- Corte di Cassazione — penale, sez. 6, n. 40016/2026 (testo integrale) — versione `52f2a28f72fdd043` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640016S&rows=1&wt=json
+- Corte di Cassazione — penale, sez. 5, n. 40182/2026 (testo integrale) — versione `90ff6aa16473b76c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540182S&rows=1&wt=json
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|214/2014, pronuncia:Corte di Cassazione — penale|40016/2026, pronuncia:Corte di Cassazione — penale|40182/2026, pronuncia:Corte costituzionale|186/2026, pronuncia:Corte di Cassazione — penale|40651/2026, pronuncia:Corte di Cassazione — penale|40718/2026
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2936, norma:cc:2947, norma:cpc:23, norma:cpc:413
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|206/2026, pronuncia:Corte costituzionale|96/2026, pronuncia:Corte di Cassazione — penale|40016/2026, pronuncia:Corte di Cassazione — penale|40182/2026, pronuncia:Corte di Cassazione — penale|40669/2026
+- r6 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40016/2026, pronuncia:Corte di Cassazione — penale|40182/2026, pronuncia:Corte costituzionale|214/2014
+- r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2936, norma:cc:2947, norma:cpc:23, norma:cpc:413
+- r10 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti

@@ -1,0 +1,89 @@
+# Recidiva, abitualità e professionalità nel reato e tendenza a delinquere
+
+- ID: `ist-cp-recidiva-dell-abitualita-e-professionalita-nel-reato-e-della-tenden` · materia: penale · revisione 15 · ultimo controllo 28/11/2026 19:00
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 99 c.p., art. 101 c.p., art. 102 c.p., art. 103 c.p..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: recidiva · delinquente abituale · delinquente professionale · reati della stessa indole
+- «Ho già una condanna per un delitto e ora mi contestano un nuovo reato: la pena sarà più alta?»
+- «Nel capo d'imputazione mi contestano la recidiva: che cosa comporta per me?»
+
+## Presupposti
+- Chi, dopo essere stato condannato per un delitto non colposo, ne commette un altro, può essere sottoposto ad un aumento di un terzo della pena da infliggere per il nuovo delitto non colposo. — _art. 99 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- La pena può essere aumentata fino alla metà: 1) se il nuovo delitto non colposo è della stessa indole; 2) se il nuovo delitto non colposo è stato commesso nei cinque anni dalla condanna precedente; 3) se il nuovo delitto non colposo è stato commesso durante o dopo l'esecuzione della pena, ovvero durante il tempo in cui il condannato si sottrae volontariamente all'esecuzione della pena. — _art. 99 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se il recidivo commette un altro delitto non colposo, l'aumento della pena, nel caso di cui al primo comma, è della metà e, nei casi previsti dal secondo comma, è di due terzi. — _art. 99 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se si tratta di uno dei delitti indicati all' articolo 407, comma 2, lettera a), del codice di procedura penale , l'aumento della pena per la recidiva è obbligatorio e, nei casi indicati al secondo comma, non può essere inferiore ad un terzo della pena da infliggere per il nuovo delitto. In nessun caso l'aumento di pena per effetto della recidiva può superare il cumulo delle pene risultante dalle condanne precedenti alla commissione del nuovo delitto non colposo. — _art. 99 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Agli effetti della legge penale, sono considerati reati della stessa indole non soltanto quelli che violano una stessa disposizione di legge, ma anche quelli che, pure essendo preveduti da disposizioni diverse di questo codice ovvero da leggi diverse, nondimeno, per la natura dei fatti che li costituiscono o dei motivi che li determinarono, presentano, nei casi concreti, caratteri fondamentali comuni. — _art. 101 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+- Tale disposizione non si applica quando la causa estingue anche gli effetti penali. — _art. 106 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- La disposizione di questo articolo non si applica se la inclinazione al delitto è originata dall'infermità preveduta dagli articoli 88 e 89. — _art. 108 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 99 c.p., quinto comma: Corte cost. n. 185/2015 ha dichiarato «l'illegittimità costituzionale dell'art. 99, quinto comma, del codice penale, come sostituito dall'art. 4 della legge 5 dicembre 2005, n. 251 (Modifiche al codice penale e alla legge 26 luglio 1975, n. 354, in materia di attenuanti generiche, di recidiva, di giudizio di comparazione delle circostanze di reato per i recidivi, di usura e di prescrizione), limitatamente alle parole «è obbligatorio e,»». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 99 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+
+## Termini
+- È dichiarato delinquente abituale chi, dopo essere stato condannato alla reclusione in misura superiore complessivamente a cinque anni per tre delitti non colposi, della stessa indole, commessi entro dieci anni, e non contestualmente, riporta un'altra condanna per un delitto, non colposo, della stessa indole, e commesso entro i dieci anni successivi all'ultimo dei delitti precedenti. — _art. 102 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Rimedi e forme
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
+
+## Giudice e rito
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+- Andrebbe considerato, inoltre, che la recidiva di cui all'art. 99 cod. pen. (configurata come circostanza aggravante), alla luce dell'interpretazione adeguatrice della giurisprudenza costituzionale e comune e per effetto della sentenza n. 185 del 2015 di questa Corte, è sempre facoltativa, nel senso che l'aumento di pena presuppone un accertamento della concreta significatività del nuovo episodio sotto il profilo della più accentuata colpevolezza e della maggiore pericolosità del reo. — _Corte costituzionale, n. 154/2025_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Si è così anche consolidata l'interpretazione alla quale era pervenuta la giurisprudenza di legittimità: se non è obbligatoria l'ipotesi più grave di recidiva, quella del quinto comma dell'art. 99 cod. pen., a maggior ragione non lo sono le altre previste dai commi precedenti e quindi al giudice è sempre consentito «negare la rilevanza aggravatrice della recidiva ed escludere la circostanza, non applicando il relativo aumento della sanzione» (ancora, sentenza n. 185 del 2015). — _Corte costituzionale, n. 94/2023_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Secondo la giurisprudenza di legittimità, « Per “reati della stessa indole” aisensi dell'art. 101 cod. pen. devono intendersi non soltanto quelli che violanouna medesima disposizione di legge, ma anche quelli che, pur essendo previstida testi normativi diversi, presentano nei casi concreti – per la natura dei fattiche li costituiscono o dei motivi che li hanno determinati – caratteri fondamentalicomuni» (Sez. 6, n. 53590 del 20/11/2014, Genchi, Rv. 261869–01: nellaspecie, la Suprema Corte ha ritenuto corretta la decisione di merito che avevaravvisato la stessa indole nel reato di spaccio di stupefacenti ed in quello di furtoin abitazione, assumendo rilevanza, in entrambi i casi, comportamenti dettati daomologhi motivi di indebito lucro; Sez. 2, n. 10185 del 01/10/1992, Canterini,Rv. 192288-01. — _Corte di Cassazione — penale, sez. 4, n. 36027/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 25 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 40677/2026, Corte di Cassazione — penale, sez. 1, n. 40587/2026, Corte di Cassazione — penale, sez. 1, n. 40415/2026, Corte costituzionale, n. 74/2025, Corte di Cassazione — penale, sez. 7, n. 39924/2026, Corte di Cassazione — penale, sez. 7, n. 36480/2026.
+- Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
+- Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
+
+## Fonti con versione
+- art. 99 c.p. (Recidiva) — testo vigente, aggiornamento archivio n.d., versione `a6343fb5169d9eca` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art99
+- art. 101 c.p. (Reati della stessa indole) — testo vigente, aggiornamento archivio n.d., versione `6a7e9a4c89d60307` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art101
+- art. 102 c.p. (Abitualità presunta dalla legge) — testo vigente, aggiornamento archivio n.d., versione `c4516af6eb37ddb1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art102
+- art. 103 c.p. (Abitualità ritenuta dal giudice) — testo vigente, aggiornamento archivio n.d., versione `9d5559512dda9ca5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art103
+- art. 104 c.p. (Abitualità nelle contravvenzioni) — testo vigente, aggiornamento archivio n.d., versione `d82f99139ed145af` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art104
+- art. 105 c.p. (Professionalità nel reato) — testo vigente, aggiornamento archivio n.d., versione `1c70b804b53eb898` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art105
+- art. 106 c.p. (Effetti dell'estinzione del reato o della pena) — testo vigente, aggiornamento archivio n.d., versione `fb864907220ff3e8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art106
+- art. 107 c.p. (Condanna per vari reati con una sola sentenza) — testo vigente, aggiornamento archivio n.d., versione `bda1ee8350e214e5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art107
+- art. 108 c.p. (Tendenza a delinquere) — testo vigente, aggiornamento archivio n.d., versione `58df87d6e9f9b660` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art108
+- art. 109 c.p. (Effetti della dichiarazione di abitualità, professionalità o tendenza a delinquere) — testo vigente, aggiornamento archivio n.d., versione `8aa18542dc60ac76` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art109
+- Corte costituzionale, n. 154/2025 (testo integrale) — versione `cc1:f30cd659f84b` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/154
+- Corte costituzionale, n. 94/2023 (testo integrale) — versione `cc1:b01cedb6ac16` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/94
+- Corte di Cassazione — penale, sez. 4, n. 36027/2026 (testo integrale) — versione `7661448bce02d241` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026436027S&rows=1&wt=json
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|36480/2026, pronuncia:Corte costituzionale|94/2023
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|73/1971, pronuncia:Corte di Cassazione — penale|40677/2026
+- r4 · 25/11/2026 12:56 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:442, norma:dlgs206:33
+- r7 · 25/11/2026 13:31 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39924/2026
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|154/2025, pronuncia:Corte costituzionale|73/1971, pronuncia:Corte costituzionale|74/2025, pronuncia:Corte di Cassazione — penale|36480/2026, pronuncia:Corte di Cassazione — penale|40415/2026, pronuncia:Corte di Cassazione — penale|40587/2026
+- r9 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|154/2025, pronuncia:Corte costituzionale|94/2023, pronuncia:Corte di Cassazione — penale|36027/2026, pronuncia:Corte di Cassazione — penale|39924/2026
+- r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:442, norma:dlgs206:33
+- r13 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

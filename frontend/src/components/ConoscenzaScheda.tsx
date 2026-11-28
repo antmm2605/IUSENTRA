@@ -93,10 +93,15 @@ export function ConoscenzaScheda({ schedaId, puoAnnotare, onClose, contesto = ''
       <Button tone="neutral" onClick={onClose} aria-label="Chiudi la scheda"><X size={16} aria-hidden="true" /></Button>
     </div>
     {s && dati ? <>
-      <div className="iu-cn-badges"><Badge tone={st.tono}>{st.etichetta}</Badge><Badge tone="neutral">Vista generata dalle fonti, non fonte primaria</Badge></div>
+      <div className="iu-cn-badges"><Badge tone={st.tono}>{st.etichetta}</Badge><Badge tone="neutral">Vista generata dalle fonti, non fonte primaria</Badge>{s.tipo === 'pagina_di_norma' ? <Badge tone="neutral">Pagina di norma: articoli di una partizione del codice, non un istituto</Badge> : null}{s.rilascio ? <Badge tone="warning">{s.rilascio.dicitura}</Badge> : null}</div>
       {dati.stato_attuale.motivi.length ? <ul className="iu-cn-motivi" role="alert">{dati.stato_attuale.motivi.map(m => <li key={m}>{m}</li>)}</ul> : null}
       {dati.instaurazione ? <p className="iu-cn-motivi" role="status">{dati.instaurazione.certa ? `Causa instaurata il ${dataOraIt(dati.instaurazione.data).slice(0, 10)} (${dati.instaurazione.motivo}): per ogni norma toccata dalla riforma si indica il testo che si applica.` : dati.instaurazione.periodo ? `Data di instaurazione non certa, ma il numero di ruolo basta (${dati.instaurazione.motivo}): per ogni norma toccata dalla riforma si indica il testo che si applica.` : `Data di instaurazione non certa (${dati.instaurazione.motivo}): per le norme toccate dalla riforma si mostrano le due versioni.`}</p> : null}
       <p className="iu-cn-sintesi">{s.sintesi}</p>
+      {s.descrizione && (s.descrizione.sinonimi.length || s.descrizione.situazioni.length) ? <section className="iu-cn-sezione" aria-label="Come si chiama e quando ricorre">
+        <h3>Come si chiama e quando ricorre <Badge tone="neutral">Descrizione, non affermazione giuridica</Badge></h3>
+        {s.descrizione.sinonimi.length ? <p>Si dice anche: {s.descrizione.sinonimi.join(' · ')}</p> : null}
+        {s.descrizione.situazioni.length ? <ul>{s.descrizione.situazioni.map(x => <li key={x}>«{x}»</li>)}</ul> : null}
+      </section> : null}
       {SEZIONI.map(([k, titolo]) => {
         const sez = s.sezioni[k]
         if (!sez) return null
@@ -109,7 +114,7 @@ export function ConoscenzaScheda({ schedaId, puoAnnotare, onClose, contesto = ''
         <ul className="iu-cn-strumenti">{s.strumenti.map(x => <li key={`${x.tipo}:${x.id}`}>{x.collegamento ? <ButtonLink tone="neutral" href={x.collegamento}>{x.titolo}</ButtonLink> : <span>{x.titolo}</span>}</li>)}</ul>
       </section>
       <details className="iu-cn-sezione"><summary>Limiti e lacune dichiarate ({s.lacune.length})</summary><ul>{s.lacune.map(x => <li key={x}>{x}</li>)}</ul></details>
-      <details className="iu-cn-sezione"><summary>Fonti con versione ({s.fonti.length})</summary><ul>{s.fonti.map(f => <li key={chiaveFonte(f)}>{f.citazione}{f.rubrica ? ` — ${f.rubrica}` : ''}{f.tipo === 'norma' ? (f.stato === 'abrogata' ? ` · norma abrogata (${f.nota_abrogazione || ''})` : ` · testo vigente, aggiornamento ${f.aggiornamento || 'n.d.'}`) : ` · ${f.tipo_testo || ''}`}{f.nota_commi ? ` · comma pertinente ${f.comma_pertinente}: ${f.nota_commi}` : ''}{dati.applicabilita?.[f.chiave] ? ` · ${VERSIONI[dati.applicabilita[f.chiave].versione] || ''}: ${dati.applicabilita[f.chiave].motivo}` : ''} · versione {f.versione}{f.url ? <> · <a href={f.url} target="_blank" rel="noreferrer">fonte ufficiale</a></> : null}</li>)}</ul></details>
+      <details className="iu-cn-sezione"><summary>Fonti con versione ({s.fonti.length})</summary><ul>{s.fonti.map(f => <li key={chiaveFonte(f)}>{f.citazione}{f.rubrica ? ` — ${f.rubrica}` : ''}{f.tipo === 'norma' ? (f.stato === 'abrogata' ? ` · norma abrogata (${f.nota_abrogazione || ''})` : ` · testo vigente, aggiornamento ${f.aggiornamento || 'n.d.'}${f.applicabile_dal ? `, si applica dal ${f.applicabile_dal}` : ''}`) : ` · ${f.tipo_testo || ''}`}{f.nota_commi ? ` · comma pertinente ${f.comma_pertinente}: ${f.nota_commi}` : ''}{dati.applicabilita?.[f.chiave] ? ` · ${VERSIONI[dati.applicabilita[f.chiave].versione] || ''}: ${dati.applicabilita[f.chiave].motivo}` : ''} · versione {f.versione}{f.url ? <> · <a href={f.url} target="_blank" rel="noreferrer">fonte ufficiale</a></> : null}</li>)}</ul></details>
       {s.norme_abrogate?.length ? <section className="iu-cn-sezione" aria-label="Norme abrogate"><h3>Norme abrogate (storico, non norme di riferimento)</h3><ul>{s.norme_abrogate.map(a => <li key={a.citazione}>{a.citazione}: abrogato dal {a.abrogata_da}; decorrenza: {a.decorrenza}; sede vigente: {a.sede_vigente}</li>)}</ul></section> : null}
       <details className="iu-cn-sezione"><summary>Cronologia delle revisioni ({s.storia.length})</summary><ol>{s.storia.map(r => <li key={r.revisione}>Revisione {r.revisione} · {dataOraIt(r.data)} · {r.motivo}</li>)}</ol></details>
       <section className="iu-cn-sezione" aria-label="Annotazioni dello studio"><h3>Annotazioni dello studio</h3>

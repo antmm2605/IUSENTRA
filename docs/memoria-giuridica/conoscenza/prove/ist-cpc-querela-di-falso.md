@@ -1,0 +1,75 @@
+# Querela di falso
+
+- ID: `ist-cpc-querela-di-falso` · materia: prove · revisione 10 · ultimo controllo 28/11/2026 19:00
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 221 c.p.c., art. 222 c.p.c., art. 223 c.p.c., art. 224 c.p.c..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: querela di falso · falsità del documento · impugnazione dell'atto pubblico · falso documentale
+- «Nel rogito notarile c'è scritto che ero presente, ma io quel giorno non c'ero.»
+- «Il verbale prodotto dalla controparte è stato alterato dopo la firma.»
+- «La relata di notifica dice una cosa diversa da quello che è successo davvero.»
+
+## Presupposti
+- La querela di falso può proporsi tanto in via principale quanto in corso di causa in qualunque stato e grado di giudizio, finchè la verità del documento non sia stata accertata con sentenza passata in giudicato. — _art. 221 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Quando è proposta querela di falso in corso di causa, il giudice istruttore interpella la parte che ha prodotto il documento se intende valersene in giudizio. — _art. 222 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se la risposta è negativa, il documento non è utilizzabile in causa; se è affermativa, il giudice, che ritiene il documento rilevante, autorizza la presentazione della querela nella stessa udienza o in una successiva; ammette i mezzi istruttori che ritiene idonei, e dispone i modi e i termini della loro assunzione. — _art. 222 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nell'udienza in cui è presentata la querela, si forma processo verbale di deposito nelle mani del cancelliere del documento impugnato. — _art. 223 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se il documento impugnato di falso si trova presso un depositario, il giudice istruttore può ordinarne il sequestro con le forme previste nel codice di procedura penale, dopo di che si redige il processo verbale di cui all'articolo precedente. — _art. 224 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+
+## Termini
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
+
+## Rimedi e forme
+- Il tribunale, con la sentenza che rigetta la querela di falso, ordina la restituzione del documento e dispone che, a cura del cancelliere, sia fatta menzione della sentenza sull'originale o sulla copia che ne tiene luogo; condanna inoltre la parte querelante a una pena pecuniaria non inferiore a lire mille e non superiore a lire diecimila. Con la sentenza che accerta la falsità il tribunale, anche d'ufficio, dà le disposizioni di cui all'articolo 537 del codice di procedura penale. — _art. 226 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Giudice e rito
+- Sulla querela di falso pronuncia il tribunale in composizione monocratica. Il giudice può trattenere la causa in decisione sulla querela indipendentemente dal merito. — _art. 225 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 25658/2026, Corte di Cassazione — civile, sez. 5, n. 29502/2026, Corte di Cassazione — civile, sez. 5, n. 24745/2026, Corte di Cassazione — civile, sez. L, n. 20134/2026, Corte di Cassazione — civile, sez. 2, n. 12254/2026, Corte di Cassazione — civile, sez. U, n. 6474/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
+
+## Fonti con versione
+- art. 221 c.p.c. (Modo di proposizione e contenuto della querela) — testo vigente, aggiornamento archivio n.d., versione `55a4546d7a92e54e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art221
+- art. 222 c.p.c. (Interpello della parte che ha prodotto la scrittura) — testo vigente, aggiornamento archivio n.d., versione `390a719d91563897` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art222
+- art. 223 c.p.c. (Processo verbale di deposito del documento) — testo vigente, aggiornamento archivio n.d., versione `505ac5edab66af3f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art223
+- art. 224 c.p.c. (Sequestro del documento) — testo vigente, aggiornamento archivio n.d., versione `bd1d9bb9ad65d92a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art224
+- art. 225 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `f62ca4ec8cc15296` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art225!vig=2022-10-17
+- art. 225 c.p.c. (Decisione sulla querela) — testo vigente, aggiornamento archivio n.d., versione `7586fdb2c7589c0b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art225
+- art. 226 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `6b481c746b2b7416` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art226!vig=2022-10-17
+- art. 226 c.p.c. (Contenuto della sentenza) — testo vigente, aggiornamento archivio n.d., versione `9dd55fb5d5a62a3f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art226
+- art. 227 c.p.c. (Esecuzione della sentenza che ha pronunciato sulla querela) — testo vigente, aggiornamento archivio n.d., versione `4de98b6d2ee8b47f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art227
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10428/2026, pronuncia:Corte di Cassazione — civile|6474/2026, pronuncia:Corte di Cassazione — civile|11837/2026, pronuncia:Corte di Cassazione — civile|29502/2026
+- r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12614/2026, pronuncia:Corte di Cassazione — civile|24745/2026
+- r5 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs209:148, norma:cpc:152
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10428/2026, pronuncia:Corte di Cassazione — civile|12254/2026, pronuncia:Corte di Cassazione — civile|12614/2026, pronuncia:Corte di Cassazione — civile|20134/2026, pronuncia:Corte di Cassazione — civile|25658/2026, pronuncia:Corte di Cassazione — civile|6474/2026
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs209:148
+- r10 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

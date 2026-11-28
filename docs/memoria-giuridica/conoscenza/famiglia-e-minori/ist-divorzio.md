@@ -1,9 +1,15 @@
 # Divorzio (scioglimento e cessazione degli effetti civili)
 
-- ID: `ist-divorzio` · materia: famiglia e minori · revisione 7 · ultimo controllo 25/11/2026 14:39
-- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-divorzio` · materia: famiglia e minori · revisione 18 · ultimo controllo 28/11/2026 19:00
+- Stato: verificata · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per divorzio fondato sull'art. 3, n. 1, l. 898/1970 (senza separazione); Tribunale.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: divorzio · scioglimento del matrimonio · cessazione degli effetti civili del matrimonio · assegno divorzile · divorzio congiunto
+- «Siamo separati da tempo e voglio chiudere definitivamente il matrimonio.»
+- «Mi sono sposato in chiesa e vorrei il divorzio.»
+- «Voglio chiedere separazione e divorzio insieme.»
 
 ## Presupposti
 - La separazione giudiziale si chiede quando si verificano fatti tali da rendere intollerabile la prosecuzione della convivenza o recare grave pregiudizio all'educazione dei figli. — _art. 151 c.c._ (ancora letterale trovata nel testo vigente)
@@ -16,7 +22,8 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- L'eventuale interruzione della separazione deve essere eccepita dalla parte convenuta; nella separazione di fatto iniziatasi ai sensi del comma precedente, i cinque anni decorrono dalla cessazione effettiva della convivenza. c) il procedimento penale promosso per i delitti previsti dalle lettere b) e c) del numero 1) del presente articolo si è concluso con sentenza di non doversi procedere per estinzione del reato, quando il giudice competente a pronunciare lo scioglimento o la cessazione degli effetti civili del matrimonio ritiene che nei fatti commessi sussistano gli elementi costitutivi e le condizioni di punibilità dei delitti stessi; d) il procedimento penale per incesto si è concluso con sentenza di proscioglimento o di assoluzione che dichiari non punibile il fatto per mancanza di pubblico scandalo; e) l'altro coniuge, cittadino straniero, ha ottenuto all'estero l'annullamento o lo scioglimento del matrimonio o ha contratto all'estero nuovo matrimonio; f) il matrimonio non è stato consumato; g) è passata in giudicato sentenza di rettificazione di attribuzione di sesso a norma della legge 14 aprile 1982, n. — _art. 3 l. 898/1970_ (frase esatta del testo vigente (ancora letterale controllata))
+- La sentenza emessa all'esito dei procedimenti di cui al presente articolo contiene autonomi capi per le diverse domande e determina la decorrenza dei diversi contributi economici eventualmente previsti. — _art. 473-bis.49 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - Ricorso al Tribunale nelle forme degli artt. 473-bis ss. c.p.c. — _art. 473-bis.12 c.p.c.; art. 473-bis.11 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -39,15 +46,10 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - residenza dei coniugi (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-- Premesso che pure l'ipotesi della separazione pronunziata per colpa di entrambi i coniugi deve ritenersi compresa nella previsione della norma denunciata, il giudice remittente osserva che la separazione giudiziale, così come disciplinata dal novellato art. 151 cod.civ., ha perduto la funzione sanzionatoria che precedentemente la caratterizzava, essendo ora collegata non più al presupposto soggettivo della colpa di uno o di entrambi i coniugi, bensì oggettivamente a fatti tali da rendere intollerabile la prosecuzione della convivenza o da recare grave pregiudizio alla educazione della prole. — _Corte costituzionale, n. 1009/1988_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- rappresentanti del comune e della provincia, gli affini entro il terzo grado del sindaco o del presidente della giunta provinciale, anche quando l'affinità deriva da un matrimonio rispetto al quale il giudice abbia pronunciato, con sentenza passata in giudicato, lo scioglimento o la cessazione degli effetti civili per una delle cause previste dall'art. 3 della legge n. 898 del 1970. — _Corte costituzionale, n. 107/2024_ (passaggio letto nel testo integrale della pronuncia)
-- e art. 151 C.C.I.I.Una simile ricostruzione, tuttavia, non trova alcun riscontro nelladisciplina di cui al T.U.E.L., il cui art. — _Corte di Cassazione — civile, sez. 1, n. 27890/2026_ (passaggio letto nel testo integrale della pronuncia)
-- convenuto contumace, avente ad oggetto la separazione giudiziale ai sensi dell'art. 151 del codice civile; che dall'unione matrimoniale di detti coniugi non sono nati figli; che l'attrice ha domandato la liquidazione delle spese processuali, solo nel caso di opposizione alla domanda da parte del coniuge e nulla ha richiesto a titolo di mantenimento; che, ciò premesso, il giudice a quo espone che il presidente del tribunale ha fissato l'udienza, ai sen — _Corte costituzionale, n. 266/2014_ (passaggio letto nel testo integrale della pronuncia)
-- Contestualmente infatti il Tribunale aveva pronunciato la separazione personale ai sensi del primo comma dell'art.151 del codice civile, avendo le parti rinunciato alla domanda tendente ad accertare l'addebito della separazione stessa, come consente la Novella del 1975. — _Corte costituzionale, n. 6/1987_ (passaggio letto nel testo integrale della pronuncia)
-- Occorre chiarire che il presente giudizio verte suprovvedimento provvisorio e urgente che si raccorda ad unapregressa ordinanza del giudice istruttore, di modifica deiprovvedimenti presidenziali in sede di prima comparizione deiconiugi e di altro provvedimento adottato in corso di causa, ai sensidell’art.337 ter c.c. (provvedimenti riguardo ai figli), genericamentedenominabile «de potestate», in quanto negativamente incidente14 di 20Oscuramento disposto sulla responsabilità genitoriale o ad essi strumentali o conseguenziali. — _Corte di Cassazione — civile, sez. 1, n. 34143/2025_ (passaggio letto nel testo integrale della pronuncia)
-- - per avere la Corte d’appelloderogato all’ordinario regime di affidamento condiviso del minore previstodall’art. 337 ter c.c. e assente, insufficiente, contraddittoria ed illogicamotivazione non avendo il giudice del merito effettuato alcuna valutazionecritica delle allegazioni della madre e della relazione dei Servizi Psico-Sociali.13. — _Corte di Cassazione — civile, sez. 1, n. 32587/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Riguardo a decisioni concernenti l’istruzione scolastica dei figliminori in caso di contrasto tra i genitori, non assunte, però,all’interno del giudizio di merito sul conflitto familiare, questa Corteha affermato (Cass. n. 6802 del 7/3/2023) che «In caso dicontrasto tra genitori separati in ordine a questioni di maggiore15 di 20Oscuramento disposto interesse per i figli minori, la relativa decisione è rimessa al giudice ai sensi dell'art. 337 ter, comma 3, c.c., il quale deve tenDeatra pcubobnlictaozio ne 26/12/2025esclusivamente del superiore interesse, morale e materiale, delminore coinvolto, la cui individuazione comporta la sua necessariaaudizione in tutti quei casi in cui il confronto con quest'ultimo puòoffrire elementi idonei per comprendere quali siano i provvedimentipiù opportuni da adottare nel suo interesse». — _Corte di Cassazione — civile, sez. 1, n. 34143/2025_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - Regola di Lex «separazione_giudiziale»
@@ -56,8 +58,9 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - Regola di Lex «fam_divorzio_immediato»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Termini, Prove e oneri.
-- Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
+- 22 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 107/2024, Corte di Cassazione — civile, sez. 1, n. 27890/2026, Corte costituzionale, n. 266/2014, Corte costituzionale, n. 1009/1988, Corte costituzionale, n. 6/1987, Corte di Cassazione — civile, sez. 1, n. 32587/2025.
+- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 3 l. 898/1970 (Casi di scioglimento) — testo vigente, aggiornamento archivio n.d., versione `49c52561e587ccb1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1970-12-01;898~art3
@@ -76,13 +79,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - art. 473-bis.11 c.p.c. (Competenza per territorio) — testo vigente, aggiornamento archivio 05/03/2026, versione `b135ed38f56a250c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis.11
 - art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
-- Corte costituzionale, n. 1009/1988 (testo integrale) — versione `cc1:d5612a73a93f` — https://www.cortecostituzionale.it/scheda-pronuncia/1988/1009
-- Corte costituzionale, n. 107/2024 (testo integrale) — versione `cc1:23d1485bc769` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/107
-- Corte di Cassazione — civile, sez. 1, n. 27890/2026 (testo integrale) — versione `b35d1f873838f50b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026127890O&rows=1&wt=json
-- Corte costituzionale, n. 266/2014 (testo integrale) — versione `cc1:c14d23597acb` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/266
-- Corte costituzionale, n. 6/1987 (testo integrale) — versione `cc1:819105b4bbff` — https://www.cortecostituzionale.it/scheda-pronuncia/1987/6
 - Corte di Cassazione — civile, sez. 1, n. 34143/2025 (testo integrale) — versione `d90769a46a8da677` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025134143O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 32587/2025 (testo integrale) — versione `5447d48a447d3fc7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025132587O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -92,3 +89,14 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r5 · 24/11/2026 04:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 24/11/2026 04:46 · fonti cambiate: pronuncia:Corte di Cassazione — civile|32587/2025
+- r8 · 25/11/2026 12:33 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|71/2024, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|28086/2026, pronuncia:Corte costituzionale|266/2014, pronuncia:Corte di Cassazione — civile|27890/2026, pronuncia:Corte di Cassazione — civile|32587/2025
+- r11 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|107/2024, pronuncia:Corte costituzionale|6/1987, pronuncia:Corte costituzionale|71/2024, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|28086/2026, pronuncia:Corte di Cassazione — civile|34143/2025
+- r13 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|98/2014
+- r14 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|34143/2025, pronuncia:Corte costituzionale|1009/1988, pronuncia:Corte costituzionale|98/2014
+- r15 · 26/11/2026 05:56 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r17 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r18 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

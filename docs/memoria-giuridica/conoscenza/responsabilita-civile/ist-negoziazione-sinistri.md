@@ -1,9 +1,15 @@
 # Negoziazione assistita per sinistri stradali
 
-- ID: `ist-negoziazione-sinistri` · materia: responsabilità civile · revisione 10 · ultimo controllo 25/11/2026 14:39
-- Stato: verificata · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-negoziazione-sinistri` · materia: responsabilità civile · revisione 18 · ultimo controllo 28/11/2026 19:00
+- Stato: verificata · fonti dirette: 15 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
-**Sintesi.** richiesta di risarcimento all'assicurazione, attesa dei termini, poi invito alla negoziazione assistita tramite avvocato; giudice di pace competente per territorio (luogo del sinistro o residenza del convenuto).
+**Sintesi.** Richiesta di risarcimento all'assicurazione, attesa dei termini, poi invito alla negoziazione assistita tramite avvocato; per la causa: giudice di pace fino a venticinquemila euro, tribunale oltre.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: negoziazione assistita · negoziazione assistita obbligatoria · invito alla negoziazione · condizione di procedibilità
+- «L'assicurazione mi offre poco per l'incidente e voglio fare causa.»
+- «Prima di andare dal giudice per il danno all'auto c'è un passaggio obbligato?»
+- «Mi è arrivato un invito a negoziare per un incidente stradale.»
 
 ## Presupposti
 - Sinistro fra due veicoli identificati e assicurati con danni ai veicoli o ai conducenti: il danneggiato chiede il risarcimento alla propria impresa di assicurazione (risarcimento diretto), anche per le lesioni di lieve entità del conducente. — _art. 149 d.lgs. 209/2005_ (ancora letterale trovata nel testo vigente)
@@ -21,6 +27,7 @@
 - Per il danno da circolazione dei veicoli il diritto al risarcimento si prescrive in due anni. — _art. 2947 c.c._ (ancora letterale trovata nel testo vigente)
 - La prescrizione decorre dal giorno in cui il diritto può essere fatto valere. — _art. 2935 c.c._ (ancora letterale trovata nel testo vigente)
 - La prescrizione è interrotta dalla notificazione dell'atto che inizia il giudizio e da ogni atto che valga a costituire in mora il debitore. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 2054 c.c., secondo comma: Corte cost. n. 205/1972 ha dichiarato «l'illegittimità costituzionale dell'art. 2054, secondo comma, del codice civile, limitatamente alla parte in cui nel caso di scontro fra veicoli esclude che la presunzione di egual concorso dei conducenti operi anche se uno dei veicoli non abbia riportato danni». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 2054 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Il diritto al risarcimento dei danni da circolazione si prescrive in due anni. — _art. 2947 c.c._ (ancora letterale trovata nel testo vigente)
@@ -31,7 +38,7 @@
 - La mancata risposta all'invito entro trenta giorni o il rifiuto possono essere valutati dal giudice sulle spese. — _art. 4 d.l. 132/2014_ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-- Il giudice di pace è competente per il risarcimento del danno da circolazione fino a € 25.000. — _art. 7 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Risarcimento del danno da circolazione di veicoli e natanti: è competente il giudice di pace se il valore della controversia non supera venticinquemila euro; oltre, il tribunale. — _art. 7 c.p.c.; art. 9 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 - Il conducente risarcisce il danno se non prova di aver fatto tutto il possibile per evitarlo; nello scontro fra veicoli si presume, fino a prova contraria, il concorso uguale dei conducenti. — _art. 2054 c.c._ (ancora letterale trovata nel testo vigente)
@@ -48,12 +55,7 @@
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- 132/14, dell’art. 3, co. 1, del d.l. n.132/2014, nonché del principio di cui agli artt. — _Corte di Cassazione — civile, sez. 3, n. 26412/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il diritto alla restituzione, infatti, sorge solocome conseguenza della sentenza costitutiva che accoglie la domanda direvoca.L’art. 3 D.L. n. 132/2014, nello stabilire l'obbligo per le domande dipagamento, stabilisce che tale obbligo vale «fuori dei casi previsti [...]dall’art. — _Corte di Cassazione — civile, sez. 3, n. 21935/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 162, e, in subordine, in riferimento agli artt. 3 e 24 Cost., del comma 5 del medesimo art. 3 del d.l. n. 132 del 2014. — _Corte costituzionale, n. 266/2019_ (passaggio letto nel testo integrale della pronuncia)
-- 2, 3 e 24 della Costituzione - ed ha, per ciò, sollevato, con l'ordinanza in epigrafe - questione di legittimità costituzionale del suddetto art. 3, comma 1, del d.l. n. 132 del 2014, convertito, «relativamente alla parte in cui - disponendo "Chi intende esercitare in giudizio un'azione relativa a una controversia in materia di risarcimento del danno da circolazione di veicoli e natanti deve, tramite il suo avvocato, invitare l'altra parte a stipulare una convenzione di negoziazione assistita" - sottopone la procedibilità dell — _Corte costituzionale, n. 162/2016_ (passaggio letto nel testo integrale della pronuncia)
-- 647588-01 («In tema di assicurazione obbligatoria della responsabilità civile derivante dalla circolazione dei veicoli a motore, a norma dell’art. 145 del d.lgs. n. 209 del 2005, non può essere proposta azione risarcitoria dal danneggiato che, in violazione dei principi di correttezza (art. — _Corte di Cassazione — civile, sez. 3, n. 32152/2024_ (passaggio letto nel testo integrale della pronuncia)
-- e all'art. 148 del d.lgs. n. 209 del 2005, e il vizio di motivazione, «con riferimento alla valutazione della missiva redatta dalla compagnia assicurativa in data 10.12.2018», asseritamente travisata, è manifestamente infondato, attesa la correttezza della tesi della Corte d'appello secondo cui, anche ad ammettere che la compagnia assicurativa, con la missiva del 10/12/2018, avesse attiva — _Corte di Cassazione — penale, sez. 7, n. 25009/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «sinistro_stradale»
@@ -63,10 +65,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Questioni interpretative.
+- Sezioni senza fonte: Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - la regola «negoziazione_obbligatoria» richiede fatti concreti (ValueError)
-- Corte costituzionale, n. 137/2011: disponibile solo la massima; fatti e motivazione non letti.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28758/2026.
+- 20 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28758/2026, Corte di Cassazione — civile, sez. 3, n. 26412/2026, Corte di Cassazione — civile, sez. 3, n. 21935/2026, Corte costituzionale, n. 266/2019, Corte costituzionale, n. 162/2016, Corte di Cassazione — civile, sez. 3, n. 32152/2024.
+- Voci di «giudice_rito» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 
 ## Fonti con versione
 - art. 3 d.l. 132/2014 (Improcedibilità) — testo vigente, aggiornamento archivio n.d., versione `71186d080e513109` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2014-09-12;132~art3
@@ -81,15 +83,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2947 c.c. (Prescrizione del diritto al risarcimento del danno) — testo vigente, aggiornamento archivio 29/04/2026, versione `f792d4d582c83466` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2947
 - art. 2935 c.c. (Decorrenza della prescrizione) — testo vigente, aggiornamento archivio 29/04/2026, versione `2f938970c298cd9b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2935
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
+- art. 2054 c.c. (Circolazione di veicoli) — testo vigente, aggiornamento archivio n.d., versione `9bdfb41e3dc9636f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2054
 - art. 7 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c211f95d1bd2c950` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7!vig=2022-10-17
 - art. 7 c.p.c. (Competenza del giudice di pace) — testo vigente, aggiornamento archivio 05/03/2026, versione `478fa694a3a229b4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art7
-- art. 2054 c.c. (Circolazione di veicoli) — testo vigente, aggiornamento archivio n.d., versione `9bdfb41e3dc9636f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2054
-- Corte di Cassazione — civile, sez. 3, n. 26412/2026 (testo integrale) — versione `38b6979e36d4ae6b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026326412O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 21935/2026 (testo integrale) — versione `f05c2d6c87ffe234` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026321935O&rows=1&wt=json
-- Corte costituzionale, n. 266/2019 (testo integrale) — versione `cc1:e7fe122ef8b0` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/266
-- Corte costituzionale, n. 162/2016 (testo integrale) — versione `cc1:92253397a247` — https://www.cortecostituzionale.it/scheda-pronuncia/2016/162
-- Corte di Cassazione — civile, sez. 3, n. 32152/2024 (testo integrale) — versione `401a626fad4febf2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024332152O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 7, n. 25009/2026 (testo integrale) — versione `325e45be3717825a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026725009O&rows=1&wt=json
+- art. 9 c.p.c. (Competenza del tribunale) — testo vigente, aggiornamento archivio 05/03/2026, versione `3513c78f4e954cde` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art9
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -101,4 +98,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 24/11/2026 04:46 · fonti cambiate: pronuncia:Corte di Cassazione — penale|25009/2026, pronuncia:Corte di Cassazione — civile|28758/2026
 - r9 · 24/11/2026 05:34 · contenuto delle regole cambiato con le stesse fonti
-- r10 · 25/11/2026 14:39 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 12:33 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|111/2012, pronuncia:Corte costituzionale|157/2011, pronuncia:Corte di Cassazione — civile|24358/2026, pronuncia:Corte di Cassazione — civile|28562/2026, pronuncia:Corte costituzionale|266/2019, pronuncia:Corte di Cassazione — civile|21935/2026, pronuncia:Corte di Cassazione — civile|26412/2026
+- r13 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|2345/2026, pronuncia:Corte di Cassazione — civile|29113/2025, pronuncia:Corte costituzionale|157/2011, pronuncia:Corte di Cassazione — civile|28562/2026
+- r14 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:442, norma:cpc:7
+- r15 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|111/2012, pronuncia:Corte costituzionale|162/2016, pronuncia:Corte di Cassazione — civile|2345/2026, pronuncia:Corte di Cassazione — civile|29113/2025, pronuncia:Corte di Cassazione — penale|25009/2026
+- r16 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24358/2026, pronuncia:Corte di Cassazione — civile|32152/2024
+- r17 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r18 · 26/11/2026 10:50 · fonti cambiate: norma:cpc:7, norma:cpc:9, norma:cpc:442

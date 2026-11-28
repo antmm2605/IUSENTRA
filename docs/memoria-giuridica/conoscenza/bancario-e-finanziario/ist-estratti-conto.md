@@ -1,25 +1,34 @@
 # Contestazione degli estratti conto e richiesta documenti (art. 119 TUB)
 
-- ID: `ist-estratti-conto` · materia: bancario e finanziario · revisione 5 · ultimo controllo 25/11/2026 14:39
+- ID: `ist-estratti-conto` · materia: bancario e finanziario · revisione 14 · ultimo controllo 28/11/2026 19:00
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta scritta ex art. 119, comma 4, TUB; contestazione scritta degli estratti conto.
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: richiesta di documentazione bancaria · estratti conto · approvazione del conto · comunicazioni periodiche alla clientela
+- «La banca non mi consegna gli estratti conto degli ultimi anni.»
+- «Ho ricevuto un estratto conto con addebiti che non riconosco.»
+- «Mi serve la copia del contratto di conto corrente ma la banca non risponde.»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- In mancanza di opposizione scritta da parte del cliente, gli estratti conto e le altre comunicazioni periodiche alla clientela si intendono approvati trascorsi sessanta giorni dal ricevimento. — _art. 119 d.lgs. 385/1993 (TUB)_ (ancora letterale trovata nel testo vigente)
+- Nei contratti di durata i soggetti indicati nell'articolo 115 forniscono al cliente, in forma scritta o mediante altro supporto durevole preventivamente accettato dal cliente stesso, alla scadenza del contratto e comunque almeno una volta all'anno, una comunicazione chiara in merito allo svolgimento del rapporto. — _art. 119 d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
+- L'estratto conto trasmesso da un correntista all'altro s'intende approvato, se non è contestato nel termine pattuito o in quello usuale, o altrimenti nel termine che può ritenersi congruo secondo le circostanze. — _art. 1832 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - Mancata mediazione obbligatoria: l'improcedibilità è eccepita dal convenuto, a pena di decadenza, o rilevata d'ufficio dal giudice non oltre la prima udienza. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- Il cliente, colui che gli succede a qualunque titolo e colui che subentra nell'amministrazione dei suoi beni hanno diritto di ottenere, a proprie spese, entro un congruo termine e comunque non oltre novanta giorni, copia della documentazione inerente a singole operazioni poste in essere negli ultimi dieci anni. — _art. 119 d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
+- L'impugnazione deve essere proposta, sotto pena di decadenza, entro sei mesi dalla data di ricezione dell'estratto conto relativo alla liquidazione di chiusura, che deve essere spedito per mezzo di raccomandata. — _art. 1832 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - Il cliente ha diritto di ottenere, a proprie spese e comunque non oltre novanta giorni, copia della documentazione sulle operazioni degli ultimi dieci anni; gli si possono addebitare solo i costi di produzione. — _art. 119 d.lgs. 385/1993 (TUB)_ (ancora letterale trovata nel testo vigente)
 - In mancanza di opposizione scritta gli estratti conto si intendono approvati trascorsi sessanta giorni dal ricevimento; l'approvazione non preclude l'impugnazione per errori di scritturazione o di calcolo, omissioni o duplicazioni, entro sei mesi. — _art. 119 d.lgs. 385/1993 (TUB); art. 1832 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -35,13 +44,14 @@ _Sezione mancante: nessun punto su competenza o rito verificato._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «ban_documenti_estratti»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Termini, Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 28503/2026, Corte costituzionale, n. 170/2023, Corte di Cassazione — civile, sez. 1, n. 28803/2026, Corte di Cassazione — civile, sez. 3, n. 24277/2026, Corte costituzionale, n. 78/2012.
 
 ## Fonti con versione
 - art. 119 d.lgs. 385/1993 (TUB) (Comunicazioni periodiche alla clientela) — testo vigente, aggiornamento archivio n.d., versione `056a83c20da6a6a3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art119
@@ -59,3 +69,12 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r3 · 24/11/2026 04:04 · fonti cambiate: norma:cc:2697, norma:dlgs28:5
 - r4 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cpc:115, norma:cpc:116
 - r5 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte costituzionale|78/2012, pronuncia:Corte di Cassazione — civile|24277/2026, pronuncia:Corte di Cassazione — civile|28803/2026
+- r7 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28503/2026
+- r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|170/2023, pronuncia:Corte costituzionale|78/2012, pronuncia:Corte di Cassazione — civile|28503/2026
+- r10 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:447bis, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|170/2023, pronuncia:Corte di Cassazione — civile|24277/2026
+- r13 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28803/2026
+- r14 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:447bis

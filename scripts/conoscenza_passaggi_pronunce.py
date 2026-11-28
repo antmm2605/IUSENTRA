@@ -60,11 +60,19 @@ def _apri(percorso: str):
     if not percorso or not Path(percorso).is_file():
         return None
     c = sqlite3.connect(f"file:{percorso}?mode=ro", uri=True)
+    try:
+        c.execute("SELECT 1 FROM sentenze LIMIT 1").fetchone()
+    except sqlite3.OperationalError:
+        # Archivio in WAL di un altro utente (sola lettura senza i file -shm): lettura come file immutabile.
+        c = sqlite3.connect(f"file:{percorso}?mode=ro&immutable=1", uri=True)
     c.row_factory = sqlite3.Row
     return c
 
 
 def leggi(ingresso: Path, uscita: Path) -> None:
+    sys.path.insert(0, str(RADICE))
+    from lex.conoscenza.principi import principio  # solo libreria standard
+
     dati = json.loads(ingresso.read_text(encoding="utf-8"))
     cass = _apri(os.environ.get("SENTENZEWEB_DB", "/public-sentenzeweb/giurisprudenza_corpus.db"))
     studio = _apri(os.environ.get("STUDIO_CORPUS_DB", ""))
@@ -93,20 +101,27 @@ def leggi(ingresso: Path, uscita: Path) -> None:
                 righe = []
             ramo = "pen" if "penale" in p.get("organo", "").lower() else ("civ" if "civile" in p.get("organo", "").lower() else "")
             righe = [r for r in righe if not ramo or ramo in str(r["organo_giudicante"] or "").lower()] or righe
-            trovato = None
+            trovato, regola = None, ("", "")
             for r in righe:
                 testo = str(r["testo_integrale"] or "")
-                t = passaggio(testo, voce["rx"])
-                if t:
-                    trovato = (t, "testo integrale", r["hash_contenuto"] or hashlib.sha256(testo.encode()).hexdigest())
-                    break
                 massime = [str(r["massima_ufficiale"] or "")]
                 if costituzionale:
                     massime += [str(x[0] or "") for x in db.execute("SELECT testo FROM massime WHERE sentenza_id=?", (r["id"],))]
+                t = passaggio(testo, voce["rx"])
+                if t:
+                    trovato = (t, "testo integrale", r["hash_contenuto"] or hashlib.sha256(testo.encode()).hexdigest())
+                    # Il principio di diritto: la frase intera della motivazione che afferma una regola sull'articolo,
+                    # cercata in tutto il testo (non solo nella prima citazione); se manca, la massima che lo cita.
+                    regola = (principio(testo, voce["rx"], tema=voce.get("tema", "")), "testo integrale")
+                    if not regola[0]:
+                        regola = next(((x, "massima") for mx in massime if (x := principio(mx, voce["rx"], massima=True))),
+                                      ("", ""))
+                    break
                 for mx in massime:
                     t = passaggio(mx, voce["rx"])
                     if t:
                         trovato = (t, "massima", hashlib.sha256(mx.encode()).hexdigest())
+                        regola = (principio(mx, voce["rx"], massima=True), "massima")
                         break
                 if trovato:
                     break
@@ -120,7 +135,9 @@ def leggi(ingresso: Path, uscita: Path) -> None:
                            "data": p.get("data", ""), "url": p.get("url", ""), "archivio": p.get("archivio", ""),
                            "estremi": f"{p['organo']}{sez}, n. {p['numero']}/{p['anno']}",
                            "citazione_norma": voce["citazione"], "passaggio": trovato[0], "tipo_testo": trovato[1],
-                           "versione": str(trovato[2])[:16]})
+                           "versione": str(trovato[2])[:16], "principio": regola[0],
+                           "principio_da": regola[1] if regola[0] else ""})
+            conteggi["con_principio"] = conteggi.get("con_principio", 0) + bool(regola[0])
         letti[chiave] = uscite
     uscita.write_text(json.dumps({"letto_il": date.today().isoformat(), "conteggi": conteggi, "norme": letti},
                                  ensure_ascii=False))
@@ -146,11 +163,32 @@ def scrivi(letti: Path) -> None:
     for elenco in dati["norme"].values():
         for p in elenco:
             p["passaggio"] = pulisci(p["passaggio"])
-    out = {"metodo": "pronunce dell'indice per norma lette nel testo: entra solo chi cita l'articolo dell'atto, con il "
-                     "passaggio; «massima» quando il passaggio è solo nella massima",
-           "letto_il": dati["letto_il"], "conteggi": dati["conteggi"],
-           "norme": {k: v for k, v in sorted(dati["norme"].items()) if v}}
+            p["principio"] = pulisci(p.get("principio", ""))
     destinazione = RADICE / "lex" / "conoscenza" / "dati" / "passaggi_pronunce.json"
+    # Le pronunce già lette per una norma (anche da ricerche mirate, come il giudicato implicito sull'art. 37 c.p.c.)
+    # restano: la nuova lettura aggiunge, non sostituisce.
+    try:
+        prima = json.loads(destinazione.read_text(encoding="utf-8")).get("norme", {})
+    except (OSError, ValueError):
+        prima = {}
+    unite: dict = {}
+    for k in sorted(set(prima) | set(dati["norme"])):
+        elenco = list(prima.get(k, []))
+        visti = {(p["organo"], p["numero"], p["anno"]) for p in elenco}
+        # Il principio di diritto si aggiorna anche per le pronunce già lette (il passaggio resta quello di prima).
+        riletti = {(p["organo"], p["numero"], p["anno"]): p for p in dati["norme"].get(k, [])}
+        for p in elenco:
+            nuovo = riletti.get((p["organo"], p["numero"], p["anno"]))
+            if nuovo is not None:
+                p["principio"], p["principio_da"] = nuovo.get("principio", ""), nuovo.get("principio_da", "")
+        elenco += [p for p in dati["norme"].get(k, []) if (p["organo"], p["numero"], p["anno"]) not in visti]
+        if elenco:
+            unite[k] = elenco
+    out = {"metodo": "pronunce dell'indice per norma lette nel testo: entra solo chi cita l'articolo dell'atto, con il "
+                     "passaggio; «massima» quando il passaggio è solo nella massima; le pronunce lette in precedenza per una "
+                     "norma restano (si aggiungono le nuove); «principio» è la frase intera della pronuncia che afferma "
+                     "una regola sull'articolo (lex/conoscenza/principi.py), vuoto se la pronuncia non ne contiene",
+           "letto_il": dati["letto_il"], "conteggi": dati["conteggi"], "norme": unite}
     destinazione.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"{destinazione}: {sum(len(v) for v in out['norme'].values())} pronunce con passaggio su {len(out['norme'])} norme")
 

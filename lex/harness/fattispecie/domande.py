@@ -87,6 +87,13 @@ def analizza_mediazione(c: Comprensione, f: Fatti) -> Analisi:
     a.capito = ["Verifica della mediazione obbligatoria per la controversia descritta."]
     a.conclusione = P.mediazione_obbligatoria(materia)
     if materia is None:
+        # Materia non riconosciuta: non si conclude che la mediazione non serve; si dà la regola e si chiede la materia.
+        a.conclusione = [Punto(
+            "Mediazione: è condizione di procedibilità della domanda solo se la controversia rientra fra le materie dell'art. 5, "
+            "comma 1, d.lgs. 28/2010 (" + ", ".join(P.MATERIE_MEDIAZIONE) + "). La materia di questa lite non è stata "
+            "riconosciuta: va indicata prima di concludere se la mediazione è obbligatoria.",
+            [Rif("dlgs28:5", "e' tenuto preliminarmente a esperire il procedimento di mediazione", "1"),
+             Rif("dlgs28:5", "condizione di procedibilita", "2")])]
         a.dubbi.append("Materia non riconosciuta fra quelle dell'art. 5, comma 1: indica l'oggetto preciso della lite.")
     return a
 
@@ -175,9 +182,11 @@ def analizza_delibera(c: Comprensione, f: Fatti) -> Analisi:
                                    + (f". Per prudenza conviene agire entro {data_breve(senza)}, la scadenza senza sospensione"
                                       if tocca_agosto(d, senza) else "") + ".",
                                    [Rif("cc:1137", "termine perentorio di trenta giorni"), Rif("l742:1", "sospeso di diritto")]))
-    a.avvertenze.append(Punto("La domanda di mediazione, dal momento in cui la comunicazione perviene alle altre parti, "
-                              "impedisce la decadenza per una sola volta: va depositata entro i trenta giorni.",
-                              [Rif("dlgs28:8", "impedisce la decadenza per una sola volta")]))
+    a.avvertenze.append(Punto("La domanda di mediazione impedisce la decadenza per una sola volta e solo dal momento in cui "
+                              "la comunicazione perviene a conoscenza delle altre parti: deve pervenire al condominio entro i "
+                              "trenta giorni, non basta depositarla.",
+                              [Rif("dlgs28:8", "impedisce la decadenza per una sola volta"),
+                               Rif("dlgs28:8", "perviene a conoscenza delle parti")]))
     return a
 
 
@@ -338,6 +347,13 @@ def analizza_tar(c: Comprensione, f: Fatti) -> Analisi:
                             Rif("cpa:41", "piena conoscenza")])]
     a.termini = [Punto("La sospensione feriale dei termini (1-31 agosto) si applica anche ai termini del processo "
                        "amministrativo.", [Rif("l742:1", "giurisdizioni ordinarie ed a quelle amministrative")])]
+    # Art. 54, comma 3, c.p.a.: la sospensione feriale non vale per la fase cautelare, che di regola accompagna il ricorso.
+    a.termini.append(Punto("La sospensione feriale non si applica però al procedimento cautelare: i termini della fase "
+                           "cautelare corrono anche in agosto, compreso l'appello cautelare (trenta giorni dalla "
+                           "notificazione dell'ordinanza o sessanta dalla pubblicazione).",
+                           [Rif("cpa:54", "non si applica al procedimento cautelare"),
+                            Rif("cpa:62", "nel termine di trenta giorni dalla notificazione dell'ordinanza, ovvero di sessanta "
+                                          "giorni dalla sua pubblicazione")]))
     from .strumenti import data_di as _data_di
 
     d = _data_di(f, r"notificat|comunicat") or _prima_data(f)

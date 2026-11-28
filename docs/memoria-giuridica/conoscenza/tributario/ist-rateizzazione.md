@@ -1,25 +1,33 @@
 # Rateizzazione delle cartelle
 
-- ID: `ist-rateizzazione` · materia: tributario · revisione 2 · ultimo controllo 25/11/2026 14:39
-- Stato: lacune · fonti dirette: 1 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-rateizzazione` · materia: tributario · revisione 12 · ultimo controllo 28/11/2026 19:00
+- Stato: lacune · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di dilazione all'Agenzia delle entrate-Riscossione.
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: rateizzazione delle cartelle · dilazione del pagamento · piano di rateazione · pagamento a rate
+- «Ho diverse cartelle e non riesco a pagarle tutte insieme.»
+- «La mia attività è in temporanea difficoltà e vorrei pagare il debito col fisco un po' alla volta.»
+- «Avevo un piano a rate ma ho saltato alcune rate: cosa succede ora?»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- Il debitore può chiedere che il piano di rateazione di cui ai commi 1 , 1.1 e 1-bis preveda, in luogo di rate costanti, rate variabili di importo crescente per ciascun anno. — _art. 19 d.P.R. 602/1973_ (ancora letterale trovata nel testo vigente)
+- Non può in nessun caso essere concessa la dilazione delle somme oggetto di verifica effettuata, ai sensi dell'articolo 48-bis, in qualunque momento antecedente alla data di accoglimento della richiesta di cui ai commi 1 e 1.1 . 1-quater.2. — _art. 19 d.P.R. 602/1973_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- Su semplice richiesta del contribuente che dichiara di versare in temporanea situazione di obiettiva difficoltà economico-finanziaria, l'Agenzia delle entrate-Riscossione concede la ripartizione del pagamento delle somme iscritte a ruolo, di importo inferiore o pari a 120.000 euro, comprese in ciascuna richiesta di dilazione, fino a un massimo di: a) ottantaquattro rate mensili, per le richieste presentate negli anni 2025 e 2026; b) novantasei rate mensili, per le richieste presentate negli anni 2027 e 2028; c) centootto rate mensili, per le richieste presentate a decorrere dal 1° gennaio 2029. 1.1. Su richiesta del contribuente che documenta la temporanea situazione di obiettiva difficoltà economico-finanziaria, l'Agenzia delle entrate-Riscossione concede la ripartizione del pagamento delle somme iscritte a ruolo, comprese in ciascuna richiesta di dilazione: a) per le somme di importo superiore a 120.000 euro, fino ad un massimo di centoventi rate mensili, indipendentemente dalla data di presentazione della richiesta; b) per le somme di importo fino a 120.000 euro: 1) da ottantacinque a un massimo di centoventi rate mensili, per le richieste presentate negli anni 2025 e 2026; 2) da novantasette a un massimo di centoventi rate mensili, per le richieste presentate negli anni 2027 e 2028; … — _art. 19 d.P.R. 602/1973_ (frase esatta del testo vigente (ancora letterale controllata))
+- In caso di comprovato peggioramento della situazione di cui ai commi 1 e 1.1 , la dilazione concessa può essere prorogata una sola volta, per il numero massimo di rate ivi previsto , a condizione che non sia intervenuta decadenza. — _art. 19 d.P.R. 602/1973_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - Su semplice richiesta, per temporanea difficoltà, le somme fino a 120.000 euro si dilazionano fino a 84 rate per le richieste del 2025-2026, 96 nel 2027-2028 e 108 dal 2029; oltre 120.000 euro, documentando la difficoltà, fino a 120 rate. — _art. 19 d.P.R. 602/1973_ (ancora letterale trovata nel testo vigente)
 - Il mancato pagamento di otto rate, anche non consecutive, fa decadere dalla rateazione e rende l'intero importo riscuotibile; il carico non può essere nuovamente rateizzato. — _art. 19 d.P.R. 602/1973_ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -33,17 +41,36 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
+
+## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
+- Si applicano, in quanto compatibili, le disposizioni di cui all’articolo 19 del decreto del Presidente della Repubblica 29 settembre 1973, n. 602. — _Agenzia delle Entrate, circolare n. 5 del 16/07/2026_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
+- 6 in commento e quella della dilazione di cui all’art. 19 del D. P.R. n. 602 del 1973 si rinvia alle indicazioni contenute nel paragrafo 5. 14 Fatti salvi i fermi amministrativi di beni mobili registrati e le ipoteche già iscritti alla data di presentazione della dichiarazione. 15 Fanno eccezione le procedure nelle qual i è stato già tenuto il primo incanto con esito positivo ovvero è stata già presentata istanza di assegnazione de — _Agenzia delle Entrate, circolare n. 2/E del 08/03/2017_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
+- te in tempo utile per il versamento della rata successiva. 2.3 Sospensione dei carichi eventualmente iscritti a ruolo Ricevuta la quietanza di versamento , l’Ufficio prende atto della volontà del contribuente di proseguire nel pagamento rateale e procede alla “sospensione dei carichi eventualmente iscritti a ruolo ancorché rateizzati ai sensi dell’art. 19 del decreto del Presidente della Repubblica 29 settembre 1973,n. 602 ” (art. — _Agenzia delle Entrate, circolare n. 13/E del 22/04/2016_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - Regola di Lex «trib_rateizzazione»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 2 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 5, n. 28730/2026, Corte di Cassazione — civile, sez. 5, n. 28044/2026.
 
 ## Fonti con versione
 - art. 19 d.P.R. 602/1973 (Dilazione del pagamento) — testo vigente, aggiornamento archivio 21/11/2026, versione `dcf1c1eea33ac8d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1973-09-29;602~art19
+- Agenzia delle Entrate, circolare n. 5 del 16/07/2026 (documento di prassi) — versione `9126768cb8961fe0` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari
+- Agenzia delle Entrate, circolare n. 2/E del 08/03/2017 (documento di prassi) — versione `63f060fd25ebb324` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2017/marzo-2017
+- Agenzia delle Entrate, circolare n. 13/E del 22/04/2016 (documento di prassi) — versione `60a50c7463c5a63e` — https://www.agenziaentrate.gov.it/portale/normativa-e-prassi/circolari/archivio-circolari/circolari-2016/aprile-2016
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:33 · fonti cambiate: norma:dlgs546:2, prassi:Agenzia delle Entrate|Circolare 13/E/2016, prassi:Agenzia delle Entrate|Circolare 2/E/2017, prassi:Agenzia delle Entrate|Circolare 5/2026, pronuncia:Corte di Cassazione — civile|28044/2026, pronuncia:Corte di Cassazione — civile|28730/2026
+- r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28044/2026
+- r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs546:2
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28730/2026
+- r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

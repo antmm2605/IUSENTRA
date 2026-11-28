@@ -1,0 +1,71 @@
+# Parentela e affinità
+
+- ID: `ist-cc-parentela-e-dell-affinita` · materia: famiglia e minori · revisione 9 · ultimo controllo 28/11/2026 19:00
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 74 c.c., art. 75 c.c., art. 76 c.c., art. 77 c.c..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: parentela · affinità · gradi di parentela · linea retta e collaterale
+- «Vorrei sapere di che grado sono parente di mio cugino per una questione di eredità.»
+- «Dopo la morte di mia moglie i suoceri sono ancora miei affini?»
+- «Mi chiedono di dichiarare se ho parenti entro un certo grado tra i dipendenti dell'ente.»
+
+## Presupposti
+- La parentela è il vincolo tra le persone che discendono da uno stesso stipite, sia nel caso in cui la filiazione è avvenuta all'interno del matrimonio, sia nel caso in cui è avvenuta al di fuori di esso, sia nel caso in cui il figlio è adottivo. — _art. 74 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Sono parenti in linea retta le persone di cui l'una discende dall'altra; in linea collaterale quelle che, pur avendo uno stipite comune, non discendono l'una dall'altra. — _art. 75 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nella linea retta si computano altrettanti gradi quante sono le generazioni, escluso lo stipite. — _art. 76 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'affinità è il vincolo tra un coniuge e i parenti dell'altro coniuge. — _art. 78 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Cessa se il matrimonio è dichiarato nullo, salvi gli effetti di cui all'art. 87, n. — _art. 78 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+- La legge non riconosce il vincolo di parentela oltre il sesto grado, salvo che per alcuni effetti specialmente determinati. — _art. 77 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'affinità non cessa per la morte, anche senza prole, del coniuge da cui deriva, salvo che per alcuni effetti specialmente determinati. — _art. 78 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Termini
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
+
+## Rimedi e forme
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
+
+## Giudice e rito
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 20477/2026, Corte di Cassazione — civile, sez. L, n. 8741/2026, Corte costituzionale, n. 16/2026, Corte di Cassazione — civile, sez. 5, n. 31760/2025, Corte costituzionale, n. 68/2025, Corte costituzionale, n. 183/2023.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
+
+## Fonti con versione
+- art. 74 c.c. (Parentela) — testo vigente, aggiornamento archivio n.d., versione `20ab291550dc69e8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art74
+- art. 75 c.c. (Linee della parentela) — testo vigente, aggiornamento archivio n.d., versione `2880454010e0ff56` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art75
+- art. 76 c.c. (Computo dei gradi) — testo vigente, aggiornamento archivio n.d., versione `b08ae3747678bde6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art76
+- art. 77 c.c. (Limite della parentela) — testo vigente, aggiornamento archivio n.d., versione `9f529368fdcd407e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art77
+- art. 78 c.c. (Affinità) — testo vigente, aggiornamento archivio n.d., versione `fd9808b19d0037f8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art78
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|5701/2026, pronuncia:Corte costituzionale|68/2025, pronuncia:Corte di Cassazione — civile|20477/2026, pronuncia:Corte di Cassazione — civile|31760/2025, pronuncia:Corte di Cassazione — civile|8741/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|5701/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:l392:31, norma:cc:2934, norma:cpc:473bis, norma:cpc:473bis12
+- r6 · 25/11/2026 13:31 · fonti cambiate: norma:l392:34
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|16/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|183/2023
+- r9 · 26/11/2026 10:59 · fonti cambiate: norma:l392:31, norma:l392:34

@@ -1,9 +1,15 @@
 # Mantenimento dei figli e del coniuge
 
-- ID: `ist-mantenimento` · materia: famiglia e minori · revisione 7 · ultimo controllo 25/11/2026 14:39
-- Stato: lacune · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-mantenimento` · materia: famiglia e minori · revisione 18 · ultimo controllo 28/11/2026 19:00
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di determinazione del contributo; per l'inadempimento, ordine di pagamento diretto al terzo e titolo esecutivo; Tribunale.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: assegno di mantenimento · mantenimento dei figli · mantenimento del coniuge · figli maggiorenni non autosufficienti · spese straordinarie
+- «Il padre dei miei figli non versa l'assegno da mesi.»
+- «Mio figlio ha finito gli studi da anni e non lavora: devo ancora mantenerlo?»
+- «Dopo la separazione non ho redditi e mio marito guadagna bene.»
 
 ## Presupposti
 - La separazione giudiziale si chiede quando si verificano fatti tali da rendere intollerabile la prosecuzione della convivenza o recare grave pregiudizio all'educazione dei figli. — _art. 151 c.c._ (ancora letterale trovata nel testo vigente)
@@ -12,10 +18,12 @@
 - Mediazione e negoziazione assistita non sono condizioni di procedibilità per la separazione giudiziale: la materia non è fra quelle dell'art. 5, comma 1, d.lgs. 28/2010. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 156 c.c., primo comma: Corte cost. n. 46/1966 ha dichiarato «l'illegittimità costituzionale dell'art. 156, primo comma, del Codice civile, nella parte in cui pone a carico del marito, in regime di separazione consensuale senza colpa di nessuno dei coniugi, l'obbligo di somministrare alla moglie tutto ciò che è necessario ai bisogni della vita, indipendentemente dalle condizioni economiche di costei». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 156 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 156 c.c., quinto comma: Corte cost. n. 128/1970 ha dichiarato «illegittimità costituzionale dell'art. 156, quinto comma, del codice civile, nella parte in cui esclude la pretesa della moglie a non usare il cognome del marito, in regime di separazione per colpa di quest'ultimo, nel caso che da quell'uso possa derivarle un pregiudizio». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 156 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 156 c.c., primo comma: Corte cost. n. 99/1974 ha dichiarato «l'illegittimità costituzionale dell'art. 156, primo comma, del codice civile nella parte in cui, disponendo che per i coniugi consensualmente separati perduri l'obbligo reciproco di fedeltà, non limita quest'ultimo al dovere di astenersi da quei comportamenti che, per il concorso di determinate circostanze, siano idonei a costituire ingiuria grave all'altro coniuge». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 156 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Il giudice può disporre in favore dei figli maggiorenni non indipendenti economicamente il pagamento di un assegno periodico, versato direttamente all'avente diritto salvo diversa determinazione. — _art. 337-septies c.c._ (ancora letterale trovata nel testo vigente)
@@ -44,12 +52,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- llustrativa, laresponsabilità genitoriale non viene meno con la maggiore età, maperdura, quantomeno nella sua componente economica, sino a cheil figlio non abbia raggiunto l’indipendenza.4 di 12 3.4.- In questo contesto, l’art. 337-septies c.c. noncostituisce la fonte dell’obbligo dei genitori, ma piuttosto la normache specifica la modalità con il quale il dovere di mantenimento siassolve – in caso di scissione della coppia genitoriale- nei confrontidei figli maggiorenni: e cioè con il pagamento di un assegnoperiodico, qualora non sia ancora conseguita l’autonomiaeconomica, versato diret — _Corte di Cassazione — civile, sez. 1, n. 12121/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Nel frattempo, l'equiparazione del figlio maggiore d'età gravemente disabile al figlio minorenne ha trovato un generale riconoscimento nel testo dell'art. 337-septies cod. civ., introdotto dall'art. — _Corte costituzionale, n. 198/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Occorre chiarire che il presente giudizio verte suprovvedimento provvisorio e urgente che si raccorda ad unapregressa ordinanza del giudice istruttore, di modifica deiprovvedimenti presidenziali in sede di prima comparizione deiconiugi e di altro provvedimento adottato in corso di causa, ai sensidell’art.337 ter c.c. (provvedimenti riguardo ai figli), genericamentedenominabile «de potestate», in quanto negativamente incidente14 di 20Oscuramento disposto sulla responsabilità genitoriale o ad essi strumentali o conseguenziali. — _Corte di Cassazione — civile, sez. 1, n. 34143/2025_ (passaggio letto nel testo integrale della pronuncia)
-- - per avere la Corte d’appelloderogato all’ordinario regime di affidamento condiviso del minore previstodall’art. 337 ter c.c. e assente, insufficiente, contraddittoria ed illogicamotivazione non avendo il giudice del merito effettuato alcuna valutazionecritica delle allegazioni della madre e della relazione dei Servizi Psico-Sociali.13. — _Corte di Cassazione — civile, sez. 1, n. 32587/2025_ (passaggio letto nel testo integrale della pronuncia)
-- conferente rilievo che ilcontenuto dell’ordinanza qui gravata non sarebbe peggiorativo maconfermativo – è del tutto infondata.Oscuramento disposto 2.- Il primo motivo di ricorso denuncia violazione e falsa applicazionedell’art. 337 - ter c.c., art. — _Corte di Cassazione — civile, sez. 1, n. 32211/2025_ (passaggio letto nel testo integrale della pronuncia)
-- civ.) e nel «diritto di mantenere un rapporto equilibrato e continuativo con ciascuno dei genitori, di ricevere cura, educazione, istruzione e assistenza morale da entrambi e di conservare rapporti significativi con gli ascendenti e con i parenti di ciascun ramo genitoriale» (art. 337-ter cod. civ.). — _Corte costituzionale, n. 68/2025_ (passaggio letto nel testo integrale della pronuncia)
+- Riguardo a decisioni concernenti l’istruzione scolastica dei figliminori in caso di contrasto tra i genitori, non assunte, però,all’interno del giudizio di merito sul conflitto familiare, questa Corteha affermato (Cass. n. 6802 del 7/3/2023) che «In caso dicontrasto tra genitori separati in ordine a questioni di maggiore15 di 20Oscuramento disposto interesse per i figli minori, la relativa decisione è rimessa al giudice ai sensi dell'art. 337 ter, comma 3, c.c., il quale deve tenDeatra pcubobnlictaozio ne 26/12/2025esclusivamente del superiore interesse, morale e materiale, delminore coinvolto, la cui individuazione comporta la sua necessariaaudizione in tutti quei casi in cui il confronto con quest'ultimo puòoffrire elementi idonei per comprendere quali siano i provvedimentipiù opportuni da adottare nel suo interesse». — _Corte di Cassazione — civile, sez. 1, n. 34143/2025_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - Regola di Lex «figlio_maggiorenne»
@@ -59,9 +62,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Regola di Lex «fam_mantenimento»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Termini, Prove e oneri, Questioni interpretative.
-- Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 1009/1988.
+- Sezioni senza fonte: Termini, Prove e oneri, Questioni interpretative.
+- 22 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 198/2026, Corte di Cassazione — civile, sez. 1, n. 12121/2025, Corte di Cassazione — civile, sez. 1, n. 32587/2025, Corte di Cassazione — civile, sez. 1, n. 32211/2025, Corte costituzionale, n. 68/2025, Corte costituzionale, n. 71/2024.
+- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 337-ter c.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `1380e26aab2dfcb7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art337ter!vig=2022-10-17
@@ -84,12 +87,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 473-bis.37 c.p.c. (Pagamento diretto del terzo) — testo vigente, aggiornamento archivio n.d., versione `6612b62558d46c4f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis.37
 - art. 473-bis c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
 - art. 473-bis c.p.c. (Ambito di applicazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `d2c209461fe64ceb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art473bis
-- Corte di Cassazione — civile, sez. 1, n. 12121/2025 (testo integrale) — versione `fae585518200480e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025112121O&rows=1&wt=json
-- Corte costituzionale, n. 198/2026 (testo integrale) — versione `cc1:4b4056388c8c` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/198
 - Corte di Cassazione — civile, sez. 1, n. 34143/2025 (testo integrale) — versione `d90769a46a8da677` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025134143O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 32587/2025 (testo integrale) — versione `5447d48a447d3fc7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025132587O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 32211/2025 (testo integrale) — versione `d455ce1c4a41fe31` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025132211O&rows=1&wt=json
-- Corte costituzionale, n. 68/2025 (testo integrale) — versione `cc1:1607b35ba704` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/68
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -99,3 +97,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 24/11/2026 04:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 24/11/2026 04:46 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 12:33 · fonti cambiate: norma:cc:2934
+- r9 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|71/2024, pronuncia:Corte di Cassazione — civile|33389/2025, pronuncia:Corte di Cassazione — civile|32211/2025, pronuncia:Corte di Cassazione — civile|32587/2025
+- r11 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2941, norma:dlgs206:141, norma:cc:2934
+- r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|198/2026, pronuncia:Corte costituzionale|68/2025, pronuncia:Corte costituzionale|71/2024, pronuncia:Corte di Cassazione — civile|12121/2025, pronuncia:Corte di Cassazione — civile|33389/2025, pronuncia:Corte di Cassazione — civile|34143/2025
+- r13 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|34143/2025
+- r14 · 26/11/2026 05:56 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r17 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2941, norma:dlgs206:141
+- r18 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

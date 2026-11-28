@@ -1,0 +1,1 @@
+import{t as e}from"./ImpostazioniPage-BLK8BHho.js";export{e as ImpostazioniPage};

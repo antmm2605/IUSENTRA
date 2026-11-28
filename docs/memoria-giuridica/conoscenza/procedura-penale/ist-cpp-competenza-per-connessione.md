@@ -1,0 +1,70 @@
+# Competenza per connessione
+
+- ID: `ist-cpp-competenza-per-connessione` · materia: procedura penale · revisione 9 · ultimo controllo 28/11/2026 19:00
+- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 12 c.p.p., art. 13 c.p.p., art. 14 c.p.p., art. 15 c.p.p..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: connessione di procedimenti · competenza per connessione · riunione dei procedimenti connessi · reati commessi in concorso
+- «Io e due amici siamo indagati per lo stesso fatto in procure diverse: si fa un unico processo?»
+- «Al momento del fatto mio figlio era minorenne e gli altri coimputati adulti: il processo resta unito?»
+
+## Presupposti
+- Fra reati comuni e reati militari, la connessione di procedimenti opera soltanto quando il reato comune è più grave di quello militare, avuto riguardo ai criteri previsti dall'articolo 16 comma. — _art. 13 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- La connessione non opera fra procedimenti relativi a imputati che al momento del fatto erano minorenni e procedimenti relativi a imputati maggiorenni. — _art. 14 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- La connessione non opera, altresì, fra procedimenti per reati commessi quando l'imputato era minorenne e procedimenti per reati commessi quando era maggiorenne. — _art. 14 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nel caso previsto dall'articolo 12 comma 1 lettera a) se le azioni od omissioni sono state commesse in luoghi diversi e se dal fatto è derivata la morte di una persona, è competente il giudice del luogo in cui si è verificato l'evento. — _art. 16 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- I delitti si considerano più gravi delle contravvenzioni. — _art. 16 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+
+## Termini
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
+
+## Rimedi e forme
+- Si ha connessione di procedimenti: a) se il reato per cui si procede è stato commesso da più persone in concorso o cooperazione fra loro, o se più persone con condotte indipendenti hanno determinato l'evento; b) se una persona è imputata di più reati commessi con una sola azione od omissione ovvero con più azioni od omissioni esecutive di un medesimo disegno criminoso; c) se dei reati per cui si procede gli uni sono stati commessi per eseguire o per occultare gli altri . . . — _art. 12 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Giudice e rito
+- Se alcuni dei procedimenti connessi appartengono alla competenza di un giudice ordinario e altri a quella della Corte costituzionale, è competente per tutti quest'ultima. — _art. 13 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se alcuni dei procedimenti connessi appartengono alla competenza della corte di assise ed altri a quella del tribunale, è competente per tutti la corte di assise. — _art. 15 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- La competenza per territorio per i procedimenti connessi rispetto ai quali più giudici sono ugualmente competenti per materia appartiene al giudice competente per il reato più grave e, in caso di pari gravità, al giudice competente per il primo reato. — _art. 16 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 20 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 39681/2026, Corte di Cassazione — penale, sez. 6, n. 39538/2026, Corte di Cassazione — penale, sez. 6, n. 38244/2026, Corte costituzionale, n. 157/2025, Corte costituzionale, n. 225/2023, Corte costituzionale, n. 68/2009.
+
+## Fonti con versione
+- art. 12 c.p.p. (Casi di connessione) — testo vigente, aggiornamento archivio n.d., versione `fa2badb3cc115c5a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art12
+- art. 13 c.p.p. (Connessione di procedimenti di competenza di giudici ordinari e speciali) — testo vigente, aggiornamento archivio n.d., versione `4e6b00fc69aec93f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art13
+- art. 14 c.p.p. (Limiti alla connessione nel caso di reati commessi da minorenni) — testo vigente, aggiornamento archivio n.d., versione `7eabce276a03c76c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art14
+- art. 15 c.p.p. (Competenza per materia determinata dalla connessione) — testo vigente, aggiornamento archivio n.d., versione `f2a4512b1cf748c6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art15
+- art. 16 c.p.p. (Competenza per territorio determinata dalla connessione) — testo vigente, aggiornamento archivio n.d., versione `711102eb93c3af36` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art16
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|204/2001, pronuncia:Corte di Cassazione — penale|39681/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|45785/2024, pronuncia:Corte di Cassazione — penale|38244/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2957, norma:ccii:17, norma:cpp:173
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|157/2025, pronuncia:Corte costituzionale|204/2001, pronuncia:Corte costituzionale|225/2023, pronuncia:Corte di Cassazione — penale|39538/2026, pronuncia:Corte di Cassazione — penale|45785/2024
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|68/2009
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2957, norma:ccii:17
+- r9 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

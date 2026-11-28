@@ -1,18 +1,25 @@
 # Transazione
 
-- ID: `ist-transazione` · materia: stragiudiziale · revisione 2 · ultimo controllo 25/11/2026 14:39
-- Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-transazione` · materia: stragiudiziale · revisione 10 · ultimo controllo 28/11/2026 19:00
+- Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** contratto di transazione per iscritto.
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: transazione · accordo transattivo · reciproche concessioni · chiusura della lite
+- «Io e l'impresa che ha ristrutturato casa vogliamo chiudere la lite con un accordo.»
+- «La controparte ci offre una parte della somma pur di chiudere la causa.»
+- «Ho firmato un accordo per chiudere tutte le questioni e ora ho trovato documenti che non conoscevo.»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- La transazione è il contratto col quale le parti, facendosi reciproche concessioni, pongono fine a una lite già incominciata o prevengono una lite che può sorgere tra loro. — _art. 1965 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Per transigere le parti devono avere la capacità di disporre dei diritti che formano oggetto della lite. — _art. 1966 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- La transazione che le parti hanno conclusa generalmente sopra tutti gli affari che potessero esservi tra loro non può impugnarsi per il fatto che posteriormente una di esse venga a conoscenza di documenti che le erano ignoti al tempo della transazione, salvo che questi siano stati occultati dall'altra parte. — _art. 1975 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - La transazione è il contratto con cui le parti, con reciproche concessioni, pongono fine a una lite o la prevengono, anche creando o estinguendo rapporti diversi. — _art. 1965 c.c._ (ancora letterale trovata nel testo vigente)
@@ -20,10 +27,10 @@ _Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'is
 - La transazione generale non si impugna per la scoperta successiva di documenti ignoti, salvo che fossero occultati dall'altra parte. — _art. 1975 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
-_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+- La transazione è annullabile, quando non riguarda che un affare determinato e con documenti posteriormente scoperti si prova che una delle parti non aveva alcun diritto. — _art. 1975 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Documenti e dati da verificare
 - rapporto controverso (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
@@ -34,22 +41,28 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- civ., il ricorrente si duole della violazione e falsa applicazionedegli artt. 1965 cod. civ., 115 e 116 cod. — _Corte di Cassazione — civile, sez. 1, n. 29186/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ra i quali, la non obbligatorietà, volontarietà, gratuità, imparzialità, celerità e riservatezza del procedimento conciliativo (lettere a, b, c, e, g ed i), la non vincolatività della decisione della Commissione (lettera d) e la definizione della conciliazione, in caso di accordo fra le parti, con un atto negoziale di diritto privato ai sensi dell'art. 1965 del codice civile (lettera h). — _Corte costituzionale, n. 178/2010_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «str_transazione»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Termini, Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 29186/2026, Corte costituzionale, n. 178/2010, Corte di Cassazione — civile, sez. U, n. 29587/2026, Corte costituzionale, n. 51/1977, Corte di Cassazione — civile, sez. 1, n. 115/2022.
 
 ## Fonti con versione
 - art. 1965 c.c. (Nozione della transazione) — testo vigente, aggiornamento archivio 29/04/2026, versione `05d0a906e6bbe9c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1965
 - art. 1966 c.c. (Capacità a transigere e disponibilità dei diritti) — testo vigente, aggiornamento archivio n.d., versione `6056f7a39306bdd9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1966
 - art. 1975 c.c. (Annullabilità per scoperta di documenti) — testo vigente, aggiornamento archivio n.d., versione `a7cb09ba69e78679` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1975
-- Corte di Cassazione — civile, sez. 1, n. 29186/2026 (testo integrale) — versione `8b75a5b4a0e9df2a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129186O&rows=1&wt=json
-- Corte costituzionale, n. 178/2010 (testo integrale) — versione `cc1:92e1311541a0` — https://www.cortecostituzionale.it/scheda-pronuncia/2010/178
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:33 · fonti cambiate: norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte costituzionale|51/1977, pronuncia:Corte di Cassazione — civile|115/2022, pronuncia:Corte di Cassazione — civile|29587/2026
+- r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|115/2022, pronuncia:Corte di Cassazione — civile|29186/2026
+- r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:207, norma:ccii:63, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|178/2010, pronuncia:Corte costituzionale|51/1977, pronuncia:Corte di Cassazione — civile|29587/2026
+- r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:207, norma:ccii:63

@@ -1,0 +1,77 @@
+# Scioglimento della società
+
+- ID: `ist-cc-scioglimento-della-societa` · materia: società e impresa · revisione 7 · ultimo controllo 28/11/2026 19:00
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 2272 c.c., art. 2273 c.c., art. 2274 c.c., art. 2275 c.c..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: scioglimento della società di persone · liquidazione della società · nomina del liquidatore · proroga tacita
+- «Io e il mio socio non andiamo più d'accordo su nulla e l'attività è ferma.»
+- «La società è scaduta ma continuiamo a lavorare come prima: siamo ancora soci?»
+- «Non riusciamo a metterci d'accordo su chi debba liquidare la società.»
+
+## Presupposti
+- La società è tacitamente prorogata a tempo indeterminato quando, decorso il tempo per cui fu contratta, i soci continuano a compiere le operazioni sociali. — _art. 2273 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Avvenuto lo scioglimento della società, i soci amministratori conservano il potere di amministrare, limitatamente agli affari urgenti, fino a che siano presi i provvedimenti necessari per la liquidazione. — _art. 2274 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se il contratto non prevede il modo di liquidare il patrimonio sociale e i soci non sono d'accordo nel determinarlo, la liquidazione è fatta da uno o più liquidatori, nominati con il consenso di tutti i soci o, in caso di disaccordo, dal presidente del tribunale. — _art. 2275 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Gli obblighi e la responsabilità dei liquidatori sono regolati dalle disposizioni stabilite per gli amministratori, in quanto non sia diversamente disposto dalle norme seguenti o dal contratto sociale. — _art. 2276 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Gli amministratori devono consegnare ai liquidatori i beni e i documenti sociali e presentare ad essi il conto della gestione relativo al periodo successivo all'ultimo rendiconto. — _art. 2277 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+
+## Termini
+- La società si scioglie: 1) per il decorso del termine; 2) per il conseguimento dell'oggetto sociale o per la sopravvenuta impossibilità di conseguirlo; 3) per la volontà di tutti i soci; 4) quando viene a mancare la pluralità dei soci, se nel termine di sei mesi questa non è ricostituita; 5) per le altre cause previste dal contratto sociale. 5-bis) per l'apertura della procedura di liquidazione controllata. — _art. 2272 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Rimedi e forme
+- Se i fondi disponibili risultano insufficienti per il pagamento dei debiti sociali, i liquidatori possono chiedere ai soci i versamenti ancora dovuti sulle rispettive quote e, se occorre, le somme necessarie, nei limiti della rispettiva responsabilità e in proporzione della parte di ciascuno nelle perdite. — _art. 2280 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- I soci che hanno conferito beni in godimento hanno diritto di riprenderli nello stato in cui si trovano. — _art. 2281 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se i beni sono periti o deteriorati per causa imputabile agli amministratori, i soci hanno diritto al risarcimento del danno a carico del patrimonio sociale, salva l'azione contro gli amministratori. — _art. 2281 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Giudice e rito
+- I liquidatori possono essere revocati per volontà di tutti i soci e in ogni caso dal tribunale per giusta causa su domanda di uno o più soci. — _art. 2275 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 27917/2026, Corte di Cassazione — civile, sez. 1, n. 24256/2026, Corte di Cassazione — civile, sez. 1, n. 20552/2026, Corte di Cassazione — civile, sez. 1, n. 34336/2022, Corte di Cassazione — civile, sez. 2, n. 28031/2025, Corte di Cassazione — civile, sez. 1, n. 16467/2024.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
+
+## Fonti con versione
+- art. 2272 c.c. (Cause di scioglimento) — testo vigente, aggiornamento archivio n.d., versione `ea82b4cab586ead4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2272
+- art. 2273 c.c. (Proroga tacita) — testo vigente, aggiornamento archivio n.d., versione `b9ffda9f18c2d59f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2273
+- art. 2274 c.c. (Poteri degli amministratori dopo lo scioglimento) — testo vigente, aggiornamento archivio n.d., versione `e85386f614eaf057` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2274
+- art. 2275 c.c. (Liquidatori) — testo vigente, aggiornamento archivio n.d., versione `a1c21897c748f711` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2275
+- art. 2276 c.c. (Obblighi e responsabilità dei liquidatori) — testo vigente, aggiornamento archivio n.d., versione `0c79a98d94ed394f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2276
+- art. 2277 c.c. (Inventario) — testo vigente, aggiornamento archivio n.d., versione `46b1d0ddae46995c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2277
+- art. 2278 c.c. (Poteri dei liquidatori) — testo vigente, aggiornamento archivio n.d., versione `296205b72b9f0dcd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2278
+- art. 2279 c.c. (Divieto di nuove operazioni) — testo vigente, aggiornamento archivio n.d., versione `0213f0288b229c20` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2279
+- art. 2280 c.c. (Pagamento dei debiti sociali) — testo vigente, aggiornamento archivio n.d., versione `8c6a0b62e6c2bd06` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2280
+- art. 2281 c.c. (Restituzione dei beni conferiti in godimento) — testo vigente, aggiornamento archivio n.d., versione `d7d07e550723ad04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2281
+- art. 2282 c.c. (Ripartizione dell'attivo) — testo vigente, aggiornamento archivio n.d., versione `def0daa2166510c4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2282
+- art. 2283 c.c. (Ripartizione di beni in natura) — testo vigente, aggiornamento archivio n.d., versione `ecea2fb7578b8fac` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2283
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|248/2026, pronuncia:Corte di Cassazione — civile|16467/2024, pronuncia:Corte di Cassazione — civile|20552/2026, pronuncia:Corte di Cassazione — civile|24256/2026, pronuncia:Corte di Cassazione — civile|27917/2026, pronuncia:Corte di Cassazione — civile|28031/2025
+- r3 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r4 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|248/2026, pronuncia:Corte di Cassazione — civile|34336/2022
+- r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

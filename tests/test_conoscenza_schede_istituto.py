@@ -3,6 +3,7 @@ annotazioni che sopravvivono, ricerca senza embeddings, viste index.md/log.md, A
 from __future__ import annotations
 
 import json
+import re
 import sqlite3
 from dataclasses import replace
 from urllib.parse import urlsplit
@@ -27,6 +28,7 @@ def _passaggi(monkeypatch, norme: dict) -> None:
     generatore._passaggi.cache_clear()
     consultazione._norme_delle_pronunce.cache_clear()
     monkeypatch.setattr(generatore, "_passaggi", lambda: {"norme": norme})
+    monkeypatch.setattr(generatore, "_altre_fonti", lambda: {})   # giustizia amministrativa e prassi: fuori dalla prova
     monkeypatch.setattr(consultazione, "pronunce_per_norma", lambda k: list(norme.get(k, [])))
 
 
@@ -34,6 +36,12 @@ def _pronuncia(numero: str, testo: str, tipo: str = "testo integrale") -> dict:
     return {"organo": "Corte di Cassazione — civile", "sezione": "L", "numero": numero, "anno": "2025", "data": "2025-03-01",
             "url": f"https://www.italgiure.giustizia.it/x{numero}", "estremi": f"Corte di Cassazione — civile, sez. L, n. {numero}/2025",
             "citazione_norma": "art. 14 d.l. 669/1996", "passaggio": testo, "tipo_testo": tipo, "versione": "v" + numero}
+
+
+@pytest.fixture(autouse=True)
+def _archivio_completo(monkeypatch):
+    """Le prove leggono l'archivio intero (revisione interna); il rilascio graduale ha la sua prova dedicata."""
+    monkeypatch.setenv("IUSENTRA_CONOSCENZA_RILASCIO", "completo")
 
 
 # ------------------------------------------------------------------------------------------------ generazione
@@ -61,8 +69,14 @@ def test_istituto_senza_regola_riporta_solo_le_norme_e_lo_dichiara(monkeypatch):
     _passaggi(monkeypatch, {})
     ist = Istituto("prova_senza_regola", "civile ordinario", "Istituto di prova", (), _istituto("citazione").norme)
     s = generatore.genera_scheda(ist)
-    assert all(sez["stato"] == "mancante" for sez in s["sezioni"].values())
-    assert s["lacune"][0].startswith("Nessuna regola di Lex") and s["stato_verifica"] == "lacune"
+    # Senza regole le sezioni si compilano solo con le frasi esatte delle norme di riferimento (o con la norma generale
+    # della materia, dichiarata come tale): ogni voce ha la sua norma e l'ancora controllata.
+    voci = [v for sez in s["sezioni"].values() for v in sez["voci"]]
+    assert voci and all(v["verifica"].startswith("frase esatta del testo vigente") and v["fonti"] for v in voci)
+    from lex.harness.norme import contiene
+
+    assert all(contiene(f["chiave"], f["ancora"]) for v in voci for f in v["fonti"])
+    assert s["lacune"][0].startswith("Nessuna regola di Lex")
     assert s["fonti"] and all(f["tipo"] == "norma" for f in s["fonti"])
 
 
@@ -98,7 +112,7 @@ def test_ancora_inventata_esclusa_dal_controllore(monkeypatch):
 def test_solo_massima_limite_dichiarato_e_orientamenti_difformi_senza_prevalenza(monkeypatch):
     _passaggi(monkeypatch, {"dl669:14": [
         _pronuncia("100", "L'art. 14 d.l. 669/1996 non si applica agli enti pubblici economici.", "massima"),
-        _pronuncia("200", "Ai sensi dell'art. 14 d.l. 669/1996 il termine vale anche per gli enti pubblici economici."),
+        _pronuncia("200", "In tema di esecuzione, ai sensi dell'art. 14 d.l. 669/1996 il termine vale anche per gli enti pubblici economici."),
     ]})
     s = generatore.genera_scheda(_istituto("esecuzione_contro_pa"))
     voci = s["sezioni"]["orientamenti"]["voci"]
@@ -226,7 +240,7 @@ def test_ricerca_testuale_senza_embeddings(tmp_path, monkeypatch):
     assert r and r[0]["id"] == "ist-licenziamento"
     r = consultazione.cerca("centoventi giorni pubblica amministrazione", percorso=p["archivio"])
     assert [x["id"] for x in r] == ["ist-esecuzione-contro-pa"] and r[0]["frammento"]
-    assert consultazione.cerca("parola-che-non-esiste", percorso=p["archivio"]) == []
+    assert consultazione.cerca("zzqqxxyy", percorso=p["archivio"]) == []
     assert consultazione.cerca("licenzia", materia="pubblico impiego", percorso=p["archivio"]) == []
 
 
@@ -313,7 +327,10 @@ def test_nessuna_norma_abrogata_come_riferimento():
     for i in istituti:
         for n in i.norme:
             f = generatore.fonte_norma(n.chiave)
-            assert f is not None and f["stato"] == "vigente" and n.stato_biblioteca != "abrogato", (i.id, n.chiave)
+            # Una norma abrogata non è norma di riferimento; quella abrogata solo in parte (art. 54 l. 392/1978, abrogato
+            # per le sole locazioni abitative) resta, con la nota, nelle pagine che non riguardano l'uso abitativo.
+            assert f is not None and f["stato"] != "abrogata" and n.stato_biblioteca != "abrogato", (i.id, n.chiave)
+            assert f["stato"] == "vigente" or "abitazione" not in i.nome.lower(), (i.id, n.chiave)
     s = consultazione.scheda("ist-ordini-protezione")
     assert not any(f["chiave"].startswith("cc:342") for f in s["fonti"]) and s["norme_abrogate"]
 
@@ -388,9 +405,71 @@ def test_questioni_solo_dalla_motivazione_non_dalle_difese(monkeypatch):
     s = generatore.genera_scheda(_istituto("esecuzione_contro_pa"))
     q = [v for v in s["sezioni"]["questioni"]["voci"] if v.get("etichetta")]
     o = s["sezioni"]["orientamenti"]["voci"]
-    assert [v["fonti"][0]["citazione"].split("n. ")[1] for v in q] == ["400/2025"]
-    assert [v["fonti"][0]["citazione"].split("n. ")[1] for v in o] == ["500/2025"]
-    assert all("nessuna prevalenza" in v["orientamento"] for v in q + o)
+    # Il principio affermato dalla Corte è un orientamento; il solo racconto dei motivi della parte resta fuori e lo si
+    # dichiara fra le lacune. Fra le questioni va solo il principio su un punto controverso.
+    assert [v["fonti"][0]["citazione"].split("n. ")[1] for v in o] == ["400/2025"] and q == []
+    assert any("motivi delle parti" in x and "500/2025" in x for x in s["lacune"])
+    assert all("nessuna prevalenza" in v["orientamento"] for v in o)
+
+
+def test_giurisprudenza_solo_principi_di_diritto_legati_all_atto(monkeypatch):
+    """Revisione giuridica, punto 4: frase intera con il principio, sull'articolo del SUO atto; niente fatti né frammenti."""
+    from lex.conoscenza import principi
+    from lex.conoscenza.citazioni import modello_citazione
+
+    rx = modello_citazione("art. 14 d.l. 669/1996")
+    testo = ("Con il primo motivo il ricorrente deduce la violazione dell'art. 14 d.l. 669/1996. Il motivo è fondato. "
+             "Questa Corte ha già chiarito che il termine di centoventi giorni dell'art. 14 d.l. 669/1996 è condizione di "
+             "efficacia del titolo esecutivo nei confronti delle amministrazioni. La società Alfa s.r.l. aveva notificato "
+             "il precetto per euro 12.000 prima del termine dell'art. 14 d.l. 669/1996.")
+    p = principi.principio(testo, rx)
+    assert p.startswith("Questa Corte ha già chiarito") and p.endswith("amministrazioni.")
+    # Stesso numero di articolo di un altro atto: non è la norma dell'istituto.
+    assert principi.principio("Secondo il costante orientamento di questa Corte l'art. 14 del d.lgs. n. 150 del 2011 "
+                              "regola le controversie sulla liquidazione degli onorari di avvocato.", rx) == ""
+    # Racconto dei fatti, tesi riferita al condizionale, intestazione, frase senza formula di principio: fuori.
+    for no in ("Il Tribunale ha rigettato l'opposizione ritenendo che, secondo la giurisprudenza di questa Corte, l'art. 14 d.l. 669/1996 non operasse.",
+               "Secondo il rimettente l'art. 14 d.l. 669/1996 violerebbe il costante orientamento di questa Corte sul giusto processo.",
+               "L'art. 14 d.l. 669/1996 è stato richiamato dalla difesa nella memoria depositata prima dell'udienza pubblica."):
+        assert principi.principio(no, rx) == "", no
+    # Ritaglio troncato (comincia a metà frase): non è un principio leggibile.
+    assert principi.principio("orte ha già chiarito che il termine dell'art. 14 d.l. 669/1996 è condizione di efficacia del "
+                              "titolo esecutivo nei confronti", rx, intero=False) == ""
+    assert principi.e_controversa("Le Sezioni Unite hanno composto il contrasto sull'art. 14 d.l. 669/1996.")
+    # Nella scheda: prima le Sezioni Unite e le più recenti; il campo «principio» letto nel testo intero prevale sul ritaglio.
+    vecchia = _pronuncia("700", "ritaglio", ) | {"anno": "2019", "principio": "Va ribadito che il termine dell'art. 14 d.l. 669/1996 per l'esecuzione forzata contro le amministrazioni è dilatorio."}
+    unite = _pronuncia("800", "ritaglio") | {"sezione": "U", "anno": "2021", "principio": "Le Sezioni Unite hanno composto il contrasto: va affermato che l'art. 14 d.l. 669/1996 si applica all'esecuzione forzata contro gli enti pubblici non economici."}
+    senza = _pronuncia("900", "Il ricorrente espone i fatti e cita l'art. 14 d.l. 669/1996.") | {"principio": ""}
+    _passaggi(monkeypatch, {"dl669:14": [vecchia, senza, unite]})
+    s = generatore.genera_scheda(_istituto("esecuzione_contro_pa"))
+    o, q = s["sezioni"]["orientamenti"]["voci"], s["sezioni"]["questioni"]["voci"]
+    assert [v["testo"][:11] for v in o] == ["Va ribadito"] and [v["fonti"][0]["citazione"][-8:] for v in q] == ["800/2025"]
+    assert all("ritaglio" not in v["testo"] for v in o + q)
+    assert any("900/2025" in x and "principio di diritto" in x for x in s["lacune"])
+
+
+def test_rilascio_graduale_solo_schede_indicate_con_dicitura(monkeypatch):
+    """Revisione giuridica, punto 5: all'avvocato e a Lex solo le schede del primo rilascio, con la dicitura."""
+    monkeypatch.setenv("IUSENTRA_CONOSCENZA_RILASCIO", "graduale")
+    elenco = consultazione.rilascio()["schede"]
+    visibili = consultazione.visibili()
+    assert visibili and {s["id"] for s in visibili} <= set(elenco)
+    assert all(s["rilascio"]["dicitura"] == "Da verificare da parte dell'avvocato" for s in visibili)
+    # Solo istituti veri, costruiti su regole di Lex, con voto da 4 in su nella revisione, nelle materie dello studio.
+    assert all(s.get("tipo") != "pagina_di_norma" and s["regole"] for s in visibili)
+    assert all(v["voto_prima_revisione"] >= 4 for v in elenco.values())
+    # Il file dice il vero: voto dell'ultima revisione, errore trovato, e che le correzioni vanno ricontrollate.
+    assert all(v["voto"] == 4 for v in elenco.values()) and "senza errori pericolosi" in consultazione.rilascio()["stato"]
+    assert {s["materia"] for s in visibili} <= {"pubblico impiego", "lavoro", "previdenza", "esecuzione contro la PA", "locazioni"}
+    assert consultazione.scheda_visibile("ist-esecuzione-contro-pa")["rilascio"]["dicitura"]
+    fuori = next(s["id"] for s in consultazione.schede() if s["id"] not in elenco)
+    assert consultazione.scheda(fuori) and consultazione.scheda_visibile(fuori) is None
+    catalogo = consultazione.catalogo()
+    assert catalogo["totale"] == len(visibili) and catalogo["rilascio"]["schede_in_archivio"] > catalogo["totale"]
+    assert all(r["id"] in elenco for r in consultazione.cerca("ricorso"))
+    assert consultazione.scheda_per_regola("pen_abbreviato") is None   # Lex non consulta schede fuori dal rilascio
+    monkeypatch.setenv("IUSENTRA_CONOSCENZA_RILASCIO", "completo")       # revisione interna: tutte
+    assert len(consultazione.visibili()) == len(consultazione.schede()) and consultazione.catalogo()["rilascio"] is None
 
 
 def test_campione_pubblico_impiego_lavoro_locazioni():
@@ -592,7 +671,7 @@ def test_istituto_data_breach_con_norme_vigenti_e_procedura():
     assert s["materia"] == "privacy" and {f["chiave"] for f in s["fonti"]} >= {"gdpr:4", "gdpr:33", "gdpr:34"}
     termini = " ".join(v["testo"] for v in s["sezioni"]["termini"]["voci"])
     assert "72 ore" in termini and "motivi del ritardo" in termini
-    assert all(v["verifica"].startswith("ancora") for sez in s["sezioni"].values() for v in sez["voci"])
+    assert all(v["verifica"].startswith(("ancora", "frase esatta")) for sez in s["sezioni"].values() for v in sez["voci"])
     assert [x["id"] for x in s["strumenti"] if x["tipo"] == "procedura_guidata"] == ["violazione_dati_personali"]
     assert [x["id"] for x in consultazione.schede_per_procedura("violazione_dati_personali")] == ["ist-data-breach"]
 
@@ -626,3 +705,520 @@ def test_data_instaurazione_campi_del_lettore_priorita_e_numero_di_ruolo():
     prima = applicabilita_scheda(scheda, data_instaurazione([fatto("numero_ruolo", "4593/2022")]))["cpc:167"]
     assert prima["versione"] == "anteriore"
     assert applicabilita_scheda(scheda, ambiguo)["cpc:167"]["versione"] == "entrambe"
+
+
+# ------------------------------------------------------------------------------------------------ seconda revisione
+def _voci(ident: str, sezione: str | None = None) -> list[str]:
+    s = consultazione.scheda(ident)
+    return [v["testo"] for k, z in s["sezioni"].items() if sezione in (None, k) for v in z["voci"]]
+
+
+def test_illegittimita_costituzionale_solo_sul_comma_colpito():
+    """Seconda revisione, punto 7: la regola vale per il comma colpito, mai per tutto l'articolo."""
+    from lex.conoscenza import correzioni
+
+    # Art. 1 l. 107/2015: le sentenze colpiscono i commi 153, 181 e 110; la carta del docente è al comma 121 (punto 4).
+    carta = _voci("ist-carta-docente")
+    assert not any("251/2017" in t or "284/2016" in t or "L'articolo non si applica" in t for t in carta)
+    assert not correzioni.riguarda({"commi": ["110"]}, {"121"}) and correzioni.riguarda({"commi": ["110"]}, set())
+    assert correzioni.riguarda({"commi": []}, {"121"})
+    # «L'articolo non si applica» solo se la sentenza colpisce l'articolo intero.
+    intere = {k for k in ("cc:274", "cc:592", "cc:781") if correzioni.illegittimo_per_intero(k)}
+    assert intere == {"cc:274", "cc:592", "cc:781"}
+    assert not correzioni.illegittimo_per_intero("cp:503") and not correzioni.illegittimo_per_intero("l107:1")
+    for s in consultazione.schede():
+        for z in s["sezioni"].values():
+            for v in z["voci"]:
+                if "L'articolo non si applica" in v["testo"]:
+                    assert "dell'intero articolo" in v["testo"], s["id"]
+    # Una pronuncia su un testo poi riscritto non è regola attuale (causa C): mediazione obbligatoria, art. 201 cod. strada.
+    assert all(x["storica"] for x in correzioni.pronunce("dlgs28:5"))
+    assert correzioni.pronunce("dlgs285:201")[0]["storica"] and not correzioni.pronunce("l604:6")[0]["storica"]
+    assert not any("272/2012 ha dichiarato" in t for t in _voci("ist-mediazione") + _voci("ist-delibera-condominio"))
+    assert any("272/2012 riguarda un testo anteriore" in x for x in consultazione.scheda("ist-mediazione")["lacune"])
+
+
+def test_dieci_schede_del_rilascio_regole_della_seconda_revisione():
+    # Punto 1: art. 6 l. 604/1966 con Corte cost. 212/2020 e 111/2025, fra i termini.
+    for ident in ("ist-licenziamento", "ist-ricorso-414"):
+        termini = " ".join(_voci(ident, "termini"))
+        assert "ricorso cautelare anteriore alla causa" in termini and "212/2020" in termini
+        assert "duecentoquaranta giorni" in termini and "111/2025" in termini
+        assert "sessanta giorni dal rifiuto o dal mancato accordo" in termini
+    # Punto 2: la prescrizione delle retribuzioni non decorre durante il rapporto di lavoro privato.
+    for ident in ("ist-ricorso-414", "ist-differenze-retributive", "ist-di-retribuzioni"):
+        assert any("non decorre durante il rapporto di lavoro" in t and "63/1966" in t for t in _voci(ident, "termini"))
+        assert not any(t.startswith("La prescrizione decorre dal giorno in cui il diritto può essere fatto valere")
+                       for t in _voci(ident))
+    assert not any("63/1966" in t for t in _voci("ist-sfratto-morosita"))     # canoni: la regola sulle retribuzioni non entra
+    # Punto 3: niente competenza per valore né giudice di pace nei crediti di lavoro; opposizione con ricorso depositato.
+    for ident in ("ist-di-retribuzioni", "ist-tfr"):
+        tutte = _voci(ident)
+        assert not any("giudice competente per valore" in t or "giudice di pace o il tribunale" in t for t in tutte)
+        assert any("sempre al tribunale in funzione di giudice del lavoro" in t for t in _voci(ident, "giudice_rito"))
+        assert any("ricorso, che va depositato in cancelleria entro i quaranta giorni" in t for t in _voci(ident, "termini"))
+    # Punto 5: foro esclusivo per gli enti previdenziali e giudice dell'ottemperanza per le sentenze del TAR.
+    giudice = " ".join(_voci("ist-esecuzione-contro-pa", "giudice_rito"))
+    assert "INPS, INAIL" in giudice and "improcedibilità rilevabile d'ufficio" in giudice and "salvo quanto disposto dalle leggi speciali" in giudice
+    assert "al giudice che ha emesso il provvedimento" in giudice
+    assert any("perde efficacia se entro un anno" in t for t in _voci("ist-esecuzione-contro-pa", "termini"))
+    # Punto 6: diciotto mesi e nove anni per alberghi e teatri.
+    rimedi = " ".join(_voci("ist-sfratto-finita-locazione", "rimedi"))
+    assert "alberghiere o teatrali" in rimedi and "diciotto mesi prima" in rimedi and "nove anni in nove anni" in rimedi
+
+
+def test_sospensione_feriale_letta_dal_motore_dei_termini():
+    """Seconda revisione, n. 16 e n. 135: il reclamo cautelare e il ricorso al prefetto non sono sospesi in agosto."""
+    assert generatore._sospensione_dal_motore("CIV_RECLAMO_CAUTELARE_669_TERDECIES") is False
+    assert generatore._sospensione_dal_motore("CDS_RICORSO_PREFETTO_60GG") is False
+    assert generatore._sospensione_dal_motore("CIV_APPELLO_BREVE") is True and generatore._sospensione_dal_motore("") is None
+    for ident in ("ist-reclamo-cautelare", "ist-ricorso-prefetto"):
+        calcoli = [v for v in consultazione.scheda(ident)["sezioni"]["termini"]["voci"] if v.get("calcolo")]
+        assert calcoli and all(v["calcolo"]["sospensione_feriale"] is False and "(senza sospensione feriale)" in v["testo"]
+                               for v in calcoli)
+    for s in consultazione.schede():
+        for v in s["sezioni"]["termini"]["voci"]:
+            c = v.get("calcolo")
+            if c and c["sospensione_feriale"] is True:
+                assert generatore._sospensione_dal_motore(c["modello_motore"]) is True, s["id"]
+
+
+def test_presentazione_delle_schede_del_rilascio(monkeypatch):
+    """Seconda revisione, punti 8-10: dicitura visibile, prassi nascosta, niente segnaposto, decadenza fra i termini."""
+    monkeypatch.setenv("IUSENTRA_CONOSCENZA_RILASCIO", "graduale")
+    for s in consultazione.visibili():
+        assert "prassi" not in s["sezioni"] and s["rilascio"]["dicitura"]
+        pagina = deposito.pagina_scheda(consultazione.scheda(s["id"]))
+        assert "Da verificare da parte dell'avvocato" in pagina.split("**Sintesi.**")[0] and "## Prassi" not in pagina
+        assert "da completare]" not in pagina
+    fuori = deposito.pagina_scheda(consultazione.scheda("ist-tfr"))
+    assert "Da verificare da parte dell'avvocato" not in fuori
+    assert not any("da completare]" in v["testo"] for s in consultazione.schede() for z in s["sezioni"].values() for v in z["voci"])
+    termini = _voci("ist-ricorso-442", "termini")
+    assert termini[0].startswith("Decadenza:") and not any(t.startswith("Decadenza:") for t in _voci("ist-ricorso-442", "rimedi"))
+
+
+def test_niente_norme_di_competenza_scelte_per_una_parola_del_nome():
+    """Seconda revisione, causa A: la «disciplina speciale: l'art. X nomina l'istituto» è spenta."""
+    for s in consultazione.schede():
+        for z in s["sezioni"].values():
+            assert not any(v.get("etichetta") == "Disciplina speciale" or "nomina l'istituto" in v.get("provenienza", "")
+                           for v in z["voci"]), s["id"]
+    # I giudici sbagliati trovati dal valutatore non ci sono più: la sezione resta «da completare» e lo dichiara.
+    for ident in ("ist-responsabilita-amministratori", "ist-dlgs165-rapporto-di-lavoro", "ist-privacy-tutela-giurisdizionale"):
+        g = consultazione.scheda(ident)["sezioni"]["giudice_rito"]
+        assert g["stato"] == "mancante" and g["motivo"].startswith("da completare"), ident
+        assert consultazione.scheda(ident)["stato_verifica"] == "lacune"
+
+
+def test_niente_calcoli_automatici_della_pena_nelle_pagine_penali():
+    """Seconda revisione, causa B: pena, prescrizione, competenza e rito dei reati non si calcolano dal testo."""
+    for s in consultazione.schede():
+        for z in s["sezioni"].values():
+            assert not any("calcolo dal testo" in v.get("provenienza", "") or "pena solo pecuniaria" in v["testo"]
+                           or "pena massima di" in v["testo"] for v in z["voci"]), s["id"]
+    s = consultazione.scheda("ist-cp-delitti-contro-l-economia-pubblica")     # art. 499 c.p.: reclusione da tre a dodici anni
+    assert s["stato_verifica"] == "lacune" and s["sezioni"]["termini"]["stato"] == "mancante"
+    # Giudice e rito: solo l'articolo che la legge nomina (art. 512-bis); per l'art. 499 nessuna voce, lacuna dichiarata.
+    assert not any("art. 499" in v["testo"] for v in s["sezioni"]["giudice_rito"]["voci"])
+    assert any(x.startswith("Sezione incompleta") for x in s["lacune"])
+    assert any("non sono calcolate in automatico" in x for x in s["lacune"])
+
+
+def test_terza_revisione_punti_del_rilascio():
+    # Crediti previdenziali: interessi e rivalutazione non si cumulano (art. 16, comma 6, l. 412/1991).
+    rimedi = " ".join(_voci("ist-ricorso-442", "rimedi"))
+    assert "non si cumulano" in rimedi and "art. 16, comma 6, l. 412/1991" in rimedi
+    assert not any("ha dichiarato «" in t and ("156/1991" in t or "196/1993" in t) for t in _voci("ist-ricorso-442"))
+    assert any("445-bis" in t and "sei mesi" in t for t in _voci("ist-ricorso-442", "eccezioni"))
+    # Corte cost. 137/1984 sull'art. 648, secondo comma, c.p.c. vale ancora: non è «testo anteriore».
+    s = consultazione.scheda("ist-di-retribuzioni")
+    assert not any("137/1984 riguarda un testo anteriore" in x for x in s["lacune"])
+
+
+def test_testo_anteriore_solo_se_e_cambiato_lo_stesso_comma():
+    """Terza revisione, causa C-bis: una modifica di un altro comma non rende «storica» la sentenza."""
+    from lex.conoscenza import correzioni
+
+    def storica(chiave, numero):
+        return next(x["storica"] for x in correzioni._pronunce()[chiave] if x["estremi"].endswith(numero))
+
+    for chiave, numero in (("cpc:648", "137/1984"), ("cpc:668", "89/1972"), ("cpc:696bis", "222/2023"), ("cc:2751bis", "326/1983"),
+                           ("l742:1", "49/1990"), ("cpp:34", "496/1990"), ("l604:6", "212/2020")):
+        assert not storica(chiave, numero), (chiave, numero)
+    for chiave, numero in (("dlgs28:5", "272/2012"), ("dlgs285:201", "198/1996"), ("dlgs285:120", "354/1998"), ("cc:278", "494/2002"),
+                           ("dlgs285:130", "251/2001"), ("dlgs285:126bis", "27/2005")):
+        assert storica(chiave, numero), (chiave, numero)
+    assert not any("riguarda un testo anteriore" in x and ("137/1984" in x or "89/1972" in x or "222/2023" in x or "49/1990" in x)
+                   for s in consultazione.schede() for x in s["lacune"])
+    assert any("89/1972" in t for t in _voci("ist-sfratto-morosita"))
+
+
+def test_modifiche_non_ancora_in_vigore_non_date_per_vigenti():
+    """Terza revisione, causa F: l'art. 27 d.lgs. 116/2017 entra in vigore il 31 ottobre 2027 (art. 32, comma 3)."""
+    from datetime import date
+
+    from lex.conoscenza import non_in_vigore
+
+    assert non_in_vigore.attive(date(2026, 11, 26)) and not non_in_vigore.attive(date(2027, 10, 31))
+    assert non_in_vigore.dice_il_testo_futuro("cc:485", "può ottenere dal giudice di pace del luogo una proroga", date(2026, 11, 26))
+    assert non_in_vigore.dice_il_testo_futuro("dispattcc:64", "Contro il provvedimento del giudice di pace può essere proposto "
+                                              "reclamo in tribunale entro dieci giorni dalla notificazione", date(2026, 11, 26))
+    assert non_in_vigore.dice_il_testo_futuro("dispattcc:79", "Il giudice di pace provvede con decreto, sentito il creditore.",
+                                              date(2026, 11, 26))
+    assert len(non_in_vigore.modifiche("cpc:765", date(2026, 11, 26))) == 2
+    assert not non_in_vigore.dice_il_testo_futuro("cc:485", "può ottenere dal giudice di pace una proroga", date(2027, 11, 1))
+    assert not non_in_vigore.dice_il_testo_futuro("cc:485", "deve fare l'inventario entro tre mesi", date(2026, 11, 26))
+    if not non_in_vigore.attive():
+        return
+    # Nessuna voce tratta da un articolo toccato riporta le parole future; al loro posto la regola di oggi.
+    for s in consultazione.schede():
+        for z in s["sezioni"].values():
+            for v in z["voci"]:
+                if v.get("etichetta") in (non_in_vigore.ETICHETTA, "Regola dell'istituto (revisione giuridica)"):
+                    continue
+                for f in v["fonti"]:
+                    if f.get("tipo") == "norma":
+                        assert not non_in_vigore.dice_il_testo_futuro(f["chiave"], v["testo"]), (s["id"], f["chiave"])
+    giudice = _voci("ist-cc-beneficio-d-inventario", "giudice_rito")
+    assert any("oggi «tribunale», dal 31 ottobre 2027 «giudice di pace»" in t for t in giudice)
+    assert not any("dal giudice di pace del luogo in cui si è aperta la successione una proroga" in t
+                   for t in _voci("ist-cc-beneficio-d-inventario"))
+
+
+def test_terza_revisione_errori_pieni_e_ancora_presenti():
+    alcol = _voci("ist-dlgs285-guida-sotto-l-influenza-dell-alcool", "presupposti")
+    assert any(t.startswith("Lettera a)") and "da tre a sei mesi" in t for t in alcol)
+    assert any(t.startswith("Lettera b)") and "da sei mesi a un anno" in t for t in alcol)
+    assert any(t.startswith("Lettera c)") and "da uno a due anni" in t for t in alcol)
+    assert not any("da tre a sei mesi; b)" in t or "ad un anno; c)" in t for t in alcol)        # frasi tagliate fra due lettere
+    depositi = consultazione.scheda("ist-cc-depositi-bancari")
+    assert any("triplo dell'assegno sociale" in t for t in _voci("ist-cc-depositi-bancari", "eccezioni"))
+    assert not any("assoggettabili a espropriazione forzata" in v["testo"] for v in depositi["sezioni"]["orientamenti"]["voci"])
+    assert any("comincia dalla data dell'atto interruttivo" in t for t in _voci("ist-cc-interruzione-della-prescrizione", "termini"))
+    minori = _voci("ist-cpc-disposizioni-relative-a-minori-interdetti-e-inabilitati", "giudice_rito")
+    assert minori and minori[0].startswith("Vendita dei beni del minore o dell'interdetto: oggi autorizza il giudice tutelare")
+    permesso = consultazione.scheda("ist-permesso-soggiorno")
+    assert permesso["sintesi"].startswith("Diniego, revoca o mancato rinnovo del permesso di soggiorno: ricorso al TAR")
+    assert not any(t.startswith("Il TAR non è il giudice di questi provvedimenti") for t in _voci("ist-permesso-soggiorno"))
+    correzione = consultazione.scheda("ist-cpc-correzione-delle-sentenze-e-delle-ordinanze")
+    assert any("anche se appellate" in t and "335/2004" in t for t in _voci(correzione["id"], "presupposti"))
+    assert not any("solo se contro le prime non sia stato proposto appello" in v["testo"]
+                   for v in correzione["sezioni"]["orientamenti"]["voci"])
+
+
+def test_opposizione_a_decreto_ingiuntivo_con_l_atto_introduttivo_del_rito():
+    """Terza revisione, punto 7: art. 645 c.p.c. dopo il d.lgs. 164/2024 («atto introduttivo», non la sola citazione)."""
+    from lex.harness.norme import contiene
+
+    assert contiene("cpc:645", "L'atto introduttivo e' notificato al ricorrente")
+    assert contiene("cpc:645", "il giudizio si svolge secondo le norme del processo di cognizione davanti al giudice adito")
+    for ident in ("ist-opposizione-di", "ist-provvisoria-esecuzione", "ist-opposizione-tardiva-di"):
+        s = consultazione.scheda(ident)
+        testo = s["sintesi"] + " " + " ".join(_voci(ident))
+        assert "con atto di citazione" not in testo and "atto di citazione in opposizione" not in testo, ident
+        assert "rito del lavoro" in testo and "ricorso" in testo, ident
+
+
+def test_scheda_con_errore_segnalato_non_e_verificata():
+    """Terza revisione, punto 5 del giudizio: «verificata» non può stare su una scheda con un errore segnalato."""
+    segnalate = generatore.errori_segnalati()
+    assert len(segnalate) >= 25
+    for ident, errori in segnalate.items():
+        s = consultazione.scheda(ident)
+        if s is None or s.get("stato_ciclo") == "ritirata" or all(e["stato"] == "ricontrollato" for e in errori):
+            continue
+        assert s["stato_verifica"] == "lacune", ident
+        assert any(x.startswith("Errore segnalato dalla revisione giuridica") for x in s["lacune"]), ident
+    # Corretto ma non ancora riletto dal valutatore: resta «con lacune» e lo dichiara.
+    for ident, errori in segnalate.items():
+        if any(e["stato"] == "corretto_da_ricontrollare" for e in errori) and consultazione.scheda(ident):
+            assert any("non ancora ricontrollato" in x for x in consultazione.scheda(ident)["lacune"]), ident
+    # Un errore ricontrollato dal valutatore non blocca più: la scheda non lo riporta fra le lacune.
+    assert all(e["stato"] == "ricontrollato" for e in segnalate["ist-opposizione-di"])
+    assert not any(x.startswith("Errore segnalato dalla revisione giuridica")
+                   for x in consultazione.scheda("ist-opposizione-di")["lacune"])
+
+
+def test_lotto_1_dodici_errori_aperti_corretti_sul_testo_vigente():
+    def ha(ident, sezione, *parole):
+        testi = _voci(ident, sezione)
+        assert any(all(p in t for p in parole) for t in testi), (ident, sezione, parole)
+
+    ha("ist-ricorso-tar", "termini", "non si applica al procedimento cautelare", "appello cautelare")
+    ha("ist-ricorso-700", "giudice_rito", "giudice di pace", "al tribunale")
+    ha("ist-garanzia-conformita", "termini", "Beni usati", "non inferiore a un anno")
+    ha("ist-pignoramento-immobiliare", "termini", "quarantacinque giorni", "inefficacia del pignoramento")
+    assert not any("antinomia" in t for t in _voci("ist-pignoramento-immobiliare", "orientamenti"))
+    ha("ist-cc-tirocinio", "eccezioni", "vale anche per gli apprendisti", "169/1973")
+    assert not any("La formulazione dell'art. 10 della legge n. 604" in t for t in _voci("ist-cc-tirocinio"))
+    ha("ist-cc-affitto-di-fondi-rustici", "termini", "quindici anni", "almeno un anno prima della scadenza")
+    ha("ist-cc-affitto-di-fondi-rustici", "giudice_rito", "sezioni specializzate agrarie", "rito del lavoro")
+    ha("ist-cc-locazione-disposizioni-generali", "presupposti", "quattro anni", "sei anni")
+    assert not any("254/2006" in t for t in _voci("ist-cc-associazioni-e-delle-fondazioni"))
+    ha("ist-cpc-controversie-in-materia-di-previdenza-e-di-assistenza-obbligatorie", "termini", "sei mesi", "445-bis")
+    ha("ist-cpc-controversie-in-materia-di-previdenza-e-di-assistenza-obbligatorie", "termini", "tre anni", "un anno")
+    ha("ist-cpp-provvedimenti-sulla-giurisdizione-e-sulla-competenza", "termini", "udienza predibattimentale", "precluse")
+    ha("ist-mediazione", "presupposti", "condizione di procedibilità", "condominio")
+    assert not any(t.startswith("Mediazione: la domanda non rientra fra le materie") for t in _voci("ist-mediazione"))
+    ha("ist-ordinanza-ingiunzione", "giudice_rito", "codice della strada", "resta il giudice di pace")
+    # Le norme aggiunte al registro: l. 203/1982 da Normattiva, art. 10 l. 604/1966 e art. 11 d.lgs. 150/2011 dalla biblioteca.
+    from lex.harness.norme import contiene
+
+    assert contiene("l203:1", "hanno la durata minima di quindici anni") and contiene("dlgs150:11", "sezioni specializzate agrarie")
+
+
+def test_lotto_2_penale_procedibilita_e_competenza_solo_con_fonte_certa():
+    from lex.conoscenza import penale
+
+    nominati = penale.competenze_nominate()
+    # Elenchi letti alla lettera, con le loro limitazioni; gli intervalli non si leggono.
+    assert any(g.startswith("competenza del giudice di pace") and "limitatamente alle fattispecie perseguibili a querela" in a
+               for _n, a, g, _s in nominati["cp:590"])
+    assert [a for _n, a, _g, _s in nominati["cp:635"]] == ["635, primo comma", "635, terzo ((e quarto)) comma"]
+    assert nominati["cp:564"][0][1] == "564" and "cp:600bis" not in nominati and "cp:499" not in nominati
+    assert any(g.startswith("corte di assise") for _n, _a, g, _s in nominati["cp:584"])
+    # Procedibilità: la frase dell'articolo; se la frase porta la pena resta solo l'inciso sulla querela.
+    frasi = penale.frasi_procedibilita("cp:646")
+    assert frasi and all("reclusione" not in leggibile and "lire" not in leggibile for _a, leggibile, _t in frasi)
+    assert any(t for _a, _l, t in penale.frasi_procedibilita("cp:612bis"))          # termine proprio di sei mesi
+    liberta = consultazione.scheda("ist-cp-delitti-contro-la-liberta-personale")
+    presupposti = " ".join(v["testo"] for v in liberta["sezioni"]["presupposti"]["voci"])
+    assert "art. 605 c.p.: Nell'ipotesi prevista dal primo comma, il delitto è punibile a querela" in presupposti
+    termini = " ".join(v["testo"] for v in liberta["sezioni"]["termini"]["voci"])
+    assert "dodici mesi" in termini and "entro tre mesi dal giorno della notizia del fatto" in termini
+    assert "art. 609-septies" not in next(v["testo"] for v in liberta["sezioni"]["termini"]["voci"] if v["testo"].startswith("Querela ("))
+    assert liberta["stato_verifica"] == "lacune" and any(x.startswith("Sezione incompleta") for x in liberta["lacune"])
+    # Nessuna pena calcolata, nessuna voce con la pena copiata da un testo che può non essere aggiornato.
+    for s in consultazione.schede():
+        if s["materia"] == "penale":
+            assert not any(v.get("etichetta") == penale.ETICHETTA_PROCEDIBILITA and penale._PENA.search(v["testo"])
+                           for z in s["sezioni"].values() for v in z["voci"]), s["id"]
+    # I dodici istituti penali con regole di Lex hanno giudice e rito scritti a mano dal c.p.p.
+    for ident in ("ist-abbreviato", "ist-appello-penale", "ist-messa-alla-prova", "ist-opposizione-archiviazione", "ist-parte-civile",
+                  "ist-patteggiamento", "ist-querela", "ist-remissione-querela", "ist-giustizia-riparativa", "ist-cassazione-penale"):
+        s = consultazione.scheda(ident)
+        assert s["sezioni"]["giudice_rito"]["stato"] == "compilata" and s["stato_verifica"] == "verificata", ident
+    assert any("solo prima della condanna" in t for t in _voci("ist-remissione-querela", "termini"))
+
+
+def test_articoli_stampati_senza_le_ultime_modifiche_consolidati_alla_fonte():
+    """Art. 646 c.p.: Normattiva stampa ancora la pena anteriore alla l. 3/2019 e riporta la modifica solo nella nota.
+    Nel registro di Lex il testo porta le parole vigenti, con la nota come fonte; i casi dubbi restano fuori dalle schede."""
+    from lex.conoscenza import correzioni
+    from lex.conoscenza.testo_norme import frasi
+    from lex.harness.norme import contiene
+
+    cons = correzioni.norme_consolidate()
+    assert sum(v["stato"] == "consolidata" for v in cons.values()) == 15 and cons["cp:646"]["modifiche"][0]["fonte"].startswith("nota (294)")
+    for chiave, vigenti, stampate in (
+            ("cp:646", "con la reclusione fino a cinque anni e con la multa da euro 1.000 a euro 3.000", "reclusione fino a tre anni"),
+            ("cp:628", "con la reclusione da cinque a dieci anni e con la multa da euro 927 a euro 2.500", "reclusione da tre a dieci anni"),
+            ("cp:625", "della reclusione da due a sei anni e della multa da euro 927 a euro 1.500", "reclusione da uno a sei anni"),
+            ("cp:639", "con la multa fino a euro 309", "multa fino a lire mille"),
+            ("cc:343", "responsabilita' genitoriale", "patria potesta'"),
+            ("cpc:67", "pena pecuniaria da euro 250 a euro 500", "non superiore a lire cinquemila")):
+        assert contiene(chiave, vigenti) and not correzioni.testo_non_aggiornato(chiave), chiave
+        corpo = __import__("lex.harness.norme", fromlist=["testo_norma"]).testo_norma(chiave).testo.split("AGGIORNAMENTO")[0]
+        assert stampate not in " ".join(corpo.split()), chiave
+    # Art. 646 c.p.: dopo la l. 3/2019 la Corte cost. n. 46/2024 ha sostituito «da due a cinque anni» con «fino a cinque anni».
+    corpo_646 = __import__("lex.harness.norme", fromlist=["testo_norma"]).testo_norma("cp:646").testo.split("AGGIORNAMENTO")[0]
+    assert "reclusione da due a cinque anni" not in " ".join(corpo_646.split())       # resta solo nella nota (294)
+    assert cons["cp:646"]["modifiche"][-1]["fonte"].startswith("nota (356)")
+    assert not correzioni.testo_non_aggiornato("l689:22") and not correzioni.testo_non_aggiornato("tub:117")     # falsi allarmi
+    # Casi dubbi: la nota non combacia con il testo stampato; nessuna frase copiata.
+    for chiave in ("dlgs165:34bis", "dlgs285:121", "dlgs285:123"):
+        assert correzioni.testo_non_aggiornato(chiave) and frasi(chiave) == [], chiave
+    for s in consultazione.schede():
+        for z in s["sezioni"].values():
+            for v in z["voci"]:
+                if v.get("verifica", "").startswith("frase esatta"):
+                    assert not any(correzioni.testo_non_aggiornato(f["chiave"]) for f in v["fonti"] if f.get("tipo") == "norma"), s["id"]
+
+
+def test_lotto_3_competenza_dalla_cornice_edittale():
+    """Competenza dalla pena scritta nell'articolo (artt. 4, 5, 6, 33-bis, 33-ter e 550 c.p.p.): solo cornici chiare, con il
+    ragionamento scritto; nessuna pena concreta calcolata; i casi dubbi restano lacuna dichiarata."""
+    from lex.conoscenza import penale
+    from lex.conoscenza.correzioni import illegittimo_per_intero
+
+    def testi(chiave):
+        return [p.testo for p, _e in penale.competenza_dalla_pena(chiave)[0]]
+
+    # Fino a quattro anni: monocratico con citazione diretta (art. 610 c.p., reclusione fino a quattro anni).
+    t = testi("cp:610")
+    assert len(t) == 1 and "pena massima: reclusione fino a quattro anni" in t[0] and "citazione diretta: sì" in t[0]
+    # Oltre quattro e fino a dieci: monocratico, udienza preliminare; le ipotesi con pena propria sono voci separate.
+    t = testi("cp:589")
+    assert "fatto base" in t[0] and "monocratica" in t[0] and "citazione diretta: no" in t[0]
+    assert any("infortuni sul lavoro" in x and "fino a sette anni" in x for x in t)
+    assert any("arte sanitaria" in x and "fino a dieci anni" in x and "monocratica" in x for x in t)   # dieci non è «oltre dieci»
+    # Oltre dieci: collegiale (art. 33-bis, comma 2).
+    assert any("collegiale" in x and "33-bis, comma 2" in x for x in testi("cp:419"))
+    # Capo I del titolo II: collegiale qualunque sia la pena (lett. b), salvo le eccezioni dell'elenco.
+    assert "lett. b)" in testi("cp:318")[0] and "collegiale" in testi("cp:318")[0]
+    assert "monocratica" in testi("cp:329")[0]
+    assert testi("cp:331") == [] and "primo comma" in penale.competenza_dalla_pena("cp:331")[1]
+    # Ergastolo: corte di assise; contravvenzioni e sola multa: citazione diretta.
+    assert "corte di assise" in testi("cp:438")[0]
+    assert "contravvenzione" in testi("cp:734bis")[0] and "sola multa" in testi("cp:365")[0]
+    # Dubbi: morte come evento di un delitto doloso (art. 5, lett. c), pena toccata dalla Corte costituzionale, prima frase
+    # della pena non leggibile, «non inferiore a» senza massimo, intervallo 600-bis/600-sexies, titolo I.
+    for chiave in ("cp:578", "cp:630", "cp:437bis", "cp:575", "cp:600ter", "cp:388"):
+        voci, motivo = penale.competenza_dalla_pena(chiave)
+        assert voci == [] and motivo, chiave
+    assert "lett. c)" in penale.competenza_dalla_pena("cp:578")[1]
+    # Articoli dichiarati illegittimi per somma di sentenze: niente procedibilità, querela o giudice.
+    assert illegittimo_per_intero("cp:559") and illegittimo_per_intero("cp:560")
+    s = consultazione.scheda("ist-cp-delitti-contro-il-matrimonio")
+    assert not any(t.startswith(("art. 559 c.p.:", "art. 560 c.p.:", "art. 563 c.p.:")) and "querela" in t
+                   for t in _voci("ist-cp-delitti-contro-il-matrimonio", "presupposti"))
+    assert not any(t.startswith("Querela (") for t in _voci("ist-cp-delitti-contro-il-matrimonio", "termini"))
+    assert not any("autorità maritale" in t for t in _voci("ist-cp-delitti-contro-il-matrimonio", "termini"))
+    assert not any("resta in vigore" in t for t in _voci("ist-cp-delitti-contro-il-matrimonio") if "art. 559" in t)
+    assert any(x.startswith("Sezione incompleta") for x in s["lacune"])                   # art. 558 c.p.: pena non letta
+    # Ogni voce scrive il ragionamento fino al rito; nessuna pena concreta calcolata.
+    for sc in consultazione.schede():
+        if sc["materia"] != "penale":
+            continue
+        for v in sc["sezioni"]["giudice_rito"]["voci"]:
+            if v.get("etichetta") == penale.ETICHETTA_CORNICE:
+                assert "→" in v["testo"] and "citazione diretta:" in v["testo"], sc["id"]
+                assert "pena concreta" not in v["testo"] and "pena massima di" not in v["testo"], sc["id"]
+
+
+def test_lotto_4_contratti_sezioni_con_fonte_certa():
+    """Contratti: giudice e rito delle cause sul contratto, termini, rimedi e nozioni scritti sul testo vigente, solo nelle
+    sezioni vuote; mediazione obbligatoria solo per i contratti che l'art. 5 d.lgs. 28/2010 nomina; dubbi dichiarati."""
+    from lex.conoscenza import contratti
+
+    schede = [s for s in consultazione.schede() if s["materia"] == "contratti"]
+    # Dopo la quarta revisione le schede con un errore corretto restano «con lacune» finché il revisore non le ricontrolla.
+    aperti = {k for k, v in generatore.errori_segnalati().items() if any(e["stato"] != "ricontrollato" for e in v)}
+    assert sum(s["stato_verifica"] == "verificata" for s in schede) + sum(s["id"] in aperti for s in schede) >= 40
+    for s in schede:
+        assert not any("esclusa" in x for x in s["lacune"]), s["id"]
+    # Mediazione: comodato e assicurazione sì; appalto no (dubbio dichiarato); negoziazione solo fuori dalla mediazione.
+    g = " ".join(_voci("ist-cc-comodato", "giudice_rito"))
+    assert "mediazione obbligatoria" in g and "447-bis" in g and "negoziazione assistita" not in g
+    assert "mediazione obbligatoria" in " ".join(_voci("ist-cc-assicurazione-contro-i-danni", "giudice_rito"))
+    g = " ".join(_voci("ist-cc-appalto", "giudice_rito"))
+    assert "Prima della causa, mediazione obbligatoria" not in g and "negoziazione assistita" in g
+    assert any("comprenda l'appalto" in x for x in consultazione.scheda("ist-cc-appalto")["lacune"])
+    # Agenzia: rito del lavoro, foro del domicilio dell'agente.
+    g = " ".join(_voci("ist-cc-contratto-di-agenzia", "giudice_rito"))
+    assert "giudice del lavoro" in g and "domicilio dell'agente" in g
+    # Termini propri letti dal testo: cinque anni per l'annullamento, sei mesi per la fideiussione, quindici giorni.
+    assert any("cinque anni" in t for t in _voci("ist-cc-vizi-del-consenso", "termini"))
+    assert any("entro sei mesi" in t for t in _voci("ist-cc-fideiussione-disposizioni-generali", "termini"))
+    assert any("quindici giorni" in t for t in _voci("ist-diffida-1454", "termini"))
+    # Dove la legge non dà un termine proprio la sezione resta mancante (nessuna prescrizione generica).
+    assert consultazione.scheda("ist-cc-simulazione")["sezioni"]["termini"]["stato"] == "mancante"
+    assert consultazione.scheda("ist-ccii-garanzie-in-favore-degli-acquirenti-di-immobili-da-costruire")[
+        "sezioni"]["giudice_rito"]["stato"] == "mancante"
+    assert set(contratti.SENZA_GIUDICE) <= {s["id"] for s in schede}
+
+
+def test_revisione_4_querela_solo_per_il_reato_dell_articolo():
+    """Quarta revisione, E-P1: «a querela» in una frase in negativo (artt. 361 e 362, omessa denuncia) non rende il reato
+    procedibile a querela; le regole del libro I e gli elenchi di casi non hanno un termine di querela."""
+    gruppi = " ".join(t for s in consultazione.schede() if s["materia"] == "penale"
+                      for t in _voci(s["id"], "termini") if t.startswith("Querela ("))
+    for art in ("361", "362", "8", "9", "10", "58-bis", "127", "152", "158", "623-ter", "649-bis"):
+        assert f"art. {art} c.p." not in gruppi, art
+    assert "art. 610 c.p." in gruppi and "art. 646 c.p." in gruppi and "art. 617-quater c.p." in gruppi
+    pres = " ".join(_voci("ist-cp-delitti-contro-la-liberta-morale", "presupposti"))
+    assert "querela è comunque irrevocabile" in pres
+    assert "già ammonito dal questore" in pres and "art. 8, comma 4, d.l. 11/2009" in pres
+    assert not any(re.search(r"322-bis\. 352", t) for t in _voci("ist-cp-legge-penale"))
+
+
+def test_revisione_4_contratti_errori_pieni():
+    """Quarta revisione, errori pieni del lotto contratti: la norma decisiva per la situazione della scheda."""
+    t = " ".join(_voci("ist-cc-incapacita", "termini"))
+    assert "art. 428" in t and "dal giorno in cui il contratto è stato concluso" in t
+    t = _voci("ist-vizi-appalto", "termini")
+    assert "dieci anni dal compimento" in t[0] and "un anno dalla denunzia" in t[0]
+    t = _voci("ist-cc-obbligazioni-del-venditore", "termini")
+    assert "ventisei mesi" in t[0] and "due anni dalla consegna" in t[0]
+    aperti = {k for k, v in generatore.errori_segnalati().items() if any(e["stato"] != "ricontrollato" for e in v)}
+    for ident in ("ist-cc-incapacita", "ist-vizi-appalto", "ist-cc-obbligazioni-del-venditore"):
+        s = consultazione.scheda(ident)
+        assert (s["stato_verifica"] == "lacune") if ident in aperti else True, ident
+
+
+def test_revisione_4_contratti_norme_decisive_e_foro_del_consumatore():
+    """Quarta revisione, attenuati e difetti seri: la scheda riporta la norma decisiva per la situazione che indica."""
+    attese = {
+        "ist-annullamento": "art. 428", "ist-cc-vizi-del-consenso": "Dolo incidente",
+        "ist-cc-causa-del-contratto": "buon costume non può ripetere", "ist-cc-cessione-del-contratto": "entro tre mesi",
+        "ist-cc-oggetto-del-contratto": "equo apprezzamento", "ist-cc-estinzione-della-fideiussione": "deroga all'art. 1957",
+        "ist-rescissione": "art. 2947", "ist-risarcimento-contrattuale": "danno che si poteva prevedere",
+        "ist-cc-assicurazione-contro-i-danni": "avviso del sinistro", "ist-cc-assicurazione-disposizioni-generali": "sospesa",
+        "ist-cc-assicurazione-sulla-vita": "diritto proprio", "ist-cc-trasporto-di-cose": "1 euro per ogni chilogrammo",
+        "ist-cc-comodato": "restituzione immediata", "ist-cc-fideiussione-disposizioni-generali": "importo massimo",
+        "ist-cc-forma-del-contratto": "luogo dove si trova l'immobile",
+    }
+    for ident, parole in attese.items():
+        testi = " ".join(_voci(ident))
+        assert parole.lower() in testi.lower(), (ident, parole)
+        s = consultazione.scheda(ident)
+        assert not any("esclusa dal controllore" in x for x in s["lacune"]), ident
+    assert any("inderogabile" in t for t in _voci("ist-cc-mutuo", "giudice_rito"))
+    assert any("Giudice per valore" in t for t in _voci("ist-cc-fideiussione-disposizioni-generali", "giudice_rito"))
+    assert any("da verificare" in x or "va verificato" in x for x in consultazione.scheda("ist-cc-rapporti-tra-creditore-e-fideiussore")["lacune"])
+
+
+def test_revisione_4_schede_corrette_restano_con_lacune():
+    """Quarta revisione, punto 4: ogni errore della quarta revisione è registrato «corretto_da_ricontrollare» e la sua
+    scheda resta «con lacune» finché il valutatore non la ricontrolla."""
+    quarta = {k: v for k, v in generatore.errori_segnalati().items()
+              if any(e.get("revisione", "").startswith("quarta") for e in v)}
+    assert len(quarta) >= 20
+    for ident, errori in quarta.items():
+        stati = {e["stato"] for e in errori if e["revisione"].startswith("quarta")}
+        assert stati <= {"corretto_da_ricontrollare", "ricontrollato"}, ident
+        if "corretto_da_ricontrollare" in stati:
+            s = consultazione.scheda(ident)
+            assert s["stato_verifica"] == "lacune", ident
+            assert any(x.startswith("Errore segnalato dalla revisione giuridica") for x in s["lacune"]), ident
+
+
+def test_revisione_4_difetti_minori():
+    """Quarta revisione, difetti minori dei lotti 1 e 3."""
+    from lex.conoscenza import penale
+
+    assert not any("da essa decorrono" in t for t in _voci("ist-garanzia-conformita", "documenti"))
+    assert any("proporzionale senza limite massimo" in t for t in _voci("ist-ordinanza-ingiunzione", "giudice_rito"))
+    assert any("canone concordato" in t and "tre anni" in t for t in _voci("ist-cc-locazione-disposizioni-generali"))
+    assert "lett. c)" in penale.competenza_dalla_pena("cp:591")[1]
+    multa = penale.competenza_dalla_pena("cp:365")[0][0][0].testo
+    assert "stampato in lire" in multa and "euro" in multa
+
+
+def test_revisione_4_seconda_rilettura():
+    """E-P2: la lett. c) dell'art. 5 c.p.p. vale solo per i delitti dolosi; art. 428 c.c. per i contratti: solo malafede."""
+    from lex.conoscenza import penale
+
+    for chiave in ("cp:589", "cp:589bis"):
+        assert "lett. c)" not in penale.competenza_dalla_pena(chiave)[1], chiave
+    assert "lett. c)" in penale.competenza_dalla_pena("cp:591")[1]
+    for ident in ("ist-cp-omicidio-colposo", "ist-cp-omicidio-stradale-o-nautico",
+                  "ist-cp-delitti-contro-la-vita-e-l-incolumita-individuale"):
+        s = consultazione.scheda(ident)
+        if s is not None:
+            assert not any(re.search(r"589[^;]*lett\. c\)", x) for x in s["lacune"]), ident
+    t = " ".join(_voci("ist-annullamento", "termini"))
+    assert "malafede dell'altro contraente" in t and "atti unilaterali" in t
+    assert any("trattativa individuale" in v for v in _voci("ist-cc-mutuo", "giudice_rito"))
+    assert any("art. 56" in v for s in consultazione.schede() if s["materia"] == "penale" for v in _voci(s["id"], "giudice_rito"))
+    assert any("senza dolo o colpa grave" in v for v in _voci("ist-cc-assicurazione-disposizioni-generali", "eccezioni"))
+
+
+def test_tentativo_dei_delitti_puniti_con_l_ergastolo():
+    """Art. 56 c.p.: il tentativo di un delitto punito con l'ergastolo è punito con la reclusione non inferiore a dodici
+    anni; resta la corte di assise, salvo il tentato omicidio escluso dall'art. 5, lett. a), c.p.p."""
+    from lex.conoscenza import penale
+
+    t = penale.competenza_dalla_pena("cp:438")[0][0][0].testo
+    assert "non inferiore a dodici anni" in t and "tranne il tentato omicidio" in t

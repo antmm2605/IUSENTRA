@@ -202,7 +202,9 @@ def _risposta_opposizione_di(testo: str, date_: list[date]) -> RispostaCerta | N
     base = (
         "Opposizione a decreto ingiuntivo: 40 giorni dalla notificazione del decreto (art. 641 c.p.c.); "
         "50 giorni se l'intimato risiede in un altro Stato dell'Unione europea, 60 giorni se risiede in uno Stato extra UE. "
-        "L'opposizione si propone con atto di citazione davanti all'ufficio che ha emesso il decreto (art. 645 c.p.c.)."
+        "L'opposizione si propone davanti all'ufficio che ha emesso il decreto con l'atto introduttivo del rito applicabile: "
+        "citazione nel rito ordinario; ricorso, da depositare entro lo stesso termine, nel rito del lavoro e delle locazioni "
+        "(art. 645 c.p.c., testo dopo il d.lgs. 164/2024)."
     )
     if not date_:
         return RispostaCerta(base + " Indicami la data di notificazione e calcolo la scadenza.", _FONTI_TERMINI, "termini_opposizione_di")

@@ -1,9 +1,15 @@
 # Usura bancaria
 
-- ID: `ist-usura` · materia: bancario e finanziario · revisione 7 · ultimo controllo 25/11/2026 14:39
-- Stato: lacune · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-usura` · materia: bancario e finanziario · revisione 16 · ultimo controllo 28/11/2026 19:00
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** azione di accertamento della nullità della clausola degli interessi e di ripetizione (mediazione preventiva obbligatoria).
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: usura · usura bancaria · tasso soglia · tasso effettivo globale · interessi usurari
+- «Il mutuo ha tassi che mi sembrano oltre il limite consentito.»
+- «Con le penali di mora il prestito mi costa molto più del previsto.»
+- «Un privato mi ha prestato soldi con interessi altissimi.»
 
 ## Presupposti
 - Nelle controversie su contratti bancari e finanziari la mediazione è condizione di procedibilità. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
@@ -19,7 +25,7 @@
 - La prescrizione è interrotta dalla notificazione dell'atto che inizia il giudizio e da ogni atto che valga a costituire in mora il debitore. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Sono usurari gli interessi oltre il limite di legge e, anche se inferiori, quelli sproporzionati rispetto alla prestazione in relazione al tasso medio per operazioni simili. — _art. 644 c.p._ (ancora letterale trovata nel testo vigente)
@@ -27,7 +33,7 @@ _Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'is
 - Se sono convenuti interessi usurari la clausola è nulla e non sono dovuti interessi. — _art. 1815 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -45,20 +51,18 @@ _Sezione mancante: nessun punto su competenza o rito verificato._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- n.149 del 2022), aisensi del quale, in presenza di una doppia decisione conforme in fatto,il ricorso per cassazione può essere proposto esclusivamente per imotivi di cui ai numeri 1), 2), 3) e 4) del primo comma dell'articolo360;con l’ottavo motivo, la ricorrente censura la sentenza impugnataper violazione e falsa applicazione dell’art. 5 cpv. 2, ultimo periodo,d.lgs n. 28/2010 e dell’art 221 c.p.c. — _Corte di Cassazione — civile, sez. 3, n. 29672/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Il primo motivo denuncia «Nullità della sentenza per violazione dell’art.1, comma 11, 249/1997 in combinato disposto con l’art. 5, comma 1-bis,L.28/2010, in relazione all’art. — _Corte di Cassazione — civile, sez. 3, n. 29096/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 4) e con riferimento all’omesso esame di questionipregiudiziali di rito».1.1 Si assume che né il giudice di prime cure né quello del gravame sisono pronunciati in merito all’eccezione tempestivamente proposta sindall’atto di opposizione e relativa al mancato esperimento dellamediazione di cui all’art.5 d.lgs.28/2010 previsto a pena di improcedibilitàdella domanda introdotta da Unipol.1.2. — _Corte di Cassazione — civile, sez. 3, n. 28205/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 84 e dell'art. 5, comma 4, lettera a), del citato d.lgs. n. 28 del 2010, promossi dal Tribunale ordinario di Verona con ordinanze del 30 gennaio e del 23 febbraio 2018, iscritte, rispettivamente, ai numeri 62 e 98 del registro ordinanze 2018 e pubblicate nella Gazzetta Ufficiale della Repubblica numeri 16 e 27, prima serie speciale, dell'anno 2018. — _Corte costituzionale, n. 97/2019_ (passaggio letto nel testo integrale della pronuncia)
-- - Per la declaratoria di illegittimità costituzionale dell'art. 5, comma 1, del d.lgs. n. 28 del 2010 che prevedeva l'obbligatorietà della mediazione per la conciliazione di alcune controversie civili e commerciali, v. — _Corte costituzionale, n. 98/2014_ (massima: fatti e motivazione della decisione non letti)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «ban_usura»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Termini, Giudice e rito, Questioni interpretative.
+- Sezioni senza fonte: Termini, Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - Avvertenza della regola ban_usura non riportata (senza norma citata): «Usura sopravvenuta — Cass. SU n. 24675/2017, come riportata da Cass., sez. I, n. 404/2025 (dep. 08/01/2025): non rileva l'usura sopravvenuta»
 - Avvertenza della regola ban_usura non riportata (senza norma citata): «Interessi di mora — Cass., sez. III, n. 23433/2026 (dep. 17/07/2026), con Cass. n. 23424/2023 e n. 18540/2024: la disciplina antiusura si ap»
-- Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
+- 20 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 40584/2026, Corte di Cassazione — penale, sez. 2, n. 40159/2026, Corte costituzionale, n. 20/2022, Corte costituzionale, n. 223/2015, Corte costituzionale, n. 285/2012, Corte di Cassazione — civile, sez. 2, n. 29030/2026.
+- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 644 c.p. (Usura) — testo vigente, aggiornamento archivio n.d., versione `2c996a81f88e560e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art644
@@ -79,11 +83,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte di Cassazione — civile, sez. 3, n. 29672/2026 (testo integrale) — versione `78ea4ddd30a67567` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329672O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29096/2026 (testo integrale) — versione `c2075017fd68bdd6` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329096O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28205/2026 (testo integrale) — versione `6db84d358aebecae` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328205O&rows=1&wt=json
-- Corte costituzionale, n. 97/2019 (testo integrale) — versione `cc1:bb2a0eab2b56` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/97
-- Corte costituzionale, n. 98/2014 (massima) — versione `bed4a7e64926d8da` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/98
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -92,4 +91,13 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 24/11/2026 04:20 · fonti cambiate: pronuncia:Corte costituzionale|97/2019, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|28205/2026, pronuncia:Corte di Cassazione — civile|29096/2026, pronuncia:Corte di Cassazione — civile|29672/2026
 - r5 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cc:2934, norma:cc:2938, norma:cpc:112, norma:cpc:115, norma:cpc:116
 - r6 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
-- r7 · 25/11/2026 14:39 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte costituzionale|20/2022, pronuncia:Corte costituzionale|223/2015, pronuncia:Corte costituzionale|285/2012, pronuncia:Corte di Cassazione — civile|29030/2026, pronuncia:Corte di Cassazione — penale|40159/2026, pronuncia:Corte di Cassazione — penale|40584/2026, pronuncia:Corte costituzionale|97/2019, pronuncia:Corte costituzionale|98/2014, pron
+- r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|12/2002, pronuncia:Corte costituzionale|236/2000, pronuncia:Corte di Cassazione — civile|28799/2026, pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte costituzionale|20/2022, pronuncia:Corte costituzionale|223/2015, pronuncia:Corte costituzionale|285/2012, pronuncia:Corte di Cassazione — penale|40159/2026, pronuncia:Corte di Cassazione — penale|40584
+- r10 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29030/2026, pronuncia:Corte di Cassazione — civile|29098/2026
+- r11 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:130, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|12/2002, pronuncia:Corte costituzionale|236/2000, pronuncia:Corte di Cassazione — civile|28799/2026
+- r13 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:130
+- r16 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

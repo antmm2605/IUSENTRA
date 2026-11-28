@@ -1,18 +1,25 @@
 # Modifica delle condizioni di separazione o divorzio
 
-- ID: `ist-modifica-condizioni` · materia: famiglia e minori · revisione 5 · ultimo controllo 25/11/2026 14:39
+- ID: `ist-modifica-condizioni` · materia: famiglia e minori · revisione 13 · ultimo controllo 28/11/2026 19:00
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per la revisione dei provvedimenti con le forme del rito unitario della famiglia, oppure accordo con negoziazione assistita.
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: modifica delle condizioni di separazione · modifica delle condizioni di divorzio · revisione dell'assegno · revisione dell'affidamento
+- «Ho perso il lavoro e non riesco più a pagare l'assegno stabilito dal giudice.»
+- «Mio figlio ora vuole vivere con me e non più con la madre.»
+- «La mia ex moglie ha avuto un aumento di reddito importante e io pago ancora lo stesso assegno.»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- I genitori hanno diritto di chiedere in ogni tempo la revisione delle disposizioni concernenti l'affidamento dei figli, l'attribuzione dell'esercizio della responsabilità genitoriale su di essi e delle eventuali disposizioni relative alla misura e alla modalità del contributo. — _art. 337-quinquies c.c._ (ancora letterale trovata nel testo vigente)
+- Qualora sopravvengano giustificati motivi, le parti possono in ogni tempo chiedere, con le forme previste nella presente sezione, la revisione dei provvedimenti a tutela dei minori e in materia di contributi economici. — _art. 473-bis.29 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Se sopravvengono giustificati motivi, le parti possono in ogni tempo chiedere la revisione dei provvedimenti a tutela dei minori e in materia di contributi economici, con le forme del procedimento in materia di famiglia. — _art. 473-bis.29 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -20,7 +27,7 @@ _Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'is
 - Se sopravvengono giustificati motivi le parti possono chiedere in ogni tempo la revisione dei provvedimenti a tutela dei minori e in materia di contributi economici. — _art. 473-bis.29 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -35,14 +42,15 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «modifica_condizioni»
 - Regola di Lex «fam_modifica_condizioni»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 3 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 23851/2023, Corte di Cassazione — civile, sez. 2, n. 3888/2023, Corte di Cassazione — civile, sez. 1, n. 298/2026.
 
 ## Fonti con versione
 - art. 473-bis.29 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
@@ -59,3 +67,11 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r3 · 24/11/2026 01:12 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 24/11/2026 01:20 · fonti cambiate: norma:l898:9
 - r5 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 12:33 · fonti cambiate: norma:cc:2934, norma:cpc:473bis, pronuncia:Corte di Cassazione — civile|23851/2023, pronuncia:Corte di Cassazione — civile|298/2026, pronuncia:Corte di Cassazione — civile|3888/2023
+- r7 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|298/2026
+- r9 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:40, norma:dlgs206:73, norma:cc:2934, norma:cpc:473bis
+- r11 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|23851/2023, pronuncia:Corte di Cassazione — civile|3888/2023
+- r12 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:40, norma:dlgs206:73

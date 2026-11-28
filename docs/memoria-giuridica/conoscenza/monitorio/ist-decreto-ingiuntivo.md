@@ -1,9 +1,15 @@
 # Ricorso per decreto ingiuntivo
 
-- ID: `ist-decreto-ingiuntivo` · materia: monitorio · revisione 11 · ultimo controllo 25/11/2026 14:39
-- Stato: verificata · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-decreto-ingiuntivo` · materia: monitorio · revisione 23 · ultimo controllo 28/11/2026 19:00
+- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per decreto ingiuntivo al giudice competente per valore.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: decreto ingiuntivo · ingiunzione di pagamento · procedimento monitorio · ricorso monitorio · recupero crediti
+- «Ho fatture non pagate e il cliente non risponde nemmeno ai solleciti.»
+- «Il debitore mi ha firmato un riconoscimento di debito ma non paga.»
+- «Ho consegnato la merce e nessuno l'ha pagata.»
 
 ## Presupposti
 - Il decreto ingiuntivo si chiede per un credito di una somma liquida di danaro di cui si dà prova scritta. — _art. 633 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -17,6 +23,7 @@
 - Prescrizione: salvo diversa disposizione di legge, il diritto si estingue in dieci anni. — _art. 2946 c.c._ (ancora letterale trovata nel testo vigente)
 - La prescrizione decorre dal giorno in cui il diritto può essere fatto valere. — _art. 2935 c.c._ (ancora letterale trovata nel testo vigente)
 - La prescrizione è interrotta dalla notificazione dell'atto che inizia il giudizio e da ogni atto che valga a costituire in mora il debitore. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 641 c.p.c., terzo comma: Corte cost. n. 303/1986 ha dichiarato «l'illegittimità costituzionale dell'art. 2 della L. 10 maggio 1976, n. 358 (che ha modificato il comma 3 del presente articolo)». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 641 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Il decreto va notificato entro sessanta giorni dalla pronuncia (novanta se all'estero), altrimenti diventa inefficace. — _art. 644 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -41,15 +48,13 @@
 - sede del debitore (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-- civ., che riconoscono efficacia probatoria alle scritture dell'imprenditore solo "contro" di lui, e di cui all'art. 634 cod. proc. civ. in materia di procedimento di ingiunzione, che attribuisce alle scritture contabili in favore dell'imprenditore rilevanza solo ai fini di una tutela sommaria; 2) la norma si risolverebbe nell'attribuzione alla banca di un potere di attestazione, attraverso l'annotazione, in contrasto con la marcata natura privatistica che la più recente legislazio — _Corte costituzionale, n. 78/2012_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- o-loso» in quanto:− fin dalla prima formulazione della richiesta di pagamento della cau-zione, la Provincia era consapevole che le problematiche emerse nell'esecu-zione dell'appalto non erano riconducibili a un inadempimento dell'appalta-trice, ma a «difetti di progettazione dell'intervento»;− sia al momento del deposito del ricorso per decreto ex art. 633 c.p.c.che al momento della costituzione nel giudizio di opposizione a decreto in-giuntivo, la Provincia aveva taciuto il già avvenuto rinvio a giudizio del pro-gettista dell'opera e del direttore dei lavori (assolti, va ricordato, dal Tribu-nale di Camerino con sentenza 19 novembre 2012 n. — _Corte di Cassazione — civile, sez. 1, n. 29102/2026_ (passaggio letto nel testo integrale della pronuncia)
-- in quanto le situazioni poste a confronto sarebbero in tutto sovrapponibili, coincidendo l'oggetto della tutela (compensi professionali) e sussistendo, anche per il processo amministrativo, l'esigenza di dotare il professionista «di un efficiente strumento procedurale, aggiuntivo alla procedura finalizzata all'emissione di un decreto ingiuntivo ex art. 633 c.p.c., dato dalla via del ricorso al capo dell'ufficio giudiziario adito per il processo». — _Corte costituzionale, n. 96/2008_ (passaggio letto nel testo integrale della pronuncia)
-- 231 (Attuazione della direttiva 2000/35/CE relativa alla lotta contro i ritardi di pagamento nelle transazioni commerciali), dell'ultimo comma dell'art. 633 del codice di procedura civile, con la conseguente utilizzabilità del decreto ingiuntivo anche nei casi in cui la notifica debba essere fatta fuori dal territorio italiano; che la difesa erariale ha quindi chiesto alla Corte di voler restituire gli atti al Tribunale di Milano per una nuova valutazione della rilevanza della questione nel giudizio a quo, alla luce del nuovo quadr — _Corte costituzionale, n. 299/2003_ (passaggio letto nel testo integrale della pronuncia)
-- rimane nella disponibilità del giudice stesso, anche se i presupposti che giustificano la concessione dei due provvedimenti sono entrambi individuabili nell'art. 633 cod. proc. civ. Infatti l'art. — _Corte costituzionale, n. 65/1996_ (passaggio letto nel testo integrale della pronuncia)
-- civ., rispettivamente sul foro generale delle persone fisiche(concernente la residenza e il domicilio nonché, ove sconosciuti, la dimora delconvenuto) e sul foro facoltativo per le cause relative a diritti di obbligazione– e dopo aver evocato, sempre in linea generale, l’art.637 cod. proc. civ. (sulforo facoltativo per i crediti degli avvocati e dei notai), ha aggiunto che «nelcaso di specie, qualora si volesse prendere in considerazione il foro generaledelle persone fisiche, alla luce della residenza della sig.ra Virna Cecchini,sarebbe competente a decidere il Giudice di pace di Roma» (pag.2 dell’atto dicitazione in opposizione, cit.), — _Corte di Cassazione — civile, sez. 3, n. 19040/2026_ (passaggio letto nel testo integrale della pronuncia)
-- L’opponente sostenne, in particolare, che ilTribunale adito non fosse territorialmente competente, non essendoapplicabile alla specie il foro previsto dall’art. 637 c.p.c.; che fosseinesistente il titolo fatto valere, nulla la convenzione alla data delconferimento dell’incarico e inammissibile il ricorso per decreto ingiuntivo;che mancasse l’impegno di spesa e la copertura finanziaria ai sensidell’art. — _Corte di Cassazione — civile, sez. 2, n. 12660/2026_ (passaggio letto nel testo integrale della pronuncia)
+- L'art. 637, comma terzo, codice di procedura civile, che consente agli avvocati e procuratori, per il pagamento di onorari professionali, di proporre domanda di ingiunzione contro i propri clienti al giudice competente per valore del luogo dove ha sede il consiglio dell'ordine, (attribuendo in tal modo ai primi una facolta' di scelta riguardo al giudice competente per territorio) non viola l'art. 24 della Costituzione: infatti nei confronti di tutti gli esercenti la professione legale iscritti nei relativi albi si puo' e si deve presupporre una generica fiducia come riflesso delle qualita' da essi normalmente possedute con la conseguenza che la necessita' imposta al cliente dal citato art. 637, c.p.c., non incide sul criterio di scelta del difensore "intuitu personae". — _Corte costituzionale, n. 137/1975_ (massima: fatti e motivazione della decisione non letti)
+
+## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
+- «del Codice di procedura civile», sono inserite le seguenti: «, salvo quanto previsto dal comma 1.1»; 2) dopo il comma 1, è inserito il seguente: «1.1 Per i provvedimenti dell’autorità giudiziaria recanti condanna al pagamento di somme e valori e ad altre prestazioni o alla consegna di beni di qualsiasi natura, compresi i provvedimenti di cui all’articolo 633 del Codice di procedura civile, la registrazione è eseguita, in deroga alla previsione di cui all’articolo 16, comma 1, a prescindere dal pagamento dell’imposta. — _Agenzia delle Entrate, circolare n. 2 del 14/03/2025_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - Regola di Lex «decreto_ingiuntivo»
@@ -60,8 +65,9 @@
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
-- 1 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte di Cassazione — civile, sez. 3, n. 28758/2026.
+- Sezioni senza fonte: Questioni interpretative.
+- Corte costituzionale, n. 137/1975: disponibile solo la massima; fatti e motivazione non letti.
+- 41 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 29102/2026, Corte costituzionale, n. 96/2008, Corte costituzionale, n. 299/2003, Corte costituzionale, n. 65/1996, Corte di Cassazione — civile, sez. 3, n. 19040/2026, Corte di Cassazione — civile, sez. 2, n. 12660/2026.
 
 ## Fonti con versione
 - art. 633 c.p.c. (Condizioni di ammissibilità) — testo vigente, aggiornamento archivio 05/03/2026, versione `650f7095d9bfba54` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art633
@@ -80,18 +86,10 @@
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
 - art. 637 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `3798af16206abf88` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art637
 - art. 1218 c.c. (Responsabilità del debitore) — testo vigente, aggiornamento archivio n.d., versione `c49340df4521815e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1218
-- Corte costituzionale, n. 78/2012 (testo integrale) — versione `cc1:546f2629ef64` — https://www.cortecostituzionale.it/scheda-pronuncia/2012/78
-- Corte di Cassazione — civile, sez. 1, n. 29102/2026 (testo integrale) — versione `e2a228abfdb5a872` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129102O&rows=1&wt=json
-- Corte costituzionale, n. 96/2008 (testo integrale) — versione `cc1:28b7f4a445f5` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/96
-- Corte costituzionale, n. 299/2003 (testo integrale) — versione `cc1:95706fadab4b` — https://www.cortecostituzionale.it/scheda-pronuncia/2003/299
-- Corte costituzionale, n. 65/1996 (testo integrale) — versione `cc1:4d8661524750` — https://www.cortecostituzionale.it/scheda-pronuncia/1996/65
-- Corte di Cassazione — civile, sez. 3, n. 19040/2026 (testo integrale) — versione `fa27630e6a2bc93a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026319040O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 12660/2026 (testo integrale) — versione `22e41421ba5d5a99` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026212660O&rows=1&wt=json
+- Corte costituzionale, n. 137/1975 (testo integrale) — versione `cc1:baeb736d6330` — https://www.cortecostituzionale.it/scheda-pronuncia/1975/137
+- Agenzia delle Entrate, circolare n. 2 del 14/03/2025 (documento di prassi) — versione `7a85dcc103416b24` — https://www.agenziaentrate.gov.it/portale/marzo-2025-circolari
 
 ## Cronologia delle revisioni
-- r1 · 24/11/2026 00:20 · prima generazione
-- r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
-- r3 · 24/11/2026 01:12 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 24/11/2026 04:04 · fonti cambiate: norma:cc:1218, norma:cc:2935, norma:cc:2943, norma:cc:2946, pronuncia:Corte costituzionale|78/2012, pronuncia:Corte costituzionale|137/1975, pronuncia:Corte costituzionale|410/2005, pronuncia:Corte costituzionale|50/2010
 - r5 · 24/11/2026 04:13 · fonti cambiate: pronuncia:Corte costituzionale|78/2012
 - r6 · 24/11/2026 04:14 · fonti cambiate: pronuncia:Corte costituzionale|78/2012
@@ -100,3 +98,15 @@
 - r9 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 24/11/2026 04:46 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 24/11/2026 05:34 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 25/11/2026 12:33 · fonti cambiate: prassi:Agenzia delle Entrate|Circolare 2/2025
+- r13 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|137/1975, pronuncia:Corte costituzionale|410/2005, pronuncia:Corte costituzionale|299/2003, pronuncia:Corte costituzionale|65/1996
+- r15 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r17 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r18 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|137/1975, pronuncia:Corte costituzionale|410/2005, pronuncia:Corte costituzionale|96/2008, pronuncia:Corte di Cassazione — civile|12660/2026, pronuncia:Corte di Cassazione — civile|19040/2026, pronuncia:Corte di Cassazione — civile|29102/2026
+- r19 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|137/1975, pronuncia:Corte costituzionale|78/2012
+- r20 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r21 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r22 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r23 · 26/11/2026 15:59 · contenuto delle regole cambiato con le stesse fonti

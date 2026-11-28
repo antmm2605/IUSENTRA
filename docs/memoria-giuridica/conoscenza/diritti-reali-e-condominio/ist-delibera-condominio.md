@@ -1,27 +1,34 @@
 # Impugnazione della delibera condominiale (art. 1137)
 
-- ID: `ist-delibera-condominio` · materia: diritti reali e condominio · revisione 7 · ultimo controllo 25/11/2026 14:39
-- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-delibera-condominio` · materia: diritti reali e condominio · revisione 17 · ultimo controllo 28/11/2026 19:00
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1137 c.c., art. 71-quater disp. att. c.c., art. 5 d.lgs. 28/2010.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: impugnazione della delibera condominiale · delibera annullabile · delibera nulla · mediazione condominiale
+- «L'assemblea ha approvato lavori costosi senza la maggioranza necessaria.»
+- «Non mi hanno convocato all'assemblea e hanno deciso delle spese a mio carico.»
+- «Ho votato contro la ripartizione delle spese approvata in assemblea.»
 
 ## Presupposti
 - Mediazione obbligatoria: la controversia in materia di condominio rientra nell'elenco dell'art. 5, comma 1, d.lgs. 28/2010; l'esperimento del procedimento di mediazione è condizione di procedibilità della domanda. — _art. 5 d.lgs. 28/2010, comma 1; art. 5 d.lgs. 28/2010, comma 2_ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
-- La domanda di mediazione, dal momento in cui la comunicazione perviene alle altre parti, impedisce la decadenza per una sola volta: va depositata entro i trenta giorni. — _art. 8 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
+- La domanda di mediazione impedisce la decadenza per una sola volta e solo dal momento in cui la comunicazione perviene a conoscenza delle altre parti: deve pervenire al condominio entro i trenta giorni, non basta depositarla. — _art. 8 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 - L'incompetenza per materia, valore e territorio si eccepisce, a pena di decadenza, nella comparsa di risposta tempestivamente depositata; l'eccezione di incompetenza per territorio deve indicare il giudice competente. — _art. 38 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Il convenuto propone nella comparsa di risposta, a pena di decadenza, le domande riconvenzionali e le eccezioni processuali e di merito non rilevabili d'ufficio. — _art. 167 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Mancata mediazione obbligatoria: l'improcedibilità è eccepita dal convenuto, a pena di decadenza, o rilevata d'ufficio dal giudice non oltre la prima udienza. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- Contro le deliberazioni contrarie alla legge o al regolamento di condominio ogni condomino assente, dissenziente o astenuto può adire l'autorità giudiziaria chiedendone l'annullamento nel termine perentorio di trenta giorni, che decorre dalla data della deliberazione per i dissenzienti o astenuti e dalla data di comunicazione della deliberazione per gli assenti. — _art. 1137 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'improcedibilità è eccepita dal convenuto, a pena di decadenza, o rilevata d'ufficio dal giudice non oltre la prima udienza. — _art. 5 d.lgs. 28/2010_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - La delibera contraria alla legge o al regolamento si impugna davanti all'autorità giudiziaria nel termine perentorio di trenta giorni, che decorre dalla data della deliberazione per i dissenzienti o astenuti e dalla data di comunicazione per gli assenti. — _art. 1137 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -36,19 +43,17 @@ _Sezione mancante: nessun dato da raccogliere indicato dalle regole._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Il Tribunale di Torino, nellacontumacia del convenuto Condominio, aveva accolto l’impugnazioneex art. 1137 c.c. avanzata dalla condomina Imasaf S.p.a. — _Corte di Cassazione — civile, sez. 2, n. 28134/2026_ (passaggio letto nel testo integrale della pronuncia)
-- - Dall’approvazione del rendiconto annuale dell’amministratore,pertanto, per effetto della vincolatività tipica dell’atto collegialestabilita dal primo comma dell’art. 1137 c.c., discende l’insorgenza, equindi anche la prova, dell’obbligazione in base alla quale ciascunodei condomini è tenuto a contribuire alle spese ordinarie per laconservazione e la manutenzione delle parti comuni dell'edificio o perla prestazione dei servizi nell’interesse comune (Cass. — _Corte di Cassazione — civile, sez. 2, n. 28135/2026_ (passaggio letto nel testo integrale della pronuncia)
-- - La causa ha ad oggetto l’impugnazione ex art. 1137 c.c. propostadinanzi al Tribunale di Milano dai condomini Anna Adele Appiotti eCarlo Polimene (comproprietari in regime di multiproprietà e/o diproprietà turnaria di un appartamento compreso nel complessocondominiale Portorotondo Gardens) avverso una deliberadell’assemblea del 14 novembre 2010 con la quale erano statiapprovati i rendiconti e i relativi — _Corte di Cassazione — civile, sez. 2, n. 28136/2026_ (passaggio letto nel testo integrale della pronuncia)
-- a pronunciato la seguente nel giudizio di legittimità costituzionale, degli articoli 1137, 1334 e 1335 del codice civile promosso dal Giudice istruttore del Tribunale ordinario di Catania, nel procedimento vertente tra D.S.G. — _Corte costituzionale, n. 52/2014_ (passaggio letto nel testo integrale della pronuncia)
-- Il giudice rimettente ricorda che la Corte costituzionale ha già affermato (esaminando il termine di decadenza stabilito dall'art. 1137 del codice civile per l'impugnazione delle delibere dell'assemblea dei condomini) che la sospensione dei termini nel periodo feriale, disciplinata dall'art. — _Corte costituzionale, n. 268/1993_ (passaggio letto nel testo integrale della pronuncia)
-- 742 ("Sospensione dei termini processuali nel periodo feriale"), nella parte in cui non dispone che la sospensione ivi prevista si applichi anche al termine di 30 giorni, di cui all'ultimo comma dell'art. 1137 del codice civile, in tema di impugnazione delle delibere dell'assemblea condominiale. — _Corte costituzionale, n. 49/1990_ (passaggio letto nel testo integrale della pronuncia)
+- Va dunque enunciato il seguente principio di diritto:non rientra tra le attribuzioni dell’assemblea, agli effetti dell’art. 1135c.c., la costituzione, mediante deliberazione approvata amaggioranza, di un “fondo cassa morosi”, che obblighi i solicondomini in regola con i pagamenti a sopperire al mancatoversamento delle quote condominiali gravanti sui restantipartecipanti, senza che abbia rilievo, in rapporto alla valutazione dilegittimità consentita dall’art. 1137 c.c., la motivazione espressa asostegno della decisione collegiale adottata. — _Corte di Cassazione — civile, sez. 2, n. 28134/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- Tale principio deve ritenersi applicabile al caso in esame che riguarda la previsione dell'art. 1137 del codice civile, il quale fissa, a pena di decadenza, il termine di trenta giorni per l'impugnativa delle delibere dell'assemblea condominiale. — _Corte costituzionale, n. 49/1990_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - Regola di Lex «impugnazione_delibera»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Termini, Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
-- Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
+- 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 28135/2026, Corte di Cassazione — civile, sez. 2, n. 28136/2026, Corte costituzionale, n. 52/2014, Corte costituzionale, n. 268/1993, Corte di Cassazione — civile, sez. 3, n. 29672/2026, Corte di Cassazione — civile, sez. 3, n. 29096/2026.
+- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 1137 c.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `c5a34de58d8757ce` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1137!vig=2022-10-17
@@ -67,10 +72,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
 - Corte di Cassazione — civile, sez. 2, n. 28134/2026 (testo integrale) — versione `7b876f209a3c6f99` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228134S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 28135/2026 (testo integrale) — versione `ae33f4c650a43414` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228135S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 28136/2026 (testo integrale) — versione `96796078334f683d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228136S&rows=1&wt=json
-- Corte costituzionale, n. 52/2014 (testo integrale) — versione `cc1:5bb5ad76c14a` — https://www.cortecostituzionale.it/scheda-pronuncia/2014/52
-- Corte costituzionale, n. 268/1993 (testo integrale) — versione `cc1:98639ad8eadf` — https://www.cortecostituzionale.it/scheda-pronuncia/1993/268
 - Corte costituzionale, n. 49/1990 (testo integrale) — versione `cc1:a05cab50cfee` — https://www.cortecostituzionale.it/scheda-pronuncia/1990/49
 
 ## Cronologia delle revisioni
@@ -80,4 +81,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r4 · 24/11/2026 04:20 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cpc:115, norma:cpc:116
 - r6 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
-- r7 · 25/11/2026 14:39 · fonti cambiate: norma:dlgs28:8
+- r7 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9, norma:dlgs28:8
+- r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|98/2014, pronuncia:Corte costituzionale|268/1993
+- r10 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28134/2026
+- r11 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:23, norma:cpc:447bis, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|52/2014, pronuncia:Corte costituzionale|98/2014, pronuncia:Corte di Cassazione — civile|28135/2026, pronuncia:Corte di Cassazione — civile|28136/2026
+- r13 · 26/11/2026 05:36 · fonti cambiate: pronuncia:Corte costituzionale|98/2014
+- r14 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28134/2026, pronuncia:Corte costituzionale|98/2014
+- r15 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:23, norma:cpc:447bis
+- r17 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

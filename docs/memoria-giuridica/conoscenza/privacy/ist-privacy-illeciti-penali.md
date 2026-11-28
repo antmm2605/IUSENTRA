@@ -1,0 +1,70 @@
+# Illeciti penali
+
+- ID: `ist-privacy-illeciti-penali` · materia: privacy · revisione 8 · ultimo controllo 28/11/2026 19:00
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 167 d.lgs. 196/2003, art. 167-bis d.lgs. 196/2003, art. 167-ter d.lgs. 196/2003, art. 168 d.lgs. 196/2003.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: trattamento illecito di dati · diffusione illecita di dati personali · acquisizione fraudolenta di dati · falso al Garante
+- «Un ex dipendente ha portato via l'archivio clienti e lo usa per farmi concorrenza.»
+- «Qualcuno ha diffuso in rete i dati di migliaia di clienti della mia azienda.»
+- «Hanno pubblicato i miei dati personali per danneggiarmi.»
+
+## Presupposti
+- Salvo che il fatto costituisca più grave reato, chiunque, al fine di trarre per sé o per altri profitto ovvero di arrecare danno all'interessato, operando in violazione di quanto disposto dagli articoli 123, 126 e 130 o dal provvedimento di cui all'articolo 129 arreca nocumento all'interessato, è punito con la reclusione da sei mesi a un anno e sei mesi. — _art. 167 d.lgs. 196/2003_ (frase esatta del testo vigente (ancora letterale controllata))
+- Salvo che il fatto costituisca più grave reato, chiunque, al fine di trarre per sé o per altri profitto ovvero di arrecare danno all'interessato, procedendo al trattamento dei dati personali di cui agli articoli 9 e 10 del Regolamento in violazione delle disposizioni di cui agli articoli 2-sexies e 2-octies, o delle misure di garanzia di cui all'articolo 2-septies ... arreca nocumento all'interessato, è punito con la reclusione da uno a tre anni. — _art. 167 d.lgs. 196/2003_ (frase esatta del testo vigente (ancora letterale controllata))
+- Il Pubblico ministero, quando ha notizia dei reati di cui ai commi 1, 2 e 3, ne informa senza ritardo il Garante. — _art. 167 d.lgs. 196/2003_ (frase esatta del testo vigente (ancora letterale controllata))
+- Quando per lo stesso fatto è stata applicata a norma del presente codice o del Regolamento a carico dell'imputato o dell'ente una sanzione amministrativa pecuniaria dal Garante e questa è stata riscossa, la pena è diminuita. — _art. 167 d.lgs. 196/2003_ (frase esatta del testo vigente (ancora letterale controllata))
+- Salvo che il fatto costituisca più grave reato, chiunque comunica o diffonde al fine di trarre profitto per sé o altri ovvero al fine di arrecare danno, un archivio automatizzato o una parte sostanziale di esso contenente dati personali oggetto di trattamento su larga scala, in violazione degli articoli 2-ter, 2-sexies e 2-octies, è punito con la reclusione da uno a sei anni. — _art. 167-bis d.lgs. 196/2003_ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+- Salvo che il fatto costituisca più grave reato, la pena di cui al comma 2 si applica altresì a chiunque, al fine di trarre per sé o per altri profitto ovvero di arrecare danno all'interessato, procedendo al trasferimento dei dati personali verso un paese terzo o un'organizzazione internazionale al di fuori dei casi consentiti ai sensi degli articoli 45, 46 o 49 del Regolamento, arreca nocumento all'interessato. — _art. 167 d.lgs. 196/2003_ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Termini
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
+
+## Rimedi e forme
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
+
+## Giudice e rito
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 31411/2026, Corte di Cassazione — penale, sez. 5, n. 29683/2025, Corte costituzionale, n. 66/2009, Corte di Cassazione — penale, sez. 2, n. 27240/2025, Corte di Cassazione — penale, sez. 3, n. 46188/2023, Corte di Cassazione — civile, sez. L, n. 18168/2023.
+
+## Fonti con versione
+- art. 167 d.lgs. 196/2003 (Trattamento illecito di dati) — testo vigente, aggiornamento archivio 21/11/2026, versione `c3295e934886f2ca` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art167
+- art. 167-bis d.lgs. 196/2003 (Comunicazione e diffusione illecita di dati personali oggetto di trattamento su larga scala) — testo vigente, aggiornamento archivio 21/11/2026, versione `39992edd2d0d5002` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art167bis
+- art. 167-ter d.lgs. 196/2003 (Acquisizione fraudolenta di dati personali oggetto di trattamento su larga scala) — testo vigente, aggiornamento archivio 21/11/2026, versione `182d3d6c0e75b551` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art167ter
+- art. 168 d.lgs. 196/2003 (Falsità nelle dichiarazioni al Garante e interruzione dell'esecuzione dei compiti o dell'esercizio dei poteri del Garante) — testo vigente, aggiornamento archivio 21/11/2026, versione `add748efa690fc68` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art168
+- art. 170 d.lgs. 196/2003 (Inosservanza di provvedimenti del Garante) — testo vigente, aggiornamento archivio 21/11/2026, versione `0471e8eea61e1e03` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art170
+- art. 171 d.lgs. 196/2003 (Violazioni delle disposizioni in materia di controlli a distanza e indagini sulle opinioni dei lavoratori) — testo vigente, aggiornamento archivio 21/11/2026, versione `cff201451a69c4c5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art171
+- art. 172 d.lgs. 196/2003 (Pene accessorie) — testo vigente, aggiornamento archivio 21/11/2026, versione `2163a11b23e35631` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art172
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte costituzionale|66/2009, pronuncia:Corte di Cassazione — penale|11431/2025, pronuncia:Corte di Cassazione — penale|27240/2025, pronuncia:Corte di Cassazione — penale|29683/2025, pronuncia:Corte di Cassazione — penale|31411/2026, pronuncia:Corte di Cassazione — penale|44012/2023
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|66/2009, pronuncia:Corte di Cassazione — penale|11431/2025, pronuncia:Corte di Cassazione — penale|27240/2025, pronuncia:Corte di Cassazione — penale|44012/2023
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2947, norma:dlgs206:76, norma:cc:2934, norma:cc:2946, norma:cpc:9, norma:privacy:140bis, norma:privacy:152
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — penale|29683/2025, pronuncia:Corte di Cassazione — penale|31411/2026
+- r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2947, norma:dlgs206:76

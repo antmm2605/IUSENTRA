@@ -1,12 +1,18 @@
 # Arbitro Bancario Finanziario (ABF)
 
-- ID: `ist-abf` · materia: bancario e finanziario · revisione 2 · ultimo controllo 25/11/2026 14:39
+- ID: `ist-abf` · materia: bancario e finanziario · revisione 10 · ultimo controllo 28/11/2026 19:00
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** reclamo alla banca e, senza risposta soddisfacente, ricorso all'Arbitro Bancario Finanziario.
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: Arbitro Bancario Finanziario · ABF · ricorso all'Arbitro · risoluzione stragiudiziale delle controversie bancarie
+- «La banca mi ha addebitato una commissione che ritengo illegittima.»
+- «Hanno fatto un'operazione fraudolenta sul mio conto e la banca non rimborsa.»
+- «La finanziaria non mi restituisce i costi dopo l'estinzione anticipata del prestito.»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- La Banca d'Italia, quando riceve un esposto da parte della clientela dei soggetti di cui al comma 1, indica all'esponente la possibilità di adire i sistemi previsti dal presente articolo. — _art. 128-bis d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
@@ -19,7 +25,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Banche e intermediari aderiscono a sistemi di risoluzione stragiudiziale delle controversie con la clientela; il ricorso non pregiudica gli altri mezzi di tutela e vale come condizione di procedibilità alternativa alla mediazione. — _art. 128-bis d.lgs. 385/1993 (TUB)_ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -33,14 +39,16 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «ban_abf»
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 1 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 218/2011.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 128-bis d.lgs. 385/1993 (TUB) (Risoluzione delle controversie) — testo vigente, aggiornamento archivio n.d., versione `2a2f1de4643063d7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art128bis
@@ -50,3 +58,11 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · fonti cambiate: norma:bdiabf:I.4, norma:bdiabf:VI.1
+- r3 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:20 · fonti cambiate: norma:dlgs206:33, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r8 · 25/11/2026 13:40 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs206:33

@@ -1,9 +1,15 @@
 # Danno da attività pericolose (art. 2050 c.c.)
 
-- ID: `ist-attivita-pericolose` · materia: responsabilità civile · revisione 4 · ultimo controllo 25/11/2026 14:39
-- Stato: lacune · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-attivita-pericolose` · materia: responsabilità civile · revisione 14 · ultimo controllo 28/11/2026 19:00
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda di risarcimento contro chi esercita l'attività, con la presunzione di responsabilità dell'art. 2050 c.c.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: responsabilità per attività pericolose · danno da attività pericolosa · risarcimento per fatto illecito · responsabilità presunta
+- «Sono stato ferito da una scheggia durante lavori con esplosivi vicino a casa mia.»
+- «Un incendio partito da un deposito di carburante ha danneggiato il mio capannone.»
+- «Durante uno spettacolo pirotecnico un petardo ha colpito mio figlio.»
 
 ## Presupposti
 - È diversa dalla responsabilità per le cose in custodia, che riguarda il danno causato dalla cosa e si supera provando il caso fortuito. — _art. 2051 c.c._ (ancora letterale trovata nel testo vigente)
@@ -24,7 +30,7 @@
 - Chi cagiona danno nello svolgimento di un'attività pericolosa, per sua natura o per la natura dei mezzi adoperati, risarcisce il danno se non prova di avere adottato tutte le misure idonee a evitarlo: il danneggiato prova l'attività, il danno e il nesso; spetta a chi la esercita la prova liberatoria. — _art. 2050 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Ed è diversa dalla regola generale del fatto illecito, dove il danneggiato deve provare il dolo o la colpa di chi ha causato il danno. — _art. 2043 c.c._ (ancora letterale trovata nel testo vigente)
@@ -44,11 +50,7 @@ _Sezione mancante: nessun punto su competenza o rito verificato._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Con il secondo motivo la ricorrente incidentale denunzia violazionee falsa applicazione dell’art. 2947 c.c., rimproverando alla Corted’appello di non avere tenuto conto, nel valutare l’eccezione diprescrizione, che si trattava nella specie di responsabilitàextracontrattuale.4. — _Corte di Cassazione — civile, sez. 2, n. 29413/2026_ (passaggio letto nel testo integrale della pronuncia)
-- il motivoè inammissibile per difetto di specificità.La sentenza d'appello, infatti, dà atto che nessuna censura è stata svoltaverso la parte della decisione di primo grado in cui è stata esclusa laresponsabilità contrattuale del socio di maggioranza MEF ai sensidell'articolo 2947 c.c. né verso la parte che ne avrebbe escluso laresponsabilità in quanto presidente del consiglio di amministrazione oquale componente dello stesso, né contiene alcun riferimento all’art.2380-bis c.c.Il ricorrente non deduce in quale atto avrebbe posto la questionedell'inapplicabilità della norma di interpretazione autentica, né producel’atto di appell — _Corte di Cassazione — civile, sez. 3, n. 28140/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2395, comma 2, 2407, comma 3, c.c.), posto che l'"atto che ha pregiudicato il socio o il terzo" cui la norma si riferisce per individuare il dies a quo di decorrenza del termine prescrizionale, non poteva che essere ricondotto al "fatto illecito" di cui all'art. 2947 comma 1 c.c., necessariamente inclusivo di nesso di causalità e danno, dalla cui conoscenza il termine inizia a decorrere». — _Corte costituzionale, n. 115/2024_ (passaggio letto nel testo integrale della pronuncia)
-- 297); che, pertanto, essendo vigente il regime di prescrizione quinquennale di diritto comune (art. 2947 cod. civ.) al momento della proposizione dell'azione risarcitoria di che trattasi, è a quel regime - e non alla sopravvenuta disciplina di cui al censurato art. — _Corte costituzionale, n. 57/2015_ (passaggio letto nel testo integrale della pronuncia)
-- in caso di rigetto delle questioni sollevate, sarebbe preclusa la costituzione di parte civile nel procedimento penale divenendo automatica l'archiviazione del medesimo e sarebbe, altresì, preclusa l'azione civile in ossequio ai principi giurisprudenziali di legittimità elaborati in materia di prescrizione dell'azione civile nel giudizio civile ex art. 2947 codice civile. — _Corte costituzionale, n. 324/2008_ (passaggio letto nel testo integrale della pronuncia)
+- In tale prospettiva, l'interpretazione che il diritto vivente ha dato dell'art. 2947 cod. civ., in raccordo con l'art. 2935 cod. civ. - con riguardo a talune vicende risarcitorie, che hanno tratto la loro origine soprattutto dai danni alla persona lungolatenti (ex plurimis, Corte di cassazione, sezione terza civile, ordinanza 29 gennaio 2024, n. 2725; sentenza 17 febbraio 2023, n. 5119; sentenza 2 settembre 2022, n. 25887), ma che hanno toccato anche altri ambiti (per un'estensione agli illeciti anticoncorrenziali, Corte di cassazione, sezione prima civile, ordinanza 19 ottobre 2022, n. 30783; sentenza 3 aprile 2020, n. 7677; per l'allargamento alla responsabilità contrattuale, Corte di cassazione, sezione seconda civile, n. 5504 del 2012, sezione terza civile, sentenze 5 dicembre 2011, n. 26020 e n. 10493 del 2006, sezione prima civile, sentenza 29 agosto 1995, n. 9060) - deriva proprio dall'esigenza di potenziare, in quei contesti, la tutela del danneggiato. — _Corte costituzionale, n. 115/2024_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - Regola di Lex «rc_attivita_pericolose»
@@ -56,6 +58,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Giudice e rito, Questioni interpretative.
+- 19 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28246/2026, Corte di Cassazione — civile, sez. 3, n. 26825/2026, Corte costituzionale, n. 23/2010, Corte costituzionale, n. 423/2000, Corte costituzionale, n. 79/1992, Corte di Cassazione — civile, sez. 3, n. 28768/2026.
+- 2 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte di Cassazione — civile, sez. 5, n. 25670/2026, Corte costituzionale, n. 96/2025.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 2050 c.c. (Responsabilità per l'esercizio di attività pericolose) — testo vigente, aggiornamento archivio n.d., versione `8c9a88bb01ed4377` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2050
@@ -74,14 +79,20 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte di Cassazione — civile, sez. 2, n. 29413/2026 (testo integrale) — versione `d9155ed5cc156f6d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229413O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28140/2026 (testo integrale) — versione `76c4c4a567c13b96` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328140O&rows=1&wt=json
 - Corte costituzionale, n. 115/2024 (testo integrale) — versione `cc1:076141043cdf` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/115
-- Corte costituzionale, n. 57/2015 (testo integrale) — versione `cc1:84a0b848f878` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/57
-- Corte costituzionale, n. 324/2008 (testo integrale) — versione `cc1:7dd5f33ff0ce` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/324
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 04:24 · prima generazione
 - r2 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 24/11/2026 05:39 · contenuto delle regole cambiato con le stesse fonti
-- r4 · 25/11/2026 14:39 · fonti cambiate: norma:cc:2051
+- r4 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte costituzionale|23/2010, pronuncia:Corte costituzionale|423/2000, pronuncia:Corte costituzionale|79/1992, pronuncia:Corte di Cassazione — civile|25670/2026, pronuncia:Corte di Cassazione — civile|26825/2026, pronuncia:Corte di Cassazione — civile|28246/2026, pronuncia:Corte costituzionale|115/2024, pronuncia:Corte costituzionale|324/2008, pro
+- r5 · 25/11/2026 12:44 · fonti cambiate: norma:cc:2051
+- r6 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|156/1999, pronuncia:Corte costituzionale|178/2022, pronuncia:Corte di Cassazione — civile|28542/2026, pronuncia:Corte costituzionale|423/2000, pronuncia:Corte costituzionale|79/1992, pronuncia:Corte di Cassazione — civile|25670/2026, pronuncia:Corte di Cassazione — civile|26825/2026
+- r8 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29682/2026, pronuncia:Corte di Cassazione — penale|40573/2026, pronuncia:Corte di Cassazione — penale|40661/2026, pronuncia:Corte costituzionale|178/2022, pronuncia:Corte di Cassazione — civile|28542/2026
+- r9 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|156/1999, pronuncia:Corte costituzionale|23/2010, pronuncia:Corte di Cassazione — civile|28246/2026, pronuncia:Corte di Cassazione — civile|29682/2026, pronuncia:Corte di Cassazione — penale|40573/2026, pronuncia:Corte di Cassazione — penale|40661/2026
+- r11 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|115/2024
+- r12 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

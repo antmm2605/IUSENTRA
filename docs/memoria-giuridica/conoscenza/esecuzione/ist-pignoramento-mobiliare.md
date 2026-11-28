@@ -1,9 +1,15 @@
 # Pignoramento mobiliare presso il debitore
 
-- ID: `ist-pignoramento-mobiliare` · materia: esecuzione · revisione 2 · ultimo controllo 25/11/2026 14:39
-- Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-pignoramento-mobiliare` · materia: esecuzione · revisione 9 · ultimo controllo 28/11/2026 19:00
+- Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta all'ufficiale giudiziario di pignoramento mobiliare, poi iscrizione a ruolo e istanza di vendita.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: pignoramento mobiliare · pignoramento presso il debitore · pignoramento dei beni mobili · accesso dell'ufficiale giudiziario
+- «Il debitore non paga ma ha in casa mobili e oggetti di valore.»
+- «Il negozio del mio debitore è pieno di merce: posso farla bloccare?»
+- «È venuto l'ufficiale giudiziario a casa mia e ha elencato i mobili.»
 
 ## Presupposti
 - Non si possono pignorare i beni indicati dalla legge (fra gli altri: anello nuziale, vestiti, letti, tavoli e sedie per i pasti, frigorifero, lavatrice, utensili di casa). — _art. 514 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -20,7 +26,8 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Ricevuto il verbale, il creditore iscrive a ruolo il processo entro quindici giorni dalla consegna, a pena di inefficacia del pignoramento. — _art. 518 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- art. 513 c.p.c.: le parole stampate nel testo fra doppie parentesi sono una modifica dell'art. 27 d.lgs. 116/2017 che entra in vigore il 31 ottobre 2027. Fino al 30 ottobre 2027 vale il testo anteriore: oggi «il presidente del tribunale o un giudice da lui delegato», dal 31 ottobre 2027 «il giudice di pace». — _art. 513 c.p.c._ (artt. 27 e 32, comma 3, d.lgs. 116/2017 (testo vigente: «Le disposizioni dell'articolo 27 entrano in vigore il 31 ottobre 2027»), letti nella biblioteca di consultazione)
+- art. 518 c.p.c.: le parole stampate nel testo fra doppie parentesi sono una modifica dell'art. 27 d.lgs. 116/2017 che entra in vigore il 31 ottobre 2027. Fino al 30 ottobre 2027 vale il testo anteriore: oggi «tribunale», dal 31 ottobre 2027 «giudice di pace». — _art. 518 c.p.c._ (artt. 27 e 32, comma 3, d.lgs. 116/2017 (testo vigente: «Le disposizioni dell'articolo 27 entrano in vigore il 31 ottobre 2027»), letti nella biblioteca di consultazione)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -34,14 +41,16 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «es_pignoramento_mobiliare»
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 14384/2025, Corte costituzionale, n. 343/2006, Corte costituzionale, n. 189/1994, Corte costituzionale, n. 84/1973, Corte di Cassazione — civile, sez. 1, n. 27069/2026, Corte di Cassazione — penale, sez. 6, n. 25015/2026.
+- Voci tolte perché riportavano come vigenti parole che entrano in vigore il 31 ottobre 2027 (art. 27 d.lgs. 116/2017): art. 513 c.p.c..
 
 ## Fonti con versione
 - art. 513 c.p.c. (Ricerca delle cose da pignorare) — testo vigente, aggiornamento archivio n.d., versione `d6b2fd7db533d88a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art513
@@ -53,3 +62,10 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:33 · fonti cambiate: pronuncia:Corte costituzionale|189/1994, pronuncia:Corte costituzionale|343/2006, pronuncia:Corte costituzionale|84/1973, pronuncia:Corte di Cassazione — civile|14384/2025, pronuncia:Corte di Cassazione — civile|27069/2026, pronuncia:Corte di Cassazione — penale|25015/2026
+- r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|414/1997, pronuncia:Corte costituzionale|492/1990, pronuncia:Corte di Cassazione — civile|14384/2025, pronuncia:Corte di Cassazione — penale|25015/2026
+- r6 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|189/1994, pronuncia:Corte costituzionale|343/2006, pronuncia:Corte costituzionale|414/1997, pronuncia:Corte costituzionale|492/1990, pronuncia:Corte costituzionale|84/1973, pronuncia:Corte di Cassazione — civile|27069/2026
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 15:22 · contenuto delle regole cambiato con le stesse fonti

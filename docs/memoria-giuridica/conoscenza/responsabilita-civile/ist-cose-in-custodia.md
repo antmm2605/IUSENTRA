@@ -1,12 +1,18 @@
 # Danno da cose in custodia (art. 2051) e insidia stradale
 
-- ID: `ist-cose-in-custodia` · materia: responsabilità civile · revisione 5 · ultimo controllo 25/11/2026 14:39
-- Stato: lacune · fonti dirette: 20 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cose-in-custodia` · materia: responsabilità civile · revisione 16 · ultimo controllo 28/11/2026 19:00
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di risarcimento al custode (ente proprietario della strada, esercente, condominio) e azione ex art. 2051 c.c.
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: danno da cosa in custodia · insidia stradale · responsabilità del custode · caduta per buca · fatto illecito
+- «Sono caduta per una buca sul marciapiede e mi sono rotta il polso.»
+- «Sono scivolato sul pavimento bagnato del supermercato.»
+- «Un ramo di un albero del parco è caduto sulla mia auto.»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- Qualunque fatto doloso o colposo, che cagiona ad altri un danno ingiusto, obbliga colui che ha commesso il fatto a risarcire il danno. — _art. 2043 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - La prescrizione va eccepita dalla parte: il giudice non può rilevarla d'ufficio, come ogni eccezione riservata alle parti. — _art. 2938 c.c.; art. 112 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -25,7 +31,7 @@ _Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
 - Il concorso di colpa del danneggiato riduce il risarcimento. — _art. 1227 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -44,18 +50,18 @@ _Sezione mancante: nessun punto su competenza o rito verificato._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Con il secondo motivo la ricorrente incidentale denunzia violazionee falsa applicazione dell’art. 2947 c.c., rimproverando alla Corted’appello di non avere tenuto conto, nel valutare l’eccezione diprescrizione, che si trattava nella specie di responsabilitàextracontrattuale.4. — _Corte di Cassazione — civile, sez. 2, n. 29413/2026_ (passaggio letto nel testo integrale della pronuncia)
-- il motivoè inammissibile per difetto di specificità.La sentenza d'appello, infatti, dà atto che nessuna censura è stata svoltaverso la parte della decisione di primo grado in cui è stata esclusa laresponsabilità contrattuale del socio di maggioranza MEF ai sensidell'articolo 2947 c.c. né verso la parte che ne avrebbe escluso laresponsabilità in quanto presidente del consiglio di amministrazione oquale componente dello stesso, né contiene alcun riferimento all’art.2380-bis c.c.Il ricorrente non deduce in quale atto avrebbe posto la questionedell'inapplicabilità della norma di interpretazione autentica, né producel’atto di appell — _Corte di Cassazione — civile, sez. 3, n. 28140/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 2395, comma 2, 2407, comma 3, c.c.), posto che l'"atto che ha pregiudicato il socio o il terzo" cui la norma si riferisce per individuare il dies a quo di decorrenza del termine prescrizionale, non poteva che essere ricondotto al "fatto illecito" di cui all'art. 2947 comma 1 c.c., necessariamente inclusivo di nesso di causalità e danno, dalla cui conoscenza il termine inizia a decorrere». — _Corte costituzionale, n. 115/2024_ (passaggio letto nel testo integrale della pronuncia)
-- 297); che, pertanto, essendo vigente il regime di prescrizione quinquennale di diritto comune (art. 2947 cod. civ.) al momento della proposizione dell'azione risarcitoria di che trattasi, è a quel regime - e non alla sopravvenuta disciplina di cui al censurato art. — _Corte costituzionale, n. 57/2015_ (passaggio letto nel testo integrale della pronuncia)
-- in caso di rigetto delle questioni sollevate, sarebbe preclusa la costituzione di parte civile nel procedimento penale divenendo automatica l'archiviazione del medesimo e sarebbe, altresì, preclusa l'azione civile in ossequio ai principi giurisprudenziali di legittimità elaborati in materia di prescrizione dell'azione civile nel giudizio civile ex art. 2947 codice civile. — _Corte costituzionale, n. 324/2008_ (passaggio letto nel testo integrale della pronuncia)
+- In tale prospettiva, l'interpretazione che il diritto vivente ha dato dell'art. 2947 cod. civ., in raccordo con l'art. 2935 cod. civ. - con riguardo a talune vicende risarcitorie, che hanno tratto la loro origine soprattutto dai danni alla persona lungolatenti (ex plurimis, Corte di cassazione, sezione terza civile, ordinanza 29 gennaio 2024, n. 2725; sentenza 17 febbraio 2023, n. 5119; sentenza 2 settembre 2022, n. 25887), ma che hanno toccato anche altri ambiti (per un'estensione agli illeciti anticoncorrenziali, Corte di cassazione, sezione prima civile, ordinanza 19 ottobre 2022, n. 30783; sentenza 3 aprile 2020, n. 7677; per l'allargamento alla responsabilità contrattuale, Corte di cassazione, sezione seconda civile, n. 5504 del 2012, sezione terza civile, sentenze 5 dicembre 2011, n. 26020 e n. 10493 del 2006, sezione prima civile, sentenza 29 agosto 1995, n. 9060) - deriva proprio dall'esigenza di potenziare, in quei contesti, la tutela del danneggiato. — _Corte costituzionale, n. 115/2024_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - Regola di Lex «rc_cose_in_custodia»
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Giudice e rito, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Questioni interpretative.
+- 19 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28768/2026, Corte di Cassazione — civile, sez. 3, n. 28542/2026, Corte di Cassazione — civile, sez. 3, n. 28246/2026, Corte costituzionale, n. 178/2022, Corte costituzionale, n. 156/1999, Corte di Cassazione — civile, sez. 1, n. 28954/2026.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 96/2025.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 2051 c.c. (Danno cagionato da cosa in custodia) — testo vigente, aggiornamento archivio n.d., versione `0d8e2da95364c8e0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2051
@@ -74,11 +80,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte di Cassazione — civile, sez. 2, n. 29413/2026 (testo integrale) — versione `d9155ed5cc156f6d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026229413O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 28140/2026 (testo integrale) — versione `76c4c4a567c13b96` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328140O&rows=1&wt=json
 - Corte costituzionale, n. 115/2024 (testo integrale) — versione `cc1:076141043cdf` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/115
-- Corte costituzionale, n. 57/2015 (testo integrale) — versione `cc1:84a0b848f878` — https://www.cortecostituzionale.it/scheda-pronuncia/2015/57
-- Corte costituzionale, n. 324/2008 (testo integrale) — versione `cc1:7dd5f33ff0ce` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/324
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -86,3 +88,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 24/11/2026 04:04 · fonti cambiate: norma:cc:2697, norma:cc:2935, norma:cc:2943, norma:cpc:167, norma:cpc:38
 - r4 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cc:2934, norma:cc:2938, norma:cpc:112, norma:cpc:115, norma:cpc:116
 - r5 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte costituzionale|156/1999, pronuncia:Corte costituzionale|178/2022, pronuncia:Corte di Cassazione — civile|28246/2026, pronuncia:Corte di Cassazione — civile|28542/2026, pronuncia:Corte di Cassazione — civile|28768/2026, pronuncia:Corte di Cassazione — civile|28954/2026, pronuncia:Corte costituzionale|115/2024, pronuncia:Corte costituzionale|3
+- r7 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40661/2026, pronuncia:Corte di Cassazione — civile|28954/2026
+- r9 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29682/2026, pronuncia:Corte di Cassazione — penale|40573/2026, pronuncia:Corte costituzionale|178/2022, pronuncia:Corte di Cassazione — civile|28542/2026
+- r10 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|156/1999, pronuncia:Corte di Cassazione — civile|28246/2026, pronuncia:Corte di Cassazione — civile|28768/2026, pronuncia:Corte di Cassazione — civile|29682/2026, pronuncia:Corte di Cassazione — penale|40573/2026, pronuncia:Corte di Cassazione — penale|40661/2026
+- r13 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|115/2024
+- r14 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

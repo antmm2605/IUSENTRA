@@ -1,0 +1,77 @@
+# Società in accomandita per azioni
+
+- ID: `ist-cc-societa-in-accomandita-per-azioni` · materia: società e impresa · revisione 6 · ultimo controllo 28/11/2026 19:00
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 2452 c.c., art. 2453 c.c., art. 2454 c.c., art. 2455 c.c..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: società in accomandita per azioni · socio accomandatario · accomandatari amministratori · denominazione sociale
+- «Sono socio accomandatario e amministratore di una società in accomandita per azioni: rispondo con i miei beni?»
+- «Gli azionisti vogliono revocare l'accomandatario dalla carica di amministratore.»
+
+## Presupposti
+- I soci accomandatari sono di diritto amministratori e sono soggetti agli obblighi degli amministratori della società per azioni. — _art. 2455 c.c._ (ancora letterale trovata nel testo vigente)
+- Nella società in accomandita per azioni i soci accomandatari rispondono solidalmente e illimitatamente per le obbligazioni sociali, e i soci accomandanti sono obbligati nei limiti della quota di capitale sottoscritta. — _art. 2452 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La denominazione della società è costituita dal nome di almeno uno dei soci accomandatari, con l'indicazione di società in accomandita per azioni. — _art. 2453 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Alla società in accomandita per azioni sono applicabili le norme relative alla società per azioni, in quanto compatibili con le disposizioni seguenti. — _art. 2454 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'atto costitutivo deve indicare i soci accomandatari. — _art. 2455 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'assemblea con la maggioranza indicata nell'articolo precedente provvede a sostituire l'amministratore che, per qualunque causa, ha cessato dal suo ufficio. — _art. 2457 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+
+## Termini
+- In caso di cessazione dall'ufficio di tutti gli amministratori, la società si scioglie se nel termine di centottanta giorni non si è provveduto alla loro sostituzione e i sostituti non hanno accettato la carica. — _art. 2458 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Rimedi e forme
+- La revoca degli amministratori deve essere deliberata con la maggioranza prescritta per le deliberazioni dell'assemblea straordinaria della società per azioni. — _art. 2456 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se la revoca avviene senza giusta causa, l'amministratore revocato ha diritto al risarcimento dei danni. — _art. 2456 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- I soci accomandatari non hanno diritto di voto per le azioni ad essi spettanti nelle deliberazioni dell'assemblea che concernono la nomina e la revoca dei sindaci ovvero dei componenti del consiglio di sorveglianza e l'esercizio dell'azione di responsabilità. — _art. 2459 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Giudice e rito
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+- In tema di società in accomandita per azioni all'art.2457 c.c., laddove, occupandosi della sostituzione degli amministratori da parte dell'assemblea, secondo le maggioranze ex lege previste, stabilisceche il «nuovo amministratore assume la qualità di socio accomandatario dal momento dell'accettazione della nomina». — _Corte di Cassazione — civile, sez. 1, n. 8559/2024_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- In tema di società in accomandita per azioni all'art. 2457 c.c., laddove, occupandosi della sostituzione degli amministratori da parte dell'assemblea, secondo le maggioranze ex lege previste, stabilisce che il «nuovo amministratore assume la qualità di socio accomandatario dal momento dell'accettazione della nomina». — _Corte di Cassazione — civile, sez. 1, n. 14592/2022_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 19072/2023, Corte costituzionale, n. 481/2005, Corte di Cassazione — civile, sez. 1, n. 8647/2025, Corte di Cassazione — civile, sez. 1, n. 2411/2025, Corte di Cassazione — civile, sez. 5, n. 22251/2024, Corte costituzionale, n. 53/2016.
+
+## Fonti con versione
+- art. 2452 c.c. (Responsabilità e partecipazioni) — testo vigente, aggiornamento archivio n.d., versione `74fa32aed53aafba` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2452
+- art. 2453 c.c. (Denominazione sociale) — testo vigente, aggiornamento archivio n.d., versione `7ba2fba8e67c4374` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2453
+- art. 2454 c.c. (Norme applicabili) — testo vigente, aggiornamento archivio n.d., versione `5f14b8af7418cbc9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2454
+- art. 2455 c.c. (Soci accomandatari) — testo vigente, aggiornamento archivio n.d., versione `e305403287805bd1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2455
+- art. 2456 c.c. (Revoca degli amministratori) — testo vigente, aggiornamento archivio n.d., versione `34280a761f7b37a8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2456
+- art. 2457 c.c. (Sostituzione degli amministratori) — testo vigente, aggiornamento archivio n.d., versione `1b23add51b0a0c5f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2457
+- art. 2457-ter c.c. (ARTICOLO NON PIÙ PREVISTO A SEGUITO DELLA SOSTITUZIONE DEL LIBRO V, TITOLO V, CAPO VI, DISPOSTA DAL D.LGS. 17 GENNAIO 2003, N. 6) — testo vigente, aggiornamento archivio n.d., versione `1c76f838146435b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2457ter
+- art. 2458 c.c. (Cessazione dall'ufficio di tutti i soci amministratori) — testo vigente, aggiornamento archivio n.d., versione `3cf1c08eec0241aa` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2458
+- art. 2459 c.c. (Sindaci, consiglio di sorveglianza e azione di responsabilità) — testo vigente, aggiornamento archivio n.d., versione `7ff73dc2d5613e38` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2459
+- art. 2460 c.c. (Modificazioni dell'atto costitutivo) — testo vigente, aggiornamento archivio n.d., versione `434358c4b5a12b12` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2460
+- art. 2461 c.c. (Responsabilità degli accomandatari verso i terzi) — testo vigente, aggiornamento archivio n.d., versione `b75e9f85dd647d08` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2461
+- Corte di Cassazione — civile, sez. 1, n. 8559/2024 (testo integrale) — versione `cb76d926be6cffe3` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2024108559O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 1, n. 14592/2022 (testo integrale) — versione `c1dceea231c9dd81` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2022114592O&rows=1&wt=json
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:23, norma:dlgs168:3, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r4 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|14592/2022, pronuncia:Corte di Cassazione — civile|8559/2024, pronuncia:Corte costituzionale|481/2005, pronuncia:Corte di Cassazione — civile|19072/2023, pronuncia:Corte di Cassazione — civile|22251/2024, pronuncia:Corte di Cassazione — civile|2411/2025
+- r5 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|53/2016, pronuncia:Corte di Cassazione — civile|8647/2025
+- r6 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:23, norma:dlgs168:3

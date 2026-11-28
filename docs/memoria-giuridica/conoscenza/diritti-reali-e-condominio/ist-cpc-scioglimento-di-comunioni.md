@@ -1,0 +1,81 @@
+# Scioglimento di comunioni
+
+- ID: `ist-cpc-scioglimento-di-comunioni` · materia: diritti reali e condominio · revisione 8 · ultimo controllo 28/11/2026 19:00
+- Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 784 c.p.c., art. 785 c.p.c., art. 786 c.p.c., art. 787 c.p.c..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: divisione giudiziale · scioglimento della comunione · divisione ereditaria · progetto di divisione · vendita del bene indivisibile
+- «Con i miei fratelli non ci mettiamo d'accordo su come dividere la casa ereditata.»
+- «Sono comproprietario di un appartamento con il mio ex e voglio uscirne.»
+- «L'immobile non si può dividere: si deve vendere?»
+
+## Presupposti
+- Le domande di divisione ereditaria o di scioglimento di qualsiasi altra comunione debbono proporsi in confronto di tutti gli eredi o condomini e dei creditori opponenti se vi sono. — _art. 784 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Le operazioni di divisione sono dirette dal giudice istruttore, il quale, anche nel corso di esse, può delegarne la direzione a un notaio. — _art. 786 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Si applicano gli articoli 570 e seguenti . Quando le operazioni sono affidate a un professionista , questi provvede direttamente alla vendita, a norma delle disposizioni del presente articolo. — _art. 788 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Le operazioni si svolgono alla presenza delle parti, assistite, se lo richiedono e a loro spese, dai propri procuratori. — _art. 790 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se nel corso delle operazioni sorgono contestazioni in ordine alle stesse, il notaio redige apposito processo verbale che trasmette al giudice istruttore. — _art. 790 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+
+## Termini
+- Se a dirigere le operazioni di divisione è stato delegato un notaio, questi dà avviso, almeno cinque giorni prima, ai condividenti e ai creditori intervenuti del luogo, giorno e ora in cui le operazioni avranno inizio. — _art. 790 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Formato il progetto delle quote e dei lotti, se le parti non si accordano su di esso, il notaio trasmette il processo verbale al giudice istruttore, entro cinque giorni dalla sottoscrizione. — _art. 791 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Entro trenta giorni dal versamento del prezzo il professionista incaricato predispone il progetto di divisione e ne dà avviso alle parti e agli altri interessati. — _art. 791-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Ciascuna delle parti o degli altri interessati può ricorrere al Tribunale nel termine perentorio di trenta giorni dalla ricezione dell'avviso per opporsi alla vendita di beni o contestare il progetto di divisione. — _art. 791-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Rimedi e forme
+- Sull'opposizione il giudice procede secondo le disposizioni di cui al libro secondo, titolo I, capo III-quater ; non si applicano quelle di cui al primo comma dell'articolo 281-duodecies . Se l'opposizione è accolta il giudice dà le disposizioni necessarie per la prosecuzione delle operazioni divisionali e rimette le parti avanti al professionista incaricato. Decorso il termine di cui al quarto comma senza che sia stata proposta opposizione, il professionista incaricato deposita ... il progetto con la prova degli avvisi effettuati. — _art. 791-bis c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Giudice e rito
+- Se non sorgono contestazioni sul diritto alla divisione, essa è disposta con ordinanza dal giudice istruttore; altrimenti questi provvede a norma dell'articolo 187. — _art. 785 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Quando occorre procedere alla vendita di mobili, censi o rendite, il giudice istruttore o il professionista delegato procede a norma degli articoli 534 e seguenti, se non sorge controversia sulla necessità della vendita. Se sorge controversia, la vendita non può essere disposta se non con sentenza del collegio. — _art. 787 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Quando occorre procedere alla vendita di immobili, il giudice istruttore provvede con ordinanza a norma dell'articolo 569, terzo comma, se non sorge controversia sulla necessità della vendita . Se sorge controversia, la vendita non può essere disposta se non con sentenza del collegio. La vendita si svolge davanti al giudice istruttore. — _art. 788 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il giudice istruttore predispone un progetto di divisione ... e fissa con decreto l'udienza di discussione del progetto, ordinando la comparizione dei condividenti e dei creditori intervenuti. Il decreto è comunicato alle parti. — _art. 789 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se non sorgono contestazioni, il giudice istruttore, con ordinanza non impugnabile, dichiara esecutivo il progetto, altrimenti provvede a norma dell'articolo 187. — _art. 789 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+- Per giurisprudenza costante l'elencazione prevista nell'art. 292, primo comma, cod. proc. civ., come integrata dalle menzionate pronunzie additive, ha carattere tassativo (ex plurimis: Cass., sentenze n. 4440 del 2007; n. 27165 del 2006; nn. 18154, 8162 e 5057 del 2003). A sua volta, l'art. 789 cod. proc. civ. stabilisce, nel primo comma, che il giudice istruttore predispone un progetto di divisione, lo deposita in cancelleria e fissa con decreto l'udienza di discussione del progetto, ordinando la comparizione dei condividenti e dei creditori intervenuti. — _Corte costituzionale, n. 276/2009_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 25820/2026, Corte di Cassazione — civile, sez. 2, n. 24842/2026, Corte di Cassazione — civile, sez. 2, n. 18878/2026, Corte di Cassazione — civile, sez. 2, n. 16433/2026, Corte di Cassazione — civile, sez. 2, n. 6620/2026, Corte costituzionale, n. 276/2009.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
+
+## Fonti con versione
+- art. 784 c.p.c. (Litisconsorzio necessario nella divisione) — testo vigente, aggiornamento archivio n.d., versione `589b98966636c7e8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art784
+- art. 785 c.p.c. (Pronuncia sulla domanda di divisione) — testo vigente, aggiornamento archivio n.d., versione `60a290fb678c0f5e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art785
+- art. 786 c.p.c. (Direzione delle operazioni) — testo vigente, aggiornamento archivio n.d., versione `13cfcbdb7eeeb87c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art786
+- art. 787 c.p.c. (Vendita di mobili) — testo vigente, aggiornamento archivio n.d., versione `30c57a758a5bc37a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art787
+- art. 788 c.p.c. (Vendita di immobili) — testo vigente, aggiornamento archivio n.d., versione `4b89992e81f9278a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art788
+- art. 789 c.p.c. (Progetto di divisione e contestazioni su di esso) — testo vigente, aggiornamento archivio n.d., versione `f3b5fe0f8c8d9ff2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art789
+- art. 790 c.p.c. (Operazioni davanti al notaio) — testo vigente, aggiornamento archivio n.d., versione `586987639cd8ac76` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art790
+- art. 791 c.p.c. (Progetto di divisione formato dal notaio) — testo vigente, aggiornamento archivio n.d., versione `85b80daa84d1d8a0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art791
+- art. 791-bis c.p.c. (Divisione a domanda congiunta) — testo vigente, aggiornamento archivio n.d., versione `7f91c674c2d70959` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art791bis
+- Corte costituzionale, n. 276/2009 (testo integrale) — versione `cc1:1248ae6b6dc4` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/276
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|6228/2023, pronuncia:Corte di Cassazione — civile|25820/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|6620/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|13302/2026, pronuncia:Corte costituzionale|276/2009, pronuncia:Corte di Cassazione — civile|16433/2026, pronuncia:Corte di Cassazione — civile|18878/2026, pronuncia:Corte di Cassazione — civile|24842/2026, pronuncia:Corte di Cassazione — civile|6228/2023
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|276/2009, pronuncia:Corte di Cassazione — civile|13302/2026
+- r8 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti

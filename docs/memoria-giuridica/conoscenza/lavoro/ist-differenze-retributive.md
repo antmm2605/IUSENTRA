@@ -1,9 +1,17 @@
 # Differenze retributive e crediti di lavoro
 
-- ID: `ist-differenze-retributive` · materia: lavoro · revisione 8 · ultimo controllo 25/11/2026 14:39
-- Stato: verificata · fonti dirette: 28 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+> **Da verificare da parte dell'avvocato.** Scheda del primo rilascio graduale: generata dalle fonti e corretta dopo la revisione giuridica; prima di usarla in un atto va letta e confermata dall'avvocato.
+
+- ID: `ist-differenze-retributive` · materia: lavoro · revisione 18 · ultimo controllo 28/11/2026 19:00
+- Stato: **Da verificare da parte dell'avvocato** (controllo automatico delle fonti: verificata) · fonti dirette: 23 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso ex art. 414 c.p.c. al giudice del lavoro (o decreto ingiuntivo con le buste paga); Tribunale in funzione di giudice del lavoro.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: differenze retributive · crediti di lavoro · retribuzione · contratto collettivo · ricorso al giudice del lavoro
+- «Il datore mi paga meno di quanto prevede il contratto collettivo.»
+- «Ho lavorato molte ore di straordinario mai pagate.»
+- «Svolgo mansioni superiori ma vengo pagato per il livello più basso.»
 
 ## Presupposti
 - Sui crediti di lavoro il giudice, oltre agli interessi nella misura legale, determina il maggior danno per la diminuzione di valore del credito (rivalutazione). — _art. 429 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -16,12 +24,12 @@
 - La prescrizione va eccepita dalla parte: il giudice non può rilevarla d'ufficio, come ogni eccezione riservata alle parti. — _art. 2938 c.c.; art. 112 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Ogni diritto si prescrive se non esercitato nel tempo di legge; non si prescrivono i diritti indisponibili e gli altri indicati dalla legge. — _art. 2934 c.c._ (ancora letterale trovata nel testo vigente)
 - Prescrizione quinquennale degli interessi e, in generale, di tutto ciò che si paga periodicamente ad anno o in termini più brevi. — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
-- La prescrizione decorre dal giorno in cui il diritto può essere fatto valere. — _art. 2935 c.c._ (ancora letterale trovata nel testo vigente)
 - La prescrizione è interrotta dalla notificazione dell'atto che inizia il giudizio e da ogni atto che valga a costituire in mora il debitore. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
 - Rinunce e transazioni del lavoratore su diritti inderogabili: invalide, ma l'impugnazione va proposta, a pena di decadenza, entro sei mesi dalla cessazione del rapporto o dalla rinuncia o transazione successiva. — _art. 2113 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
 - La sospensione feriale non si applica alle controversie di lavoro e di previdenza. — _art. 3 l. 742/1969_ (ancora letterale trovata nel testo vigente)
+- Retribuzioni: nel lavoro privato la prescrizione non decorre durante il rapporto di lavoro; i cinque anni decorrono dalla cessazione del rapporto (Corte cost. n. 63/1966, che ha dichiarato illegittimi gli artt. 2948 n. 4, 2955 n. 2 e 2956 n. 1 c.c. nella parte in cui consentono che la prescrizione del diritto alla retribuzione decorra durante il rapporto). Nel pubblico impiego contrattualizzato la prescrizione decorre invece in costanza di rapporto, da quando ciascun credito sorge (Cass. S.U. n. 36197/2023). — _art. 2948 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Ricorso al Tribunale in funzione di giudice del lavoro nel rito del lavoro per la condanna del datore al pagamento delle differenze retributive, oltre interessi legali e rivalutazione monetaria. — _art. 414 c.p.c.; art. 429 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -30,7 +38,7 @@
 
 ## Giudice e rito
 - Giudice: il tribunale in funzione di giudice del lavoro, per le controversie relative a rapporti di lavoro subordinato privato. — _art. 409 c.p.c.; art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Foro: è competente il giudice nella cui circoscrizione è sorto il rapporto ovvero si trova l'azienda o la dipendenza alla quale è addetto il lavoratore [luogo da completare]. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Foro: è competente il giudice nella cui circoscrizione è sorto il rapporto ovvero si trova l'azienda o la dipendenza alla quale è addetto il lavoratore. — _art. 413 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Rito del lavoro: la domanda si propone con ricorso depositato nella cancelleria del giudice competente. — _art. 414 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
@@ -52,12 +60,7 @@
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- secondo cui il provvedimento che ammette o nega la chiamata del terzo costituisceesercizio di potere discrezionale del giudice di merito e non è sindacabile in sededi impugnazione.Infine, è stata respinta l'eccezione di decadenza probatoria ex art. 414 c.p.c.,ritenendosi che la documentazione fosse stata adeguatamente indicata nel ricorsointroduttivo e già depositata presso la cancelleria nell'ambito del precedenteprocedimento cautelare tra le stesse parti; in ogni caso, la Corte ha osservato cheil giudice del lavoro avrebbe potuto acquisirla mediante esercizio dei poteriistruttori officiosi di cui agl — _Corte di Cassazione — civile, sez. L, n. 29446/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Irrilevante, in particolare, è la richiesta dellavoratore, mediante ricorso giudiziale a norma dell'art. 414 c.p.c., dicostituire il rapporto di lavoro alle dipendenze del soggetto che ne hautilizzato la prestazione.4.3.In particolare, ne è conseguita l’enunciazione del seguente principio didiritto: “In tema di divieto d'intermediazione di manodopera, in caso disomministrazione irregolare, schermata da un contratto di appalto diservizi, va escluso il diritto al — _Corte di Cassazione — civile, sez. 5, n. 29147/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e dell'art. 414 c.p.c., sul rilievo che la lavoratrice non avrebbefornito prova dell'effettiva assistenza prestata alla madre disabilenei giorni oggetto della contestazione disciplinare.9. — _Corte di Cassazione — civile, sez. L, n. 29047/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 1.1.- Il rimettente premette che, nel procedimento pendente dinnanzi a sé, introdotto con ricorso ex art. 414 del codice di procedura civile, P.M. — _Corte costituzionale, n. 200/2023_ (passaggio letto nel testo integrale della pronuncia)
-- 2.- Il giudice rimettente espone di essere investito di un ricorso ex art. 414 del codice di procedura civile proposto da una dipendente a tempo indeterminato dell'Azienda Socio Sanitaria Territoriale degli Spedali Civili di Brescia con qualifica di assistente amministrativo inquadrata nel livello C e addetta al servizio UOC risorse umane ufficio rilevazione presenze, la quale aveva esposto di aver prestato la propria attività lavorativa in stabile divers — _Corte costituzionale, n. 186/2023_ (passaggio letto nel testo integrale della pronuncia)
-- A tal fine ha dedotto di aver promosso, con ricorso ex art. 414 cod. proc. civ., depositato innanzi al Tribunale di Lucca il 7 gennaio 2022 - data di decorrenza delle rassegnate dimissioni - e notificato alla Banca Monte dei Paschi di Siena spa il 17 gennaio 2022, alle ore 14,45, un giudizio di cognizione ordinaria, avente ad oggetto l'accertamento che egli non stesse svolgendo alcuna attività in contrasto con il patto di non — _Corte costituzionale, n. 54/2023_ (passaggio letto nel testo integrale della pronuncia)
+- Tanto premesso in linea generale, va ribadito il principio,consolidato nella giurisprudenza di legittimità, secondo cui intema di competenza territoriale derogabile – per la qualesussistano più criteri concorrenti, quali quelli indicati nell'art.413, comma 2, c.p.c. – grava sul convenuto che eccepiscal'incompetenza del giudice adito (trattandosi di eccezione insenso proprio) l'onere di contestare specificamentel'applicabilità di ciascuno dei suddetti criteri e di fornire la provadelle circostanze di fatto dedotte a sostegno di talecontestazione. — _Corte di Cassazione — civile, sez. L, n. 28745/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - Regola di Lex «crediti_lavoro»
@@ -67,6 +70,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Questioni interpretative.
+- 33 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 29446/2026, Corte di Cassazione — civile, sez. 5, n. 29147/2026, Corte di Cassazione — civile, sez. L, n. 29047/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 1211/2025, CdS GIURISDIZIONALE - ROMA, sentenza n. 810/2025, Corte costituzionale, n. 200/2023.
+- Voci tolte da «eccezioni» dopo la revisione giuridica (seconda revisione, punto 2): non pertinenti o errate.
 
 ## Fonti con versione
 - art. 414 c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `0e10ab5081c2b964` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art414
@@ -79,7 +84,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2938 c.c. (Non rilevabilità d'ufficio) — testo vigente, aggiornamento archivio n.d., versione `32b6891035863c22` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2938
 - art. 112 c.p.c. (Corrispondenza tra il chiesto e il pronunciato) — testo vigente, aggiornamento archivio n.d., versione `c96e9319aa0379db` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art112
 - art. 2934 c.c. (Estinzione dei diritti) — testo vigente, aggiornamento archivio n.d., versione `2ee6bf29315198c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2934
-- art. 2935 c.c. (Decorrenza della prescrizione) — testo vigente, aggiornamento archivio 29/04/2026, versione `2f938970c298cd9b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2935
 - art. 2943 c.c. (Interruzione da parte del titolare) — testo vigente, aggiornamento archivio 29/04/2026, versione `0bc42deb2daabefc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2943
 - art. 2113 c.c. (Rinunzie e transazioni) — testo vigente, aggiornamento archivio n.d., versione `9a8d998cda986c85` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2113
 - art. 3 l. 742/1969 (Esclusioni) — testo vigente, aggiornamento archivio n.d., versione `261cf56a55f7c3a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art3
@@ -91,12 +95,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
 - art. 421 c.p.c. (Poteri istruttori del giudice) — testo vigente, aggiornamento archivio n.d., versione `c77b5ae539337563` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art421
-- Corte di Cassazione — civile, sez. L, n. 29446/2026 (testo integrale) — versione `4ee179018b5f65fc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29446O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 5, n. 29147/2026 (testo integrale) — versione `a3317a02460159dc` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529147O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 29047/2026 (testo integrale) — versione `fead8d45396a9a67` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29047O&rows=1&wt=json
-- Corte costituzionale, n. 200/2023 (testo integrale) — versione `cc1:a1d80e45f7aa` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/200
-- Corte costituzionale, n. 186/2023 (testo integrale) — versione `cc1:a9c01c2c2a64` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/186
-- Corte costituzionale, n. 54/2023 (testo integrale) — versione `cc1:fd09adf50e46` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/54
+- Corte di Cassazione — civile, sez. L, n. 28745/2026 (testo integrale) — versione `9060d3cb4b531dc7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L28745O&rows=1&wt=json
+- INPS, circolare n. 70 del 26/07/2023 (documento di prassi) — versione `fa1b6efe16d11a4c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2023.07.circolare-numero-70-del-26-07-2023_14230.html
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -106,4 +106,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 24/11/2026 04:05 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27991/2026
 - r6 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cc:2934, norma:cc:2938, norma:cpc:112, norma:cpc:115, norma:cpc:116, norma:cpc:416, norma:cpc:420, norma:cpc:421
 - r7 · 24/11/2026 04:26 · contenuto delle regole cambiato con le stesse fonti
-- r8 · 25/11/2026 14:39 · fonti cambiate: norma:cpc:416
+- r8 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:416, prassi:INPS|Circolare 70/2023
+- r9 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 12:53 · fonti cambiate: pronuncia:CdS GIURISDIZIONALE - ROMA|202500810/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202501211/2025, pronuncia:Corte costituzionale|155/2024, pronuncia:Corte di Cassazione — civile|27991/2026, pronuncia:Corte costituzionale|186/2023, pronuncia:Corte costituzionale|200/2023, pronuncia:Corte costituzionale|54/2023, pronuncia:Corte di Cassazione — civile|29047/2026
+- r11 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|266/2014, pronuncia:Corte costituzionale|444/2007, pronuncia:CdS GIURISDIZIONALE - ROMA|202500810/2025, pronuncia:CdS GIURISDIZIONALE - ROMA|202501211/2025
+- r12 · 25/11/2026 12:58 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|190/2023, pronuncia:Corte costituzionale|155/2024, pronuncia:Corte costituzionale|266/2014, pronuncia:Corte costituzionale|444/2007, pronuncia:Corte di Cassazione — civile|27991/2026, pronuncia:Corte di Cassazione — civile|29446/2026
+- r15 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28745/2026, pronuncia:Corte costituzionale|190/2023, pronuncia:Corte di Cassazione — civile|29147/2026
+- r16 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r17 · 26/11/2026 10:37 · fonti cambiate: norma:cc:2935
+- r18 · 26/11/2026 10:53 · contenuto delle regole cambiato con le stesse fonti

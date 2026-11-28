@@ -1,9 +1,15 @@
 # Restituzione del canone non registrato o in nero
 
-- ID: `ist-canone-nero` · materia: locazioni · revisione 10 · ultimo controllo 25/11/2026 14:39
-- Stato: lacune · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-canone-nero` · materia: locazioni · revisione 21 · ultimo controllo 28/11/2026 19:00
+- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** azione di restituzione entro sei mesi dalla riconsegna dell'immobile.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: canone in nero · patti contrari alla legge · restituzione del canone non registrato · canone superiore al registrato
+- «Pagavo una parte dell'affitto in nero oltre al canone del contratto.»
+- «Il proprietario mi ha fatto firmare un contratto con un canone più basso di quello che pago.»
+- «Ho vissuto in affitto senza contratto registrato.»
 
 ## Presupposti
 - È nullo il patto che fissa un canone superiore a quello del contratto scritto e registrato; il conduttore può chiederne la restituzione con azione proponibile nel termine di sei mesi dalla riconsegna dell'immobile. — _art. 13 l. 431/1998_ (ancora letterale trovata nel testo vigente)
@@ -22,7 +28,8 @@
 - La prescrizione è interrotta dalla notificazione dell'atto che inizia il giudizio e da ogni atto che valga a costituire in mora il debitore. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- È fatto carico al locatore di provvedere alla registrazione nel termine perentorio di trenta giorni, dandone documentata comunicazione, nei successivi sessanta giorni, al conduttore ed all'amministratore del condominio, anche ai fini dell'ottemperanza agli obblighi di tenuta dell'anagrafe condominiale di cui all'articolo 1130, numero 6), del codice civile. — _art. 13 l. 431/1998_ (frase esatta del testo vigente (ancora letterale controllata))
+- Nei casi di nullità di cui al comma 1 il conduttore, con azione proponibile nel termine di sei mesi dalla riconsegna dell'immobile locato, può chiedere la restituzione delle somme corrisposte in misura superiore al canone risultante dal contratto scritto e registrato. — _art. 13 l. 431/1998_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - È nulla ogni pattuizione che fissi un canone superiore a quello del contratto scritto e registrato; il conduttore può chiedere la restituzione delle somme pagate in più entro sei mesi dalla riconsegna dell'immobile. — _art. 13 l. 431/1998_ (ancora letterale trovata nel testo vigente)
@@ -30,7 +37,7 @@ _Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'is
 - La decadenza non può essere rilevata d'ufficio dal giudice: va eccepita dal locatore. — _art. 2969 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -49,12 +56,7 @@ _Sezione mancante: nessun punto su competenza o rito verificato._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- e dell’art. 13, co. 1, legge n.431/1998 (in relazione all’art. — _Corte di Cassazione — civile, sez. 3, n. 29671/2026_ (passaggio letto nel testo integrale della pronuncia)
-- e esclusione degli oneriche riguardino, non solo l'unità immobiliare, ma l'edificio condominialenel suo complesso), attesa la necessità che il rimborso di tali spese, daparte del conduttore, ne rispetti il coerente inserimento nel quadro delrapporto sinallagmatico tra locatore e conduttore;deve pertanto escludersi che la mancata riproduzione, nell’art. 13,co. 4, della legge n. 431 del 1998, dell’art. — _Corte di Cassazione — civile, sez. 3, n. 29674/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Marco Dell’UtriNumero registro ge nerale 17740/2023 considerato che,con il primo motivo, la ricorrente censura la sentenza impugnataper violazione o falsa applicazione dell’art. 13, co. 1 e 2, legge n.431/1998; degli artt. — _Corte di Cassazione — civile, sez. 3, n. 29675/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 47 del 2014, che avevano (la prima) operato e (la seconda) prorogato «una sorta di convalida di un contratto "nullo" per difetto di registrazione, conformando [...] il sottostante rapporto giuridico quanto a durata e corrispettivo» - l'art. 13, comma 5, della legge n. 431 del 1998, come novellato dall'art. — _Corte costituzionale, n. 238/2017_ (passaggio letto nel testo integrale della pronuncia)
-- 3 Cost., attesa la coesistenza - nel testo dell'art. 13 della legge n. 431 del 1998 (come sostituito dall'art. — _Corte costituzionale, n. 87/2017_ (passaggio letto nel testo integrale della pronuncia)
-- 5, dell'art. 2964 c.c. e della legge dellaRegione Lazio n. — _Corte di Cassazione — civile, sez. 3, n. 29672/2026_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «restituzione_canone_non_registrato»
@@ -62,8 +64,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Regola di Lex «locatore_canone_nero»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Termini, Giudice e rito, Questioni interpretative.
-- Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
+- Sezioni senza fonte: Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 28 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29671/2026, Corte di Cassazione — civile, sez. 3, n. 29674/2026, Corte di Cassazione — civile, sez. 3, n. 29675/2026, Corte costituzionale, n. 238/2017, Corte costituzionale, n. 87/2017, Corte costituzionale, n. 110/2009.
+- art. 5 d.lgs. 28/2010: Corte cost. n. 272/2012 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 13 l. 431/1998 (Patti contrari alla legge) — testo vigente, aggiornamento archivio n.d., versione `c5a5ba9c17162e30` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art13
@@ -84,15 +87,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte di Cassazione — civile, sez. 3, n. 29671/2026 (testo integrale) — versione `01032293a8927ff5` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329671O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29674/2026 (testo integrale) — versione `eae93b47699e70f0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329674O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 29675/2026 (testo integrale) — versione `51ee046cf2820740` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329675O&rows=1&wt=json
-- Corte costituzionale, n. 238/2017 (testo integrale) — versione `cc1:2f64b9ec9e08` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/238
-- Corte costituzionale, n. 87/2017 (testo integrale) — versione `cc1:d03476b10f12` — https://www.cortecostituzionale.it/scheda-pronuncia/2017/87
-- Corte di Cassazione — civile, sez. 3, n. 29672/2026 (testo integrale) — versione `78ea4ddd30a67567` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026329672O&rows=1&wt=json
 
 ## Cronologia delle revisioni
-- r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 24/11/2026 01:12 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 24/11/2026 04:04 · fonti cambiate: norma:cc:2697, norma:cc:2935, norma:cc:2943, norma:cc:2948, pronuncia:Corte costituzionale|275/2000
@@ -101,4 +97,15 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cc:2934, norma:cc:2938, norma:cpc:112, norma:cpc:115, norma:cpc:116
 - r8 · 24/11/2026 04:26 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
-- r10 · 25/11/2026 14:39 · fonti cambiate: norma:cc:2969
+- r10 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:447bis
+- r11 · 25/11/2026 12:44 · fonti cambiate: norma:cc:2969, pronuncia:Corte di Cassazione — civile|29520/2026, pronuncia:Corte di Cassazione — civile|29672/2026
+- r12 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|110/2009, pronuncia:Corte costituzionale|128/2019, pronuncia:Corte di Cassazione — civile|23567/2026, pronuncia:Corte di Cassazione — civile|24753/2026, pronuncia:Corte costituzionale|87/2017, pronuncia:Corte di Cassazione — civile|29520/2026, pronuncia:Corte di Cassazione — civile|29671/2026, pronuncia:Corte di Cassazione — civile|29675/2026
+- r14 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:447bis
+- r15 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|110/2009, pronuncia:Corte costituzionale|238/2017, pronuncia:Corte di Cassazione — civile|23567/2026, pronuncia:Corte di Cassazione — civile|24753/2026, pronuncia:Corte di Cassazione — civile|29674/2026
+- r16 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|128/2019
+- r17 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r18 · 26/11/2026 10:37 · contenuto delle regole cambiato con le stesse fonti
+- r19 · 26/11/2026 10:38 · contenuto delle regole cambiato con le stesse fonti
+- r20 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r21 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

@@ -88,7 +88,7 @@ def scheda(scheda_id: str):
         return negato
     from lex.conoscenza import annotazioni, consultazione
 
-    s = consultazione.scheda(scheda_id)
+    s = consultazione.scheda_visibile(scheda_id)
     if s is None:
         return jsonify(ok=False, message="Scheda non trovata."), 404
     try:
@@ -170,7 +170,7 @@ def annota(scheda_id: str):
         return jsonify(ok=False, message="Solo chi può scrivere nei fascicoli può annotare le schede."), 403
     from lex.conoscenza import annotazioni, consultazione
 
-    s = consultazione.scheda(scheda_id)
+    s = consultazione.scheda_visibile(scheda_id)
     if s is None:
         return jsonify(ok=False, message="Scheda non trovata."), 404
     corpo, errore = _request_json_object()

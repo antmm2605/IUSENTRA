@@ -1,16 +1,28 @@
 # Atto di appello civile
 
-- ID: `ist-appello-civile` · materia: civile ordinario · revisione 5 · ultimo controllo 25/11/2026 14:39
-- Stato: lacune · fonti dirette: 16 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-appello-civile` · materia: civile ordinario · revisione 16 · ultimo controllo 28/11/2026 19:00
+- Stato: lacune · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di citazione in appello con motivi specifici per capo.
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: appello · atto di appello · impugnazione della sentenza · secondo grado · termine breve e termine lungo
+- «Il tribunale mi ha dato torto e non sono d'accordo con la sentenza.»
+- «Mi hanno notificato la sentenza di primo grado: posso ancora impugnarla?»
+- «Il giudice ha accolto solo in parte la mia domanda e voglio contestare il resto.»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- Possono essere impugnate con appello le sentenze pronunciate in primo grado, purché l'appello non sia escluso dalla legge o dall'accordo delle parti a norma dell'art. 360, secondo comma. — _art. 339 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'appello si propone con citazione contenente le indicazioni prescritte nell'articolo 163 e deve essere motivato in modo chiaro, sintetico e specifico. — _art. 342 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - Nel rito del lavoro l'appello si propone con ricorso entro trenta giorni senza sospensione feriale (art. 434 c.p.c.). — _art. 434 c.p.c._ (norme citate esistenti nel testo vigente; affermazione non ancorata parola per parola)
 - Appello civile: le domande nuove sono inammissibili, rilevabili d'ufficio; non si propongono nuove eccezioni che non siano rilevabili anche d'ufficio. — _art. 345 c.p.c._ (ancora letterale trovata nel testo vigente)
+- art. 1 l. 742/1969: Corte cost. n. 40/1985 ha dichiarato «l'illegittimità costituzionale dell'art. 1 l. 7 ottobre 1969, n. 742 (Sospensione dei termini processuali nel periodo feriale) nella parte in cui non dispone che la sospensione ivi prevista si applica anche al termine di cui all'art. 51, commi primo e secondo, l. 25 giugno 1865, n. 2359». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 1 l. 742/1969_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 1 l. 742/1969: Corte cost. n. 255/1987 ha dichiarato «l'illegittimità costituzionale dell'art. 1 della legge 7 ottobre 1969, n. 742 ("Sospensione dei termini processuali in periodo feriale") nella parte in cui non dispone che la sospensione ivi prevista si applichi anche al termine di cui all'art. 19, comma primo, della legge 22 ottobre 1971, n. 865 ("Programmi e coordinamento dell'edilizia residenziale pubblica; norme sull'espropriazione per pubblica utilità; modifiche ed integrazioni alle leggi 17 agosto 1942, n. 1150; 18 aprile 1962, n. 167; 29 settembre 1964, n. 847; ed autorizzazione di spesa per interventi straordinari nel settore dell'edilizia residenziale, agevolata e convenzionata") nel testo sostituito dall'art. 14 della legge 28 gennaio 1977, n. 10 ("Norme per la edificabilità dei suoli")». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 1 l. 742/1969_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 1 l. 742/1969, primo comma: Corte cost. n. 278/1987 ha dichiarato «l'illegittimità costituzionale, in riferimento all'art. 3, primo comma, Cost., dell'art. 1 della legge 7 ottobre 1969, n. 742, nella parte in cui non prevede la sospensione dei termini processuali, nel periodo feriale, relativamente ai processi militari in tempo di pace». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 1 l. 742/1969_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 1 l. 742/1969: Corte cost. n. 49/1990 ha dichiarato «l'illegittimità costituzionale dell'art. 1 della legge 7 ottobre 1969, n. 742 (Sospensione dei termini processuali nel periodo feriale) nella parte in cui non dispone che la sospensione ivi prevista si applichi anche al termine di trenta giorni, di cui all'art. 1137 del codice civile, per l'impugnazione delle delibere dell'assemblea di condominio». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 1 l. 742/1969_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 1 l. 742/1969: Corte cost. n. 380/1992 ha dichiarato «l'illegittimità costituzionale , in relazione agli articoli 3 e 24 della Costituzione, dell'articolo 1 della legge 7 ottobre 1969, n. 742 (Sospensione dei termini processuali nel periodo feriale), nella parte in cui non dispone che l'istituto della sospensione dei termini si applichi anche a quello stabilito per ricorrere, avverso le delibere dei Consigli provinciali, al Consiglio nazionale degli architetti». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 1 l. 742/1969_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Termine breve: trenta giorni dalla notificazione della sentenza; senza notificazione, sei mesi dalla pubblicazione. — _art. 325 c.p.c.; art. 326 c.p.c.; art. 327 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -23,7 +35,7 @@ _Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
 - L'appello si propone con citazione motivata in modo chiaro, sintetico e specifico: per ciascun motivo, a pena di inammissibilità, va individuato il capo impugnato con le censure in fatto e le violazioni di legge. — _art. 342 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- È inappellabile la sentenza che il giudice ha pronunciato secondo equità a norma dell'art. 114. Le sentenze del giudice di pace pronunciate secondo equità a norma dell'articolo 113, secondo comma, sono appellabili esclusivamente per violazione delle norme sul procedimento, per violazione di norme costituzionali o comunitarie ovvero dei principi regolatori della materia. — _art. 339 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 - Appello civile: non sono ammessi nuovi mezzi di prova né nuovi documenti, salvo che la parte dimostri di non averli potuti proporre o produrre in primo grado per causa a lei non imputabile. — _art. 345 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -37,19 +49,17 @@ _Sezione mancante: nessun punto su competenza o rito verificato._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- B) si evidenzia anche il mancato rispetto del termine dicui agli artt. 325, 326 e 327 c.p.c.Infatti, ove anche si voglia sostenere che sia applicabile il terminelungo di cui all’art. — _Corte di Cassazione — civile, sez. 2, n. 28413/2026_ (passaggio letto nel testo integrale della pronuncia)
-- ata di pubblicazione della sentenzae quella della notificazione del ricorso per cassazione (qualeemerge dalla relata di notificazione dello stesso) assicuracomunque lo scopo, cui tende la norma citata, di consentire algiudice dell’impugnazione, sin dal momento del deposito delricorso, di accertarne la tempestività in relazione al termine di cuiall’art. 325, comma 2°, c.p.c. (Cass. — _Corte di Cassazione — civile, sez. 1, n. 28268/2026_ (passaggio letto nel testo integrale della pronuncia)
-- che la sentenza impugnata è stata notificata, ma non ha prodotto lacopia della stessa munita delle relazioni di notificazione, in tal modoimpedendo alla Corte la verifica della tempestività dell’impugnazione.Il termine di 60 giorni previsto dall’art. 325 c.p.c., in tale ipotesi, vaconteggiato a decorrere dalla data di pubblicazione della decisioneimpugnata, che nella specie è avvenuta il 26.2.2024. — _Corte di Cassazione — civile, sez. 2, n. 28276/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 24 e 111 Cost., in quanto, nel caso di notifica effettuata a mezzo PEC, la previsione di un limite irragionevole alle notifiche, l'ultimo giorno utile per proporre appello, comporterebbe una grave limitazione del diritto di difesa del notificante giacché, «trovandosi a notificare l'ultimo giorno utile (ex art. 325 cod. proc. civ.) è costretto a farlo entro i limiti di cui all'art. — _Corte costituzionale, n. 75/2019_ (passaggio letto nel testo integrale della pronuncia)
-- 1.2.- Circa la rilevanza della questione, il rimettente osserva che l'impugnazione proposta è una revocazione straordinaria per fatti successivi al giudicato, la cui ammissibilità è soggetta al rispetto del termine di trenta giorni di cui all'art. 325 cod. proc. civ., termine decorrente, ai sensi dell'art. — _Corte costituzionale, n. 93/2018_ (passaggio letto nel testo integrale della pronuncia)
-- 123 delle disposizioni di attuazione del codice di procedura civile – la rimettente osserva che la sentenza civile ritualmente depositata, se notificata, diviene definitiva se non è impugnata nei trenta giorni dalla notifica ai sensi dell'art. 325 del codice di procedura civile ovvero, se non notificata, dopo la scadenza del termine di un anno dal deposito ai sensi del successivo art. — _Corte costituzionale, n. 74/2005_ (passaggio letto nel testo integrale della pronuncia)
+- Al riguardo, ha osservato che il d.lgs. n. 150/2011, artt. 1, 2, 6 e 7,assoggettava le opposizioni a sanzioni amministrative al rito del lavoro,senza disciplinare la competenza in appello, ed escludeva l’applicazionedell’art. 433 c.p.c.; che il foro erariale non era applicabile, poiché, nelleopposizioni a sanzioni amministrative, permaneva l’esigenza di prossimitàterritoriale, confermata dalla disciplina speciale e dalla giurisprudenza dilegittimità, come confermato da varie pronunce di questa Corte (Cass.,S.U., n. 23285/2010, Cass. n. 4426/2018, n. 5249/2018, n. 10677/2020,n. 5077/2022 e n. 16355/2025), dalle quali emergeva la competenza deltribunale del luogo in cui aveva sede il Giudice di pace che avevapronunciato la sentenza appellata; e che l’art. 341 c.p.c. configurava unacompetenza funzionale e inderogabile, rilevabile d’ufficio, anche alla lucedi Cass. n. 4875/1999 e S.U. n. 23594/2010. — _Corte di Cassazione — civile, sez. 2, n. 28409/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+- In proposito, questa Corte ha statuito che la sospensionestraordinaria dei termini di impugnazione, prevista dall'art. 6, comma 11,del d.l. n. 119/2018 (conv., con modif., dalla legge n. 136/2018),comporta il cumulo del termine di cui all'art. 327 c.p.c. - ove lo stessoscada, computata anche la sospensione feriale prevista dall'art. 1 dellalegge n. 742/1969, nel periodo compreso tra il 24/10/2018 e il31/07/2019 - con l'ulteriore termine di nove mesi stabilito dalla citatadisposizione, non ricorrendo in tal caso una sovrapposizione cronologicadei rispettivi periodi di sospensione (Cass. 13/02/2026, n. 3210). — _Corte di Cassazione — civile, sez. 5, n. 29351/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - Regola di Lex «civ_appello»
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Giudice e rito, Questioni interpretative.
+- Sezioni senza fonte: Questioni interpretative.
+- 21 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29409/2026, Corte di Cassazione — civile, sez. 3, n. 29405/2026, Corte di Cassazione — civile, sez. L, n. 29270/2026, Corte di Cassazione — civile, sez. 2, n. 29542/2026, Corte di Cassazione — civile, sez. 3, n. 28046/2026, Corte di Cassazione — civile, sez. 3, n. 24562/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 339 c.p.c. (Appellabilità delle sentenze) — testo vigente, aggiornamento archivio n.d., versione `0d89355652eae1fb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art339
@@ -62,16 +72,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 434 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `fda001614907cf6a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art434!vig=2022-10-17
 - art. 434 c.p.c. (Deposito del ricorso in appello) — testo vigente, aggiornamento archivio 05/03/2026, versione `db27e1a9dede2312` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art434
 - art. 345 c.p.c. (Domande ed eccezioni nuove) — testo vigente, aggiornamento archivio n.d., versione `7ccb87194880d055` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art345
+- art. 1 l. 742/1969 (Sospensione dei termini nel periodo feriale) — testo vigente, aggiornamento archivio n.d., versione `d2f33fde36c6cab2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art1
 - art. 326 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `9a730eb1317f53ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art326!vig=2022-10-17
 - art. 326 c.p.c. (Decorrenza dei termini) — testo vigente, aggiornamento archivio n.d., versione `358eb8a805aa88ab` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art326
-- art. 1 l. 742/1969 (Sospensione dei termini nel periodo feriale) — testo vigente, aggiornamento archivio n.d., versione `d2f33fde36c6cab2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art1
 - art. 341 c.p.c. (Giudice dell'appello) — testo vigente, aggiornamento archivio n.d., versione `d3a70ba21106f7a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art341
-- Corte di Cassazione — civile, sez. 2, n. 28413/2026 (testo integrale) — versione `def30439bbd8966a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228413O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 28268/2026 (testo integrale) — versione `3538f83c3f829d64` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026128268O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 28276/2026 (testo integrale) — versione `557bf2017798c6d0` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228276O&rows=1&wt=json
-- Corte costituzionale, n. 75/2019 (testo integrale) — versione `cc1:53780ec3a1d4` — https://www.cortecostituzionale.it/scheda-pronuncia/2019/75
-- Corte costituzionale, n. 93/2018 (testo integrale) — versione `cc1:9db4452d56b6` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/93
-- Corte costituzionale, n. 74/2005 (testo integrale) — versione `cc1:fb0b759f00ec` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/74
+- Corte di Cassazione — civile, sez. 2, n. 28409/2026 (testo integrale) — versione `c090ef102e7f2a47` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026228409O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. 5, n. 29351/2026 (testo integrale) — versione `dbe2cd2b5ced5ba8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026529351O&rows=1&wt=json
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -79,3 +85,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r3 · 24/11/2026 04:24 · fonti cambiate: norma:cpc:345
 - r4 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 24/11/2026 04:46 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 12:33 · fonti cambiate: pronuncia:Corte costituzionale|304/2012, pronuncia:Corte di Cassazione — civile|24562/2026, pronuncia:Corte di Cassazione — civile|28046/2026, pronuncia:Corte di Cassazione — civile|28409/2026, pronuncia:Corte di Cassazione — civile|29270/2026, pronuncia:Corte di Cassazione — civile|29405/2026, pronuncia:Corte di Cassazione — civile|29409/2026, pronuncia:Corte di Cassazione — civile|29542/2026, pr
+- r7 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|139/2008, pronuncia:Corte di Cassazione — civile|28268/2026, pronuncia:Corte di Cassazione — civile|28276/2026, pronuncia:Corte di Cassazione — civile|28413/2026, pronuncia:Corte di Cassazione — civile|28046/2026, pronuncia:Corte di Cassazione — civile|29270/2026, pronuncia:Corte di Cassazione — civile|29409/2026, pronuncia:Corte di Cassazione — civile|29542/2026
+- r9 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|139/2008, pronuncia:Corte costituzionale|304/2012, pronuncia:Corte di Cassazione — civile|24562/2026, pronuncia:Corte di Cassazione — civile|28268/2026, pronuncia:Corte di Cassazione — civile|28276/2026, pronuncia:Corte di Cassazione — civile|28413/2026
+- r13 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29351/2026, pronuncia:Corte di Cassazione — civile|29405/2026
+- r14 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti

@@ -1,0 +1,89 @@
+{
+ "criterio": "schede costruite su regole di Lex nelle materie dello studio (pubblico impiego, lavoro, previdenza, esecuzione contro la PA, locazioni), con voto pari o superiore a 4 nella prima revisione giuridica indipendente (25/11/2026)",
+ "dicitura": "Da verificare da parte dell'avvocato",
+ "revisione": "2026-11-26",
+ "schede": {
+  "ist-esecuzione-contro-pa": {
+   "voto_prima_revisione": 4,
+   "voto": 4,
+   "errori_pericolosi_seconda_revisione": "giudice del pignoramento contro INPS e INAIL",
+   "stato": "nessun errore pericoloso nella terza revisione",
+   "voto_seconda_revisione": 2,
+   "voto_terza_revisione": 4
+  },
+  "ist-licenziamento": {
+   "voto_prima_revisione": 4,
+   "voto": 4,
+   "errori_pericolosi_seconda_revisione": "Corte cost. 212/2020 e 111/2025 sull'art. 6 l. 604/1966",
+   "stato": "nessun errore pericoloso nella terza revisione",
+   "voto_seconda_revisione": 2,
+   "voto_terza_revisione": 4
+  },
+  "ist-ricorso-414": {
+   "voto_prima_revisione": 4,
+   "voto": 4,
+   "errori_pericolosi_seconda_revisione": "art. 6 l. 604/1966 e prescrizione senza Corte cost. 63/1966",
+   "stato": "nessun errore pericoloso nella terza revisione",
+   "voto_seconda_revisione": 2,
+   "voto_terza_revisione": 4
+  },
+  "ist-sfratto-finita-locazione": {
+   "voto_prima_revisione": 4,
+   "voto": 4,
+   "errori_pericolosi_seconda_revisione": "disdetta di alberghi e teatri",
+   "stato": "nessun errore pericoloso nella terza revisione",
+   "voto_seconda_revisione": 2,
+   "voto_terza_revisione": 4
+  },
+  "ist-ricorso-442": {
+   "voto_prima_revisione": 4,
+   "voto": 4,
+   "errori_pericolosi_seconda_revisione": "",
+   "stato": "errore attenuato della terza revisione corretto il 26/11/2026 e ricontrollato dal valutatore",
+   "voto_seconda_revisione": 4,
+   "voto_terza_revisione": 2,
+   "voto_dopo_rilettura": 4
+  },
+  "ist-carta-docente": {
+   "voto_prima_revisione": 4,
+   "voto": 4,
+   "errori_pericolosi_seconda_revisione": "«L'articolo non si applica» riferito all'art. 1 l. 107/2015",
+   "stato": "nessun errore pericoloso nella terza revisione",
+   "voto_seconda_revisione": 2,
+   "voto_terza_revisione": 4
+  },
+  "ist-ricorso-dipendente-pubblico": {
+   "voto_prima_revisione": 4,
+   "voto": 4,
+   "errori_pericolosi_seconda_revisione": "",
+   "stato": "nessun errore pericoloso nella terza revisione",
+   "voto_seconda_revisione": 4,
+   "voto_terza_revisione": 4
+  },
+  "ist-differenze-retributive": {
+   "voto_prima_revisione": 4,
+   "voto": 4,
+   "errori_pericolosi_seconda_revisione": "prescrizione senza Corte cost. 63/1966",
+   "stato": "nessun errore pericoloso nella terza revisione",
+   "voto_seconda_revisione": 2,
+   "voto_terza_revisione": 4
+  },
+  "ist-di-retribuzioni": {
+   "voto_prima_revisione": 4,
+   "voto": 4,
+   "errori_pericolosi_seconda_revisione": "giudice per valore e prescrizione senza Corte cost. 63/1966",
+   "stato": "frase inesatta fra le lacune corretta il 26/11/2026 e ricontrollata dal valutatore",
+   "voto_seconda_revisione": 2,
+   "voto_terza_revisione": 4
+  },
+  "ist-procedibilita-locazione": {
+   "voto_prima_revisione": 4,
+   "voto": 4,
+   "errori_pericolosi_seconda_revisione": "",
+   "stato": "nessun errore pericoloso nella terza revisione",
+   "voto_seconda_revisione": 4,
+   "voto_terza_revisione": 4
+  }
+ },
+ "stato": "Rilettura del valutatore dopo la terza revisione (26/11/2026): le 10 schede sono a voto 4, senza errori pericolosi; le correzioni sono state ricontrollate. Il rilascio resta con la dicitura «Da verificare da parte dell'avvocato» e solo in locale fino al via dell'avvocato."
+}

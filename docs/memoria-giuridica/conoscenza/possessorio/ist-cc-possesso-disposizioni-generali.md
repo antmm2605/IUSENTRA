@@ -1,0 +1,76 @@
+# Possesso: disposizioni generali (c.c., artt. 1140-1147)
+
+- ID: `ist-cc-possesso-disposizioni-generali` · materia: possessorio · revisione 9 · ultimo controllo 28/11/2026 19:00
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 1140 c.c., art. 1141 c.c., art. 1142 c.c., art. 1143 c.c..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: possesso · detenzione · interversione del possesso · presunzione di possesso · possessore di buona fede
+- «Uso da anni come mio il terreno lasciato incolto dal vicino.»
+- «Ero in affitto, ma da molto tempo ho dichiarato al proprietario che la casa è mia.»
+- «Abito la casa di famiglia da decenni e pago tutte le spese: sono possessore o detentore?»
+
+## Presupposti
+- Il possesso è il potere sulla cosa che si manifesta in un'attività corrispondente all'esercizio della proprietà o di altro diritto reale. — _art. 1140 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Gli atti compiuti con l'altrui tolleranza non possono servire di fondamento all'acquisto del possesso. — _art. 1144 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il possesso delle cose di cui non si può acquistare la proprietà è senza effetto. — _art. 1145 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il possesso continua nell'erede con effetto dall'apertura della successione. — _art. 1146 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- È possessore di buona fede chi possiede ignorando di ledere l'altrui diritto. — _art. 1147 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+
+## Termini
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
+
+## Rimedi e forme
+- Se alcuno ha cominciato ad avere la detenzione, non può acquistare il possesso finché il titolo non venga a essere mutato per causa proveniente da un terzo o in forza di opposizione da lui fatta contro il possessore. — _art. 1141 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Tuttavia nei rapporti tra privati è concessa l'azione di spoglio rispetto ai beni appartenenti al pubblico demanio e ai beni delle provincie e dei comuni soggetti al regime proprio del demanio pubblico. — _art. 1145 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se trattasi di esercizio di facoltà, le quali possono formare oggetto di concessione da parte della pubblica amministrazione, è data altresì l'azione di manutenzione. — _art. 1145 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Giudice e rito
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+
+## Prove e oneri
+- Si presume il possesso in colui che esercita il potere di fatto, quando non si prova che ha cominciato a esercitarlo semplicemente come detenzione. — _art. 1141 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il possessore attuale che ha posseduto in tempo più remoto si presume che abbia posseduto anche nel tempo intermedio. — _art. 1142 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il possesso attuale non fa presumere il possesso anteriore, salvo che il possessore abbia un titolo a fondamento del suo possesso; in questo caso si presume che egli abbia posseduto dalla data del titolo. — _art. 1143 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 3, n. 39568/2026, Corte di Cassazione — civile, sez. 2, n. 27778/2026, Corte di Cassazione — civile, sez. 2, n. 27608/2026, Corte costituzionale, n. 102/2008, Corte di Cassazione — civile, sez. 2, n. 27608/2026, Corte di Cassazione — civile, sez. 2, n. 26136/2026.
+
+## Fonti con versione
+- art. 1140 c.c. (Possesso) — testo vigente, aggiornamento archivio n.d., versione `4b532be6ead6ddaa` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1140
+- art. 1141 c.c. (Mutamento della detenzione in possesso) — testo vigente, aggiornamento archivio n.d., versione `2fe34f72fed86d50` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1141
+- art. 1142 c.c. (Presunzione di possesso intermedio) — testo vigente, aggiornamento archivio n.d., versione `a579182c03880052` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1142
+- art. 1143 c.c. (Presunzione di possesso anteriore) — testo vigente, aggiornamento archivio n.d., versione `16734898c256956f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1143
+- art. 1144 c.c. (Atti di tolleranza) — testo vigente, aggiornamento archivio n.d., versione `232173c4a5911592` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1144
+- art. 1145 c.c. (Possesso di cose fuori commercio) — testo vigente, aggiornamento archivio n.d., versione `44a142874069adca` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1145
+- art. 1146 c.c. (Successione nel possesso. Accessione del possesso) — testo vigente, aggiornamento archivio n.d., versione `879a78a06b492306` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1146
+- art. 1147 c.c. (Possesso di buona fede) — testo vigente, aggiornamento archivio n.d., versione `fbaa97a66df25356` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1147
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|18990/2024, pronuncia:Corte di Cassazione — civile|24253/2026, pronuncia:Corte di Cassazione — civile|27778/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|27778/2026, pronuncia:Corte di Cassazione — civile|26136/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:17, norma:cpc:21, norma:cpc:28, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:31 · titolo o materia cambiati («Possesso: disposizioni generali» → «Possesso: disposizioni generali (c.c., artt. 1140-1147)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|18990/2024, pronuncia:Corte di Cassazione — civile|24253/2026, pronuncia:Corte di Cassazione — civile|27608/2026, pronuncia:Corte di Cassazione — civile|27778/2026, pronuncia:Corte di Cassazione — penale|39568/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|102/2008
+- r9 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:17, norma:cpc:21, norma:cpc:28

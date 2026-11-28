@@ -1,0 +1,216 @@
+{
+ "descrizione": "Articoli che Normattiva stampa senza le ultime modifiche: che cosa era stampato, che cosa vige e la nota di aggiornamento che lo dice (scripts/lex_harness_norme_consolidate.py).",
+ "letto_il": "2026-11-28",
+ "norme": {
+  "cc:2465": {
+   "stato": "consolidata",
+   "citazione": "art. 2465 c.c.",
+   "modifiche": [
+    {
+     "stampate": "di un esperto o di una societa' di revisione iscritti nel registro dei revisori contabili o di una societa' di revisione iscritta nell'apposito registro albo",
+     "vigenti": "di un revisore legale o di una societa' di revisione legali iscritti nell'apposito registro",
+     "fonte": "nota (192): d.lgs. 27 gennaio 2010, n. 39, art. 37, comma 25"
+    }
+   ],
+   "letto_il": "2026-11-28"
+  },
+  "cc:252": {
+   "stato": "consolidata",
+   "citazione": "art. 252 c.c.",
+   "modifiche": [
+    {
+     "stampate": "dell'altro coniuge e dei figli che abbiano compiuto",
+     "vigenti": "dell'altro coniuge convivente e degli altri figli che abbiano compiuto",
+     "fonte": "nota (223): d.lgs. 28 dicembre 2013, n. 154, art. 23, comma 1, lett. c)"
+    }
+   ],
+   "letto_il": "2026-11-28"
+  },
+  "cc:343": {
+   "stato": "consolidata",
+   "citazione": "art. 343 c.c.",
+   "modifiche": [
+    {
+     "stampate": "patria potesta'",
+     "vigenti": "responsabilita' genitoriale",
+     "fonte": "nota (223): d.lgs. 28 dicembre 2013, n. 154 («potestà dei genitori» sostituita da «responsabilità genitoriale»), art. 56"
+    }
+   ],
+   "letto_il": "2026-11-28"
+  },
+  "cc:348": {
+   "stato": "consolidata",
+   "citazione": "art. 348 c.c.",
+   "modifiche": [
+    {
+     "stampate": "patria potesta'",
+     "vigenti": "responsabilita' genitoriale",
+     "fonte": "nota (223): d.lgs. 28 dicembre 2013, n. 154 («potestà dei genitori» sostituita da «responsabilità genitoriale»), art. 57"
+    }
+   ],
+   "letto_il": "2026-11-28"
+  },
+  "cc:350": {
+   "stato": "consolidata",
+   "citazione": "art. 350 c.c.",
+   "modifiche": [
+    {
+     "stampate": "patria potesta'",
+     "vigenti": "responsabilita' genitoriale",
+     "fonte": "nota (223): d.lgs. 28 dicembre 2013, n. 154 («potestà dei genitori» sostituita da «responsabilità genitoriale»), art. 58"
+    }
+   ],
+   "letto_il": "2026-11-28"
+  },
+  "cc:356": {
+   "stato": "consolidata",
+   "citazione": "art. 356 c.c.",
+   "modifiche": [
+    {
+     "stampate": "patria potesta'",
+     "vigenti": "responsabilita' genitoriale",
+     "fonte": "nota (223): d.lgs. 28 dicembre 2013, n. 154 («potestà dei genitori» sostituita da «responsabilità genitoriale»), art. 59"
+    }
+   ],
+   "letto_il": "2026-11-28"
+  },
+  "cc:401": {
+   "stato": "consolidata",
+   "citazione": "art. 401 c.c.",
+   "modifiche": [
+    {
+     "stampate": "figli riconosciuti dalla sola madre che si trovi",
+     "vigenti": "figli di genitori che si trovino",
+     "fonte": "nota (223): d.lgs. 28 dicembre 2013, n. 154, art. 61"
+    }
+   ],
+   "letto_il": "2026-11-28"
+  },
+  "cc:417": {
+   "stato": "consolidata",
+   "citazione": "art. 417 c.c.",
+   "modifiche": [
+    {
+     "stampate": "patria potesta'",
+     "vigenti": "responsabilita' genitoriale",
+     "fonte": "nota (223): d.lgs. 28 dicembre 2013, n. 154 («potestà dei genitori» sostituita da «responsabilità genitoriale»), art. 63"
+    }
+   ],
+   "letto_il": "2026-11-28"
+  },
+  "cc:468": {
+   "stato": "consolidata",
+   "citazione": "art. 468 c.c.",
+   "modifiche": [
+    {
+     "stampate": "dei discendenti dei figli, legittimati e adottivi, nonche' dei discendenti dei figli del defunto, e,",
+     "vigenti": "dei discendenti dei figli anche adottivi, e,",
+     "fonte": "nota (223): d.lgs. 28 dicembre 2013, n. 154, art. 68"
+    }
+   ],
+   "letto_il": "2026-11-28"
+  },
+  "cp:625": {
+   "stato": "consolidata",
+   "citazione": "art. 625 c.p.",
+   "modifiche": [
+    {
+     "stampate": "della reclusione da uno a sei anni e della multa da lire mille a diecimila",
+     "vigenti": "della reclusione da due a sei anni e della multa da euro 927 a euro 1.500",
+     "fonte": "nota (277): l. 23 giugno 2017, n. 103, art. 1, comma 7"
+    }
+   ],
+   "letto_il": "2026-11-28"
+  },
+  "cp:628": {
+   "stato": "consolidata",
+   "citazione": "art. 628 c.p.",
+   "modifiche": [
+    {
+     "stampate": "e' punito con la reclusione da tre a dieci anni e con la multa da lire cinquemila a ventimila",
+     "vigenti": "e' punito con la reclusione da cinque a dieci anni e con la multa da euro 927 a euro 2.500",
+     "fonte": "note (277) e (296): l. 23 giugno 2017, n. 103, art. 1, comma 8, lett. a) (da quattro a dieci anni, multa da euro 927 a euro 2.500) e l. 26 aprile 2019, n. 36, art. 6, comma 1, lett. a) («quattro» sostituita da «cinque»)"
+    }
+   ],
+   "letto_il": "2026-11-28"
+  },
+  "cp:639": {
+   "stato": "consolidata",
+   "citazione": "art. 639 c.p.",
+   "modifiche": [
+    {
+     "stampate": "con la multa fino a lire mille",
+     "vigenti": "con la multa fino a euro 309",
+     "fonte": "nota (351): l. 22 gennaio 2024, n. 6, art. 4, comma 1, lett. a)"
+    }
+   ],
+   "letto_il": "2026-11-28"
+  },
+  "cp:646": {
+   "stato": "consolidata",
+   "citazione": "art. 646 c.p.",
+   "modifiche": [
+    {
+     "stampate": "con la reclusione fino a tre anni e con la multa fino a lire diecimila",
+     "vigenti": "con la reclusione da due a cinque anni e con la multa da euro 1.000 a euro 3.000",
+     "fonte": "nota (294): l. 9 gennaio 2019, n. 3, art. 1, comma 1, lett. u)"
+    },
+    {
+     "stampate": "con la reclusione da due a cinque anni e con la multa da euro 1.000 a euro 3.000",
+     "vigenti": "con la reclusione fino a cinque anni e con la multa da euro 1.000 a euro 3.000",
+     "fonte": "nota (356): Corte cost. 22 marzo 2024, n. 46, illegittimo il primo comma «nella parte in cui prevede la pena della reclusione «da due a cinque anni» anziche' «fino a cinque anni»»"
+    }
+   ],
+   "letto_il": "2026-11-28"
+  },
+  "cpc:118": {
+   "stato": "consolidata",
+   "citazione": "art. 118 c.p.c.",
+   "modifiche": [
+    {
+     "stampate": "pena pecuniaria non superiore a lire duemila",
+     "vigenti": "pena pecuniaria da euro 250 a euro 1.500",
+     "fonte": "nota (125): l. 18 giugno 2009, n. 69, art. 45, comma 15"
+    }
+   ],
+   "letto_il": "2026-11-28"
+  },
+  "cpc:67": {
+   "stato": "consolidata",
+   "citazione": "art. 67 c.p.c.",
+   "modifiche": [
+    {
+     "stampate": "pena pecuniaria non superiore a lire cinquemila",
+     "vigenti": "pena pecuniaria da euro 250 a euro 500",
+     "fonte": "nota (125): l. 18 giugno 2009, n. 69, art. 45, comma 8"
+    }
+   ],
+   "letto_il": "2026-11-28"
+  },
+  "dlgs165:34bis": {
+   "stato": "dubbia",
+   "motivo": "comma 4: la nota (114) sostituisce «entro quarantacinque giorni» con «entro venti giorni», ma il testo stampato dice «decorsi quarantacinque giorni»: la modifica non combacia",
+   "letto_il": "2026-11-28"
+  },
+  "dlgs285:121": {
+   "stato": "dubbia",
+   "motivo": "comma 5: la nota (173) cambia il nome del Ministro con parole che il testo stampato non contiene",
+   "letto_il": "2026-11-28"
+  },
+  "dlgs285:123": {
+   "stato": "dubbia",
+   "motivo": "comma 7: le note (102), (113), (121) e (125) riportano una modifica con entrata in vigore più volte prorogata",
+   "letto_il": "2026-11-28"
+  },
+  "l689:22": {
+   "stato": "gia_vigente",
+   "motivo": "il primo comma stampato è quello sostituito dal d.lgs. 150/2011; la nota (28) riguarda il testo anteriore",
+   "letto_il": "2026-11-28"
+  },
+  "tub:117": {
+   "stato": "gia_vigente",
+   "motivo": "la rinumerazione dei commi disposta dal d.lgs. 218/2010 (nota 38) è già nel testo stampato",
+   "letto_il": "2026-11-28"
+  }
+ }
+}

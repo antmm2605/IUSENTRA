@@ -1,0 +1,84 @@
+# Iscrizione (c.c., artt. 2827-2846)
+
+- ID: `ist-cc-iscrizione` · materia: garanzie del credito · revisione 9 · ultimo controllo 28/11/2026 19:00
+- Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 2827 c.c., art. 2828 c.c., art. 2829 c.c., art. 2830 c.c..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: iscrizione dell'ipoteca · nota di iscrizione · ipoteca sui beni del defunto · registri immobiliari
+- «Il debitore è morto e voglio iscrivere ipoteca sui suoi immobili prima che gli eredi li vendano.»
+- «L'eredità del mio debitore è stata accettata con beneficio d'inventario: posso ancora iscrivere ipoteca?»
+
+## Presupposti
+- Il richiedente deve presentare la scrittura originale o, se questa è depositata in pubblico archivio o negli atti d'un notaio, una copia autenticata, con la certificazione che ricorrono i requisiti innanzi indicati. — _art. 2835 c.c._ (ancora letterale trovata nel testo vigente)
+- L'ipoteca si iscrive nell'ufficio dei registri immobiliari del luogo in cui si trova l'immobile. — _art. 2827 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'ipoteca giudiziale si può iscrivere su qualunque degli immobili appartenenti al debitore e su quelli che gli pervengono successivamente alla condanna, a misura che egli li acquista. — _art. 2828 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'iscrizione d'ipoteca sui beni di un defunto può eseguirsi con la semplice indicazione della sua persona, osservate per il resto le regole ordinarie. — _art. 2829 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se però risulta trascritto l'acquisto dei beni da parte degli eredi, l'iscrizione deve eseguirsi contro costoro. — _art. 2829 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se l'eredità è accettata con beneficio d'inventario o se si tratta di eredità giacente, non possono essere iscritte ipoteche giudiziali sui beni ereditari, neppure in base a sentenze pronunziate anteriormente alla morte del debitore. — _art. 2830 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+- L'omissione o l'inesattezza di alcune delle indicazioni nel titolo, in base al quale è presa l'iscrizione, o nella nota non nuoce alla validità dell'iscrizione, salvo che induca incertezza sulla persona del creditore o del debitore o sull'ammontare del credito ovvero sulla persona del proprietario del bene gravato, quando l'indicazione ne è necessaria, o sull'identità dei singoli beni gravati. — _art. 2841 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La trasmissione o il vincolo dell'ipoteca non ha effetto finché l'annotazione non sia stata eseguita. — _art. 2843 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se l'iscrizione è presa per obbligazioni risultanti da titoli all'ordine, le citazioni e notificazioni previste dall'articolo precedente devono farsi nei confronti di chi ha preso l'iscrizione a norma degli articoli 2831 e 2839, salvo che dai registri risulti l'annotazione a favore di un possessore successivo. — _art. 2845 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Termini
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
+
+## Rimedi e forme
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
+
+## Giudice e rito
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 15235/2025, Corte di Cassazione — civile, sez. 6, n. 40672/2021, Corte di Cassazione — civile, sez. 3, n. 21847/2026, Corte di Cassazione — civile, sez. 3, n. 12130/2026, Corte di Cassazione — civile, sez. 2, n. 25951/2026, Corte di Cassazione — civile, sez. 2, n. 27626/2024.
+
+## Fonti con versione
+- art. 2827 c.c. (Luogo dell'iscrizione) — testo vigente, aggiornamento archivio n.d., versione `af6e29b17d1bba4d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2827
+- art. 2828 c.c. (Immobili su cui può iscriversi l'ipoteca giudiziale) — testo vigente, aggiornamento archivio n.d., versione `3a59b8856900fce7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2828
+- art. 2829 c.c. (Iscrizione sui beni del defunto) — testo vigente, aggiornamento archivio n.d., versione `44fde59ad5ccf47b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2829
+- art. 2830 c.c. (Ipoteca giudiziale sui beni dell'eredità beneficiata e dell'eredità giacente) — testo vigente, aggiornamento archivio n.d., versione `429579501f6f574f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2830
+- art. 2831 c.c. (Ipoteca a garanzia di obbligazioni all'ordine o al portatore) — testo vigente, aggiornamento archivio n.d., versione `aa109fcb79d6ae40` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2831
+- art. 2834 c.c. (Iscrizione dell'ipoteca legale dell'alienante e del condividente) — testo vigente, aggiornamento archivio n.d., versione `b2c0f288e1913c58` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2834
+- art. 2835 c.c. (Iscrizione in base a scrittura privata) — testo vigente, aggiornamento archivio n.d., versione `38f8baf5f50a3b38` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2835
+- art. 2836 c.c. (Iscrizione in base ad atto pubblico o a sentenza) — testo vigente, aggiornamento archivio n.d., versione `6042222229490fd0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2836
+- art. 2837 c.c. (Atti formati all'estero) — testo vigente, aggiornamento archivio n.d., versione `3a52db4aeb16a798` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2837
+- art. 2838 c.c. (Somma per cui l'iscrizione è eseguita) — testo vigente, aggiornamento archivio n.d., versione `29c0dc079b7b6417` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2838
+- art. 2839 c.c. (Formalità per l'iscrizione dell'ipoteca) — testo vigente, aggiornamento archivio n.d., versione `d9cbc2fcaa270ec1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2839
+- art. 2840 c.c. (Certificato dell'iscrizione) — testo vigente, aggiornamento archivio n.d., versione `f0423ac579bdb7eb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2840
+- art. 2841 c.c. (Omissioni e inesattezze nei titoli o nelle note) — testo vigente, aggiornamento archivio n.d., versione `f7579c1db38c1c0b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2841
+- art. 2842 c.c. (Variazione del domicilio eletto) — testo vigente, aggiornamento archivio n.d., versione `f645c5158e7a88ff` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2842
+- art. 2843 c.c. (Annotazione di cessione, di surrogazione e di altri atti dispositivi del credito) — testo vigente, aggiornamento archivio n.d., versione `e6f4f9e1389e9e88` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2843
+- art. 2844 c.c. (Azioni e notificazioni) — testo vigente, aggiornamento archivio n.d., versione `3ed9f0203c85086c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2844
+- art. 2845 c.c. (Notificazioni relative a iscrizioni per obbligazioni all'ordine e al portatore) — testo vigente, aggiornamento archivio n.d., versione `deb61100476b8dba` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2845
+- art. 2846 c.c. (Spese d'iscrizione) — testo vigente, aggiornamento archivio n.d., versione `f88e1636018917e7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2846
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|83/2021, pronuncia:Corte di Cassazione — civile|20614/2024, pronuncia:Corte di Cassazione — civile|12130/2026, pronuncia:Corte di Cassazione — civile|25951/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|6805/2026, pronuncia:Corte di Cassazione — civile|20614/2024
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:19, norma:ccii:43, norma:cc:2907, norma:cc:2934, norma:cc:2946, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:31 · titolo o materia cambiati («Iscrizione» → «Iscrizione (c.c., artt. 2827-2846)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|83/2021, pronuncia:Corte di Cassazione — civile|15235/2025, pronuncia:Corte di Cassazione — civile|21847/2026, pronuncia:Corte di Cassazione — civile|27626/2024, pronuncia:Corte di Cassazione — civile|40672/2021, pronuncia:Corte di Cassazione — civile|6805/2026
+- r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:19, norma:ccii:43

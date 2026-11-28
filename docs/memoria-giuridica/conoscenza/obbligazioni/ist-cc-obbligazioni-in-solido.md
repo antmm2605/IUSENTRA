@@ -1,0 +1,100 @@
+# Obbligazioni in solido
+
+- ID: `ist-cc-obbligazioni-in-solido` · materia: obbligazioni · revisione 8 · ultimo controllo 28/11/2026 19:00
+- Stato: lacune · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 1292 c.c., art. 1293 c.c., art. 1294 c.c., art. 1295 c.c..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: solidarietà passiva · obbligazione solidale · debitori in solido · azione di regresso tra condebitori · solidarietà attiva
+- «Abbiamo firmato in tre il prestito e la banca chiede tutto solo a me.»
+- «Ho pagato l'intero debito comune: come recupero la parte degli altri?»
+- «Mio padre era coobbligato in un debito: noi eredi rispondiamo per l'intero?»
+
+## Presupposti
+- La solidarietà non è esclusa dal fatto che i singoli debitori siano tenuti ciascuno con modalità diverse, o il debitore comune sia tenuto con modalità diverse di fronte ai singoli creditori. — _art. 1293 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- I condebitori sono tenuti in solido, se dalla legge o dal titolo non risulta diversamente. — _art. 1294 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Salvo patto contrario, l'obbligazione si divide tra gli eredi di uno dei condebitori o di uno dei creditori in solido, in proporzione delle rispettive quote. — _art. 1295 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il debitore ha la scelta di pagare all'uno o all'altro dei creditori in solido, quando non è stato prevenuto da uno di essi con domanda giudiziale. — _art. 1296 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Uno dei debitori in solido non può opporre al creditore le eccezioni personali agli altri debitori. — _art. 1297 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+- Nei rapporti interni l'obbligazione in solido si divide tra i diversi debitori o tra i diversi creditori, salvo che sia stata contratta nell'interesse esclusivo di alcuno di essi. — _art. 1298 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Parimenti, se è intervenuta tra uno dei creditori in solido e il debitore, la transazione non ha effetto nei confronti degli altri creditori, se questi non dichiarano di volerne profittare. — _art. 1304 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La sentenza pronunziata tra il creditore e uno dei debitori in solido, o tra il debitore e uno dei creditori in solido, non ha effetto contro gli altri debitori o contro gli altri creditori. — _art. 1306 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Gli altri debitori possono opporla al creditore, salvo che sia fondata sopra ragioni personali al condebitore; gli altri creditori possono farla valere contro il debitore, salve le eccezioni personali che questi può opporre a ciascuno di essi. — _art. 1306 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La costituzione in mora di uno dei debitori in solido non ha effetto riguardo agli altri, salvo il disposto dell'art. 1310. — _art. 1308 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Termini
+- Gli atti con i quali il creditore interrompe la prescrizione contro uno dei debitori in solido, oppure uno dei creditori in solido interrompe la prescrizione contro il comune debitore, hanno effetto riguardo agli altri debitori o agli altri creditori. — _art. 1310 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La sospensione della prescrizione nei rapporti di uno dei debitori o di uno dei creditori in solido non ha effetto riguardo agli altri. — _art. 1310 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Tuttavia il debitore che sia stato costretto a pagare ha regresso contro i condebitori liberati in conseguenza della prescrizione. — _art. 1310 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La rinunzia alla prescrizione fatta da uno dei debitori in solido non ha effetto riguardo agli altri; fatta in confronto di uno dei creditori in solido, giova agli altri. — _art. 1310 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il condebitore che ha rinunziato alla prescrizione non ha regresso verso gli altri debitori liberati in conseguenza della prescrizione medesima. — _art. 1310 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Rimedi e forme
+- L'obbligazione è in solido quando più debitori sono obbligati tutti per la medesima prestazione, in modo che ciascuno può essere costretto all'adempimento per la totalità e l'adempimento da parte di uno libera gli altri; oppure quando tra più creditori ciascuno ha diritto di chiedere l'adempimento dell'intera obbligazione e l'adempimento conseguito da uno di essi libera il debitore verso tutti i creditori. — _art. 1292 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La remissione a favore di uno dei debitori in solido libera anche gli altri debitori, salvo che il creditore abbia riservato il suo diritto verso gli altri, nel qual caso il creditore non può esigere il credito da questi, se non detratta la parte del debitore a favore del quale ha consentito la remissione. — _art. 1301 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il creditore può chiedere il risarcimento del danno ulteriore al condebitore o a ciascuno dei condebitori inadempienti. — _art. 1307 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il creditore che rinunzia alla solidarietà a favore di uno dei debitori conserva l'azione in solido contro gli altri. — _art. 1311 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il creditore che riceve, separatamente e senza riserva, la parte dei frutti o degli interessi che è a carico di uno dei debitori perde contro di lui l'azione in solido per i frutti o per gli interessi scaduti, ma la conserva per quelli futuri. — _art. 1312 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Giudice e rito
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+
+## Prove e oneri
+- Le parti di ciascuno si presumono uguali, se non risulta diversamente. — _art. 1298 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+- Né il particolare regime della solidarietà delle obbligazioni tributarie - per cui, in caso di scissione societaria, opera il criterio generale posto dall'art. 1292 cod. civ. - costituisce una sopravvenienza imprevedibile, lesiva dell'affidamento delle società beneficiarie, poiché la scissione societaria trova origine in un atto negoziale non solo volontario, ma anche consapevole dei debiti tributari della società scissa. — _Corte costituzionale, n. 90/2018_ (massima: fatti e motivazione della decisione non letti)
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
+- Corte costituzionale, n. 90/2018: disponibile solo la massima; fatti e motivazione non letti.
+- 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 27898/2026, Corte di Cassazione — civile, sez. 2, n. 26535/2026, Corte di Cassazione — civile, sez. 3, n. 25818/2026, Corte costituzionale, n. 363/1995, Corte di Cassazione — civile, sez. 1, n. 13745/2025, Corte di Cassazione — civile, sez. 3, n. 34984/2024.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
+
+## Fonti con versione
+- art. 1292 c.c. (Nozione della solidarietà) — testo vigente, aggiornamento archivio n.d., versione `a450d364c779d645` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1292
+- art. 1293 c.c. (Modalità varie dei singoli rapporti) — testo vigente, aggiornamento archivio n.d., versione `0dde82f57d903038` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1293
+- art. 1294 c.c. (Solidarietà tra condebitori) — testo vigente, aggiornamento archivio n.d., versione `2a8d1b22d1015754` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1294
+- art. 1295 c.c. (Divisibilità tra gli eredi) — testo vigente, aggiornamento archivio n.d., versione `42e9e9bdd608c06d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1295
+- art. 1296 c.c. (Scelta del creditore per il pagamento) — testo vigente, aggiornamento archivio n.d., versione `300ef6dce8bed25a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1296
+- art. 1297 c.c. (Eccezioni personali) — testo vigente, aggiornamento archivio n.d., versione `d8679eae1ffaf42e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1297
+- art. 1298 c.c. (Rapporti interni tra debitori o creditori solidali) — testo vigente, aggiornamento archivio n.d., versione `935d93013c2707ba` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1298
+- art. 1299 c.c. (Regresso tra condebitori) — testo vigente, aggiornamento archivio n.d., versione `0c525003d28176a0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1299
+- art. 1300 c.c. (Novazione) — testo vigente, aggiornamento archivio n.d., versione `f4cf6232b379bcf8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1300
+- art. 1301 c.c. (Remissione) — testo vigente, aggiornamento archivio n.d., versione `eaf47b38ada85b07` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1301
+- art. 1302 c.c. (Compensazione) — testo vigente, aggiornamento archivio n.d., versione `a9c2eeffd79f3d64` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1302
+- art. 1303 c.c. (Confusione) — testo vigente, aggiornamento archivio n.d., versione `5303d7f85497b13c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1303
+- art. 1304 c.c. (Transazione) — testo vigente, aggiornamento archivio n.d., versione `0dc6fc612f3c425f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1304
+- art. 1305 c.c. (Giuramento) — testo vigente, aggiornamento archivio n.d., versione `16f660cea115b2b5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1305
+- art. 1306 c.c. (Sentenza) — testo vigente, aggiornamento archivio n.d., versione `eb6506d5ff94cb41` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1306
+- art. 1307 c.c. (Inadempimento) — testo vigente, aggiornamento archivio n.d., versione `fdde0ce42ed4e229` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1307
+- art. 1308 c.c. (Costituzione in mora) — testo vigente, aggiornamento archivio n.d., versione `517a094bd760b3ad` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1308
+- art. 1309 c.c. (Riconoscimento del debito) — testo vigente, aggiornamento archivio n.d., versione `1eb1da3e62bad958` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1309
+- art. 1310 c.c. (Prescrizione) — testo vigente, aggiornamento archivio n.d., versione `b9395ae87080054a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1310
+- art. 1311 c.c. (Rinunzia alla solidarietà) — testo vigente, aggiornamento archivio n.d., versione `fc32705a004176fe` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1311
+- art. 1312 c.c. (Pagamento separato dei frutti o degli interessi) — testo vigente, aggiornamento archivio n.d., versione `cf58825672d602f7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1312
+- art. 1313 c.c. (Insolvenza di un condebitore in caso di rinunzia alla solidarietà) — testo vigente, aggiornamento archivio n.d., versione `de413ff32668b5e0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1313
+- Corte costituzionale, n. 90/2018 (testo integrale) — versione `cc1:3529a99c4f7b` — https://www.cortecostituzionale.it/scheda-pronuncia/2018/90
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|128/1990, pronuncia:Corte di Cassazione — civile|27898/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|128/1990, pronuncia:Corte costituzionale|363/1995, pronuncia:Corte costituzionale|90/2018, pronuncia:Corte di Cassazione — civile|13745/2025, pronuncia:Corte di Cassazione — civile|25818/2026, pronuncia:Corte di Cassazione — civile|26535/2026
+- r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|90/2018
+- r8 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

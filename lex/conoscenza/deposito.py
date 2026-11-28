@@ -150,7 +150,8 @@ def aggiorna(nuove: list[dict[str, Any]], *, ora: str | None = None, archivio: P
 
 
 # --------------------------------------------------------------------------------------------- viste Markdown
-_STATI = {"verificata": "verificata", "lacune": "lacune", "da_riesaminare": "da riesaminare"}
+_STATI = {"verificata": "verificata", "completa_norme_generali": "completa con norme generali", "lacune": "lacune",
+          "da_riesaminare": "da riesaminare"}
 
 
 def _data_it(iso: str) -> str:
@@ -160,10 +161,34 @@ def _data_it(iso: str) -> str:
         return ""
 
 
+RILASCIO = Path(__file__).with_name("dati") / "rilascio_graduale.json"
+
+
+def rilascio_dichiarato() -> dict[str, Any]:
+    """Elenco del rilascio graduale (schede mostrate all'avvocato e a Lex, con la dicitura)."""
+    try:
+        return json.loads(RILASCIO.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def _dicitura(s: dict[str, Any]) -> str:
+    r = rilascio_dichiarato()
+    return str(r.get("dicitura") or "Da verificare da parte dell'avvocato") if s["id"] in (r.get("schede") or {}) else ""
+
+
+def _stato_vista(s: dict[str, Any]) -> str:
+    """Lo stato mostrato: per le schede del rilascio graduale viene prima la dicitura per l'avvocato; lo stato del
+    controllo automatico («verificata») dice solo che le frasi sono ancorate alle fonti."""
+    stato = _STATI.get(s["stato_verifica"], s["stato_verifica"])
+    d = _dicitura(s)
+    return f"**{d}** (controllo automatico delle fonti: {stato})" if d else stato
+
+
 def _riga_indice(s: dict[str, Any], base: str = "") -> str:
     return (f"| `{s['id']}` | [{s['titolo']}]({base}{s['id']}.md) | {s.get('sintesi', '').replace('|', '/')} | "
-            f"{s['fonti_dirette']} | {_STATI.get(s['stato_verifica'], s['stato_verifica'])} | "
-            f"{s['sezioni_compilate']}/{len(SEZIONI)} | r{s['revisione']} | {_data_it(s['ultimo_controllo'])} |")
+            f"{s['fonti_dirette']} | {_stato_vista(s)} | "
+            f"{s['sezioni_compilate']}/{len(s['sezioni'])} | r{s['revisione']} | {_data_it(s['ultimo_controllo'])} |")
 
 
 _TESTA = ("| ID | Istituto | Sintesi | Fonti dirette | Stato | Sezioni | Revisione | Ultimo controllo |\n"
@@ -173,10 +198,21 @@ _TESTA = ("| ID | Istituto | Sintesi | Fonti dirette | Stato | Sezioni | Revisio
 def pagina_scheda(s: dict[str, Any]) -> str:
     r = [f"# {s['titolo']}", "", f"- ID: `{s['id']}` · materia: {s['materia']} · revisione {s['revisione']} · "
          f"ultimo controllo {_data_it(s['ultimo_controllo'])}",
-         f"- Stato: {_STATI.get(s['stato_verifica'], s['stato_verifica'])} · fonti dirette: {s['fonti_dirette']} · "
-         f"tipo di pagina: scheda di istituto generata (vista, non fonte primaria)", "", f"**Sintesi.** {s.get('sintesi', '')}", ""]
+         f"- Stato: {_stato_vista(s)} · fonti dirette: {s['fonti_dirette']} · "
+         f"tipo di pagina: {'pagina di norma (articoli di una partizione del codice, non un istituto)' if s.get('tipo') == 'pagina_di_norma' else 'scheda di istituto generata'} (vista, non fonte primaria)", "", f"**Sintesi.** {s.get('sintesi', '')}", ""]
+    d = s.get("descrizione") or {}
+    if d.get("sinonimi") or d.get("situazioni"):
+        r += ["## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)"]
+        if d.get("sinonimi"):
+            r.append("- Si dice anche: " + " · ".join(d["sinonimi"]))
+        r += [f"- «{x}»" for x in d.get("situazioni", [])] + [""]
+    if _dicitura(s):
+        r[2:2] = [f"> **{_dicitura(s)}.** Scheda del primo rilascio graduale: generata dalle fonti e corretta dopo la revisione "
+                  f"giuridica; prima di usarla in un atto va letta e confermata dall'avvocato.", ""]
     for chiave, titolo in SEZIONI:
-        sez = s["sezioni"][chiave]
+        sez = s["sezioni"].get(chiave)
+        if sez is None or (chiave == "prassi" and _dicitura(s)):
+            continue   # nel rilascio graduale la prassi non si mostra (passaggi non ancora selezionati)
         r.append(f"## {titolo}")
         if sez["stato"] == "mancante":
             r += [f"_Sezione mancante: {sez.get('motivo', '')}._", ""]
@@ -192,6 +228,9 @@ def pagina_scheda(s: dict[str, Any]) -> str:
         if f["tipo"] == "norma" and f.get("stato") == "abrogata":
             r.append(f"- {f['citazione']} — NORMA ABROGATA ({f.get('nota_abrogazione', '')}), versione `{f.get('versione', '')}` — "
                      f"{f.get('url', '')}")
+        elif f["tipo"] == "norma" and f.get("stato") == "abrogata in parte":
+            r.append(f"- {f['citazione']} — ABROGATA IN PARTE ({f.get('nota_abrogazione', '')}), versione "
+                     f"`{f.get('versione', '')}` — {f.get('url', '')}")
         elif f["tipo"] == "norma":
             if f.get("testo_anteriore"):
                 ta = f["testo_anteriore"]

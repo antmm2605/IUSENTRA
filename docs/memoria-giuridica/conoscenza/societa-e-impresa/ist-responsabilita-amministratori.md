@@ -1,18 +1,26 @@
 # Azione di responsabilità contro gli amministratori
 
-- ID: `ist-responsabilita-amministratori` · materia: società e impresa · revisione 4 · ultimo controllo 25/11/2026 14:39
+- ID: `ist-responsabilita-amministratori` · materia: società e impresa · revisione 13 · ultimo controllo 28/11/2026 19:00
 - Stato: lacune · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** azione sociale di responsabilità (delibera assembleare o, nella s.r.l., anche del singolo socio); azione dei creditori sociali.
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: azione sociale di responsabilità · responsabilità verso i creditori sociali · azione di responsabilità contro l'amministratore · mala gestio
+- «L'amministratore della società ha prelevato soldi dalla cassa per spese personali.»
+- «Sono creditore di una srl svuotata dall'amministratore e non riesco più a farmi pagare.»
+- «Come socio ho scoperto operazioni dannose fatte dall'amministratore senza dire niente a nessuno.»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- L'azione può essere proposta dai creditori quando il patrimonio sociale risulta insufficiente al soddisfacimento dei loro crediti. — _art. 2394 c.c._ (ancora letterale trovata nel testo vigente)
+- La deliberazione concernente la responsabilità degli amministratori può essere presa in occasione della discussione del bilancio, anche se non è indicata nell'elenco delle materie da trattare, quando si tratta di fatti di competenza dell'esercizio cui si riferisce il bilancio. — _art. 2393 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Gli amministratori rispondono verso i creditori sociali per l'inosservanza degli obblighi inerenti alla conservazione dell'integrità del patrimonio sociale. — _art. 2394 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- In caso di accoglimento della domanda la società, salvo il suo diritto di regresso nei confronti degli amministratori, rimborsa agli attori le spese di giudizio e quelle da essi sostenute per l'accertamento dei fatti. — _art. 2476 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- L'azione può essere esercitata entro cinque anni dalla cessazione dell'amministratore dalla carica. — _art. 2393 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - Nella s.p.a. l'azione sociale è promossa in seguito a deliberazione dell'assemblea ed è esercitabile entro cinque anni dalla cessazione dell'amministratore dalla carica. — _art. 2393 c.c._ (ancora letterale trovata nel testo vigente)
@@ -20,7 +28,7 @@ _Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'is
 - Nella s.r.l. gli amministratori sono solidalmente responsabili verso la società e l'azione può essere promossa anche da ciascun socio. — _art. 2476 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -38,13 +46,14 @@ _Sezione mancante: nessun punto su competenza o rito verificato._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «soc_responsabilita_amministratori»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Termini, Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 7 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 27937/2026, Corte di Cassazione — penale, sez. 5, n. 35590/2026, Corte di Cassazione — civile, sez. 1, n. 28117/2026, Corte di Cassazione — penale, sez. 5, n. 35590/2026, Corte costituzionale, n. 69/2003, Corte di Cassazione — civile, sez. 1, n. 28117/2026.
 
 ## Fonti con versione
 - art. 2393 c.c. (Azione sociale di responsabilità) — testo vigente, aggiornamento archivio n.d., versione `d3e28787f3bd994a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2393
@@ -60,3 +69,12 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 24/11/2026 04:04 · fonti cambiate: norma:cc:2697
 - r4 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cpc:115, norma:cpc:116
+- r5 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte costituzionale|69/2003, pronuncia:Corte di Cassazione — civile|27937/2026, pronuncia:Corte di Cassazione — civile|28117/2026, pronuncia:Corte di Cassazione — penale|35590/2026
+- r6 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|481/2005
+- r8 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|69/2003
+- r9 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:22, norma:cpc:409, norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte di Cassazione — civile|27937/2026
+- r11 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|481/2005, pronuncia:Corte di Cassazione — civile|28117/2026, pronuncia:Corte di Cassazione — penale|35590/2026
+- r12 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:22, norma:cpc:409

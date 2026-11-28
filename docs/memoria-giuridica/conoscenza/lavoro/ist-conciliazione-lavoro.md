@@ -1,9 +1,15 @@
 # Conciliazione in materia di lavoro (artt. 410-412-ter)
 
-- ID: `ist-conciliazione-lavoro` · materia: lavoro · revisione 3 · ultimo controllo 25/11/2026 14:39
-- Stato: verificata · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-conciliazione-lavoro` · materia: lavoro · revisione 10 · ultimo controllo 28/11/2026 19:00
+- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** conciliazione in sede protetta (commissione presso l'Ispettorato, sede sindacale o prevista dai contratti collettivi); impugnazione scritta delle rinunce invalide entro sei mesi; Tribunale in funzione di giudice del lavoro.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: conciliazione in materia di lavoro · conciliazione in sede sindacale · tentativo di conciliazione · rinunzie e transazioni · verbale di conciliazione
+- «Vogliamo chiudere la vertenza con il datore con un accordo.»
+- «L'azienda mi propone una somma per rinunciare a fare causa.»
+- «Ho firmato una rinuncia ai miei crediti e ora me ne pento.»
 
 ## Presupposti
 - Il tentativo di conciliazione è facoltativo. — _art. 410 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -26,7 +32,8 @@
 - Rito del lavoro: ricorso al giudice competente. — _art. 414 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
-_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+- Il ricorso deve contenere la nomina dell'arbitro di parte e indicare l'oggetto della domanda, le ragioni di fatto e di diritto sulle quali si fonda la domanda stessa, i mezzi di prova e il valore della controversia entro il quale si intende limitare la domanda. — _art. 412-quater c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La memoria deve contenere le difese e le eccezioni in fatto e in diritto, le eventuali domande in via riconvenzionale e l'indicazione dei mezzi di prova. — _art. 412-quater c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Documenti e dati da verificare
 - data di cessazione del rapporto (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
@@ -37,37 +44,50 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Autotrasporto, la stessa non introduceva un obbligo a carico del lavoratore tale daprecludergli il ricorso alla procedura di cui all’art. 410 c.p.c. e ad invalidarne gli esiti; hainoltre respinto, per mancanza di prova, della quale ha ritenuto onerato il lavoratore, ladoglianza con la quale questi lamentava sotto diversi profili il difetto di effettività diassistenza da parte del rappresentante sindacale presente alle due conciliazionisottoscritte, per come pacifico, presso la sede dell’aziend — _Corte di Cassazione — civile, sez. L, n. 12056/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 4”) direttaa dimostrare la notificazione del tentativo di conciliazione ex art. 410c.p.c. asseritamente avvenuta nel luglio 2009, né erano state dedottevalide ragioni per l’acquisizione del documento in appello ai sensidell’art. — _Corte di Cassazione — civile, sez. 3, n. 7759/2026_ (passaggio letto nel testo integrale della pronuncia)
-- llo di Milano“aveva dichiarato la sussistenza di un rapporto di lavorosubordinato a tempo indeterminato tra la sig.ra Coen e PosteItaliane SpA a decorrere dal 4.1.2003, condannando la societàa riammettere la lavoratrice in servizio ed a pagarle a titolo dirisarcimento le retribuzioni maturate dalla data di notifica deltentativo di conciliazione ex art. 410 c.p.c. (18/02/2003) fino alripristino del rapporto, detratto l’aliunde perceptum”.11.2. — _Corte di Cassazione — civile, sez. L, n. 7556/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Invero, con quella pronuncia fu dichiarata (tra l'altro) non fondata la questione di legittimità costituzionale degli artt. 410, 410-bis e 412-bis cod. proc. civ., come modificati, aggiunti o sostituiti dagli artt. — _Corte costituzionale, n. 272/2012_ (passaggio letto nel testo integrale della pronuncia)
-- La disposizione sub lettera f) introduce come principi e criteri direttivi: la «previsione di espletare il tentativo obbligatorio di conciliazione previsto dall'art. 410 del codice di procedura civile innanzi all'organo preposto alla certificazione quando si intenda impugnare l'erronea qualificazione dello stesso o la difformità tra il programma negoziale certificato e la sua successiva attuazione, prevedendo che gli effetti dell'accertamento svolto dall'organo preposto alla certificazione permangano fino al momento in cui venga provata l'erron — _Corte costituzionale, n. 50/2005_ (passaggio letto nel testo integrale della pronuncia)
-- 59); che la questione è stata proposta dal rimettente con riferimento alla parte del suddetto ultimo comma, costituita dalle parole "d'urgenza e di quelli previsti nel capo III" in quanto attraverso tali parole quel comma escluderebbe la necessità dell'esperimento del previo tentativo di conciliazione obbligatoria ex art. 410 del codice di procedura civile, per i "provvedimenti speciali d'urgenza" e "per quelli cautelari previsti nel capo II del titolo I del libro IV" del codice di procedura civile, senza che in tali formule possa reputarsi compreso il procedimento per decreto ingiuntivo, con la conseguenza che anche tale procedimento dovrebbe necessariamente essere preceduto dall'esperimento della — _Corte costituzionale, n. 29/2001_ (passaggio letto nel testo integrale della pronuncia)
+- Ciò contrastacon la consolidata giurisprudenza, secondo cui le conciliazioniassistite ex art. 2113 c.c. hanno efficacia anche in relazione adiritti futuri o eventuali». — _Corte di Cassazione — civile, sez. L, n. 29372/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+
+## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
+- 2015. Tenuto conto che il Ministero del Lavoro e delle politiche sociali, con nota del 12 febbraio 2016, ha precisato che ” la NASpI non spetta al soggetto disoccupato in seguito a risoluzione consensuale del rapporto di lavoro con datore di lavoro avente meno di quindici dipendenti intervenuta nell'ambito del tentativo di conciliazione di cui all'articolo 410 c.p.c. ”, la cessazione del rapporto di lavoro intervenuta a seguito di risoluzione consensuale ai sensi dell’articolo 410 c.p.c. — _INPS, circolare n. 40 del 19/03/2020_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
+- eve essere accertato giudizialmente, non essendo sufficiente il solo inserimento del credito nello stato di graduazione[52]. Il credito può essere accertato con: - sentenza passata in giudicato; - decreto ingiuntivo, completo di decreto di esecutorietà di cui all’articolo 647 c.p.c.; - decreto di esecutività del verbale di conciliazione di cui all’articolo 411 c.p.c.; - verbale di conciliazione monocratica quando ai sensi dell’articolo 11, comma 3-bis, del decreto legislativo 23 aprile 2004, n. — _INPS, circolare n. 70 del 26/07/2023_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
+- il paragrafo 1) assunti con contratto di lavoro subordinato, i quali sono altresì iscritti al Fondo Pensione dei Lavoratori Sportivi (FPSP). Inoltre, in relazione ai lavoratori sportivi titolari di un contratto di lavoro autonomo o di collaborazione coordinata e continuativa di cui all’articolo 409 c.p.c., resta fermo l’obbligo di iscrizione al medesimo Fondo esclusivamente nell’ambito nei settori professionistici. Al riguardo, si evidenzia che l’obbligo contributivo per l’invalidità, la vecchiaia e i superstiti (IVS) al FPSP e i correlati oneri di natura informativa sono a carico del datore di lavoro anche nel caso di rapporti di lavoro autonomo, — _INPS, circolare n. 88 del 31/10/2023_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
+- 175, ha previsto il riconoscimento - previa domanda all’INPS da parte dell’interessato - di un’indennità una tantum di importo pari a 150 euro a favore delle seguenti categorie di lavoratori: titolari di rapporti di collaborazione coordinata e continuativa di cui all’articolo 409 del codice di procedura civile, dottorandi e assegnisti di ricerca; stagionali, a tempo determinato e intermittenti, di cui agli articoli da 13 a 18 del decreto legislativo 15 giugno 2015, n. — _INPS, messaggio n. 1389 del 14/04/2023_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
+- 175, hanno previsto il riconoscimento di un’indennità una tantum ,rispettivamente dell’importo di 200 euro e di 150 euro, a favore dei titolari di rapporti di collaborazione coordinata e continuativa di cui all’articolo 409 del codice di procedura civile, nonché a favore dei dottorandi e degli assegnisti di ricerca. Le richiamate disposizioni normative individuano, tra i requisiti di accesso alle predette indennità una tantum , che i collaboratori/assegnisti/dottorandi siano iscritti alla Gestione separata di cui all'articolo 2, comma 26, della legge 8 agosto 1995, n. — _INPS, messaggio n. 635 del 10/02/2023_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - Regola di Lex «lav_conciliazione_rinunce»
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Questioni interpretative.
+- 20 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 29367/2026, Corte di Cassazione — civile, sez. L, n. 28015/2026, Corte costituzionale, n. 460/2006, Corte costituzionale, n. 384/2005, Corte costituzionale, n. 369/2001, Corte di Cassazione — civile, sez. L, n. 12056/2026.
 
 ## Fonti con versione
 - art. 410 c.p.c. (Tentativo di conciliazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `5fd598e16753a87a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art410
 - art. 411 c.p.c. (Processo verbale di conciliazione) — testo vigente, aggiornamento archivio n.d., versione `8cd40c2a90da396b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art411
 - art. 412-ter c.p.c. (Altre modalità di conciliazione e arbitrato previste dalla contrattazione collettiva) — testo vigente, aggiornamento archivio n.d., versione `60dee8fab9f858e1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art412ter
 - art. 2113 c.c. (Rinunzie e transazioni) — testo vigente, aggiornamento archivio n.d., versione `9a8d998cda986c85` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2113
+- art. 409 c.p.c. (Controversie individuali di lavoro) — testo vigente, aggiornamento archivio 05/03/2026, versione `7187a8d1f3c0e1ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art409
+- art. 412 c.p.c. (Risoluzione arbitrale della controversia) — testo vigente, aggiornamento archivio n.d., versione `35936ab2f87584aa` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art412
+- art. 412-quater c.p.c. (Altre modalità di conciliazione e arbitrato) — testo vigente, aggiornamento archivio n.d., versione `291bab39ab95ec26` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art412quater
 - art. 2964 c.c. (Inapplicabilità di regole della prescrizione) — testo vigente, aggiornamento archivio 29/04/2026, versione `69c1057339253ee7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2964
 - art. 3 l. 742/1969 (Esclusioni) — testo vigente, aggiornamento archivio n.d., versione `261cf56a55f7c3a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art3
 - art. 413 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `f3a69b5c4f2b6203` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art413
 - art. 414 c.p.c. (Forma della domanda) — testo vigente, aggiornamento archivio 05/03/2026, versione `0e10ab5081c2b964` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art414
-- Corte di Cassazione — civile, sez. L, n. 12056/2026 (testo integrale) — versione `af4afda2304cef9d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L12056O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 7759/2026 (testo integrale) — versione `490601e1d2324fde` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026307759O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. L, n. 7556/2026 (testo integrale) — versione `1bf9aa81747796bf` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L07556O&rows=1&wt=json
-- Corte costituzionale, n. 272/2012 (testo integrale) — versione `cc1:4ee1e1b7a1aa` — https://www.cortecostituzionale.it/scheda-pronuncia/2012/272
-- Corte costituzionale, n. 50/2005 (testo integrale) — versione `cc1:9e4ebb9aa39e` — https://www.cortecostituzionale.it/scheda-pronuncia/2005/50
-- Corte costituzionale, n. 29/2001 (testo integrale) — versione `cc1:526ba51dccec` — https://www.cortecostituzionale.it/scheda-pronuncia/2001/29
+- Corte di Cassazione — civile, sez. L, n. 29372/2026 (testo integrale) — versione `6816d681f28fc306` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29372O&rows=1&wt=json
+- INPS, circolare n. 40 del 19/03/2020 (documento di prassi) — versione `5c678fb420d0bf5c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2020.03.circolare-numero-40-del-19-03-2020_11218.html
+- INPS, circolare n. 70 del 26/07/2023 (documento di prassi) — versione `fa1b6efe16d11a4c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2023.07.circolare-numero-70-del-26-07-2023_14230.html
+- INPS, circolare n. 88 del 31/10/2023 (documento di prassi) — versione `c939ee66fa93dc2c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2023.10.circolare-numero-88-del-31-10-2023_14306.html
+- INPS, messaggio n. 1389 del 14/04/2023 (documento di prassi) — versione `77ee55defd5aa2e4` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2023.04.messaggio-numero-1389-del-14-04-2023_14137.html
+- INPS, messaggio n. 635 del 10/02/2023 (documento di prassi) — versione `6f40936a5b66aa21` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2023.02.messaggio-numero-635-del-10-02-2023_14074.html
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
 - r3 · 24/11/2026 04:04 · fonti cambiate: norma:cc:2964
+- r4 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:409, norma:cpc:412, norma:cpc:412quater, prassi:INPS|Circolare 40/2020, prassi:INPS|Circolare 70/2023, prassi:INPS|Circolare 88/2023, prassi:INPS|Messaggio 1389/2023, prassi:INPS|Messaggio 635/2023, pronuncia:Corte costituzionale|369/2001, pronuncia:Corte costituzionale|384/2005, pronuncia:Corte costituzionale|460/2006, pronuncia:Corte di Cassazione — civile|28015/2026, pronuncia:Corte d
+- r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|12056/2026, pronuncia:Corte di Cassazione — civile|31008/2025, pronuncia:Corte di Cassazione — civile|28015/2026, pronuncia:Corte di Cassazione — civile|29367/2026, pronuncia:Corte di Cassazione — civile|29372/2026
+- r7 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|7759/2026
+- r8 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|369/2001, pronuncia:Corte costituzionale|384/2005, pronuncia:Corte costituzionale|460/2006, pronuncia:Corte di Cassazione — civile|12056/2026, pronuncia:Corte di Cassazione — civile|31008/2025, pronuncia:Corte di Cassazione — civile|7759/2026
+- r10 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29372/2026

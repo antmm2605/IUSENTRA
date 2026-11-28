@@ -1,25 +1,34 @@
 # Recesso del conduttore per gravi motivi
 
-- ID: `ist-recesso-conduttore` · materia: locazioni · revisione 2 · ultimo controllo 25/11/2026 14:39
-- Stato: lacune · fonti dirette: 7 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-recesso-conduttore` · materia: locazioni · revisione 11 · ultimo controllo 28/11/2026 19:00
+- Stato: lacune · fonti dirette: 2 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** comunicazione di recesso con preavviso di sei mesi (per gravi motivi o se previsto dal contratto).
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: recesso del conduttore · recesso per gravi motivi · disdetta anticipata dell'inquilino
+- «Devo trasferirmi per lavoro e vorrei lasciare la casa prima della scadenza.»
+- «La mia attività non va e voglio chiudere il contratto del negozio.»
+- «L'inquilino se ne va prima del tempo e non so se ha un motivo valido.»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- Se è convenuta una durata inferiore o non è convenuta alcuna durata, la locazione si intende pattuita per la durata rispettivamente prevista nei commi precedenti. — _art. 27 l. 392/1978_ (ancora letterale trovata nel testo vigente)
+- La durata delle locazioni e sublocazioni di immobili urbani non può essere inferiore a sei anni se gli immobili sono adibiti ad una delle attività appresso indicate industriali, commerciali e artigianali di interesse turistico, quali agenzie di viaggio e turismo, impianti sportivi e ricreativi, aziende di soggiorno ed altri organismi di promozione turistica e simili. — _art. 27 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
+- La durata della locazione non può essere inferiore a nove anni se l'immobile urbano, anche se ammobiliato, è adibito ad attività alberghiere, all'esercizio di imprese assimilate ai sensi dell'articolo 1786 del codice civile o all'esercizio di attività teatrali. — _art. 27 l. 392/1978_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- I termini di validità della concessione o dell'autorizzazione decorrono dall'effettiva disponibilità a seguito del rilascio dell'immobile. — _art. 3 l. 431/1998_ (frase esatta del testo vigente (ancora letterale controllata))
+- Nel caso in cui il locatore abbia riacquistato, anche con procedura giudiziaria, la disponibilità dell'alloggio e non lo adibisca, nel termine di dodici mesi dalla data in cui ha riacquistato la disponibilità, agli usi per i quali ha esercitato facoltà di disdetta ai sensi del presente articolo, il conduttore ha diritto al ripristino del rapporto di locazione alle medesime condizioni di cui al contratto disdettato o, in alternativa, al risarcimento di cui al comma 3. — _art. 3 l. 431/1998_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - Indipendentemente dal contratto, il conduttore può recedere in qualsiasi momento per gravi motivi con preavviso di almeno sei mesi; il contratto può prevedere il recesso libero con lo stesso preavviso. — _art. 27 l. 392/1978_ (ancora letterale trovata nel testo vigente)
 - Nelle locazioni abitative il conduttore può recedere per gravi motivi con preavviso di sei mesi. — _art. 3 l. 431/1998_ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -34,27 +43,28 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Il contratto proseguì regolarmente,finché Sinergia, con raccomandata del 5.10.2022, comunicò di voler esercitareil diritto di recesso dal predetto contratto di locazione ai sensi dell’art. 27, comma8, della legge n. 392/1978, a far data dal 6.4.2023. — _Corte di Cassazione — civile, sez. 3, n. 25718/2026_ (passaggio letto nel testo integrale della pronuncia)
-- to, che consentiva allocatore di recedere alla prima scadenza.La decisione così adottata, infatti, è del tutto conforme alla giurisprudenza diquesta Corte e il mezzo non offre argomenti idonei a diversamente opinare.Risulta infatti evidente che la ridetta clausola – di portata chiaramentederogatoria rispetto alla disciplina vincolistica di cui all’art. 27 della legge n.392/1978 – sia stata correttamente considerata nulla dal giudice d’appello a N. — _Corte di Cassazione — civile, sez. 3, n. 25727/2026_ (passaggio letto nel testo integrale della pronuncia)
-- vate da Accademia/Castello e da BNPriguardanti: a) l'incompetenza arbitrale per non essere contenuta laclausola arbitrale nell'atto di transazione, b) l'improcedibilità, per mancatoesperimento del procedimento di mediazione, sollevata da BNP in relazionealla domanda svolta da K-Flex s.p.a., in via subordinata, riguardantel'esercizio del recesso ex art. 27 della legge n. 392/1978; ii) quanto almerito, invece: a) riconobbe l'inadempimento tanto di BNP quanto diAccademia/Castello ma, non ritenendolo grave, non accolse la domanda di risoluzione del contratto formulata da K-Flex s.p.a., limitandosi aric — _Corte di Cassazione — civile, sez. 1, n. 25448/2026_ (passaggio letto nel testo integrale della pronuncia)
-- t'ultimo, con citazione notificata il 7 ottobre 1985, conveniva i medesimi Andreis dinanzi al Tribunale di Verona, chiedendo che "venisse dichiarata la sussistenza di un contratto di locazione di immobile ad uso non abitativo, precisamente alberghiero, con conseguente diritto a continuare nella detenzione dello stesso fino alle scadenze di cui all'art. 27 della legge n. 392 del 1978". — _Corte costituzionale, n. 294/1994_ (passaggio letto nel testo integrale della pronuncia)
-- A parere del giudice a quo la norma denunziata, che rappresenta oltretutto un novum rispetto alla previgente legislazione, sarebbe irragionevolmente discriminatoria poiché indubbiamente anche i soggetti esclusi da detto beneficio incontrano, nel reperimento di altra sistemazione, le medesime difficoltà dei conduttori di cui all'art. 27 della legge n. 392 del 1978. — _Corte costituzionale, n. 562/1989_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «loc_recesso_conduttore»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 25718/2026, Corte di Cassazione — civile, sez. 3, n. 25727/2026, Corte di Cassazione — civile, sez. 1, n. 25448/2026, Corte costituzionale, n. 294/1994, Corte costituzionale, n. 562/1989, Corte di Cassazione — civile, sez. 3, n. 10834/2026.
 
 ## Fonti con versione
 - art. 27 l. 392/1978 (Durata della locazione non abitativa) — testo vigente, aggiornamento archivio n.d., versione `9c738325e9dc4a12` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art27
 - art. 3 l. 431/1998 (Disdetta del contratto da parte del locatore e recesso del conduttore) — testo vigente, aggiornamento archivio n.d., versione `388fb1babc9cbc46` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431~art3
-- Corte di Cassazione — civile, sez. 3, n. 25718/2026 (testo integrale) — versione `7d4a555e2ea29d07` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325718O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 25727/2026 (testo integrale) — versione `b9ee8da77c469255` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026325727O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 25448/2026 (testo integrale) — versione `ec1b13f490ef3e00` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026125448O&rows=1&wt=json
-- Corte costituzionale, n. 294/1994 (testo integrale) — versione `cc1:66d97149e226` — https://www.cortecostituzionale.it/scheda-pronuncia/1994/294
-- Corte costituzionale, n. 562/1989 (testo integrale) — versione `cc1:0da8e97ea3de` — https://www.cortecostituzionale.it/scheda-pronuncia/1989/562
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:447bis, pronuncia:Corte di Cassazione — civile|10834/2026
+- r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10800/2026, pronuncia:Corte costituzionale|562/1989
+- r6 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|2282/2026, pronuncia:Corte costituzionale|294/1994, pronuncia:Corte di Cassazione — civile|10834/2026
+- r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:447bis
+- r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10800/2026, pronuncia:Corte di Cassazione — civile|2282/2026, pronuncia:Corte di Cassazione — civile|25448/2026, pronuncia:Corte di Cassazione — civile|25718/2026, pronuncia:Corte di Cassazione — civile|25727/2026
+- r10 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

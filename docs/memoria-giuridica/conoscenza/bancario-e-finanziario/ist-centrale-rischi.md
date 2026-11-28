@@ -1,24 +1,33 @@
 # Segnalazione illegittima in Centrale Rischi o CRIF
 
-- ID: `ist-centrale-rischi` · materia: bancario e finanziario · revisione 2 · ultimo controllo 25/11/2026 14:39
+- ID: `ist-centrale-rischi` · materia: bancario e finanziario · revisione 11 · ultimo controllo 28/11/2026 19:00
 - Stato: lacune · fonti dirette: 2 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** diffida alla banca per la cancellazione; ricorso d'urgenza o azione risarcitoria; reclamo al Garante privacy per i sistemi privati.
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: segnalazione in Centrale Rischi · segnalazione CRIF · cancellazione della segnalazione · banche dati sul credito
+- «La banca mi ha segnalato come cattivo pagatore senza avvisarmi e ora non mi danno più un mutuo.»
+- «Ho saldato il debito da tempo ma risulto ancora segnalato nella banca dati del credito.»
+- «Mi hanno rifiutato un finanziamento per una segnalazione che non sapevo nemmeno di avere.»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- I gestori delle banche dati contenenti informazioni nominative sul credito consentono l'accesso dei finanziatori degli Stati membri dell'Unione europea alle proprie banche dati a condizioni non discriminatorie rispetto a quelle previste per gli altri finanziatori ... nel territorio della Repubblica. — _art. 125 d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
+- Se il rifiuto della domanda di credito si basa sulle informazioni presenti in una banca dati, il finanziatore informa il consumatore immediatamente e gratuitamente del risultato della consultazione, degli estremi della banca dati e delle informazioni segnaletiche che lo hanno portato a respingere la richiesta . — _art. 125 d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- Le società o enti esterni che, anche gestendo sistemi informativi creditizi, rilasciano alle banche valutazioni del rischio di credito o sviluppano modelli statistici per l'utilizzo ai fini di cui a1 comma 1, lettera a), conservano, per tale esclusiva finalità, anche in deroga alle altre vigenti disposizioni normative, i dati personali detenuti legittimamente per un periodo di tempo storico di osservazione che sia congruo rispetto a quanto richiesto dalle disposizioni emanate ai sensi del comma. — _art. 53 d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
+- Possono inoltre prevedere che determinate decisioni in materia di remunerazione e di incentivazione siano rimesse alla competenza dell'assemblea dei soci, anche nel modello dualistico di amministrazione e controllo, stabilendo quorum costitutivi e deliberativi anche in deroga a norme di legge. 4-sexies. — _art. 53 d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- I finanziatori informano preventivamente il consumatore la prima volta che segnalano a una banca dati le informazioni negative previste dalla relativa disciplina. I finanziatori informano inoltre il consumatore della registrazione di informazioni negative previste dalla relativa disciplina e dei suoi diritti in conformità del regolamento (UE) 2016/679 entro trenta giorni dalla medesima registrazione. L'informativa è resa unitamente all'invio di solleciti, altre comunicazioni, o in via autonoma. — _art. 125 d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
+- Per le banche sottoposte alla vigilanza consolidata di un'autorità di un altro Stato dell'Unione europea, la decisione è di competenza della medesima autorità, qualora, entro sei mesi dalla presentazione della domanda di autorizzazione, non venga adottata una decisione congiunta con la Banca d'Italia, e sempre che, entro il medesimo termine, il caso non sia stato rinviato all'ABE ai fini della procedura per la risoluzione delle controversie con le autorità di vigilanza degli altri Stati membri in situazioni transfrontaliere. — _art. 53 d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - I finanziatori informano preventivamente il consumatore la prima volta che segnalano informazioni negative a una banca dati e lo informano della registrazione entro trenta giorni. — _art. 125 d.lgs. 385/1993 (TUB)_ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -33,13 +42,15 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «ban_segnalazione_centrale_rischi»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 4 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 13328/2026, Corte costituzionale, n. 263/2022, Corte di Cassazione — civile, sez. 2, n. 22512/2026, Corte di Cassazione — civile, sez. 2, n. 9559/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 125 d.lgs. 385/1993 (TUB) (Banche dati) — testo vigente, aggiornamento archivio n.d., versione `cdfa7c60cdb66914` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art125
@@ -48,3 +59,12 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · fonti cambiate: norma:tub:53
+- r3 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r4 · 25/11/2026 12:41 · fonti cambiate: pronuncia:Corte costituzionale|263/2022, pronuncia:Corte di Cassazione — civile|9559/2026
+- r5 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r6 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|22512/2026
+- r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|263/2022, pronuncia:Corte di Cassazione — civile|22512/2026, pronuncia:Corte di Cassazione — civile|9559/2026
+- r10 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti

@@ -1,9 +1,15 @@
 # Aggiornamento ISTAT del canone
 
-- ID: `ist-aggiornamento-canone` · materia: locazioni · revisione 6 · ultimo controllo 25/11/2026 14:39
+- ID: `ist-aggiornamento-canone` · materia: locazioni · revisione 17 · ultimo controllo 28/11/2026 19:00
 - Stato: lacune · fonti dirette: 13 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta scritta del locatore; contestazione delle somme non dovute.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: aggiornamento ISTAT · adeguamento del canone · rivalutazione del canone · indicizzazione del canone
+- «Il proprietario mi chiede gli aumenti ISTAT degli anni passati tutti insieme.»
+- «Nel contratto del negozio c'è l'aggiornamento del canone ma non l'ho mai chiesto.»
+- «L'inquilino contesta l'aumento annuale dell'affitto.»
 
 ## Presupposti
 - Se il locatore ha optato per la cedolare secca, la facoltà di chiedere l'aggiornamento del canone, anche ISTAT, è sospesa per la durata dell'opzione. — _art. 3 d.lgs. 23/2011_ (ancora letterale trovata nel testo vigente)
@@ -17,13 +23,13 @@
 - La prescrizione è interrotta dalla notificazione dell'atto che inizia il giudizio e da ogni atto che valga a costituire in mora il debitore. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
 
 ## Rimedi e forme
 - Le parti possono convenire l'aggiornamento annuale del canone su richiesta del locatore: è dovuto dalla richiesta scritta in poi, non per gli anni in cui non è stato chiesto; per i contratti di durata non superiore a quella legale l'aumento non può superare il 75 per cento della variazione ISTAT. — _art. 32 l. 392/1978_ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -40,13 +46,14 @@ _Sezione mancante: nessun punto su competenza o rito verificato._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «loc_aggiornamento_istat»
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Termini, Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 5 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 28152/2026, Corte di Cassazione — civile, sez. 3, n. 19550/2026, Corte di Cassazione — civile, sez. 3, n. 19369/2026, Corte costituzionale, n. 420/2007, Corte costituzionale, n. 108/1986.
 
 ## Fonti con versione
 - art. 32 l. 392/1978 (Aggiornamento del canone) — testo vigente, aggiornamento archivio 21/11/2026, versione `ab827dc08d8e30f9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art32
@@ -71,3 +78,14 @@ _Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme de
 - r4 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cc:2934, norma:cc:2938, norma:cpc:112, norma:cpc:115, norma:cpc:116
 - r5 · 24/11/2026 04:26 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:447bis, pronuncia:Corte costituzionale|108/1986, pronuncia:Corte di Cassazione — civile|19369/2026, pronuncia:Corte di Cassazione — civile|19550/2026, pronuncia:Corte di Cassazione — civile|28152/2026
+- r8 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19550/2026
+- r10 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|28152/2026
+- r11 · 25/11/2026 13:20 · fonti cambiate: norma:ccii:272, norma:cpc:447bis
+- r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|19369/2026
+- r13 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|108/1986
+- r14 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 26/11/2026 10:37 · fonti cambiate: norma:ccii:272
+- r16 · 26/11/2026 10:38 · fonti cambiate: norma:ccii:272
+- r17 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:272

@@ -14,6 +14,15 @@ _CODICI = {
 }
 
 
+_TIPI_ATTO = (
+    ("d.lgs.", r"(?:d\.\s?lgs\.?|decreto\s+legislativo|dlgs)\s*"),
+    ("d.l.", r"(?:d\.\s?l\.|decreto[\s-]+legge)\s*(?:convertito[^;]{0,80}?)?"),
+    ("d.p.r.", r"(?:d\.\s?p\.\s?r\.|decreto del presidente della repubblica)\s*"),
+    ("l.", r"(?:l\.|legge)\s*"),
+    ("r.d.", r"(?:r\.\s?d\.|regio decreto)\s*"),
+)
+
+
 def modello_citazione(citazione: str) -> str | None:
     """Espressione che riconosce la citazione dell'articolo nel testo di una pronuncia («art. 414 c.p.c.»,
     «articolo 63 del d.lgs. n. 165 del 2001»)."""
@@ -28,5 +37,8 @@ def modello_citazione(citazione: str) -> str | None:
         n = re.search(r"(\d+)/(\d{4})", atto)
         if not n:
             return None
-        atto_rx = rf"(?:n\.\s*)?{n.group(1)}(?:/|\s+del\s+(?:\d{{1,2}}\s+\w+\s+)?){n.group(2)}"
+        # Il tipo dell'atto prima del numero: «14 del 2019» da solo è anche la legge regionale n. 14 del 2019.
+        tipo = next((rx for sigla, rx in _TIPI_ATTO if atto.startswith(sigla)), r"")
+        atto_rx = tipo + (rf"(?:(?:n\.\s*)?{n.group(1)}(?:/|\s+del\s+(?:\d{{1,2}}\s+\w+\s+)?){n.group(2)}"
+                          rf"|\d{{1,2}}°?\s+\w+\s+{n.group(2)},?\s*n\.\s*{n.group(1)}\b)")
     return art + (r"[^.;]{0,90}?" if atto in _CODICI else r"[^;]{0,60}?") + atto_rx

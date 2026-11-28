@@ -1,12 +1,19 @@
 # Responsabilità sanitaria (l. 24/2017)
 
-- ID: `ist-responsabilita-medica` · materia: responsabilità civile · revisione 7 · ultimo controllo 25/11/2026 14:39
-- Stato: lacune · fonti dirette: 24 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-responsabilita-medica` · materia: responsabilità civile · revisione 18 · ultimo controllo 28/11/2026 19:00
+- Stato: verificata · fonti dirette: 19 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per consulenza tecnica preventiva ex art. 696-bis c.p.c. (o mediazione), poi giudizio di merito.
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: responsabilità sanitaria · malasanità · responsabilità medica · azione diretta verso l'assicurazione · consulenza tecnica preventiva
+- «Dopo l'operazione ho avuto complicazioni dovute a un errore del chirurgo.»
+- «Mio padre è morto in ospedale per una diagnosi sbagliata.»
+- «In pronto soccorso hanno sottovalutato i miei sintomi e ho avuto danni permanenti.»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- Fatte salve le disposizioni dell'articolo 8, il soggetto danneggiato ha diritto di agire direttamente, entro i limiti delle somme per le quali è stato stipulato il contratto di assicurazione, nei confronti dell'impresa di assicurazione che presta la copertura assicurativa alle strutture sanitarie o sociosanitarie pubbliche o private di cui al comma 1 dell'articolo 10 e all'esercente la professione sanitaria di cui al comma 2 del medesimo articolo 10. — _art. 12 l. 24/2017_ (ancora letterale trovata nel testo vigente)
+- La struttura sanitaria o sociosanitaria pubblica o privata che, nell'adempimento della propria obbligazione, si avvalga dell'opera di esercenti la professione sanitaria, anche se scelti dal paziente e ancorché non dipendenti della struttura stessa, risponde, ai sensi degli articoli 1218 e 1228 del codice civile, delle loro condotte dolose o colpose. — _art. 7 l. 24/2017_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - La prescrizione va eccepita dalla parte: il giudice non può rilevarla d'ufficio, come ogni eccezione riservata alle parti. — _art. 2938 c.c.; art. 112 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -17,9 +24,11 @@ _Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
 - Il diritto al risarcimento del danno da fatto illecito si prescrive in cinque anni dal giorno del fatto. — _art. 2947 c.c._ (ancora letterale trovata nel testo vigente)
 - La prescrizione decorre dal giorno in cui il diritto può essere fatto valere. — _art. 2935 c.c._ (ancora letterale trovata nel testo vigente)
 - La prescrizione è interrotta dalla notificazione dell'atto che inizia il giudizio e da ogni atto che valga a costituire in mora il debitore. — _art. 2943 c.c._ (ancora letterale trovata nel testo vigente)
+- art. 696-bis c.p.c., primo comma: Corte cost. n. 222/2023 ha dichiarato «l'illegittimità costituzionale dell'art. 696-bis, primo comma, primo periodo, del codice di procedura civile nella parte in cui dopo le parole «da fatto illecito» non prevede «o da ogni altro atto o fatto idoneo a produrli in conformità dell'ordinamento giuridico»». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 696-bis c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Prescrizione: dieci anni verso la struttura (responsabilità contrattuale); cinque anni verso il medico che risponde da fatto illecito. — _art. 2946 c.c.; art. 2947 c.c._ (ancora letterale trovata nel testo vigente)
+- Responsabilità sanitaria: dopo la consulenza tecnica preventiva gli effetti della domanda sono salvi se il giudizio è promosso entro novanta giorni dal deposito della relazione o dalla scadenza del termine perentorio. — _art. 8 l. 24/2017_ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - La struttura sanitaria risponde contrattualmente delle condotte dei sanitari di cui si avvale; il medico risponde ai sensi dell'art. 2043 c.c., salvo obbligazione contrattuale assunta con il paziente. — _art. 7 l. 24/2017_ (ancora letterale trovata nel testo vigente)
@@ -27,7 +36,7 @@ _Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
 - Il danneggiato può agire direttamente contro l'assicurazione della struttura o del sanitario, nei limiti del massimale. — _art. 12 l. 24/2017_ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+- Chi intende esercitare un'azione innanzi al giudice civile relativa a una controversia di risarcimento del danno derivante da responsabilità sanitaria è tenuto preliminarmente a proporre ricorso ai sensi dell'articolo 696 bis del codice di procedura civile dinanzi al giudice competente. — _art. 8 l. 24/2017_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -46,11 +55,7 @@ _Sezione mancante: nessun punto su competenza o rito verificato._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- dinanzial Tribunale di Reggio Calabria, in conformità al disposto dell’art. 8, comma 1,della legge n. 24/2017, chiedendo la nomina di un consulente tecnico d’ufficioche accertasse l’eventuale sussistenza di correlazione causale tra l’omissionedei medici operanti nella struttura sanitaria e il decesso del loro congiunto;2. — _Corte di Cassazione — civile, sez. 3, n. 33249/2025_ (passaggio letto nel testo integrale della pronuncia)
-- civ., «violazione e falsa applicazione dell’art. 8, comma 2, l. n.24 del 2017 in quanto non rilevata la declaratoria di improcedibilitàdella domanda proposta con il rito sommario di cognizione ex art.702-bis c.p.c.»;lamenta che la Corte d’Appello abbia erroneamente interpretato lanorma suindicata, ritenendo che il termine di novanta giorni nonincidesse sulla procedibilità, ma solo sulla salvezza degli effettisostanziali e p — _Corte di Cassazione — civile, sez. 3, n. 31999/2025_ (passaggio letto nel testo integrale della pronuncia)
-- Al riguardo, non coglie nel segno l'obiezione dell'Avvocatura dello Stato, basata sul rilievo che l'art. 8 della legge n. 24 del 2017 subordina, a pena di improcedibilità, l'azione civile diretta del danneggiato nei confronti dell'assicuratore della struttura sanitaria all'esperimento della consulenza tecnica preventiva, che non sarebbe possibile in sede penale. — _Corte costituzionale, n. 170/2025_ (passaggio letto nel testo integrale della pronuncia)
-- In ogni caso, poi, anche a voler opinare diversamente, l'azione sarebbe proponibile in sede civile solo dopo il tentativo obbligatorio di conciliazione previsto dall'art. 8 della legge n. 24 del 2017. — _Corte costituzionale, n. 182/2023_ (passaggio letto nel testo integrale della pronuncia)
-- civ., che il predetto art. 8 della legge n. 24 del 2017 ha reso condizione di procedibilità della domanda giudiziale di merito in materia di responsabilità sanitaria. — _Corte costituzionale, n. 87/2021_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
 
 ## Strumenti del software
 - Regola di Lex «rc_responsabilita_sanitaria»
@@ -58,7 +63,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Giudice e rito, Questioni interpretative.
+- Sezioni senza fonte: Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 18 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 1390/2026, Corte di Cassazione — civile, sez. 1, n. 1392/2026, Corte costituzionale, n. 170/2025, Corte costituzionale, n. 177/2024, Corte di Cassazione — civile, sez. 3, n. 33249/2025, Corte di Cassazione — civile, sez. 3, n. 31999/2025.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 7 l. 24/2017 (Responsabilità civile della struttura e dell'esercente la professione sanitaria) — testo vigente, aggiornamento archivio n.d., versione `e9f98b46e60c08b8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2017-03-08;24~art7
@@ -82,11 +89,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte di Cassazione — civile, sez. 3, n. 33249/2025 (testo integrale) — versione `137107669c5a8b6e` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025333249O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 3, n. 31999/2025 (testo integrale) — versione `63f725e390036fd2` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2025331999O&rows=1&wt=json
-- Corte costituzionale, n. 170/2025 (testo integrale) — versione `cc1:c75c5f00e669` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/170
-- Corte costituzionale, n. 182/2023 (testo integrale) — versione `cc1:18c9b1e9da5a` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/182
-- Corte costituzionale, n. 87/2021 (testo integrale) — versione `cc1:1de4cc9c93c0` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/87
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -96,3 +98,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cc:2934, norma:cc:2938, norma:cpc:112, norma:cpc:115, norma:cpc:116
 - r6 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 24/11/2026 05:34 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 12:33 · fonti cambiate: pronuncia:Corte costituzionale|177/2024, pronuncia:Corte costituzionale|87/2021
+- r9 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|87/2021, pronuncia:Corte di Cassazione — civile|31999/2025
+- r11 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|33249/2025
+- r12 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|170/2025, pronuncia:Corte costituzionale|177/2024, pronuncia:Corte costituzionale|182/2023, pronuncia:Corte costituzionale|87/2021
+- r15 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|87/2021
+- r16 · 26/11/2026 05:56 · fonti cambiate: pronuncia:Corte costituzionale|87/2021
+- r17 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r18 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

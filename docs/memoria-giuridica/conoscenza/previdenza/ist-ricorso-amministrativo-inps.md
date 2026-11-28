@@ -1,15 +1,22 @@
 # Ricorso amministrativo INPS
 
-- ID: `ist-ricorso-amministrativo-inps` · materia: previdenza · revisione 2 · ultimo controllo 25/11/2026 14:39
-- Stato: lacune · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-ricorso-amministrativo-inps` · materia: previdenza · revisione 12 · ultimo controllo 28/11/2026 19:00
+- Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso amministrativo al comitato provinciale dell'INPS entro novanta giorni dalla comunicazione del provvedimento.
 
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: ricorso amministrativo INPS · ricorso al comitato provinciale · contenzioso amministrativo previdenziale
+- «L'INPS mi ha respinto la domanda di pensione.»
+- «Mi hanno chiesto indietro una prestazione che avevo già ricevuto.»
+- «Ho fatto domanda di disoccupazione e non ho avuto risposta.»
+
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- Esauriti i ricorsi in via amministrativa, può essere proposta l'azione dinanzi l'autorità giudiziaria ai sensi degli articoli 459 e seguenti del codice di procedura civile. — _art. 47 d.P.R. 639/1970_ (ancora letterale trovata nel testo vigente)
+- Il comitato provinciale decide in via definitiva i ricorsi avverso i provvedimenti dell'Istituto concernenti: a) le prestazioni dell'assicurazione obbligatoria per l'invalidità, la vecchiaia ed i superstiti dei lavoratori dipendenti e le prestazioni del Fondo di garanzia per il trattamento di fine rapporto; b) le prestazioni delle gestioni dei lavoratori autonomi, ivi comprese quelle relative ai trattamenti familiari di loro competenza; c) le prestazioni della gestione speciale di previdenza a favore dei dipendenti da imprese esercenti miniere, cave e torbiere con lavorazione, ancorchè parziale, in sotteraneo; d) le prestazioni dell'assicurazione obbligatoria contro la disoccupazione involontaria; e) la pensione sociale; f) le prestazioni economiche di malattia, ivi comprese quelle dell'assicurazione obbligatoria contro la tubercolosi, e per la maternità; g) i trattamenti familiari; h) l'assegno per congedo matrimoniale; i) il trattamento di richiamo alle armi degli impiegati ed operai privati. — _art. 46 l. 88/1989_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- I ricorsi concernenti le prestazioni indicate nel comma 1, ad eccezione di quelle di cui alle lettere b ) ed e), sono decisi da una speciale commissione del comitato provinciale composta dai membri di cui ai numeri 1 , 2 , 4 , 5 e 6 del primo comma dell'articolo 34 del decreto del Presidente della Repubblica 30 aprile 1970, n. 639 . come sostituito dall'articolo 44 della presente legge. — _art. 46 l. 88/1989_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
 - La sospensione feriale non si applica alle controversie di lavoro e di previdenza. — _art. 3 l. 742/1969_ (ancora letterale trovata nel testo vigente)
@@ -20,7 +27,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - La domanda giudiziale non è procedibile finché il procedimento amministrativo non è esaurito o non sono decorsi i termini, e comunque 180 giorni dal ricorso amministrativo. — _art. 443 c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -34,21 +41,48 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-_Sezione mancante: nessuna pronuncia con il passaggio letto che cita le norme dell'istituto._
+- L'obbligo del preventivo reclamo in via amministrativa sancito dall'art. 443, cod.proc.civ., per la proponibilita' davanti al giudice delle controversie in materia di previdenza e assistenza obbligatorie, e' giustificato - nell'interesse dell'assicurato - dal fatto che la definizione delle stesse implica un complesso di accertamenti tecnici per i quali gli enti previdenziali dispongono di un'apposita organizzazione e di personale specializzato. — _Corte costituzionale, n. 40/1993_ (massima: fatti e motivazione della decisione non letti)
+
+## Prassi amministrativa che cita le norme (Agenzia delle Entrate, INPS)
+- ecessaria gradualità in ragione della complessità del processo - l’utilizzo esclusivo del canale telematico per la presentazione delle principali domande di prestazioni/servizi. In relazione a quanto sopra, a partire dal 21 febbraio 2011 l’istanza relativa ai ricorsi amministrativi, in particolare per le ipotesi che rientrano nella previsione dell’articolo 443 c.p.c., “ La domanda relativa alle controversie in materia di previdenza e assistenza obbligatorie di cui al primo comma dell'articolo 442 non e' procedibile se non quando siano esauriti i procedimenti prescritti dalle leggi speciali per la composizione in sede amministrativa o siano decorsi i termini ivi fissati per il compimento dei procedimenti stessi — _INPS, circolare n. 32 del 10/02/2011_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
+- Riesame domande Eventuali richieste di riesame dovranno essere decise alla luce delle indicazioni fornite con il presente messaggio e, dunque, accolte laddove sussistano i requisiti di legge, fatta salva l’eventuale intervenuta decadenza dall’azione giudiziaria (art. 47 del D.P.R. 30 aprile 1970, n. 639, nel testo modificato dall’articolo 4 del D.L. — _INPS, messaggio n. 2272 del 14/06/2019_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
+- n cui prevede che le disposizioni di cui al comma 1, lettera d), si applicano anche ai giudizi pendenti in primo grado alla data di entrata di entrata in vigore del citato decreto (6 luglio 2011). La suddetta lettera d) del comma 1 dell’articolo 38, che la disposizione dichiarata incostituzionale rendeva “parzialmente retroattiva”, ha modificato l’articolo 47 del D.P.R. 30 aprile 1970, n. 639 aggiungendo un ultimo comma che così recita: “Le decadenze previste dai commi che precedono si applicano anche alle azioni giudiziarie aventi ad oggetto l’adempimento di prestazioni riconosciute solo in parte o il pagamento di accessori del credito. — _INPS, messaggio n. 4774 del 19/05/2014_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
+- 111 del 2001,ha introdotto un nuovo comma all’art. 47 del D.P.R. n. 639 del 1970, che prevede l’applicazione della decadenza dall’azione giudiziaria alle controversie aventi ad oggetto l’adempimento di prestazioni riconosciute solo in parte o il pagamento di accessori del credito. — _INPS, messaggio n. 16032 del 05/08/2011_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
+- Ricorsi amministrativi e giudiziali Contro il provvedimento di reiezione della domanda, o di liquidazione della prestazione in misura inferiore a quella richiesta, è ammesso ricorso amministrativo al Comitato provinciale entro 90 giorni dalla sua ricezione (art. 46, comma 5, della legge 88/1989). In caso di mancata adozione del provvedimento da parte dell'Istituto, il termine per la proposizione del ricorso decorre dal 121° giorno successivo a quello di presentazione della domanda completa della documentazione [98] . — _INPS, circolare n. 70 del 26/07/2023_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
+- contributo per un periodo massimo di tre mesi. Poiché la fruizione del beneficio è legata alla disponibilità di giornate di congedo parentale in capo alla madre, si ricorda che per le controversie in materia di congedo parentale per i lavoratori dipendenti, è possibile proporre, nei termini di legge, ricorso al Comitato Provinciale Inps di cui all’art. 46 della legge 9 marzo 1989, n. 88. Per i lavoratori iscritti alla gestione separata il ricorso in materia di congedo parentale andrà presentato, nei termini di legge, al Comitato Amministratore del fondo per la gestione separata di cui all’art. — _INPS, circolare n. 48 del 28/03/2013_ (passaggio letto nel testo del documento; interpretazione dell'amministrazione, non vincola il giudice)
 
 ## Strumenti del software
 - Regola di Lex «prev_ricorso_amministrativo»
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Presupposti, Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Questioni interpretative.
+- Corte costituzionale, n. 40/1993: disponibile solo la massima; fatti e motivazione non letti.
+- 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 19372/2026, Corte di Cassazione — civile, sez. L, n. 19379/2026, Corte di Cassazione — civile, sez. L, n. 29306/2026, Corte di Cassazione — civile, sez. L, n. 17415/2026, Corte costituzionale, n. 45/2021, Corte costituzionale, n. 82/1992.
 
 ## Fonti con versione
 - art. 443 c.p.c. (Rapporti con i procedimenti amministrativi) — testo vigente, aggiornamento archivio 05/03/2026, versione `eaa88e930e150a44` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art443
 - art. 47 d.P.R. 639/1970 (Azione giudiziaria e decadenza) — testo vigente, aggiornamento archivio n.d., versione `5ac0253f553aca1a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1970-04-30;639~art47
 - art. 46 l. 88/1989 (Contenzioso in materia di prestazioni) — testo vigente, aggiornamento archivio 23/11/2026, versione `c6ad30f10e30682f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1989-03-09;88~art46
 - art. 3 l. 742/1969 (Esclusioni) — testo vigente, aggiornamento archivio n.d., versione `261cf56a55f7c3a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art3
+- Corte costituzionale, n. 40/1993 (testo integrale) — versione `cc1:c92730f561e1` — https://www.cortecostituzionale.it/scheda-pronuncia/1993/40
+- INPS, circolare n. 32 del 10/02/2011 (documento di prassi) — versione `2a19059f86e9848c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2011.02.circolare-numero-32-del-10-02-2011_5613.html
+- INPS, messaggio n. 2272 del 14/06/2019 (documento di prassi) — versione `077d3447ae0fe5c0` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2019.06.messaggio-numero-2272-del-14-06-2019_9698.html
+- INPS, messaggio n. 4774 del 19/05/2014 (documento di prassi) — versione `96aec33b4b0313a7` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2014.05.messaggio-numero-4774-del-19-05-2014_10607.html
+- INPS, messaggio n. 16032 del 05/08/2011 (documento di prassi) — versione `7e061b156327100c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2011.08.messaggio-numero-16032-del-05-08-2011_9215.html
+- INPS, circolare n. 70 del 26/07/2023 (documento di prassi) — versione `fa1b6efe16d11a4c` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2023.07.circolare-numero-70-del-26-07-2023_14230.html
+- INPS, circolare n. 48 del 28/03/2013 (documento di prassi) — versione `f1660e3cb6ed4b18` — https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2013.03.circolare-numero-48-del-28-03-2013_6301.html
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
 - r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:33 · fonti cambiate: prassi:INPS|Circolare 32/2011, prassi:INPS|Circolare 70/2023, prassi:INPS|Messaggio 16032/2011, prassi:INPS|Messaggio 4774/2014, pronuncia:Corte costituzionale|40/1993, pronuncia:Corte costituzionale|45/2021, pronuncia:Corte di Cassazione — civile|17415/2026, pronuncia:Corte di Cassazione — civile|19372/2026, pronuncia:Corte di Cassazione — civile|26366/2026, pronuncia:Corte di Cassazione — civile
+- r4 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 12:53 · fonti cambiate: prassi:INPS|Circolare 48/2013, prassi:INPS|Messaggio 2272/2019, pronuncia:Corte costituzionale|69/2014, pronuncia:Corte costituzionale|82/1992, pronuncia:Corte di Cassazione — civile|29553/2026, pronuncia:Corte di Cassazione — civile|29556/2026, pronuncia:Corte costituzionale|45/2021, pronuncia:Corte di Cassazione — civile|19372/2026, pronuncia:Corte di Cassazione — civile|26366/2026, pronuncia:Co
+- r6 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|192/2005, pronuncia:Corte costituzionale|82/1992
+- r7 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:413, norma:dlgs168:3
+- r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|192/2005, pronuncia:Corte costituzionale|40/1993, pronuncia:Corte costituzionale|69/2014, pronuncia:Corte di Cassazione — civile|17415/2026, pronuncia:Corte di Cassazione — civile|29553/2026, pronuncia:Corte di Cassazione — civile|29556/2026
+- r10 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|40/1993
+- r11 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:413, norma:dlgs168:3
+- r12 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

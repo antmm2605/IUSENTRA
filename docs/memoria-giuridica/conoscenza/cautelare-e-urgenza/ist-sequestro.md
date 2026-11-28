@@ -1,9 +1,15 @@
 # Sequestro conservativo e giudiziario
 
-- ID: `ist-sequestro` · materia: cautelare e urgenza · revisione 7 · ultimo controllo 25/11/2026 14:39
-- Stato: lacune · fonti dirette: 14 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-sequestro` · materia: cautelare e urgenza · revisione 15 · ultimo controllo 28/11/2026 19:00
+- Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per sequestro al giudice competente per il merito.
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: sequestro conservativo · sequestro giudiziario · blocco dei beni del debitore · misura cautelare
+- «Il mio debitore sta vendendo tutti i suoi beni per non pagarmi.»
+- «C'è una lite su chi è il proprietario dell'immobile e intanto l'altro lo usa e lo rovina.»
+- «Temo che il debitore svuoti il conto prima della sentenza.»
 
 ## Presupposti
 - Il provvedimento che autorizza il sequestro perde efficacia se non è eseguito entro trenta giorni dalla pronuncia. — _art. 675 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -13,7 +19,8 @@
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-_Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'istituto._
+- Il provvedimento che autorizza il sequestro perde efficacia, se non è eseguito entro il termine di trenta giorni dalla pronuncia. — _art. 675 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se il procedimento di merito non è iniziato nel termine perentorio di cui all'articolo 669 octies, ovvero se successivamente al suo inizio si estingue, il provvedimento cautelare perde la sua efficacia. — _art. 669-novies c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - Il sequestro conservativo si chiede quando il creditore ha fondato timore di perdere la garanzia del credito, sui beni del debitore nei limiti in cui sono pignorabili. — _art. 671 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -21,7 +28,7 @@ _Sezione mancante: nessun termine ancorato al testo vigente nelle regole dell'is
 - Prima della causa la domanda va al giudice competente per il merito; accolta, il merito va iniziato nel termine fissato o entro sessanta giorni, altrimenti il sequestro perde efficacia. — _art. 669-ter c.p.c.; art. 669-octies c.p.c.; art. 669-novies c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -34,15 +41,10 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - data dell'ordinanza (dato da raccogliere indicato dalla regola (non è un'affermazione giuridica))
 
 ## Questioni interpretative
-- Soggezione, peraltro, che non incontra neppure i limiti previsti dal codice di procedura civile, dal momento che, secondo la giurisprudenza di questa Corte, il mancato rispetto del termine perentorio di giorni trenta per l'esecuzione del sequestro conservativo di cui all'art. 675 cod. proc. civ. non determina la decadenza del provvedimento emesso dal G.i.p., sia perché il richiamo alle "forme previste dal codice di procedura civile" contenuto nell'art. — _Corte di Cassazione — penale, sez. 5, n. 43389/2023_ (passaggio letto nel testo integrale della pronuncia)
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- Luigi D’Orazio Si premette che in data 8/10/2015 il Comune di Mazzarrone hachiesto, in corso di causa, il sequestro conservativo dei beni ex art.671 c.p.c.Il presidente del tribunale ha fissato l’udienza al 4/11/2015 conprovvedimento del 14/10/2015.È stata tentata una prima notifica il 20/10/2015, ma l’ufficialegiudiziario ha riportato la dichiarazione di terzi presenti nell’immobilein ordine al decesso di Maria Tidona.All’udienza del 4/11/2015 il difensore di Maria Tidona non hadichiarato alcunché ( — _Corte di Cassazione — civile, sez. 1, n. 8579/2026_ (passaggio letto nel testo integrale della pronuncia)
-- potrebbe essere esclusa per il sol fatto che sia possibile richiedere il sequestro conservativo dei beni del datore di lavoro inadempiente (art. 671 del codice di procedura civile), in quanto il ricorrente dovrebbe dimostrare «dati di fatto ulteriori», riguardanti il fondato timore di perdere la garanzia del proprio credito. — _Corte costituzionale, n. 154/2021_ (passaggio letto nel testo integrale della pronuncia)
-- civ., che prevedono l'obbligo degli alimenti anche a carico degli ascendenti naturali; all'art. 671 cod. proc. civ., che regola il sequestro conservativo, mezzo di tutela della garanzia patrimoniale di portata generale, applicabile, ricorrendone le condizioni, anche nelle controversie tra genitori naturali per questioni concernenti il mantenimento dei figli. — _Corte costituzionale, n. 99/1997_ (passaggio letto nel testo integrale della pronuncia)
-- 3, 29, 30 e 31 della Costituzione, poiché il coniuge in difficoltà si troverebbe nella concreta impossibilità di ottenere il sequestro durante la fase istruttoria, non potendosi neppure applicare la norma generale di cui all'art. 671 cod. proc. civ., dal momento che il sequestro conservativo si fonda su presupposti del tutto differenti. — _Corte costituzionale, n. 258/1996_ (passaggio letto nel testo integrale della pronuncia)
-- l 2005, che ha fortemente attenuato il nesso di strumentalità(strutturale) necessaria tra procedimento cautelare e successivo processoa cognizione piena, sopprimendo, per i procedimenti instauratisuccessivamente al primo marzo del 2006, l’obbligo di instaurazione dellacausa di merito, in caso di emissione dei provvedimenti indicati dal comma6 dell’art. 669-octies c.p.c., tra cui provvedimenti cautelari anticipatori equelli emessi a seguito di denunzia di nuova opera o di danno temuto.Nel regime applicabile ratione temporis la denuncia di danno temuto erasoggetta alla disciplina di cui agli artt. — _Corte di Cassazione — civile, sez. 3, n. 28542/2026_ (passaggio letto nel testo integrale della pronuncia)
-- 669-quaterdeciesc.p.c., l’art. 669 octies c.p.c., con la conseguenza che ben poteva, nelcontesto del giudizio di merito instaurato, il detto provvedimento essererevocato.2.1. — _Corte di Cassazione — civile, sez. 2, n. 14259/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Anche se le norme generali relative a tutti i procedimenti cautelari inserite dalla legge di riforma 26 novembre 1990, n. 353, nella sezione prima del Capo III del libro IV del codice di procedura civile si dichiarano (nell'art. 669-quaterdecies) applicabili anche ai provvedimenti contemplati nella Sezione seconda (relativa al sequestro), mentre solo per altri provvedimenti sono applicabili "in quanto compatibili", cio' non toglie che, per la disomogeneita' delle varie misure, nulla impedisca al legislatore di modulare diversamente alcuni aspetti dei vari procedimenti con speciali norme. red.: S.P. La disposizione dell'art. 675 cod. proc. civ. - lasciata immutata dalla riforma operata dalla legge 26 novembre 1990, n. 353 - secondo cui il termine perentorio (di trenta giorni) per eseguire il sequestro autorizzato fuori di udienza, decorre dalla data della pronuncia anziche' dalla comunicazione della stessa, non lede il principio di eguaglianza. — _Corte costituzionale, n. 237/1995_ (massima: fatti e motivazione della decisione non letti)
 
 ## Strumenti del software
 - Regola di Lex «sequestro_conservativo»
@@ -50,7 +52,9 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - Regola di Lex «cau_sequestro»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri.
+- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative.
+- Corte costituzionale, n. 237/1995: disponibile solo la massima; fatti e motivazione non letti.
+- 25 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 8579/2026, Corte costituzionale, n. 154/2021, Corte costituzionale, n. 99/1997, Corte costituzionale, n. 258/1996, Corte di Cassazione — civile, sez. U, n. 11417/2026, Corte di Cassazione — civile, sez. 3, n. 25967/2026.
 
 ## Fonti con versione
 - art. 671 c.p.c. (Sequestro conservativo) — testo vigente, aggiornamento archivio 05/03/2026, versione `f2d2a0674576a1f3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art671
@@ -62,13 +66,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - art. 669-octies c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `4de89fa541ef9aa8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669octies!vig=2022-10-17
 - art. 669-octies c.p.c. (Provvedimento di accoglimento) — testo vigente, aggiornamento archivio 05/03/2026, versione `ffd546d7e00fe088` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669octies
 - art. 669-ter c.p.c. (Competenza anteriore alla causa) — testo vigente, aggiornamento archivio 05/03/2026, versione `9b0478d3ab076db9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art669ter
-- Corte di Cassazione — penale, sez. 5, n. 43389/2023 (testo integrale) — versione `a3fcb999398085ec` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2023543389S&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 1, n. 8579/2026 (testo integrale) — versione `22347cd7530e511d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026108579O&rows=1&wt=json
-- Corte costituzionale, n. 154/2021 (testo integrale) — versione `cc1:3d8b45552679` — https://www.cortecostituzionale.it/scheda-pronuncia/2021/154
-- Corte costituzionale, n. 99/1997 (testo integrale) — versione `cc1:3d86221a81cc` — https://www.cortecostituzionale.it/scheda-pronuncia/1997/99
-- Corte costituzionale, n. 258/1996 (testo integrale) — versione `cc1:b060d4defd6b` — https://www.cortecostituzionale.it/scheda-pronuncia/1996/258
-- Corte di Cassazione — civile, sez. 3, n. 28542/2026 (testo integrale) — versione `59d825123ea2cc4a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026328542O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 14259/2026 (testo integrale) — versione `331698b37eb9cb4c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026214259O&rows=1&wt=json
+- Corte costituzionale, n. 237/1995 (testo integrale) — versione `cc1:dee366940809` — https://www.cortecostituzionale.it/scheda-pronuncia/1995/237
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -78,3 +76,11 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 - r5 · 24/11/2026 04:13 · fonti cambiate: pronuncia:Corte di Cassazione — penale|43389/2023
 - r6 · 24/11/2026 04:14 · fonti cambiate: pronuncia:Corte di Cassazione — penale|43389/2023
 - r7 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:9, pronuncia:Corte di Cassazione — civile|11417/2026, pronuncia:Corte di Cassazione — civile|25967/2026, pronuncia:Corte di Cassazione — civile|14259/2026, pronuncia:Corte di Cassazione — civile|28542/2026
+- r9 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|8420/2026, pronuncia:Corte di Cassazione — civile|8579/2026
+- r11 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|17523/2026, pronuncia:Corte costituzionale|154/2021
+- r12 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:20, norma:cpc:21, norma:cpc:9
+- r13 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|258/1996, pronuncia:Corte costituzionale|99/1997, pronuncia:Corte di Cassazione — civile|11417/2026, pronuncia:Corte di Cassazione — civile|17523/2026, pronuncia:Corte di Cassazione — civile|25967/2026, pronuncia:Corte di Cassazione — civile|8420/2026
+- r14 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|237/1995, pronuncia:Corte di Cassazione — penale|43389/2023
+- r15 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:20, norma:cpc:21

@@ -1,20 +1,27 @@
 # Provvisoria esecuzione del decreto (artt. 642 e 648)
 
-- ID: `ist-provvisoria-esecuzione` · materia: monitorio · revisione 9 · ultimo controllo 25/11/2026 14:39
-- Stato: verificata · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-provvisoria-esecuzione` · materia: monitorio · revisione 24 · ultimo controllo 28/11/2026 19:00
+- Stato: verificata · fonti dirette: 12 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
-**Sintesi.** atto di citazione in opposizione a decreto ingiuntivo (artt. 641 e 645 c.p.c.).
+**Sintesi.** opposizione a decreto ingiuntivo con l'atto introduttivo del rito applicabile: citazione nel rito ordinario, ricorso nel rito del lavoro e delle locazioni (artt. 641 e 645 c.p.c.).
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: provvisoria esecuzione · decreto ingiuntivo provvisoriamente esecutivo · esecutorietà del decreto · esecuzione provvisoria in pendenza di opposizione
+- «Ho in mano un assegno scoperto e voglio poter agire subito sui beni del debitore.»
+- «Il debitore ha fatto opposizione solo per perdere tempo.»
+- «Temo che aspettando la fine della causa il debitore non abbia più nulla.»
 
 ## Presupposti
 - Il decreto ingiuntivo si chiede per un credito di una somma liquida di danaro di cui si dà prova scritta. — _art. 633 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Per i crediti di imprenditori relativi a somministrazioni di merci e di danaro o a prestazioni di servizi sono prova scritta anche gli estratti autentici delle scritture contabili. — _art. 634 c.p.c._ (ancora letterale trovata nel testo vigente)
 - L'esecuzione provvisoria si può chiedere, fra l'altro, se il credito è fondato su cambiale, assegno o atto ricevuto da notaio, o se c'è pericolo di grave pregiudizio nel ritardo. — _art. 642 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Né mediazione né negoziazione assistita sono condizioni di procedibilità del ricorso per decreto ingiuntivo: entrambe le discipline escludono i procedimenti per ingiunzione. — _art. 3 d.l. 132/2014; art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
-- L'opposizione si propone entro quaranta giorni dalla notificazione, con atto di citazione davanti all'ufficio giudiziario al quale appartiene il giudice che ha emesso il decreto. — _art. 641 c.p.c.; art. 645 c.p.c._ (ancora letterale trovata nel testo vigente)
+- L'opposizione si propone entro quaranta giorni dalla notificazione davanti all'ufficio giudiziario al quale appartiene il giudice che ha emesso il decreto, con l'atto introduttivo del rito che regola la causa: citazione nel rito ordinario; ricorso, da depositare entro lo stesso termine, nel rito del lavoro e in quello delle locazioni. — _art. 641 c.p.c.; art. 645 c.p.c._ (ancora letterale trovata nel testo vigente)
 - La negoziazione assistita non si applica ai procedimenti per ingiunzione, inclusa l'opposizione; la mediazione, se la materia la richiede, non si applica fino alla pronuncia sulle istanze di provvisoria esecuzione. — _art. 3 d.l. 132/2014; art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 648 c.p.c.: Corte cost. n. 137/1984 ha dichiarato «l'illegittimità costituzionale dell'art. 648 comma secondo c.p.c. nella parte in cui dispone che nel giudizio di opposizione il giudice istruttore, se la parte che ha chiesto l'esecuzione provvisoria del decreto d'ingiunzione offre cauzione per l'ammontare delle eventuali restituzioni, spese e danni, debba e non già possa concederla sol dopo aver delibato gli elementi probatori di cui all'art. 648 comma primo e la corrispondenza della offerta cauzione all'entità degli oggetti indicati nel comma secondo dello stesso art. 648». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 648 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 641 c.p.c., terzo comma: Corte cost. n. 303/1986 ha dichiarato «l'illegittimità costituzionale dell'art. 2 della L. 10 maggio 1976, n. 358 (che ha modificato il comma 3 del presente articolo)». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 641 c.p.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
 - Il decreto va notificato entro sessanta giorni dalla pronuncia (novanta se all'estero), altrimenti diventa inefficace. — _art. 644 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -22,7 +29,6 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Rimedi e forme
 - Ricorso per decreto ingiuntivo al giudice competente per valore, oltre interessi e spese; richiesta di provvisoria esecuzione solo se ne ricorrono i presupposti. — _art. 633 c.p.c.; art. 637 c.p.c._ (ancora letterale trovata nel testo vigente)
-- Somma ingiunta € 0; non dovuti € 0; somma effettivamente dovuta in linea capitale € 0. Chiedere la revoca del decreto e l'accertamento della minor somma, senza contestare le forniture non contestabili. — _art. 645 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Con il decreto il giudice autorizza l'esecuzione provvisoria se il credito è fondato su cambiale, assegno o atto notarile, se vi è pericolo di grave pregiudizio nel ritardo o se il ricorrente produce documentazione sottoscritta dal debitore comprovante il diritto. — _art. 642 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Nel giudizio di opposizione il giudice può concederla in prima udienza se l'opposizione non è fondata su prova scritta o di pronta soluzione e deve concederla per le somme non contestate. — _art. 648 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Su istanza dell'opponente, per gravi motivi, il giudice può sospendere l'esecuzione provvisoria concessa con il decreto. — _art. 649 c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -45,12 +51,7 @@ _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigen
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- o-loso» in quanto:− fin dalla prima formulazione della richiesta di pagamento della cau-zione, la Provincia era consapevole che le problematiche emerse nell'esecu-zione dell'appalto non erano riconducibili a un inadempimento dell'appalta-trice, ma a «difetti di progettazione dell'intervento»;− sia al momento del deposito del ricorso per decreto ex art. 633 c.p.c.che al momento della costituzione nel giudizio di opposizione a decreto in-giuntivo, la Provincia aveva taciuto il già avvenuto rinvio a giudizio del pro-gettista dell'opera e del direttore dei lavori (assolti, va ricordato, dal Tribu-nale di Camerino con sentenza 19 novembre 2012 n. — _Corte di Cassazione — civile, sez. 1, n. 29102/2026_ (passaggio letto nel testo integrale della pronuncia)
-- in quanto le situazioni poste a confronto sarebbero in tutto sovrapponibili, coincidendo l'oggetto della tutela (compensi professionali) e sussistendo, anche per il processo amministrativo, l'esigenza di dotare il professionista «di un efficiente strumento procedurale, aggiuntivo alla procedura finalizzata all'emissione di un decreto ingiuntivo ex art. 633 c.p.c., dato dalla via del ricorso al capo dell'ufficio giudiziario adito per il processo». — _Corte costituzionale, n. 96/2008_ (passaggio letto nel testo integrale della pronuncia)
-- 231 (Attuazione della direttiva 2000/35/CE relativa alla lotta contro i ritardi di pagamento nelle transazioni commerciali), dell'ultimo comma dell'art. 633 del codice di procedura civile, con la conseguente utilizzabilità del decreto ingiuntivo anche nei casi in cui la notifica debba essere fatta fuori dal territorio italiano; che la difesa erariale ha quindi chiesto alla Corte di voler restituire gli atti al Tribunale di Milano per una nuova valutazione della rilevanza della questione nel giudizio a quo, alla luce del nuovo quadr — _Corte costituzionale, n. 299/2003_ (passaggio letto nel testo integrale della pronuncia)
-- rimane nella disponibilità del giudice stesso, anche se i presupposti che giustificano la concessione dei due provvedimenti sono entrambi individuabili nell'art. 633 cod. proc. civ. Infatti l'art. — _Corte costituzionale, n. 65/1996_ (passaggio letto nel testo integrale della pronuncia)
-- civ., rispettivamente sul foro generale delle persone fisiche(concernente la residenza e il domicilio nonché, ove sconosciuti, la dimora delconvenuto) e sul foro facoltativo per le cause relative a diritti di obbligazione– e dopo aver evocato, sempre in linea generale, l’art.637 cod. proc. civ. (sulforo facoltativo per i crediti degli avvocati e dei notai), ha aggiunto che «nelcaso di specie, qualora si volesse prendere in considerazione il foro generaledelle persone fisiche, alla luce della residenza della sig.ra Virna Cecchini,sarebbe competente a decidere il Giudice di pace di Roma» (pag.2 dell’atto dicitazione in opposizione, cit.), — _Corte di Cassazione — civile, sez. 3, n. 19040/2026_ (passaggio letto nel testo integrale della pronuncia)
-- L’opponente sostenne, in particolare, che ilTribunale adito non fosse territorialmente competente, non essendoapplicabile alla specie il foro previsto dall’art. 637 c.p.c.; che fosseinesistente il titolo fatto valere, nulla la convenzione alla data delconferimento dell’incarico e inammissibile il ricorso per decreto ingiuntivo;che mancasse l’impegno di spesa e la copertura finanziaria ai sensidell’art. — _Corte di Cassazione — civile, sez. 2, n. 12660/2026_ (passaggio letto nel testo integrale della pronuncia)
+- Altrettanto è a dirsi della emanazione dell’ordinanza con la quale ilgiudice dell’opposizione ha disatteso l’eccezione di carenza digiurisdizione e ha concesso la provvisoria esecutorietà del decretoingiuntivo, atteso che è insegnamento di questa Corte (Sez. U20/06/2012 n. 10132) che l’ordinanza con la quale il giudicedell'opposizione a decreto ingiuntivo concede la provvisoriaesecuzione, ai sensi dell'art. 648 cod. proc. civ., non ha caratteredefinitivo e decisorio, potendo essere modificata e revocata dalgiudice che l'ha emessa ed è, pertanto, inidonea a contenere unastatuizione sulla giurisdizione sulla quale possa formarsi il giudicato;ne consegue che l'emissione di tale ordinanza non preclude l'istanzadi regolamento preventivo di giurisdizione.3. — _Corte di Cassazione — civile, sez. U, n. 24031/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - Regola di Lex «decreto_ingiuntivo»
@@ -61,9 +62,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
-- Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
-- 2 passaggi con la motivazione della Corte scartati dalle questioni perché fuori tema (nella stessa finestra mancano la norma o un termine dell'istituto): Corte costituzionale, n. 78/2012, Corte di Cassazione — civile, sez. 3, n. 28758/2026.
+- Sezioni senza fonte: Prove e oneri, Questioni interpretative.
+- 46 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 29102/2026, Corte costituzionale, n. 96/2008, Corte costituzionale, n. 299/2003, Corte costituzionale, n. 65/1996, Corte di Cassazione — civile, sez. 3, n. 19040/2026, Corte di Cassazione — civile, sez. 2, n. 12660/2026.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 137/1975.
+- Voci di «rimedi» con dati di un caso concreto escluse: la scheda generale riporta solo la regola.
 
 ## Fonti con versione
 - art. 642 c.p.c. (Esecuzione provvisoria) — testo vigente, aggiornamento archivio 05/03/2026, versione `736050f30d4d71ef` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art642
@@ -78,20 +80,26 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 644 c.p.c. (Mancata notificazione del decreto) — testo vigente, aggiornamento archivio 05/03/2026, versione `5e162b8609e86369` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art644
 - art. 637 c.p.c. (Giudice competente) — testo vigente, aggiornamento archivio 05/03/2026, versione `3798af16206abf88` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art637
 - art. 649 c.p.c. (Sospensione dell'esecuzione provvisoria) — testo vigente, aggiornamento archivio n.d., versione `b030b5e8f30a3e16` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art649
-- Corte di Cassazione — civile, sez. 1, n. 29102/2026 (testo integrale) — versione `e2a228abfdb5a872` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026129102O&rows=1&wt=json
-- Corte costituzionale, n. 96/2008 (testo integrale) — versione `cc1:28b7f4a445f5` — https://www.cortecostituzionale.it/scheda-pronuncia/2008/96
-- Corte costituzionale, n. 299/2003 (testo integrale) — versione `cc1:95706fadab4b` — https://www.cortecostituzionale.it/scheda-pronuncia/2003/299
-- Corte costituzionale, n. 65/1996 (testo integrale) — versione `cc1:4d8661524750` — https://www.cortecostituzionale.it/scheda-pronuncia/1996/65
-- Corte di Cassazione — civile, sez. 3, n. 19040/2026 (testo integrale) — versione `fa27630e6a2bc93a` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026319040O&rows=1&wt=json
-- Corte di Cassazione — civile, sez. 2, n. 12660/2026 (testo integrale) — versione `22e41421ba5d5a99` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026212660O&rows=1&wt=json
+- Corte di Cassazione — civile, sez. U, n. 24031/2026 (testo integrale) — versione `c814fd6235ccf4a7` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026U24031O&rows=1&wt=json
 
 ## Cronologia delle revisioni
-- r1 · 24/11/2026 00:20 · prima generazione
-- r2 · 24/11/2026 01:07 · contenuto delle regole cambiato con le stesse fonti
-- r3 · 24/11/2026 04:04 · fonti cambiate: pronuncia:Corte costituzionale|78/2012, pronuncia:Corte costituzionale|137/1975, pronuncia:Corte costituzionale|410/2005, pronuncia:Corte costituzionale|50/2010
-- r4 · 24/11/2026 04:13 · fonti cambiate: pronuncia:Corte costituzionale|78/2012
 - r5 · 24/11/2026 04:14 · fonti cambiate: pronuncia:Corte costituzionale|78/2012
 - r6 · 24/11/2026 04:20 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 24/11/2026 04:21 · fonti cambiate: pronuncia:Corte costituzionale|78/2012
 - r8 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 24/11/2026 04:46 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 12:33 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte di Cassazione — civile|29281/2026, pronuncia:Corte costituzionale|299/2003, pronuncia:Corte costituzionale|65/1996
+- r13 · 25/11/2026 12:54 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|24031/2026, pronuncia:Corte costituzionale|96/2008, pronuncia:Corte di Cassazione — civile|12660/2026, pronuncia:Corte di Cassazione — civile|19040/2026, pronuncia:Corte di Cassazione — civile|29098/2026, pronuncia:Corte di Cassazione — civile|29102/2026, pronuncia:Corte di Cassazione — civile|29281/2026
+- r16 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r17 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r18 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
+- r19 · 26/11/2026 15:09 · contenuto delle regole cambiato con le stesse fonti
+- r20 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r21 · 26/11/2026 15:31 · contenuto delle regole cambiato con le stesse fonti
+- r22 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
+- r23 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti
+- r24 · 26/11/2026 15:59 · contenuto delle regole cambiato con le stesse fonti

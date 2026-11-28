@@ -158,12 +158,18 @@ def analizza_opposizione_di(c: Comprensione, f: Fatti) -> Analisi:
     ingiunto = float((m_ing.group(1) or m_ing.group(2)).replace(".", "")) if m_ing else sum(v for *_, v in fatture)
     m_pag = re.search(r"paga a [^.]{0,40}?euro ([\d.]+)[^.]{0,80}?fattura n\.\s*(\d+)", t)
     deposito = (date_in((re.search(r"(\d{1,2}/\d{1,2}/\d{4})\s*-[^.]{0,40}deposita ricorso", t) or [None, ""])[1] or "") or [None])[0]
-    a.rimedio = "atto di citazione in opposizione a decreto ingiuntivo (artt. 641 e 645 c.p.c.)"
+    # Art. 645 c.p.c. dopo il d.lgs. 164/2024: «atto introduttivo», giudizio secondo le norme del processo di cognizione
+    # applicabile. La citazione è la forma del solo rito ordinario; nel rito del lavoro e delle locazioni serve il ricorso.
+    a.rimedio = ("opposizione a decreto ingiuntivo con l'atto introduttivo del rito applicabile: citazione nel rito ordinario, "
+                 "ricorso nel rito del lavoro e delle locazioni (artt. 641 e 645 c.p.c.)")
     a.giudice = ufficio
     a.inquadramento = [
-        Punto("L'opposizione si propone entro quaranta giorni dalla notificazione, con atto di citazione davanti all'ufficio "
-              "giudiziario al quale appartiene il giudice che ha emesso il decreto.",
-              [Rif("cpc:641", "quaranta giorni"), Rif("cpc:645", "ufficio giudiziario al quale appartiene il giudice")]),
+        Punto("L'opposizione si propone entro quaranta giorni dalla notificazione davanti all'ufficio giudiziario al quale "
+              "appartiene il giudice che ha emesso il decreto, con l'atto introduttivo del rito che regola la causa: citazione "
+              "nel rito ordinario; ricorso, da depositare entro lo stesso termine, nel rito del lavoro e in quello delle "
+              "locazioni.",
+              [Rif("cpc:641", "quaranta giorni"), Rif("cpc:645", "ufficio giudiziario al quale appartiene il giudice"),
+               Rif("cpc:645", "il giudizio si svolge secondo le norme del processo di cognizione davanti al giudice adito")]),
     ]
     prescritte = []
     # La prescrizione si interrompe con la notificazione dell'atto che inizia il giudizio (art. 2943, comma 1, c.c.):

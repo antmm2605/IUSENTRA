@@ -27,7 +27,12 @@ def _frase(testo: str) -> str:
 
 
 # Le sigle dei codici di settore, per le leggi che hanno anche un nome di codice.
-_CODICI_DI_SETTORE = {"dlgs206": ("cod cons", "codice del consumo", "c cons")}
+_CODICI_DI_SETTORE = {"dlgs206": ("cod cons", "codice del consumo", "c cons"), "codcons": ("cod cons", "codice del consumo"),
+                      "ccii": ("ccii", "codice della crisi"), "tub": ("tub", "testo unico bancario"),
+                      "tuf": ("tuf", "testo unico della finanza"), "privacy": ("codice della privacy", "codice privacy"),
+                      "dlgs285": ("c d s", "cod strada", "codice della strada"), "cds": ("c d s", "cod strada")}
+# Chiavi con il nome d'uso dell'atto («ccii:27», «tub:119»): numero e anno si leggono dagli estremi («art. 27 d.lgs. 14/2019»).
+_ESTREMI_LEGGE = re.compile(r"\b(d\.lgs\.|d\.l\.|l\.|d\.p\.r\.|r\.d\.)\s*(\d+)/(\d{4})", re.I)
 
 
 def interrogazioni(chiave: str, estremi: str = "") -> list[str]:
@@ -45,10 +50,14 @@ def interrogazioni(chiave: str, estremi: str = "") -> list[str]:
         return domande
     legge = re.match(r"(l|dl|dlgs|dpr|rd)(\d+)$", prefisso)
     anno = re.search(r"/(\d{4})", estremi or "")
-    if not legge or not anno:
+    numero_atto = legge.group(2) if legge else ""
+    if not legge:
+        e = _ESTREMI_LEGGE.search(estremi or "")
+        numero_atto = e.group(2) if e else ""
+    if not numero_atto or not anno:
         return []
     # «art. 13 del d.P.R. n. 115 del 2002», «art. 13 d.P.R. 115/2002»: articolo, numero e anno vicini.
-    domande = [f'NEAR({_frase("art " + numero)} "{legge.group(2)}" "{anno.group(1)}", 8)']
+    domande = [f'NEAR({_frase("art " + numero)} "{numero_atto}" "{anno.group(1)}", 8)']
     # «art. 135-bis cod. cons.», «art. 135-bis del codice del consumo».
     domande += [_frase(f"{numero} {sigla}") for sigla in _CODICI_DI_SETTORE.get(prefisso, ())]
     return domande

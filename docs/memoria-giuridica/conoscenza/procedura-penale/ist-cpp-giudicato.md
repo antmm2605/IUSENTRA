@@ -1,0 +1,83 @@
+# Giudicato (c.p.p., artt. 648-654)
+
+- ID: `ist-cpp-giudicato` · materia: procedura penale · revisione 10 · ultimo controllo 28/11/2026 19:00
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 648 c.p.p., art. 649 c.p.p., art. 650 c.p.p., art. 651 c.p.p..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: giudicato penale · irrevocabilità della sentenza · divieto di secondo giudizio · efficacia della sentenza penale nel giudizio civile
+- «Sono già stato assolto per questo fatto e ora mi aprono un nuovo procedimento.»
+- «L'automobilista è stato condannato in via definitiva: devo ridimostrare tutto nella causa civile per i danni?»
+- «Quando diventa definitiva la mia sentenza di condanna?»
+
+## Presupposti
+- Se vi è stato ricorso per cassazione, la sentenza è irrevocabile dal giorno in cui è pronunciata l'ordinanza o la sentenza che dichiara inammissibile o rigetta il ricorso. — _art. 648 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'imputato prosciolto o condannato con sentenza o decreto penale divenuti irrevocabili non può essere di nuovo sottoposto a procedimento penale per il medesimo fatto, neppure se questo viene diversamente considerato per il titolo, per il grado o per le circostanze, salvo quanto disposto dagli articoli 69 comma 2 e 345. — _art. 649 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se ciò nonostante viene di nuovo iniziato procedimento penale, il giudice in ogni stato e grado del processo pronuncia sentenza di proscioglimento o di non luogo a procedere, enunciandone la causa nel dispositivo. — _art. 649 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- La stessa efficacia ha la sentenza irrevocabile di assoluzione pronunciata a norma dell'articolo 442, se la parte civile ha accettato il rito abbreviato. — _art. 652 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- La sentenza penale irrevocabile di assoluzione . . . ha efficacia di giudicato nel giudizio per responsabilità disciplinare davanti alle pubbliche autorità quanto all'accertamento che il fatto non sussiste o non costituisce illecito penale ovvero che l'imputato non lo ha commesso. — _art. 653 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+- Salvo che sia diversamente disposto, le sentenze e i decreti penali hanno forza esecutiva quando sono divenuti irrevocabili. — _art. 650 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- La stessa efficacia ha la sentenza irrevocabile di condanna pronunciata a norma dell'articolo 442, salvo che vi si opponga la parte civile che non abbia accettato il rito abbreviato. — _art. 651 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- La stessa efficacia ha la sentenza irrevocabile di proscioglimento pronunciata per particolare tenuità del fatto a norma dell'articolo 442, salvo che vi si opponga la parte civile che non abbia accettato il rito abbreviato. — _art. 651-bis c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 649 c.p.p.: Corte cost. n. 200/2016 ha dichiarato «l'illegittimità costituzionale dell'art. 649 del codice di procedura penale, nella parte in cui esclude che il fatto sia il medesimo per la sola circostanza che sussiste un concorso formale tra il reato già giudicato con sentenza divenuta irrevocabile e il reato per cui è iniziato il nuovo procedimento penale». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 649 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 649 c.p.p.: Corte cost. n. 149/2022 ha dichiarato «l'illegittimità costituzionale dell'art. 649 del codice di procedura penale, nella parte in cui non prevede che il giudice pronunci sentenza di proscioglimento o di non luogo a procedere nei confronti di un imputato per uno dei delitti previsti dall'art. 171-ter della legge 22 aprile 1941, n. 633 (Protezione del diritto d'autore e di altri diritti connessi al suo esercizio), che, in relazione al medesimo fatto, sia già stato sottoposto a procedimento, definitivamente conclusosi, per l'illecito amministrativo di cui all'art. 174-bis della medesima legge». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 649 c.p.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+
+## Termini
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
+
+## Rimedi e forme
+- Sono irrevocabili le sentenze pronunciate in giudizio contro le quali non è ammessa impugnazione diversa dalla revisione. — _art. 648 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se l'impugnazione è ammessa, la sentenza è irrevocabile quando è inutilmente decorso il termine per proporla o quello per impugnare l'ordinanza che la dichiara inammissibile. — _art. 648 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il decreto penale di condanna è irrevocabile quando è inutilmente decorso il termine per proporre opposizione o quello per impugnare l'ordinanza che la dichiara inammissibile. — _art. 648 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Le sentenze di non luogo a procedere hanno forza esecutiva quando non sono più soggette a impugnazione. — _art. 650 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- La sentenza penale irrevocabile di condanna pronunciata in seguito a dibattimento ha efficacia di giudicato, quanto all'accertamento della sussistenza del fatto, della sua illiceità penale e all'affermazione che l'imputato lo ha commesso, nel giudizio civile o amministrativo per le restituzioni e il risarcimento del danno promosso nei confronti del condannato e del responsabile civile che sia stato citato ovvero sia intervenuto nel processo penale. — _art. 651 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Giudice e rito
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+
+## Prove e oneri
+- Nei confronti dell'imputato, della parte civile e del responsabile civile che si sia costituito o che sia intervenuto nel processo penale, la sentenza penale irrevocabile di condanna o di assoluzione pronunciata in seguito a dibattimento ha efficacia di giudicato nel giudizio civile o amministrativo, quando in questo si controverte intorno a un diritto o a un interesse legittimo il cui riconoscimento dipende dall'accertamento degli stessi fatti materiali che furono oggetto del giudizio penale, purché i fatti accertati siano stati ritenuti rilevanti ai fini della decisione penale e purché la legge civile non ponga limitazioni alla prova della posizione soggettiva controversa. — _art. 654 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+- Questa decisione ha annoverato questo tipo di pronuncia tra le sentenze di proscioglimento, valorizzando la sistematica del codice di rito, ricordando la chiara rubrica dell'art. 651-bis cod. proc. pen. e richiamando i princìpi espressi dalla giurisprudenza costituzionale e di legittimità; piano ermeneutico condiviso da ulteriori pronunce (si cita pure Sez. 6, n. 1035 del 02/12/2025 - dep. 2026, 8 Y(P., non mass. successiva alla deliberazione dell'ordinanza di rimessione). 1.4.2. — _Corte di Cassazione — penale, sez. U, n. 28647/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Termini, Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
+- 25 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 38861/2026, Corte di Cassazione — penale, sez. 1, n. 37205/2026, Corte di Cassazione — penale, sez. 1, n. 36014/2026, Corte costituzionale, n. 432/1990, Corte di Cassazione — penale, sez. 1, n. 40619/2026, Corte di Cassazione — penale, sez. 7, n. 39936/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
+
+## Fonti con versione
+- art. 648 c.p.p. (Irrevocabilità delle sentenze e dei decreti penali) — testo vigente, aggiornamento archivio n.d., versione `61783682f20a5a32` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art648
+- art. 649 c.p.p. (Divieto di un secondo giudizio) — testo vigente, aggiornamento archivio n.d., versione `78f557f6190a3e6a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art649
+- art. 650 c.p.p. (Esecutività delle sentenze e dei decreti penali) — testo vigente, aggiornamento archivio n.d., versione `3f873795c646dec3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art650
+- art. 651 c.p.p. (Efficacia della sentenza penale di condanna nel giudizio civile o amministrativo di danno) — testo vigente, aggiornamento archivio n.d., versione `573536c6e613812c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art651
+- art. 651-bis c.p.p. (Efficacia della sentenza di proscioglimento per particolare tenuità del fatto nel giudizio civile o amministrativo di danno) — testo vigente, aggiornamento archivio n.d., versione `6260003f7a51693b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art651bis
+- art. 652 c.p.p. (Efficacia della sentenza penale di assoluzione nel giudizio civile o amministrativo di danno) — testo vigente, aggiornamento archivio n.d., versione `b94c4755e7bab106` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art652
+- art. 653 c.p.p. (Efficacia della sentenza penale  . . .  nel giudizio disciplinare) — testo vigente, aggiornamento archivio n.d., versione `954869637de820ba` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art653
+- art. 654 c.p.p. (Efficacia della sentenza penale di condanna o di assoluzione in altri giudizi civili o amministrativi) — testo vigente, aggiornamento archivio n.d., versione `16f430977de34973` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art654
+- Corte di Cassazione — penale, sez. U, n. 28647/2026 (testo integrale) — versione `04291211152b7a5f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026U28647O&rows=1&wt=json
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|118/2026, pronuncia:Corte costituzionale|27/2026, pronuncia:Corte costituzionale|432/1990, pronuncia:Corte di Cassazione — penale|37205/2026
+- r3 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|7/2023, pronuncia:Corte di Cassazione — penale|36014/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2938, norma:cc:2941, norma:cpc:20, norma:cpc:21, norma:cpp:173, norma:cpp:4
+- r6 · 25/11/2026 13:31 · titolo o materia cambiati («Giudicato» → «Giudicato (c.p.p., artt. 648-654)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|118/2026, pronuncia:Corte costituzionale|27/2026, pronuncia:Corte costituzionale|7/2023, pronuncia:Corte di Cassazione — penale|38861/2026, pronuncia:Corte di Cassazione — penale|39936/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|28647/2026, pronuncia:Corte di Cassazione — penale|27100/2026, pronuncia:Corte di Cassazione — penale|40619/2026
+- r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2938, norma:cc:2941, norma:cpc:20, norma:cpc:21

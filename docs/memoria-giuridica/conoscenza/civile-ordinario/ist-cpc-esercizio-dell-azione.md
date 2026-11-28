@@ -1,0 +1,83 @@
+# Esercizio dell'azione
+
+- ID: `ist-cpc-esercizio-dell-azione` · materia: civile ordinario · revisione 10 · ultimo controllo 28/11/2026 19:00
+- Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 99 c.p.c., art. 100 c.p.c., art. 101 c.p.c., art. 102 c.p.c..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: interesse ad agire · principio della domanda · contraddittorio · litisconsorzio necessario · intervento in causa
+- «Voglio fare causa per la divisione della casa ma uno dei fratelli non è stato citato.»
+- «La controparte dice che non ho nessun interesse a chiedere quella sentenza.»
+- «Un terzo vuole entrare nella mia causa perché dice che il bene è suo.»
+
+## Presupposti
+- Per proporre una domanda o per contradire alla stessa è necessario avervi interesse. — _art. 100 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il giudice assicura il rispetto del contraddittorio e, quando accerta che dalla sua violazione è derivata una lesione del diritto di difesa, adotta i provvedimenti opportuni. — _art. 101 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se ritiene di porre a fondamento della decisione una questione rilevata d'ufficio, il giudice riserva la decisione, assegnando alle parti, a pena di nullità, un termine, non inferiore a venti giorni e non superiore a quaranta giorni dalla comunicazione, per il deposito ... di memorie contenenti osservazioni sulla medesima questione. — _art. 101 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Il giudice può disporre, nel corso della istruzione o nella decisione, la separazione delle cause, se vi è istanza di tutte le parti, ovvero quando la continuazione della loro riunione ritarderebbe o renderebbe più gravoso il processo, e può rimettere al giudice inferiore le cause di sua competenza . — _art. 103 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Contro la stessa parte possono proporsi nel medesimo processo più domande anche non altrimenti connesse, purché sia osservata la norma dell'art. 10 secondo comma. — _art. 104 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+- Il giudice, salvo che la legge disponga altrimenti, non può statuire sopra alcuna domanda, se la parte contro la quale è proposta non è stata regolarmente citata e non è comparsa. — _art. 101 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La sentenza pronunciata contro questi ultimi spiega sempre i suoi effetti anche contro il successore a titolo particolare ed è impugnabile anche da lui, salve le norme sull'acquisto in buona fede dei mobili e sulla trascrizione ... . — _art. 111 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Termini
+_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
+
+## Rimedi e forme
+- Più parti possono agire o essere convenute nello stesso processo, quando tra le cause che si propongono esiste connessione per l'oggetto o per il titolo dal quale dipendono, oppure quando la decisione dipende, totalmente o parzialmente, dalla risoluzione di identiche questioni. — _art. 103 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se il garante comparisce e accetta di assumere la causa in luogo del garantito, questi può chiedere, qualora le altre parti non si oppongano, la propria estromissione. — _art. 108 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se si contende a quale di più parti spetta una prestazione e l'obbligato si dichiara pronto a eseguirla a favore di chi ne ha diritto, il giudice può ordinare il deposito della cosa o della somma dovuta e, dopo il deposito, può estromettere l'obbligato dal processo. — _art. 109 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Giudice e rito
+- Chi vuole far valere un diritto in giudizio deve proporre domanda al giudice competente. — _art. 99 c.p.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Prove e oneri
+_Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+_Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette che citano le norme dell'istituto._
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- 23 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 27041/2026, Corte di Cassazione — civile, sez. 5, n. 26890/2026, Corte costituzionale, n. 203/2022, Corte di Cassazione — civile, sez. 1, n. 29237/2026, Corte di Cassazione — civile, sez. 2, n. 29297/2026, Corte costituzionale, n. 125/2025.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
+
+## Fonti con versione
+- art. 99 c.p.c. (Principio della domanda) — testo vigente, aggiornamento archivio n.d., versione `9ee5794ddb8b064a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art99
+- art. 100 c.p.c. (Interesse ad agire) — testo vigente, aggiornamento archivio n.d., versione `0b9d2d09c2d488ea` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art100
+- art. 101 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `35910f3a51f0bbcf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art101!vig=2022-10-17
+- art. 101 c.p.c. (Principio del contraddittorio) — testo vigente, aggiornamento archivio n.d., versione `5531015f5d6634e0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art101
+- art. 102 c.p.c. (Litisconsorzio necessario) — testo vigente, aggiornamento archivio n.d., versione `1653a838ae5dd3f0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art102
+- art. 103 c.p.c. (Litisconsorzio facoltativo) — testo vigente, aggiornamento archivio n.d., versione `cdaa6af66f0c34c8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art103
+- art. 104 c.p.c. (Pluralità di domande contro la stessa parte) — testo vigente, aggiornamento archivio n.d., versione `3766622b5d0c8dea` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art104
+- art. 105 c.p.c. (Intervento volontario) — testo vigente, aggiornamento archivio n.d., versione `343f2ec2033aaa06` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art105
+- art. 106 c.p.c. (Intervento su istanza di parte) — testo vigente, aggiornamento archivio n.d., versione `6c0cb946e1fa1d95` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art106
+- art. 107 c.p.c. (Intervento per ordine del giudice) — testo vigente, aggiornamento archivio n.d., versione `91ead211ce13baa1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art107
+- art. 108 c.p.c. (Estromissione del garantito) — testo vigente, aggiornamento archivio n.d., versione `27f9e5d1e940d1ae` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art108
+- art. 109 c.p.c. (Estromissione dell'obbligato) — testo vigente, aggiornamento archivio n.d., versione `92857a399318555d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art109
+- art. 110 c.p.c. (Successione nel processo) — testo vigente, aggiornamento archivio n.d., versione `c44db51886c25646` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art110
+- art. 111 c.p.c. (Successione a titolo particolare nel diritto controverso) — testo vigente, aggiornamento archivio n.d., versione `91f90ef37527208a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art111
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:39 · contenuto delle regole cambiato con le stesse fonti
+- r3 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|269/2022, pronuncia:Corte di Cassazione — civile|29682/2026, pronuncia:Corte di Cassazione — civile|26890/2026, pronuncia:Corte di Cassazione — civile|29297/2026
+- r4 · 25/11/2026 12:54 · fonti cambiate: pronuncia:Corte costituzionale|177/2022, pronuncia:Corte costituzionale|230/2010, pronuncia:Corte costituzionale|47/2012, pronuncia:Corte costituzionale|125/2025, pronuncia:Corte costituzionale|269/2022, pronuncia:Corte di Cassazione — civile|27041/2026
+- r5 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|26890/2026, pronuncia:Corte costituzionale|177/2022
+- r6 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2934, norma:cc:2941, norma:cpc:152
+- r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|203/2022, pronuncia:Corte costituzionale|230/2010, pronuncia:Corte costituzionale|47/2012, pronuncia:Corte di Cassazione — civile|26890/2026, pronuncia:Corte di Cassazione — civile|29237/2026, pronuncia:Corte di Cassazione — civile|29682/2026
+- r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2934, norma:cc:2941

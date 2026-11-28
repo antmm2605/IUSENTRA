@@ -201,14 +201,16 @@ URGENZA_700 = Scheda(
              r"cautelare d urgenza|rimedio (?:cautelare )?urgent|ordine del giudice (?:prima|subito)|subito un ordine",),
     esclusi=(r"sequestro|\btar\b|sospensiva|penal|imputat|tributar|cartella|\binps\b|licenzia|sfratt|moros|locazion|precett",), punteggio=6,
     capito="Tutela urgente atipica in attesa del giudizio di merito.",
-    rimedio="ricorso ex art. 700 c.p.c. al giudice competente per il merito",
+    rimedio="ricorso ex art. 700 c.p.c. al giudice competente per il merito (al tribunale, se per il merito è competente il giudice di pace)",
     conclusione=[
         p("Chi teme che, nel tempo occorrente per far valere il diritto in via ordinaria, questo sia minacciato da un "
           "pregiudizio imminente e irreparabile può chiedere con ricorso i provvedimenti d'urgenza più idonei, fuori dei casi "
           "regolati dalle altre misure cautelari (residualità).",
           R("cpc:700", "pregiudizio imminente e irreparabile"), R("cpc:700", "fuori dei casi regolati nelle precedenti sezioni")),
-        p("Prima della causa la domanda si propone al giudice competente per il merito.",
-          R("cpc:669ter", "la domanda si propone al giudice competente a conoscere del merito")),
+        p("Prima della causa la domanda si propone al giudice competente per il merito; ma se per il merito è competente il "
+          "giudice di pace (nel testo: «conciliatore»), il ricorso si propone al tribunale.",
+          R("cpc:669ter", "la domanda si propone al giudice competente a conoscere del merito"),
+          R("cpc:669ter", "Se competente per la causa di merito e' il conciliatore, la domanda si propone al tribunale")),
     ],
     termini=[p("Il provvedimento d'urgenza anticipatorio resta efficace anche senza causa di merito; per gli altri, il merito "
                "va iniziato nel termine fissato dal giudice o, in mancanza, entro sessanta giorni.",

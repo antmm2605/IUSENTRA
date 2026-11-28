@@ -1,9 +1,15 @@
 # Diffamazione: risarcimento civile
 
-- ID: `ist-diffamazione-civile` · materia: responsabilità civile · revisione 7 · ultimo controllo 25/11/2026 14:39
-- Stato: lacune · fonti dirette: 22 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-diffamazione-civile` · materia: responsabilità civile · revisione 16 · ultimo controllo 28/11/2026 19:00
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** citazione per risarcimento del danno (mediazione obbligatoria se a mezzo stampa o altro mezzo di pubblicità).
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: diffamazione · lesione della reputazione · danno non patrimoniale · risarcimento per diffamazione
+- «Hanno scritto sui social che sono un truffatore.»
+- «Un ex collega racconta in giro falsità sulla mia attività.»
+- «Un articolo online ha pubblicato notizie false sul mio conto.»
 
 ## Presupposti
 - La materia rientra fra quelle per cui la mediazione è condizione di procedibilità della domanda giudiziale. — _art. 5 d.lgs. 28/2010_ (ancora letterale trovata nel testo vigente)
@@ -26,7 +32,7 @@
 - La diffamazione è reato procedibile a querela: l'azione civile si può proporre anche nel processo penale. — _art. 595 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: nessun punto su competenza o rito verificato._
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
 
 ## Prove e oneri
 - Chi agisce prova i fatti costitutivi del diritto; chi eccepisce che il diritto è inefficace, modificato o estinto prova i fatti su cui l'eccezione si fonda. — _art. 2697 c.c._ (ancora letterale trovata nel testo vigente)
@@ -43,12 +49,7 @@ _Sezione mancante: nessun punto su competenza o rito verificato._
 _Sezione mancante: nessuna questione interpretativa con norma citata verificata._
 
 ## Giurisprudenza che cita le norme (orientamenti da valutare)
-- l’erronea e falsa applicazione dell’art. 595 cod. pen.Secondo la difesa mancherebbe l’elemento oggettivo del delitto didiffamazione in quanto le frasi in contestazione non colpirebbero la reputazione el’onorabilità delle persone offese, «difettando l’indicazione di un comportamento,di una qualità negativa o il compimento di un atto contrario all’esercizio dellefunzioni», ma sarebbero espressione solo — _Corte di Cassazione — penale, sez. 5, n. 40463/2026_ (passaggio letto nel testo integrale della pronuncia)
-- l 06/02/2026 della CORTE APPELLO di CATANZARO dato avviso alle parti; udita la relazione svolta dal Presidente TIZIANO MASINI;Rilevato che Gabriele Carchidi ricorre avverso la sentenza della Corte di Appello di Catanzaro che ha confermato la pronunzia di primo grado con la quale il ricorrente era stato ritenuto responsabile del delitto di cui agli artt. 595 c.p. e 13 legge 8 febbraio 1948 n.47, aggravato dall'uso del mezzo della stampa e dalla recidiva specifica, reiterata e infra-quinquennale; Considerato che il primo ed unico motivo di ricorso, con il quale il ricorrente deduce l'intervenuta prescrizione del reato anteriormente alla pronunzia della sentenza di appello, assumendo che il termine di prescr — _Corte di Cassazione — penale, sez. 7, n. 39419/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Con la sentenza indicata in epigrafe, il Giudice di Pace di Cassino hacondannato Aldo De Gasperis alla pena di giustizia per due reati di cui all’art.595 cod. pen., consistiti nell’avere presentato al Consiglio dell’Ordine degliAvvocati di Cassino due esposti nei confronti dell’avv. — _Corte di Cassazione — penale, sez. 5, n. 38953/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Qualora questa Corte ritenesse di accogliere le questioni - aggiunge il rimettente - potrebbe tener conto, come paradigma normativo interno idoneo a operare la reductio ad legitimitatem, proprio della fattispecie comune della diffamazione (art. 595 del codice penale), adottando una soluzione per "linee interne", che non altererebbe le specifiche pene detentive previste dal codice penale militare, ma consentirebbe al giudice di disporre «di uno strumento costituito dalla pena pecuniaria della multa» in grado di sanzionare i casi nei quali la condotta illecita non raggiunga la soglia di gravità che giustifica l — _Corte costituzionale, n. 181/2026_ (passaggio letto nel testo integrale della pronuncia)
-- Tanto premesso, il rimettente, chiarito che non viene prospettata l'adozione di una sentenza additiva o manipolativa della norma censurata, bensì quella di una sentenza di mero annullamento, con conseguente espansione della disciplina della diffamazione comune di cui all'art. 595 del codice penale, afferma la rilevanza della questione, in quanto il suo accoglimento gli imporrebbe l'adozione di una sentenza dichiarativa del difetto di giurisdizione, con trasmissione degli atti all'autorità giudiziaria ordinaria. — _Corte costituzionale, n. 127/2025_ (passaggio letto nel testo integrale della pronuncia)
-- per rispondere del reato di diffamazione aggravata dall'impiego di mezzo di pubblicità, di cui all'art. 595, commi primo e terzo, del codice penale, in quanto il parlamentare: con un primo post pubblicato sulla propria pagina Facebook il 30 ottobre 2017, dopo avere sostenuto che «[t]utti hanno parenti lontani impresentabili», aggiungeva le seguenti espressioni: «[p]ensate che una nota lingua velenosa catanese malgrado il cognome pseudo rivoluzionario, mi dicono sia discendente di Madame De Po — _Corte costituzionale, n. 37/2024_ (passaggio letto nel testo integrale della pronuncia)
+- In tale pronuncia, dopo aver ribadito che «la diversità di disciplina tra ordinamento penale comune e militare può rilevare in termini di violazione del principio di eguaglianza solo ove sia dato riscontrare una assoluta identità tra il reato comune e quello militare, sul terreno sia della condotta tipica, sia dell'oggettività giuridica del reato (si vedano, ex plurimis, le sentenze n. 272 del 1997 e n. 448 del 1991) e che i reati militari sono connotati, quale loro peculiare ed intrinseca caratteristica, da "un'offesa alla disciplina e al servizio" cui corrisponde l'interesse generale di garantire l'efficienza e la coesione delle forze armate», questa Corte ha affermato: «Nell'esaminare la presente questione deve rilevarsi che, salvo per l'aspetto, sopra evidenziato, dell'immanenza in tutti i reati militari della tutela "di un interesse eminentemente pubblico" quale quello della disciplina e del servizio, le due fattispecie poste a raffronto, diffamazione militare (art. 227 cod. pen. mil. pace) e diffamazione "comune" (art. 595 cod. pen.), presentano una piena equivalenza sul terreno sia della condotta tipica, sia dell'oggettività giuridica del reato. — _Corte costituzionale, n. 181/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
 
 ## Strumenti del software
 - Regola di Lex «rc_diffamazione»
@@ -56,7 +57,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Giudice e rito, Questioni interpretative.
-- Corte costituzionale, n. 98/2014: disponibile solo la massima; fatti e motivazione non letti.
+- 21 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 40661/2026, Corte di Cassazione — civile, sez. 3, n. 29682/2026, Corte di Cassazione — penale, sez. 5, n. 40573/2026, Corte costituzionale, n. 2/2026, Corte costituzionale, n. 63/2025, Corte di Cassazione — penale, sez. 5, n. 40573/2026.
+- 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 96/2025.
+- art. 38 c.p.c.: Corte cost. n. 41/2006 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1)…)); non è riportata come regola attuale.
 
 ## Fonti con versione
 - art. 2043 c.c. (Risarcimento per fatto illecito) — testo vigente, aggiornamento archivio n.d., versione `d103379584946b25` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2043
@@ -77,12 +80,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 2729 c.c. (Presunzioni semplici) — testo vigente, aggiornamento archivio n.d., versione `a16b98911d2be3bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2729
 - art. 115 c.p.c. (Disponibilità delle prove) — testo vigente, aggiornamento archivio n.d., versione `8874c35c61f6d6de` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art115
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
-- Corte di Cassazione — penale, sez. 5, n. 40463/2026 (testo integrale) — versione `4765295fa446964c` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026540463S&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 7, n. 39419/2026 (testo integrale) — versione `e311185541bf4dd9` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026739419O&rows=1&wt=json
-- Corte di Cassazione — penale, sez. 5, n. 38953/2026 (testo integrale) — versione `8080385370e6fd6d` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026538953S&rows=1&wt=json
 - Corte costituzionale, n. 181/2026 (testo integrale) — versione `cc1:757ee0395540` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/181
-- Corte costituzionale, n. 127/2025 (testo integrale) — versione `cc1:4a73662064b4` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/127
-- Corte costituzionale, n. 37/2024 (testo integrale) — versione `cc1:960d13168532` — https://www.cortecostituzionale.it/scheda-pronuncia/2024/37
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -92,3 +90,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r5 · 24/11/2026 04:20 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cc:2934, norma:cc:2938, norma:cpc:112, norma:cpc:115, norma:cpc:116
 - r7 · 24/11/2026 04:34 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 25/11/2026 12:33 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9, pronuncia:Corte costituzionale|2/2026, pronuncia:Corte costituzionale|63/2025, pronuncia:Corte costituzionale|96/2025, pronuncia:Corte di Cassazione — civile|29682/2026, pronuncia:Corte di Cassazione — penale|40573/2026, pronuncia:Corte di Cassazione — penale|40661/2026, pronuncia:Corte costituzionale|127/2025, pronuncia:Corte costituzionale|181/2026, pronu
+- r9 · 25/11/2026 12:45 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|63/2025
+- r11 · 25/11/2026 13:20 · fonti cambiate: norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r12 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|2/2026, pronuncia:Corte costituzionale|96/2025, pronuncia:Corte di Cassazione — civile|29682/2026, pronuncia:Corte di Cassazione — penale|40573/2026, pronuncia:Corte di Cassazione — penale|40661/2026
+- r13 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|181/2026
+- r14 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti

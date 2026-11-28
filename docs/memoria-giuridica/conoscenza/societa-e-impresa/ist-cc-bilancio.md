@@ -1,0 +1,98 @@
+# Bilancio (c.c., artt. 2423-2435-ter)
+
+- ID: `ist-cc-bilancio` · materia: società e impresa · revisione 11 · ultimo controllo 28/11/2026 19:00
+- Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+
+**Sintesi.** Norme di riferimento: art. 2423 c.c., art. 2423-bis c.c., art. 2423-ter c.c., art. 2424 c.c..
+
+## Come si chiama e quando ricorre (descrizione, non affermazione giuridica)
+- Si dice anche: bilancio di esercizio · stato patrimoniale · conto economico · nota integrativa · relazione sulla gestione
+- «Sono socio di minoranza e credo che il bilancio approvato nasconda delle perdite.»
+- «Gli amministratori non hanno ancora predisposto il bilancio e l'assemblea non è stata convocata.»
+
+## Presupposti
+- Gli amministratori devono redigere il bilancio di esercizio, costituito dallo stato patrimoniale, dal conto economico , dal rendiconto finanziario e dalla nota integrativa. Il bilancio deve essere redatto con chiarezza e deve rappresentare in modo veritiero e corretto la situazione patrimoniale e finanziaria della società e il risultato economico dell'esercizio. — _art. 2423 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se le informazioni richieste da specifiche disposizioni di legge non sono sufficienti a dare una rappresentazione veritiera e corretta, si devono fornire le informazioni complementari necessarie allo scopo. Non occorre rispettare gli obblighi in tema di rilevazione, valutazione, presentazione e informativa quando la loro osservanza abbia effetti irrilevanti al fine di dare una rappresentazione veritiera e corretta. — _art. 2423 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Le società illustrano nella nota integrativa i criteri con i quali hanno dato attuazione alla presente disposizione. Se, in casi eccezionali, l'applicazione di una disposizione degli articoli seguenti è incompatibile con la rappresentazione veritiera e corretta, la disposizione non deve essere applicata. — _art. 2423 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Gli eventuali utili derivanti dalla deroga devono essere iscritti in una riserva non distribuibile se non in misura corrispondente al valore recuperato. — _art. 2423 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Nella redazione del bilancio devono essere osservati i seguenti principi: 1) la valutazione delle voci deve essere fatta secondo prudenza e nella prospettiva della continuazione dell'attività ... ; 1-bis) la rilevazione e la presentazione delle voci è effettuata tenendo conto della sostanza dell'operazione o del contratto ; 2) si possono indicare esclusivamente gli utili realizzati alla data di chiusura dell'esercizio; 3) si deve tener conto dei proventi e degli oneri di competenza dell'esercizio, indipendentemente dalla data dell'incasso o del pagamento; 4) si deve tener conto dei rischi e delle perdite di competenza dell'esercizio, anche se conosciuti dopo la chiusura di questo; 5) gli elementi eterogenei ricompresi nelle singole voci devono essere valutati separatamente; 6) i criteri di valutazione non possono essere modificati da un esercizio all'altro. — _art. 2423-bis c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Eccezioni e tranelli
+- Il bilancio deve essere redatto in unità di euro, senza cifre decimali, ad eccezione della nota integrativa che può essere redatta in migliaia di euro. — _art. 2423 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Salve le disposizioni di leggi speciali per le società che esercitano particolari attività, nello stato patrimoniale e nel conto economico devono essere iscritte separatamente, e nell'ordine indicato, le voci previste negli articoli 2424 e 2425. — _art. 2423-ter c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Eventuali modifiche dei criteri di ammortamento e dei coefficienti applicati devono essere motivate nella nota integrativa; 3) l'immobilizzazione che, alla data della chiusura dell'esercizio, risulti durevolmente di valore inferiore a quello determinato secondo i numeri 1) e 2) deve essere iscritta a tale minore valore . Il minor valore non può essere mantenuto nei successivi bilanci se sono venuti meno i motivi della rettifica effettuata ; questa disposizione non si applica a rettifiche di valore relative all'avviamento . Per le immobilizzazioni consistenti in partecipazioni in imprese controllate o collegate che risultino iscritte per un valore superiore a quello derivante dall'applicazione del criterio di valutazione previsto dal successivo numero 4) o, se non vi sia obbligo di redigere il bilancio consolidato, al valore corrispondente alla frazione di patrimonio netto risultante dall'ultimo bilancio dell'impresa partecipata, la differenza dovrà essere motivata nella nota integrativa; … — _art. 2426 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Sono salve le disposizioni delle leggi speciali. — _art. 2430 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Le società che redigono il bilancio in forma abbreviata, in deroga a quanto disposto dall'articolo 2426, hanno la facoltà di iscrivere i titoli al costo di acquisto, i crediti al valore di presumibile realizzo e i debiti al valore nominale. Le società che a norma del presente articolo redigono il bilancio in forma abbreviata devono redigerlo in forma ordinaria quando per il secondo esercizio consecutivo abbiano superato due dei limiti indicati nel primo comma. — _art. 2435-bis c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Termini
+- I costi di impianto e ampliamento devono essere ammortizzati entro un periodo non superiore a cinque anni. — _art. 2426 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- I costi di sviluppo sono ammortizzati secondo la loro vita utile; nei casi eccezionali in cui non è possibile stimarne attendibilmente la vita utile, sono ammortizzati entro un periodo non superiore a cinque anni. — _art. 2426 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Fino a che l'ammortamento dei costi di impianto e ampliamento e di sviluppo non è completato possono essere distribuiti dividendi solo se residuano riserve disponibili sufficienti a coprire l'ammontare dei costi non ammortizzati; 6) l'avviamento può essere iscritto nell'attivo con il consenso, ove esistente, del collegio sindacale, se acquisito a titolo oneroso, nei limiti del costo per esso sostenuto . L'ammortamento dell'avviamento è effettuato secondo la sua vita utile; nei casi eccezionali in cui non è possibile stimarne attendibilmente la vita utile, è ammortizzato entro un periodo non superiore a dieci anni. — _art. 2426 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Entro trenta giorni dall'approvazione una copia del bilancio, corredata dalle relazioni previste dagli articoli 2428 e 2429 e dal verbale di approvazione dell'assemblea o del consiglio di sorveglianza, deve essere, a cura degli amministratori, depositata presso l'ufficio del registro delle imprese o spedita al medesimo ufficio a mezzo di lettera raccomandata. — _art. 2435 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Entro trenta giorni dall'approvazione del bilancio le società non aventi azioni quotate in mercati regolamentati sono tenute altresì a depositare per l'iscrizione nel registro delle imprese l'elenco dei soci riferito alla data di approvazione del bilancio, con l'indicazione del numero delle azioni possedute, nonché dei soggetti diversi dai soci che sono titolari di diritti o beneficiari di vincoli sulle azioni medesime. — _art. 2435 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Rimedi e forme
+_Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
+
+## Giudice e rito
+_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+
+## Prove e oneri
+- Le partecipazioni in altre imprese in misura non inferiore a quelle stabilite dal terzo comma dell'articolo 2359 si presumono immobilizzazioni. — _art. 2424-bis c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+
+## Documenti e dati da verificare
+_Sezione mancante: nessun dato da raccogliere indicato dalle regole._
+
+## Questioni interpretative
+_Sezione mancante: nessuna questione interpretativa con norma citata verificata._
+
+## Giurisprudenza che cita le norme (orientamenti da valutare)
+- Il ricorso dell’Agenzia delle Entrate deve quindi essere accolto,con la formulazione del seguente principio di diritto: «ildifferenziale negativo di un contratto finanziario swap, anche seconcluso con finalità di copertura, non rileva ai fini delladeterminazione della base imponibile dell’IRAP, trattandosi, inogni caso, di onere finanziario rientrante nella lett. C) dell’art.2425 c.c., e quindi escluso dal calcolo del valore dellaproduzione ai sensi dell’art. 5, comma 1, d.lgs. n. 446/1997». — _Corte di Cassazione — civile, sez. 5, n. 18954/2026_ (passaggio letto nel testo integrale della pronuncia: frase intera con il principio di diritto)
+
+## Strumenti del software
+- nessuno
+
+## Limiti e lacune dichiarate
+- Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
+- Sezioni senza fonte: Rimedi e forme, Giudice e rito, Documenti e dati da verificare, Questioni interpretative.
+- 19 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 27997/2026, Corte di Cassazione — civile, sez. L, n. 26013/2026, Corte di Cassazione — civile, sez. L, n. 26014/2026, Corte di Cassazione — penale, sez. 5, n. 26293/2026, Corte di Cassazione — civile, sez. 5, n. 16865/2026, Corte di Cassazione — civile, sez. 5, n. 16099/2026.
+- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
+
+## Fonti con versione
+- art. 2423 c.c. (Redazione del bilancio) — testo vigente, aggiornamento archivio n.d., versione `a8d7e86a3075b68b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2423
+- art. 2423-bis c.c. (Principi di redazione del bilancio) — testo vigente, aggiornamento archivio n.d., versione `dc7d0cba9b2f2d6a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2423bis
+- art. 2423-ter c.c. (Struttura dello stato patrimoniale e del conto economico) — testo vigente, aggiornamento archivio n.d., versione `77ccb056d88ae806` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2423ter
+- art. 2424 c.c. (Contenuto dello stato patrimoniale) — testo vigente, aggiornamento archivio n.d., versione `a3041fa4f16600ed` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2424
+- art. 2424-bis c.c. (Disposizioni relative a singole voci dello stato patrimoniale) — testo vigente, aggiornamento archivio n.d., versione `5e6917887812b242` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2424bis
+- art. 2425 c.c. (Contenuto del conto economico) — testo vigente, aggiornamento archivio n.d., versione `093611a79278dd11` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2425
+- art. 2425-bis c.c. (Iscrizione dei ricavi, proventi, costi ed oneri) — testo vigente, aggiornamento archivio n.d., versione `8bd3550ddc07102e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2425bis
+- art. 2425-ter c.c. (Rendiconto finanziario) — testo vigente, aggiornamento archivio n.d., versione `45d1ae1a438138ba` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2425ter
+- art. 2426 c.c. (Criteri di valutazioni) — testo vigente, aggiornamento archivio n.d., versione `e540905bd41c1cb6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2426
+- art. 2427 c.c. (Contenuto della nota integrativa) — testo vigente, aggiornamento archivio n.d., versione `0b0a97fd9cf9612b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2427
+- art. 2427-bis c.c. (Informazioni relative al fair value degli strumenti finanziari) — testo vigente, aggiornamento archivio n.d., versione `132c40ba1dc2ba86` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2427bis
+- art. 2428 c.c. (Relazione sulla gestione) — testo vigente, aggiornamento archivio n.d., versione `b1e3930026c5c4c3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2428
+- art. 2429 c.c. (Relazione dei sindaci e deposito del bilancio) — testo vigente, aggiornamento archivio n.d., versione `f1e804514b9c614d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2429
+- art. 2430 c.c. (Riserva legale) — testo vigente, aggiornamento archivio n.d., versione `3f88616816e9fa1b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2430
+- art. 2431 c.c. (Soprapprezzo delle azioni) — testo vigente, aggiornamento archivio n.d., versione `8f16c7f27fbf32b1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2431
+- art. 2432 c.c. (Partecipazione agli utili) — testo vigente, aggiornamento archivio n.d., versione `e0dcddcc4de2784d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2432
+- art. 2433 c.c. (Distribuzione degli utili ai soci) — testo vigente, aggiornamento archivio n.d., versione `9ba9f65b7e9e2011` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2433
+- art. 2433-bis c.c. (Acconti sui dividendi) — testo vigente, aggiornamento archivio n.d., versione `980ddd150cfa98bc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2433bis
+- art. 2434 c.c. (Azione di responsabilita) — testo vigente, aggiornamento archivio n.d., versione `4e8d3e8c6ea61962` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2434
+- art. 2434-bis c.c. (Invalidità della deliberazione di approvazione del bilancio) — testo vigente, aggiornamento archivio n.d., versione `c07e9bfdcb1a88dc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2434bis
+- art. 2435 c.c. (Pubblicazione del bilancio e dell'elenco dei soci e dei titolari di diritti su azioni) — testo vigente, aggiornamento archivio n.d., versione `0bffa66d7fee2498` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2435
+- art. 2435-bis c.c. (Bilancio in forma abbreviata) — testo vigente, aggiornamento archivio n.d., versione `976e0df7581b4c66` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2435bis
+- art. 2435-ter c.c. (Bilancio delle micro-imprese) — testo vigente, aggiornamento archivio n.d., versione `f81484aa3c0834fb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2435ter
+- Corte di Cassazione — civile, sez. 5, n. 18954/2026 (testo integrale) — versione `602287a1d9ff63eb` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026518954S&rows=1&wt=json
+
+## Cronologia delle revisioni
+- r1 · 25/11/2026 12:33 · prima generazione
+- r2 · 25/11/2026 12:53 · fonti cambiate: pronuncia:Corte costituzionale|157/2020, pronuncia:Corte di Cassazione — civile|11695/2026, pronuncia:Corte di Cassazione — civile|28005/2026, pronuncia:Corte di Cassazione — civile|3651/2026, pronuncia:Corte di Cassazione — civile|16865/2026, pronuncia:Corte di Cassazione — civile|18653/2026, pronuncia:Corte di Cassazione — civile|26013/2026, pronuncia:Corte di Cassazione — civile|26014/2026
+- r3 · 25/11/2026 12:56 · fonti cambiate: pronuncia:Corte di Cassazione — civile|16865/2026, pronuncia:Corte di Cassazione — civile|26013/2026, pronuncia:Corte di Cassazione — civile|26014/2026, pronuncia:Corte costituzionale|157/2020, pronuncia:Corte di Cassazione — civile|11695/2026, pronuncia:Corte di Cassazione — civile|3651/2026
+- r4 · 25/11/2026 13:04 · contenuto delle regole cambiato con le stesse fonti
+- r5 · 25/11/2026 13:20 · fonti cambiate: norma:cc:2907, norma:cpc:163, norma:cpc:7, norma:cpc:9
+- r6 · 25/11/2026 13:31 · titolo o materia cambiati («Bilancio» → «Bilancio (c.c., artt. 2423-2435-ter)»); ID invariato
+- r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|16099/2026, pronuncia:Corte di Cassazione — civile|16865/2026, pronuncia:Corte di Cassazione — civile|26013/2026, pronuncia:Corte di Cassazione — civile|26014/2026, pronuncia:Corte di Cassazione — civile|27997/2026, pronuncia:Corte di Cassazione — civile|28005/2026
+- r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|18954/2026
+- r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 28/11/2026 18:06 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti

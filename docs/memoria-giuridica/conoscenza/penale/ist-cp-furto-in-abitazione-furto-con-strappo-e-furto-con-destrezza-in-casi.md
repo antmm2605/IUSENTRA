@@ -1,7 +1,7 @@
 # Furto in abitazione, furto con strappo e furto con destrezza in casi particolari
 
-- ID: `ist-cp-furto-in-abitazione-furto-con-strappo-e-furto-con-destrezza-in-casi` · materia: penale · revisione 9 · ultimo controllo 28/11/2026 12:59
-- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-furto-in-abitazione-furto-con-strappo-e-furto-con-destrezza-in-casi` · materia: penale · revisione 11 · ultimo controllo 28/11/2026 13:13
+- Stato: lacune · fonti dirette: 7 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 624-bis c.p., art. 625 c.p., art. 625-bis c.p..
 
@@ -14,7 +14,6 @@
 - Chiunque si impossessa della cosa mobile altrui, sottraendola a chi la detiene, al fine di trarne profitto per sé o per altri, mediante introduzione in un edificio o in altro luogo destinato in tutto o in parte a privata dimora o nelle pertinenze di essa, è punito con la reclusione da quattro a sette anni e con la multa da euro 927 a euro 1.500. — _art. 624-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Alla stessa pena di cui al primo comma soggiace chi si impossessa della cosa mobile altrui, sottraendola a chi la detiene, al fine di trarne profitto per sé o per altri, strappandola di mano o di dosso alla persona. La medesima pena si applica altresì a chi, per lo stesso fine, agendo con destrezza direttamente su mezzi di pagamento anche elettronici, documenti di identità, strumenti informatici o telematici o telefoni cellulari o su somme di denaro o beni di valore tali da determinare un danno patrimoniale di rilevante gravità, si impossessa di detti beni, sottraendoli a chi li detiene . La pena è della reclusione da sei a dieci anni e della multa da euro 1.500 a euro 2.500 se il reato di cui al primo comma è aggravato da una o più delle circostanze previste nel primo comma dell'articolo 625 ovvero se ricorre una o più delle circostanze indicate all'articolo. — _art. 624-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nel caso di cui al secondo comma, si applica la pena della reclusione da cinque a dieci anni e della multa da euro 1.000 a euro 2.500 . Le circostanze attenuanti, diverse da quelle previste dagli articoli 98 e 625-bis, concorrenti con una o più delle circostanze aggravanti di cui all'articolo 625, non possono essere ritenute equivalenti o prevalenti rispetto a queste e le diminuzioni di pena si operano sulla quantità della stessa risultante dall'aumento conseguente alle predette circostanze aggravanti. — _art. 624-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
-- Se concorrono due o più delle circostanze prevedute dai numeri precedenti, ovvero se una di tali circostanze concorre con altra fra quelle indicate nell'articolo 61, la pena è della reclusione da tre a dieci anni e della multa da lire duemila a quindicimila. — _art. 625 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nei casi previsti dagli articoli 624, 624-bis e 625 la pena è diminuita da un terzo alla metà qualora il colpevole, prima del giudizio, abbia consentito l'individuazione dei correi o di coloro che hanno acquistato, ricevuto od occultato la cosa sottratta o si sono comunque intromessi per farla acquistare, ricevere od occultare . — _art. 625-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -28,7 +27,7 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 - L'azione civile per le restituzioni e per il risarcimento del danno di cui all' articolo 185 del codice penale può essere esercitata nel processo penale dal soggetto al quale il reato ha recato danno. — _art. 74 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- art. 625 c.p.: citazione diretta a giudizio, nel procedimento davanti al tribunale in composizione monocratica. Lo dice art. 550, comma 2, c.p.p., che nomina l'articolo. — _art. 550 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -47,9 +46,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- art. 625 c.p.: la biblioteca avvisa che le note di Normattiva riportano modifiche che potrebbero non risultare nel testo stampato; le frasi dell'articolo non sono copiate nella scheda e il testo va letto con le note.
 - 14 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 4, n. 40632/2026, Corte di Cassazione — penale, sez. 7, n. 40255/2026, Corte costituzionale, n. 130/2026, Corte costituzionale, n. 105/2026, Corte costituzionale, n. 72/2026, Corte di Cassazione — penale, sez. 4, n. 39710/2026.
-- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
+- Sezione incompleta: competenza e rito sono scritti solo per gli articoli che la legge nomina per numero (art. 625 c.p.). Per gli altri 1 articoli dipendono dalla pena (artt. 5, 6, 33-bis, comma 2, e 550, comma 1, c.p.p.) e vanno letti sulla norma: la pena non si calcola in automatico.
+- Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
+- Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
 ## Fonti con versione
 - art. 624-bis c.p. (Furto in abitazione , furto con strappo e furto con destrezza in casi particolari) — testo vigente, aggiornamento archivio n.d., versione `4e10001328a5f765` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art624bis
@@ -57,6 +59,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 625-bis c.p. (Circostanze attenuanti) — testo vigente, aggiornamento archivio n.d., versione `04a8407054c5e567` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art625bis
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
+- art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
 - Corte di Cassazione — penale, sez. 4, n. 40636/2026 (testo integrale) — versione `3878eb49e21986aa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026440636S&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -69,3 +72,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:50, norma:cpp:550
+- r10 · 28/11/2026 13:09 · fonti cambiate: norma:cpp:550
+- r11 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti

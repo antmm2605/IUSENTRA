@@ -1,7 +1,7 @@
 # Delitti contro la inviolabilità dei segreti
 
-- ID: `ist-cp-delitti-contro-la-inviolabilita-dei-segreti` · materia: penale · revisione 8 · ultimo controllo 28/11/2026 12:59
-- Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-la-inviolabilita-dei-segreti` · materia: penale · revisione 10 · ultimo controllo 28/11/2026 13:13
+- Stato: lacune · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 616 c.p., art. 617 c.p., art. 617-bis c.p., art. 617-ter c.p..
 
@@ -16,12 +16,24 @@
 - Il delitto è punibile a querela della persona offesa. Agli effetti delle disposizioni di questa sezione, per "corrispondenza" si intende quella epistolare, telegrafica, telefonica, informatica o telematica ovvero effettuata con ogni altra forma di comunicazione a distanza . — _art. 616 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Chiunque, fraudolentamente, prende cognizione di una comunicazione o di una conversazione, telefoniche o telegrafiche, tra altre persone o comunque a lui non dirette, ovvero le interrompe o le impedisce è punito con la reclusione da un anno e sei mesi a cinque anni . Salvo che il fatto costituisca più grave reato, la stessa pena si applica a chiunque rivela, mediante qualsiasi mezzo di informazione al pubblico, in tutto o in parte, il contenuto delle comunicazioni o delle conversazioni indicate nella prima parte di questo articolo. — _art. 617 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - I delitti sono punibili a querela della persona offesa; tuttavia si procede d'ufficio e la pena è della reclusione da tre a otto anni se il fatto è commesso in danno di un pubblico ufficiale o di un incaricato di un pubblico servizio nell'esercizio o a causa delle funzioni o del servizio, ovvero da un pubblico ufficiale o da un incaricato di un pubblico servizio con abuso dei poteri o con violazione dei doveri inerenti alla funzione o servizio, o da chi esercita anche abusivamente la professione di investigatore privato. — _art. 617 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 616 c.p.: Il delitto è punibile a querela della persona offesa. — _art. 616 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 617 c.p.: Il reato è punibile a querela della persona offesa (lo dice la frase che fissa la pena). — _art. 617 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 617-ter c.p.: Nel caso previsto dal primo comma il delitto è punibile a querela della persona offesa. — _art. 617-ter c.p._ (ancora letterale trovata nel testo vigente)
+- art. 617-quater c.p.: I delitti di cui ai commi primo e secondo sono punibili a querela della persona offesa. — _art. 617-quater c.p._ (ancora letterale trovata nel testo vigente)
+- art. 617-sexies c.p.: Nel caso previsto dal primo comma il delitto è punibile a querela della persona offesa. — _art. 617-sexies c.p._ (ancora letterale trovata nel testo vigente)
+- art. 617-septies c.p.: Il delitto è punibile a querela della persona offesa. — _art. 617-septies c.p._ (ancora letterale trovata nel testo vigente)
+- art. 618 c.p.: Il delitto è punibile a querela della persona offesa. — _art. 618 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 619 c.p.: Nel caso previsto dal primo comma il delitto è punibile a querela della persona offesa. — _art. 619 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 620 c.p.: Il delitto è punibile a querela della persona offesa. — _art. 620 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 621 c.p.: Il delitto è punibile a querela della persona offesa. — _art. 621 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 622 c.p.: Il delitto è punibile a querela della persona offesa. — _art. 622 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 623 c.p.: Il colpevole è punito a querela della persona offesa. — _art. 623 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 - Salvo che il fatto costituisca più grave reato, la stessa pena si applica a chiunque rivela, mediante qualsiasi mezzo di informazione al pubblico, in tutto o in parte, il contenuto delle comunicazioni di cui al primo comma. — _art. 617-quater c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
+- Querela (art. 616 c.p., art. 617 c.p., art. 617-ter c.p., art. 617-quater c.p., art. 617-sexies c.p., art. 617-septies c.p., art. 618 c.p., art. 619 c.p., art. 620 c.p., art. 621 c.p., art. 622 c.p., art. 623 c.p.): va proposta entro tre mesi dal giorno della notizia del fatto che costituisce il reato, salvo che la legge disponga altrimenti; non si può più proporre dopo la rinuncia espressa o tacita. — _art. 124 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Ogni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole. — _art. 185 c.p._ (ancora letterale trovata nel testo vigente)
@@ -29,7 +41,7 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 - Ogni persona offesa da un reato per cui non debba procedersi d'ufficio o dietro richiesta o istanza ha diritto di querela. — _art. 120 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- art. 619 c.p.: citazione diretta a giudizio, nel procedimento davanti al tribunale in composizione monocratica (secondo comma). Lo dice art. 550, comma 2, c.p.p., che nomina l'articolo. — _art. 550 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -48,9 +60,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 14 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 40662/2026, Corte di Cassazione — penale, sez. 1, n. 36184/2026, Corte di Cassazione — penale, sez. 1, n. 33273/2026, Corte di Cassazione — penale, sez. 5, n. 25185/2025, Corte di Cassazione — penale, sez. 7, n. 33343/2026, Corte di Cassazione — penale, sez. 2, n. 25063/2026.
-- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
+- Sezione incompleta: competenza e rito sono scritti solo per gli articoli che la legge nomina per numero (art. 619 c.p.). Per gli altri 13 articoli dipendono dalla pena (artt. 5, 6, 33-bis, comma 2, e 550, comma 1, c.p.p.) e vanno letti sulla norma: la pena non si calcola in automatico.
+- Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
+- Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
 ## Fonti con versione
 - art. 616 c.p. (Violazione, sottrazione e soppressione di corrispondenza) — testo vigente, aggiornamento archivio n.d., versione `cb8d8b914c4d9b23` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art616
@@ -68,9 +82,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 622 c.p. (Rivelazione di segreto professionale) — testo vigente, aggiornamento archivio n.d., versione `8b7ea90522b269c5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art622
 - art. 623 c.p. (Rivelazione di segreti scientifici o commerciali) — testo vigente, aggiornamento archivio n.d., versione `a9a206be71c2199a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art623
 - art. 623-bis c.p. (Altre comunicazioni e conversazioni) — testo vigente, aggiornamento archivio n.d., versione `4771b8db11a77131` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art623bis
+- art. 124 c.p. (Termine per proporre la querela) — testo vigente, aggiornamento archivio 16/07/2026, versione `10c433c455251474` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art124
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
+- art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
 - Corte costituzionale, n. 170/2023 (testo integrale) — versione `cc1:be5674b9c9cd` — https://www.cortecostituzionale.it/scheda-pronuncia/2023/170
 
 ## Cronologia delle revisioni
@@ -82,3 +98,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:550
+- r9 · 28/11/2026 13:09 · fonti cambiate: norma:cp:124, norma:cpp:550
+- r10 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti

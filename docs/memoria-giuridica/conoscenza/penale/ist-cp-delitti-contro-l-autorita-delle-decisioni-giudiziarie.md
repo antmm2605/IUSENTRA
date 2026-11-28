@@ -1,7 +1,7 @@
 # Delitti contro l'autorità delle decisioni giudiziarie
 
-- ID: `ist-cp-delitti-contro-l-autorita-delle-decisioni-giudiziarie` · materia: penale · revisione 9 · ultimo controllo 28/11/2026 12:59
-- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-l-autorita-delle-decisioni-giudiziarie` · materia: penale · revisione 11 · ultimo controllo 28/11/2026 13:13
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 385 c.p., art. 386 c.p., art. 387 c.p., art. 387-bis c.p..
 
@@ -16,12 +16,15 @@
 - Chiunque procura o agevola l'evasione di una persona legalmente arrestata o detenuta per un reato, è punito con la reclusione da sei mesi a cinque anni. — _art. 386 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Si applica la reclusione da tre a dieci anni se il fatto è commesso a favore di un condannato alla pena di morte o all'ergastolo. 5 La pena è aumentata se il colpevole, per commettere il fatto, adopera alcuno dei mezzi indicati nel primo capoverso dell'articolo precedente. — _art. 386 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La pena è diminuita: 1° se il colpevole è un prossimo congiunto; 2° se il colpevole, nel termine di tre mesi dall'evasione, procura la cattura della persona evasa o la presentazione di lei all'Autorità. — _art. 386 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 388 c.p.: Il colpevole è punito a querela della persona offesa. — _art. 388 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 388-bis c.p.: Il reato è punibile a querela della persona offesa (lo dice la frase che fissa la pena). — _art. 388-bis c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 - Salvo che il fatto costituisca più grave reato, la pena prevista dal primo comma si applica anche al detenuto che indebitamente riceve o utilizza un apparecchio telefonico o altro dispositivo idoneo ad effettuare comunicazioni. — _art. 391-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
 - La pena di cui al settimo comma si applica al debitore o all'amministratore, direttore generale o liquidatore della società debitrice che, invitato dall'ufficiale giudiziario a indicare le cose o i crediti pignorabili, omette di rispondere nel termine di quindici giorni o effettua una falsa dichiarazione. — _art. 388 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Querela (art. 388 c.p., art. 388-bis c.p.): va proposta entro tre mesi dal giorno della notizia del fatto che costituisce il reato, salvo che la legge disponga altrimenti; non si può più proporre dopo la rinuncia espressa o tacita. — _art. 124 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Ogni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole. — _art. 185 c.p._ (ancora letterale trovata nel testo vigente)
@@ -29,7 +32,8 @@
 - Ogni persona offesa da un reato per cui non debba procedersi d'ufficio o dietro richiesta o istanza ha diritto di querela. — _art. 120 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- art. 385 c.p.: citazione diretta a giudizio, nel procedimento davanti al tribunale in composizione monocratica (secondo comma, con esclusione delle ipotesi in cui la violenza o la minaccia siano state commesse con armi o da piu' persone riunite). Lo dice art. 550, comma 2, c.p.p., che nomina l'articolo. — _art. 550 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 390 c.p.: citazione diretta a giudizio, nel procedimento davanti al tribunale in composizione monocratica. Lo dice art. 550, comma 2, c.p.p., che nomina l'articolo. — _art. 550 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -48,9 +52,11 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 25 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 40442/2026, Corte di Cassazione — penale, sez. 6, n. 40015/2026, Corte di Cassazione — penale, sez. 7, n. 40035/2026, Corte costituzionale, n. 149/2026, Corte costituzionale, n. 107/2025, Corte costituzionale, n. 24/2025.
-- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
+- Sezione incompleta: competenza e rito sono scritti solo per gli articoli che la legge nomina per numero (art. 385 c.p., art. 390 c.p.). Per gli altri 10 articoli dipendono dalla pena (artt. 5, 6, 33-bis, comma 2, e 550, comma 1, c.p.p.) e vanno letti sulla norma: la pena non si calcola in automatico.
+- Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
+- Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
 ## Fonti con versione
 - art. 385 c.p. (Evasione) — testo vigente, aggiornamento archivio n.d., versione `9ccb11d0ff8814d5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art385
@@ -65,9 +71,11 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 391 c.p. (Procurata inosservanza di misure di sicurezza detentive) — testo vigente, aggiornamento archivio n.d., versione `710c9ae2dd82e89e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art391
 - art. 391-bis c.p. () — testo vigente, aggiornamento archivio n.d., versione `3ffb833dfa21adc0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art391bis
 - art. 391-ter c.p. (Accesso indebito a dispositivi idonei alla comunicazione da parte di soggetti detenuti) — testo vigente, aggiornamento archivio n.d., versione `e15a2bbac4b815c1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art391ter
+- art. 124 c.p. (Termine per proporre la querela) — testo vigente, aggiornamento archivio 16/07/2026, versione `10c433c455251474` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art124
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
+- art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -79,3 +87,5 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:20, norma:cpc:21
 - r9 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 28/11/2026 13:09 · fonti cambiate: norma:cp:124, norma:cpp:550
+- r11 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti

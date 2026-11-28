@@ -1,7 +1,7 @@
 # Delitti contro l'assistenza famigliare
 
-- ID: `ist-cp-delitti-contro-l-assistenza-famigliare` · materia: penale · revisione 9 · ultimo controllo 28/11/2026 12:59
-- Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-l-assistenza-famigliare` · materia: penale · revisione 10 · ultimo controllo 28/11/2026 13:13
+- Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 570 c.p., art. 570-bis c.p., art. 570-ter c.p., art. 571 c.p..
 
@@ -17,6 +17,7 @@
 - Le pene previste dall'articolo 570 si applicano al coniuge che si sottrae all'obbligo di corresponsione di ogni tipologia di assegno dovuto in caso di scioglimento, di cessazione degli effetti civili o di nullità del matrimonio ovvero viola gli obblighi di natura economica in materia di separazione dei coniugi e di affidamento condiviso dei figli. — _art. 570-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il responsabile dell'adempimento dell' obbligo di istruzione che, ammonito ai sensi dell'articolo 114, comma 1 del testo unico di cui al decreto legislativo 16 aprile 1994, n. 297, non prova di procurare altrimenti l'istruzione del minore o non giustifica con motivi di salute, o con altri impedimenti gravi, la mancata iscrizione del minore presso una scuola del sistema nazionale di istruzione, o non ve lo presenta entro una settimana dall'ammonizione, è punito con la reclusione fino a due anni. — _art. 570-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il responsabile dell'adempimento dell' obbligo di istruzione che, ammonito ai sensi dell'articolo 114, comma 4, del testo unico di cui al decreto legislativo 16 aprile 1994, n. 297 per assenze ingiustificate del minore durante il corso dell'anno scolastico tali da costituire elusione dell' obbligo di istruzione , non prova di procurare altrimenti l'istruzione del minore o non giustifica con motivi di salute, o con altri impedimenti gravi, l'assenza del minore dalla scuola, o non ve lo presenta entro una settimana dall'ammonizione, è punito con la reclusione fino a un anno. — _art. 570-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 570 c.p.: Il delitto è punibile a querela della persona offesa salvo nei casi previsti dal numero 1 e, quando il reato è commesso nei confronti dei minori, dal numero 2 del precedente comma. — _art. 570 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 - Le disposizioni di questo articolo non si applicano se il fatto è preveduto come più grave reato da un'altra disposizione di legge. — _art. 570 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -25,7 +26,7 @@
 - art. 574-bis c.p., terzo comma: Corte cost. n. 102/2020 ha dichiarato «l'illegittimità costituzionale dell'art. 574-bis, terzo comma, del codice penale, nella parte in cui prevede che la condanna pronunciata contro il genitore per il delitto di sottrazione e mantenimento di minore all'estero ai danni del figlio minore comporta la sospensione dell'esercizio della responsabilità genitoriale, anziché la possibilità per il giudice di disporre la sospensione dall'esercizio della responsabilità genitoriale». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 574-bis c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
+- Querela (art. 570 c.p.): va proposta entro tre mesi dal giorno della notizia del fatto che costituisce il reato, salvo che la legge disponga altrimenti; non si può più proporre dopo la rinuncia espressa o tacita. — _art. 124 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Ogni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole. — _art. 185 c.p._ (ancora letterale trovata nel testo vigente)
@@ -33,7 +34,7 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 - Ogni persona offesa da un reato per cui non debba procedersi d'ufficio o dietro richiesta o istanza ha diritto di querela. — _art. 120 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- art. 572 c.p.: tribunale in composizione monocratica (secondo e quinto comma). Lo dice art. 33-ter, comma 1-bis, c.p.p., che nomina l'articolo. — _art. 33-ter c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -53,9 +54,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 21 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 22961/2026, Corte di Cassazione — penale, sez. 7, n. 13965/2026, Corte costituzionale, n. 198/2026, Corte costituzionale, n. 96/2026, Corte costituzionale, n. 145/2020, Corte di Cassazione — penale, sez. 1, n. 31738/2026.
-- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
+- Sezione incompleta: competenza e rito sono scritti solo per gli articoli che la legge nomina per numero (art. 572 c.p.). Per gli altri 6 articoli dipendono dalla pena (artt. 5, 6, 33-bis, comma 2, e 550, comma 1, c.p.p.) e vanno letti sulla norma: la pena non si calcola in automatico.
+- Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
+- Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
 ## Fonti con versione
 - art. 570 c.p. (Violazione degli obblighi di assistenza famigliare) — testo vigente, aggiornamento archivio n.d., versione `96f34330a280c2c4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art570
@@ -68,9 +71,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 574 c.p. (Sottrazione di persone incapaci) — testo vigente, aggiornamento archivio n.d., versione `4a1377c34aed66c8` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art574
 - art. 574-bis c.p. (Sottrazione e trattenimento di minore all'estero) — testo vigente, aggiornamento archivio n.d., versione `1e19a81373d0a2f5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art574bis
 - art. 574-ter c.p. (Costituzione di un'unione civile agli effetti della legge penale) — testo vigente, aggiornamento archivio n.d., versione `8c8e160c7f5e795e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art574ter
+- art. 124 c.p. (Termine per proporre la querela) — testo vigente, aggiornamento archivio 16/07/2026, versione `10c433c455251474` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art124
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
+- art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
 - Corte di Cassazione — penale, sez. 6, n. 19922/2026 (testo integrale) — versione `482dbcd4caf889bd` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026619922S&rows=1&wt=json
 - Corte costituzionale, n. 7/2026 (testo integrale) — versione `cc1:01f8e20f1ac5` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/7
 
@@ -84,3 +89,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:550
+- r10 · 28/11/2026 13:09 · fonti cambiate: norma:cp:124, norma:cpp:33ter

@@ -1,6 +1,6 @@
 # Persona offesa dal reato (reo e persona offesa dal reato)
 
-- ID: `ist-cp-persona-offesa-dal-reato-reo-e-della-persona-offesa-dal-reato` · materia: penale · revisione 11 · ultimo controllo 28/11/2026 12:59
+- ID: `ist-cp-persona-offesa-dal-reato-reo-e-della-persona-offesa-dal-reato` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 13:13
 - Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 120 c.p., art. 121 c.p., art. 122 c.p., art. 123 c.p..
@@ -17,6 +17,7 @@
 - La querela si estende di diritto a tutti coloro che hanno commesso il reato. — _art. 123 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il diritto di querela non può essere esercitato se vi è stata rinuncia espressa o tacita da parte di colui al quale ne spetta l'esercizio. — _art. 124 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La rinuncia alla facoltà di esercitare il diritto di querela, fatta dal genitore o dal tutore o dal curatore, non priva il minore, che ha compiuto gli anni quattordici, o l'inabilitato, del diritto di proporre querela. — _art. 125 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 127 c.p.: Salvo quanto è disposto nel titolo primo del libro secondo di questo Codice, qualora un delitto punibile a querela della persona offesa sia commesso in danno dei Presidente della Repubblica, alla querela è sostituita la richiesta dal Ministro per la giustizia . — _art. 127 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
@@ -25,6 +26,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - Salvo che la legge disponga altrimenti, il diritto di querela non può essere esercitato, decorsi tre mesi dal giorno della notizia del fatto che costituisce il reato. — _art. 124 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando la punibilità di un reato dipende dalla richiesta dell'Autorità, la richiesta non può essere più proposta, decorsi tre mesi dal giorno in cui l'Autorità ha avuto notizia del fatto che costituisce il reato. — _art. 128 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando la punibilità di un reato commesso all'estero dipende dalla presenza del colpevole nel territorio dello Stato, la richiesta non può essere più proposta, decorsi tre anni dal giorno in cui il colpevole si trova nel territorio dello Stato. — _art. 128 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Querela (art. 127 c.p.): va proposta entro tre mesi dal giorno della notizia del fatto che costituisce il reato, salvo che la legge disponga altrimenti; non si può più proporre dopo la rinuncia espressa o tacita. — _art. 124 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Ogni persona offesa da un reato per cui non debba procedersi d'ufficio o dietro richiesta o istanza ha diritto di querela. — _art. 120 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -56,7 +58,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Corte costituzionale, n. 299/1992: disponibile solo la massima; fatti e motivazione non letti.
 - 23 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 39509/2026, Corte di Cassazione — penale, sez. 7, n. 37028/2026, Corte di Cassazione — civile, sez. 1, n. 21230/2026, Corte costituzionale, n. 248/2020, Corte costituzionale, n. 137/1981, Corte di Cassazione — penale, sez. 7, n. 24378/2026.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 263/2000.
-- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
+- Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
+- Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
 ## Fonti con versione
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
@@ -86,3 +89,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 26/11/2026 05:55 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti

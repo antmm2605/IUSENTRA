@@ -1,7 +1,7 @@
 # Costituzione di parte civile
 
-- ID: `ist-parte-civile` · materia: penale · revisione 11 · ultimo controllo 28/11/2026 12:59
-- Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-parte-civile` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 13:13
+- Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di costituzione di parte civile depositata o presentata in udienza, con procura speciale.
 
@@ -12,6 +12,7 @@
 - «Sono stato truffato e voglio recuperare i soldi nel processo penale.»
 
 ## Presupposti
+- L'azione civile per le restituzioni e il risarcimento del danno da reato si esercita nel processo penale con la costituzione di parte civile, da parte di chi ha subìto il danno o dei suoi successori universali, contro l'imputato e il responsabile civile. — _art. 74 c.p.p.; art. 76 c.p.p._ (ancora letterale trovata nel testo vigente)
 - Se è presentata fuori udienza, la dichiarazione deve essere notificata, a cura della parte civile, alle altre parti e produce effetto per ciascuna di esse dal giorno nel quale è eseguita la notificazione. — _art. 78 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se la procura non è apposta in calce o a margine della dichiarazione di parte civile, ed è conferita nelle altre forme previste dall'articolo 100, commi 1 e 2, essa è depositata nella cancelleria o presentata in udienza unitamente alla dichiarazione di costituzione della parte civile. — _art. 78 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -27,7 +28,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - La costituzione è possibile per l'udienza preliminare, prima che siano ultimati gli accertamenti sulla costituzione delle parti, o fino agli adempimenti dell'art. 484 o dell'udienza predibattimentale, a pena di decadenza. — _art. 79 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- La dichiarazione di costituzione si deposita nella cancelleria del giudice che procede o si presenta in udienza; produce effetti in ogni stato e grado del processo. — _art. 78 c.p.p.; art. 76 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -48,9 +49,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Regola di Lex «pen_parte_civile»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
 - 21 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 29361/2026, Corte di Cassazione — penale, sez. 5, n. 36695/2026, Corte di Cassazione — penale, sez. 5, n. 35590/2026, Corte costituzionale, n. 249/2020, Corte costituzionale, n. 41/2019, Corte costituzionale, n. 302/2008.
-- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
@@ -71,3 +71,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|249/2020, pronuncia:Corte costituzionale|302/2008, pronuncia:Corte costituzionale|41/2019, pronuncia:Corte di Cassazione — penale|35590/2026, pronuncia:Corte di Cassazione — penale|36695/2026, pronuncia:Corte di Cassazione — penale|39447/2026
 - r10 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|20677/2026
 - r11 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs168:3, norma:dlgs206:33
+- r12 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti

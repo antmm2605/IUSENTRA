@@ -1,7 +1,7 @@
 # Delitti contro l'attività giudiziaria
 
-- ID: `ist-cp-delitti-contro-l-attivita-giudiziaria` · materia: penale · revisione 11 · ultimo controllo 28/11/2026 12:59
-- Stato: lacune · fonti dirette: 34 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-l-attivita-giudiziaria` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 13:13
+- Stato: lacune · fonti dirette: 36 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 361 c.p., art. 362 c.p., art. 363 c.p., art. 364 c.p..
 
@@ -16,6 +16,8 @@
 - L'incaricato di un pubblico servizio, che omette o ritarda di denunciare all'Autorità indicata nell'articolo precedente un reato del quale abbia avuto notizia nell'esercizio o a causa del servizio, è punito con la multa fino a lire mille. — _art. 362 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nei casi preveduti dai due articoli precedenti, se la omessa o ritardata denuncia riguarda un delitto contro la personalità dello Stato, la pena è della reclusione da sei mesi a tre anni; ed è da uno a cinque anni, se il colpevole è un ufficiale o un agente di polizia giudiziaria. — _art. 363 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il cittadino, che, avendo avuto notizia di un delitto contro la personalità dello Stato, per il quale la legge stabilisce la pena di morte o l'ergastolo, non ne fa immediatamente denuncia all'Autorità indicata nell'articolo 361, è punito con la reclusione fino a un anno o con la multa da lire mille a diecimila. — _art. 364 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 361 c.p.: Le disposizioni precedenti non si applicano se si tratta di delitto punibile a querela della persona offesa. — _art. 361 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 362 c.p.: Tale disposizione non si applica se si tratta di un reato punibile a querela della persona offesa né si applica ai responsabili delle comunità terapeutiche socio-riabilitative per fatti commessi da persone tossicodipendenti affidate per l'esecuzione del programma definito da un servizio pubblico . — _art. 362 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 - Le disposizioni precedenti non si applicano se si tratta di delitto punibile a querela della persona offesa. — _art. 361 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -26,7 +28,7 @@
 - art. 384 c.p., secondo comma: Corte cost. n. 75/2009 ha dichiarato «l'illegittimità costituzionale dell'art. 384, secondo comma, del codice penale, nella parte in cui non prevede l'esclusione della punibilità per false o reticenti informazioni assunte dalla polizia giudiziaria, fornite da chi non avrebbe potuto essere obbligato a renderle o comunque a rispondere in quanto persona indagata per reato probatoriamente collegato - a norma dell'art. 371, comma 2, lettera b), codice di procedura penale - a quello, commesso da altri, cui le dichiarazioni stesse si riferiscono». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 384 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
+- Querela (art. 361 c.p., art. 362 c.p.): va proposta entro tre mesi dal giorno della notizia del fatto che costituisce il reato, salvo che la legge disponga altrimenti; non si può più proporre dopo la rinuncia espressa o tacita. — _art. 124 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Ogni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole. — _art. 185 c.p._ (ancora letterale trovata nel testo vigente)
@@ -34,7 +36,10 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 - Ogni persona offesa da un reato per cui non debba procedersi d'ufficio o dietro richiesta o istanza ha diritto di querela. — _art. 120 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- art. 372 c.p.: citazione diretta a giudizio, nel procedimento davanti al tribunale in composizione monocratica. Lo dice art. 550, comma 2, c.p.p., che nomina l'articolo. — _art. 550 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 374-bis c.p.: citazione diretta a giudizio, nel procedimento davanti al tribunale in composizione monocratica. Lo dice art. 550, comma 2, c.p.p., che nomina l'articolo. — _art. 550 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 377 c.p.: citazione diretta a giudizio, nel procedimento davanti al tribunale in composizione monocratica (terzo comma). Lo dice art. 550, comma 2, c.p.p., che nomina l'articolo. — _art. 550 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 377-bis c.p.: citazione diretta a giudizio, nel procedimento davanti al tribunale in composizione monocratica. Lo dice art. 550, comma 2, c.p.p., che nomina l'articolo. — _art. 550 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -53,10 +58,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 301/1994: disponibile solo la massima; fatti e motivazione non letti.
 - 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 37778/2026, Corte di Cassazione — penale, sez. 4, n. 33543/2026, Corte di Cassazione — penale, sez. 3, n. 29212/2026, Corte costituzionale, n. 247/2011, Corte costituzionale, n. 280/2009, Corte di Cassazione — penale, sez. 6, n. 23474/2025.
-- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
+- Sezione incompleta: competenza e rito sono scritti solo per gli articoli che la legge nomina per numero (art. 372 c.p., art. 374-bis c.p., art. 377 c.p., art. 377-bis c.p.). Per gli altri 21 articoli dipendono dalla pena (artt. 5, 6, 33-bis, comma 2, e 550, comma 1, c.p.p.) e vanno letti sulla norma: la pena non si calcola in automatico.
+- Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
+- Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
 ## Fonti con versione
 - art. 361 c.p. (Omessa denuncia di reato da parte del pubblico ufficiale) — testo vigente, aggiornamento archivio n.d., versione `3eb9b6100581bcbb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art361
@@ -90,9 +97,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 383 c.p. (Interdizione dai pubblici uffici) — testo vigente, aggiornamento archivio n.d., versione `f84263a4a60a4398` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art383
 - art. 383-bis c.p. (Circostanze aggravanti per il caso di condanna) — testo vigente, aggiornamento archivio n.d., versione `f89afc910dd8f6c1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art383bis
 - art. 384 c.p. (Casi di non punibilità) — testo vigente, aggiornamento archivio n.d., versione `33bbc7c22a37b5b7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art384
+- art. 124 c.p. (Termine per proporre la querela) — testo vigente, aggiornamento archivio 16/07/2026, versione `10c433c455251474` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art124
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
+- art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
 - Corte costituzionale, n. 301/1994 (testo integrale) — versione `cc1:d3a8ca2ecd76` — https://www.cortecostituzionale.it/scheda-pronuncia/1994/301
 
 ## Cronologia delle revisioni
@@ -107,3 +116,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:550
 - r11 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 13:09 · fonti cambiate: norma:cp:124, norma:cpp:550

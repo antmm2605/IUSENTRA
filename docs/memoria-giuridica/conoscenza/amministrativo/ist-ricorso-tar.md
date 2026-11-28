@@ -1,6 +1,6 @@
 # Ricorso al TAR (art. 29 c.p.a.)
 
-- ID: `ist-ricorso-tar` · materia: amministrativo · revisione 17 · ultimo controllo 28/11/2026 12:59
+- ID: `ist-ricorso-tar` · materia: amministrativo · revisione 18 · ultimo controllo 28/11/2026 13:13
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 29 c.p.a., art. 41 c.p.a., art. 40 c.p.a..
@@ -27,6 +27,7 @@
 
 ## Termini
 - La sospensione feriale dei termini (1-31 agosto) si applica anche ai termini del processo amministrativo. — _art. 1 l. 742/1969_ (ancora letterale trovata nel testo vigente)
+- La sospensione feriale non si applica però al procedimento cautelare: i termini della fase cautelare corrono anche in agosto, compreso l'appello cautelare (trenta giorni dalla notificazione dell'ordinanza o sessanta dalla pubblicazione). — _art. 54 c.p.a.; art. 62 c.p.a._ (ancora letterale trovata nel testo vigente)
 - La sospensione feriale (1°-31 agosto) non si applica al procedimento cautelare: i termini della fase cautelare corrono anche in agosto, compreso l'appello cautelare al Consiglio di Stato (trenta giorni dalla notificazione dell'ordinanza o sessanta dalla pubblicazione). — _art. 54 c.p.a.; art. 62 c.p.a._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
@@ -90,3 +91,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r15 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti
 - r16 · 28/11/2026 12:59 · fonti cambiate: norma:cpa:54, norma:cpa:62
 - r17 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti
+- r18 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti

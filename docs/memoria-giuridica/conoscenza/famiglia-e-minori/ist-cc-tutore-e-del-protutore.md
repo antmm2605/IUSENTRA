@@ -1,6 +1,6 @@
 # Tutore e protutore
 
-- ID: `ist-cc-tutore-e-del-protutore` · materia: famiglia e minori · revisione 9 · ultimo controllo 28/11/2026 12:59
+- ID: `ist-cc-tutore-e-del-protutore` · materia: famiglia e minori · revisione 10 · ultimo controllo 28/11/2026 13:13
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 345 c.c., art. 346 c.c., art. 347 c.c., art. 348 c.c..
@@ -14,9 +14,9 @@
 ## Presupposti
 - Il giudice tutelare, appena avuta notizia del fatto da cui deriva l'apertura della tutela, procede alla nomina del tutore e del protutore. — _art. 346 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se vi è conflitto di interessi tra minori soggetti alla stessa tutela, il giudice tutelare nomina ai minori un curatore speciale . — _art. 347 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Il giudice tutelare nomina tutore la persona designata dal genitore che ha esercitato per ultimo la patria potestà. — _art. 348 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il tutore, prima di assumere l'ufficio, presta davanti al giudice tutelare giuramento di esercitarlo con fedeltà e diligenza. — _art. 349 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il tutore è tenuto ad assumere e a mantenere l'ufficio fino a quando la tutela non sia stata conferita ad altra persona. — _art. 353 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La tutela dei minori, che non hanno nel luogo del loro domicilio parenti conosciuti o capaci di esercitare l'ufficio di tutore, può essere deferita dal giudice tutelare a un ente di assistenza nel comune dove ha domicilio il minore o all'ospizio in cui questi è ricoverato. — _art. 354 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - È nominato un solo tutore a più fratelli e sorelle, salvo che particolari circostanze consiglino la nomina di più tutori. — _art. 347 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -27,7 +27,6 @@
 - Il cancelliere, entro quindici giorni dalla pubblicazione o dal deposito in cancelleria, deve dare notizia al giudice tutelare delle decisioni dalle quali derivi l'apertura di una tutela. — _art. 345 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - I parenti entro il terzo grado devono denunziare al giudice tutelare il fatto da cui deriva l'apertura della tutela entro dieci giorni da quello in cui ne hanno avuto notizia. — _art. 345 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La denunzia deve essere fatta anche dalla persona designata quale tutore o protutore entro dieci giorni da quello in cui ha avuto notizia della designazione. — _art. 345 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- La designazione può essere fatta per testamento, per atto pubblico o per scrittura privata autenticata. 223 Se manca la designazione ovvero se gravi motivi si oppongono alla nomina della persona designata, la scelta del tutore avviene preferibilmente tra gli ascendenti o tra gli altri prossimi parenti o affini del minore, i quali, in quanto sia opportuno, devono essere sentiti. Il giudice, prima di procedere alla nomina del tutore, dispone l'ascolto del minore che abbia compiuto gli anni dodici e anche di età inferiore ove capace di discernimento . In ogni caso la scelta deve cadere su persona idonea all'ufficio, di ineccepibile condotta, la quale dia affidamento di educare e istruire il minore conformemente a quanto è prescritto nell'art. — _art. 348 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 _Sezione mancante: nessuna conclusione verificata nelle regole dell'istituto._
@@ -53,6 +52,9 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Rimedi e forme, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- art. 348 c.c.: la biblioteca avvisa che le note di Normattiva riportano modifiche che potrebbero non risultare nel testo stampato; le frasi dell'articolo non sono copiate nella scheda e il testo va letto con le note.
+- art. 350 c.c.: la biblioteca avvisa che le note di Normattiva riportano modifiche che potrebbero non risultare nel testo stampato; le frasi dell'articolo non sono copiate nella scheda e il testo va letto con le note.
+- art. 356 c.c.: la biblioteca avvisa che le note di Normattiva riportano modifiche che potrebbero non risultare nel testo stampato; le frasi dell'articolo non sono copiate nella scheda e il testo va letto con le note.
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 24027/2026, Corte di Cassazione — penale, sez. 2, n. 41751/2025, Corte di Cassazione — civile, sez. 2, n. 34532/2024, Corte di Cassazione — civile, sez. 3, n. 29006/2024, Corte costituzionale, n. 182/1988, Corte di Cassazione — civile, sez. 3, n. 32521/2025.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -81,3 +83,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|182/1988, pronuncia:Corte di Cassazione — civile|24027/2026, pronuncia:Corte di Cassazione — civile|28483/2025
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti

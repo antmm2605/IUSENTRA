@@ -1,6 +1,6 @@
 # Illeciti commessi dagli amministratori
 
-- ID: `ist-cc-illeciti-commessi-dagli-amministratori` · materia: penale · revisione 9 · ultimo controllo 28/11/2026 12:59
+- ID: `ist-cc-illeciti-commessi-dagli-amministratori` · materia: penale · revisione 10 · ultimo controllo 28/11/2026 13:13
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2626 c.c., art. 2627 c.c., art. 2628 c.c., art. 2629 c.c..
@@ -50,7 +50,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 30020/2025, Corte di Cassazione — civile, sez. 1, n. 12602/2025, Corte di Cassazione — civile, sez. 1, n. 10573/2025, Corte di Cassazione — civile, sez. 5, n. 3566/2026, Corte costituzionale, n. 205/1983, Corte di Cassazione — penale, sez. 5, n. 27569/2025.
-- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
+- Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
 ## Fonti con versione
 - art. 2626 c.c. (Indebita restituzione dei conferimenti) — testo vigente, aggiornamento archivio n.d., versione `f0a0d05ccbb134b1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2626
@@ -68,3 +68,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2941, norma:cc:2947, norma:cpc:413, norma:dlgs168:3
 - r9 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti

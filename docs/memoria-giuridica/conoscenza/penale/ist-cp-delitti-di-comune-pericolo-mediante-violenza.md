@@ -1,7 +1,7 @@
 # Delitti di comune pericolo mediante violenza
 
-- ID: `ist-cp-delitti-di-comune-pericolo-mediante-violenza` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 12:59
-- Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-di-comune-pericolo-mediante-violenza` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 13:13
+- Stato: lacune · fonti dirette: 25 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 422 c.p., art. 423 c.p., art. 423-bis c.p., art. 423-ter c.p..
 
@@ -31,7 +31,11 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 - L'azione civile per le restituzioni e per il risarcimento del danno di cui all' articolo 185 del codice penale può essere esercitata nel processo penale dal soggetto al quale il reato ha recato danno. — _art. 74 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- art. 429 c.p.: tribunale in composizione collegiale (secondo comma). Lo dice art. 33-bis, comma 1, lett. c), c.p.p., che nomina l'articolo. — _art. 33-bis c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 431 c.p.: tribunale in composizione collegiale (secondo comma). Lo dice art. 33-bis, comma 1, lett. c), c.p.p., che nomina l'articolo. — _art. 33-bis c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 432 c.p.: tribunale in composizione collegiale (terzo comma). Lo dice art. 33-bis, comma 1, lett. c), c.p.p., che nomina l'articolo. — _art. 33-bis c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 433 c.p.: tribunale in composizione collegiale (terzo comma). Lo dice art. 33-bis, comma 1, lett. c), c.p.p., che nomina l'articolo. — _art. 33-bis c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 433-bis c.p.: tribunale in composizione collegiale (secondo comma). Lo dice art. 33-bis, comma 1, lett. c), c.p.p., che nomina l'articolo. — _art. 33-bis c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -50,9 +54,11 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 25 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 28443/2026, Corte di Cassazione — penale, sez. 5, n. 29601/2025, Corte costituzionale, n. 2/2025, Corte costituzionale, n. 94/2023, Corte costituzionale, n. 22/2022, Corte di Cassazione — penale, sez. 1, n. 38615/2026.
-- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
+- Sezione incompleta: competenza e rito sono scritti solo per gli articoli che la legge nomina per numero (art. 429 c.p., art. 431 c.p., art. 432 c.p., art. 433 c.p., art. 433-bis c.p.). Per gli altri 13 articoli dipendono dalla pena (artt. 5, 6, 33-bis, comma 2, e 550, comma 1, c.p.p.) e vanno letti sulla norma: la pena non si calcola in automatico.
+- Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
+- Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
 ## Fonti con versione
 - art. 422 c.p. (Strage) — testo vigente, aggiornamento archivio n.d., versione `924e4a2e1bc327d3` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art422
@@ -79,6 +85,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 437-bis c.p. (Omessa adozione di misure di sicurezza nei sistemi di intelligenza artificiale e alterazione illecita dei sistemi) — testo vigente, aggiornamento archivio n.d., versione `29bf23860afc9771` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art437bis
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
+- art. 33-bis c.p.p. (Attribuzioni del tribunale in composizione collegiale) — testo vigente, aggiornamento archivio n.d., versione `04b875a9eb484889` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33bis
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -94,3 +101,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r11 · 26/11/2026 10:59 · fonti cambiate: norma:cc:1669, norma:cc:2945
 - r12 · 26/11/2026 11:01 · fonti cambiate: norma:cpp:5, norma:cpp:50
 - r13 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 28/11/2026 13:09 · fonti cambiate: norma:cpp:33bis

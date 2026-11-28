@@ -1,7 +1,7 @@
 # Estinzione del reato
 
-- ID: `ist-cp-estinzione-del-reato` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 12:59
-- Stato: lacune · fonti dirette: 27 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-estinzione-del-reato` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 13:13
+- Stato: lacune · fonti dirette: 28 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 150 c.p., art. 151 c.p., art. 152 c.p., art. 153 c.p..
 
@@ -16,6 +16,8 @@
 - Nei reati punibili a querela della persona offesa, la remissione estingue il reato. — _art. 152 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Vi è remissione tacita, quando il querelante ha compiuto fatti incompatibili con la volontà di persistere nella querela. Vi è altresì remissione tacita: 1) quando il querelante, senza giustificato motivo, non compare all'udienza alla quale è stato citato in qualità di testimone; 2) quando il querelante ha partecipato a un programma di giustizia riparativa concluso con un esito riparativo; nondimeno, quando l'esito riparativo comporta l'assunzione da parte dell'imputato di impegni comportamentali, la querela si intende rimessa solo quando gli impegni sono stati rispettati. — _art. 152 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Per i minori degli anni quattordici e per gli interdetti a cagione di infermità di mente, il diritto di remissione è esercitato dal loro legale rappresentante. — _art. 153 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 152 c.p.: Nei reati punibili a querela della persona offesa, la remissione estingue il reato. — _art. 152 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 158 c.p.: Nondimeno, nei reati punibili a querela, istanza o richiesta, il termine della prescrizione decorre dal giorno del commesso reato. — _art. 158 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 - La estinzione del reato per effetto dell'amnistia è limitata ai reati commessi a tutto il giorno precedente la data del decreto, salvo che questo stabilisca una data diversa. — _art. 151 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -44,6 +46,7 @@
 - La prescrizione non estingue i reati per i quali la legge prevede la pena dell'ergastolo, anche come effetto dell'applicazione di circostanze aggravanti. — _art. 157 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il termine della prescrizione decorre, per il reato consumato, dal giorno della consumazione; per il reato tentato, dal giorno in cui è cessata l'attività del colpevole; per il reato permanente o continuato, dal giorno in cui è cessata la permanenza o la continuazione . Quando la legge fa dipendere la punibilità del reato dal verificarsi di una condizione, il termine della prescrizione decorre dal giorno in cui la condizione si è verificata. — _art. 158 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nondimeno, nei reati punibili a querela, istanza o richiesta, il termine della prescrizione decorre dal giorno del commesso reato. — _art. 158 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Querela (art. 152 c.p., art. 158 c.p.): va proposta entro tre mesi dal giorno della notizia del fatto che costituisce il reato, salvo che la legge disponga altrimenti; non si può più proporre dopo la rinuncia espressa o tacita. — _art. 124 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Nell'atto di remissione può essere fatta rinuncia al diritto alle restituzioni e al risarcimento del danno. — _art. 152 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -74,7 +77,8 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 33 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 34265/2026, Corte di Cassazione — penale, sez. 7, n. 32418/2026, Corte di Cassazione — penale, sez. 3, n. 30303/2026, Corte costituzionale, n. 4/2016, Corte costituzionale, n. 45/2015, Corte costituzionale, n. 23/2013.
-- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
+- Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
+- Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 - art. 157 c.p.: Corte cost. n. 275/1990 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (La L. 5 dicembre 2005, n. 251, ha disposto (con l'art. 10, commmi 2 e…)); non è riportata come regola attuale.
 
 ## Fonti con versione
@@ -105,6 +109,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 168-quater c.p. (Revoca della sospensione del procedimento con messa alla prova) — testo vigente, aggiornamento archivio n.d., versione `8aa85fb49c19d55e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art168quater
 - art. 169 c.p. (Perdono giudiziale per i minori degli anni diciotto) — testo vigente, aggiornamento archivio n.d., versione `5621164332c2ee62` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art169
 - art. 170 c.p. (Estinzione di un reato che sia presupposto, elemento costitutivo o circostanza aggravante di un altro reato) — testo vigente, aggiornamento archivio n.d., versione `66e1175de532eb81` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art170
+- art. 124 c.p. (Termine per proporre la querela) — testo vigente, aggiornamento archivio 16/07/2026, versione `10c433c455251474` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art124
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -119,3 +124,5 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r10 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 28/11/2026 13:09 · fonti cambiate: norma:cp:124
+- r14 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti

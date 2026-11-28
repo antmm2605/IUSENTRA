@@ -1,7 +1,7 @@
 # Delitti contro la personalità individuale
 
-- ID: `ist-cp-delitti-contro-la-personalita-individuale` · materia: penale · revisione 11 · ultimo controllo 28/11/2026 12:59
-- Stato: lacune · fonti dirette: 23 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-la-personalita-individuale` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 13:13
+- Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 600 c.p., art. 600-bis c.p., art. 600-ter c.p., art. 600-quater c.p..
 
@@ -32,7 +32,8 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 - In caso di condanna o di applicazione della pena su richiesta delle parti ai sensi dell'articolo 444 del codice di procedura penale per i delitti previsti dall'articolo 603-bis, è sempre obbligatoria, salvi i diritti della persona offesa alle restituzioni e al risarcimento del danno, la confisca delle cose che servirono o furono destinate a commettere il reato e delle cose che ne sono il prezzo, il prodotto o il profitto, salvo che appartengano a persona estranea al reato. — _art. 603-bis.2 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- art. 600 c.p.: corte di assise, per il delitto consumato o tentato. Lo dice art. 5, comma 1, lett. d-bis), c.p.p., che nomina l'articolo. — _art. 5 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 601 c.p.: corte di assise, per il delitto consumato o tentato. Lo dice art. 5, comma 1, lett. d-bis), c.p.p., che nomina l'articolo. — _art. 5 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -51,9 +52,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 17 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 20726/2024, Corte costituzionale, n. 24/2019, Corte costituzionale, n. 185/2015, Corte costituzionale, n. 163/2007, Corte di Cassazione — penale, sez. 1, n. 19036/2026, Corte di Cassazione — penale, sez. 3, n. 13312/2023.
-- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
+- Sezione incompleta: competenza e rito sono scritti solo per gli articoli che la legge nomina per numero (art. 600 c.p., art. 601 c.p.). Per gli altri 9 articoli dipendono dalla pena (artt. 5, 6, 33-bis, comma 2, e 550, comma 1, c.p.p.) e vanno letti sulla norma: la pena non si calcola in automatico.
+- Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
+- Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
 ## Fonti con versione
 - art. 600 c.p. (Riduzione o mantenimento in schiavitù o in servitù) — testo vigente, aggiornamento archivio n.d., versione `69e5eaa420a8726f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art600
@@ -78,6 +81,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 603-bis.2 c.p. (Confisca obbligatoria) — testo vigente, aggiornamento archivio n.d., versione `58ee3b6cf9b81776` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art603bis2
 - art. 603-ter c.p. (Pene accessorie) — testo vigente, aggiornamento archivio n.d., versione `4aca1747fb5f6c62` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art603ter
 - art. 604 c.p. (Fatto commesso all'estero) — testo vigente, aggiornamento archivio n.d., versione `9d192237e319f6e2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art604
+- art. 5 c.p.p. (Competenza della corte di assise) — testo vigente, aggiornamento archivio n.d., versione `ff911e9c8c323d1e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art5
 - Corte di Cassazione — penale, sez. 1, n. 19041/2026 (testo integrale) — versione `54e5b14c5a5bfcac` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026119041S&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -92,3 +96,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2941, norma:cc:2942, norma:cpc:22, norma:cpc:409
 - r11 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 13:09 · fonti cambiate: norma:cpp:5
+- r13 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti

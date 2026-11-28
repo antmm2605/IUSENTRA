@@ -1,6 +1,6 @@
 # Misure di sicurezza personali: disposizioni generali
 
-- ID: `ist-cp-misure-di-sicurezza-personali-disposizioni-generali` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 12:59
+- ID: `ist-cp-misure-di-sicurezza-personali-disposizioni-generali` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 13:13
 - Stato: lacune · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 199 c.p., art. 200 c.p., art. 201 c.p., art. 202 c.p..
@@ -53,7 +53,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 28621/2026, Corte costituzionale, n. 367/2001, Corte di Cassazione — penale, sez. 2, n. 40434/2026, Corte di Cassazione — penale, sez. 1, n. 38636/2026, Corte di Cassazione — penale, sez. 6, n. 37536/2026, Corte costituzionale, n. 20/2026.
-- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
+- Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
+- Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -88,3 +89,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:409, norma:cpc:473bis
 - r12 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti

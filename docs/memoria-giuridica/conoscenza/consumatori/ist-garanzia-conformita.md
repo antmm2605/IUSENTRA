@@ -1,6 +1,6 @@
 # Garanzia legale di conformità
 
-- ID: `ist-garanzia-conformita` · materia: consumatori · revisione 22 · ultimo controllo 28/11/2026 12:59
+- ID: `ist-garanzia-conformita` · materia: consumatori · revisione 23 · ultimo controllo 28/11/2026 13:13
 - Stato: lacune · fonti dirette: 21 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta scritta al venditore di riparazione o sostituzione gratuita; in subordine riduzione del prezzo o risoluzione del contratto.
@@ -24,6 +24,7 @@
 
 ## Termini
 - Responsabilità del venditore per i difetti che si manifestano entro due anni dalla consegna; prescrizione dell'azione in ventisei mesi dalla consegna. — _art. 133 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+- Se il bene è usato, le parti possono aver limitato la responsabilità del venditore e la prescrizione fino a un periodo non inferiore a un anno: va letto il contratto. — _art. 133 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 - Beni usati: le parti possono ridurre la durata della responsabilità del venditore (due anni) e il termine di prescrizione (ventisei mesi) fino a un periodo non inferiore a un anno; va letto il contratto, perché nelle vendite di usato la clausola è frequente. — _art. 133 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 - Se il difetto è rimediato con la riparazione, il periodo di responsabilità è esteso una volta di dodici mesi: vale per i contratti conclusi dal 31 luglio 2026. — _art. 133 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 
@@ -98,7 +99,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 116 c.p.c. (Valutazione delle prove) — testo vigente, aggiornamento archivio n.d., versione `37ef8c82fd389102` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art116
 
 ## Cronologia delle revisioni
-- r3 · 24/11/2026 01:12 · contenuto delle regole cambiato con le stesse fonti
 - r4 · 24/11/2026 04:04 · fonti cambiate: norma:cc:2697
 - r5 · 24/11/2026 04:20 · fonti cambiate: pronuncia:Corte di Cassazione — civile|10445/2025, pronuncia:Corte di Cassazione — civile|14390/2024, pronuncia:Corte di Cassazione — civile|19979/2024, pronuncia:Corte di Cassazione — civile|21935/2026, pronuncia:Corte di Cassazione — civile|26202/2024, pronuncia:Corte di Cassazione — civile|26412/2026, pronuncia:Corte di Cassazione — civile|28758/2026
 - r6 · 24/11/2026 04:24 · fonti cambiate: norma:cc:2729, norma:cpc:115, norma:cpc:116
@@ -118,3 +118,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r20 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
 - r21 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti
 - r22 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti
+- r23 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti

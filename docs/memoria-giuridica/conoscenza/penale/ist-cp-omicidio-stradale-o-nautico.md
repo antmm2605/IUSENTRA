@@ -1,6 +1,6 @@
 # Omicidio stradale o nautico
 
-- ID: `ist-cp-omicidio-stradale-o-nautico` · materia: penale · revisione 7 · ultimo controllo 28/11/2026 12:59
+- ID: `ist-cp-omicidio-stradale-o-nautico` · materia: penale · revisione 8 · ultimo controllo 28/11/2026 13:13
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 589-bis c.p..
@@ -49,7 +49,9 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 40267/2026, Corte di Cassazione — penale, sez. 4, n. 40004/2026, Corte di Cassazione — penale, sez. 4, n. 39526/2026, Corte costituzionale, n. 32/2026, Corte costituzionale, n. 195/2023, Corte costituzionale, n. 146/2023.
-- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
+- Sezione incompleta: competenza e rito sono scritti solo per gli articoli che la legge nomina per numero. Per gli altri 1 articoli dipendono dalla pena (artt. 5, 6, 33-bis, comma 2, e 550, comma 1, c.p.p.) e vanno letti sulla norma: la pena non si calcola in automatico.
+- Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
+- Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
 ## Fonti con versione
 - art. 589-bis c.p. (Omicidio stradale o nautico) — testo vigente, aggiornamento archivio n.d., versione `464c54879f1bcfab` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art589bis
@@ -64,3 +66,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r5 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r6 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti
+- r8 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti

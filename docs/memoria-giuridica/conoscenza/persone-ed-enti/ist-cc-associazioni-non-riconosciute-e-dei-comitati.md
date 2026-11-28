@@ -1,6 +1,6 @@
 # Associazioni non riconosciute e comitati
 
-- ID: `ist-cc-associazioni-non-riconosciute-e-dei-comitati` · materia: persone ed enti · revisione 9 · ultimo controllo 28/11/2026 12:59
+- ID: `ist-cc-associazioni-non-riconosciute-e-dei-comitati` · materia: persone ed enti · revisione 9 · ultimo controllo 28/11/2026 13:13
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 36 c.c., art. 37 c.c., art. 38 c.c., art. 39 c.c..

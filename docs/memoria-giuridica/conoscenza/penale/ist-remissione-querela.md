@@ -1,7 +1,7 @@
 # Remissione della querela
 
-- ID: `ist-remissione-querela` · materia: penale · revisione 11 · ultimo controllo 28/11/2026 12:59
-- Stato: lacune · fonti dirette: 2 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-remissione-querela` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 13:13
+- Stato: verificata · fonti dirette: 2 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di remissione all'autorità procedente (o a un ufficiale di polizia giudiziaria) e accettazione del querelato.
 
@@ -19,7 +19,7 @@
 - La stessa disposizione non si applica altresì quando la persona che ha proposto querela ha agito nella qualità di esercente la responsabilità genitoriale su un minore, ovvero di rappresentante legale di una persona minore o incapace, ovvero di persona munita di poteri per proporre querela nell'interesse della persona offesa priva in tutto o in parte di autonomia, ovvero di curatore speciale nominato ai sensi dell'articolo 121. La remissione può intervenire solo prima della condanna, salvi i casi per i quali la legge disponga altrimenti. — _art. 152 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
+- La remissione può intervenire solo prima della condanna, salvi i casi in cui la legge dispone altrimenti; non può essere sottoposta a termini o a condizioni. Vale anche la remissione tacita: fatti incompatibili con la volontà di persistere nella querela, o il querelante che senza giustificato motivo non compare all'udienza in cui è citato come testimone. — _art. 152 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Nei reati punibili a querela la remissione estingue il reato; può essere processuale o extraprocessuale, espressa o tacita. — _art. 152 c.p._ (ancora letterale trovata nel testo vigente)
@@ -27,7 +27,7 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 - La remissione e l'accettazione si fanno personalmente o con procuratore speciale, con dichiarazione all'autorità procedente o a un ufficiale di polizia giudiziaria; le spese del procedimento sono del querelato, salvo diverso accordo. — _art. 340 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- La remissione e l'accettazione si fanno personalmente o con procuratore speciale, con dichiarazione ricevuta dall'autorità che procede o da un ufficiale di polizia giudiziaria, che la trasmette subito. Le spese del procedimento sono a carico del querelato, salvo patto diverso nell'atto di remissione. — _art. 340 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -47,7 +47,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Regola di Lex «pen_remissione_querela»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 40471/2026, Corte di Cassazione — penale, sez. 2, n. 39695/2026, Corte di Cassazione — penale, sez. 7, n. 38774/2026, Corte costituzionale, n. 164/2024, Corte costituzionale, n. 151/2023, Corte costituzionale, n. 220/2018.
 
 ## Fonti con versione
@@ -66,3 +66,5 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|151/2023, pronuncia:Corte di Cassazione — penale|34509/2026, pronuncia:Corte di Cassazione — penale|39695/2026, pronuncia:Corte di Cassazione — penale|40471/2026, pronuncia:Corte di Cassazione — penale|40536/2026
 - r10 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs209:148
+- r12 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 28/11/2026 13:13 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Delitti contro la pubblica amministrazione: disposizioni comuni ai capi precedenti
 
-- ID: `ist-cp-delitti-contro-la-pubblica-amministrazione-disposizioni-comuni-ai-c` · materia: penale · revisione 9 · ultimo controllo 28/11/2026 12:59
+- ID: `ist-cp-delitti-contro-la-pubblica-amministrazione-disposizioni-comuni-ai-c` · materia: penale · revisione 10 · ultimo controllo 28/11/2026 13:13
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 357 c.p., art. 358 c.p., art. 359 c.p., art. 360 c.p..
@@ -48,7 +48,8 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 29286/2026, Corte di Cassazione — civile, sez. 5, n. 27238/2026, Corte di Cassazione — civile, sez. 5, n. 27240/2026, Corte costituzionale, n. 129/2026, Corte costituzionale, n. 382/1998, Corte costituzionale, n. 47/1992.
-- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
+- Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
+- Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -69,3 +70,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2941, norma:cc:2942, norma:cpc:22, norma:cpc:409
 - r9 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Delitti dei privati contro la pubblica Amministrazione
 
-- ID: `ist-cp-delitti-dei-privati-contro-la-pubblica-amministrazione` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 12:59
-- Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-dei-privati-contro-la-pubblica-amministrazione` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 13:13
+- Stato: lacune · fonti dirette: 25 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 336 c.p., art. 337 c.p., art. 337-bis c.p., art. 338 c.p..
 
@@ -30,7 +30,14 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 - Ove l'imputato, prima del giudizio, abbia riparato interamente il danno, mediante risarcimento di esso sia nei confronti della persona offesa sia nei confronti dell'ente di appartenenza della medesima, il reato è estinto. — _art. 341-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- art. 336 c.p.: citazione diretta a giudizio, nel procedimento davanti al tribunale in composizione monocratica. Lo dice art. 550, comma 2, c.p.p., che nomina l'articolo. — _art. 550 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 337 c.p.: citazione diretta a giudizio, nel procedimento davanti al tribunale in composizione monocratica. Lo dice art. 550, comma 2, c.p.p., che nomina l'articolo. — _art. 550 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 337-bis c.p.: citazione diretta a giudizio, nel procedimento davanti al tribunale in composizione monocratica (primo e secondo comma). Lo dice art. 550, comma 2, c.p.p., che nomina l'articolo. — _art. 550 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 340 c.p.: citazione diretta a giudizio, nel procedimento davanti al tribunale in composizione monocratica (terzo comma). Lo dice art. 550, comma 2, c.p.p., che nomina l'articolo. — _art. 550 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 343 c.p.: citazione diretta a giudizio, nel procedimento davanti al tribunale in composizione monocratica (secondo comma). Lo dice art. 550, comma 2, c.p.p., che nomina l'articolo. — _art. 550 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 348 c.p.: citazione diretta a giudizio, nel procedimento davanti al tribunale in composizione monocratica (terzo comma). Lo dice art. 550, comma 2, c.p.p., che nomina l'articolo. — _art. 550 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 349 c.p.: citazione diretta a giudizio, nel procedimento davanti al tribunale in composizione monocratica (secondo comma). Lo dice art. 550, comma 2, c.p.p., che nomina l'articolo. — _art. 550 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 351 c.p.: citazione diretta a giudizio, nel procedimento davanti al tribunale in composizione monocratica. Lo dice art. 550, comma 2, c.p.p., che nomina l'articolo. — _art. 550 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -49,9 +56,11 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 35 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 40081/2026, Corte di Cassazione — penale, sez. 7, n. 39813/2026, Corte di Cassazione — penale, sez. 7, n. 39176/2026, Corte costituzionale, n. 180/2026, Corte costituzionale, n. 111/2026, Corte costituzionale, n. 172/2025.
-- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
+- Sezione incompleta: competenza e rito sono scritti solo per gli articoli che la legge nomina per numero (art. 336 c.p., art. 337 c.p., art. 337-bis c.p., art. 340 c.p., art. 343 c.p., art. 348 c.p., art. 349 c.p., art. 351 c.p.). Per gli altri 13 articoli dipendono dalla pena (artt. 5, 6, 33-bis, comma 2, e 550, comma 1, c.p.p.) e vanno letti sulla norma: la pena non si calcola in automatico.
+- Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
+- Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
 ## Fonti con versione
 - art. 336 c.p. (Violenza o minaccia a un pubblico ufficiale) — testo vigente, aggiornamento archivio n.d., versione `1e7bcaea13395827` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art336
@@ -78,6 +87,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 354 c.p. (Astensione dagli incanti) — testo vigente, aggiornamento archivio n.d., versione `d8df3a5ac06adef5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art354
 - art. 355 c.p. (Inadempimento di contratti di pubbliche forniture) — testo vigente, aggiornamento archivio n.d., versione `1e95a0919d2c2bd5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art355
 - art. 356 c.p. (Frode nelle pubbliche forniture) — testo vigente, aggiornamento archivio n.d., versione `3d9317ab82eb41dc` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art356
+- art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -93,3 +103,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r11 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:50
 - r12 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 28/11/2026 13:09 · fonti cambiate: norma:cpp:550

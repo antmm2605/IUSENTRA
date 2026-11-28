@@ -1,6 +1,6 @@
 # Requisiti del contratto
 
-- ID: `ist-cc-requisiti-del-contratto` · materia: contratti · revisione 6 · ultimo controllo 28/11/2026 12:59
+- ID: `ist-cc-requisiti-del-contratto` · materia: contratti · revisione 6 · ultimo controllo 28/11/2026 13:13
 - Stato: lacune · fonti dirette: 1 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1325 c.c..

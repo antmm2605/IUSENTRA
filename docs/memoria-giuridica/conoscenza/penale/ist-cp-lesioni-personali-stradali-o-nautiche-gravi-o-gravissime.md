@@ -1,7 +1,7 @@
 # Lesioni personali stradali o nautiche gravi o gravissime
 
-- ID: `ist-cp-lesioni-personali-stradali-o-nautiche-gravi-o-gravissime` · materia: penale · revisione 6 · ultimo controllo 28/11/2026 12:59
-- Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-lesioni-personali-stradali-o-nautiche-gravi-o-gravissime` · materia: penale · revisione 7 · ultimo controllo 28/11/2026 13:13
+- Stato: completa con norme generali · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 590-bis c.p..
 
@@ -16,12 +16,13 @@
 - Nelle ipotesi di cui ai commi precedenti la pena è aumentata se il fatto è commesso da persona non munita di patente di guida o, ad eccezione delle ipotesi di cui al quinto comma, di patente nautica, ove prescritta, o con patente sospesa o revocata, ovvero nel caso in cui il veicolo a motore o l'unità da diporto sia di proprietà dell'autore del fatto e tale veicolo o unità da diporto sia sprovvisto di assicurazione obbligatoria. — _art. 590-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nelle ipotesi di cui ai commi precedenti, qualora l'evento non sia esclusiva conseguenza dell'azione o dell'omissione del colpevole, la pena è diminuita fino alla metà. — _art. 590-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nelle ipotesi di cui ai commi precedenti, qualora il conducente del veicolo o dell'unità da diporto cagioni lesioni a più persone, si applica la pena che dovrebbe infliggersi per la più grave delle violazioni commesse aumentata fino al triplo, ma la pena non può superare gli anni sette. — _art. 590-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 590-bis c.p.: Il delitto è punibile a querela della persona offesa se non ricorre alcuna delle circostanze aggravanti previste dal presente articolo. — _art. 590-bis c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 
 ## Termini
-_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
+- Querela (art. 590-bis c.p.): va proposta entro tre mesi dal giorno della notizia del fatto che costituisce il reato, salvo che la legge disponga altrimenti; non si può più proporre dopo la rinuncia espressa o tacita. — _art. 124 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Ogni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole. — _art. 185 c.p._ (ancora letterale trovata nel testo vigente)
@@ -29,7 +30,7 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 - Ogni persona offesa da un reato per cui non debba procedersi d'ufficio o dietro richiesta o istanza ha diritto di querela. — _art. 120 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- art. 590-bis c.p.: citazione diretta a giudizio, nel procedimento davanti al tribunale in composizione monocratica. Lo dice art. 550, comma 2, c.p.p., che nomina l'articolo. — _art. 550 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -48,15 +49,18 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 1 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 4, n. 40004/2026.
-- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
+- Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
+- Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
 ## Fonti con versione
 - art. 590-bis c.p. (Lesioni personali stradali o nautiche gravi o gravissime) — testo vigente, aggiornamento archivio n.d., versione `1b72d1d72a804308` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art590bis
+- art. 124 c.p. (Termine per proporre la querela) — testo vigente, aggiornamento archivio 16/07/2026, versione `10c433c455251474` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art124
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
+- art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -65,3 +69,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r4 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r5 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2941, norma:cc:2966, norma:cpc:409, norma:cpc:447bis
 - r6 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti
+- r7 · 28/11/2026 13:09 · fonti cambiate: norma:cp:124, norma:cpp:550

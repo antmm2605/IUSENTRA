@@ -1,7 +1,7 @@
 # Delitti contro la libertà personale
 
-- ID: `ist-cp-delitti-contro-la-liberta-personale` · materia: penale · revisione 8 · ultimo controllo 28/11/2026 12:59
-- Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-la-liberta-personale` · materia: penale · revisione 9 · ultimo controllo 28/11/2026 13:13
+- Stato: lacune · fonti dirette: 26 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 605 c.p., art. 606 c.p., art. 607 c.p., art. 608 c.p..
 
@@ -16,6 +16,9 @@
 - Se il fatto di cui al primo comma è commesso in danno di un minore, si applica la pena della reclusione da tre a dodici anni. — _art. 605 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se il fatto è commesso in presenza di taluna delle circostanze di cui al secondo comma, ovvero in danno di minore di anni quattordici o se il minore sequestrato è condotto o trattenuto all'estero, si applica la pena della reclusione da tre a quindici anni. — _art. 605 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se il colpevole cagiona la morte del minore sequestrato si applica la pena dell'ergastolo. — _art. 605 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 605 c.p.: Nell'ipotesi prevista dal primo comma, il delitto è punibile a querela della persona offesa, salvo che il fatto sia commesso nei confronti di persona incapace, per età o per infermità. — _art. 605 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 609-septies c.p.: I delitti previsti dagli articoli 609-bis e 609-ter sono punibili a querela della persona offesa. — _art. 609-septies c.p._ (ancora letterale trovata nel testo vigente)
+- art. 609-septies c.p.: Salvo quanto previsto dall'articolo 597, terzo comma, il termine per la proposizione della querela è di dodici mesi. — _art. 609-septies c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 - Salvo che il fatto costituisca più grave reato, alla stessa pena di cui al primo comma soggiace chiunque fa assistere una persona minore di anni quattordici al compimento di atti sessuali, ovvero mostra alla medesima materiale pornografico, al fine di indurla a compiere o a subire atti sessuali. — _art. 609-quinquies c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -24,6 +27,8 @@
 
 ## Termini
 - La condanna per i delitti previsti dall'articolo 600-bis, secondo comma, dall'articolo 609-bis, nelle ipotesi aggravate di cui all'articolo 609-ter, dagli articoli 609-quater, 609-quinquies e 609-octies, nelle ipotesi aggravate di cui al terzo comma del medesimo articolo, comporta, dopo l'esecuzione della pena e per una durata minima di un anno, l'applicazione delle seguenti misure di sicurezza personali: 1) l'eventuale imposizione di restrizione dei movimenti e della libera circolazione, nonché il divieto di avvicinarsi a luoghi frequentati abitualmente da minori; 2) il divieto di svolgere lavori che prevedano un contatto abituale con minori; 3) l'obbligo di tenere informati gli organi di polizia sulla propria residenza e sugli eventuali spostamenti. — _art. 609-novies c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 609-septies c.p., termine della querela: Salvo quanto previsto dall'articolo 597, terzo comma, il termine per la proposizione della querela è di dodici mesi. — _art. 609-septies c.p._ (ancora letterale trovata nel testo vigente)
+- Querela (art. 605 c.p.): va proposta entro tre mesi dal giorno della notizia del fatto che costituisce il reato, salvo che la legge disponga altrimenti; non si può più proporre dopo la rinuncia espressa o tacita. — _art. 124 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Ogni reato, che abbia cagionato un danno patrimoniale o non patrimoniale, obbliga al risarcimento il colpevole. — _art. 185 c.p._ (ancora letterale trovata nel testo vigente)
@@ -31,7 +36,8 @@
 - Ogni persona offesa da un reato per cui non debba procedersi d'ufficio o dietro richiesta o istanza ha diritto di querela. — _art. 120 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- art. 609-bis c.p.: tribunale in composizione collegiale. Lo dice art. 33-bis, comma 1, lett. c), c.p.p., che nomina l'articolo. — _art. 33-bis c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 609-quater c.p.: tribunale in composizione collegiale. Lo dice art. 33-bis, comma 1, lett. c), c.p.p., che nomina l'articolo. — _art. 33-bis c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -54,10 +60,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 387/1987: disponibile solo la massima; fatti e motivazione non letti.
 - 22 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 34104/2026, Corte costituzionale, n. 130/2026, Corte costituzionale, n. 9/2025, Corte di Cassazione — penale, sez. 3, n. 36749/2026, Corte di Cassazione — penale, sez. 3, n. 27312/2026, Corte di Cassazione — penale, sez. 3, n. 17651/2026.
-- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
+- Sezione incompleta: competenza e rito sono scritti solo per gli articoli che la legge nomina per numero (art. 609-bis c.p., art. 609-quater c.p.). Per gli altri 8 articoli dipendono dalla pena (artt. 5, 6, 33-bis, comma 2, e 550, comma 1, c.p.p.) e vanno letti sulla norma: la pena non si calcola in automatico.
+- Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
+- Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
 ## Fonti con versione
 - art. 605 c.p. (Sequestro di persona) — testo vigente, aggiornamento archivio n.d., versione `09e043ed5d3b903f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art605
@@ -76,9 +84,11 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 609-decies c.p. (Comunicazione al tribunale per i minorenni) — testo vigente, aggiornamento archivio n.d., versione `ece7e6f80c74e9bd` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art609decies
 - art. 609-undecies c.p. (Adescamento di minorenni) — testo vigente, aggiornamento archivio n.d., versione `8be56a78edb5dbd0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art609undecies
 - art. 609-duodecies c.p. (Circostanze aggravanti) — testo vigente, aggiornamento archivio n.d., versione `6783c148cda96bb9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art609duodecies
+- art. 124 c.p. (Termine per proporre la querela) — testo vigente, aggiornamento archivio 16/07/2026, versione `10c433c455251474` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art124
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
+- art. 33-bis c.p.p. (Attribuzioni del tribunale in composizione collegiale) — testo vigente, aggiornamento archivio n.d., versione `04b875a9eb484889` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33bis
 - Corte di Cassazione — penale, sez. 1, n. 36838/2026 (testo integrale) — versione `9d23ee5d04218124` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026136838S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 33410/2026 (testo integrale) — versione `95428c1470730b9b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026533410S&rows=1&wt=json
 - Corte costituzionale, n. 113/2025 (testo integrale) — versione `cc1:a5bf8910b802` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/113
@@ -94,3 +104,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33ter
+- r9 · 28/11/2026 13:09 · fonti cambiate: norma:cp:124, norma:cpp:33bis

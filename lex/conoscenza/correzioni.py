@@ -490,6 +490,110 @@ CORREZIONI: dict[str, Correzione] = {
                          "15 dicembre 1990, n. 386 e dal decreto legislativo 30 aprile 1992, n. 285"))),),
         togli=(("giudice_rito", r"^Va invece al tribunale per le violazioni"),),
         motivo="terza revisione, eccezione del codice della strada"),
+    # ------------------------------------------------------------ completamento della wiki, lotto 2: istituti penali
+    "abbreviato": Correzione(aggiungi=(
+        A("giudice_rito", "Il giudizio abbreviato si chiede al giudice dell'udienza preliminare: la richiesta si propone, "
+                          "oralmente o per iscritto, finché non sono formulate le conclusioni; la volontà dell'imputato è "
+                          "espressa personalmente o con procuratore speciale; il giudice provvede con ordinanza.",
+          (("cpp:438", "L'imputato puo' chiedere che il processo sia definito all'udienza preliminare allo stato degli atti"),
+           ("cpp:438", "fino a che non siano formulate le conclusioni a norma degli articoli 421 e 422"),
+           ("cpp:438", "Sulla richiesta il giudice provvede con ordinanza"))),),
+        motivo="completamento, lotto penale"),
+    "appello_penale": Correzione(aggiungi=(
+        A("presupposti", "L'imputato può appellare le sentenze di condanna; il pubblico ministero solo quando modificano il "
+                         "titolo del reato, escludono un'aggravante a effetto speciale o applicano una pena di specie diversa.",
+          (("cpp:593", "l'imputato puo' appellare contro le sentenze di condanna"),)),
+        A("giudice_rito", "Sull'appello contro le sentenze del tribunale decide la corte di appello; contro quelle della corte "
+                          "di assise, la corte di assise di appello.",
+          (("cpp:596", "Sull'appello proposto contro le sentenze pronunciate dal tribunale decide la corte di appello"),
+           ("cpp:596", "decide la corte di assise di appello")))),
+        in_testa=("presupposti",), motivo="completamento, lotto penale"),
+    "cassazione_penale": Correzione(aggiungi=(
+        A("presupposti", "Il ricorso per cassazione si propone solo per i motivi elencati dalla legge, fra cui l'inosservanza "
+                         "o l'erronea applicazione della legge penale.",
+          (("cpp:606", "Il ricorso per cassazione puo' essere proposto per i seguenti motivi"),
+           ("cpp:606", "inosservanza o erronea applicazione della legge penale"))),),
+        in_testa=("presupposti",), motivo="completamento, lotto penale"),
+    "giustizia_riparativa": Correzione(aggiungi=(
+        A("giudice_rito", "L'invio al Centro per la giustizia riparativa è disposto con ordinanza dal giudice che procede, "
+                          "anche d'ufficio, in ogni stato e grado del procedimento; la richiesta dell'imputato o della vittima "
+                          "si propone personalmente o con procuratore speciale.",
+          (("cpp:129bis", "In ogni stato e grado del procedimento l'autorita' giudiziaria puo' disporre, anche d'ufficio"),
+           ("cpp:129bis", "e' proposta personalmente o per mezzo di procuratore speciale"),
+           ("cpp:129bis", "L'invio degli interessati e' disposto con ordinanza dal giudice che procede"))),),
+        motivo="completamento, lotto penale"),
+    "messa_alla_prova": Correzione(aggiungi=(
+        A("termini", "La richiesta di messa alla prova si propone finché non sono formulate le conclusioni dell'udienza "
+                     "preliminare, o fino alla dichiarazione di apertura del dibattimento nel giudizio direttissimo, o fino "
+                     "alla conclusione dell'udienza predibattimentale nella citazione diretta; dopo il decreto di giudizio "
+                     "immediato, nel termine dell'art. 458, comma 1; nel procedimento per decreto, con l'opposizione. Se la "
+                     "proposta viene dal pubblico ministero in udienza, l'imputato può chiedere fino a venti giorni.",
+          (("cpp:464bis", "fino a che non siano formulate le conclusioni a norma degli articoli 421 e 422"),
+           ("cpp:464bis", "fino alla conclusione dell'udienza predibattimentale prevista dall'articolo 554-bis"),
+           ("cpp:464bis", "la richiesta e' presentata con l'atto di opposizione"),
+           ("cpp:464bis", "un termine non superiore a venti giorni"))),
+        A("giudice_rito", "Sulla richiesta decide con ordinanza il giudice davanti al quale è proposta, nella stessa udienza o "
+                          "in un'udienza in camera di consiglio, sentite le parti e la persona offesa; la volontà dell'imputato "
+                          "è espressa personalmente o con procuratore speciale.",
+          (("cpp:464quater", "decide con ordinanza nel corso della stessa udienza, sentite le parti nonche' la persona offesa"),
+           ("cpp:464bis", "La volonta' dell'imputato e' espressa personalmente o per mezzo di procuratore speciale")))),
+        motivo="completamento, lotto penale"),
+    "opposizione_archiviazione": Correzione(aggiungi=(
+        A("presupposti", "Con l'opposizione la persona offesa chiede la prosecuzione delle indagini e deve indicare, a pena di "
+                         "inammissibilità, l'oggetto dell'investigazione suppletiva e i relativi elementi di prova.",
+          (("cpp:410", "la persona offesa dal reato chiede la prosecuzione delle indagini preliminari indicando, a pena di "
+                       "inammissibilita', l'oggetto della investigazione suppletiva e i relativi elementi di prova"),)),
+        A("giudice_rito", "Decide il giudice (per le indagini preliminari): se l'opposizione è inammissibile e la notizia di "
+                          "reato è infondata dispone l'archiviazione con decreto motivato; altrimenti fissa l'udienza in "
+                          "camera di consiglio.",
+          (("cpp:410", "il giudice dispone l'archiviazione con decreto motivato"),
+           ("cpp:410", "il giudice provvede a norma dell'articolo 409 commi 2, 3, 4 e 5"),
+           ("cpp:409", "fissa la data dell'udienza in camera di consiglio")))),
+        in_testa=("presupposti",), motivo="completamento, lotto penale"),
+    "parte_civile": Correzione(aggiungi=(
+        A("presupposti", "L'azione civile per le restituzioni e il risarcimento del danno da reato si esercita nel processo "
+                         "penale con la costituzione di parte civile, da parte di chi ha subìto il danno o dei suoi successori "
+                         "universali, contro l'imputato e il responsabile civile.",
+          (("cpp:74", "puo' essere esercitata nel processo penale dal soggetto al quale il reato ha recato danno"),
+           ("cpp:76", "mediante la costituzione di parte civile"))),
+        A("giudice_rito", "La dichiarazione di costituzione si deposita nella cancelleria del giudice che procede o si "
+                          "presenta in udienza; produce effetti in ogni stato e grado del processo.",
+          (("cpp:78", "e' depositata nella cancelleria del giudice che procede o presentata in udienza"),
+           ("cpp:76", "produce i suoi effetti in ogni stato e grado del processo")))),
+        in_testa=("presupposti",), motivo="completamento, lotto penale"),
+    "patteggiamento": Correzione(aggiungi=(
+        A("giudice_rito", "La richiesta di applicazione della pena si formula al giudice: in udienza oralmente, negli altri casi "
+                          "con atto scritto; nel corso delle indagini preliminari il giudice, su richiesta congiunta o con il "
+                          "consenso scritto dell'altra parte, fissa con decreto l'udienza per la decisione.",
+          (("cpp:444", "L'imputato e il pubblico ministero possono chiedere al giudice l'applicazione"),
+           ("cpp:446", "La richiesta e il consenso nell'udienza sono formulati oralmente; negli altri casi sono formulati con "
+                       "atto scritto"),
+           ("cpp:447", "fissa, con decreto, l'udienza per la decisione"))),),
+        motivo="completamento, lotto penale"),
+    "querela": Correzione(aggiungi=(
+        A("giudice_rito", "La querela si presenta alle autorità che possono ricevere la denuncia (pubblico ministero o "
+                          "ufficiale di polizia giudiziaria) o a un agente consolare all'estero; con sottoscrizione autentica "
+                          "può essere recapitata da un incaricato o spedita con raccomandata. Si propone personalmente o con "
+                          "procuratore speciale.",
+          (("cpp:337", "alle autorita' alle quali puo' essere presentata denuncia ovvero a un agente consolare all'estero"),
+           ("cpp:337", "puo' essere anche recapitata da un incaricato o spedita per posta in piego raccomandato"),
+           ("cpp:336", "personalmente o a mezzo di procuratore speciale"))),),
+        motivo="completamento, lotto penale"),
+    "remissione_querela": Correzione(aggiungi=(
+        A("giudice_rito", "La remissione e l'accettazione si fanno personalmente o con procuratore speciale, con dichiarazione "
+                          "ricevuta dall'autorità che procede o da un ufficiale di polizia giudiziaria, che la trasmette subito. "
+                          "Le spese del procedimento sono a carico del querelato, salvo patto diverso nell'atto di remissione.",
+          (("cpp:340", "con dichiarazione ricevuta dall'autorita' procedente o da un ufficiale di polizia giudiziaria"),
+           ("cpp:340", "Le spese del procedimento sono a carico del querelato"))),
+        A("termini", "La remissione può intervenire solo prima della condanna, salvi i casi in cui la legge dispone "
+                     "altrimenti; non può essere sottoposta a termini o a condizioni. Vale anche la remissione tacita: fatti "
+                     "incompatibili con la volontà di persistere nella querela, o il querelante che senza giustificato motivo "
+                     "non compare all'udienza in cui è citato come testimone.",
+          (("cp:152", "La remissione puo' intervenire solo prima della condanna, salvi i casi per i quali la legge disponga "
+                      "altrimenti"),
+           ("cp:152", "La remissione non puo' essere sottoposta a termini o a condizioni"),
+           ("cp:152", "non compare all'udienza alla quale e' stato citato in qualita' di testimone")))),
+        motivo="completamento, lotto penale"),
     "differenze_retributive": Correzione(togli=_TOGLI_DECORRENZA, motivo="seconda revisione, punto 2"),
     "ricorso_414": Correzione(aggiungi=(
         A("termini", "Il ricorso e il decreto che fissa l'udienza si notificano al convenuto, a cura dell'attore, entro dieci "
@@ -543,6 +647,20 @@ def _pronunce() -> dict[str, list[dict]]:
         return json.loads(PRONUNCE.read_text(encoding="utf-8")).get("norme", {})
     except (OSError, ValueError):
         return {}
+
+
+@lru_cache(maxsize=1)
+def _testo_non_aggiornato() -> frozenset[str]:
+    try:
+        return frozenset(json.loads(PRONUNCE.read_text(encoding="utf-8")).get("testo_non_aggiornato", []))
+    except (OSError, ValueError):
+        return frozenset()
+
+
+def testo_non_aggiornato(chiave: str) -> bool:
+    """La biblioteca avvisa che «le note riportano modifiche che potrebbero non risultare nel testo» dell'articolo: le
+    sue frasi non si copiano nelle schede (art. 646 c.p.: la pena stampata è quella anteriore alla l. 3/2019)."""
+    return chiave in _testo_non_aggiornato()
 
 
 def pronunce(chiave: str) -> list[dict]:

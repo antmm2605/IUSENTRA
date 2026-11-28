@@ -1,6 +1,6 @@
 # Fusione delle società
 
-- ID: `ist-cc-fusione-delle-societa` · materia: società e impresa · revisione 8 · ultimo controllo 28/11/2026 12:59
+- ID: `ist-cc-fusione-delle-societa` · materia: società e impresa · revisione 8 · ultimo controllo 28/11/2026 13:13
 - Stato: lacune · fonti dirette: 25 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2501 c.c., art. 2501-bis c.c., art. 2501-ter c.c., art. 2501-quater c.c..

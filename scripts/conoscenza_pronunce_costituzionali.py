@@ -167,7 +167,7 @@ def analizza(testo: str, numero_articolo: str, atto: str = "") -> list[dict]:
                 r"desumibile|nel testo", disp, re.I),
             "commi": commi, "numeri": numeri,
             "storica": modificata or sostituito, "richiamata_nel_testo": richiamata,
-            "motivo_storica": (f"dichiarata dalla revisione giuridica: colpisce un testo poi riscritto" if dichiarata else
+            "motivo_storica": ("dichiarata dalla revisione giuridica: colpisce un testo poi riscritto" if dichiarata else
                                f"il comma colpito risulta modificato dopo la pronuncia ({stesso_comma[0][:70].strip()}…)"
                                if modificata else
                                "l'articolo risulta sostituito per intero dall'ultima modifica" if sostituito else ""),
@@ -187,6 +187,7 @@ def main() -> int:
     for did, urn in conn.execute("SELECT id, urn FROM normative_documents ORDER BY vigenza DESC"):
         documenti.setdefault(urn, []).append(did)
     norme: dict[str, list[dict]] = {}
+    non_aggiornati: list[str] = []
     conteggi = {"norme": 0, "dalla_biblioteca": 0, "dal_registro": 0, "con_pronunce": 0, "pronunce": 0, "storiche": 0, "intere": 0}
     for chiave in sorted(NORME):
         conteggi["norme"] += 1
@@ -200,6 +201,10 @@ def main() -> int:
                                  "ORDER BY length(article_text) DESC LIMIT 1", (did, m.group(2))).fetchone()
                 if r and len(r[0] or "") > len(testo):
                     testo, origine = r[0], "biblioteca di consultazione"
+        # Avviso della biblioteca: le note riportano modifiche che il testo stampato può non avere (art. 646 c.p.: la pena
+        # stampata è quella anteriore alla l. 3/2019). Le frasi di questi articoli non si copiano nelle schede.
+        if "modifiche che potrebbero non risultare nel testo" in testo[:900]:
+            non_aggiornati.append(chiave)
         t = testo_norma(chiave)
         if t is not None and "AGGIORNAMENTO" in t.testo and "AGGIORNAMENTO" not in testo:
             testo, origine = t.testo, "registro delle norme di Lex"
@@ -219,7 +224,8 @@ def main() -> int:
     USCITA.write_text(json.dumps({
         "metodo": "note di aggiornamento di Normattiva (biblioteca di consultazione; in mancanza, registro delle norme di Lex): "
                   "dispositivo letterale intero, parte colpita, pronunce su testi poi modificati",
-        "letto_il": date.today().isoformat(), "conteggi": conteggi, "norme": norme}, ensure_ascii=False, indent=1) + "\n",
+        "letto_il": date.today().isoformat(), "conteggi": conteggi, "testo_non_aggiornato": sorted(non_aggiornati),
+        "norme": norme}, ensure_ascii=False, indent=1) + "\n",
         encoding="utf-8")
     print(json.dumps(conteggi, ensure_ascii=False))
     return 0

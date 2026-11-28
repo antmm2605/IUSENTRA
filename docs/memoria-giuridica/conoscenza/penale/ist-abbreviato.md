@@ -1,7 +1,7 @@
 # Giudizio abbreviato
 
-- ID: `ist-abbreviato` · materia: penale · revisione 15 · ultimo controllo 28/11/2026 12:59
-- Stato: lacune · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-abbreviato` · materia: penale · revisione 16 · ultimo controllo 28/11/2026 13:13
+- Stato: verificata · fonti dirette: 8 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di giudizio abbreviato (semplice o condizionato).
 
@@ -41,7 +41,7 @@
 - Dopo il decreto di giudizio immediato la richiesta si deposita, a pena di decadenza, entro quindici giorni dalla notificazione. — _art. 458 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- Il giudizio abbreviato si chiede al giudice dell'udienza preliminare: la richiesta si propone, oralmente o per iscritto, finché non sono formulate le conclusioni; la volontà dell'imputato è espressa personalmente o con procuratore speciale; il giudice provvede con ordinanza. — _art. 438 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 - In tal caso il pubblico ministero può chiedere l'ammissione di prova contraria. — _art. 438 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -64,7 +64,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Giudice e rito, Questioni interpretative.
+- Sezioni senza fonte: Questioni interpretative.
 - Corte costituzionale, n. 208/2024: disponibile solo la massima; fatti e motivazione non letti.
 - 29 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 36365/2026, Corte di Cassazione — penale, sez. 6, n. 32113/2026, Corte costituzionale, n. 64/2026, Corte costituzionale, n. 127/2025, Corte costituzionale, n. 83/2024, Corte di Cassazione — penale, sez. 1, n. 40476/2026.
 
@@ -94,3 +94,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r13 · 26/11/2026 10:48 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti

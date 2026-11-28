@@ -1,6 +1,6 @@
 # Consulente tecnico, custode e altri ausiliari del giudice
 
-- ID: `ist-cpc-consulente-tecnico-del-custode-e-degli-altri-ausiliari-del-giudice` · materia: civile ordinario · revisione 10 · ultimo controllo 28/11/2026 12:59
+- ID: `ist-cpc-consulente-tecnico-del-custode-e-degli-altri-ausiliari-del-giudice` · materia: civile ordinario · revisione 11 · ultimo controllo 28/11/2026 13:13
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 61 c.p.c., art. 62 c.p.c., art. 63 c.p.c., art. 64 c.p.c..
@@ -49,6 +49,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- art. 67 c.p.c.: la biblioteca avvisa che le note di Normattiva riportano modifiche che potrebbero non risultare nel testo stampato; le frasi dell'articolo non sono copiate nella scheda e il testo va letto con le note.
 - 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 21298/2026, Corte di Cassazione — civile, sez. 2, n. 20478/2026, Corte costituzionale, n. 128/1979, Corte costituzionale, n. 32/1974, Corte di Cassazione — civile, sez. L, n. 20956/2026, Corte costituzionale, n. 179/2025.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 55/1964.
 
@@ -73,3 +74,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|128/1979, pronuncia:Corte costituzionale|179/2025, pronuncia:Corte costituzionale|217/2019, pronuncia:Corte costituzionale|32/1974, pronuncia:Corte di Cassazione — civile|21298/2026, pronuncia:Corte di Cassazione — civile|34959/2025
 - r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:25undecies, norma:ccii:4
+- r11 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti

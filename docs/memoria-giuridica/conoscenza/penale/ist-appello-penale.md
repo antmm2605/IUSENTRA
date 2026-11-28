@@ -1,7 +1,7 @@
 # Appello penale
 
-- ID: `ist-appello-penale` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 12:59
-- Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-appello-penale` · materia: penale · revisione 15 · ultimo controllo 28/11/2026 13:13
+- Stato: verificata · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** atto di appello con motivi specifici.
 
@@ -12,6 +12,7 @@
 - «Sono parte civile e il giudice ha assolto l'imputato.»
 
 ## Presupposti
+- L'imputato può appellare le sentenze di condanna; il pubblico ministero solo quando modificano il titolo del reato, escludono un'aggravante a effetto speciale o applicano una pena di specie diversa. — _art. 593 c.p.p._ (ancora letterale trovata nel testo vigente)
 - Salvo quanto previsto dagli articoli 443, comma 3, 448, comma 2, 579 e 680, l'imputato può appellare contro le sentenze di condanna mentre il pubblico ministero può appellare contro le medesime sentenze solo quando modificano il titolo del reato o escludono la sussistenza di una circostanza aggravante ad effetto speciale o stabiliscono una pena di specie diversa da quella ordinaria del reato. — _art. 593 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -28,7 +29,7 @@
 - Il termine è di quindici giorni (motivazione contestuale o camera di consiglio), trenta o quarantacinque se la motivazione è depositata dopo; aumentato di quindici giorni per il difensore dell'imputato giudicato in assenza. — _art. 585 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- Sull'appello contro le sentenze del tribunale decide la corte di appello; contro quelle della corte di assise, la corte di assise di appello. — _art. 596 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -49,14 +50,14 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Regola di Lex «pen_appello»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Prove e oneri, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 18 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 40606/2026, Corte di Cassazione — penale, sez. 6, n. 40014/2026, Corte di Cassazione — penale, sez. 7, n. 39848/2026, Corte costituzionale, n. 136/2026, Corte costituzionale, n. 113/2020, Corte costituzionale, n. 88/2010.
-- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 593 c.p.p. (Casi di appello) — testo vigente, aggiornamento archivio n.d., versione `3092542ba73ababf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art593
 - art. 585 c.p.p. (Termini per l'impugnazione) — testo vigente, aggiornamento archivio 11/11/2026, versione `1d00080d59bf8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1988-09-22;447~art585
 - art. 581 c.p.p. ((Forma dell'impugnazione)) — testo vigente, aggiornamento archivio n.d., versione `f683c8914a5364a7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art581
+- art. 596 c.p.p. (Giudice competente) — testo vigente, aggiornamento archivio n.d., versione `5020794589da4a59` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art596
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -73,3 +74,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r12 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r15 · 28/11/2026 13:12 · fonti cambiate: norma:cpp:596

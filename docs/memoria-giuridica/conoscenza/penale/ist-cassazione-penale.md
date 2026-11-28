@@ -1,7 +1,7 @@
 # Ricorso per cassazione penale
 
-- ID: `ist-cassazione-penale` · materia: penale · revisione 11 · ultimo controllo 28/11/2026 12:59
-- Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-cassazione-penale` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 13:13
+- Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per cassazione sottoscritto da difensore iscritto nell'albo speciale.
 
@@ -12,6 +12,7 @@
 - «Mi hanno condannato in appello dopo un'assoluzione in primo grado.»
 
 ## Presupposti
+- Il ricorso per cassazione si propone solo per i motivi elencati dalla legge, fra cui l'inosservanza o l'erronea applicazione della legge penale. — _art. 606 c.p.p._ (ancora letterale trovata nel testo vigente)
 - Il ricorso è inammissibile se è proposto per motivi diversi da quelli consentiti dalla legge o manifestamente infondati ovvero, fuori dei casi previsti dagli articoli 569 e 609 comma 2, per violazioni di legge non dedotte con i motivi di appello. — _art. 606 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il presidente della corte di cassazione, se rileva una causa di inammissibilità dei ricorsi, li assegna ad apposita sezione. — _art. 610 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -54,7 +55,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 27 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 40606/2026, Corte di Cassazione — penale, sez. 6, n. 40014/2026, Corte di Cassazione — penale, sez. 7, n. 39848/2026, Corte costituzionale, n. 136/2026, Corte costituzionale, n. 113/2020, Corte costituzionale, n. 88/2010.
-- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 606 c.p.p. (Casi di ricorso per cassazione) — testo vigente, aggiornamento archivio n.d., versione `0ca37b990b7e80c9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art606
@@ -76,3 +76,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 25/11/2026 13:20 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|136/2026, pronuncia:Corte costituzionale|193/2026, pronuncia:Corte costituzionale|205/2025, pronuncia:Corte costituzionale|206/2026, pronuncia:Corte di Cassazione — penale|26775/2026, pronuncia:Corte di Cassazione — penale|40014/2026
 - r11 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|40560/2026, pronuncia:Corte di Cassazione — penale|40705/2026
+- r12 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti

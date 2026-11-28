@@ -1,7 +1,7 @@
 # Querela
 
-- ID: `ist-querela` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 12:59
-- Stato: lacune · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-querela` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 13:13
+- Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** querela scritta o orale all'autorità giudiziaria o alla polizia giudiziaria entro tre mesi dalla notizia del fatto.
 
@@ -28,7 +28,7 @@
 - La querela si propone con dichiarazione, personalmente o con procuratore speciale, che manifesta la volontà che si proceda; il termine è di tre mesi dalla notizia del fatto. — _art. 336 c.p.p.; art. 124 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- La querela si presenta alle autorità che possono ricevere la denuncia (pubblico ministero o ufficiale di polizia giudiziaria) o a un agente consolare all'estero; con sottoscrizione autentica può essere recapitata da un incaricato o spedita con raccomandata. Si propone personalmente o con procuratore speciale. — _art. 337 c.p.p.; art. 336 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -50,7 +50,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Regola di Lex «pen_querela»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Questioni interpretative.
 - 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 39483/2026, Corte di Cassazione — penale, sez. 2, n. 39535/2026, Corte costituzionale, n. 244/2021, Corte costituzionale, n. 236/2011, Corte costituzionale, n. 146/2010, Corte di Cassazione — penale, sez. 2, n. 39509/2026.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 263/2000.
 
@@ -58,6 +58,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 120 c.p. (Diritto di querela) — testo vigente, aggiornamento archivio n.d., versione `480c64af733379ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art120
 - art. 124 c.p. (Termine per proporre la querela) — testo vigente, aggiornamento archivio 16/07/2026, versione `10c433c455251474` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art124
 - art. 336 c.p.p. (Querela) — testo vigente, aggiornamento archivio 11/11/2026, versione `6077f31820720cd1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1988-09-22;447~art336
+- art. 337 c.p.p. (Formalità della querela) — testo vigente, aggiornamento archivio n.d., versione `d560a5f20c624c70` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art337
 - Corte di Cassazione — penale, sez. 2, n. 39664/2026 (testo integrale) — versione `2a5820478a5672f8` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026239664S&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -73,3 +74,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|146/2010, pronuncia:Corte costituzionale|236/2011, pronuncia:Corte costituzionale|244/2021, pronuncia:Corte di Cassazione — penale|38104/2026
 - r11 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — penale|39664/2026
 - r12 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 28/11/2026 13:12 · fonti cambiate: norma:cpp:337

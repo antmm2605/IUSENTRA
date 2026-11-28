@@ -1,6 +1,6 @@
 # Poteri del giudice
 
-- ID: `ist-cpc-poteri-del-giudice` · materia: civile ordinario · revisione 11 · ultimo controllo 28/11/2026 12:59
+- ID: `ist-cpc-poteri-del-giudice` · materia: civile ordinario · revisione 12 · ultimo controllo 28/11/2026 13:13
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 112 c.p.c., art. 113 c.p.c., art. 114 c.p.c., art. 115 c.p.c..
@@ -50,6 +50,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- art. 118 c.p.c.: la biblioteca avvisa che le note di Normattiva riportano modifiche che potrebbero non risultare nel testo stampato; le frasi dell'articolo non sono copiate nella scheda e il testo va letto con le note.
 - 23 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29645/2026, Corte di Cassazione — civile, sez. 3, n. 29656/2026, Corte costituzionale, n. 280/2012, Corte costituzionale, n. 9/2005, Corte di Cassazione — civile, sez. 2, n. 29087/2026, Corte costituzionale, n. 139/2019.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -77,3 +78,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2941
 - r10 · 26/11/2026 15:22 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 15:27 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Altri illeciti, circostanze attenuanti e misure di sicurezza patrimoniali
 
-- ID: `ist-cc-altri-illeciti-delle-circostanze-attenuanti-e-delle-misure-di-sicur` · materia: penale · revisione 10 · ultimo controllo 28/11/2026 12:59
+- ID: `ist-cc-altri-illeciti-delle-circostanze-attenuanti-e-delle-misure-di-sicur` · materia: penale · revisione 11 · ultimo controllo 28/11/2026 13:13
 - Stato: lacune · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2632 c.c., art. 2633 c.c., art. 2634 c.c., art. 2635 c.c..
@@ -51,7 +51,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 11 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 33942/2026, Corte di Cassazione — penale, sez. 7, n. 21310/2026, Corte di Cassazione — penale, sez. 5, n. 19120/2026, Corte di Cassazione — penale, sez. 5, n. 32282/2023, Corte di Cassazione — penale, sez. 5, n. 38856/2026, Corte costituzionale, n. 437/2006.
-- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
+- Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
 ## Fonti con versione
 - art. 2632 c.c. (Formazione fittizia del capitale) — testo vigente, aggiornamento archivio n.d., versione `425ab915fcc41077` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2632
@@ -80,3 +80,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2947, norma:ccii:17, norma:cpc:21, norma:cpc:413
 - r10 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti
+- r11 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Delitti contro il patrimonio mediante violenza alle cose o alle persone
 
-- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-violenza-alle-cose-o-alle-per` · materia: penale · revisione 11 · ultimo controllo 28/11/2026 12:59
-- Stato: lacune · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-violenza-alle-cose-o-alle-per` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 13:13
+- Stato: lacune · fonti dirette: 32 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 624 c.p., art. 624-bis c.p., art. 625 c.p., art. 625-bis c.p..
 
@@ -16,6 +16,24 @@
 - Chiunque si impossessa della cosa mobile altrui, sottraendola a chi la detiene, al fine di trarne profitto per sé o per altri, mediante introduzione in un edificio o in altro luogo destinato in tutto o in parte a privata dimora o nelle pertinenze di essa, è punito con la reclusione da quattro a sette anni e con la multa da euro 927 a euro 1.500. — _art. 624-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Alla stessa pena di cui al primo comma soggiace chi si impossessa della cosa mobile altrui, sottraendola a chi la detiene, al fine di trarne profitto per sé o per altri, strappandola di mano o di dosso alla persona. La medesima pena si applica altresì a chi, per lo stesso fine, agendo con destrezza direttamente su mezzi di pagamento anche elettronici, documenti di identità, strumenti informatici o telematici o telefoni cellulari o su somme di denaro o beni di valore tali da determinare un danno patrimoniale di rilevante gravità, si impossessa di detti beni, sottraendoli a chi li detiene . La pena è della reclusione da sei a dieci anni e della multa da euro 1.500 a euro 2.500 se il reato di cui al primo comma è aggravato da una o più delle circostanze previste nel primo comma dell'articolo 625 ovvero se ricorre una o più delle circostanze indicate all'articolo. — _art. 624-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Nel caso di cui al secondo comma, si applica la pena della reclusione da cinque a dieci anni e della multa da euro 1.000 a euro 2.500 . Le circostanze attenuanti, diverse da quelle previste dagli articoli 98 e 625-bis, concorrenti con una o più delle circostanze aggravanti di cui all'articolo 625, non possono essere ritenute equivalenti o prevalenti rispetto a queste e le diminuzioni di pena si operano sulla quantità della stessa risultante dall'aumento conseguente alle predette circostanze aggravanti. — _art. 624-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 624 c.p.: Il delitto è punibile a querela della persona offesa. — _art. 624 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 624 c.p.: Si procede, tuttavia, d'ufficio se la persona offesa è incapace, per età o per infermità, ovvero se ricorre taluna delle circostanze di cui all'articolo 625, numeri 7, salvo che il fatto sia commesso su cose esposte alla pubblica fede, e 7-bis). — _art. 624 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 626 c.p.: Il reato è punibile a querela della persona offesa (lo dice la frase che fissa la pena). — _art. 626 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 631 c.p.: Il reato è punibile a querela della persona offesa (lo dice la frase che fissa la pena). — _art. 631 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 632 c.p.: Il reato è punibile a querela della persona offesa (lo dice la frase che fissa la pena). — _art. 632 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 633 c.p.: Il reato è punibile a querela della persona offesa (lo dice la frase che fissa la pena). — _art. 633 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 634 c.p.: Il reato è punibile a querela della persona offesa (lo dice la frase che fissa la pena). — _art. 634 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 634 c.p.: Si procede, tuttavia, d'ufficio se la persona offesa è incapace, per età o per infermità. — _art. 634 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 634-bis c.p.: Il delitto è punito a querela della persona offesa. — _art. 634-bis c.p._ (ancora letterale trovata nel testo vigente)
+- art. 634-bis c.p.: Si procede d'ufficio se il fatto è commesso nei confronti di persona incapace, per età o per infermità . — _art. 634-bis c.p._ (ancora letterale trovata nel testo vigente)
+- art. 635 c.p.: Nei casi previsti dal primo comma , nonché dal secondo comma, numero 1), limitatamente ai fatti commessi su cose esposte per necessità o per consuetudine o per destinazione alla pubblica fede, ai sensi dell'articolo 625, primo comma, numero 7), il delitto è punibile a querela della persona offesa. — _art. 635 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 635 c.p.: Si procede tuttavia d'ufficio se il fatto è commesso in occasione del delitto previsto dall'articolo 331 ovvero se la persona offesa è incapace, per età o per infermità. — _art. 635 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 635-bis c.p.: Il reato è punibile a querela della persona offesa (lo dice la frase che fissa la pena). — _art. 635-bis c.p._ (ancora letterale trovata nel testo vigente)
+- art. 636 c.p.: Il delitto è punibile a querela della persona offesa. 233. — _art. 636 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 637 c.p.: Il reato è punibile a querela della persona offesa (lo dice la frase che fissa la pena). — _art. 637 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 639 c.p.: Il reato è punibile a querela della persona offesa (lo dice la frase che fissa la pena). — _art. 639 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 639 c.p.: Nei casi previsti dal secondo comma si procede d'ufficio. — _art. 639 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 639-bis c.p.: Nei casi previsti dagli articoli 631, 632, 633 , 634-bis e 636 si procede d'ufficio se si tratta di acque, terreni, fondi o edifici pubblici o destinati ad uso pubblico. — _art. 639-bis c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 - Si procede, tuttavia, d'ufficio se la persona offesa è incapace, per età o per infermità, ovvero se ricorre taluna delle circostanze di cui all'articolo 625, numeri 7, salvo che il fatto sia commesso su cose esposte alla pubblica fede, e 7-bis). — _art. 624 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -28,16 +46,26 @@
 - art. 628 c.p., quinto comma: Corte cost. n. 130/2025 ha dichiarato «l'illegittimità costituzionale dell'art. 628, quinto comma, del codice penale, nella parte in cui non consente di ritenere equivalente o prevalente la circostanza attenuante prevista dall'art. 89 cod. pen., allorché concorra con l'aggravante di cui al terzo comma, numero 3-quater), dello stesso art. 628». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 628 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 629 c.p.: Corte cost. n. 120/2023 ha dichiarato «l'illegittimità costituzionale dell'art. 629 del codice penale, nella parte in cui non prevede che la pena da esso comminata è diminuita in misura non eccedente un terzo quando per la natura, la specie, i mezzi, le modalità o circostanze dell'azione, ovvero per la particolare tenuità del danno o del pericolo, il fatto risulti di lieve entità». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 629 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 - art. 630 c.p.: Corte cost. n. 68/2012 ha dichiarato «l'illegittimità costituzionale dell'articolo 630 del codice penale, nella parte in cui non prevede che la pena da esso comminata è diminuita quando per la natura, la specie, i mezzi, le modalità o circostanze dell'azione, ovvero per la particolare tenuità del danno o del pericolo, il fatto risulti di lieve entità». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 630 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
-- art. 635 c.p., secondo comma, n. 2: Corte cost. n. 119/1970 ha dichiarato «la illegittimità costituzionale dell'art. 635, secondo comma, n. 2, del codice penale, nella parte in cui prevede come circostanza aggravante, e come causa di procedibilità d'ufficio, del reato di danneggiamento il fatto che tale reato sia commesso da lavoratori in occasione di uno sciopero o da datori di lavoro in occasione di serrata». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 635 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
+- art. 4 d.lgs. 274/2000, comma 1: Corte cost. n. 236/2018 ha dichiarato «: "1) l'illegittimità costituzionale dell'art. 4, comma 1, lettera a), del decreto legislativo 28 agosto 2000, n. 274 [...], come modificato dall'art. 2, comma 4-bis, del decreto-legge 14 agosto 2013, n. 93 [...], convertito, con modificazioni, nella legge 15 ottobre 2013, n. 119, nella parte in cui non esclude dai delitti, consumati o tentati, di competenza del giudice di pace anche quello di lesioni volontarie, previsto dall'art. 582, secondo comma, del codice penale, per fatti commessi contro l'ascendente o il discendente di cui al numero 1) del primo comma dell'art. 577 cod. pen.; 2)dichiara, in via consequenziale, ai sensi dell'art. 27 della legge 11 marzo 1953, n. 87 [...], l'illegittimità costituzionale dell'art. 4, comma 1, lettera a), del d.lgs. n. 274 del 2000, nella parte in cui non esclude dai delitti, consumati o tentati, di competenza del giudice di pace anche quello di lesioni volontarie, previsto dall'art. 582, secondo comma, cod. pen., per fatti commessi contro gli altri soggetti elencati al numero 1) del primo comma dell'art. 577 cod. pen., come modificato dall'art. 2 della legge 11 gennaio 2018, n. 4». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 4 d.lgs. 274/2000_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
+- Querela (art. 624 c.p., art. 626 c.p., art. 631 c.p., art. 632 c.p., art. 633 c.p., art. 634 c.p., art. 634-bis c.p., art. 635 c.p., art. 635-bis c.p., art. 636 c.p., art. 637 c.p., art. 639 c.p.): va proposta entro tre mesi dal giorno della notizia del fatto che costituisce il reato, salvo che la legge disponga altrimenti; non si può più proporre dopo la rinuncia espressa o tacita. — _art. 124 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Le pene comminate per i delitti di cui agli articoli 629, terzo comma, 635-ter, 635-quater.1 e 635-quinquies sono diminuite quando, per la natura, la specie, i mezzi, le modalità o le circostanze dell'azione ovvero per la particolare tenuità del danno o del pericolo, il fatto risulti di lieve entità. — _art. 639-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- art. 625 c.p.: citazione diretta a giudizio, nel procedimento davanti al tribunale in composizione monocratica. Lo dice art. 550, comma 2, c.p.p., che nomina l'articolo. — _art. 550 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 626 c.p.: competenza del giudice di pace. Lo dice art. 4, comma 1, lett. a), d.lgs. 274/2000, che nomina l'articolo. — _art. 4 d.lgs. 274/2000_ (ancora letterale trovata nel testo vigente)
+- art. 631 c.p.: competenza del giudice di pace (salvo che ricorra l'ipotesi di cui all'articolo 639-bis). Lo dice art. 4, comma 1, lett. a), d.lgs. 274/2000, che nomina l'articolo. — _art. 4 d.lgs. 274/2000_ (ancora letterale trovata nel testo vigente)
+- art. 632 c.p.: competenza del giudice di pace (salvo che ricorra l'ipotesi di cui all'articolo 639-bis). Lo dice art. 4, comma 1, lett. a), d.lgs. 274/2000, che nomina l'articolo. — _art. 4 d.lgs. 274/2000_ (ancora letterale trovata nel testo vigente)
+- art. 633 c.p.: competenza del giudice di pace (primo comma, salvo che ricorra l'ipotesi di cui all'articolo 639-bis). Lo dice art. 4, comma 1, lett. a), d.lgs. 274/2000, che nomina l'articolo. — _art. 4 d.lgs. 274/2000_ (ancora letterale trovata nel testo vigente)
+- art. 635 c.p.: competenza del giudice di pace (primo comma). Lo dice art. 4, comma 1, lett. a), d.lgs. 274/2000, che nomina l'articolo. — _art. 4 d.lgs. 274/2000_ (ancora letterale trovata nel testo vigente)
+- art. 635 c.p.: citazione diretta a giudizio, nel procedimento davanti al tribunale in composizione monocratica (terzo ((e quarto)) comma). Lo dice art. 550, comma 2, c.p.p., che nomina l'articolo. — _art. 550 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 636 c.p.: competenza del giudice di pace (salvo che ricorra l'ipotesi di cui all'articolo 639-bis). Lo dice art. 4, comma 1, lett. a), d.lgs. 274/2000, che nomina l'articolo. — _art. 4 d.lgs. 274/2000_ (ancora letterale trovata nel testo vigente)
+- art. 637 c.p.: competenza del giudice di pace. Lo dice art. 4, comma 1, lett. a), d.lgs. 274/2000, che nomina l'articolo. — _art. 4 d.lgs. 274/2000_ (ancora letterale trovata nel testo vigente)
+- art. 638 c.p.: competenza del giudice di pace (primo comma). Lo dice art. 4, comma 1, lett. a), d.lgs. 274/2000, che nomina l'articolo. — _art. 4 d.lgs. 274/2000_ (ancora letterale trovata nel testo vigente)
+- art. 639 c.p.: competenza del giudice di pace (primo comma). Lo dice art. 4, comma 1, lett. a), d.lgs. 274/2000, che nomina l'articolo. — _art. 4 d.lgs. 274/2000_ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -56,9 +84,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- art. 625 c.p.: la biblioteca avvisa che le note di Normattiva riportano modifiche che potrebbero non risultare nel testo stampato; le frasi dell'articolo non sono copiate nella scheda e il testo va letto con le note.
+- art. 628 c.p.: la biblioteca avvisa che le note di Normattiva riportano modifiche che potrebbero non risultare nel testo stampato; le frasi dell'articolo non sono copiate nella scheda e il testo va letto con le note.
+- art. 639 c.p.: la biblioteca avvisa che le note di Normattiva riportano modifiche che potrebbero non risultare nel testo stampato; le frasi dell'articolo non sono copiate nella scheda e il testo va letto con le note.
 - 37 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 4, n. 40630/2026, Corte di Cassazione — penale, sez. 7, n. 40376/2026, Corte costituzionale, n. 96/2026, Corte costituzionale, n. 193/2025, Corte costituzionale, n. 171/2025, Corte di Cassazione — penale, sez. 4, n. 40632/2026.
-- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
+- Sezione incompleta: competenza e rito sono scritti solo per gli articoli che la legge nomina per numero (art. 625 c.p., art. 626 c.p., art. 631 c.p., art. 632 c.p., art. 633 c.p., art. 635 c.p., art. 636 c.p., art. 637 c.p., art. 638 c.p., art. 639 c.p.). Per gli altri 14 articoli dipendono dalla pena (artt. 5, 6, 33-bis, comma 2, e 550, comma 1, c.p.p.) e vanno letti sulla norma: la pena non si calcola in automatico.
+- Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
+- Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
 ## Fonti con versione
 - art. 624 c.p. (Furto) — testo vigente, aggiornamento archivio n.d., versione `751cab3c376fc2d9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art624
@@ -89,6 +122,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 639 c.p. (Deturpamento e imbrattamento di cose altrui) — testo vigente, aggiornamento archivio n.d., versione `f5c763158ae3c480` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art639
 - art. 639-bis c.p. (Casi di esclusione della perseguibilità a querela) — testo vigente, aggiornamento archivio n.d., versione `5ecfcc888129c03e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art639bis
 - art. 639-ter c.p. (Circostanze attenuanti) — testo vigente, aggiornamento archivio n.d., versione `0a0e66f26a2e2055` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art639ter
+- art. 4 d.lgs. 274/2000 (Competenza per materia) — testo vigente, aggiornamento archivio n.d., versione `e708c73eaf78ff76` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2000-08-28;274~art4
+- art. 124 c.p. (Termine per proporre la querela) — testo vigente, aggiornamento archivio 16/07/2026, versione `10c433c455251474` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art124
+- art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
 - Corte di Cassazione — penale, sez. 4, n. 40636/2026 (testo integrale) — versione `3878eb49e21986aa` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026440636S&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -103,3 +139,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:550
 - r11 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 13:09 · fonti cambiate: norma:cp:124, norma:cpp:550, norma:dlgs274:4
+- r13 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti

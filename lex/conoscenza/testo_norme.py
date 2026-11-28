@@ -82,6 +82,10 @@ def frasi(chiave: str) -> list[Frase]:
 
     if illegittimo_per_intero(chiave):
         return []
+    from .correzioni import testo_non_aggiornato
+
+    if testo_non_aggiornato(chiave):
+        return []      # il testo stampato può non avere le ultime modifiche: nessuna frase letterale
     corpo = _corpo(t.testo)
     # Commi numerati («1. … 2. …») e, dentro il comma, frasi chiuse dal punto seguito da maiuscola.
     pezzi = re.split(r"\s(?=\d{1,2}(?:-(?:bis|ter|quater|quinquies))?\.\s+[A-ZÈ(])", corpo)

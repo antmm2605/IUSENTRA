@@ -1,7 +1,7 @@
 # Applicazione della pena su richiesta (patteggiamento)
 
-- ID: `ist-patteggiamento` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 12:59
-- Stato: lacune · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-patteggiamento` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 13:13
+- Stato: verificata · fonti dirette: 6 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di applicazione della pena con il consenso del pubblico ministero.
 
@@ -31,7 +31,7 @@
 - La richiesta si formula fino alle conclusioni dell'udienza preliminare o, nel direttissimo, fino all'apertura del dibattimento; dopo il decreto di giudizio immediato, nei termini dell'art. 458; la volontà dell'imputato è espressa personalmente o con procuratore speciale. — _art. 446 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- La richiesta di applicazione della pena si formula al giudice: in udienza oralmente, negli altri casi con atto scritto; nel corso delle indagini preliminari il giudice, su richiesta congiunta o con il consenso scritto dell'altra parte, fissa con decreto l'udienza per la decisione. — _art. 444 c.p.p.; art. 446 c.p.p.; art. 447 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -52,7 +52,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Regola di Lex «pen_patteggiamento»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Questioni interpretative.
 - 25 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 40642/2026, Corte di Cassazione — penale, sez. 6, n. 40643/2026, Corte di Cassazione — penale, sez. 1, n. 40695/2026, Corte costituzionale, n. 166/2026, Corte costituzionale, n. 123/2026, Corte costituzionale, n. 114/2026.
 
 ## Fonti con versione
@@ -76,3 +76,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|83/2024, pronuncia:Corte costituzionale|58/2001
 - r11 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:23, norma:cpc:413
+- r13 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti

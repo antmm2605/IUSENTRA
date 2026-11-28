@@ -1,6 +1,6 @@
 # Reati commessi dall'imprenditore in liquidazione giudiziale
 
-- ID: `ist-ccii-reati-commessi-dall-imprenditore-in-liquidazione-giudiziale` · materia: penale · revisione 8 · ultimo controllo 28/11/2026 12:59
+- ID: `ist-ccii-reati-commessi-dall-imprenditore-in-liquidazione-giudiziale` · materia: penale · revisione 9 · ultimo controllo 28/11/2026 13:13
 - Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 322 d.lgs. 14/2019 (CCII), art. 323 d.lgs. 14/2019 (CCII), art. 324 d.lgs. 14/2019 (CCII), art. 325 d.lgs. 14/2019 (CCII).
@@ -53,7 +53,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 4 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 35593/2026, Corte di Cassazione — penale, sez. 5, n. 27964/2026, Corte di Cassazione — penale, sez. 5, n. 28165/2025, Corte di Cassazione — penale, sez. 5, n. 5963/2024.
-- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
+- Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
 ## Fonti con versione
 - art. 322 d.lgs. 14/2019 (CCII) (Bancarotta fraudolenta) — testo vigente, aggiornamento archivio 21/11/2026, versione `6738f949464ff862` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2019-01-12;14~art322
@@ -75,3 +75,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2943, norma:cc:2945, norma:cpc:20, norma:cpc:21
 - r8 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti

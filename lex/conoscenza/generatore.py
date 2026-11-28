@@ -482,6 +482,8 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
                           "collegamento": "/strumenti-legali/"})
 
     # Norme di riferimento del catalogo dell'istituto: fonti dirette anche senza regola.
+    from . import correzioni as _cz_testo
+
     riferimento = []
     abrogate_note: list[dict[str, str]] = []
     for n in ist.norme:
@@ -507,6 +509,11 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
             f["nota_abrogazione_note"] = nota_abr
             lacune.append(f"{f['citazione']}: le note di aggiornamento di Normattiva riportano l'abrogazione («{nota_abr}»); "
                           f"il testo resta stampato ma le sue frasi non sono riportate nella scheda.")
+        if _cz_testo.testo_non_aggiornato(n.chiave):
+            f["testo_non_aggiornato"] = True
+            lacune.append(f"{f['citazione']}: la biblioteca avvisa che le note di Normattiva riportano modifiche che potrebbero "
+                          f"non risultare nel testo stampato; le frasi dell'articolo non sono copiate nella scheda e il testo "
+                          f"va letto con le note.")
         riferimento.append(f)
         if f.get("applicabile_dal"):
             lacune.append(f"{f['citazione']}: testo unico della giustizia tributaria, si applica dal 1° gennaio 2027 (art. 131 "
@@ -607,9 +614,23 @@ def genera_scheda(ist: Istituto, *, oggi: date | None = None) -> dict[str, Any]:
     from .speciali import nozione
 
     if ist.materia == "penale" and chiavi_rif and not ist.regole:
-        lacune.append("Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal "
-                      "testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 "
-                      "d.lgs. 274/2000).")
+        # Completamento del lotto penale: procedibilità dalla frase dell'articolo, termine di querela dall'art. 124 c.p.,
+        # competenza e rito solo per gli articoli che la legge nomina per numero (lex/conoscenza/penale.py).
+        from .penale import punti_penali
+
+        voci_pen, lacune_pen = punti_penali(chiavi_rif)
+        for sezione, punto, etichetta in voci_pen:
+            _verifica_punto(punto)
+            if not punto.verificato:
+                lacune.append(f"Voce penale esclusa dal controllore: {punto.motivo}")
+                continue
+            v = _voce_punto(punto, "testo vigente dell'articolo e norme sulla competenza che lo nominano")
+            if v:
+                v["etichetta"] = etichetta
+            _aggiungi(sez[sezione], v, sez)
+        lacune += lacune_pen
+        lacune.append("Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette "
+                      "sulla norma (art. 157 c.p.).")
     # Correzioni della revisione giuridica (lex/conoscenza/correzioni.py) e regola risultante dalle sentenze della Corte
     # costituzionale riportate nelle note del testo vigente.
     from . import correzioni as _cz
@@ -976,7 +997,7 @@ def stato_verifica(sezioni: dict[str, Any], lacune: list[str], ricerca: dict[str
     «da_riesaminare» lo decide la riconvalida, quando cambia una fonte dopo la generazione."""
     if any(sezioni[k]["stato"] == "mancante" for k in ESSENZIALI):
         return "lacune"
-    if any(x.startswith("Affermazione esclusa") for x in lacune) or senza_nozione or illegittimita:
+    if any(x.startswith(("Affermazione esclusa", "Sezione incompleta")) for x in lacune) or senza_nozione or illegittimita:
         return "lacune"
     if any(all(v.get("etichetta") == ETICHETTA_GENERALE for v in sezioni[k]["voci"]) for k in ESSENZIALI):
         return "completa_norme_generali"

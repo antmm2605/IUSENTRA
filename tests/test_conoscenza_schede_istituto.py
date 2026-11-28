@@ -818,8 +818,10 @@ def test_niente_calcoli_automatici_della_pena_nelle_pagine_penali():
                            or "pena massima di" in v["testo"] for v in z["voci"]), s["id"]
     s = consultazione.scheda("ist-cp-delitti-contro-l-economia-pubblica")     # art. 499 c.p.: reclusione da tre a dodici anni
     assert s["stato_verifica"] == "lacune" and s["sezioni"]["termini"]["stato"] == "mancante"
-    assert s["sezioni"]["giudice_rito"]["stato"] == "mancante"
-    assert any("non sono calcolati in automatico" in x for x in s["lacune"])
+    # Giudice e rito: solo l'articolo che la legge nomina (art. 512-bis); per l'art. 499 nessuna voce, lacuna dichiarata.
+    assert not any("art. 499" in v["testo"] for v in s["sezioni"]["giudice_rito"]["voci"])
+    assert any(x.startswith("Sezione incompleta") for x in s["lacune"])
+    assert any("non sono calcolate in automatico" in x for x in s["lacune"])
 
 
 def test_terza_revisione_punti_del_rilascio():
@@ -962,3 +964,52 @@ def test_lotto_1_dodici_errori_aperti_corretti_sul_testo_vigente():
     from lex.harness.norme import contiene
 
     assert contiene("l203:1", "hanno la durata minima di quindici anni") and contiene("dlgs150:11", "sezioni specializzate agrarie")
+
+
+def test_lotto_2_penale_procedibilita_e_competenza_solo_con_fonte_certa():
+    from lex.conoscenza import penale
+
+    nominati = penale.competenze_nominate()
+    # Elenchi letti alla lettera, con le loro limitazioni; gli intervalli non si leggono.
+    assert any(g.startswith("competenza del giudice di pace") and "limitatamente alle fattispecie perseguibili a querela" in a
+               for _n, a, g, _s in nominati["cp:590"])
+    assert [a for _n, a, _g, _s in nominati["cp:635"]] == ["635, primo comma", "635, terzo ((e quarto)) comma"]
+    assert nominati["cp:564"][0][1] == "564" and "cp:600bis" not in nominati and "cp:499" not in nominati
+    assert any(g.startswith("corte di assise") for _n, _a, g, _s in nominati["cp:584"])
+    # Procedibilità: la frase dell'articolo; se la frase porta la pena resta solo l'inciso sulla querela.
+    frasi = penale.frasi_procedibilita("cp:646")
+    assert frasi and all("reclusione" not in leggibile and "lire" not in leggibile for _a, leggibile, _t in frasi)
+    assert any(t for _a, _l, t in penale.frasi_procedibilita("cp:612bis"))          # termine proprio di sei mesi
+    liberta = consultazione.scheda("ist-cp-delitti-contro-la-liberta-personale")
+    presupposti = " ".join(v["testo"] for v in liberta["sezioni"]["presupposti"]["voci"])
+    assert "art. 605 c.p.: Nell'ipotesi prevista dal primo comma, il delitto è punibile a querela" in presupposti
+    termini = " ".join(v["testo"] for v in liberta["sezioni"]["termini"]["voci"])
+    assert "dodici mesi" in termini and "entro tre mesi dal giorno della notizia del fatto" in termini
+    assert "art. 609-septies" not in next(v["testo"] for v in liberta["sezioni"]["termini"]["voci"] if v["testo"].startswith("Querela ("))
+    assert liberta["stato_verifica"] == "lacune" and any(x.startswith("Sezione incompleta") for x in liberta["lacune"])
+    # Nessuna pena calcolata, nessuna voce con la pena copiata da un testo che può non essere aggiornato.
+    for s in consultazione.schede():
+        if s["materia"] == "penale":
+            assert not any(v.get("etichetta") == penale.ETICHETTA_PROCEDIBILITA and penale._PENA.search(v["testo"])
+                           for z in s["sezioni"].values() for v in z["voci"]), s["id"]
+    # I dodici istituti penali con regole di Lex hanno giudice e rito scritti a mano dal c.p.p.
+    for ident in ("ist-abbreviato", "ist-appello-penale", "ist-messa-alla-prova", "ist-opposizione-archiviazione", "ist-parte-civile",
+                  "ist-patteggiamento", "ist-querela", "ist-remissione-querela", "ist-giustizia-riparativa", "ist-cassazione-penale"):
+        s = consultazione.scheda(ident)
+        assert s["sezioni"]["giudice_rito"]["stato"] == "compilata" and s["stato_verifica"] == "verificata", ident
+    assert any("solo prima della condanna" in t for t in _voci("ist-remissione-querela", "termini"))
+
+
+def test_articoli_con_modifiche_non_consolidate_non_sono_copiati():
+    """Art. 646 c.p.: Normattiva stampa ancora la pena anteriore alla l. 3/2019 e avvisa che le note hanno modifiche che
+    potrebbero non risultare nel testo. Le frasi di questi articoli non entrano nelle schede."""
+    from lex.conoscenza import correzioni
+    from lex.conoscenza.testo_norme import frasi
+
+    assert correzioni.testo_non_aggiornato("cp:646") and not correzioni.testo_non_aggiornato("cp:640")
+    assert frasi("cp:646") == [] and frasi("cp:640")
+    for s in consultazione.schede():
+        for z in s["sezioni"].values():
+            for v in z["voci"]:
+                if v.get("verifica", "").startswith("frase esatta"):
+                    assert not any(correzioni.testo_non_aggiornato(f["chiave"]) for f in v["fonti"] if f.get("tipo") == "norma"), s["id"]

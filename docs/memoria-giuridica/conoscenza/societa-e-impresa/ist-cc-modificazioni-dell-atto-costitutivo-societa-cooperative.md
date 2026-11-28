@@ -1,6 +1,6 @@
 # Modificazioni dell'atto costitutivo (società cooperative)
 
-- ID: `ist-cc-modificazioni-dell-atto-costitutivo-societa-cooperative` · materia: società e impresa · revisione 6 · ultimo controllo 28/11/2026 12:59
+- ID: `ist-cc-modificazioni-dell-atto-costitutivo-societa-cooperative` · materia: società e impresa · revisione 6 · ultimo controllo 28/11/2026 13:13
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2545-octies c.c., art. 2545-novies c.c., art. 2545-decies c.c., art. 2545-undecies c.c..

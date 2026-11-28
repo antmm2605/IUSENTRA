@@ -1,7 +1,7 @@
 # Sospensiva e misure cautelari al TAR
 
-- ID: `ist-sospensiva` · materia: amministrativo · revisione 15 · ultimo controllo 28/11/2026 12:59
-- Stato: verificata · fonti dirette: 9 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-sospensiva` · materia: amministrativo · revisione 16 · ultimo controllo 28/11/2026 13:13
+- Stato: verificata · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** domanda cautelare collegiale nel ricorso o con atto separato; in estrema urgenza istanza di decreto monocratico.
 
@@ -29,6 +29,7 @@
 
 ## Termini
 - La sospensione feriale dei termini (1-31 agosto) si applica anche ai termini del processo amministrativo. — _art. 1 l. 742/1969_ (ancora letterale trovata nel testo vigente)
+- La sospensione feriale non si applica però al procedimento cautelare: i termini della fase cautelare corrono anche in agosto, compreso l'appello cautelare (trenta giorni dalla notificazione dell'ordinanza o sessanta dalla pubblicazione). — _art. 54 c.p.a.; art. 62 c.p.a._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - L'azione di annullamento davanti al TAR si propone nel termine di decadenza di sessanta giorni, che decorre dalla notificazione, comunicazione o piena conoscenza del provvedimento. — _art. 29 c.p.a.; art. 41 c.p.a._ (ancora letterale trovata nel testo vigente)
@@ -72,6 +73,8 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 31 c.p.a. (Azione avverso il silenzio e declaratoria di nullità) — testo vigente, aggiornamento archivio 12/12/2025, versione `e524ff92f123c5ec` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art31
 - art. 116 c.p.a. (Rito in materia di accesso ai documenti amministrativi) — testo vigente, aggiornamento archivio 23/11/2026, versione `9f35fc588a356789` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art116
 - art. 1 l. 742/1969 (Sospensione dei termini nel periodo feriale) — testo vigente, aggiornamento archivio n.d., versione `d2f33fde36c6cab2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1969-10-07;742~art1
+- art. 54 c.p.a. (Deposito tardivo di memorie e documenti e sospensione dei termini) — testo vigente, aggiornamento archivio 23/11/2026, versione `f33feb754f85abae` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art54
+- art. 62 c.p.a. (Appello cautelare) — testo vigente, aggiornamento archivio 23/11/2026, versione `6cd503233b134b42` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art62
 - art. 29 c.p.a. (Azione di annullamento) — testo vigente, aggiornamento archivio 12/12/2025, versione `fc8a6ac96a40c784` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art29
 - art. 41 c.p.a. (Notificazione del ricorso e suoi destinatari) — testo vigente, aggiornamento archivio 12/12/2025, versione `1f125f48b5d2bf6b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104~art41
 
@@ -91,3 +94,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r13 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 26/11/2026 15:58 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 28/11/2026 13:09 · fonti cambiate: norma:cpa:54, norma:cpa:62

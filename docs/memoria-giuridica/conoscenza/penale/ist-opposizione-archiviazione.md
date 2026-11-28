@@ -1,7 +1,7 @@
 # Opposizione alla richiesta di archiviazione
 
-- ID: `ist-opposizione-archiviazione` · materia: penale · revisione 11 · ultimo controllo 28/11/2026 12:59
-- Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-opposizione-archiviazione` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 13:13
+- Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** opposizione motivata al GIP con indicazione delle investigazioni suppletive e dei relativi elementi di prova.
 
@@ -12,6 +12,7 @@
 - «Hanno chiuso le indagini sul mio incidente sul lavoro senza fare accertamenti.»
 
 ## Presupposti
+- Con l'opposizione la persona offesa chiede la prosecuzione delle indagini e deve indicare, a pena di inammissibilità, l'oggetto dell'investigazione suppletiva e i relativi elementi di prova. — _art. 410 c.p.p._ (ancora letterale trovata nel testo vigente)
 - Quando gli elementi acquisiti nel corso delle indagini preliminari non consentono di formulare una ragionevole previsione di condanna o di applicazione di una misura di sicurezza diversa dalla confisca, il pubblico ministero, presenta al giudice richiesta di archiviazione. — _art. 408 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il provvedimento che dispone l'archiviazione è notificato alla persona sottoposta alle indagini se nel corso del procedimento è stata applicata nei suoi confronti la misura della custodia cautelare. — _art. 409 c.p.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
@@ -26,7 +27,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - L'opposizione indica, a pena di inammissibilità, l'oggetto dell'investigazione suppletiva e i relativi elementi di prova. — _art. 410 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- Decide il giudice (per le indagini preliminari): se l'opposizione è inammissibile e la notizia di reato è infondata dispone l'archiviazione con decreto motivato; altrimenti fissa l'udienza in camera di consiglio. — _art. 410 c.p.p.; art. 409 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -48,11 +49,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - Calcolo dei termini processuali — `/scadenziario/calcola-termini`
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative.
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative.
 - Corte costituzionale, n. 116/2023: disponibile solo la massima; fatti e motivazione non letti.
 - 14 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 39342/2026, Corte di Cassazione — penale, sez. 2, n. 37542/2026, Corte costituzionale, n. 179/2024, Corte costituzionale, n. 249/2020, Corte di Cassazione — penale, sez. 6, n. 40560/2026, Corte di Cassazione — penale, sez. 5, n. 37820/2026.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 59/2026.
-- Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 408 c.p.p. (Richiesta di archiviazione per infondatezza della notizia di reato) — testo vigente, aggiornamento archivio n.d., versione `0dac6e79eddbc0bb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art408
@@ -73,3 +73,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|116/2023, pronuncia:Corte costituzionale|132/2026, pronuncia:Corte costituzionale|59/2026, pronuncia:Corte di Cassazione — penale|37820/2026, pronuncia:Corte di Cassazione — penale|40560/2026
 - r10 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|116/2023, pronuncia:Corte di Cassazione — penale|34289/2026, pronuncia:Corte costituzionale|93/2024
 - r11 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:28, norma:cpc:447bis
+- r12 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti

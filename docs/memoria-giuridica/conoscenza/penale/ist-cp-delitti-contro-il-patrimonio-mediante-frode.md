@@ -1,7 +1,7 @@
 # Delitti contro il patrimonio mediante frode
 
-- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-frode` · materia: penale · revisione 10 · ultimo controllo 28/11/2026 12:59
-- Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-frode` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 13:13
+- Stato: lacune · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 640 c.p., art. 640-bis c.p., art. 640-ter c.p., art. 640-quater c.p..
 
@@ -16,6 +16,12 @@
 - Chiunque, alterando in qualsiasi modo il funzionamento di un sistema informatico o telematico o intervenendo senza diritto con qualsiasi modalità su dati, informazioni o programmi contenuti in un sistema informatico o telematico o ad esso pertinenti, procura a sé o ad altri un ingiusto profitto con altrui danno, è punito con la reclusione da sei mesi a tre anni e con la multa da lire centomila a due milioni. — _art. 640-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La pena è della reclusione da uno a cinque anni e della multa da lire seicentomila a tre milioni se ricorre una delle circostanze previste dal numero 1) del secondo comma dell'articolo 640, ovvero se il fatto produce un trasferimento di denaro, di valore monetario o di valuta virtuale o è commesso con abuso della qualità di operatore del sistema. — _art. 640-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - La pena è della reclusione da due a sei anni e della multa da euro 600 a euro 3.000 se il fatto è commesso con furto o indebito utilizzo dell'identità digitale in danno di uno o più soggetti. — _art. 640-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 640 c.p.: Il delitto è punibile a querela della persona offesa, salvo che ricorra taluna delle circostanze previste dal secondo comma, a eccezione di quella di cui al numero 2-ter) , e dal terzo comma . — _art. 640 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 640-ter c.p.: Il delitto è punibile a querela della persona offesa, salvo che ricorra taluna delle circostanze di cui al secondo e terzo comma o la circostanza prevista dall'articolo 61, primo comma, numero 5, limitatamente all'aver approfittato di circostanze di persona, anche in riferimento all'età ... . — _art. 640-ter c.p._ (ancora letterale trovata nel testo vigente)
+- art. 641 c.p.: Il reato è punibile a querela della persona offesa (lo dice la frase che fissa la pena). — _art. 641 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 642 c.p.: Si procede a querela di parte. — _art. 642 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 642 c.p.: Il delitto è punibile a querela della persona offesa. — _art. 642 c.p._ (ancora letterale trovata nel testo vigente)
+- art. 646 c.p.: Il reato è punibile a querela della persona offesa (lo dice la frase che fissa la pena). — _art. 646 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 - Nel caso di condanna o di applicazione della pena su richiesta delle parti, a norma dell' articolo 444 del codice di procedura penale , per uno dei delitti previsti dagli articoli 648-bis, 648-ter e 648-ter.1, è sempre ordinata la confisca dei beni che ne costituiscono il prodotto o il profitto, salvo che appartengano a persone estranee al reato. — _art. 648-quater c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -24,12 +30,17 @@
 
 ## Termini
 - La prescrizione del reato di usura decorre dal giorno dell'ultima riscossione sia degli interessi che del capitale . — _art. 644-ter c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Querela (art. 640 c.p., art. 640-ter c.p., art. 641 c.p., art. 642 c.p., art. 646 c.p.): va proposta entro tre mesi dal giorno della notizia del fatto che costituisce il reato, salvo che la legge disponga altrimenti; non si può più proporre dopo la rinuncia espressa o tacita. — _art. 124 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Nel caso di condanna, o di applicazione di pena ai sensi dell' articolo 444 del codice di procedura penale , per uno dei delitti di cui al presente articolo, è sempre ordinata la confisca dei beni che costituiscono prezzo o profitto del reato ovvero di somme di denaro, beni ed utilità di cui il reo ha la disponibilità anche per interposta persona per un importo pari al valore degli interessi o degli altri vantaggi o compensi usurari, salvi i diritti della persona offesa dal reato alle restituzioni e al risarcimento dei danni. — _art. 644 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- art. 640 c.p.: citazione diretta a giudizio, nel procedimento davanti al tribunale in composizione monocratica (secondo comma). Lo dice art. 550, comma 2, c.p.p., che nomina l'articolo. — _art. 550 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 642 c.p.: citazione diretta a giudizio, nel procedimento davanti al tribunale in composizione monocratica (primo e secondo comma). Lo dice art. 550, comma 2, c.p.p., che nomina l'articolo. — _art. 550 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 644 c.p.: tribunale in composizione collegiale. Lo dice art. 33-bis, comma 1, lett. c), c.p.p., che nomina l'articolo. — _art. 33-bis c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 646 c.p.: citazione diretta a giudizio, nel procedimento davanti al tribunale in composizione monocratica. Lo dice art. 550, comma 2, c.p.p., che nomina l'articolo. — _art. 550 c.p.p._ (ancora letterale trovata nel testo vigente)
+- art. 648 c.p.: citazione diretta a giudizio, nel procedimento davanti al tribunale in composizione monocratica. Lo dice art. 550, comma 2, c.p.p., che nomina l'articolo. — _art. 550 c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -48,9 +59,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- art. 646 c.p.: la biblioteca avvisa che le note di Normattiva riportano modifiche che potrebbero non risultare nel testo stampato; le frasi dell'articolo non sono copiate nella scheda e il testo va letto con le note.
 - 41 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 40584/2026, Corte di Cassazione — penale, sez. 1, n. 40457/2026, Corte di Cassazione — penale, sez. 1, n. 40468/2026, Corte costituzionale, n. 4/2023, Corte costituzionale, n. 184/2018, Corte costituzionale, n. 85/2011.
-- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
+- Sezione incompleta: competenza e rito sono scritti solo per gli articoli che la legge nomina per numero (art. 640 c.p., art. 642 c.p., art. 644 c.p., art. 646 c.p., art. 648 c.p.). Per gli altri 9 articoli dipendono dalla pena (artt. 5, 6, 33-bis, comma 2, e 550, comma 1, c.p.p.) e vanno letti sulla norma: la pena non si calcola in automatico.
+- Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
+- Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
 ## Fonti con versione
 - art. 640 c.p. (Truffa) — testo vigente, aggiornamento archivio n.d., versione `6b4dfd54d655629d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art640
@@ -70,6 +84,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 648-ter c.p. (Impiego di denaro, beni o utilità di provenienza illecita) — testo vigente, aggiornamento archivio n.d., versione `8c2baed9c96d7c56` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art648ter
 - art. 648-ter.1 c.p. (Autoriciclaggio) — testo vigente, aggiornamento archivio n.d., versione `62ad7206443e73c7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art648ter1
 - art. 648-quater c.p. (Confisca) — testo vigente, aggiornamento archivio n.d., versione `dec9110f5fda3f9a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art648quater
+- art. 124 c.p. (Termine per proporre la querela) — testo vigente, aggiornamento archivio 16/07/2026, versione `10c433c455251474` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art124
+- art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
+- art. 33-bis c.p.p. (Attribuzioni del tribunale in composizione collegiale) — testo vigente, aggiornamento archivio n.d., versione `04b875a9eb484889` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33bis
 - Corte di Cassazione — penale, sez. 6, n. 40644/2026 (testo integrale) — versione `d7e64bf6b0bc1396` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026640644S&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -83,3 +100,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:550
+- r11 · 28/11/2026 13:09 · fonti cambiate: norma:cp:124, norma:cpp:33bis, norma:cpp:550
+- r12 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti

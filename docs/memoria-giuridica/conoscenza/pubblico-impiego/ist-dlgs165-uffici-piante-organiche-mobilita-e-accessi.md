@@ -1,6 +1,6 @@
 # Uffici, piante organiche, mobilità e accessi
 
-- ID: `ist-dlgs165-uffici-piante-organiche-mobilita-e-accessi` · materia: pubblico impiego · revisione 8 · ultimo controllo 28/11/2026 12:59
+- ID: `ist-dlgs165-uffici-piante-organiche-mobilita-e-accessi` · materia: pubblico impiego · revisione 9 · ultimo controllo 28/11/2026 13:13
 - Stato: lacune · fonti dirette: 29 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 29-bis d.lgs. 165/2001, art. 30 d.lgs. 165/2001, art. 31 d.lgs. 165/2001, art. 32 d.lgs. 165/2001.
@@ -71,6 +71,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- art. 34-bis d.lgs. 165/2001: la biblioteca avvisa che le note di Normattiva riportano modifiche che potrebbero non risultare nel testo stampato; le frasi dell'articolo non sono copiate nella scheda e il testo va letto con le note.
 - Corte costituzionale, n. 25/2021: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 5/2022: disponibile solo la massima; fatti e motivazione non letti.
 - 48 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 13976/2026, Corte di Cassazione — civile, sez. L, n. 19912/2025, Corte di Cassazione — civile, sez. L, n. 11633/2025, Corte di Cassazione — civile, sez. L, n. 27729/2026, Corte di Cassazione — civile, sez. L, n. 25711/2026, CdS GIURISDIZIONALE - ROMA, sentenza n. 2212/2026.
@@ -115,3 +116,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r6 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|25/2021, pronuncia:Corte costituzionale|255/2022, pronuncia:Corte di Cassazione — civile|13976/2026, pronuncia:Corte di Cassazione — civile|19912/2025, pronuncia:Corte di Cassazione — civile|27729/2026, pronuncia:Corte di Cassazione — civile|29294/2026
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte costituzionale|25/2021, pronuncia:Corte costituzionale|5/2022, pronuncia:Corte di Cassazione — civile|28820/2026, pronuncia:Corte di Cassazione — civile|29294/2026, pronuncia:Corte costituzionale|322/2005, pronuncia:Corte di Cassazione — civile|25711/2026
 - r8 · 26/11/2026 10:59 · fonti cambiate: norma:cpc:409, norma:dlgs168:3
+- r9 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti

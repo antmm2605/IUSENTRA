@@ -1,7 +1,7 @@
 # Sospensione del procedimento con messa alla prova
 
-- ID: `ist-messa-alla-prova` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 12:59
-- Stato: lacune · fonti dirette: 2 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-messa-alla-prova` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 13:13
+- Stato: verificata · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di sospensione con messa alla prova e programma predisposto con l'UEPE.
 
@@ -20,14 +20,14 @@
 - art. 168-bis c.p., primo comma: Corte cost. n. 90/2025 ha dichiarato «l'illegittimità costituzionale dell'art. 168-bis, primo comma, del codice penale, nella parte in cui non consente la sospensione del procedimento con messa alla prova per il reato previsto dall'art. 73, comma 5, del decreto del Presidente della Repubblica 9 ottobre 1990, n. 309 (Testo unico delle leggi in materia di disciplina degli stupefacenti e sostanze psicotrope, prevenzione, cura e riabilitazione dei relativi stati di tossicodipendenza)». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 168-bis c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
+- La richiesta di messa alla prova si propone finché non sono formulate le conclusioni dell'udienza preliminare, o fino alla dichiarazione di apertura del dibattimento nel giudizio direttissimo, o fino alla conclusione dell'udienza predibattimentale nella citazione diretta; dopo il decreto di giudizio immediato, nel termine dell'art. 458, comma 1; nel procedimento per decreto, con l'opposizione. Se la proposta viene dal pubblico ministero in udienza, l'imputato può chiedere fino a venti giorni. — _art. 464-bis c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - È ammessa per i reati puniti con la sola pena pecuniaria o con pena detentiva non superiore nel massimo a quattro anni e per alcuni delitti a citazione diretta; comporta condotte riparatorie, il risarcimento ove possibile, l'affidamento al servizio sociale e il lavoro di pubblica utilità. — _art. 168-bis c.p._ (ancora letterale trovata nel testo vigente)
 - La richiesta si propone fino alle conclusioni dell'udienza preliminare, o fino all'apertura del dibattimento nel direttissimo, o fino alla conclusione dell'udienza predibattimentale nella citazione diretta. — _art. 464-bis c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- Sulla richiesta decide con ordinanza il giudice davanti al quale è proposta, nella stessa udienza o in un'udienza in camera di consiglio, sentite le parti e la persona offesa; la volontà dell'imputato è espressa personalmente o con procuratore speciale. — _art. 464-quater c.p.p.; art. 464-bis c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 - La sospensione del procedimento con messa alla prova dell'imputato non può essere concessa più di una volta. La sospensione del procedimento con messa alla prova non si applica nei casi previsti dagli articoli 102, 103, 104, 105 e 108. — _art. 168-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -48,12 +48,13 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Regola di Lex «pen_messa_alla_prova»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Termini, Giudice e rito, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 10 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 39538/2026, Corte di Cassazione — penale, sez. 4, n. 37995/2026, Corte di Cassazione — penale, sez. 6, n. 38057/2026, Corte costituzionale, n. 180/2026, Corte costituzionale, n. 146/2026, Corte costituzionale, n. 34/2026.
 
 ## Fonti con versione
 - art. 168-bis c.p. (Sospensione del procedimento con messa alla prova dell'imputato) — testo vigente, aggiornamento archivio n.d., versione `56ae2df1bd300225` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art168bis
 - art. 464-bis c.p.p. (Sospensione del procedimento con messa alla prova) — testo vigente, aggiornamento archivio n.d., versione `c012dd78236e9be4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art464bis
+- art. 464-quater c.p.p. (Provvedimento del giudice ed effetti della pronuncia) — testo vigente, aggiornamento archivio n.d., versione `9901958e3df7361f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art464quater
 
 ## Cronologia delle revisioni
 - r1 · 24/11/2026 00:20 · prima generazione
@@ -68,3 +69,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r10 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2952, norma:ccii:217
+- r13 · 28/11/2026 13:12 · fonti cambiate: norma:cpp:464quater

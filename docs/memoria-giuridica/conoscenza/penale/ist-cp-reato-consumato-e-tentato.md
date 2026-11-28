@@ -1,7 +1,7 @@
 # Reato consumato e tentato
 
-- ID: `ist-cp-reato-consumato-e-tentato` · materia: penale · revisione 9 · ultimo controllo 28/11/2026 12:59
-- Stato: lacune · fonti dirette: 24 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-reato-consumato-e-tentato` · materia: penale · revisione 11 · ultimo controllo 28/11/2026 13:13
+- Stato: lacune · fonti dirette: 25 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 39 c.p., art. 40 c.p., art. 41 c.p., art. 42 c.p..
 
@@ -16,6 +16,7 @@
 - In tal caso, se l'azione od omissione precedentemente commessa costituisce per sé un reato, si applica la pena per questo stabilita. — _art. 41 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Le disposizioni precedenti si applicano anche quando la causa preesistente o simultanea o sopravvenuta consiste nel fatto illecito altrui. — _art. 41 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando, per la punibilità del reato, la legge richiede il verificarsi di una condizione, il colpevole risponde del reato, anche se l'evento, da cui dipende il verificarsi della condizione, non è da lui voluto. — _art. 44 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 58-bis c.p.: Se il reato commesso col mezzo della stampa è punibile a querela, istanza o richiesta, anche per la punibilità dei reati preveduti dai tre articoli precedenti è necessaria querela, istanza o richiesta. — _art. 58-bis c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
 - Nessuno può essere punito per un fatto preveduto dalla legge come delitto, se non l'ha commesso con dolo, salvi i casi di delitto preterintenzionale o colposo espressamente preveduti dalla legge. — _art. 42 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -24,7 +25,7 @@
 - Questa disposizione non si applica se l'autorizzazione è stabilita per le qualità o condizioni personali dell'autore della pubblicazione . — _art. 58-bis c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Termini
-_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
+- Querela (art. 58-bis c.p.): va proposta entro tre mesi dal giorno della notizia del fatto che costituisce il reato, salvo che la legge disponga altrimenti; non si può più proporre dopo la rinuncia espressa o tacita. — _art. 124 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Nessuno può essere punito per un fatto preveduto dalla legge come reato, se l'evento dannoso o pericoloso, da cui dipende la esistenza del reato, non è conseguenza della sua azione od omissione. — _art. 40 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -54,10 +55,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 9/1972: disponibile solo la massima; fatti e motivazione non letti.
 - 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 1, n. 25798/2026, Corte di Cassazione — penale, sez. 6, n. 23041/2026, Corte di Cassazione — penale, sez. 1, n. 21640/2026, Corte costituzionale, n. 322/2007, Corte costituzionale, n. 141/2001, Corte di Cassazione — civile, sez. 3, n. 29540/2026.
-- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
+- Sezione incompleta: competenza e rito sono scritti solo per gli articoli che la legge nomina per numero. Per gli altri 4 articoli dipendono dalla pena (artt. 5, 6, 33-bis, comma 2, e 550, comma 1, c.p.p.) e vanno letti sulla norma: la pena non si calcola in automatico.
+- Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
+- Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
 ## Fonti con versione
 - art. 39 c.p. (Reato: distinzione fra delitti e contravvenzioni) — testo vigente, aggiornamento archivio n.d., versione `e488840ef40d9649` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art39
@@ -82,6 +85,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 57-bis c.p. (Reati commessi col mezzo della stampa non periodica) — testo vigente, aggiornamento archivio n.d., versione `3d2f88b2bb06df18` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art57bis
 - art. 58 c.p. (Stampa clandestina) — testo vigente, aggiornamento archivio n.d., versione `4132ddf1f702259e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art58
 - art. 58-bis c.p. (Procedibilità per i reati commessi col mezzo della stampa) — testo vigente, aggiornamento archivio n.d., versione `b0fe4dca608fc101` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art58bis
+- art. 124 c.p. (Termine per proporre la querela) — testo vigente, aggiornamento archivio 16/07/2026, versione `10c433c455251474` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art124
 - Corte di Cassazione — civile, sez. L, n. 29436/2026 (testo integrale) — versione `7d11122133c54785` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnciv2026L29436O&rows=1&wt=json
 - Corte costituzionale, n. 9/1972 (massima) — versione `17f4bc54d07d5750` — https://www.cortecostituzionale.it/scheda-pronuncia/1972/9
 
@@ -95,3 +99,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|29436/2026
 - r8 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs206:133, norma:dlgs206:134, norma:dlgs206:33, norma:dlgs206:66bis
 - r9 · 26/11/2026 11:01 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 28/11/2026 13:09 · fonti cambiate: norma:cp:124
+- r11 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti

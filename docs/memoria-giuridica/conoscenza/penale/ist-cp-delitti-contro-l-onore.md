@@ -1,7 +1,7 @@
 # Delitti contro l'onore
 
-- ID: `ist-cp-delitti-contro-l-onore` · materia: penale · revisione 10 · ultimo controllo 28/11/2026 12:59
-- Stato: lacune · fonti dirette: 11 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-l-onore` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 13:13
+- Stato: verificata · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 595 c.p., art. 596 c.p., art. 596-bis c.p., art. 597 c.p..
 
@@ -16,19 +16,20 @@
 - Se l'offesa è recata col mezzo della stampa o con qualsiasi altro mezzo di pubblicità, ovvero in atto pubblico, la pena è della reclusione da sei mesi a tre anni o della multa non inferiore a lire cinquemila. — _art. 595 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se l'offesa è recata a un Corpo politico, amministrativo o giudiziario, o ad una sua rappresentanza, o ad una Autorità costituita in collegio, le pene sono aumentate. — _art. 595 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il colpevole dal delitto previsto dall'articolo precedente non è ammesso a provare, a sua discolpa, la verità o la notorietà del fatto attribuito alla persona offesa. — _art. 596 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- art. 597 c.p.: Il delitto previsto dall'articolo 595 è punibile a querela della persona offesa. — _art. 597 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Eccezioni e tranelli
-_Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
+- art. 4 d.lgs. 274/2000, comma 1: Corte cost. n. 236/2018 ha dichiarato «: "1) l'illegittimità costituzionale dell'art. 4, comma 1, lettera a), del decreto legislativo 28 agosto 2000, n. 274 [...], come modificato dall'art. 2, comma 4-bis, del decreto-legge 14 agosto 2013, n. 93 [...], convertito, con modificazioni, nella legge 15 ottobre 2013, n. 119, nella parte in cui non esclude dai delitti, consumati o tentati, di competenza del giudice di pace anche quello di lesioni volontarie, previsto dall'art. 582, secondo comma, del codice penale, per fatti commessi contro l'ascendente o il discendente di cui al numero 1) del primo comma dell'art. 577 cod. pen.; 2)dichiara, in via consequenziale, ai sensi dell'art. 27 della legge 11 marzo 1953, n. 87 [...], l'illegittimità costituzionale dell'art. 4, comma 1, lettera a), del d.lgs. n. 274 del 2000, nella parte in cui non esclude dai delitti, consumati o tentati, di competenza del giudice di pace anche quello di lesioni volontarie, previsto dall'art. 582, secondo comma, cod. pen., per fatti commessi contro gli altri soggetti elencati al numero 1) del primo comma dell'art. 577 cod. pen., come modificato dall'art. 2 della legge 11 gennaio 2018, n. 4». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 4 d.lgs. 274/2000_ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
-_Sezione mancante: da completare: nessun termine proprio o speciale dell'istituto (la sola prescrizione generale non basta)._
+- Querela (art. 597 c.p.): va proposta entro tre mesi dal giorno della notizia del fatto che costituisce il reato, salvo che la legge disponga altrimenti; non si può più proporre dopo la rinuncia espressa o tacita. — _art. 124 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Rimedi e forme
 - Se la persona offesa muore prima che sia decorso il termine per proporre la querela, o se si tratta di offesa alla memoria di un defunto, possono proporre querela i prossimi congiunti, l'adottante e l'adottato. — _art. 597 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il giudice, pronunciando nella causa, può, oltre ai provvedimenti disciplinari, ordinare la soppressione o la cancellazione, in tutto o in parte, delle scritture offensive, e assegnare alla persona offesa una somma a titolo di risarcimento del danno non patrimoniale. — _art. 598 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- art. 595 c.p.: competenza del giudice di pace (primo e secondo comma). Lo dice art. 4, comma 1, lett. a), d.lgs. 274/2000, che nomina l'articolo. — _art. 4 d.lgs. 274/2000_ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -51,11 +52,12 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Eccezioni e tranelli, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
+- Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
 - Corte costituzionale, n. 273/2009: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 380/1999: disponibile solo la massima; fatti e motivazione non letti.
 - 24 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 5, n. 40463/2026, Corte di Cassazione — penale, sez. 7, n. 39419/2026, Corte di Cassazione — penale, sez. 5, n. 38953/2026, Corte costituzionale, n. 127/2025, Corte costituzionale, n. 37/2024, Corte di Cassazione — penale, sez. 5, n. 14195/2026.
-- Pena, prescrizione, competenza, rito e procedibilità del reato non sono calcolati in automatico dal testo dell'articolo: vanno letti sulla norma (artt. 157 c.p., 4, 5, 33-bis e 550 c.p.p., art. 4 d.lgs. 274/2000).
+- Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
+- Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
 ## Fonti con versione
 - art. 595 c.p. (Diffamazione) — testo vigente, aggiornamento archivio 16/07/2026, versione `35f6b9e07b1e4936` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art595
@@ -64,6 +66,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 597 c.p. (Querela della persona offesa) — testo vigente, aggiornamento archivio 16/07/2026, versione `c8e2739b3a033149` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art597
 - art. 598 c.p. (Offese in scritti e discorsi pronunciati dinanzi alle Autorità giudiziarie o amministrative) — testo vigente, aggiornamento archivio n.d., versione `1cb1b57d97b43be7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art598
 - art. 599 c.p. (Provocazione) — testo vigente, aggiornamento archivio n.d., versione `298479d3a2bea934` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art599
+- art. 4 d.lgs. 274/2000 (Competenza per materia) — testo vigente, aggiornamento archivio n.d., versione `e708c73eaf78ff76` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2000-08-28;274~art4
+- art. 124 c.p. (Termine per proporre la querela) — testo vigente, aggiornamento archivio 16/07/2026, versione `10c433c455251474` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art124
 - Corte costituzionale, n. 181/2026 (testo integrale) — versione `cc1:757ee0395540` — https://www.cortecostituzionale.it/scheda-pronuncia/2026/181
 - Corte di Cassazione — penale, sez. 5, n. 4263/2026 (testo integrale) — versione `a9a949cf44886021` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026504263S&rows=1&wt=json
 - Corte costituzionale, n. 273/2009 (testo integrale) — versione `cc1:e9f9f72acde3` — https://www.cortecostituzionale.it/scheda-pronuncia/2009/273
@@ -81,3 +85,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r8 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:50, norma:cpp:550
+- r11 · 28/11/2026 13:09 · fonti cambiate: norma:cp:124, norma:dlgs274:4
+- r12 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti

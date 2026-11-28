@@ -1,7 +1,7 @@
 # Giustizia riparativa
 
-- ID: `ist-giustizia-riparativa` · materia: penale · revisione 10 · ultimo controllo 28/11/2026 12:59
-- Stato: lacune · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
+- ID: `ist-giustizia-riparativa` · materia: penale · revisione 11 · ultimo controllo 28/11/2026 13:13
+- Stato: verificata · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta all'autorità giudiziaria di invio al Centro per la giustizia riparativa.
 
@@ -28,7 +28,7 @@ _Sezione mancante: nessuna avvertenza della regola con norma citata verificata._
 - L'esito riparativo nei reati a querela vale come remissione tacita. — _art. 152 c.p._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
-_Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
+- L'invio al Centro per la giustizia riparativa è disposto con ordinanza dal giudice che procede, anche d'ufficio, in ogni stato e grado del procedimento; la richiesta dell'imputato o della vittima si propone personalmente o con procuratore speciale. — _art. 129-bis c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -48,7 +48,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Regola di Lex «pen_giustizia_riparativa»
 
 ## Limiti e lacune dichiarate
-- Sezioni senza fonte: Eccezioni e tranelli, Giudice e rito, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- Sezioni senza fonte: Eccezioni e tranelli, Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 6, n. 40013/2026, Corte di Cassazione — penale, sez. 7, n. 38879/2026, Corte di Cassazione — penale, sez. 1, n. 37425/2026, Corte di Cassazione — penale, sez. 5, n. 40471/2026, Corte di Cassazione — penale, sez. 2, n. 39695/2026, Corte di Cassazione — penale, sez. 7, n. 38774/2026.
 
 ## Fonti con versione
@@ -68,3 +68,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r8 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|151/2023, pronuncia:Corte di Cassazione — penale|37425/2026, pronuncia:Corte di Cassazione — penale|38879/2026
 - r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs206:33
+- r11 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti

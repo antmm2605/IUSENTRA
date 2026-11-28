@@ -1,6 +1,6 @@
 # Provvedimento d'urgenza (art. 700 c.p.c.)
 
-- ID: `ist-ricorso-700` · materia: cautelare e urgenza · revisione 17 · ultimo controllo 28/11/2026 12:59
+- ID: `ist-ricorso-700` · materia: cautelare e urgenza · revisione 18 · ultimo controllo 28/11/2026 13:13
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Ricorso ex art. 700 c.p.c. al giudice competente per il merito; se per il merito è competente il giudice di pace, al tribunale.
@@ -24,6 +24,7 @@
 
 ## Rimedi e forme
 - Chi teme che, nel tempo occorrente per far valere il diritto in via ordinaria, questo sia minacciato da un pregiudizio imminente e irreparabile può chiedere con ricorso i provvedimenti d'urgenza più idonei, fuori dei casi regolati dalle altre misure cautelari (residualità). — _art. 700 c.p.c._ (ancora letterale trovata nel testo vigente)
+- Prima della causa la domanda si propone al giudice competente per il merito; ma se per il merito è competente il giudice di pace (nel testo: «conciliatore»), il ricorso si propone al tribunale. — _art. 669-ter c.p.c._ (ancora letterale trovata nel testo vigente)
 
 ## Giudice e rito
 - Prima della causa la domanda cautelare si propone al giudice competente per il merito; ma se per il merito è competente il giudice di pace (nel testo: «conciliatore»), il ricorso d'urgenza si propone al tribunale. — _art. 669-ter c.p.c._ (ancora letterale trovata nel testo vigente)
@@ -51,7 +52,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - Sezioni senza fonte: Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 28907/2026, Corte di Cassazione — civile, sez. 2, n. 28294/2026, Corte di Cassazione — civile, sez. 1, n. 27959/2026, Corte costituzionale, n. 101/2026, Corte costituzionale, n. 40/2026, Corte costituzionale, n. 132/2025.
 - Voci tolte da «documenti» dopo la revisione giuridica (terza revisione, art. 669-ter, secondo comma): non pertinenti o errate.
-- Voci tolte da «rimedi» dopo la revisione giuridica (terza revisione, art. 669-ter, secondo comma): non pertinenti o errate.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
@@ -80,3 +80,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r15 · 26/11/2026 15:44 · contenuto delle regole cambiato con le stesse fonti
 - r16 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti
 - r17 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti
+- r18 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti

@@ -1,6 +1,6 @@
 # Associazioni di tipo mafioso anche straniere
 
-- ID: `ist-cp-associazioni-di-tipo-mafioso-anche-straniere` · materia: penale · revisione 9 · ultimo controllo 28/11/2026 13:13
+- ID: `ist-cp-associazioni-di-tipo-mafioso-anche-straniere` · materia: penale · revisione 9 · ultimo controllo 28/11/2026 13:22
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 416-bis c.p., art. 416-bis.1 c.p..

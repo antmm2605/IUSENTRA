@@ -1,6 +1,6 @@
 # Servitù acquistate per usucapione e per destinazione del padre di famiglia
 
-- ID: `ist-cc-servitu-acquistate-per-usucapione-e-per-destinazione-del-padre-di-f` · materia: diritti reali e condominio · revisione 8 · ultimo controllo 28/11/2026 13:13
+- ID: `ist-cc-servitu-acquistate-per-usucapione-e-per-destinazione-del-padre-di-f` · materia: diritti reali e condominio · revisione 8 · ultimo controllo 28/11/2026 13:22
 - Stato: lacune · fonti dirette: 2 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1061 c.c., art. 1062 c.c..

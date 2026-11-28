@@ -1,6 +1,6 @@
 # Memorie integrative art. 171-ter c.p.c.
 
-- ID: `ist-memorie-171ter` · materia: civile ordinario · revisione 15 · ultimo controllo 28/11/2026 13:13
+- ID: `ist-memorie-171ter` · materia: civile ordinario · revisione 15 · ultimo controllo 28/11/2026 13:22
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** deposito delle memorie integrative a quaranta, venti e dieci giorni prima dell'udienza di prima comparizione.

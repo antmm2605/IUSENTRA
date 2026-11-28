@@ -1,6 +1,6 @@
 # Perizia (c.p.p., artt. 220-233)
 
-- ID: `ist-cpp-perizia` · materia: procedura penale · revisione 10 · ultimo controllo 28/11/2026 13:13
+- ID: `ist-cpp-perizia` · materia: procedura penale · revisione 10 · ultimo controllo 28/11/2026 13:22
 - Stato: lacune · fonti dirette: 19 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 220 c.p.p., art. 221 c.p.p., art. 222 c.p.p., art. 223 c.p.p..

@@ -1,6 +1,6 @@
 # Rapina (c.p., art. 628)
 
-- ID: `ist-cp-rapina` · materia: penale · revisione 11 · ultimo controllo 28/11/2026 13:13
+- ID: `ist-cp-rapina` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 13:22
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 628 c.p..
@@ -11,7 +11,8 @@
 - «Hanno assaltato il mio negozio e portato via l'incasso.»
 
 ## Presupposti
-_Sezione mancante: nessuna regola con inquadramento ancorato al testo vigente._
+- Chiunque, per procurare a sé o ad altri un ingiusto profitto, mediante violenza alla persona o minaccia, s'impossessa della cosa mobile altrui, sottraendola a chi la detiene, è punito con la reclusione da cinque a dieci anni e con la multa da euro 927 a euro 2.500. Alla stessa pena soggiace chi adopera violenza o minaccia immediatamente dopo la sottrazione, per assicurare a sé o ad altri il possesso della cosa sottratta, o per procurare a sé o ad altri l'impunità. La pena è della reclusione da sei a venti anni e della multa da euro 2.000 a euro 4.000: 1) se la violenza o minaccia è commessa con armi o da persona travisata, o da più persone riunite; 2) se la violenza consiste nel porre taluno in stato di incapacità di volere o di agire. 3) se la violenza o minaccia è posta in essere da persona che fa parte dell'associazione di cui all'articolo 416-bis; 3-bis) se il fatto è commesso nei lu — _art. 628 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
+- Se concorrono due o più delle circostanze di cui al terzo comma del presente articolo, ovvero se una di tali circostanze concorre con altra fra quelle indicate nell'articolo 61, la pena è della reclusione da sette a venti anni e della multa da euro 2.500 a euro 4.000. — _art. 628 c.p._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - art. 628 c.p., quinto comma: Corte cost. n. 217/2023 ha dichiarato «l'illegittimità costituzionale dell'art. 628, quinto comma, del codice penale, nella parte in cui non consente di ritenere prevalente o equivalente la circostanza attenuante prevista dall'art. 89 cod. pen., allorché concorra con l'aggravante di cui al terzo comma, numero 3-bis), dello stesso art. 628». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 628 c.p._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
@@ -45,15 +46,15 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
-- Sezioni senza fonte: Presupposti, Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- art. 628 c.p.: la biblioteca avvisa che le note di Normattiva riportano modifiche che potrebbero non risultare nel testo stampato; le frasi dell'articolo non sono copiate nella scheda e il testo va letto con le note.
+- Sezioni senza fonte: Termini, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
+- art. 628 c.p.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato con le parole vigenti riportate dalle note («e' punito con la reclusione da cinque a dieci anni e con la multa da euro 927 a euro 2.500», note (277) e (296): l. 23 giugno 2017, n. 103, art. 1, comma 8, lett. a) (da quattro a dieci anni, multa da euro 927 a euro 2.500) e l. 26 aprile 2019, n. 36, art. 6, comma 1, lett. a) («quattro» sostituita da «cinque»)).
 - 4 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 4, n. 39570/2026, Corte costituzionale, n. 44/2026, Corte costituzionale, n. 45/2026, Corte costituzionale, n. 3/2026.
 - Sezione incompleta: competenza e rito sono scritti solo per gli articoli che la legge nomina per numero. Per gli altri 1 articoli dipendono dalla pena (artt. 5, 6, 33-bis, comma 2, e 550, comma 1, c.p.p.) e vanno letti sulla norma: la pena non si calcola in automatico.
 - Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
 - Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
 ## Fonti con versione
-- art. 628 c.p. (Rapina) — testo vigente, aggiornamento archivio n.d., versione `6f90c22a7fd5e20c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art628
+- art. 628 c.p. (Rapina) — testo vigente, aggiornamento archivio n.d., versione `262e8d730ba2dc16` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art628
 - art. 185 c.p. (Restituzioni e risarcimento del danno) — testo vigente, aggiornamento archivio n.d., versione `b7c0af0a619561d4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art185
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 
@@ -69,3 +70,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:50, norma:cpp:550
 - r10 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 13:22 · fonti cambiate: norma:cp:628

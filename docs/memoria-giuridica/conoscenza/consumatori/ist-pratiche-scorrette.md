@@ -1,6 +1,6 @@
 # Pratiche commerciali scorrette
 
-- ID: `ist-pratiche-scorrette` · materia: consumatori · revisione 10 · ultimo controllo 28/11/2026 13:13
+- ID: `ist-pratiche-scorrette` · materia: consumatori · revisione 10 · ultimo controllo 28/11/2026 13:22
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** segnalazione all'Autorità garante della concorrenza e del mercato; azione civile per i danni.

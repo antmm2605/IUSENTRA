@@ -1,6 +1,6 @@
 # Rateizzazione delle cartelle
 
-- ID: `ist-rateizzazione` · materia: tributario · revisione 10 · ultimo controllo 28/11/2026 13:13
+- ID: `ist-rateizzazione` · materia: tributario · revisione 10 · ultimo controllo 28/11/2026 13:22
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta di dilazione all'Agenzia delle entrate-Riscossione.

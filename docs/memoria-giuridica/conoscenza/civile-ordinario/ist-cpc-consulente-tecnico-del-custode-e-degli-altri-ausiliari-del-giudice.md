@@ -1,6 +1,6 @@
 # Consulente tecnico, custode e altri ausiliari del giudice
 
-- ID: `ist-cpc-consulente-tecnico-del-custode-e-degli-altri-ausiliari-del-giudice` · materia: civile ordinario · revisione 11 · ultimo controllo 28/11/2026 13:13
+- ID: `ist-cpc-consulente-tecnico-del-custode-e-degli-altri-ausiliari-del-giudice` · materia: civile ordinario · revisione 12 · ultimo controllo 28/11/2026 13:22
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 61 c.p.c., art. 62 c.p.c., art. 63 c.p.c., art. 64 c.p.c..
@@ -49,7 +49,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- art. 67 c.p.c.: la biblioteca avvisa che le note di Normattiva riportano modifiche che potrebbero non risultare nel testo stampato; le frasi dell'articolo non sono copiate nella scheda e il testo va letto con le note.
+- art. 67 c.p.c.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato con le parole vigenti riportate dalle note («pena pecuniaria da euro 250 a euro 500», nota (125): l. 18 giugno 2009, n. 69, art. 45, comma 8).
 - 16 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 21298/2026, Corte di Cassazione — civile, sez. 2, n. 20478/2026, Corte costituzionale, n. 128/1979, Corte costituzionale, n. 32/1974, Corte di Cassazione — civile, sez. L, n. 20956/2026, Corte costituzionale, n. 179/2025.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte costituzionale, n. 55/1964.
 
@@ -60,7 +60,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 64 c.p.c. (Responsabilità del consulente) — testo vigente, aggiornamento archivio n.d., versione `292bde0c69f5576c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art64
 - art. 65 c.p.c. (Custode) — testo vigente, aggiornamento archivio n.d., versione `c91f5fdb8cc2a09d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art65
 - art. 66 c.p.c. (Sostituzione del custode) — testo vigente, aggiornamento archivio n.d., versione `a56a7ff739c1b4aa` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art66
-- art. 67 c.p.c. (Responsabilità del custode) — testo vigente, aggiornamento archivio n.d., versione `616ba1aa6fa2fad5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art67
+- art. 67 c.p.c. (Responsabilità del custode) — testo vigente, aggiornamento archivio n.d., versione `d26ed5da438080a2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art67
 - art. 68 c.p.c. (Altri ausiliari) — testo vigente, aggiornamento archivio n.d., versione `cfc4ba291525c7f7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art68
 
 ## Cronologia delle revisioni
@@ -75,3 +75,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r9 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:59 · fonti cambiate: norma:ccii:25undecies, norma:ccii:4
 - r11 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 13:22 · fonti cambiate: norma:cpc:67

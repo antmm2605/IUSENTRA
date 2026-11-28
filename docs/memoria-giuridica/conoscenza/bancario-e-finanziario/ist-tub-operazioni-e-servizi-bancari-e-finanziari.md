@@ -1,6 +1,6 @@
 # Operazioni e servizi bancari e finanziari
 
-- ID: `ist-tub-operazioni-e-servizi-bancari-e-finanziari` · materia: bancario e finanziario · revisione 11 · ultimo controllo 28/11/2026 13:13
+- ID: `ist-tub-operazioni-e-servizi-bancari-e-finanziari` · materia: bancario e finanziario · revisione 12 · ultimo controllo 28/11/2026 13:22
 - Stato: lacune · fonti dirette: 13 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 115 d.lgs. 385/1993 (TUB), art. 116 d.lgs. 385/1993 (TUB), art. 116-bis d.lgs. 385/1993 (TUB), art. 117 d.lgs. 385/1993 (TUB).
@@ -14,9 +14,9 @@
 ## Presupposti
 - Le norme del presente titolo si applicano alle attività svolte nel territorio della Repubblica dalle banche e dagli intermediari finanziari. — _art. 115 d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Le banche e gli intermediari finanziari rendono noti in modo chiaro ai clienti i tassi di interesse, i prezzi e le altre condizioni economiche relative alle operazioni e ai servizi offerti, ivi compresi gli interessi di mora e le valute applicate per l'imputazione degli interessi. — _art. 116 d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
+- I contratti sono redatti per iscritto e un esemplare è consegnato ai clienti. — _art. 117 d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 - I contratti di apertura di credito possono prevedere, quali unici oneri a carico del cliente, una commissione onnicomprensiva, calcolata in maniera proporzionale rispetto alla somma messa a disposizione del cliente e alla durata dell'affidamento, e un tasso di interesse debitore sulle somme prelevate. — _art. 117-bis d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Nei contratti a tempo indeterminato può essere convenuta, con clausola approvata specificamente dal cliente, la facoltà di modificare unilateralmente i tassi, i prezzi e le altre condizioni previste dal contratto qualora sussista un giustificato motivo. — _art. 118 d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
-- Nei rapporti al portatore la comunicazione è effettuata secondo le modalità stabilite dal CICR. La modifica si intende approvata ove il cliente non receda, senza spese, dal contratto entro la data prevista per la sua applicazione. — _art. 118 d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - Le disposizioni del presente capo, a meno che siano espressamente richiamate, non si applicano ai contratti di credito disciplinati dai capi I-bis e II e ai servizi di pagamento disciplinati dal capo II-bis. — _art. 115 d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
@@ -33,11 +33,11 @@
 - Nel caso in cui la surrogazione non si perfezioni entro il termine di trenta giorni lavorativi , per cause dovute al finanziatore originario, quest'ultimo è comunque tenuto a risarcire il cliente in misura pari all'1 per cento del valore del finanziamento per ciascun mese o frazione di mese di ritardo. — _art. 120-quater d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
+- Nel caso di inosservanza della forma prescritta il contratto è nullo. — _art. 117 d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
+- I contratti difformi sono nulli. — _art. 117 d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 - Le clausole che prevedono oneri diversi o non conformi rispetto a quanto stabilito nei commi 1 e 2 sono nulle. — _art. 117-bis d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 - In tale caso, in sede di liquidazione del rapporto, il cliente ha diritto all'applicazione delle condizioni precedentemente praticate. 2-bis. — _art. 118 d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 - In caso di recesso il cliente ha diritto, in sede di liquidazione del rapporto, all'applicazione delle condizioni precedentemente praticate, anche con riferimento al tasso di interesse e tenendo conto, ove necessario, dell'ultimo valore disponibile dell'indice di riferimento. — _art. 118-bis d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
-- In mancanza di opposizione scritta da parte del cliente, gli estratti conto e le altre comunicazioni periodiche alla clientela si intendono approvati trascorsi sessanta giorni dal ricevimento. — _art. 119 d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
-- Il cliente ha diritto di recedere in ogni momento da un contratto a tempo indeterminato senza penalità e senza spese. — _art. 120-bis d.lgs. 385/1993 (TUB)_ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Giudice e rito
 _Sezione mancante: da completare: nessuna norma propria o speciale su giudice e rito (la sola norma generale della materia non basta)._
@@ -60,7 +60,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- art. 117 d.lgs. 385/1993 (TUB): la biblioteca avvisa che le note di Normattiva riportano modifiche che potrebbero non risultare nel testo stampato; le frasi dell'articolo non sono copiate nella scheda e il testo va letto con le note.
 - 8 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 256/1999, Corte di Cassazione — civile, sez. 1, n. 28503/2026, Corte costituzionale, n. 170/2023, Corte di Cassazione — civile, sez. 1, n. 29225/2026, Corte di Cassazione — civile, sez. 1, n. 28897/2026, Corte costituzionale, n. 341/2007.
 - art. 120 d.lgs. 385/1993 (TUB): Corte cost. n. 425/2000 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 14 dicembre 2010, n. 218, nel modificare il D.Lgs. 13 agosto…)); non è riportata come regola attuale.
 
@@ -91,3 +90,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 26/11/2026 10:59 · fonti cambiate: norma:dlgs206:33
 - r10 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 13:22 · contenuto delle regole cambiato con le stesse fonti

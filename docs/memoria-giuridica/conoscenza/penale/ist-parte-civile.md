@@ -1,6 +1,6 @@
 # Costituzione di parte civile
 
-- ID: `ist-parte-civile` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 13:13
+- ID: `ist-parte-civile` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 13:22
 - Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** dichiarazione di costituzione di parte civile depositata o presentata in udienza, con procura speciale.

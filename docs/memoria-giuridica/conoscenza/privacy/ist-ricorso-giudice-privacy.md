@@ -1,6 +1,6 @@
 # Ricorso al giudice per violazione dei dati personali
 
-- ID: `ist-ricorso-giudice-privacy` · materia: privacy · revisione 10 · ultimo controllo 28/11/2026 13:13
+- ID: `ist-ricorso-giudice-privacy` · materia: privacy · revisione 10 · ultimo controllo 28/11/2026 13:22
 - Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso al tribunale (rito del lavoro) del luogo del titolare o dell'interessato.

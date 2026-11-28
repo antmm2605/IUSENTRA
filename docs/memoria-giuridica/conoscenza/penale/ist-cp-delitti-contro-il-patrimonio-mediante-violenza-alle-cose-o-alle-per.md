@@ -1,6 +1,6 @@
 # Delitti contro il patrimonio mediante violenza alle cose o alle persone
 
-- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-violenza-alle-cose-o-alle-per` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 13:13
+- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-violenza-alle-cose-o-alle-per` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 13:22
 - Stato: lacune · fonti dirette: 32 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 624 c.p., art. 624-bis c.p., art. 625 c.p., art. 625-bis c.p..
@@ -85,9 +85,9 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- art. 625 c.p.: la biblioteca avvisa che le note di Normattiva riportano modifiche che potrebbero non risultare nel testo stampato; le frasi dell'articolo non sono copiate nella scheda e il testo va letto con le note.
-- art. 628 c.p.: la biblioteca avvisa che le note di Normattiva riportano modifiche che potrebbero non risultare nel testo stampato; le frasi dell'articolo non sono copiate nella scheda e il testo va letto con le note.
-- art. 639 c.p.: la biblioteca avvisa che le note di Normattiva riportano modifiche che potrebbero non risultare nel testo stampato; le frasi dell'articolo non sono copiate nella scheda e il testo va letto con le note.
+- art. 625 c.p.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato con le parole vigenti riportate dalle note («della reclusione da due a sei anni e della multa da euro 927 a euro 1.500», nota (277): l. 23 giugno 2017, n. 103, art. 1, comma 7).
+- art. 628 c.p.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato con le parole vigenti riportate dalle note («e' punito con la reclusione da cinque a dieci anni e con la multa da euro 927 a euro 2.500», note (277) e (296): l. 23 giugno 2017, n. 103, art. 1, comma 8, lett. a) (da quattro a dieci anni, multa da euro 927 a euro 2.500) e l. 26 aprile 2019, n. 36, art. 6, comma 1, lett. a) («quattro» sostituita da «cinque»)).
+- art. 639 c.p.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato con le parole vigenti riportate dalle note («con la multa fino a euro 309», nota (351): l. 22 gennaio 2024, n. 6, art. 4, comma 1, lett. a)).
 - 37 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 4, n. 40630/2026, Corte di Cassazione — penale, sez. 7, n. 40376/2026, Corte costituzionale, n. 96/2026, Corte costituzionale, n. 193/2025, Corte costituzionale, n. 171/2025, Corte di Cassazione — penale, sez. 4, n. 40632/2026.
 - Sezione incompleta: competenza e rito sono scritti solo per gli articoli che la legge nomina per numero (art. 625 c.p., art. 626 c.p., art. 631 c.p., art. 632 c.p., art. 633 c.p., art. 635 c.p., art. 636 c.p., art. 637 c.p., art. 638 c.p., art. 639 c.p.). Per gli altri 14 articoli dipendono dalla pena (artt. 5, 6, 33-bis, comma 2, e 550, comma 1, c.p.p.) e vanno letti sulla norma: la pena non si calcola in automatico.
 - Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
@@ -96,10 +96,10 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Fonti con versione
 - art. 624 c.p. (Furto) — testo vigente, aggiornamento archivio n.d., versione `751cab3c376fc2d9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art624
 - art. 624-bis c.p. (Furto in abitazione , furto con strappo e furto con destrezza in casi particolari) — testo vigente, aggiornamento archivio n.d., versione `4e10001328a5f765` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art624bis
-- art. 625 c.p. (Circostanze aggravanti) — testo vigente, aggiornamento archivio n.d., versione `8a048917b3a4157e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art625
+- art. 625 c.p. (Circostanze aggravanti) — testo vigente, aggiornamento archivio n.d., versione `d0058a7192bceb06` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art625
 - art. 625-bis c.p. (Circostanze attenuanti) — testo vigente, aggiornamento archivio n.d., versione `04a8407054c5e567` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art625bis
 - art. 626 c.p. (Furti minori) — testo vigente, aggiornamento archivio n.d., versione `187af81eed93245e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art626
-- art. 628 c.p. (Rapina) — testo vigente, aggiornamento archivio n.d., versione `6f90c22a7fd5e20c` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art628
+- art. 628 c.p. (Rapina) — testo vigente, aggiornamento archivio n.d., versione `262e8d730ba2dc16` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art628
 - art. 628-bis c.p. (Rapina aggravata commessa da un gruppo organizzato) — testo vigente, aggiornamento archivio n.d., versione `c54f7b55781e9e5a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art628bis
 - art. 629 c.p. (Estorsione) — testo vigente, aggiornamento archivio n.d., versione `9cadb0f9f5a3d9bf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art629
 - art. 630 c.p. (Sequestro di persona a scopo di estorsione) — testo vigente, aggiornamento archivio n.d., versione `e5e5a38b5e00ecd7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art630
@@ -119,7 +119,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 636 c.p. (Introduzione o abbandono di animali nel fondo altrui e pascolo abusivo) — testo vigente, aggiornamento archivio n.d., versione `1be67ef271c5faf6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art636
 - art. 637 c.p. (Ingresso abusivo nel fondo altrui) — testo vigente, aggiornamento archivio n.d., versione `f7c23efac09b506e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art637
 - art. 638 c.p. (Uccisione o danneggiamento di animali altrui) — testo vigente, aggiornamento archivio n.d., versione `e58848bc65e58099` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art638
-- art. 639 c.p. (Deturpamento e imbrattamento di cose altrui) — testo vigente, aggiornamento archivio n.d., versione `f5c763158ae3c480` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art639
+- art. 639 c.p. (Deturpamento e imbrattamento di cose altrui) — testo vigente, aggiornamento archivio n.d., versione `2a336d47a784e549` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art639
 - art. 639-bis c.p. (Casi di esclusione della perseguibilità a querela) — testo vigente, aggiornamento archivio n.d., versione `5ecfcc888129c03e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art639bis
 - art. 639-ter c.p. (Circostanze attenuanti) — testo vigente, aggiornamento archivio n.d., versione `0a0e66f26a2e2055` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art639ter
 - art. 4 d.lgs. 274/2000 (Competenza per materia) — testo vigente, aggiornamento archivio n.d., versione `e708c73eaf78ff76` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2000-08-28;274~art4
@@ -141,3 +141,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r11 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 28/11/2026 13:09 · fonti cambiate: norma:cp:124, norma:cpp:550, norma:dlgs274:4
 - r13 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 28/11/2026 13:22 · fonti cambiate: norma:cp:625, norma:cp:628, norma:cp:639

@@ -657,10 +657,23 @@ def _testo_non_aggiornato() -> frozenset[str]:
         return frozenset()
 
 
+CONSOLIDATE = Path(__file__).resolve().parents[1] / "harness" / "dati" / "norme_consolidate.json"
+
+
+@lru_cache(maxsize=1)
+def norme_consolidate() -> dict[str, dict]:
+    """Esito del consolidamento degli articoli stampati senza le ultime modifiche (scripts/lex_harness_norme_consolidate.py)."""
+    try:
+        return json.loads(CONSOLIDATE.read_text(encoding="utf-8")).get("norme", {})
+    except (OSError, ValueError):
+        return {}
+
+
 def testo_non_aggiornato(chiave: str) -> bool:
-    """La biblioteca avvisa che «le note riportano modifiche che potrebbero non risultare nel testo» dell'articolo: le
-    sue frasi non si copiano nelle schede (art. 646 c.p.: la pena stampata è quella anteriore alla l. 3/2019)."""
-    return chiave in _testo_non_aggiornato()
+    """La biblioteca avvisa che «le note riportano modifiche che potrebbero non risultare nel testo» dell'articolo e il
+    registro di Lex non è stato ancora consolidato (o la modifica è dubbia): le sue frasi non si copiano nelle schede.
+    Un articolo «consolidata» o «gia_vigente» ha nel registro le parole vigenti e si usa normalmente."""
+    return chiave in _testo_non_aggiornato() and norme_consolidate().get(chiave, {}).get("stato") not in ("consolidata", "gia_vigente")
 
 
 def pronunce(chiave: str) -> list[dict]:

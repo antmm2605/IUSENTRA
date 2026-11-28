@@ -1,6 +1,6 @@
 # Opposizione all'ordinanza-ingiunzione (l. 689/1981, art. 6 d.lgs. 150/2011)
 
-- ID: `ist-ordinanza-ingiunzione` · materia: violazioni amministrative · revisione 15 · ultimo controllo 28/11/2026 13:13
+- ID: `ist-ordinanza-ingiunzione` · materia: violazioni amministrative · revisione 16 · ultimo controllo 28/11/2026 13:22
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso in opposizione all'ordinanza-ingiunzione (art. 22 l. 689/1981, art. 6 d.lgs. 150/2011) entro trenta giorni dalla notificazione; non è un'opposizione a decreto ingiuntivo.
@@ -49,7 +49,6 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (giudice_rito): La regola «sanzione non solo pecuniaria = tribunale» è data senza la sua eccezione: per le violazioni del codice della strada, della legge sugli assegni (r.d. 1736/1933) e della l. 386/1990 resta competente il giudice di pace anche se è applicata una sanzione accessoria (sospensione della patente, divieto di emettere assegni). Sono proprio i casi più frequenti di ordinanza-ingiunzione del prefetto
 - Sezioni senza fonte: Prove e oneri, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- art. 22 l. 689/1981: la biblioteca avvisa che le note di Normattiva riportano modifiche che potrebbero non risultare nel testo stampato; le frasi dell'articolo non sono copiate nella scheda e il testo va letto con le note.
 - 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. U, n. 27426/2026, Corte di Cassazione — civile, sez. 3, n. 27788/2026, Corte di Cassazione — civile, sez. L, n. 26111/2026, Corte costituzionale, n. 266/2022, Corte costituzionale, n. 95/2022, Corte costituzionale, n. 189/2018.
 - Voci tolte da «giudice_rito» dopo la revisione giuridica (terza revisione, eccezione del codice della strada): non pertinenti o errate.
 - art. 22 l. 689/1981: Corte cost. n. 62/1992 riguarda un testo anteriore (il comma colpito risulta modificato dopo la pronuncia (Il D.Lgs. 30 dicembre 1999, n.507 (in S.O. n.233 relativo alla G.U. 31…)); non è riportata come regola attuale.
@@ -75,3 +74,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r13 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 28/11/2026 12:59 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
+- r16 · 28/11/2026 13:22 · contenuto delle regole cambiato con le stesse fonti

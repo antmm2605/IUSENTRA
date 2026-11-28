@@ -1,6 +1,6 @@
 # Delitti contro il patrimonio mediante frode
 
-- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-frode` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 13:13
+- ID: `ist-cp-delitti-contro-il-patrimonio-mediante-frode` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 13:22
 - Stato: lacune · fonti dirette: 21 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 640 c.p., art. 640-bis c.p., art. 640-ter c.p., art. 640-quater c.p..
@@ -60,7 +60,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- art. 646 c.p.: la biblioteca avvisa che le note di Normattiva riportano modifiche che potrebbero non risultare nel testo stampato; le frasi dell'articolo non sono copiate nella scheda e il testo va letto con le note.
+- art. 646 c.p.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato con le parole vigenti riportate dalle note («con la reclusione da due a cinque anni e con la multa da euro 1.000 a euro 3.000», nota (294): l. 9 gennaio 2019, n. 3, art. 1, comma 1, lett. u)).
 - 41 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 2, n. 40584/2026, Corte di Cassazione — penale, sez. 1, n. 40457/2026, Corte di Cassazione — penale, sez. 1, n. 40468/2026, Corte costituzionale, n. 4/2023, Corte costituzionale, n. 184/2018, Corte costituzionale, n. 85/2011.
 - Sezione incompleta: competenza e rito sono scritti solo per gli articoli che la legge nomina per numero (art. 640 c.p., art. 642 c.p., art. 644 c.p., art. 646 c.p., art. 648 c.p.). Per gli altri 9 articoli dipendono dalla pena (artt. 5, 6, 33-bis, comma 2, e 550, comma 1, c.p.p.) e vanno letti sulla norma: la pena non si calcola in automatico.
 - Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
@@ -78,7 +78,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 644 c.p. (Usura) — testo vigente, aggiornamento archivio n.d., versione `2c996a81f88e560e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art644
 - art. 644-ter c.p. (Prescrizione del reato di usura) — testo vigente, aggiornamento archivio n.d., versione `674f9e367206a63b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art644ter
 - art. 645 c.p. (Frode in emigrazione) — testo vigente, aggiornamento archivio n.d., versione `453e3f8af21e3b06` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art645
-- art. 646 c.p. (Appropriazione indebita) — testo vigente, aggiornamento archivio n.d., versione `7ac0f45925318305` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art646
+- art. 646 c.p. (Appropriazione indebita) — testo vigente, aggiornamento archivio n.d., versione `e2412a29c71debce` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art646
 - art. 648 c.p. (Ricettazione) — testo vigente, aggiornamento archivio n.d., versione `4da1df32f4b710ac` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art648
 - art. 648-bis c.p. (Riciclaggio) — testo vigente, aggiornamento archivio n.d., versione `a1b9af4508719f7a` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art648bis
 - art. 648-ter c.p. (Impiego di denaro, beni o utilità di provenienza illecita) — testo vigente, aggiornamento archivio n.d., versione `8c2baed9c96d7c56` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art648ter
@@ -102,3 +102,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33ter, norma:cpp:550
 - r11 · 28/11/2026 13:09 · fonti cambiate: norma:cp:124, norma:cpp:33bis, norma:cpp:550
 - r12 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 28/11/2026 13:22 · fonti cambiate: norma:cp:646

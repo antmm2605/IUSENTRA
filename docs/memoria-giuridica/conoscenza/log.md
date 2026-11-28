@@ -59299,3 +59299,141 @@ rinominate: 0
 invariate: 780
 ritirate: 0
 schede: 781
+
+## [2026-11-28T13:15:30+01:00] lint | controllo della wiki
+event_id: 8fe8592cca705af7fe82
+status: completato
+schede: 786
+senza_fonti: 0
+norma_abrogata: 0
+collegamento_rotto: 0
+riesame_scaduto: 0
+
+## [2026-11-28T13:22:46+01:00] aggiornamento | Opposizione all'ordinanza-ingiunzione (l. 689/1981, art. 6 d.lgs. 150/2011)
+event_id: 4607767b0a9e20842f95
+scheda: ist-ordinanza-ingiunzione
+status: completato
+revision: 15 -> 16
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T13:22:46+01:00] aggiornamento | Riconoscimento dei figli nati fuori dal matrimonio
+event_id: 5b7c344fbba45c90461a
+scheda: ist-cc-riconoscimento-dei-figli-nati-fuori-dal-matrimonio
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:cc:252
+fonti_cambiate: norma:cc:252
+
+## [2026-11-28T13:22:46+01:00] aggiornamento | Tutore e protutore
+event_id: 0f3386a2a1ef3303cb3f
+scheda: ist-cc-tutore-e-del-protutore
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:cc:348, norma:cc:350, norma:cc:356
+fonti_cambiate: norma:cc:348, norma:cc:350, norma:cc:356
+
+## [2026-11-28T13:22:46+01:00] aggiornamento | Affiliazione e affidamento
+event_id: a332c768eae38789d959
+scheda: ist-cc-affiliazione-e-dell-affidamento
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cc:401
+fonti_cambiate: norma:cc:401
+
+## [2026-11-28T13:22:46+01:00] aggiornamento | Interdizione, inabilitazione e incapacità naturale
+event_id: 88e0c8718569a2bf3658
+scheda: ist-cc-interdizione-della-inabilitazione-e-della-incapacita-naturale
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:cc:417
+fonti_cambiate: norma:cc:417
+
+## [2026-11-28T13:22:46+01:00] aggiornamento | Rappresentazione (c.c., artt. 467-469)
+event_id: fb682275b62e1fc288d9
+scheda: ist-cc-rappresentazione
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: norma:cc:468
+fonti_cambiate: norma:cc:468
+
+## [2026-11-28T13:22:46+01:00] aggiornamento | Conferimenti e quote
+event_id: e24ab7f46464cb4fb12c
+scheda: ist-cc-conferimenti-e-delle-quote
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:cc:2465
+fonti_cambiate: norma:cc:2465
+
+## [2026-11-28T13:22:46+01:00] aggiornamento | Consulente tecnico, custode e altri ausiliari del giudice
+event_id: 934bac0f85c35237a5dc
+scheda: ist-cpc-consulente-tecnico-del-custode-e-degli-altri-ausiliari-del-giudice
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:cpc:67
+fonti_cambiate: norma:cpc:67
+
+## [2026-11-28T13:22:46+01:00] aggiornamento | Poteri del giudice
+event_id: 90348a2d72c97c17651f
+scheda: ist-cpc-poteri-del-giudice
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: norma:cpc:118
+fonti_cambiate: norma:cpc:118
+
+## [2026-11-28T13:22:46+01:00] aggiornamento | Delitti contro il patrimonio mediante violenza alle cose o alle persone
+event_id: 6d15fcb0a293979c87c1
+scheda: ist-cp-delitti-contro-il-patrimonio-mediante-violenza-alle-cose-o-alle-per
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: norma:cp:625, norma:cp:628, norma:cp:639
+fonti_cambiate: norma:cp:625, norma:cp:628, norma:cp:639
+
+## [2026-11-28T13:22:46+01:00] aggiornamento | Furto in abitazione, furto con strappo e furto con destrezza in casi particolari
+event_id: de3942bf1c57602ce386
+scheda: ist-cp-furto-in-abitazione-furto-con-strappo-e-furto-con-destrezza-in-casi
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:cp:625
+fonti_cambiate: norma:cp:625
+
+## [2026-11-28T13:22:46+01:00] aggiornamento | Rapina (c.p., art. 628)
+event_id: f22bd668ad668e7e8628
+scheda: ist-cp-rapina
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:cp:628
+fonti_cambiate: norma:cp:628
+
+## [2026-11-28T13:22:46+01:00] aggiornamento | Delitti contro il patrimonio mediante frode
+event_id: c381e4d05f9888f59586
+scheda: ist-cp-delitti-contro-il-patrimonio-mediante-frode
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: norma:cp:646
+fonti_cambiate: norma:cp:646
+
+## [2026-11-28T13:22:46+01:00] aggiornamento | Appropriazione indebita
+event_id: d7e429f9b3af25c3c986
+scheda: ist-cp-appropriazione-indebita
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:cp:646, norma:cp:120
+fonti_cambiate: norma:cp:646
+fonti_aggiunte: norma:cp:120
+
+## [2026-11-28T13:22:46+01:00] aggiornamento | Operazioni e servizi bancari e finanziari
+event_id: 15e05d0fc17c50026d1b
+scheda: ist-tub-operazioni-e-servizi-bancari-e-finanziari
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T13:22:46+01:00] controllo | passaggio di controllo
+event_id: 09437eb848c028246a98
+status: completato
+generate: 0
+aggiornate: 15
+rinominate: 0
+invariate: 766
+ritirate: 0
+schede: 781

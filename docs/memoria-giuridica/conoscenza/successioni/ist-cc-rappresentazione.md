@@ -1,6 +1,6 @@
 # Rappresentazione (c.c., artt. 467-469)
 
-- ID: `ist-cc-rappresentazione` · materia: successioni · revisione 13 · ultimo controllo 28/11/2026 13:13
+- ID: `ist-cc-rappresentazione` · materia: successioni · revisione 14 · ultimo controllo 28/11/2026 13:22
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 467 c.c., art. 468 c.c., art. 469 c.c..
@@ -14,9 +14,9 @@
 ## Presupposti
 - La rappresentazione fa subentrare i discendenti ... nel luogo e nel grado del loro ascendente, in tutti i casi in cui questi non può o non vuole accettare l'eredità o il legato. — _art. 467 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Si ha rappresentazione nella successione testamentaria quando il testatore non ha provveduto per il caso in cui l'istituto non possa o non voglia accettare la eredità o il legato, e sempre che non si tratti di legato di usufrutto o di altro diritto di natura personale. — _art. 467 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- La rappresentazione ha luogo, nella linea retta, a favore dei discendenti dei figli anche adottivi, e, nella linea collaterale, a favore dei discendenti dei fratelli e delle sorelle del defunto. 223 I discendenti possono succedere per rappresentazione anche se hanno rinunziato all'eredità della persona in luogo della quale subentrano, o sono incapaci o indegni di succedere rispetto a questa. — _art. 468 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - La rappresentazione ha luogo in infinito, siano uguali o disuguali il grado dei discendenti e il loro numero in ciascuna stirpe. — _art. 469 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Quando vi è rappresentazione, la divisione si fa per stirpi. — _art. 469 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Se uno stipite ha prodotto più rami, la suddivisione avviene per stirpi anche in ciascun ramo, e per capi tra i membri del medesimo ramo. — _art. 469 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - art. 467 c.c.: Corte cost. n. 79/1969 ha dichiarato «l'illegittimità costituzionale del presente articolo "limitatamente alla parte in cui esclude dalla rappresentazione il figlio naturale di chi, figlio o fratello del de cuius, non potendo o non volendo accettare, non lasci o non abbia discendenti legittimi». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 467 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
@@ -49,13 +49,13 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Termini, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- art. 468 c.c.: la biblioteca avvisa che le note di Normattiva riportano modifiche che potrebbero non risultare nel testo stampato; le frasi dell'articolo non sono copiate nella scheda e il testo va letto con le note.
+- art. 468 c.c.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato con le parole vigenti riportate dalle note («dei discendenti dei figli anche adottivi, e,», nota (223): d.lgs. 28 dicembre 2013, n. 154, art. 68).
 - 9 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 8579/2026, Corte costituzionale, n. 15/2006, Corte costituzionale, n. 259/1993, Corte costituzionale, n. 71/1976, Corte di Cassazione — civile, sez. 2, n. 8191/2024, Corte costituzionale, n. 15/2006.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 467 c.c. (Rappresentazione) — testo vigente, aggiornamento archivio n.d., versione `b5739492eefb866f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art467
-- art. 468 c.c. (Soggetti) — testo vigente, aggiornamento archivio n.d., versione `85ae81244864cdc6` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art468
+- art. 468 c.c. (Soggetti) — testo vigente, aggiornamento archivio n.d., versione `99486b73d963b5e1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art468
 - art. 469 c.c. (Estensione del diritto di rappresentazione. Divisione) — testo vigente, aggiornamento archivio n.d., versione `72dda344aff96dd4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art469
 
 ## Cronologia delle revisioni
@@ -72,3 +72,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r11 · 26/11/2026 10:59 · fonti cambiate: norma:cc:2942, norma:cpc:25, norma:cpc:409, norma:dlgs206:141quater
 - r12 · 26/11/2026 15:16 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 28/11/2026 13:22 · fonti cambiate: norma:cc:468

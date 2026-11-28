@@ -1000,14 +1000,29 @@ def test_lotto_2_penale_procedibilita_e_competenza_solo_con_fonte_certa():
     assert any("solo prima della condanna" in t for t in _voci("ist-remissione-querela", "termini"))
 
 
-def test_articoli_con_modifiche_non_consolidate_non_sono_copiati():
-    """Art. 646 c.p.: Normattiva stampa ancora la pena anteriore alla l. 3/2019 e avvisa che le note hanno modifiche che
-    potrebbero non risultare nel testo. Le frasi di questi articoli non entrano nelle schede."""
+def test_articoli_stampati_senza_le_ultime_modifiche_consolidati_alla_fonte():
+    """Art. 646 c.p.: Normattiva stampa ancora la pena anteriore alla l. 3/2019 e riporta la modifica solo nella nota.
+    Nel registro di Lex il testo porta le parole vigenti, con la nota come fonte; i casi dubbi restano fuori dalle schede."""
     from lex.conoscenza import correzioni
     from lex.conoscenza.testo_norme import frasi
+    from lex.harness.norme import contiene
 
-    assert correzioni.testo_non_aggiornato("cp:646") and not correzioni.testo_non_aggiornato("cp:640")
-    assert frasi("cp:646") == [] and frasi("cp:640")
+    cons = correzioni.norme_consolidate()
+    assert sum(v["stato"] == "consolidata" for v in cons.values()) == 15 and cons["cp:646"]["modifiche"][0]["fonte"].startswith("nota (294)")
+    for chiave, vigenti, stampate in (
+            ("cp:646", "con la reclusione da due a cinque anni e con la multa da euro 1.000 a euro 3.000", "reclusione fino a tre anni"),
+            ("cp:628", "con la reclusione da cinque a dieci anni e con la multa da euro 927 a euro 2.500", "reclusione da tre a dieci anni"),
+            ("cp:625", "della reclusione da due a sei anni e della multa da euro 927 a euro 1.500", "reclusione da uno a sei anni"),
+            ("cp:639", "con la multa fino a euro 309", "multa fino a lire mille"),
+            ("cc:343", "responsabilita' genitoriale", "patria potesta'"),
+            ("cpc:67", "pena pecuniaria da euro 250 a euro 500", "non superiore a lire cinquemila")):
+        assert contiene(chiave, vigenti) and not correzioni.testo_non_aggiornato(chiave), chiave
+        corpo = __import__("lex.harness.norme", fromlist=["testo_norma"]).testo_norma(chiave).testo.split("AGGIORNAMENTO")[0]
+        assert stampate not in " ".join(corpo.split()), chiave
+    assert not correzioni.testo_non_aggiornato("l689:22") and not correzioni.testo_non_aggiornato("tub:117")     # falsi allarmi
+    # Casi dubbi: la nota non combacia con il testo stampato; nessuna frase copiata.
+    for chiave in ("dlgs165:34bis", "dlgs285:121", "dlgs285:123"):
+        assert correzioni.testo_non_aggiornato(chiave) and frasi(chiave) == [], chiave
     for s in consultazione.schede():
         for z in s["sezioni"].values():
             for v in z["voci"]:

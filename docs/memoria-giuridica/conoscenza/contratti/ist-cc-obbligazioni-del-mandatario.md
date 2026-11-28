@@ -1,6 +1,6 @@
 # Obbligazioni del mandatario
 
-- ID: `ist-cc-obbligazioni-del-mandatario` · materia: contratti · revisione 8 · ultimo controllo 28/11/2026 13:13
+- ID: `ist-cc-obbligazioni-del-mandatario` · materia: contratti · revisione 8 · ultimo controllo 28/11/2026 13:22
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1710 c.c., art. 1711 c.c., art. 1712 c.c., art. 1713 c.c..

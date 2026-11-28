@@ -1,6 +1,6 @@
 # Interdizione, inabilitazione e incapacità naturale
 
-- ID: `ist-cc-interdizione-della-inabilitazione-e-della-incapacita-naturale` · materia: famiglia e minori · revisione 9 · ultimo controllo 28/11/2026 13:13
+- ID: `ist-cc-interdizione-della-inabilitazione-e-della-incapacita-naturale` · materia: famiglia e minori · revisione 10 · ultimo controllo 28/11/2026 13:22
 - Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 414 c.c., art. 415 c.c., art. 416 c.c., art. 417 c.c..
@@ -16,7 +16,7 @@
 - Il maggiore di età infermo di mente, lo stato del quale non è talmente grave da far luogo all'interdizione, può essere inabilitato. — _art. 415 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Possono infine essere inabilitati il sordomuto e il cieco dalla nascita o dalla prima infanzia, se non hanno ricevuto un'educazione sufficiente, salva l'applicazione dell'art. 414 quando risulta che essi sono del tutto incapaci di provvedere ai propri interessi. — _art. 415 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il minore non emancipato può essere interdetto o inabilitato nell'ultimo anno della sua minore età. — _art. 416 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Promosso il giudizio d'interdizione, può essere dichiarata anche d'ufficio l'inabilitazione per infermità di mente. — _art. 418 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- L'interdizione e l'inabilitazione possono essere promosse dalle persone indicate negli articoli 414 e 415, dal coniuge, dalla persona stabilmente convivente, dai parenti entro il quarto grado, dagli affini entro il secondo grado, dal tutore o curatore ovvero dal pubblico ministero. — _art. 417 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - L'interdizione e l'inabilitazione producono i loro effetti dal giorno della pubblicazione della sentenza, salvo il caso previsto dall'art. 416. — _art. 421 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -56,7 +56,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- art. 417 c.c.: la biblioteca avvisa che le note di Normattiva riportano modifiche che potrebbero non risultare nel testo stampato; le frasi dell'articolo non sono copiate nella scheda e il testo va letto con le note.
+- art. 417 c.c.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato con le parole vigenti riportate dalle note («responsabilita' genitoriale», nota (223): d.lgs. 28 dicembre 2013, n. 154 («potestà dei genitori» sostituita da «responsabilità genitoriale»), art. 63).
 - 15 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. L, n. 1115/2024, Corte di Cassazione — penale, sez. 1, n. 30908/2022, Corte costituzionale, n. 88/2022, Corte costituzionale, n. 196/2012, Corte costituzionale, n. 126/2012, Corte costituzionale, n. 440/2005.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
@@ -64,7 +64,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 414 c.c. (Persone che possono essere interdette) — testo vigente, aggiornamento archivio n.d., versione `ddd1af99be321a61` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art414
 - art. 415 c.c. (Persone che possono essere inabilitate) — testo vigente, aggiornamento archivio n.d., versione `1d43e6322a273dab` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art415
 - art. 416 c.c. (Interdizione e inabilitazione nell'ultimo anno di minore età) — testo vigente, aggiornamento archivio n.d., versione `4d3a4a4437524495` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art416
-- art. 417 c.c. (Istanza d'interdizione o d'inabilitazione) — testo vigente, aggiornamento archivio n.d., versione `c5a6a78aa21b9c2e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art417
+- art. 417 c.c. (Istanza d'interdizione o d'inabilitazione) — testo vigente, aggiornamento archivio n.d., versione `90214c8f0c86dca5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art417
 - art. 418 c.c. (Poteri dell'autorità giudiziaria) — testo vigente, aggiornamento archivio n.d., versione `1655b76f306c9326` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art418
 - art. 419 c.c. (Mezzi istruttori e provvedimenti provvisori) — testo vigente, aggiornamento archivio n.d., versione `a8f96a31f63d4596` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art419
 - art. 421 c.c. (Decorrenza degli effetti dell'interdizione e dell'inabilitazione) — testo vigente, aggiornamento archivio n.d., versione `fe88ab5f81084cf7` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art421
@@ -91,3 +91,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte costituzionale|126/2012, pronuncia:Corte costituzionale|196/2012, pronuncia:Corte costituzionale|440/2005, pronuncia:Corte costituzionale|88/2022, pronuncia:Corte di Cassazione — civile|19525/2023, pronuncia:Corte di Cassazione — penale|30908/2022
 - r8 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r9 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 28/11/2026 13:22 · fonti cambiate: norma:cc:417

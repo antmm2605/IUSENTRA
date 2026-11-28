@@ -1,6 +1,6 @@
 # Conferimenti e quote
 
-- ID: `ist-cc-conferimenti-e-delle-quote` · materia: società e impresa · revisione 9 · ultimo controllo 28/11/2026 13:13
+- ID: `ist-cc-conferimenti-e-delle-quote` · materia: società e impresa · revisione 10 · ultimo controllo 28/11/2026 13:22
 - Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2464 c.c., art. 2465 c.c., art. 2466 c.c., art. 2467 c.c..
@@ -16,7 +16,7 @@
 - Se nell'atto costitutivo non è stabilito diversamente, il conferimento deve farsi in danaro. — _art. 2464 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - In tal caso, se l'atto costitutivo lo prevede, la polizza o la fideiussione possono essere sostituite dal socio con il versamento a titolo di cauzione del corrispondente importo in danaro presso la società. — _art. 2464 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se viene meno la pluralità dei soci, i versamenti ancora dovuti devono essere effettuati nei novanta giorni. — _art. 2464 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- In mancanza di offerte per l'acquisto, se l'atto costitutivo lo consente, la quota è venduta all'incanto. — _art. 2466 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Chi conferisce beni in natura o crediti deve presentare la relazione giurata di un revisore legale o di una società di revisione legali iscritti nell'apposito registro. — _art. 2465 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - Restano salve le disposizioni in materia di recesso per le società soggette ad attività di direzione e coordinamento. — _art. 2473 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -56,14 +56,14 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- art. 2465 c.c.: la biblioteca avvisa che le note di Normattiva riportano modifiche che potrebbero non risultare nel testo stampato; le frasi dell'articolo non sono copiate nella scheda e il testo va letto con le note.
+- art. 2465 c.c.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato con le parole vigenti riportate dalle note («di un revisore legale o di una societa' di revisione legali iscritti nell'apposito registro», nota (192): d.lgs. 27 gennaio 2010, n. 39, art. 37, comma 25).
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 2, n. 23365/2026, Corte di Cassazione — civile, sez. 1, n. 19189/2026, Corte di Cassazione — civile, sez. 5, n. 15641/2026, Corte di Cassazione — civile, sez. 2, n. 23365/2026, Corte di Cassazione — civile, sez. 2, n. 22089/2026, Corte di Cassazione — civile, sez. 1, n. 17679/2026.
 - 1 passaggi con la motivazione della Corte scartati perché fuori tema (il principio cita la norma ma non parla dell'istituto): Corte di Cassazione — civile, sez. 2, n. 22089/2026.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 2464 c.c. (Conferimenti) — testo vigente, aggiornamento archivio n.d., versione `643126a7dc35c2eb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2464
-- art. 2465 c.c. (Stima dei conferimenti di beni in natura e di crediti) — testo vigente, aggiornamento archivio n.d., versione `90b14658614dd4f4` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2465
+- art. 2465 c.c. (Stima dei conferimenti di beni in natura e di crediti) — testo vigente, aggiornamento archivio n.d., versione `410e49326ebff445` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2465
 - art. 2466 c.c. (Mancata esecuzione dei conferimenti) — testo vigente, aggiornamento archivio n.d., versione `f6ada1f9f674166f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2466
 - art. 2467 c.c. (Finanziamenti dei soci) — testo vigente, aggiornamento archivio n.d., versione `597675fbc3aa8265` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2467
 - art. 2468 c.c. (Quote di partecipazione) — testo vigente, aggiornamento archivio n.d., versione `c40a6abd1a7d659d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2468
@@ -88,3 +88,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r7 · 25/11/2026 13:40 · fonti cambiate: pronuncia:Corte di Cassazione — civile|15641/2026, pronuncia:Corte di Cassazione — civile|17679/2026, pronuncia:Corte di Cassazione — civile|19189/2026, pronuncia:Corte di Cassazione — civile|22089/2026, pronuncia:Corte di Cassazione — civile|23365/2026
 - r8 · 26/11/2026 05:54 · fonti cambiate: pronuncia:Corte di Cassazione — civile|5590/2026, pronuncia:Corte di Cassazione — penale|38161/2026
 - r9 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
+- r10 · 28/11/2026 13:22 · fonti cambiate: norma:cc:2465

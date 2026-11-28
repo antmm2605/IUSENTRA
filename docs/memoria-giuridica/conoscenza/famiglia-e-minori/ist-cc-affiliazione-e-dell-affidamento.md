@@ -1,6 +1,6 @@
 # Affiliazione e affidamento
 
-- ID: `ist-cc-affiliazione-e-dell-affidamento` · materia: famiglia e minori · revisione 8 · ultimo controllo 28/11/2026 13:13
+- ID: `ist-cc-affiliazione-e-dell-affidamento` · materia: famiglia e minori · revisione 9 · ultimo controllo 28/11/2026 13:22
 - Stato: lacune · fonti dirette: 4 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 400 c.c., art. 401 c.c., art. 402 c.c., art. 403 c.c..
@@ -13,6 +13,7 @@
 
 ## Presupposti
 - L'assistenza dei minori è regolata, oltre che dalle leggi speciali, dalle norme del presente titolo. — _art. 400 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Limiti di applicazione delle norme. — _art. 401 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'istituto di pubblica assistenza esercita i poteri tutelari sul minore ricoverato o assistito, secondo le norme del titolo X, capo I di questo libro, fino a quando non si provveda alla nomina di un tutore, e in tutti i casi nei quali l'esercizio della patria potestà o della tutela sia impedito. — _art. 402 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
@@ -49,13 +50,13 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Rimedi e forme, Giudice e rito, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
-- art. 401 c.c.: la biblioteca avvisa che le note di Normattiva riportano modifiche che potrebbero non risultare nel testo stampato; le frasi dell'articolo non sono copiate nella scheda e il testo va letto con le note.
+- art. 401 c.c.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato con le parole vigenti riportate dalle note («figli di genitori che si trovino», nota (223): d.lgs. 28 dicembre 2013, n. 154, art. 61).
 - 3 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 1, n. 32004/2025, Corte di Cassazione — civile, sez. 1, n. 31036/2023, Corte costituzionale, n. 179/2009.
 - Presupposti: le norme dell'istituto non contengono una frase che dia la nozione o la fattispecie; le voci riportano il testo della norma, non la sintesi dei presupposti.
 
 ## Fonti con versione
 - art. 400 c.c. (Norme regolatrici dell'assistenza dei minori) — testo vigente, aggiornamento archivio n.d., versione `8b76a258da931483` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art400
-- art. 401 c.c. (Limiti di applicazione delle norme) — testo vigente, aggiornamento archivio n.d., versione `34020860368f876b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art401
+- art. 401 c.c. (Limiti di applicazione delle norme) — testo vigente, aggiornamento archivio n.d., versione `65d1305beb516c75` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art401
 - art. 402 c.c. (Poteri tutelali spettanti agli istituti di assistenza) — testo vigente, aggiornamento archivio n.d., versione `6644843af3ba2de9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art402
 - art. 403 c.c. (Intervento della pubblica autorità a favore dei minori) — testo vigente, aggiornamento archivio n.d., versione `dc5afead3f7505be` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art403
 
@@ -68,3 +69,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r6 · 26/11/2026 05:54 · contenuto delle regole cambiato con le stesse fonti
 - r7 · 26/11/2026 10:59 · contenuto delle regole cambiato con le stesse fonti
 - r8 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
+- r9 · 28/11/2026 13:22 · fonti cambiate: norma:cc:401

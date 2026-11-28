@@ -1,6 +1,6 @@
 # Riconoscimento dei figli nati fuori dal matrimonio
 
-- ID: `ist-cc-riconoscimento-dei-figli-nati-fuori-dal-matrimonio` · materia: famiglia e minori · revisione 11 · ultimo controllo 28/11/2026 13:13
+- ID: `ist-cc-riconoscimento-dei-figli-nati-fuori-dal-matrimonio` · materia: famiglia e minori · revisione 12 · ultimo controllo 28/11/2026 13:22
 - Stato: lacune · fonti dirette: 18 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 250 c.c., art. 251 c.c., art. 252 c.c., art. 253 c.c..
@@ -15,8 +15,8 @@
 - Il figlio nato fuori del matrimonio può essere riconosciuto, nei modi previsti dall'articolo 254, dalla madre e dal padre, anche se già uniti in matrimonio con altra persona all'epoca del concepimento. — _art. 250 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il consenso non può essere rifiutato se risponde all'interesse del figlio. — _art. 250 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il figlio nato da persone, tra le quali esiste un vincolo di parentela in linea retta all'infinito o in linea collaterale nel secondo grado, ovvero un vincolo di affinità in linea retta, può essere riconosciuto previa autorizzazione del giudice avuto riguardo all'interesse del figlio e alla necessità di evitare allo stesso qualsiasi pregiudizio. — _art. 251 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
+- Qualora il figlio nato fuori del matrimonio di uno dei coniugi sia riconosciuto durante il matrimonio il giudice, valutate le circostanze, decide in ordine all'affidamento del minore e adotta ogni altro provvedimento a tutela del suo interesse morale e materiale. — _art. 252 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Inammissibilità del riconoscimento. — _art. 253 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Può anche aver luogo il riconoscimento del figlio premorto, in favore dei suoi discendenti ... . — _art. 255 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Eccezioni e tranelli
 - Con la sentenza che tiene luogo del consenso mancante, il giudice adotta i provvedimenti opportuni in relazione all'affidamento e al mantenimento del minore ai sensi dell'articolo 315-bis e al suo cognome ai sensi dell'articolo 262. 322 Il riconoscimento non può essere fatto dai genitori che non abbiano compiuto il sedicesimo anno di età, salvo che il giudice li autorizzi, valutate le circostanze e avuto riguardo all'interesse del figlio. — _art. 250 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -26,11 +26,11 @@
 - art. 263 c.c., primo e terzo comma: Corte cost. n. 133/2021 ha dichiarato «l'illegittimità costituzionale dell'art. 263, terzo comma, codice civile, come modificato dall'art. 28, comma 1, del decreto legislativo 28 dicembre 2013, n. 154 (Revisione delle disposizioni vigenti in materia di filiazione, a norma dell'articolo 2 della legge 10 dicembre 2012, n. 219), nella parte in cui non prevede che, per l'autore del riconoscimento, il termine annuale per proporre l'azione di impugnazione decorra dal giorno in cui ha avuto conoscenza della non paternità». La regola vale solo per la parte indicata dalla sentenza; il resto dell'articolo resta in vigore. — _art. 263 c.c._ (dispositivo letto nelle note di aggiornamento di Normattiva (biblioteca di consultazione))
 
 ## Termini
+- Prima dell'adozione del provvedimento, il giudice dispone l'ascolto dei figli minori che abbiano compiuto gli anni dodici e anche di età inferiore ove capaci di discernimento. — _art. 252 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'azione di impugnazione da parte dell'autore del riconoscimento deve essere proposta nel termine di un anno che decorre dal giorno dell'annotazione del riconoscimento sull'atto di nascita. — _art. 263 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Se l'autore del riconoscimento prova di aver ignorato la propria impotenza al tempo del concepimento, il termine decorre dal giorno in cui ne ha avuto conoscenza; nello stesso termine, la madre che abbia effettuato il riconoscimento è ammessa a provare di aver ignorato l'impotenza del presunto padre. — _art. 263 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - L'azione non può essere comunque proposta oltre cinque anni dall'annotazione del riconoscimento. 310 L'azione di impugnazione da parte degli altri legittimati deve essere proposta nel termine di cinque anni che decorrono dal giorno dall'annotazione del riconoscimento sull'atto di nascita. — _art. 263 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 - Il riconoscimento può essere impugnato per violenza dall'autore del riconoscimento entro un anno dal giorno in cui la violenza è cessata. — _art. 265 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
-- Se l'autore del riconoscimento è minore, l'azione può essere promossa entro un anno dal conseguimento dell'età maggiore. — _art. 265 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
 
 ## Rimedi e forme
 - Quando è contenuto in un testamento ha effetto dal giorno della morte del testatore, anche se il testamento è stato revocato . — _art. 256 c.c._ (frase esatta del testo vigente (ancora letterale controllata))
@@ -61,7 +61,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 ## Limiti e lacune dichiarate
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Prove e oneri, Documenti e dati da verificare, Questioni interpretative.
-- art. 252 c.c.: la biblioteca avvisa che le note di Normattiva riportano modifiche che potrebbero non risultare nel testo stampato; le frasi dell'articolo non sono copiate nella scheda e il testo va letto con le note.
+- art. 252 c.c.: Normattiva stampa ancora le parole anteriori all'ultima modifica; nel registro di Lex il testo è aggiornato con le parole vigenti riportate dalle note («dell'altro coniuge convivente e degli altri figli che abbiano compiuto», nota (223): d.lgs. 28 dicembre 2013, n. 154, art. 23, comma 1, lett. c)).
 - Corte costituzionale, n. 494/2002: disponibile solo la massima; fatti e motivazione non letti.
 - Corte costituzionale, n. 625/1987: disponibile solo la massima; fatti e motivazione non letti.
 - 12 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte costituzionale, n. 155/2025, Corte costituzionale, n. 68/2025, Corte di Cassazione — civile, sez. 1, n. 8762/2023, Corte costituzionale, n. 32/2021, Corte di Cassazione — civile, sez. L, n. 18966/2025, Corte costituzionale, n. 335/2009.
@@ -71,7 +71,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 250 c.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `4e1d33a77cdf23f0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art250!vig=2022-10-17
 - art. 250 c.c. (Riconoscimento) — testo vigente, aggiornamento archivio n.d., versione `d3616c344acd7690` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art250
 - art. 251 c.c. (Autorizzazione al riconoscimento) — testo vigente, aggiornamento archivio n.d., versione `b1127acfba2d62aa` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art251
-- art. 252 c.c. (Affidamento del figlio nato fuori del matrimonio e suo inserimento nella famiglia del genitore) — testo vigente, aggiornamento archivio n.d., versione `ebe80291a1f4783f` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art252
+- art. 252 c.c. (Affidamento del figlio nato fuori del matrimonio e suo inserimento nella famiglia del genitore) — testo vigente, aggiornamento archivio n.d., versione `11f81a8176bc1d6e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art252
 - art. 253 c.c. () — testo vigente, aggiornamento archivio n.d., versione `a3b01417e1e70c0b` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art253
 - art. 254 c.c. (Forma del riconoscimento) — testo vigente, aggiornamento archivio n.d., versione `524df167f3917aaf` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art254
 - art. 255 c.c. (Riconoscimento di un figlio premorto) — testo vigente, aggiornamento archivio n.d., versione `66ef6867aea6f7e1` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art255
@@ -100,3 +100,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r9 · 26/11/2026 10:28 · contenuto delle regole cambiato con le stesse fonti
 - r10 · 26/11/2026 10:31 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 28/11/2026 13:12 · contenuto delle regole cambiato con le stesse fonti
+- r12 · 28/11/2026 13:22 · fonti cambiate: norma:cc:252

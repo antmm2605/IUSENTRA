@@ -1,6 +1,6 @@
 # Favoreggiamento personale
 
-- ID: `ist-cp-favoreggiamento-personale` · materia: penale · revisione 9 · ultimo controllo 28/11/2026 13:13
+- ID: `ist-cp-favoreggiamento-personale` · materia: penale · revisione 9 · ultimo controllo 28/11/2026 13:22
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 378 c.p..

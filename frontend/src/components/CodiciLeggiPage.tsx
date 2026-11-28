@@ -19,12 +19,25 @@ type Pronuncia = { estremi: string; archivio: string; url?: string; massima?: st
 type Sentenze = { citazione: string; fonte: string; stato: string; errori: string[]; pronunce: Pronuncia[]; avvertenza: string }
 /** Vigente oggi e abrogato da una data futura (lex/normativa/abrogazioni_differite.py). */
 type VigenzaNelTempo = { stato: 'vigente_fino_al' | 'abrogato'; testo: string; dal: string; fino_al: string; decorrenza: string; url: string }
-type FullArticle = Article & { commi?: { numero: string; testo: string }[]; intestazione_lettura?: string; text_lettura?: string; note_aggiornamento?: string; saggio_legale_vigente?: SaggioLegale | null; text: string; act_label: string; updated_at: string; source_url: string; source_label?: string; only_heading?: boolean; consolidated_at?: string; text_quality?: string; source_requested_at?: string; version_date_scope?: string; verified_as_of?: string; temporal_evidence?: { data: string; nota: string }; vigenza_nel_tempo?: VigenzaNelTempo | null }
+/** Parole vigenti prese dalle note di aggiornamento di Normattiva (lex/normativa/note_vigenti.py); data_atto già in gg/mm/aaaa. */
+type ModificaNota = { nota: string; atto: string; data_atto: string; tipo: string; stampate: string; vigenti: string; nel_testo_stampato?: boolean }
+type AggiornamentoNote = { etichetta: string; modifiche: ModificaNota[]; avvisi: { nota: string; testo: string }[] }
+type Comma = { numero: string; testo: string }
+type FullArticle = Article & { commi?: Comma[]; commi_stampati?: Comma[]; intestazione_lettura_stampata?: string; text_lettura_stampato?: string; aggiornamento_note?: AggiornamentoNote | null; intestazione_lettura?: string; text_lettura?: string; note_aggiornamento?: string; saggio_legale_vigente?: SaggioLegale | null; text: string; act_label: string; updated_at: string; source_url: string; source_label?: string; only_heading?: boolean; consolidated_at?: string; text_quality?: string; source_requested_at?: string; version_date_scope?: string; verified_as_of?: string; temporal_evidence?: { data: string; nota: string }; vigenza_nel_tempo?: VigenzaNelTempo | null }
 type Riscontro = { data: string; atti_richiesti: number; atti_esaminati?: number; atti_con_testo_verificato: number }
 type Vista = 'vigenti' | 'storico'
 type Results = { items: Article[]; total: number; act_id?: number; total_oltre?: boolean; avviso?: string }
 const base = '/api/v1/ui/ricerca-legale/normativa'
 const pageSize = 30
+/** Il testo da mostrare: aggiornato con le note (predefinito) o come lo stampa Normattiva. */
+function vistaArticolo(a: FullArticle, stampato: boolean) {
+  const usaStampato = stampato && Boolean(a.text_lettura_stampato)
+  return {
+    commi: (usaStampato ? a.commi_stampati : a.commi) ?? [],
+    intestazione: (usaStampato ? a.intestazione_lettura_stampata : a.intestazione_lettura) ?? '',
+    testo: (usaStampato ? a.text_lettura_stampato : a.text_lettura) || a.text,
+  }
+}
 function dateIt(value: string) { return /^\d{4}-\d{2}-\d{2}$/.test(value) ? value.split('-').reverse().join('/') : 'Data non indicata' }
 
 export function CodiciLeggiPage() {
@@ -44,6 +57,7 @@ export function CodiciLeggiPage() {
   const [results, setResults] = useState<Results>({ items: [], total: 0 })
   const [selected, setSelected] = useState<FullArticle | null>(null)
   const [selectedId, setSelectedId] = useState(0)
+  const [mostraStampato, setMostraStampato] = useState(false)
   const [busy, setBusy] = useState(true)
   useBusyActivity(busy, 'Ricerca nelle fonti locali…')
   const [readerBusy, setReaderBusy] = useState(false)
@@ -78,7 +92,7 @@ export function CodiciLeggiPage() {
   useEffect(() => {
     if (!selectedId) return
     const controller = new AbortController()
-    setReaderBusy(true); setSelected(null); setReaderError('')
+    setReaderBusy(true); setSelected(null); setReaderError(''); setMostraStampato(false)
     ensureJson<{ item: FullArticle }>(`${base}/articoli/${selectedId}`, { signal: controller.signal }).then(data => setSelected(data.item)).catch(() => { if (!controller.signal.aborted) setReaderError('Il testo non è disponibile. Riprova ad aprire l’articolo.') }).finally(() => { if (!controller.signal.aborted) setReaderBusy(false) })
     return () => controller.abort()
   }, [selectedId])
@@ -163,10 +177,21 @@ export function CodiciLeggiPage() {
               <strong>Saggio legale in vigore: {selected.saggio_legale_vigente.misura} dal {selected.saggio_legale_vigente.dal} al {selected.saggio_legale_vigente.al}</strong>
               <p>{selected.saggio_legale_vigente.decreto}{selected.saggio_legale_vigente.gazzetta ? ` · ${selected.saggio_legale_vigente.gazzetta}` : ''}. Il 5 per cento del primo comma è la misura di legge, modificata ogni anno dal decreto del Ministro.</p>
             </aside> : null}
-            {selected.commi && selected.commi.length > 1 ? <div className="iu-li-normativa-text">
-              {selected.intestazione_lettura ? <p>{selected.intestazione_lettura}</p> : null}
-              <ol className="iu-li-normativa-commi" aria-label="Commi dell’articolo">{selected.commi.map((comma, indice) => <li key={`${indice}-${comma.numero}`}><span className="iu-li-normativa-comma-num">{comma.numero}.</span> {comma.testo}</li>)}</ol>
-            </div> : <div className="iu-li-normativa-text">{selected.text_lettura || selected.text}</div>}
+            {selected.aggiornamento_note?.etichetta ? <aside aria-label="Testo aggiornato con le note di aggiornamento" className="iu-li-normativa-aggiornato">
+              <strong>{selected.aggiornamento_note.etichetta}</strong>
+              <ul>{selected.aggiornamento_note.modifiche.map((m, indice) => <li key={`${m.nota}-${indice}`}>Nota {m.nota}, {m.atto}{m.data_atto ? ` del ${m.data_atto}` : ''}: {m.tipo === 'soppressione' ? <>soppresse le parole «{m.stampate}»</> : m.tipo.startsWith('inserimento') ? <>inserite le parole «{m.vigenti}»</> : m.tipo === 'sentenza' ? <>«{m.stampate}» si legge «{m.vigenti}»</> : m.nel_testo_stampato ? <>le parole stampate «{m.stampate}» sono sostituite da «{m.vigenti}»</> : <>le parole «{m.stampate}» della modifica precedente sono sostituite da «{m.vigenti}»</>}.</li>)}</ul>
+              <p>Normattiva stampa ancora il testo anteriore e riporta la modifica solo nella nota.</p>
+              <Button tone="neutral" type="button" aria-pressed={mostraStampato} onClick={() => setMostraStampato(v => !v)}>{mostraStampato ? 'Mostra il testo aggiornato' : 'Mostra il testo stampato su Normattiva'}</Button>
+            </aside> : null}
+            {selected.aggiornamento_note?.avvisi.map(avviso => <p key={avviso.nota} role="note" className="iu-li-normativa-avviso-nota"><strong>{avviso.testo}</strong></p>)}
+            {mostraStampato ? <p className="iu-li-normativa-date-note">Testo stampato su Normattiva, anteriore alla modifica riportata nella nota.</p> : null}
+            {(() => {
+              const vista = vistaArticolo(selected, mostraStampato)
+              return vista.commi.length > 1 ? <div className="iu-li-normativa-text">
+                {vista.intestazione ? <p>{vista.intestazione}</p> : null}
+                <ol className="iu-li-normativa-commi" aria-label="Commi dell’articolo">{vista.commi.map((comma, indice) => <li key={`${indice}-${comma.numero}`}><span className="iu-li-normativa-comma-num">{comma.numero}.</span> {comma.testo}</li>)}</ol>
+              </div> : <div className="iu-li-normativa-text">{vista.testo}</div>
+            })()}
             {selected.note_aggiornamento ? <details className="iu-li-normativa-note"><summary>Note di aggiornamento di Normattiva</summary><p>{selected.note_aggiornamento}</p></details> : null}
             <section className="iu-li-normativa-sentenze" aria-label="Sentenze sull’articolo" aria-busy={sentenzeBusy}>
               <h3>Sentenze sull’articolo</h3>

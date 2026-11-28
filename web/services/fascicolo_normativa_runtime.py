@@ -75,12 +75,24 @@ def testo_archivio(db: Any, urn: str, articolo: str) -> dict[str, str] | None:
         vigenza = "edizione acquisita, vigenza attuale non attestata"
     importato = str(trovato.get("importato_il") or "")
     importato_it = "/".join(reversed(importato.split("-"))) if re.fullmatch(r"\d{4}-\d{2}-\d{2}", importato) else ""
-    return {
+    esito = {
         "testo": str(trovato["testo"]).strip(),
         "versione": vigenza or (f"importata il {importato_it}" if importato_it else "data di importazione non registrata"),
         "importatoIl": importato_it,
         "atto": str(trovato.get("titolo_atto") or ""),
     }
+    # Parole vigenti prese dalle note di aggiornamento (lex/normativa/note_vigenti.py), o invito a leggerle.
+    aggiornamento = _aggiornamento(trovato.get("aggiornamento_note"))
+    if aggiornamento:
+        esito["aggiornamento"] = aggiornamento
+    return esito
+
+
+def _aggiornamento(aggiornamento: dict | None) -> str:
+    if not aggiornamento:
+        return ""
+    righe = [aggiornamento["etichetta"] + "."] if aggiornamento.get("etichetta") else []
+    return " ".join(righe + [avviso["testo"] for avviso in aggiornamento.get("avvisi") or []])
 
 
 def _segna_testi_in_archivio(payload: dict[str, Any], db: Any) -> None:

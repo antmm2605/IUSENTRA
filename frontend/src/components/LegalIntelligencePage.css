@@ -1388,3 +1388,8 @@ main.iu-content.iu-li-fullscreen-mode .iu-li-page {
   box-shadow: var(--iu-od-source-focus-ring);
   outline: 2px solid transparent;
 }
+/* Testo aggiornato con le note di aggiornamento e avviso «leggi la nota N» (lex/normativa/note_vigenti.py). */
+.iu-li-normativa-aggiornato { margin: var(--iu-od-space-3) 0; padding: var(--iu-od-space-3) var(--iu-od-space-4); border-left: 4px solid var(--iu-od-primary); background: var(--iu-od-surface); }
+.iu-li-normativa-aggiornato ul { margin: var(--iu-od-space-2) 0; padding-left: 1.2rem; }
+.iu-li-normativa-aggiornato p { color: var(--iu-od-muted); }
+.iu-li-normativa-avviso-nota { margin: var(--iu-od-space-3) 0; padding: var(--iu-od-space-3) var(--iu-od-space-4); border-left: 4px solid var(--iu-od-warning, #9a6a00); background: var(--iu-od-warning-bg, #fff3cd); color: var(--iu-od-warning, #9a6a00); }

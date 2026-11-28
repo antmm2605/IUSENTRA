@@ -32,6 +32,6 @@ export type NormativaFascicolo = {
   fascicolo: { id: string; titolo: string }
 }
 
-export type TestoArchivio = { testo: string; versione: string; importatoIl: string; atto: string }
+export type TestoArchivio = { testo: string; versione: string; importatoIl: string; atto: string; aggiornamento?: string }
 
 export type ArticoloTrovato = { id: number; number: string; title: string; act_title: string }

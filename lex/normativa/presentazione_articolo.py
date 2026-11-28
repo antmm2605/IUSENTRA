@@ -104,19 +104,41 @@ def numera_commi(commi: list[str]) -> list[dict[str, str]]:
 
 
 def arricchisci(item: dict) -> dict:
-    """Aggiunge la lettura preparata all'articolo restituito dall'archivio (il testo originale resta in «text»)."""
-    lettura = presenta(item.get("text") or "")
-    item["text_lettura"], item["note_aggiornamento"] = lettura["testo"], lettura["note"]
-    # Commi numerati solo dalla struttura dell'XML ufficiale e solo se il testo archiviato è lo stesso.
-    from lex.normativa.commi import commi_articolo, intestazione_articolo
+    """Aggiunge la lettura preparata all'articolo restituito dall'archivio (il testo originale resta in «text»).
 
-    commi = commi_articolo(item.get("text") or "", str(item.get("data_atto") or ""), str(item.get("numero") or ""),
-                           str(item.get("number") or ""))
+    Se le note di aggiornamento dicono in modo univoco quali parole cambiano e il testo stampato non le riporta, la
+    lettura mostra le parole vigenti (``lex/normativa/note_vigenti.py``) e conserva il testo stampato a parte
+    («text_lettura_stampato», «commi_stampati»); «aggiornamento_note» dice quale modifica e quale nota. Negli altri
+    casi «aggiornamento_note.avvisi» invita a leggere la nota.
+    """
+    from lex.normativa.commi import commi_articolo, intestazione_articolo
+    from lex.normativa.note_vigenti import consolida, consolida_commi
+
+    testo = item.get("text") or ""
+    estremi = (str(item.get("data_atto") or ""), str(item.get("numero") or ""), str(item.get("number") or ""))
+    numero_articolo, urn = str(item.get("number") or ""), str(item.get("urn") or "")
+    # Commi numerati solo dalla struttura dell'XML ufficiale e solo se il testo archiviato è lo stesso.
+    commi = commi_articolo(testo, *estremi)
     if commi:
-        item["commi"] = numera_commi([presenta(comma)["testo"] for comma in commi])
-        item["intestazione_lettura"] = presenta(intestazione_articolo(
-            item.get("text") or "", str(item.get("data_atto") or ""), str(item.get("numero") or ""),
-            str(item.get("number") or "")))["testo"]
+        intestazione = intestazione_articolo(testo, *estremi)
+        esito, intestazione_vigente, commi_vigenti = consolida_commi(testo, intestazione, commi, numero_articolo, urn)
+    else:
+        esito = consolida(testo, numero_articolo, urn)
+    lettura = presenta(esito.testo)
+    item["text_lettura"], item["note_aggiornamento"] = lettura["testo"], lettura["note"]
+    if commi:
+        item["commi"] = numera_commi([presenta(comma)["testo"] for comma in commi_vigenti])
+        item["intestazione_lettura"] = presenta(intestazione_vigente)["testo"]
+    if esito.modifiche:
+        item["text_lettura_stampato"] = presenta(testo)["testo"]
+        if commi:
+            item["commi_stampati"] = numera_commi([presenta(comma)["testo"] for comma in commi])
+            item["intestazione_lettura_stampata"] = presenta(intestazione)["testo"]
+    aggiornamento = esito.come_dict() if (esito.modifiche or esito.avvisi) else None
+    for modifica in (aggiornamento or {}).get("modifiche", []):
+        # Le parole citate si leggono come il testo: accenti al posto degli apostrofi di Normattiva.
+        modifica["stampate"], modifica["vigenti"] = presenta(modifica["stampate"])["testo"], presenta(modifica["vigenti"])["testo"]
+    item["aggiornamento_note"] = aggiornamento
     # Vigente oggi e abrogato da una data futura (testi unici tributari dal 01/01/2027): la scheda lo dice.
     from lex.normativa.abrogazioni_differite import nota_articolo
 

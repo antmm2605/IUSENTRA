@@ -11,6 +11,7 @@ import re
 import sqlite3
 from pathlib import Path
 
+from ..note_vigenti import consolida
 from .fabbisogno import COLLEZIONE
 from .identita import risolvi_articolo
 
@@ -48,8 +49,12 @@ def leggi_articoli(db: Path, riferimenti: list[dict]) -> dict:
             if "sha256_atteso" in ref and ref["sha256_atteso"] != digest:
                 errors.append({"posizione": pos, "motivo": "Impronta del testo cambiata", "chiave": key, "articolo": article})
                 continue
+            # «testo» resta quello archiviato (impronta); «testo_vigente» ha le parole che le note indicano con certezza.
+            aggiornamento = consolida(row["article_text"], row["article_number"] or "", doc.get("urn") or "")
             out.append({"posizione": pos, "chiave": doc["collection_name"].removeprefix(COLLEZIONE), "chiave_richiesta": requested_key, "articolo": row["article_number"],
                         "document_id": doc["id"], "article_id": row["id"], "testo": row["article_text"],
+                        "testo_vigente": aggiornamento.testo,
+                        "aggiornamento_note": aggiornamento.come_dict() if (aggiornamento.modifiche or aggiornamento.avvisi) else None,
                         "sha256_testo": digest, "provenienza_archivio": dict(doc),
                         "testo_archiviato_senza_troncamento": True,
                         "applicabilita_al_fascicolo": "da_verificare"})

@@ -128,9 +128,14 @@ def analizza_ordinanza_ingiunzione(c: Comprensione, f: Fatti) -> Analisi:
               [Rif("dlgs150:6", "davanti al giudice del luogo in cui e' stata commessa la violazione"),
                Rif("dlgs150:6", "l'opposizione si propone davanti al giudice di pace")]),
         Punto("Va invece al tribunale per le violazioni in materia di lavoro, previdenza, ambiente, alimenti, valutaria e "
-              "antiriciclaggio, e quando la sanzione prevista supera nel massimo 15.493 euro o non è solo pecuniaria.",
+              "antiriciclaggio; quando è prevista una sanzione pecuniaria superiore nel massimo a 15.493 euro; quando è stata "
+              "applicata una sanzione diversa da quella pecuniaria, sola o congiunta. Eccezione: per le violazioni del codice "
+              "della strada, della legge sugli assegni (r.d. 1736/1933) e della l. 386/1990 resta il giudice di pace anche se "
+              "è applicata una sanzione accessoria.",
               [Rif("dlgs150:6", "L'opposizione si propone davanti al tribunale quando la sanzione e' stata applicata"),
-               Rif("dlgs150:6", "superiore nel massimo a 15.493 euro")]),
+               Rif("dlgs150:6", "superiore nel massimo a 15.493 euro"),
+               Rif("dlgs150:6", "quando e' stata applicata una sanzione di natura diversa da quella pecuniaria"),
+               Rif("dlgs150:6", "fatta eccezione per le violazioni previste dal regio decreto 21 dicembre 1933, n. 1736")]),
     ]
     a.inquadramento = [Punto("L'efficacia esecutiva dell'ordinanza può essere sospesa su istanza nel ricorso; in primo grado "
                              "l'opponente può stare in giudizio personalmente.",

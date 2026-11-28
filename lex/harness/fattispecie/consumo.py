@@ -116,6 +116,12 @@ def analizza_garanzia_consumo(c: Comprensione, f: Fatti) -> Analisi:
                             "un anno; controllare il contratto o lo scontrino.")
         a.termini.append(Punto("Per i beni usati le parti possono limitare responsabilità e prescrizione a non meno di un anno.",
                                [Rif("dlgs206:133", "non inferiore ad un anno")]))
+    else:
+        # La regola dei due anni e dei ventisei mesi non è completa senza l'eccezione dei beni usati (art. 133, comma 4).
+        a.termini.append(Punto("Se il bene è usato, le parti possono aver limitato la responsabilità del venditore e la "
+                               "prescrizione fino a un periodo non inferiore a un anno: va letto il contratto.",
+                               [Rif("dlgs206:133", "Nel caso di beni usati le parti possono limitare la durata della responsabilita'"),
+                                Rif("dlgs206:133", "non inferiore ad un anno")]))
     a.procedibilita = [Punto("Per i contratti fra professionisti e consumatori la negoziazione assistita per il pagamento di "
                              "somme non è condizione di procedibilità; la vendita non è fra le materie di mediazione "
                              "obbligatoria dell'art. 5, comma 1, d.lgs. 28/2010.",

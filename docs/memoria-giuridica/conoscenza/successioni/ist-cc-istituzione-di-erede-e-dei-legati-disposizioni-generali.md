@@ -1,6 +1,6 @@
 # Istituzione di erede e legati: disposizioni generali
 
-- ID: `ist-cc-istituzione-di-erede-e-dei-legati-disposizioni-generali` · materia: successioni · revisione 8 · ultimo controllo 28/11/2026 18:36
+- ID: `ist-cc-istituzione-di-erede-e-dei-legati-disposizioni-generali` · materia: successioni · revisione 8 · ultimo controllo 28/11/2026 18:54
 - Stato: verificata · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 624 c.c., art. 625 c.c., art. 626 c.c., art. 627 c.c..

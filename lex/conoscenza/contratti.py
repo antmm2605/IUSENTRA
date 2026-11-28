@@ -64,12 +64,16 @@ CONSUMATORE = _g(
     "controversie sui diritti dei consumatori nei contratti (informazioni, contratti a distanza e negoziati fuori dei locali "
     "commerciali, recesso) la competenza territoriale inderogabile è del giudice del luogo di residenza o di domicilio del "
     "consumatore; negli altri contratti si presume vessatoria, fino a prova contraria, la clausola che fissa il foro in un "
-    "luogo diverso dalla sua residenza o dal suo domicilio elettivo.",
+    "luogo diverso dalla sua residenza o dal suo domicilio elettivo. Non è vessatoria la clausola che è stata oggetto di "
+    "trattativa individuale; nei contratti su moduli o formulari è il professionista a doverla dimostrare.",
     ("dlgs206:66bis", "la competenza territoriale inderogabile e' del giudice del luogo di residenza o di domicilio del "
                       "consumatore"),
     ("dlgs206:33", "Si presumono vessatorie fino a prova contraria le clausole che hanno per oggetto, o per effetto, di"),
     ("dlgs206:33", "stabilire come sede del foro competente sulle controversie localita' diversa da quella di residenza o "
-                   "domicilio elettivo del consumatore"))
+                   "domicilio elettivo del consumatore"),
+    ("dlgs206:34", "Non sono vessatorie le clausole o gli elementi di clausola che siano stati oggetto di trattativa "
+                   "individuale"),
+    ("dlgs206:34", "incombe sul professionista l'onere di provare che le clausole"))
 RITO = _g(
     "Rito: davanti al tribunale la domanda si propone con citazione; si introduce con il procedimento semplificato quando i "
     "fatti non sono controversi, la domanda si fonda su prova documentale, è di pronta soluzione o richiede un'istruzione "
@@ -276,11 +280,14 @@ SEMPRE: dict[str, tuple[V, ...]] = {
            ("dlgs206:133", "ad un periodo di tempo non inferiore ad un anno")),),
     "ist-annullamento": (
         _r("termini", "Incapacità d'intendere o di volere di chi non è interdetto (art. 428 c.c.): i cinque anni decorrono dal "
-                      "giorno in cui il contratto è stato concluso, non dalla guarigione; l'annullamento richiede il grave "
-                      "pregiudizio e la malafede dell'altro contraente.",
+                      "giorno in cui il contratto è stato concluso, non dalla guarigione. Per i contratti l'annullamento richiede "
+                      "la malafede dell'altro contraente, che può risultare dal pregiudizio per l'incapace, dalla qualità del "
+                      "contratto o altrimenti (il grave pregiudizio è il requisito degli atti unilaterali).",
            ("cc:428", "L'azione si prescrive nel termine di cinque anni dal giorno in cui l'atto o il contratto e' stato compiuto"),
            ("cc:1442", "Negli altri casi il termine decorre dal giorno della conclusione del contratto"),
-           ("cc:428", "risulta la malafede dell'altro contraente")),),
+           ("cc:428", "L'annullamento dei contratti non puo' essere pronunziato se non quando, per il pregiudizio che sia "
+                      "derivato o possa derivare alla persona incapace d'intendere o di volere o per la qualita' del contratto "
+                      "o altrimenti, risulta la malafede dell'altro contraente")),),
     "ist-cc-vizi-del-consenso": (
         _r("rimedi", "Dolo incidente: se i raggiri non hanno determinato il consenso ma solo condizioni diverse, il contratto è "
                      "valido e non si annulla; il contraente in mala fede risponde dei danni.",
@@ -367,7 +374,17 @@ SEMPRE: dict[str, tuple[V, ...]] = {
            ("cc:1892", "L'assicuratore decade dal diritto d'impugnare il contratto se, entro tre mesi dal giorno in cui ha "
                        "conosciuto l'inesattezza della dichiarazione o la reticenza"),
            ("cc:1892", "Se il sinistro si verifica prima che sia decorso il termine indicato dal comma precedente, egli non e' "
-                       "tenuto a pagare la somma assicurata")),),
+                       "tenuto a pagare la somma assicurata")),
+        _r("eccezioni", "Dichiarazioni inesatte senza dolo o colpa grave: il contratto non si annulla, ma l'assicuratore può "
+                        "recedere entro tre mesi da quando ha conosciuto l'inesattezza; se il sinistro avviene prima, la somma "
+                        "dovuta si riduce in proporzione fra il premio convenuto e quello che si sarebbe applicato conoscendo il "
+                        "vero stato delle cose.",
+           ("cc:1893", "Se il contraente ha agito senza dolo o colpa grave, le dichiarazioni inesatte e le reticenze non sono "
+                       "causa di annullamento del contratto"),
+           ("cc:1893", "l'assicuratore puo' recedere dal contratto stesso, mediante dichiarazione da farsi all'assicurato nei "
+                       "tre mesi dal giorno in cui ha conosciuto l'inesattezza della dichiarazione o la reticenza"),
+           ("cc:1893", "la somma dovuta e' ridotta in proporzione della differenza tra il premio convenuto e quello che sarebbe "
+                       "stato applicato se si fosse conosciuto il vero stato delle cose")),),
     "ist-cc-assicurazione-contro-i-danni": (
         _r("eccezioni", "Avviso del sinistro e salvataggio: l'assicurato che non li adempie con dolo perde il diritto "
                         "all'indennità; se li omette per colpa, l'assicuratore può ridurre l'indennità in ragione del "

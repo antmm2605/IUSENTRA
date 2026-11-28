@@ -39,6 +39,9 @@ AGGIUNTE: dict[str, tuple[str, str, str, str, str]] = {
     # Atti persecutori: ammonimento del questore e procedibilità d'ufficio per il soggetto ammonito (quarta revisione).
     "dl11_2009:8": ("urn:nir:stato:decreto.legge:2009-02-23;11", "8", "art. 8 d.l. 11/2009", "art. 8 d.l. 11/2009",
                     "Ammonimento"),
+    # Clausole vessatorie: la clausola negoziata individualmente non è vessatoria (quarta revisione, foro del consumatore).
+    "dlgs206:34": ("urn:nir:stato:decreto.legislativo:2005-09-06;206", "34", "art. 34 d.lgs. 206/2005",
+                   "art. 34 d.lgs. 206/2005 (codice del consumo)", "Accertamento della vessatorieta' delle clausole"),
 }
 
 

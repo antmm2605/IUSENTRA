@@ -1,6 +1,6 @@
 # Pignoramento mobiliare presso il debitore
 
-- ID: `ist-pignoramento-mobiliare` · materia: esecuzione · revisione 9 · ultimo controllo 28/11/2026 18:36
+- ID: `ist-pignoramento-mobiliare` · materia: esecuzione · revisione 9 · ultimo controllo 28/11/2026 18:54
 - Stato: verificata · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** richiesta all'ufficiale giudiziario di pignoramento mobiliare, poi iscrizione a ruolo e istanza di vendita.

@@ -1,7 +1,7 @@
 # Omicidio stradale o nautico
 
-- ID: `ist-cp-omicidio-stradale-o-nautico` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 18:36
-- Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-omicidio-stradale-o-nautico` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 18:54
+- Stato: lacune · fonti dirette: 9 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 589-bis c.p..
 
@@ -30,7 +30,7 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 ## Giudice e rito
 - art. 589-bis c.p., fatto base («e' punito con la reclusione da due a sette anni»): pena massima: reclusione fino a sette anni, superiore a quattro anni e non a dieci → artt. 6 e 33-ter, comma 2, c.p.p. → tribunale in composizione monocratica; citazione diretta: no (art. 550, comma 1, solo fino a quattro anni nel massimo): si procede con udienza preliminare. — _art. 589-bis c.p.; art. 33-ter c.p.p.; art. 550 c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
 - art. 589-bis c.p., altra ipotesi dell'articolo con pena propria, nella frase che comincia «Chiunque, ponendosi alla guida di un veicolo a motore in stato di ebbrezza alcolica …» («e' punito con la reclusione da otto a dodici anni»): pena massima: reclusione fino a dodici anni, superiore nel massimo a dieci anni → artt. 6 e 33-bis, comma 2, c.p.p. → tribunale in composizione collegiale; citazione diretta: no (oltre quattro anni nel massimo, art. 550, comma 1). — _art. 589-bis c.p.; art. 33-bis c.p.p.; art. 550 c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
-- Competenza dalla pena: conta la pena stabilita dalla legge per il reato, consumato o tentato; non si tiene conto della continuazione, della recidiva e delle circostanze, salvo le aggravanti con pena di specie diversa e quelle a effetto speciale. Se ne è contestata una (anche prevista da un altro articolo), giudice e rito vanno riletti su quella pena. — _art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
+- Competenza dalla pena: conta la pena stabilita dalla legge per il reato, consumato o tentato; non si tiene conto della continuazione, della recidiva e delle circostanze, salvo le aggravanti con pena di specie diversa e quelle a effetto speciale. Se ne è contestata una (anche prevista da un altro articolo), giudice e rito vanno riletti su quella pena. Per il delitto tentato la pena è quella del delitto diminuita da un terzo a due terzi (art. 56 c.p.) e giudice e rito si leggono su di essa, salvo che la norma di attribuzione comprenda espressamente il tentativo (art. 33-bis, comma 2, c.p.p.: «anche nell'ipotesi del tentativo»). — _art. 4 c.p.p.; art. 56 c.p.; art. 33-bis c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -48,10 +48,11 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - nessuno
 
 ## Limiti e lacune dichiarate
+- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (giudice_rito): E-P2: la lacuna attribuiva alla corte d'assise (art. 5, lett. c, c.p.p.) le ipotesi con la morte dell'art. 589-bis, che è colposo.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Eccezioni e tranelli, Termini, Prove e oneri, Documenti e dati da verificare, Questioni interpretative, Giurisprudenza che cita le norme (orientamenti da valutare).
 - 6 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — penale, sez. 7, n. 40267/2026, Corte di Cassazione — penale, sez. 4, n. 40004/2026, Corte di Cassazione — penale, sez. 4, n. 39526/2026, Corte costituzionale, n. 32/2026, Corte costituzionale, n. 195/2023, Corte costituzionale, n. 146/2023.
-- Competenza dalla pena scritta solo in parte. art. 589-bis c.p.: l'ipotesi in cui dal fatto deriva la morte è della corte di assise per l'art. 5, comma 1, lett. c), c.p.p. (delitto doloso da cui è derivata la morte): la sua pena non è riportata; altre ipotesi dell'articolo (aumenti, rinvii o pene in più frasi) non sono lette.
+- Competenza dalla pena scritta solo in parte. art. 589-bis c.p.: altre ipotesi dell'articolo (aumenti, rinvii o pene in più frasi) non sono lette.
 - Procedibilità: sono riportate solo le frasi degli articoli che nominano la querela o la procedibilità d'ufficio. Dove l'articolo tace si procede di regola d'ufficio (art. 50 c.p.p.), ma la querela può essere prevista da un altro articolo dello stesso titolo: va verificato.
 - Pena e prescrizione del reato non sono calcolate in automatico dal testo dell'articolo: vanno lette sulla norma (art. 157 c.p.).
 
@@ -64,6 +65,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
 - art. 33-bis c.p.p. (Attribuzioni del tribunale in composizione collegiale) — testo vigente, aggiornamento archivio n.d., versione `04b875a9eb484889` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33bis
+- art. 56 c.p. (Delitto tentato) — testo vigente, aggiornamento archivio n.d., versione `4229589bd70f366d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art56
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -78,3 +80,5 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r10 · 28/11/2026 17:14 · contenuto delle regole cambiato con le stesse fonti
 - r11 · 28/11/2026 18:25 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 28/11/2026 18:36 · contenuto delle regole cambiato con le stesse fonti
+- r13 · 28/11/2026 18:47 · fonti cambiate: norma:cp:56
+- r14 · 28/11/2026 18:52 · contenuto delle regole cambiato con le stesse fonti

@@ -1,7 +1,7 @@
 # Indebita percezione di erogazioni pubbliche
 
-- ID: `ist-cp-indebita-percezione-di-erogazioni-pubbliche` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 18:36
-- Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-indebita-percezione-di-erogazioni-pubbliche` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 18:54
+- Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 316-ter c.p..
 
@@ -28,7 +28,7 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 
 ## Giudice e rito
 - art. 316-ter c.p.: delitto del capo I del titolo II del libro II del codice penale (delitti dei pubblici ufficiali contro la pubblica amministrazione) → art. 33-bis, comma 1, lett. b), c.p.p. → tribunale in composizione collegiale, qualunque sia la pena; citazione diretta: no (è del solo procedimento monocratico, art. 550 c.p.p.). — _art. 33-bis c.p.p._ (ancora letterale trovata nel testo vigente)
-- Competenza dalla pena: conta la pena stabilita dalla legge per il reato, consumato o tentato; non si tiene conto della continuazione, della recidiva e delle circostanze, salvo le aggravanti con pena di specie diversa e quelle a effetto speciale. Se ne è contestata una (anche prevista da un altro articolo), giudice e rito vanno riletti su quella pena. — _art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
+- Competenza dalla pena: conta la pena stabilita dalla legge per il reato, consumato o tentato; non si tiene conto della continuazione, della recidiva e delle circostanze, salvo le aggravanti con pena di specie diversa e quelle a effetto speciale. Se ne è contestata una (anche prevista da un altro articolo), giudice e rito vanno riletti su quella pena. Per il delitto tentato la pena è quella del delitto diminuita da un terzo a due terzi (art. 56 c.p.) e giudice e rito si leggono su di essa, salvo che la norma di attribuzione comprenda espressamente il tentativo (art. 33-bis, comma 2, c.p.p.: «anche nell'ipotesi del tentativo»). — _art. 4 c.p.p.; art. 56 c.p.; art. 33-bis c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -59,6 +59,7 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - art. 74 c.p.p. (Legittimazione all'azione civile) — testo vigente, aggiornamento archivio n.d., versione `71863bccd2fd8eeb` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art74
 - art. 33-bis c.p.p. (Attribuzioni del tribunale in composizione collegiale) — testo vigente, aggiornamento archivio n.d., versione `04b875a9eb484889` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33bis
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
+- art. 56 c.p. (Delitto tentato) — testo vigente, aggiornamento archivio n.d., versione `4229589bd70f366d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art56
 
 ## Cronologia delle revisioni
 - r1 · 25/11/2026 12:33 · prima generazione
@@ -73,3 +74,4 @@ _Sezione mancante: nessun principio di diritto leggibile nelle pronunce lette ch
 - r10 · 26/11/2026 11:01 · fonti cambiate: norma:cp:157, norma:cpp:33bis, norma:cpp:50
 - r11 · 28/11/2026 13:09 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 28/11/2026 17:13 · fonti cambiate: norma:cpp:33bis, norma:cpp:4
+- r13 · 28/11/2026 18:47 · fonti cambiate: norma:cp:56

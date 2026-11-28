@@ -1,6 +1,6 @@
 # Sentenza (processo amministrativo di primo grado)
 
-- ID: `ist-cpa-sentenza-processo-amministrativo-di-primo-grado` · materia: amministrativo · revisione 7 · ultimo controllo 28/11/2026 18:36
+- ID: `ist-cpa-sentenza-processo-amministrativo-di-primo-grado` · materia: amministrativo · revisione 7 · ultimo controllo 28/11/2026 18:54
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 88 c.p.a., art. 89 c.p.a., art. 90 c.p.a..

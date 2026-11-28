@@ -1,6 +1,6 @@
 # Forma ed esecuzione dei provvedimenti
 
-- ID: `ist-cpp-forma-ed-esecuzione-dei-provvedimenti` · materia: procedura penale · revisione 11 · ultimo controllo 28/11/2026 18:36
+- ID: `ist-cpp-forma-ed-esecuzione-dei-provvedimenti` · materia: procedura penale · revisione 11 · ultimo controllo 28/11/2026 18:54
 - Stato: verificata · fonti dirette: 14 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 291 c.p.p., art. 292 c.p.p., art. 293 c.p.p., art. 294 c.p.p..

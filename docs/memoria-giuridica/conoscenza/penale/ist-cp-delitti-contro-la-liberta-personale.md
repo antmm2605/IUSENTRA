@@ -1,7 +1,7 @@
 # Delitti contro la libertà personale
 
-- ID: `ist-cp-delitti-contro-la-liberta-personale` · materia: penale · revisione 13 · ultimo controllo 28/11/2026 18:36
-- Stato: lacune · fonti dirette: 30 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-delitti-contro-la-liberta-personale` · materia: penale · revisione 14 · ultimo controllo 28/11/2026 18:54
+- Stato: lacune · fonti dirette: 31 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 605 c.p., art. 606 c.p., art. 607 c.p., art. 608 c.p..
 
@@ -46,7 +46,7 @@
 - art. 609 c.p., fatto base («e' punito con la reclusione fino ad un anno»): pena massima: reclusione fino a un anno, non superiore nel massimo a quattro anni → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione monocratica; citazione diretta: sì. — _art. 609 c.p.; art. 550 c.p.p.; art. 33-ter c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
 - art. 609-quinquies c.p., fatto base («e' punito con la reclusione da uno a cinque anni»): pena massima: reclusione fino a cinque anni, superiore a quattro anni e non a dieci → artt. 6 e 33-ter, comma 2, c.p.p. → tribunale in composizione monocratica; citazione diretta: no (art. 550, comma 1, solo fino a quattro anni nel massimo): si procede con udienza preliminare. — _art. 609-quinquies c.p.; art. 33-ter c.p.p.; art. 550 c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
 - art. 609-undecies c.p., fatto base («e' punito, se il fatto non costituisce piu' grave reato, con la reclusione da uno a tre anni»): pena massima: reclusione fino a tre anni, non superiore nel massimo a quattro anni → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione monocratica; citazione diretta: sì. — _art. 609-undecies c.p.; art. 550 c.p.p.; art. 33-ter c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
-- Competenza dalla pena: conta la pena stabilita dalla legge per il reato, consumato o tentato; non si tiene conto della continuazione, della recidiva e delle circostanze, salvo le aggravanti con pena di specie diversa e quelle a effetto speciale. Se ne è contestata una (anche prevista da un altro articolo), giudice e rito vanno riletti su quella pena. — _art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
+- Competenza dalla pena: conta la pena stabilita dalla legge per il reato, consumato o tentato; non si tiene conto della continuazione, della recidiva e delle circostanze, salvo le aggravanti con pena di specie diversa e quelle a effetto speciale. Se ne è contestata una (anche prevista da un altro articolo), giudice e rito vanno riletti su quella pena. Per il delitto tentato la pena è quella del delitto diminuita da un terzo a due terzi (art. 56 c.p.) e giudice e rito si leggono su di essa, salvo che la norma di attribuzione comprenda espressamente il tentativo (art. 33-bis, comma 2, c.p.p.: «anche nell'ipotesi del tentativo»). — _art. 4 c.p.p.; art. 56 c.p.; art. 33-bis c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -103,6 +103,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 550 c.p.p. (Casi di citazione diretta a giudizio) — testo vigente, aggiornamento archivio n.d., versione `885fa4c346379d04` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art550
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
+- art. 56 c.p. (Delitto tentato) — testo vigente, aggiornamento archivio n.d., versione `4229589bd70f366d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art56
 - Corte di Cassazione — penale, sez. 1, n. 36838/2026 (testo integrale) — versione `9d23ee5d04218124` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026136838S&rows=1&wt=json
 - Corte di Cassazione — penale, sez. 5, n. 33410/2026 (testo integrale) — versione `95428c1470730b9b` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026533410S&rows=1&wt=json
 - Corte costituzionale, n. 113/2025 (testo integrale) — versione `cc1:a5bf8910b802` — https://www.cortecostituzionale.it/scheda-pronuncia/2025/113
@@ -123,3 +124,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r11 · 28/11/2026 17:14 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 28/11/2026 17:17 · contenuto delle regole cambiato con le stesse fonti
 - r13 · 28/11/2026 18:36 · contenuto delle regole cambiato con le stesse fonti
+- r14 · 28/11/2026 18:47 · fonti cambiate: norma:cp:56

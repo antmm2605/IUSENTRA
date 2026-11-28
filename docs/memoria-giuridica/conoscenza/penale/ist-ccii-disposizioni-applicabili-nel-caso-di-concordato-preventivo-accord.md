@@ -1,6 +1,6 @@
 # Disposizioni applicabili nel caso di concordato preventivo, accordi di ristrutturazione dei debiti, piani attestati e liquidazione coatta amministrativa
 
-- ID: `ist-ccii-disposizioni-applicabili-nel-caso-di-concordato-preventivo-accord` · materia: penale · revisione 10 · ultimo controllo 28/11/2026 18:36
+- ID: `ist-ccii-disposizioni-applicabili-nel-caso-di-concordato-preventivo-accord` · materia: penale · revisione 10 · ultimo controllo 28/11/2026 18:54
 - Stato: lacune · fonti dirette: 3 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 341 d.lgs. 14/2019 (CCII), art. 342 d.lgs. 14/2019 (CCII), art. 343 d.lgs. 14/2019 (CCII).

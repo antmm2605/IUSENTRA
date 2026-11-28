@@ -1,6 +1,6 @@
 # Arbitro per le Controversie Finanziarie (ACF)
 
-- ID: `ist-acf` · materia: bancario e finanziario · revisione 9 · ultimo controllo 28/11/2026 18:36
+- ID: `ist-acf` · materia: bancario e finanziario · revisione 9 · ultimo controllo 28/11/2026 18:54
 - Stato: lacune · fonti dirette: 1 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** reclamo all'intermediario e ricorso all'ACF presso la Consob.

@@ -1,6 +1,6 @@
 # Offese al pudore e all'onore sessuale
 
-- ID: `ist-cp-offese-al-pudore-e-all-onore-sessuale` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 18:36
+- ID: `ist-cp-offese-al-pudore-e-all-onore-sessuale` · materia: penale · revisione 12 · ultimo controllo 28/11/2026 18:54
 - Stato: lacune · fonti dirette: 15 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 527 c.p., art. 528 c.p., art. 529 c.p., art. 531 c.p..

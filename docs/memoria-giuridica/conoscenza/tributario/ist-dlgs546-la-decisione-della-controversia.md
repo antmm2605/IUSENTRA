@@ -1,6 +1,6 @@
 # La decisione della controversia
 
-- ID: `ist-dlgs546-la-decisione-della-controversia` · materia: tributario · revisione 11 · ultimo controllo 28/11/2026 18:36
+- ID: `ist-dlgs546-la-decisione-della-controversia` · materia: tributario · revisione 11 · ultimo controllo 28/11/2026 18:54
 - Stato: lacune · fonti dirette: 8 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 36 d.lgs. 546/1992, art. 37 d.lgs. 546/1992, art. 38 d.lgs. 546/1992.

@@ -1,6 +1,6 @@
 # Provvedimento d'urgenza (art. 700 c.p.c.)
 
-- ID: `ist-ricorso-700` · materia: cautelare e urgenza · revisione 19 · ultimo controllo 28/11/2026 18:36
+- ID: `ist-ricorso-700` · materia: cautelare e urgenza · revisione 19 · ultimo controllo 28/11/2026 18:54
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** Ricorso ex art. 700 c.p.c. al giudice competente per il merito; se per il merito è competente il giudice di pace, al tribunale.

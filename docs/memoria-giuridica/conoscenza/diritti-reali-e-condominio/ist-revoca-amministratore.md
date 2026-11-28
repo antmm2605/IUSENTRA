@@ -1,6 +1,6 @@
 # Revoca giudiziale dell'amministratore di condominio
 
-- ID: `ist-revoca-amministratore` · materia: diritti reali e condominio · revisione 12 · ultimo controllo 28/11/2026 18:36
+- ID: `ist-revoca-amministratore` · materia: diritti reali e condominio · revisione 12 · ultimo controllo 28/11/2026 18:54
 - Stato: verificata · fonti dirette: 4 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** ricorso per revoca giudiziale dell'amministratore (procedimento in camera di consiglio).

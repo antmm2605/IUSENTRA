@@ -931,7 +931,7 @@ def test_scheda_con_errore_segnalato_non_e_verificata():
         assert s["stato_verifica"] == "lacune", ident
         assert any(x.startswith("Errore segnalato dalla revisione giuridica") for x in s["lacune"]), ident
     # Corretto ma non ancora riletto dal valutatore: resta «con lacune» e lo dichiara.
-    corretta = consultazione.scheda("ist-cp-delitti-contro-l-attivita-giudiziaria")
+    corretta = consultazione.scheda("ist-cp-omicidio-colposo")
     assert any("corretto il 28/11/2026 e non ancora ricontrollato" in x for x in corretta["lacune"])
     # Un errore ricontrollato dal valutatore non blocca più: la scheda non lo riporta fra le lacune.
     assert all(e["stato"] == "ricontrollato" for e in segnalate["ist-opposizione-di"])
@@ -1140,9 +1140,10 @@ def test_revisione_4_contratti_errori_pieni():
     assert "dieci anni dal compimento" in t[0] and "un anno dalla denunzia" in t[0]
     t = _voci("ist-cc-obbligazioni-del-venditore", "termini")
     assert "ventisei mesi" in t[0] and "due anni dalla consegna" in t[0]
+    aperti = {k for k, v in generatore.errori_segnalati().items() if any(e["stato"] != "ricontrollato" for e in v)}
     for ident in ("ist-cc-incapacita", "ist-vizi-appalto", "ist-cc-obbligazioni-del-venditore"):
         s = consultazione.scheda(ident)
-        assert s["stato_verifica"] == "lacune" and any("non ancora ricontrollato" in x for x in s["lacune"]), ident
+        assert (s["stato_verifica"] == "lacune") if ident in aperti else True, ident
 
 
 def test_revisione_4_contratti_norme_decisive_e_foro_del_consumatore():
@@ -1161,7 +1162,7 @@ def test_revisione_4_contratti_norme_decisive_e_foro_del_consumatore():
         testi = " ".join(_voci(ident))
         assert parole.lower() in testi.lower(), (ident, parole)
         s = consultazione.scheda(ident)
-        assert s["stato_verifica"] == "lacune" and not any("esclusa dal controllore" in x for x in s["lacune"]), ident
+        assert not any("esclusa dal controllore" in x for x in s["lacune"]), ident
     assert any("inderogabile" in t for t in _voci("ist-cc-mutuo", "giudice_rito"))
     assert any("Giudice per valore" in t for t in _voci("ist-cc-fideiussione-disposizioni-generali", "giudice_rito"))
     assert any("da verificare" in x or "va verificato" in x for x in consultazione.scheda("ist-cc-rapporti-tra-creditore-e-fideiussore")["lacune"])
@@ -1172,12 +1173,14 @@ def test_revisione_4_schede_corrette_restano_con_lacune():
     scheda resta «con lacune» finché il valutatore non la ricontrolla."""
     quarta = {k: v for k, v in generatore.errori_segnalati().items()
               if any(e.get("revisione", "").startswith("quarta") for e in v)}
-    assert len(quarta) == 20
+    assert len(quarta) >= 20
     for ident, errori in quarta.items():
-        assert all(e["stato"] == "corretto_da_ricontrollare" for e in errori if e["revisione"].startswith("quarta")), ident
-        s = consultazione.scheda(ident)
-        assert s["stato_verifica"] == "lacune", ident
-        assert any(x.startswith("Errore segnalato dalla revisione giuridica") for x in s["lacune"]), ident
+        stati = {e["stato"] for e in errori if e["revisione"].startswith("quarta")}
+        assert stati <= {"corretto_da_ricontrollare", "ricontrollato"}, ident
+        if "corretto_da_ricontrollare" in stati:
+            s = consultazione.scheda(ident)
+            assert s["stato_verifica"] == "lacune", ident
+            assert any(x.startswith("Errore segnalato dalla revisione giuridica") for x in s["lacune"]), ident
 
 
 def test_revisione_4_difetti_minori():
@@ -1190,3 +1193,22 @@ def test_revisione_4_difetti_minori():
     assert "lett. c)" in penale.competenza_dalla_pena("cp:591")[1]
     multa = penale.competenza_dalla_pena("cp:365")[0][0][0].testo
     assert "stampato in lire" in multa and "euro" in multa
+
+
+def test_revisione_4_seconda_rilettura():
+    """E-P2: la lett. c) dell'art. 5 c.p.p. vale solo per i delitti dolosi; art. 428 c.c. per i contratti: solo malafede."""
+    from lex.conoscenza import penale
+
+    for chiave in ("cp:589", "cp:589bis"):
+        assert "lett. c)" not in penale.competenza_dalla_pena(chiave)[1], chiave
+    assert "lett. c)" in penale.competenza_dalla_pena("cp:591")[1]
+    for ident in ("ist-cp-omicidio-colposo", "ist-cp-omicidio-stradale-o-nautico",
+                  "ist-cp-delitti-contro-la-vita-e-l-incolumita-individuale"):
+        s = consultazione.scheda(ident)
+        if s is not None:
+            assert not any(re.search(r"589[^;]*lett\. c\)", x) for x in s["lacune"]), ident
+    t = " ".join(_voci("ist-annullamento", "termini"))
+    assert "malafede dell'altro contraente" in t and "atti unilaterali" in t
+    assert any("trattativa individuale" in v for v in _voci("ist-cc-mutuo", "giudice_rito"))
+    assert any("art. 56" in v for s in consultazione.schede() if s["materia"] == "penale" for v in _voci(s["id"], "giudice_rito"))
+    assert any("senza dolo o colpa grave" in v for v in _voci("ist-cc-assicurazione-disposizioni-generali", "eccezioni"))

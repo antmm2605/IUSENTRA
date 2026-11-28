@@ -1,6 +1,6 @@
 # Regolamento di confini
 
-- ID: `ist-regolamento-confini` · materia: diritti reali e condominio · revisione 16 · ultimo controllo 28/11/2026 18:36
+- ID: `ist-regolamento-confini` · materia: diritti reali e condominio · revisione 16 · ultimo controllo 28/11/2026 18:54
 - Stato: lacune · fonti dirette: 10 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** citazione per regolamento di confini (o per apposizione di termini).

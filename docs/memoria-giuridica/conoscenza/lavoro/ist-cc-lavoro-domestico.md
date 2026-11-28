@@ -1,6 +1,6 @@
 # Lavoro domestico
 
-- ID: `ist-cc-lavoro-domestico` · materia: lavoro · revisione 9 · ultimo controllo 28/11/2026 18:36
+- ID: `ist-cc-lavoro-domestico` · materia: lavoro · revisione 9 · ultimo controllo 28/11/2026 18:54
 - Stato: lacune · fonti dirette: 12 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 2240 c.c., art. 2241 c.c., art. 2242 c.c., art. 2243 c.c..

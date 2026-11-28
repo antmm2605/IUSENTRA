@@ -1,7 +1,7 @@
 # Obbligazioni del venditore
 
-- ID: `ist-cc-obbligazioni-del-venditore` · materia: contratti · revisione 12 · ultimo controllo 28/11/2026 18:36
-- Stato: lacune · fonti dirette: 40 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cc-obbligazioni-del-venditore` · materia: contratti · revisione 14 · ultimo controllo 28/11/2026 18:54
+- Stato: verificata · fonti dirette: 41 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 1476 c.c., art. 1477 c.c., art. 1478 c.c., art. 1479 c.c..
 
@@ -40,7 +40,7 @@
 ## Giudice e rito
 - Giudice per valore: nelle cause sull'esistenza, la validità o la risoluzione del contratto il valore si determina sulla parte del rapporto che è in contestazione. Il giudice di pace è competente per le cause relative a beni mobili di valore non superiore a diecimila euro, se la legge non le attribuisce a un altro giudice; per le altre, e per ogni causa di valore indeterminabile, è competente il tribunale. — _art. 12 c.p.c.; art. 7 c.p.c.; art. 9 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Foro (salvo il consumatore, voce che segue): è competente il giudice del luogo di residenza o di domicilio del convenuto (della sede, se è una persona giuridica) e, per le cause relative a diritti di obbligazione, anche il giudice del luogo in cui l'obbligazione è sorta o deve eseguirsi. Le parti possono derogare alla competenza per territorio solo con atto scritto riferito ad affari determinati, e il foro scelto è esclusivo solo se lo dicono espressamente; nelle condizioni generali di contratto la deroga alla competenza non ha effetto se non è approvata specificamente per iscritto. — _art. 18 c.p.c.; art. 19 c.p.c.; art. 20 c.p.c.; art. 29 c.p.c.; art. 1341 c.c._ (ancora letterale trovata nel testo vigente)
-- Contratto con un consumatore: il foro dell'obbligazione e i fori convenzionali non valgono contro di lui. Per le controversie sui diritti dei consumatori nei contratti (informazioni, contratti a distanza e negoziati fuori dei locali commerciali, recesso) la competenza territoriale inderogabile è del giudice del luogo di residenza o di domicilio del consumatore; negli altri contratti si presume vessatoria, fino a prova contraria, la clausola che fissa il foro in un luogo diverso dalla sua residenza o dal suo domicilio elettivo. — _art. 66-bis d.lgs. 206/2005 (codice del consumo); art. 33 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
+- Contratto con un consumatore: il foro dell'obbligazione e i fori convenzionali non valgono contro di lui. Per le controversie sui diritti dei consumatori nei contratti (informazioni, contratti a distanza e negoziati fuori dei locali commerciali, recesso) la competenza territoriale inderogabile è del giudice del luogo di residenza o di domicilio del consumatore; negli altri contratti si presume vessatoria, fino a prova contraria, la clausola che fissa il foro in un luogo diverso dalla sua residenza o dal suo domicilio elettivo. Non è vessatoria la clausola che è stata oggetto di trattativa individuale; nei contratti su moduli o formulari è il professionista a doverla dimostrare. — _art. 66-bis d.lgs. 206/2005 (codice del consumo); art. 33 d.lgs. 206/2005 (codice del consumo); art. 34 d.lgs. 206/2005 (codice del consumo)_ (ancora letterale trovata nel testo vigente)
 - Rito: davanti al tribunale la domanda si propone con citazione; si introduce con il procedimento semplificato quando i fatti non sono controversi, la domanda si fonda su prova documentale, è di pronta soluzione o richiede un'istruzione non complessa (nelle cause del tribunale in composizione monocratica anche fuori di questi casi). Davanti al giudice di pace la domanda si propone nelle forme del procedimento semplificato. — _art. 163 c.p.c.; art. 281-decies c.p.c.; art. 316 c.p.c._ (ancora letterale trovata nel testo vigente)
 - Prima della causa, negoziazione assistita: chi vuole chiedere in giudizio il pagamento, a qualsiasi titolo, di somme non superiori a cinquantamila euro deve invitare l'altra parte, tramite il suo avvocato, a una convenzione di negoziazione assistita; è condizione di procedibilità, eccepita dal convenuto a pena di decadenza o rilevata dal giudice non oltre la prima udienza. Non vale per i contratti fra professionisti e consumatori, per le materie della mediazione obbligatoria, per il decreto ingiuntivo e la sua opposizione, e quando la parte può stare in giudizio personalmente. — _art. 3 d.l. 132/2014_ (ancora letterale trovata nel testo vigente)
 
@@ -62,7 +62,6 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - nessuno
 
 ## Limiti e lacune dichiarate
-- Errore segnalato dalla revisione giuridica, corretto il 28/11/2026 e non ancora ricontrollato dal valutatore (termini): Otto giorni e un anno dell'art. 1495 dati anche al compratore consumatore.
 - Nessuna regola di Lex per questo istituto: la scheda riporta le norme di riferimento e le voci ancorate al loro testo.
 - Sezioni senza fonte: Documenti e dati da verificare, Questioni interpretative.
 - 13 passaggi delle pronunce non riportati fra gli orientamenti perché non contengono un principio di diritto leggibile sull'articolo (raccontano fatti o motivi delle parti, o la frase è troncata): Corte di Cassazione — civile, sez. 3, n. 29538/2026, Corte di Cassazione — civile, sez. 2, n. 26486/2026, Corte di Cassazione — civile, sez. 2, n. 27621/2026, Corte di Cassazione — civile, sez. 2, n. 16919/2026, Corte di Cassazione — civile, sez. 2, n. 16630/2026, Corte di Cassazione — civile, sez. 2, n. 29268/2026.
@@ -103,6 +102,7 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 1341 c.c. (Condizioni generali di contratto) — testo vigente, aggiornamento archivio n.d., versione `81d9e1d6d82f724e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1341
 - art. 66-bis d.lgs. 206/2005 (codice del consumo) (Foro competente) — testo vigente, aggiornamento archivio 11/11/2026, versione `613f14b22deaf2a5` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art66bis
 - art. 33 d.lgs. 206/2005 (codice del consumo) (Clausole vessatorie nel contratto tra professionista e consumatore) — testo vigente, aggiornamento archivio 11/11/2026, versione `24dbfba1db5d9c63` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art33
+- art. 34 d.lgs. 206/2005 (codice del consumo) (Accertamento della vessatorieta' delle clausole) — testo vigente, aggiornamento archivio n.d., versione `11cf2ee510548a01` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art34
 - art. 163 c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): testo anteriore, versione `d0066c2ef3cd3b9e` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163!vig=2022-10-17
 - art. 163 c.p.c. (Contenuto della citazione) — testo vigente, aggiornamento archivio 05/03/2026, versione `77209d0b61dd6ee9` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art163
 - art. 281-decies c.p.c. — testo anteriore al d.lgs. 149/2022 (vigente al 17/10/2022): assente al 17/10/2022 (articolo introdotto dalla riforma)
@@ -126,3 +126,5 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r10 · 28/11/2026 18:19 · fonti cambiate: norma:dlgs206:133, norma:dlgs206:135
 - r11 · 28/11/2026 18:19 · contenuto delle regole cambiato con le stesse fonti
 - r12 · 28/11/2026 18:25 · fonti cambiate: norma:dlgs206:66bis
+- r13 · 28/11/2026 18:47 · fonti cambiate: norma:dlgs206:34
+- r14 · 28/11/2026 18:54 · contenuto delle regole cambiato con le stesse fonti

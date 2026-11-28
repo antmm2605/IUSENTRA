@@ -412,8 +412,10 @@
     "classe": "affermazione sbagliata",
     "errore": "«Querela (art. 361 c.p., art. 362 c.p.): va proposta entro tre mesi…»: l'omessa denuncia è procedibile d'ufficio; le frasi lette riguardano il reato non denunciato.",
     "regola_corretta": "Artt. 361 e 362 c.p. procedibili d'ufficio (art. 50 c.p.p.); una frase in negativo sulla querela di un altro reato non prova la querela.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione, seconda rilettura (28/11/2026, commit 2c574b12)"
    }
   ],
   "ist-cc-incapacita": [
@@ -424,8 +426,10 @@
     "classe": "affermazione sbagliata",
     "errore": "Decorrenza dei cinque anni data dalla cessazione dello stato di incapacità anche per l'incapacità naturale: chi conta dalla guarigione lascia prescrivere l'azione.",
     "regola_corretta": "Artt. 428, terzo comma, e 1442, terzo comma, c.c.: per l'incapacità naturale cinque anni dalla conclusione del contratto; le decorrenze dell'art. 1442, secondo comma, valgono per vizio del consenso e incapacità legale.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione, seconda rilettura (28/11/2026, commit 2c574b12)"
    }
   ],
   "ist-vizi-appalto": [
@@ -436,8 +440,10 @@
     "classe": "norma decisiva mancante",
     "errore": "Per crepe e gravi difetti di un edificio la scheda dava solo i termini dell'art. 1667 (sessanta giorni, due anni dalla consegna).",
     "regola_corretta": "Art. 1669 c.c.: dieci anni dal compimento, denunzia entro un anno dalla scoperta, prescrizione in un anno dalla denunzia, anche per gli aventi causa; accanto all'art. 1667.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione, seconda rilettura (28/11/2026, commit 2c574b12)"
    }
   ],
   "ist-cc-obbligazioni-del-venditore": [
@@ -448,8 +454,10 @@
     "classe": "norma decisiva mancante",
     "errore": "Otto giorni e un anno dell'art. 1495 dati anche al compratore consumatore.",
     "regola_corretta": "Artt. 133 e 135 cod. consumo: responsabilità per i difetti che si manifestano entro due anni dalla consegna, prescrizione in ventisei mesi, presunzione entro un anno; usato non sotto un anno.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione, seconda rilettura (28/11/2026, commit 2c574b12)"
    }
   ],
   "ist-annullamento": [
@@ -472,8 +480,10 @@
     "classe": "norma decisiva mancante",
     "errore": "Voce comune con decorrenze dell'incapacità legale; manca il dolo incidente.",
     "regola_corretta": "Art. 1442, secondo comma, per i vizi del consenso; art. 1440 c.c.: contratto valido, risarcimento.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione, seconda rilettura (28/11/2026, commit 2c574b12)"
    }
   ],
   "ist-cc-causa-del-contratto": [
@@ -484,8 +494,10 @@
     "classe": "norma decisiva mancante",
     "errore": "Per chi ha pagato per un favore illecito manca l'irripetibilità.",
     "regola_corretta": "Art. 2035 c.c.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione, seconda rilettura (28/11/2026, commit 2c574b12)"
    }
   ],
   "ist-cc-cessione-del-contratto": [
@@ -496,8 +508,10 @@
     "classe": "norma decisiva mancante",
     "errore": "Consenso del ceduto senza l'eccezione del trasferimento d'azienda.",
     "regola_corretta": "Art. 2558 c.c.: subentro senza consenso, recesso entro tre mesi per giusta causa.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione, seconda rilettura (28/11/2026, commit 2c574b12)"
    }
   ],
   "ist-cc-oggetto-del-contratto": [
@@ -508,8 +522,10 @@
     "classe": "norma decisiva mancante",
     "errore": "Nullità per mancata determinazione del terzo data senza il limite del mero arbitrio.",
     "regola_corretta": "Art. 1349 c.c.: con l'equo apprezzamento decide il giudice.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione, seconda rilettura (28/11/2026, commit 2c574b12)"
    }
   ],
   "ist-cc-rapporti-tra-creditore-e-fideiussore": [
@@ -520,8 +536,10 @@
     "classe": "norma decisiva mancante",
     "errore": "Fideiussione bancaria senza il dubbio sulla mediazione e sul fideiussore consumatore.",
     "regola_corretta": "Art. 5 d.lgs. 28/2010 (contratti bancari) da verificare; fideiussore consumatore da verificare.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione, seconda rilettura (28/11/2026, commit 2c574b12)"
    }
   ],
   "ist-cc-estinzione-della-fideiussione": [
@@ -532,8 +550,10 @@
     "classe": "norma decisiva mancante",
     "errore": "Art. 1957 dato come garanzia certa, senza avvertire della deroga nei moduli bancari.",
     "regola_corretta": "Leggere il contratto: clausola di deroga all'art. 1957 e sua validità (schema ABI) da verificare.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione, seconda rilettura (28/11/2026, commit 2c574b12)"
    }
   ],
   "ist-cc-forma-del-contratto": [
@@ -544,8 +564,10 @@
     "classe": "norma decisiva mancante",
     "errore": "Per la rivendica dell'immobile foro generale e negoziazione.",
     "regola_corretta": "Art. 21 c.p.c. (foro dell'immobile) e art. 5 d.lgs. 28/2010 (diritti reali, mediazione obbligatoria).",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione, seconda rilettura (28/11/2026, commit 2c574b12)"
    }
   ],
   "ist-rescissione": [
@@ -556,8 +578,10 @@
     "classe": "norma decisiva mancante",
     "errore": "Art. 1449 troncato.",
     "regola_corretta": "Art. 1449 c.c.: se il fatto è reato vale l'art. 2947, ultimo comma; rescindibilità non opponibile in eccezione dopo la prescrizione.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione, seconda rilettura (28/11/2026, commit 2c574b12)"
    }
   ],
   "ist-risarcimento-contrattuale": [
@@ -568,8 +592,10 @@
     "classe": "norma decisiva mancante",
     "errore": "Manca il limite del danno prevedibile; prescrizione decennale senza i termini brevi.",
     "regola_corretta": "Art. 1225 c.c.; artt. 2951, 1667, 2226 c.c.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione, seconda rilettura (28/11/2026, commit 2c574b12)"
    }
   ],
   "ist-cc-assicurazione-contro-i-danni": [
@@ -580,8 +606,10 @@
     "classe": "norma decisiva mancante",
     "errore": "Mancano gli artt. 1915 e 2952.",
     "regola_corretta": "Art. 1915 c.c. (avviso e salvataggio); art. 2952 c.c. (due anni).",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione, seconda rilettura (28/11/2026, commit 2c574b12)"
    }
   ],
   "ist-cc-assicurazione-disposizioni-generali": [
@@ -592,8 +620,10 @@
     "classe": "norma decisiva mancante",
     "errore": "Art. 1901 ridotto all'ultima frase; art. 1892 incompleto; manca l'art. 2952.",
     "regola_corretta": "Artt. 1901, 1892 e 2952 c.c.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione, seconda rilettura (28/11/2026, commit 2c574b12)"
    }
   ],
   "ist-cc-assicurazione-sulla-vita": [
@@ -604,8 +634,10 @@
     "classe": "norma decisiva mancante",
     "errore": "Art. 1923 senza il secondo comma; mancano l'art. 1920, ultimo comma, e la prescrizione decennale.",
     "regola_corretta": "Artt. 1920, 1923 e 2952, secondo periodo, c.c.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione, seconda rilettura (28/11/2026, commit 2c574b12)"
    }
   ],
   "ist-cc-comodato": [
@@ -616,8 +648,10 @@
     "classe": "norma decisiva mancante",
     "errore": "Mancano gli artt. 1804 e 1805.",
     "regola_corretta": "Artt. 1804 e 1805 c.c.",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione, seconda rilettura (28/11/2026, commit 2c574b12)"
    }
   ],
   "ist-cc-trasporto-di-cose": [
@@ -628,8 +662,10 @@
     "classe": "norma decisiva mancante",
     "errore": "Nessun termine di prescrizione; artt. 1698 e 1696 incompleti.",
     "regola_corretta": "Art. 2951 c.c.; art. 1698 c.c. (regola dell'estinzione); art. 1696 c.c. (1 euro per chilogrammo).",
-    "stato": "corretto_da_ricontrollare",
-    "corretto_il": "2026-11-28"
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione, seconda rilettura (28/11/2026, commit 2c574b12)"
    }
   ],
   "ist-cc-fideiussione-disposizioni-generali": [
@@ -640,6 +676,44 @@
     "classe": "norma decisiva mancante",
     "errore": "Sezione del giudice senza le voci comuni; importo massimo dell'art. 1938 non detto.",
     "regola_corretta": "Voci comuni del giudice; art. 1938 c.c.",
+    "stato": "ricontrollato",
+    "corretto_il": "2026-11-28",
+    "ricontrollato_il": "2026-11-28",
+    "ricontrollato_da": "valutatore indipendente, quarta revisione, seconda rilettura (28/11/2026, commit 2c574b12)"
+   }
+  ],
+  "ist-cp-omicidio-colposo": [
+   {
+    "revisione": "quarta revisione giuridica, seconda rilettura (28/11/2026)",
+    "sezione": "giudice_rito",
+    "peso": "attenuato",
+    "classe": "affermazione sbagliata",
+    "errore": "E-P2: la lacuna attribuiva alla corte d'assise (art. 5, lett. c, c.p.p.) le ipotesi con la morte dell'art. 589, che è colposo.",
+    "regola_corretta": "Art. 5, comma 1, lett. c), c.p.p.: solo delitti dolosi; il controllo guarda il delitto dell'articolo.",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-28"
+   }
+  ],
+  "ist-cp-omicidio-stradale-o-nautico": [
+   {
+    "revisione": "quarta revisione giuridica, seconda rilettura (28/11/2026)",
+    "sezione": "giudice_rito",
+    "peso": "attenuato",
+    "classe": "affermazione sbagliata",
+    "errore": "E-P2: la lacuna attribuiva alla corte d'assise (art. 5, lett. c, c.p.p.) le ipotesi con la morte dell'art. 589-bis, che è colposo.",
+    "regola_corretta": "Art. 5, comma 1, lett. c), c.p.p.: solo delitti dolosi; il controllo guarda il delitto dell'articolo.",
+    "stato": "corretto_da_ricontrollare",
+    "corretto_il": "2026-11-28"
+   }
+  ],
+  "ist-cp-delitti-contro-la-vita-e-l-incolumita-individuale": [
+   {
+    "revisione": "quarta revisione giuridica, seconda rilettura (28/11/2026)",
+    "sezione": "giudice_rito",
+    "peso": "attenuato",
+    "classe": "affermazione sbagliata",
+    "errore": "E-P2: la lacuna attribuiva alla corte d'assise (art. 5, lett. c, c.p.p.) le ipotesi con la morte degli artt. 589 e 589-bis, colposi.",
+    "regola_corretta": "Art. 5, comma 1, lett. c), c.p.p.: solo delitti dolosi; resta l'art. 591 (doloso).",
     "stato": "corretto_da_ricontrollare",
     "corretto_il": "2026-11-28"
    }

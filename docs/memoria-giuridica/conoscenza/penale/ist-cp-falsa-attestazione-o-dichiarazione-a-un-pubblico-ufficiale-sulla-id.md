@@ -1,6 +1,6 @@
 # Falsa attestazione o dichiarazione a un pubblico ufficiale sulla identità o su qualità personali proprie o di altri
 
-- ID: `ist-cp-falsa-attestazione-o-dichiarazione-a-un-pubblico-ufficiale-sulla-id` · materia: penale · revisione 10 · ultimo controllo 28/11/2026 18:36
+- ID: `ist-cp-falsa-attestazione-o-dichiarazione-a-un-pubblico-ufficiale-sulla-id` · materia: penale · revisione 10 · ultimo controllo 28/11/2026 18:54
 - Stato: lacune · fonti dirette: 5 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 495 c.p..

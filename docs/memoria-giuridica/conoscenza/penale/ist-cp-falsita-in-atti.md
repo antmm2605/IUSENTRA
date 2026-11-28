@@ -1,7 +1,7 @@
 # Falsità in atti
 
-- ID: `ist-cp-falsita-in-atti` · materia: penale · revisione 15 · ultimo controllo 28/11/2026 18:36
-- Stato: lacune · fonti dirette: 28 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
+- ID: `ist-cp-falsita-in-atti` · materia: penale · revisione 16 · ultimo controllo 28/11/2026 18:54
+- Stato: lacune · fonti dirette: 30 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 476 c.p., art. 477 c.p., art. 478 c.p., art. 479 c.p..
 
@@ -38,7 +38,7 @@ _Sezione mancante: da completare: nessun termine proprio o speciale dell'istitut
 - art. 478 c.p., ipotesi con pena propria (aggravata o diversa) («Se la falsita' e' commessa dal pubblico ufficiale in un attestato sul contenuto di atti, pubblici o privati, la pena e' della reclusione da uno a tre anni»): pena massima: reclusione fino a tre anni, non superiore nel massimo a quattro anni → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione monocratica; citazione diretta: sì. — _art. 478 c.p.; art. 550 c.p.p.; art. 33-ter c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
 - art. 481 c.p., fatto base («e' punito con la reclusione fino a un anno …, o con la multa»): pena massima: reclusione fino a un anno, non superiore nel massimo a quattro anni → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione monocratica; citazione diretta: sì. — _art. 481 c.p.; art. 550 c.p.p.; art. 33-ter c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
 - art. 483 c.p., fatto base («e' punito con la reclusione fino a due anni»): pena massima: reclusione fino a due anni, non superiore nel massimo a quattro anni → artt. 6, 33-ter, comma 2, e 550, comma 1, c.p.p. → tribunale in composizione monocratica; citazione diretta: sì. — _art. 483 c.p.; art. 550 c.p.p.; art. 33-ter c.p.p.; art. 6 c.p.p.; art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
-- Competenza dalla pena: conta la pena stabilita dalla legge per il reato, consumato o tentato; non si tiene conto della continuazione, della recidiva e delle circostanze, salvo le aggravanti con pena di specie diversa e quelle a effetto speciale. Se ne è contestata una (anche prevista da un altro articolo), giudice e rito vanno riletti su quella pena. — _art. 4 c.p.p._ (ancora letterale trovata nel testo vigente)
+- Competenza dalla pena: conta la pena stabilita dalla legge per il reato, consumato o tentato; non si tiene conto della continuazione, della recidiva e delle circostanze, salvo le aggravanti con pena di specie diversa e quelle a effetto speciale. Se ne è contestata una (anche prevista da un altro articolo), giudice e rito vanno riletti su quella pena. Per il delitto tentato la pena è quella del delitto diminuita da un terzo a due terzi (art. 56 c.p.) e giudice e rito si leggono su di essa, salvo che la norma di attribuzione comprenda espressamente il tentativo (art. 33-bis, comma 2, c.p.p.: «anche nell'ipotesi del tentativo»). — _art. 4 c.p.p.; art. 56 c.p.; art. 33-bis c.p.p._ (ancora letterale trovata nel testo vigente)
 
 ## Prove e oneri
 _Sezione mancante: nessuna affermazione su oneri e prove ancorata al testo vigente nelle regole dell'istituto._
@@ -92,6 +92,8 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - art. 33-ter c.p.p. (Attribuzioni del tribunale in composizione monocratica) — testo vigente, aggiornamento archivio n.d., versione `eac2894c03e3c1b0` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33ter
 - art. 6 c.p.p. (Competenza del tribunale) — testo vigente, aggiornamento archivio n.d., versione `4cfc3ef0f51fd189` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art6
 - art. 4 c.p.p. (Regole per la determinazione della competenza) — testo vigente, aggiornamento archivio n.d., versione `1ec8325e464af2d2` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art4
+- art. 56 c.p. (Delitto tentato) — testo vigente, aggiornamento archivio n.d., versione `4229589bd70f366d` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art56
+- art. 33-bis c.p.p. (Attribuzioni del tribunale in composizione collegiale) — testo vigente, aggiornamento archivio n.d., versione `04b875a9eb484889` — https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447~art33bis
 - Corte di Cassazione — penale, sez. 1, n. 39276/2026 (testo integrale) — versione `345c13377b11fc2f` — https://www.italgiure.giustizia.it/sncass/isapi/hc.dll/sn.solr/sn-collection/select?q=id%3Asnpen2026139276S&rows=1&wt=json
 
 ## Cronologia delle revisioni
@@ -110,3 +112,4 @@ _Sezione mancante: nessuna questione interpretativa con norma citata verificata.
 - r13 · 28/11/2026 17:14 · contenuto delle regole cambiato con le stesse fonti
 - r14 · 28/11/2026 17:17 · contenuto delle regole cambiato con le stesse fonti
 - r15 · 28/11/2026 18:06 · fonti cambiate: norma:cp:124
+- r16 · 28/11/2026 18:47 · fonti cambiate: norma:cp:56, norma:cpp:33bis

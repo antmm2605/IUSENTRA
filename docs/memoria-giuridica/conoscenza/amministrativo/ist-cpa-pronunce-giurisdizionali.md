@@ -1,6 +1,6 @@
 # Pronunce giurisdizionali
 
-- ID: `ist-cpa-pronunce-giurisdizionali` · materia: amministrativo · revisione 9 · ultimo controllo 28/11/2026 18:36
+- ID: `ist-cpa-pronunce-giurisdizionali` · materia: amministrativo · revisione 9 · ultimo controllo 28/11/2026 18:54
 - Stato: lacune · fonti dirette: 6 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 33 c.p.a., art. 34 c.p.a., art. 35 c.p.a., art. 36 c.p.a..

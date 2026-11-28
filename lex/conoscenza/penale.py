@@ -227,9 +227,13 @@ def punti_penali(chiavi: list[str]) -> tuple[list[tuple[str, Punto, str]], list[
             "Competenza dalla pena: conta la pena stabilita dalla legge per il reato, consumato o tentato; non si tiene conto "
             "della continuazione, della recidiva e delle circostanze, salvo le aggravanti con pena di specie diversa e quelle "
             "a effetto speciale. Se ne è contestata una (anche prevista da un altro articolo), giudice e rito vanno riletti "
-            "su quella pena.",
+            "su quella pena. Per il delitto tentato la pena è quella del delitto diminuita da un terzo a due terzi (art. 56 "
+            "c.p.) e giudice e rito si leggono su di essa, salvo che la norma di attribuzione comprenda espressamente il "
+            "tentativo (art. 33-bis, comma 2, c.p.p.: «anche nell'ipotesi del tentativo»).",
             [_ART4, Rif("cpp:4", "fatta eccezione delle circostanze aggravanti per le quali la legge stabilisce una pena di "
-                                 "specie diversa da quella ordinaria del reato e di quelle ad effetto speciale")]),
+                                 "specie diversa da quella ordinaria del reato e di quelle ad effetto speciale"),
+             Rif("cp:56", "negli altri casi, con la pena stabilita per il delitto, diminuita da un terzo a due terzi"),
+             Rif("cpp:33bis", "anche nell'ipotesi del tentativo")]),
             "Regola per leggere la competenza dalla pena (art. 4 c.p.p.)"))
     def _raggruppa(coppie: list[tuple[str, str]]) -> str:
         gruppi: dict[str, list[str]] = {}
@@ -530,8 +534,11 @@ def competenza_dalla_pena(chiave: str) -> tuple[list[tuple[Punto, str]], str]:
     motivi: list[str] = []
     # Ipotesi con la morte come conseguenza di un delitto doloso (anche se la frase non è stata letta per altri motivi,
     # come le due pene dell'art. 591, terzo comma): corte di assise per l'art. 5, comma 1, lett. c), c.p.p.
-    if any(_MORTE.search(f) and not _COLPOSO.search(f) and (_PENA.search(f) or re.search(r"\bpena\b", f, re.I))
-           for f in _frasi(corpo) if f != base.frase):
+    # Conta il delitto dell'articolo: se il fatto base è colposo (artt. 589, 589-bis) la lett. c) non vale per nessuna
+    # delle sue ipotesi, anche se la frase dell'ipotesi non ripete «per colpa».
+    if not _COLPOSO.search(base.frase) and any(
+            _MORTE.search(f) and not _COLPOSO.search(f) and (_PENA.search(f) or re.search(r"\bpena\b", f, re.I))
+            for f in _frasi(corpo) if f != base.frase):
         motivi.append("l'ipotesi in cui dal fatto deriva la morte è della corte di assise per l'art. 5, comma 1, lett. c), "
                       "c.p.p. (delitto doloso da cui è derivata la morte): la sua pena non è riportata")
     for c in cs:

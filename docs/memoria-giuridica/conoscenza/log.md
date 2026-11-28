@@ -63898,3 +63898,1245 @@ rinominate: 0
 invariate: 766
 ritirate: 0
 schede: 781
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Risoluzione per inadempimento
+event_id: 89369cd2eec55bd58d37
+scheda: ist-risoluzione
+status: completato
+revision: 22 -> 23
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Caparra confirmatoria e preliminare
+event_id: 0a6cb332fb1468342134
+scheda: ist-caparra
+status: completato
+revision: 19 -> 20
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Rescissione del contratto
+event_id: 3678e11e916892a8c938
+scheda: ist-rescissione
+status: completato
+revision: 20 -> 21
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Annullamento del contratto (vizi del consenso, incapacità)
+event_id: 92a4fdd9b4943a56d221
+scheda: ist-annullamento
+status: completato
+revision: 19 -> 20
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Nullità del contratto
+event_id: b3b42d67c1a9e65a92ef
+scheda: ist-nullita
+status: completato
+revision: 18 -> 19
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Esecuzione in forma specifica dell'obbligo di concludere il contratto (art. 2932)
+event_id: aa94282ffb8a6102d09d
+scheda: ist-esecuzione-2932
+status: completato
+revision: 21 -> 22
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Recesso dal contratto
+event_id: 9d20c639c92d0e0e5fc3
+scheda: ist-recesso-contratto
+status: completato
+revision: 16 -> 17
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Risarcimento del danno da inadempimento
+event_id: 2cc3a29e1fc3d1ccae9e
+scheda: ist-risarcimento-contrattuale
+status: completato
+revision: 19 -> 20
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Diffida ad adempiere (art. 1454)
+event_id: 0ec9c04cc2b02592ce6f
+scheda: ist-diffida-1454
+status: completato
+revision: 18 -> 19
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Vizi e difformità nell'appalto
+event_id: 306ce6c23fe10bb9ed9d
+scheda: ist-vizi-appalto
+status: completato
+revision: 21 -> 22
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Contratti in generale: disposizioni preliminari
+event_id: a7a0fc89ef612756ac2e
+scheda: ist-cc-contratti-in-generale-disposizioni-preliminari
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Requisiti del contratto
+event_id: 9925b57705a1b4e686bd
+scheda: ist-cc-requisiti-del-contratto
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Accordo delle parti
+event_id: 4bb7cd4659422870b923
+scheda: ist-cc-accordo-delle-parti
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Causa del contratto
+event_id: 6b9aefb9ab811e6062ed
+scheda: ist-cc-causa-del-contratto
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Oggetto del contratto
+event_id: e15d96d66ba16931aabb
+scheda: ist-cc-oggetto-del-contratto
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Forma del contratto
+event_id: 59fa46b2a74477323761
+scheda: ist-cc-forma-del-contratto
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Condizione nel contratto
+event_id: f8d7ea21a13a4aa0f814
+scheda: ist-cc-condizione-nel-contratto
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Interpretazione del contratto
+event_id: b89ccf8b3d5062eb184f
+scheda: ist-cc-interpretazione-del-contratto
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Effetti del contratto: disposizioni generali
+event_id: 70d90a4152775df37993
+scheda: ist-cc-effetti-del-contratto-disposizioni-generali
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Rappresentanza (contratti in generale)
+event_id: 162b06239fb88c5c7ea0
+scheda: ist-cc-rappresentanza-contratti-in-generale
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Contratto per persona da nominare
+event_id: bb4688d0ea945b933507
+scheda: ist-cc-contratto-per-persona-da-nominare
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Cessione del contratto
+event_id: ad6c7c830f57e9a06257
+scheda: ist-cc-cessione-del-contratto
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Contratto a favore di terzi
+event_id: d838df5e25b59593318f
+scheda: ist-cc-contratto-a-favore-di-terzi
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Simulazione (c.c., artt. 1414-1417)
+event_id: 6250532ef20442c46b6d
+scheda: ist-cc-simulazione
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Incapacità (c.c., artt. 1425-1426)
+event_id: 2eeef9e4004f2a61d173
+scheda: ist-cc-incapacita
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Vizi del consenso
+event_id: 8a5f16d2427f1b375de4
+scheda: ist-cc-vizi-del-consenso
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Impossibilità sopravvenuta
+event_id: facbd5437d01999ff24e
+scheda: ist-cc-impossibilita-sopravvenuta
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Eccessiva onerosità
+event_id: 5a2963f75ad65d8939e6
+scheda: ist-cc-eccessiva-onerosita
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Vendita: disposizioni generali (c.c., artt. 1470-1475)
+event_id: 73cc60aace9bc06a7202
+scheda: ist-cc-vendita-disposizioni-generali
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Obbligazioni del venditore
+event_id: 42cb4e46812daf304579
+scheda: ist-cc-obbligazioni-del-venditore
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Obbligazioni del compratore
+event_id: 984e85f0ee3d5bbab70e
+scheda: ist-cc-obbligazioni-del-compratore
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Vendita di cose mobili: disposizioni generali
+event_id: cb2fe47738c2672b8991
+scheda: ist-cc-vendita-di-cose-mobili-disposizioni-generali
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Vendita di cose immobili
+event_id: 8dece51d8fdac9e08857
+scheda: ist-cc-vendita-di-cose-immobili
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Permuta (c.c., artt. 1552-1555)
+event_id: bf090b7dcba900f8c69e
+scheda: ist-cc-permuta
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Somministrazione (c.c., artt. 1559-1570)
+event_id: da2ae58ccd17776eafe8
+scheda: ist-cc-somministrazione
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Appalto (c.c., artt. 1655-1677-bis)
+event_id: e35166d81fb8860e190a
+scheda: ist-cc-appalto
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Trasporto di cose
+event_id: 1c32071cd662719f245c
+scheda: ist-cc-trasporto-di-cose
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Mandato: disposizioni generali (c.c., artt. 1703-1709)
+event_id: 63504c97191438d15a74
+scheda: ist-cc-mandato-disposizioni-generali
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Obbligazioni del mandatario
+event_id: 1b558c4b26043e7b49ac
+scheda: ist-cc-obbligazioni-del-mandatario
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Obbligazioni del mandante
+event_id: 58d6cb8fc35bbcc1dfe4
+scheda: ist-cc-obbligazioni-del-mandante
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Estinzione del mandato
+event_id: ca8ecc1ee136146bb488
+scheda: ist-cc-estinzione-del-mandato
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Contratto di agenzia
+event_id: 2aec8063b876fe33e105
+scheda: ist-cc-contratto-di-agenzia
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Mediazione (c.c., artt. 1754-1765)
+event_id: 3703967734967ffd9f13
+scheda: ist-cc-mediazione
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Deposito in generale
+event_id: e0404a7295a06b57bbda
+scheda: ist-cc-deposito-in-generale
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Comodato (c.c., artt. 1803-1812)
+event_id: 35f2028b6870bfcb989a
+scheda: ist-cc-comodato
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Mutuo (c.c., artt. 1813-1822)
+event_id: 3a9c220dc43e25d8593a
+scheda: ist-cc-mutuo
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Rendita vitalizia
+event_id: 0bf120700663f52b8d9b
+scheda: ist-cc-rendita-vitalizia
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Assicurazione: disposizioni generali (c.c., artt. 1882-1903)
+event_id: 8190f517b01894fcdad6
+scheda: ist-cc-assicurazione-disposizioni-generali
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Assicurazione contro i danni
+event_id: 39b50c912f8e9c4d6a0f
+scheda: ist-cc-assicurazione-contro-i-danni
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Assicurazione sulla vita
+event_id: d918bd9b2297d929e189
+scheda: ist-cc-assicurazione-sulla-vita
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Fideiussione: disposizioni generali (c.c., artt. 1936-1943)
+event_id: 4206730a229982ac1ec3
+scheda: ist-cc-fideiussione-disposizioni-generali
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Rapporti tra creditore e fideiussore
+event_id: d28392c95bbd126d1d3d
+scheda: ist-cc-rapporti-tra-creditore-e-fideiussore
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Rapporti tra fideiussore e debitore principale
+event_id: a891917e7d6b13b32fcd
+scheda: ist-cc-rapporti-tra-fideiussore-e-debitore-principale
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Estinzione della fideiussione
+event_id: 3276a2d2fd639cb0971d
+scheda: ist-cc-estinzione-della-fideiussione
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Transazione (c.c., artt. 1965-1976)
+event_id: e6f665310b5ae8b7dd2b
+scheda: ist-cc-transazione
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Cessione dei beni ai creditori
+event_id: 84187ad2c962323e7b42
+scheda: ist-cc-cessione-dei-beni-ai-creditori
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Professioni intellettuali
+event_id: f5d30666f912f902f7b9
+scheda: ist-cc-professioni-intellettuali
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:dlgs206:34
+fonti_aggiunte: norma:dlgs206:34
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Delitti dei pubblici ufficiali contro la pubblica Amministrazione
+event_id: bb9935c4cdfd0e8d8759
+scheda: ist-cp-delitti-dei-pubblici-ufficiali-contro-la-pubblica-amministrazione
+status: completato
+revision: 15 -> 16
+motivo: fonti cambiate: norma:cp:56
+fonti_aggiunte: norma:cp:56
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Peculato (c.p., art. 314)
+event_id: c065889d45da91359bc1
+scheda: ist-cp-peculato
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: norma:cp:56
+fonti_aggiunte: norma:cp:56
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Indebita percezione di erogazioni pubbliche
+event_id: c995c6f18c00974e3ccc
+scheda: ist-cp-indebita-percezione-di-erogazioni-pubbliche
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: norma:cp:56
+fonti_aggiunte: norma:cp:56
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Corruzione per un atto contrario ai doveri d'ufficio
+event_id: d483a0c85257c970016d
+scheda: ist-cp-corruzione-per-un-atto-contrario-ai-doveri-d-ufficio
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:cp:56
+fonti_aggiunte: norma:cp:56
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Induzione indebita a dare o promettere utilità
+event_id: c3cb2d83df00cff25417
+scheda: ist-cp-induzione-indebita-a-dare-o-promettere-utilita
+status: completato
+revision: 10 -> 11
+motivo: fonti cambiate: norma:cp:56
+fonti_aggiunte: norma:cp:56
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Delitti dei privati contro la pubblica Amministrazione
+event_id: a2199f9681450b4583f9
+scheda: ist-cp-delitti-dei-privati-contro-la-pubblica-amministrazione
+status: completato
+revision: 17 -> 18
+motivo: fonti cambiate: norma:cp:56, norma:cpp:33bis
+fonti_aggiunte: norma:cp:56, norma:cpp:33bis
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Oltraggio a pubblico ufficiale
+event_id: 2e6ed002e0f053a71c2e
+scheda: ist-cp-oltraggio-a-pubblico-ufficiale
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: norma:cp:56, norma:cpp:33bis
+fonti_aggiunte: norma:cp:56, norma:cpp:33bis
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Turbata libertà degli incanti
+event_id: cf20288d6d178adce2fc
+scheda: ist-cp-turbata-liberta-degli-incanti
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: norma:cp:56, norma:cpp:33bis
+fonti_aggiunte: norma:cp:56, norma:cpp:33bis
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Delitti contro l'attività giudiziaria
+event_id: 4c0f353477fd7869d304
+scheda: ist-cp-delitti-contro-l-attivita-giudiziaria
+status: completato
+revision: 18 -> 19
+motivo: fonti cambiate: norma:cp:56, norma:cpp:33bis
+fonti_aggiunte: norma:cp:56, norma:cpp:33bis
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Calunnia (c.p., art. 368)
+event_id: 124cf929733efd416103
+scheda: ist-cp-calunnia
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:cp:56, norma:cpp:33bis
+fonti_aggiunte: norma:cp:56, norma:cpp:33bis
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Favoreggiamento personale
+event_id: c8b6e68a353a7242893b
+scheda: ist-cp-favoreggiamento-personale
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:cp:56, norma:cpp:33bis
+fonti_aggiunte: norma:cp:56, norma:cpp:33bis
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Delitti contro l'autorità delle decisioni giudiziarie
+event_id: 46da9b1528210bc1313f
+scheda: ist-cp-delitti-contro-l-autorita-delle-decisioni-giudiziarie
+status: completato
+revision: 16 -> 17
+motivo: fonti cambiate: norma:cp:56, norma:cpp:33bis
+fonti_aggiunte: norma:cp:56, norma:cpp:33bis
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Tutela arbitraria delle private ragioni
+event_id: bf883889fbc8e6e68194
+scheda: ist-cp-tutela-arbitraria-delle-private-ragioni
+status: completato
+revision: 14 -> 15
+motivo: fonti cambiate: norma:cp:56, norma:cpp:33bis
+fonti_aggiunte: norma:cp:56, norma:cpp:33bis
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Delitti contro l'ordine pubblico
+event_id: 98d19aaaf9fcf2126f31
+scheda: ist-cp-delitti-contro-l-ordine-pubblico
+status: completato
+revision: 16 -> 17
+motivo: fonti cambiate: norma:cp:56
+fonti_aggiunte: norma:cp:56
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Delitti di comune pericolo mediante violenza
+event_id: 50846ae9067c5f4bab65
+scheda: ist-cp-delitti-di-comune-pericolo-mediante-violenza
+status: completato
+revision: 18 -> 19
+motivo: fonti cambiate: norma:cp:56
+fonti_aggiunte: norma:cp:56
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Delitti di comune pericolo mediante frode
+event_id: d42da2bfe65d8aa4d28a
+scheda: ist-cp-delitti-di-comune-pericolo-mediante-frode
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: norma:cp:56
+fonti_aggiunte: norma:cp:56
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Delitti colposi di comune pericolo
+event_id: dea65d66984abba21627
+scheda: ist-cp-delitti-colposi-di-comune-pericolo
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: norma:cp:56
+fonti_aggiunte: norma:cp:56
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Delitti contro l'ambiente
+event_id: ae2b58aa160bfaffd5b0
+scheda: ist-cp-delitti-contro-l-ambiente
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: norma:cp:56
+fonti_aggiunte: norma:cp:56
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Attività organizzate per il traffico illecito di rifiuti
+event_id: 11cc87deef95997e58a4
+scheda: ist-cp-attivita-organizzate-per-il-traffico-illecito-di-rifiuti
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:cp:56, norma:cpp:33bis
+fonti_aggiunte: norma:cp:56, norma:cpp:33bis
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Falsità in atti
+event_id: 7db3c34630f5f7fc1318
+scheda: ist-cp-falsita-in-atti
+status: completato
+revision: 15 -> 16
+motivo: fonti cambiate: norma:cp:56, norma:cpp:33bis
+fonti_aggiunte: norma:cp:56, norma:cpp:33bis
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Falsità ideologica commessa dal privato in atto pubblico
+event_id: 38bd23e29cfaa224cfe3
+scheda: ist-cp-falsita-ideologica-commessa-dal-privato-in-atto-pubblico
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: norma:cp:56, norma:cpp:33bis
+fonti_aggiunte: norma:cp:56, norma:cpp:33bis
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Falsità personale
+event_id: 57f403321cde7febdcff
+scheda: ist-cp-falsita-personale
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: norma:cp:56, norma:cpp:33bis
+fonti_aggiunte: norma:cp:56, norma:cpp:33bis
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Sostituzione di persona
+event_id: 3e41b5d9454421dc19f1
+scheda: ist-cp-sostituzione-di-persona
+status: completato
+revision: 9 -> 10
+motivo: fonti cambiate: norma:cp:56, norma:cpp:33bis
+fonti_aggiunte: norma:cp:56, norma:cpp:33bis
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Delitti contro l'economia pubblica
+event_id: 56c8a46acfcd6f2d2865
+scheda: ist-cp-delitti-contro-l-economia-pubblica
+status: completato
+revision: 15 -> 16
+motivo: fonti cambiate: norma:cp:56
+fonti_aggiunte: norma:cp:56
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Delitti contro l'industria e il commercio
+event_id: da169ba9073c9e19bccc
+scheda: ist-cp-delitti-contro-l-industria-e-il-commercio
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: norma:cp:56
+fonti_aggiunte: norma:cp:56
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Delitti contro il matrimonio
+event_id: c05c8b889f7e98d41517
+scheda: ist-cp-delitti-contro-il-matrimonio
+status: completato
+revision: 16 -> 17
+motivo: fonti cambiate: norma:cp:56, norma:cpp:33bis
+fonti_aggiunte: norma:cp:56, norma:cpp:33bis
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Delitti contro l'assistenza famigliare
+event_id: c490b966ba1dedbb77a7
+scheda: ist-cp-delitti-contro-l-assistenza-famigliare
+status: completato
+revision: 14 -> 15
+motivo: fonti cambiate: norma:cp:56, norma:cpp:33bis
+fonti_aggiunte: norma:cp:56, norma:cpp:33bis
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Delitti contro la vita e l'incolumità individuale
+event_id: 2b8a0afa8931aedbc531
+scheda: ist-cp-delitti-contro-la-vita-e-l-incolumita-individuale
+status: completato
+revision: 16 -> 17
+motivo: fonti cambiate: norma:cp:56
+fonti_aggiunte: norma:cp:56
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Omicidio colposo
+event_id: 935f78f5a6337ce08651
+scheda: ist-cp-omicidio-colposo
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: norma:cp:56, norma:cpp:33bis
+fonti_aggiunte: norma:cp:56, norma:cpp:33bis
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Omicidio stradale o nautico
+event_id: a0d1718ce472d15a6020
+scheda: ist-cp-omicidio-stradale-o-nautico
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: norma:cp:56
+fonti_aggiunte: norma:cp:56
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Delitti contro la personalità individuale
+event_id: d4459c71e5feebf33744
+scheda: ist-cp-delitti-contro-la-personalita-individuale
+status: completato
+revision: 17 -> 18
+motivo: fonti cambiate: norma:cp:56, norma:cpp:33bis
+fonti_aggiunte: norma:cp:56, norma:cpp:33bis
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Delitti contro la libertà personale
+event_id: 4d813a6b542ffe3bc211
+scheda: ist-cp-delitti-contro-la-liberta-personale
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: norma:cp:56
+fonti_aggiunte: norma:cp:56
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Delitti contro la libertà morale
+event_id: 612990f04cdcfde60f78
+scheda: ist-cp-delitti-contro-la-liberta-morale
+status: completato
+revision: 15 -> 16
+motivo: fonti cambiate: norma:cp:56, norma:cpp:33bis
+fonti_aggiunte: norma:cp:56, norma:cpp:33bis
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Violenza privata
+event_id: 466adc7c5a5ec25746a6
+scheda: ist-cp-violenza-privata
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:cp:56, norma:cpp:33bis
+fonti_aggiunte: norma:cp:56, norma:cpp:33bis
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Delitti contro la inviolabilità del domicilio
+event_id: 00254777d571fc91fe45
+scheda: ist-cp-delitti-contro-la-inviolabilita-del-domicilio
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: norma:cp:56, norma:cpp:33bis
+fonti_aggiunte: norma:cp:56, norma:cpp:33bis
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Delitti contro la inviolabilità dei segreti
+event_id: 1ec0e00925ff4dcc55c1
+scheda: ist-cp-delitti-contro-la-inviolabilita-dei-segreti
+status: completato
+revision: 13 -> 14
+motivo: fonti cambiate: norma:cp:56, norma:cpp:33bis
+fonti_aggiunte: norma:cp:56, norma:cpp:33bis
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Delitti contro il patrimonio mediante violenza alle cose o alle persone
+event_id: a4ff419651a36807b5aa
+scheda: ist-cp-delitti-contro-il-patrimonio-mediante-violenza-alle-cose-o-alle-per
+status: completato
+revision: 19 -> 20
+motivo: fonti cambiate: norma:cp:56
+fonti_aggiunte: norma:cp:56
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Furto (c.p., art. 624)
+event_id: 9f1cec641e590490c00d
+scheda: ist-cp-furto
+status: completato
+revision: 12 -> 13
+motivo: fonti cambiate: norma:cp:56, norma:cpp:33bis
+fonti_aggiunte: norma:cp:56, norma:cpp:33bis
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Delitti contro il patrimonio mediante frode
+event_id: 129f15ada7a3255d3673
+scheda: ist-cp-delitti-contro-il-patrimonio-mediante-frode
+status: completato
+revision: 16 -> 17
+motivo: fonti cambiate: norma:cp:56
+fonti_aggiunte: norma:cp:56
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Contravvenzioni concernenti la prevenzione di delitti contro la vita e l'incolumità individuale
+event_id: 6402ee6c373ecd17d3f1
+scheda: ist-cp-contravvenzioni-concernenti-la-prevenzione-di-delitti-contro-la-vit
+status: completato
+revision: 14 -> 15
+motivo: fonti cambiate: norma:cp:56, norma:cpp:33bis
+fonti_aggiunte: norma:cp:56, norma:cpp:33bis
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Detenzione abusiva di armi
+event_id: ec1e647c694898fa2f95
+scheda: ist-cp-detenzione-abusiva-di-armi
+status: completato
+revision: 11 -> 12
+motivo: fonti cambiate: norma:cp:56, norma:cpp:33bis
+fonti_aggiunte: norma:cp:56, norma:cpp:33bis
+
+## [2026-11-28T18:47:17+01:00] aggiornamento | Contravvenzioni concernenti la tutela della riservatezza
+event_id: 778979de7d1f35420536
+scheda: ist-cp-contravvenzioni-concernenti-la-tutela-della-riservatezza
+status: completato
+revision: 8 -> 9
+motivo: fonti cambiate: norma:cp:56, norma:cpp:33bis
+fonti_aggiunte: norma:cp:56, norma:cpp:33bis
+
+## [2026-11-28T18:47:17+01:00] controllo | passaggio di controllo
+event_id: ee2e0da3631b56bcb237
+status: completato
+generate: 0
+aggiornate: 99
+rinominate: 0
+invariate: 682
+ritirate: 0
+schede: 781
+
+## [2026-11-28T18:52:07+01:00] aggiornamento | Delitti contro la vita e l'incolumità individuale
+event_id: 1781232d7028121c68c3
+scheda: ist-cp-delitti-contro-la-vita-e-l-incolumita-individuale
+status: completato
+revision: 17 -> 18
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:52:07+01:00] aggiornamento | Omicidio colposo
+event_id: 8855acb9744414a1fb44
+scheda: ist-cp-omicidio-colposo
+status: completato
+revision: 14 -> 15
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:52:07+01:00] aggiornamento | Omicidio stradale o nautico
+event_id: 266265ca233b27ed1964
+scheda: ist-cp-omicidio-stradale-o-nautico
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:52:07+01:00] controllo | passaggio di controllo
+event_id: b48997e55e1f0f663f67
+status: completato
+generate: 0
+aggiornate: 3
+rinominate: 0
+invariate: 778
+ritirate: 0
+schede: 781
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Risoluzione per inadempimento
+event_id: 45e2d1bcb5c279b99597
+scheda: ist-risoluzione
+status: completato
+revision: 23 -> 24
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Caparra confirmatoria e preliminare
+event_id: e6119648769f99e1aaa8
+scheda: ist-caparra
+status: completato
+revision: 20 -> 21
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Rescissione del contratto
+event_id: 171a95a13d42ecbe918b
+scheda: ist-rescissione
+status: completato
+revision: 21 -> 22
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Annullamento del contratto (vizi del consenso, incapacità)
+event_id: 2f37a10a793d48dd635e
+scheda: ist-annullamento
+status: completato
+revision: 20 -> 21
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Nullità del contratto
+event_id: 95d47c726489f2e3b227
+scheda: ist-nullita
+status: completato
+revision: 19 -> 20
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Esecuzione in forma specifica dell'obbligo di concludere il contratto (art. 2932)
+event_id: bfea2d774172a43abf7a
+scheda: ist-esecuzione-2932
+status: completato
+revision: 22 -> 23
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Recesso dal contratto
+event_id: f5c250452ea89ffd4447
+scheda: ist-recesso-contratto
+status: completato
+revision: 17 -> 18
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Risarcimento del danno da inadempimento
+event_id: 11d36eac22a06a6dd255
+scheda: ist-risarcimento-contrattuale
+status: completato
+revision: 20 -> 21
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Diffida ad adempiere (art. 1454)
+event_id: 0e5413981b19138d3a48
+scheda: ist-diffida-1454
+status: completato
+revision: 19 -> 20
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Vizi e difformità nell'appalto
+event_id: 13f7be398d3fd28be40c
+scheda: ist-vizi-appalto
+status: completato
+revision: 22 -> 23
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Contratti in generale: disposizioni preliminari
+event_id: 677ccbc27a2061bb4735
+scheda: ist-cc-contratti-in-generale-disposizioni-preliminari
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Requisiti del contratto
+event_id: 545cd1bb5054fdcf2dbc
+scheda: ist-cc-requisiti-del-contratto
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Accordo delle parti
+event_id: fb9d7976ab6a0cd48dd9
+scheda: ist-cc-accordo-delle-parti
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Causa del contratto
+event_id: bce2d2b7a1d50f6a7431
+scheda: ist-cc-causa-del-contratto
+status: completato
+revision: 14 -> 15
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Oggetto del contratto
+event_id: efe3ede8a156827e7d6b
+scheda: ist-cc-oggetto-del-contratto
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Forma del contratto
+event_id: 61a4b55d9e3c917b60a7
+scheda: ist-cc-forma-del-contratto
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Condizione nel contratto
+event_id: c9762dbec3a3466c50b7
+scheda: ist-cc-condizione-nel-contratto
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Interpretazione del contratto
+event_id: 411ec4940cd5dbe7fc60
+scheda: ist-cc-interpretazione-del-contratto
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Effetti del contratto: disposizioni generali
+event_id: 6c09f81cfb1e7a1a6e74
+scheda: ist-cc-effetti-del-contratto-disposizioni-generali
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Rappresentanza (contratti in generale)
+event_id: 9b77efb6464be5666c23
+scheda: ist-cc-rappresentanza-contratti-in-generale
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Contratto per persona da nominare
+event_id: 835047dfa6b0aa059699
+scheda: ist-cc-contratto-per-persona-da-nominare
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Cessione del contratto
+event_id: 5570d30b3b26cf49784a
+scheda: ist-cc-cessione-del-contratto
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Contratto a favore di terzi
+event_id: cb4deca139449e968717
+scheda: ist-cc-contratto-a-favore-di-terzi
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Simulazione (c.c., artt. 1414-1417)
+event_id: 2f3a9f717d4b17b9f531
+scheda: ist-cc-simulazione
+status: completato
+revision: 14 -> 15
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Incapacità (c.c., artt. 1425-1426)
+event_id: f17bb314f8168b17c634
+scheda: ist-cc-incapacita
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Vizi del consenso
+event_id: 7f32842baba22bb913fa
+scheda: ist-cc-vizi-del-consenso
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Impossibilità sopravvenuta
+event_id: 2b07047a976837aa1b4e
+scheda: ist-cc-impossibilita-sopravvenuta
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Eccessiva onerosità
+event_id: 0b4a77097f8fa97c9e66
+scheda: ist-cc-eccessiva-onerosita
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Vendita: disposizioni generali (c.c., artt. 1470-1475)
+event_id: 444104c92ce7eeff306d
+scheda: ist-cc-vendita-disposizioni-generali
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Obbligazioni del venditore
+event_id: 38e6566e08a43a1ea8aa
+scheda: ist-cc-obbligazioni-del-venditore
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Obbligazioni del compratore
+event_id: bf32a1b10e5aecc55716
+scheda: ist-cc-obbligazioni-del-compratore
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Vendita di cose mobili: disposizioni generali
+event_id: 0f443020e1382b921af7
+scheda: ist-cc-vendita-di-cose-mobili-disposizioni-generali
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Vendita di cose immobili
+event_id: 8bdfff45c2ab1fee54b2
+scheda: ist-cc-vendita-di-cose-immobili
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Permuta (c.c., artt. 1552-1555)
+event_id: a40528916a226b01f1c8
+scheda: ist-cc-permuta
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Somministrazione (c.c., artt. 1559-1570)
+event_id: eca49e462d1cc08d127d
+scheda: ist-cc-somministrazione
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Appalto (c.c., artt. 1655-1677-bis)
+event_id: 4071b83a9b7652ab4900
+scheda: ist-cc-appalto
+status: completato
+revision: 14 -> 15
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Trasporto di cose
+event_id: ea10dd15075be5c650f1
+scheda: ist-cc-trasporto-di-cose
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Mandato: disposizioni generali (c.c., artt. 1703-1709)
+event_id: bf7bd29b54b0a50bb69d
+scheda: ist-cc-mandato-disposizioni-generali
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Obbligazioni del mandatario
+event_id: 9b0b9d855bd709746867
+scheda: ist-cc-obbligazioni-del-mandatario
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Obbligazioni del mandante
+event_id: a64e00706f76b90c1d60
+scheda: ist-cc-obbligazioni-del-mandante
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Estinzione del mandato
+event_id: 8f70d5a4c2bb7e663e96
+scheda: ist-cc-estinzione-del-mandato
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Contratto di agenzia
+event_id: 9f18f1a60904591fc4ac
+scheda: ist-cc-contratto-di-agenzia
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Mediazione (c.c., artt. 1754-1765)
+event_id: 267de182b53532063c82
+scheda: ist-cc-mediazione
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Deposito in generale
+event_id: 39ea8580cda369fdfbeb
+scheda: ist-cc-deposito-in-generale
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Comodato (c.c., artt. 1803-1812)
+event_id: d0ce136f799c6b40ff5e
+scheda: ist-cc-comodato
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Mutuo (c.c., artt. 1813-1822)
+event_id: f1d0d1e8466bb978356c
+scheda: ist-cc-mutuo
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Rendita vitalizia
+event_id: db43588224e351962bcc
+scheda: ist-cc-rendita-vitalizia
+status: completato
+revision: 10 -> 11
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Assicurazione: disposizioni generali (c.c., artt. 1882-1903)
+event_id: 6a482d75e6b7d8ffeca6
+scheda: ist-cc-assicurazione-disposizioni-generali
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Assicurazione contro i danni
+event_id: 8018d77b2d3c83ccf66b
+scheda: ist-cc-assicurazione-contro-i-danni
+status: completato
+revision: 12 -> 13
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Assicurazione sulla vita
+event_id: 800ba1e5c00bc89593c9
+scheda: ist-cc-assicurazione-sulla-vita
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Fideiussione: disposizioni generali (c.c., artt. 1936-1943)
+event_id: b0085c90772a13307936
+scheda: ist-cc-fideiussione-disposizioni-generali
+status: completato
+revision: 14 -> 15
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Rapporti tra creditore e fideiussore
+event_id: 470f00d58eb56d44d2ab
+scheda: ist-cc-rapporti-tra-creditore-e-fideiussore
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Rapporti tra fideiussore e debitore principale
+event_id: 2d6c2546aed3c4d6fbd8
+scheda: ist-cc-rapporti-tra-fideiussore-e-debitore-principale
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Estinzione della fideiussione
+event_id: df8a6d2b9791ba3d4d8e
+scheda: ist-cc-estinzione-della-fideiussione
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Transazione (c.c., artt. 1965-1976)
+event_id: 1b3b4dee7a296d1b2bde
+scheda: ist-cc-transazione
+status: completato
+revision: 13 -> 14
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Cessione dei beni ai creditori
+event_id: 6b074b445db61d7b69a9
+scheda: ist-cc-cessione-dei-beni-ai-creditori
+status: completato
+revision: 9 -> 10
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] aggiornamento | Professioni intellettuali
+event_id: 217d5991fb6614d2a18e
+scheda: ist-cc-professioni-intellettuali
+status: completato
+revision: 11 -> 12
+motivo: contenuto delle regole cambiato con le stesse fonti
+
+## [2026-11-28T18:54:30+01:00] controllo | passaggio di controllo
+event_id: 381a61a54e0079d00048
+status: completato
+generate: 0
+aggiornate: 57
+rinominate: 0
+invariate: 724
+ritirate: 0
+schede: 781

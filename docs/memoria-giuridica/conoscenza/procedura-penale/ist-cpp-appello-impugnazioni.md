@@ -1,6 +1,6 @@
 # Appello (impugnazioni)
 
-- ID: `ist-cpp-appello-impugnazioni` · materia: procedura penale · revisione 11 · ultimo controllo 28/11/2026 18:36
+- ID: `ist-cpp-appello-impugnazioni` · materia: procedura penale · revisione 11 · ultimo controllo 28/11/2026 18:54
 - Stato: verificata · fonti dirette: 17 · tipo di pagina: pagina di norma (articoli di una partizione del codice, non un istituto) (vista, non fonte primaria)
 
 **Sintesi.** Norme di riferimento: art. 593 c.p.p., art. 593-bis c.p.p., art. 595 c.p.p., art. 596 c.p.p..

@@ -1,6 +1,6 @@
 # Appello tributario
 
-- ID: `ist-appello-tributario` · materia: tributario · revisione 10 · ultimo controllo 28/11/2026 18:36
+- ID: `ist-appello-tributario` · materia: tributario · revisione 10 · ultimo controllo 28/11/2026 18:54
 - Stato: lacune · fonti dirette: 11 · tipo di pagina: scheda di istituto generata (vista, non fonte primaria)
 
 **Sintesi.** appello alla Corte di giustizia tributaria di secondo grado.

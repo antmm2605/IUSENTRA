@@ -95,6 +95,7 @@ def _sample_path(path: str) -> str:
         "asset_id": "1",
         "job_id": "1",
         "article_id": "1",
+        "act_id": "1",
         "news_id": "1",
         "profile_id": "PROFILO_TEST",
         "account_id": "ACCOUNT_TEST",

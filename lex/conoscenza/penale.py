@@ -132,7 +132,7 @@ def frasi_procedibilita(chiave: str) -> list[tuple[str, str, bool]]:
     if not corpo or "ARTICOLO ABROGATO" in corpo[:300].upper():
         return []
     out = []
-    for grezza in re.split(r"(?<=[a-zàèéìòù'’)\d])\s?\.(?:\s*\)+)?\s*(?:\(\(?\d+\w?\)\)?\s*)*(?=\(*[A-ZÈ])", corpo):
+    for grezza in re.split(r"(?<=[a-zàèéìòù'’)\d])\s?\.(?:\s*\)+)?\s*(?:\(\(?\d+[A-Za-z]?\)\)?\s*)*(?=\(*[A-ZÈ])", corpo):
         grezza = grezza.strip()
         grezza = re.sub(r"^Art\.\s*\S+\.?\s*", "", grezza).strip()                              # numero dell'articolo
         grezza = re.sub(r"^\(*[^()]{0,160}\)+\.?\s*(?=\(*[A-ZÈ])", "", grezza).strip()                # rubrica fra parentesi
@@ -320,7 +320,7 @@ def _durata_detta(m: re.Match) -> str:
 
 def _frasi(corpo: str) -> list[str]:
     out = []
-    for f in re.split(r"(?<=[a-zàèéìòù'’)\d])\s?\.(?:\s*\)+)?\s*(?:\(\(?\d+\w?\)\)?\s*)*(?=\(*[A-ZÈ])", corpo):
+    for f in re.split(r"(?<=[a-zàèéìòù'’)\d])\s?\.(?:\s*\)+)?\s*(?:\(\(?\d+[A-Za-z]?\)\)?\s*)*(?=\(*[A-ZÈ])", corpo):
         f = re.sub(r"^Art\.\s*\S+\.?\s*", "", f.strip())
         f = re.sub(r"^\(*[^()]{0,160}\)+\.?\s*(?=\(*[A-ZÈ])", "", f).strip()
         f = re.sub(r"\(\(|\)\)", "", f)                                  # segni di modifica

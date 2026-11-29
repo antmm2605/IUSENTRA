@@ -59,8 +59,8 @@ ESTREMI = {
     "dlgs150_11": ("d.lgs. 150/2011", "d.lgs. 150/2011"), "dl269": ("d.l. 269/2003", "d.l. 269/2003"),
 }
 
-# Norme che la ricerca della disciplina speciale consulta anche se la loro partizione non è un istituto
-# (lex/conoscenza/speciali.py): collegio e giudice monocratico, azione penale d'ufficio, giudice di pace penale,
+# Norme di competenza, rito e procedibilità che le schede citano anche se la loro partizione non è un istituto
+# (regole di Lex e revisione giuridica): collegio e giudice monocratico, azione penale d'ufficio, giudice di pace penale,
 # sezioni specializzate in materia di impresa.
 EXTRA = [("cpc", "regio.decreto:1940-10-28;1443", "50bis"), ("cpc", "regio.decreto:1940-10-28;1443", "50ter"),
          ("cpp", "decreto.del.presidente.della.repubblica:1988-09-22;447", "50"),

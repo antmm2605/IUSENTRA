@@ -196,3 +196,37 @@ def test_pagine_di_norma_non_vanno_a_lex_e_doppioni_fusi():
     assert generatore.genera_scheda(ist)["tipo"] == "pagina_di_norma"
     s = consultazione.scheda_per_regola("ricorso_tributario")
     assert s is None or s.get("tipo") != "pagina_di_norma"
+
+
+_ALBERO_ALLEGATO = """
+<a class="" data-toggle="collapse" data-target="#coll_1" aria-expanded="true">DISPOSIZIONI SULLA LEGGE IN GENERALE</a></div><span class="snippets"><div id="coll_1" class="collapse show"></div>
+<a href="" onclick="return showArticle('/atto/caricaArticolo?art.idGruppo=1&art.flagTipoArticolo=1&art.idArticolo=1&', this);" class="numero_articolo">art. 1</a>
+"""
+
+
+def test_intestazione_senza_numero_e_una_partizione_radice():
+    # Le preleggi del codice civile («Disposizioni sulla legge in generale») non hanno numero né livello: restano una
+    # partizione radice con la sua intestazione come rubrica, e i loro articoli non finiscono sotto un libro.
+    p = struttura.analizza_albero(_ALBERO_ALLEGATO)
+    assert p == [{"percorso": [{"livello": "allegato", "numero": "", "rubrica": "DISPOSIZIONI SULLA LEGGE IN GENERALE"}],
+                  "articoli": [{"numero": "1", "gruppo": "1", "tipo": "1"}]}]
+
+
+def test_rubrica_leggibile_cambia_solo_le_maiuscole():
+    assert struttura.rubrica_leggibile("  DELLA RISOLUZIONE   DEL CONTRATTO. ") == "Della risoluzione del contratto"
+    assert struttura.rubrica_leggibile("Della prova") == "Della prova"
+
+
+def test_struttura_illeggibile_non_inventa_atti(monkeypatch, tmp_path):
+    rotto = tmp_path / "struttura_atti.json"
+    rotto.write_text("{non json", encoding="utf-8")
+    monkeypatch.setattr(struttura, "STRUTTURA", rotto)
+    struttura.carica.cache_clear()
+    try:
+        assert struttura.carica() == {"atti": {}}
+        monkeypatch.setattr(struttura, "STRUTTURA", tmp_path / "assente.json")
+        struttura.carica.cache_clear()
+        assert struttura.carica() == {"atti": {}}
+    finally:
+        monkeypatch.undo()
+        struttura.carica.cache_clear()

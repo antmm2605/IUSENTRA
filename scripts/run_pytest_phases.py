@@ -203,6 +203,8 @@ CI_TEST_SUITES: dict[str, tuple[Path, ...]] = {
         REPO_ROOT / "tests" / "test_legal_skills_engine.py",
         REPO_ROOT / "tests" / "test_storage_sqlite_recovery.py",
         REPO_ROOT / "tests" / "test_conoscenza_schede_istituto.py",
+        REPO_ROOT / "tests" / "test_conoscenza_struttura.py",
+        REPO_ROOT / "tests" / "test_conoscenza_penale_competenza.py",
         REPO_ROOT / "tests" / "test_scrittura_controllore_rafforzato.py",
         REPO_ROOT / "tests" / "test_tempo_ricerca.py",
         *sorted((REPO_ROOT / "tests").glob("test_lex_harness_*.py")),

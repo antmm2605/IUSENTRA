@@ -8,6 +8,7 @@ Le basi dati sono costruite nel test con lo schema reale della biblioteca (``nor
 """
 from __future__ import annotations
 
+from urllib.parse import urlparse
 import sqlite3
 import time
 from contextlib import contextmanager
@@ -326,7 +327,7 @@ def test_sentenze_che_citano_l_articolo(tmp_path):
     d = leggi_domanda("art. 2051 c.c.")
     righe, totale = sentenze.cerca_in_archivio(archivio, d, nome_fonte="Archivio dello studio", scadenza=time.monotonic() + 5)
     assert totale == 2 and sorted(r["numero_sentenza"] for r in righe) == ["100", "101"]
-    assert righe[0]["url_pagina_ufficiale"].startswith("https://example.invalid/")
+    assert urlparse(righe[0]["url_pagina_ufficiale"]).hostname == "example.invalid"
     nessuna = leggi_domanda("art. 2052 c.c.")
     assert sentenze.cerca_in_archivio(archivio, nessuna, nome_fonte="x", scadenza=time.monotonic() + 5) == ([], 0)
     assert sentenze.cerca_in_archivio(archivio, leggi_domanda("Cassazione"), nome_fonte="x",

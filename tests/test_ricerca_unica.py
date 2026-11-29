@@ -2,6 +2,7 @@
 filtro degli articoli, doppioni dentro una fonte e fra fonti, sentenze veloci, API della casella unica."""
 from __future__ import annotations
 
+from urllib.parse import urlparse
 import json
 import sqlite3
 import time
@@ -121,7 +122,7 @@ def test_stessa_sentenza_in_due_archivi_e_una_voce_con_due_fonti():
                     _sentenza("Archivio dello studio", brano="Massima ufficiale."), _sentenza("Altro", numero="99")])
     assert len(uniti) == 2
     assert {f.nome for f in uniti[0].fonti} == {"Archivio dello studio", "Corte di cassazione — SentenzeWeb"}
-    assert uniti[0].brano == "Massima ufficiale." and uniti[0].link_ufficiale.startswith("https://www.italgiure")
+    assert uniti[0].brano == "Massima ufficiale." and urlparse(uniti[0].link_ufficiale).hostname == "www.italgiure.giustizia.it"
     assert chiave_sentenza("amministrativa", "202601456", "2026", "fi") == chiave_sentenza("amministrativa", "1456", "2026", "fi")
 
 
@@ -168,7 +169,8 @@ def test_codice_della_strada_primo_risultato_e_l_atto_sfogliabile(monkeypatch):
     assert (primo["titolo"], primo["estremi"]) == ("Codice della strada", "D.Lgs. 30/04/1992, n. 285")
     assert primo["dettagli"]["genere"] == "atto" and primo["dettagli"]["sfogliabile"] and primo["dettagli"]["act_id"] == 3000000001301
     assert primo["link"] == "/ricerca-legale/codici?vista=vigenti&act=3000000001301"
-    assert primo["link_ufficiale"].startswith("https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285")
+    assert urlparse(primo["link_ufficiale"]).hostname == "www.normattiva.it"
+    assert urlparse(primo["link_ufficiale"]).query.startswith("urn:nir:stato:decreto.legislativo:1992-04-30;285")
     assert esito["interpretazione"]["descrizione"] == "Codice della strada (D.Lgs. 285/1992)"
 
 

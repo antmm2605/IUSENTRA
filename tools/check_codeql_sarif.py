@@ -208,6 +208,11 @@ def main(argv: list[str] | None = None) -> int:
     print(testo)
 
     if fermi:
+        # Annotazioni di GitHub Actions: rendono leggibile il motivo del blocco anche senza scaricare l'artefatto.
+        for fermo in fermi:
+            dove = str(fermo.get("posizione") or "").replace("\n", " ")
+            testo_breve = str(fermo.get("messaggio") or "").replace("\n", " ")[:300]
+            print(f"::error title=CodeQL {fermo.get('id')}::{dove} {testo_breve}")
         print(f"[FAIL] CodeQL: {len(fermi)} risultato/i bloccante/i.")
         return 1
     print(f"[OK] CodeQL: nessun risultato bloccante su {len(trovati)} rilevazione/i.")

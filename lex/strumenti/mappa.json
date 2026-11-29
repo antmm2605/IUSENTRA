@@ -1703,7 +1703,7 @@
     {
      "riferimento": "lex.retrieval.archivi_pubblici:cerca_gazzetta",
      "esiste": true,
-     "firma": "(domanda: 'str', *, serie: 'tuple[str, ...]' = (), dal: 'str' = '', al: 'str' = '', limite: 'int' = 8, percorso: 'Path | None' = None, ordine: 'str' = 'pertinenza') -> 'list[dict[str, Any]]'",
+     "firma": "(domanda: 'str', *, serie: 'tuple[str, ...]' = (), dal: 'str' = '', al: 'str' = '', limite: 'int' = 8, percorso: 'Path | None' = None, anche_non_di_interesse: 'bool' = False, ordine: 'str' = 'pertinenza') -> 'list[dict[str, Any]]'",
      "descrizione": "Atti della Gazzetta Ufficiale per parole (titolo, ente, testo), dal più pertinente; date ISO."
     },
     {

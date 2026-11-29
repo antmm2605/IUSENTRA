@@ -856,10 +856,16 @@ jobs:
 
       # Il dizionario italiano dell'immagine di produzione (Dockerfile: hunspell + hunspell-it): senza, i correttori di
       # Lex non correggono i refusi e i test che li misurano non direbbero com'è la produzione (CI del 25/11/2026).
+      # Tre tentativi: il 29/11/2026 (2.490.14) sei job sono usciti con il codice 100 di apt-get per un guasto
+      # momentaneo dei mirror Ubuntu, prima di eseguire un solo test.
       - name: Dizionario italiano come in produzione
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y --no-install-recommends hunspell-it
+          for tentativo in 1 2 3; do
+            sudo apt-get -o Acquire::Retries=3 update -qq \
+              && sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends hunspell-it && break
+            echo "apt-get non riuscito (tentativo $tentativo di 3): nuovo tentativo fra 20 secondi"
+            sleep 20
+          done
           test -f /usr/share/hunspell/it_IT.aff && test -f /usr/share/hunspell/it_IT.dic
       - name: Install runtime deps
         run: |
@@ -987,10 +993,16 @@ jobs:
           path: .ci-critical-env
       # Il dizionario italiano dell'immagine di produzione (Dockerfile: hunspell + hunspell-it): senza, i correttori di
       # Lex non correggono i refusi e i test che li misurano non direbbero com'è la produzione (CI del 25/11/2026).
+      # Tre tentativi: il 29/11/2026 (2.490.14) sei job sono usciti con il codice 100 di apt-get per un guasto
+      # momentaneo dei mirror Ubuntu, prima di eseguire un solo test.
       - name: Dizionario italiano come in produzione
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y --no-install-recommends hunspell-it
+          for tentativo in 1 2 3; do
+            sudo apt-get -o Acquire::Retries=3 update -qq \
+              && sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends hunspell-it && break
+            echo "apt-get non riuscito (tentativo $tentativo di 3): nuovo tentativo fra 20 secondi"
+            sleep 20
+          done
           test -f /usr/share/hunspell/it_IT.aff && test -f /usr/share/hunspell/it_IT.dic
       - name: Install frozen measurement dependencies
         run: pip install -r .ci-critical-env/critical-env-freeze.txt
@@ -1068,10 +1080,16 @@ jobs:
           path: .ci-critical-env
       # Il dizionario italiano dell'immagine di produzione (Dockerfile: hunspell + hunspell-it): senza, i correttori di
       # Lex non correggono i refusi e i test che li misurano non direbbero com'è la produzione (CI del 25/11/2026).
+      # Tre tentativi: il 29/11/2026 (2.490.14) sei job sono usciti con il codice 100 di apt-get per un guasto
+      # momentaneo dei mirror Ubuntu, prima di eseguire un solo test.
       - name: Dizionario italiano come in produzione
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y --no-install-recommends hunspell-it
+          for tentativo in 1 2 3; do
+            sudo apt-get -o Acquire::Retries=3 update -qq \
+              && sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends hunspell-it && break
+            echo "apt-get non riuscito (tentativo $tentativo di 3): nuovo tentativo fra 20 secondi"
+            sleep 20
+          done
           test -f /usr/share/hunspell/it_IT.aff && test -f /usr/share/hunspell/it_IT.dic
       - name: Installa lo stesso ambiente congelato
         run: pip install -r .ci-critical-env/critical-env-freeze.txt

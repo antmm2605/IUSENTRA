@@ -16,6 +16,7 @@ import { LexOperativoPage } from '../../components/LexOperativoPage'
 import { RedazioneAttiPage } from '../../components/RedazioneAttiPage'
 import { RicercaLegaleSchedaPage } from '../../components/RicercaLegaleSchedaPage'
 import { RicercaStudioPage } from '../../components/RicercaStudioPage'
+import { RicercaUnicaPage } from '../../components/RicercaUnicaPage'
 import { SchedeFontiPage } from '../../components/SchedeFontiPage'
 import { SitoStudioContenutiPage } from '../../components/SitoStudioContenutiPage'
 import { TemplateAttiPage } from '../../components/TemplateAttiPage'
@@ -35,7 +36,8 @@ export const ModelloDiStudio: Story = createPageStory({ sourcePath: 'src/compone
 export const EditorFascicolo: Story = createPageStory({ sourcePath: 'src/components/DocumentEditorPage.tsx', title: 'Editor fascicolo', render: () => <DocumentEditorPage /> })
 export const StrumentiDocumentali: Story = createPageStory({ sourcePath: 'src/components/DocumentToolsPage.tsx', title: 'Strumenti documentali', render: () => <DocumentToolsPage /> })
 export const EditorProfessionale: Story = createPageStory({ sourcePath: 'src/components/EditorProfessionalePage.tsx', title: 'Editor professionale', render: () => <EditorProfessionalePage /> })
-export const RicercaLegale: Story = createPageStory({ sourcePath: 'src/components/LegalIntelligencePage.tsx', title: 'Ricerca legale', render: () => <LegalIntelligencePage /> })
+export const RicercaLegale: Story = createPageStory({ sourcePath: 'src/components/LegalIntelligencePage.tsx', title: 'Aggiornamenti e registro mediazione', render: () => <LegalIntelligencePage /> })
+export const CercaNormeSentenzePrassi: Story = createPageStory({ sourcePath: 'src/components/RicercaUnicaPage.tsx', title: 'Cerca norme, sentenze e prassi', render: () => <RicercaUnicaPage /> })
 export const CodiciLeggi: Story = createPageStory({ sourcePath: 'src/components/CodiciLeggiPage.tsx', title: 'Codici e leggi', render: () => <CodiciLeggiPage /> })
 export const GazzettaUfficiale: Story = createPageStory({ sourcePath: 'src/components/GazzettaUfficialePage.tsx', title: 'Gazzetta Ufficiale', render: () => <GazzettaUfficialePage /> })
 export const Conoscenza: Story = createPageStory({ sourcePath: 'src/components/ConoscenzaPage.tsx', title: 'Conoscenza — schede di istituto', render: () => <ConoscenzaPage /> })

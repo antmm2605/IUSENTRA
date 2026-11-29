@@ -108,6 +108,7 @@
     "frontend/src/components/GuidaPraticaSidebar.css",
     "frontend/src/components/IncassiPagamentiPage.css",
     "frontend/src/components/LegalIntelligencePage.css",
+    "frontend/src/components/RicercaUnicaPage.css",
     "frontend/src/components/LexLearningPage.css",
     "frontend/src/components/MediazioneOrganismoDetail.css",
     "frontend/src/components/MediazioneRegistryResponsive.css",

@@ -1,6 +1,6 @@
 {
   "baseline_sha": "a789ccf6302820774ce372dba0da052dade09b12",
-  "reason": "Schede di istituto della 2.490.14: contratti tipici, correzioni della revisione giuridica, norme non in vigore, schede penali (procedibilità, querela, competenza e rito dalla pena scritta), principi, nozione dal testo, struttura ufficiale degli atti e frasi esatte delle norme. I dodici shard misurano anche tests/test_conoscenza_struttura.py e tests/test_conoscenza_penale_competenza.py. La soglia accettata vale per il perimetro comune, per ciascun modulo aggiunto e per il totale.",
+  "reason": "Schede di istituto della 2.490.14 e ricerca legale unica della 2.490.15. Schede: contratti tipici, correzioni della revisione giuridica, norme non in vigore, schede penali (procedibilità, querela, competenza e rito dalla pena scritta), principi, nozione dal testo, struttura ufficiale degli atti e frasi esatte delle norme. Ricerca unica (lex/ricerca_unica): una casella per norme, sentenze, prassi, Gazzetta, schede e modelli, motore comune con Lex. I dodici shard misurano anche tests/test_conoscenza_struttura.py, tests/test_conoscenza_penale_competenza.py, tests/test_ricerca_unica.py, tests/test_ricerca_unica_lex.py e tests/test_ricerca_unica_rami.py. La soglia accettata vale per il perimetro comune, per ciascun modulo aggiunto e per il totale.",
   "files": {
     "lex/conoscenza/contratti.py": "86ab4314b199f4c994f9a9a27b73b3bd38725b5c57b77a7b65b80c43fe4b2461",
     "lex/conoscenza/correzioni.py": "e92e2e0ba3df18f60e2f0ee539b70283e17c3ed8a4265978a2a1e0444d8d3bac",
@@ -9,6 +9,13 @@
     "lex/conoscenza/principi.py": "8fb6a2df28a1c6188a00a174525e31b4cb779d1e2b399454f43d360a75220bcb",
     "lex/conoscenza/speciali.py": "20189933a1cf2246b0ac98caf27f4f1c1bb1b614ff757b81ae3c6abc86d29fe5",
     "lex/conoscenza/struttura.py": "682535c40afba73a8245fee3e8cf11deaf16fee0607cc2618edd3712b0049c62",
-    "lex/conoscenza/testo_norme.py": "b423f05584621fe0b38cafa31928b82f58bcd0db6b4a42f585d446ba0d5518b5"
+    "lex/conoscenza/testo_norme.py": "b423f05584621fe0b38cafa31928b82f58bcd0db6b4a42f585d446ba0d5518b5",
+    "lex/ricerca_unica/__init__.py": "41509988008dce418e9a3de52436a120320461cd196f7f764dff59c9946b50d5",
+    "lex/ricerca_unica/altre_fonti.py": "7465afb8cbfcc3307bfb3e1900a1f35ff4af17ce205dc07c664a625aad96964c",
+    "lex/ricerca_unica/domanda.py": "d2ec656ec6bd1f96d1ed89c53d844bf5eefe00845be90074c1658fea4102aa5c",
+    "lex/ricerca_unica/nomi_atti.py": "5b99056d2ee41d914ea8493529dd0ddd709bacf6707a34085375a3eb6ccadcd9",
+    "lex/ricerca_unica/norme.py": "60fecec7db1c479972c9a750e60e1ce4316d307b6a1d5a27682277eda9d48d85",
+    "lex/ricerca_unica/risultato.py": "dd71bbcd47cffc7bb1e1b2b7fea73c53f13b1106388f06359e166b4cadb49bee",
+    "lex/ricerca_unica/sentenze.py": "1a7ffb739328167afae9e4c02bd53ef93822f020d81abe52fb78ac0a651b0128"
   }
 }

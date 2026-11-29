@@ -1586,6 +1586,76 @@
    "nota": ""
   },
   {
+   "nome": "ricerca_unica",
+   "titolo": "Ricerca unica in tutte le fonti",
+   "gruppo": "fonti_pubbliche",
+   "contenuto": "La stessa casella della pagina «Cerca norme, sentenze e prassi»: riconosce codici e leggi da nome e sigla (codice della strada, c.p.c., TUSL, 81/08), gli estremi (art. 2051 c.c.), corte e anno, e restituisce norme (con il testo vigente), sentenze, prassi, Gazzetta, schede di istituto e modelli d'atto senza doppioni, ognuno con fonte e collegamento ufficiale.",
+   "parametri": {
+    "cerca": {
+     "tipo": "testo",
+     "obbligatorio": true,
+     "descrizione": "parole da cercare"
+    },
+    "tipi": {
+     "tipo": "testo",
+     "obbligatorio": false,
+     "descrizione": "norme, sentenze, prassi, gazzetta, schede, modelli (separati da virgola)"
+    },
+    "corte": {
+     "tipo": "scelta",
+     "obbligatorio": false,
+     "valori": [
+      "cassazione",
+      "consulta",
+      "amministrativa",
+      "merito"
+     ],
+     "descrizione": "corte"
+    },
+    "anno": {
+     "tipo": "intero",
+     "obbligatorio": false,
+     "descrizione": "anno"
+    }
+   },
+   "permessi": [],
+   "dati_dello_studio": false,
+   "collegata_a_lex": true,
+   "funzioni": [
+    {
+     "riferimento": "lex.ricerca_unica:cerca",
+     "esiste": true,
+     "firma": "(domanda: 'str', tipi: 'Iterable[str] | None' = None, filtri: 'Mapping[str, str] | None' = None, *, config: 'Mapping[str, Any] | None' = None, corpus_studio: 'Path | None' = None, tempo: 'float | None' = None, con_testo: 'bool' = False, limite: 'int' = 12) -> 'dict[str, Any]'",
+     "descrizione": "Cerca in tutte le fonti (o in ``tipi``) e restituisce risultati raggruppati, senza doppioni."
+    },
+    {
+     "riferimento": "lex.ricerca_unica:articoli_dell_atto",
+     "esiste": true,
+     "firma": "(act_id: 'int', filtro: 'str' = '') -> 'dict[str, Any]'",
+     "descrizione": "Elenco degli articoli di un atto («Sfoglia gli articoli»), filtrato per numero o per parole della rubrica."
+    },
+    {
+     "riferimento": "lex.ricerca_unica.norme:testo_vigente",
+     "esiste": true,
+     "firma": "(article_id: 'int') -> 'dict[str, Any] | None'",
+     "descrizione": "Il testo dell'articolo come lo mostra «Codici e leggi»: lettura preparata, commi e note di aggiornamento."
+    }
+   ],
+   "sorgenti_registro": [],
+   "tool_dichiarati": [],
+   "adattatori": [],
+   "tool_lex": [],
+   "tempo_tipico": "0,3-2 s (ogni gruppo di fonti ha un tempo massimo di 2 s)",
+   "esempio": "Trova l'art. 186 del codice della strada e le sentenze sulla guida in stato di ebbrezza.",
+   "segnali": [
+    "\\bin tutte le fonti\\b",
+    "\\bcodice della strada\\b",
+    "\\btesto unico\\b",
+    "\\btusl\\b"
+   ],
+   "nota": ""
+  },
+  {
    "nome": "gazzetta_ufficiale",
    "titolo": "Gazzetta Ufficiale",
    "gruppo": "fonti_pubbliche",
@@ -1633,14 +1703,14 @@
     {
      "riferimento": "lex.retrieval.archivi_pubblici:cerca_gazzetta",
      "esiste": true,
-     "firma": "(domanda: 'str', *, serie: 'tuple[str, ...]' = (), dal: 'str' = '', al: 'str' = '', limite: 'int' = 8, percorso: 'Path | None' = None, anche_non_di_interesse: 'bool' = False) -> 'list[dict[str, Any]]'",
+     "firma": "(domanda: 'str', *, serie: 'tuple[str, ...]' = (), dal: 'str' = '', al: 'str' = '', limite: 'int' = 8, percorso: 'Path | None' = None, anche_non_di_interesse: 'bool' = False, ordine: 'str' = 'pertinenza') -> 'list[dict[str, Any]]'",
      "descrizione": "Atti della Gazzetta Ufficiale per parole (titolo, ente, testo), dal più pertinente; date ISO."
     },
     {
      "riferimento": "pct.gazzetta.archivio:ArchivioGazzetta.cerca",
      "esiste": true,
-     "firma": "(self, filtri: 'Filtri') -> 'dict[str, Any]'",
-     "descrizione": ""
+     "firma": "(self, filtri: 'Filtri', *, solo_atti: 'bool' = False) -> 'dict[str, Any]'",
+     "descrizione": "``solo_atti``: solo la pagina di atti, senza totale e conteggi per filtro (ricerca unica, Lex)."
     },
     {
      "riferimento": "pct.gazzetta.archivio:ArchivioGazzetta.testo",
@@ -6743,7 +6813,7 @@
    "inesistenti": []
   },
   "funzioni": {
-   "nominate": 83,
+   "nominate": 86,
    "inesistenti": []
   }
  }

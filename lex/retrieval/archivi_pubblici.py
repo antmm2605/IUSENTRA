@@ -65,19 +65,23 @@ def cerca_prassi(domanda: str, *, ente: str = "", limite: int = 8, percorso: Pat
 
 
 def cerca_gazzetta(domanda: str, *, serie: tuple[str, ...] = (), dal: str = "", al: str = "", limite: int = 8,
-                   percorso: Path | None = None, anche_non_di_interesse: bool = False) -> list[dict[str, Any]]:
+                   percorso: Path | None = None, anche_non_di_interesse: bool = False,
+                   ordine: str = "pertinenza") -> list[dict[str, Any]]:
     """Atti della Gazzetta Ufficiale per parole (titolo, ente, testo), dal più pertinente; date ISO.
 
     Di base solo gli atti utili a uno studio legale (``pct/gazzetta/interesse.py``): farmaci, cooperative, nomine,
-    concorsi e bandi restano in archivio ma non entrano nelle risposte, salvo ``anche_non_di_interesse``."""
+    concorsi e bandi restano in archivio ma non entrano nelle risposte, salvo ``anche_non_di_interesse``.
+    ``ordine="recenti"`` (ricerca unica) evita l'ordinamento per pertinenza su tutto l'archivio, che per parole
+    comuni («prescrizione») richiedeva 12 secondi (misura del 28/11/2026).
+    """
     from pct.gazzetta.archivio import ArchivioGazzetta, Filtri
 
     archivio = ArchivioGazzetta.in_lettura(percorso or percorso_gazzetta())
     if archivio is None:
         return []
-    filtri = Filtri(q=domanda, serie=tuple(serie), dal=dal, al=al, ordine="pertinenza", per_pagina=limite,
+    filtri = Filtri(q=domanda, serie=tuple(serie), dal=dal, al=al, ordine=ordine, per_pagina=limite,
                     tutti=anche_non_di_interesse)
-    return list(archivio.cerca(filtri).get("atti") or [])
+    return list(archivio.cerca(filtri, solo_atti=True).get("atti") or [])
 
 
 _ESTREMI = re.compile(r"\bn\.?\s*(\d{1,6})\s*(?:/\s*((?:19|20)\d{2})|del\s+(?:\d{1,2}[./-]\d{1,2}[./-])?((?:19|20)\d{2}))")

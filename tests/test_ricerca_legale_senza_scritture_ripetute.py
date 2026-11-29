@@ -1,4 +1,4 @@
-"""«Cerca norme e sentenze»: aprire la pagina non riscrive cataloghi e schemi a ogni richiesta.
+"""«Cerca norme, sentenze e prassi»: aprire la pagina non riscrive cataloghi e schemi a ogni richiesta.
 
 Collaudo 21/11/2026: la pagina iniziale impiegava fino a 56 s; ogni apertura riscriveva i
 cataloghi della ricerca legale, lo schema e le fonti predefinite (commit SQLite a vuoto).

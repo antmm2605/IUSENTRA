@@ -535,7 +535,8 @@ class ArchivioGazzetta:
             ).fetchall()
         return [dict(riga) for riga in righe]
 
-    def cerca(self, filtri: Filtri) -> dict[str, Any]:
+    def cerca(self, filtri: Filtri, *, solo_atti: bool = False) -> dict[str, Any]:
+        """``solo_atti``: solo la pagina di atti, senza totale e conteggi per filtro (ricerca unica, Lex)."""
         inizio = (max(1, filtri.pagina) - 1) * filtri.per_pagina
         with closing(self._connetti()) as conn:
             fts = self.con_indice(conn)
@@ -544,7 +545,11 @@ class ArchivioGazzetta:
             dove, valori = _condizioni(filtri, fts=fts, solo_utili=solo_utili)
             espressione, vicine = espressione_fts(filtri.q) if fts else ("", "")
             con_testo = "(SELECT 1 FROM testi t WHERE t.id = atti.id) AS con_testo" if testi else "0 AS con_testo"
-            totale = conn.execute("SELECT COUNT(*) FROM atti" + dove, valori).fetchone()[0]
+            if solo_atti:
+                # Ricerca unica e Lex: fra le prime 3.000 corrispondenze dell'indice, non fra tutte (per parole comuni
+                # come «prescrizione» l'ordinamento di tutto l'archivio richiedeva oltre 2 secondi).
+                dove = dove.replace("WHERE atti_fts MATCH ?)", "WHERE atti_fts MATCH ? LIMIT 3000)", 1)
+            totale = 0 if solo_atti else conn.execute("SELECT COUNT(*) FROM atti" + dove, valori).fetchone()[0]
             if espressione and filtri.ordine in ("pertinenza", ""):
                 # Pertinenza: prima le parole vicine nel titolo, poi vicine in qualunque campo, poi il punteggio
                 # bm25 (titolo 10, ente 3, testo 1), poi la data.
@@ -566,6 +571,9 @@ class ArchivioGazzetta:
                     (*valori, filtri.per_pagina, inizio),
                 ).fetchall()
             conteggi = {}
+            if solo_atti:
+                return {"totale": len(righe), "atti": [dict(riga) for riga in righe], "conteggi": {}, "dal": "", "al": "",
+                        "in_archivio": 0}
             for dimensione in ("serie", "tipo", "rubrica"):
                 dove_d, valori_d = _condizioni(filtri, senza=dimensione, fts=fts, solo_utili=solo_utili)
                 conteggi[dimensione] = conn.execute(

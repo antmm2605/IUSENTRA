@@ -79,6 +79,7 @@ def cerca_in_archivio(percorso: Path, d: Domanda, *, nome_fonte: str, scadenza: 
             return voci, len(voci)
         dove = (" AND " + " AND ".join(filtri)) if filtri else ""
         citazioni = interrogazioni_articolo(d)
+        citazione = regola_citazione(citazioni)
         if citazioni:
             # Sentenze che citano l'articolo: le frasi della citazione («art. 2051 c.c.», «articolo 2051 del codice
             # civile»...) di lex/normativa/citazioni_norma.py, le stesse del lettore di «Codici e leggi».
@@ -88,8 +89,15 @@ def cerca_in_archivio(percorso: Path, d: Domanda, *, nome_fonte: str, scadenza: 
                     ids.update(r[0] for r in conn.execute(
                         "SELECT rowid FROM sentenze_fts WHERE sentenze_fts MATCH ? ORDER BY rowid DESC LIMIT 60", (espressione,)))
                 except sqlite3.OperationalError as exc:
-                    if "interrupt" in str(exc).lower():
+                    if "interrupt" not in str(exc).lower():
+                        continue  # frase non valida per l'indice: si passa alla successiva
+                    if not ids:
                         raise
+                    # Tempo finito con alcune citazioni già trovate (le frasi con «c d s» leggono molto indice
+                    # a disco freddo): si mostrano quelle, con mezzo secondo per leggerne i dati.
+                    fine = time.monotonic() + 0.5
+                    conn.set_progress_handler(lambda: 1 if time.monotonic() > fine else 0, 10000)
+                    break
             scelti = sorted(ids, reverse=True)[:200]
             if not scelti:
                 return [], 0
@@ -120,33 +128,104 @@ def cerca_in_archivio(percorso: Path, d: Domanda, *, nome_fonte: str, scadenza: 
         voci.sort(key=lambda v: (-v["_pertinenza"], -int(str(v.get("anno_sentenza") or 0)[:4] or 0)))
         voci = voci[:limite]
         try:
-            _completa(conn, voci, d.parole)
+            _completa(conn, voci, d.parole, citazione=citazione)
         except sqlite3.OperationalError as exc:
             if "interrupt" not in str(exc).lower():
                 raise  # tempo finito mentre si leggono i brani: le pronunce trovate restano, senza brano
+        if citazione is not None:
+            # Le citazioni dell'articolo nel brano mostrato, perché la pagina le evidenzi.
+            for voce in voci:
+                testo = " ".join(str(voce.get("brano_citazione") or voce.get("massima_ufficiale")
+                                     or voce.get("principio_sintetico") or voce.get("brano_testo") or "").split())
+                voce["evidenzia"] = sorted({m.group(0) for m in citazione.finditer(testo)}, key=len, reverse=True)
+            # Prima le pronunce in cui la citazione si vede nel passo mostrato, poi le più recenti.
+            voci.sort(key=lambda v: (not v["evidenzia"], -int(str(v.get("data_deposito") or v.get("anno_sentenza") or 0)
+                                                               .replace("-", "")[:8] or 0)))
         conn.set_progress_handler(None, 0)
     return voci, totale
 
 
-def _completa(conn: sqlite3.Connection, voci: list[dict], parole: list[str]) -> None:
-    """Indirizzi ufficiali e, se manca la massima, un brano del testo vicino alle parole cercate."""
+def _completa(conn: sqlite3.Connection, voci: list[dict], parole: list[str], *,
+              citazione: re.Pattern[str] | None = None) -> None:
+    """Indirizzi ufficiali e, se manca la massima, un brano del testo vicino alle parole cercate.
+
+    Per un articolo cercato (``citazione``) il brano è il passo che cita l'articolo, ovunque sia nel testo (anche a
+    30.000 caratteri dall'inizio): l'intestazione con parti, difensori e domicili non dice nulla all'avvocato.
+    """
+    lunghezza = _TESTO_CITAZIONE if citazione is not None else 8000
     for voce in voci:
+        sintesi = " ".join(str(voce.get(k) or "") for k in ("massima_ufficiale", "principio_sintetico"))
+        # Con un articolo cercato si legge il testo anche se c'è la massima, quando la massima non lo cita.
+        serve_testo = not sintesi.strip() or (citazione is not None and not cita_articolo(sintesi, citazione))
         riga = conn.execute("SELECT url_pagina_ufficiale, url_html_ufficiale, "
-                            "CASE WHEN ? THEN substr(testo_integrale,1,8000) ELSE '' END FROM sentenze WHERE id=?",
-                            (0 if (voce.get("massima_ufficiale") or voce.get("principio_sintetico")) else 1, voce["id"])
-                            ).fetchone()
+                            "CASE WHEN ? THEN substr(testo_integrale,1,?) ELSE '' END FROM sentenze WHERE id=?",
+                            (1 if serve_testo else 0, lunghezza, voce["id"])).fetchone()
         if riga is None:
             continue
         voce["url_pagina_ufficiale"], voce["url_html_ufficiale"] = riga[0], riga[1]
         if riga[2]:
-            voce["brano_testo"] = _brano_testo(str(riga[2]), parole)
+            brano = _brano_testo(str(riga[2]), parole, citazione=citazione)
+            if citazione is not None and cita_articolo(brano, citazione) and sintesi.strip():
+                voce["brano_citazione"] = brano  # la massima non cita l'articolo: si mostra il passo che lo cita
+            else:
+                voce["brano_testo"] = brano
 
 
-def _brano_testo(testo: str, parole: list[str], lunghezza: int = 420) -> str:
+_TESTO_CITAZIONE = 200_000  # caratteri letti per trovare la citazione: le sentenze più lunghe dell'archivio ci stanno
+# Inizio della motivazione nelle sentenze e ordinanze (Cassazione, merito): da qui, se manca la citazione.
+_MOTIVAZIONE = re.compile(r"(?:FATTI DI CAUSA|SVOLGIMENTO DEL PROCESSO|RAGIONI DELLA DECISIONE|MOTIVI DELLA DECISIONE|"
+                          r"CONSIDERATO IN DIRITTO|RILEVATO CHE|PREMESSO CHE|CONSIDERATO CHE)")
+
+
+# Fine di frase: punto o punto e virgola dopo una parola, seguiti da una maiuscola («… applicabile. La …», anche
+# senza spazio nei testi estratti: «L’Aquila.E’ denunciata»); non «art. 2051» né «n. 12».
+_FINE_FRASE = re.compile(r"(?<=[a-zà-ù)\]»’'])[.;]\s*(?=[A-ZÀ-Ù«][a-zà-ù’' ])")
+
+
+def regola_citazione(espressioni: Iterable[str]) -> re.Pattern[str] | None:
+    """Espressione regolare equivalente alle frasi FTS della citazione («"2051 c c"» → «2051 c.c.», «2051 c. c.»).
+
+    Le parole della frase devono essere consecutive, separate solo da punteggiatura o spazi, e il numero
+    dell'articolo non deve far parte di un numero più lungo o di un estremo («prot. 2051/2004» non è l'art. 2051).
+    """
+    alternative = []
+    for espressione in espressioni:
+        parole = re.findall(r"\w+", str(espressione or ""))
+        if len(parole) < 2:
+            continue
+        alternative.append(r"\W{1,4}".join(re.escape(p) for p in parole))
+    if not alternative:
+        return None
+    return re.compile(r"(?:\bart(?:icol[oi]|t)?\.?\s*)?(?<![0-9/])(?:" + "|".join(alternative) + r")(?!\w)\.?",
+                      re.IGNORECASE)
+
+
+def cita_articolo(testo: str, citazione: re.Pattern[str] | None) -> bool:
+    return bool(citazione and citazione.search(" ".join(str(testo or "").split())))
+
+
+def _brano_testo(testo: str, parole: list[str], lunghezza: int = 420, *,
+                 citazione: re.Pattern[str] | None = None) -> str:
     pulito = " ".join(testo.split())
     basso = pulito.lower()
-    posizioni = [basso.find(p) for p in parole if basso.find(p) >= 0]
-    inizio = max(0, min(posizioni) - 120) if posizioni else 0
+    inizio = 0
+    m = citazione.search(pulito) if citazione is not None else None
+    if m:
+        # Dall'inizio della frase che contiene la citazione (al più 200 caratteri prima).
+        base = max(0, m.start() - 200)
+        fini = list(_FINE_FRASE.finditer(pulito, base, m.start()))
+        if fini:
+            inizio = fini[-1].end()
+        else:  # nessuna fine di frase vicina: dall'inizio di una parola, mai a metà
+            spazio = pulito.find(" ", max(0, m.start() - 120), m.start())
+            inizio = spazio + 1 if spazio >= 0 else max(0, m.start() - 120)
+    else:
+        posizioni = [basso.find(p) for p in parole if basso.find(p) >= 0]
+        if posizioni:
+            inizio = max(0, min(posizioni) - 120)
+        elif citazione is not None or not parole:
+            motivazione = _MOTIVAZIONE.search(pulito)
+            inizio = motivazione.start() if motivazione else 0
     return ("…" if inizio else "") + pulito[inizio:inizio + lunghezza] + ("…" if len(pulito) > inizio + lunghezza else "")
 
 
@@ -183,6 +262,7 @@ def _estremi(voce: dict, corte: str) -> str:
     numero, anno = str(voce.get("numero_sentenza") or "").strip(), str(voce.get("anno_sentenza") or "").strip()
     if corte == "amministrativa" and len(numero) == 9 and numero.startswith(anno):
         numero = numero[4:].lstrip("0")
+    numero = numero.lstrip("0") or numero  # SentenzeWeb: «00080» → «80», come nella citazione
     nome = {"cassazione": "Cass.", "consulta": "Corte cost."}.get(corte, organo or "Sentenza")
     pezzi = [nome]
     if sezione and corte == "cassazione":
@@ -195,12 +275,14 @@ def risultato_da_riga(voce: dict, *, nome_fonte: str) -> Risultato:
     corte = corte_di(voce.get("organo_giudicante"), voce.get("fonte_codice"))
     numero, anno = voce.get("numero_sentenza"), str(voce.get("anno_sentenza") or "")[:4]
     # La massima o il principio di diritto; se mancano (SentenzeWeb), il brano del testo vicino alle parole cercate.
-    sintesi = " ".join(str(voce.get("massima_ufficiale") or voce.get("principio_sintetico") or voce.get("brano_testo")
-                           or voce.get("oggetto") or "").split())
+    sintesi = " ".join(str(voce.get("brano_citazione") or voce.get("massima_ufficiale") or voce.get("principio_sintetico")
+                           or voce.get("brano_testo") or voce.get("oggetto") or "").split())
     materia = " ".join(str(voce.get("oggetto") or "").split())
     link = str(voce.get("url_pagina_ufficiale") or voce.get("url_html_ufficiale") or "")
     fonte_codice = str(voce.get("fonte_codice") or "")
-    interno = f"/giurisprudenza/{voce['id']}" if nome_fonte.startswith("Archivio dello studio") else ""
+    # Lettore interno: archivio dello studio (/giurisprudenza/<id>) o archivio condiviso della Cassazione (SentenzeWeb).
+    interno = (f"/giurisprudenza/{voce['id']}" if nome_fonte.startswith("Archivio dello studio") else
+               f"/giurisprudenza/?sentenzeweb={voce['id']}" if "SentenzeWeb" in nome_fonte else "")
     return Risultato(
         tipo="sentenze", chiave=chiave_sentenza(corte, numero, anno) or f"{nome_fonte}:{voce.get('id')}",
         titolo=_estremi(voce, corte),
@@ -208,8 +290,14 @@ def risultato_da_riga(voce: dict, *, nome_fonte: str) -> Risultato:
                                        f"materia: {materia.lower()}" if materia and materia != sintesi and len(materia) < 120 else "") if x),
         data=data_italiana(voce.get("data_deposito")), anno=anno, corte=corte,
         brano=(sintesi[:600] + ("…" if len(sintesi) > 600 else "")) if sintesi else str(voce.get("titolo") or "")[:300],
-        link=interno, link_ufficiale=link, fonti=[Fonte(nome_fonte, link)], punteggio=float(voce.get("_pertinenza") or 0),
-        dettagli={"ecli": voce.get("ecli") or "", "fonte_codice": fonte_codice, "id_archivio": voce.get("id")},
+        link=interno, link_ufficiale=link, fonti=[Fonte(nome_fonte, link)],
+        dettagli={"ecli": voce.get("ecli") or "", "fonte_codice": fonte_codice, "id_archivio": voce.get("id"),
+                  "sezione": str(voce.get("sezione") or ""), "tipo_provvedimento": str(voce.get("tipo_provvedimento") or ""),
+                  "evidenzia": list(voce.get("evidenzia") or []), "organo": str(voce.get("organo_giudicante") or ""),
+                  "materia": materia if materia and materia != sintesi and len(materia) < 120 else "",
+                  "passo": "citazione" if voce.get("evidenzia") else ("massima" if (voce.get("massima_ufficiale") or
+                                                                                    voce.get("principio_sintetico")) else "testo")},
+        punteggio=float(voce.get("_pertinenza") or 0) + (5 if voce.get("evidenzia") else 0),
     )
 
 
@@ -295,10 +383,19 @@ def cerca_sentenze(d: Domanda, *, archivi: list[tuple[str, Path]], scadenza: flo
                 return [risultato_da_riga(r, nome_fonte=nome) for r in righe], n
             lavori[nome] = archivio
     if d.corte in ("", "amministrativa"):
+        # Articolo cercato per estremi: vale solo la decisione che cita l'articolo di quell'atto («art. 2051 c.c.»),
+        # non quella che ha il numero 2051 altrove (protocollo, ricorso, importo).
+        citazione = regola_citazione(interrogazioni_articolo(d)) if d.articolo and d.atto else None
+
+        def pertinente(r: Risultato) -> bool:
+            return citazione is None or cita_articolo(f"{r.titolo} {r.estremi} {r.brano}", citazione)
+
         if ga is not None:
-            lavori["Testi della giustizia amministrativa"] = lambda: ([risultato_ga(r) for r in ga()], 0)
+            lavori["Testi della giustizia amministrativa"] = lambda: (
+                [x for x in (risultato_ga(r) for r in ga()) if pertinente(x)], 0)
         if openga is not None:
-            lavori["Catalogo OpenGA della giustizia amministrativa"] = lambda: ([risultato_openga(r) for r in openga()], 0)
+            lavori["Catalogo OpenGA della giustizia amministrativa"] = lambda: (
+                [x for x in (risultato_openga(r) for r in openga()) if pertinente(x)], 0)
     risultati: list[Risultato] = []
     avvisi: list[str] = []
     totale = 0
@@ -329,5 +426,5 @@ def cerca_sentenze(d: Domanda, *, archivi: list[tuple[str, Path]], scadenza: flo
     return uniti[:limite], avvisi, max(totale, len(uniti))
 
 
-__all__ = ["archivi_sentenze", "cerca_in_archivio", "cerca_sentenze", "corte_di", "risultato_da_riga", "risultato_ga",
-           "risultato_openga"]
+__all__ = ["archivi_sentenze", "cerca_in_archivio", "cerca_sentenze", "cita_articolo", "corte_di", "regola_citazione",
+           "risultato_da_riga", "risultato_ga", "risultato_openga"]

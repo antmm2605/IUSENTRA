@@ -149,3 +149,38 @@ export function statoDaIndirizzo(search: string) {
     filtri: { corte: p.get('corte') || '', anno: /^\d{4}$/.test(p.get('anno') || '') ? p.get('anno') || '' : '', ente: p.get('ente') || '' },
   }
 }
+
+/** Il brano diviso in parti normali ed evidenziate (le citazioni dell'articolo cercato, «art. 2051 c.c.»). */
+export function segmentiEvidenziati(testo: string, evidenzia: unknown): { testo: string; evidenziato: boolean }[] {
+  const voci = (Array.isArray(evidenzia) ? evidenzia : []).map(v => String(v || '').trim()).filter(v => v.length > 1)
+  if (!testo || !voci.length) return testo ? [{ testo, evidenziato: false }] : []
+  const regola = new RegExp(`(${voci.sort((a, b) => b.length - a.length).map(v => v.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s+')).join('|')})`, 'gi')
+  // split con un gruppo di cattura: le parti di posto dispari sono le citazioni trovate.
+  return testo.split(regola).map((parte, i) => ({ testo: parte, evidenziato: i % 2 === 1 })).filter(p => p.testo)
+}
+
+const ROMANI: [number, string][] = [[10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']]
+function romano(n: number) {
+  let resto = n, uscita = ''
+  for (const [valore, segno] of ROMANI) while (resto >= valore) { uscita += segno; resto -= valore }
+  return uscita
+}
+const TIPI_PROVVEDIMENTO: Record<string, string> = { sentenza: 'sent.', ordinanza: 'ord.', decreto: 'decr.', ordinanza_interlocutoria: 'ord. interl.' }
+
+/** Citazione della sentenza nell'uso forense: «Cass. civ., sez. III, ord. 20/11/2026, n. 29715». */
+export function citazioneSentenza(r: Risultato): string {
+  const d = r.dettagli || {}
+  const m = /n\.\s*(\d+)\/(\d{4})/.exec(r.titolo)
+  const numero = m ? m[1].replace(/^0+(?=\d)/, '') : ''
+  const tipo = TIPI_PROVVEDIMENTO[String(d.tipo_provvedimento || '').trim().toLowerCase().replace(/\s+/g, '_')] || ''
+  const data = r.data || (m ? m[2] : r.anno)
+  if (r.corte === 'cassazione') {
+    const organo = String(d.organo || '').toLowerCase()
+    const ramo = organo.includes('penal') ? 'pen.' : organo.includes('civil') ? 'civ.' : ''
+    const sezioneTesto = String(d.sezione || '').trim()
+    const sezione = /^\d+$/.test(sezioneTesto) ? `sez. ${romano(Number(sezioneTesto))}` : /^(u|un|unite|su|s\.u\.)/i.test(sezioneTesto) ? 'sez. un.' : sezioneTesto ? `sez. ${sezioneTesto}` : ''
+    return [`Cass.${ramo ? ` ${ramo}` : ''}`, sezione, [tipo, data].filter(Boolean).join(' '), numero ? `n. ${numero}` : ''].filter(Boolean).join(', ')
+  }
+  if (r.corte === 'consulta') return ['Corte cost.', [tipo || 'sent.', data].filter(Boolean).join(' '), numero ? `n. ${numero}` : ''].filter(Boolean).join(', ')
+  return [r.titolo, data && !r.titolo.includes(data) ? data : ''].filter(Boolean).join(', ')
+}

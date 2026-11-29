@@ -48,6 +48,14 @@ def post_worker_init(worker):
         avvia_preriscaldamento_in_sfondo()
     except Exception as exc:  # l'avvio del worker non dipende dal convertitore
         worker.log.warning("IUSENTRA: preriscaldamento del convertitore non avviato: %s", exc)
+    # Prima ricerca di «Cerca norme, sentenze e prassi» non a freddo: archivi e indici aperti in sfondo (collaudo
+    # della 2.490.15: senza, la prima ricerca dopo il riavvio superava i 2 secondi e diceva «non ha risposto»).
+    try:
+        from lex.ricerca_unica import riscalda_in_sfondo
+
+        riscalda_in_sfondo(getattr(worker, "wsgi", None))
+    except Exception as exc:  # l'avvio del worker non dipende dalla ricerca
+        worker.log.warning("IUSENTRA: riscaldamento della ricerca unica non avviato: %s", exc)
 
 
 def pre_request(worker, req):  # noqa: ARG001

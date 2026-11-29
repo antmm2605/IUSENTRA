@@ -3,6 +3,7 @@ import { BookOpen, ExternalLink, FileText, Gavel, Landmark, Library, ScrollText 
 import { Badge } from '../../ui/Badge'
 import { Button, ButtonLink } from '../../ui/Button'
 import { ArticoliAtto } from './ArticoliAtto'
+import { SentenzaVoce } from './SentenzaVoce'
 import { TestoArticolo } from './TestoArticolo'
 import { CORTI, type Risultato } from './ricercaUnicaDati'
 
@@ -14,6 +15,11 @@ function etichettaCorte(corte: string) {
 
 /** Una voce dei risultati: atto (con «Sfoglia gli articoli»), articolo (con il testo vigente), sentenza, prassi… */
 export function RisultatoVoce({ risultato, apriTesto = false }: { risultato: Risultato; apriTesto?: boolean }) {
+  if (risultato.tipo === 'sentenze') return <SentenzaVoce risultato={risultato} />
+  return <VoceGenerica risultato={risultato} apriTesto={apriTesto} />
+}
+
+function VoceGenerica({ risultato, apriTesto }: { risultato: Risultato; apriTesto: boolean }) {
   const [sfoglia, setSfoglia] = useState(false)
   const [testo, setTesto] = useState(apriTesto)
   const Icona = ICONE[risultato.tipo] || FileText

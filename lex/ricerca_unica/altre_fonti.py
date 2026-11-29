@@ -72,10 +72,13 @@ def cerca_gazzetta(d: Domanda, *, limite: int = 10) -> list[Risultato]:
         return []
     dal, al = (f"{d.anno}-01-01", f"{d.anno}-12-31") if d.anno else ("", "")
     uscita = []
-    righe = leggi(testo, dal=dal, al=al, limite=limite * 3, ordine="recenti")
-    parole = [normalizza(p) for p in testo.split()]
-    # Prima gli atti con le parole nel titolo o nella descrizione, poi gli altri; a parità, i più recenti.
-    righe.sort(key=lambda r: -sum(p in normalizza(f"{r.get('intestazione', '')} {r.get('descrizione', '')}") for p in parole))
+    # Per pertinenza (bm25 dell'indice, titolo prima del testo) fra le corrispondenze più pertinenti: «prescrizione»
+    # non comincia più dall'ultimo atto pubblicato che la nomina di passaggio. Con l'anno, se la rosa non basta,
+    # si completano con i più recenti di quell'anno.
+    righe = leggi(testo, dal=dal, al=al, limite=limite, ordine="pertinenza_rapida")
+    if len(righe) < limite and (dal or al):
+        visti = {r.get("id") for r in righe}
+        righe += [r for r in leggi(testo, dal=dal, al=al, limite=limite * 2, ordine="recenti") if r.get("id") not in visti]
     for r in righe[:limite]:
         data_atto, numero = str(r.get("data_atto") or ""), str(r.get("numero_atto") or "")
         if not (data_atto and numero):

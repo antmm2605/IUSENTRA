@@ -1,3 +1,4 @@
+@import '../theme/impeccable-open-design.css';
 /* «Cerca norme, sentenze e prassi»: casella unica, schede per tipo di fonte, voci compatte (RicercaUnicaPage.tsx). */
 .iu-ru-pagina { display: grid; gap: var(--iu-od-space-3); }
 .iu-ru-casella { display: grid; gap: var(--iu-od-space-2); padding: var(--iu-od-space-4); border: 1px solid var(--iu-od-border); border-radius: var(--iu-od-source-card-radius); background: var(--iu-od-surface); }
@@ -55,3 +56,12 @@
 }
 .iu-ru-note summary { cursor: pointer; font-weight: 600; color: var(--iu-od-warning, #9a6a00); }
 .iu-ru-note p { margin-top: var(--iu-od-space-2); white-space: pre-line; font-size: var(--iu-od-source-meta-size, 0.875rem); }
+/* Sentenze: card con estremi e data di deposito, passo che cita l'articolo evidenziato, azioni. */
+.iu-ru-sentenza { gap: var(--iu-od-space-2); box-shadow: var(--iu-od-shadow-1); }
+.iu-ru-sentenza h3 { font-size: 1.05rem; }
+.iu-ru-materia { margin: 0; display: inline-flex; width: fit-content; padding: 1px 10px; border-radius: 999px; background: var(--iu-od-surface-soft); color: var(--iu-od-muted); font-size: var(--iu-od-source-meta-size, 0.875rem); }
+.iu-ru-passo { margin: 0; padding: var(--iu-od-space-2) var(--iu-od-space-3); border: 1px solid var(--iu-od-border); border-radius: var(--iu-od-radius-2, 8px); background: var(--iu-od-surface-soft); display: grid; gap: 4px; }
+.iu-ru-passo p { margin: 0; line-height: 1.55; overflow-wrap: anywhere; }
+.iu-ru-passo-etichetta { font-size: 0.8rem; font-weight: 600; color: var(--iu-od-muted); text-transform: uppercase; letter-spacing: 0.03em; }
+.iu-ru-passo mark { background: #fde68a; color: inherit; padding: 0 2px; border-radius: 3px; font-weight: 600; }
+@media (prefers-color-scheme: dark) { .iu-ru-passo mark { background: #854d0e; } }

@@ -46,7 +46,22 @@ class Risultato:
     def come_dizionario(self) -> dict[str, Any]:
         dati = asdict(self)
         dati["fonti"] = [asdict(f) for f in self.fonti]
+        dati["brano"] = senza_codici_fiscali(dati["brano"])
         return dati
+
+
+# Codice fiscale delle persone fisiche (DM 23/12/1976; omocodia: cifre sostituite da L M N P Q R S T U V), con
+# l'eventuale etichetta che lo precede («c.f.», «cod. fisc.», «codice fiscale»).
+_CODICE_FISCALE = re.compile(
+    r"(?:\b(?:c\.\s?f\.|cod\.\s?fisc\.|codice\s+fiscale)\s*:?\s*)?"
+    r"(?<![A-Za-z0-9])[A-Z]{6}[0-9LMNPQRSTUV]{2}[ABCDEHLMPRST][0-9LMNPQRSTUV]{2}[A-Z][0-9LMNPQRSTUV]{3}[A-Z](?![A-Za-z0-9])",
+    re.IGNORECASE)
+
+
+def senza_codici_fiscali(testo: str) -> str:
+    """I brani mostrati non riportano codici fiscali (dati personali delle parti e dei difensori, art. 52 d.lgs.
+    196/2003 e art. 5 GDPR, minimizzazione): al loro posto «[c.f. omesso]»."""
+    return _CODICE_FISCALE.sub("[c.f. omesso]", str(testo or "")) if testo else testo
 
 
 def data_italiana(valore: Any) -> str:
@@ -104,4 +119,4 @@ def _ricchezza(r: Risultato) -> int:
     return len(r.brano) + (200 if r.link else 0) + (100 if r.link_ufficiale else 0) + (300 if r.tipo == "norme" else 0)
 
 
-__all__ = ["ETICHETTE_TIPI", "Fonte", "Risultato", "TIPI", "chiave_atto", "chiave_sentenza", "data_italiana", "unisci"]
+__all__ = ["ETICHETTE_TIPI", "Fonte", "Risultato", "TIPI", "chiave_atto", "chiave_sentenza", "data_italiana", "senza_codici_fiscali", "unisci"]

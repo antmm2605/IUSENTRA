@@ -442,8 +442,16 @@ def test_gazzetta_dagli_estremi_dell_intestazione(monkeypatch):
     righe = [{"id": 1, "intestazione": "DECRETO 5 maggio 2024", "descrizione": "Vini a denominazione", "data_gu": "2024-05-20"},
              {"id": 2, "intestazione": "DECRETO LEGISLATIVO 1 marzo 2023, n. 32", "descrizione": "Codice dei contratti",
               "serie": "SG", "numero_gu": "72", "data_gu": "2023-03-25", "url": "https://gu.example/32"}]
-    monkeypatch.setattr(archivi_pubblici, "cerca_gazzetta", lambda testo, **_k: list(righe))
+    ordini = []
+
+    def leggi(testo, **k):
+        # Prima la rosa per pertinenza (bm25 dell'indice); con l'anno, se non basta, i più recenti di quell'anno.
+        ordini.append(k["ordine"])
+        return [righe[1]] if k["ordine"] == "pertinenza_rapida" else list(righe)
+
+    monkeypatch.setattr(archivi_pubblici, "cerca_gazzetta", leggi)
     risultati = altre_fonti.cerca_gazzetta(leggi_domanda("contratti pubblici 2023"))
+    assert ordini == ["pertinenza_rapida", "recenti"] and len(risultati) == 2
     assert risultati[0].chiave == "atto:2023-03-01:32" and risultati[0].titolo == "DECRETO LEGISLATIVO 1 marzo 2023, n. 32"
     assert risultati[0].estremi == "G.U. SG n. 72 del 25/03/2023" and risultati[1].chiave == "gu:1"
     assert altre_fonti._data_da_intestazione("DECRETO 1 brumaio 2023, n. 3") == ("", "")

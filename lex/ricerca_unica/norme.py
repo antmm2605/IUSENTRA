@@ -391,6 +391,48 @@ def _brano(testo: str, parole: list[str], lunghezza: int = 320) -> str:
     return ("…" if inizio else "") + pulito[inizio:inizio + lunghezza] + ("…" if len(pulito) > inizio + lunghezza else "")
 
 
+# Codici in cui cercare l'istituto nella rubrica degli articoli, nell'ordine in cui si mostrano.
+CODICI_RUBRICA = ("cc", "cpc", "cp", "cpp", "cost")
+_PER_CODICE_RUBRICA = 6
+
+
+def articoli_dei_codici_per_rubrica(indice: dict, parole: list[str]) -> list[Risultato]:
+    """Articoli dei codici (testi vigenti) la cui rubrica contiene tutte le parole della domanda.
+
+    Stesso filtro di «Sfoglia gli articoli» (inizio di parola, accenti esclusi); al più sei articoli per codice, in
+    ordine di articolo: «usucapione» → artt. 1158, 1159, 1159-bis, 1160… c.c.
+    """
+    parole = [p for p in parole if len(p) > 3]
+    if not parole:
+        return []
+    uscita: list[Risultato] = []
+    for posizione, chiave in enumerate(CODICI_RUBRICA):
+        noto = PER_CHIAVE.get(chiave)
+        edizioni = [v for v in (_edizioni_atto(indice, noto) if noto else []) if v["_origine"] == "vigenti"]
+        if not edizioni:
+            continue
+        voce, _altri = _migliore(edizioni)
+        try:
+            articoli = indice_articoli(int(voce["id"]))
+        except (OSError, sqlite3.Error, ValueError):
+            continue
+        if chiave == "cc":
+            articoli = _senza_preleggi(articoli)
+        for n, art in enumerate(filtra_articoli(articoli, " ".join(parole))[:_PER_CODICE_RUBRICA]):
+            r = _risultato_articolo(voce, art, punteggio=80 - 5 * posizione - 0.1 * n, con_testo=False)
+            r.brano = _brano(_inizio_testo(int(art["id"])) if _vigente(int(art["id"])) else "", parole)
+            uscita.append(r)
+    return uscita
+
+
+def _senza_preleggi(articoli: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Il R.D. 262/1942 comincia con le preleggi (artt. 1-31): fra due articoli con lo stesso numero vale il secondo."""
+    ultimo: dict[str, dict[str, Any]] = {}
+    for art in articoli:
+        ultimo[art["numero"].lower()] = art
+    return [a for a in articoli if ultimo[a["numero"].lower()] is a]
+
+
 # ---------------------------------------------------------------- ingresso
 
 def cerca_norme(d: Domanda, *, config: Mapping[str, Any], scadenza: float, con_testo: bool = False,
@@ -440,6 +482,13 @@ def cerca_norme(d: Domanda, *, config: Mapping[str, Any], scadenza: float, con_t
                 voce, altri = _migliore(gruppo)
                 # Sotto gli articoli che hanno le parole nella rubrica: il titolo di un atto le contiene spesso per caso.
                 risultati.append(_risultato_atto(voce, altri, punteggio=45))
+        gia = set()
+        if not d.atto and not d.estremi:
+            # L'istituto nominato nella rubrica di un articolo dei codici («usucapione» → artt. 1158 ss. c.c.) viene
+            # prima delle leggi speciali che lo menzionano nel testo.
+            for r in articoli_dei_codici_per_rubrica(indice, d.parole):
+                gia.add(r.dettagli.get("article_id"))
+                risultati.append(r)
         try:
             trovati = _articoli_per_parole(d.parole, scadenza)
         except sqlite3.Error:
@@ -448,7 +497,7 @@ def cerca_norme(d: Domanda, *, config: Mapping[str, Any], scadenza: float, con_t
         per_id = {v["id"]: v for v in indice["voci"]}
         for art in trovati:
             voce = per_id.get(art["act_id"])
-            if voce is None or (d.atto and _nome_noto(voce) != d.atto):
+            if voce is None or (d.atto and _nome_noto(voce) != d.atto) or art["id"] in gia:
                 continue
             r = _risultato_articolo(voce, art, punteggio=40, con_testo=False)
             r.brano = _brano(art["text"], d.parole)

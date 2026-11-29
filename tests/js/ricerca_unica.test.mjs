@@ -49,3 +49,46 @@ test('la casella unica risponde alla pagina principale e agli indirizzi storici 
   for (const rotta of ['/ricerca-legale', '/ricerca-legale/', '/ricerca-legale/ricerca', '/legal-intelligence', '/legal-intelligence/ricerca']) assert.equal(isRicercaUnicaRoute(rotta), true, rotta)
   for (const rotta of ['/ricerca-legale/codici', '/ricerca-legale/news', '/ricerca-legale/mediazione', '/giurisprudenza']) assert.equal(isRicercaUnicaRoute(rotta), false, rotta)
 })
+
+test('i fogli di stile che usano i gettoni --iu-od-* senza riserva importano il tema che li definisce', async () => {
+  // La 2.490.15 mostrava la ricerca unica senza stile: RicercaUnicaPage.css usava var(--iu-od-…) ma il tema
+  // arrivava solo se un'altra pagina lo aveva già caricato. Ogni foglio deve portarsi il tema da sé.
+  const { readFileSync, readdirSync, statSync } = await import('node:fs')
+  const { join, relative } = await import('node:path')
+  const radice = new URL('../../frontend/src/', import.meta.url).pathname
+  const fogli = []
+  const visita = (cartella) => {
+    for (const nome of readdirSync(cartella)) {
+      const percorso = join(cartella, nome)
+      if (statSync(percorso).isDirectory()) visita(percorso)
+      else if (nome.endsWith('.css')) fogli.push(percorso)
+    }
+  }
+  visita(radice)
+  const senzaTema = fogli.filter((percorso) => {
+    const testo = readFileSync(percorso, 'utf8')
+    if (percorso.endsWith('impeccable-open-design.css') || testo.includes('impeccable-open-design.css')) return false
+    return /var\(--iu-od-[a-z0-9-]+\)/.test(testo)
+  }).map((percorso) => relative(radice, percorso))
+  assert.deepEqual(senzaTema, [])
+  assert.match(readFileSync(join(radice, 'components/RicercaUnicaPage.css'), 'utf8'), /^@import '\.\.\/theme\/impeccable-open-design\.css';/)
+})
+
+test('nel passo della sentenza la citazione dell’articolo è evidenziata, il resto no', async () => {
+  const { segmentiEvidenziati } = await import('../../frontend/src/components/ricercaUnica/ricercaUnicaDati.ts')
+  const parti = segmentiEvidenziati('La responsabilità ex art. 2051 c.c. ha natura oggettiva; l’art.  2051 c.c. non richiede colpa.', ['art. 2051 c.c.'])
+  assert.deepEqual(parti.filter(p => p.evidenziato).map(p => p.testo), ['art. 2051 c.c.', 'art.  2051 c.c.'])
+  assert.equal(parti.map(p => p.testo).join(''), 'La responsabilità ex art. 2051 c.c. ha natura oggettiva; l’art.  2051 c.c. non richiede colpa.')
+  assert.deepEqual(segmentiEvidenziati('testo semplice', []), [{ testo: 'testo semplice', evidenziato: false }])
+})
+
+test('«Cita» copia la citazione nell’uso forense, con la data in gg/mm/aaaa', async () => {
+  const { citazioneSentenza } = await import('../../frontend/src/components/ricercaUnica/ricercaUnicaDati.ts')
+  const base = { tipo: 'sentenze', chiave: '', estremi: '', brano: '', link: '', link_ufficiale: '', fonti: [] }
+  assert.equal(citazioneSentenza({ ...base, titolo: 'Cass., sez. 3, ordinanza n. 29715/2026', data: '20/11/2026', anno: '2026', corte: 'cassazione',
+    dettagli: { organo: 'Corte di Cassazione — civile', sezione: '3', tipo_provvedimento: 'Ordinanza' } }), 'Cass. civ., sez. III, ord. 20/11/2026, n. 29715')
+  assert.equal(citazioneSentenza({ ...base, titolo: 'Cass., sez. U, sentenza n. 12/2024', data: '05/02/2024', anno: '2024', corte: 'cassazione',
+    dettagli: { organo: 'Corte di Cassazione — penale', sezione: 'U', tipo_provvedimento: 'sentenza' } }), 'Cass. pen., sez. un., sent. 05/02/2024, n. 12')
+  assert.equal(citazioneSentenza({ ...base, titolo: 'Corte cost., sentenza n. 135/2024', data: '18/07/2024', anno: '2024', corte: 'consulta',
+    dettagli: { tipo_provvedimento: 'sentenza' } }), 'Corte cost., sent. 18/07/2024, n. 135')
+})

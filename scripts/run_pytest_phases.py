@@ -211,6 +211,7 @@ CI_TEST_SUITES: dict[str, tuple[Path, ...]] = {
         REPO_ROOT / "tests" / "test_ricerca_unica.py",
         REPO_ROOT / "tests" / "test_ricerca_unica_lex.py",
         REPO_ROOT / "tests" / "test_ricerca_unica_rami.py",
+        REPO_ROOT / "tests" / "test_ricerca_unica_collaudo_2490_15.py",
         *sorted((REPO_ROOT / "tests").glob("test_lex_harness_*.py")),
         REPO_ROOT / "tests" / "test_download_fonti_native.py",
         REPO_ROOT / "tests" / 'test_sentenzeweb_acquisizione.py',

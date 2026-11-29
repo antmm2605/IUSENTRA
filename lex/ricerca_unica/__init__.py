@@ -27,6 +27,7 @@ from __future__ import annotations
 
 import logging
 import os
+import threading
 import time
 from concurrent.futures import ThreadPoolExecutor, TimeoutError as TempoScaduto
 from pathlib import Path
@@ -37,6 +38,19 @@ from lex.ricerca_unica.risultato import ETICHETTE_TIPI, TIPI, Fonte, Risultato, 
 
 _log = logging.getLogger(__name__)
 TEMPO_MASSIMO = float(os.getenv("IUSENTRA_RICERCA_UNICA_SECONDI") or 2.0)
+# Prima ricerca del processo, finché il riscaldamento non è finito: import dei moduli, cataloghi degli atti e prime
+# letture degli archivi costano 6-9 secondi (misura del 29/11/2026 sull'8080). In quel caso si aspetta di più invece
+# di dire «non ha risposto» per una fonte che c'è; dopo, il limite torna a TEMPO_MASSIMO.
+TEMPO_PRIMA_RICERCA = float(os.getenv("IUSENTRA_RICERCA_UNICA_SECONDI_PRIMA") or 15.0)
+_PRONTO = threading.Event()
+_RISCALDAMENTO_AVVIATO = False
+
+
+def _gia_caldo(gruppi: Mapping[str, Mapping[str, Any]], tempi: Mapping[str, float]) -> bool:
+    from lex.ricerca_unica.altre_fonti import modelli_pronti
+
+    return (bool(gruppi) and all(g["stato"] == "ok" for g in gruppi.values()) and modelli_pronti()
+            and max(tempi.values(), default=0.0) < TEMPO_MASSIMO)
 
 
 def _archivio_completo(tipo: str, d: Domanda) -> dict[str, str]:
@@ -165,7 +179,9 @@ def cerca(domanda: str, tipi: Iterable[str] | None = None, filtri: Mapping[str, 
         except Exception:
             config = {}
     richiesti = [t for t in (tipi or TIPI) if t in TIPI]
-    scadenza = inizio + (TEMPO_MASSIMO if tempo is None else tempo)
+    freddo = tempo is None and not _PRONTO.is_set()
+    limite_tempo = (TEMPO_PRIMA_RICERCA if freddo else TEMPO_MASSIMO) if tempo is None else tempo
+    scadenza = inizio + limite_tempo
     corpus = corpus_studio if corpus_studio is not None else (_corpus_studio() if "sentenze" in richiesti else None)
     lavori = _lavori(d, richiesti, config=config, scadenza=scadenza, con_testo=con_testo, limite=limite,
                      corpus_studio=corpus)
@@ -194,7 +210,7 @@ def cerca(domanda: str, tipi: Iterable[str] | None = None, filtri: Mapping[str, 
             gruppo.update(risultati=[r.come_dizionario() for r in unisci(risultati)], avvisi=avvisi, totale=totale)
         except TempoScaduto:
             gruppo.update(stato="tempo_scaduto", avvisi=[
-                f"{ETICHETTE_TIPI[tipo]}: l'archivio non ha risposto entro {TEMPO_MASSIMO:.0f} secondi. "
+                f"{ETICHETTE_TIPI[tipo]}: l'archivio non ha risposto entro {limite_tempo:.0f} secondi. "
                 "Restringi la ricerca (anno, corte) o apri l'archivio completo."])
         except Exception as exc:
             from lex.ricerca_unica.altre_fonti import ModelliInPreparazione
@@ -210,6 +226,10 @@ def cerca(domanda: str, tipi: Iterable[str] | None = None, filtri: Mapping[str, 
         tempi[tipo] = round(fine.get(tipo, time.monotonic()) - partenza, 3)
         gruppi[tipo] = gruppo
     unisci_gruppi(gruppi)
+    if freddo and not _RISCALDAMENTO_AVVIATO and _gia_caldo(gruppi, tempi):
+        # Senza riscaldamento in corso: il processo è pronto quando una ricerca intera risponde entro il limite
+        # ordinario; con il riscaldamento avviato lo dichiara solo il riscaldamento, a lavoro finito.
+        _PRONTO.set()
     return {"ok": True, "domanda": d.testo, "interpretazione": d.come_dizionario(), "gruppi": gruppi,
             "tipi": richiesti, "tempi": tempi, "tempo_totale": round(time.monotonic() - inizio, 3)}
 
@@ -224,6 +244,8 @@ def prepara(config: Mapping[str, Any] | None = None) -> None:
         return
     _PREPARATO = True
     configurazione = dict(config or {})
+    if _RISCALDAMENTO_AVVIATO:
+        return  # il riscaldamento del worker prepara già cataloghi e modelli
 
     def lavoro():
         try:
@@ -240,6 +262,71 @@ def prepara(config: Mapping[str, Any] | None = None) -> None:
     threading.Thread(target=_con_app(lavoro), name="ricerca-unica-prepara", daemon=True).start()
 
 
+DOMANDE_DI_RISCALDAMENTO = ("art. 2051 c.c.", "prescrizione")
+
+
+def riscalda(config: Mapping[str, Any] | None = None, corpus_studio: Path | str | None = None) -> dict[str, Any]:
+    """Prepara il processo alla prima ricerca dell'avvocato: moduli, cataloghi, indici degli articoli dei codici e
+    prime letture di tutti gli archivi (norme, sentenze, prassi, Gazzetta, schede, modelli). Solo letture.
+
+    Restituisce i tempi; a fine lavoro il limite ordinario (``TEMPO_MASSIMO``) vale anche per la prima ricerca.
+    """
+    inizio = time.monotonic()
+    configurazione = dict(config or {})
+    tempi: dict[str, float] = {}
+    try:
+        from lex.ricerca_unica import altre_fonti
+        from lex.ricerca_unica.norme import CODICI_RUBRICA, _edizioni_atto, indice_articoli, indice_catalogo
+        from lex.ricerca_unica.nomi_atti import PER_CHIAVE
+
+        indice = indice_catalogo(configurazione)
+        tempi["catalogo"] = round(time.monotonic() - inizio, 3)
+        for chiave in CODICI_RUBRICA:
+            for voce in _edizioni_atto(indice, PER_CHIAVE[chiave]):
+                if voce.get("_origine") == "vigenti":
+                    indice_articoli(int(voce["id"]))
+        tempi["codici"] = round(time.monotonic() - inizio, 3)
+        altre_fonti._carica_modelli()
+        tempi["modelli"] = round(time.monotonic() - inizio, 3)
+        corpus = Path(corpus_studio) if corpus_studio else None
+        for domanda in DOMANDE_DI_RISCALDAMENTO:
+            esito = cerca(domanda, config=configurazione, corpus_studio=corpus, tempo=60.0)
+            tempi[domanda] = esito["tempo_totale"]
+    except Exception:
+        _log.warning("Riscaldamento della ricerca unica non completato", exc_info=True)
+    finally:
+        _PRONTO.set()
+    tempi["totale"] = round(time.monotonic() - inizio, 3)
+    _log.info("Ricerca unica pronta: %s", tempi)
+    return tempi
+
+
+def riscalda_in_sfondo(app: Any = None, *, corpus_studio: Path | str | None = None) -> threading.Thread | None:
+    """Riscaldamento in un thread demone, una volta per processo (gunicorn ``post_worker_init``).
+
+    ``IUSENTRA_RICERCA_UNICA_RISCALDA=0`` lo spegne; il processo dello scheduler non ne ha bisogno.
+    """
+    global _RISCALDAMENTO_AVVIATO
+    if _RISCALDAMENTO_AVVIATO or str(os.getenv("IUSENTRA_RICERCA_UNICA_RISCALDA", "1")).strip().lower() in {
+            "0", "false", "no", "off"}:
+        return None
+    config = dict(getattr(app, "config", None) or {})
+    if config.get("PCT_SCHEDULER_WORKER") or config.get("TESTING"):
+        return None
+    _RISCALDAMENTO_AVVIATO = True
+
+    def lavoro():
+        if app is not None and hasattr(app, "app_context"):
+            with app.app_context():
+                riscalda(config, corpus_studio)
+        else:
+            riscalda(config, corpus_studio)
+
+    filo = threading.Thread(target=lavoro, name="ricerca-unica-riscaldamento", daemon=True)
+    filo.start()
+    return filo
+
+
 def articoli_dell_atto(act_id: int, filtro: str = "") -> dict[str, Any]:
     """Elenco degli articoli di un atto («Sfoglia gli articoli»), filtrato per numero o per parole della rubrica."""
     from lex.ricerca_unica.norme import filtra_articoli, indice_articoli
@@ -249,4 +336,5 @@ def articoli_dell_atto(act_id: int, filtro: str = "") -> dict[str, Any]:
     return {"ok": True, "act_id": act_id, "totale": len(tutti), "trovati": len(scelti), "articoli": scelti}
 
 
-__all__ = ["Domanda", "Fonte", "Risultato", "TIPI", "articoli_dell_atto", "cerca", "leggi_domanda", "prepara"]
+__all__ = ["Domanda", "Fonte", "Risultato", "TIPI", "articoli_dell_atto", "cerca", "leggi_domanda", "prepara", "riscalda",
+           "riscalda_in_sfondo"]

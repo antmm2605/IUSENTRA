@@ -35,6 +35,7 @@ CONSERVAZIONE_GIORNI = 730
 DATA_INIZIO_ARCHIVIO = "2022-01-01"
 # Pesi dell'ordinamento per pertinenza (bm25): il titolo conta più dell'ente, l'ente più del testo.
 PESI_PERTINENZA = (0.0, 10.0, 3.0, 1.0)
+ROSA_PERTINENZA = 300  # atti più pertinenti letti dall'indice nell'ordine «pertinenza_rapida»
 
 # La data nell’intestazione è utilizzabile per l’ordine se compatibile con la pubblicazione.
 _DATA_ATTO_O_PUBBLICAZIONE = "CASE WHEN data_atto <> '' AND data_atto <= data_gu THEN data_atto ELSE data_gu END"
@@ -545,6 +546,9 @@ class ArchivioGazzetta:
             dove, valori = _condizioni(filtri, fts=fts, solo_utili=solo_utili)
             espressione, vicine = espressione_fts(filtri.q) if fts else ("", "")
             con_testo = "(SELECT 1 FROM testi t WHERE t.id = atti.id) AS con_testo" if testi else "0 AS con_testo"
+            if solo_atti and espressione and filtri.ordine == "pertinenza_rapida":
+                return {"totale": 0, "atti": self._pertinenza_rapida(conn, filtri, espressione, con_testo, solo_utili),
+                        "conteggi": {}, "dal": "", "al": "", "in_archivio": 0}
             if solo_atti:
                 # Ricerca unica e Lex: fra le prime 3.000 corrispondenze dell'indice, non fra tutte (per parole comuni
                 # come «prescrizione» l'ordinamento di tutto l'archivio richiedeva oltre 2 secondi).
@@ -594,6 +598,32 @@ class ArchivioGazzetta:
             "al": date_estreme[1] or "",
             "in_archivio": int(date_estreme[2] or 0),
         }
+
+    def _pertinenza_rapida(self, conn: sqlite3.Connection, filtri: Filtri, espressione: str, con_testo: str,
+                           solo_utili: bool) -> list[dict[str, Any]]:
+        """Gli atti più pertinenti (bm25 dell'indice: titolo 10, ente 3, testo 1) con gli altri filtri, in un tempo
+        breve anche per parole comuni: l'indice ordina da sé le corrispondenze (``ORDER BY rank``, 0,02 s per
+        «prescrizione» su 6.700 atti, misura del 29/11/2026) e si leggono solo le righe delle prime ``ROSA``.
+        """
+        pesi = ", ".join(str(p) for p in PESI_PERTINENZA)
+        # Prima le parole esatte («prescrizione»), poi le varianti della radice («prescrizioni» nel senso di
+        # requisiti tecnici, frequentissimo nei regolamenti europei, non deve venire prima dell'istituto).
+        parole = [p for p in _PAROLA_RICERCA.findall(re.sub(r'"[^"]*"', " ", filtri.q or "")) if p.casefold() not in _VUOTE][:8]
+        esatte = " AND ".join([f'"{f}"' for f in re.findall(r'"([^"]+)"', filtri.q or "")] + [f'"{p}"' for p in parole])
+        rosa: list[str] = []
+        for domanda in dict.fromkeys(x for x in (esatte, espressione) if x):
+            for (ident,) in conn.execute(
+                    "SELECT id FROM atti_fts WHERE atti_fts MATCH ? AND rank MATCH ? ORDER BY rank LIMIT ?",
+                    (domanda, f"bm25({pesi})", ROSA_PERTINENZA)):
+                if ident not in rosa:
+                    rosa.append(ident)
+        if not rosa:
+            return []
+        dove, valori = _condizioni(Filtri(**{**filtri.__dict__, "q": ""}), fts=True, solo_utili=solo_utili)
+        dove = (dove + " AND " if dove else " WHERE ") + f"atti.id IN ({','.join('?' for _ in rosa)})"
+        righe = {r["id"]: dict(r) for r in conn.execute(f"SELECT atti.*, {con_testo} FROM atti{dove}", (*valori, *rosa))}
+        posto = {ident: i for i, ident in enumerate(rosa)}
+        return sorted(righe.values(), key=lambda r: posto[r["id"]])[:filtri.per_pagina]
 
     def enti(self, filtri: Filtri, *, limite: int = 40) -> list[tuple[str, int]]:
         """Enti emananti più frequenti con gli altri filtri applicati (suggerimenti del campo «Ente»)."""

@@ -741,14 +741,25 @@ def parte_colpita(x: dict, numerati: bool) -> str:
     return ", ".join(parti)
 
 
+@lru_cache(maxsize=4096)
+def _testo_piano(testo: str) -> tuple[str, bool]:
+    """Il testo dell'articolo normalizzato e se ha i commi numerati, calcolati una volta per testo: generatore e lint
+    chiedono il comma di ogni ancora sullo stesso articolo migliaia di volte (2.490.14, copertura critica oltre i 5 minuti).
+    Il risultato dipende solo dal testo, quindi è identico a quello ricalcolato a ogni chiamata."""
+    from lex.harness.norme import normalizza
+
+    piano = normalizza(" ".join(testo.split()))
+    return piano, bool(re.search(r"\s1\.\s+\S.*\s2\.\s+\S", piano))
+
+
 def comma_dell_ancora(testo: str, ancora: str) -> str:
     """Il numero del comma («121») in cui cade l'ancora, per gli articoli a commi numerati («121. Al fine di …»);
     «» se i commi non sono numerati o l'ancora non si trova."""
     from lex.harness.norme import normalizza
 
-    piano = normalizza(" ".join((testo or "").split()))
+    piano, numerati = _testo_piano(testo or "")
     i = piano.find(normalizza(" ".join((ancora or "").split()))) if ancora else -1
-    if i < 0 or not re.search(r"\s1\.\s+\S.*\s2\.\s+\S", piano):
+    if i < 0 or not numerati:
         return ""
     numeri = [m.group(1) for m in re.finditer(r"(?<!art\.)(?<!artt\.)(?<!n\.)(?<!articolo)(?<!comma)\s(\d{1,3}(?:-(?:bis|ter|quater|"
                                               r"quinquies|sexies|septies|octies))?)\.\s+(?=[a-z(«\"“])", piano[:i + 1])]

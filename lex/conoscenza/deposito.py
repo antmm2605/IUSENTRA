@@ -17,7 +17,7 @@ import os
 import tempfile
 from datetime import datetime
 from pathlib import Path
-from typing import Any
+from typing import Any, Callable
 from zoneinfo import ZoneInfo
 
 from .generatore import PIPELINE, SEZIONI, impronta
@@ -79,7 +79,8 @@ def _differenze(prima: dict[str, str], dopo: dict[str, str]) -> dict[str, list[s
 
 
 def aggiorna(nuove: list[dict[str, Any]], *, ora: str | None = None, archivio: Path | None = None,
-             registro: Path | None = None) -> dict[str, Any]:
+             registro: Path | None = None,
+             completa: Callable[[dict[str, Any]], None] | None = None) -> dict[str, Any]:
     """Confronta le schede appena generate con quelle registrate e pubblica una revisione coerente.
 
     - scheda nuova → revisione 1, evento «generazione»;
@@ -88,6 +89,8 @@ def aggiorna(nuove: list[dict[str, Any]], *, ora: str | None = None, archivio: P
     - contenuto cambiato → nuova revisione «aggiornamento» con le fonti cambiate (riconvalida);
     - istituto non più nel catalogo → «ritirata», mai cancellata.
     Scrittura atomica dell'archivio; il registro si allunga solo con eventi nuovi.
+    ``completa`` riceve l'archivio nuovo prima della scrittura, per aggiungere i dati di chi chiama (la riconvalida
+    notturna) senza riscrivere una seconda volta un file di decine di megabyte.
     """
     ora = ora or adesso()
     dati = leggi_archivio(archivio)
@@ -138,6 +141,8 @@ def aggiorna(nuove: list[dict[str, Any]], *, ora: str | None = None, archivio: P
         risultato[ident] = rec
     eventi.append(_evento("controllo", None, ora, **conteggi, schede=len(nuove)))
     nuovo = {"schema": 1, "pipeline": PIPELINE, "aggiornato_il": ora, "schede": dict(sorted(risultato.items()))}
+    if completa is not None:
+        completa(nuovo)
     _scrivi_atomico(archivio or ARCHIVIO, json.dumps(nuovo, ensure_ascii=False, indent=1) + "\n")
     nuovi_eventi = [e for e in eventi if e["evento_id"] not in gia]
     if nuovi_eventi:

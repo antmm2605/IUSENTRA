@@ -89,17 +89,19 @@ def riconvalida_notturna(cartella: Path | None = None, *, ora: str | None = None
             motivi[ident] = st["motivi"]
         else:
             nuove.append(rec)
-    esito = deposito.aggiorna(nuove, ora=ora, archivio=archivio, registro=registro)
-    dati = deposito.leggi_archivio(archivio)
     momento = ora or deposito.adesso()
-    for rec in dati["schede"].values():
-        # Da quando una scheda è da riesaminare: serve al controllo dei 30 giorni; si toglie quando torna a posto.
-        if stato_attuale(rec)["stato"] == "da_riesaminare":
-            rec.setdefault("da_riesaminare_dal", momento)
-        else:
-            rec.pop("da_riesaminare_dal", None)
-    dati[BASE] = _impronta_prodotto()
-    deposito._scrivi_atomico(archivio, json.dumps(dati, ensure_ascii=False, indent=1) + "\n")
+
+    def completa(dati: dict[str, Any]) -> None:
+        # Nella stessa scrittura dell'archivio (una sola serializzazione di decine di megabyte invece di due).
+        for rec in dati["schede"].values():
+            # Da quando una scheda è da riesaminare: serve al controllo dei 30 giorni; si toglie quando torna a posto.
+            if stato_attuale(rec)["stato"] == "da_riesaminare":
+                rec.setdefault("da_riesaminare_dal", momento)
+            else:
+                rec.pop("da_riesaminare_dal", None)
+        dati[BASE] = _impronta_prodotto()
+
+    esito = deposito.aggiorna(nuove, ora=ora, archivio=archivio, registro=registro, completa=completa)
     rapporto = controlla(archivio=archivio)
     registra(rapporto, registro=registro, ora=ora)
     return {"ok": True, "job": "conoscenza_schede_riconvalida", "cartella": str(cartella), "ripartita_dal_prodotto": ripartita,

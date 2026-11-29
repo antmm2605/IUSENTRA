@@ -212,13 +212,25 @@ def test_comando_notturno_vettori_e_degradazione(tmp_path, monkeypatch, capsys):
     assert comando[1:4] == ["-m", "lex.ricerca_giuridica.indice_vettoriale", "aggiorna"]
     assert "--se-disponibile" in comando and "--solo-esistente" in comando and comando[comando.index("--massimo") + 1] == "123"
 
+    import time
+    from types import SimpleNamespace
+
+    from lex.ricerca_giuridica import embedding
+
+    # Le attese fra i tentativi (2, 4 e 8 secondi) si registrano invece di aspettarle: 28 secondi di test in meno
+    # (2.490.14, copertura critica oltre i 5 minuti) e la sequenza dei tentativi resta verificata.
+    attese: list[float] = []
+    monkeypatch.setattr(embedding, "time", SimpleNamespace(sleep=attese.append, monotonic=time.monotonic))
     p = _archivio(tmp_path / "srv", vettori=False)
     base = ["aggiorna", "--db", str(p.db), "--out", str(p.vettori), "--url", "http://127.0.0.1:9", "--se-disponibile"]
     assert iv.main([*base, "--solo-esistente"]) == 0  # nessun indice: salta
     assert "assente" in capsys.readouterr().out
+    assert attese == []
     assert iv.main(base) == 0  # Ollama spento: degrada senza errore
     assert "Ollama non raggiungibile" in capsys.readouterr().out
+    assert attese == [2.0, 4.0, 8.0]  # quattro tentativi con attesa crescente prima di rinunciare
     assert iv.main(base[:-1]) == 3  # senza --se-disponibile resta un errore (uso manuale)
+    assert attese == [2.0, 4.0, 8.0] * 2
 
 
 def test_scheduler_include_il_passaggio_vettori():

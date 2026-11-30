@@ -192,14 +192,30 @@ def chiede_termine_opposizione(testo: str) -> bool:
                 and re.search(r"\b(?:opposizion\w*|oppors[ia])\b", t))
 
 
+_CREDITORE_OPPOSTO = re.compile(r"\b(?:creditore|creditrice) oppost[oa]\b")
+_RICEZIONE_CITAZIONE_OPPOSTO = re.compile(
+    r"\b(?:ricevut[oa]|riceve|ricevo|notificat[oa])\b[^.;!?]{0,60}\bcitazione\b"
+    r"|\bcitazione\b[^.;!?]{0,60}\b(?:ricevut[oa]|notificat[oa])\b"
+)
+
+
 def opposizione_gia_introdotta(testo: str) -> bool:
     t = piano(testo)
-    return bool(_ambito_opposizione_monitoria(t) and not _GIUDIZIO_CONCLUSO.search(t) and any(
+    if not _ambito_opposizione_monitoria(t) or _GIUDIZIO_CONCLUSO.search(t):
+        return False
+    if any(
         not re.search(r"\bnon\b", m.group())
         and not re.search(r"\b(?:non|se|qualora) (?:mi |ci )?$", t[:m.start()])
         for m in _OPPOSIZIONE_INTRODOTTA.finditer(t)
-    ))
-
+    ):
+        return True
+    if not _CREDITORE_OPPOSTO.search(t) or not chiede_costituzione_monitoria(t):
+        return False
+    return any(
+        _RICEZIONE_CITAZIONE_OPPOSTO.search(frase)
+        and not re.search(r"\b(?:non|mai|forse|se|qualora|devo ricevere|ipotizz\w*)\b", frase)
+        for frase in re.split(r"[.;!?]", t)
+    )
 
 _RICHIESTA_COSTITUZIONE = re.compile(
     r"\b(?:costituir[a-z]*|costituit[oaie]|costituzione|comparsa di risposta|memoria di costituzione)\b"

@@ -1,0 +1,1555 @@
+<?xml version="1.0" encoding="UTF-8"?><akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:eli="http://data.europa.eu/eli/ontology#" xmlns:fo="urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0" xmlns:gu="http://www.gazzettaufficiale.it/eli/" xmlns:html="http://www.w3.org/1999/xhtml" xmlns:na="http://www.normattiva.it/eli/" xmlns:nakn="http://normattiva.it/akn/vocabulary" xmlns:nrdfa="http://www.normattiva.it/rdfa/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfa="http://www.w3.org/1999/xhtml#">
+    <act name="monovigente">
+        <meta>
+            <identification source="">
+                <FRBRWork>
+                    <FRBRthis value="/akn/it/act/decreto_legislativo/stato/2011-03-14/23/!main"/>
+                    <FRBRuri value="/akn/it/act/decreto_legislativo/stato/2011-03-14/23"/>
+                    <FRBRalias name="urn:nir" value="urn:nir:stato:decreto.legislativo:2011-03-14;23"/>
+                    <FRBRalias name="eli" value="eli/id/2011/03/23/011G0066/CONSOLIDATED/20260812"/>
+                    <FRBRdate date="2011-03-14" name=""/>
+                    <FRBRauthor as="#author" href=""/>
+                    <preservation>
+                        <nrdfa:eli about="na:id/2011/03/23/011G0066/CONSOLIDATED/20260812" aknrelname="eli/id/2011/03/23/011G0066/CONSOLIDATED/20260812">
+                            <nrdfa:span property="rdf:type" resource="eli:LegalResource"/>
+                            <nrdfa:span content="Disposizioni in materia di federalismo Fiscale Municipale. (11G0066) " lang="it" property="eli:title" xml:lang="it"/>
+                            <nrdfa:span content="http://www.normattiva.it/eli/id/{yyyy}/{mm}/{dd}/{codiceRedazionale}/{tipoVersione}" property="eli:uri_schema"/>
+                            <nrdfa:span content="011G0066" property="eli:id_local"/>
+                            <nrdfa:span property="eli:type_document" resource="gu:tables/resource-type#DECRETO LEGISLATIVO"/>
+                            <nrdfa:span content="2011-03-14" datatype="xsd:date" property="eli:date_document"/>
+                            <nrdfa:span property="eli:version" resource="gu:tables/versions#ORIGINAL"/>
+                        </nrdfa:eli>
+                    </preservation>
+                    <FRBRcountry value="it"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/it/act/decreto_legislativo/stato/2011-03-14/23/ita@2026-08-12/!main"/>
+                    <FRBRuri value="/akn/it/act/decreto_legislativo/stato/2011-03-14/23/ita@2026-08-12"/>
+                    <FRBRdate date="2026-08-12" name=""/>
+                    <FRBRauthor as="#author" href=""/>
+                    <preservation>
+                        <nrdfa:eli about="na:id/2011/03/23/011G0066/CONSOLIDATED/20260812/ita">
+                            <nrdfa:span property="rdf:type" resource="eli:LegalExpression"/>
+                            <nrdfa:span property="eli:realizes" resource="na:id/2011/03/23/011G0066/CONSOLIDATED/20260812"/>
+                            <nrdfa:span property="eli:is_embodied_by" resource="na:id/2011/03/23/011G0066/CONSOLIDATED/20260812/ita/akn"/>
+                            <nrdfa:span property="eli:language" resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+                            <nrdfa:span property="eli:publisher_agent" resource="http://www.ipzs.it"/>
+                        </nrdfa:eli>
+                    </preservation>
+                    <FRBRlanguage language="ita"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/it/act/decreto_legislativo/stato/2011-03-14/23/ita@2026-08-12/!main.xml"/>
+                    <FRBRuri value="/akn/it/act/decreto_legislativo/stato/2011-03-14/23/ita@2026-08-12.xml"/>
+                    <FRBRdate date="2011-03-14" name=""/>
+                    <FRBRauthor as="#author" href=""/>
+                    <preservation>
+                        <nrdfa:eli about="na:id/2011/03/23/011G0066/CONSOLIDATED/20260812/ita/akn">
+                            <nrdfa:span property="rdf:type" resource="eli:Format"/>
+                            <nrdfa:span property="eli:format" resource="http://www.iana.org/assignments/media-types/xml"/>
+                        </nrdfa:eli>
+                    </preservation>
+                </FRBRManifestation>
+            </identification>
+            <publication date="2011-03-23" name="" number="67" showAs=""/>
+            <lifecycle source="">
+                <eventRef date="2011-03-23" eId="eventRef_0" source="ro1"/>
+                <eventRef date="2011-05-13" eId="eventRef_1" source="rp1"/>
+                <eventRef date="2011-08-13" eId="eventRef_2" source="rp2"/>
+                <eventRef date="2011-12-06" eId="eventRef_3" source="rp3"/>
+                <eventRef date="2012-03-02" eId="eventRef_4" source="rp4"/>
+                <eventRef date="2012-06-20" eId="eventRef_5" source="rp5"/>
+                <eventRef date="2012-12-29" eId="eventRef_6" source="rp6"/>
+                <eventRef date="2013-08-31" eId="eventRef_7" source="rp7"/>
+                <eventRef date="2013-09-12" eId="eventRef_8" source="rp8"/>
+                <eventRef date="2013-10-31" eId="eventRef_9" source="rp9"/>
+                <eventRef date="2013-12-27" eId="eventRef_10" source="rp10"/>
+                <eventRef date="2014-03-06" eId="eventRef_11" source="rp11"/>
+                <eventRef date="2014-03-19" eId="eventRef_12" source="rp12"/>
+                <eventRef date="2014-03-28" eId="eventRef_13" source="rp13"/>
+                <eventRef date="2014-04-24" eId="eventRef_14" source="rp14"/>
+                <eventRef date="2014-09-12" eId="eventRef_15" source="rp15"/>
+                <eventRef date="2014-12-29" eId="eventRef_16" source="rp16"/>
+                <eventRef date="2014-12-31" eId="eventRef_17" source="rp17"/>
+                <eventRef date="2015-01-24" eId="eventRef_18" source="rp18"/>
+                <eventRef date="2015-10-07" eId="eventRef_19" source="rp19"/>
+                <eventRef date="2015-12-30" eId="eventRef_20" source="rp20"/>
+                <eventRef date="2016-01-18" eId="eventRef_21" source="rp21"/>
+                <eventRef date="2016-10-24" eId="eventRef_22" source="rp22"/>
+                <eventRef date="2016-12-21" eId="eventRef_23" source="rp23"/>
+                <eventRef date="2017-12-29" eId="eventRef_24" source="rp24"/>
+                <eventRef date="2018-12-31" eId="eventRef_25" source="rp25"/>
+                <eventRef date="2019-04-30" eId="eventRef_26" source="rp26"/>
+                <eventRef date="2019-06-29" eId="eventRef_27" source="rp27"/>
+                <eventRef date="2019-10-26" eId="eventRef_28" source="rp28"/>
+                <eventRef date="2019-12-24" eId="eventRef_29" source="rp29"/>
+                <eventRef date="2019-12-30" eId="eventRef_30" source="rp30"/>
+                <eventRef date="2019-12-31" eId="eventRef_31" source="rp31"/>
+                <eventRef date="2020-02-29" eId="eventRef_32" source="rp32"/>
+                <eventRef date="2020-05-19" eId="eventRef_33" source="rp33"/>
+                <eventRef date="2020-07-18" eId="eventRef_34" source="rp34"/>
+                <eventRef date="2020-12-09" eId="eventRef_35" source="rp35"/>
+                <eventRef date="2021-03-22" eId="eventRef_36" source="rp36"/>
+                <eventRef date="2021-05-21" eId="eventRef_37" source="rp37"/>
+                <eventRef date="2021-10-21" eId="eventRef_38" source="rp38"/>
+                <eventRef date="2021-12-20" eId="eventRef_39" source="rp39"/>
+                <eventRef date="2022-06-21" eId="eventRef_40" source="rp40"/>
+                <eventRef date="2022-12-29" eId="eventRef_41" source="rp41"/>
+                <eventRef date="2023-12-30" eId="eventRef_42" source="rp42"/>
+                <eventRef date="2024-04-24" eId="eventRef_43" source="rp43"/>
+                <eventRef date="2025-08-12" eId="eventRef_44" source="rp44"/>
+                <eventRef date="2026-02-24" eId="eventRef_45" source="rp45"/>
+                <eventRef date="2026-04-24" eId="eventRef_46" source="rp46"/>
+                <eventRef date="2026-07-03" eId="eventRef_47" source="rp47"/>
+                <eventRef date="2026-08-06" eId="eventRef_48" source="rp48"/>
+                <eventRef date="2026-08-11" eId="eventRef_49" source="rp49"/>
+            </lifecycle>
+            <analysis source="">
+                <activeModifications>
+                    <textualMod eId="amod_0" type="insertion">
+                        <source href="urn:nir:stato:decreto.legislativo:2011-03-14;23#2"/>
+                        <destination href="urn:nir:stato:regio.decreto.legge:1939-04-13;652#20"/>
+                        <new>
+                            <nakn:text>ha disposto (con l'art. 2, comma 12) la modifica dell'art. 20.</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="amod_1" type="insertion">
+                        <source href="urn:nir:stato:decreto.legislativo:2011-03-14;23#2"/>
+                        <destination href="urn:nir:stato:regio.decreto.legge:1939-04-13;652#28"/>
+                        <new>
+                            <nakn:text>ha disposto (con l'art. 2, comma 12) la modifica dell'art. 28.</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="amod_2" type="insertion">
+                        <source href="urn:nir:stato:decreto.legislativo:2011-03-14;23#2"/>
+                        <destination href="urn:nir:stato:decreto.legge:1988-11-28;511#6"/>
+                        <new>
+                            <nakn:text>ha disposto (con l'art. 2, comma 6) la modifica dell'art. 6, comma 1, lettere a) e b).</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="amod_3" type="insertion">
+                        <source href="urn:nir:stato:decreto.legislativo:2011-03-14;23#2"/>
+                        <destination href="urn:nir:stato:decreto.legge:2005-09-30;203#1"/>
+                        <new>
+                            <nakn:text>ha disposto (con l'art. 2, comma 10, lettera b)) la modifica dell'art. 1, comma 1.</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="amod_4" type="insertion">
+                        <source href="urn:nir:stato:decreto.legislativo:2011-03-14;23#3"/>
+                        <destination href="urn:nir:stato:decreto.legislativo:1997-06-19;218"/>
+                        <new>
+                            <nakn:text>ha disposto (con l'art. 3, comma 5) che "In deroga a quanto previsto dal decreto legislativo 19 giugno 1997, n. 218, per i redditi derivanti dalla locazione di immobili ad uso abitativo, nel caso di definizione dell'accertamento con adesione del contribuente ovvero di rinuncia del contribuente all'impugnazione dell'accertamento, si applicano, senza riduzione, le sanzioni amministrative previste dall'articolo 1, commi 1 e 2, e dall'articolo 13, comma 1, del citato decreto legislativo n. 471 del 1997".</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="amod_5" type="insertion">
+                        <source href="urn:nir:stato:decreto.legislativo:2011-03-14;23#3"/>
+                        <destination href="urn:nir:stato:legge:1998-12-09;431#2"/>
+                        <new>
+                            <nakn:text>ha disposto (con l'art. 3, comma 2) la modifica dell'art. 2, comma 3.</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="amod_6" type="insertion">
+                        <source href="urn:nir:stato:decreto.legislativo:2011-03-14;23#3"/>
+                        <destination href="urn:nir:stato:legge:1998-12-09;431#8"/>
+                        <new>
+                            <nakn:text>ha disposto (con l'art. 3, comma 2) la modifica dell'art. 8.</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="amod_7" type="insertion">
+                        <source href="urn:nir:stato:decreto.legislativo:2011-03-14;23#5"/>
+                        <destination href="urn:nir:stato:decreto.legislativo:1998-09-28;360#1"/>
+                        <new>
+                            <nakn:text>ha disposto (con l'art. 5, comma 1) la modifica dell'art. 1, comma 4.</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="amod_8" type="insertion">
+                        <source href="urn:nir:stato:decreto.legislativo:2011-03-14;23#10"/>
+                        <destination href="urn:nir:stato:decreto.del.presidente.della.repubblica:1986-04-26;131#Tariffa Parte I Atti soggetti a registrazione in termine fisso-art. 1"/>
+                        <new>
+                            <nakn:text>ha disposto (con l'art. 10, commi 1, 2 e 5) la modifica dell'art. 1, comma 1 della Tariffa parte prima.</nakn:text>
+                        </new>
+                    </textualMod>
+                </activeModifications>
+                <passiveModifications>
+                    <textualMod eId="pmod_0" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_1"/>
+                        <new>
+                            <nakn:text>((48))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_1" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_2"/>
+                        <new>
+                            <nakn:text>((30))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_2" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_3"/>
+                        <new>
+                            <nakn:text>((Per l'omessa presentazione della dichiarazione si applica la sanzione amministrativa del 100 per cento del tributo non versato e comunque non inferiore a 50 euro; per l'infedele dichiarazione si applica la sanzione amministrativa del 40 per cento del tributo non versato e comunque non inferiore a 50 euro))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_3" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_4"/>
+                        <new>
+                            <nakn:text>((48))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_4" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_5"/>
+                        <new>
+                            <nakn:text>((Per l'omessa presentazione della dichiarazione si applica la sanzione amministrativa del 100 per cento del tributo non versato e comunque non inferiore a 50 euro; per l'infedele dichiarazione si applica la sanzione amministrativa del 40 per cento del tributo non versato e comunque non inferiore a 50 euro.))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_5" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_6"/>
+                        <new>
+                            <nakn:text>((48))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_6" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_7"/>
+                        <new>
+                            <nakn:text>((ARTICOLO ABROGATO DAL D.L. 13 AGOSTO 2011, N. 138, CONVERTITO CON MODIFICAZIONI DALLA L. 14 SETTEMBRE 2011, N. 148))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_7" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_8"/>
+                        <new>
+                            <nakn:text>((2))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_8" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_9"/>
+                        <new>
+                            <nakn:text>((52 del decreto legislativo 15 dicembre 1997, n. 446, e successive modificazioni, i comuni, nella disciplina dell'imposta di scopo di cui all'articolo 1, comma 145, della legge 27 dicembre 2006, n. 296, possono anche))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_9" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_10"/>
+                        <new>
+                            <nakn:text>((2. A decorrere dall'applicazione dell'imposta municipale propria, in via sperimentale, di cui all'articolo 13 del decreto-legge 6 dicembre 2011, n. 201, convertito, con modificazioni, dalla legge 22 dicembre 2011, n. 214, e successive modificazioni, l'imposta di scopo si applica, o continua ad applicarsi se gia' istituita, con riferimento alla base imponibile e alla disciplina vigente per tale tributo. Il comune adotta i provvedimenti correttivi eventualmente necessari per assicurare il rispetto delle disposizioni di cui ai commi da 145 a 151 dell'articolo 1 della legge 27 dicembre 2006, n. 296))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_10" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_11"/>
+                        <new>
+                            <nakn:text>((...))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_11" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_12"/>
+                        <new>
+                            <nakn:text>((, nonche', dal periodo d'imposta 2023, all'imposta locale immobiliare autonoma della regione Friuli Venezia Giulia, istituita dalla legge della regione Friuli Venezia Giulia 14 novembre 2022, n. 17))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_12" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_13"/>
+                        <new>
+                            <nakn:text>((42))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_13" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_14"/>
+                        <new>
+                            <nakn:text>((, e delle disposizioni di cui all'articolo 9, secondo comma, del decreto del Presidente della Repubblica 29 settembre 1973, n. 601))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_14" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_15"/>
+                        <new>
+                            <nakn:text>((ARTICOLO ABROGATO DALLA L. 28 DICEMBRE 2015, N. 208))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_15" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_16"/>
+                        <new>
+                            <nakn:text>((34))</nakn:text>
+                        </new>
+                    </textualMod>
+                </passiveModifications>
+            </analysis>
+            <references source="">
+                <original eId="ro1" href="/akn/it/act/DECRETO_LEGISLATIVO/stato/2011-03-14/23/!main" showAs=""/>
+                <passiveRef eId="rp1" href="/akn/it/act/DECRETO-LEGGE/stato/2011-05-13/70/!main" showAs=""/>
+                <passiveRef eId="rp2" href="/akn/it/act/DECRETO-LEGGE/stato/2011-08-13/138/!main" showAs=""/>
+                <passiveRef eId="rp3" href="/akn/it/act/DECRETO-LEGGE/stato/2011-12-06/201/!main" showAs=""/>
+                <passiveRef eId="rp4" href="/akn/it/act/DECRETO-LEGGE/stato/2012-03-02/16/!main" showAs=""/>
+                <passiveRef eId="rp5" href="/akn/it/act/DECRETO-LEGGE/stato/2012-06-20/79/!main" showAs=""/>
+                <passiveRef eId="rp6" href="/akn/it/act/LEGGE/stato/2012-12-24/228/!main" showAs=""/>
+                <passiveRef eId="rp7" href="/akn/it/act/DECRETO-LEGGE/stato/2013-08-31/102/!main" showAs=""/>
+                <passiveRef eId="rp8" href="/akn/it/act/DECRETO-LEGGE/stato/2013-09-12/104/!main" showAs=""/>
+                <passiveRef eId="rp9" href="/akn/it/act/DECRETO-LEGGE/stato/2013-10-31/126/!main" showAs=""/>
+                <passiveRef eId="rp10" href="/akn/it/act/LEGGE/stato/2013-12-27/147/!main" showAs=""/>
+                <passiveRef eId="rp11" href="/akn/it/act/DECRETO-LEGGE/stato/2014-03-06/16/!main" showAs=""/>
+                <passiveRef eId="rp12" href="" showAs=""/>
+                <passiveRef eId="rp13" href="/akn/it/act/DECRETO-LEGGE/stato/2014-03-28/47/!main" showAs=""/>
+                <passiveRef eId="rp14" href="/akn/it/act/DECRETO-LEGGE/stato/2014-04-24/66/!main" showAs=""/>
+                <passiveRef eId="rp15" href="/akn/it/act/DECRETO-LEGGE/stato/2014-09-12/133/!main" showAs=""/>
+                <passiveRef eId="rp16" href="/akn/it/act/LEGGE/stato/2014-12-23/190/!main" showAs=""/>
+                <passiveRef eId="rp17" href="/akn/it/act/DECRETO-LEGGE/stato/2014-12-31/192/!main" showAs=""/>
+                <passiveRef eId="rp18" href="/akn/it/act/DECRETO-LEGGE/stato/2015-01-24/4/!main" showAs=""/>
+                <passiveRef eId="rp19" href="/akn/it/act/DECRETO_LEGISLATIVO/stato/2015-09-24/158/!main" showAs=""/>
+                <passiveRef eId="rp20" href="/akn/it/act/LEGGE/stato/2015-12-28/208/!main" showAs=""/>
+                <passiveRef eId="rp21" href="/akn/it/act/LEGGE/stato/2015-12-28/221/!main" showAs=""/>
+                <passiveRef eId="rp22" href="/akn/it/act/DECRETO-LEGGE/stato/2016-10-22/193/!main" showAs=""/>
+                <passiveRef eId="rp23" href="/akn/it/act/LEGGE/stato/2016-12-11/232/!main" showAs=""/>
+                <passiveRef eId="rp24" href="/akn/it/act/LEGGE/stato/2017-12-27/205/!main" showAs=""/>
+                <passiveRef eId="rp25" href="/akn/it/act/LEGGE/stato/2018-12-30/145/!main" showAs=""/>
+                <passiveRef eId="rp26" href="/akn/it/act/DECRETO-LEGGE/stato/2019-04-30/34/!main" showAs=""/>
+                <passiveRef eId="rp27" href="/akn/it/act/LEGGE/stato/2019-06-28/58/!main" showAs=""/>
+                <passiveRef eId="rp28" href="/akn/it/act/DECRETO-LEGGE/stato/2019-10-26/124/!main" showAs=""/>
+                <passiveRef eId="rp29" href="/akn/it/act/LEGGE/stato/2019-12-19/157/!main" showAs=""/>
+                <passiveRef eId="rp30" href="/akn/it/act/LEGGE/stato/2019-12-27/160/!main" showAs=""/>
+                <passiveRef eId="rp31" href="/akn/it/act/DECRETO-LEGGE/stato/2019-12-30/162/!main" showAs=""/>
+                <passiveRef eId="rp32" href="/akn/it/act/LEGGE/stato/2020-02-28/8/!main" showAs=""/>
+                <passiveRef eId="rp33" href="/akn/it/act/DECRETO-LEGGE/stato/2020-05-19/34/!main" showAs=""/>
+                <passiveRef eId="rp34" href="/akn/it/act/LEGGE/stato/2020-07-17/77/!main" showAs=""/>
+                <passiveRef eId="rp35" href="" showAs=""/>
+                <passiveRef eId="rp36" href="/akn/it/act/DECRETO-LEGGE/stato/2021-03-22/41/!main" showAs=""/>
+                <passiveRef eId="rp37" href="/akn/it/act/LEGGE/stato/2021-05-21/69/!main" showAs=""/>
+                <passiveRef eId="rp38" href="/akn/it/act/DECRETO-LEGGE/stato/2021-10-21/146/!main" showAs=""/>
+                <passiveRef eId="rp39" href="/akn/it/act/LEGGE/stato/2021-12-17/215/!main" showAs=""/>
+                <passiveRef eId="rp40" href="/akn/it/act/DECRETO-LEGGE/stato/2022-06-21/73/!main" showAs=""/>
+                <passiveRef eId="rp41" href="/akn/it/act/LEGGE/stato/2022-12-29/197/!main" showAs=""/>
+                <passiveRef eId="rp42" href="/akn/it/act/LEGGE/stato/2023-12-30/213/!main" showAs=""/>
+                <passiveRef eId="rp43" href="" showAs=""/>
+                <passiveRef eId="rp44" href="/akn/it/act/DECRETO_LEGISLATIVO/stato/2025-08-01/123/!main" showAs=""/>
+                <passiveRef eId="rp45" href="/akn/it/act/DECRETO-LEGGE/stato/2026-02-24/23/!main" showAs=""/>
+                <passiveRef eId="rp46" href="/akn/it/act/LEGGE/stato/2026-04-24/54/!main" showAs=""/>
+                <passiveRef eId="rp47" href="/akn/it/act/DECRETO_LEGISLATIVO/stato/2026-06-19/117/!main" showAs=""/>
+                <passiveRef eId="rp48" href="/akn/it/act/DECRETO_LEGISLATIVO/stato/2026-08-05/141/!main" showAs=""/>
+                <passiveRef eId="rp49" href="/akn/it/act/DECRETO_LEGISLATIVO/stato/2026-08-07/147/!main" showAs=""/>
+            </references>
+            <proprietary source="">
+                <rdf:RDF>
+                    <rdf:Description rdf:about="na:id/2011/03/23/011G0066/CONSOLIDATED/20260812">
+                        <rdf:type rdf:resource="eli:LegalResource"/>
+                        <eli:title xml:lang="it">Disposizioni in materia di federalismo Fiscale Municipale. (11G0066) </eli:title>
+                        <eli:uri_schema>http://www.normattiva.it/eli/id/{yyyy}/{mm}/{dd}/{codiceRedazionale}/{tipoVersione}</eli:uri_schema>
+                        <eli:id_local>011G0066</eli:id_local>
+                        <eli:type_document rdf:resource="gu:tables/resource-type#DECRETO LEGISLATIVO"/>
+                        <eli:date_document rdf:datatype="xsd:date">2011-03-14</eli:date_document>
+                        <eli:version rdf:resource="gu:tables/versions#ORIGINAL"/>
+                    </rdf:Description>
+                    <rdf:Description rdf:about="na:id/2011/03/23/011G0066/CONSOLIDATED/20260812/ita">
+                        <rdf:type rdf:resource="eli:LegalExpression"/>
+                        <eli:realizes rdf:resource="na:id/2011/03/23/011G0066/CONSOLIDATED/20260812"/>
+                        <eli:is_embodied_by rdf:resource="na:id/2011/03/23/011G0066/CONSOLIDATED/20260812/ita/akn"/>
+                        <eli:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+                        <eli:publisher_agent rdf:resource="http://www.ipzs.it"/>
+                    </rdf:Description>
+                    <rdf:Description rdf:about="na:id/2011/03/23/011G0066/CONSOLIDATED/20260812/ita/akn">
+                        <rdf:type rdf:resource="eli:format"/>
+                        <eli:format rdf:resource="http://www.iana.org/assignments/media-types/xml"/>
+                    </rdf:Description>
+                </rdf:RDF>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docType>DECRETO LEGISLATIVO</docType>
+                <docDate date="2011-03-14">14 marzo 2011</docDate>
+                <docNumber>23</docNumber>
+                <docTitle>Disposizioni in materia di federalismo Fiscale Municipale. (11G0066) </docTitle>
+            </p>
+            <p>
+                <authorialNote eId="atn1" placement="bottom">
+                    <p>Entrata in vigore del provvedimento: 07/04/2011</p>
+                </authorialNote>
+            </p>
+        </preface>
+        <preamble>
+            <formula name="formulaInizialePreambolo">
+                <p>IL PRESIDENTE DELLA REPUBBLICA</p>
+            </formula>
+            <citations eId="cits_1">
+                <citation eId="cits_1__cit_1">
+                    <p>Visti gli articoli 76, 87, quinto comma, 117 e 119 della Costituzione;</p>
+                </citation>
+            </citations>
+            <citations eId="cits_2">
+                <citation eId="cits_2__cit_1">
+                    <p>Vista la <ref eId="ref_1" href="/akn/it/act/legge/stato/2009-05-05/42/!main">legge 5 maggio 2009, n. 42</ref>, recante «Delega al Governo in materia di federalismo fiscale, in attuazione dell'<ref eId="ref_2" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_119">articolo 119 della Costituzione</ref>» e, in particolare, gli articoli 2, comma 2, 11, 12, 13, 21 e 26;</p>
+                </citation>
+            </citations>
+            <citations eId="cits_3">
+                <citation eId="cits_3__cit_1">
+                    <p>Vista la preliminare deliberazione del Consiglio dei Ministri, adottata nella riunione del 4 agosto 2010;</p>
+                </citation>
+            </citations>
+            <recitals eId="recs_1">
+                <recital eId="recs_1__rec_1">
+                    <p>Considerato che non e' stata raggiunta l'intesa in sede di Conferenza unificata ai sensi dell'<ref eId="ref_3" href="/akn/it/act/decretoLegislativo/stato/1997-08-28/281/!main#art_3">articolo 3 del decreto legislativo 28 agosto 1997, n. 281</ref>;</p>
+                </recital>
+            </recitals>
+            <citations eId="cits_4">
+                <citation eId="cits_4__cit_1">
+                    <p>Visto il parere espresso dalla Commissione programmazione economica, bilancio del Senato della Repubblica in data 3 febbraio 2011;</p>
+                </citation>
+            </citations>
+            <citations eId="cits_5">
+                <citation eId="cits_5__cit_1">
+                    <p>Vista la deliberazione del Consiglio dei Ministri, adottata, ai sensi dell'<ref eId="ref_4" href="/akn/it/act/legge/stato/2009-05-05/42/!main#art_2-com4">articolo 2, comma 4, della legge 5 maggio 2009, n. 42</ref>, nella riunione del 9 febbraio 2011;</p>
+                </citation>
+            </citations>
+            <citations eId="cits_6">
+                <citation eId="cits_6__cit_1">
+                    <p>Viste le comunicazioni rese dal Governo al Senato della Repubblica e alla Camera dei deputati, ai sensi del citato <ref eId="ref_5" href="/akn/it/act/legge/stato/2009-05-05/42/!main#art_2-com4">articolo 2, comma 4, della legge 5 maggio 2009, n. 42</ref>, e le risoluzioni approvate rispettivamente dal Senato della Repubblica il 23 febbraio 2011 e dalla Camera dei deputati il 2 marzo 2011;</p>
+                </citation>
+            </citations>
+            <citations eId="cits_7">
+                <citation eId="cits_7__cit_1">
+                    <p>Vista la deliberazione del Consiglio dei Ministri, adottata nella riunione del 3 marzo 2011;</p>
+                </citation>
+            </citations>
+            <p>Sulla proposta del Ministro dell'economia e delle finanze, del Ministro per le riforme per il federalismo, del Ministro per la semplificazione normativa, del Ministro per i rapporti con le regioni e per la coesione territoriale, di concerto con il Ministro dell'interno e con il Ministro per la pubblica amministrazione e l'innovazione;</p>
+            <formula name="formulaFinalePreambolo">
+                <p>Emana il seguente decreto legislativo:</p>
+            </formula>
+        </preamble>
+        <body>
+            <article eId="art_1">
+                <num>Art. 1.</num>
+                <heading> Norme di coordinamento</heading>
+                <paragraph eId="art_1__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>I decreti legislativi che disciplinano i tributi delle regioni, emanati ai sensi degli <ref eId="content__ref_6" href="/akn/it/act/legge/stato/2009-05-05/42/!main#art_2">articoli 2</ref> e <ref eId="content__ref_7" href="/akn/it/act/legge/stato/2009-05-05/42/!main#art_7">7 della legge 5 maggio 2009, n. 42</ref>, e successive modificazioni, si coordinano con le disposizioni del presente decreto. 
+</p>
+                    </content>
+                </paragraph>
+                <section>
+                    <content>
+                        <p>
+                            <authorialNote eId="authorialNote_1" placement="bottom">
+                                <p> Avvertenza: 
+ Il testo delle note qui pubblicato e' stato redatto dall'amministrazione competente per materia, ai sensi dell'art.10, commi 2 e 3, del testo unico delle disposizioni sulla promulgazione delle leggi, sull'emanazione dei decreti del Presidente della Repubblica e sulle pubblicazioni ufficiali della Repubblica italiana, approvato con <ref eId="content__ref_8" href="/akn/it/act/decretoDelPresidenteDellaRepubblica/stato/1985-12-28/1092/!main">D.P.R. 28 dicembre 1985, n.1092</ref>, al solo fine di facilitare la lettura delle disposizioni di legge modificate o alle quali e' operato il rinvio. Restano invariati il valore e l'efficacia degli atti legislativi qui trascritti. 
+ Note alle premesse: 
+ Si riporta il testo dell'<ref eId="content__ref_9" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_76">art. 76 della Costituzione</ref>: 
+ "Art. 76. - L'esercizio della funzione legislativa non puo' essere delegato al Governo se non con determinazione di principi e criteri direttivi e soltanto per tempo limitato e per oggetti definiti. 
+ 
+ L'<ref eId="content__ref_10" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_87-com5">art. 87, quinto comma, della Costituzione</ref>, conferisce al Presidente della Repubblica, il potere di promulgare le leggi ed emanare i decreti aventi valore di legge e i regolamenti. 
+ Si riporta il testo degli <ref eId="content__ref_11" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_117">articoli 117</ref> e <ref eId="content__ref_12" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_119">119 della Costituzione</ref>: 
+ "Art. 117. - La potesta' legislativa e' esercitata dallo Stato e dalle Regioni nel rispetto della Costituzione, nonche' dei vincoli derivanti dall'ordinamento comunitario e dagli obblighi internazionali. 
+ Lo Stato ha legislazione esclusiva nelle seguenti materie: 
+ a) politica estera e rapporti internazionali dello Stato; rapporti dello Stato con l'Unione europea; diritto di asilo e condizione giuridica dei cittadini di Stati non appartenenti all'Unione europea; 
+ b) immigrazione; 
+ c) rapporti tra la Repubblica e le confessioni religiose; 
+ d) difesa e Forze armate; sicurezza dello Stato; armi, munizioni ed esplosivi; 
+ e) moneta, tutela del risparmio e mercati finanziari; tutela della concorrenza; sistema valutario; sistema tributario e contabile dello Stato; perequazione delle risorse finanziarie; 
+ f) organi dello Stato e relative leggi elettorali; referendum statali; elezione del Parlamento europeo; 
+ g) ordinamento e organizzazione amministrativa dello Stato e degli enti pubblici nazionali; 
+ h) ordine pubblico e sicurezza, ad esclusione della polizia amministrativa locale; 
+ i) cittadinanza, stato civile e anagrafi; 
+ l) giurisdizione e norme processuali; ordinamento civile e penale; giustizia amministrativa; 
+ m) determinazione dei livelli essenziali delle prestazioni concernenti i diritti civili e sociali che devono essere garantiti su tutto il territorio nazionale; 
+ n) norme generali sull'istruzione; 
+ o) previdenza sociale; 
+ p) legislazione elettorale, organi di governo e funzioni fondamentali di Comuni, Province e Citta' metropolitane; 
+ q) dogane, protezione dei confini nazionali e profilassi internazionale; 
+ r) pesi, misure e determinazione del tempo; coordinamento informativo statistico e informatico dei dati dell'amministrazione statale, regionale e locale; opere dell'ingegno; 
+ s) tutela dell'ambiente, dell'ecosistema e dei beni culturali. 
+ Sono materie di legislazione concorrente quelle relative a: rapporti internazionali e con l'Unione europea delle Regioni; commercio con l'estero; tutela e sicurezza del lavoro; istruzione, salva l'autonomia delle istituzioni scolastiche e con esclusione della istruzione e della formazione professionale; professioni; ricerca scientifica e tecnologica e sostegno all'innovazione per i settori produttivi; tutela della salute; alimentazione; ordinamento sportivo; protezione civile; governo del territorio; porti e aeroporti civili; grandi reti di trasporto e di navigazione; ordinamento della comunicazione; produzione, trasporto e distribuzione nazionale dell'energia; previdenza complementare e integrativa; armonizzazione dei bilanci pubblici e coordinamento della finanza pubblica e del sistema tributario; valorizzazione dei beni culturali e ambientali e promozione e organizzazione di attivita' culturali; casse di risparmio, casse rurali, aziende di credito a carattere regionale; enti di credito fondiario e agrario a carattere regionale. Nelle materie di legislazione concorrente spetta alle Regioni la potesta' legislativa, salvo che per la determinazione dei principi fondamentali, riservata alla legislazione dello Stato. 
+ Spetta alle Regioni la potesta' legislativa in riferimento ad ogni materia non espressamente riservata alla legislazione dello Stato. 
+ Le Regioni e le Province autonome di Trento e di Bolzano, nelle materie di loro competenza, partecipano alle decisioni dirette alla formazione degli atti normativi comunitari e provvedono all'attuazione e all'esecuzione degli accordi internazionali e degli atti dell'Unione europea, nel rispetto delle norme di procedura stabilite da legge dello Stato, che disciplina le modalita' di esercizio del potere sostitutivo in caso di inadempienza. 
+ La potesta' regolamentare spetta allo Stato nelle materie di legislazione esclusiva, salva delega alle Regioni. La potesta' regolamentare spetta alle Regioni in ogni altra materia. I Comuni, le Province e le Citta' metropolitane hanno potesta' regolamentare in ordine alla disciplina dell'organizzazione e dello svolgimento delle funzioni loro attribuite. 
+ Le leggi regionali rimuovono ogni ostacolo che impedisce la piena parita' degli uomini e delle donne nella vita sociale, culturale ed economica e promuovono la parita' di accesso tra donne e uomini alle cariche elettive. 
+ La legge regionale ratifica le intese della Regione con altre Regioni per il migliore esercizio delle proprie funzioni, anche con individuazione di organi comuni. 
+ Nelle materie di sua competenza la Regione puo' concludere accordi con Stati e intese con enti territoriali interni ad altro Stato, nei casi e con le forme disciplinati da leggi dello Stato." 
+ "Art. 119. - I Comuni, le Province, le Citta' metropolitane e le Regioni hanno autonomia finanziaria di entrata e di spesa. 
+ I Comuni, le Province, le Citta' metropolitane e le Regioni hanno risorse autonome. Stabiliscono e applicano tributi ed entrate propri, in armonia con la Costituzione e secondo i principi di coordinamento della finanza pubblica e del sistema tributario. Dispongono di compartecipazioni al gettito di tributi erariali riferibile al loro territorio. 
+ La legge dello Stato istituisce un fondo perequativo, senza vincoli di destinazione, per i territori con minore capacita' fiscale per abitante. 
+ Le risorse derivanti dalle fonti di cui ai commi precedenti consentono ai Comuni, alle Province, alle Citta' metropolitane e alle Regioni di finanziare integralmente le funzioni pubbliche loro attribuite. 
+ Per promuovere lo sviluppo economico, la coesione e la solidarieta' sociale, per rimuovere gli squilibri economici e sociali, per favorire l'effettivo esercizio dei diritti della persona, o per provvedere a scopi diversi dal normale esercizio delle loro funzioni, lo Stato destina risorse aggiuntive ed effettua interventi speciali in favore di determinati Comuni, Province, Citta' metropolitane e Regioni. 
+ I Comuni, le Province, le Citta' metropolitane e le Regioni hanno un proprio patrimonio, attribuito secondo i principi generali determinati dalla legge dello Stato.
+ Possono ricorrere all'indebitamento solo per finanziare spese di investimento. E' esclusa ogni garanzia dello Stato sui prestiti dagli stessi contratti.". 
+ - Si riporta il testo degli <ref eId="content__ref_13" href="/akn/it/act/legge/stato/2009-05-05/42/!main#art_2">articoli 2</ref>, <ref eId="content__ref_14" href="/akn/it/act/legge/stato/2009-05-05/42/!main#art_11">11</ref>, <ref eId="content__ref_15" href="/akn/it/act/legge/stato/2009-05-05/42/!main#art_12">12</ref>, <ref eId="content__ref_16" href="/akn/it/act/legge/stato/2009-05-05/42/!main#art_13">13</ref>, <ref eId="content__ref_17" href="/akn/it/act/legge/stato/2009-05-05/42/!main#art_21">21</ref> e <ref eId="content__ref_18" href="/akn/it/act/legge/stato/2009-05-05/42/!main#art_26">26 della legge 5 maggio 2009, n. 42</ref>, recante: "Delega al Governo in materia di federalismo fiscale, in attuazione dell'<ref eId="content__ref_19" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_119">articolo 119 della Costituzione</ref>": 
+ "Art. 2. (Oggetto e finalita') - 1. Il Governo e' delegato ad adottare, entro ventiquattro mesi dalla data di entrata in vigore della presente legge, uno o piu' decreti legislativi aventi ad oggetto l'attuazione dell' <ref eId="content__ref_20" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_119">articolo 119 della Costituzione</ref>, al fine di assicurare, attraverso la definizione dei principi fondamentali del coordinamento della finanza pubblica e del sistema tributario e la definizione della perequazione, l'autonomia finanziaria di comuni, province, citta' metropolitane e regioni nonche' al fine di armonizzare i sistemi contabili e gli schemi di bilancio dei medesimi enti e i relativi termini di presentazione e approvazione, in funzione delle esigenze di programmazione, gestione e rendicontazione della finanza pubblica. 
+ 2. Fermi restando gli specifici principi e criteri direttivi stabiliti dalle disposizioni di cui agli articoli 5, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 19, 20, 21, 22, 24, 25, 26, 28 e 29, i decreti legislativi di cui al comma 1 del presente articolo sono informati ai seguenti principi e criteri direttivi generali: 
+ a) autonomia di entrata e di spesa e maggiore responsabilizzazione amministrativa, finanziaria e contabile di tutti i livelli di governo; 
+ b) lealta' istituzionale fra tutti i livelli di governo e concorso di tutte le amministrazioni pubbliche al conseguimento degli obiettivi di finanza pubblica nazionale in coerenza con i vincoli posti dall'Unione europea e dai trattati internazionali; 
+ c) razionalita' e coerenza dei singoli tributi e del sistema tributario nel suo complesso; semplificazione del sistema tributario, riduzione degli adempimenti a carico dei contribuenti, trasparenza del prelievo, efficienza nell'amministrazione dei tributi; rispetto dei principi sanciti dallo statuto dei diritti del contribuente di cui alla <ref eId="content__ref_21" href="/akn/it/act/legge/stato/2000-07-27/212/!main">legge 27 luglio 2000, n. 212</ref>; 
+ d) coinvolgimento dei diversi livelli istituzionali nell'attivita' di contrasto all'evasione e all'elusione fiscale prevedendo meccanismi di carattere premiale; 
+ e) attribuzione di risorse autonome ai comuni, alle province, alle citta' metropolitane e alle regioni, in relazione alle rispettive competenze, secondo il principio di territorialita' e nel rispetto del principio di solidarieta' e dei principi di sussidiarieta', differenziazione ed adeguatezza di cui all' <ref eId="content__ref_22" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_118">articolo 118 della Costituzione</ref>; le risorse derivanti dai tributi e dalle entrate propri di regioni ed enti locali, dalle compartecipazioni al gettito di tributi erariali e dal fondo perequativo consentono di finanziare integralmente il normale esercizio delle funzioni pubbliche attribuite; 
+ f) determinazione del costo e del fabbisogno standard quale costo e fabbisogno che, valorizzando l'efficienza e l'efficacia, costituisce l'indicatore rispetto al quale comparare e valutare l'azione pubblica; definizione degli obiettivi di servizio cui devono tendere le amministrazioni regionali e locali nell'esercizio delle funzioni riconducibili ai livelli essenziali delle prestazioni o alle funzioni fondamentali di cui all' <ref eId="content__ref_23" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_117-com2-letm">articolo 117, secondo comma, lettere m)</ref> e <ref eId="content__ref_24" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_117-com2-letp">p), della Costituzione</ref>; 
+ g) adozione per le proprie politiche di bilancio da parte di regioni, citta' metropolitane, province e comuni di regole coerenti con quelle derivanti dall'applicazione del patto di stabilita' e crescita; 
+ h) adozione di regole contabili uniformi e di un comune piano dei conti integrato; adozione di comuni schemi di bilancio articolati in missioni e programmi coerenti con la classificazione economica e funzionale individuata dagli appositi regolamenti comunitari in materia di contabilita' nazionale e relativi conti satellite; adozione di un bilancio consolidato con le proprie aziende, societa' o altri organismi controllali, secondo uno schema comune; affiancamento, a fini conoscitivi, al sistema di contabilita' finanziaria di un sistema e di schemi di contabilita' economico-patrimoniale ispirati a comuni criteri di contabilizzazione; raccordabilita' dei sistemi contabili e degli schemi di bilancio degli enti territoriali con quelli adottati in ambito europeo ai fini della procedura per i disavanzi eccessivi; definizione di una tassonomia per la riclassificazione dei dati contabili e di bilancio per le amministrazioni pubbliche di cui alla presente legge tenute al regime di contabilita' civilistica, ai fini del raccordo con le regole contabili uniformi; definizione di un sistema di indicatori di risultato semplici, misurabili e riferiti ai programmi del bilancio, costruiti secondo criteri e metodologie comuni ai diversi enti territoriali; al fine di dare attuazione agli articoli 9 e 13, individuazione del termine entro il quale regioni ed enti locali devono comunicare al Governo i propri bilanci preventivi e consuntivi, come approvati, e previsione di sanzioni ai sensi dell'articolo 17, comma 1, lettera e), in caso di mancato rispetto di tale termine; 
+ i) previsione dell'obbligo di pubblicazione in siti internet dei bilanci delle regioni, delle citta' metropolitane, delle province e dei comuni, tali da riportare in modo semplificato le entrate e le spese pro capite secondo modelli uniformi concordati in sede di Conferenza unificata; 
+ l) salvaguardia dell'obiettivo di non alterare il criterio della progressivita' del sistema tributario e rispetto del principio della capacita' contributiva ai fini del concorso alle spese pubbliche; 
+ m) superamento graduale, per tutti i livelli istituzionali, del criterio della spesa storica a favore: 
+ 1) del fabbisogno standard per il finanziamento dei livelli essenziali di cui all' <ref eId="content__ref_25" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_117-com2-letm">articolo 117, secondo comma, lettera m), della Costituzione</ref>, e delle funzioni fondamentali di cui all' <ref eId="content__ref_26" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_117-com2-letp">articolo 117, secondo comma, lettera p), della Costituzione</ref>; 
+ 2) della perequazione della capacita' fiscale per le altre funzioni; 
+ n) rispetto della ripartizione delle competenze legislative fra Stato e regioni in tema di coordinamento della finanza pubblica e del sistema tributario; 
+ o) esclusione di ogni doppia imposizione sul medesimo presupposto, salvo le addizionali previste dalla legge statale o regionale; 
+ p) tendenziale correlazione tra prelievo fiscale e beneficio connesso alle funzioni esercitate sul territorio in modo da favorire la corrispondenza tra responsabilita' finanziaria e amministrativa; continenza e responsabilita' nell'imposizione di tributi propri; 
+ q) previsione che la legge regionale possa, con riguardo ai presupposti non assoggettati ad imposizione da parte dello Stato: 
+ 1) istituire tributi regionali e locali; 
+ 2) determinare le variazioni delle aliquote o le agevolazioni che comuni, province e citta' metropolitane possono applicare nell'esercizio della propria autonomia con riferimento ai tributi locali di cui al numero 1); 
+ r) previsione che la legge regionale possa, nel rispetto della normativa comunitaria e nei limiti stabiliti dalla legge statale, valutare la modulazione delle accise sulla benzina, sul gasolio e sul gas di petrolio liquefatto, utilizzati dai cittadini residenti e dalle imprese con sede legale e operativa nelle regioni interessate dalle concessioni di coltivazione di cui all' <ref eId="content__ref_27" href="/akn/it/act/decretoLegislativo/stato/1996-11-25/625/!main#art_19">articolo 19 del decreto legislativo 25 novembre 1996, n. 625</ref>, e successive modificazioni; 
+ s) facolta' delle regioni di istituire a favore degli enti locali compartecipazioni al gettito dei tributi e delle compartecipazioni regionali; 
+ t) esclusione di interventi sulle basi imponibili e sulle aliquote dei tributi che non siano del proprio livello di governo; ove i predetti interventi siano effettuati dallo Stato sulle basi imponibili e sulle aliquote riguardanti i tributi degli enti locali e quelli di cui all' articolo 7, comma 1, lettera b), numeri 1) e 2), essi sono possibili, a parita' di funzioni amministrative conferite, solo se prevedono la contestuale adozione di misure per la completa compensazione tramite modifica di aliquota o attribuzione di altri tributi e previa quantificazione finanziaria delle predette misure nella Conferenza di cui all' articolo 5; se i predetti interventi sono accompagnati da una riduzione di funzioni amministrative dei livelli di governo i cui tributi sono oggetto degli interventi medesimi, la compensazione e' effettuata in misura corrispondente alla riduzione delle funzioni; 
+ u) previsione di strumenti e meccanismi di accertamento e di riscossione che assicurino modalita' efficienti di accreditamento diretto o di riversamento automatico del riscosso agli enti titolari del tributo; previsione che i tributi erariali compartecipati abbiano integrale evidenza contabile nel bilancio dello Stato; 
+ v) definizione di modalita' che assicurino a ciascun soggetto titolare del tributo l'accesso diretto alle anagrafi e a ogni altra banca dati utile alle attivita' di gestione tributaria, assicurando il rispetto della normativa a tutela della riservatezza dei dati personali; 
+ z) premialita' dei comportamenti virtuosi ed efficienti nell'esercizio della potesta' tributaria, nella gestione finanziaria ed economica e previsione di meccanismi sanzionatori per gli enti che non rispettano gli equilibri economico-finanziari o non assicurano i livelli essenziali delle prestazioni di cui all'<ref eId="content__ref_28" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_117-com2-letm">articolo 117, secondo comma, lettera m), della Costituzione</ref> o l'esercizio delle funzioni fondamentali di cui all' <ref eId="content__ref_29" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_117-com2-letp">articolo 117, secondo comma, lettera p), della Costituzione</ref>; previsione delle specifiche modalita' attraverso le quali il Governo, nel caso in cui la regione o l'ente locale non assicuri i livelli essenziali delle prestazioni di cui all' <ref eId="content__ref_30" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_117-com2-letm">articolo 117, secondo comma, lettera m), della Costituzione</ref>, o l'esercizio delle funzioni fondamentali di cui all' <ref eId="content__ref_31" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_117-com2-letp">articolo 117, secondo comma, lettera p), della Costituzione</ref>, o qualora gli scostamenti dal patto di convergenza di cui all' articolo 18 della presente legge abbiano caratteristiche permanenti e sistematiche, adotta misure sanzionatorie ai sensi dell' articolo 17, comma 1, lettera e), che sono commisurate all'entita' di tali scostamenti e possono comportare l'applicazione di misure automatiche per l'incremento delle entrate tributarie ed extra-tributarie, e puo' esercitare nei casi piu' gravi il potere sostitutivo di cui all' <ref eId="content__ref_32" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_120-com2">articolo 120, secondo comma, della Costituzione</ref>, secondo quanto disposto dall' <ref eId="content__ref_33" href="/akn/it/act/legge/stato/2003-06-05/131/!main#art_8">articolo 8 della legge 5 giugno 2003, n. 131</ref>, e secondo il principio di responsabilita' amministrativa e finanziaria; 
+ aa) previsione che le sanzioni di cui alla lettera z) a carico degli enti inadempienti si applichino anche nel caso di mancato rispetto dei criteri uniformi di redazione dei bilanci, predefiniti ai sensi della lettera h), o nel caso di mancata o tardiva comunicazione dei dati ai fini del coordinamento della finanza pubblica; 
+ bb) garanzia del mantenimento di un adeguato livello di flessibilita' fiscale nella costituzione di insiemi di tributi e compartecipazioni, da attribuire alle regioni e agli enti locali, la cui composizione sia rappresentata in misura rilevante da tributi manovrabili, con determinazione, per ciascun livello di governo, di un adeguato grado di autonomia di entrata, derivante da tali tributi; 
+ cc) previsione di una adeguata flessibilita' fiscale articolata su piu' tributi con una base imponibile stabile e distribuita in modo tendenzialmente uniforme sul territorio nazionale, tale da consentire a tutte le regioni ed enti locali, comprese quelle a piu' basso potenziale fiscale, di finanziare, attivando le proprie potenzialita', il livello di spesa non riconducibile ai livelli essenziali delle prestazioni e alle funzioni fondamentali degli enti locali; 
+ dd) trasparenza ed efficienza delle decisioni di entrata e di spesa, rivolte a garantire l'effettiva attuazione dei principi di efficacia, efficienza ed economicita' di cui all' articolo 5, comma 1, lettera b); 
+ ee) riduzione della imposizione fiscale statale in misura corrispondente alla piu' ampia autonomia di entrata di regioni ed enti locali calcolata ad aliquota standard e corrispondente riduzione delle risorse statali umane e strumentali; eliminazione dal bilancio dello Stato delle previsioni di spesa relative al finanziamento delle funzioni attribuite a regioni, province, comuni e citta' metropolitane, con esclusione dei fondi perequativi e delle risorse per gli interventi di cui all' <ref eId="content__ref_34" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_119-com5">articolo 119, quinto comma, della Costituzione</ref>; 
+ ff) definizione di una disciplina dei tributi locali in modo da consentire anche una piu' piena valorizzazione della sussidiarieta' orizzontale; 
+ gg) individuazione di strumenti idonei a favorire la piena attuazione degli <ref eId="content__ref_35" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_29">articoli 29</ref>, <ref eId="content__ref_36" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_30">30</ref> e <ref eId="content__ref_37" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_31">31 della Costituzione</ref>, con riguardo ai diritti e alla formazione della famiglia e all'adempimento dei relativi compiti; 
+ hh) territorialita' dei tributi regionali e locali e riferibilita' al territorio delle compartecipazioni al gettito dei tributi erariali, in conformita' a quanto previsto dall' <ref eId="content__ref_38" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_119">articolo 119 della Costituzione</ref>; 
+ ii) tendenziale corrispondenza tra autonomia impositiva e autonomia di gestione delle proprie risorse umane e strumentali da parte del settore pubblico; previsione di strumenti che consentano autonomia ai diversi livelli di governo nella gestione della contrattazione collettiva; 
+ ll) certezza delle risorse e stabilita' tendenziale del quadro di finanziamento, in misura corrispondente alle funzioni attribuite; 
+ mm) individuazione, in conformita' con il diritto comunitario, di forme di fiscalita' di sviluppo, con particolare riguardo alla creazione di nuove attivita' di impresa nelle aree sottoutilizzate. 
+ 3. I decreti legislativi di cui al comma 1 sono adottati su proposta del Ministro dell'economia e delle finanze, del Ministro per le riforme per il federalismo, del Ministro per la semplificazione normativa, del Ministro per i rapporti con le regioni e del Ministro per le politiche europee, di concerto con il Ministro dell'interno, con il Ministro per la pubblica amministrazione e l'innovazione e con gli altri Ministri volta a volta competenti nelle materie oggetto di tali decreti. Gli schemi di decreto legislativo, previa intesa da sancire in sede di Conferenza unificata ai sensi dell' <ref eId="content__ref_39" href="/akn/it/act/decretoLegislativo/stato/1997-08-28/281/!main#art_3">articolo 3 del decreto legislativo 28 agosto 1997, n. 281</ref>, sono trasmessi alle Camere, ciascuno corredato di relazione tecnica che evidenzi gli effetti delle disposizioni recate dal medesimo schema di decreto sul saldo netto da finanziare, sull'indebitamento netto delle amministrazioni pubbliche e sul fabbisogno del settore pubblico, perche' su di essi sia espresso il parere della Commissione di cui all'articolo 3 e delle Commissioni parlamentari competenti per le conseguenze di carattere finanziario, entro sessanta giorni dalla trasmissione. In mancanza di intesa nel termine di cui all'<ref eId="content__ref_40" href="/akn/it/act/decretoLegislativo/stato/1997-08-28/281/!main#art_3">articolo 3 del decreto legislativo 28 agosto 1997, n. 281</ref>, il Consiglio dei ministri delibera, approvando una relazione che e' trasmessa alle Camere.
+ Nella relazione sono indicate le specifiche motivazioni per cui l'intesa non e' stata raggiunta. 
+ 4. Decorso il termine per l'espressione dei pareri di cui al comma 3, i decreti possono essere comunque adottati.
+ Il Governo, qualora non intenda conformarsi ai pareri parlamentari, ritrasmette i testi alle Camere con le sue osservazioni e con eventuali modificazioni e rende comunicazioni davanti a ciascuna Camera. Decorsi trenta giorni dalla data della nuova trasmissione, i decreti possono comunque essere adottati in via definitiva dal Governo. Il Governo, qualora, anche a seguito dell'espressione dei pareri parlamentari, non intenda conformarsi all'intesa raggiunta in Conferenza unificata, trasmette alle Camere e alla stessa Conferenza unificata una relazione nella quale sono indicate le specifiche motivazioni di difformita' dall'intesa. 
+ 5. Il Governo assicura, nella predisposizione dei decreti legislativi di cui al comma 1, piena collaborazione con le regioni e gli enti locali. 
+ 6. Almeno uno dei decreti legislativi di cui al comma 1 e' adottato entro dodici mesi dalla data di entrata in vigore della presente legge. Un decreto legislativo, da adottare entro il termine previsto al comma 1 del presente articolo, disciplina la determinazione dei costi e dei fabbisogni standard sulla base dei livelli essenziali delle prestazioni di cui al comma 2 dell'articolo 20. Il Governo trasmette alle Camere, entro il 30 giugno 2010, una relazione concernente il quadro generale di finanziamento degli enti territoriali e ipotesi di definizione su base quantitativa della struttura fondamentale dei rapporti finanziari tra lo Stato, le regioni, le province autonome di Trento e di Bolzano e gli enti locali, con l'indicazione delle possibili distribuzioni delle risorse. Tale relazione e' comunque trasmessa alle Camere prima degli schemi di decreto legislativo concernenti i tributi, le compartecipazioni e la perequazione degli enti territoriali. 
+ 7. Entro due anni dalla data di entrata in vigore dei decreti legislativi di cui al comma 1, possono essere adottati decreti legislativi recanti disposizioni integrative e correttive nel rispetto dei principi e criteri direttivi previsti dalla presente legge e con la procedura di cui ai commi 3 e 4." 
+ "Art. 11. (Principi e criteri direttivi concernenti il finanziamento delle funzioni di comuni, province e citta' metropolitane) - 1. I decreti legislativi di cui all' articolo 2, con riguardo al finanziamento delle funzioni di comuni, province e citta' metropolitane, sono adottati secondo i seguenti principi e criteri direttivi: 
+ a) classificazione delle spese relative alle funzioni di comuni, province e citta' metropolitane, in: 
+ 1) spese riconducibili alle funzioni fondamentali ai sensi dell' <ref eId="content__ref_41" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_117-com2-letp">articolo 117, secondo comma, lettera p), della Costituzione</ref>, come individuate dalla legislazione statale; 
+ 2) spese relative alle altre funzioni; 
+ 3) spese finanziate con i contributi speciali, con i finanziamenti dell'Unione europea e con i cofinanziamenti nazionali di cui all' articolo 16; 
+ b) definizione delle modalita' per cui il finanziamento delle spese di cui alla lettera a), numero 1), e dei livelli essenziali delle prestazioni eventualmente da esse implicate avviene in modo da garantirne il finanziamento integrale in base al fabbisogno standard ed e' assicurato dai tributi propri, da compartecipazioni al gettito di tributi erariali e regionali, da addizionali a tali tributi, la cui manovrabilita' e' stabilita tenendo conto della dimensione demografica dei comuni per fasce, e dal fondo perequativo; 
+ c) definizione delle modalita' per cui le spese di cui alla lettera a), numero 2), sono finanziate con il gettito dei tributi propri, con compartecipazioni al gettito di tributi e con il fondo perequativo basato sulla capacita' fiscale per abitante; 
+ d) definizione delle modalita' per tenere conto del trasferimento di ulteriori funzioni ai comuni, alle province e alle citta' metropolitane ai sensi dell' <ref eId="content__ref_42" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_118">articolo 118 della Costituzione</ref> e secondo le modalita' di cui all' <ref eId="content__ref_43" href="/akn/it/act/legge/stato/2003-06-05/131/!main#art_7">articolo 7 della legge 5 giugno 2003, n. 131</ref>, al fine di assicurare, per il complesso degli enti, l'integrale finanziamento di tali funzioni, ove non si sia provveduto contestualmente al finanziamento ed al trasferimento; 
+ e) soppressione dei trasferimenti statali e regionali diretti al finanziamento delle spese di cui alla lettera a), numeri 1) e 2), ad eccezione degli stanziamenti destinati ai fondi perequativi ai sensi dell' articolo 13 e dei contributi erariali e regionali in essere sulle rate di ammortamento dei mutui contratti dagli enti locali; 
+ f) il gettito delle compartecipazioni a tributi erariali e regionali e' senza vincolo di destinazione; 
+ g) valutazione dell'adeguatezza delle dimensioni demografiche e territoriali degli enti locali per l'ottimale svolgimento delle rispettive funzioni e salvaguardia delle peculiarita' territoriali, con particolare riferimento alla specificita' dei piccoli comuni, ove, associandosi, raggiungano una popolazione complessiva non inferiore a una soglia determinata con i decreti legislativi di cui all' articolo 2, dei territori montani e delle isole minori." 
+ "Art. 12. (Principi e criteri direttivi concernenti il coordinamento e l'autonomia di entrata e di spesa degli enti locali) - 1. I decreti legislativi di cui all' articolo 2, con riferimento al coordinamento ed all'autonomia di entrata e di spesa degli enti locali, sono adottati secondo i seguenti principi e criteri direttivi: 
+ a) la legge statale individua i tributi propri dei comuni e delle province, anche in sostituzione o trasformazione di tributi gia' esistenti e anche attraverso l'attribuzione agli stessi comuni e province di tributi o parti di tributi gia' erariali; ne definisce presupposti, soggetti passivi e basi imponibili; stabilisce, garantendo una adeguata flessibilita', le aliquote di riferimento valide per tutto il territorio nazionale; 
+ b) definizione delle modalita' secondo cui le spese dei comuni relative alle funzioni fondamentali di cui all' articolo 11, comma 1, lettera a), numero 1), sono prioritariamente finanziate da una o piu' delle seguenti fonti: dal gettito derivante da una compartecipazione all'IVA, dal gettito derivante da una compartecipazione all'imposta sul reddito delle persone fisiche, dalla imposizione immobiliare, con esclusione della tassazione patrimoniale sull'unita' immobiliare adibita ad abitazione principale del soggetto passivo secondo quanto previsto dalla legislazione vigente alla data di entrata in vigore della presente legge in materia di imposta comunale sugli immobili, ai sensi dell' <ref eId="content__ref_44" href="/akn/it/act/decretoLegge/stato/2008-05-27/93/!main#art_1">articolo 1 del decreto-legge 27 maggio 2008, n. 93</ref>, convertito, con modificazioni, dalla <ref eId="content__ref_45" href="/akn/it/act/legge/stato/2008-07-24/126/!main">legge 24 luglio 2008, n. 126</ref>; 
+ c) definizione delle modalita' secondo cui le spese delle province relative alle funzioni fondamentali di cui all' articolo 11, comma 1, lettera a), numero 1), sono prioritariamente finanziate dal gettito derivante da tributi il cui presupposto e' connesso al trasporto su gomma e dalla compartecipazione ad un tributo erariale; 
+ d) disciplina di uno o piu' tributi propri comunali che, valorizzando l'autonomia tributaria, attribuisca all'ente la facolta' di stabilirli e applicarli in riferimento a particolari scopi quali la realizzazione di opere pubbliche e di investimenti pluriennali nei servizi sociali ovvero il finanziamento degli oneri derivanti da eventi particolari quali flussi turistici e mobilita' urbana; 
+ e) disciplina di uno o piu' tributi propri provinciali che, valorizzando l'autonomia tributaria, attribuisca all'ente la facolta' di stabilirli e applicarli in riferimento a particolari scopi istituzionali; 
+ f) previsione di forme premiali per favorire unioni e fusioni tra comuni, anche attraverso l'incremento dell'autonomia impositiva o maggiori aliquote di compartecipazione ai tributi erariali; 
+ g) previsione che le regioni, nell'ambito dei propri poteri legislativi in materia tributaria, possano istituire nuovi tributi dei comuni, delle province e delle citta' metropolitane nel proprio territorio, specificando gli ambiti di autonomia riconosciuti agli enti locali; 
+ h) previsione che gli enti locali, entro i limiti fissati dalle leggi, possano disporre del potere di modificare le aliquote dei tributi loro attribuiti da tali leggi e di introdurre agevolazioni; 
+ i) previsione che gli enti locali, nel rispetto delle normative di settore e delle delibere delle autorita' di vigilanza, dispongano di piena autonomia nella fissazione delle tariffe per prestazioni o servizi offerti anche su richiesta di singoli cittadini; 
+ l) previsione che la legge statale, nell'ambito della premialita' ai comuni e alle province virtuosi, in sede di individuazione dei principi di coordinamento della finanza pubblica riconducibili al rispetto del patto di stabilita' e crescita, non possa imporre vincoli alle politiche di bilancio degli enti locali per cio' che concerne la spesa in conto capitale limitatamente agli importi resi disponibili dalla regione di appartenenza dell'ente locale o da altri enti locali della medesima regione." 
+ "Art. 13. (Principi e criteri direttivi concernenti l'entita' e il riparto dei fondi perequativi per gli enti locali) - 1. I decreti legislativi di cui all' articolo 2, con riferimento all'entita' e al riparto dei fondi perequativi per gli enti locali, sono adottati secondo i seguenti principi e criteri direttivi: 
+ a) istituzione nel bilancio delle regioni di due fondi, uno a favore dei comuni, l'altro a favore delle province e delle citta' metropolitane, alimentati da un fondo perequativo dello Stato alimentato dalla fiscalita' generale con indicazione separata degli stanziamenti per le diverse tipologie di enti, a titolo di concorso per il finanziamento delle funzioni da loro svolte; la dimensione del fondo e' determinata, per ciascun livello di governo, con riguardo all'esercizio delle funzioni fondamentali, in misura uguale alla differenza tra il totale dei fabbisogni standard per le medesime funzioni e il totale delle entrate standardizzate di applicazione generale spettanti ai comuni e alle province ai sensi dell' articolo 12, con esclusione dei tributi di cui al comma 1, lettere d) ed e), del medesimo articolo e dei contributi di cui all'articolo 16, tenendo conto dei principi previsti dall' articolo 2, comma 2, lettera m), numeri 1) e 2), relativamente al superamento del criterio della spesa storica; 
+ b) definizione delle modalita' con cui viene periodicamente aggiornata l'entita' dei fondi di cui alla lettera a) e sono ridefinite le relative fonti di finanziamento; 
+ c) la ripartizione del fondo perequativo tra i singoli enti, per la parte afferente alle funzioni fondamentali di cui all' articolo 11, comma 1, lettera a), numero 1), avviene in base a: 
+ 1) un indicatore di fabbisogno finanziario calcolato come differenza tra il valore standardizzato della spesa corrente al netto degli interessi e il valore standardizzato del gettito dei tributi ed entrate proprie di applicazione generale; 
+ 2) indicatori di fabbisogno di infrastrutture, in coerenza con la programmazione regionale di settore, per il finanziamento della spesa in conto capitale; tali indicatori tengono conto dell'entita' dei finanziamenti dell'Unione europea di carattere infrastrutturale ricevuti dagli enti locali e del vincolo di addizionalita' cui questi sono soggetti; 
+ d) definizione delle modalita' per cui la spesa corrente standardizzata e' computata ai fini di cui alla lettera c) sulla base di una quota uniforme per abitante, corretta per tenere conto della diversita' della spesa in relazione all'ampiezza demografica, alle caratteristiche territoriali, con particolare riferimento alla presenza di zone montane, alle caratteristiche demografiche, sociali e produttive dei diversi enti. Il peso delle caratteristiche individuali dei singoli enti nella determinazione del fabbisogno e' determinato con tecniche statistiche, utilizzando i dati di spesa storica dei singoli enti, tenendo conto anche della spesa relativa a servizi esternalizzati o svolti in forma associata; 
+ e) definizione delle modalita' per cui le entrate considerate ai fini della standardizzazione per la ripartizione del fondo perequativo tra i singoli enti sono rappresentate dai tributi propri valutati ad aliquota standard; 
+ f) definizione delle modalita' in base alle quali, per le spese relative all'esercizio delle funzioni diverse da quelle fondamentali, il fondo perequativo per i comuni e quello per le province e le citta' metropolitane sono diretti a ridurre le differenze tra le capacita' fiscali, tenendo conto, per gli enti con popolazione al di sotto di una soglia da individuare con i decreti legislativi di cui all' articolo 2, del fattore della dimensione demografica in relazione inversa alla dimensione demografica stessa e della loro partecipazione a forme associative; 
+ g) definizione delle modalita' per cui le regioni, sulla base di criteri stabiliti con accordi sanciti in sede di Conferenza unificata, e previa intesa con gli enti locali, possono, avendo come riferimento il complesso delle risorse assegnate dallo Stato a titolo di fondo perequativo ai comuni, alle province e alle citta' metropolitane inclusi nel territorio regionale, procedere a proprie valutazioni della spesa corrente standardizzata, sulla base dei criteri di cui alla lettera d), e delle entrate standardizzate, nonche' a stime autonome dei fabbisogni di infrastrutture; in tal caso il riparto delle predette risorse e' effettuato sulla base dei parametri definiti con le modalita' di cui alla presente lettera; 
+ h) i fondi ricevuti dalle regioni a titolo di fondo perequativo per i comuni e per le province e le citta' metropolitane del territorio sono trasferiti dalla regione agli enti di competenza entro venti giorni dal loro ricevimento. Le regioni, qualora non provvedano entro tale termine alla ridefinizione della spesa standardizzata e delle entrate standardizzate, e di conseguenza delle quote del fondo perequativo di competenza dei singoli enti locali secondo le modalita' previste dalla lettera g), applicano comunque i criteri di riparto del fondo stabiliti dai decreti legislativi di cui all' articolo 2 della presente legge. La eventuale ridefinizione della spesa standardizzata e delle entrate standardizzate non puo' comportare ritardi nell'assegnazione delle risorse perequative agli enti locali. Nel caso in cui la regione non ottemperi alle disposizioni di cui alla presente lettera, lo Stato esercita il potere sostitutivo di cui all' <ref eId="content__ref_46" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_120-com2">articolo 120, secondo comma, della Costituzione</ref>, in base alle disposizioni di cui all' <ref eId="content__ref_47" href="/akn/it/act/legge/stato/2003-06-05/131/!main#art_8">articolo 8 della legge 5 giugno 2003, n. 131</ref>." 
+ "Art. 21. (Norme transitorie per gli enti locali) - 1.
+ In sede di prima applicazione, i decreti legislativi di cui all' articolo 2 recano norme transitorie per gli enti locali, secondo i seguenti principi e criteri direttivi: 
+ a) nel processo di attuazione dell' <ref eId="content__ref_48" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_118">articolo 118 della Costituzione</ref>, al finanziamento delle ulteriori funzioni amministrative nelle materie di competenza legislativa dello Stato o delle regioni, nonche' agli oneri derivanti dall'eventuale ridefinizione dei contenuti delle funzioni svolte dagli stessi alla data di entrata in vigore dei medesimi decreti legislativi, provvedono lo Stato o le regioni, determinando contestualmente adeguate forme di copertura finanziaria coerenti con i principi della presente legge; 
+ b) garanzia che la somma del gettito delle nuove entrate di comuni e province in base alla presente legge sia, per il complesso dei comuni ed il complesso delle province, corrispondente al valore dei trasferimenti di cui all'articolo 11, comma 1, lettera e), e che si effettui una verifica di congruita' in sede di Conferenza unificata; 
+ c) considerazione, nel processo di determinazione del fabbisogno standard, dell'esigenza di riequilibrio delle risorse in favore degli enti locali sottodotati in termini di trasferimenti erariali ai sensi della normativa vigente rispetto a quelli sovradotati; 
+ d) determinazione dei fondi perequativi di comuni e province in misura uguale, per ciascun livello di governo, alla differenza fra i trasferimenti statali soppressi ai sensi dell'articolo 11, comma 1, lettera e), destinati al finanziamento delle spese di comuni e province, esclusi i contributi di cui all'articolo 16, e le maggiori entrate spettanti in luogo di tali trasferimenti ai comuni ed alle province, ai sensi dell'articolo 12, tenendo conto dei principi previsti dall'articolo 2, comma 2, lettera m), numeri 1) e 2), relativamente al superamento del criterio della spesa storica; 
+ e) sono definite regole, tempi e modalita' della fase transitoria in modo da garantire il superamento del criterio della spesa storica in un periodo di cinque anni, per le spese riconducibili all'esercizio delle funzioni fondamentali e per le altre spese. Fino alla data di entrata in vigore delle disposizioni concernenti l'individuazione delle funzioni fondamentali degli enti locali: 
+ 1) il fabbisogno delle funzioni di comuni e province e' finanziato considerando l'80 per cento delle spese come fondamentali ed il 20 per cento di esse come non fondamentali, ai sensi del comma 2; 
+ 2) per comuni e province l'80 per cento delle spese di cui al numero 1) e' finanziato dalle entrate derivanti dall'autonomia finanziaria, comprese le compartecipazioni a tributi erariali, e dal fondo perequativo; il 20 per cento delle spese di cui al numero 1) e' finanziato dalle entrate derivanti dall'autonomia finanziaria, ivi comprese le compartecipazioni a tributi regionali, e dal fondo perequativo; 
+ 3) ai fini del numero 2) si prende a riferimento l'ultimo bilancio certificato a rendiconto, alla data di predisposizione degli schemi di decreto legislativo di cui all'articolo 2; 
+ f) specificazione del termine da cui decorre il periodo di cinque anni di cui alla lettera e)." 
+ "Art. 26. (Contrasto dell'evasione fiscale) - 1. I decreti legislativi di cui all'articolo 2, con riguardo al sistema gestionale dei tributi e delle compartecipazioni, nel rispetto dell'autonomia organizzativa delle regioni e degli enti locali nella scelta delle forme di organizzazione delle attivita' di gestione e di riscossione, sono adottati secondo i seguenti principi e criteri direttivi: 
+ a) previsione di adeguate forme di reciproca integrazione delle basi informative di cui dispongono le regioni, gli enti locali e lo Stato per le attivita' di contrasto dell'evasione dei tributi erariali, regionali e degli enti locali, nonche' di diretta collaborazione volta a fornire dati ed elementi utili ai fini dell'accertamento dei predetti tributi; 
+ b) previsione di adeguate forme premiali per le regioni e gli enti locali che abbiano ottenuto risultati positivi in termini di maggior gettito derivante dall'azione di contrasto dell'evasione e dell'elusione fiscale.". 
+ - Si riporta il testo dell'<ref eId="content__ref_49" href="/akn/it/act/decretoLegislativo/stato/1997-08-28/281/!main#art_3">articolo 3 del decreto legislativo 28 agosto 1997, n. 281</ref>, recante "Definizione ed ampliamento delle attribuzioni della Conferenza permanente per i rapporti tra lo Stato, le regioni e le province autonome di Trento e Bolzano ed unificazione, per le materie ed i compiti di interesse comune delle regioni, delle province e dei comuni, con la Conferenza Stato-citta' ed autonomie locali": 
+ "Art. 3 (Intese) - 1. Le disposizioni del presente articolo si applicano a tutti i procedimenti in cui la legislazione vigente prevede un'intesa nella Conferenza Stato-regioni. 
+ 2. Le intese si perfezionano con l'espressione dell'assenso del Governo e dei presidenti delle regioni e delle province autonome di Trento e di Bolzano. 
+ 3. Quando un'intesa espressamente prevista dalla legge non e' raggiunta entro trenta giorni dalla prima seduta della Conferenza Stato-regioni in cui l'oggetto e' posto all'ordine del giorno, il Consiglio dei Ministri provvede con deliberazione motivata. 
+ 4. In caso di motivata urgenza il Consiglio dei Ministri puo' provvedere senza l'osservanza delle disposizioni del presente articolo. I provvedimenti adottati sono sottoposti all'esame della Conferenza Stato-regioni nei successivi quindici giorni. Il Consiglio dei Ministri e' tenuto ad esaminare le osservazioni della Conferenza Stato-regioni ai fini di eventuali deliberazioni successive.". 
+ Note all'art. 1: 
+ - Il testo dell'articolo 2 della citata <ref eId="content__ref_50" href="/akn/it/act/legge/stato/2009/42/!main">legge n. 42 del 2009</ref> e' riportato nelle note alle premesse. 
+ - Si riporta il testo dell'articolo 7 della citata <ref eId="content__ref_51" href="/akn/it/act/legge/stato/2009/42/!main">legge n. 42 del 2009</ref>: 
+ "Art. 7. (Principi e criteri direttivi relativi ai tributi delle regioni e alle compartecipazioni al gettito dei tributi erariali) - 1. I decreti legislativi di cui all' articolo 2 disciplinano i tributi delle regioni, in base ai seguenti principi e criteri direttivi: 
+ a) le regioni dispongono di tributi e di compartecipazioni al gettito dei tributi erariali, in via prioritaria a quello dell'imposta sul valore aggiunto (IVA), in grado di finanziare le spese derivanti dall'esercizio delle funzioni nelle materie che la Costituzione attribuisce alla loro competenza esclusiva e concorrente nonche' le spese relative a materie di competenza esclusiva statale, in relazione alle quali le regioni esercitano competenze amministrative; 
+ b) per tributi delle regioni si intendono: 
+ 1) i tributi propri derivati, istituiti e regolati da leggi statali, il cui gettito e' attribuito alle regioni; 
+ 2) le addizionali sulle basi imponibili dei tributi erariali; 
+ 3) i tributi propri istituiti dalle regioni con proprie leggi in relazione ai presupposti non gia' assoggettati ad imposizione erariale; 
+ c) per i tributi di cui alla lettera b), numero 1), le regioni, con propria legge, possono modificare le aliquote e disporre esenzioni, detrazioni e deduzioni nei limiti e secondo criteri fissati dalla legislazione statale e nel rispetto della normativa comunitaria; per i tributi di cui alla lettera b), numero 2), le regioni, con propria legge, possono introdurre variazioni percentuali delle aliquote delle addizionali e possono disporre detrazioni entro i limiti fissati dalla legislazione statale; 
+ d) le modalita' di attribuzione alle regioni del gettito dei tributi regionali istituiti con legge dello Stato e delle compartecipazioni ai tributi erariali sono definite in conformita' al principio di territorialita' di cui all' articolo 119 della Costituzione. A tal fine, le suddette modalita' devono tenere conto: 
+ 1) del luogo di consumo, per i tributi aventi quale presupposto i consumi; per i servizi, il luogo di consumo puo' essere identificato nel domicilio del soggetto fruitore finale; 
+ 2) della localizzazione dei cespiti, per i tributi basati sul patrimonio; 
+ 3) del luogo di prestazione del lavoro, per i tributi basati sulla produzione; 
+ 4) della residenza del percettore, per i tributi riferiti ai redditi delle persone fisiche; 
+ e) il gettito dei tributi regionali derivati e le compartecipazioni al gettito dei tributi erariali sono senza vincolo di destinazione.". 
+</p>
+                            </authorialNote>
+                        </p>
+                    </content>
+                </section>
+            </article>
+            <article eId="art_2">
+                <num>Art. 2.</num>
+                <heading> Devoluzione ai comuni della fiscalita' immobiliare</heading>
+                <paragraph eId="art_2__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>COMMA ABROGATO DALLA <ref eId="content__ref_52" href="/akn/it/act/legge/stato/2012-12-24/228/!main">L. 24 DICEMBRE 2012, N. 228</ref>, COME MODIFICATA DALLA <ref eId="content__ref_53" href="/akn/it/act/legge/stato/2013-12-27/147/!main">L. 27 DICEMBRE 2013, N. 147</ref>. (22) 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_2__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>COMMA ABROGATO DALLA <ref eId="content__ref_54" href="/akn/it/act/legge/stato/2012-12-24/228/!main">L. 24 DICEMBRE 2012, N. 228</ref>, COME MODIFICATA DALLA <ref eId="content__ref_55" href="/akn/it/act/legge/stato/2013-12-27/147/!main">L. 27 DICEMBRE 2013, N. 147</ref>. (22) 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_2__para_3">
+                    <num>3.</num>
+                    <content>
+                        <p>COMMA ABROGATO DALLA <ref eId="content__ref_56" href="/akn/it/act/legge/stato/2012-12-24/228/!main">L. 24 DICEMBRE 2012, N. 228</ref>, COME MODIFICATA DALLA <ref eId="content__ref_57" href="/akn/it/act/legge/stato/2013-12-27/147/!main">L. 27 DICEMBRE 2013, N. 147</ref>. (22) 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_2__para_4">
+                    <num>4.</num>
+                    <content>
+                        <p>COMMA ABROGATO DALLA <ref eId="content__ref_58" href="/akn/it/act/legge/stato/2012-12-24/228/!main">L. 24 DICEMBRE 2012, N. 228</ref>, COME MODIFICATA DALLA <ref eId="content__ref_59" href="/akn/it/act/legge/stato/2013-12-27/147/!main">L. 27 DICEMBRE 2013, N. 147</ref>. (22) 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_2__para_5">
+                    <num>5.</num>
+                    <content>
+                        <p>COMMA ABROGATO DALLA <ref eId="content__ref_60" href="/akn/it/act/legge/stato/2012-12-24/228/!main">L. 24 DICEMBRE 2012, N. 228</ref>, COME MODIFICATA DALLA <ref eId="content__ref_61" href="/akn/it/act/legge/stato/2013-12-27/147/!main">L. 27 DICEMBRE 2013, N. 147</ref>. (22) 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_2__para_6">
+                    <num>6.</num>
+                    <content>
+                        <p>A decorrere dall'anno 2012 l'addizionale all'accisa sull'energia elettrica di cui all'<ref eId="content__ref_62" href="/akn/it/act/decretoLegge/stato/1988-11-28/511/!main#art_6-com1-leta">articolo 6, comma 1, lettere a)</ref> e <ref eId="content__ref_63" href="/akn/it/act/decretoLegge/stato/1988-11-28/511/!main#art_6-com1-letb">b), del decreto-legge 28 novembre 1988, n. 511</ref>, convertito, con modificazioni, dalla <ref eId="content__ref_64" href="/akn/it/act/legge/stato/1989-01-27/20/!main">legge 27 gennaio 1989, n. 20</ref>, cessa di essere applicata nelle regioni a statuto ordinario ed e' corrispondentemente aumentata, nei predetti territori, l'accisa erariale in modo tale da assicurare la neutralita' finanziaria del presente provvedimento ai fini del rispetto dei saldi di finanza pubblica. Con decreto del Ministro dell'economia e delle finanze da emanarsi entro il 31 dicembre 2011 sono stabilite le modalita' attuative del presente comma. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_2__para_7">
+                    <num>7.</num>
+                    <content>
+                        <p>COMMA ABROGATO DALLA <ref eId="content__ref_65" href="/akn/it/act/legge/stato/2012-12-24/228/!main">L. 24 DICEMBRE 2012, N. 228</ref>, COME MODIFICATA DALLA <ref eId="content__ref_66" href="/akn/it/act/legge/stato/2013-12-27/147/!main">L. 27 DICEMBRE 2013, N. 147</ref>. (22) 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_2__para_8">
+                    <num>8.</num>
+                    <content>
+                        <p>COMMA ABROGATO DALLA <ref eId="content__ref_67" href="/akn/it/act/legge/stato/2012-12-24/228/!main">L. 24 DICEMBRE 2012, N. 228</ref>, COME MODIFICATA DALLA <ref eId="content__ref_68" href="/akn/it/act/legge/stato/2013-12-27/147/!main">L. 27 DICEMBRE 2013, N. 147</ref>. (22) 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_2__para_9">
+                    <num>9.</num>
+                    <content>
+                        <p>COMMA ABROGATO DALLA <ref eId="content__ref_69" href="/akn/it/act/legge/stato/2012-12-24/228/!main">L. 24 DICEMBRE 2012, N. 228</ref>, COME MODIFICATA DALLA <ref eId="content__ref_70" href="/akn/it/act/legge/stato/2013-12-27/147/!main">L. 27 DICEMBRE 2013, N. 147</ref>. (22) 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_2__para_10">
+                    <num>10.</num>
+                    <list>
+                        <intro eId="art_2__para_10__intro_1">
+                            <p>In ogni caso, al fine di rafforzare la capacita' di gestione delle entrate comunali e di incentivare la partecipazione dei comuni all'attivita' di accertamento tributario: 
+ </p>
+                        </intro>
+                        <point eId="art_2__para_10.__point_a">
+                            <num>a)</num>
+                            <content>
+                                <p>e' assicurato al comune interessato il maggior gettito derivante dall'accatastamento degli immobili finora non dichiarati in catasto; 
+</p>
+                            </content>
+                        </point>
+                        <point eId="art_2__para_10.__point_b">
+                            <num>b)</num>
+                            <content>
+                                <p>e' elevata al 50 per cento la quota dei tributi statali riconosciuta ai comuni ai sensi dell'<ref eId="content__ref_71" href="/akn/it/act/decretoLegge/stato/2005-09-30/203/!main#art_1-com1">articolo 1, comma 1, del decreto-legge 30 settembre 2005, n. 203</ref>, convertito, con modificazioni, dalla <ref eId="content__ref_72" href="/akn/it/act/legge/stato/2005-12-02/248/!main">legge 2 dicembre 2005, n. 248</ref>, e successive modificazioni. La quota del 50 per cento e' attribuita ai comuni in via provvisoria anche in relazione alle somme riscosse a titolo non definitivo. Con decreto del Ministro dell'economia e delle finanze, sentita la Conferenza Stato-citta' ed autonomie locali, sono stabilite le modalita' di recupero delle somme attribuite ai comuni in via provvisoria e rimborsate ai contribuenti a qualunque titolo; (2) (18) (19) (21) (27) <ins eId="ins_1">((48))</ins>
+                                </p>
+                            </content>
+                        </point>
+                        <point eId="art_2__para_10.__point_c">
+                            <num>c)</num>
+                            <content>
+                                <p>i singoli comuni hanno accesso, secondo le modalita' stabilite con provvedimento del Direttore dell'Agenzia delle entrate, d'intesa con la Conferenza Stato-citta' ed autonomie locali, ai dati contenuti nell'anagrafe tributaria relativi: 
+ 1) ai contratti di locazione nonche' ad ogni altra informazione riguardante il possesso o la detenzione degli immobili ubicati nel proprio territorio; 
+ 2) alla somministrazione di energia elettrica, di servizi idrici e del gas relativi agli immobili ubicati nel proprio territorio; 
+ 3) ai soggetti che hanno il domicilio fiscale nel proprio territorio; 
+ 4) ai soggetti che esercitano nello stesso un'attivita' di lavoro autonomo o di impresa; 
+</p>
+                            </content>
+                        </point>
+                        <point eId="art_2__para_10.__point_d">
+                            <num>d)</num>
+                            <content>
+                                <p>i comuni hanno altresi' accesso, con le modalita' di cui alla lettera c), a qualsiasi altra banca dati pubblica, limitatamente ad immobili presenti ovvero a soggetti aventi domicilio fiscale nel comune, che possa essere rilevante per il controllo dell'evasione erariale o di tributi locali; 
+</p>
+                            </content>
+                        </point>
+                        <point eId="art_2__para_10.__point_e">
+                            <num>e)</num>
+                            <content>
+                                <p>il sistema informativo della fiscalita' e' integrato, d'intesa con l'Associazione Nazionale Comuni Italiani, con i dati relativi alla fiscalita' locale, al fine di assicurare ai comuni i dati, le informazioni ed i servizi necessari per la gestione dei tributi di cui agli articoli 7 e 11 e per la formulazione delle previsioni di entrata. 
+</p>
+                            </content>
+                        </point>
+                    </list>
+                </paragraph>
+                <paragraph eId="art_2__para_11">
+                    <num>11.</num>
+                    <content>
+                        <p>Il sistema informativo della fiscalita' assicura comunque l'interscambio dei dati relativi all'effettivo utilizzo degli immobili, con particolare riferimento alle risultanze catastali, alle dichiarazioni presentate dai contribuenti, ai contratti di locazione ed ai contratti di somministrazione di cui al comma 10, lettera c), n. 2). 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_2__para_12">
+                    <num>12.</num>
+                    <content>
+                        <p>A decorrere dal 1° luglio 2011, gli importi minimo e massimo della sanzione amministrativa prevista per l'inadempimento degli obblighi di dichiarazione agli uffici dell'Agenzia del territorio degli immobili e delle variazioni di consistenza o di destinazione dei medesimi previsti, rispettivamente, dagli <ref eId="content__ref_73" href="/akn/it/act/regio.decreto.legge/stato/1939-04-13/652/!main#art_28">articoli 28</ref> e <ref eId="content__ref_74" href="/akn/it/act/regio.decreto.legge/stato/1939-04-13/652/!main#art_20">20 del regio decreto-legge 13 aprile 1939, n. 652</ref>, convertito, con modificazioni, dalla <ref eId="content__ref_75" href="/akn/it/act/legge/stato/1939-08-11/1249/!main">legge 11 agosto 1939, n. 1249</ref>, sono quadruplicati; il 75 per cento dell'importo delle sanzioni irrogate a decorrere dalla predetta data e' devoluto al comune ove e' ubicato l'immobile interessato. 
+ (6) (7) (22) 
+ 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph>
+                    <content>
+                        <p>-----------</p>
+                        <p>AGGIORNAMENTO (2)</p>
+                        <p>
+ Il <ref eId="76" href="/akn/it/act/decretoLegge/stato/2011-08-13/138/!main">D.L. 13 agosto 2011, n. 138</ref>, convertito con modificazioni dalla <ref eId="77" href="/akn/it/act/legge/stato/2011-09-14/148/!main">L. 14 settembre 2011, n. 148</ref>, ha disposto (con l'art. 1, comma 12-bis) che "Al fine di incentivare la partecipazione dei comuni all'attivita' di accertamento tributario, per gli anni 2012, 2013 e 2014, la quota di cui all'<ref eId="78" href="/akn/it/act/decretoLegislativo/stato/2011-03-14/23/!main#art_2-com10-letb">articolo 2, comma 10, lettera b), del decreto legislativo 14 marzo 2011, n. 23</ref>, e' elevata al 100 per cento". 
+ Lo stesso decreto ha poi disposto (con l'art. 1, comma 12-quater) che "Le disposizioni di cui ai commi 12, primo periodo, e 12-bis non trovano applicazione in caso di mancata istituzione entro il 31 dicembre 2011, da parte dei comuni, dei consigli tributari". </p>
+                        <p>------------</p>
+                        <p>AGGIORNAMENTO (6)</p>
+                        <p>
+ La <ref eId="79" href="/akn/it/act/legge/stato/2012-12-24/228/!main">L. 24 dicembre 2012, n. 228</ref> ha disposto (con l'art. 1, comma 380, lettera e)) che "Al fine di assicurare la spettanza ai Comuni del gettito dell'imposta municipale propria, di cui all'<ref eId="80" href="/akn/it/act/decretoLegge/stato/2011-12-06/201/!main#art_13">articolo 13 del decreto-legge 6 dicembre 2011, n. 201</ref>, convertito, con modificazioni, dalla <ref eId="81" href="/akn/it/act/legge/stato/2011-12-22/214/!main">legge 22 dicembre 2011, n. 214</ref>, per gli anni 2013 e 2014: 
+ [...] e) sono soppressi il fondo sperimentale di riequilibrio di cui all'<ref eId="82" href="/akn/it/act/decretoLegislativo/stato/2011-03-14/23/!main#art_2">articolo 2 del decreto legislativo 14 marzo 2011, n. 23</ref>, nonche' i trasferimenti erariali a favore dei comuni della Regione Siciliana e della Regione Sardegna, limitatamente alle tipologie di trasferimenti fiscalizzati di cui ai decreti del Ministro dell'interno, di concerto con il Ministro dell'economia e delle finanze, del 21 giugno 2011 e del 23 giugno 2012 [...]". </p>
+                        <p>------------</p>
+                        <p>AGGIORNAMENTO (7)</p>
+                        <p>
+ La <ref eId="83" href="/akn/it/act/legge/stato/2012-12-24/228/!main">L. 24 dicembre 2012, n. 228</ref>, come modificata dalla <ref eId="84" href="/akn/it/act/legge/stato/2013-12-27/147/!main">L. 27 dicembre 2013, n. 147</ref>, ha disposto (con l'art. 1, comma 380, lettera e)) che al fine di assicurare la spettanza ai Comuni del gettito dell'imposta municipale propria, di cui all'<ref eId="85" href="/akn/it/act/decretoLegge/stato/2011-12-06/201/!main#art_13">articolo 13 del decreto-legge 6 dicembre 2011, n. 201</ref>, convertito, con modificazioni, dalla <ref eId="86" href="/akn/it/act/legge/stato/2011-12-22/214/!main">legge 22 dicembre 2011, n. 214</ref> sono soppressi il fondo sperimentale di riequilibrio di cui al presente articolo nonche' i trasferimenti erariali a favore dei comuni della Regione Siciliana e della Regione Sardegna, limitatamente alle tipologie di trasferimenti fiscalizzati di cui ai decreti del Ministro dell'interno, di concerto con il Ministro dell'economia e delle finanze, del 21 giugno 2011 e del 23 giugno 2012. </p>
+                        <p>------------</p>
+                        <p>AGGIORNAMENTO (18)</p>
+                        <p>
+ La <ref eId="87" href="/akn/it/act/legge/stato/2014-12-23/190/!main">L. 23 dicembre 2014, n. 190</ref> ha disposto (con l'art. 1, comma 702) che "Per gli anni 2015, 2016 e 2017, la quota di cui all'<ref eId="88" href="/akn/it/act/decretoLegislativo/stato/2011-03-14/23/!main#art_2-com10-letb">articolo 2, comma 10, lettera b), del decreto legislativo 14 marzo 2011, n. 23</ref>, e' determinata nel 55 per cento". </p>
+                        <p>------------</p>
+                        <p>AGGIORNAMENTO (19)</p>
+                        <p>
+ Il <ref eId="89" href="/akn/it/act/decretoLegge/stato/2011-08-13/138/!main">D.L. 13 agosto 2011, n. 138</ref>, convertito con modificazioni dalla <ref eId="90" href="/akn/it/act/legge/stato/2011-09-14/148/!main">L. 14 settembre 2011, n. 148</ref>, come modificato dal <ref eId="91" href="/akn/it/act/decretoLegge/stato/2014-12-31/192/!main">D.L. 31 dicembre 2014, n. 192</ref>, convertito con modificazioni dalla <ref eId="92" href="/akn/it/act/legge/stato/2015-02-27/11/!main">L. 27 febbraio 2015, n. 11</ref>, ha disposto (con l'art. 1, comma 12-bis) che "Al fine di incentivare la partecipazione dei comuni all'attivita' di accertamento tributario, per gli anni dal 2012 al 2017, la quota di cui all'<ref eId="93" href="/akn/it/act/decretoLegislativo/stato/2011-03-14/23/!main#art_2-com10-letb">articolo 2, comma 10, lettera b), del decreto legislativo 14 marzo 2011, n. 23</ref>, e' elevata al 100 per cento". </p>
+                        <p>------------</p>
+                        <p>AGGIORNAMENTO (21)</p>
+                        <p>
+ Il <ref eId="94" href="/akn/it/act/decretoLegge/stato/2011-08-13/138/!main">D.L. 13 agosto 2011, n. 138</ref>, convertito con modificazioni dalla <ref eId="95" href="/akn/it/act/legge/stato/2011-09-14/148/!main">L. 14 settembre 2011, n. 148</ref>, come modificato dal <ref eId="96" href="/akn/it/act/decretoLegge/stato/2016-10-22/193/!main">D.L. 22 ottobre 2016, n. 193</ref>, convertito con modificazioni dalla <ref eId="97" href="/akn/it/act/legge/stato/2016-12-01/225/!main">L. 1 dicembre 2016, n. 225</ref>, ha disposto (con l'art. 1, comma 12-bis) che "Al fine di incentivare la partecipazione dei comuni all'attivita' di accertamento tributario, per gli anni dal 2012 al 2019, la quota di cui all'<ref eId="98" href="/akn/it/act/decretoLegislativo/stato/2011-03-14/23/!main#art_2-com10-letb">articolo 2, comma 10, lettera b), del decreto legislativo 14 marzo 2011, n. 23</ref>, e' elevata al 100 per cento". </p>
+                        <p>------------</p>
+                        <p>AGGIORNAMENTO (22)</p>
+                        <p>
+ La <ref eId="99" href="/akn/it/act/legge/stato/2012-12-24/228/!main">L. 24 dicembre 2012, n. 228</ref>, come modificata dalla <ref eId="100" href="/akn/it/act/legge/stato/2016-12-11/232/!main">L. 11 dicembre 2016, n. 232</ref>, ha disposto (con l'art. 1, comma 380-novies) che "Le disposizioni di cui ai commi da 380 a 380-octies che riguardano i criteri di ripartizione del Fondo di solidarieta' comunale, ad eccezione di quelle di cui al comma 380-ter, lettera a), riguardanti il contributo di 30 milioni di euro annui spettante alle unioni di comuni ai sensi dell'<ref eId="101" href="/akn/it/act/legge/stato/2000-12-23/388/!main#art_53-com10">articolo 53, comma 10, della legge 23 dicembre 2000, n. 388</ref>, nonche' il contributo di 30 milioni di euro annui destinato, ai sensi dell'<ref eId="102" href="/akn/it/act/decretoLegge/stato/2012-07-06/95/!main#art_20">articolo 20 del decreto-legge 6 luglio 2012, n. 95</ref>, convertito, con modificazioni, dalla <ref eId="103" href="/akn/it/act/legge/stato/2012-08-07/135/!main">legge 7 agosto 2012, n. 135</ref>, ai comuni istituiti a seguito di fusione, trovano applicazione sino alla determinazione del Fondo stesso relativo all'anno 2016". </p>
+                        <p>------------</p>
+                        <p>AGGIORNAMENTO (27)</p>
+                        <p>
+ Il <ref eId="104" href="/akn/it/act/decretoLegge/stato/2011-08-13/138/!main">D.L. 13 agosto 2011, n. 138</ref>, convertito con modificazioni dalla <ref eId="105" href="/akn/it/act/legge/stato/2011-09-14/148/!main">L. 14 settembre 2011, n. 148</ref>, come modificato dal <ref eId="106" href="/akn/it/act/decretoLegge/stato/2019-10-26/124/!main">D.L. 26 ottobre 2019, n. 124</ref>, ha disposto (con l'art. 1, comma 12-bis) che " Al fine di incentivare la partecipazione dei comuni all'attivita' di accertamento tributario, per gli anni dal 2012 al 2021, la quota di cui all'<ref eId="107" href="/akn/it/act/decretoLegislativo/stato/2011-03-14/23/!main#art_2-com10-letb">articolo 2, comma 10, lettera b), del decreto legislativo 14 marzo 2011, n. 23</ref>, e' elevata al 100 per cento". </p>
+                        <p>------------</p>
+                        <p>AGGIORNAMENTO (48)</p>
+                        <p>
+ Il <ref eId="108" href="/akn/it/act/decretoLegislativo/stato/2026-08-07/147/!main">D.Lgs. 7 agosto 2026, n. 147</ref> ha disposto (con l'art. 11, comma 1) che "La quota di cui all'<ref eId="109" href="/akn/it/act/decretoLegislativo/stato/2011-03-14/23/!main#art_2-com10-letb">articolo 2, comma 10, lettera b), del decreto legislativo 14 marzo 2011, n. 23</ref>, e' elevata al 100 per cento per gli anni dal 2026 al 2028". </p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_3">
+                <num>Art. 3.</num>
+                <heading> Cedolare secca sugli affitti</heading>
+                <paragraph eId="art_3__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>In alternativa facoltativa rispetto al regime ordinario vigente per la tassazione del reddito fondiario ai fini dell'imposta sul reddito delle persone fisiche, il proprietario o il titolare di diritto reale di godimento di unita' immobiliari abitative locate ad uso abitativo puo' optare per il seguente regime. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_3__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>A decorrere dall'anno 2011, il canone di locazione relativo ai contratti aventi ad oggetto immobili ad uso abitativo e le relative pertinenze locate congiuntamente all'abitazione, puo' essere assoggettato, in base alla decisione del locatore, ad un'imposta, operata nella forma della cedolare secca, sostitutiva dell'imposta sul reddito delle persone fisiche e delle relative addizionali, nonche' delle imposte di registro e di bollo sul contratto di locazione; la cedolare secca sostituisce anche le imposte di registro e di bollo sulla risoluzione e sulle proroghe del contratto di locazione. Sul canone di locazione annuo stabilito dalle parti la cedolare secca si applica in ragione di un'aliquota del 21 per cento.
+La cedolare secca puo' essere applicata anche ai contratti di locazione per i quali non sussiste l'obbligo di registrazione. Per i contratti stipulati secondo le disposizioni di cui agli articoli 2, comma 3, e 8 della <ref eId="content__ref_110" href="/akn/it/act/legge/stato/1998-12-09/431/!main">legge 9 dicembre 1998, n. 431</ref>, relativi ad abitazioni ubicate nei comuni di cui all'<ref eId="content__ref_111" href="/akn/it/act/decretoLegge/stato/1988-12-30/551/!main#art_1-com1-leta">articolo 1, comma 1, lettere a)</ref> e <ref eId="content__ref_112" href="/akn/it/act/decretoLegge/stato/1988-12-30/551/!main#art_1-com1-letb">b), del decreto-legge 30 dicembre 1988, n. 551</ref>, convertito, con modificazioni, dalla <ref eId="content__ref_113" href="/akn/it/act/legge/stato/1989-02-21/61/!main">legge 21 febbraio 1989, n. 61</ref>, e negli altri comuni ad alta tensione abitativa individuati dal Comitato interministeriale per la programmazione economica, l'aliquota della cedolare secca calcolata sul canone pattuito dalle parti e' ridotta al 10 per cento. Sui contratti di locazione aventi a oggetto immobili ad uso abitativo, qualora assoggettati alla cedolare secca di cui al presente comma, alla fideiussione prestata per il conduttore non si applicano le imposte di registro e di bollo. (7) (12)(23) <ins eId="ins_2">((30))</ins>
+                        </p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_3__para_3">
+                    <num>3.</num>
+                    <content>
+                        <p>Nei casi di omessa richiesta di registrazione del contratto di locazione si applica l'articolo 69 del testo unico delle disposizioni concernenti l'imposta di registro, di cui al <ref eId="content__ref_114" href="/akn/it/act/decretoDelPresidenteDellaRepubblica/stato/1986-04-26/131/!main">decreto del Presidente della Repubblica 26 aprile 1986, n. 131</ref>. La mancata presentazione della comunicazione relativa alla proroga del contratto non comporta la revoca dell'opzione esercitata in sede di registrazione del contratto di locazione qualora il contribuente abbia mantenuto un comportamento coerente con la volonta' di optare per il regime della cedolare secca, effettuando i relativi versamenti e dichiarando i redditi da cedolare secca nel relativo quadro della dichiarazione dei redditi. PERIODO SOPPRESSO DAL <ref eId="content__ref_115" href="/akn/it/act/decretoLegge/stato/2019-04-30/34/!main">D.L. 30 APRILE 2019, N. 34</ref>, CONVERTITO CON MODIFICAZIONI DALLA <ref eId="content__ref_116" href="/akn/it/act/legge/stato/2019-06-28/58/!main">L. 28 GIUGNO 2019, N. 58</ref>. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_3__para_4">
+                    <num>4.</num>
+                    <content>
+                        <p>La cedolare secca e' versata entro il termine stabilito per il versamento dell'imposta sul reddito delle persone fisiche. Non si fa luogo al rimborso delle imposte di bollo e di registro eventualmente gia' pagate. Per la liquidazione, l'accertamento, la riscossione, i rimborsi, le sanzioni, gli interessi ed il contenzioso ad essa relativi si applicano le disposizioni previste per le imposte sui redditi. Con provvedimento del Direttore dell'Agenzia delle entrate, da emanare entro novanta giorni dalla data di entrata in vigore del presente provvedimento, sono stabilite le modalita' di esercizio dell'opzione di cui al comma 1, nonche' di versamento in acconto della cedolare secca dovuta, nella misura dell'85 per cento per l'anno 2011, del 95 per cento dal 2012 al 2020 e del 100 per cento dal 2021, e del versamento a saldo della medesima cedolare, nonche' ogni altra disposizione utile, anche dichiarativa, ai fini dell'attuazione del presente articolo. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_3__para_5">
+                    <num>5.</num>
+                    <content>
+                        <p>COMMA ABROGATO DAL <ref eId="content__ref_117" href="/akn/it/act/decretoLegislativo/stato/2015-09-24/158/!main">D.LGS. 24 SETTEMBRE 2015, N. 158</ref>, COME MODIFICATO DALLA LEGGE 28 DICEMBRE 2015, N. 208. (18) 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_3__para_6">
+                    <num>6.</num>
+                    <content>
+                        <p>Le disposizioni di cui ai commi 1, 2, 4 e 5 del presente articolo non si applicano alle locazioni di unita' immobiliari ad uso abitativo effettuate nell'esercizio di una attivita' d'impresa, o di arti e professioni. Il reddito derivante dai contratti di cui al presente articolo non puo' essere, comunque, inferiore al reddito determinato ai sensi dell'articolo 37, comma 1, del testo unico delle imposte sui redditi di cui al <ref eId="content__ref_118" href="/akn/it/act/decretoDelPresidenteDellaRepubblica/stato/1986-12-22/917/!main">decreto del Presidente della Repubblica 22 dicembre 1986, n. 917</ref>. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_3__para_6-bis">
+                    <num>6-bis.</num>
+                    <content>
+                        <p>L'opzione di cui al comma 1 puo' essere esercitata anche per le unita' immobiliari abitative locate nei confronti di cooperative edilizie per la locazione o enti senza scopo di lucro di cui al libro I, titolo II del <ref eId="content__ref_119" href="/akn/it/act/codice.civile/stato/1942-03-16/262/!main">codice civile</ref>, purche' sublocate a studenti universitari e date a disposizione dei comuni con rinuncia all'aggiornamento del canone di locazione o assegnazione. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_3__para_7">
+                    <num>7.</num>
+                    <content>
+                        <p>Quando le vigenti disposizioni fanno riferimento, per il riconoscimento della spettanza o per la determinazione di deduzioni, detrazioni o benefici di qualsiasi titolo, anche di natura non tributaria, al possesso di requisiti reddituali, si tiene comunque conto anche del reddito assoggettato alla cedolare secca. Il predetto reddito rileva anche ai fini dell'indicatore della situazione economica equivalente (I.S.E.E.) di cui al <ref eId="content__ref_120" href="/akn/it/act/decretoLegislativo/stato/1998-03-31/109/!main">decreto legislativo 31 marzo 1998, n. 109</ref>. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_3__para_8">
+                    <num>8.</num>
+                    <list>
+                        <intro eId="art_3__para_8__intro_1">
+                            <p>Ai contratti di locazione degli immobili ad uso abitativo, comunque stipulati, che, ricorrendone i presupposti, non sono registrati entro il termine stabilito dalla legge, si applica la seguente disciplina: 
+ </p>
+                        </intro>
+                        <point eId="art_3__para_8.__point_a">
+                            <num>a)</num>
+                            <content>
+                                <p>la durata della locazione e' stabilita in quattro anni a decorrere dalla data della registrazione, volontaria o d'ufficio; 
+</p>
+                            </content>
+                        </point>
+                        <point eId="art_3__para_8.__point_b">
+                            <num>b)</num>
+                            <content>
+                                <p>al rinnovo si applica la disciplina di cui all'articolo 2, comma 1, della citata <ref eId="content__ref_121" href="/akn/it/act/legge/stato/1998/431/!main">legge n. 431 del 1998</ref>; 
+</p>
+                            </content>
+                        </point>
+                        <point eId="art_3__para_8.__point_c">
+                            <num>c)</num>
+                            <content>
+                                <p>a decorrere dalla registrazione il canone annuo di locazione e' fissato in misura pari al triplo della rendita catastale, oltre l'adeguamento, dal secondo anno, in base al 75 per cento dell'aumento degli indici ISTAT dei prezzi al consumo per le famiglie degli impiegati ed operai. Se il contratto prevede un canone inferiore, si applica comunque il canone stabilito dalle parti. (11) 
+</p>
+                            </content>
+                        </point>
+                    </list>
+                </paragraph>
+                <paragraph eId="art_3__para_9">
+                    <num>9.</num>
+                    <list>
+                        <intro eId="art_3__para_9__intro_1">
+                            <p>Le disposizioni di cui all'<ref eId="content__ref_122" href="/akn/it/act/legge/stato/2004-12-30/311/!main#art_1-com346">articolo 1, comma 346, della legge 30 dicembre 2004, n. 311</ref>, ed al comma 8 del presente articolo si applicano anche ai casi in cui: 
+ </p>
+                        </intro>
+                        <point eId="art_3__para_9.__point_a">
+                            <num>a)</num>
+                            <content>
+                                <p>nel contratto di locazione registrato sia stato indicato un importo inferiore a quello effettivo; 
+</p>
+                            </content>
+                        </point>
+                        <point eId="art_3__para_9.__point_b">
+                            <num>b)</num>
+                            <content>
+                                <p>sia stato registrato un contratto di comodato fittizio. (11) </p>
+                            </content>
+                        </point>
+                    </list>
+                </paragraph>
+                <paragraph eId="art_3__para_10">
+                    <num>10.</num>
+                    <content>
+                        <p>La disciplina di cui ai commi 8 e 9 non si applica ove la registrazione sia effettuata entro sessanta giorni dalla data di entrata in vigore del presente decreto. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_3__para_10-bis">
+                    <num>10-bis.</num>
+                    <content>
+                        <p>Per assicurare il contrasto dell'evasione fiscale nel settore delle locazioni abitative e l'attuazione di quanto disposto dai commi 8 e 9 sono attribuite ai comuni, in relazione ai contratti di locazione, funzioni di monitoraggio anche previo utilizzo di quanto previsto dall'<ref eId="content__ref_123" href="/akn/it/act/codice.civile/stato/1942-03-16/262/!main#art_1130-com1-num6">articolo 1130, primo comma, numero 6), del codice civile</ref> in materia di registro di anagrafe condominiale e conseguenti annotazioni delle locazioni esistenti in ambito di edifici condominiali. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_3__para_11">
+                    <num>11.</num>
+                    <content>
+                        <p>Nel caso in cui il locatore opti per l'applicazione della cedolare secca e' sospesa, per un periodo corrispondente alla durata dell'opzione, la facolta' di chiedere l'aggiornamento del canone, anche se prevista nel contratto a qualsiasi titolo, inclusa la variazione accertata dall'ISTAT dell'indice nazionale dei prezzi al consumo per le famiglie di operai e impiegati verificatasi nell'anno precedente. L'opzione non ha effetto se di essa il locatore non ha dato preventiva comunicazione al conduttore con lettera raccomandata, con la quale rinuncia ad esercitare la facolta' di chiedere l'aggiornamento del canone a qualsiasi titolo. Le disposizioni di cui al presente comma sono inderogabili. 
+ 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph>
+                    <content>
+                        <p>-------------</p>
+                        <p>AGGIORNAMENTO (7)</p>
+                        <p>
+ Il <ref eId="124" href="/akn/it/act/decretoLegge/stato/2013-08-31/102/!main">D.L. 31 agosto 2013, n. 102</ref>, convertito con modificazioni dalla <ref eId="125" href="/akn/it/act/legge/stato/2013-10-28/124/!main">L. 28 ottobre 2013, n. 124</ref>, ha disposto (con l'art. 4, comma 2) che la presente modifica ha effetto a decorrere dal periodo d'imposta in corso al 31 dicembre 2013. </p>
+                        <p>-------------</p>
+                        <p>AGGIORNAMENTO (11)</p>
+                        <p>
+ La Corte Costituzionale, con sentenza 10 - 14 marzo 2014, n. 50 (in G.U. 1a s.s. 19/3/2014, n. 13), ha dichiarato "l'illegittimita' costituzionale dell'<ref eId="126" href="/akn/it/act/decretoLegislativo/stato/2011-03-14/23/!main#art_3-com8">articolo 3, commi 8</ref> e <ref eId="127" href="/akn/it/act/decretoLegislativo/stato/2011-03-14/23/!main#art_3-com9">9, del decreto legislativo 14 marzo 2011, n. 23</ref>". </p>
+                        <p>-------------</p>
+                        <p>AGGIORNAMENTO (12)</p>
+                        <p>
+ Il <ref eId="128" href="/akn/it/act/decretoLegge/stato/2014-03-28/47/!main">D.L. 28 marzo 2014, n. 47</ref>, convertito con modificazioni dalla <ref eId="129" href="/akn/it/act/legge/stato/2014-05-23/80/!main">L. 23 maggio 2014, n. 80</ref>, ha disposto (con l'art. 9, comma 1) che "Per il quadriennio 2014-2017, l'aliquota prevista all'articolo 3, comma 2, quarto periodo, del <ref eId="130" href="/akn/it/act/decretoLegislativo/stato/2011-03-14/23/!main">decreto legislativo 14 marzo 2011, n. 23</ref>, come modificato dall'<ref eId="131" href="/akn/it/act/decretoLegge/stato/2013-08-31/102/!main#art_4">articolo 4 del decreto-legge 31 agosto 2013, n. 102</ref> convertito, con modificazioni, dalla <ref eId="132" href="/akn/it/act/legge/stato/2013-10-28/124/!main">legge 28 ottobre 2013, n. 124</ref>, e' ridotta al 10 per cento". 
+ Ha inoltre disposto (con l'art. 9, comma 2-bis) che la modifica di cui al comma 2 del presente articolo "si applica anche ai contratti di locazione stipulati nei comuni per i quali sia stato deliberato, negli ultimi cinque anni precedenti la data di entrata in vigore della legge di conversione del presente decreto, lo stato di emergenza a seguito del verificarsi degli eventi calamitosi di cui all'<ref eId="133" href="/akn/it/act/legge/stato/1992-02-24/225/!main#art_2-com1-letc">articolo 2, comma 1, lettera c), della legge 24 febbraio 1992, n. 225</ref>". </p>
+                        <p>-------------</p>
+                        <p>AGGIORNAMENTO (18)</p>
+                        <p>
+ Il <ref eId="134" href="/akn/it/act/decretoLegislativo/stato/2015-09-24/158/!main">D.Lgs. 24 settembre 2015, n. 158</ref> ha disposto (con l'art. 32, comma 1) che la presente modifica si applica a decorrere dal 1 gennaio 2017. 
+ Il <ref eId="135" href="/akn/it/act/decretoLegislativo/stato/2015-09-24/158/!main">D.Lgs. 24 settembre 2015, n. 158</ref> aveva precedentemente disposto (con l'art. 32, comma 2, lettera d)) l'abrogazione del comma 5 del presente articolo a decorrere dal 1 gennaio 2017. </p>
+                        <p>-------------</p>
+                        <p>AGGIORNAMENTO (19)</p>
+                        <p>
+ Il <ref eId="136" href="/akn/it/act/decretoLegislativo/stato/2015-09-24/158/!main">D.Lgs. 24 settembre 2015, n. 158</ref> come modificato dalla <ref eId="137" href="/akn/it/act/legge/stato/2015-12-28/208/!main">L. 28 dicembre 2015, n. 208</ref> ha disposto (con l'art. 32, comma 1) che la presente modifica si applica a decorrere dal 1 gennaio 2016. </p>
+                        <p>-------------</p>
+                        <p>AGGIORNAMENTO (23)</p>
+                        <p>
+ Il <ref eId="138" href="/akn/it/act/decretoLegge/stato/2014-03-28/47/!main">D.L. 28 marzo 2014, n. 47</ref>, convertito con modificazioni dalla <ref eId="139" href="/akn/it/act/legge/stato/2014-05-23/80/!main">L. 23 maggio 2014, n. 80</ref>, come modificato dalla <ref eId="140" href="/akn/it/act/legge/stato/2017-12-27/205/!main">L. 27 dicembre 2017, n. 205</ref>, ha disposto (con l'art. 9, comma 1) che "Per gli anni dal 2014 al 2019, l'aliquota prevista all'articolo 3, comma 2, quarto periodo, del <ref eId="141" href="/akn/it/act/decretoLegislativo/stato/2011-03-14/23/!main">decreto legislativo 14 marzo 2011, n. 23</ref>, come modificato dall'<ref eId="142" href="/akn/it/act/decretoLegge/stato/2013-08-31/102/!main#art_4">articolo 4 del decreto-legge 31 agosto 2013, n. 102</ref> convertito, con modificazioni, dalla <ref eId="143" href="/akn/it/act/legge/stato/2013-10-28/124/!main">legge 28 ottobre 2013, n. 124</ref>, e' ridotta al 10 per cento". </p>
+                        <p>-------------</p>
+                        <p>AGGIORNAMENTO (30)</p>
+                        <p>
+ Il <ref eId="144" href="/akn/it/act/decretoLegge/stato/2014-03-28/47/!main">D.L. 28 marzo 2014, n. 47</ref>, convertito con modificazioni dalla <ref eId="145" href="/akn/it/act/legge/stato/2014-05-23/80/!main">L. 23 maggio 2014, n. 80</ref>, come modificato dal <ref eId="146" href="/akn/it/act/decretoLegge/stato/2019-12-30/162/!main">D.L. 30 dicembre 2019, n. 162</ref>, convertito con modificazioni dalla <ref eId="147" href="/akn/it/act/legge/stato/2020-02-28/8/!main">L. 28 febbraio 2020, n. 8</ref>, ha disposto (con l'art. 9, comma 2-bis) che "L'aliquota prevista all'articolo 3, comma 2, quarto periodo, del <ref eId="148" href="/akn/it/act/decretoLegislativo/stato/2011-03-14/23/!main">decreto legislativo 14 marzo 2011, n. 23</ref>, si applica anche ai contratti di locazione stipulati nei comuni per i quali sia stato deliberato, nei cinque anni precedenti la data di entrata in vigore della legge di conversione del presente decreto, lo stato di emergenza a seguito del verificarsi degli eventi calamitosi previsti dall'<ref eId="149" href="/akn/it/act/legge/stato/1992-02-24/225/!main#art_2-com1-letc">articolo 2, comma 1, lettera c), della legge 24 febbraio 1992, n. 225</ref>. Per l'anno 2020 l'agevolazione si applica esclusivamente ai contratti di locazione stipulati nei comuni di cui al periodo precedente con popolazione fino a 10.000 abitanti". 
+ Ha inoltre disposto (con l'art. 9, comma 2-bis.1) che "L'aliquota prevista all'articolo 3, comma 2, quarto periodo, del <ref eId="150" href="/akn/it/act/decretoLegislativo/stato/2011-03-14/23/!main">decreto legislativo 14 marzo 2011, n. 23</ref>, si applica anche ai contratti di locazione stipulati nei comuni di cui all'<ref eId="151" href="/akn/it/act/decretoLegge/stato/2016-10-17/189/!main#art_1-com1">articolo 1, comma 1, del decreto-legge 17 ottobre 2016, n. 189</ref>, convertito, con modificazioni, dalla <ref eId="152" href="/akn/it/act/legge/stato/2016-12-15/229/!main">legge 15 dicembre 2016, n. 229</ref>, in cui sia stata individuata da un'ordinanza sindacale una 'zona rossa'". </p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_4">
+                <num>Art. 4.</num>
+                <heading> Imposta di soggiorno</heading>
+                <paragraph eId="art_4__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>I comuni capoluogo di provincia, le unioni di comuni nonche' i comuni inclusi negli elenchi regionali delle localita' turistiche o citta' d'arte possono istituire, con deliberazione del consiglio, un'imposta di soggiorno a carico di coloro che alloggiano nelle strutture ricettive situate sul proprio territorio, da applicare, secondo criteri di gradualita' in proporzione al prezzo, sino a 5 euro per notte di soggiorno. Il relativo gettito e' destinato a finanziare interventi in materia di turismo, ivi compresi quelli a sostegno delle strutture ricettive, nonche' interventi di manutenzione, fruizione e recupero dei beni culturali ed ambientali locali e dei relativi servizi pubblici locali, nonche' i costi relativi al servizio di raccolta e smaltimento dei rifiuti. Il predetto gettito puo' essere destinato a finanziare anche iniziative in materia di sicurezza urbana da parte dei comuni, comprese l'assunzione a tempo determinato di personale della polizia locale e la corresponsione dei compensi relativi alle prestazioni di lavoro straordinario svolte dal medesimo personale anche in deroga alle limitazioni stabilite dalla legge e dai contratti collettivi e al vincolo di finanza pubblica di cui all'<ref eId="content__ref_153" href="/akn/it/act/decretoLegislativo/stato/2017-05-25/75/!main#art_23-com2">articolo 23, comma 2, del decreto legislativo 25 maggio 2017, n. 75</ref>, nonche' ai limiti di cui all'<ref eId="content__ref_154" href="/akn/it/act/legge/stato/2006-12-27/296/!main#art_1-com557">articolo 1, commi 557</ref>, <ref eId="content__ref_155" href="/akn/it/act/legge/stato/2006-12-27/296/!main#art_1-com557quater">557-quater</ref> e <ref eId="content__ref_156" href="/akn/it/act/legge/stato/2006-12-27/296/!main#art_1-com562">562, della legge 27 dicembre 2006, n. 296</ref>. Le assunzioni a tempo determinato sono effettuate in deroga ai limiti di spesa di cui all'<ref eId="content__ref_157" href="/akn/it/act/decretoLegge/stato/2010-05-31/78/!main#art_9-com28">articolo 9, comma 28, del decreto-legge 31 maggio 2010, n. 78</ref>, convertito, con modificazioni, dalla <ref eId="content__ref_158" href="/akn/it/act/legge/stato/2010-07-30/122/!main">legge 30 luglio 2010, n. 122</ref>, e, limitatamente agli enti di cui agli articoli 242, 243-bis e 244 del testo unico di cui al <ref eId="content__ref_159" href="/akn/it/act/decretoLegislativo/stato/2000-08-18/267/!main">decreto legislativo 18 agosto 2000, n. 267</ref>, previa autorizzazione della Commissione per la stabilita' finanziaria degli enti locali prevista dall'articolo 155, comma 1, lettera a), del medesimo testo unico, in deroga ai limiti di cui all'articolo 259, comma 6, del suddetto testo unico. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_4__para_1-bis">
+                    <num>1-bis.</num>
+                    <content>
+                        <p>Nei comuni capoluogo di provincia che, in base all'ultima rilevazione resa disponibile da parte delle amministrazioni pubbliche competenti per la raccolta e l'elaborazione di dati statistici, abbiano avuto presenze turistiche in numero venti volte superiore a quello dei residenti, l'imposta di cui al presente articolo puo' essere applicata fino all'importo massimo di cui all'<ref eId="content__ref_160" href="/akn/it/act/decretoLegge/stato/2010-05-31/78/!main#art_14-com16-lete">articolo 14, comma 16, lettera e), del decreto-legge 31 maggio 2010, n. 78</ref>, convertito, con modificazioni, dalla <ref eId="content__ref_161" href="/akn/it/act/legge/stato/2010-07-30/122/!main">legge 30 luglio 2010, n. 122</ref>. I predetti comuni devono fare riferimento ai dati pubblicati dall'ISTAT riguardanti le presenze turistiche medie registrate nel triennio precedente all'anno in cui viene deliberato l'aumento dell'imposta.
+Per il triennio 2023-2025 si considera la media delle presenze turistiche del triennio 2017-2019. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_4__para_1-ter">
+                    <num>1-ter.</num>
+                    <content>
+                        <p>Il gestore della struttura ricettiva e' responsabile del pagamento dell'imposta di soggiorno di cui al comma 1 e del contributo di soggiorno di cui all'<ref eId="content__ref_162" href="/akn/it/act/decretoLegge/stato/2010-05-31/78/!main#art_14-com16-lete">articolo 14, comma 16, lettera e), del decreto legge 31 maggio 2010, n. 78</ref>, convertito, con modificazioni, dalla <ref eId="content__ref_163" href="/akn/it/act/legge/stato/2010-07-30/122/!main">legge 30 luglio 2010, n. 122</ref>, con diritto di rivalsa sui soggetti passivi, della presentazione della dichiarazione, nonche' degli ulteriori adempimenti previsti dalla legge e dal regolamento comunale. La dichiarazione deve essere presentata cumulativamente ed esclusivamente in via telematica entro il 30 giugno dell'anno successivo a quello in cui si e' verificato il presupposto impositivo, secondo le modalita' approvate con decreto del Ministro dell'economia e delle finanze, sentita la Conferenza Stato-citta' ed autonomie locali, da emanare entro centottanta giorni dalla data di entrata in vigore della presente disposizione. La dichiarazione di cui al periodo precedente, relativa all'anno d'imposta 2020, deve essere presentata unitamente alla dichiarazione relativa all'anno d'imposta 2021. <ins eId="ins_3">((Per l'omessa presentazione della dichiarazione si applica la sanzione amministrativa del 100 per cento del tributo non versato e comunque non inferiore a 50 euro; per l'infedele dichiarazione si applica la sanzione amministrativa del 40 per cento del tributo non versato e comunque non inferiore a 50 euro))</ins>. (37) (39) <ins eId="ins_4">((48))</ins>
+                        </p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_4__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>Ferma restando la facolta' di disporre limitazioni alla circolazione nei centri abitati ai sensi dell'<ref eId="content__ref_164" href="/akn/it/act/decretoLegislativo/stato/1992-04-30/285/!main#art_7">articolo 7 del decreto legislativo 30 aprile 1992, n. 285</ref>, l'imposta di soggiorno puo' sostituire, in tutto o in parte, gli eventuali oneri imposti agli autobus turistici per la circolazione e la sosta nell'ambito del territorio comunale. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_4__para_3">
+                    <num>3.</num>
+                    <content>
+                        <p>Con regolamento da adottare entro sessanta giorni dalla data di entrata in vigore del presente decreto, ai sensi dell'<ref eId="content__ref_165" href="/akn/it/act/legge/stato/1988-08-23/400/!main#art_17-com1">articolo 17, comma 1, della legge 23 agosto 1988, n. 400</ref>, d'intesa con la Conferenza Stato-citta' ed autonomie locali, e' dettata la disciplina generale di attuazione dell'imposta di soggiorno. In conformita' con quanto stabilito nel predetto regolamento, i comuni, con proprio regolamento da adottare ai sensi dell'<ref eId="content__ref_166" href="/akn/it/act/decretoLegislativo/stato/1997-12-15/446/!main#art_52">articolo 52 del decreto legislativo 15 dicembre 1997, n. 446</ref>, sentite le associazioni maggiormente rappresentative dei titolari delle strutture ricettive, hanno la facolta' di disporre ulteriori modalita' applicative del tributo, nonche' di prevedere esenzioni e riduzioni per particolari fattispecie o per determinati periodi di tempo. Nel caso di mancata emanazione del regolamento previsto nel primo periodo del presente comma nel termine ivi indicato, i comuni possono comunque adottare gli atti previsti dal presente articolo. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_4__para_3-bis">
+                    <num>3-bis.</num>
+                    <content>
+                        <p>I comuni che hanno sede giuridica nelle isole minori e i comuni nel cui territorio insistono isole minori possono istituire, con regolamento da adottare ai sensi dell'<ref eId="content__ref_167" href="/akn/it/act/decretoLegislativo/stato/1997-12-15/446/!main#art_52">articolo 52 del decreto legislativo 15 dicembre 1997, n.446</ref>, e successive modificazioni, in alternativa all'imposta di soggiorno di cui al comma 1 del presente articolo, un contributo di sbarco, da applicare fino ad un massimo di euro 2,50, ai passeggeri che sbarcano sul territorio dell'isola minore, utilizzando vettori che forniscono collegamenti di linea o vettori aeronavali che svolgono servizio di trasporto di persone a fini commerciali, abilitati e autorizzati ad effettuare collegamenti verso l'isola. Il comune che ha sede giuridica in un'isola minore, e nel cui territorio insistono altre isole minori con centri abitati, destina il gettito del contributo per interventi nelle singole isole minori dell'arcipelago in proporzione agli sbarchi effettuati nelle medesime. Il contributo di sbarco e' riscosso, unitamente al prezzo del biglietto, da parte delle compagnie di navigazione e aeree o dei soggetti che svolgono servizio di trasporto di persone a fini commerciali, che sono responsabili del pagamento del contributo, con diritto di rivalsa sui soggetti passivi, della presentazione della dichiarazione e degli ulteriori adempimenti previsti dalla legge e dal regolamento comunale, ovvero con le diverse modalita' stabilite dal medesimo regolamento comunale, in relazione alle particolari modalita' di accesso alle isole. <ins eId="ins_5">((Per l'omessa presentazione della dichiarazione si applica la sanzione amministrativa del 100 per cento del tributo non versato e comunque non inferiore a 50 euro; per l'infedele dichiarazione si applica la sanzione amministrativa del 40 per cento del tributo non versato e comunque non inferiore a 50 euro.))</ins> Per tutto quanto non previsto dalle disposizioni del presente articolo si applica l'<ref eId="content__ref_168" href="/akn/it/act/legge/stato/2006-12-27/296/!main#art_1-com158">articolo 1, commi da 158</ref> <ref eId="content__ref_169" href="/akn/it/act/legge/stato/2006-12-27/296/!main#art_1-com170">a 170, della legge 27 dicembre 2006, n.296</ref>. Il contributo di sbarco non e' dovuto dai soggetti residenti nel comune, dai lavoratori, dagli studenti pendolari, nonche' dai componenti dei nuclei familiari dei soggetti che risultino aver pagato l'imposta municipale propria nel medesimo comune e che sono parificati ai residenti. I comuni possono prevedere nel regolamento modalita' applicative del contributo nonche' eventuali esenzioni e riduzioni per particolari fattispecie o per determinati periodi di tempo; possono altresi' prevedere un aumento del contributo fino ad un massimo di euro 5 in relazione a determinati periodi di tempo. I comuni possono altresi' prevedere un contributo fino ad un massimo di euro 5 in relazione all'accesso a zone disciplinate nella loro fruizione per motivi ambientali, in prossimita' di fenomeni attivi di origine vulcanica; in tal caso il contributo puo' essere riscosso dalle locali guide vulcanologiche regolarmente autorizzate o da altri soggetti individuati dall'amministrazione comunale con apposito avviso pubblico. Il gettito del contributo e' destinato a finanziare interventi di raccolta e di smaltimento dei rifiuti, gli interventi di recupero e salvaguardia ambientale nonche' interventi in materia di turismo, cultura, polizia locale e mobilita' nelle isole minori. (24) <ins eId="ins_6">((48))</ins>
+                        </p>
+                    </content>
+                </paragraph>
+                <paragraph>
+                    <content>
+                        <p>-------------</p>
+                        <p>AGGIORNAMENTO (24)</p>
+                        <p>
+ La <ref eId="170" href="/akn/it/act/legge/stato/2018-12-30/145/!main">L. 30 dicembre 2018, n. 145</ref> ha disposto (con l'art. 1, comma 1129) che "Il comune di Venezia e' autorizzato ad applicare, per l'accesso, con qualsiasi vettore, alla Citta' antica e alle altre isole minori della laguna, il contributo di cui all'<ref eId="171" href="/akn/it/act/decretoLegislativo/stato/2011-03-14/23/!main#art_4-com3bis">articolo 4, comma 3-bis, del decreto legislativo 14 marzo 2011, n. 23</ref>, alternativamente all'imposta di soggiorno di cui al comma 1 del medesimo articolo, entrambi fino all'importo massimo di cui all'<ref eId="172" href="/akn/it/act/decretoLegge/stato/2010-05-31/78/!main#art_14-com16-lete">articolo 14, comma 16, lettera e), del decreto-legge 31 maggio 2010, n. 78</ref>, convertito, con modificazioni, dalla <ref eId="173" href="/akn/it/act/legge/stato/2010-07-30/122/!main">legge 30 luglio 2010, n. 122</ref>". </p>
+                        <p>-------------</p>
+                        <p>AGGIORNAMENTO (37)</p>
+                        <p>
+ Il <ref eId="174" href="/akn/it/act/decretoLegge/stato/2021-10-21/146/!main">D.L. 21 ottobre 2021, n. 146</ref>, convertito con modificazioni, dalla <ref eId="175" href="/akn/it/act/legge/stato/2021-12-17/215/!main">L. 17 dicembre 2021, n. 215</ref>, ha disposto (con l'art. 5-quinquies, comma 1) che "Il <ref eId="176" href="/akn/it/act/decretoLegislativo/stato/2011-03-14/23/!main#art_4-com1ter">comma 1-ter dell'articolo 4 del decreto legislativo 14 marzo 2011, n. 23</ref>, ai sensi del quale si attribuisce la qualifica di responsabile del pagamento dell'imposta di soggiorno al gestore della struttura ricettiva con diritto di rivalsa sui soggetti passivi e si definisce la relativa disciplina sanzionatoria, si intende applicabile anche ai casi verificatisi prima del 19 maggio 2020." </p>
+                        <p>-------------</p>
+                        <p>AGGIORNAMENTO (39)</p>
+                        <p>
+ Il <ref eId="177" href="/akn/it/act/decretoLegge/stato/2022-06-21/73/!main">D.L. 21 giugno 2022, n. 73</ref>, ha disposto (con l'art. 3, comma 6) che "Il termine del 30 giugno previsto dagli <ref eId="178" href="/akn/it/act/decretoLegislativo/stato/2011-03-14/23/!main#art_4-com1ter">articoli 4, comma 1-ter, del decreto legislativo 14 marzo 2011, n. 23</ref>, e <ref eId="179" href="/akn/it/act/decretoLegge/stato/2017-04-24/50/!main#art_4-com5ter">4, comma 5-ter, del decreto-legge 24 aprile 2017, n. 50</ref>, convertito, con modificazioni, dalla <ref eId="180" href="/akn/it/act/legge/stato/2017-06-21/96/!main">legge 21 giugno 2017, n. 96</ref>, per la presentazione della dichiarazione dell'imposta di soggiorno per gli anni di imposta 2020 e 2021 e' differito al 30 settembre 2022". </p>
+                        <p>-------------</p>
+                        <p>AGGIORNAMENTO (48)</p>
+                        <p>
+ Il <ref eId="181" href="/akn/it/act/decretoLegislativo/stato/2026-08-07/147/!main">D.Lgs. 7 agosto 2026, n. 147</ref> ha disposto (con l'art. 12, comma 9) che "Le disposizioni di cui ai commi 4, 5, 6, 7 e 8 si applicano alle violazioni commesse a partire dal 1° gennaio 2027". </p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_5">
+                <num>Art. 5.</num>
+                <heading/>
+                <paragraph>
+                    <content>
+                        <p>
+                            <ins eId="ins_7">((ARTICOLO ABROGATO DAL D.L. 13 AGOSTO 2011, N. 138, CONVERTITO CON MODIFICAZIONI DALLA L. 14 SETTEMBRE 2011, N. 148))</ins>
+                            <ins eId="ins_8">((2))</ins>
+                        </p>
+                    </content>
+                </paragraph>
+                <paragraph>
+                    <content>
+                        <p>-------------</p>
+                        <p>AGGIORNAMENTO (2)</p>
+                        <p>
+ Il <ref eId="182" href="/akn/it/act/decretoLegge/stato/2011-08-13/138/!main">D.L. 13 agosto 2011, n. 138</ref>, convertito con modificazioni dalla <ref eId="183" href="/akn/it/act/legge/stato/2011-09-14/148/!main">L. 14 settembre 2011, n. 148</ref>, ha disposto (con l'art. 1, comma 11) che "sono fatte salve le deliberazioni dei comuni adottate nella vigenza del predetto articolo 5". </p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_6">
+                <num>Art. 6.</num>
+                <heading> Imposta di scopo</heading>
+                <paragraph eId="art_6__para_1">
+                    <num>1.</num>
+                    <list>
+                        <intro eId="art_6__para_1__intro_1">
+                            <p>Con regolamento da adottare ai sensi dell'articolo <ins eId="ins_9">((52 del decreto legislativo 15 dicembre 1997, n. 446, e successive modificazioni, i comuni, nella disciplina dell'imposta di scopo di cui all'articolo 1, comma 145, della legge 27 dicembre 2006, n. 296, possono anche))</ins> prevedere: 
+ </p>
+                        </intro>
+                        <point eId="art_6__para_1.__point_a">
+                            <num>a)</num>
+                            <content>
+                                <p>l'individuazione di opere pubbliche ulteriori rispetto a quelle indicate nell'articolo 1, comma 149, della citata <ref eId="content__ref_184" href="/akn/it/act/legge/stato/2006/296/!main">legge n. 296 del 2006</ref>; 
+</p>
+                            </content>
+                        </point>
+                        <point eId="art_6__para_1.__point_b">
+                            <num>b)</num>
+                            <content>
+                                <p>l'aumento, sino a dieci anni, della durata massima di applicazione dell'imposta stabilita dall'articolo 1, comma 147, della citata <ref eId="content__ref_185" href="/akn/it/act/legge/stato/2006/296/!main">legge n. 296 del 2006</ref>; 
+</p>
+                            </content>
+                        </point>
+                        <point eId="art_6__para_1.__point_c">
+                            <num>c)</num>
+                            <content>
+                                <p>la possibilita' che il gettito dell'imposta finanzi l'intero ammontare della spesa per l'opera pubblica da realizzare. 
+</p>
+                            </content>
+                        </point>
+                    </list>
+                </paragraph>
+                <paragraph>
+                    <content>
+                        <p>((2. A decorrere dall'applicazione dell'imposta municipale propria, in via sperimentale, di cui all'<ref eId="content__ref_186" href="/akn/it/act/decretoLegge/stato/2011-12-06/201/!main#art_13">articolo 13 del decreto-legge 6 dicembre 2011, n. 201</ref>, convertito, con modificazioni, dalla <ref eId="content__ref_187" href="/akn/it/act/legge/stato/2011-12-22/214/!main">legge 22 dicembre 2011, n. 214</ref>, e successive modificazioni, l'imposta di scopo si applica, o continua ad applicarsi se gia' istituita, con riferimento alla base imponibile e alla disciplina vigente per tale tributo. Il comune adotta i provvedimenti correttivi eventualmente necessari per assicurare il rispetto delle disposizioni di cui ai <ref eId="content__ref_188" href="/akn/it/act/legge/stato/2006-12-27/296/!main#art_1-com145">commi da 145</ref> <ref eId="content__ref_189" href="/akn/it/act/legge/stato/2006-12-27/296/!main#art_1-com151">a 151 dell'articolo 1 della legge 27 dicembre 2006, n. 296</ref>))</p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_7">
+                <num>Art. 7.</num>
+                <heading> Federalismo fiscale municipale</heading>
+                <paragraph eId="art_7__para_1">
+                    <num>1.</num>
+                    <list>
+                        <intro eId="art_7__para_1__intro_1">
+                            <p>In attuazione della citata <ref eId="content__ref_190" href="/akn/it/act/legge/stato/2009/42/!main">legge n. 42 del 2009</ref>, e successive modificazioni, per il finanziamento dei comuni, in sostituzione dei tributi indicati rispettivamente negli articoli 8, comma 1, e 11, comma 1, <ins eId="ins_11">((...))</ins> sono introdotte nell'ordinamento fiscale le seguenti due nuove forme di imposizione municipale: 
+ </p>
+                        </intro>
+                        <point eId="art_7__para_1.__point_a">
+                            <num>a)</num>
+                            <content>
+                                <p>una imposta municipale propria; 
+</p>
+                            </content>
+                        </point>
+                        <point eId="art_7__para_1.__point_b">
+                            <num>b)</num>
+                            <content>
+                                <p>una imposta municipale secondaria. 
+</p>
+                            </content>
+                        </point>
+                    </list>
+                </paragraph>
+                <paragraph eId="art_7__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>A decorrere dall'anno 2014, ai comuni e' attribuita una compartecipazione al gettito dei tributi nell'ipotesi di trasferimento immobiliare di cui all'articolo 10, pari al trenta per cento. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_7__para_3">
+                    <num>3.</num>
+                    <content>
+                        <p>Resta inoltre assegnato ai comuni il gettito dei tributi devoluto ai sensi dell'articolo 2, tenuto conto di quanto gia' attribuito ai sensi del comma 2 del presente articolo. 
+</p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_8">
+                <num>Art. 8.</num>
+                <heading> Imposta municipale propria</heading>
+                <paragraph eId="art_8__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>L'imposta municipale propria e' istituita, e sostituisce, per la componente immobiliare, l'imposta sul reddito delle persone fisiche e le relative addizionali dovute in relazione ai redditi fondiari relativi ai beni non locati, e l'imposta comunale sugli immobili, fatto salvo quanto disposto nel successivo articolo 9, comma 9, terzo periodo. Le disposizioni di cui al presente comma si applicano, dal periodo d'imposta 2014, anche all'imposta municipale immobiliare della provincia autonoma di Bolzano, istituita dalla <ref eId="content__ref_191" href="/akn/it/act/legge/provincia./2014-04-19/3/!main">legge provinciale 19 aprile 2014, n. 3</ref>, ed all'imposta immobiliare semplice della provincia autonoma di Trento, istituita dalla <ref eId="content__ref_192" href="/akn/it/act/legge/provincia./2014-12-30/14/!main">legge provinciale 30 dicembre 2014, n. 14</ref> <ins eId="ins_12">((, nonche', dal periodo d'imposta 2023, all'imposta locale immobiliare autonoma della regione Friuli Venezia Giulia, istituita dalla legge della regione Friuli Venezia Giulia 14 novembre 2022, n. 17))</ins>.(10) 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_8__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>COMMA ABROGATO DALLA <ref eId="content__ref_193" href="/akn/it/act/legge/stato/2019-12-27/160/!main">L. 27 DICEMBRE 2019, N. 160</ref>. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_8__para_3">
+                    <num>3.</num>
+                    <content>
+                        <p>LA <ref eId="content__ref_194" href="/akn/it/act/legge/stato/2019-12-27/160/!main">L. 27 DICEMBRE 2019, N. 160</ref> HA CONFERMATO L'ABROGAZIONE DEL PRESENTRE COMMA. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_8__para_4">
+                    <num>4.</num>
+                    <content>
+                        <p>LA <ref eId="content__ref_195" href="/akn/it/act/legge/stato/2019-12-27/160/!main">L. 27 DICEMBRE 2019, N. 160</ref> HA CONFERMATO L'ABROGAZIONE DEL PRESENTRE COMMA. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_8__para_5">
+                    <num>5.</num>
+                    <content>
+                        <p>LA <ref eId="content__ref_196" href="/akn/it/act/legge/stato/2019-12-27/160/!main">L. 27 DICEMBRE 2019, N. 160</ref> HA CONFERMATO L'ABROGAZIONE DEL PRESENTRE COMMA. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_8__para_6">
+                    <num>6.</num>
+                    <content>
+                        <p>LA <ref eId="content__ref_197" href="/akn/it/act/legge/stato/2019-12-27/160/!main">L. 27 DICEMBRE 2019, N. 160</ref> HA CONFERMATO L'ABROGAZIONE DEL PRESENTRE COMMA. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_8__para_7">
+                    <num>7.</num>
+                    <content>
+                        <p>LA <ref eId="content__ref_198" href="/akn/it/act/legge/stato/2019-12-27/160/!main">L. 27 DICEMBRE 2019, N. 160</ref> HA CONFERMATO L'ABROGAZIONE DEL PRESENTRE COMMA. 
+ 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph>
+                    <content>
+                        <p>------------</p>
+                        <p>AGGIORNAMENTO (10)</p>
+                        <p>
+ La <ref eId="199" href="/akn/it/act/legge/stato/2013-12-27/147/!main">L. 27 dicembre 2013, n. 147</ref>, ha disposto (con l'art. 1, comma 718) che "Le disposizioni del comma 717 hanno effetto a decorrere dal periodo d'imposta in corso al 31 dicembre 2013". </p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_9">
+                <num>Art. 9.</num>
+                <heading> Applicazione dell'imposta municipale propria</heading>
+                <paragraph eId="art_9__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>COMMA ABROGATO DALLA <ref eId="content__ref_200" href="/akn/it/act/legge/stato/2019-12-27/160/!main">L. 27 DICEMBRE 2019, N. 160</ref>. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_9__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>COMMA ABROGATO DALLA <ref eId="content__ref_201" href="/akn/it/act/legge/stato/2019-12-27/160/!main">L. 27 DICEMBRE 2019, N. 160</ref>. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_9__para_3">
+                    <num>3.</num>
+                    <content>
+                        <p>COMMA ABROGATO DALLA <ref eId="content__ref_202" href="/akn/it/act/legge/stato/2019-12-27/160/!main">L. 27 DICEMBRE 2019, N. 160</ref>. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_9__para_4">
+                    <num>4.</num>
+                    <content>
+                        <p>LA <ref eId="content__ref_203" href="/akn/it/act/legge/stato/2019-12-27/160/!main">L. 27 DICEMBRE 2019, N. 160</ref> HA CONFERMATO L'ABROGAZIONE DEL PRESENTRE COMMA. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_9__para_5">
+                    <num>5.</num>
+                    <content>
+                        <p>COMMA ABROGATO DALLA <ref eId="content__ref_204" href="/akn/it/act/legge/stato/2019-12-27/160/!main">L. 27 DICEMBRE 2019, N. 160</ref>. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_9__para_6">
+                    <num>6.</num>
+                    <content>
+                        <p>COMMA ABROGATO DALLA <ref eId="content__ref_205" href="/akn/it/act/legge/stato/2019-12-27/160/!main">L. 27 DICEMBRE 2019, N. 160</ref>. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_9__para_7">
+                    <num>7.</num>
+                    <content>
+                        <p>COMMA ABROGATO DALLA <ref eId="content__ref_206" href="/akn/it/act/legge/stato/2019-12-27/160/!main">L. 27 DICEMBRE 2019, N. 160</ref>. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_9__para_8">
+                    <num>8.</num>
+                    <content>
+                        <p>COMMA ABROGATO DALLA <ref eId="content__ref_207" href="/akn/it/act/legge/stato/2019-12-27/160/!main">L. 27 DICEMBRE 2019, N. 160</ref>. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_9__para_9">
+                    <num>9.</num>
+                    <content>
+                        <p>Il reddito agrario di cui all'articolo 32 del citato testo unico di cui al <ref eId="content__ref_208" href="/akn/it/act/decretoDelPresidenteDellaRepubblica/stato/1986/917/!main">decreto del Presidente della Repubblica n. 917 del 1986</ref>, i redditi fondiari diversi da quelli cui si applica la cedolare secca di cui all'articolo 3, i redditi derivanti dagli immobili non produttivi di reddito fondiario ai sensi dell'articolo 43 del citato testo unico di cui al <ref eId="content__ref_209" href="/akn/it/act/decretoDelPresidenteDellaRepubblica/stato/1986/917/!main">decreto del Presidente della Repubblica n. 917 del 1986</ref>, e dagli immobili posseduti dai soggetti passivi dell'imposta sul reddito delle societa', continuano ad essere assoggettati alle ordinarie imposte erariali sui redditi. Sono comunque assoggettati alle imposte sui redditi ed alle relative addizionali, ove dovute, gli immobili esenti dall'imposta municipale propria. Fermo restando quanto previsto dai periodi precedenti, il reddito degli immobili ad uso abitativo non locati situati nello stesso comune nel quale si trova l'immobile adibito ad abitazione principale, assoggettati all'imposta municipale propria, concorre alla formazione della base imponibile dell'imposta sul reddito delle persone fisiche e delle relative addizionali nella misura del cinquanta per cento. (10) <ins eId="ins_13">((42))</ins>
+                        </p>
+                    </content>
+                </paragraph>
+                <paragraph>
+                    <content>
+                        <p>------------</p>
+                        <p>AGGIORNAMENTO (10)</p>
+                        <p>
+ La <ref eId="210" href="/akn/it/act/legge/stato/2013-12-27/147/!main">L. 27 dicembre 2013, n. 147</ref>, ha disposto (con l'art. 1, comma 718) che "Le disposizioni del comma 717 hanno effetto a decorrere dal periodo d'imposta in corso al 31 dicembre 2013". </p>
+                        <p>---------------</p>
+                        <p>AGGIORNAMENTO (42)</p>
+                        <p>
+ La Corte Costituzionale, con sentenza 5 marzo - 18 aprile 2024, n. 60 (in G.U. 1ª s.s. 24/04/2024 n. 17), ha dichiarato "l'illegittimita' costituzionale dell'<ref eId="211" href="/akn/it/act/decretoLegislativo/stato/2011-03-14/23/!main#art_9-com1">art. 9, comma 1, del decreto legislativo 14 marzo 2011, n. 23</ref> (Disposizioni in materia di federalismo Fiscale Municipale), nel testo applicabile ratione temporis, nella parte in cui non prevede che non siano soggetti all'imposta municipale propria, per il periodo dell'anno durante il quale sussistono le condizioni prescritte, gli immobili non utilizzabili ne' disponibili, per i quali sia stata presentata denuncia all'autorita' giudiziaria in relazione ai reati di cui agli artt. 614, secondo comma, o 633 del <ref eId="212" href="/akn/it/act/regioDecreto/stato/1930-10-19/1398/!main">codice penale</ref> o per la cui occupazione abusiva sia stata presentata denuncia o iniziata azione giudiziaria penale". </p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_10">
+                <num>Art. 10.</num>
+                <heading> Applicazione dei tributi nell'ipotesi di trasferimento immobiliare </heading>
+                <paragraph eId="art_10__para_1">
+                    <num>1.</num>
+                    <list>
+                        <intro eId="art_10__para_1__intro_1">
+                            <p>All'articolo 1 della tariffa, parte prima, allegata al citato testo unico di cui al <ref eId="content__ref_213" href="/akn/it/act/decretoDelPresidenteDellaRepubblica/stato/1986/131/!main">decreto del Presidente della Repubblica n. 131 del 1986</ref>, sono apportate le seguenti modificazioni: 
+ </p>
+                        </intro>
+                        <point eId="art_10__para_1.__point_a">
+                            <num>a)</num>
+                            <content>
+                                <p>il comma 1 e' sostituito dal seguente: 
+ 
+
+«</p>
+                                <table>
+                                    <tr>
+                                        <th>
+                                            <p>1. Atti  traslativi  a  titolo  oneroso  della proprieta'  di  beni  immobili  in  genere  e atti traslativi o costitutivi  di diritti reali immobiliari  di godimento, compresi la rinuncia pura e semplice agli stessi, i provvedimenti di espropriazione per pubblica utilita' e i trasferi- menti coattivi </p>
+                                        </th>
+                                        <th>
+                                            <p>     9 per cento </p>
+                                        </th>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <p>Se il trasferimento ha per oggetto case di abitazione, ad eccezione di quelle di categoria  catastale  A1, A8  e A9 , ove ricorrano le condizioni di cui alla nota II-bis) </p>
+                                        </td>
+                                        <td>
+                                            <p>   2 per cento </p>
+                                        </td>
+                                    </tr>
+                                </table>
+                                <p>
+»
+ 
+</p>
+                            </content>
+                        </point>
+                        <point eId="art_10__para_1.__point_b">
+                            <num>b)</num>
+                            <content>
+                                <p>sono abrogate le note del predetto articolo 1, ad eccezione della nota II-bis); 
+</p>
+                            </content>
+                        </point>
+                        <point eId="art_10__para_1.__point_c">
+                            <num>c)</num>
+                            <content>
+                                <p>nella nota II-bis) dell'articolo 1, le parole: «dell'aliquota del 3 per cento», sono sostituite dalle seguenti: «dell'aliquota del 2 per cento». 
+</p>
+                            </content>
+                        </point>
+                    </list>
+                </paragraph>
+                <paragraph eId="art_10__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>Nei casi di cui al comma 1, l'imposta, comunque, non puo' essere inferiore a 1.000 euro. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_10__para_3">
+                    <num>3.</num>
+                    <content>
+                        <p>Gli atti assoggettati all'imposta di cui ai commi 1 e 2 e tutti gli atti e le formalita' direttamente conseguenti posti in essere per effettuare gli adempimenti presso il catasto ed i registri immobiliari sono esenti dall'imposta di bollo, dai tributi speciali catastali e dalle tasse ipotecarie e sono soggetti a ciascuna delle imposte ipotecaria e catastale nella misura fissa di euro cinquanta. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_10__para_4">
+                    <num>4.</num>
+                    <content>
+                        <p>In relazione agli atti di cui ai commi 1 e 2 sono soppresse tutte le esenzioni e le agevolazioni tributarie, anche se previste in leggi speciali ad eccezione delle esenzioni di cui agli articoli 19 e 20 dell'Accordo tra la Repubblica italiana e il BIE sulle misure necessarie per facilitare la partecipazione all'Esposizione universale di Milano 2015, ratificato con <ref eId="content__ref_214" href="/akn/it/act/legge/stato/2013-01-14/3/!main">legge 14 gennaio 2013, n. 3</ref>, ad eccezione delle disposizioni di cui all'<ref eId="content__ref_215" href="/akn/it/act/decretoLegge/stato/2009-12-30/194/!main#art_2-com4bis">articolo 2, comma 4-bis, del decreto-legge 30 dicembre 2009, n. 194</ref>, convertito, con modificazioni, dalla <ref eId="content__ref_216" href="/akn/it/act/legge/stato/2010-02-26/25/!main">legge 26 febbraio 2010, n. 25</ref>, e delle disposizioni di cui all'<ref eId="content__ref_217" href="/akn/it/act/legge/stato/1981-12-01/692/!main#art_2">articolo 2 della legge 1º dicembre 1981, n. 692</ref>, e all'<ref eId="content__ref_218" href="/akn/it/act/legge/stato/1927-06-16/1766/!main#art_40">articolo 40 della legge 16 giugno 1927, n. 1766</ref>. E' altresi' esclusa la soppressione delle esenzioni e delle agevolazioni tributarie riferite agli atti di cui ai commi 1 e 2 aventi ad oggetto immobili pubblici interessati da operazioni di permuta, dalle procedure di cui agli <ref eId="content__ref_219" href="/akn/it/act/decretoLegge/stato/2001-09-25/351/!main#art_2">articoli 2</ref>, <ref eId="content__ref_220" href="/akn/it/act/decretoLegge/stato/2001-09-25/351/!main#art_3">3</ref>, <ref eId="content__ref_221" href="/akn/it/act/decretoLegge/stato/2001-09-25/351/!main#art_3ter">3-ter</ref> e <ref eId="content__ref_222" href="/akn/it/act/decretoLegge/stato/2001-09-25/351/!main#art_4">4 del decreto-legge 25 settembre 2001, n. 351</ref>, convertito, con modificazioni, dalla <ref eId="content__ref_223" href="/akn/it/act/legge/stato/2001-11-23/410/!main">legge 23 novembre 2001, n. 410</ref>, e successive modificazioni, all'<ref eId="content__ref_224" href="/akn/it/act/decretoLegge/stato/2005-09-30/203/!main#art_11quinquies">articolo 11-quinquies del decreto-legge 30 settembre 2005, n. 203</ref>, convertito, con modificazioni, dalla <ref eId="content__ref_225" href="/akn/it/act/legge/stato/2005-12-02/248/!main">legge 2 dicembre 2005, n. 248</ref>, e successive modificazioni, e agli <ref eId="content__ref_226" href="/akn/it/act/decretoLegge/stato/2011-07-06/98/!main#art_33">articoli 33</ref> e <ref eId="content__ref_227" href="/akn/it/act/decretoLegge/stato/2011-07-06/98/!main#art_33bis">33-bis del decreto-legge 6 luglio 2011, n. 98</ref>, convertito, con modificazioni, dalla <ref eId="content__ref_228" href="/akn/it/act/legge/stato/2011-07-15/111/!main">legge 15 luglio 2011, n. 111</ref>, e successive modificazioni, e all'<ref eId="content__ref_229" href="/akn/it/act/decretoDelPresidenteDellaRepubblica/stato/1973-09-29/601/!main#art_32">articolo 32 del decreto del Presidente della Repubblica 29 settembre 1973, n. 601</ref> <ins eId="ins_14">((, e delle disposizioni di cui all'articolo 9, secondo comma, del decreto del Presidente della Repubblica 29 settembre 1973, n. 601))</ins>. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_10__para_5">
+                    <num>5.</num>
+                    <content>
+                        <p>Le disposizioni del presente articolo si applicano a decorrere dal 1° gennaio 2014. 
+</p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_11">
+                <num>Art. 11.</num>
+                <heading/>
+                <paragraph>
+                    <content>
+                        <p>
+                            <ins eId="ins_15">((ARTICOLO ABROGATO DALLA L. 28 DICEMBRE 2015, N. 208))</ins>
+                        </p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_12">
+                <num>Art. 12.</num>
+                <heading> Misure in materia di finanza pubblica</heading>
+                <paragraph eId="art_12__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>L'autonomia finanziaria dei comuni deve essere compatibile con gli impegni finanziari assunti con il patto di stabilita' e crescita. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_12__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>In ogni caso, dall'attuazione dei decreti legislativi di cui alla citata <ref eId="content__ref_230" href="/akn/it/act/legge/stato/2009/42/!main">legge n. 42 del 2009</ref>, e successive modificazioni, non puo' derivare, anche nel corso della fase transitoria, alcun aumento del prelievo fiscale complessivo a carico dei contribuenti. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_12__para_3">
+                    <num>3.</num>
+                    <content>
+                        <p>In caso di trasferimento di ulteriori funzioni ai comuni, ai sensi dell'<ref eId="content__ref_231" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_118">articolo 118 della Costituzione</ref>, secondo le modalita' di cui all'<ref eId="content__ref_232" href="/akn/it/act/legge/stato/2003-06-05/131/!main#art_7">articolo 7 della legge 5 giugno 2003, n. 131</ref>, e' assicurato al complesso degli enti l'integrale finanziamento di tali funzioni, ove non si sia provveduto contestualmente al finanziamento e al trasferimento. 
+</p>
+                    </content>
+                </paragraph>
+                <section>
+                    <content>
+                        <p>
+                            <authorialNote eId="authorialNote_2" placement="bottom">
+                                <p> Note all'art. 12: 
+ Si riporta il testo dell'<ref eId="content__ref_233" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_118">art. 118 della Costituzione</ref>: 
+ "Art. 118. Le funzioni amministrative sono attribuite ai Comuni salvo che, per assicurarne l'esercizio unitario, siano conferite a Province, Citta' metropolitane, Regioni e Stato, sulla base dei principi di sussidiarieta', differenziazione ed adeguatezza. 
+ I Comuni, le Province e le Citta' metropolitane sono titolari di funzioni amministrative proprie e di quelle conferite con legge statale o regionale, secondo le rispettive competenze. 
+ La legge statale disciplina forme di coordinamento fra Stato e Regioni nelle materie di cui alle lettere b) e h) del secondo comma dell'articolo 117, e disciplina inoltre forme di intesa e coordinamento nella materia della tutela dei beni culturali. 
+ Stato, Regioni, Citta' metropolitane, Province e Comuni favoriscono l'autonoma iniziativa dei cittadini, singoli e associati, per lo svolgimento di attivita' di interesse generale, sulla base del principio di sussidiarieta'." 
+ Si riporta il testo dell'<ref eId="content__ref_234" href="/akn/it/act/legge/stato/2003-06-05/131/!main#art_7">art. 7 della legge 5 giugno 2003, n. 131</ref> (Disposizioni per l'adeguamento dell'ordinamento della Repubblica alla <ref eId="content__ref_235" href="/akn/it/act/legge.costituzionale/stato/2001-10-18/3/!main">L.Cost. 18 ottobre 2001, n. 3</ref>): 
+ "Art. 7. Attuazione dell'<ref eId="content__ref_236" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_118">articolo 118 della Costituzione</ref> in materia di esercizio delle funzioni amministrative. 
+ 1. Lo Stato e le Regioni, secondo le rispettive competenze, provvedono a conferire le funzioni amministrative da loro esercitate alla data di entrata in vigore della presente legge, sulla base dei principi di sussidiarieta', differenziazione e adeguatezza, attribuendo a Province, Citta' metropolitane, Regioni e Stato soltanto quelle di cui occorra assicurare l'unitarieta' di esercizio, per motivi di buon andamento, efficienza o efficacia dell'azione amministrativa ovvero per motivi funzionali o economici o per esigenze di programmazione o di omogeneita' territoriale, nel rispetto, anche ai fini dell'assegnazione di ulteriori funzioni, delle attribuzioni degli enti di autonomia funzionale, anche nei settori della promozione dello sviluppo economico e della gestione dei servizi. Stato, Regioni, Citta' metropolitane, Province, Comuni e Comunita' montane favoriscono l'autonoma iniziativa dei cittadini, singoli o associati, per lo svolgimento di attivita' di interesse generale, sulla base del principio di sussidiarieta'. In ogni caso, quando sono impiegate risorse pubbliche, si applica l'<ref eId="content__ref_237" href="/akn/it/act/legge/stato/1990-08-07/241/!main#art_12">articolo 12 della legge 7 agosto 1990, n. 241</ref>. Tutte le altre funzioni amministrative non diversamente attribuite spettano ai Comuni, che le esercitano in forma singola o associata, anche mediante le Comunita' montane e le unioni dei Comuni. 
+ 2. Per le finalita' di cui al comma 1, e comunque ai fini del trasferimento delle occorrenti risorse, sulla base degli accordi con le Regioni e le autonomie locali, da concludere in sede di Conferenza unificata, diretti in particolare all'individuazione dei beni e delle risorse finanziarie, umane, strumentali e organizzative necessarie per l'esercizio delle funzioni e dei compiti da conferire, il Governo, su proposta del Ministro per gli affari regionali, di concerto con il Ministro dell'economia e delle finanze, sentiti i Ministri interessati, presenta al Parlamento uno o piu' disegni di legge collegati, ai sensi dell'<ref eId="content__ref_238" href="/akn/it/act/legge/stato/1978-08-05/468/!main#art_3-com4">articolo 3, comma 4, della legge 5 agosto 1978, n. 468</ref>, e successive modificazioni, alla manovra finanziaria annuale, per il recepimento dei suddetti accordi. Ciascuno dei predetti disegni di legge deve essere corredato da idonea relazione tecnica e non deve recare oneri aggiuntivi a carico della finanza pubblica. Le disposizioni di cui al presente comma si applicano fino alla data di entrata in vigore delle norme relative al nuovo sistema finanziario in attuazione dell'articolo 119 della Costituzione. 
+ 3. Sulla base dei medesimi accordi e nelle more dell'approvazione dei disegni di legge di cui al comma 2, lo Stato puo' avviare i trasferimenti dei suddetti beni e risorse secondo principi di invarianza di spesa e con le modalita' previste al numero 4) del punto II dell'Acc. 20 giugno 2002, recante intesa interistituzionale tra Stato, regioni ed enti locali, pubblicato nella Gazzetta Ufficiale n. 159 del 9 luglio 2002. A tale fine si provvede mediante uno o piu' decreti del Presidente del Consiglio dei ministri, tenendo conto delle previsioni di spesa risultanti dal bilancio dello Stato e del patto di stabilita'. Si applicano, in quanto compatibili, gli articoli 3, 7, commi 8, 9, 10 e 11, e 8 del <ref eId="content__ref_239" href="/akn/it/act/decretoLegislativo/stato/1998-03-31/112/!main">decreto legislativo 31 marzo 1998, n. 112</ref>. Gli schemi di decreto, ciascuno dei quali deve essere corredato di idonea relazione tecnica, sono trasmessi alle Camere per l'acquisizione del parere da parte delle Commissioni parlamentari competenti per materia e per le conseguenze di carattere finanziario, da rendere entro trenta giorni dall'assegnazione. 
+ 4. Le Commissioni possono chiedere ai Presidenti delle Camere una proroga di venti giorni per l'espressione del parere, qualora cio' si renda necessario per la complessita' della materia o per il numero degli schemi di decreto trasmessi nello stesso periodo all'esame delle Commissioni. Qualora sia concessa, ai sensi del presente comma, la proroga del termine per l'espressione del parere, i termini per l'adozione dei decreti sono prorogati di venti giorni. Decorso il termine di cui al comma 3, ovvero quello prorogato ai sensi del presente comma, senza che le Commissioni abbiano espresso i pareri di rispettiva competenza, i decreti possono comunque essere adottati. I decreti sono adottati con il concerto del Ministro dell'economia e delle finanze e devono conformarsi ai pareri delle Commissioni parlamentari competenti per le conseguenze di carattere finanziario nelle parti in cui essi formulano identiche condizioni. 
+ 5. Nell'adozione dei decreti, si tiene conto delle indicazioni contenute nel Documento di programmazione economico-finanziaria, come approvato dalle risoluzioni parlamentari. Dalla data di entrata in vigore dei suddetti decreti o da quella diversa indicata negli stessi, le Regioni o gli enti locali possono provvedere all'esercizio delle funzioni relative ai beni e alle risorse trasferite.
+ Tali decreti si applicano fino alla data di entrata in vigore delle leggi di cui al comma 2. 
+ 6. Fino alla data di entrata in vigore dei provvedimenti previsti dal presente articolo, le funzioni amministrative continuano ad essere esercitate secondo le attribuzioni stabilite dalle disposizioni vigenti, fatti salvi gli effetti di eventuali pronunce della Corte costituzionale. 
+ 7. La Corte dei conti, ai fini del coordinamento della finanza pubblica, verifica il rispetto degli equilibri di bilancio da parte di Comuni, Province, Citta' metropolitane e Regioni, in relazione al patto di stabilita' interno ed ai vincoli derivanti dall'appartenenza dell'Italia all'Unione europea. Le sezioni regionali di controllo della Corte dei conti verificano, nel rispetto della natura collaborativa del controllo sulla gestione, il perseguimento degli obiettivi posti dalle leggi statali o regionali di principio e di programma, secondo la rispettiva competenza, nonche' la sana gestione finanziaria degli enti locali ed il funzionamento dei controlli interni e riferiscono sugli esiti delle verifiche esclusivamente ai consigli degli enti controllati, salvo quanto disposto dal terzo periodo del presente comma. Nelle relazioni al Parlamento di cui all'<ref eId="content__ref_240" href="/akn/it/act/legge/stato/1994-01-14/20/!main#art_3-com6">articolo 3, comma 6, della legge 14 gennaio 1994, n. 20</ref>, e successive modificazioni, e all'<ref eId="content__ref_241" href="/akn/it/act/decretoLegge/stato/1981-12-22/786/!main#art_13">articolo 13 del decreto-legge 22 dicembre 1981, n. 786</ref>, convertito, con modificazioni, dalla <ref eId="content__ref_242" href="/akn/it/act/legge/stato/1982-02-26/51/!main">legge 26 febbraio 1982, n. 51</ref>, e successive modificazioni, la Corte dei conti riferisce anche sulla base dei dati e delle informazioni raccolti dalle sezioni regionali di controllo. Resta ferma la potesta' delle Regioni a statuto speciale, nell'esercizio della loro competenza, di adottare particolari discipline nel rispetto delle suddette finalita'. Per la determinazione dei parametri di gestione relativa al controllo interno, la Corte dei conti si avvale anche degli studi condotti in materia dal Ministero dell'interno. 
+ 8. Le Regioni possono richiedere ulteriori forme di collaborazione alle sezioni regionali di controllo della Corte dei conti ai fini della regolare gestione finanziaria e dell'efficienza ed efficacia dell'azione amministrativa, nonche' pareri in materia di contabilita' pubblica.
+ Analoghe richieste possono essere formulate, di norma tramite il Consiglio delle autonomie locali, se istituito, anche da Comuni, Province e Citta' metropolitane. 
+ 8-bis. Le sezioni regionali di controllo della Corte dei conti possono essere integrate, senza nuovi o maggiori oneri per la finanza pubblica, da due componenti designati, salva diversa previsione dello statuto della Regione, rispettivamente dal Consiglio regionale e dal Consiglio delle autonomie locali oppure, ove tale organo non sia stato istituito, dal Presidente del Consiglio regionale su indicazione delle associazioni rappresentative dei Comuni e delle Province a livello regionale. I predetti componenti sono scelti tra persone che, per gli studi compiuti e le esperienze professionali acquisite, sono particolarmente esperte nelle materie aziendalistiche, economiche, finanziarie, giuridiche e contabili; i medesimi durano in carica cinque anni e non sono riconfermabili. Lo status dei predetti componenti e' equiparato a tutti gli effetti, per la durata dell'incarico, a quello dei consiglieri della Corte dei conti, con oneri finanziari a carico della Regione. La nomina e' effettuata con decreto del Presidente della Repubblica, con le modalita' previste dal secondo comma dell'articolo unico del <ref eId="content__ref_243" href="/akn/it/act/decretoDelPresidenteDellaRepubblica/stato/1977-07-08/385/!main">decreto del Presidente della Repubblica 8 luglio 1977, n. 385</ref>. 
+ 9." 
+</p>
+                            </authorialNote>
+                        </p>
+                    </content>
+                </section>
+            </article>
+            <article eId="art_13">
+                <num>Art. 13.</num>
+                <heading> Fondo perequativo per comuni e province</heading>
+                <paragraph eId="art_13__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>Per il finanziamento delle spese dei comuni e delle province, successivo alla determinazione dei fabbisogni standard collegati alle spese per le funzioni fondamentali, e' istituito nel bilancio dello Stato un fondo perequativo, con indicazione separata degli stanziamenti per i comuni e degli stanziamenti per le province, a titolo di concorso per il finanziamento delle funzioni da loro svolte. Previa intesa sancita in sede di Conferenza Stato-citta' ed autonomie locali, con decreto del Presidente del Consiglio dei ministri, su proposta del Ministro per i rapporti con le regioni e per la coesione territoriale e del Ministro dell'interno, di concerto con il Ministro dell'economia e delle finanze, sono stabilite, salvaguardando la neutralita' finanziaria per il bilancio dello Stato e in conformita' con l'<ref eId="content__ref_244" href="/akn/it/act/legge/stato/2009-05-05/42/!main#art_13">articolo 13 della legge 5 maggio 2009, n. 42</ref>, le modalita' di alimentazione e di riparto del fondo. Il fondo perequativo a favore dei comuni e' alimentato da quote del gettito dei tributi di cui all'articolo 2, commi 1 e 2, e dalla compartecipazione prevista dall'articolo 7, comma 2. Tale fondo e' articolato in due componenti, la prima delle quali riguarda le funzioni fondamentali dei comuni, la seconda le funzioni non fondamentali. Le predette quote sono divise in corrispondenza della determinazione dei fabbisogni standard relativi alle funzioni fondamentali e riviste in funzione della loro dinamica. 
+</p>
+                    </content>
+                </paragraph>
+                <section>
+                    <content>
+                        <p>
+                            <authorialNote eId="authorialNote_3" placement="bottom">
+                                <p> Note all'art. 13: 
+ Per il riferimento al testo dell'art. 13 della citata <ref eId="content__ref_245" href="/akn/it/act/legge/stato/2009/42/!main">legge n. 42 del 2009</ref> si veda nelle note alle premesse. 
+</p>
+                            </authorialNote>
+                        </p>
+                    </content>
+                </section>
+            </article>
+            <article eId="art_14">
+                <num>Art. 14.</num>
+                <heading>Ambito di applicazione del decreto legislativo, regolazioni finanziarie e norme transitorie</heading>
+                <paragraph eId="art_14__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>L'imposta municipale propria relativa agli immobili strumentali e' deducibile ai fini della determinazione del reddito di impresa e del reddito derivante dall'esercizio di arti e professioni. La medesima imposta e' indeducibile ai fini dell'imposta regionale sulle attivita' produttive. Le disposizioni di cui al presente comma si applicano anche all'imposta municipale immobiliare (IMI) della provincia autonoma di Bolzano, istituita con <ref eId="content__ref_246" href="/akn/it/act/legge/provincia./2014-04-23/3/!main">legge provinciale 23 aprile 2014, n. 3</ref>, e all'imposta immobiliare semplice (IMIS) della provincia autonoma di Trento, istituita con <ref eId="content__ref_247" href="/akn/it/act/legge/provincia./2014-12-30/14/!main">legge provinciale 30 dicembre 2014, n. 14</ref>. (10) (20) (25) <ins eId="ins_16">((34))</ins>
+                        </p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_14__para_2">
+                    <num>2.</num>
+                    <list>
+                        <intro eId="art_14__para_2__intro_1">
+                            <p>Al fine di assicurare la neutralita' finanziaria del presente decreto, nei confronti delle regioni a statuto speciale il presente decreto si applica nel rispetto dei rispettivi statuti e in conformita' con le procedure previste dall'articolo 27 della citata <ref eId="content__ref_248" href="/akn/it/act/legge/stato/2009/42/!main">legge n. 42 del 2009</ref>, e in particolare: 
+ </p>
+                        </intro>
+                        <point eId="art_14__para_2.__point_a">
+                            <num>a)</num>
+                            <content>
+                                <p>nei casi in cui, in base alla legislazione vigente, alle regioni a statuto speciale spetta una compartecipazione al gettito dell'imposta sul reddito delle persone fisiche ovvero al gettito degli altri tributi erariali, questa si intende riferita anche al gettito della cedolare secca di cui all'articolo 3; 
+</p>
+                            </content>
+                        </point>
+                        <point eId="art_14__para_2.__point_b">
+                            <num>b)</num>
+                            <content>
+                                <p>sono stabilite la decorrenza e le modalita' di applicazione delle disposizioni di cui all'articolo 2 nei confronti dei comuni ubicati nelle regioni a statuto speciale, nonche' le percentuali delle compartecipazioni di cui alla lettera a); con riferimento all'imposta municipale propria di cui all'articolo 8 si tiene conto anche dei tributi da essa sostituiti. 
+</p>
+                            </content>
+                        </point>
+                    </list>
+                </paragraph>
+                <paragraph eId="art_14__para_3">
+                    <num>3.</num>
+                    <content>
+                        <p>Nelle regioni a statuto speciale e nelle province autonome che esercitano le funzioni in materia di finanza locale, le modalita' di applicazione delle disposizioni relative alle imposte comunali istituite con il presente decreto sono stabilite dalle predette autonomie speciali in conformita' con i rispettivi statuti e le relative norme di attuazione; per gli enti locali ubicati nelle medesime regioni e province autonome non trova applicazione quanto previsto dall'articolo 2, commi da 1 a 8; alle predette regioni e province autonome spettano le devoluzioni e le compartecipazioni al gettito delle entrate tributarie erariali previste dal presente decreto nelle misure e con le modalita' definite dai rispettivi statuti speciali e dalle relative norme di attuazione per i medesimi tributi erariali o per quelli da essi sostituiti. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_14__para_4">
+                    <num>4.</num>
+                    <content>
+                        <p>Il presente decreto legislativo concorre ad assicurare, in prima applicazione della citata <ref eId="content__ref_249" href="/akn/it/act/legge/stato/2009/42/!main">legge n. 42 del 2009</ref>, e successive modificazioni, e in via transitoria, l'autonomia di entrata dei comuni. Gli elementi informativi necessari all'attuazione del presente decreto sono acquisiti alla banca dati unitaria delle pubbliche amministrazioni di cui all'articolo 13 della citata <ref eId="content__ref_250" href="/akn/it/act/legge/stato/2009/196/!main">legge n. 196 del 2009</ref>, nonche' alla banca dati di cui all'articolo 5, comma 1, lettera g), della citata <ref eId="content__ref_251" href="/akn/it/act/legge/stato/2009/42/!main">legge n. 42 del 2009</ref>. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_14__para_5">
+                    <num>5.</num>
+                    <content>
+                        <p>In coerenza con quanto stabilito con la decisione di finanza pubblica di cui all'articolo 10 della citata <ref eId="content__ref_252" href="/akn/it/act/legge/stato/2009/196/!main">legge n. 196 del 2009</ref>, in materia di limite massimo della pressione fiscale complessiva, la Conferenza permanente per il coordinamento della finanza pubblica, avvalendosi della Commissione tecnica paritetica per l'attuazione del federalismo fiscale, monitora gli effetti finanziari del presente decreto legislativo al fine di garantire il rispetto del predetto limite, anche con riferimento alle tariffe, e propone al Governo le eventuali misure correttive. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_14__para_6">
+                    <num>6.</num>
+                    <content>
+                        <p>E' confermata la potesta' regolamentare in materia di entrate degli enti locali di cui all'articolo 52 del citato <ref eId="content__ref_253" href="/akn/it/act/decretoLegislativo/stato/1997/446/!main">decreto legislativo n. 446 del 1997</ref> anche per i nuovi tributi previsti dal presente provvedimento. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_14__para_7">
+                    <num>7.</num>
+                    <content>
+                        <p>COMMA ABROGATO DAL <ref eId="content__ref_254" href="/akn/it/act/decretoLegge/stato/2011-12-06/201/!main">D.L. 6 DICEMBRE 2011, N. 201</ref>, CONVERTITO CON MODIFICAZIONI DALLA <ref eId="content__ref_255" href="/akn/it/act/legge/stato/2011-12-22/214/!main">L. 22 DICEMBRE 2011, N. 214</ref>. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_14__para_8">
+                    <num>8.</num>
+                    <content>
+                        <p>A decorrere dall'anno 2011, le delibere di variazione dell'addizionale comunale all'imposta sul reddito delle persone fisiche hanno effetto dal 1° gennaio dell'anno di pubblicazione sul sito informatico di cui all'articolo 1, comma 3, del citato <ref eId="content__ref_256" href="/akn/it/act/decretoLegislativo/stato/1998/360/!main">decreto legislativo n. 360 del 1998</ref>, a condizione che detta pubblicazione avvenga entro il 20 dicembre dell'anno a cui la delibera afferisce.
+Le delibere relative all'anno 2010 sono efficaci per lo stesso anno d'imposta se la pubblicazione sul predetto sito avviene entro il 31 marzo 2011. Restano fermi, in ogni caso, gli effetti delle disposizioni di cui all'articolo 1, comma 169, della citata <ref eId="content__ref_257" href="/akn/it/act/legge/stato/2006/296/!main">legge n. 296 del 2006</ref>. (13) 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_14__para_9">
+                    <num>9.</num>
+                    <content>
+                        <p>Per il perseguimento delle finalita' istituzionali, di quelle indicate nell'articolo 10, comma 5, del citato <ref eId="content__ref_258" href="/akn/it/act/decretoLegislativo/stato/1992/504/!main">decreto legislativo n. 504 del 1992</ref>, nonche' dei compiti attribuiti con i decreti legislativi emanati in attuazione della citata <ref eId="content__ref_259" href="/akn/it/act/legge/stato/2009/42/!main">legge n. 42 del 2009</ref>, e successive modificazioni, anche al fine di assistere i comuni nell'attuazione del presente decreto e nella lotta all'evasione fiscale, l'Associazione Nazionale Comuni Italiani si avvale delle risorse indicate nell'articolo 10, comma 5, del citato <ref eId="content__ref_260" href="/akn/it/act/decretoLegislativo/stato/1992/504/!main">decreto legislativo n. 504 del 1992</ref>. A decorrere dal 1° gennaio 2012, l'aliquota percentuale indicata nel predetto articolo e' calcolata con riferimento al gettito annuale prodotto dall'imposta di cui all'articolo 8. Con decreto del Ministro dell'interno, di concerto con il Ministro dell'economia e delle finanze, da adottare d'intesa con la Conferenza Stato-citta' ed autonomie locali, sono stabilite le modalita' di attribuzione delle risorse in sostituzione di quelle vigenti, nonche' le altre modalita' di attuazione del presente comma. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_14__para_10">
+                    <num>10.</num>
+                    <content>
+                        <p>Il decreto del Presidente del Consiglio dei ministri di cui all'articolo 2, comma 4, stabilisce le modalita' per l'acquisizione delle informazioni necessarie al fine di assicurare, in sede di prima applicazione, l'assegnazione della compartecipazione all'imposta sul valore aggiunto sulla base del gettito per provincia. Fino a che le predette informazioni non sono disponibili, l'assegnazione del gettito dell'imposta sul valore aggiunto per ogni comune ha luogo sulla base del gettito di tale imposta per Regione, suddiviso per il numero degli abitanti di ciascun comune. (3) 
+ </p>
+                    </content>
+                </paragraph>
+                <paragraph>
+                    <content>
+                        <p>-------------</p>
+                        <p>AGGIORNAMENTO (3)</p>
+                        <p>
+ Il <ref eId="261" href="/akn/it/act/decretoLegge/stato/2011-12-06/201/!main">D.L. 6 dicembre 2011, n. 201</ref>, convertito con modificazioni dalla <ref eId="262" href="/akn/it/act/legge/stato/2011-12-22/214/!main">L. 22 dicembre 2011, n. 214</ref>, ha disposto (con l'art. 13, comma 19) che per gli anni 2012, 2013 e 2014, non trovano applicazione le disposizioni recate dal comma 10 dell'articolo 14 del presente decreto. </p>
+                        <p>-------------</p>
+                        <p>AGGIORNAMENTO (10)</p>
+                        <p>
+ La <ref eId="263" href="/akn/it/act/legge/stato/2013-12-27/147/!main">L. 27 dicembre 2013, n. 147</ref> ha disposto (con l'art. 1, comma 716) che "La disposizione in materia di deducibilita' dell'imposta municipale propria ai fini dell'imposta sui redditi, di cui al comma 715, ha effetto a decorrere dal periodo d'imposta in corso al 31 dicembre 2013. Per il periodo d'imposta in corso al 31 dicembre 2013, l'aliquota di cui al comma 715 e' elevata al 30 per cento". </p>
+                        <p>-------------</p>
+                        <p>AGGIORNAMENTO (13)</p>
+                        <p>
+ Il <ref eId="264" href="/akn/it/act/decretoLegge/stato/2014-03-06/16/!main">D.L. 6 marzo 2014, n. 16</ref>, convertito con modificazioni dalla <ref eId="265" href="/akn/it/act/legge/stato/2014-05-02/68/!main">L. 2 maggio 2014, n. 68</ref>, ha disposto (con l'art. 1, comma 1-bis) che "Per l'anno 2013, in deroga a quanto stabilito dall'articolo 14, comma 8, primo periodo, del <ref eId="266" href="/akn/it/act/decretoLegislativo/stato/2011-03-14/23/!main">decreto legislativo 14 marzo 2011, n. 23</ref>, e successive modificazioni, sono valide le delibere di istituzione o variazione dell'addizionale comunale all'imposta sul reddito delle persone fisiche approvate entro i termini di legge e comunicate entro il 31 dicembre 2013". </p>
+                        <p>-------------</p>
+                        <p>AGGIORNAMENTO (20)</p>
+                        <p>
+ Il <ref eId="267" href="/akn/it/act/decretoLegge/stato/2015-01-24/4/!main">D.L. 24 gennaio 2015, n. 4</ref>, convertito con modificazioni dalla <ref eId="268" href="/akn/it/act/legge/stato/2015-03-24/34/!main">L. 24 marzo 2015, n. 34</ref>, ha disposto (con l'art. 1, comma 9-quater) che "Ai sensi dell'<ref eId="269" href="/akn/it/act/legge/stato/2000-07-27/212/!main#art_1-com2">articolo 1, comma 2, della legge 27 luglio 2000, n. 212</ref>, l'<ref eId="270" href="/akn/it/act/decretoLegislativo/stato/2011-03-14/23/!main#art_14-com1">articolo 14, comma 1, del decreto legislativo 14 marzo 2011, n. 23</ref>, come modificato dall'<ref eId="271" href="/akn/it/act/legge/stato/2014-12-23/190/!main#art_1-com508">articolo 1, comma 508, della legge 23 dicembre 2014, n. 190</ref>, relativamente alla deducibilita' dell'imposta municipale immobiliare (IMI) della provincia autonoma di Bolzano, istituita con <ref eId="272" href="/akn/it/act/legge/provincia./2014-04-23/3/!main">legge provinciale 23 aprile 2014, n. 3</ref>, deve intendersi nel senso che la deducibilita' nella misura del 20 per cento ai fini della determinazione del reddito di impresa e del reddito derivante dall'esercizio di arti e professioni si applica, anche per l'imposta municipale immobiliare (IMI) della provincia autonoma di Bolzano, a decorrere dal periodo d'imposta in corso al 31 dicembre 2014". </p>
+                        <p>-------------</p>
+                        <p>AGGIORNAMENTO (25)</p>
+                        <p>
+ Il <ref eId="273" href="/akn/it/act/decretoLegge/stato/2019-04-30/34/!main">D.L. 30 aprile 2019, n. 34</ref>, convertito con modificazioni dalla <ref eId="274" href="/akn/it/act/legge/stato/2019-06-28/58/!main">L. 28 giugno 2019, n. 58</ref>, ha disposto (con l'art. 3, comma 2) che la presente modifica ha effetto "a decorrere dal periodo d'imposta successivo a quello in corso al 31 dicembre 2022; la deduzione ivi prevista si applica nella misura del 50 per cento per il periodo d'imposta successivo a quello in corso al 31 dicembre 2018, nella misura del 60 per cento per il periodo d'imposta successivo a quello in corso, rispettivamente, al 31 dicembre 2019 e al 31 dicembre 2020 e nella misura del 70 per cento per il periodo d'imposta successivo a quello in corso al 31 dicembre 2021". </p>
+                        <p>-------------</p>
+                        <p>AGGIORNAMENTO (34)</p>
+                        <p>
+ La Corte Costituzionale, con sentenza 19 novembre - 4 dicembre 2020, n. 262 (in G.U. 1ª s.s. 9/12/2020, n. 50), ha dichiarato "l'illegittimita' costituzionale dell'<ref eId="275" href="/akn/it/act/decretoLegislativo/stato/2011-03-14/23/!main#art_14-com1">art. 14, comma 1, del decreto legislativo 14 marzo 2011, n. 23</ref> (Disposizioni in materia di federalismo Fiscale Municipale), nel testo anteriore alle modifiche apportate dall'<ref eId="276" href="/akn/it/act/legge/stato/2013-12-27/147/!main#art_1-com715">art. 1, comma 715, della legge 27 dicembre 2013, n. 147</ref>, recante «Disposizioni per la formazione del bilancio annuale e pluriennale dello Stato (Legge di stabilita' 2014)», nella parte in cui dispone che, anche per gli immobili strumentali, l'imposta municipale propria e' indeducibile dalle imposte sui redditi d'impresa". </p>
+                    </content>
+                </paragraph>
+            </article>
+        </body>
+        <conclusions>
+            <formula name="formulaFinaleConclusioni">
+                <p>Il presente decreto, munito del sigillo dello Stato, sara' inserito nella Raccolta ufficiale degli atti normativi della Repubblica italiana. E' fatto obbligo a chiunque spetti di osservarlo e di farlo osservare. </p>
+            </formula>
+            <p> Dato a Roma, addi' 14 marzo 2011 </p>
+            <p>NAPOLITANO Berlusconi, Presidente del Consiglio dei Ministri Tremonti, Ministro dell'economia e delle finanze Bossi, Ministro per le riforme per il federalismo Calderoli, Ministro per la semplificazione normativa Fitto, Ministro per i rapporti con le regioni e per la coesione territoriale Maroni, Ministro dell'interno Brunetta, Ministro per la pubblica amministrazione e l'innovazione Visto, il Guardasigilli: Alfano</p>
+        </conclusions>
+    </act>
+</akomaNtoso>

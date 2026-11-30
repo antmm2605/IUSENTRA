@@ -5,6 +5,8 @@ Le fixture vengono dal catalogo della biblioteca (testi vigenti Normattiva) lett
 ``tests/fixtures/ricerca_unica/istituti_articoli.json`` (numero e rubrica di ogni articolo del lessico).
 """
 import json
+import shutil
+import time
 from pathlib import Path
 
 import pytest
@@ -18,6 +20,34 @@ from lex.ricerca_unica.risultato import Risultato, leggibile
 from lex.ricerca_unica.sentenze import _brano_testo, _passo_con_le_parole, _vicine
 
 FIXTURE = Path(__file__).parent / "fixtures" / "ricerca_unica" / "istituti_articoli.json"
+
+
+def test_cedolare_secca_dal_pacchetto_normattiva(tmp_path, monkeypatch):
+    from lex.normativa.consultazione import importa_fonti
+    from lex.retrieval import normativa_catalog
+    from lex.ricerca_unica import norme
+
+    pacchetto = Path(__file__).resolve().parents[1] / "lex/normativa/integrazioni/biblioteca_20261130"
+    fonte = tmp_path / "fonti"
+    (fonte / "atti").mkdir(parents=True)
+    (fonte / "prove").mkdir()
+    atto = pacchetto / "atti" / "dlgs_23_2011.jsonl"
+    shutil.copy(atto, fonte / "atti")
+    prova = json.loads(atto.read_text(encoding="utf-8").splitlines()[0])["provenienza_integrazione"]["sha256_akn"]
+    shutil.copy(pacchetto / "prove" / f"{prova}.xml", fonte / "prove")
+
+    db = tmp_path / "codici_leggi.sqlite"
+    assert importa_fonti(fonte, db, "2026-11-30")["new_articles"] == 14
+    monkeypatch.setattr(normativa_catalog, "consultation_path", lambda: db)
+    monkeypatch.setattr(norme, "_catalogo_vigenti", lambda config: [])
+    monkeypatch.setattr(norme, "_articoli_per_parole", lambda parole, scadenza: [])
+    risultati, avviso = norme.cerca_norme(leggi_domanda("cedolare secca"), config={}, scadenza=time.monotonic() + 5)
+    assert not avviso
+    primo = risultati[0]
+    assert primo.titolo == "Art. 3 — Cedolare secca sugli affitti"
+    assert primo.link_ufficiale.endswith("2011-03-14;23~art3")
+    articolo = norme.testo_vigente(primo.dettagli["article_id"])
+    assert "tassazione del reddito fondiario" in articolo["text"]
 
 
 def test_ogni_articolo_del_lessico_esiste_nel_testo_vigente():

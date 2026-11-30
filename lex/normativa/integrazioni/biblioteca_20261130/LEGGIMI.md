@@ -1,4 +1,4 @@
-# Biblioteca «Codici e leggi» — trattati UE e d.lgs. 151/2015 (30/11/2026)
+# Biblioteca «Codici e leggi» — trattati UE e decreti legislativi 151/2015 e 23/2011 (30/11/2026)
 
 3 atti, versioni consolidate pubblicate nella Gazzetta ufficiale dell'Unione europea C 202 del 7 giugno 2016
 (ultima versione consolidata ufficiale), testo italiano scaricato il 30/11/2026 dall'Ufficio delle pubblicazioni
@@ -20,6 +20,9 @@ biblioteca dalla 2.436.11 (`lex/normativa/ue_regolamenti.py`, `tools/ue_regolame
 Il d.lgs. 151/2015 comprende 43 articoli dal testo Normattiva acquisito il 30/11/2026.
 Serve anche al collegamento dall’omonimo calcolatore di revoca delle dimissioni (art. 26).
 
+Il d.lgs. 23/2011 comprende i 14 articoli del testo Normattiva acquisito il 30/11/2026.
+L’art. 3 è il primo risultato per «cedolare secca» quando la raccolta è disponibile.
+
 Importazione (crea da sola un backup del database prima di scrivere):
 
     python -m lex.normativa.consultazione --source lex/normativa/integrazioni/biblioteca_20261130 \
@@ -36,6 +39,7 @@ una copia SQLite completa più l'indice. Usare il pacchetto incluso nella stessa
         --db PERCORSO_DELLA_BIBLIOTECA_PERSISTENTE --updated-at 2026-11-30
 
 Conservare il percorso di backup restituito e verificare nel catalogo Carta (54), TUE
-(55), TFUE (358) e d.lgs. 151/2015 (43), poi aprire l'articolo 267 TFUE e il collegamento
-all'articolo 26 dal calcolatore. Non rilanciare il comando se tutte e quattro le raccolte
+(55), TFUE (358), d.lgs. 151/2015 (43) e d.lgs. 23/2011 (14), poi aprire l'articolo 267 TFUE e il collegamento
+all'articolo 26 dal calcolatore e l’articolo 3 del d.lgs. 23/2011 dalla ricerca «cedolare secca».
+Non rilanciare il comando se tutte le raccolte
 sono già complete. Un secondo passaggio sullo stesso pacchetto non aggiunge articoli.

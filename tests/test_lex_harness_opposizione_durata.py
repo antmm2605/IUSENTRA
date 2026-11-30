@@ -482,3 +482,39 @@ def test_termine_monitorio_giudice_ha_abbreviato_la_finestra():
     p = payload_harness(q, risposta_certa=certa)
     assert p is not None
     assert "numero di giorni esattamente indicato nel decreto" in p["answer"]
+
+
+def test_termine_monitorio_sola_forma_del_precetto_applica_617():
+    q = "Il precetto è fondato su un decreto ingiuntivo. Intendo contestare solo la forma del precetto. Come si procede?"
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert "art. 617 c.p.c." in p["answer"]
+    assert "venti giorni" in p["answer"]
+
+
+def test_termine_monitorio_ultimo_giorno_dopo_pec_con_comune_italiano():
+    q = ("Il decreto ingiuntivo è stato notificato via PEC il 10 novembre 2026. "
+         "Il debitore risiede a Firenze. Fino a quando corre il termine?")
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert "21/12/2026" in p["answer"]
+    assert "40 giorni (Italia)" in p["answer"]
+
+
+def test_termine_monitorio_residenza_ue_con_precetto_negato():
+    q = ("Decreto ingiuntivo: il debitore risiede in Francia e non ha ricevuto alcun precetto. "
+         "Entro quanti giorni può proporre opposizione?")
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert "50 giorni (altro Stato UE)" in p["answer"]
+    assert "40 giorni (Italia)" not in p["answer"]
+
+
+@pytest.mark.parametrize("fatti", [
+    "Ho notificato la citazione con cui contesto il decreto.",
+    "Notificata e iscritta a ruolo l'opposizione. La costituzione è già avvenuta.",
+])
+def test_termine_monitorio_prossimo_deposito_dopo_citazione_o_iscrizione(fatti):
+    p = payload_harness(fatti + " Qual è il prossimo deposito e come trovo il termine?", risposta_certa=certa)
+    assert p is not None
+    assert "L'opposizione risulta già introdotta" in p["answer"]

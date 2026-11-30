@@ -159,6 +159,9 @@ _OPPOSIZIONE_INTRODOTTA = re.compile(
     r"(?:ricevut[oa]|notificat[oa]|depositat[oa])"
     r"|(?:ricevut[oa]|riceve|ricevo) (?:la |una )?(?:notifica della )?citazione"
     r"[^.;!?]{0,62}\b(?:opposizion\w*|645)"
+    r"|(?:citazione (?:gia )?notificata|notificat[oa] (?:la |una )?citazione)"
+    r"[^.;!?]{0,80}(?:con cui|che)[^.;!?]{0,45}(?:contest\w*|impugn\w*|oppor\w*)[^.;!?]{0,35}\bdecreto"
+    r"|notificat[oa] e (?:gia )?iscritt[oa] a ruolo (?:l |un )?opposizione"
     r"|opposizione (?:e |risulta )?(?:gia )?(?:pendente|in corso)"
     r"|(?:causa|giudizio) di opposizione (?:e )?(?:gia )?(?:pendent[ea]|iscritt[oa] a ruolo))\b"
 )
@@ -181,9 +184,16 @@ _GIUDIZIO_CONCLUSO = re.compile(
 )
 
 
+def _atto_concorrente_positivo(testo: str) -> bool:
+    return any(
+        not re.search(r"\b(?:non|ne|senza|nessun[oa]) (?:[a-z]+ ){0,6}$", testo[:m.start()])
+        for m in _ATTO_CONCORRENTE.finditer(testo)
+    )
+
+
 def _ambito_opposizione_monitoria(testo: str) -> bool:
     return bool(_DECRETO_INGIUNTIVO.search(testo)
-                and not _ATTO_CONCORRENTE.search(testo)
+                and not _atto_concorrente_positivo(testo)
                 and not _MONITORIO_NEGATO.search(testo))
 
 
@@ -213,8 +223,12 @@ def esito_fase_monitoria(testo: str) -> tuple[str, str] | None:
     )
     vizi_formali = any(
         not re.search(r"\b(?:non|nessun[oa]|senza) (?:[a-z]+ ){0,5}$", t[:m.start()])
-        for m in re.finditer(r"\b(?:opposizione agli atti esecutivi|vizi formali|(?:art(?:icolo)?\.?\s*|ex )617)\b", t)
+        for m in re.finditer(
+            r"\b(?:opposizione agli atti esecutivi|vizi formali|(?:difett\w*|vizi\w*) di forma|"
+            r"regolarita formale|forma (?:del precetto|dell atto)|(?:art(?:icolo)?\.?\s*|ex )617)\b", t,
+        )
     )
+    atto_esecutivo = re.search(r"\b(?:precetto|pignoramento|atto esecutivo|titolo esecutivo)\b", t)
     if opposizione_esecutiva and contestazione_diritto and not vizi_formali:
         numero = "615"
         ancora = "si contesta il diritto della parte istante a procedere ad esecuzione forzata"
@@ -229,7 +243,17 @@ def esito_fase_monitoria(testo: str) -> tuple[str, str] | None:
             "La contestazione del diritto del creditore a procedere rientra nell'opposizione all'esecuzione "
             f"(art. 615 c.p.c.). {fase}"
         )
-    elif _ATTO_CONCORRENTE.search(t) or _MONITORIO_NEGATO.search(t):
+    elif atto_esecutivo and vizi_formali and not contestazione_diritto:
+        numero = "617"
+        ancora = "regolarita formale del titolo esecutivo e del precetto"
+        risposta = (
+            "La contestazione della regolarità formale dell'atto rientra nell'opposizione agli atti esecutivi (art. 617 c.p.c.). "
+            "Prima dell'inizio dell'esecuzione, per i vizi del titolo o del precetto, il termine per notificare "
+            "la citazione è di venti giorni dalla notificazione dell'atto contestato. "
+            "A esecuzione iniziata si ricorre al giudice dell'esecuzione. "
+            "Per individuare la scadenza serve la data dell'atto contestato e sapere se l'esecuzione è già iniziata."
+        )
+    elif _atto_concorrente_positivo(t) or _MONITORIO_NEGATO.search(t):
         return None
     elif (re.search(r"\bdecreto\b", t) and re.search(r"\b(?:esecuzione provvisoria|provvisoria esecuzione|provvisoriamente esecutiv\w*)\b", t)
             and re.search(r"\bopposizion\w*\b", t)
@@ -256,14 +280,14 @@ def esito_fase_monitoria(testo: str) -> tuple[str, str] | None:
             "non abbia avuto conoscenza del decreto."
         )
     if not numero and not _DECRETO_INGIUNTIVO.search(t):
-        if (re.search(r"\b(?:esecuzione provvisoria|provvisoria esecuzione)\b", t)
-                and _TERMINE_DI_OPPOSIZIONE.search(t)
-                and _OPPOSIZIONE_INTRODOTTA.search(t)
-                and not re.search(r"\b(?:se|qualora)\b", t)):
+        if (_OPPOSIZIONE_INTRODOTTA.search(t)
+                and (_TERMINE_DI_OPPOSIZIONE.search(t)
+                     or re.search(r"\b(?:deposit\w*|iscrizion\w*|costituir\w*|esecutorieta)\b", t))
+                and not (re.search(r"\b(?:se|qualora)\b", t) or _GIUDIZIO_CONCLUSO.search(t))):
             return (
-                "Per l'opposizione già proposta, la prossima scadenza dipende dal rito, dal ruolo della parte "
-                "e dall'atto o provvedimento che fissa l'adempimento. Indica il tipo di decreto e la data "
-                "risultante dalla citazione o dal provvedimento del giudice.",
+                "L'opposizione risulta già introdotta. Per il prossimo adempimento servono il rito, "
+                "la parte assistita e l'atto o provvedimento che fissa la prossima scadenza. "
+                "Se la causa è già iscritta e le parti si sono costituite, indica quale atto devi depositare.",
                 "",
             )
     if not numero:
@@ -311,7 +335,7 @@ def chiede_termine_decreto_non_identificato(testo: str) -> bool:
         (re.search(r"\bdecreto\b", t)
          or (_RICHIESTA_OPPOSIZIONE.search(t) and re.search(r"\bprovvedimento\b", t) and re.search(_DURATA_GIORNI, t)))
         and not _DECRETO_INGIUNTIVO.search(t)
-        and not (_ATTO_CONCORRENTE.search(t) or _OPPOSIZIONE_INTRODOTTA.search(t)
+        and not (_atto_concorrente_positivo(t) or _OPPOSIZIONE_INTRODOTTA.search(t)
                  or _GIUDIZIO_CONCLUSO.search(t) or re.search(r"\bnon (?:e |si tratta di )?(?:un )?decreto\b", t))
         and (_TERMINE_DI_OPPOSIZIONE.search(t) or re.search(_DURATA_GIORNI, t))
         and (_TERMINE_DOCUMENTALE_SPECIALE.search(t)
@@ -322,10 +346,21 @@ def chiede_termine_decreto_non_identificato(testo: str) -> bool:
 
 def chiede_termine_opposizione(testo: str) -> bool:
     t = piano(testo)
-    return bool(_ambito_opposizione_monitoria(t)
-                and (_TERMINE_DOCUMENTALE_SPECIALE.search(t)
-                     or (_TERMINE_DI_OPPOSIZIONE.search(t) and _RICHIESTA_OPPOSIZIONE.search(t)))
-                and not re.search(r"\b(?:opposizione tardiva|opposizione ex (?:art )?650)\b", t))
+    if (not _ambito_opposizione_monitoria(t)
+            or re.search(r"\b(?:opposizione tardiva|opposizione ex (?:art )?650)\b", t)):
+        return False
+    if _TERMINE_DOCUMENTALE_SPECIALE.search(t):
+        return True
+    if not _TERMINE_DI_OPPOSIZIONE.search(t):
+        return False
+    if _RICHIESTA_OPPOSIZIONE.search(t):
+        return True
+    if (re.search(r"\b(?:termine (?:per|di) (?:la )?notifica|quanto tempo per notificare|644)\b", t)
+            or not re.search(r"\b(?:fino a quando|ultimo giorno|entro (?:che|quale) data|scadenza)\b", t)):
+        return False
+    from ..fatti import leggi_fatti
+
+    return data_notifica_opposizione(leggi_fatti(testo)) is not None
 
 
 _CREDITORE_OPPOSTO = re.compile(r"\b(?:creditore|creditrice) oppost[oa]\b")
@@ -581,6 +616,14 @@ def area_residenza_opposizione(testo: str) -> str | None:
             continue
         luogo = testo[match.end():]
         area = next((area for area, formula in _AREA_RESIDENZA.items() if re.match(formula, luogo)), None)
+        if area is None:
+            from pct.territorio_italia import territorio_db_path, verifica_comune_italiano
+
+            comune = re.match(r"([a-z][a-z -]{1,39}?)(?:\s*\(([a-z]{2})\))?(?=[,.;!?]|$)", luogo)
+            if comune and territorio_db_path().is_file():
+                esito = verifica_comune_italiano(comune[1], comune[2] or "")
+                if esito["stato"] == "concordante":
+                    area = "italia"
         aree.add(area)
     return next(iter(aree)) if len(aree) == 1 else None
 

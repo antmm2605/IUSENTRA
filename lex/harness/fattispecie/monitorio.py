@@ -137,7 +137,7 @@ def analizza_notifica_di(c: Comprensione, f: Fatti) -> Analisi:
 
 
 # ------------------------------------------------------------------- opposizione a decreto ingiuntivo
-_DECRETO_INGIUNTIVO = re.compile(r"\b(?:decreto (?:d ingiunzione|ingiuntivo)|ingiunzione di pagamento)\b")
+_DECRETO_INGIUNTIVO = re.compile(r"\b(?:decreto (?:d ingiunzione|di ingiunzione|ingiuntivo|monitorio)|titolo monitorio|ingiunzione di pagamento)\b")
 _OPPOSIZIONE_INTRODOTTA = re.compile(
     r"\b(?:opposizione(?: a (?:un |quel )?decreto ingiuntivo| al decreto)? (?:e gia stata|e stata gia|e stata|gia|e gia) "
     r"(?:proposta|depositata|notificata|promossa|introdotta|iscritta a ruolo)"
@@ -170,7 +170,7 @@ _TERMINE_DI_OPPOSIZIONE = re.compile(
 _ATTO_CONCORRENTE = re.compile(
     r"\b(?:precetto|esecuzione forzata|pignoramento|opposizione all esecuzione|"
     r"opposizione agli atti esecutivi|ingiunzione europea|decreto penale(?: di condanna)?|"
-    r"ordinanza[ -]ingiunzione|ingiunzione fiscale|cartella di pagamento|revocazione|appello)\b"
+    r"ordinanza[ -]ingiunzione|ingiunzione (?:fiscale|amministrativa)|decreto cautelare|cartella di pagamento|revocazione|appello)\b"
 )
 _MONITORIO_NEGATO = re.compile(
     r"\bnon (?:e |ho ricevuto |si tratta di |riguarda |(?:a |di )un )?(?:un )?decreto ingiuntivo\b"
@@ -200,10 +200,25 @@ _NESSUNA_OPPOSIZIONE = re.compile(
 def esito_fase_monitoria(testo: str) -> tuple[str, str] | None:
     """Riconosce gli effetti della sospensione o la richiesta di esecutorietà per mancata opposizione."""
     t = piano(testo)
-    if not _ambito_opposizione_monitoria(t):
-        return None
     numero, ancora, risposta = "", "", ""
-    if (re.search(r"\b(?:esecuzione provvisoria|provvisoria esecuzione|provvisoriamente esecutiv\w*)\b", t)
+    opposizione_esecutiva = _OPPOSIZIONE_ESECUTIVA_ESPLICITA.search(t)
+    contestazione_diritto = re.search(
+        r"\b(?:diritto (?:del creditore |della parte istante )?(?:a|di) procedere|opposizione all esecuzione|"
+        r"(?:art(?:icolo)?\.?\s*|ex )615)\b", t,
+    )
+    vizi_formali = re.search(r"\b(?:opposizione agli atti esecutivi|vizi formali|(?:art(?:icolo)?\.?\s*|ex )617)\b", t)
+    if opposizione_esecutiva and contestazione_diritto and not vizi_formali:
+        numero = "615"
+        ancora = "si contesta il diritto della parte istante a procedere ad esecuzione forzata"
+        risposta = (
+            "La contestazione del diritto del creditore a procedere rientra nell'opposizione all'esecuzione (art. 615 c.p.c.). "
+            "Prima dell'inizio dell'esecuzione si propone opposizione al precetto con citazione davanti al giudice competente. "
+            "A esecuzione iniziata si ricorre al giudice dell'esecuzione, che fissa l'udienza e il termine di notifica. "
+            "Per individuare il passaggio applicabile serve sapere se il pignoramento è già stato eseguito."
+        )
+    elif _ATTO_CONCORRENTE.search(t) or _MONITORIO_NEGATO.search(t):
+        return None
+    elif (re.search(r"\bdecreto\b", t) and re.search(r"\b(?:esecuzione provvisoria|provvisoria esecuzione|provvisoriamente esecutiv\w*)\b", t)
             and re.search(r"\bopposizion\w*\b", t)
             and any(_SOSPENSIONE_GIA_DISPOSTA.search(frase)
                     and not re.search(r"\b(?:non|se|qualora|ipotizz\w*|potrebbe|sarebbe)\b", frase)
@@ -215,7 +230,7 @@ def esito_fase_monitoria(testo: str) -> tuple[str, str] | None:
             "Il giudizio di opposizione prosegue per decidere sul credito e sulla sorte del decreto. "
             "Per capire se la sospensione è integrale o parziale, occorre leggere il dispositivo dell'ordinanza."
         )
-    elif (_NESSUNA_OPPOSIZIONE.search(t)
+    elif (re.search(r"\bdecreto\b", t) and _NESSUNA_OPPOSIZIONE.search(t)
             and re.search(r"\b(?:esecutorieta|dichiar\w* esecutiv\w*|render\w* esecutiv\w*)\b", t)
             and re.search(r"\b(?:scadut\w*|decors\w*|spirat\w*)\b", t)
             and re.search(r"\bnotific(?:a|azione|at\w*)\b", t)):
@@ -227,6 +242,17 @@ def esito_fase_monitoria(testo: str) -> tuple[str, str] | None:
             "Il giudice ordina di rinnovare la notificazione se risulta o appare probabile che l'intimato "
             "non abbia avuto conoscenza del decreto."
         )
+    if not numero and not _DECRETO_INGIUNTIVO.search(t):
+        if (re.search(r"\b(?:esecuzione provvisoria|provvisoria esecuzione)\b", t)
+                and _TERMINE_DI_OPPOSIZIONE.search(t)
+                and _OPPOSIZIONE_INTRODOTTA.search(t)
+                and not re.search(r"\b(?:se|qualora)\b", t)):
+            return (
+                "Per l'opposizione già proposta, la prossima scadenza dipende dal rito, dal ruolo della parte "
+                "e dall'atto o provvedimento che fissa l'adempimento. Indica il tipo di decreto e la data "
+                "risultante dalla citazione o dal provvedimento del giudice.",
+                "",
+            )
     if not numero:
         return None
     norma = testo_norma(f"cpc:{numero}")

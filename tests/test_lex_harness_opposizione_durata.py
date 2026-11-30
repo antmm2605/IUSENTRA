@@ -407,3 +407,25 @@ def test_termine_monitorio_sospensione_ipotetica_non_diventa_provvedimento():
     from lex.harness.fattispecie.monitorio import esito_fase_monitoria
     q = "Se il giudice ha sospeso l'esecuzione provvisoria in opposizione a decreto ingiuntivo, quali sarebbero gli effetti?"
     assert esito_fase_monitoria(q) is None
+
+
+def test_termine_monitorio_sospensione_disposta_anche_con_decreto_sottinteso():
+    q = "Nel giudizio di opposizione il giudice ha sospeso l'esecuzione provvisoria del decreto. Quali effetti?"
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert "Il giudizio di opposizione prosegue" in p["answer"]
+
+
+def test_termine_monitorio_richiesta_esecutorieta_con_decreto_sottinteso():
+    q = "Il decreto è stato notificato. È scaduto il termine senza alcuna opposizione. Come chiedo l'esecutorietà?"
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert "art. 647 c.p.c." in p["answer"]
+
+
+def test_termine_monitorio_diritto_di_procedere_e_opposizione_615():
+    q = "Contesto il diritto di procedere con opposizione al precetto, il titolo è un decreto ingiuntivo. Qual è la forma?"
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert "art. 615 c.p.c." in p["answer"]
+    assert "venti giorni" not in p["answer"]

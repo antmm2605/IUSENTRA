@@ -154,14 +154,27 @@ _RUOLI_DICHIARATI: dict[str, tuple[str, str]] = {
 _INTESTAZIONE = re.compile(r"parte assistita[^()\n]{0,120}\(([^)]{2,120})\)")
 
 
+_ASSISTENZA_DICHIARATA = re.compile(
+    r"(?<!non )\b(?:assisto|assistiamo|rappresento|rappresentiamo|difendo|difendiamo)"
+    r" (?:(?:il|la|lo|l|i|gli|le|un|una) )?(?:(?:mio|mia|nostro|nostra) )?([a-z]+)"
+)
+
+
 def lato_dichiarato(testo: str, fam: str | None) -> str | None:
-    """Il lato scritto nell'intestazione «Parte assistita … (ruolo)»; None se non c'è o se il ruolo non è di quella famiglia."""
+    """Legge prima l'intestazione, poi le dichiarazioni esplicite di assistenza."""
     if fam not in _RUOLI_DICHIARATI:
         return None
-    m = _INTESTAZIONE.search(piano(testo))
-    if not m:
-        return None
-    return _ruolo(m.group(1), *_RUOLI_DICHIARATI[fam])
+    t = piano(testo)
+    m = _INTESTAZIONE.search(t)
+    if m:
+        lato = _ruolo(m.group(1), *_RUOLI_DICHIARATI[fam])
+        if lato:
+            return lato
+    dichiarati = {
+        ruolo for m in _ASSISTENZA_DICHIARATA.finditer(t)
+        if (ruolo := _ruolo(m.group(1), *_RUOLI_DICHIARATI[fam])) is not None
+    }
+    return next(iter(dichiarati)) if len(dichiarati) == 1 else None
 
 
 def lato_della_parte(testo: str, fam: str | None = None) -> str | None:

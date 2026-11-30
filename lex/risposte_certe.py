@@ -230,7 +230,16 @@ _FONTE_CU_REDDITO = {
     "url": "https://www.normattiva.it/eli/id/2002/06/15/002G0139/CONSOLIDATED",
 }
 _CU_LAVORO = re.compile(r"\b(?:lavoro|pubblic[oa] impiego|previdenz\w*|assistenza obbligatoria)\b")
-_CU_VALORE = r"\b(?:valore (?:della causa|della controversia)|causa (?:vale|di valore)|domanda (?:vale|di valore))\b"
+_CU_VALORE = (
+    r"\b(?:valore(?: (?:della causa|della controversia|in lite))?|"
+    r"causa (?:vale|di valore)|domanda (?:vale|di valore))\b"
+)
+_IMPORTO_ETICHETTATO = re.compile(
+    r"(?:€|euro|eur)?\s*(\d{1,3}(?:\.\d{3})+(?:,\d{1,2})?|\d+(?:,\d{1,2})?)"
+    r"(?:\s*(mila|mille|k|milion[ei])\b)?(?:\s*(?:eur(?:o)?\b|€))?(?![\w,]|\.\d)"
+)
+_SCALA_IMPORTO = {"mila": 1000, "mille": 1000, "k": 1000, "milione": 1000000, "milioni": 1000000}
+
 _CU_REDDITO = (
     r"\breddito(?: (?:personale|imponibile|irpef|annuo|annuale)){0,3}\b"
     r"(?:\s+(?:risultante )?dall ultima dichiarazione)?"
@@ -239,9 +248,9 @@ _CU_REDDITO = (
 
 def _importo_con_etichetta(testo: str, etichetta: str) -> float | None:
     valori = {
-        float((m.group(1) or m.group(2)).replace(".", "").replace(",", "."))
+        float(m.group(1).replace(".", "").replace(",", ".")) * _SCALA_IMPORTO.get(m.group(2), 1)
         for campo in re.finditer(etichetta + r"\s*[:=]?\s*(?:(?:e pari a|pari a|di|e)\s+)?", testo)
-        if (m := _IMPORTO.match(testo, campo.end())) is not None
+        if (m := _IMPORTO_ETICHETTATO.match(testo, campo.end())) is not None
     }
     return next(iter(valori)) if len(valori) == 1 else None
 

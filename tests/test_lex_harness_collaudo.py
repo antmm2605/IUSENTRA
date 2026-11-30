@@ -147,8 +147,28 @@ def test_contributo_unificato_lavoro_separa_reddito_e_valore_della_causa():
 
     q = "Contributo unificato per causa di lavoro con valore della causa di 75.000 euro"
     assert "€ 0,00" in risposta_certa(q + " e reddito imponibile di 25.000 euro").testo
+    assert "€ 0,00" in risposta_certa("Contributo unificato lavoro, valore 75.000 e reddito imponibile 25.000").testo
     assert "indica il reddito imponibile" in risposta_certa(q).testo
     assert "€ 75.000,00" in risposta_certa(q + " e reddito imponibile di 50.000 euro").testo
     assert "mi servono il valore della causa" in risposta_certa(
         "Contributo unificato per causa di lavoro, il reddito imponibile è 50.000 euro"
     ).testo
+
+
+def test_scadenza_scheda_richiede_una_decorrenza_univoca_e_non_negata():
+    from lex.harness.fatti import leggi_fatti
+    from lex.harness.fattispecie.schede import Scadenza, _calcola
+
+    scadenza = Scadenza("test", 15, "giorni", r"notificat[a-z]*", ())
+    assert _calcola(scadenza, leggi_fatti("Provvedimento notificato il 10/11/2026.")) is not None
+    assert _calcola(scadenza, leggi_fatti("Provvedimento non notificato il 10/11/2026.")) is None
+    assert _calcola(scadenza, leggi_fatti(
+        "Provvedimento notificato il 10/11/2026. Provvedimento notificato il 12/11/2026."
+    )) is None
+
+
+def test_un_atto_raccontato_non_diventa_una_richiesta_di_redazione():
+    from lex.harness.comprensione import comprendi
+
+    assert comprendi("Il collega ha preparato una comparsa di costituzione. Entro quando va depositata?").tipo == "termine"
+    assert comprendi("Ho un dubbio sul precetto. Puoi preparare un'opposizione?").tipo == "redazione"

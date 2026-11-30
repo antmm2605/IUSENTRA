@@ -139,9 +139,9 @@ class Scheda:
 
 
 def _calcola(s: Scadenza, f: Fatti) -> Punto | None:
-    from .strumenti import data_dopo
+    from .strumenti import data_evento
 
-    dal = data_dopo(f, s.evento)
+    dal = data_evento(f, s.evento)
     if dal is None:
         return None
     if s.modello:

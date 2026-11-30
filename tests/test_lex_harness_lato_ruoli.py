@@ -110,3 +110,15 @@ def test_datore_che_impugna_la_sentenza_resta_all_appello():
     r = _r("Sono il titolare di un bar: il giudice del lavoro ha accolto il ricorso del mio ex dipendente con sentenza "
            "notificata il 05/11/2026. Entro quando l'appello?")
     assert r.regola in {"appello_lavoro", "lav_appello"}, r.regola
+
+
+def test_ruolo_dichiarato_da_legale_prevale_sui_fatti_della_controparte():
+    assert lato_della_parte(
+        "Difendo la venditrice. Il consumatore ha acquistato il bene e chiede la sostituzione.", "garanzia"
+    ) == PASSIVO
+    assert lato_della_parte(
+        "Il debitore vuole fare opposizione al precetto. Rappresentiamo il creditore.", "precetto"
+    ) == ATTIVO
+    assert lato_della_parte(
+        "Non difendo il debitore. Difendo il creditore.", "monitorio"
+    ) == ATTIVO

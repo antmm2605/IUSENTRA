@@ -46,8 +46,15 @@ ATTI: tuple[tuple[str, str], ...] = (
     ("contratto", r"\bcontratto\b|\bscrittura privata\b"),
     ("atto", r"\batto\b"),
 )
-_VERBI_REDAZIONE = (r"\b(?:redig\w*|rediger\w*|scriv\w*|prepar\w*|predispo\w*|stend\w*|compil\w*|imposta\w*|elabor\w*|"
-                    r"fammi|mi serve (?:una |la |un )?(?:bozza|atto)|bozza (?:di|del|dell|della|per))\b")
+_VERBI_REDAZIONE = (
+    r"(?:^|[.!?;:]\s*)\s*(?:(?:per favore|gentilmente)[, ]+)?"
+    r"(?:(?:redigi|redigimi|scrivi|scrivimi|prepara|preparami|predisponi|stendi|"
+    r"compila|compilami|imposta|elabora|fammi|mi (?:serve|occorre) (?:una |la |un )?(?:bozza|atto))"
+    r"|(?:vorrei|voglio|vogliamo|puoi|potresti) (?:che tu )?"
+    r"(?:redigere|redigessi|scrivere|scrivessi|preparare|preparassi|predisporre|stendere|compilare)"
+    r"|bozza (?:di|del|dell|della|per))\b"
+)
+
 # Una questione si pone con una domanda o una richiesta, non con un'etichetta («Organismo di mediazione attivo»).
 _FORMA_DOMANDA = (r"\?|\b(?:qual\w*|quando|quanto|come|cosa|perche|chi|dove|entro|posso|possiamo|puo|devo|dobbiamo|deve|serve|"
                   r"occorre|valuta\w*|indica\w*|dimmi|spiega\w*|calcola\w*|verifica se|e obbligatori|e necessari|vogliamo|vuole)\b")

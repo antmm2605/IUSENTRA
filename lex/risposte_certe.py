@@ -130,31 +130,29 @@ def chiede_scadenze_memorie(testo: str) -> bool:
 def _risposta_171_ter(testo: str, _date: list[date]) -> RispostaCerta | None:
     if not re.search(r"171[\s-]*ter|memorie integrative", testo):
         return None
-    from lex.harness.fattispecie.materia_civile_cautelare import udienza_memorie
+    from lex.harness.fattispecie.materia_civile_cautelare import data_memoria, udienza_memorie
 
     udienza, differita = udienza_memorie(testo)
     if udienza is None:
         return RispostaCerta(
             "Per calcolare le memorie integrative dell'art. 171-ter c.p.c. mi serve la data dell'udienza di prima "
             "comparizione (es. «udienza del 20/01/2027»). Le memorie si depositano almeno 40, 20 e 10 giorni prima "
-            "dell'udienza (termini liberi, a ritroso).",
+            "dell'udienza (computo a ritroso).",
             _FONTI_TERMINI, "termini_171_ter",
         )
     righe = [f"Udienza di prima comparizione: {_it(udienza)}.", ""]
-    for numero, codice, contenuto in (
-        (1, "CIV_MEMORIA_171_TER_1", "domande ed eccezioni conseguenti alla riconvenzionale o alle eccezioni altrui; precisazione o modifica delle domande"),
-        (2, "CIV_MEMORIA_171_TER_2", "replica alle domande ed eccezioni nuove; mezzi di prova e produzioni documentali"),
-        (3, "CIV_MEMORIA_171_TER_3", "replica alle eccezioni nuove e prova contraria"),
+    for numero, contenuto in (
+        (1, "domande ed eccezioni conseguenti alla riconvenzionale o alle eccezioni altrui; precisazione o modifica delle domande"),
+        (2, "replica alle domande ed eccezioni nuove; mezzi di prova e produzioni documentali"),
+        (3, "replica alle eccezioni nuove e prova contraria"),
     ):
-        esito = _calcola(codice, udienza)
-        righe.append(f"- Memoria n. {numero}: entro **{_it(date.fromisoformat(esito['deadline']))}** — {contenuto}.")
+        righe.append(f"- Memoria n. {numero}: {data_memoria(numero, udienza)} ({contenuto}).")
     if differita:
         righe.append("Per verificare la tempestività della costituzione occorrono la citazione e la data originaria.")
     righe.extend([
         "",
-        "Base normativa: art. 171-ter c.p.c. (termini liberi a ritroso di 40, 20 e 10 giorni dall'udienza).",
-        "",
-        _AVVERTENZA_TERMINI,
+        "Base normativa: art. 171-ter c.p.c. (40, 20 e 10 giorni a ritroso dall'udienza).",
+        "Per il calcolo a ritroso, la scadenza festiva o di sabato è anticipata al giorno lavorativo precedente.",
     ])
     return RispostaCerta("\n".join(righe), _FONTI_TERMINI + [{"title": "Art. 171-ter c.p.c.", "url": collegamento_normattiva("urn:nir:stato:regio.decreto:1940-10-28;1443", "171ter")}], "termini_171_ter")
 

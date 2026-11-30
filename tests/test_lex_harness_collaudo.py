@@ -205,6 +205,7 @@ def test_memorie_usano_udienza_differita_anziche_data_della_comunicazione():
     for risposta in (certa, harness):
         assert "11/05/2027" in risposta
         assert "31/03/2027" in risposta
+        assert "computo a giorni pieni giovedì 01/04/2027" in risposta
         assert "15/01/2027" not in risposta
     assert "data originaria" in certa
     assert "70 giorni prima" not in certa

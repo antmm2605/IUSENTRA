@@ -56,12 +56,16 @@ def _modelli_harness():
     )}
 
 
-def termine(codice: str, dal: date) -> date:
+def calcolo_termine(codice: str, dal: date) -> dict:
     """Scadenza con il modello indicato (motore dei termini di IUSENTRA)."""
     from pct.termini_processuali import DEFAULT_TEMPLATES, ItalianDeadlineCalculator
 
     modello = _modelli_harness().get(codice) or next(t for t in DEFAULT_TEMPLATES if t.code == codice)
-    return date.fromisoformat(ItalianDeadlineCalculator().calculate_template(dal, modello)["deadline"])
+    return ItalianDeadlineCalculator().calculate_template(dal, modello)
+
+
+def termine(codice: str, dal: date) -> date:
+    return date.fromisoformat(calcolo_termine(codice, dal)["deadline"])
 
 
 def tocca_agosto(dal: date, al: date) -> bool:

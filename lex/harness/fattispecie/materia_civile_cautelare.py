@@ -9,9 +9,10 @@ Base normativa (testo vigente): artt. 21, 42, 47, 163, 163-bis, 165, 166, 171-bi
 from __future__ import annotations
 
 import re
+from datetime import date
 
 from ..norme import piano
-from ..termini import data_breve, termine
+from ..termini import calcolo_termine, data_breve
 from .schede import R, Scadenza, Scheda, p
 
 _NON_CIVILE = r"lavorator|\blavoro\b|licenzia|contro la condanna|sentenza di condanna|per saltum|condannat\w* (?:penal|per )|penal|imputat|reato|reclusion|\bindagat|pubblico ministero|custodia cautelare|\bassolt|tributar|\btar\b|amministrativ|cartella|agenzia delle entrate|\binps\b"
@@ -82,15 +83,23 @@ def udienza_memorie(testo):
     return (next(iter(giorni)) if len(giorni) == 1 else None), bool(differimenti)
 
 
+def data_memoria(numero: int, udienza: date) -> str:
+    esito = calcolo_termine(f"CIV_MEMORIA_171_TER_{numero}", udienza)
+    prudenziale = data_breve(date.fromisoformat(esito["deadline"]))
+    legale = esito.get("legalDeadline")
+    if legale and legale != esito["deadline"]:
+        return f"data prudenziale {prudenziale}, computo a giorni pieni {data_breve(date.fromisoformat(legale))}"
+    return f"data comune ai due computi {prudenziale}"
+
+
 def _scadenze_memorie(a, _c, f):
     udienza, _ = udienza_memorie(f.testo)
     if udienza is None:
         return
     a.dati_mancanti.clear()
     for numero, giorni, ordine in _TERMINI_MEMORIE:
-        limite = termine(f"CIV_MEMORIA_171_TER_{numero}", udienza)
         a.termini.append(p(
-            f"Udienza del {data_breve(udienza)}: {ordine} memoria entro {data_breve(limite)}.",
+            f"Udienza del {data_breve(udienza)}: {ordine} memoria, {data_memoria(numero, udienza)}.",
             R("cpc:171ter", f"almeno {giorni} giorni prima dell'udienza"),
         ))
 

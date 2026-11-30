@@ -81,7 +81,8 @@ def test_ogni_nome_noto_ha_il_suo_atto_nel_catalogo_della_biblioteca():
         voce = catalogo[atto.chiave]
         if atto.numero:
             assert (str(voce["numero"]).lstrip("0"), voce["data_atto"]) == (atto.numero, atto.data), atto.chiave
-        assert atto.estremi and "/" in atto.estremi if atto.numero else True
+        # I trattati UE hanno per «numero» la sigla (tue, tfue, carta_ue) e per estremi la sigla d'uso.
+        assert atto.estremi and "/" in atto.estremi if atto.numero.isdigit() else atto.estremi
         if voce["urn"] and atto.numero:
             assert voce["urn"].endswith(f"{atto.data};{atto.numero}"), atto.chiave
 

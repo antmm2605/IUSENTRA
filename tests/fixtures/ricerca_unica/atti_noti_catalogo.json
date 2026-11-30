@@ -1,5 +1,5 @@
 {
- "fonte": "Catalogo della biblioteca normativa (testi vigenti Normattiva e raccolta «Codici e leggi») letto il 28/11/2026 dal container 8080; atti aggiunti il 29/11/2026 dallo stesso catalogo",
+ "fonte": "Catalogo della biblioteca normativa (testi vigenti Normattiva e raccolta «Codici e leggi») letto il 28/11/2026 dal container 8080; atti aggiunti il 29/11/2026 dallo stesso catalogo; atti dell'Unione europea aggiunti il 30/11/2026",
  "atti": [
   {
    "chiave": "cost",
@@ -624,6 +624,142 @@
    "tipo": "D.P.R.",
    "titolo": "Decreto del presidente della repubblica 461/2001 — Regolamento recante semplificazione dei procedimenti per il riconoscimento della dipendenza dell…",
    "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2001-10-29;461"
+  },
+  {
+   "chiave": "trattato_ue",
+   "numero": "tue",
+   "data_atto": "2016-06-07",
+   "tipo": "Trattato UE",
+   "titolo": "TUE — Trattato sull'Unione europea (versione consolidata). [GUUE C 202 del 07/06/2016]",
+   "urn": "urn:nir:unione.europea:trattato:2016-06-07;tue"
+  },
+  {
+   "chiave": "tfue",
+   "numero": "tfue",
+   "data_atto": "2016-06-07",
+   "tipo": "Trattato UE",
+   "titolo": "TFUE — Trattato sul funzionamento dell'Unione europea (versione consolidata). [GUUE C 202 del 07/06/2016]",
+   "urn": "urn:nir:unione.europea:trattato:2016-06-07;tfue"
+  },
+  {
+   "chiave": "carta_ue",
+   "numero": "carta_ue",
+   "data_atto": "2016-06-07",
+   "tipo": "Trattato UE",
+   "titolo": "Carta UE — Carta dei diritti fondamentali dell'Unione europea. [GUUE C 202 del 07/06/2016]",
+   "urn": "urn:nir:unione.europea:trattato:2016-06-07;carta_ue"
+  },
+  {
+   "chiave": "gdpr",
+   "numero": "679",
+   "data_atto": "2016-04-27",
+   "tipo": "Regolamento UE",
+   "titolo": "Regolamento ue 679/2016 — Regolamento (UE) 2016/679 del Parlamento europeo e del Consiglio, del 27 aprile 2016, relativo alla protezione delle pers…",
+   "urn": "urn:nir:unione.europea:regolamento:2016-04-27;679"
+  },
+  {
+   "chiave": "bruxelles_i_bis",
+   "numero": "1215",
+   "data_atto": "2012-12-12",
+   "tipo": "Regolamento UE",
+   "titolo": "Regolamento ue 1215/2012 — Regolamento (UE) n. 1215/2012 del Parlamento europeo e del Consiglio, del 12 dicembre 2012, concernente la competenza gi…",
+   "urn": "urn:nir:unione.europea:regolamento:2012-12-12;1215"
+  },
+  {
+   "chiave": "roma_i",
+   "numero": "593",
+   "data_atto": "2008-06-17",
+   "tipo": "Regolamento UE",
+   "titolo": "Regolamento ue 593/2008 — Regolamento (CE) n. 593/2008 del Parlamento europeo e del Consiglio, del 17 giugno 2008, sulla legge applicabile alle obb…",
+   "urn": "urn:nir:unione.europea:regolamento:2008-06-17;593"
+  },
+  {
+   "chiave": "roma_ii",
+   "numero": "864",
+   "data_atto": "2007-07-11",
+   "tipo": "Regolamento UE",
+   "titolo": "Regolamento ue 864/2007 — Regolamento (CE) n. 864/2007 del Parlamento europeo e del Consiglio, dell'11 luglio 2007, sulla legge applicabile alle ob…",
+   "urn": "urn:nir:unione.europea:regolamento:2007-07-11;864"
+  },
+  {
+   "chiave": "notifica_ue",
+   "numero": "1784",
+   "data_atto": "2020-11-25",
+   "tipo": "Regolamento UE",
+   "titolo": "Regolamento ue 1784/2020 — Regolamento (UE) 2020/1784 del Parlamento europeo e del Consiglio, del 25 novembre 2020, relativo alla notificazione e a…",
+   "urn": "urn:nir:unione.europea:regolamento:2020-11-25;1784"
+  },
+  {
+   "chiave": "prove_ue",
+   "numero": "1783",
+   "data_atto": "2020-11-25",
+   "tipo": "Regolamento UE",
+   "titolo": "Regolamento ue 1783/2020 — Regolamento (UE) 2020/1783 del Parlamento europeo e del Consiglio, del 25 novembre 2020, relativo alla cooperazione fra…",
+   "urn": "urn:nir:unione.europea:regolamento:2020-11-25;1783"
+  },
+  {
+   "chiave": "successioni_ue",
+   "numero": "650",
+   "data_atto": "2012-07-04",
+   "tipo": "Regolamento UE",
+   "titolo": "Regolamento ue 650/2012 — Regolamento (UE) n. 650/2012 del Parlamento europeo e del Consiglio, del 4 luglio 2012, relativo alla competenza, alla le…",
+   "urn": "urn:nir:unione.europea:regolamento:2012-07-04;650"
+  },
+  {
+   "chiave": "bruxelles_ii_ter",
+   "numero": "1111",
+   "data_atto": "2019-06-25",
+   "tipo": "Regolamento UE",
+   "titolo": "Regolamento ue 1111/2019 — Regolamento (UE) 2019/1111 del Consiglio, del 25 giugno 2019, relativo alla competenza, al riconoscimento e all'esecuzio…",
+   "urn": "urn:nir:unione.europea:regolamento:2019-06-25;1111"
+  },
+  {
+   "chiave": "ingiunzione_ue",
+   "numero": "1896",
+   "data_atto": "2006-12-12",
+   "tipo": "Regolamento UE",
+   "titolo": "Regolamento ue 1896/2006 — Regolamento (CE) n. 1896/2006 del Parlamento europeo e del Consiglio, del 12 dicembre 2006, che istituisce un procedimen…",
+   "urn": "urn:nir:unione.europea:regolamento:2006-12-12;1896"
+  },
+  {
+   "chiave": "modesta_entita_ue",
+   "numero": "861",
+   "data_atto": "2007-07-11",
+   "tipo": "Regolamento UE",
+   "titolo": "Regolamento ue 861/2007 — Regolamento (CE) n. 861/2007 del Parlamento europeo e del Consiglio, dell'11 luglio 2007, che istituisce un procedimento…",
+   "urn": "urn:nir:unione.europea:regolamento:2007-07-11;861"
+  },
+  {
+   "chiave": "insolvenza_ue",
+   "numero": "848",
+   "data_atto": "2015-05-20",
+   "tipo": "Regolamento UE",
+   "titolo": "Regolamento ue 848/2015 — Regolamento (UE) 2015/848 del Parlamento europeo e del Consiglio, del 20 maggio 2015, relativo alle procedure di insolven…",
+   "urn": "urn:nir:unione.europea:regolamento:2015-05-20;848"
+  },
+  {
+   "chiave": "ai_act",
+   "numero": "1689",
+   "data_atto": "2024-06-13",
+   "tipo": "Regolamento UE",
+   "titolo": "Regolamento ue 1689/2024 — Regolamento (UE) 2024/1689 del Parlamento europeo e del Consiglio, del 13 giugno 2024, che stabilisce regole armonizzate…",
+   "urn": "urn:nir:unione.europea:regolamento:2024-06-13;1689"
+  },
+  {
+   "chiave": "passeggeri_aerei",
+   "numero": "261",
+   "data_atto": "2004-02-11",
+   "tipo": "Regolamento UE",
+   "titolo": "Regolamento ue 261/2004 — Regolamento (CE) n. 261/2004 del Parlamento europeo e del Consiglio, dell'11 febbraio 2004, che istituisce regole comuni…",
+   "urn": "urn:nir:unione.europea:regolamento:2004-02-11;261"
+  },
+  {
+   "chiave": "eidas",
+   "numero": "910",
+   "data_atto": "2014-07-23",
+   "tipo": "Regolamento UE",
+   "titolo": "Regolamento ue 910/2014 — Regolamento (UE) n. 910/2014 del Parlamento europeo e del Consiglio, del 23 luglio 2014, in materia di identificazione el…",
+   "urn": "urn:nir:unione.europea:regolamento:2014-07-23;910"
   }
  ]
 }

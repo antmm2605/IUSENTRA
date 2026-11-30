@@ -181,7 +181,7 @@ def test_trova_articolo_nelle_tre_biblioteche(monkeypatch):
         chiamate.append(("biblioteca", act_id, vigente))
         return {"items": [{"id": 1, "number": article}, {"id": 2, "number": article}]}
 
-    def raccolta(percorso, *, act, article="", limit=3, includi_archivio_generale=False):
+    def raccolta(percorso, *, act, article="", limit=3, includi_archivio_generale=False, offset=0):
         chiamate.append(("raccolta", act, includi_archivio_generale))
         return {"items": [] if article == "9999" else [{"id": 3, "number": article}]}
 
@@ -249,7 +249,7 @@ def test_legge_per_estremi_senza_nome_noto(monkeypatch):
     risultati, avviso = norme.cerca_norme(leggi_domanda("legge 53/1994"), config={}, scadenza=time.monotonic() + 5)
     assert not avviso and [r.dettagli["act_id"] for r in risultati] == [61]
     assert risultati[0].estremi == "L. 21/01/1994, n. 53" and "12 articoli · Processo civile" in risultati[0].brano
-    assert risultati[0].link == "/ricerca-legale/codici?vista=tutti&act=61"
+    assert risultati[0].link == "/ricerca-legale/codici?vista=storico&act=61"
     gruppi = norme._edizioni_per_estremi(norme.indice_catalogo({}), "", "53", "1994")
     assert [g[0]["id"] for g in gruppi] == [61, 62]
     assert norme._estremi_da_voce(gruppi[1][0]) == "D.M. 02/03/1994, n. 53"
@@ -271,8 +271,8 @@ def test_articolo_presente_solo_in_un_altra_edizione(monkeypatch):
     articolo = {"id": 7001, "number": "299", "title": "Esercizio di fatto di poteri direttivi"}
     _catalogo_prova(monkeypatch, articoli={(51, "299"): articolo})
     risultati, avviso = norme.cerca_norme(leggi_domanda("art. 299 TUSL"), config={}, scadenza=time.monotonic() + 5)
-    assert not avviso and risultati[0].dettagli["article_id"] == 7001 and risultati[0].dettagli["vista"] == "tutti"
-    assert risultati[0].link == "/ricerca-legale/codici?vista=tutti&act=51&article=299"
+    assert not avviso and risultati[0].dettagli["article_id"] == 7001 and risultati[0].dettagli["vista"] == "storico"
+    assert risultati[0].link == "/ricerca-legale/codici?vista=storico&act=51&article=299"
 
 
 def test_articolo_con_testo_vigente_e_note_di_aggiornamento(monkeypatch):

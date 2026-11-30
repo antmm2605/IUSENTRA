@@ -281,3 +281,11 @@ def test_chiarimento_con_risposta_condizionata_e_alternative(vicini_finti, monke
     assert risposta.testo.startswith("**Se il caso riguarda ")
     assert risposta.norme_verificate
     assert len(risposta.registro["scelte"]) == 2
+
+
+def test_impugnazione_senza_tipo_di_decisione_chiede_gli_estremi(vicini_finti):
+    vicini_finti("lav_difesa_licenziamento", 0.95, [("con_risoluzione", 0.04)])
+    risposta = rispondi("Ho ricevuto una decisione e vorrei impugnarla: quali possibilità ho?")
+    assert risposta.regola == "chiarimento_impugnazione"
+    assert "chi l'ha emessa" in risposta.testo
+    assert "licenziamento" not in risposta.testo

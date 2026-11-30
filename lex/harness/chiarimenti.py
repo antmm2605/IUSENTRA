@@ -30,6 +30,17 @@ _PENALE = (r"\bc\.p\.(?!c)|\bc\.p\b(?!\.c)|\bcp\b|\bcpp\b|codice penale|penal|im
            r"corte d assise|tribunale di sorveglianza|esecuzione della pena|carcer|domiciliar|messa alla prova")
 
 
+def impugnazione_generica(domanda: str) -> bool:
+    """Una decisione senza estremi o materia non identifica un rimedio processuale."""
+    return re.fullmatch(
+        r"(?:(?:ho|abbiamo) ricevuto (?:una decisione|una sentenza|un provvedimento)[,;:]? "
+        r"(?:(?:e )?(?:vorrei|vogliamo) impugnarl[oa]|(?:come|quando|entro quando) (?:posso )?impugnarl[oa])"
+        r"(?:[,:;] (?:quali possibilita ho|che cosa posso fare|cosa posso fare|entro quando))?|"
+        r"(?:come|entro quando) (?:posso )?impugnare (?:una decisione|una sentenza|un provvedimento))[?.!]*",
+        piano(domanda).strip(),
+    ) is not None
+
+
 def materia_da_chiarire(domanda: str) -> list[str] | None:
     """Le due domande complete fra cui scegliere, se l'impugnazione non indica la materia; altrimenti None."""
     t = piano(domanda)

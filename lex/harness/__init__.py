@@ -97,10 +97,19 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
         return None
     if c.tipo == "norma":
         return risposta_norma(domanda)
-    from .chiarimenti import (materia_da_chiarire, testo_chiarimento, testo_chiarimento_lato, testo_chiarimento_strumento,
+    from .chiarimenti import (impugnazione_generica, materia_da_chiarire, testo_chiarimento, testo_chiarimento_lato, testo_chiarimento_strumento,
                               testo_chiedi_fatti, testo_dati_mancanti, testo_di_che_si_tratta, testo_fuori_materia)
     from . import querela
 
+    if impugnazione_generica(domanda):
+        return RispostaHarness(
+            "**Serve una precisazione**\n"
+            "Che tipo di decisione hai ricevuto (civile, penale, amministrativa, tributaria o di altra materia)? "
+            "Indica anche chi l'ha emessa e la data della notifica o comunicazione, se c'è stata. "
+            "Il rimedio e il termine dipendono da questi dati.",
+            "chiarimento", "chiarimento_impugnazione", 1.0,
+            registro={"rule": "chiarimento_impugnazione"},
+        )
     scelte = materia_da_chiarire(domanda)
     if scelte:
         return RispostaHarness(testo_chiarimento(scelte), "chiarimento", "chiarimento_materia", 1.0,

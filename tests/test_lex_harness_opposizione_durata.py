@@ -469,3 +469,9 @@ def test_termine_monitorio_giudizio_pendente_non_chiede_un_nuovo_decreto():
     from lex.harness.fattispecie.monitorio import chiede_termine_decreto_non_identificato
     q = "Dopo il decreto, ho già proposto opposizione. Qual è il termine della prossima memoria?"
     assert not chiede_termine_decreto_non_identificato(q)
+
+
+def test_termine_monitorio_esclude_abbreviato_penale_su_decreto_civile_esplicito():
+    from lex.harness.fattispecie.monitorio import regole_incompatibili_monitorio
+    q = "Mi è arrivato un decreto ingiuntivo: il giudice ha abbreviato la finestra, cosa posso fare?"
+    assert "pen_abbreviato" in regole_incompatibili_monitorio(q)

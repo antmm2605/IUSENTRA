@@ -285,9 +285,14 @@ def regole_incompatibili_monitorio(testo: str) -> frozenset[str]:
     t = piano(testo)
     if _OPPOSIZIONE_ESECUTIVA_ESPLICITA.search(t):
         return frozenset({"mon_opposizione_di", "opposizione_decreto_ingiuntivo"})
-    if chiede_termine_opposizione(t) and not re.search(r"\b(?:rito abbreviato|giudizio abbreviato|decreto penale)\b", t):
-        return frozenset({"pen_abbreviato", "lav_ricorso_414", "decreto_ingiuntivo", "mon_ricorso_credito"})
-    return frozenset()
+    escluse = set()
+    if (_DECRETO_INGIUNTIVO.search(t)
+            and not re.search(r"\b(?:rito abbreviato|giudizio abbreviato|decreto penale|imputat\w*|pubblico ministero|438 c)\b", t)):
+        escluse.add("pen_abbreviato")
+    if chiede_termine_opposizione(t):
+        escluse.update({"lav_ricorso_414", "decreto_ingiuntivo", "mon_ricorso_credito"})
+    return frozenset(escluse)
+
 
 
 _RICHIESTA_OPPOSIZIONE = re.compile(r"\b(?:opposizion\w*|oppor(?:mi|ti|ci|vi|si|re|lo))\b")
@@ -301,10 +306,12 @@ _TERMINE_DOCUMENTALE_SPECIALE = re.compile(
 def chiede_termine_decreto_non_identificato(testo: str) -> bool:
     t = piano(testo)
     return bool(
-        re.search(r"\bdecreto\b", t) and not _DECRETO_INGIUNTIVO.search(t)
+        (re.search(r"\bdecreto\b", t)
+         or (_RICHIESTA_OPPOSIZIONE.search(t) and re.search(r"\bprovvedimento\b", t) and re.search(_DURATA_GIORNI, t)))
+        and not _DECRETO_INGIUNTIVO.search(t)
         and not (_ATTO_CONCORRENTE.search(t) or _OPPOSIZIONE_INTRODOTTA.search(t)
                  or _GIUDIZIO_CONCLUSO.search(t) or re.search(r"\bnon (?:e |si tratta di )?(?:un )?decreto\b", t))
-        and _TERMINE_DI_OPPOSIZIONE.search(t)
+        and (_TERMINE_DI_OPPOSIZIONE.search(t) or re.search(_DURATA_GIORNI, t))
         and (_TERMINE_DOCUMENTALE_SPECIALE.search(t)
              or re.search(r"\btermine ordinario\b", t)
              or _RICHIESTA_OPPOSIZIONE.search(t))

@@ -147,7 +147,7 @@ def test_rinnovo_della_prenotazione_non_invalida_i_pannelli(studio, tmp_path):
     assert _impronta(studio) == iniziale
 
     _esegui(studio.registro_db, "UPDATE letture_eventi SET stato='pending', last_error_code='RuntimeError'")
-    assert _impronta(studio) != iniziale
+    assert _impronta(studio) == iniziale  # stato tecnico della coda, nessuna nuova fonte
     assert _impronta(studio, "F2") == altro
 
 
@@ -283,11 +283,11 @@ def test_fonti_studio_coprono_agenda_storica_e_registro_pec(studio, tmp_path):
     assert impronta_pec("F2") != altro
     successiva, altro = impronta_pec(), impronta_pec("F2")
     _esegui(pec_db, "INSERT INTO pec_messages VALUES ('P2', '', 'ingested')")
-    assert impronta_pec() != successiva
-    assert impronta_pec("F2") != altro
-    successiva = impronta_pec()
+    assert impronta_pec() == successiva
+    assert impronta_pec("F2") == altro  # prima la classificazione, poi i soli presidi coinvolti
     _esegui(pec_db, "INSERT INTO pec_fascicolo_links VALUES ('L1', 'F2', 'da confermare')")
-    assert impronta_pec() != successiva  # Il presidio ammette anche corrispondenze testuali.
+    assert impronta_pec() == successiva
+    assert impronta_pec("F2") != altro  # anche una proposta testuale aggiorna solo la sua pratica
 
 
 def test_archivio_salva_e_conteggi(studio):

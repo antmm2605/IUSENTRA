@@ -1,3 +1,7 @@
+## 2.490.27 — 30/11/2026
+
+- Ricalcolo dei pannelli solo per le pratiche coinvolte da nuove fonti di Agenda e PEC; la casella generale non invalida più tutte le pratiche. Stesso matcher nativo, controllo di concorrenza e migrazione compatibile con i pannelli già validi.
+
 ## 2.490.26 — 30/11/2026
 
 - Pannelli del fascicolo: ricalcolo guidato dalle fonti effettive, senza invalidazioni dovute a code, tentativi, sintesi derivate o esiti identici. Migrazione compatibile con i pannelli già validi.

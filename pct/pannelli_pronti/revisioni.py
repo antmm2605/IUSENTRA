@@ -117,7 +117,7 @@ def _piano_per_fascicolo(tabella: str, nuovo: str, vecchio: str, *, variazione: 
     }
 
 
-def _piano_agenda_storica() -> dict[str, str]:
+def _piano_agenda_storica_pre_ambiti() -> dict[str, str]:
     """Il legame di Agenda è nel dato SQL dati_json sugli studi già attivi."""
     def fascicolo(riga: str) -> str:
         dato = f"{riga}.dati_json"
@@ -162,7 +162,7 @@ def _fascicolo_della_pec(conn, tabella: str, colonne: set[str], riga: str) -> st
     return f"NULLIF(TRIM({valore}), '')"
 
 
-def _piano_pec(conn, tabella: str) -> dict[str, str]:
+def _piano_pec_pre_ambiti(conn, tabella: str) -> dict[str, str]:
     colonne = _colonne(conn, tabella)
     monitorate = sorted(_nome_sicuro(c) for c in colonne - _COLONNE_TECNICHE_PEC)
     variazione = " OR ".join(f"NEW.{campo} IS NOT OLD.{campo}" for campo in monitorate)
@@ -183,6 +183,79 @@ def _piano_pec(conn, tabella: str) -> dict[str, str]:
         condizione = f" WHEN {globale[sigla]}" if globale.get(sigla) else ""
         piano[nome] = f"CREATE TRIGGER {nome} AFTER {azione} ON {tabella}{condizione} BEGIN {_incrementa_tabella(tabella)} END"
     return piano
+
+
+
+def _piano_agenda_storica() -> dict[str, str]:
+    piano = _piano_agenda_storica_pre_ambiti()
+    guardia = "NOT EXISTS(SELECT 1 FROM pannelli_revisioni_scritture WHERE dominio='agenda')"
+    def dati(riga):
+        return (f"CASE WHEN json_valid({riga}.dati_json) THEN "
+                f"json_remove({riga}.dati_json,'$.modificato_il','$.external_last_sync') ELSE {riga}.dati_json END")
+    variazione = f"({dati('NEW')}) IS NOT ({dati('OLD')})"
+    for nome, sql in tuple(piano.items()):
+        if nome.endswith(("_ti", "_tu", "_td")):
+            condizione = f"({guardia})"
+            if nome.endswith("_tu"):
+                condizione += f" AND ({variazione})"
+            prima, resto = sql.split(" WHEN ", 1)
+            precedente, corpo = resto.split(" BEGIN ", 1)
+            piano[nome] = f"{prima} WHEN ({precedente}) AND {condizione} BEGIN {corpo}"
+        elif nome.endswith("_un"):
+            piano[nome] = sql.replace(" BEGIN ", f" AND ({variazione}) BEGIN ")
+    return piano
+
+
+def _piano_pec(conn, tabella: str) -> dict[str, str]:
+    from .pec_fonti import piano_pec
+    return piano_pec(conn, tabella)
+
+
+def _piano_casella_pre_ambiti(conn):
+    """Solo confronto con il piano storico della casella condivisa (nessuna installazione)."""
+    tabella = "email_mailbox_records"
+    colonne = [_nome_sicuro(str(row[1])) for row in conn.execute("PRAGMA table_info('email_mailbox_records')")]
+    if not colonne:
+        return {}
+    variazione = " OR ".join(f"NEW.{campo} IS NOT OLD.{campo}" for campo in colonne)
+    piano = {}
+    for sigla, azione in (("ti", "INSERT"), ("tu", "UPDATE"), ("td", "DELETE")):
+        nome = f"{PREFISSO_TRIGGER}{tabella}_{sigla}"
+        condizione = f" WHEN {variazione}" if azione == "UPDATE" and variazione else ""
+        piano[nome] = f"CREATE TRIGGER {nome} AFTER {azione} ON {tabella}{condizione} BEGIN {_incrementa_tabella(tabella)} END"
+    return piano
+
+
+def _solo_ambiti_nativi(conn, piano, installati, tabelle, sole_condivise):
+    """Riconosce soltanto la transizione esatta dai trigger precedenti.
+
+    Restringere la consegna delle stesse fonti ai fascicoli coinvolti conserva
+    l'identità dei pannelli già validi. Tabelle o regole nuove la cambiano.
+    """
+    esistenti = {str(row[0]) for row in conn.execute("SELECT name FROM sqlite_master WHERE type='table'")}
+    precedenti = dict(piano)
+    for tabella in set(tabelle):
+        if tabella not in esistenti:
+            continue
+        vecchi = None
+        if sole_condivise and tabella.startswith("pec_"):
+            vecchi = _piano_pec_pre_ambiti(conn, tabella)
+        elif tabella == "appuntamenti" and "dati_json" in _colonne(conn, tabella) and not colonna_fascicolo(conn, tabella):
+            vecchi = _piano_agenda_storica_pre_ambiti()
+        if vecchi is None:
+            continue
+        correnti = _piano_pec(conn, tabella) if sole_condivise else _piano_agenda_storica()
+        if any(piano.get(nome) != sql for nome, sql in correnti.items()):
+            return False  # una regola ulteriore non è questa sola restrizione di ambito
+        for nome in set(correnti) | set(vecchi):
+            precedenti.pop(nome, None)
+        precedenti.update(vecchi)
+    if (not sole_condivise and "email_mailbox_records" in esistenti
+            and "email_mailbox_records" not in tabelle and not colonna_fascicolo(conn, "email_mailbox_records")):
+        precedenti.update(_piano_casella_pre_ambiti(conn))
+    normalizza = lambda sql: sql.strip().rstrip(";")
+    return set(installati) == set(precedenti) and all(
+        normalizza(installati[nome][1]) == normalizza(sql) for nome, sql in precedenti.items())
 
 
 def piano_trigger(
@@ -256,6 +329,7 @@ def installa_schema(conn) -> None:
                  "fascicolo_id TEXT PRIMARY KEY, revisione INTEGER NOT NULL DEFAULT 0)")
     conn.execute(f"CREATE TABLE IF NOT EXISTS {TABELLA_TABELLE} ("
                  "tabella TEXT PRIMARY KEY, revisione INTEGER NOT NULL DEFAULT 0)")
+    conn.execute("CREATE TABLE IF NOT EXISTS pannelli_revisioni_scritture (dominio TEXT PRIMARY KEY)")
     conn.execute(f"CREATE TABLE IF NOT EXISTS {TABELLA_SCHEMA} ("
                  "singleton INTEGER PRIMARY KEY CHECK (singleton = 1), firma TEXT NOT NULL, installato_il TEXT NOT NULL, "
                  "firma_fonti TEXT NOT NULL DEFAULT '')")
@@ -269,6 +343,7 @@ def installa(
     """Installa (o riallinea) i trigger. Idempotente; il chiamante gestisce la transazione e il backup."""
     from datetime import UTC, datetime
 
+    tabelle_senza_fascicolo = tuple(tabelle_senza_fascicolo)
     installa_schema(conn)
     piano = piano_trigger(conn, tabelle_senza_fascicolo, sole_tabelle_condivise=sole_tabelle_condivise)
     firma = firma_piano(piano)
@@ -288,7 +363,9 @@ def installa(
         installati[nome][0] in _DERIVATE_LETTURE for nome in rimossi) and all(
         nome in installati and installati[nome][1].strip().rstrip(";") == sql.strip().rstrip(";")
         for nome, sql in piano.items())
-    firma_fonti = firma_precedente if sole_derivate else firma
+    ambiti_nativi = bool(firma_precedente) and _solo_ambiti_nativi(
+        conn, piano, installati, tabelle_senza_fascicolo, sole_tabelle_condivise)
+    firma_fonti = firma_precedente if sole_derivate or ambiti_nativi else firma
     for nome in sorted(presenti):
         conn.execute(f"DROP TRIGGER IF EXISTS {_nome_sicuro(nome)}")
     for nome in sorted(piano):

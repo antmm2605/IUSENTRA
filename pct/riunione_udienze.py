@@ -133,9 +133,15 @@ def riunisci_udienza(database, tenant_id, piano, *, attore, registro):
                 raise ValueError("Un'attività collegata è già stata lavorata: nessuna modifica parziale.")
         evidence = {"piano": piano, "prima": payloads, "scadenze": [dict(r) for r, _ in term_payloads]}
         repo.collega(conn, area="agenda", origine_id=uid, canonico_id=primary["id"], fascicolo_id=piano["fascicolo_id"], prova_sha256=piano["prova_sha256"], evidenza=piano, operazione_id=operation, timestamp=timestamp)
+        precedente_appuntamento = dict(duplicate)
         duplicate.update(stato="ANNULLATO", modificato_il=timestamp,
                          note=(str(duplicate.get("note") or "") + f"\nRegistrazione riunita all’udienza {primary['id']} sulla fonte verificata. Operazione {operation}.").strip())
-        conn.execute("UPDATE appuntamenti SET stato=?,note=?,dati_json=? WHERE id=?", (duplicate["stato"], duplicate["note"], canonical_json(duplicate), duplicate["id"]))
+        from pct.agenda import Appuntamento
+        from pct.pannelli_pronti.agenda_fonti import scrittura_agenda
+
+        with scrittura_agenda(conn, prima=Appuntamento.from_dict(precedente_appuntamento),
+                              dopo=Appuntamento.from_dict(duplicate)):
+            conn.execute("UPDATE appuntamenti SET stato=?,note=?,dati_json=? WHERE id=?", (duplicate["stato"], duplicate["note"], canonical_json(duplicate), duplicate["id"]))
         for row, payload in term_payloads:
             payload.update(id_appuntamento=primary["id"], hearing_time=dt.strftime("%H:%M"), operational_due_at=expected_date,
                            note=(str(row["note"] or "") + f"\nOrario rettificato dalla fonte verificata; udienza collegata {primary['id']}. Operazione {operation}.").strip())

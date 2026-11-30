@@ -63,8 +63,13 @@ def write_changes(conn, *, original_rows, original_models, current):
         if updated is None:
             raise AgendaConflict("Appuntamento aggiornato da un altro processo: modifiche non registrate.")
 
+    from pct.agenda import Appuntamento
+    from pct.pannelli_pronti.agenda_fonti import scrittura_agenda
     for key in changed:
-        write(conn, key)
+        previous = json.loads(original_models[key]) if key in original_models else None
+        with scrittura_agenda(conn, prima=Appuntamento.from_dict(previous) if previous else None,
+                              dopo=current.get(key)):
+            write(conn, key)
     from pct.calendar_query_writer import project_if_registered
     project_if_registered(conn, domain='agenda', keys=changed)
     return len(changed)

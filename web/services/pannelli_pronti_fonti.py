@@ -15,10 +15,11 @@ CHIAVI_FILE = (
 # Anche la regia ha contatori SQL per fascicolo. Il suo mirror JSON è un export.
 # Le tabelle con la colonna del fascicolo hanno già i propri contatori.
 # Agenda conserva il collegamento nel JSON sullo schema storico dello studio.
+# La casella è un presidio dello studio, non una nuova fonte di ogni fascicolo:
+# PEC, allegati e documenti collegati arrivano dal presidio PEC e dal registro.
 TABELLE_STUDIO = (
     "appuntamenti",
     "clienti",
-    "email_mailbox_records",
     "fatturazione_sdi_receipts",
     "parcella_incassi_proofs",
     "parcella_incassi_state",

@@ -26,7 +26,7 @@ def repository(tmp_path):
         db.conn.execute(f"CREATE TEMP TABLE appuntamenti ({','.join(columns)})")
         raw.commit()
         db.salva_tabella = MethodType(PostgresStudioDB.salva_tabella, db)
-        db.fetchall_readonly = lambda sql: db.conn.execute(sql).fetchall()
+        db.fetchall_readonly = lambda sql, params=(): db.conn.execute(sql, params).fetchall()
     else:
         db = StudioDB.get(str(tmp_path / "studio.db"))
     path = str(tmp_path / "agenda.json")

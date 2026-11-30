@@ -1,4 +1,4 @@
-# version: 2.490.26
+# version: 2.490.27
 from pathlib import Path
 import sys
 

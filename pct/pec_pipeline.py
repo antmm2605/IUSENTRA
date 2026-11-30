@@ -15050,6 +15050,7 @@ class PecAuditRepository:
                         default_tipo=TipoAppuntamento.UDIENZA if is_hearing else TipoAppuntamento.SCADENZA,
                         reminder_minuti=1440,
                         allow_overlap=True,
+                        id_fascicolo=linked_fascicolo_id,
                     )
                 if last_report.get("outcome") != "conflict":
                     appuntamento = last_report.get("appuntamento")

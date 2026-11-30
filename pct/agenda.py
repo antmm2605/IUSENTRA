@@ -315,9 +315,19 @@ class Agenda:
             raise AgendaConflict("L’appuntamento è stato aggiornato. La tua bozza è conservata: confronta i dati aggiornati prima di salvare.")
         if "data_ora" in campi:
             _dt_utc(campi["data_ora"], validate_local=True)
-        for k, v in campi.items():
-            if hasattr(app, k):
-                setattr(app, k, v)
+        effettivi = {key: value for key, value in campi.items() if hasattr(app, key)}
+        if self._studio_db is not None and all(getattr(app, key) == value for key, value in effettivi.items()):
+            from pct.agenda_sql_writer import AgendaConflict, encode_model
+
+            # Il modello può essere stato modificato direttamente dal chiamante.
+            # Un vero no-op verifica anche lo snapshot SQL, senza riscriverlo.
+            if encode_model(app) == self._sql_models.get(app.id):
+                rows = self._studio_db.fetchall_readonly("SELECT * FROM appuntamenti WHERE id=?", (app.id,))
+                if not rows or dict(rows[0]) != self._sql_rows.get(app.id):
+                    raise AgendaConflict("Appuntamento aggiornato da un altro processo: modifiche non registrate.")
+                return app
+        for key, value in effettivi.items():
+            setattr(app, key, value)
         app.modificato_il = datetime.now().isoformat()
         self._salva()
         return app
@@ -590,6 +600,7 @@ class Agenda:
         reminder_minuti: int = 60,
         allow_overlap: bool = False,
         now: Optional[datetime] = None,
+        id_fascicolo: str = "",
     ) -> Dict[str, Any]:
         payload = self._payload_da_evento_importato(
             evento,
@@ -606,6 +617,9 @@ class Agenda:
             profile_id=profile_id,
         )
 
+        if id_fascicolo:
+            # Conserva un legame già registrato; la correlazione è decisa dal chiamante.
+            payload["id_fascicolo"] = getattr(esistente, "id_fascicolo", "") or str(id_fascicolo)
         if esistente:
             if not allow_overlap:
                 conflitti = self._controlla_sovrapposizioni(
@@ -634,6 +648,8 @@ class Agenda:
                 "external_rrule",
                 "external_hash",
             )
+            if "id_fascicolo" in payload:
+                campi_verifica += ("id_fascicolo",)
             if all(getattr(esistente, key) == payload[key] for key in campi_verifica):
                 return {
                     "outcome": "skipped",

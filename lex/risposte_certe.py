@@ -218,18 +218,22 @@ def _risposta_opposizione_di(testo: str, date_: list[date]) -> RispostaCerta | N
         return None
     if not re.search(r"termin|entro|quando|scad|giorni|quanto tempo", testo):
         return None
-    from lex.harness.fattispecie.monitorio import parametri_opposizione
+    from lex.harness.fattispecie.monitorio import area_residenza_opposizione, parametri_opposizione
 
-    regola = parametri_opposizione()
-    if regola is None:
+    regole = parametri_opposizione()
+    if regole is None:
         return RispostaCerta(
             "Il termine non è calcolabile perché l'art. 641 c.p.c. non è verificabile nell'archivio locale.",
             [], "termini_opposizione_di",
         )
-    ordinario, _, _ = regola["italia"]
+    area = area_residenza_opposizione(testo)
+    etichette = {"italia": "Italia", "ue": "altro Stato UE", "extra_ue": "Stato extra UE"}
+    regimi = ", ".join(
+        f"{regole[zona][0]} giorni ({etichette[zona]})" for zona in ([area] if area else regole)
+    )
     base = (
-        f"Termine ordinario per l’intimato residente in Italia: {ordinario} giorni dalla notificazione (art. 641 c.p.c.). "
-        "Verifica il termine fissato nel decreto e la residenza dell'intimato, che possono incidere sulla durata. "
+        f"Termini ordinari dalla notificazione in base alla residenza dell'intimato (art. 641 c.p.c.): {regimi}. "
+        "Verifica il termine fissato nel decreto. "
         "L'opposizione si propone davanti all'ufficio che ha emesso il decreto con l'atto introduttivo del rito applicabile: "
         "citazione nel rito ordinario; ricorso, da depositare entro lo stesso termine, nel rito del lavoro e delle locazioni "
         "(art. 645 c.p.c., testo dopo il d.lgs. 164/2024)."

@@ -188,26 +188,26 @@ _GIORNI_IN_LETTERE.update({"cento" + nome: 100 + v for v, nome in enumerate(_UNI
 _DURATA_GIORNI = r"(\d{1,3}|" + "|".join(_GIORNI_IN_LETTERE) + r")\s+giorni\b"
 _TERMINE_DECRETO = re.compile(
     r"\b(?:termine (?:per (?:l )?opposizione )?(?:fissato|assegnato|indicato|ridotto|aumentato|stabilito|concesso)"
-    r"(?: (?:nel|dal) (?:decreto|provvedimento))?|(?:il )?(?:decreto|provvedimento)[^.;!?]{0,40}?(?:fissa|assegna|indica|stabilisce|concede|prescrive|prevede|riduce|aumenta)"
-    r"(?: (?:un|il) termine)?|termine (?:nel|del) decreto"
+    r"(?: (?:nel|dal) (?:decreto|provvedimento|dispositivo))?|(?:il )?(?:decreto|provvedimento|dispositivo)[^.;!?]{0,40}?(?:fissa|assegna|indica|stabilisce|concede|prescrive|prevede|riduce|aumenta|accorda|attribuisce)"
+    r"(?: (?:all intimat[oa]|al debitore))?(?: (?:un|il) termine)?|termine (?:nel|del) decreto"
     r"|giudice (?:ha )?(?:fissato|assegnato|indicato) (?:nel decreto )?(?:un|il) termine)"
     r"\s*(?:(?:e pari a|pari a|a|di|e)\s+|[:=]\s*)?" + _DURATA_GIORNI
 )
 _CLAUSOLA_DI_OPPOSIZIONE = re.compile(
-    r"\b(?:nel|sul) (?:decreto|provvedimento)(?: (?:leggo|si legge|e scritto|e indicato))?"
+    r"\b(?:nel|sul) (?:decreto|provvedimento|dispositivo)(?: (?:leggo|si legge|e scritto|e indicato))?"
     r"\s*:?\s*[«\"']?entro " + _DURATA_GIORNI +
     r"[^.;!?]{0,55}\b(?:opposizione|oppors[ia])\b"
 )
 _DURATA_OPPOSIZIONE_NEL_DECRETO = re.compile(
-    r"\b(?:nel|dal|sul) (?:decreto|provvedimento)[^.;!?]{0,48}?"
+    r"\b(?:nel|dal|sul) (?:decreto|provvedimento|dispositivo)[^.;!?]{0,48}?"
     r"(?:per (?:l )?opposizione|per opporsi)[^.;!?\d]{0,18}" + _DURATA_GIORNI
 )
 _DUBBIO_TERMINE_DECRETO = re.compile(
     r"termine (?:e |e stato )?(?:ridott|aumentat|diverso|fissat|assegnat|indicat)|"
-    r"(?:decreto|provvedimento)[^.;!?]{0,40}?(?:fissa|assegna|indica|stabilisce|concede|prescrive|prevede|riduce|aumenta)|"
+    r"(?:decreto|provvedimento|dispositivo)[^.;!?]{0,40}?(?:fissa|assegna|indica|stabilisce|concede|prescrive|prevede|riduce|aumenta|accorda|attribuisce)|"
     r"\b(?:termine|opposizione|opporsi)[^.;!?]{0,28}?\b(?:entro|di|in) (?:\d{1,3}|[a-z]{3,20}) giorni\b|"
-    r"\b(?:decreto|provvedimento)[^.;!?]{0,70}\b(?:termine|opposizione|opporsi)[^.;!?]{0,70}\bgiorni\b|"
-    r"\b(?:decreto|provvedimento)[^.;!?]{0,70}\bgiorni\b[^.;!?]{0,45}\b(?:opposizione|opporsi)\b"
+    r"\b(?:decreto|provvedimento|dispositivo)[^.;!?]{0,70}\b(?:termine|opposizione|opporsi)[^.;!?]{0,70}\bgiorni\b|"
+    r"\b(?:decreto|provvedimento|dispositivo)[^.;!?]{0,70}\bgiorni\b[^.;!?]{0,45}\b(?:opposizione|opporsi)\b"
 )
 
 
@@ -418,7 +418,7 @@ def analizza_opposizione_di(c: Comprensione, f: Fatti) -> Analisi:
               "appartiene il giudice che ha emesso il decreto, con l'atto introduttivo del rito che regola la causa: citazione "
               "nel rito ordinario; ricorso, da depositare entro lo stesso termine, nel rito del lavoro e in quello delle "
               "locazioni.",
-              [Rif("cpc:641", "quaranta giorni"), Rif("cpc:645", "ufficio giudiziario al quale appartiene il giudice"),
+              [Rif("cpc:641", "nello stesso termine"), Rif("cpc:645", "ufficio giudiziario al quale appartiene il giudice"),
                Rif("cpc:645", "il giudizio si svolge secondo le norme del processo di cognizione davanti al giudice adito")]),
     ]
     prescritte = []

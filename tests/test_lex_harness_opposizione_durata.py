@@ -96,3 +96,8 @@ def test_calcolo_usa_residenza_dell_intimato(residenza, scadenza):
     assert p is not None
     assert scadenza in p["answer"]
     assert "21/12/2026" not in p["answer"]
+
+
+def test_durata_concessa_nel_dispositivo():
+    testo = "Il dispositivo concede all'intimato ventiquattro giorni per proporre opposizione."
+    assert giorni_opposizione(testo) == (24, True)

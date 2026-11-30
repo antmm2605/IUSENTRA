@@ -1,3 +1,8 @@
+## 2.490.20 — 30/11/2026
+
+- Agenda del fascicolo: gli appuntamenti rinviati non sono proposti fra gli impegni attivi. Conservati data, stato e note nel repository e nello storico; invariati gli appuntamenti correnti.
+- Verifica del commit remoto: ritentativo limitato alle connessioni SSH interrotte durante la sola lettura; restano vincolanti chiave host e confronto dello SHA completo.
+
 ## 2.490.19 — 30/11/2026
 
 - Compose Hetzner: inoltrate ai servizi applicativi le impostazioni persistenti per il certificato tributario e il turno di inventario delle sentenze. I valori configurati restano efficaci dopo il deploy.

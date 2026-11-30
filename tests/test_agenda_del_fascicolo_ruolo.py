@@ -4,6 +4,8 @@ from __future__ import annotations
 
 from types import SimpleNamespace
 
+import pytest
+
 from web.services.react_fascicoli_bridge import _agenda_for_fascicolo
 
 
@@ -102,3 +104,34 @@ def test_scadenziario_sql_consulta_solo_le_scadenze_collegate():
         database = SimpleNamespace(fetchall_readonly=lambda sql, params: conn.execute(sql, params).fetchall())
         scadenze = deadlines_for_case(database, "F1")
         assert [(s.id, s.stato.value) for s in scadenze] == [("prima", "APERTO"), ("seconda", "BOZZA")]
+
+
+@pytest.mark.parametrize("stato", ["RINVIATO", "ANNULLATO"])
+def test_impegni_superati_non_tornano_nell_agenda_proiettata(tmp_path, monkeypatch, stato):
+    from datetime import date
+    from pct.agenda import Agenda, StatoAppuntamento, TipoAppuntamento
+    from pct.storage import StudioDB
+    from web.services import react_fascicoli_bridge as bridge
+
+    monkeypatch.setattr(bridge, "oggi_rome", lambda: date(2026, 11, 30))
+    database = StudioDB.get(str(tmp_path / "studio.db"))
+    agenda = Agenda(str(tmp_path / "agenda/appuntamenti.json"), studio_db=database)
+    precedente = agenda.aggiungi(
+        "Udienza sostituita", TipoAppuntamento.UDIENZA, "2027-04-20T09:30:00",
+        id_fascicolo="F1", note="Provvedimento successivo: udienza differita al 01/12/2026.",
+    )
+    attuale = agenda.aggiungi(
+        "Udienza attuale", TipoAppuntamento.UDIENZA, "2026-12-01T09:30:00", id_fascicolo="F1",
+    )
+    agenda.cambia_stato(precedente.id, StatoAppuntamento(stato))
+    ricaricata = Agenda(str(tmp_path / "agenda/appuntamenti.json"), studio_db=database)
+    fascicolo = SimpleNamespace(id="F1", numero_rg="", anno_rg="")
+    collegate = bridge._agenda_for_fascicolo(lambda: ricaricata, fascicolo)
+    assert {voce.id for voce in collegate} == {precedente.id, attuale.id}
+    proiettate = bridge._appointments(collegate)
+    assert [voce["id"] for voce in proiettate] == [attuale.id]
+    assert proiettate[0]["past"] is False
+    originale = ricaricata.get(precedente.id)
+    assert originale.stato.value == stato
+    assert originale.data_ora == "2027-04-20T09:30:00"
+    assert originale.note == precedente.note

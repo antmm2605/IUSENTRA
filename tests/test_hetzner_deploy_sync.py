@@ -221,3 +221,43 @@ def test_il_deploy_porta_in_uso_il_caddyfile_della_release():
     script = SCRIPT.read_text(encoding="utf-8")
     assert "sync_caddyfile" in script
     assert "up -d --no-deps --force-recreate caddy" in script
+
+
+@pytest.mark.skipif(os.name == "nt", reason="Lo step SSH di rilascio viene eseguito su runner Linux.")
+@pytest.mark.parametrize("fail_count,error_code,remote_sha,expected_code,expected_calls", [
+    (2, 255, "a" * 40, 0, 3),
+    (2, 1, "a" * 40, 1, 1),
+    (0, 255, "b" * 40, 1, 1),
+])
+def test_commit_remoto_ritenta_solo_connessioni_interrotte(
+    tmp_path, fail_count, error_code, remote_sha, expected_code, expected_calls,
+):
+    import yaml
+
+    root = Path(__file__).parents[1]
+    workflow = yaml.safe_load((root / ".github/workflows/deploy-hetzner.yml").read_text())
+    steps = [step for job in workflow["jobs"].values() for step in job.get("steps", [])]
+    script = next(step["run"] for step in steps if step.get("name") == "Recupera commit deployato")
+    commands = tmp_path / "bin"
+    commands.mkdir()
+    counter = tmp_path / "ssh-count"
+    ssh = commands / "ssh"
+    ssh.write_text(
+        "#!/bin/sh\ncount=0\n"
+        'if [ -f "$COUNTER" ]; then count=$(cat "$COUNTER"); fi\n'
+        'count=$((count + 1))\nprintf "%s" "$count" > "$COUNTER"\n'
+        'if [ "$count" -le "$FAIL_COUNT" ]; then exit "$ERROR_CODE"; fi\n'
+        'printf "%s\\n" "$REMOTE_SHA"\n'
+    )
+    ssh.chmod(0o755)
+    sleep = commands / "sleep"
+    sleep.write_text("#!/bin/sh\nexit 0\n")
+    sleep.chmod(0o755)
+    result = subprocess.run(["bash", "-c", script], cwd=tmp_path, capture_output=True, text=True, env={
+        **os.environ, "PATH": str(commands) + os.pathsep + os.environ["PATH"],
+        "COUNTER": str(counter), "FAIL_COUNT": str(fail_count), "ERROR_CODE": str(error_code),
+        "REMOTE_SHA": remote_sha, "GITHUB_SHA": "a" * 40, "GITHUB_OUTPUT": str(tmp_path / "outputs"),
+        "HETZNER_USER": "controlled-test", "HETZNER_HOST": "unused.invalid",
+    })
+    assert result.returncode == expected_code, result.stdout + result.stderr
+    assert int(counter.read_text()) == expected_calls

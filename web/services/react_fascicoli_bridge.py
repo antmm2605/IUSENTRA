@@ -9442,6 +9442,8 @@ def _appointments(apps: Iterable[Any]) -> list[dict[str, Any]]:
     prossimi: list[tuple[date, dict[str, Any]]] = []
     passati: list[tuple[date, dict[str, Any]]] = []
     for app in apps:
+        if _enum_value(getattr(app, "stato", "")).upper() in {"ANNULLATO", "RINVIATO"}:
+            continue
         aid = _text(getattr(app, "id", ""), f"app-{len(prossimi) + len(passati)}")
         raw = getattr(app, "data_ora", "") or getattr(app, "data_ora_dt", "")
         giorno = _parse_date(raw)

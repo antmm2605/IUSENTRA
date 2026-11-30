@@ -286,3 +286,31 @@ def test_termine_monitorio_soggetto_passivo_atto_ricevuto():
     p = payload_harness(q, risposta_certa=certa)
     assert p is not None
     assert "L'opposizione risulta già introdotta" in p["answer"]
+
+
+def test_termine_monitorio_calcola_costituzione_opposto_rito_ordinario():
+    q = ("Decreto ingiuntivo: come creditore opposto ho ricevuto la citazione in opposizione. "
+         "Rito ordinario. Udienza di comparizione fissata nella citazione il 21/04/2027. "
+         "Quando devo costituirmi?")
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert "art. 166 c.p.c." in p["answer"]
+    assert "09/02/2027" in p["answer"] and "10/02/2027" in p["answer"]
+
+
+def test_termine_monitorio_non_calcola_costituzione_con_rito_ignoto():
+    q = ("Decreto ingiuntivo: come creditore opposto ho ricevuto la citazione in opposizione. "
+         "Udienza fissata nella citazione il 21/04/2027. Quando devo costituirmi?")
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert "servono il rito" in p["answer"]
+    assert "09/02/2027" not in p["answer"]
+
+
+def test_termine_monitorio_comparsa_gia_depositata_non_ricalcola_costituzione():
+    q = ("Decreto ingiuntivo: il debitore ha depositato opposizione. Sono il creditore opposto "
+         "e mi sono già costituito. Rito ordinario. Udienza fissata nella citazione il 21/04/2027. "
+         "Qual è la scadenza per la prima memoria?")
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert "09/02/2027" not in p["answer"]

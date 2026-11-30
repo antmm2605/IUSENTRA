@@ -208,7 +208,8 @@ def _risposta_impugnazione(testo: str, date_: list[date]) -> RispostaCerta | Non
 
 def risposta_termine_opposizione(testo: str) -> RispostaCerta | None:
     from lex.harness.fattispecie.monitorio import (
-        area_residenza_opposizione, chiede_termine_opposizione, opposizione_gia_introdotta,
+        area_residenza_opposizione, chiede_costituzione_monitoria, chiede_termine_opposizione,
+        opposizione_gia_introdotta,
         parametri_opposizione, testo_giudizio_opposizione,
     )
 
@@ -217,11 +218,23 @@ def risposta_termine_opposizione(testo: str) -> RispostaCerta | None:
         r"\b(?:come (?:devo |dobbiamo )?proced\w*|cosa (?:devo |dobbiamo )?far\w*|cosa succede|quali effetti)\b",
         _norm(testo),
     )
-    if (richiesta_termine or richiesta_prossimo_passo) and opposizione_gia_introdotta(testo):
+    costituzione = chiede_costituzione_monitoria(testo)
+    if (richiesta_termine or richiesta_prossimo_passo or costituzione) and opposizione_gia_introdotta(testo):
         fonte = {"title": "Art. 645 c.p.c.", "url": collegamento_normattiva(
             "urn:nir:stato:regio.decreto:1940-10-28;1443", "645",
         )}
-        return RispostaCerta(testo_giudizio_opposizione(testo), [fonte], "giudizio_opposizione_pendente")
+        risposta = testo_giudizio_opposizione(testo)
+        fonte_costituzione = {"title": "Art. 166 c.p.c.", "url": collegamento_normattiva(
+            "urn:nir:stato:regio.decreto:1940-10-28;1443", "166",
+        )}
+        fonti = [fonte, fonte_costituzione] if "art. 166" in risposta else [fonte]
+        return RispostaCerta(risposta, fonti, "giudizio_opposizione_pendente")
+    if costituzione:
+        return RispostaCerta(
+            "Per individuare il termine di costituzione, conferma se l'opposizione a decreto ingiuntivo è già stata introdotta, "
+            "quale parte assisti e il rito indicato nell'atto.",
+            [], "costituzione_monitoria_fase_da_verificare",
+        )
     if not richiesta_termine:
         return None
     regole = parametri_opposizione()

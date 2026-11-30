@@ -195,6 +195,54 @@ def opposizione_gia_introdotta(testo: str) -> bool:
     ))
 
 
+_RICHIESTA_COSTITUZIONE = re.compile(
+    r"\b(?:costituir[a-z]*|costituzione|comparsa di risposta|memoria di costituzione)\b"
+)
+_COSTITUZIONE_ESEGUITA = re.compile(
+    r"\b(?:(?:sono|si e|siamo) (?:gia )?costituit[oaie]|gia costituit[oaie]|"
+    r"comparsa di risposta (?:e gia stata|e stata|gia) depositata)\b"
+)
+
+
+def chiede_costituzione_monitoria(testo: str) -> bool:
+    t = piano(testo)
+    return bool(_ambito_opposizione_monitoria(t) and not _COSTITUZIONE_ESEGUITA.search(t)
+                and any(_RICHIESTA_COSTITUZIONE.search(frase) and _TERMINE_DI_OPPOSIZIONE.search(frase)
+                        for frase in re.split(r"[.;!?]", t)))
+
+
+def _costituzione_opposto(testo: str) -> str:
+    from datetime import date
+
+    from lex.risposte_certe import date_nella_domanda
+    from ..termini import calcolo_termine, data_breve
+
+    norma = testo_norma("cpc:166")
+    ancora = "almeno settanta giorni prima dell udienza di comparizione fissata nell atto di citazione"
+    if norma is None or not norma.vigente or ancora not in piano(norma.testo):
+        return "Il termine di costituzione richiede la verifica dell'art. 166 c.p.c. nell'archivio IUSENTRA."
+    if (not re.search(r"\brito ordinario\b", testo)
+            or re.search(r"\b(?:rito del lavoro|locazione|semplificat\w*|differit\w*|rinviat\w*|anticipat\w*)\b", testo)):
+        return "Per il creditore opposto servono il rito e l'atto o provvedimento che fissa l'udienza."
+    udienze = set()
+    for m in re.finditer(
+        r"\budienza(?: di (?:prima )?comparizione)? (?:fissata |indicata )?(?:nell atto di |nella )citazione"
+        r"\s*[:=]?\s*(?:per il |del |il )?(" + _DATA_NOTIFICA_OPPOSIZIONE + r")\b", testo,
+    ):
+        udienze.update(date_nella_domanda(m[1]))
+    if len(udienze) != 1:
+        return "Nel rito ordinario l'art. 166 c.p.c. prevede almeno 70 giorni prima dell'udienza indicata nella citazione. Serve quella data univoca."
+    udienza = next(iter(udienze))
+    risultato = calcolo_termine("CIV_COSTITUZIONE_CONVENUTO_166", udienza)
+    prudenziale = data_breve(date.fromisoformat(risultato["deadline"]))
+    legale = data_breve(date.fromisoformat(risultato["legalDeadline"]))
+    date_calcolate = f"Termine prudenziale a giorni liberi: {prudenziale}."
+    if legale != prudenziale:
+        date_calcolate += f" A giorni pieni: {legale}."
+    return (f"Per il creditore opposto, la costituzione avviene almeno 70 giorni prima dell'udienza "
+            f"indicata nella citazione del {data_breve(udienza)} (art. 166 c.p.c.). {date_calcolate}")
+
+
 def testo_giudizio_opposizione(testo: str) -> str:
     from ..lato import ATTIVO, PASSIVO, lato_dichiarato
 
@@ -205,6 +253,8 @@ def testo_giudizio_opposizione(testo: str) -> str:
             lato = ATTIVO
         elif re.search(r"\b(?:debitor[ea] opponent[ea]|intimat[oa] opponent[ea])\b", t):
             lato = PASSIVO
+    if lato == ATTIVO and chiede_costituzione_monitoria(t):
+        return "L'opposizione risulta già introdotta. " + _costituzione_opposto(t)
     parte = {
         ATTIVO: "Per il creditore opposto, controlla il termine per costituirsi in base al rito e all'atto ricevuto. ",
         PASSIVO: "Per il debitore opponente, controlla lo stato del giudizio e gli adempimenti successivi. ",

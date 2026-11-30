@@ -83,8 +83,9 @@ def analizza_ricorso_di(c: Comprensione, f: Fatti) -> Analisi:
     a.termini = [
         Punto("Il decreto va notificato entro sessanta giorni dalla pronuncia (novanta se all'estero), altrimenti diventa "
               "inefficace.", [Rif("cpc:644", "sessanta giorni")]),
-        Punto("Il debitore può proporre opposizione entro quaranta giorni dalla notificazione.",
-              [Rif("cpc:641", "quaranta giorni")]),
+        Punto("L'intimato può proporre opposizione entro il termine fissato nel decreto, che decorre "
+              "dalla notificazione. L'art. 641 c.p.c. distingue le durate in base alla sua residenza.",
+              [Rif("cpc:641", "nello stesso termine")]),
     ]
     alternativa = ""
     if valore and a.giudice and f.sede_assistita and f.sede_assistita.lower() not in a.giudice.lower():
@@ -115,7 +116,8 @@ def analizza_ricorso_di(c: Comprensione, f: Fatti) -> Analisi:
                 else "fattura n. [da completare]") + " ed estratto autentico delle scritture contabili (art. 634 c.p.c.).",
              "Competenza: art. 637 c.p.c. in relazione al valore e ai fori degli artt. 19 e 20 c.p.c.",
              "[Eventuale] Esecuzione provvisoria: presupposti dell'art. 642 c.p.c. [da completare]."],
-            f"ingiungere a {f.controparte.nome or '[debitore]'} di pagare entro quaranta giorni dalla notificazione la somma di "
+            f"ingiungere a {f.controparte.nome or '[debitore]'} di pagare nel termine fissato ai sensi "
+            "dell'art. 641 c.p.c., decorrente dalla notificazione, la somma di "
             + (euro(valore) if valore else "[da completare]") + ", oltre interessi e spese della procedura, con l'avvertimento "
             "che entro lo stesso termine può proporre opposizione.", "fattura, estratto autentico, solleciti.",
             "artt. 633, 634, 637 e 641 c.p.c.")

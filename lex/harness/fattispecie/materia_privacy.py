@@ -5,6 +5,9 @@ art. 10 d.lgs. 150/2011.
 """
 from __future__ import annotations
 
+import re
+
+from ..norme import piano
 from .schede import R, Scheda, p
 
 _DATI = (r"provvedimento del garante|(?:reclamo|segnalazione|ricorso) al garante|garante (?:della )?privacy|garante per la protezione|privacy|dati personali|\bgdpr\b|trattamento (?:dei|illecito)|"
@@ -56,4 +59,56 @@ RICORSO_GIUDICE_PRIVACY = Scheda(
     dati=["titolare del trattamento e sua sede", "violazione e danno", "eventuale provvedimento del Garante e data di comunicazione"],
 )
 
-SCHEDE = (RECLAMO_GARANTE, RICORSO_GIUDICE_PRIVACY)
+def _ruolo_data_breach(analisi, _comprensione, fatti):
+    testo = piano(fatti.testo)
+    ruoli = set(re.findall(
+        r"(?<!non )\b(?:sono|siamo|come|in qualita di) (?:(?:il|la) )?(titolare|responsabile) del trattamento\b",
+        testo,
+    ))
+    if len(ruoli) != 1:
+        return
+    analisi.dati_mancanti.pop(0)
+    if ruoli == {"responsabile"}:
+        analisi.conclusione = [analisi.conclusione[1]]
+        analisi.dati_mancanti.pop(0)
+
+
+DATA_BREACH = Scheda(
+    regola="data_breach", materia="privacy", nome="notifica di una violazione dei dati personali",
+    segnali=(r"data breach|violazion\w* (?:di|dei) dati personali",
+             r"notific|comunic|72 ore|quanto tempo|entro quando|obblig"),
+    esclusi=(r"risarciment|impugn|ricorso contro|sanzion\w* del garante",),
+    tipi=frozenset({"parere", "termine"}),
+    punteggio=9,
+    capito="Obblighi di notifica o comunicazione per una possibile violazione di dati personali.",
+    conclusione=[
+        p("Il titolare notifica all'autorità competente senza ingiustificato ritardo e, ove possibile, "
+          "entro 72 ore da quando viene a conoscenza della violazione, salvo che sia improbabile un "
+          "rischio per i diritti e le libertà delle persone. Se la notifica è tardiva, il titolare ne "
+          "spiega i motivi.",
+          R("gdpr:33", "senza ingiustificato ritardo e, ove possibile, entro 72 ore"),
+          R("gdpr:33", "a meno che sia improbabile"),
+          R("gdpr:33", "è corredata dei motivi del ritardo")),
+        p("Il responsabile del trattamento informa il titolare senza ingiustificato ritardo "
+          "dopo aver appreso della violazione.",
+          R("gdpr:33", "Il responsabile del trattamento informa il titolare del trattamento "
+            "senza ingiustificato ritardo")),
+        p("In caso di rischio elevato il titolare comunica la violazione agli interessati senza "
+          "ingiustificato ritardo. Il titolare può ometterla se le protezioni applicate rendono i dati "
+          "incomprensibili agli estranei oppure se misure successive scongiurano il rischio elevato. Se la comunicazione "
+          "individuale richiede sforzi sproporzionati, serve una comunicazione pubblica o una "
+          "misura analoga altrettanto efficace.",
+          R("gdpr:34", "rischio elevato per i diritti e le libertà delle persone fisiche"),
+          R("gdpr:34", "quali la cifratura"),
+          R("gdpr:34", "misure atte a scongiurare il sopraggiungere di un rischio elevato"),
+          R("gdpr:34", "detta comunicazione richiederebbe sforzi sproporzionati"),
+          R("gdpr:34", "una comunicazione pubblica o a una misura simile")),
+    ],
+    dati=["ruolo di chi ha ricevuto la notizia (titolare o responsabile)",
+          "momento in cui il titolare ha avuto conoscenza della violazione",
+          "rischio per gli interessati e misure effettivamente adottate"],
+    extra=_ruolo_data_breach,
+)
+
+
+SCHEDE = (RECLAMO_GARANTE, RICORSO_GIUDICE_PRIVACY, DATA_BREACH)

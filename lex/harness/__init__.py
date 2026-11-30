@@ -257,7 +257,8 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
     for chiave in esito.norme_verificate:
         t = testo_norma(chiave)
         if t and t.url:
-            fonti.append({"title": f"Normattiva — {NORME[chiave].citazione}", "url": t.url})
+            editore = "EUR-Lex" if t.url.startswith("https://eur-lex.europa.eu/") else "Normattiva"
+            fonti.append({"title": f"{editore} — {NORME[chiave].citazione}", "url": t.url})
     return RispostaHarness(testo, c.tipo, analisi.regola, _affidabilita(esito, len(analisi.punti())), fonti,
                            esito.norme_verificate, esito.affermazioni_tolte, esito.citazioni_non_verificate, analisi.bozza,
                            {**registro(c, f, analisi, esito),

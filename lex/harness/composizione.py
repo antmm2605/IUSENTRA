@@ -62,7 +62,7 @@ def componi(domanda_tipo: str, a: Analisi, esito: EsitoControllo, domanda: str =
         righe += ["", "**Dubbi e dati da completare**"] + [f"- {x}" for x in a.dubbi]
         righe += [f"- Dato da acquisire: {x}" for x in a.dati_mancanti]
     if esito.norme_verificate:
-        righe += ["", "**Norme applicate** (testo vigente letto dall'archivio Normattiva di IUSENTRA; ogni affermazione è "
+        righe += ["", "**Norme applicate** (testo vigente letto dall'archivio normativo di IUSENTRA; ogni affermazione è "
                       "stata confrontata con le parole della norma)"]
         for chiave in esito.norme_verificate:
             t = testo_norma(chiave)

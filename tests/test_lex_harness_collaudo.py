@@ -123,3 +123,20 @@ def test_casi_avvocato_almeno_90_per_cento():
     print(riepilogo_casi(esiti))
     assert all(e.criteri["inventate"] for e in esiti), riepilogo_casi(esiti)
     assert sum(1 for e in esiti if e.corretto) / len(esiti) >= 0.9, riepilogo_casi(esiti)
+
+
+def test_data_breach_distingue_obblighi_di_titolare_e_responsabile():
+    titolare = payload_harness(
+        "Come titolare del trattamento ho appreso oggi di un data breach. Quanto tempo ho per notificare al Garante?"
+    )["answer"]
+    assert "entro 72 ore da quando viene a conoscenza" in titolare
+    assert "salvo che sia improbabile un rischio" in titolare
+    assert "spiega i motivi" in titolare
+    assert "comunicazione pubblica" in titolare
+    assert "https://eur-lex.europa.eu/" in titolare
+
+    responsabile = payload_harness(
+        "Sono il responsabile del trattamento e ho appena scoperto un data breach. A chi devo comunicarlo?"
+    )["answer"]
+    assert "informa il titolare senza ingiustificato ritardo" in responsabile
+    assert "entro 72 ore" not in responsabile

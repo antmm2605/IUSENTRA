@@ -2210,7 +2210,7 @@
     {
      "riferimento": "lex.calcoli_certi:risposta_calcolatore",
      "esiste": true,
-     "firma": "(domanda: 'str', gestore_factory: 'Callable[[], Any]') -> 'RispostaCerta | None'",
+     "firma": "(domanda: 'str', gestore_factory: 'Callable[[], Any]', *, nuovo: 'str' = '') -> 'RispostaCerta | None'",
      "descrizione": ""
     },
     {

@@ -121,7 +121,8 @@ USI: tuple[tuple[str, int, str], ...] = (
                              r"(?:dimission\w*|risoluzione consensuale).{0,80}(?:revoc\w*|ritira\w*|ripensa\w*|sette giorni|7 giorni)"),
     ("revoca_dimissioni", 3, r"dimission\w*.{0,60}(?:entro quando|quando scade|\btermine\b|contest\w*)|(?:entro quando|contest\w*).{0,40}dimission\w*"),
     # art. 369 c.p.c.: deposito del ricorso per cassazione dall'ultima notificazione
-    ("deposito_ricorso_cassazione", 4, r"deposit\w*.{0,30}ricors\w* (?:per|in) cassazione|ricors\w* (?:per|in) cassazione.{0,80}deposit\w*|"
+    ("deposito_ricorso_cassazione", 4, r"deposit\w* (?:telematicamente )?(?:del |il |di un )?\bricors\w* (?:per|in) cassazione|"
+                                       r"\bricors\w* (?:per|in) cassazione.{0,80}\bdeposit\w*\b(?! (?:del |il |di un )?controricors\w*)|"
                                        r"\b369 c\.?p\.?c|improcedibil\w*.{0,60}ricorso (?:per|in) cassazione"),
     # art. 370 c.p.c.: controricorso entro quaranta giorni
     ("controricorso_cassazione", 4, r"\bcontroricors\w*|\b370 c\.?p\.?c"),

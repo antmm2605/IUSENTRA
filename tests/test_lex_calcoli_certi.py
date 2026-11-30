@@ -141,6 +141,18 @@ def test_lex_distingue_deposito_del_ricorso_e_impugnazione():
     assert "25/11/2026" in esito.testo
 
 
+@pytest.mark.parametrize("domanda", [
+    "Entro quando deposito il controricorso in Cassazione per ricorso notificato il 05/11/2026?",
+    "Entro quando deposito il controricorso al ricorso per Cassazione notificato il 05/11/2026?",
+])
+def test_lex_distingue_controricorso_da_ricorso_e_deposito(domanda):
+    esito = risposta_certa(domanda)
+    assert esito is not None
+    assert esito.tipo == "calcolatore:controricorso_cassazione"
+    assert "15/12/2026" in esito.testo
+    assert "370" in esito.testo
+
+
 def test_lex_chiarisce_il_regime_della_garanzia():
     from lex.risposte_certe import risposta_certa
 

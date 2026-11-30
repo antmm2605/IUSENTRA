@@ -152,7 +152,7 @@ def _risposta_171_ter(testo: str, date_: list[date]) -> RispostaCerta | None:
 
 
 def _risposta_impugnazione(testo: str, date_: list[date]) -> RispostaCerta | None:
-    if re.search(r"penal|tar\b|consiglio di stato|tributar|lavoro|amministrativ", testo):
+    if re.search(r"penal|tar\b|consiglio di stato|tributar|lavoro|amministrativ|\bcontroricors\w*", testo):
         return None
     cassazione = bool(re.search(r"cassazione", testo)) and bool(re.search(r"ricorr|ricorso|impugn|termine|entro", testo))
     appello = bool(re.search(r"\bappell", testo))

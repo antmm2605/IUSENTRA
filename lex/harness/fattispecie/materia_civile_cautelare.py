@@ -8,6 +8,10 @@ Base normativa (testo vigente): artt. 21, 42, 47, 163, 163-bis, 165, 166, 171-bi
 """
 from __future__ import annotations
 
+import re
+
+from ..norme import piano
+from ..termini import data_breve, termine
 from .schede import R, Scadenza, Scheda, p
 
 _NON_CIVILE = r"lavorator|\blavoro\b|licenzia|contro la condanna|sentenza di condanna|per saltum|condannat\w* (?:penal|per )|penal|imputat|reato|reclusion|\bindagat|pubblico ministero|custodia cautelare|\bassolt|tributar|\btar\b|amministrativ|cartella|agenzia delle entrate|\binps\b"
@@ -50,6 +54,47 @@ CITAZIONE = Scheda(
     dati=["parti, codici fiscali e PEC", "oggetto e valore", "fatti e documenti", "luogo di residenza o sede del convenuto"],
 )
 
+_DATA_UDIENZA = re.compile(
+    r"\budienza(?: di prima comparizione)?(?: (?:e |era )?(?:fissata|confermata))? (?:al|del|per il|il) "
+    r"([^.;!?]{1,34})"
+)
+_UDIENZA_DIFFERITA = re.compile(
+    r"\budienza(?: di prima comparizione)? (?:e stata |e )?(?:differita|rinviata|spostata)"
+    r"(?: dal [^.;!?]{1,25}?)? (?:al|per il|il) ([^.;!?]{1,34})"
+)
+_TERMINI_MEMORIE = (
+    (1, "quaranta", "prima"),
+    (2, "venti", "seconda"),
+    (3, "dieci", "terza"),
+)
+
+
+def udienza_memorie(testo):
+    """Data dell'udienza operativa indicata nella domanda, se univoca."""
+    from lex.risposte_certe import date_nella_domanda
+
+    t = piano(testo)
+    differimenti = list(_UDIENZA_DIFFERITA.finditer(t))
+    occorrenze = differimenti or list(_DATA_UDIENZA.finditer(t))
+    giorni = {d for m in occorrenze for d in date_nella_domanda(m[1])}
+    if not differimenti and re.search(r"\b(?:differit|rinviat|spostat)\w*", t):
+        return None, False
+    return (next(iter(giorni)) if len(giorni) == 1 else None), bool(differimenti)
+
+
+def _scadenze_memorie(a, _c, f):
+    udienza, _ = udienza_memorie(f.testo)
+    if udienza is None:
+        return
+    a.dati_mancanti.clear()
+    for numero, giorni, ordine in _TERMINI_MEMORIE:
+        limite = termine(f"CIV_MEMORIA_171_TER_{numero}", udienza)
+        a.termini.append(p(
+            f"Udienza del {data_breve(udienza)}: {ordine} memoria entro {data_breve(limite)}.",
+            R("cpc:171ter", f"almeno {giorni} giorni prima dell'udienza"),
+        ))
+
+
 MEMORIE = Scheda(
     regola="civ_memorie_171ter", materia="civile ordinario", nome="memorie integrative (art. 171-ter c.p.c.)",
     segnali=(r"171-?ter|memorie integrative|prima memoria|seconda memoria|terza memoria|tre memorie",),
@@ -65,12 +110,7 @@ MEMORIE = Scheda(
                    R("cpc:171ter", "a pena di decadenza"), R("cpc:171ter", "almeno quaranta giorni prima dell'udienza"),
                    R("cpc:171ter", "almeno venti giorni prima dell'udienza"), R("cpc:171ter", "almeno dieci giorni prima dell'udienza"))],
     termini=[_FERIALE],
-    scadenze=[Scadenza("prima memoria entro", 40, "giorni", r"udienza(?: [a-z ]{0,30})?(?: fissata| e fissata)?(?: al| il| per il)?",
-                       (R("cpc:171ter", "almeno quaranta giorni prima dell'udienza"),), modello="CIV_MEMORIA_171_TER_1"),
-              Scadenza("seconda memoria entro", 20, "giorni", r"udienza(?: [a-z ]{0,30})?(?: fissata| e fissata)?(?: al| il| per il)?",
-                       (R("cpc:171ter", "almeno venti giorni prima dell'udienza"),), modello="CIV_MEMORIA_171_TER_2"),
-              Scadenza("terza memoria entro", 10, "giorni", r"udienza(?: [a-z ]{0,30})?(?: fissata| e fissata)?(?: al| il| per il)?",
-                       (R("cpc:171ter", "almeno dieci giorni prima dell'udienza"),), modello="CIV_MEMORIA_171_TER_3")],
+    extra=_scadenze_memorie,
     avvertenze=["I termini si calcolano a ritroso dalla data dell'udienza eventualmente differita con il decreto dell'art. 171-bis."],
     dati=["data dell'udienza di prima comparizione (o differita con il decreto delle verifiche preliminari)"],
 )

@@ -121,17 +121,25 @@ _AVVERTENZA_TERMINI = (
 )
 
 
-def _risposta_171_ter(testo: str, date_: list[date]) -> RispostaCerta | None:
+def chiede_scadenze_memorie(testo: str) -> bool:
+    testo = _norm(testo)
+    return bool(re.search(r"171[\s-]*ter|memorie integrative", testo) and
+                re.search(r"scadenz|scadono|scade|entro quando|calcola|quali sono i termini", testo))
+
+
+def _risposta_171_ter(testo: str, _date: list[date]) -> RispostaCerta | None:
     if not re.search(r"171[\s-]*ter|memorie integrative", testo):
         return None
-    if not date_:
+    from lex.harness.fattispecie.materia_civile_cautelare import udienza_memorie
+
+    udienza, differita = udienza_memorie(testo)
+    if udienza is None:
         return RispostaCerta(
             "Per calcolare le memorie integrative dell'art. 171-ter c.p.c. mi serve la data dell'udienza di prima "
             "comparizione (es. «udienza del 20/01/2027»). Le memorie si depositano almeno 40, 20 e 10 giorni prima "
             "dell'udienza (termini liberi, a ritroso).",
             _FONTI_TERMINI, "termini_171_ter",
         )
-    udienza = date_[-1]
     righe = [f"Udienza di prima comparizione: {_it(udienza)}.", ""]
     for numero, codice, contenuto in (
         (1, "CIV_MEMORIA_171_TER_1", "domande ed eccezioni conseguenti alla riconvenzionale o alle eccezioni altrui; precisazione o modifica delle domande"),
@@ -140,9 +148,9 @@ def _risposta_171_ter(testo: str, date_: list[date]) -> RispostaCerta | None:
     ):
         esito = _calcola(codice, udienza)
         righe.append(f"- Memoria n. {numero}: entro **{_it(date.fromisoformat(esito['deadline']))}** — {contenuto}.")
-    costituzione = _calcola("CIV_COSTITUZIONE_CONVENUTO_166", udienza)
+    if differita:
+        righe.append("Per verificare la tempestività della costituzione occorrono la citazione e la data originaria.")
     righe.extend([
-        f"- Costituzione del convenuto: entro {_it(date.fromisoformat(costituzione['deadline']))} (almeno 70 giorni prima, art. 166 c.p.c.).",
         "",
         "Base normativa: art. 171-ter c.p.c. (termini liberi a ritroso di 40, 20 e 10 giorni dall'udienza).",
         "",

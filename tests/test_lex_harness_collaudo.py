@@ -191,3 +191,20 @@ def test_opposizione_con_termine_ridotto_chiede_la_durata():
     for answer in (risposta_certa(q).testo, payload_harness(q, risposta_certa=_certa)["answer"]):
         assert "numero di giorni esattamente indicato nel decreto" in answer
         assert "21/12/2026" not in answer
+
+
+def test_memorie_usano_udienza_differita_anziche_data_della_comunicazione():
+    from lex.risposte_certe import risposta_certa
+
+    domanda = (
+        "Udienza fissata al 20/04/2027. Udienza differita al 11/05/2027. "
+        "Il decreto è stato comunicato il 15/01/2027. Quali sono le scadenze delle memorie integrative?"
+    )
+    certa = risposta_certa(domanda).testo
+    harness = payload_harness(domanda, risposta_certa=_certa)["answer"]
+    for risposta in (certa, harness):
+        assert "11/05/2027" in risposta
+        assert "31/03/2027" in risposta
+        assert "15/01/2027" not in risposta
+    assert "data originaria" in certa
+    assert "70 giorni prima" not in certa

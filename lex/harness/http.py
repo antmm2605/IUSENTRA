@@ -41,6 +41,12 @@ def payload_harness(domanda: str, *, risposta_certa: Callable[[str], str] | None
     except Exception:
         _log.exception("harness: comprensione della domanda non riuscita")
         return None
+    if risposta_certa is not None and not fascicolo_id and c.tipo != "redazione":
+        from lex.risposte_certe import chiede_scadenze_memorie
+
+        if chiede_scadenze_memorie(domanda) and (testo_memorie := risposta_certa(domanda)):
+            return _payload(domanda, testo_memorie, 0.9, "Calcolo dei termini di deposito delle memorie.",
+                            [], "termini_171_ter")
     if not fascicolo_id and c.tipo in {"termine", "calcolo", "parere"}:
         from lex.strumenti.calcolatori_mancanti import spiegazione_senza_termine
 

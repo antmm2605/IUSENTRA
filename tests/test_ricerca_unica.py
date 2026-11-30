@@ -69,8 +69,9 @@ def test_corte_anno_ente_e_parole():
     assert d.sentenza == ("12345", "2023") and d.corte == "cassazione" and d.estremi is None
     d = leggi_domanda("legge 431/1998")
     assert d.atto is PER_CHIAVE["locazioni"]
-    d = leggi_domanda("legge 53/1994")
-    assert d.estremi == ("legge", "53", "1994") and d.sigla_estremi == "L. 53/1994"
+    d = leggi_domanda("legge 69/2009")
+    assert d.estremi == ("legge", "69", "2009") and d.sigla_estremi == "L. 69/2009"
+    assert leggi_domanda("legge 53/1994").atto is PER_CHIAVE["notifiche_avvocati"]
 
 
 def test_ogni_nome_noto_ha_il_suo_atto_nel_catalogo_della_biblioteca():

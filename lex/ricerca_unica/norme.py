@@ -16,6 +16,7 @@ from contextlib import closing
 from functools import lru_cache
 from pathlib import Path
 from typing import Any, Mapping
+from urllib.parse import urlencode
 
 from lex.ricerca_unica.domanda import Domanda
 from lex.ricerca_unica.nomi_atti import ATTI_NOTI, PER_CHIAVE, AttoNoto, normalizza
@@ -84,7 +85,12 @@ def indice_catalogo(config: Mapping[str, Any]) -> dict:
 
 def _migliore(edizioni: list[dict]) -> tuple[dict, list[str]]:
     """L'edizione da mostrare (vigenti, poi più articoli) e i titoli delle altre edizioni dello stesso atto."""
-    ordinate = sorted(edizioni, key=lambda v: (v["_origine"] != "vigenti", -(v.get("articles") or 0)))
+    if all(":unione.europea:" in str(v.get("urn") or "") for v in edizioni):
+        # Atti UE: Normattiva non ne pubblica un «testo vigente»; tutte le edizioni vengono da EUR-Lex e vale la più
+        # completa (l'AI Act fra i testi vigenti ha 96 articoli, senza gli artt. 5-27: collaudo del 30/11/2026).
+        ordinate = sorted(edizioni, key=lambda v: (-(v.get("articles") or 0), v["_origine"] != "vigenti"))
+    else:
+        ordinate = sorted(edizioni, key=lambda v: (v["_origine"] != "vigenti", -(v.get("articles") or 0)))
     principale = ordinate[0]
     altri = []
     for voce in ordinate[1:]:
@@ -125,7 +131,8 @@ def _nome_noto(voce: dict) -> AttoNoto | None:
 
 
 def _link_atto(voce: dict) -> str:
-    vista = "vigenti" if voce["_origine"] == "vigenti" else "tutti"
+    # «Codici e leggi» ha due viste: «vigenti» e «storico» (raccolta e archivio storico); «tutti» la riportava ai vigenti.
+    vista = "vigenti" if voce["_origine"] == "vigenti" else "storico"
     return f"/ricerca-legale/codici?vista={vista}&act={voce['id']}"
 
 
@@ -136,8 +143,6 @@ def _risultato_atto(voce: dict, altri_titoli: list[str], *, punteggio: float) ->
     altri_titoli = [t for t in altri_titoli if t.casefold() not in {titolo.casefold(), etichetta.casefold()}]
     estremi = noto.estremi if noto else _estremi_da_voce(voce)
     articoli = int(voce.get("articles") or 0)
-    from lex.testi_ufficiali import collegamento_normattiva
-
     urn = str(voce.get("urn") or (noto.urn if noto else ""))
     fonti = [Fonte(VIGENTI if voce["_origine"] == "vigenti" else RACCOLTA, _link_atto(voce))]
     return Risultato(
@@ -146,9 +151,9 @@ def _risultato_atto(voce: dict, altri_titoli: list[str], *, punteggio: float) ->
         anno=str(voce.get("data_atto") or "")[:4],
         brano=(f"{articoli:,} articoli".replace(",", ".") + (f" · {voce['materia']}" if voce.get("materia") else "")
                + (f" · {etichetta}" if noto and etichetta and etichetta != titolo else "")),
-        link=_link_atto(voce), link_ufficiale=collegamento_normattiva(urn) if urn.startswith("urn:nir") else "",
+        link=_link_atto(voce), link_ufficiale=collegamento_ufficiale(urn),
         fonti=fonti, punteggio=punteggio,
-        dettagli={"genere": "atto", "act_id": voce["id"], "articoli": articoli, "vista": "vigenti" if voce["_origine"] == "vigenti" else "tutti",
+        dettagli={"genere": "atto", "act_id": voce["id"], "articoli": articoli, "vista": "vigenti" if voce["_origine"] == "vigenti" else "storico",
                   "urn": urn, "altri_titoli": altri_titoli, "sfogliabile": articoli > 0},
     )
 
@@ -162,14 +167,77 @@ def _estremi_da_voce(voce: dict) -> str:
 
 # ---------------------------------------------------------------- articoli
 
+def collegamento_ufficiale(urn: str, numero: str = "") -> str:
+    """Fonte ufficiale: EUR-Lex per gli atti dell'Unione europea, Normattiva (con l'articolo) per gli atti italiani."""
+    from lex.normativa.ue_trattati import collegamento_eurlex
+    from lex.testi_ufficiali import chiave_articolo, collegamento_normattiva
+
+    if ":unione.europea:" in str(urn or ""):
+        return collegamento_eurlex(urn)
+    if not str(urn or "").startswith("urn:nir"):
+        return ""
+    return collegamento_normattiva(urn, chiave_articolo(numero)) if numero else collegamento_normattiva(urn)
+
+
 def _vigente(act_id: int) -> bool:
     from lex.normativa.cerdef_biblioteca import ID_BASE, VIGENTE_BASE
 
     return VIGENTE_BASE < act_id < 4 * ID_BASE
 
 
+def completa_elenco_articoli(voci: list[dict], act_id: int = 0, config: Mapping[str, Any] | None = None) -> list[dict]:
+    """Elenco degli articoli di «Codici e leggi»: la rubrica mancante si legge dall'inizio del testo («Art. 213.
+    (Stabilimenti destinati…)»), il nome dell'atto è quello d'uso («Codice penale», non «Approvazione del testo
+    definitivo del Codice Penale.»). Nessun articolo cambia: solo titolo e nome dell'atto mostrati."""
+    nome = ""
+    if act_id:
+        try:
+            voce = next((v for v in indice_catalogo(config or {})["voci"] if v["id"] == act_id), None)
+        except (OSError, sqlite3.Error, ValueError, KeyError):
+            voce = None
+        noto = _nome_noto(voce) if voce else None
+        nome = noto.nome if noto else ""
+    for voce_articolo in voci:
+        if not str(voce_articolo.get("title") or "").strip():
+            inizio = str(voce_articolo.get("text") or "")[:400]
+            if not inizio and _vigente(int(voce_articolo.get("id") or 0)):
+                inizio = _inizio_testo(int(voce_articolo["id"]))
+            voce_articolo["title"] = _rubrica("", inizio) or voce_articolo.get("title")
+        if nome:
+            voce_articolo["act_title"] = nome
+    return voci
+
+
+def varianti_numero(numero: str) -> list[str]:
+    """Le grafie dello stesso numero di articolo negli archivi: «21-nonies», «21 nonies», «21nonies», «21-novies».
+
+    Normattiva scrive «novies» (art. 21-novies l. 241/1990) dove l'uso forense dice anche «nonies»; la raccolta
+    «Codici e leggi» scrive talvolta «10bis» senza separatore.
+    """
+    base = str(numero or "").strip()
+    m = re.match(r"^(\d+)[\s-]*([a-z]+)?(.*)$", base.lower())
+    if not m or not m.group(2):
+        return [base]
+    suffissi = [m.group(2)] + [alt for a, alt in (("nonies", "novies"), ("novies", "nonies")) if m.group(2) == a]
+    uscita = [base]
+    for suffisso in suffissi:
+        for separatore in ("-", " ", ""):
+            voce = f"{m.group(1)}{separatore}{suffisso}{m.group(3)}"
+            if voce not in uscita:
+                uscita.append(voce)
+    return uscita
+
+
 def trova_articolo(act_id: int, numero: str, urn: str = "") -> dict | None:
-    """L'articolo con quel numero nell'atto (id del catalogo); None se l'atto non lo contiene."""
+    """L'articolo con quel numero nell'atto (id del catalogo), in ogni grafia del numero; None se non c'è."""
+    for variante in varianti_numero(numero):
+        trovato = _trova_articolo(act_id, variante, urn)
+        if trovato is not None:
+            return trovato
+    return None
+
+
+def _trova_articolo(act_id: int, numero: str, urn: str = "") -> dict | None:
     from lex.normativa.cerdef_biblioteca import is_linked, linked_articles
 
     try:
@@ -178,6 +246,11 @@ def trova_articolo(act_id: int, numero: str, urn: str = "") -> dict | None:
         elif is_linked(act_id):
             esito = linked_articles(act_id, article=numero, limit=3)
         else:
+            # Raccolta «Codici e leggi»: prima l'elenco degli articoli dell'atto (rapido); la ricerca per numero con
+            # l'archivio generale richiedeva fino a 29 s per «art. 5 TUE» (collaudo del 30/11/2026).
+            dall_indice = _articolo_dall_indice(act_id, numero, urn == PER_CHIAVE["cc"].urn)
+            if dall_indice is not None:
+                return dall_indice
             from lex.normativa.consultazione import articoli
             from lex.retrieval.normativa_catalog import consultation_path
 
@@ -200,7 +273,36 @@ def _rubrica(titolo: str, inizio_testo: str) -> str:
     if titolo and not re.match(r"^1\s+(?:Art\.|La Camera)", titolo):
         return titolo.strip("().").strip()
     m = _RUBRICA.match(inizio_testo or "")
-    return m.group(1).strip().rstrip(".") if m else ""
+    if m:
+        return m.group(1).strip().rstrip(".")
+    return _rubrica_modificata(inizio_testo)
+
+
+_INIZIO_ARTICOLO = re.compile(r"^\s*Art(?:icolo)?\.?\s*[0-9]+[a-z.\- ]*?[.\s]+", re.IGNORECASE)
+
+
+def _rubrica_modificata(inizio_testo: str) -> str:
+    """Rubrica con le parti modificate segnate da Normattiva: «Art. 624-bis. (Furto in abitazione ((,)) furto con
+    strappo ((e furto con destrezza in casi particolari)) )» → «Furto in abitazione, furto con strappo e furto con
+    destrezza in casi particolari». Le parentesi si contano, i segni «(( ))» si tolgono."""
+    testo = str(inizio_testo or "")
+    m = _INIZIO_ARTICOLO.match(testo)
+    if not m:
+        return ""
+    resto = testo[m.end():].lstrip()
+    if not resto.startswith("("):
+        return ""
+    livello = 0
+    for i, c in enumerate(resto[:300]):
+        livello += 1 if c == "(" else -1 if c == ")" else 0
+        if livello == 0:
+            interno = resto[1:i]
+            break
+    else:
+        return ""
+    interno = re.sub(r"\(\(|\)\)", "", interno)
+    interno = " ".join(re.sub(r"\s+([,.;])", r"\1", interno).split()).strip(" .")
+    return interno if 2 <= len(interno) <= 200 else ""
 
 
 @lru_cache(maxsize=48)
@@ -249,7 +351,14 @@ def indice_articoli(act_id: int) -> list[dict[str, Any]]:
         from lex.normativa.consultazione import articoli
         from lex.retrieval.normativa_catalog import consultation_path
 
-        voci = articoli(consultation_path(), act=act_id, limit=5000, includi_archivio_generale=True).get("items") or []
+        # La raccolta restituisce al più 100 articoli per pagina: si leggono tutte le pagine (TFUE: 358 articoli).
+        voci = []
+        while True:
+            pagina = articoli(consultation_path(), act=act_id, limit=100, offset=len(voci),
+                              includi_archivio_generale=True).get("items") or []
+            voci.extend(pagina)
+            if len(pagina) < 100 or len(voci) >= 5000:
+                break
     return [{"id": v["id"], "numero": _numero_mostrato(v.get("number")), "rubrica": str(v.get("title") or "")} for v in voci]
 
 
@@ -295,8 +404,6 @@ def testo_vigente(article_id: int) -> dict[str, Any] | None:
 
 
 def _risultato_articolo(voce_atto: dict, art: dict, *, punteggio: float, con_testo: bool) -> Risultato:
-    from lex.testi_ufficiali import chiave_articolo, collegamento_normattiva
-
     noto = _nome_noto(voce_atto)
     numero = _numero_mostrato(art.get("number") or art.get("numero"))
     rubrica = _rubrica(art.get("title") or art.get("rubrica") or "", art.get("text") or "")
@@ -304,16 +411,16 @@ def _risultato_articolo(voce_atto: dict, art: dict, *, punteggio: float, con_tes
         rubrica = _rubrica("", _inizio_testo(int(art["id"])))
     nome_atto = noto.nome if noto else str(voce_atto.get("label") or "")
     urn = str(voce_atto.get("urn") or (noto.urn if noto else ""))
-    link = _link_atto(voce_atto) + f"&article={numero}"
+    link = _link_atto(voce_atto) + "&" + urlencode({"article": numero})
     risultato = Risultato(
         tipo="norme", chiave=f"articolo:{chiave_atto(str(voce_atto.get('data_atto') or ''), voce_atto.get('numero')) or voce_atto['id']}:{numero.lower()}",
         titolo=f"Art. {numero}" + (f" — {rubrica}" if rubrica else ""),
         estremi=f"{nome_atto}" + (f" ({noto.sigla})" if noto and noto.sigla != noto.nome else ""),
         data=data_italiana(voce_atto.get("data_atto")), anno=str(voce_atto.get("data_atto") or "")[:4],
-        link=link, link_ufficiale=collegamento_normattiva(urn, chiave_articolo(numero)) if urn.startswith("urn:nir") else "",
+        link=link, link_ufficiale=collegamento_ufficiale(urn, numero),
         fonti=[Fonte(VIGENTI if voce_atto["_origine"] == "vigenti" else RACCOLTA, link)], punteggio=punteggio,
         dettagli={"genere": "articolo", "act_id": voce_atto["id"], "article_id": art["id"], "numero": numero,
-                  "rubrica": rubrica, "vista": "vigenti" if voce_atto["_origine"] == "vigenti" else "tutti", "urn": urn},
+                  "rubrica": rubrica, "vista": "vigenti" if voce_atto["_origine"] == "vigenti" else "storico", "urn": urn},
     )
     if con_testo:
         dettaglio = testo_vigente(int(art["id"]))
@@ -425,6 +532,49 @@ def articoli_dei_codici_per_rubrica(indice: dict, parole: list[str]) -> list[Ris
     return uscita
 
 
+def _numero_confrontabile(numero: str) -> str:
+    return re.sub(r"[\s-]", "", str(numero or "").lower()).replace("nonies", "novies")
+
+
+def _articolo_dall_indice(act_id: int, numero: str, codice_civile: bool = False) -> dict | None:
+    """L'articolo dall'elenco già in memoria dell'atto («Sfoglia gli articoli»), senza interrogare l'archivio."""
+    try:
+        articoli = indice_articoli(act_id)
+    except (OSError, sqlite3.Error, ValueError):
+        return None
+    if codice_civile:
+        articoli = _senza_preleggi(articoli)
+    cercato = _numero_confrontabile(numero)
+    trovato = next((a for a in articoli if _numero_confrontabile(a["numero"]) == cercato), None)
+    if trovato is None:
+        return None
+    return {"id": trovato["id"], "number": trovato["numero"], "title": trovato["rubrica"]}
+
+
+def articoli_degli_istituti(indice: dict, domanda: str) -> list[Risultato]:
+    """Gli articoli degli istituti nominati nella domanda, nell'ordine del lessico (prima la norma che li regola)."""
+    from lex.ricerca_unica.istituti import istituti_nominati
+
+    uscita: list[Risultato] = []
+    visti: set[Any] = set()
+    parole = domanda.split()
+    for posizione, istituto in enumerate(istituti_nominati(domanda)):
+        for n, (chiave, numero) in enumerate(istituto.articoli):
+            noto = PER_CHIAVE.get(chiave)
+            edizioni = _edizioni_atto(indice, noto) if noto else []
+            if not edizioni:
+                continue
+            voce, _altri = _migliore(edizioni)
+            art = _articolo_dall_indice(int(voce["id"]), numero, chiave == "cc")
+            if art is None or art["id"] in visti:
+                continue
+            visti.add(art["id"])
+            r = _risultato_articolo(voce, art, punteggio=98 - 5 * posizione - 0.5 * n, con_testo=False)
+            r.brano = _brano(_inizio_testo(int(art["id"])) if _vigente(int(art["id"])) else str(art.get("text") or ""), parole)
+            uscita.append(r)
+    return uscita
+
+
 def _senza_preleggi(articoli: list[dict[str, Any]]) -> list[dict[str, Any]]:
     """Il R.D. 262/1942 comincia con le preleggi (artt. 1-31): fra due articoli con lo stesso numero vale il secondo."""
     ultimo: dict[str, dict[str, Any]] = {}
@@ -447,15 +597,14 @@ def cerca_norme(d: Domanda, *, config: Mapping[str, Any], scadenza: float, con_t
         if edizioni:
             gruppi.append(edizioni)
         else:
-            avviso = f"{d.atto.nome} ({d.atto.sigla}) non è ancora nella biblioteca: aprilo su Normattiva."
-            from lex.testi_ufficiali import chiave_articolo, collegamento_normattiva
-
+            ue = ":unione.europea:" in d.atto.urn
+            avviso = f"{d.atto.nome} ({d.atto.sigla}) non è ancora nella biblioteca: aprilo su {'EUR-Lex' if ue else 'Normattiva'}."
             risultati.append(Risultato(
                 tipo="norme", chiave=chiave_atto(d.atto.data, d.atto.numero) or d.atto.chiave, titolo=d.atto.nome,
                 estremi=d.atto.estremi, data=data_italiana(d.atto.data), anno=d.atto.data[:4],
                 brano="Atto non ancora acquisito nella biblioteca del software.",
-                link_ufficiale=collegamento_normattiva(d.atto.urn, chiave_articolo(d.articolo) if d.articolo else ""),
-                fonti=[Fonte("Normattiva", collegamento_normattiva(d.atto.urn))], punteggio=50,
+                link_ufficiale=collegamento_ufficiale(d.atto.urn, d.articolo),
+                fonti=[Fonte("EUR-Lex" if ue else "Normattiva", collegamento_ufficiale(d.atto.urn))], punteggio=50,
                 dettagli={"genere": "atto", "sfogliabile": False, "urn": d.atto.urn}))
     elif d.estremi:
         gruppi.extend(_edizioni_per_estremi(indice, *d.estremi)[:4])
@@ -484,9 +633,17 @@ def cerca_norme(d: Domanda, *, config: Mapping[str, Any], scadenza: float, con_t
                 risultati.append(_risultato_atto(voce, altri, punteggio=45))
         gia = set()
         if not d.atto and not d.estremi:
+            # L'istituto nominato per nome («decreto ingiuntivo», «patteggiamento»): prima gli articoli che lo
+            # disciplinano (lex/ricerca_unica/istituti.py), anche quando la rubrica non ne riporta il nome.
+            # Sulla domanda intera: «risoluzione», «ordinanza», «tribunale» sono anche nomi di fonti e di corti.
+            for r in articoli_degli_istituti(indice, d.normalizzata):
+                gia.add(r.dettagli.get("article_id"))
+                risultati.append(r)
             # L'istituto nominato nella rubrica di un articolo dei codici («usucapione» → artt. 1158 ss. c.c.) viene
             # prima delle leggi speciali che lo menzionano nel testo.
             for r in articoli_dei_codici_per_rubrica(indice, d.parole):
+                if r.dettagli.get("article_id") in gia:
+                    continue
                 gia.add(r.dettagli.get("article_id"))
                 risultati.append(r)
         try:

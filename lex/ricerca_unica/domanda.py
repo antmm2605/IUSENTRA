@@ -10,7 +10,7 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass, field
 
-from lex.ricerca_unica.nomi_atti import AttoNoto, atto_per_estremi, normalizza, trova_nomi
+from lex.ricerca_unica.nomi_atti import PER_CHIAVE, AttoNoto, atto_per_estremi, normalizza, trova_nomi
 
 SUFFISSI = ("bis", "ter", "quater", "quinquies", "sexies", "septies", "octies", "novies", "nonies", "decies",
             "undecies", "duodecies", "terdecies", "quaterdecies", "quinquiesdecies", "sexiesdecies", "septiesdecies",
@@ -30,11 +30,15 @@ TIPI = (
 _TIPO = "|".join(f"(?:{modello})" for modello, _, _ in TIPI)
 _ESTREMI = re.compile(rf"(?<![a-z0-9])(?:(?P<tipo>{_TIPO})\s+)?(?:n\s+)?(?P<num>\d{{1,5}})\s*/\s*(?P<anno>\d{{4}}|\d{{2}})(?![0-9])")
 _ESTREMI_DEL = re.compile(rf"(?<![a-z0-9])(?P<tipo>{_TIPO})\s+(?:n\s+)?(?P<num>\d{{1,5}})\s+del\s+(?:\d{{1,2}}\s+[a-z]+\s+)?(?P<anno>\d{{4}})(?![0-9])")
+# Regolamenti UE per estremi: «regolamento (UE) 2016/679», «reg. CE 1896/2006», «Reg. UE n. 1215/2012».
+_REGOLAMENTO_UE = re.compile(r"(?<![a-z0-9])(?:regolamento|reg)\s+(?:(?:ue|ce|cee)\s+)?(?:n\s+)?(?P<a>\d{1,4})\s*/\s*(?P<b>\d{1,4})(?![0-9])")
+# «TUE» scritto in maiuscolo (sigla del Trattato sull'Unione europea): in minuscolo è il possessivo («le tue spese»).
+_SIGLA_TUE = re.compile(r"(?<![A-Za-z])T\.?U\.?E\.?(?![A-Za-z])")
 _MESI = "gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre"
 # Forma ufficiale: «decreto legislativo 9 aprile 2008, n. 81».
 _ESTREMI_UFFICIALI = re.compile(rf"(?<![a-z0-9])(?P<tipo>{_TIPO})\s+(?:del\s+)?\d{{1,2}}\s+(?:{_MESI})\s+(?P<anno>\d{{4}})\s+n\s+(?P<num>\d{{1,5}})(?![0-9])")
-_ARTICOLO = re.compile(rf"(?<![a-z0-9])(?:art|artt|articolo|articoli)\s+(?P<num>\d{{1,5}})(?:\s+(?P<suff>{_SUFF})(?:\s+(?P<sub>\d{{1,3}})(?!\s*/))?)?(?![a-z0-9/])")
-_NUMERO_NUDO = re.compile(rf"^(?:art\s+|articolo\s+)?(?P<num>\d{{1,5}})(?:\s+(?P<suff>{_SUFF})(?:\s+(?P<sub>\d{{1,3}}))?)?$")
+_ARTICOLO = re.compile(rf"(?<![a-z0-9])(?:art|artt|articolo|articoli)\s+(?P<num>\d{{1,5}})(?:\s*(?P<suff>{_SUFF})(?:\s+(?P<sub>\d{{1,3}})(?!\s*/))?)?(?![a-z0-9/])")
+_NUMERO_NUDO = re.compile(rf"^(?:art\s+|articolo\s+)?(?P<num>\d{{1,5}})(?:\s*(?P<suff>{_SUFF})(?:\s+(?P<sub>\d{{1,3}}))?)?$")
 _COMMA = re.compile(r"(?<![a-z0-9])(?:comma|co)\s+(?P<comma>\d{1,3})(?![0-9])")
 _ANNO = re.compile(r"(?<![0-9/])(19[4-9]\d|20[0-4]\d)(?![0-9/])")
 
@@ -166,6 +170,17 @@ def leggi_domanda(testo: str) -> Domanda:
         m = re.search(rf"(?<![0-9]){re.escape(sentenza.numero)}\s*/\s*{sentenza.anno}", resto)
         if m:
             resto = _togli(resto, *m.span())
+    if not d.atto and not d.sentenza:
+        m = _REGOLAMENTO_UE.search(resto)
+        noto = atto_per_estremi(m.group("a"), m.group("b")) if m else None
+        if noto is not None:
+            d.atto = noto
+            resto = _togli(resto, *m.span())
+    if not d.atto and _SIGLA_TUE.search(str(testo or "")):
+        d.atto = PER_CHIAVE["trattato_ue"]
+        m = re.search(r"(?<![a-z0-9])t\s?u\s?e(?![a-z0-9])", resto)
+        if m:
+            resto = _togli(resto, *m.span())
     if not d.sentenza:
         m = _ESTREMI_UFFICIALI.search(resto) or _ESTREMI_DEL.search(resto) or _ESTREMI.search(resto)
         if m and not d.atto:
@@ -197,10 +212,12 @@ def leggi_domanda(testo: str) -> Domanda:
     if m:
         d.anno = m.group(1)
         resto = _togli(resto, *m.span())
+    tolte: list[str] = []
     for tipo, parole in TIPI_DI_FONTE:
         for parola in sorted(parole, key=len, reverse=True):
             m = re.search(rf"(?<![a-z0-9]){re.escape(parola)}(?![a-z0-9])", resto)
             if m:
+                tolte.append(parola)
                 if tipo not in d.tipi_suggeriti:
                     d.tipi_suggeriti.append(tipo)
                 if parola == "inps" or parola == "messaggio inps":
@@ -213,7 +230,15 @@ def leggi_domanda(testo: str) -> Domanda:
     if d.atto or d.estremi:
         d.tipi_suggeriti.insert(0, "norme")
     d.parole = [p for p in resto.split() if p not in _VUOTE and len(p) > 1 and "/" not in p]
+    if not d.parole and not (d.atto or d.estremi or d.articolo or d.sentenza):
+        # «interpello», «risoluzione»: la parola è anche il nome della fonte, ma è l'unica cosa cercata.
+        d.parole = [p for p in tolte if p not in _SOLO_FONTE]
     return d
+
+
+# Parole che indicano solo dove cercare: da sole non sono un argomento di ricerca.
+_SOLO_FONTE = {"prassi", "inps", "agenzia delle entrate", "agenzia entrate", "messaggio inps", "gazzetta ufficiale",
+               "gazzetta", "g u", "sentenza", "sentenze", "massima", "massime", "giurisprudenza", "pronuncia", "pronunce"}
 
 
 __all__ = ["CORTI", "Domanda", "leggi_domanda", "numero_articolo"]

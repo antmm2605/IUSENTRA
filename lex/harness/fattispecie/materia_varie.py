@@ -125,7 +125,8 @@ ADR_CONSUMO = Scheda(
 
 AUTOTUTELA = Scheda(
     regola="trib_autotutela", materia="tributario", nome="autotutela tributaria",
-    segnali=(r"autotutela",), alcuni=(r"tribut|agenzia|entrate|imposta|imposizion|cartella|avviso|accertament|fisco|imu|tari|ufficio|annullar|istanza|rifiuto|ricorso",), punteggio=7,
+    segnali=(r"autotutela|(?:chiedere|istanza|domanda)[^.]{0,40}(?:all ufficio|all agenzia|al comune|all ente)[^.]{0,40}(?:annull|corregg|rettific)|"
+             r"(?:annull|corregg)\w*[^.]{0,40}senza (?:fare |andare in )?(?:causa|ricorso|giudizio)",), alcuni=(r"tribut|agenzia|entrate|imposta|imposizion|cartella|avviso|accertament|fisco|imu|tari|ufficio|annullar|istanza|rifiuto|ricorso",), punteggio=7,
     capito="Richiesta all'amministrazione finanziaria di annullare in autotutela un atto illegittimo.",
     rimedio="istanza di autotutela (obbligatoria nei casi di manifesta illegittimità), senza sospensione del termine per il ricorso",
     conclusione=[

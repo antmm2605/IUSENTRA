@@ -306,6 +306,9 @@ def analizza_appello_tributario(c: Comprensione, f: Fatti) -> Analisi:
 
 def riconosci_sospensione_tributaria(c: Comprensione, f: Fatti) -> int:
     t = _t(f)
+    if re.search(_TRIB, t) and re.search(r"(?:blocc|ferm)\w* (?:il pagamento|la riscossione)[^.]{0,60}(?:in attesa|sentenza|giudizio|ricorso)|"
+                                         r"riscossione va avanti", t):
+        return 7
     return 7 if re.search(_TRIB, t) and re.search(r"sospensi|sospender|fermo amministrativ|ipoteca|pignoramento|danno grave", t) and re.search(
         r"sospensi|sospender", t) else 0
 

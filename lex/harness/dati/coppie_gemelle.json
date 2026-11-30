@@ -1,0 +1,2575 @@
+{
+"fonte": "contrasto_con dei dataset del classificatore (regole.jsonl, materie.jsonl, aggiunte_opposizione_precetto.jsonl)",
+"coppie": [
+{
+"a": "locatore_canone_nero",
+"b": "restituzione_canone_non_registrato",
+"esempi": 19
+},
+{
+"a": "garanzia_conformita",
+"b": "garanzia_venditore",
+"esempi": 18
+},
+{
+"a": "difesa_datore_lavoro",
+"b": "impugnazione_licenziamento",
+"esempi": 17
+},
+{
+"a": "opposizione_sfratto_commerciale",
+"b": "sanatoria_morosita",
+"esempi": 17
+},
+{
+"a": "separazione_consensuale",
+"b": "separazione_giudiziale",
+"esempi": 17
+},
+{
+"a": "sinistro_responsabile",
+"b": "sinistro_stradale",
+"esempi": 17
+},
+{
+"a": "cds_prefetto",
+"b": "opposizione_verbale_cds",
+"esempi": 16
+},
+{
+"a": "diffida_1454",
+"b": "diffida_messa_mora",
+"esempi": 16
+},
+{
+"a": "ricorso_tributario",
+"b": "sospensione_tributaria",
+"esempi": 16
+},
+{
+"a": "difesa_condominio",
+"b": "impugnazione_delibera",
+"esempi": 15
+},
+{
+"a": "diffida_commerciale",
+"b": "diffida_messa_mora",
+"esempi": 15
+},
+{
+"a": "appello_tributario",
+"b": "ricorso_tributario",
+"esempi": 14
+},
+{
+"a": "es_opposizione_esecuzione",
+"b": "opposizione_atti_esecutivi",
+"esempi": 14
+},
+{
+"a": "motivi_aggiunti",
+"b": "ricorso_tar",
+"esempi": 14
+},
+{
+"a": "ricorso_tar",
+"b": "silenzio",
+"esempi": 14
+},
+{
+"a": "appalti_120",
+"b": "vizi_appalto",
+"esempi": 13
+},
+{
+"a": "imm_permesso_espulsione",
+"b": "imm_protezione_internazionale",
+"esempi": 13
+},
+{
+"a": "mediazione_obbligatoria",
+"b": "procedibilita_locazione",
+"esempi": 13
+},
+{
+"a": "negoziazione_locazione_inadatta",
+"b": "negoziazione_obbligatoria",
+"esempi": 13
+},
+{
+"a": "ordini_protezione",
+"b": "permesso_soggiorno",
+"esempi": 13
+},
+{
+"a": "appello_lavoro",
+"b": "impugnazione_penale",
+"esempi": 12
+},
+{
+"a": "competenza_lavoro",
+"b": "competenza_pagamento",
+"esempi": 12
+},
+{
+"a": "negoziazione_locazione_inadatta",
+"b": "sfratto_morosita",
+"esempi": 12
+},
+{
+"a": "opposizione_convalida",
+"b": "sfratto_morosita",
+"esempi": 12
+},
+{
+"a": "ottemperanza",
+"b": "silenzio",
+"esempi": 12
+},
+{
+"a": "crediti_lavoro",
+"b": "difesa_datore_lavoro",
+"esempi": 11
+},
+{
+"a": "difesa_condominio",
+"b": "lite_condominio",
+"esempi": 11
+},
+{
+"a": "divorzio_tempi",
+"b": "negoziazione_familiare",
+"esempi": 11
+},
+{
+"a": "impugnazione_delibera",
+"b": "lite_condominio",
+"esempi": 11
+},
+{
+"a": "impugnazione_delibera",
+"b": "soc_impugnazione_delibere",
+"esempi": 11
+},
+{
+"a": "ordinanza_ingiunzione",
+"b": "ricorso_tar",
+"esempi": 11
+},
+{
+"a": "pignoramento_terzi",
+"b": "ricerca_beni",
+"esempi": 11
+},
+{
+"a": "comparsa_risposta",
+"b": "difesa_datore_lavoro",
+"esempi": 10
+},
+{
+"a": "loc_disdetta",
+"b": "loc_mobili_rilascio",
+"esempi": 10
+},
+{
+"a": "reclamo_mediazione_tributaria",
+"b": "ricorso_tributario",
+"esempi": 10
+},
+{
+"a": "suc_beneficio_inventario",
+"b": "suc_rinuncia_eredita",
+"esempi": 10
+},
+{
+"a": "causa_locazione",
+"b": "sfratto_finita_locazione",
+"esempi": 9
+},
+{
+"a": "decreto_ingiuntivo",
+"b": "rito_semplificato",
+"esempi": 9
+},
+{
+"a": "mediazione_obbligatoria",
+"b": "negoziazione_obbligatoria",
+"esempi": 9
+},
+{
+"a": "negoziazione_locazione_inadatta",
+"b": "procedibilita_locazione",
+"esempi": 9
+},
+{
+"a": "notifica_decreto_ingiuntivo",
+"b": "opposizione_decreto_ingiuntivo",
+"esempi": 9
+},
+{
+"a": "ricorso_straordinario",
+"b": "ricorso_tar",
+"esempi": 9
+},
+{
+"a": "accesso_atti",
+"b": "silenzio",
+"esempi": 8
+},
+{
+"a": "caparra_confirmatoria",
+"b": "recesso_contratto",
+"esempi": 8
+},
+{
+"a": "chiamato_nel_possesso",
+"b": "suc_rinuncia_eredita",
+"esempi": 8
+},
+{
+"a": "civ_citazione",
+"b": "rito_semplificato",
+"esempi": 8
+},
+{
+"a": "cons_garanzia",
+"b": "vizi_appalto",
+"esempi": 8
+},
+{
+"a": "es_pignoramento_mobiliare",
+"b": "pignoramento_terzi",
+"esempi": 8
+},
+{
+"a": "es_ricerca_beni",
+"b": "sequestro_conservativo",
+"esempi": 8
+},
+{
+"a": "esecuzione_contro_pa",
+"b": "ottemperanza",
+"esempi": 8
+},
+{
+"a": "esecuzione_contro_pa",
+"b": "termini_precetto",
+"esempi": 8
+},
+{
+"a": "fam_affidamento_figli",
+"b": "fam_mantenimento",
+"esempi": 8
+},
+{
+"a": "fam_mantenimento",
+"b": "fam_modifica_condizioni",
+"esempi": 8
+},
+{
+"a": "fam_modifica_condizioni",
+"b": "fam_separazione",
+"esempi": 8
+},
+{
+"a": "modifica_condizioni",
+"b": "separazione_giudiziale",
+"esempi": 8
+},
+{
+"a": "mon_opposizione_di",
+"b": "mon_opposizione_tardiva",
+"esempi": 8
+},
+{
+"a": "mon_provvisoria_esecuzione",
+"b": "mon_ricorso_credito",
+"esempi": 8
+},
+{
+"a": "negoziazione_familiare",
+"b": "ordini_protezione",
+"esempi": 8
+},
+{
+"a": "opposizione_convalida",
+"b": "opposizione_sfratto_commerciale",
+"esempi": 8
+},
+{
+"a": "opposizione_convalida",
+"b": "sanatoria_morosita",
+"esempi": 8
+},
+{
+"a": "opposizione_decreto_ingiuntivo",
+"b": "ordinanza_ingiunzione",
+"esempi": 8
+},
+{
+"a": "pen_appello",
+"b": "pen_cassazione",
+"esempi": 8
+},
+{
+"a": "pen_querela",
+"b": "pen_remissione_querela",
+"esempi": 8
+},
+{
+"a": "pi_competenza",
+"b": "ricorso_dipendente_pubblico",
+"esempi": 8
+},
+{
+"a": "rc_attivita_pericolose",
+"b": "rc_cose_in_custodia",
+"esempi": 8
+},
+{
+"a": "rc_negoziazione_sinistri",
+"b": "rc_sinistro",
+"esempi": 8
+},
+{
+"a": "sequestro_ante_causam",
+"b": "sequestro_conservativo",
+"esempi": 8
+},
+{
+"a": "appalti_120",
+"b": "motivi_aggiunti",
+"esempi": 7
+},
+{
+"a": "caparra_confirmatoria",
+"b": "con_esecuzione_2932",
+"esempi": 7
+},
+{
+"a": "competenza_lavoro",
+"b": "cons_foro",
+"esempi": 7
+},
+{
+"a": "crediti_lavoro",
+"b": "pi_differenze_retributive",
+"esempi": 7
+},
+{
+"a": "decreto_ingiuntivo",
+"b": "opposizione_decreto_ingiuntivo",
+"esempi": 7
+},
+{
+"a": "fam_modifica_condizioni",
+"b": "figlio_maggiorenne",
+"esempi": 7
+},
+{
+"a": "garanzia_conformita",
+"b": "vizi_appalto",
+"esempi": 7
+},
+{
+"a": "loc_disdetta",
+"b": "sfratto_finita_locazione",
+"esempi": 7
+},
+{
+"a": "mon_opposizione_tardiva",
+"b": "opposizione_decreto_ingiuntivo",
+"esempi": 7
+},
+{
+"a": "mon_provvisoria_esecuzione",
+"b": "opposizione_decreto_ingiuntivo",
+"esempi": 7
+},
+{
+"a": "pen_cassazione",
+"b": "pen_riesame",
+"esempi": 7
+},
+{
+"a": "appalti_120",
+"b": "ricorso_tar",
+"esempi": 6
+},
+{
+"a": "appello_lavoro",
+"b": "civ_appello",
+"esempi": 6
+},
+{
+"a": "ban_anatocismo",
+"b": "ban_usura",
+"esempi": 6
+},
+{
+"a": "cau_reclamo",
+"b": "cau_sequestro",
+"esempi": 6
+},
+{
+"a": "cau_reclamo",
+"b": "sequestro_ante_causam",
+"esempi": 6
+},
+{
+"a": "chiamato_nel_possesso",
+"b": "suc_beneficio_inventario",
+"esempi": 6
+},
+{
+"a": "civ_appello",
+"b": "civ_revocazione",
+"esempi": 6
+},
+{
+"a": "civ_cassazione",
+"b": "civ_revocazione",
+"esempi": 6
+},
+{
+"a": "civ_citazione",
+"b": "comparsa_risposta",
+"esempi": 6
+},
+{
+"a": "civ_citazione",
+"b": "mon_ricorso_credito",
+"esempi": 6
+},
+{
+"a": "civ_opposizione_terzo",
+"b": "civ_revocazione",
+"esempi": 6
+},
+{
+"a": "competenza_lavoro",
+"b": "consumatore",
+"esempi": 6
+},
+{
+"a": "con_annullamento",
+"b": "con_rescissione",
+"esempi": 6
+},
+{
+"a": "con_esecuzione_2932",
+"b": "con_risoluzione",
+"esempi": 6
+},
+{
+"a": "con_recesso",
+"b": "con_risoluzione",
+"esempi": 6
+},
+{
+"a": "cons_clausole_vessatorie",
+"b": "recesso_contratto",
+"esempi": 6
+},
+{
+"a": "cons_garanzia",
+"b": "cons_recesso",
+"esempi": 6
+},
+{
+"a": "cons_recesso",
+"b": "consumatore",
+"esempi": 6
+},
+{
+"a": "crediti_lavoro",
+"b": "lav_tfr",
+"esempi": 6
+},
+{
+"a": "divorzio_tempi",
+"b": "fam_divorzio_immediato",
+"esempi": 6
+},
+{
+"a": "es_opposizione_esecuzione",
+"b": "mon_opposizione_di",
+"esempi": 6
+},
+{
+"a": "es_pignoramento_mobiliare",
+"b": "ricerca_beni",
+"esempi": 6
+},
+{
+"a": "es_pignoramento_mobiliare",
+"b": "rilascio",
+"esempi": 6
+},
+{
+"a": "es_ricerca_beni",
+"b": "pignoramento_terzi",
+"esempi": 6
+},
+{
+"a": "fam_affidamento_figli",
+"b": "fam_disconoscimento",
+"esempi": 6
+},
+{
+"a": "fam_disconoscimento",
+"b": "fam_mantenimento",
+"esempi": 6
+},
+{
+"a": "fam_negoziazione",
+"b": "fam_separazione",
+"esempi": 6
+},
+{
+"a": "fam_negoziazione",
+"b": "separazione_consensuale",
+"esempi": 6
+},
+{
+"a": "impugnazione_penale",
+"b": "pen_cassazione",
+"esempi": 6
+},
+{
+"a": "lav_crediti",
+"b": "pi_differenze_retributive",
+"esempi": 6
+},
+{
+"a": "loc_aggiornamento_istat",
+"b": "loc_canone_nero",
+"esempi": 6
+},
+{
+"a": "loc_canone_nero",
+"b": "loc_recesso_conduttore",
+"esempi": 6
+},
+{
+"a": "loc_disdetta",
+"b": "loc_recesso_conduttore",
+"esempi": 6
+},
+{
+"a": "loc_mobili_rilascio",
+"b": "rilascio",
+"esempi": 6
+},
+{
+"a": "motivi_aggiunti",
+"b": "silenzio",
+"esempi": 6
+},
+{
+"a": "negoziazione_familiare",
+"b": "separazione_giudiziale",
+"esempi": 6
+},
+{
+"a": "negoziazione_obbligatoria",
+"b": "rc_negoziazione_sinistri",
+"esempi": 6
+},
+{
+"a": "opposizione_atti_esecutivi",
+"b": "opposizione_verbale_cds",
+"esempi": 6
+},
+{
+"a": "pen_querela",
+"b": "rc_diffamazione",
+"esempi": 6
+},
+{
+"a": "pen_querela",
+"b": "termine_querela",
+"esempi": 6
+},
+{
+"a": "pen_remissione_querela",
+"b": "termine_querela",
+"esempi": 6
+},
+{
+"a": "rc_cose_in_custodia",
+"b": "rc_sinistro",
+"esempi": 6
+},
+{
+"a": "trib_definizione_agevolata",
+"b": "trib_rateizzazione",
+"esempi": 6
+},
+{
+"a": "accesso_atti",
+"b": "ban_documenti_estratti",
+"esempi": 5
+},
+{
+"a": "appello_lavoro",
+"b": "appello_tributario",
+"esempi": 5
+},
+{
+"a": "civ_regolamento_competenza",
+"b": "competenza_pagamento",
+"esempi": 5
+},
+{
+"a": "con_risoluzione",
+"b": "diffida_1454",
+"esempi": 5
+},
+{
+"a": "difesa_condominio",
+"b": "dr_revoca_amministratore",
+"esempi": 5
+},
+{
+"a": "dr_revoca_amministratore",
+"b": "soc_responsabilita_amministratori",
+"esempi": 5
+},
+{
+"a": "fam_mantenimento",
+"b": "figlio_maggiorenne",
+"esempi": 5
+},
+{
+"a": "fam_negoziazione",
+"b": "modifica_condizioni",
+"esempi": 5
+},
+{
+"a": "loc_recesso_conduttore",
+"b": "sfratto_finita_locazione",
+"esempi": 5
+},
+{
+"a": "mon_opposizione_tardiva",
+"b": "notifica_decreto_ingiuntivo",
+"esempi": 5
+},
+{
+"a": "negoziazione_familiare",
+"b": "permesso_soggiorno",
+"esempi": 5
+},
+{
+"a": "negoziazione_locazione_inadatta",
+"b": "str_negoziazione",
+"esempi": 5
+},
+{
+"a": "rc_negoziazione_sinistri",
+"b": "sinistro_responsabile",
+"esempi": 5
+},
+{
+"a": "reclamo_mediazione_tributaria",
+"b": "sospensione_tributaria",
+"esempi": 5
+},
+{
+"a": "amm_sospensiva",
+"b": "cau_700",
+"esempi": 4
+},
+{
+"a": "amm_sospensiva",
+"b": "cau_reclamo",
+"esempi": 4
+},
+{
+"a": "amm_sospensiva",
+"b": "pi_esecuzione_pa",
+"esempi": 4
+},
+{
+"a": "appello_lavoro",
+"b": "impugnazione_licenziamento",
+"esempi": 4
+},
+{
+"a": "appello_tributario",
+"b": "impugnazione_penale",
+"esempi": 4
+},
+{
+"a": "appello_tributario",
+"b": "sospensione_tributaria",
+"esempi": 4
+},
+{
+"a": "ban_abf",
+"b": "ban_acf",
+"esempi": 4
+},
+{
+"a": "ban_abf",
+"b": "ban_anatocismo",
+"esempi": 4
+},
+{
+"a": "ban_abf",
+"b": "cons_adr",
+"esempi": 4
+},
+{
+"a": "ban_anatocismo",
+"b": "ban_documenti_estratti",
+"esempi": 4
+},
+{
+"a": "cau_700",
+"b": "cau_sequestro",
+"esempi": 4
+},
+{
+"a": "cau_700",
+"b": "es_obblighi_fare",
+"esempi": 4
+},
+{
+"a": "cau_700",
+"b": "pos_reintegrazione",
+"esempi": 4
+},
+{
+"a": "cau_atp",
+"b": "cau_istruzione_preventiva",
+"esempi": 4
+},
+{
+"a": "cau_atp",
+"b": "pos_nuova_opera_danno_temuto",
+"esempi": 4
+},
+{
+"a": "cau_atp",
+"b": "prev_atp_obbligatorio",
+"esempi": 4
+},
+{
+"a": "cau_sequestro",
+"b": "es_pignoramento_terzi",
+"esempi": 4
+},
+{
+"a": "causa_locazione",
+"b": "mediazione_obbligatoria",
+"esempi": 4
+},
+{
+"a": "cds_prefetto",
+"b": "trib_autotutela",
+"esempi": 4
+},
+{
+"a": "cds_prefetto",
+"b": "trib_definizione_agevolata",
+"esempi": 4
+},
+{
+"a": "cds_prefetto",
+"b": "trib_rateizzazione",
+"esempi": 4
+},
+{
+"a": "civ_appello",
+"b": "civ_cassazione",
+"esempi": 4
+},
+{
+"a": "civ_appello",
+"b": "civ_regolamento_competenza",
+"esempi": 4
+},
+{
+"a": "civ_appello",
+"b": "lav_appello",
+"esempi": 4
+},
+{
+"a": "civ_appello",
+"b": "pen_appello",
+"esempi": 4
+},
+{
+"a": "civ_cassazione",
+"b": "lav_appello",
+"esempi": 4
+},
+{
+"a": "civ_cassazione",
+"b": "pen_cassazione",
+"esempi": 4
+},
+{
+"a": "civ_citazione",
+"b": "civ_memorie_171ter",
+"esempi": 4
+},
+{
+"a": "civ_citazione",
+"b": "lav_ricorso_414",
+"esempi": 4
+},
+{
+"a": "civ_memorie_171ter",
+"b": "civ_rimessione_termini",
+"esempi": 4
+},
+{
+"a": "civ_opposizione_terzo",
+"b": "es_opposizione_terzo",
+"esempi": 4
+},
+{
+"a": "civ_rimessione_termini",
+"b": "mon_opposizione_tardiva",
+"esempi": 4
+},
+{
+"a": "comparsa_risposta",
+"b": "difesa_condominio",
+"esempi": 4
+},
+{
+"a": "con_annullamento",
+"b": "con_risarcimento_inadempimento",
+"esempi": 4
+},
+{
+"a": "con_esecuzione_2932",
+"b": "con_risarcimento_inadempimento",
+"esempi": 4
+},
+{
+"a": "con_nullita",
+"b": "recesso_contratto",
+"esempi": 4
+},
+{
+"a": "con_recesso",
+"b": "soc_recesso_socio",
+"esempi": 4
+},
+{
+"a": "con_risarcimento_inadempimento",
+"b": "con_risoluzione",
+"esempi": 4
+},
+{
+"a": "cons_adr",
+"b": "cons_clausole_vessatorie",
+"esempi": 4
+},
+{
+"a": "cons_garanzia",
+"b": "cons_pratiche_scorrette",
+"esempi": 4
+},
+{
+"a": "cons_garanzia",
+"b": "garanzia_venditore",
+"esempi": 4
+},
+{
+"a": "cons_pratiche_scorrette",
+"b": "cons_recesso",
+"esempi": 4
+},
+{
+"a": "cons_pratiche_scorrette",
+"b": "rc_diffamazione",
+"esempi": 4
+},
+{
+"a": "crisi_composizione_negoziata",
+"b": "crisi_concordato_preventivo",
+"esempi": 4
+},
+{
+"a": "crisi_esdebitazione",
+"b": "crisi_liquidazione_controllata",
+"esempi": 4
+},
+{
+"a": "crisi_esdebitazione",
+"b": "suc_rinuncia_eredita",
+"esempi": 4
+},
+{
+"a": "crisi_liquidazione_controllata",
+"b": "crisi_ristrutturazione_consumatore",
+"esempi": 4
+},
+{
+"a": "crisi_ristrutturazione_consumatore",
+"b": "trib_rateizzazione",
+"esempi": 4
+},
+{
+"a": "diffida_commerciale",
+"b": "opposizione_sfratto_commerciale",
+"esempi": 4
+},
+{
+"a": "dr_confessoria",
+"b": "dr_negatoria",
+"esempi": 4
+},
+{
+"a": "dr_confessoria",
+"b": "pos_reintegrazione",
+"esempi": 4
+},
+{
+"a": "dr_negatoria",
+"b": "dr_regolamento_confini",
+"esempi": 4
+},
+{
+"a": "dr_negatoria",
+"b": "pos_manutenzione",
+"esempi": 4
+},
+{
+"a": "dr_revoca_amministratore",
+"b": "lite_condominio",
+"esempi": 4
+},
+{
+"a": "dr_revoca_amministratore",
+"b": "soc_impugnazione_delibere",
+"esempi": 4
+},
+{
+"a": "dr_usucapione",
+"b": "suc_petizione_eredita",
+"esempi": 4
+},
+{
+"a": "es_conversione_pignoramento",
+"b": "es_opposizione_esecuzione",
+"esempi": 4
+},
+{
+"a": "es_obblighi_fare",
+"b": "pos_reintegrazione",
+"esempi": 4
+},
+{
+"a": "es_opposizione_esecuzione",
+"b": "es_opposizione_terzo",
+"esempi": 4
+},
+{
+"a": "es_opposizione_esecuzione",
+"b": "mon_opposizione_tardiva",
+"esempi": 4
+},
+{
+"a": "es_opposizione_esecuzione",
+"b": "mon_provvisoria_esecuzione",
+"esempi": 4
+},
+{
+"a": "es_pignoramento_mobiliare",
+"b": "es_pignoramento_terzi",
+"esempi": 4
+},
+{
+"a": "es_pignoramento_terzi",
+"b": "es_ricerca_beni",
+"esempi": 4
+},
+{
+"a": "es_pignoramento_terzi",
+"b": "pi_esecuzione_pa",
+"esempi": 4
+},
+{
+"a": "esecuzione_contro_pa",
+"b": "rilascio",
+"esempi": 4
+},
+{
+"a": "fam_affidamento_figli",
+"b": "fam_ordini_protezione",
+"esempi": 4
+},
+{
+"a": "fam_divorzio_immediato",
+"b": "fam_negoziazione",
+"esempi": 4
+},
+{
+"a": "fam_divorzio_immediato",
+"b": "fam_separazione",
+"esempi": 4
+},
+{
+"a": "fam_modifica_condizioni",
+"b": "fam_negoziazione",
+"esempi": 4
+},
+{
+"a": "fam_negoziazione",
+"b": "str_negoziazione",
+"esempi": 4
+},
+{
+"a": "fam_ordini_protezione",
+"b": "pen_querela",
+"esempi": 4
+},
+{
+"a": "impugnazione_penale",
+"b": "pen_appello",
+"esempi": 4
+},
+{
+"a": "impugnazione_penale",
+"b": "ricorso_straordinario",
+"esempi": 4
+},
+{
+"a": "lav_conciliazione_rinunce",
+"b": "lav_crediti",
+"esempi": 4
+},
+{
+"a": "lav_conciliazione_rinunce",
+"b": "lav_tfr",
+"esempi": 4
+},
+{
+"a": "lav_conciliazione_rinunce",
+"b": "str_transazione",
+"esempi": 4
+},
+{
+"a": "lav_crediti",
+"b": "lav_decreto_ingiuntivo",
+"esempi": 4
+},
+{
+"a": "lav_crediti",
+"b": "lav_mobbing_demansionamento",
+"esempi": 4
+},
+{
+"a": "lav_crediti",
+"b": "lav_tfr",
+"esempi": 4
+},
+{
+"a": "lav_crediti",
+"b": "ricorso_straordinario",
+"esempi": 4
+},
+{
+"a": "lav_decreto_ingiuntivo",
+"b": "mon_ricorso_credito",
+"esempi": 4
+},
+{
+"a": "lav_ricorso_414",
+"b": "pi_competenza",
+"esempi": 4
+},
+{
+"a": "lav_ricorso_414",
+"b": "prev_ricorso_giudiziale",
+"esempi": 4
+},
+{
+"a": "loc_aggiornamento_istat",
+"b": "loc_disdetta",
+"esempi": 4
+},
+{
+"a": "locatore_canone_nero",
+"b": "sfratto_morosita",
+"esempi": 4
+},
+{
+"a": "mon_opposizione_di",
+"b": "mon_provvisoria_esecuzione",
+"esempi": 4
+},
+{
+"a": "opposizione_precetto",
+"b": "termini_precetto",
+"esempi": 4
+},
+{
+"a": "opposizione_sfratto_commerciale",
+"b": "sfratto_morosita",
+"esempi": 4
+},
+{
+"a": "pen_abbreviato",
+"b": "pen_messa_alla_prova",
+"esempi": 4
+},
+{
+"a": "pen_appello",
+"b": "pen_esecuzione",
+"esempi": 4
+},
+{
+"a": "pen_appello",
+"b": "pen_riesame",
+"esempi": 4
+},
+{
+"a": "pen_esecuzione",
+"b": "pen_riesame",
+"esempi": 4
+},
+{
+"a": "pen_opposizione_archiviazione",
+"b": "pen_querela",
+"esempi": 4
+},
+{
+"a": "pen_opposizione_archiviazione",
+"b": "termine_querela",
+"esempi": 4
+},
+{
+"a": "pen_parte_civile",
+"b": "pen_querela",
+"esempi": 4
+},
+{
+"a": "pen_riesame",
+"b": "sequestro_ante_causam",
+"esempi": 4
+},
+{
+"a": "pi_differenze_retributive",
+"b": "ricorso_dipendente_pubblico",
+"esempi": 4
+},
+{
+"a": "pos_manutenzione",
+"b": "pos_nuova_opera_danno_temuto",
+"esempi": 4
+},
+{
+"a": "pos_manutenzione",
+"b": "pos_reintegrazione",
+"esempi": 4
+},
+{
+"a": "pos_nuova_opera_danno_temuto",
+"b": "rc_cose_in_custodia",
+"esempi": 4
+},
+{
+"a": "prev_atp_obbligatorio",
+"b": "prev_ricorso_giudiziale",
+"esempi": 4
+},
+{
+"a": "prev_ricorso_amministrativo",
+"b": "prev_ricorso_giudiziale",
+"esempi": 4
+},
+{
+"a": "priv_reclamo_garante",
+"b": "priv_ricorso_giudice",
+"esempi": 4
+},
+{
+"a": "procedibilita_locazione",
+"b": "sfratto_morosita",
+"esempi": 4
+},
+{
+"a": "rc_negoziazione_sinistri",
+"b": "sinistro_stradale",
+"esempi": 4
+},
+{
+"a": "rc_negoziazione_sinistri",
+"b": "str_negoziazione",
+"esempi": 4
+},
+{
+"a": "restituzione_canone_non_registrato",
+"b": "sfratto_morosita",
+"esempi": 4
+},
+{
+"a": "soc_impugnazione_delibere",
+"b": "soc_recesso_socio",
+"esempi": 4
+},
+{
+"a": "sospensione_tributaria",
+"b": "trib_autotutela",
+"esempi": 4
+},
+{
+"a": "str_mediazione",
+"b": "str_negoziazione",
+"esempi": 4
+},
+{
+"a": "suc_divisione",
+"b": "suc_petizione_eredita",
+"esempi": 4
+},
+{
+"a": "suc_petizione_eredita",
+"b": "suc_riduzione",
+"esempi": 4
+},
+{
+"a": "suc_riduzione",
+"b": "suc_rinuncia_eredita",
+"esempi": 4
+},
+{
+"a": "trib_adesione",
+"b": "trib_autotutela",
+"esempi": 4
+},
+{
+"a": "trib_adesione",
+"b": "trib_definizione_agevolata",
+"esempi": 4
+},
+{
+"a": "trib_autotutela",
+"b": "trib_definizione_agevolata",
+"esempi": 4
+},
+{
+"a": "trib_autotutela",
+"b": "trib_rateizzazione",
+"esempi": 4
+},
+{
+"a": "accesso_atti",
+"b": "ricorso_tributario",
+"esempi": 3
+},
+{
+"a": "accesso_atti",
+"b": "rito_semplificato",
+"esempi": 3
+},
+{
+"a": "appello_tributario",
+"b": "reclamo_mediazione_tributaria",
+"esempi": 3
+},
+{
+"a": "cau_700",
+"b": "lav_mobbing_demansionamento",
+"esempi": 3
+},
+{
+"a": "chiamato_nel_possesso",
+"b": "suc_petizione_eredita",
+"esempi": 3
+},
+{
+"a": "competenza_lavoro",
+"b": "lav_ricorso_414",
+"esempi": 3
+},
+{
+"a": "competenza_pagamento",
+"b": "mon_ricorso_credito",
+"esempi": 3
+},
+{
+"a": "con_risarcimento_inadempimento",
+"b": "diffida_1454",
+"esempi": 3
+},
+{
+"a": "cons_pratiche_scorrette",
+"b": "diffida_commerciale",
+"esempi": 3
+},
+{
+"a": "decreto_ingiuntivo",
+"b": "mon_opposizione_di",
+"esempi": 3
+},
+{
+"a": "disconoscimento_paternita",
+"b": "dr_confessoria",
+"esempi": 3
+},
+{
+"a": "divorzio_tempi",
+"b": "fam_negoziazione",
+"esempi": 3
+},
+{
+"a": "es_opposizione_esecuzione",
+"b": "esecuzione_contro_pa",
+"esempi": 3
+},
+{
+"a": "fam_negoziazione",
+"b": "permesso_soggiorno",
+"esempi": 3
+},
+{
+"a": "fam_negoziazione",
+"b": "separazione_giudiziale",
+"esempi": 3
+},
+{
+"a": "figlio_maggiorenne",
+"b": "separazione_giudiziale",
+"esempi": 3
+},
+{
+"a": "lav_appello",
+"b": "lav_ricorso_414",
+"esempi": 3
+},
+{
+"a": "loc_canone_nero",
+"b": "locatore_canone_nero",
+"esempi": 3
+},
+{
+"a": "mediazione_obbligatoria",
+"b": "str_mediazione",
+"esempi": 3
+},
+{
+"a": "mon_opposizione_di",
+"b": "notifica_decreto_ingiuntivo",
+"esempi": 3
+},
+{
+"a": "negoziazione_locazione_inadatta",
+"b": "sfratto_finita_locazione",
+"esempi": 3
+},
+{
+"a": "opposizione_convalida",
+"b": "procedibilita_locazione",
+"esempi": 3
+},
+{
+"a": "ottemperanza",
+"b": "pi_esecuzione_pa",
+"esempi": 3
+},
+{
+"a": "pen_opposizione_archiviazione",
+"b": "pen_remissione_querela",
+"esempi": 3
+},
+{
+"a": "pi_abuso_termine",
+"b": "pi_ricostruzione_carriera",
+"esempi": 3
+},
+{
+"a": "pi_carta_docente",
+"b": "pi_differenze_retributive",
+"esempi": 3
+},
+{
+"a": "prev_atp_obbligatorio",
+"b": "prev_ricorso_amministrativo",
+"esempi": 3
+},
+{
+"a": "soc_impugnazione_delibere",
+"b": "soc_responsabilita_amministratori",
+"esempi": 3
+},
+{
+"a": "amm_sospensiva",
+"b": "imm_protezione_internazionale",
+"esempi": 2
+},
+{
+"a": "amm_sospensiva",
+"b": "pos_nuova_opera_danno_temuto",
+"esempi": 2
+},
+{
+"a": "amm_sospensiva",
+"b": "trib_autotutela",
+"esempi": 2
+},
+{
+"a": "ban_abf",
+"b": "ban_documenti_estratti",
+"esempi": 2
+},
+{
+"a": "ban_abf",
+"b": "ban_segnalazione_centrale_rischi",
+"esempi": 2
+},
+{
+"a": "ban_abf",
+"b": "ban_usura",
+"esempi": 2
+},
+{
+"a": "ban_abf",
+"b": "con_risarcimento_inadempimento",
+"esempi": 2
+},
+{
+"a": "ban_acf",
+"b": "ban_usura",
+"esempi": 2
+},
+{
+"a": "ban_acf",
+"b": "civ_citazione",
+"esempi": 2
+},
+{
+"a": "ban_acf",
+"b": "pen_querela",
+"esempi": 2
+},
+{
+"a": "ban_acf",
+"b": "str_mediazione",
+"esempi": 2
+},
+{
+"a": "ban_anatocismo",
+"b": "mon_opposizione_di",
+"esempi": 2
+},
+{
+"a": "ban_documenti_estratti",
+"b": "ban_usura",
+"esempi": 2
+},
+{
+"a": "ban_documenti_estratti",
+"b": "priv_reclamo_garante",
+"esempi": 2
+},
+{
+"a": "ban_documenti_estratti",
+"b": "str_parere",
+"esempi": 2
+},
+{
+"a": "ban_segnalazione_centrale_rischi",
+"b": "pen_querela",
+"esempi": 2
+},
+{
+"a": "ban_segnalazione_centrale_rischi",
+"b": "priv_reclamo_garante",
+"esempi": 2
+},
+{
+"a": "ban_usura",
+"b": "con_nullita",
+"esempi": 2
+},
+{
+"a": "ban_usura",
+"b": "cons_pratiche_scorrette",
+"esempi": 2
+},
+{
+"a": "ban_usura",
+"b": "crisi_ristrutturazione_consumatore",
+"esempi": 2
+},
+{
+"a": "caparra_confirmatoria",
+"b": "cons_recesso",
+"esempi": 2
+},
+{
+"a": "cau_700",
+"b": "cau_istruzione_preventiva",
+"esempi": 2
+},
+{
+"a": "cau_700",
+"b": "cau_reclamo",
+"esempi": 2
+},
+{
+"a": "cau_700",
+"b": "civ_citazione",
+"esempi": 2
+},
+{
+"a": "cau_700",
+"b": "cons_adr",
+"esempi": 2
+},
+{
+"a": "cau_700",
+"b": "crisi_composizione_negoziata",
+"esempi": 2
+},
+{
+"a": "cau_700",
+"b": "dr_confessoria",
+"esempi": 2
+},
+{
+"a": "cau_700",
+"b": "fam_ordini_protezione",
+"esempi": 2
+},
+{
+"a": "cau_700",
+"b": "impugnazione_licenziamento",
+"esempi": 2
+},
+{
+"a": "cau_700",
+"b": "soc_impugnazione_delibere",
+"esempi": 2
+},
+{
+"a": "cau_atp",
+"b": "civ_citazione",
+"esempi": 2
+},
+{
+"a": "cau_atp",
+"b": "dr_negatoria",
+"esempi": 2
+},
+{
+"a": "cau_istruzione_preventiva",
+"b": "civ_memorie_171ter",
+"esempi": 2
+},
+{
+"a": "cau_istruzione_preventiva",
+"b": "pos_reintegrazione",
+"esempi": 2
+},
+{
+"a": "cau_reclamo",
+"b": "civ_appello",
+"esempi": 2
+},
+{
+"a": "cau_reclamo",
+"b": "civ_memorie_171ter",
+"esempi": 2
+},
+{
+"a": "cau_reclamo",
+"b": "civ_regolamento_competenza",
+"esempi": 2
+},
+{
+"a": "cau_reclamo",
+"b": "civ_rimessione_termini",
+"esempi": 2
+},
+{
+"a": "cau_sequestro",
+"b": "es_pignoramento_immobiliare",
+"esempi": 2
+},
+{
+"a": "causa_locazione",
+"b": "procedibilita_locazione",
+"esempi": 2
+},
+{
+"a": "cds_prefetto",
+"b": "priv_ricorso_giudice",
+"esempi": 2
+},
+{
+"a": "cds_prefetto",
+"b": "rc_negoziazione_sinistri",
+"esempi": 2
+},
+{
+"a": "civ_appello",
+"b": "civ_memorie_171ter",
+"esempi": 2
+},
+{
+"a": "civ_appello",
+"b": "civ_opposizione_terzo",
+"esempi": 2
+},
+{
+"a": "civ_appello",
+"b": "civ_rimessione_termini",
+"esempi": 2
+},
+{
+"a": "civ_cassazione",
+"b": "civ_regolamento_competenza",
+"esempi": 2
+},
+{
+"a": "civ_citazione",
+"b": "cons_foro",
+"esempi": 2
+},
+{
+"a": "civ_citazione",
+"b": "str_parere",
+"esempi": 2
+},
+{
+"a": "civ_opposizione_terzo",
+"b": "lav_appello",
+"esempi": 2
+},
+{
+"a": "civ_regolamento_competenza",
+"b": "civ_rimessione_termini",
+"esempi": 2
+},
+{
+"a": "civ_regolamento_competenza",
+"b": "cons_foro",
+"esempi": 2
+},
+{
+"a": "civ_revocazione",
+"b": "civ_rimessione_termini",
+"esempi": 2
+},
+{
+"a": "civ_revocazione",
+"b": "lav_appello",
+"esempi": 2
+},
+{
+"a": "con_annullamento",
+"b": "con_nullita",
+"esempi": 2
+},
+{
+"a": "con_annullamento",
+"b": "cons_recesso",
+"esempi": 2
+},
+{
+"a": "con_esecuzione_2932",
+"b": "dr_usucapione",
+"esempi": 2
+},
+{
+"a": "con_esecuzione_2932",
+"b": "es_obblighi_fare",
+"esempi": 2
+},
+{
+"a": "con_nullita",
+"b": "con_rescissione",
+"esempi": 2
+},
+{
+"a": "con_nullita",
+"b": "con_risoluzione",
+"esempi": 2
+},
+{
+"a": "con_nullita",
+"b": "cons_clausole_vessatorie",
+"esempi": 2
+},
+{
+"a": "con_nullita",
+"b": "dr_usucapione",
+"esempi": 2
+},
+{
+"a": "con_nullita",
+"b": "loc_canone_nero",
+"esempi": 2
+},
+{
+"a": "con_nullita",
+"b": "str_parere",
+"esempi": 2
+},
+{
+"a": "con_recesso",
+"b": "cons_recesso",
+"esempi": 2
+},
+{
+"a": "con_recesso",
+"b": "loc_recesso_conduttore",
+"esempi": 2
+},
+{
+"a": "con_recesso",
+"b": "str_parere",
+"esempi": 2
+},
+{
+"a": "con_rescissione",
+"b": "con_risoluzione",
+"esempi": 2
+},
+{
+"a": "con_risarcimento_inadempimento",
+"b": "cons_garanzia",
+"esempi": 2
+},
+{
+"a": "con_risoluzione",
+"b": "cons_garanzia",
+"esempi": 2
+},
+{
+"a": "cons_adr",
+"b": "cons_garanzia",
+"esempi": 2
+},
+{
+"a": "cons_adr",
+"b": "cons_pratiche_scorrette",
+"esempi": 2
+},
+{
+"a": "cons_adr",
+"b": "cons_recesso",
+"esempi": 2
+},
+{
+"a": "cons_adr",
+"b": "mon_opposizione_di",
+"esempi": 2
+},
+{
+"a": "cons_adr",
+"b": "str_mediazione",
+"esempi": 2
+},
+{
+"a": "cons_clausole_vessatorie",
+"b": "cons_garanzia",
+"esempi": 2
+},
+{
+"a": "cons_clausole_vessatorie",
+"b": "cons_pratiche_scorrette",
+"esempi": 2
+},
+{
+"a": "cons_clausole_vessatorie",
+"b": "cons_recesso",
+"esempi": 2
+},
+{
+"a": "cons_clausole_vessatorie",
+"b": "loc_aggiornamento_istat",
+"esempi": 2
+},
+{
+"a": "cons_foro",
+"b": "lav_ricorso_414",
+"esempi": 2
+},
+{
+"a": "cons_foro",
+"b": "mon_opposizione_tardiva",
+"esempi": 2
+},
+{
+"a": "cons_foro",
+"b": "pi_competenza",
+"esempi": 2
+},
+{
+"a": "cons_garanzia",
+"b": "rc_responsabilita_sanitaria",
+"esempi": 2
+},
+{
+"a": "cons_pratiche_scorrette",
+"b": "priv_reclamo_garante",
+"esempi": 2
+},
+{
+"a": "cons_recesso",
+"b": "loc_recesso_conduttore",
+"esempi": 2
+},
+{
+"a": "consumatore",
+"b": "garanzia_venditore",
+"esempi": 2
+},
+{
+"a": "crisi_composizione_negoziata",
+"b": "crisi_liquidazione_controllata",
+"esempi": 2
+},
+{
+"a": "crisi_concordato_preventivo",
+"b": "crisi_liquidazione_controllata",
+"esempi": 2
+},
+{
+"a": "crisi_concordato_preventivo",
+"b": "str_transazione",
+"esempi": 2
+},
+{
+"a": "crisi_concordato_preventivo",
+"b": "trib_rateizzazione",
+"esempi": 2
+},
+{
+"a": "crisi_esdebitazione",
+"b": "crisi_ristrutturazione_consumatore",
+"esempi": 2
+},
+{
+"a": "crisi_esdebitazione",
+"b": "es_opposizione_esecuzione",
+"esempi": 2
+},
+{
+"a": "crisi_esdebitazione",
+"b": "trib_definizione_agevolata",
+"esempi": 2
+},
+{
+"a": "crisi_liquidazione_controllata",
+"b": "es_conversione_pignoramento",
+"esempi": 2
+},
+{
+"a": "crisi_liquidazione_controllata",
+"b": "suc_rinuncia_eredita",
+"esempi": 2
+},
+{
+"a": "crisi_ristrutturazione_consumatore",
+"b": "es_conversione_pignoramento",
+"esempi": 2
+},
+{
+"a": "difesa_datore_lavoro",
+"b": "diffida_messa_mora",
+"esempi": 2
+},
+{
+"a": "diffida_1454",
+"b": "recesso_contratto",
+"esempi": 2
+},
+{
+"a": "dr_confessoria",
+"b": "dr_usucapione",
+"esempi": 2
+},
+{
+"a": "dr_confessoria",
+"b": "pos_manutenzione",
+"esempi": 2
+},
+{
+"a": "dr_negatoria",
+"b": "pos_nuova_opera_danno_temuto",
+"esempi": 2
+},
+{
+"a": "dr_regolamento_confini",
+"b": "dr_usucapione",
+"esempi": 2
+},
+{
+"a": "dr_regolamento_confini",
+"b": "pos_nuova_opera_danno_temuto",
+"esempi": 2
+},
+{
+"a": "dr_regolamento_confini",
+"b": "pos_reintegrazione",
+"esempi": 2
+},
+{
+"a": "dr_regolamento_confini",
+"b": "suc_divisione",
+"esempi": 2
+},
+{
+"a": "dr_revoca_amministratore",
+"b": "es_obblighi_fare",
+"esempi": 2
+},
+{
+"a": "dr_revoca_amministratore",
+"b": "soc_recesso_socio",
+"esempi": 2
+},
+{
+"a": "dr_usucapione",
+"b": "pos_reintegrazione",
+"esempi": 2
+},
+{
+"a": "es_conversione_pignoramento",
+"b": "es_opposizione_terzo",
+"esempi": 2
+},
+{
+"a": "es_conversione_pignoramento",
+"b": "es_pignoramento_immobiliare",
+"esempi": 2
+},
+{
+"a": "es_conversione_pignoramento",
+"b": "trib_rateizzazione",
+"esempi": 2
+},
+{
+"a": "es_obblighi_fare",
+"b": "es_pignoramento_mobiliare",
+"esempi": 2
+},
+{
+"a": "es_obblighi_fare",
+"b": "pos_nuova_opera_danno_temuto",
+"esempi": 2
+},
+{
+"a": "es_opposizione_esecuzione",
+"b": "es_pignoramento_terzi",
+"esempi": 2
+},
+{
+"a": "es_opposizione_esecuzione",
+"b": "trib_rateizzazione",
+"esempi": 2
+},
+{
+"a": "es_opposizione_terzo",
+"b": "es_pignoramento_mobiliare",
+"esempi": 2
+},
+{
+"a": "es_opposizione_terzo",
+"b": "mon_opposizione_tardiva",
+"esempi": 2
+},
+{
+"a": "es_opposizione_terzo",
+"b": "opposizione_atti_esecutivi",
+"esempi": 2
+},
+{
+"a": "es_pignoramento_immobiliare",
+"b": "es_pignoramento_mobiliare",
+"esempi": 2
+},
+{
+"a": "es_pignoramento_immobiliare",
+"b": "es_pignoramento_terzi",
+"esempi": 2
+},
+{
+"a": "es_pignoramento_immobiliare",
+"b": "es_ricerca_beni",
+"esempi": 2
+},
+{
+"a": "es_pignoramento_immobiliare",
+"b": "mon_ricorso_credito",
+"esempi": 2
+},
+{
+"a": "es_pignoramento_mobiliare",
+"b": "loc_mobili_rilascio",
+"esempi": 2
+},
+{
+"a": "es_pignoramento_mobiliare",
+"b": "soc_responsabilita_amministratori",
+"esempi": 2
+},
+{
+"a": "es_pignoramento_terzi",
+"b": "lav_decreto_ingiuntivo",
+"esempi": 2
+},
+{
+"a": "es_pignoramento_terzi",
+"b": "lav_tfr",
+"esempi": 2
+},
+{
+"a": "es_ricerca_beni",
+"b": "mon_ricorso_credito",
+"esempi": 2
+},
+{
+"a": "es_ricerca_beni",
+"b": "pi_esecuzione_pa",
+"esempi": 2
+},
+{
+"a": "fam_affidamento_figli",
+"b": "fam_modifica_condizioni",
+"esempi": 2
+},
+{
+"a": "fam_affidamento_figli",
+"b": "fam_negoziazione",
+"esempi": 2
+},
+{
+"a": "fam_affidamento_figli",
+"b": "fam_separazione",
+"esempi": 2
+},
+{
+"a": "fam_divorzio_immediato",
+"b": "fam_modifica_condizioni",
+"esempi": 2
+},
+{
+"a": "fam_divorzio_immediato",
+"b": "fam_ordini_protezione",
+"esempi": 2
+},
+{
+"a": "fam_divorzio_immediato",
+"b": "pen_querela",
+"esempi": 2
+},
+{
+"a": "fam_modifica_condizioni",
+"b": "loc_aggiornamento_istat",
+"esempi": 2
+},
+{
+"a": "fam_ordini_protezione",
+"b": "fam_separazione",
+"esempi": 2
+},
+{
+"a": "fam_separazione",
+"b": "separazione_consensuale",
+"esempi": 2
+},
+{
+"a": "fam_separazione",
+"b": "soc_recesso_socio",
+"esempi": 2
+},
+{
+"a": "imm_protezione_internazionale",
+"b": "pen_riesame",
+"esempi": 2
+},
+{
+"a": "impugnazione_licenziamento",
+"b": "impugnazione_penale",
+"esempi": 2
+},
+{
+"a": "impugnazione_licenziamento",
+"b": "lav_conciliazione_rinunce",
+"esempi": 2
+},
+{
+"a": "impugnazione_licenziamento",
+"b": "lav_crediti",
+"esempi": 2
+},
+{
+"a": "impugnazione_licenziamento",
+"b": "lav_ricorso_414",
+"esempi": 2
+},
+{
+"a": "lav_conciliazione_rinunce",
+"b": "lav_decreto_ingiuntivo",
+"esempi": 2
+},
+{
+"a": "lav_conciliazione_rinunce",
+"b": "str_negoziazione",
+"esempi": 2
+},
+{
+"a": "lav_decreto_ingiuntivo",
+"b": "lav_ricorso_414",
+"esempi": 2
+},
+{
+"a": "lav_decreto_ingiuntivo",
+"b": "pi_esecuzione_pa",
+"esempi": 2
+},
+{
+"a": "lav_mobbing_demansionamento",
+"b": "pi_differenze_retributive",
+"esempi": 2
+},
+{
+"a": "lav_mobbing_demansionamento",
+"b": "priv_reclamo_garante",
+"esempi": 2
+},
+{
+"a": "lav_mobbing_demansionamento",
+"b": "rc_diffamazione",
+"esempi": 2
+},
+{
+"a": "lav_ricorso_414",
+"b": "priv_ricorso_giudice",
+"esempi": 2
+},
+{
+"a": "lav_ricorso_414",
+"b": "str_negoziazione",
+"esempi": 2
+},
+{
+"a": "lav_tfr",
+"b": "pi_differenze_retributive",
+"esempi": 2
+},
+{
+"a": "lav_tfr",
+"b": "prev_ricorso_amministrativo",
+"esempi": 2
+},
+{
+"a": "loc_canone_nero",
+"b": "loc_disdetta",
+"esempi": 2
+},
+{
+"a": "loc_mobili_rilascio",
+"b": "loc_recesso_conduttore",
+"esempi": 2
+},
+{
+"a": "loc_mobili_rilascio",
+"b": "pos_reintegrazione",
+"esempi": 2
+},
+{
+"a": "mon_opposizione_di",
+"b": "ordinanza_ingiunzione",
+"esempi": 2
+},
+{
+"a": "mon_ricorso_credito",
+"b": "pen_parte_civile",
+"esempi": 2
+},
+{
+"a": "mon_ricorso_credito",
+"b": "pi_esecuzione_pa",
+"esempi": 2
+},
+{
+"a": "mon_ricorso_credito",
+"b": "str_negoziazione",
+"esempi": 2
+},
+{
+"a": "mon_ricorso_credito",
+"b": "str_transazione",
+"esempi": 2
+},
+{
+"a": "negoziazione_familiare",
+"b": "separazione_consensuale",
+"esempi": 2
+},
+{
+"a": "negoziazione_obbligatoria",
+"b": "str_negoziazione",
+"esempi": 2
+},
+{
+"a": "pen_abbreviato",
+"b": "pen_appello",
+"esempi": 2
+},
+{
+"a": "pen_abbreviato",
+"b": "pen_esecuzione",
+"esempi": 2
+},
+{
+"a": "pen_abbreviato",
+"b": "pen_patteggiamento",
+"esempi": 2
+},
+{
+"a": "pen_appello",
+"b": "pen_patteggiamento",
+"esempi": 2
+},
+{
+"a": "pen_cassazione",
+"b": "pen_esecuzione",
+"esempi": 2
+},
+{
+"a": "pen_cassazione",
+"b": "pen_opposizione_archiviazione",
+"esempi": 2
+},
+{
+"a": "pen_cassazione",
+"b": "pen_patteggiamento",
+"esempi": 2
+},
+{
+"a": "pen_esecuzione",
+"b": "pen_giustizia_riparativa",
+"esempi": 2
+},
+{
+"a": "pen_esecuzione",
+"b": "pen_messa_alla_prova",
+"esempi": 2
+},
+{
+"a": "pen_giustizia_riparativa",
+"b": "pen_messa_alla_prova",
+"esempi": 2
+},
+{
+"a": "pen_giustizia_riparativa",
+"b": "pen_parte_civile",
+"esempi": 2
+},
+{
+"a": "pen_giustizia_riparativa",
+"b": "pen_remissione_querela",
+"esempi": 2
+},
+{
+"a": "pen_messa_alla_prova",
+"b": "pen_patteggiamento",
+"esempi": 2
+},
+{
+"a": "pen_opposizione_archiviazione",
+"b": "pen_parte_civile",
+"esempi": 2
+},
+{
+"a": "pen_opposizione_archiviazione",
+"b": "rc_responsabilita_sanitaria",
+"esempi": 2
+},
+{
+"a": "pen_parte_civile",
+"b": "pen_remissione_querela",
+"esempi": 2
+},
+{
+"a": "pen_parte_civile",
+"b": "rc_responsabilita_sanitaria",
+"esempi": 2
+},
+{
+"a": "pen_parte_civile",
+"b": "rc_sinistro",
+"esempi": 2
+},
+{
+"a": "pen_querela",
+"b": "rc_responsabilita_sanitaria",
+"esempi": 2
+},
+{
+"a": "pen_querela",
+"b": "soc_responsabilita_amministratori",
+"esempi": 2
+},
+{
+"a": "pi_abuso_termine",
+"b": "pi_carta_docente",
+"esempi": 2
+},
+{
+"a": "pi_abuso_termine",
+"b": "pi_competenza",
+"esempi": 2
+},
+{
+"a": "pi_abuso_termine",
+"b": "pi_differenze_retributive",
+"esempi": 2
+},
+{
+"a": "pi_carta_docente",
+"b": "pi_competenza",
+"esempi": 2
+},
+{
+"a": "pi_carta_docente",
+"b": "pi_esecuzione_pa",
+"esempi": 2
+},
+{
+"a": "pi_carta_docente",
+"b": "pi_ricostruzione_carriera",
+"esempi": 2
+},
+{
+"a": "pi_competenza",
+"b": "pi_differenze_retributive",
+"esempi": 2
+},
+{
+"a": "pi_differenze_retributive",
+"b": "pi_esecuzione_pa",
+"esempi": 2
+},
+{
+"a": "pi_differenze_retributive",
+"b": "pi_ricostruzione_carriera",
+"esempi": 2
+},
+{
+"a": "pi_esecuzione_pa",
+"b": "prev_ricorso_amministrativo",
+"esempi": 2
+},
+{
+"a": "pi_esecuzione_pa",
+"b": "ricorso_dipendente_pubblico",
+"esempi": 2
+},
+{
+"a": "pos_nuova_opera_danno_temuto",
+"b": "rc_attivita_pericolose",
+"esempi": 2
+},
+{
+"a": "pos_nuova_opera_danno_temuto",
+"b": "vizi_appalto",
+"esempi": 2
+},
+{
+"a": "prev_atp_obbligatorio",
+"b": "rc_responsabilita_sanitaria",
+"esempi": 2
+},
+{
+"a": "prev_ricorso_amministrativo",
+"b": "trib_definizione_agevolata",
+"esempi": 2
+},
+{
+"a": "priv_reclamo_garante",
+"b": "rc_diffamazione",
+"esempi": 2
+},
+{
+"a": "priv_reclamo_garante",
+"b": "rc_responsabilita_sanitaria",
+"esempi": 2
+},
+{
+"a": "rc_cose_in_custodia",
+"b": "rc_negoziazione_sinistri",
+"esempi": 2
+},
+{
+"a": "rc_negoziazione_sinistri",
+"b": "str_mediazione",
+"esempi": 2
+},
+{
+"a": "rc_responsabilita_sanitaria",
+"b": "rc_sinistro",
+"esempi": 2
+},
+{
+"a": "rc_responsabilita_sanitaria",
+"b": "str_mediazione",
+"esempi": 2
+},
+{
+"a": "rc_sinistro",
+"b": "sinistro_responsabile",
+"esempi": 2
+},
+{
+"a": "sanatoria_morosita",
+"b": "sfratto_morosita",
+"esempi": 2
+},
+{
+"a": "soc_recesso_socio",
+"b": "suc_divisione",
+"esempi": 2
+},
+{
+"a": "str_mediazione",
+"b": "str_transazione",
+"esempi": 2
+},
+{
+"a": "str_negoziazione",
+"b": "str_transazione",
+"esempi": 2
+},
+{
+"a": "str_parere",
+"b": "str_transazione",
+"esempi": 2
+},
+{
+"a": "str_transazione",
+"b": "trib_adesione",
+"esempi": 2
+},
+{
+"a": "suc_beneficio_inventario",
+"b": "suc_divisione",
+"esempi": 2
+},
+{
+"a": "suc_beneficio_inventario",
+"b": "suc_petizione_eredita",
+"esempi": 2
+},
+{
+"a": "suc_divisione",
+"b": "suc_riduzione",
+"esempi": 2
+},
+{
+"a": "suc_divisione",
+"b": "suc_rinuncia_eredita",
+"esempi": 2
+},
+{
+"a": "trib_adesione",
+"b": "trib_rateizzazione",
+"esempi": 2
+},
+{
+"a": "ban_documenti_estratti",
+"b": "ban_segnalazione_centrale_rischi",
+"esempi": 1
+},
+{
+"a": "ban_segnalazione_centrale_rischi",
+"b": "mon_opposizione_di",
+"esempi": 1
+},
+{
+"a": "crediti_lavoro",
+"b": "impugnazione_licenziamento",
+"esempi": 1
+},
+{
+"a": "crediti_lavoro",
+"b": "ricorso_dipendente_pubblico",
+"esempi": 1
+},
+{
+"a": "crisi_composizione_negoziata",
+"b": "mon_opposizione_di",
+"esempi": 1
+},
+{
+"a": "es_opposizione_esecuzione",
+"b": "opposizione_precetto",
+"esempi": 1
+},
+{
+"a": "fam_modifica_condizioni",
+"b": "separazione_giudiziale",
+"esempi": 1
+},
+{
+"a": "fam_separazione",
+"b": "separazione_giudiziale",
+"esempi": 1
+},
+{
+"a": "figlio_maggiorenne",
+"b": "modifica_condizioni",
+"esempi": 1
+},
+{
+"a": "lav_conciliazione_rinunce",
+"b": "lav_mobbing_demansionamento",
+"esempi": 1
+},
+{
+"a": "lav_decreto_ingiuntivo",
+"b": "lav_mobbing_demansionamento",
+"esempi": 1
+},
+{
+"a": "mon_opposizione_tardiva",
+"b": "opposizione_precetto",
+"esempi": 1
+},
+{
+"a": "mon_opposizione_tardiva",
+"b": "opposizione_verbale_cds",
+"esempi": 1
+},
+{
+"a": "opposizione_atti_esecutivi",
+"b": "opposizione_precetto",
+"esempi": 1
+},
+{
+"a": "opposizione_atti_esecutivi",
+"b": "termini_precetto",
+"esempi": 1
+},
+{
+"a": "ordini_protezione",
+"b": "separazione_giudiziale",
+"esempi": 1
+},
+{
+"a": "priv_ricorso_giudice",
+"b": "rc_diffamazione",
+"esempi": 1
+},
+{
+"a": "ricerca_beni",
+"b": "sequestro_conservativo",
+"esempi": 1
+}
+]
+}

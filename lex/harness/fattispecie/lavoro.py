@@ -29,11 +29,19 @@ def _comuni(a: Analisi, f: Fatti) -> None:
 
 
 def riconosci_crediti(c: Comprensione, f: Fatti) -> int:
+    from ..negazioni import negato
+
     t = piano(f.testo)
-    if f.ha("licenziamento") or re.search(r"pignor|debitor", t):
+    # Il licenziamento escluso da chi scrive («non voglio impugnare il licenziamento, chiedo le differenze») non toglie i
+    # crediti di lavoro.
+    if (f.ha("licenziamento") and not negato(f.testo, "licenzi")) or re.search(r"pignor|debitor", t):
         return 0
-    if re.search(r"differenz\w* retributiv|retribuz|stipend|tfr|trattamento di fine rapporto|straordinar", t) and (
-            f.ha("lavoro_subordinato") or "lavor" in t):
+    # Debiti personali del lavoratore (prestiti, finanziarie, carte): è il sovraindebitamento, non un credito di lavoro.
+    if re.search(r"(?:miei|nostri|suoi) debiti|debiti (?:tra|con|per|verso)|prestit|finanziari|sovraindebit|carte di credito", t):
+        return 0
+    if re.search(r"differenz\w* retributiv|retribuz|stipend|tfr|trattamento di fine rapporto|straordinar|buste? paga|"
+                 r"mensilit\w* arretrat|arretrati", t) and (
+            f.ha("lavoro_subordinato") or "lavor" in t or re.search(r"licenzi|\bdatore|dipendent|\bcapo\b", t)):
         return 3
     return 0
 

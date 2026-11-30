@@ -36,7 +36,8 @@ RISOLUZIONE = Scheda(
 
 RESCISSIONE = Scheda(
     regola="con_rescissione", materia="contratti", nome="rescissione del contratto",
-    segnali=(r"rescission|rescinder|ultra dimidium|stato di bisogno|stato di pericolo|meta del (?:prezzo|valore)|a meta prezzo",),
+    segnali=(r"rescission|rescinder|ultra dimidium|stato di bisogno|stato di pericolo|(?:meno|inferiore|sotto|neanche|nemmeno|vale|valeva)\w*[^.]{0,30}meta del (?:prezzo|valore)|"
+             r"meta del (?:prezzo|valore) (?:reale|di mercato|effettivo)|a meta prezzo|lesione",),
     punteggio=6,
     capito="Contratto concluso in stato di pericolo o con lesione oltre la metà approfittando dello stato di bisogno.",
     rimedio="domanda di rescissione entro un anno dalla conclusione del contratto",
@@ -54,9 +55,14 @@ RESCISSIONE = Scheda(
 
 ANNULLAMENTO = Scheda(
     regola="con_annullamento", materia="contratti", nome="annullamento del contratto",
-    segnali=(r"annullament|annullabil|annullar\w* (?:il|la) (?:contratto|vendita|donazione|firma)|annullarl",),
-    alcuni=(r"contratt|vendita|firmat|errore|dolo|raggir|violenz|incapac|minacc",),
-    esclusi=(r"delibera|provvedimento|\btar\b|sentenza|decreto|atto amministrativ|annullamento d ufficio|autotutela", _NON_CONTRATTO,
+    segnali=(r"annullament|annullabil|annullar\w* (?:il|la|quel|quella|l) ?(?:contratto|vendita|acquisto|donazione|firma)|annullarl|"
+             r"vizi\w* del consenso|(?:firmat|sottoscritt|conclus|vendut|comprat|acquistat)\w*[^.]{0,80}(?:sotto (?:la |le )?minacc|"
+             r"con l inganno|ingannat|raggirat|per errore)|(?:minacc|raggir|ingann)\w*[^.]{0,80}(?:firmat|sottoscritt|vendut)\w*|"
+             r"errore essenziale|(?:sotto tutela|interdett\w*|inabilitat\w*|minorenne|incapace)[^.]{0,80}(?:firmat|sottoscritt|stipulat|"
+             r"conclus)\w*[^.]{0,80}(?:contratt|finanziament|vendita|acquist)",),
+    alcuni=(r"contratt|vendita|acquist|firmat|errore|dolo|raggir|violenz|incapac|minacc|tutela|finanziament",),
+    esclusi=(r"delibera|provvedimento|\btar\b|sentenza|decreto|atto amministrativ|annullamento d ufficio|autotutela|"
+             r"avviso di accertamento|accertament|cartell|agenzia delle entrate|\bfisc|tribut|verbale|multa|testament", _NON_CONTRATTO,
              r"transazion|transatt"), punteggio=5,
     capito="Contratto viziato da errore, violenza, dolo o incapacità.",
     rimedio="domanda di annullamento del contratto",
@@ -134,7 +140,9 @@ RESPONSABILITA_SANITARIA = Scheda(
 
 COSE_IN_CUSTODIA = Scheda(
     regola="rc_cose_in_custodia", materia="responsabilità civile", nome="danno da cose in custodia e insidia",
-    segnali=(r"custod|buca|marciapiede|scivolat|caduta|cadut\w* (?:per|a causa|in)|pavimento bagnato|ramo|tombino|insidia|dissesto",),
+    segnali=(r"custod|buca|marciapiede|scivolat|caduta|cadut\w* (?:per|a causa|in)|pavimento bagnato|ramo|tombino|insidia|dissesto|"
+             r"cadut\w* dal (?:tetto|balcone|cornicione|palazzo|capannone)|si e staccat|cornicione|lastra di ghiaccio|altalena|"
+             r"gradino rotto",),
     alcuni=(r"danni|danno|risarc|responsabil|paga|ferit|lesion|rott|frattur|fatto male",),
     esclusi=(r"condomin\w*[^.]{0,40}(?:lastrico|infiltrazion)|sinistro stradale|tamponat|medic|ospedal", r"pignor|sequestr"), punteggio=5,
     capito="Danno causato da una cosa in custodia altrui (strada, locale, albero, impianto).",
@@ -152,7 +160,9 @@ COSE_IN_CUSTODIA = Scheda(
 DIFFAMAZIONE_CIVILE = Scheda(
     regola="rc_diffamazione", materia="responsabilità civile", nome="diffamazione: risarcimento civile",
     segnali=(r"diffam|recension\w* (?:fals|offensiv)|post offensiv|scritt\w*[^.]{0,60}(?:truffator|ladro|incapace|delinquent)",),
-    alcuni=(r"danni|danno|risarc|civil|causa|citazione",), esclusi=(r"querel\w*[^.]{0,30}(?:entro|termin)",), punteggio=6,
+    alcuni=(r"danni|danno|risarc|civil|causa|citazione|tutel|cosa (?:posso|possiamo) fare|rimuover|cancellar",),
+    # Chi chiede di querelare o denunciare vuole lo strumento penale: decide la regola della querela (materia_complementi).
+    esclusi=(r"querel|denunci\w*|sporgere|procedere penalmente",), punteggio=6,
     capito="Lesione della reputazione con chiedere il risarcimento in sede civile.",
     rimedio="citazione per risarcimento del danno (mediazione obbligatoria se a mezzo stampa o altro mezzo di pubblicità)",
     conclusione=[
@@ -172,7 +182,8 @@ PETIZIONE = Scheda(
     regola="suc_petizione_eredita", materia="successioni", nome="petizione di eredità",
     segnali=(r"petizione di eredita|qualita (?:di erede|ereditaria)|erede apparente|"
              r"(?:presi|preso|tenut\w*|possied\w*|occupa)[^.]{0,40}(?:beni|casa|eredita)[^.]{0,40}(?:defunt|padre|madre|eredit)",),
-    alcuni=(r"eredit|erede|defunt|success",), punteggio=6,
+    alcuni=(r"eredit|erede|defunt|success",),
+    esclusi=(r"(?:mia|nostra|sua|la) quota|coered|non vuole (?:ne )?(?:vendere|dividere)|occupa da sol",), punteggio=6,
     capito="Erede che chiede il riconoscimento della qualità ereditaria e la restituzione dei beni posseduti da altri.",
     rimedio="citazione per petizione di eredità al tribunale del luogo di apertura della successione",
     conclusione=[
@@ -189,7 +200,8 @@ PETIZIONE = Scheda(
 
 DIVISIONE = Scheda(
     regola="suc_divisione", materia="successioni", nome="divisione ereditaria e scioglimento della comunione",
-    segnali=(r"divisione|\bdivid|scioglimento della comunione|uscire dalla comproprieta|comproprieta",),
+    segnali=(r"divisione|\bdivid|scioglimento della comunione|uscire dalla comproprieta|comproprieta|"
+             r"non vuole (?:ne )?(?:vendere|dividere)|(?:pagar|liquidar)\w* la (?:mia |nostra |sua )?quota|occupa da sol[oa]",),
     alcuni=(r"eredit|coered|fratell|comproprie|comunione|success|cugin|in natura|vendere la casa",),
     esclusi=(r"condomin|separazion|divorzi|societ",), punteggio=5,
     capito="Coeredi o comproprietari che non si accordano sulla divisione dei beni.",

@@ -476,13 +476,19 @@ def test_modelli_d_atto(monkeypatch):
     monkeypatch.setattr(altre_fonti, "_MODELLI", [(modello, ["decreto", "ingiuntivo", "ricorso", "civile"])] * 10)
     assert altre_fonti.modelli_pronti()
     risultati = altre_fonti.cerca_modelli(leggi_domanda("decreto ingiuntivo"), limite=2)
-    assert len(risultati) == 2 and risultati[0].link == "/ricerca-legale/schede-atti?modello=decreto-ingiuntivo"
+    # Lo stesso modello ripetuto nel catalogo compare una volta sola (collaudo del 29/11/2026).
+    assert len(risultati) == 1 and risultati[0].link == "/ricerca-legale/schede-atti?modello=decreto-ingiuntivo"
     assert risultati[0].brano == "4 norme collegate · norme verificate"
     assert altre_fonti.cerca_modelli(leggi_domanda("Cassazione")) == []
 
 
 def test_modelli_in_preparazione_e_caricamento(monkeypatch):
     from web.services import schede_fonti_runtime
+
+    # Un caricamento reale avviato da un test precedente (ricerca su tutte le fonti) può essere ancora in corso:
+    # si aspetta che finisca, altrimenti _carica_modelli() lo troverebbe occupato e uscirebbe subito.
+    assert altre_fonti._MODELLI_LOCK.acquire(timeout=120)
+    altre_fonti._MODELLI_LOCK.release()
 
     monkeypatch.setattr(altre_fonti, "_MODELLI", None)
     monkeypatch.setattr(altre_fonti.threading, "Thread", lambda **_k: type("T", (), {"start": lambda self: None})())
@@ -491,7 +497,8 @@ def test_modelli_in_preparazione_e_caricamento(monkeypatch):
     monkeypatch.setattr(schede_fonti_runtime, "_modelli", lambda: [{"codice": "m1", "titolo": "Ricorso", "materia": "Civile"}])
     altre_fonti._carica_modelli()
     assert altre_fonti._MODELLI == [({"codice": "m1", "titolo": "Ricorso", "materia": "Civile"}, ["m1", "ricorso", "civile"])]
-    assert altre_fonti._MODELLI_LOCK.acquire(blocking=False)
+    # Un caricamento in sfondo avviato da un test precedente può tenere il lucchetto per un attimo (macchina carica).
+    assert altre_fonti._MODELLI_LOCK.acquire(timeout=30)
     try:
         altre_fonti._carica_modelli()  # un altro caricamento in corso: non si ripete
     finally:

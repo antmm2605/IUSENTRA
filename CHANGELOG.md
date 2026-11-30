@@ -1,3 +1,8 @@
+## 2.490.29 — 30/11/2026
+
+- Ricerca legale per istituto, fonti dell’Unione europea e collegamenti ufficiali EUR-Lex.
+- Sette calcolatori legali e aggiornamento del lettore delle norme e del riconoscimento del rimedio in Lex.
+
 ## 2.490.28 — 30/11/2026
 
 - Preservata l’Agenda in memoria usata dagli esiti d’udienza durante la deduplicazione delle scritture SQL; conserva il criterio di ricalcolo delle sole pratiche coinvolte. Candidata 2.490.27 non attivata.

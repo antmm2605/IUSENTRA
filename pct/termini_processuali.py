@@ -30,6 +30,8 @@ ANNO_INIZIO_FESTA_SAN_FRANCESCO = 2026
 _MATERIE_PENALI = frozenset({"penal", "penale"})
 _MATERIE_LAVORO = frozenset({"labor", "labour", "lavoro", "previdenza"})
 DEFAULT_REMINDER_THRESHOLDS = (30, 15, 7, 1, 0)
+MASSIMO_GIORNI_TERMINE = 36600
+MASSIMO_MESI_TERMINE = 1200
 # Termini «almeno N giorni prima dell'udienza» senza la parola «liberi» nella norma (artt. 166, 171-ter, 189, 415,
 # 473-bis.16 c.p.c.): lo studio adotta la data a giorni liberi come termine da rispettare (decisione dell'avvocato
 # del 29/10/2026) e mostra accanto la scadenza di legge secondo la lettura a giorni pieni. Un deposito alla data
@@ -659,6 +661,12 @@ class ItalianDeadlineCalculator:
         if effective.direction not in {"forward", "backward"}:
             raise ValueError("Direzione calcolo non valida")
         effective, matter_rules = self._apply_matter_rules(effective, overrides)
+        # Tetto di sicurezza: il computo a giorni scorre un giorno alla volta, una durata enorme bloccherebbe il worker.
+        # Cento anni bastano per ogni termine di legge o pattuito.
+        massimo = MASSIMO_MESI_TERMINE if effective.period_type == "months" else MASSIMO_GIORNI_TERMINE
+        if not 1 <= int(effective.base_value) <= massimo:
+            raise ValueError(f"Durata del termine fuori misura: ammessi da 1 a {massimo} "
+                             f"{'mesi' if effective.period_type == 'months' else 'giorni'}.")
         step = 1 if effective.direction == "forward" else -1
         rules: list[str] = ["dies_a_quo_excluded", *matter_rules]
         steps: list[dict[str, str]] = [

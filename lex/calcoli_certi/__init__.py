@@ -21,7 +21,7 @@ from typing import Any
 from urllib.parse import quote
 
 from lex.calcoli_certi import presentazione
-from lex.calcoli_certi.estrazione import estrai
+from lex.calcoli_certi.estrazione import DatiEstratti, estrai
 from lex.calcoli_certi.riconoscimento import scegli_strumento
 from lex.risposte_certe import RispostaCerta
 
@@ -61,12 +61,20 @@ def _collegamento(tool: str) -> str:
     return f"/strumenti-legali/?tool={quote(tool)}"
 
 
-def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any]) -> RispostaCerta | None:
+def nuovo_calcolo_richiesto(domanda: str) -> str:
+    from lex.strumenti.scelta import scegli
+    from lex.strumenti.scelta_calcoli import DATE_DEI_NUOVI_CALCOLI
+
+    scelte = [c.parametri.get("strumento") for c in scegli(domanda) if c.nome == "calcolo"]
+    return scelte[0] if len(scelte) == 1 and scelte[0] in DATE_DEI_NUOVI_CALCOLI else ""
+
+
+def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nuovo: str = "") -> RispostaCerta | None:
     from pct.calcolatori.metodi import TOOL_METHODS, sorgenti_opzioni
     from pct.strumenti_legali import GestioneStrumentiLegali
 
     titoli = {voce["id"]: voce["title"] for voce in GestioneStrumentiLegali.catalogo_moduli() if voce["id"] in TOOL_METHODS}
-    tool = scegli_strumento(domanda, titoli)
+    tool = nuovo or scegli_strumento(domanda, titoli)
     if not tool:
         return None
     titolo = titoli[tool]
@@ -83,7 +91,26 @@ def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any]) -> Ri
     except Exception:
         opzioni = {}
     campi = _campi(tool, opzioni)
-    dati = estrai(domanda, campi)
+    if nuovo:
+        from lex.strumenti.estrazione import date_it
+        from lex.strumenti.scelta_calcoli import campi as campi_espliciti
+
+        if tool == "deposito_ricorso_cassazione" and len(date_it(domanda)) > 1:
+            return RispostaCerta(
+                "Indica nel calcolatore le date di perfezionamento delle singole notificazioni del ricorso: "
+                f"il termine del deposito dipende dall'ultima ({_collegamento(tool)}).",
+                [], f"calcolatore_dati_mancanti:{tool}",
+            )
+        valori = campi_espliciti(tool, domanda)
+        if tool == "garanzia_vizi_vendita" and "gv_regime" not in valori:
+            return RispostaCerta(
+                "La vendita è tra privati o imprese, oppure un consumatore ha acquistato da un professionista? "
+                f"Il regime cambia i termini ({_collegamento(tool)}).",
+                [], f"calcolatore_dati_mancanti:{tool}",
+            )
+        dati = DatiEstratti(valori=valori)
+    else:
+        dati = estrai(domanda, campi)
     try:
         risultato = getattr(gestore, TOOL_METHODS[tool])(dict(dati.valori))
     except ValueError as exc:

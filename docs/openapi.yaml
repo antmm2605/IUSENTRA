@@ -1,7 +1,7 @@
 openapi: 3.0.3
 info:
   title: IUSENTRA API Contracts
-  version: 2.490.28
+  version: 2.490.29
   description: 'Contratti API fase 6 generati da endpoint Flask reali. Aggiornato: 2026-05-18.'
 servers:
 - url: https://app.iusentra.it
@@ -18526,7 +18526,7 @@ paths:
       tags:
       - Lex
       summary: 'Ricerca legale: GET /api/v1/ui/ricerca-legale/cerca'
-      description: 'Contratto fase 6 derivato da `ricerca_unica` in `web/blueprints/api_v1_ricerca_legale.py:504`. Pagina/area
+      description: 'Contratto fase 6 derivato da `ricerca_unica` in `web/blueprints/api_v1_ricerca_legale.py:508`. Pagina/area
         collegata: Ricerca legale. I dati sono sempre nel tenant corrente; il client non puo'' forzare tenant/studio/user.'
       operationId: reactUi_ricerca_unica_get
       security:
@@ -19056,7 +19056,7 @@ paths:
       tags:
       - Lex
       summary: 'Ricerca legale: GET /api/v1/ui/ricerca-legale/normativa/articoli/{article_id}'
-      description: 'Contratto fase 6 derivato da `normativa_articolo` in `web/blueprints/api_v1_ricerca_legale.py:422`. Pagina/area
+      description: 'Contratto fase 6 derivato da `normativa_articolo` in `web/blueprints/api_v1_ricerca_legale.py:426`. Pagina/area
         collegata: Ricerca legale. I dati sono sempre nel tenant corrente; il client non puo'' forzare tenant/studio/user.'
       operationId: reactUi_normativa_articolo_get
       security:
@@ -19108,7 +19108,7 @@ paths:
       tags:
       - Lex
       summary: 'Ricerca legale: GET /api/v1/ui/ricerca-legale/normativa/articoli/{article_id}/sentenze'
-      description: 'Contratto fase 6 derivato da `normativa_articolo_sentenze` in `web/blueprints/api_v1_ricerca_legale.py:442`.
+      description: 'Contratto fase 6 derivato da `normativa_articolo_sentenze` in `web/blueprints/api_v1_ricerca_legale.py:446`.
         Pagina/area collegata: Ricerca legale. I dati sono sempre nel tenant corrente; il client non puo'' forzare tenant/studio/user.'
       operationId: reactUi_normativa_articolo_sentenze_get
       security:
@@ -19206,7 +19206,7 @@ paths:
       tags:
       - Lex
       summary: 'Ricerca legale: GET /api/v1/ui/ricerca-legale/normativa/atti/{act_id}/indice'
-      description: 'Contratto fase 6 derivato da `normativa_indice_atto` in `web/blueprints/api_v1_ricerca_legale.py:534`.
+      description: 'Contratto fase 6 derivato da `normativa_indice_atto` in `web/blueprints/api_v1_ricerca_legale.py:538`.
         Pagina/area collegata: Ricerca legale. I dati sono sempre nel tenant corrente; il client non puo'' forzare tenant/studio/user.'
       operationId: reactUi_normativa_indice_atto_get
       security:
@@ -19258,7 +19258,7 @@ paths:
       tags:
       - Lex
       summary: 'Ricerca legale: GET /api/v1/ui/ricerca-legale/normativa/visualizza'
-      description: 'Contratto fase 6 derivato da `normativa_visualizza` in `web/blueprints/api_v1_ricerca_legale.py:465`.
+      description: 'Contratto fase 6 derivato da `normativa_visualizza` in `web/blueprints/api_v1_ricerca_legale.py:469`.
         Pagina/area collegata: Ricerca legale. I dati sono sempre nel tenant corrente; il client non puo'' forzare tenant/studio/user.'
       operationId: reactUi_normativa_visualizza_get
       security:

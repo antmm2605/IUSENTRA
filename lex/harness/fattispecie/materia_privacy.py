@@ -12,7 +12,8 @@ _DATI = (r"provvedimento del garante|(?:reclamo|segnalazione|ricorso) al garante
 
 RECLAMO_GARANTE = Scheda(
     regola="priv_reclamo_garante", materia="privacy", nome="reclamo al Garante per la protezione dei dati personali",
-    segnali=(_DATI, r"garante|reclamo|segnalar"), esclusi=(r"risarciment|tribunale|opposizione al provvedimento|ricorr\w* al giudice|rigettat\w* il reclamo",),
+    segnali=(_DATI, r"garante|reclamo|segnalar"), esclusi=(r"risarciment|tribunale|opposizione al provvedimento|ricorr\w* al giudice|rigettat\w* il reclamo|"
+                                                   r"garante ha (?:sanzionat|ingiunt|ordinat|respint|archiviat)|ordinanza|ci opponiamo|oppor",),
     punteggio=6,
     capito="Interessato che lamenta un trattamento dei propri dati in violazione del GDPR.",
     rimedio="reclamo al Garante (in alternativa al ricorso al giudice per lo stesso oggetto)",
@@ -34,7 +35,9 @@ RECLAMO_GARANTE = Scheda(
 
 RICORSO_GIUDICE_PRIVACY = Scheda(
     regola="priv_ricorso_giudice", materia="privacy", nome="ricorso al giudice per violazione dei dati personali e opposizione ai provvedimenti del Garante",
-    segnali=(_DATI, r"risarciment|giudice|tribunale|ricorso|opposizione al provvedimento|provvedimento del garante|danno"),
+    segnali=(_DATI + r"|garante ha (?:sanzionat|ingiunt|ordinat)|sanzion\w*[^.]{0,60}trattamento dei dati",
+             r"risarciment|giudice|tribunale|ricorso|opposizione al provvedimento|provvedimento del garante|danno|"
+             r"garante ha (?:sanzionat|ingiunt|ordinat|respint|archiviat)|ci opponiamo|oppor"),
     punteggio=6,
     capito="Azione giudiziaria per violazione della normativa sui dati personali o contro un provvedimento del Garante.",
     rimedio="ricorso al tribunale (rito del lavoro) del luogo del titolare o dell'interessato",

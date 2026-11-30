@@ -12,6 +12,7 @@ import re
 SINONIMI: dict[str, tuple[str, ...]] = {
     "interessi": ("interessi legali", "interessi moratori", "interessi di mora", "saggio legale", "art. 1284", "231/2002"),
     "contributo_unificato": ("contributo unificato",),
+    "revoca_dimissioni": ("revocare le dimissioni", "revocare la risoluzione consensuale", "revoca delle dimissioni"),
     "rivalutazione_istat": ("rivalutazione istat", "rivalutazione monetaria", "indice foi"),
     "canone_locazione": ("aggiornamento del canone", "adeguamento del canone", "aggiornamento istat del canone"),
     "usura": ("soglia di usura", "tasso soglia", "usura"),

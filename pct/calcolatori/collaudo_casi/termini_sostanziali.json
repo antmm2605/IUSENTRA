@@ -1,0 +1,321 @@
+{
+ "_verificato_il": "2026-11-30",
+ "_nota": "Casi calcolati a mano il 30/11/2026 sul testo vigente (Normattiva): calendario, agosto, festivi, anno bisestile.",
+ "impugnazione_licenziamento": [
+  {
+   "descrizione": "60 giorni dalla ricezione, nessuna proroga",
+   "dati": {
+    "lic_imp_data_comunicazione": "2026-10-10"
+   },
+   "attesi": {
+    "termine_impugnazione": "09/12/2026",
+    "scadenza_da_rispettare": "09/12/2026"
+   },
+   "norma": "art. 6 L. 604/1966, primo comma"
+  },
+  {
+   "descrizione": "scade a Natale: data da rispettare senza proroga",
+   "dati": {
+    "lic_imp_data_comunicazione": "2026-10-26"
+   },
+   "attesi": {
+    "termine_impugnazione": "25/12/2026"
+   },
+   "norma": "art. 6 L. 604/1966; art. 2963 c.c."
+  },
+  {
+   "descrizione": "agosto: decadenza sostanziale, nessuna sospensione feriale, scade di domenica",
+   "dati": {
+    "lic_imp_data_comunicazione": "2026-07-15"
+   },
+   "attesi": {
+    "termine_impugnazione": "13/09/2026"
+   },
+   "norma": "art. 6 L. 604/1966; art. 3 L. 742/1969"
+  },
+  {
+   "descrizione": "180 giorni dalla spedizione dell'impugnazione",
+   "dati": {
+    "lic_imp_data_comunicazione": "2026-10-10",
+    "lic_imp_data_impugnazione": "2026-11-20"
+   },
+   "attesi": {
+    "termine_ricorso_o_conciliazione": "19/05/2027",
+    "scadenza_da_rispettare": "19/05/2027"
+   },
+   "norma": "art. 6 L. 604/1966, secondo comma"
+  },
+  {
+   "descrizione": "60 giorni dal rifiuto della conciliazione",
+   "dati": {
+    "lic_imp_data_comunicazione": "2026-10-10",
+    "lic_imp_data_impugnazione": "2026-11-20",
+    "lic_imp_data_rifiuto": "2027-02-01"
+   },
+   "attesi": {
+    "termine_ricorso_dopo_rifiuto": "02/04/2027"
+   },
+   "norma": "art. 6 L. 604/1966, secondo comma"
+  },
+  {
+   "descrizione": "lavoratore incapace: 240 giorni dalla ricezione",
+   "dati": {
+    "lic_imp_data_comunicazione": "2026-10-10",
+    "lic_imp_incapacita": "1"
+   },
+   "attesi": {
+    "scadenza_da_rispettare": "07/06/2027"
+   },
+   "norma": "art. 6 L. 604/1966; Corte cost. n. 111/2025"
+  }
+ ],
+ "deposito_ricorso_cassazione": [
+  {
+   "descrizione": "conta l'ultima notificazione, agosto sospeso",
+   "dati": {
+    "cass_dep_notifica_1": "2026-07-10",
+    "cass_dep_notifica_2": "2026-07-20"
+   },
+   "attesi": {
+    "scadenza_deposito": "09/09/2026",
+    "ultima_notificazione": "20/07/2026"
+   },
+   "norma": "art. 369 c.p.c.; art. 1 L. 742/1969"
+  },
+  {
+   "descrizione": "lavoro: nessuna sospensione, scade di domenica",
+   "dati": {
+    "cass_dep_notifica_1": "2026-07-20",
+    "cass_dep_sospensione_feriale": "esclusa"
+   },
+   "attesi": {
+    "scadenza_deposito": "10/08/2026"
+   },
+   "norma": "art. 369 c.p.c.; art. 3 L. 742/1969; art. 155 c.p.c."
+  },
+  {
+   "descrizione": "scade di sabato: proroga al lunedì",
+   "dati": {
+    "cass_dep_notifica_1": "2026-11-01"
+   },
+   "attesi": {
+    "scadenza_deposito": "23/11/2026"
+   },
+   "norma": "art. 369 c.p.c.; art. 155, quinto comma, c.p.c."
+  }
+ ],
+ "controricorso_cassazione": [
+  {
+   "descrizione": "agosto sospeso, scade di sabato",
+   "dati": {
+    "cass_contr_notifica": "2026-07-10"
+   },
+   "attesi": {
+    "scadenza_controricorso": "21/09/2026"
+   },
+   "norma": "art. 370 c.p.c.; L. 742/1969; art. 155 c.p.c."
+  },
+  {
+   "descrizione": "anno bisestile: scade il 29 febbraio",
+   "dati": {
+    "cass_contr_notifica": "2028-01-20"
+   },
+   "attesi": {
+    "scadenza_controricorso": "29/02/2028"
+   },
+   "norma": "art. 370 c.p.c."
+  },
+  {
+   "descrizione": "lavoro: nessuna sospensione feriale",
+   "dati": {
+    "cass_contr_notifica": "2026-07-10",
+    "cass_contr_sospensione_feriale": "esclusa"
+   },
+   "attesi": {
+    "scadenza_controricorso": "19/08/2026"
+   },
+   "norma": "art. 370 c.p.c.; art. 3 L. 742/1969"
+  }
+ ],
+ "garanzia_vizi_vendita": [
+  {
+   "descrizione": "codice civile: consegna il 29 febbraio, denuncia di sabato",
+   "dati": {
+    "gv_regime": "codice_civile",
+    "gv_data_consegna": "2024-02-29",
+    "gv_data_scoperta": "2024-03-01"
+   },
+   "attesi": {
+    "termine_denuncia": "09/03/2024",
+    "prescrizione_azione": "28/02/2025"
+   },
+   "norma": "art. 1495 c.c.; art. 2963 c.c."
+  },
+  {
+   "descrizione": "consumatore: due anni e ventisei mesi",
+   "dati": {
+    "gv_regime": "consumatore",
+    "gv_data_contratto": "2025-03-10",
+    "gv_data_consegna": "2025-03-10"
+   },
+   "attesi": {
+    "venditore_responsabile_fino_al": "10/03/2027",
+    "prescrizione_azione": "10/05/2027",
+    "presunzione_di_preesistenza_fino_al": "10/03/2026"
+   },
+   "norma": "artt. 133 e 135 D.Lgs. 206/2005"
+  },
+  {
+   "descrizione": "consumatore: prescrizione a Natale, proroga al primo giorno non festivo",
+   "dati": {
+    "gv_regime": "consumatore",
+    "gv_data_contratto": "2025-10-25",
+    "gv_data_consegna": "2025-10-25"
+   },
+   "attesi": {
+    "prescrizione_azione": "27/12/2027"
+   },
+   "norma": "art. 133, comma 3, D.Lgs. 206/2005; art. 2963 c.c."
+  },
+  {
+   "descrizione": "riparazione in contratto del 30/07/2026: nessuna estensione",
+   "dati": {
+    "gv_regime": "consumatore",
+    "gv_data_contratto": "2026-07-30",
+    "gv_data_consegna": "2026-07-30",
+    "gv_riparazione": "1"
+   },
+   "attesi": {
+    "venditore_responsabile_fino_al": "30/07/2028"
+   },
+   "norma": "art. 133, comma 1-bis, D.Lgs. 206/2005 (D.Lgs. 176/2026)"
+  },
+  {
+   "descrizione": "riparazione in contratto dal 31/07/2026: dodici mesi in più",
+   "dati": {
+    "gv_regime": "consumatore",
+    "gv_data_contratto": "2026-08-01",
+    "gv_data_consegna": "2026-08-03",
+    "gv_riparazione": "1"
+   },
+   "attesi": {
+    "venditore_responsabile_fino_al": "03/08/2029",
+    "prescrizione_azione": "03/10/2028"
+   },
+   "norma": "art. 133, commi 1-bis e 3, D.Lgs. 206/2005"
+  }
+ ],
+ "revoca_dimissioni": [
+  {
+   "descrizione": "sette giorni di calendario",
+   "dati": {
+    "dim_data_trasmissione": "2026-11-23"
+   },
+   "attesi": {
+    "revoca_entro": "30/11/2026"
+   },
+   "norma": "art. 26, comma 2, D.Lgs. 151/2015"
+  },
+  {
+   "descrizione": "scade di domenica: data da rispettare senza proroga",
+   "dati": {
+    "dim_data_trasmissione": "2026-11-22"
+   },
+   "attesi": {
+    "revoca_entro": "29/11/2026"
+   },
+   "norma": "art. 26, comma 2, D.Lgs. 151/2015"
+  },
+  {
+   "descrizione": "lavoro domestico: revoca telematica non applicabile",
+   "dati": {
+    "dim_esclusione": "lavoro_domestico"
+   },
+   "attesi": {
+    "revoca_telematica_applicabile": false
+   },
+   "norma": "art. 26, comma 7, D.Lgs. 151/2015"
+  }
+ ],
+ "indennita_occupazione": [
+  {
+   "descrizione": "tre mesi interi",
+   "dati": {
+    "locc_canone_mensile": "800",
+    "locc_data_inizio_mora": "2027-01-01",
+    "locc_data_riconsegna": "2027-03-31"
+   },
+   "attesi": {
+    "mesi_interi": 3,
+    "giorni_residui": 0,
+    "totale_dovuto_per_occupazione": 2400.0
+   },
+   "norma": "art. 1591 c.c."
+  },
+  {
+   "descrizione": "mesi e frazione su marzo",
+   "dati": {
+    "locc_canone_mensile": "800",
+    "locc_data_inizio_mora": "2027-01-15",
+    "locc_data_riconsegna": "2027-03-20",
+    "locc_importi_versati": "500"
+   },
+   "attesi": {
+    "mesi_interi": 2,
+    "giorni_residui": 6,
+    "totale_dovuto_per_occupazione": 1754.84,
+    "residuo_da_pagare": 1254.84
+   },
+   "norma": "art. 1591 c.c."
+  },
+  {
+   "descrizione": "febbraio bisestile",
+   "dati": {
+    "locc_canone_mensile": "800",
+    "locc_data_inizio_mora": "2028-02-01",
+    "locc_data_riconsegna": "2028-02-10"
+   },
+   "attesi": {
+    "mesi_interi": 0,
+    "giorni_residui": 10,
+    "totale_dovuto_per_occupazione": 275.86
+   },
+   "norma": "art. 1591 c.c."
+  }
+ ],
+ "revocatoria_ordinaria": [
+  {
+   "descrizione": "decorre dalla trascrizione; 2929-bis entro un anno",
+   "dati": {
+    "rev_data_atto": "2021-06-10",
+    "rev_data_trascrizione": "2021-06-25",
+    "rev_atto_gratuito_registrato": "1"
+   },
+   "attesi": {
+    "prescrizione_azione": "25/06/2026",
+    "termine_pignoramento_2929_bis": "25/06/2022"
+   },
+   "norma": "artt. 2903, 2935 e 2929-bis c.c.; Cass. n. 4049/2023"
+  },
+  {
+   "descrizione": "senza trascrizione: dalla data dell'atto",
+   "dati": {
+    "rev_data_atto": "2022-03-12"
+   },
+   "attesi": {
+    "prescrizione_azione": "12/03/2027"
+   },
+   "norma": "art. 2903 c.c."
+  },
+  {
+   "descrizione": "scade il 25 aprile di sabato: proroga al lunedì",
+   "dati": {
+    "rev_data_atto": "2021-04-25"
+   },
+   "attesi": {
+    "prescrizione_azione": "27/04/2026"
+   },
+   "norma": "art. 2903 c.c.; art. 2963, terzo comma, c.c."
+  }
+ ]
+}

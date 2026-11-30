@@ -1,4 +1,4 @@
-# version: 2.490.28
+# version: 2.490.29
 from pathlib import Path
 import sys
 
@@ -34,6 +34,11 @@ setup(
             "legal_rules/*.md",
         ],
         "lex": [
+            "harness/dati/*.json",
+            "harness/dati/*.jsonl",
+            "strumenti/mappa.json",
+            "normativa/integrazioni/biblioteca_20261130/LEGGIMI.md",
+            "normativa/integrazioni/biblioteca_20261130/atti/*.jsonl",
             "research/source_policy/*.yaml",
             "legal_skills/seed_packs/*/*.json",
             "legal_skills/seed_packs/*/*.md",

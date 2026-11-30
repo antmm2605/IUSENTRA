@@ -13,6 +13,7 @@ from pct.calcolatori._base import messaggio_indice_istat_mancante as _messaggio_
 from pct.calcolatori._base import messaggio_periodo_scaduto as _messaggio_periodo_scaduto
 from pct.calcolatori._base import giorni_interesse as _giorni_interesse
 from pct.calcolatori._base import tratto_interessi as _tratto_interessi
+from pct.calcolatori._computo_termini import con_stato_di_oggi
 from pct.calcolatori import (
     assegno_mantenimento as calc_assegno_mantenimento,
     catastale as calc_catastale,
@@ -33,7 +34,10 @@ from pct.calcolatori import (
     fiscale_irpef as calc_fiscale_irpef,
     fiscale_regimi as calc_fiscale_regimi,
     grado_parentela as calc_grado_parentela,
+    garanzia_vizi as calc_garanzia_vizi,
+    impugnazione_licenziamento as calc_impugnazione_licenziamento,
     impugnazioni as calc_impugnazioni,
+    indennita_occupazione as calc_indennita_occupazione,
     interessi_acconti as calc_interessi_acconti,
     maggior_danno as calc_maggior_danno,
     patrocinio_spese_stato as calc_patrocinio_spese_stato,
@@ -42,12 +46,15 @@ from pct.calcolatori import (
     procedibilita_adr as calc_procedibilita_adr,
     quote_riserva as calc_quote_riserva,
     ravvedimento_operoso as calc_ravvedimento,
+    revoca_dimissioni as calc_revoca_dimissioni,
+    revocatoria as calc_revocatoria,
     reversibilita as calc_reversibilita,
     riparto_spese as calc_riparto_spese,
     rivalutazione_media as calc_rivalutazione_media,
     successione_imposte as calc_successione_imposte,
     surroga as calc_surroga,
     taeg as calc_taeg,
+    termini_cassazione as calc_termini_cassazione,
     termini_scadenza as calc_termini_scadenza,
     titoli_rendimenti as calc_titoli_rendimenti,
     usufrutto as calc_usufrutto,
@@ -277,6 +284,13 @@ class GestioneStrumentiLegali:
             {"id": "perfezionamento_notifica", "title": "Perfezionamento della notifica", "subtitle": "Quando si perfeziona per notificante e destinatario e da quando decorre il termine (artt. 140, 143, 147 e 149 c.p.c., art. 8 L. 890/1982).", "icon": "bi-envelope-check", "categoria": "Processo"},
             {"id": "valore_causa", "title": "Valore della causa", "subtitle": "Determinazione ai fini della competenza secondo gli artt. 10-17 c.p.c., con le addizioni dell'art. 10 comma 2.", "icon": "bi-rulers", "categoria": "Competenza"},
             {"id": "procedibilita_adr", "title": "Condizione di procedibilità: mediazione o negoziazione", "subtitle": "Materie dell'art. 5 D.Lgs. 28/2010 ed art. 3 D.L. 132/2014, con esclusioni e termini.", "icon": "bi-signpost-2", "categoria": "ADR"},
+            {"id": "impugnazione_licenziamento", "title": "Impugnazione del licenziamento", "subtitle": "Sessanta giorni per impugnare, centottanta per il ricorso o la conciliazione (art. 6 L. 604/1966), anche con il lavoratore incapace.", "icon": "bi-person-x", "categoria": "Lavoro"},
+            {"id": "revoca_dimissioni", "title": "Revoca delle dimissioni telematiche", "subtitle": "Sette giorni dalla trasmissione del modulo per revocare dimissioni o risoluzione consensuale (art. 26 D.Lgs. 151/2015).", "icon": "bi-arrow-counterclockwise", "categoria": "Lavoro"},
+            {"id": "deposito_ricorso_cassazione", "title": "Deposito del ricorso per cassazione", "subtitle": "Venti giorni dall'ultima notificazione, a pena d'improcedibilità (art. 369 c.p.c.), con sospensione feriale.", "icon": "bi-box-arrow-in-down", "categoria": "Processo"},
+            {"id": "controricorso_cassazione", "title": "Controricorso in cassazione", "subtitle": "Quaranta giorni dalla notificazione del ricorso per depositare il controricorso (art. 370 c.p.c.).", "icon": "bi-reply", "categoria": "Processo"},
+            {"id": "garanzia_vizi_vendita", "title": "Garanzia per i vizi nella vendita", "subtitle": "Denuncia e prescrizione dell'art. 1495 c.c. o garanzia legale del consumatore (artt. 128 ss. codice del consumo).", "icon": "bi-box-seam", "categoria": "Contratti"},
+            {"id": "indennita_occupazione", "title": "Indennità di occupazione dopo la locazione", "subtitle": "Corrispettivo dovuto dal conduttore in mora fino alla riconsegna dell'immobile (art. 1591 c.c.).", "icon": "bi-door-closed", "categoria": "Locazioni"},
+            {"id": "revocatoria_ordinaria", "title": "Azione revocatoria ordinaria", "subtitle": "Prescrizione quinquennale dalla trascrizione dell'atto (art. 2903 c.c.) ed esecuzione diretta entro un anno (art. 2929-bis c.c.).", "icon": "bi-arrow-return-left", "categoria": "Credito"},
             {"id": "prestazione_occasionale", "title": "Ricevuta prestazione occasionale", "subtitle": "Ritenuta 20%, bollo oltre € 77,47 e netto percepito, con avvisi su abitualità.", "icon": "bi-file-earmark-check", "categoria": "Professione"},
         ]
 
@@ -874,6 +888,39 @@ class GestioneStrumentiLegali:
             "occ_rimborsi": "0",
             "occ_anticipazioni": "0",
             "occ_sostituto": "1",
+            # Calcolatori del 30/11/2026 (decadenze, cassazione, vizi, occupazione, revocatoria)
+            "lic_imp_data_comunicazione": "",
+            "lic_imp_data_motivi": "",
+            "lic_imp_data_impugnazione": "",
+            "lic_imp_data_rifiuto": "",
+            "lic_imp_incapacita": "0",
+            "lic_imp_riferimento": prefill.get("rg", ""),
+            "dim_atto": "dimissioni",
+            "dim_data_trasmissione": "",
+            "dim_esclusione": "nessuna",
+            "cass_dep_notifica_1": "",
+            "cass_dep_notifica_2": "",
+            "cass_dep_notifica_3": "",
+            "cass_dep_sospensione_feriale": "applica",
+            "cass_contr_notifica": "",
+            "cass_contr_sospensione_feriale": "applica",
+            "gv_regime": "codice_civile",
+            "gv_data_consegna": "",
+            "gv_data_scoperta": "",
+            "gv_giorni_denuncia_pattuiti": "",
+            "gv_data_contratto": "",
+            "gv_riparazione": "0",
+            "gv_bene_usato": "0",
+            "gv_mesi_responsabilita_pattuiti": "",
+            "gv_mesi_prescrizione_pattuiti": "",
+            "locc_canone_mensile": "",
+            "locc_data_inizio_mora": "",
+            "locc_data_riconsegna": "",
+            "locc_importi_versati": "0",
+            "rev_data_atto": "",
+            "rev_data_trascrizione": "",
+            "rev_data_notifica_domanda": "",
+            "rev_atto_gratuito_registrato": "0",
         }
         if posted:
             for key in defaults:
@@ -2021,6 +2068,27 @@ class GestioneStrumentiLegali:
 
     def calcola_termini_processuali(self, payload: Mapping[str, Any]) -> Dict[str, Any]:
         return calc_termini_scadenza.calcola(payload)
+
+    def calcola_impugnazione_licenziamento(self, payload: Mapping[str, Any]) -> Dict[str, Any]:
+        return con_stato_di_oggi(calc_impugnazione_licenziamento.calcola(payload))
+
+    def calcola_revoca_dimissioni(self, payload: Mapping[str, Any]) -> Dict[str, Any]:
+        return con_stato_di_oggi(calc_revoca_dimissioni.calcola(payload))
+
+    def calcola_deposito_ricorso_cassazione(self, payload: Mapping[str, Any]) -> Dict[str, Any]:
+        return con_stato_di_oggi(calc_termini_cassazione.calcola_deposito(payload))
+
+    def calcola_controricorso_cassazione(self, payload: Mapping[str, Any]) -> Dict[str, Any]:
+        return con_stato_di_oggi(calc_termini_cassazione.calcola_controricorso(payload))
+
+    def calcola_garanzia_vizi_vendita(self, payload: Mapping[str, Any]) -> Dict[str, Any]:
+        return con_stato_di_oggi(calc_garanzia_vizi.calcola(payload))
+
+    def calcola_indennita_occupazione(self, payload: Mapping[str, Any]) -> Dict[str, Any]:
+        return calc_indennita_occupazione.calcola(payload)
+
+    def calcola_revocatoria_ordinaria(self, payload: Mapping[str, Any]) -> Dict[str, Any]:
+        return con_stato_di_oggi(calc_revocatoria.calcola(payload))
 
     def calcola_impugnazioni(self, payload: Mapping[str, Any]) -> Dict[str, Any]:
         return calc_impugnazioni.calcola(payload)

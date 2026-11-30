@@ -29,8 +29,19 @@ class Chiamata:
     parametri: dict[str, Any] = field(default_factory=dict)
     motivo: str = ""
 
+    # Parametri obbligatori che la domanda non dice e che Lex deve chiedere prima di usare lo strumento (es. il
+    # fascicolo, quando nessuno è aperto e la domanda non ne nomina uno).
+    da_chiedere: list[str] = field(default_factory=list)
+    # Il calcolatore deciso dalla deroga (un solo uso specifico, nessun gemello, nessun nome proprio): lo dice il risultato.
+    deroga: bool = False
+
     def to_dict(self) -> dict[str, Any]:
-        return {"nome": self.nome, "parametri": {k: v for k, v in self.parametri.items() if v not in (None, "", {})}}
+        uscita: dict[str, Any] = {"nome": self.nome, "parametri": {k: v for k, v in self.parametri.items() if v not in (None, "", {})}}
+        if self.da_chiedere:
+            uscita["da_chiedere"] = list(self.da_chiedere)
+        if self.deroga:
+            uscita["deroga"] = "senza_gemelli"
+        return uscita
 
 
 def _c(nome: str, motivo: str, **parametri: Any) -> Chiamata:
@@ -43,7 +54,7 @@ def _ha(t: str, schema: str) -> bool:
 
 # ------------------------------------------------------------------------------------------------ calcolatori
 # calcolatore è riesportato: lex.strumenti.scelta.calcolatore
-from .scelta_calcoli import calcolatore, calcolo_per_evento  # noqa: E402
+from .scelta_calcoli import calcolatore, calcolo_per_evento, candidati_incerti, con_deroga  # noqa: E402
 from .scelta_calcoli import campi as _campi_calcolo  # noqa: E402
 
 
@@ -140,7 +151,7 @@ def _voce_economica(t: str) -> str | None:
     for valore, schema in (("sdi", r"\bsdi\b|sistema di interscambio|fattur\w* elettronic\w*|scartat\w*|codice destinatario|"
                                    r"notifica di scarto|ricevuta di consegna della fattura"),
                            ("spese_liquidate", r"liquidat|spese .{0,20}sentenza"), ("contributo_unificato", r"contributo unificato|\bcu\b"),
-                           ("pagamenti", r"pagat|pagament|incass|saldat|\bsaldo\b|insolut\w*|non (?:ha )?pagat|da incassare|bonific\w*"),
+                           ("pagamenti", r"pagat|versat|pagament|incass|saldat|\bsaldo\b|insolut\w*|non (?:ha )?pagat|da incassare|bonific\w*"),
                            ("parcelle", r"parcell|fattur|abbiamo emesso|emess\w*|proforma|notula"),
                            ("preventivi", r"(?<!tecnico )(?<!tecnica )(?<!concordato )preventiv(?!a)"), ("conferimenti", r"conferiment|mandato"),
                            ("attivita", r"\bore\b|timesheet|attivita registrat"),
@@ -151,8 +162,42 @@ def _voce_economica(t: str) -> str | None:
 
 
 # ------------------------------------------------------------------------------------------------ scelta
+# La domanda parla di un fascicolo senza nominarlo («leggi il fascicolo», «i documenti della pratica»).
+_FONTI_NEGATE = re.compile(
+    r"[,;:]?\s*(?:\b(?:ma|e|pero)\s+)?(?:\bsenza\b|\bniente\b|\bno\b|\bnon (?:mi |ci )?(?:serv\w*|voglio|vogliamo|occorr\w*|interess\w*|chiedo|cerco))"
+    r"\s+(?:le |la |i |gli |alcuna |nessuna |di )?(?:giurisprudenz\w*|sentenz\w*|pronunc\w*|cassazione|massim\w*|precedent\w*|orientament\w*)\b|"
+    r"[,;:]?\s*\bsolo (?:il )?testo\b", re.IGNORECASE)
+_UN_FASCICOLO_NON_DETTO = r"\b(?:il|la|quest[oa]|del|della|nel|nella|sul|sulla|dal|dalla) (?:fascicolo|pratica|incartamento)\b"
+
+
 def scegli(domanda: str, *, fascicolo_aperto: bool = False, massimo: int = 3) -> list[Chiamata]:
     """Gli strumenti da interrogare, nell'ordine; vuota se nessun segnale è certo.
+
+    «corrente» è il fascicolo aperto: senza un fascicolo aperto non si usa mai. Se la domanda nomina una pratica vale
+    quel nome (lo cerca ``lex.strumenti.fascicoli``); se parla di «il fascicolo» senza dirne il nome, lo strumento è
+    scelto ma il fascicolo resta fra le cose ``da_chiedere``."""
+    # «Senza giurisprudenza», «non mi servono le sentenze», «solo il testo»: la negazione toglie le fonti negate, che
+    # non si aggiungono mai alla risposta.
+    negate = _FONTI_NEGATE.search(normalizza(domanda))
+    if negate:
+        pulita = _FONTI_NEGATE.sub(" ", domanda)
+        domanda = pulita if pulita.strip() else domanda
+    scelte = _scegli(domanda, fascicolo_aperto=fascicolo_aperto, massimo=massimo)
+    if negate:
+        scelte = [c for c in scelte if c.nome not in ("sentenze_per_norma", "giurisprudenza_cassazione_consulta", "giustizia_amministrativa")]
+    if fascicolo_aperto:
+        return scelte
+    if not scelte and not ex.pratica_indicata(domanda) and _ha(normalizza(domanda), _UN_FASCICOLO_NON_DETTO):
+        scelte = [c for c in _scegli(domanda, fascicolo_aperto=True, massimo=massimo) if c.parametri.get("fascicolo") == "corrente"]
+    for c in scelte:
+        if c.parametri.get("fascicolo") == "corrente":
+            del c.parametri["fascicolo"]
+            c.da_chiedere.append("fascicolo")
+    return scelte
+
+
+def _scegli(domanda: str, *, fascicolo_aperto: bool = False, massimo: int = 3) -> list[Chiamata]:
+    """La scelta, con «corrente» per il fascicolo di cui la domanda parla senza nominarlo (lo sistema ``scegli``).
 
     La domanda si normalizza (accenti, refusi, linguaggio comune) prima di scegliere; i parametri si leggono dal testo
     corretto ma senza le aggiunte della normalizzazione. Le richieste in sequenza («… e poi calcola …») si scelgono
@@ -168,7 +213,8 @@ def scegli(domanda: str, *, fascicolo_aperto: bool = False, massimo: int = 3) ->
     fa = fascicolo_aperto or bool(pratica) or _ha(t, _FASCICOLO)
     fascicolo = pratica or ("corrente" if fascicolo_aperto or _ha(t, _FASCICOLO) else "")
     parti = re.split(r"\s*(?:\be poi\b|,?\s*\bpoi\b|\binoltre\b|\be anche\b|\bquindi\b|\bdopodiche\b|\bdopo di che\b|\be infine\b|\be successivamente\b|"
-                     r"\be (?=(?:la|le|i|il|gli|lo|l') ?(?:relativ\w*|passaggi|procedura|scheda|sentenze|giurisprudenz\w*|pronunce|norme|circolar\w*|novita|"
+                     # «quanto è il contributo», «qual è la norma»: «e» è il verbo senza accento, non la congiunzione
+                     r"(?<!quanto )(?<!qual )(?<!cosa )(?<!dove )(?<!chi )(?<!come )(?<!quando )\be (?=(?:la|le|i|il|gli|lo|l') ?(?:relativ\w*|passaggi|procedura|scheda|sentenze|giurisprudenz\w*|pronunce|norme|circolar\w*|novita|"
                      r"compensi|onorari|interessi|contributo|rivalutazione|termine|termini|testo|ricevute|scadenze|udienze|pec)\b)|"
                      r"\be (?:dopo |dopodiche )?(?=calcol|dimmi|trova|cerca|verifica|controlla|quanto|entro|leggi|apri|guarda|aggiorna|fammi|mostra|dammi|segna|registra)|"
                      r"(?<=[a-z0-9)])[.?!]\s+(?=(?:Calcol|Dimmi|Trova|Cerca|Verifica|Controlla|Leggi|Apri|Guarda|Poi|Quindi|"
@@ -259,12 +305,62 @@ def scegli(domanda: str, *, fascicolo_aperto: bool = False, massimo: int = 3) ->
     return _una_richiesta(pulita, t, fa, fascicolo)[:massimo]
 
 
+# Un verbo di calcolo («calcola», «quanto spetta», «a quanto ammonta», «entro quando», «è prescritto?», «quale giudice»)
+# chiede un calcolo: la domanda non va a uno strumento dello studio o di consultazione (clienti, conto, notifiche, PEC,
+# giurisprudenza, giustizia amministrativa, aggiornamenti normativi) solo perché nomina il cliente, il conto, una
+# notifica, la Cassazione o il TAR. Vale per ogni via della scelta (fonti, studio e segnali delle schede): se un
+# calcolatore risolve la domanda vale il calcolatore, altrimenti la scelta resta vuota e il modello (variante C) non
+# può proporre uno di quegli strumenti (``calcolo_senza_calcolatore``). Non vale se la domanda chiede i dati dello
+# studio (registrati, pagati, nostri…) o le fonti (sentenze, orientamenti, «cosa dice la Cassazione»).
+_VERBO_DI_CALCOLO = (r"\bcalcol\w*|\b(?:mi fai|fammi) (?:il )?(?:calcolo|conto)\b|quanto (?:mi |gli |le |ci |vi )?spett\w*|"
+                     r"a quanto ammont\w*|entro quando|fino a quando|quando scade|giorno utile|termine ultimo|\btermine (?:per|di)\b|"
+                     r"\brivaluta\w*|quanto (?:valgono|vale|diventano|diventa) (?:oggi|adesso|ora)|quanto (?:si )?(?:paga|pago|costa|viene|fa)\b|"
+                     r"(?:si |e |sono |sia )?prescritt\w*|si prescriv\w*|quando si perfeziona|(?:quale|che) giudice|\be competent\w*|chi e competente|"
+                     r"quanto (?:prendo|chiedo|incasso|fatturo)\b|rientra (?:nel|nei) (?:limit\w* (?:del|di) )?(?:gratuito )?patrocinio|"
+                     r"\btermin[ei]\b(?! (?:in scadenza|aperti|pendenti|scaduti))|\bscadenza\b(?! (?:di oggi|di domani|della settimana))|quanti giorni|\bentro\s*\?|"
+                     r"(?:puo|possono|posso) (?:avere|ottenere|chiedere) (?:il )?(?:gratuito )?patrocinio|\bconvien\w*|\btermine (?:lungo|breve)\b")
+_STUDIO_NON_CALCOLO = ("clienti_soggetti", "economia_conto", "notifiche_ricevute", "pec_comunicazioni", "giurisprudenza",
+                       "giustizia_amministrativa", "aggiornamenti_normativi", "avvisi_utente")
+_DATI_CHIESTI_ALLO_STUDIO = (r"\babbiamo\b|\bnostr\w|\bho (?:gia )?(?:pagat|incassat|emess|ricevut|registrat)|\bgia\b|\brisult\w*|"
+                             r"\bsaldo\b|incassat\w*|\bemess\w*|registrat\w*|in contabilita|(?:dal|nel|sul) conto\b|conto economico|"
+                             r"\bparcell\w* (?:emess|inviat|registrat|del cliente|al cliente|n\.)|nel fascicolo|in agenda|nello scadenziario|\bscheda\b|"
+                             r"anagrafic\w*|recapit\w*|codice fiscale del cliente|"
+                             r"(?:nella|la|le|una|nelle) pec (?:ricevut|arrivat|del)|casella (?:pec|di posta)|\bricevute\b|ricevuta di (?:consegna|accettazione|avvenuta)|"
+                             r"\barrivat[ae] (?:oggi|ieri|stamattina|in studio)|"
+                             r"\bsentenze\b|\bpronunce\b|giurisprudenz\w*|orientament\w*|\bmassim\w*|precedent\w*|"
+                             r"(?:cosa|che cosa) (?:dice|ha detto|pensa|ha deciso) (?:la )?(?:cassazione|consulta|corte|il tar|il consiglio di stato)|"
+                             r"secondo (?:la )?(?:cassazione|consulta|giurisprudenza)|la cassazione (?:dice|ha detto|ritiene|ha deciso)|"
+                             r"\bnovita\b|\briform\w*|aggiornament\w*|\bpratiche\b|termini ancora|e cambiat\w*|cosa e cambiat\w*|ultime modifiche|modifiche recenti|nuove regole|nuova disciplina")
+
+
+def _chiede_un_calcolo(t: str) -> bool:
+    return _ha(t, _VERBO_DI_CALCOLO) and not _ha(t, _DATI_CHIESTI_ALLO_STUDIO) and not _ha(t, _NIENTE_CALCOLO)
+
+
+def calcolo_senza_calcolatore(domanda: str) -> bool:
+    """La domanda chiede un calcolo (verbo di calcolo, nessun dato dello studio né fonte chiesti): uno strumento dello
+    studio o di consultazione non è la risposta, nemmeno se lo propone il modello."""
+    from .normalizzazione import normalizza_domanda
+
+    return _chiede_un_calcolo(normalizza(normalizza_domanda(domanda)))
+
+
+class _SceltaDaChiedere(list):
+    """Nessuna chiamata: la domanda chiede un calcolo fra più calcolatori candidati, che si propongono all'avvocato
+    (``candidati_incerti``). Né lo studio né i segnali delle schede la sostituiscono."""
+
+
 def _una_richiesta(domanda: str, t: str, fa: bool, fascicolo: str) -> list[Chiamata]:
     scelte = _fonti_e_calcoli(domanda, t, fa, fascicolo)
+    if isinstance(scelte, _SceltaDaChiedere):
+        return []
     if not scelte:
         scelte = _studio(domanda, t, fa, fascicolo)
     if not scelte:
         scelte = _segnali_della_mappa(domanda, t, fa, fascicolo)
+    if scelte and scelte[0].nome.startswith(_STUDIO_NON_CALCOLO) and _chiede_un_calcolo(t):
+        calc = calcolatore(domanda)
+        return [_c("calcolo", "verbo di calcolo", strumento=calc, campi=_campi_calcolo(calc, domanda))] if calc else []
     return scelte
 
 
@@ -272,6 +368,27 @@ _RICERCA_NELLO_STUDIO = (r"in tutto lo studio|in tutto l'archivio|ovunque nello 
                          r"avevamo (?:una|un) (?:pratica|causa|fascicolo|cliente)|c'era (?:una|un) (?:pratica|causa|fascicolo)|"
                          r"mi ricordo (?:una|un) (?:pratica|causa)|nei nostri documenti|tra (?:le|i) (?:nostre|nostri) (?:pratiche|fascicoli)|"
                          r"in quali (?:pratiche|fascicoli|cause)|abbiamo (?:gia |mai )?(?:trattato|seguito|avuto|gestito)\b")
+
+
+_NIENTE_CALCOLO = (r"\bnon (?:(?:mi |ci )?(?:serve|servono|interessa|occorre) (?:il |un |i |alcun )?calcol\w*|calcol\w*|"
+                   r"(?:voglio|vogliamo|chiedo|fare|fai|farmi|devi fare) (?:il |un |i |nessun )?calcol\w*)|senza (?:fare )?(?:il |i |alcun )?calcol\w*|"
+                   r"\bniente calcol\w*|\bnessun calcolo\b|\bno calcol\w*")
+_PROCEDURA_TELEGRAFICA = (r"(?:^|[:;,.]\s*|\b(?:la|una) )procedur\w*(?=\s*(?:e (?:i )?termini|e passi|\?|[.!]|$|,|per\b|di\b))|"
+                          r"\bprocedur\w*\s*(?:\?|$)|\bpassaggi\b|\bstep\b|(?<!prossimi )\badempimenti\b|vademecum|come si procede")
+_NORMA_CHIESTA = (r"(?:qual e|quale e|qual'e) la regola|la regola del codice|dove (?:dice|prevede|stabilisce|disciplina|regola|spiega) (?:la legge|il codice|la norma)|"
+                  r"dove (?:la legge|il codice|la norma) (?:dice|prevede|stabilisce|disciplina|regola)|dove (?:e|sta) scritto|dov'e scritto|"
+                  r"dove (?:e|sta|si trova) (?:previst|disciplinat|regolat)\w*|in quale (?:articolo|norma|legge|disposizione)|"
+                  r"(?:quale|che|qual e la|qual e l') ?(?:norma|articolo|legge|disposizione) (?:dice|prevede|regola|disciplina|stabilisce|spiega|e)\b|"
+                  r"qual e la norma|qual e l'articolo|(?:quale|che) articolo (?:regola|disciplina|prevede)")
+_PARTICIPIO_REGISTRATO = (r"\b(?:versat|pagat|registrat|incassat|saldat|anticipat|liquidat)[oaie]\b(?! (?:entro|da versare))|"
+                          r"\b(?:ho|abbiamo|hanno|ha) (?:gia )?(?:versat|pagat|registrat|incassat|saldat|anticipat)\w*")
+_DOVUTO = (r"quanto (?:\w+ )?(?:devo|dobbiamo|deve|si deve|va|vanno|bisogna)|\bda (?:versare|pagare)\b|dovut\w*|\bcalcol\w*|"
+           r"a quanto ammont\w*|quanto (?:e|costa|si paga)|\bquanto\s*\?|entro quando|non (?:e stato |ancora )?(?:versat|pagat)|"
+           r"in ritardo|tardiv\w*|\binteress\w*|rivalut\w*|ravvediment\w*|sanzion\w*")
+_FONTI_CHIESTE = (r"\bsentenze\b|sentenz\w* (?:n\.|numero|nr)|giurisprudenz\w*|orientament\w*|\bpronunce\b|\bmassim\w*|precedent\w*|cosa (?:dice|ha detto|pensa|ha deciso)|"
+                  r"secondo (?:la )?cassazione|(?:la )?cassazione (?:dice|ha detto|ritiene|ha deciso|afferma)|sezioni unite")
+_AGGIORNAMENTO_DA_CALCOLARE = (r"\b(?:aggiornament|adeguament)\w* (?:istat\b|(?:del |dell'|di un |il )?(?:canone|affitto)\b|"
+                               r"(?:di |della |del |dell')?(?:\d|somma|importo|credito))")
 
 
 def _fonti_e_calcoli(domanda: str, t: str, fa: bool, fascicolo: str) -> list[Chiamata]:
@@ -287,17 +404,49 @@ def _fonti_e_calcoli(domanda: str, t: str, fa: bool, fascicolo: str) -> list[Chi
         return [_c("web_ufficiale", "web", cerca=_ricerca_web(domanda), solo_ufficiali=True if _ha(t, r"sito|portale") else None)]
     # 1. calcolo
     # Un articolo citato da leggere o una procedura da spiegare non sono calcoli, salvo richiesta espressa di calcolo.
-    calcolo_espresso = _ha(t, r"\bcalcol\w*|entro quando|quando scade|a quanto ammont|\bquant[oaie]\b|fino a quando|giorno utile|termine ultimo|ultimo giorno")
+    calcolo_espresso = _ha(t, r"\bcalcol\w*|\b(?:mi fai|fammi) (?:il )?(?:calcolo|conto)\b|entro quando|quando scade|a quanto ammont|\bquant[oaie]\b|fino a quando|giorno utile|termine ultimo|ultimo giorno")
     da_leggere = ex.articolo_citato(domanda) is not None and _ha(
         t, r"\btesto\b|cosa (?:dice|prevede|stabilisce)|leggimi|formulazion|formulat\w*|riporta|recita|com'?\s?era|versione|vigente al|in vigore al")
-    da_spiegare = _ha(t, r"come si (?:procede|fa)\b|passi,? termini e allegati|\biter\b|guida pratica|che cosa serve per|cosa serve per")
+    da_spiegare = _ha(t, r"come si (?:procede|fa)\b|passi,? termini e allegati|\biter\b|guida pratica|che cosa serve per|cosa serve per|"
+                         + _PROCEDURA_TELEGRAFICA)
+    # «Aggiornamento ISTAT del canone», «aggiornamento di 20.000 euro»: è il calcolo dell'adeguamento, non la ricerca
+    # degli aggiornamenti normativi.
+    t_fonti = re.sub(_AGGIORNAMENTO_DA_CALCOLARE, "adeguamento", t)
+    # «CU cassazione valore 50.000», «cassazione termine lungo, sentenza del …»: la Cassazione è il grado del giudizio
+    # da calcolare, non la ricerca delle sue pronunce, se la domanda dà importi o date e non chiede sentenze.
+    if (ex.importi(domanda) or ex.date_it(domanda) or _ha(t, r"\b\d{1,3}(?:\.\d{3})+\b")) and not _ha(t, _FONTI_CHIESTE):
+        t_fonti = re.sub(r"\bcassazione\b", "grado di legittimita", t_fonti)
     # Chi chiede norme, giurisprudenza, prassi, novità o modelli su un istituto non chiede di calcolarlo.
-    cerca_fonti = _ha(t, r"\bnovit|aggiornament|e cambiat\w*|cosa (?:e|e') cambiat|cambiato qualcosa|\briform\w*|ultime modifiche|modifiche recenti|di recente|nuove regole|nuova disciplina|\bnorma\b|\bnorme\b|che articolo|quale articolo|disciplin\w*|regolat\w*|cassazione|giurisprudenz|orientament|"
+    cerca_fonti = _ha(t_fonti, r"\bconsulta\b|corte costituzionale|si e (?:mai )?pronunciat\w*|\bprovvediment\w* (?:dell'|della|del)|\bnovit|aggiornament|e cambiat\w*|cosa (?:e|e') cambiat|cambiato qualcosa|\briform\w*|ultime modifiche|modifiche recenti|di recente|nuove regole|nuova disciplina|\bnorma\b|\bnorme\b|che articolo|quale articolo|disciplin\w*|regolat\w*|cassazione|giurisprudenz|orientament|"
                          r"\bsentenze\b|\bpronunce\b|circolar\w*|\bprassi\b|interpell\w*|\bnovita\b|aggiornament\w*|modell\w*|fac[- ]?simile|"
                          r"\bformulari\w*|\bbozza\b|\btemplate\b|schema (?:di|per)|traccia (?:di|per)")
-    calc = calcolo_per_evento(domanda) or (calcolatore(domanda) if calcolo_espresso or not (da_leggere or da_spiegare or cerca_fonti) else "")
+    # «Dove dice la legge come si calcola la legittima?», «quale norma dice come si calcolano gli interessi?»: si chiede
+    # la norma, non il calcolo.
+    norma_chiesta = _ha(t, _NORMA_CHIESTA)
+    # «Contributo unificato versato», «il CU è stato pagato?» con un fascicolo aperto o nominato: è il dato dello studio
+    # (conto del fascicolo), non il calcolo, salvo che si chieda quanto si deve.
+    dato_registrato = (fa or _ha(t, r"\b(?:fascicolo|pratica|causa \w+)\b")) and _ha(t, _PARTICIPIO_REGISTRATO) and not _ha(t, _DOVUTO)
+    # «Non calcolare», «non mi serve il calcolo», «senza calcoli»: nessun calcolo, anche se la domanda ne nomina uno.
+    niente_calcolo = _ha(t, _NIENTE_CALCOLO)
+    # La procedura chiesta in breve («opposizione decreto ingiuntivo: procedura», «reclamo: procedura e termini»), senza
+    # date né importi né «entro quando»: la procedura guidata, non il calcolo del termine.
+    procedura_chiesta = da_spiegare and not (ex.date_it(domanda) or ex.importi(domanda)) and not _ha(
+        t, r"\bcalcol\w*|entro quando|quando scade|giorno utile|ultimo giorno|fino a quando|\bquant[oaie]\b")
+    if norma_chiesta or dato_registrato or niente_calcolo or procedura_chiesta:
+        calc = ""
+    else:
+        # Anche l'evento del processo («reclamo cautelare») è un calcolo solo se non si chiedono le fonti o il testo.
+        si_calcola = calcolo_espresso or not (da_leggere or da_spiegare or cerca_fonti)
+        calc = (calcolo_per_evento(domanda) or calcolatore(domanda)) if si_calcola else ""
+    tentato = not (norma_chiesta or dato_registrato or niente_calcolo or procedura_chiesta) and (
+        calcolo_espresso or not (da_leggere or da_spiegare or cerca_fonti))
+    # Una domanda di calcolo con più calcolatori candidati dello stesso livello: nessuna scelta (né fonti né studio al
+    # posto del calcolo); i candidati si propongono all'avvocato (``candidati_incerti``).
+    if not calc and tentato and candidati_incerti(domanda):
+        return _SceltaDaChiedere()
     if calc:
         uscita = [_c("calcolo", "calcolatore", strumento=calc, campi=_campi_calcolo(calc, domanda))]
+        uscita[0].deroga = con_deroga(domanda)
         # Quanto può durare la custodia di una persona già detenuta: la durata massima, poi la misura in corso.
         # Solo per una persona concreta (il cliente, una data di inizio), non per la domanda generale su «un indagato».
         if calc == "custodia_durata" and _ha(t, r"in carcere|arrestat\w*|detenut\w*|fermat\w*|ai domiciliari|agli arresti|in custodia") and _ha(
@@ -332,7 +481,7 @@ def _fonti_e_calcoli(domanda: str, t: str, fa: bool, fascicolo: str) -> list[Chi
                    r"contenuto obbligatorio|elementi (?:essenziali|obbligatori)|\brequisiti\b|su cosa si (?:basa|fonda)|quali leggi|riferimenti di legge|"
                    r"\bconform\w*|controllo normativo|verifica normativa|norme (?:che )?(?:cita|richiama|applica)|"
                    r"quali norme|che norme|norme (?:richiamate|applicate|citate)|norme che (?:il|lo|la|l') ?(?:modell\w*|schema|atto) (?:cita|richiama|applica|prevede)")
-    procedura = _ha(t, r"come si (?:procede|fa)\b|passo per passo|\biter\b|guida pratica|che cosa serve per|cosa serve per|"
+    procedura = _ha(t, _PROCEDURA_TELEGRAFICA) or _ha(t, r"come si (?:procede|fa)\b|passo per passo|\biter\b|guida pratica|che cosa serve per|cosa serve per|"
                        r"passi,? termini e allegati|spiegami come|\bpassi\b|scheda (?:pratica|della procedura|operativa)|vademecum|"
                        r"cosa (?:devo|dobbiamo|bisogna) fare per|come (?:devo|dobbiamo) procedere|procedura (?:per|da seguire)|\bstep\b|"
                        r"\bpassaggi\b|(?<!prossimi )\badempimenti\b(?! (?:di|in|nella|nel) quest)|come funziona (?:il|la|l')|come si (?:avvia|instaura|introduce|propone)")
@@ -356,7 +505,7 @@ def _fonti_e_calcoli(domanda: str, t: str, fa: bool, fascicolo: str) -> list[Chi
         return [_c("procedura_guidata", "procedura", procedura=_procedura(t))]
     # 3. fonti pubbliche: prima le novità («riforma», «cosa è cambiato»), che non sono né calcoli né procedure
     if not _ha(t, r"cassazione|giurisprudenz|sentenz|pronunc|consiglio di stato|\btar\b|circolar|prassi|interpell|agenzia (?:delle )?entrate|"
-                  r"\binps\b|sul sito|sito ufficiale|gazzetta") and _ha(t, r"\bnovit|aggiornament|e cambiat\w*|cosa (?:e|e') cambiat|cambiato qualcosa|\briform\w*|ultime modifiche|modifiche recenti|di recente|nuove regole|nuova disciplina") and not ex.estremi_pronuncia(domanda):
+                  r"\binps\b|sul sito|sito ufficiale|gazzetta") and _ha(t_fonti, r"\bnovit|aggiornament|e cambiat\w*|cosa (?:e|e') cambiat|cambiato qualcosa|\briform\w*|ultime modifiche|modifiche recenti|di recente|nuove regole|nuova disciplina") and not ex.estremi_pronuncia(domanda):
         return [_c("aggiornamenti_normativi", "aggiornamenti", cerca=ex.togli_cornice(ex.argomento(t)))]
     if _ha(t, r"gazzetta|\bg\.\s?u\.|\bgu\b|serie generale|serie speciale|\b(?:[1-5]a|prima|seconda|terza|quarta|quinta) serie\b"):
         date = ex.date_it(domanda)
@@ -410,7 +559,7 @@ def _fonti_e_calcoli(domanda: str, t: str, fa: bool, fascicolo: str) -> list[Chi
                  if _ha(t, r"cassazione|suprema corte|sezioni unite|\bs\.\s?u\.") else None)
         return [_c("giurisprudenza_cassazione_consulta", "giurisprudenza", corte=corte, cerca=ex.argomento(t),
                    sezione=ex.sezione_cassazione(t) or None if corte == "cassazione" else None, anno=ex.anno_citato(t))]
-    if _ha(t, r"(?:quale|che|qual e la) (?:norma|disposizione|articolo|legge)|la norma che (?:regola|disciplina|prevede|punisce|stabilisce)|"
+    if _ha(t, _NORMA_CHIESTA) or _ha(t, r"(?:quale|che|qual e la) (?:norma|disposizione|articolo|legge)|la norma che (?:regola|disciplina|prevede|punisce|stabilisce)|"
               r"\bnorm[ae] (?:sul|sulla|sui|sugli|sull'|sulle|in materia di|che regolano|che disciplinano)\b|\bnorm[ae] che l[oaie] (?:regol|disciplin|prevede)\w*|"
               r"l'articolo (?:che|sul|sulla|sui|delle|del)|la disposizione (?:che|sul|sulla)|la regola (?:che|sul|sulla|del codice|del c\.c\.)|cosa dice la legge (?:su|sul|sulla)|"
               r"articolo del codice (?:civile|penale|di procedura \w+) (?:che|sul|sulla)|in quale articolo|dove (?:e|sta|si trova) (?:regolat|disciplinat|previst)|"
@@ -422,7 +571,7 @@ def _fonti_e_calcoli(domanda: str, t: str, fa: bool, fascicolo: str) -> list[Chi
         atto = ex.atto_citato(t[t.rfind("("):]) if "(" in t else ""
         return [_c("norma_per_argomento", "norma per argomento", argomento=ex.togli_cornice(ex.argomento(t)), atto=atto or None)]
     if not _ha(t, r"cassazione|giurisprudenz|sentenz|pronunc|consiglio di stato|\btar\b|circolar|prassi|interpell|agenzia (?:delle )?entrate|"
-                  r"\binps\b|sul sito|sito ufficiale|gazzetta") and _ha(t, r"\bnovit|aggiornament|e cambiato|cambiato qualcosa|riforma recente|di recente"):
+                  r"\binps\b|sul sito|sito ufficiale|gazzetta") and _ha(t_fonti, r"\bnovit|aggiornament|e cambiato|cambiato qualcosa|riforma recente|di recente"):
         return [_c("aggiornamenti_normativi", "aggiornamenti", cerca=ex.argomento(t))]
     if _ha(t, r"sul sito|sito ufficiale|sul web|in rete|\bonline\b"):
         return [_c("web_ufficiale", "web", cerca=_ricerca_web(domanda), solo_ufficiali=True if _ha(t, r"sito") else None)]
@@ -465,7 +614,10 @@ def _studio(domanda: str, t: str, fa: bool, fascicolo: str) -> list[Chiamata]:
     if _ha(t, r"deposit\w* telematic|\bpst\b|\bpct\b|\bpdp\b|\bpat\b|\bptt\b|datiatto|invio telematico|busta|\bsiga\b|\bsigit\b|"
               r"processo (?:civile|amministrativo|tributario) telematico|portale (?:del )?deposito|"
               r"\bdeposit\w*\b.{0,40}(?:scartat|rifiutat|\berrore|respint|anomali|fallit|bloccat|non (?:e )?andat\w* a buon fine)|"
-              r"(?:verific|controll|prepar)\w* (?:il |lo stato del )?deposito (?:della|del|dell')") and not _ha(
+              r"(?:verific|controll|prepar)\w* (?:il |lo stato del )?deposito (?:della|del|dell')|"
+              # i controlli preventivi del deposito (aggettivo, non il preventivo del compenso)
+              r"(?:controll|verific|esam)\w* preventiv\w*.{0,80}\b(?:deposit|atto|ricorso|comparsa|busta)\w*|"
+              r"\b(?:deposit|atto|ricorso|comparsa|busta)\w*.{0,80}(?:controll|verific|esam)\w* preventiv\w*") and not _ha(
             t, r"\bletti\b|\blettura\b"):
         controllo = next((v for v, s in (
             ("datiatto", r"datiatto|\bxml\b|codice oggetto|dati (?:dell'atto|della busta)"),
@@ -540,7 +692,7 @@ def _studio(domanda: str, t: str, fa: bool, fascicolo: str) -> list[Chiamata]:
             return [_c("fascicolo_lettura", "lettura", fascicolo=fascicolo or "corrente", parte="fase")]
         if _ha(t, r"cronologi|vicenda|\bstoria\b|\blettura\b|\bletti\b|\blett[ae]\b|in fila|ordine di data|raccontami|"
                   r"(?:quali|che) atti (?:sono stati|risultano|abbiamo) (?:gia )?depositat|atti (?:processuali )?depositati|"
-                  r"\bleggi\w* (?:il|tutto il|l'intero) (?:fascicolo|incartamento)"):
+                  r"\bleggi\w* (?:il|la|tutto il|tutta la|l'intero|l'intera) (?:fascicolo|incartamento|pratica|causa)|\bleggi\w* (?:tutti )?gli atti\b"):
             return [_c("fascicolo_lettura", "lettura", fascicolo=fascicolo or "corrente", parte=_parte_lettura(t))]
         if _ha(t, r"\bdocument|(?:trovami|cerca|cercami) nel fascicolo|apri il (?:documento|file|pdf|verbale)|\brelata\b|\bperizia\b|\bverbale\b|"
                   r"(?:trova|cerca|recupera|mostra)\w*\b.{0,50}\b(?:nel|tra i documenti del|dentro il|nella) (?:fascicolo|pratica|causa)|"
@@ -582,7 +734,8 @@ def _studio(domanda: str, t: str, fa: bool, fascicolo: str) -> list[Chiamata]:
                                                            r"udienz\w* di quest|economi|questa causa|questo fascicolo|questa pratica|"
                                                            r"(?:guarda|leggi|prendi|controlla)\w* .{0,30}(?:data|sentenza|udienza|termin)|"
                                                            r"udienz|termin\w* (?:aperti|in corso)|\bdocumenti\b|"
-                                                           r"(?:apri|guarda|controlla|vedi|recupera|prendi)\w* (?:il |la |l')?(?:fascicolo|pratica|causa|quadro)"):
+                                                           r"(?:apri|guarda|controlla|vedi|recupera|prendi|riassum|riepilog)\w* (?:il |la |l')?(?:fascicolo|pratica|causa|quadro)|"
+                                                           r"\b(?:riassunto|riepilogo|sintesi|punto della situazione)\b"):
             return [_c("fascicolo_quadro", "quadro", fascicolo=fascicolo or "corrente", sezione=_sezione_quadro(t))]
     if _ha(t, r"\bpec\b|\bemail\b|e-mail|\bmail\b|posta ordinaria|comunicazion\w* di cancelleria"):
         mittente = next((m for m, s in (("cancelleria", r"cancelleria"), ("controparte", r"controparte"), ("UNEP", r"\bunep\b"),
@@ -614,6 +767,8 @@ def _studio(domanda: str, t: str, fa: bool, fascicolo: str) -> list[Chiamata]:
 def _segnali_della_mappa(domanda: str, t: str, fa: bool, fascicolo: str) -> list[Chiamata]:
     """Ultima risorsa: i segnali dichiarati nelle schede, senza gli strumenti che vogliono parametri certi."""
     punteggi: dict[str, int] = {}
+    # «Controlli preventivi», «sequestro preventivo»: l'aggettivo non è il preventivo del compenso (segnale del conto).
+    t = re.sub(r"\b(?:controll|verific|esam|sequestr|misur|autorizzazion)\w* preventiv\w*|in via preventiva|preventivamente", " controllo ", t)
     for voce in mappa()["strumenti"]:
         punti = sum(1 for s in voce["segnali"] if re.search(s, t))
         if punti:
@@ -636,4 +791,14 @@ def _segnali_della_mappa(domanda: str, t: str, fa: bool, fascicolo: str) -> list
     return [Chiamata(nome, par, "segnali della scheda")]
 
 
-__all__ = ["Chiamata", "calcolatore", "normalizza", "scegli"]
+def scegli_ibrida(domanda: str, *, fascicolo_aperto: bool = False, config: Any = None) -> Any:
+    """Modalità «ibrida» (variante C di ``lex.strumenti.varianti``): decidono le regole; il modello, validato sulla mappa,
+    solo dove le regole non scelgono nulla; mai al posto di un calcolatore scelto dalle regole; server spento → regole."""
+    from .varianti import scegli as scegli_variante
+
+    return scegli_variante(domanda, variante="C", fascicolo_aperto=fascicolo_aperto, config=config)
+
+
+MODALITA = ("regole", "ibrida")  # predefinita di Lex: ibrida (lex.strumenti.varianti.scegli senza variante)
+
+__all__ = ["Chiamata", "MODALITA", "calcolatore", "calcolo_senza_calcolatore", "normalizza", "scegli", "scegli_ibrida"]

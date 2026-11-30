@@ -209,7 +209,7 @@ def _catalogue_row(row):
     key = item.pop('collection')[len(COLLECTION):]
     item['key'] = key
     item['label'] = _label(key, item['title'], item.get('urn') or '')
-    item['category'] = 'Regolamenti UE' if key.startswith('reg_ue_') else 'Deontologia' if key.startswith('codice_deontologico') else 'Codici' if (key.startswith('codice_') or (key in CODE_LABELS and item['label'].startswith('Codice ')) or key == '152/2006') else 'Regolamenti e attuazione' if item['label'].startswith('Regolamento ') else 'Costituzione e disposizioni' if key in ('costituzione', 'preleggi', '1368/1941', '318/1942', '271/1989', 'cpa_norme_attuazione', 'cpa_norme_transitorie', 'cpa_norme_coordinamento', 'militari_attuazione_1023_1941') else 'Leggi e testi unici'
+    item['category'] = 'Regolamenti UE' if key.startswith('reg_ue_') else 'Trattati UE' if 'unione.europea:trattato' in (item.get('urn') or '') else 'Deontologia' if key.startswith('codice_deontologico') else 'Codici' if (key.startswith('codice_') or (key in CODE_LABELS and item['label'].startswith('Codice ')) or key == '152/2006') else 'Regolamenti e attuazione' if item['label'].startswith('Regolamento ') else 'Costituzione e disposizioni' if key in ('costituzione', 'preleggi', '1368/1941', '318/1942', '271/1989', 'cpa_norme_attuazione', 'cpa_norme_transitorie', 'cpa_norme_coordinamento', 'militari_attuazione_1023_1941') else 'Leggi e testi unici'
     item['materia'] = materia(key, item.get('urn') or '', item['title'])
     item['tipo'] = tipo(item['category'], key, item.get('urn') or '')
     return item
@@ -312,11 +312,11 @@ def importa_fonti(directory: Path, db: Path, aggiornato_il: str) -> dict:
     backup = None
     if db.exists():
         backup = db.with_name(db.name + '.' + datetime.now(UTC).strftime('%Y%m%dT%H%M%S%f') + '.bak')
-        with sqlite3.connect(db) as source, sqlite3.connect(backup) as dest:
+        with closing(sqlite3.connect(db)) as source, closing(sqlite3.connect(backup)) as dest:
             source.backup(dest)
     report = {'files': len(prepared), 'articles': sum(len(r) for _, _, r in prepared),
               'new_articles': 0, 'new_chunks': 0, 'backup': str(backup or ''), 'updated_at': aggiornato_il}
-    with sqlite3.connect(db) as conn:
+    with closing(sqlite3.connect(db)) as conn, conn:
         ensure_schema(conn)
         migra_schema(conn)
         conn.execute('CREATE INDEX IF NOT EXISTS idx_consultazione_chunk_article ON normative_chunks(article_id)')

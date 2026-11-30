@@ -164,6 +164,8 @@ CI_TEST_SUITES: dict[str, tuple[Path, ...]] = {
         REPO_ROOT / "tests" / "test_strumenti_legali_end_to_end.py",
     ),
     "legal-tools": (
+        REPO_ROOT / "tests" / "test_calcolatori_decadenze_e_cassazione.py",
+        REPO_ROOT / "tests" / "test_normative_article_reader.py",
         REPO_ROOT / "tests" / "test_strumenti_legali.py",
         REPO_ROOT / "tests" / "test_strumenti_legali_end_to_end.py",
         REPO_ROOT / "tests" / "test_strumenti_processuali.py",
@@ -212,6 +214,9 @@ CI_TEST_SUITES: dict[str, tuple[Path, ...]] = {
         REPO_ROOT / "tests" / "test_ricerca_unica_lex.py",
         REPO_ROOT / "tests" / "test_ricerca_unica_rami.py",
         REPO_ROOT / "tests" / "test_ricerca_unica_collaudo_2490_15.py",
+        REPO_ROOT / "tests" / "test_ricerca_unica_istituti.py",
+        REPO_ROOT / "tests" / "test_refusi_fonte.py",
+        REPO_ROOT / "tests" / "test_fonti_ue_trattati.py",
         *sorted((REPO_ROOT / "tests").glob("test_lex_harness_*.py")),
         REPO_ROOT / "tests" / "test_download_fonti_native.py",
         REPO_ROOT / "tests" / 'test_sentenzeweb_acquisizione.py',

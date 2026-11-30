@@ -8,6 +8,9 @@
    interne non bastano); se il router non li aveva scelti la mappa li aggiunge.
 In ogni altro caso la scelta delle fonti resta quella di sempre.
 
+La scelta degli archivi da aggiungere usa la modalità predefinita di Lex (``lex.strumenti.varianti.scegli``: ibrida,
+``LEX_STRUMENTI_VARIANTE=R`` per le sole regole); il filtro del punto 2 resta sulle sole regole (motivi certi).
+
 Spegnimento: variabile d'ambiente ``LEX_MAPPA_STRUMENTI=0``.
 """
 from __future__ import annotations
@@ -75,14 +78,16 @@ def _istanza(nome: str) -> Any | None:
 def _aggiunte(domanda: str, fonti: list[Any]) -> list[Any]:
     """Gli adattatori di prassi, Gazzetta e giustizia amministrativa quando la scelta sulla mappa li indica."""
     from .mappa import strumento
-    from .scelta import scegli
+    from .varianti import Config, scegli
 
     presenti = {f.__class__.__name__ for f in fonti}
     nuove = []
-    for c in scegli(domanda):
-        if c.nome not in STRUMENTI_DA_AGGIUNGERE:
+    # Modalità predefinita di Lex (ibrida: regole, poi il modello validato solo dove le regole tacciono; se il server
+    # del modello non risponde restano le regole). Qui servono solo gli archivi pubblici: nessun fascicolo da cercare.
+    for c in scegli(domanda, config=Config(cerca_fascicolo=lambda _nome: None)).chiamate:
+        if c["nome"] not in STRUMENTI_DA_AGGIUNGERE:
             continue
-        for nome in (strumento(c.nome) or {}).get("adattatori", []):
+        for nome in (strumento(c["nome"]) or {}).get("adattatori", []):
             if nome not in presenti:
                 istanza = _istanza(nome)
                 if istanza is not None:

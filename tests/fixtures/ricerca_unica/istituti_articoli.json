@@ -1,0 +1,3778 @@
+{
+ "fonte": "testi vigenti della biblioteca (Normattiva) letti il 29/11/2026",
+ "articoli": [
+  {
+   "atto": "cost",
+   "articolo": "3",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "3",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cost",
+   "articolo": "4",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "4",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cost",
+   "articolo": "35",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "35",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cost",
+   "articolo": "13",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "13",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cost",
+   "articolo": "14",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "14",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cost",
+   "articolo": "18",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "18",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cost",
+   "articolo": "21",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "21",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cost",
+   "articolo": "24",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "24",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cost",
+   "articolo": "25",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "25",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "2",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "2",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cost",
+   "articolo": "32",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "32",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cost",
+   "articolo": "40",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "40",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cost",
+   "articolo": "111",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "111",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1218",
+   "rubrica": "Responsabilita' del debitore",
+   "numero_archivio": "1218",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1223",
+   "rubrica": "Risarcimento del danno",
+   "numero_archivio": "1223",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1284",
+   "rubrica": "Saggio degli interessi",
+   "numero_archivio": "1284",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1224",
+   "rubrica": "Danni nelle obbligazioni pecuniarie",
+   "numero_archivio": "1224",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1283",
+   "rubrica": "Anatocismo",
+   "numero_archivio": "1283",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tub",
+   "articolo": "120",
+   "rubrica": "Decorrenza delle valute e calcolo degli interessi",
+   "numero_archivio": "120",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1385",
+   "rubrica": "Caparra confirmatoria",
+   "numero_archivio": "1385",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1382",
+   "rubrica": "Effetti della clausola penale",
+   "numero_archivio": "1382",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1351",
+   "rubrica": "Contratto preliminare",
+   "numero_archivio": "1351",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2932",
+   "rubrica": "Esecuzione specifica dell'obbligo di concludere un contratto",
+   "numero_archivio": "2932",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "consumo",
+   "articolo": "33",
+   "rubrica": "Clausole vessatorie nel contratto tra professionista e consumatore",
+   "numero_archivio": "33",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1341",
+   "rubrica": "Condizioni generali di contratto",
+   "numero_archivio": "1341",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1342",
+   "rubrica": "Contratto concluso mediante moduli o formulari",
+   "numero_archivio": "1342",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1414",
+   "rubrica": "Effetti della simulazione tra le parti",
+   "numero_archivio": "1414",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1418",
+   "rubrica": "Cause di nullita' del contratto",
+   "numero_archivio": "1418",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1421",
+   "rubrica": "Legittimazione all'azione di nullita'",
+   "numero_archivio": "1421",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1425",
+   "rubrica": "Incapacita' delle parti",
+   "numero_archivio": "1425",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1427",
+   "rubrica": "Errore, violenza e dolo",
+   "numero_archivio": "1427",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1448",
+   "rubrica": "Azione generale di rescissione per lesione",
+   "numero_archivio": "1448",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1447",
+   "rubrica": "Contratto concluso in stato di pericolo",
+   "numero_archivio": "1447",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1453",
+   "rubrica": "Risolubilita' del contratto per inadempimento",
+   "numero_archivio": "1453",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1455",
+   "rubrica": "Importanza dell'inadempimento",
+   "numero_archivio": "1455",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1454",
+   "rubrica": "Diffida ad adempiere",
+   "numero_archivio": "1454",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1456",
+   "rubrica": "Clausola risolutiva espressa",
+   "numero_archivio": "1456",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1460",
+   "rubrica": "Eccezione d'inadempimento",
+   "numero_archivio": "1460",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1467",
+   "rubrica": "Contratto con prestazioni corrispettive",
+   "numero_archivio": "1467",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1490",
+   "rubrica": "Garanzia per i vizi della cosa venduta",
+   "numero_archivio": "1490",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1495",
+   "rubrica": "Termini e condizioni per l'azione",
+   "numero_archivio": "1495",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1667",
+   "rubrica": "Difformita' e vizi dell'opera",
+   "numero_archivio": "1667",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1668",
+   "rubrica": "Contenuto della garanzia per difetti dell'opera",
+   "numero_archivio": "1668",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1669",
+   "rubrica": "Rovina e difetti di cose immobili",
+   "numero_archivio": "1669",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1703",
+   "rubrica": "Nozione",
+   "numero_archivio": "1703",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1815",
+   "rubrica": "Interessi",
+   "numero_archivio": "1815",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "644",
+   "rubrica": "Usura",
+   "numero_archivio": "644",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "usura",
+   "articolo": "2",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "2",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1936",
+   "rubrica": "Nozione",
+   "numero_archivio": "1936",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1957",
+   "rubrica": "Scadenza dell'obbligazione principale",
+   "numero_archivio": "1957",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1882",
+   "rubrica": "Nozione",
+   "numero_archivio": "1882",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2041",
+   "rubrica": "Azione generale di arricchimento",
+   "numero_archivio": "2041",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2042",
+   "rubrica": "Carattere sussidiario dell'azione",
+   "numero_archivio": "2042",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2033",
+   "rubrica": "Indebito oggettivo",
+   "numero_archivio": "2033",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2043",
+   "rubrica": "Risarcimento per fatto illecito",
+   "numero_archivio": "2043",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2059",
+   "rubrica": "Danni non patrimoniali",
+   "numero_archivio": "2059",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2048",
+   "rubrica": "Responsabilita' dei genitori, dei tutori, dei precettori e dei maestri d'arte",
+   "numero_archivio": "2048",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2049",
+   "rubrica": "Responsabilita' dei padroni e dei committenti",
+   "numero_archivio": "2049",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2050",
+   "rubrica": "Responsabilita' per l'esercizio di attivita' pericolose",
+   "numero_archivio": "2050",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2051",
+   "rubrica": "Danno cagionato da cosa in custodia",
+   "numero_archivio": "2051",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2052",
+   "rubrica": "Danno cagionato da animali",
+   "numero_archivio": "2052",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2053",
+   "rubrica": "Rovina di edificio",
+   "numero_archivio": "2053",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2054",
+   "rubrica": "Circolazione di veicoli",
+   "numero_archivio": "2054",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "assicurazioni",
+   "articolo": "144",
+   "rubrica": "Azione diretta del danneggiato",
+   "numero_archivio": "144",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "responsabilita_sanitaria",
+   "articolo": "7",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "7",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "responsabilita_sanitaria",
+   "articolo": "6",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "6",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2934",
+   "rubrica": "Estinzione dei diritti",
+   "numero_archivio": "2934",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2946",
+   "rubrica": "Prescrizione ordinaria",
+   "numero_archivio": "2946",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "157",
+   "rubrica": "Prescrizione. Tempo necessario a prescrivere",
+   "numero_archivio": "157",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2947",
+   "rubrica": "Prescrizione del diritto al risarcimento del danno",
+   "numero_archivio": "2947",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2948",
+   "rubrica": "Prescrizione di cinque anni",
+   "numero_archivio": "2948",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2943",
+   "rubrica": "Interruzione da parte del titolare",
+   "numero_archivio": "2943",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2945",
+   "rubrica": "Effetti e durata dell'interruzione",
+   "numero_archivio": "2945",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2941",
+   "rubrica": "Sospensione per rapporti tra le parti",
+   "numero_archivio": "2941",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2942",
+   "rubrica": "Sospensione per la condizione del titolare",
+   "numero_archivio": "2942",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2964",
+   "rubrica": "Inapplicabilita' di regole della prescrizione",
+   "numero_archivio": "2964",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2901",
+   "rubrica": "Condizioni",
+   "numero_archivio": "2901",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2900",
+   "rubrica": "Condizioni, modalita' ed effetti",
+   "numero_archivio": "2900",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "671",
+   "rubrica": "Sequestro conservativo",
+   "numero_archivio": "671",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2905",
+   "rubrica": "Sequestro nei confronti del debitore o del terzo",
+   "numero_archivio": "2905",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2808",
+   "rubrica": "Costituzione ed effetti dell'ipoteca",
+   "numero_archivio": "2808",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2652",
+   "rubrica": "Domande riguardanti atti soggetti a trascrizione. Effetti delle relative trascrizioni rispetto ai terzi",
+   "numero_archivio": "2652",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "832",
+   "rubrica": "Contenuto del diritto",
+   "numero_archivio": "832",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "844",
+   "rubrica": "Immissioni",
+   "numero_archivio": "844",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "873",
+   "rubrica": "Distanze nelle costruzioni",
+   "numero_archivio": "873",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "948",
+   "rubrica": "Azione di rivendicazione",
+   "numero_archivio": "948",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1027",
+   "rubrica": "Contenuto del diritto",
+   "numero_archivio": "1027",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1051",
+   "rubrica": "Passaggio coattivo",
+   "numero_archivio": "1051",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1100",
+   "rubrica": "Norme regolatrici",
+   "numero_archivio": "1100",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1111",
+   "rubrica": "Scioglimento della comunione",
+   "numero_archivio": "1111",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "713",
+   "rubrica": "Facolta' di domandare la divisione",
+   "numero_archivio": "713",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1140",
+   "rubrica": "Possesso",
+   "numero_archivio": "1140",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1158",
+   "rubrica": "Usucapione dei beni immobili e dei diritti reali immobiliari",
+   "numero_archivio": "1158",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1159",
+   "rubrica": "Usucapione decennale",
+   "numero_archivio": "1159",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1161",
+   "rubrica": "Usucapione dei beni mobili",
+   "numero_archivio": "1161",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1168",
+   "rubrica": "Azione di reintegrazione",
+   "numero_archivio": "1168",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1170",
+   "rubrica": "Azione di manutenzione",
+   "numero_archivio": "1170",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1171",
+   "rubrica": "Denunzia di nuova opera",
+   "numero_archivio": "1171",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1172",
+   "rubrica": "Denunzia di danno temuto",
+   "numero_archivio": "1172",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1117",
+   "rubrica": "Parti comuni dell'edificio",
+   "numero_archivio": "1117",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1117-bis",
+   "rubrica": "Ambito di applicabilita'",
+   "numero_archivio": "1117 bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1118",
+   "rubrica": "Diritti dei partecipanti sulle parti comuni",
+   "numero_archivio": "1118",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1120",
+   "rubrica": "Innovazioni",
+   "numero_archivio": "1120",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1121",
+   "rubrica": "Innovazioni gravose o voluttuarie",
+   "numero_archivio": "1121",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1123",
+   "rubrica": "Ripartizione delle spese",
+   "numero_archivio": "1123",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1124",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "1124",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1129",
+   "rubrica": "Nomina, revoca ed obblighi dell'amministratore",
+   "numero_archivio": "1129",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1130",
+   "rubrica": "Attribuzioni dell'amministratore",
+   "numero_archivio": "1130",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1136",
+   "rubrica": "Costituzione dell'assemblea e validita' delle deliberazioni",
+   "numero_archivio": "1136",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1137",
+   "rubrica": "Impugnazione delle deliberazioni dell'assemblea",
+   "numero_archivio": "1137",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1138",
+   "rubrica": "Regolamento di condominio",
+   "numero_archivio": "1138",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "disp_att_cc",
+   "articolo": "63",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "63",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "disp_att_cc",
+   "articolo": "71-quater",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "71 quater",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1571",
+   "rubrica": "Nozione",
+   "numero_archivio": "1571",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1575",
+   "rubrica": "Obbligazioni principali del locatore",
+   "numero_archivio": "1575",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1576",
+   "rubrica": "Mantenimento della cosa in buono stato locativo",
+   "numero_archivio": "1576",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1592",
+   "rubrica": "Miglioramenti",
+   "numero_archivio": "1592",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1593",
+   "rubrica": "Addizioni",
+   "numero_archivio": "1593",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "1594",
+   "rubrica": "Sublocazione o cessione della locazione",
+   "numero_archivio": "1594",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "locazioni",
+   "articolo": "2",
+   "rubrica": "Modalita' di stipula e di rinnovo dei contratti di locazione",
+   "numero_archivio": "2",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "locazioni",
+   "articolo": "3",
+   "rubrica": "Disdetta del contratto da parte del locatore",
+   "numero_archivio": "3",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "equo_canone",
+   "articolo": "11",
+   "rubrica": "Deposito cauzionale",
+   "numero_archivio": "11",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "equo_canone",
+   "articolo": "27",
+   "rubrica": "Durata della locazione",
+   "numero_archivio": "27",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "equo_canone",
+   "articolo": "34",
+   "rubrica": "Indennita' per la perdita dell'avviamento",
+   "numero_archivio": "34",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "equo_canone",
+   "articolo": "38",
+   "rubrica": "Diritto di prelazione",
+   "numero_archivio": "38",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "equo_canone",
+   "articolo": "55",
+   "rubrica": "Termine per il pagamento dei canoni scaduti",
+   "numero_archivio": "55",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "equo_canone",
+   "articolo": "5",
+   "rubrica": "Inadempimento del conduttore",
+   "numero_archivio": "5",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "658",
+   "rubrica": "Intimazione di sfratto per morosita'",
+   "numero_archivio": "658",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "663",
+   "rubrica": "Mancata comparizione o mancata opposizione dell'intimato",
+   "numero_archivio": "663",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "657",
+   "rubrica": "Intimazione di licenza e di sfratto per finita locazione",
+   "numero_archivio": "657",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cedolare",
+   "articolo": "3",
+   "rubrica": "Cedolare secca sugli affitti",
+   "numero_archivio": "3",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "150",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "150",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "151",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "151",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "156",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "156",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "divorzio",
+   "articolo": "3",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "3",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "divorzio",
+   "articolo": "1",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "1",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "divorzio",
+   "articolo": "5",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "5",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "337-ter",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "337 ter",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "337-quater",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "337 quater",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "337-sexies",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "337 sexies",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "337-septies",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "337 septies",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "315-bis",
+   "rubrica": "Diritti e doveri del figlio",
+   "numero_archivio": "315 bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "177",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "177",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "167",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "167",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "170",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "170",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "215",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "215",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "250",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "250",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "243-bis",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "243 bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "269",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "269",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "433",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "433",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "438",
+   "rubrica": "Misura degli alimenti",
+   "numero_archivio": "438",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "404",
+   "rubrica": "Amministrazione di sostegno",
+   "numero_archivio": "404",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "405",
+   "rubrica": "Decreto di nomina dell'amministratore di sostegno. Durata dell'incarico e relativa pubblicita'",
+   "numero_archivio": "405",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "414",
+   "rubrica": "Persone che possono essere interdette",
+   "numero_archivio": "414",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "415",
+   "rubrica": "Persone che possono essere inabilitate",
+   "numero_archivio": "415",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "adozione",
+   "articolo": "6",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "6",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "adozione",
+   "articolo": "7",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "7",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "unioni_civili",
+   "articolo": "1",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "1",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "456",
+   "rubrica": "Apertura della successione",
+   "numero_archivio": "456",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "459",
+   "rubrica": "Acquisto dell'eredita'",
+   "numero_archivio": "459",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "470",
+   "rubrica": "Accettazione pura e semplice e accettazione col beneficio d'inventario",
+   "numero_archivio": "470",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "474",
+   "rubrica": "Modi di accettazione",
+   "numero_archivio": "474",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "476",
+   "rubrica": "Accettazione tacita",
+   "numero_archivio": "476",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "484",
+   "rubrica": "Accettazione col beneficio d'inventario",
+   "numero_archivio": "484",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "490",
+   "rubrica": "Effetti del beneficio d'inventario",
+   "numero_archivio": "490",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "519",
+   "rubrica": "Dichiarazione di rinunzia",
+   "numero_archivio": "519",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "521",
+   "rubrica": "Retroattivita' della rinunzia",
+   "numero_archivio": "521",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "533",
+   "rubrica": "Nozione",
+   "numero_archivio": "533",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "536",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "536",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "537",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "537",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "556",
+   "rubrica": "Determinazione della porzione disponibile",
+   "numero_archivio": "556",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "553",
+   "rubrica": "Riduzione delle porzioni degli eredi legittimi in concorso con legittimari",
+   "numero_archivio": "553",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "554",
+   "rubrica": "Riduzione delle disposizioni testamentarie",
+   "numero_archivio": "554",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "555",
+   "rubrica": "Riduzione delle donazioni",
+   "numero_archivio": "555",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "565",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "565",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "602",
+   "rubrica": "Testamento olografo",
+   "numero_archivio": "602",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "603",
+   "rubrica": "Testamento pubblico",
+   "numero_archivio": "603",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "604",
+   "rubrica": "Testamento segreto",
+   "numero_archivio": "604",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "649",
+   "rubrica": "Acquisto del legato",
+   "numero_archivio": "649",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "737",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "737",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "successioni",
+   "articolo": "28",
+   "rubrica": "Artt. 35, comma 1 , 36 e 37 D.P.R. n. 637/1972 Art. 4, comma 4, legge n. 880/1986",
+   "numero_archivio": "28",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "7",
+   "rubrica": "Competenza del giudice di pace",
+   "numero_archivio": "7",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "18",
+   "rubrica": "Foro generale delle persone fisiche",
+   "numero_archivio": "18",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "20",
+   "rubrica": "Foro facoltativo per le cause relative a diritti di obbligazione",
+   "numero_archivio": "20",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "39",
+   "rubrica": "Litispendenza e continenza di cause",
+   "numero_archivio": "39",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "40",
+   "rubrica": "Connessione",
+   "numero_archivio": "40",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "91",
+   "rubrica": "Condanna alle spese",
+   "numero_archivio": "91",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "92",
+   "rubrica": "Condanna alle spese per singoli atti. Compensazione delle spese",
+   "numero_archivio": "92",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "96",
+   "rubrica": "Responsabilita' aggravata",
+   "numero_archivio": "96",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "137",
+   "rubrica": "Notificazioni",
+   "numero_archivio": "137",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "notifiche_avvocati",
+   "articolo": "3-bis",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "3-bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "153",
+   "rubrica": "Improrogabilita' dei termini perentori",
+   "numero_archivio": "153",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "163",
+   "rubrica": "Contenuto della citazione",
+   "numero_archivio": "163",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "163-bis",
+   "rubrica": "Termini per comparire",
+   "numero_archivio": "163 bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "167",
+   "rubrica": "Comparsa di risposta",
+   "numero_archivio": "167",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "166",
+   "rubrica": "Costituzione del convenuto",
+   "numero_archivio": "166",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "171-bis",
+   "rubrica": "Verifiche preliminari",
+   "numero_archivio": "171 bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "171-ter",
+   "rubrica": "Memorie integrative",
+   "numero_archivio": "171 ter",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "221",
+   "rubrica": "Modo di proposizione e contenuto della querela",
+   "numero_archivio": "221",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "244",
+   "rubrica": "Modo di deduzione",
+   "numero_archivio": "244",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "281-decies",
+   "rubrica": "Ambito di applicazione",
+   "numero_archivio": "281 decies",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "295",
+   "rubrica": "Sospensione necessaria",
+   "numero_archivio": "295",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "299",
+   "rubrica": "Morte o perdita della capacita' prima della costituzione",
+   "numero_archivio": "299",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "307",
+   "rubrica": "Estinzione del processo per inattivita' delle parti",
+   "numero_archivio": "307",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "325",
+   "rubrica": "Termini per le impugnazioni",
+   "numero_archivio": "325",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "327",
+   "rubrica": "Decadenza dall'impugnazione",
+   "numero_archivio": "327",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "342",
+   "rubrica": "Forma dell'appello",
+   "numero_archivio": "342",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "339",
+   "rubrica": "Appellabilita' delle sentenze",
+   "numero_archivio": "339",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "360",
+   "rubrica": "Sentenze impugnabili e motivi di ricorso",
+   "numero_archivio": "360",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "395",
+   "rubrica": "Casi di revocazione",
+   "numero_archivio": "395",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "404",
+   "rubrica": "Casi di opposizione di terzo",
+   "numero_archivio": "404",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "409",
+   "rubrica": "Controversie individuali di lavoro",
+   "numero_archivio": "409",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "414",
+   "rubrica": "Forma della domanda",
+   "numero_archivio": "414",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "445-bis",
+   "rubrica": "Accertamento tecnico preventivo obbligatorio",
+   "numero_archivio": "445 bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "473-bis",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "473 bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "633",
+   "rubrica": "Condizioni di ammissibilita'",
+   "numero_archivio": "633",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "638",
+   "rubrica": "Forma della domanda e deposito",
+   "numero_archivio": "638",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "641",
+   "rubrica": "Accoglimento della domanda",
+   "numero_archivio": "641",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "642",
+   "rubrica": "Esecuzione provvisoria",
+   "numero_archivio": "642",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "648",
+   "rubrica": "Esecuzione provvisoria in pendenza di opposizione",
+   "numero_archivio": "648",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "645",
+   "rubrica": "Opposizione",
+   "numero_archivio": "645",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "650",
+   "rubrica": "Opposizione tardiva",
+   "numero_archivio": "650",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "669-bis",
+   "rubrica": "Forma della domanda",
+   "numero_archivio": "669 bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "670",
+   "rubrica": "Sequestro giudiziario",
+   "numero_archivio": "670",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "696",
+   "rubrica": "Accertamento tecnico e ispezione giudiziale",
+   "numero_archivio": "696",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "696-bis",
+   "rubrica": "Consulenza tecnica preventiva ai fini della composizione della lite",
+   "numero_archivio": "696 bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "700",
+   "rubrica": "Condizioni per la concessione",
+   "numero_archivio": "700",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "840-bis",
+   "rubrica": "Ambito di applicazione",
+   "numero_archivio": "840 bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "mediazione",
+   "articolo": "5",
+   "rubrica": "Condizione di procedibilita' e rapporti con il processo",
+   "numero_archivio": "5",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "474",
+   "rubrica": "Titolo esecutivo",
+   "numero_archivio": "474",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "480",
+   "rubrica": "Forma del precetto",
+   "numero_archivio": "480",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "491",
+   "rubrica": "Inizio dell'espropriazione",
+   "numero_archivio": "491",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "492",
+   "rubrica": "Forma del pignoramento",
+   "numero_archivio": "492",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "492-bis",
+   "rubrica": "Ricerca con modalita' telematiche dei beni da pignorare",
+   "numero_archivio": "492 bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "495",
+   "rubrica": "Conversione del pignoramento",
+   "numero_archivio": "495",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "499",
+   "rubrica": "Intervento",
+   "numero_archivio": "499",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "543",
+   "rubrica": "Forma del pignoramento",
+   "numero_archivio": "543",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "547",
+   "rubrica": "Dichiarazione del terzo",
+   "numero_archivio": "547",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "548",
+   "rubrica": "Mancata dichiarazione del terzo",
+   "numero_archivio": "548",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "545",
+   "rubrica": "Crediti impignorabili",
+   "numero_archivio": "545",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "555",
+   "rubrica": "Forma del pignoramento",
+   "numero_archivio": "555",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "605",
+   "rubrica": "Precetto per consegna o rilascio",
+   "numero_archivio": "605",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "608",
+   "rubrica": "Modo del rilascio",
+   "numero_archivio": "608",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "612",
+   "rubrica": "Provvedimento",
+   "numero_archivio": "612",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "615",
+   "rubrica": "Forma dell'opposizione",
+   "numero_archivio": "615",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "617",
+   "rubrica": "Forma dell'opposizione",
+   "numero_archivio": "617",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "619",
+   "rubrica": "Forma dell'opposizione",
+   "numero_archivio": "619",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "624",
+   "rubrica": "Sospensione per opposizione all'esecuzione",
+   "numero_archivio": "624",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "629",
+   "rubrica": "Rinuncia",
+   "numero_archivio": "629",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpc",
+   "articolo": "630",
+   "rubrica": "Inattivita' delle parti",
+   "numero_archivio": "630",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "spese_giustizia",
+   "articolo": "9",
+   "rubrica": "Contributo unificato",
+   "numero_archivio": "9",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "spese_giustizia",
+   "articolo": "13",
+   "rubrica": "L) Importi",
+   "numero_archivio": "13",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "spese_giustizia",
+   "articolo": "30",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "30",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "spese_giustizia",
+   "articolo": "74",
+   "rubrica": "Istituzione del patrocinio",
+   "numero_archivio": "74",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "spese_giustizia",
+   "articolo": "76",
+   "rubrica": "L) Condizioni per l'ammissione",
+   "numero_archivio": "76",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "spese_giustizia",
+   "articolo": "136",
+   "rubrica": "Revoca del provvedimento di ammissione",
+   "numero_archivio": "136",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "52",
+   "rubrica": "Difesa legittima",
+   "numero_archivio": "52",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "54",
+   "rubrica": "Stato di necessita'",
+   "numero_archivio": "54",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "56",
+   "rubrica": "Delitto tentato",
+   "numero_archivio": "56",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "62-bis",
+   "rubrica": "Circostanze attenuanti generiche",
+   "numero_archivio": "62 bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "81",
+   "rubrica": "Concorso formale. Reato continuato",
+   "numero_archivio": "81",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "99",
+   "rubrica": "Recidiva",
+   "numero_archivio": "99",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "110",
+   "rubrica": "Pena per coloro che concorrono nel reato",
+   "numero_archivio": "110",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "131-bis",
+   "rubrica": "Esclusione della punibilita' per particolare tenuita' del fatto",
+   "numero_archivio": "131 bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "161",
+   "rubrica": "Effetti della sospensione e della interruzione",
+   "numero_archivio": "161",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "163",
+   "rubrica": "Sospensione condizionale della pena",
+   "numero_archivio": "163",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "168-bis",
+   "rubrica": "Sospensione del procedimento con messa alla prova dell'imputato",
+   "numero_archivio": "168 bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "464-bis",
+   "rubrica": "Sospensione del procedimento con messa alla prova",
+   "numero_archivio": "464-bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "314",
+   "rubrica": "Peculato",
+   "numero_archivio": "314",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "317",
+   "rubrica": "Concussione",
+   "numero_archivio": "317",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "318",
+   "rubrica": "Corruzione per l'esercizio della funzione",
+   "numero_archivio": "318",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "319",
+   "rubrica": "Corruzione per un atto contrario ai doveri d'ufficio",
+   "numero_archivio": "319",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "570",
+   "rubrica": "Violazione degli obblighi di assistenza famigliare",
+   "numero_archivio": "570",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "572",
+   "rubrica": "Maltrattamenti contro familiari e conviventi",
+   "numero_archivio": "572",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "589",
+   "rubrica": "Omicidio colposo",
+   "numero_archivio": "589",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "589-bis",
+   "rubrica": "Omicidio stradale o nautico",
+   "numero_archivio": "589 bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "582",
+   "rubrica": "Lesione personale",
+   "numero_archivio": "582",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "590",
+   "rubrica": "Lesioni personali colpose",
+   "numero_archivio": "590",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "590-bis",
+   "rubrica": "Lesioni personali stradali o nautiche gravi o gravissime",
+   "numero_archivio": "590 bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "595",
+   "rubrica": "Diffamazione",
+   "numero_archivio": "595",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "609-bis",
+   "rubrica": "Violenza sessuale",
+   "numero_archivio": "609 bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "610",
+   "rubrica": "Violenza privata",
+   "numero_archivio": "610",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "612",
+   "rubrica": "Minaccia",
+   "numero_archivio": "612",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "612-bis",
+   "rubrica": "Atti persecutori",
+   "numero_archivio": "612 bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "624",
+   "rubrica": "Furto",
+   "numero_archivio": "624",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "624-bis",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "624 bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "628",
+   "rubrica": "Rapina",
+   "numero_archivio": "628",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "629",
+   "rubrica": "Estorsione",
+   "numero_archivio": "629",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "640",
+   "rubrica": "Truffa",
+   "numero_archivio": "640",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "640-bis",
+   "rubrica": "Truffa aggravata per il conseguimento di erogazioni pubbliche",
+   "numero_archivio": "640 bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "640-ter",
+   "rubrica": "Frode informatica",
+   "numero_archivio": "640 ter",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "646",
+   "rubrica": "Appropriazione indebita",
+   "numero_archivio": "646",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "648",
+   "rubrica": "Ricettazione",
+   "numero_archivio": "648",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "648-bis",
+   "rubrica": "Riciclaggio",
+   "numero_archivio": "648 bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "648-ter.1",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "648 ter.1",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "ccii",
+   "articolo": "322",
+   "rubrica": "Bancarotta fraudolenta",
+   "numero_archivio": "322",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "reati_tributari",
+   "articolo": "10-bis",
+   "rubrica": "(Omesso versamento di ritenute certificate)",
+   "numero_archivio": "10bis",
+   "origine": "raccolta"
+  },
+  {
+   "atto": "reati_tributari",
+   "articolo": "10-ter",
+   "rubrica": "(Omesso versamento di IVA)",
+   "numero_archivio": "10ter",
+   "origine": "raccolta"
+  },
+  {
+   "atto": "reati_tributari",
+   "articolo": "2",
+   "rubrica": "Dichiarazione fraudolenta mediante uso di fatture o altri documenti per operazioni inesistenti",
+   "numero_archivio": "2",
+   "origine": "raccolta"
+  },
+  {
+   "atto": "reati_tributari",
+   "articolo": "3",
+   "rubrica": "Dichiarazione fraudolenta mediante altri artifici",
+   "numero_archivio": "3",
+   "origine": "raccolta"
+  },
+  {
+   "atto": "enti_231",
+   "articolo": "5",
+   "rubrica": "Responsabilita' dell'ente",
+   "numero_archivio": "5",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "enti_231",
+   "articolo": "6",
+   "rubrica": "Soggetti in posizione apicale e modelli di organizzazione dell'ente",
+   "numero_archivio": "6",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "74",
+   "rubrica": "Legittimazione all'azione civile",
+   "numero_archivio": "74",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "76",
+   "rubrica": "Costituzione di parte civile",
+   "numero_archivio": "76",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "97",
+   "rubrica": "Difensore di ufficio",
+   "numero_archivio": "97",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "175",
+   "rubrica": "Restituzione nel termine",
+   "numero_archivio": "175",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "266",
+   "rubrica": "Limiti di ammissibilita'",
+   "numero_archivio": "266",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "267",
+   "rubrica": "Presupposti e forme del provvedimento",
+   "numero_archivio": "267",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "272",
+   "rubrica": "Limitazioni alle liberta' della persona",
+   "numero_archivio": "272",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "273",
+   "rubrica": "Condizioni generali di applicabilita' delle misure",
+   "numero_archivio": "273",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "274",
+   "rubrica": "Esigenze cautelari",
+   "numero_archivio": "274",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "284",
+   "rubrica": "Arresti domiciliari",
+   "numero_archivio": "284",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "285",
+   "rubrica": "Custodia cautelare in carcere",
+   "numero_archivio": "285",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "309",
+   "rubrica": "Riesame delle ordinanze che dispongono una misura coercitiva",
+   "numero_archivio": "309",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "321",
+   "rubrica": "Oggetto del sequestro preventivo",
+   "numero_archivio": "321",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "253",
+   "rubrica": "Oggetto e formalita' del sequestro",
+   "numero_archivio": "253",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "336",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "336",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cp",
+   "articolo": "120",
+   "rubrica": "Diritto di querela",
+   "numero_archivio": "120",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "344-bis",
+   "rubrica": "Improcedibilita' per superamento dei termini di durata massima del giudizio di impugnazione",
+   "numero_archivio": "344-bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "392",
+   "rubrica": "Casi",
+   "numero_archivio": "392",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "405",
+   "rubrica": "Termini per la conclusione delle indagini preliminari.",
+   "numero_archivio": "405",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "407",
+   "rubrica": "Termini di durata massima delle indagini preliminari",
+   "numero_archivio": "407",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "408",
+   "rubrica": "Richiesta di archiviazione per infondatezza della notizia di reato",
+   "numero_archivio": "408",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "411",
+   "rubrica": "Altri casi di archiviazione",
+   "numero_archivio": "411",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "410",
+   "rubrica": "Opposizione alla richiesta di archiviazione",
+   "numero_archivio": "410",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "415-bis",
+   "rubrica": "Avviso all'indagato della conclusione delle indagini preliminari",
+   "numero_archivio": "415-bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "416",
+   "rubrica": "Presentazione della richiesta del pubblico ministero",
+   "numero_archivio": "416",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "421",
+   "rubrica": "Discussione",
+   "numero_archivio": "421",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "424",
+   "rubrica": "Provvedimenti del giudice",
+   "numero_archivio": "424",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "438",
+   "rubrica": "Presupposti del giudizio abbreviato",
+   "numero_archivio": "438",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "444",
+   "rubrica": "Applicazione della pena su richiesta",
+   "numero_archivio": "444",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "445",
+   "rubrica": "Effetti dell'applicazione della pena su richiesta",
+   "numero_archivio": "445",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "449",
+   "rubrica": "Casi e modi del giudizio direttissimo",
+   "numero_archivio": "449",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "453",
+   "rubrica": "Casi e modi di giudizio immediato",
+   "numero_archivio": "453",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "459",
+   "rubrica": "Casi di procedimento per decreto",
+   "numero_archivio": "459",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "461",
+   "rubrica": "Opposizione",
+   "numero_archivio": "461",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "593",
+   "rubrica": "Casi di appello",
+   "numero_archivio": "593",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "606",
+   "rubrica": "Casi di ricorso",
+   "numero_archivio": "606",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "629",
+   "rubrica": "Condanne soggette a revisione",
+   "numero_archivio": "629",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpp",
+   "articolo": "629-bis",
+   "rubrica": "(Rescissione del giudicato).",
+   "numero_archivio": "629-bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "procedimento",
+   "articolo": "2",
+   "rubrica": "Conclusione del procedimento",
+   "numero_archivio": "2",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "procedimento",
+   "articolo": "3",
+   "rubrica": "(Motivazione del provvedimento)",
+   "numero_archivio": "3",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "procedimento",
+   "articolo": "5",
+   "rubrica": "Responsabile del procedimento",
+   "numero_archivio": "5",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "procedimento",
+   "articolo": "6",
+   "rubrica": "(Compiti del responsabile del procedimento)",
+   "numero_archivio": "6",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "procedimento",
+   "articolo": "7",
+   "rubrica": "(Comunicazione di avvio del procedimento)",
+   "numero_archivio": "7",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "procedimento",
+   "articolo": "10-bis",
+   "rubrica": "Comunicazione dei motivi ostativi all'accoglimento dell'istanza",
+   "numero_archivio": "10-bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "procedimento",
+   "articolo": "14",
+   "rubrica": "Conferenze di servizi",
+   "numero_archivio": "14",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "procedimento",
+   "articolo": "19",
+   "rubrica": "Segnalazione certificata di inizio attivita' - Scia",
+   "numero_archivio": "19",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "procedimento",
+   "articolo": "20",
+   "rubrica": "Silenzio assenso",
+   "numero_archivio": "20",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "procedimento",
+   "articolo": "21-quinquies",
+   "rubrica": "Revoca del provvedimento",
+   "numero_archivio": "21-quinquies",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "procedimento",
+   "articolo": "21-novies",
+   "rubrica": "Annullamento d'ufficio",
+   "numero_archivio": "21-novies",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "procedimento",
+   "articolo": "22",
+   "rubrica": "Definizioni e principi in materia di accesso",
+   "numero_archivio": "22",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "procedimento",
+   "articolo": "24",
+   "rubrica": "(Esclusione dal diritto di accesso",
+   "numero_archivio": "24",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "procedimento",
+   "articolo": "25",
+   "rubrica": "Modalita' di esercizio del diritto di accesso e ricorsi",
+   "numero_archivio": "25",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "trasparenza",
+   "articolo": "5",
+   "rubrica": "(Accesso civico a dati e documenti).",
+   "numero_archivio": "5",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpa",
+   "articolo": "29",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "29",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpa",
+   "articolo": "41",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "41",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpa",
+   "articolo": "30",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "30",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpa",
+   "articolo": "31",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "31",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpa",
+   "articolo": "117",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "117",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpa",
+   "articolo": "55",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "55",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpa",
+   "articolo": "56",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "56",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpa",
+   "articolo": "100",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "100",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpa",
+   "articolo": "101",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "101",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpa",
+   "articolo": "112",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "112",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpa",
+   "articolo": "114",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "114",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpa",
+   "articolo": "116",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "116",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpa",
+   "articolo": "119",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "119",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cpa",
+   "articolo": "120",
+   "rubrica": "Disposizioni specifiche ai giudizi di cui all'articolo 119, comma 1, lettera a",
+   "numero_archivio": "120",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "ricorsi_amministrativi",
+   "articolo": "8",
+   "rubrica": "Ricorso",
+   "numero_archivio": "8",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2087",
+   "rubrica": "Tutela delle condizioni di lavoro",
+   "numero_archivio": "2087",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tusl",
+   "articolo": "18",
+   "rubrica": "Obblighi del datore di lavoro e del dirigente",
+   "numero_archivio": "18",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2103",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "2103",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2105",
+   "rubrica": "Obbligo di fedelta'",
+   "numero_archivio": "2105",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2125",
+   "rubrica": "Patto di non concorrenza",
+   "numero_archivio": "2125",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2118",
+   "rubrica": "Recesso dal contratto a tempo indeterminato",
+   "numero_archivio": "2118",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2119",
+   "rubrica": "Recesso per giusta causa",
+   "numero_archivio": "2119",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "licenziamenti",
+   "articolo": "1",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "1",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "licenziamenti",
+   "articolo": "3",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "3",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "licenziamenti",
+   "articolo": "6",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "6",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "statuto",
+   "articolo": "18",
+   "rubrica": "Tutela del lavoratore in caso di licenziamento illegittimo",
+   "numero_archivio": "18",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tutele_crescenti",
+   "articolo": "3",
+   "rubrica": "Licenziamento per giustificato motivo e giusta causa",
+   "numero_archivio": "3",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2120",
+   "rubrica": "Disciplina del trattamento di fine rapporto",
+   "numero_archivio": "2120",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2116",
+   "rubrica": "Prestazioni",
+   "numero_archivio": "2116",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "statuto",
+   "articolo": "4",
+   "rubrica": "Impianti audiovisivi e altri strumenti di controllo",
+   "numero_archivio": "4",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "statuto",
+   "articolo": "7",
+   "rubrica": "Sanzioni disciplinari",
+   "numero_archivio": "7",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "statuto",
+   "articolo": "28",
+   "rubrica": "Repressione della condotta antisindacale",
+   "numero_archivio": "28",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "contratti_lavoro",
+   "articolo": "19",
+   "rubrica": "Apposizione del termine e durata massima",
+   "numero_archivio": "19",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "contratti_lavoro",
+   "articolo": "30",
+   "rubrica": "Definizione",
+   "numero_archivio": "30",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "contratti_lavoro",
+   "articolo": "4",
+   "rubrica": "Definizione",
+   "numero_archivio": "4",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "lavoro_agile",
+   "articolo": "18",
+   "rubrica": "Lavoro agile",
+   "numero_archivio": "18",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tusl",
+   "articolo": "28",
+   "rubrica": "Oggetto della valutazione dei rischi",
+   "numero_archivio": "28",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tusl",
+   "articolo": "17",
+   "rubrica": "Obblighi del datore di lavoro non delegabili",
+   "numero_archivio": "17",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tusl",
+   "articolo": "31",
+   "rubrica": "Servizio di prevenzione e protezione",
+   "numero_archivio": "31",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tusl",
+   "articolo": "32",
+   "rubrica": "Capacita' e requisiti professionali degli addetti e dei responsabili dei servizi di prevenzione e protezione interni ed esterni",
+   "numero_archivio": "32",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tusl",
+   "articolo": "37",
+   "rubrica": "Formazione dei lavoratori e dei loro rappresentanti",
+   "numero_archivio": "37",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tusl",
+   "articolo": "41",
+   "rubrica": "Sorveglianza sanitaria",
+   "numero_archivio": "41",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tusl",
+   "articolo": "25",
+   "rubrica": "Obblighi del medico competente",
+   "numero_archivio": "25",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "maternita",
+   "articolo": "16",
+   "rubrica": "Divieto di adibire al lavoro le donne (legge 30 dicembre 1971, n. 1204, art. 4, comma 1 e 4",
+   "numero_archivio": "16",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "maternita",
+   "articolo": "32",
+   "rubrica": "Congedo parentale (legge 30 dicembre 1971, n. 1204, articoli 1, comma 4, e 7, commi 1, 2 e 3",
+   "numero_archivio": "32",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "handicap",
+   "articolo": "33",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "33",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "naspi",
+   "articolo": "1",
+   "rubrica": "Nuova prestazione di Assicurazione Sociale per l'Impiego - NASpI",
+   "numero_archivio": "1",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "naspi",
+   "articolo": "3",
+   "rubrica": "Requisiti",
+   "numero_archivio": "3",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "pensioni",
+   "articolo": "3",
+   "rubrica": "Disposizioni diverse in materia assistenziale e previdenziale",
+   "numero_archivio": "3",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "invalidi_civili",
+   "articolo": "12",
+   "rubrica": "Pensione di inabilit",
+   "numero_archivio": "12",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "invalidi_civili",
+   "articolo": "13",
+   "rubrica": "Assegno mensile",
+   "numero_archivio": "13",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "contribuente",
+   "articolo": "6-bis",
+   "rubrica": "Principio del contraddittorio",
+   "numero_archivio": "6-bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "contribuente",
+   "articolo": "10",
+   "rubrica": "Tutela dell'affidamento e della buona fede. Errori del contribuente",
+   "numero_archivio": "10",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "contribuente",
+   "articolo": "10-quater",
+   "rubrica": "Esercizio del potere di autotutela obbligatoria",
+   "numero_archivio": "10-quater",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "contribuente",
+   "articolo": "11",
+   "rubrica": "Interpello",
+   "numero_archivio": "11",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "accertamento",
+   "articolo": "36-bis",
+   "rubrica": "Liquidazioni delle imposte, dei contributi, dei premi e dei rimborsi dovuti in base alle dichiarazioni",
+   "numero_archivio": "36-bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "accertamento",
+   "articolo": "36-ter",
+   "rubrica": "Controllo formale delle dichiarazioni",
+   "numero_archivio": "36-ter",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "accertamento",
+   "articolo": "38",
+   "rubrica": "Rettifica delle dichiarazioni delle persone fisiche",
+   "numero_archivio": "38",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "accertamento",
+   "articolo": "39",
+   "rubrica": "Redditi determinati in base alle scritture contabili",
+   "numero_archivio": "39",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "accertamento",
+   "articolo": "43",
+   "rubrica": "Termine per l'accertamento",
+   "numero_archivio": "43",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "sanzioni_tributarie",
+   "articolo": "13",
+   "rubrica": "Ravvedimento",
+   "numero_archivio": "13",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "adesione",
+   "articolo": "1",
+   "rubrica": "Definizione degli accertamenti",
+   "numero_archivio": "1",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "adesione",
+   "articolo": "6",
+   "rubrica": "Istanza del contribuente",
+   "numero_archivio": "6",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "processo_tributario",
+   "articolo": "18",
+   "rubrica": "Il ricorso",
+   "numero_archivio": "18",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "processo_tributario",
+   "articolo": "21",
+   "rubrica": "Termine per la proposizione del ricorso",
+   "numero_archivio": "21",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "processo_tributario",
+   "articolo": "47",
+   "rubrica": "Sospensione dell'atto impugnato",
+   "numero_archivio": "47",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "processo_tributario",
+   "articolo": "48",
+   "rubrica": "Conciliazione fuori udienza",
+   "numero_archivio": "48",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2086",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "2086",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2392",
+   "rubrica": "Responsabilita' verso la societa'",
+   "numero_archivio": "2392",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2393",
+   "rubrica": "Azione sociale di responsabilita'",
+   "numero_archivio": "2393",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2394",
+   "rubrica": "Responsabilita' verso i creditori sociali",
+   "numero_archivio": "2394",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2476",
+   "rubrica": "Responsabilita' degli amministratori e controllo dei soci",
+   "numero_archivio": "2476",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2377",
+   "rubrica": "Annullabilita' delle deliberazioni",
+   "numero_archivio": "2377",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2479-ter",
+   "rubrica": "Invalidita' delle decisioni dei soci",
+   "numero_archivio": "2479 ter",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2437",
+   "rubrica": "Diritto di recesso",
+   "numero_archivio": "2437",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2473",
+   "rubrica": "Recesso del socio",
+   "numero_archivio": "2473",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2484",
+   "rubrica": "Cause di scioglimento",
+   "numero_archivio": "2484",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2556",
+   "rubrica": "Imprese soggette a registrazione",
+   "numero_archivio": "2556",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2558",
+   "rubrica": "Successione nei contratti",
+   "numero_archivio": "2558",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2112",
+   "rubrica": "Mantenimento dei diritti dei lavoratori in caso di trasferimento d'azienda",
+   "numero_archivio": "2112",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cc",
+   "articolo": "2598",
+   "rubrica": "Atti di concorrenza sleale",
+   "numero_archivio": "2598",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "ccii",
+   "articolo": "2",
+   "rubrica": "Definizioni",
+   "numero_archivio": "2",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "ccii",
+   "articolo": "12",
+   "rubrica": "Composizione negoziata per la soluzione della crisi d'impresa",
+   "numero_archivio": "12",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "ccii",
+   "articolo": "67",
+   "rubrica": "Procedura di ristrutturazione dei debiti",
+   "numero_archivio": "67",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "ccii",
+   "articolo": "74",
+   "rubrica": "Proposta di concordato minore",
+   "numero_archivio": "74",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "ccii",
+   "articolo": "84",
+   "rubrica": "Finalita' del concordato preventivo e tipologie di piano",
+   "numero_archivio": "84",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "ccii",
+   "articolo": "121",
+   "rubrica": "Presupposti della liquidazione giudiziale",
+   "numero_archivio": "121",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "ccii",
+   "articolo": "166",
+   "rubrica": "Atti a titolo oneroso, pagamenti, garanzie",
+   "numero_archivio": "166",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "ccii",
+   "articolo": "268",
+   "rubrica": "Liquidazione controllata",
+   "numero_archivio": "268",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "ccii",
+   "articolo": "278",
+   "rubrica": "Oggetto e ambito di applicazione",
+   "numero_archivio": "278",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "ccii",
+   "articolo": "282",
+   "rubrica": "Condizioni e procedimento di esdebitazione",
+   "numero_archivio": "282",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "proprieta_industriale",
+   "articolo": "20",
+   "rubrica": "Diritti conferiti dalla registrazione",
+   "numero_archivio": "20",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tub",
+   "articolo": "38",
+   "rubrica": "Nozione di credito fondiario",
+   "numero_archivio": "38",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tub",
+   "articolo": "117",
+   "rubrica": "Contratti",
+   "numero_archivio": "117",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tub",
+   "articolo": "118",
+   "rubrica": "Modifica unilaterale delle condizioni contrattuali",
+   "numero_archivio": "118",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tub",
+   "articolo": "121",
+   "rubrica": "Definizioni",
+   "numero_archivio": "121",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tub",
+   "articolo": "124",
+   "rubrica": "Obblighi precontrattuali",
+   "numero_archivio": "124",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tuf",
+   "articolo": "21",
+   "rubrica": "Criteri generali",
+   "numero_archivio": "21",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "assicurazioni",
+   "articolo": "148",
+   "rubrica": "Procedura di risarcimento",
+   "numero_archivio": "148",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "assicurazioni",
+   "articolo": "149",
+   "rubrica": "Procedura di risarcimento diretto",
+   "numero_archivio": "149",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "assicurazioni",
+   "articolo": "283",
+   "rubrica": "Sinistri verificatisi nel territorio della Repubblica",
+   "numero_archivio": "283",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "consumo",
+   "articolo": "20",
+   "rubrica": "Divieto delle pratiche commerciali scorrette",
+   "numero_archivio": "20",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "consumo",
+   "articolo": "21",
+   "rubrica": "Azioni ingannevoli",
+   "numero_archivio": "21",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "consumo",
+   "articolo": "66-bis",
+   "rubrica": "Foro competente",
+   "numero_archivio": "66-bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "consumo",
+   "articolo": "52",
+   "rubrica": "Diritto di recesso",
+   "numero_archivio": "52",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "consumo",
+   "articolo": "54",
+   "rubrica": "Esercizio del diritto di recesso",
+   "numero_archivio": "54",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "consumo",
+   "articolo": "128",
+   "rubrica": "(Ambito di applicazione e definizioni).",
+   "numero_archivio": "128",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "consumo",
+   "articolo": "129",
+   "rubrica": "(Conformita' dei beni al contratto).",
+   "numero_archivio": "129",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "consumo",
+   "articolo": "135-bis",
+   "rubrica": "(Rimedi).",
+   "numero_archivio": "135-bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "consumo",
+   "articolo": "114",
+   "rubrica": "Responsabilita' del produttore",
+   "numero_archivio": "114",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cad",
+   "articolo": "3-bis",
+   "rubrica": "Identita' digitale e Domicilio digitale",
+   "numero_archivio": "3-bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cad",
+   "articolo": "20",
+   "rubrica": "Validita' ed efficacia probatoria dei documenti informatici",
+   "numero_archivio": "20",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cad",
+   "articolo": "22",
+   "rubrica": "Copie informatiche di documenti analogici",
+   "numero_archivio": "22",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cad",
+   "articolo": "23",
+   "rubrica": "Copie analogiche di documenti informatici",
+   "numero_archivio": "23",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cad",
+   "articolo": "24",
+   "rubrica": "Firma digitale",
+   "numero_archivio": "24",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cad",
+   "articolo": "21",
+   "rubrica": "Ulteriori disposizioni relative ai documenti informatici, sottoscritti con firma elettronica avanzata, qualificata o digitale",
+   "numero_archivio": "21",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cad",
+   "articolo": "48",
+   "rubrica": "Posta elettronica certificata",
+   "numero_archivio": "48",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "pec",
+   "articolo": "4",
+   "rubrica": "Utilizzo della posta elettronica certificata",
+   "numero_archivio": "4",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "privacy",
+   "articolo": "2-sexies",
+   "rubrica": "Trattamento di categorie particolari di dati personali necessario per motivi di interesse pubblico rilevante",
+   "numero_archivio": "2-sexies",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "privacy",
+   "articolo": "2-quinquies",
+   "rubrica": "(Consenso del minore in relazione ai servizi della societa' dell'informazione).",
+   "numero_archivio": "2-quinquies",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "privacy",
+   "articolo": "2-octies",
+   "rubrica": "Principi relativi al trattamento di dati relativi a condanne penali e reati",
+   "numero_archivio": "2-octies",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "privacy",
+   "articolo": "141",
+   "rubrica": "(Reclamo al Garante)",
+   "numero_archivio": "141",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tue",
+   "articolo": "6",
+   "rubrica": "Attivita' edilizia libera",
+   "numero_archivio": "6",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tue",
+   "articolo": "6-bis",
+   "rubrica": "(Interventi subordinati a comunicazione di inizio lavori asseverata).",
+   "numero_archivio": "6-bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tue",
+   "articolo": "10",
+   "rubrica": "L) Interventi subordinati a permesso di costruire (legge n. 10 del 1977, art. 1; legge 28 febbraio 1985, n. 47, art. 25, comma 4",
+   "numero_archivio": "10",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tue",
+   "articolo": "11",
+   "rubrica": "L) Caratteristiche del permesso di costruire (legge 28 gennaio 1977, n. 10, art. 4, commi 1, 2 e 6; legge 23 dicembre 1994, n. 724, art. 39, comma 2, come sostituito dall'art. 2, comma 37, della legge 23 dicembre 1996, n. 662",
+   "numero_archivio": "11",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tue",
+   "articolo": "22",
+   "rubrica": "Interventi subordinati a segnalazione certificata di inizio di attivita'",
+   "numero_archivio": "22",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tue",
+   "articolo": "24",
+   "rubrica": "Agibilita'",
+   "numero_archivio": "24",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tue",
+   "articolo": "30",
+   "rubrica": "L) Lottizzazione abusiva (legge 28 febbraio 1985, n. 47, art. 18; decreto-legge 23 aprile 1985, n. 146, articoli 1, comma 3-bis, e 7-bis; decreto legislativo 18 agosto 2000, n. 267, art. 107 e 109",
+   "numero_archivio": "30",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tue",
+   "articolo": "31",
+   "rubrica": "L) Interventi eseguiti in assenza di permesso di costruire, in totale difformita' o con variazioni essenziali (legge 28 febbraio 1985, n. 47, art. 7; decreto-legge 23 aprile 1985, n. 146, art. 2, convertito, con modificazioni, in legge 21 giugno 1985, n. 298; decreto legislativo 18 agosto 2000, n. 267, articoli 107 e 109",
+   "numero_archivio": "31",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tue",
+   "articolo": "36",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "36",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tue",
+   "articolo": "36-bis",
+   "rubrica": "Accertamento di conformita' nelle ipotesi di parziali difformita' e di variazioni essenziali",
+   "numero_archivio": "36-bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tue",
+   "articolo": "44",
+   "rubrica": "L) Sanzioni penali (legge 28 febbraio 1985, n. 47, articoli 19 e 20; decreto-legge 23 aprile 1985, n. 146, art. 3, convertito, con modificazioni, in legge 21 giugno 1985, n. 298",
+   "numero_archivio": "44",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "beni_culturali",
+   "articolo": "146",
+   "rubrica": "Autorizzazione",
+   "numero_archivio": "146",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "ambiente",
+   "articolo": "183",
+   "rubrica": "Definizioni",
+   "numero_archivio": "183",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "ambiente",
+   "articolo": "242",
+   "rubrica": "procedure operative ed amministrative",
+   "numero_archivio": "242",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "ambiente",
+   "articolo": "300",
+   "rubrica": "danno ambientale",
+   "numero_archivio": "300",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cds",
+   "articolo": "126-bis",
+   "rubrica": "Patente a punti",
+   "numero_archivio": "126-bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cds",
+   "articolo": "142",
+   "rubrica": "Limiti di velocita'",
+   "numero_archivio": "142",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cds",
+   "articolo": "145",
+   "rubrica": "Precedenza",
+   "numero_archivio": "145",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cds",
+   "articolo": "148",
+   "rubrica": "Sorpasso",
+   "numero_archivio": "148",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cds",
+   "articolo": "172",
+   "rubrica": "Uso delle cinture di sicurezza e dei sistemi di ritenuta e sicurezza per bambini",
+   "numero_archivio": "172",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cds",
+   "articolo": "173",
+   "rubrica": "Uso di lenti o di determinati apparecchi durante la guida",
+   "numero_archivio": "173",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cds",
+   "articolo": "186",
+   "rubrica": "Guida sotto l'influenza dell'alcool",
+   "numero_archivio": "186",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cds",
+   "articolo": "186-bis",
+   "rubrica": "Guida sotto l'influenza dell'alcool per conducenti di eta' inferiore a ventuno anni, per i neo-patentati e per chi esercita professionalmente l'attivita' di trasporto di persone o di cose",
+   "numero_archivio": "186-bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cds",
+   "articolo": "187",
+   "rubrica": "Guida dopo l'assunzione di sostanze stupefacenti",
+   "numero_archivio": "187",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cds",
+   "articolo": "189",
+   "rubrica": "Comportamento in caso di incidente",
+   "numero_archivio": "189",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cds",
+   "articolo": "193",
+   "rubrica": "Obbligo dell'assicurazione di responsabilita' civile",
+   "numero_archivio": "193",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cds",
+   "articolo": "201",
+   "rubrica": "Notificazione delle violazioni",
+   "numero_archivio": "201",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cds",
+   "articolo": "203",
+   "rubrica": "Ricorso al prefetto",
+   "numero_archivio": "203",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cds",
+   "articolo": "204-bis",
+   "rubrica": "Ricorso in sede giurisdizionale",
+   "numero_archivio": "204-bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "riti",
+   "articolo": "7",
+   "rubrica": "Dell'opposizione al verbale di accertamento di violazione del codice della strada",
+   "numero_archivio": "7",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cds",
+   "articolo": "213",
+   "rubrica": "Misura cautelare del sequestro e sanzione accessoria della confisca amministrativa",
+   "numero_archivio": "213",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cds",
+   "articolo": "214",
+   "rubrica": "Fermo amministrativo del veicolo",
+   "numero_archivio": "214",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cds",
+   "articolo": "218",
+   "rubrica": "Sanzione accessoria della sospensione della patente",
+   "numero_archivio": "218",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cds",
+   "articolo": "219",
+   "rubrica": "Revoca della patente di guida",
+   "numero_archivio": "219",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "riti",
+   "articolo": "6",
+   "rubrica": "Dell'opposizione ad ordinanza-ingiunzione",
+   "numero_archivio": "6",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "depenalizzazione",
+   "articolo": "22",
+   "rubrica": "Opposizione all'ordinanza-ingiunzione",
+   "numero_archivio": "22",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tui",
+   "articolo": "5",
+   "rubrica": "Permesso di soggiorno (Legge 6 marzo 1998, n. 40, art. 5",
+   "numero_archivio": "5",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tui",
+   "articolo": "9",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "9",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tui",
+   "articolo": "13",
+   "rubrica": "Espulsione amministrativa (Legge 6 marzo 1998, n. 40, art. 11",
+   "numero_archivio": "13",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tui",
+   "articolo": "14",
+   "rubrica": "Esecuzione dell'espulsione (Legge 6 marzo 1998, n. 40, art. 12",
+   "numero_archivio": "14",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tui",
+   "articolo": "19",
+   "rubrica": "Divieti di espulsione e di respingimento. Disposizioni in materia di categorie vulnerabili",
+   "numero_archivio": "19",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tui",
+   "articolo": "22",
+   "rubrica": "Lavoro subordinato a tempo determinato e indeterminato",
+   "numero_archivio": "22",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "tui",
+   "articolo": "29",
+   "rubrica": "Ricongiungimento familiare",
+   "numero_archivio": "29",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "qualifiche",
+   "articolo": "2",
+   "rubrica": "Definizioni",
+   "numero_archivio": "2",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "procedure_asilo",
+   "articolo": "35",
+   "rubrica": "Impugnazione",
+   "numero_archivio": "35",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "procedure_asilo",
+   "articolo": "35-bis",
+   "rubrica": "Delle controversie in materia di riconoscimento della protezione internazionale",
+   "numero_archivio": "35-bis",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cittadinanza",
+   "articolo": "1",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "1",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cittadinanza",
+   "articolo": "9",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "9",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "forense",
+   "articolo": "11",
+   "rubrica": "Formazione continua",
+   "numero_archivio": "11",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cdf",
+   "articolo": "15",
+   "rubrica": "Dovere di aggiornamento professionale e di formazione continua",
+   "numero_archivio": "15",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "forense",
+   "articolo": "13",
+   "rubrica": "Conferimento dell'incarico e compenso",
+   "numero_archivio": "13",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "parametri_forensi",
+   "articolo": "4",
+   "rubrica": "Parametri generali per la determinazione dei compensi in sede giudiziale",
+   "numero_archivio": "4",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "equo_compenso",
+   "articolo": "1",
+   "rubrica": "Definizione",
+   "numero_archivio": "1",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "equo_compenso",
+   "articolo": "3",
+   "rubrica": "(senza rubrica)",
+   "numero_archivio": "3",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cdf",
+   "articolo": "14",
+   "rubrica": "Dovere di competenza",
+   "numero_archivio": "14",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cdf",
+   "articolo": "23",
+   "rubrica": "Conferimento dell’incarico",
+   "numero_archivio": "23",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cdf",
+   "articolo": "24",
+   "rubrica": "Conflitto di interessi",
+   "numero_archivio": "24",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cdf",
+   "articolo": "28",
+   "rubrica": "Riserbo e segreto professionale",
+   "numero_archivio": "28",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cdf",
+   "articolo": "32",
+   "rubrica": "Rinuncia al mandato",
+   "numero_archivio": "32",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cdf",
+   "articolo": "35",
+   "rubrica": "Dovere di corretta informazione",
+   "numero_archivio": "35",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "cdf",
+   "articolo": "37",
+   "rubrica": "Divieto di accaparramento di clientela",
+   "numero_archivio": "37",
+   "origine": "vigenti"
+  },
+  {
+   "atto": "causa_servizio",
+   "articolo": "1",
+   "rubrica": "Definizioni",
+   "numero_archivio": "1",
+   "origine": "vigenti"
+  }
+ ]
+}

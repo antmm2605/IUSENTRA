@@ -16,7 +16,7 @@ from .norme import piano
 ATTIVO, PASSIVO = "attivo", "passivo"
 
 _PASSIVO = (r"(?:mi|ci|gli|le|lo|la) (?:hanno|ha|e stato|e stata|sono stati|sono state) (?:notificat|pignorat|citat|intimat|"
-            r"sfrattat|ingiunt|chiest|bloccat|sequestrat)|ho ricevuto|abbiamo ricevuto|ha ricevuto|hanno ricevuto|"
+            r"sfrattat|ingiunt|chiest|bloccat|sequestrat)|notificato(?:mi|ci|gli)\b|ho ricevuto|abbiamo ricevuto|ha ricevuto|hanno ricevuto|"
             r"(?:mi|ci|gli|le) e (?:arrivat|stat[oa] notificat)|(?:mi|ci|gli|le) sono arrivat|siamo stati citati|sono stat[oa] citat|"
             r"contro di (?:me|noi|lui|lei)|debitor\w* esecutat|\besecutat[oa]\b|\bconvenut[oa]\b|\bintimat[oa]\b|\bingiunt[oa]\b|"
             r"opporc|oppormi|opporsi|vero proprietari|(?:fare|proporre|presentare|fatto|proposto) (?:l )?opposizion|difender|difenderci|difendermi|terzo proprietari|beni (?:miei|nostri|di mia proprieta)|"
@@ -138,10 +138,49 @@ def _ruolo(t: str, attivo: str, passivo: str) -> str | None:
     return None
 
 
+# Il ruolo scritto dall'avvocato nell'intestazione della richiesta («Parte assistita: Mario Rossi (lavoratore licenziato)»,
+# «assisto il debitore ingiunto»): per ogni famiglia, le parole di chi agisce e di chi subisce.
+_RUOLI_DICHIARATI: dict[str, tuple[str, str]] = {
+    "monitorio": (r"creditor|ricorrent|opposto\b|oppost[ao]\b", r"debitor|ingiunt|opponent|intimat"),
+    "precetto": (r"creditor|procedent|intimante|opposto\b|oppost[ao]\b", r"debitor|intimat[oa]\b|opponent|esecutat|precettat"),
+    "pignoramento": (r"creditor|procedent|opposto\b|oppost[ao]\b", r"debitor|esecutat|opponent|terz[oa]\b"),
+    "sfratto": (r"locator|locatric|proprietari|intimante", r"conduttor|conduttric|inquilin|intimat[oa]\b|affittuari"),
+    "lavoro": (r"lavorat|dipendent|operai|impiegat|licenziat", r"dator|datric|aziend|societa (?:convenuta|resistente)|resistent"),
+    "condominio": (r"condomin[oaie]\b(?! convenut)|attor|attric", r"condominio|amministrat"),
+    "sinistro": (r"danneggiat|trasportat|pedone", r"responsabil|assicurat[oa]\b|convenut"),
+    "garanzia": (r"consumator|acquirent|comprator|compratric", r"venditor|venditric|rivenditor|negozi|concessionari"),
+    "canone": (r"conduttor|conduttric|inquilin", r"locator|locatric|proprietari"),
+}
+_INTESTAZIONE = re.compile(r"parte assistita[^()\n]{0,120}\(([^)]{2,120})\)")
+
+
+def lato_dichiarato(testo: str, fam: str | None) -> str | None:
+    """Il lato scritto nell'intestazione «Parte assistita … (ruolo)»; None se non c'è o se il ruolo non è di quella famiglia."""
+    if fam not in _RUOLI_DICHIARATI:
+        return None
+    m = _INTESTAZIONE.search(piano(testo))
+    if not m:
+        return None
+    return _ruolo(m.group(1), *_RUOLI_DICHIARATI[fam])
+
+
 def lato_della_parte(testo: str, fam: str | None = None) -> str | None:
     """Lato della parte assistita. Nelle famiglie a ruoli (RUOLI) decidono solo le formule del ruolo: «ho ricevuto la
     lettera di licenziamento» è il lavoratore che agisce, non chi subisce la causa."""
     t = piano(testo)
+    dichiarato = lato_dichiarato(testo, fam)
+    if dichiarato:
+        return dichiarato
+    if fam == "garanzia":
+        # Il reclamo può descrivere l'acquisto del cliente: conta chi è assistito.
+        assistito = _ruolo(
+            t,
+            r"\bassisto (?:il|la|un|una) (?:consumator|acquirent)|\bsono (?:il|la|un|una) consumator",
+            r"\bassisto (?:il|la|un|una) (?:venditor|rivenditor|negozi|concessionari)|"
+            r"\b(?:sono|siamo) (?:il|la|i|un|una) (?:venditor|rivenditor)",
+        )
+        if assistito:
+            return assistito
     if fam in RUOLI:
         return _ruolo(t, *RUOLI[fam])
     generale = _ruolo(t, _ATTIVO, _PASSIVO)

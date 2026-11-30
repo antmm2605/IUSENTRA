@@ -180,6 +180,10 @@ def arricchisci(item: dict) -> dict:
     from lex.normativa.abrogazioni_differite import nota_articolo
 
     item["vigenza_nel_tempo"] = nota_articolo(item)
+    # Refusi del testo ufficiale (Gazzetta e Normattiva): il testo resta quello della fonte, la scheda lo segnala.
+    from lex.normativa.refusi_fonte import refusi_articolo
+
+    item["refusi_fonte"] = refusi_articolo(item)
     numero = re.sub(r"[\s.-]", "", str(item.get("number") or "")).lower()
     if numero == "1284" and str(item.get("urn") or "").startswith(_CODICE_CIVILE):
         item["saggio_legale_vigente"] = saggio_legale_vigente()

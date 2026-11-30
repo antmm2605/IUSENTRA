@@ -41,15 +41,35 @@ def lessico() -> frozenset[str]:
               "verbale verbali multa contravvenzione sanzione sanzioni velocita patente veicolo infrazione autovelox "
               "assemblea condomino condomini amministratore perito periti consulente consulenti vacazioni legittima "
               "legittimari mantenimento assegno divorzio separazione coniuge figli eredi erede donazione donazioni "
-              "archiviazione querela imputato indagato condanna assoluzione riesame custodia arresti domiciliari"]
+              "archiviazione querela imputato indagato condanna assoluzione riesame custodia arresti domiciliari "
+              "prescritto prescritta prescritti prescritte prescrive prescrivono prescriversi prescrizioni "
+              "perfeziona perfezionata perfezionamento telematica telematico iscrivere iscrizione"]
     parole: set[str] = set()
     for t in testi:
         parole.update(w for w in re.findall(r"[a-z]{5,}", senza_accenti(t).lower()))
     return frozenset(parole)
 
 
+# Parole comuni corte che somigliano a una parola del lessico («punto» non è «punito», «pezzo» non è «prezzo»): dove il
+# dizionario italiano non è installato (sul PC, fuori dal container) non si devono correggere.
+_COMUNI = frozenset("""punto punti pezzo pezzi siamo stato stati stata state parte parti fatto fatti tutto tutti tutta tutte prima
+    dopo sopra sotto conto conti costo costi spesa spese carta carte firma firme copia copie posta resto giorni giorno
+    cosa cose caso casi modo luogo tempo volta volte somma somme cifra saldo banca socio erede moglie marito padre madre
+    figlio figlia nonno casa case terra tetto strada treno merce prezzo prezzi vendo mutuo tasso tassi busta ferie turno
+    orario lavoro datore ditta studio stanza punta pianta perso persa vinto vinta chiuso chiusa aperta aperto posso
+    possa devo deve dove come quale quali quello quella questo questa anche ancora sempre mai forse circa quasi molto
+    poco tanto altro altra altri altre nuovo nuova vecchio buono grande piccolo primo prima ultimo ultima mese mesi
+    oggi ieri domani subito presto tardi fine inizio corso corsa conta conto porta porto resta resto passo passi passa
+    testa testo testi pagina nota note voce voci lista elenco numero nome nomi cognome anagrafe citta paese paesi
+    stanno fanno vanno hanno avevo aveva avere essere fare dire dato dati data date detto detta preso presa messo
+    messa visto vista letto letta lette letti scritto firmato inviato mandato chiesto reso resa penso credo vorrei
+    vuole voglio serve servono manca mancano basta bastano tocca spetta punire punito causa cause colpa colpe dolo
+    reato reati pena pene prova prove teste testi parere pareri onere oneri onore titolo titoli quota quote lotto
+    lotti asta aste stima stime perizia rinvio rinvii esito esiti grado gradi fase fasi rito riti foro sede sedi""".split())
+
+
 def _parola_nota(parola: str) -> bool:
-    if parola in lessico():
+    if parola in lessico() or parola in _COMUNI:
         return True
     try:
         from legal_ocr.lessico.italiano import conosce

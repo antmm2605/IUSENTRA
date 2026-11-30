@@ -45,6 +45,11 @@ def corte_di(organo: Any, fonte_codice: Any = "") -> str:
     return "merito" if testo.strip() else ""
 
 
+def _vicine(parole: list[str], distanza: int = 4) -> str:
+    """Le parole a poche parole l'una dall'altra (FTS5 NEAR): «trattamento dei dati personali»."""
+    return "NEAR(" + " ".join('"' + p.replace('"', "") + '"' for p in parole[:6]) + f", {distanza})"
+
+
 def _termini(parole: list[str]) -> str:
     return " AND ".join('"' + p.replace('"', "") + '"' for p in parole[:8])
 
@@ -117,14 +122,28 @@ def cerca_in_archivio(percorso: Path, d: Domanda, *, nome_fonte: str, scadenza: 
                     f"SELECT s.id FROM sentenze s WHERE s.id IN (SELECT rowid FROM sentenze_fts WHERE sentenze_fts MATCH ?)"
                     f"{dove} ORDER BY s.id DESC LIMIT ?", (domanda, *parametri, _ROSA)).fetchall()]
             else:
-                ids = [r[0] for r in conn.execute(
-                    "SELECT rowid FROM sentenze_fts WHERE sentenze_fts MATCH ? ORDER BY rowid DESC LIMIT ?",
-                    (domanda, _ROSA)).fetchall()]
+                ids = []
+                if len(d.parole) > 1:
+                    # Prima le pronunce in cui le parole sono vicine («trattamento dei dati personali»), poi quelle
+                    # che le contengono sparse nel testo («trattamento sanzionatorio» … «dati» … «personali»).
+                    try:
+                        ids = [r[0] for r in conn.execute(
+                            "SELECT rowid FROM sentenze_fts WHERE sentenze_fts MATCH ? ORDER BY rowid DESC LIMIT ?",
+                            (_vicine(d.parole), _ROSA)).fetchall()]
+                    except sqlite3.OperationalError as exc:
+                        if "interrupt" not in str(exc).lower():
+                            raise
+                vicine = set(ids)
+                if len(ids) < limite:
+                    ids += [r[0] for r in conn.execute(
+                        "SELECT rowid FROM sentenze_fts WHERE sentenze_fts MATCH ? ORDER BY rowid DESC LIMIT ?",
+                        (domanda, _ROSA)).fetchall() if r[0] not in vicine]
             righe = conn.execute(f"SELECT {_COLONNE} FROM sentenze s WHERE s.id IN ({','.join('?' for _ in ids)})",
                                  ids).fetchall() if ids else []
         voci = [dict(r) for r in righe]
+        vicine = locals().get("vicine") or set()
         for voce in voci:
-            voce["_pertinenza"] = _pertinenza(voce, d.parole)
+            voce["_pertinenza"] = _pertinenza(voce, d.parole) + (4 if voce["id"] in vicine else 0)
         voci.sort(key=lambda v: (-v["_pertinenza"], -int(str(v.get("anno_sentenza") or 0)[:4] or 0)))
         voci = voci[:limite]
         try:
@@ -152,7 +171,8 @@ def _completa(conn: sqlite3.Connection, voci: list[dict], parole: list[str], *,
     Per un articolo cercato (``citazione``) il brano è il passo che cita l'articolo, ovunque sia nel testo (anche a
     30.000 caratteri dall'inizio): l'intestazione con parti, difensori e domicili non dice nulla all'avvocato.
     """
-    lunghezza = _TESTO_CITAZIONE if citazione is not None else 8000
+    # Il passo con le parole cercate può essere lontano dall'intestazione: si legge fino a 60.000 caratteri.
+    lunghezza = _TESTO_CITAZIONE if citazione is not None else _TESTO_PAROLE
     for voce in voci:
         sintesi = " ".join(str(voce.get(k) or "") for k in ("massima_ufficiale", "principio_sintetico"))
         # Con un articolo cercato si legge il testo anche se c'è la massima, quando la massima non lo cita.
@@ -171,6 +191,7 @@ def _completa(conn: sqlite3.Connection, voci: list[dict], parole: list[str], *,
                 voce["brano_testo"] = brano
 
 
+_TESTO_PAROLE = 60_000
 _TESTO_CITAZIONE = 200_000  # caratteri letti per trovare la citazione: le sentenze più lunghe dell'archivio ci stanno
 # Inizio della motivazione nelle sentenze e ordinanze (Cassazione, merito): da qui, se manca la citazione.
 _MOTIVAZIONE = re.compile(r"(?:FATTI DI CAUSA|SVOLGIMENTO DEL PROCESSO|RAGIONI DELLA DECISIONE|MOTIVI DELLA DECISIONE|"
@@ -220,13 +241,36 @@ def _brano_testo(testo: str, parole: list[str], lunghezza: int = 420, *,
             spazio = pulito.find(" ", max(0, m.start() - 120), m.start())
             inizio = spazio + 1 if spazio >= 0 else max(0, m.start() - 120)
     else:
-        posizioni = [basso.find(p) for p in parole if basso.find(p) >= 0]
-        if posizioni:
-            inizio = max(0, min(posizioni) - 120)
-        elif citazione is not None or not parole:
-            motivazione = _MOTIVAZIONE.search(pulito)
+        motivazione = _MOTIVAZIONE.search(pulito)
+        posizione = _passo_con_le_parole(basso, parole, motivazione.start() if motivazione else 0)
+        if posizione >= 0:
+            # Dall'inizio della frase (al più 160 caratteri prima), mai a metà di una parola.
+            fini = list(_FINE_FRASE.finditer(pulito, max(0, posizione - 160), posizione))
+            if fini:
+                inizio = fini[-1].end()
+            else:
+                spazio = pulito.find(" ", max(0, posizione - 120), posizione)
+                inizio = spazio + 1 if spazio >= 0 else max(0, posizione - 120)
+        else:
+            # Senza le parole nel testo letto: dalla motivazione, non dall'intestazione con parti e difensori.
             inizio = motivazione.start() if motivazione else 0
     return ("…" if inizio else "") + pulito[inizio:inizio + lunghezza] + ("…" if len(pulito) > inizio + lunghezza else "")
+
+
+def _passo_con_le_parole(basso: str, parole: list[str], motivazione: int) -> int:
+    """Dove mostrare il brano: il punto in cui compaiono più parole cercate a breve distanza (200 caratteri),
+    preferendo la motivazione all'intestazione (dove le parole compaiono spesso nei nomi delle parti); -1 se assenti."""
+    parole = [p for p in parole if len(p) > 2] or parole
+    occorrenze = sorted((m.start(), p) for p in parole for m in re.finditer(re.escape(p), basso))
+    if not occorrenze:
+        return -1
+    migliore, punti_migliori = -1, -1
+    for posizione, _parola in occorrenze[:400]:
+        vicine = {p for q, p in occorrenze if posizione <= q <= posizione + 200}
+        punti = len(vicine) * 2 + (1 if posizione >= motivazione else 0)
+        if punti > punti_migliori:
+            migliore, punti_migliori = posizione, punti
+    return migliore
 
 
 def interrogazioni_articolo(d: Domanda) -> list[str]:
@@ -264,6 +308,10 @@ def _estremi(voce: dict, corte: str) -> str:
         numero = numero[4:].lstrip("0")
     numero = numero.lstrip("0") or numero  # SentenzeWeb: «00080» → «80», come nella citazione
     nome = {"cassazione": "Cass.", "consulta": "Corte cost."}.get(corte, organo or "Sentenza")
+    if re.fullmatch(r"[CTF]-\d+/\d{2}(?:\s*P)?", numero):
+        # Corte di giustizia e Tribunale UE: il numero è quello della causa, l'anno della decisione va a parte
+        # («Corte di giustizia dell'Unione europea, sentenza 2025, causa C-143/23»).
+        return ", ".join([nome, f"{tipo or 'sentenza'} {anno}".strip(), f"causa {numero}"])
     pezzi = [nome]
     if sezione and corte == "cassazione":
         pezzi.append(f"sez. {sezione}" if not sezione.lower().startswith("sez") else sezione)
@@ -301,8 +349,11 @@ def risultato_da_riga(voce: dict, *, nome_fonte: str) -> Risultato:
     )
 
 
-def risultato_ga(voce: dict) -> Risultato:
-    """Testo archiviato della giustizia amministrativa (``pct.giustizia_amministrativa_testi``)."""
+def risultato_ga(voce: dict, parole: list[str] | None = None) -> Risultato:
+    """Testo archiviato della giustizia amministrativa (``pct.giustizia_amministrativa_testi``).
+
+    Con le parole della domanda: la decisione il cui oggetto non ne nomina nessuna («cedolare secca» → «permesso di
+    soggiorno») va dietro le pronunce che ne trattano, senza sparire (il testo integrale le contiene)."""
     numero, anno = str(voce.get("numero") or ""), str(voce.get("anno") or "")
     breve = numero[4:].lstrip("0") if len(numero) == 9 and numero.startswith(anno) else numero
     sede = str(voce.get("nome_sede") or "Giustizia amministrativa")
@@ -316,7 +367,8 @@ def risultato_ga(voce: dict) -> Risultato:
         titolo=f"{sede}, {str(voce.get('tipo') or 'sentenza').lower()} n. {breve}/{anno}", estremi=sede,
         data=data_italiana(voce.get("pubblicato_il")), anno=anno, corte="amministrativa",
         brano=oggetto[:600].capitalize(), link=lettore, link_ufficiale=str(voce.get("url") or ""),
-        fonti=[Fonte("Giustizia amministrativa — testi archiviati", str(voce.get("url") or ""))], punteggio=3.0)
+        fonti=[Fonte("Giustizia amministrativa — testi archiviati", str(voce.get("url") or ""))],
+        punteggio=3.0 if not parole or any(p in normalizza(oggetto) for p in parole) else 0.1)
 
 
 def risultato_openga(riga: dict) -> Risultato:
@@ -392,7 +444,7 @@ def cerca_sentenze(d: Domanda, *, archivi: list[tuple[str, Path]], scadenza: flo
 
         if ga is not None:
             lavori["Testi della giustizia amministrativa"] = lambda: (
-                [x for x in (risultato_ga(r) for r in ga()) if pertinente(x)], 0)
+                [x for x in (risultato_ga(r, d.parole) for r in ga()) if pertinente(x)], 0)
         if openga is not None:
             lavori["Catalogo OpenGA della giustizia amministrativa"] = lambda: (
                 [x for x in (risultato_openga(r) for r in openga()) if pertinente(x)], 0)

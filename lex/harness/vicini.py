@@ -1,0 +1,152 @@
+"""Riconoscimento dello strumento per vicini più prossimi (variante F): embeddinggemma e voto pesato sugli esempi.
+
+L'indice contiene gli esempi etichettati del classificatore (regole.jsonl + materie.jsonl: testo, regola, lato), già
+filtrati dai nomi dello studio e dai banchi del valutatore; si costruisce con
+~/iusentra-controlli/lex/classificatore/vicini/costruisci_indice.py e si indica con LEX_VICINI_INDICE (cartella con
+vettori.npy ed etichette.json). Senza indice, o senza risposta dal servizio di embedding entro LEX_VICINI_TIMEOUT
+(predefinito 2 s), la variante non risponde e decidono le regole. Non può inventare: propone solo regole degli esempi.
+
+Voto: i K vicini più simili (coseno) votano con peso sim**P; la confidenza è la quota del voto della prima regola, ma
+vale zero se il vicino migliore è sotto SOGLIA_SIMILITUDINE (domanda lontana da ogni esempio). I negativi degli esempi
+(domande vaghe o fuori materia) votano per «nessuna regola». Taratura sulla validazione del classificatore (934 frasi,
+indice dei soli esempi di addestramento, 25/11): K=12, P=8; prima regola esatta 67,6%, giusta fra le prime tre 84,9%;
+con confidenza da 0,5 in su (35% delle domande) esatta all'87,8%.
+"""
+from __future__ import annotations
+
+import json
+import logging
+import os
+import urllib.request
+
+from collections import defaultdict
+from dataclasses import dataclass
+from functools import lru_cache
+from pathlib import Path
+
+_log = logging.getLogger(__name__)
+
+PREFISSO = "task: sentence similarity | query: "
+K = int(os.environ.get("LEX_VICINI_K", "12"))
+P = float(os.environ.get("LEX_VICINI_POTENZA", "8"))
+SOGLIA_SIMILITUDINE = float(os.environ.get("LEX_VICINI_SOGLIA_SIM", "0.55"))
+SOGLIA_ALTA = float(os.environ.get("LEX_VICINI_SOGLIA", "0.50"))
+from .attesa import EMBEDDING as _SERVIZIO  # noqa: E402  (avvio a freddo, ritardi e pausa del servizio di embedding)
+
+
+@dataclass(frozen=True)
+class EsitoVicini:
+    regola: str | None
+    lato: str | None
+    confidenza: float
+    candidati: tuple[str, ...]           # le regole successive per voto (id esistenti), in ordine
+    similitudine: float                  # coseno del vicino migliore
+    quote: tuple[float, ...] = ()        # quota del voto di ogni candidato, nello stesso ordine dei candidati
+    senza_regola: float = 0.0            # quota del voto degli esempi negativi (domande vaghe o fuori materia)
+
+    @property
+    def alta(self) -> bool:
+        return self.regola is not None and self.confidenza >= SOGLIA_ALTA
+
+
+def url() -> str:
+    return (os.environ.get("LEX_VICINI_URL") or os.environ.get("LEX_EMBED_URL") or "http://127.0.0.1:11434").rstrip("/")
+
+
+def embed(testi: list[str], timeout: float = 30.0):
+    import numpy as np
+
+    vettori = []
+    for i in range(0, len(testi), 32):
+        corpo = {"model": os.environ.get("LEX_VICINI_MODELLO", "embeddinggemma:300m"),
+                 "input": [PREFISSO + t.strip() for t in testi[i:i + 32]]}
+        req = urllib.request.Request(url() + "/api/embed", data=json.dumps(corpo).encode("utf-8"),
+                                     headers={"Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            vettori += json.loads(r.read())["embeddings"]
+    m = np.asarray(vettori, dtype=np.float32)
+    return m / np.maximum(np.linalg.norm(m, axis=1, keepdims=True), 1e-9)
+
+
+@lru_cache(maxsize=2)
+def _indice(cartella: str):
+    import numpy as np
+
+    c = Path(cartella)
+    vettori = np.load(c / "vettori.npy").astype(np.float32)
+    etichette = json.loads((c / "etichette.json").read_text(encoding="utf-8"))
+    return vettori, etichette["regole"], etichette["lati"]
+
+
+# Dove si cerca l'indice se LEX_VICINI_INDICE non è indicata: nel codice (se viene distribuito con l'applicazione), nei
+# dati dell'applicazione. Il primo che esiste vale; nessuno: la variante non risponde (sole regole).
+CARTELLE_PREDEFINITE = (Path(__file__).parent / "dati" / "indice_vicini", Path("/data/lex/indice_vicini"))
+
+
+def cartella_indice() -> str:
+    """La cartella dell'indice: LEX_VICINI_INDICE (anche vuota o «0» per spegnere), altrimenti la prima predefinita che c'è."""
+    indicata = os.environ.get("LEX_VICINI_INDICE")
+    if indicata is not None:
+        c = indicata.strip()
+        return c if c not in ("", "0") and (Path(c) / "vettori.npy").is_file() else ""
+    return next((str(c) for c in CARTELLE_PREDEFINITE if (c / "vettori.npy").is_file()), "")
+
+
+def attivo() -> bool:
+    return bool(cartella_indice())
+
+
+def vota(vettore, vettori, regole, lati, validi: frozenset[str] | None = None) -> EsitoVicini:
+    import numpy as np
+
+    sim = vettori @ vettore
+    k = min(K, len(sim))
+    migliori = np.argpartition(-sim, k - 1)[:k]
+    voti: dict[str | None, float] = defaultdict(float)
+    for i in migliori:
+        r = regole[i]
+        if validi is not None and r is not None and r not in validi:
+            continue
+        voti[r] += max(float(sim[i]), 0.0) ** P
+    if not voti:
+        return EsitoVicini(None, None, 0.0, (), float(sim.max()))
+    ordine = sorted(voti.items(), key=lambda kv: -kv[1])
+    totale = sum(voti.values()) or 1.0
+    primo, peso = ordine[0]
+    massimo = float(sim[migliori].max())
+    conf = peso / totale if massimo >= SOGLIA_SIMILITUDINE else 0.0
+    altri = [(r, p) for r, p in ordine if r is not None and r != primo][:4]
+    return EsitoVicini(primo, lati.get(primo) if primo else None, round(conf, 3), tuple(r for r, _ in altri), round(massimo, 3),
+                       tuple(round(p / totale, 3) for _, p in altri), round(voti.get(None, 0.0) / totale, 3))
+
+
+@lru_cache(maxsize=512)
+def _riconosci(testo: str, cartella: str, timeout: float) -> EsitoVicini | None:
+    from .classificatore import _id_validi
+
+    try:
+        vettori, regole, lati = _indice(cartella)
+        v = embed([testo], timeout=_SERVIZIO.limite(timeout))[0]
+    except (OSError, ValueError, KeyError) as exc:
+        _SERVIZIO.fallita(exc)
+        _log.info("vicini più prossimi non disponibili (%s): restano le sole regole", exc)
+        return None
+    _SERVIZIO.riuscita()
+    return vota(v, vettori, regole, lati, _id_validi())
+
+
+def riconosci(testo: str) -> EsitoVicini | None:
+    """L'esito dei vicini più prossimi, o None se l'indice o il servizio di embedding non ci sono."""
+    if not attivo() or not testo or not testo.strip() or _SERVIZIO.in_pausa():
+        return None
+    esito = _riconosci(testo.strip(), cartella_indice(),
+                       float(os.environ.get("LEX_VICINI_TIMEOUT", "2")))
+    if esito is None:
+        _riconosci.cache_clear()
+    return esito
+
+
+def azzera() -> None:
+    _SERVIZIO.azzera()
+    _riconosci.cache_clear()
+    _indice.cache_clear()

@@ -195,3 +195,49 @@ def test_rettifica_stesso_id_riscontra_numero_e_testo_archiviato(tmp_path):
     assert len(archived)==1
     assert archived[0]['rettifica_corrente']['text']==old['text']+' Rettifica documentata.'
     assert archived[0]['utilizzabile_come_fonte_corrente'] is False
+
+
+def test_stesso_atto_e_stesso_testo_in_due_collezioni_apre_l_edizione_piu_recente(tmp_path):
+    """Legge 604/1966 nella biblioteca: edizione della Gazzetta e dell'atto con testo identico (verifica 30/11/2026)."""
+    db = _biblioteca(tmp_path)
+    with sqlite3.connect(db) as c:
+        columns_d = [r[1] for r in c.execute('PRAGMA table_info(normative_documents)')]
+        doc = dict(zip(columns_d, c.execute("SELECT * FROM normative_documents WHERE collection_name LIKE '%codice_procedura_civile'").fetchone()))
+        vecchio = doc.pop('id')
+        doc['collection_name'] = doc['collection_name'] + '_gu'
+        doc['imported_at'] = '2026-11-10 00:00:00'
+        if 'redazione_id' in doc:
+            doc['redazione_id'] = '2026-11-10'
+        for chiave in ('xml_sha256', 'xml_entry', 'zip_path'):
+            if doc.get(chiave):
+                doc[chiave] = str(doc[chiave]) + '-gu'
+        cur = c.execute('INSERT INTO normative_documents (' + ','.join(doc) + ') VALUES (' + ','.join('?' for _ in doc) + ')', list(doc.values()))
+        columns_a = [r[1] for r in c.execute('PRAGMA table_info(normative_articles)')]
+        for row in c.execute('SELECT * FROM normative_articles WHERE document_id=?', (vecchio,)).fetchall():
+            data = dict(zip(columns_a, row)); data.pop('id'); data['document_id'] = cur.lastrowid; data['article_key'] += '-gu'
+            c.execute('INSERT INTO normative_articles (' + ','.join(data) + ') VALUES (' + ','.join('?' for _ in data) + ')', list(data.values()))
+    r = risolvi(db, articolo='196', url='https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art196')
+    assert 'Testo vigente 196' in r['text']
+
+
+def test_testi_diversi_vale_la_collezione_propria_dell_atto(tmp_path):
+    """Legge 604/1966 nella biblioteca runtime (30/11/2026): la raccolta della Gazzetta e la collezione dell'atto con le
+    note di vigenza hanno testi diversi; si apre la collezione propria («rd_1443_1940» per il c.p.c. del test)."""
+    db = _biblioteca(tmp_path)
+    with sqlite3.connect(db) as c:
+        columns_d = [r[1] for r in c.execute('PRAGMA table_info(normative_documents)')]
+        doc = dict(zip(columns_d, c.execute("SELECT * FROM normative_documents WHERE collection_name LIKE '%codice_procedura_civile'").fetchone()))
+        vecchio = doc.pop('id')
+        doc['collection_name'] = 'Lex fonti: rd_1443_1940'
+        doc['imported_at'] = '2026-11-10 00:00:00'
+        for chiave in ('xml_sha256', 'xml_entry', 'zip_path'):
+            if doc.get(chiave):
+                doc[chiave] = str(doc[chiave]) + '-proprio'
+        cur = c.execute('INSERT INTO normative_documents (' + ','.join(doc) + ') VALUES (' + ','.join('?' for _ in doc) + ')', list(doc.values()))
+        columns_a = [r[1] for r in c.execute('PRAGMA table_info(normative_articles)')]
+        for row in c.execute('SELECT * FROM normative_articles WHERE document_id=?', (vecchio,)).fetchall():
+            data = dict(zip(columns_a, row)); data.pop('id'); data['document_id'] = cur.lastrowid; data['article_key'] += '-proprio'
+            data['article_text'] = 'Art. 196. [AVVISO: nota di vigenza] ' + str(data['article_text']).removeprefix('Art. 196. ')
+            c.execute('INSERT INTO normative_articles (' + ','.join(data) + ') VALUES (' + ','.join('?' for _ in data) + ')', list(data.values()))
+    r = risolvi(db, articolo='196', url='https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art196')
+    assert r.get('act_key') == 'rd_1443_1940' and 'AVVISO' in r['text']

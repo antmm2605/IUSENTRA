@@ -43,6 +43,14 @@ def payload_harness(domanda: str, *, risposta_certa: Callable[[str], str] | None
         return None
     if not c.per_harness and not (fascicolo_id and _domanda_sul_fascicolo(domanda)):
         return None
+    if risposta_certa is not None and not fascicolo_id and c.tipo in {"termine", "calcolo", "parere"}:
+        from lex.calcoli_certi import nuovo_calcolo_richiesto
+
+        if nuovo_calcolo_richiesto(domanda):
+            risposta = risposta_certa(domanda)
+            if risposta:
+                return _payload(domanda, risposta, 0.9,
+                                "Calcolo tramite gli Strumenti legali di IUSENTRA.", [], "motori_certi")
     try:
         esito = rispondi(domanda, comprensione=c)
     except Exception as exc:
@@ -75,7 +83,12 @@ def payload_harness(domanda: str, *, risposta_certa: Callable[[str], str] | None
             testo += "\n\n" + _NOTA_LAVORO
         return _payload(domanda, testo, 0.9, "Calcolo e testo dai motori certi di IUSENTRA (termini, archivio Normattiva).",
                         [], "motori_certi")
-    if esito.regola in {"chiarimento_strumento", "fuori_materia"} and dal_fascicolo is None and not c.racconto:
+    # Non quando a chiedere è la modalità S (vicini, gemelli, disaccordo, lato, segnale forte mancante, domanda vaga):
+    # lì la domanda di precisazione è voluta, e una rubrica trovata per somiglianza di parole non la sostituisce (una
+    # delibera condominiale non è l'art. 1109 c.c. della comunione). Resta solo per il ripiego sulle sole regole.
+    fonte = str((esito.registro.get("riconoscimento") or {}).get("fonte") or "")
+    dai_vicini = bool(fonte) and fonte != "regole"
+    if esito.regola in {"chiarimento_strumento", "fuori_materia"} and not dai_vicini and dal_fascicolo is None and not c.racconto:
         # Domanda di diritto senza fatti: se la rubrica ufficiale trova la norma, la norma vigente vale più di una scelta.
         da_rubrica = _risposta_da_rubrica(domanda, c)
         if da_rubrica is not None:

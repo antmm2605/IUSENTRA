@@ -62,12 +62,36 @@ def testo_chiarimento_lato(scelte: list[str]) -> str:
             f"2. {scelte[1]}")
 
 
-def testo_chiarimento_strumento(scelte: list[str], nomi: list[str]) -> str:
+def testo_chiarimento_strumento(scelte: list[str], nomi: list[str], motivo: str = "", nota: str = "") -> str:
+    """``nota``: una riga in più che vale comunque scelga l'avvocato (per esempio la querela e il suo termine)."""
     righe = "\n".join(f"{k}. {s}" for k, s in enumerate(scelte, 1))
+    perche = (f"\n- Perché lo chiedo: {motivo[0].upper()}{motivo[1:].rstrip('.')}. Sono strumenti diversi: sbagliare "
+              "significa sbagliare termine, giudice o parte.") if motivo else ""
     return ("**Serve una precisazione**\n"
             "- Dai fatti descritti non riconosco con certezza lo strumento. I più vicini sono: " + "; ".join(nomi) + ". "
-            "Scegli quello che ti serve: rispondo con le norme vigenti di quello strumento.\n\n"
+            "Scegli quello che ti serve: rispondo con le norme vigenti di quello strumento." + perche
+            + (("\n" + nota) if nota else "") + "\n\n"
             "**Scegli una delle domande e rimandala**\n" + righe)
+
+
+def testo_chiedi_fatti() -> str:
+    return ("**Servono i fatti**\n"
+            "- La domanda è troppo generica per scegliere lo strumento giusto, e non voglio indovinare. Indicami:\n"
+            "  1. chi assisti (chi agisce o chi subisce: creditore o debitore, lavoratore o datore, locatore o conduttore…);\n"
+            "  2. che cosa è successo o quale atto è arrivato, con la data (notifica, comunicazione, scadenza);\n"
+            "  3. che cosa vuoi ottenere (agire, difenderti, impugnare, sapere un termine).\n"
+            "- Con questi dati rispondo con le norme vigenti dello strumento che serve.")
+
+
+def testo_di_che_si_tratta(materie: list[str]) -> str:
+    """Domanda vaga: prima dei fatti Lex chiede la materia, elencando quelle possibili."""
+    return ("**Di che cosa si tratta?**\n"
+            "- La domanda è troppo generica per scegliere lo strumento giusto, e non voglio indovinare: giudice, termine e "
+            "rimedio cambiano da una materia all'altra. Può riguardare:\n"
+            + "\n".join(f"  {k}. {m};" for k, m in enumerate(materie, 1)) + "\n"
+            "  oppure un'altra materia: indicala tu.\n"
+            "- Rimanda la domanda con la materia e i fatti essenziali: chi assisti (chi agisce o chi subisce), che cosa è "
+            "successo o quale atto è arrivato e in che data, che cosa vuoi ottenere.")
 
 
 def testo_fuori_materia() -> str:

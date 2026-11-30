@@ -23,6 +23,8 @@ export type GazzettaAtto = {
   officialUrl: string
   /** Il testo completo dell'atto è salvato nell'archivio e si legge nella pagina. */
   hasText?: boolean
+  /** Serie Unione europea: il testo ufficiale è su EUR-Lex (la Gazzetta non lo pubblica). */
+  eurlexUrl?: string
   /** Falso per gli atti che non interessano uno studio legale (farmaci, cooperative, nomine, concorsi, bandi…). */
   ofInterest?: boolean
   /** La categoria del criterio che ha deciso, in parole. */
@@ -38,6 +40,7 @@ export type GazzettaInteresse = {
   usefulActs: number
   otherActs: number
   usefulTexts: number
+  usefulEurlexTexts?: number
   otherTexts: number
   criteria: { included: string[]; excluded: string[] }
 }
@@ -50,6 +53,8 @@ export type GazzettaTesto = {
   heading: string
   text: string
   textUrl: string
+  eurlexUrl?: string
+  celex?: string
   articles: number
   readAt: string
   /** «Gazzetta Ufficiale, vista «originario»» oppure «Normattiva, testo originario (codice redazionale …)». */

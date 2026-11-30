@@ -47,7 +47,30 @@ class Risultato:
         dati = asdict(self)
         dati["fonti"] = [asdict(f) for f in self.fonti]
         dati["brano"] = senza_codici_fiscali(dati["brano"])
+        if self.tipo != "norme":
+            # Il testo degli articoli arriva già nella lettura preparata di «Codici e leggi», uguale a quello di Lex.
+            dati["brano"] = leggibile(dati["brano"])
+        dati["titolo"] = leggibile(_SEGNI_MODIFICA.sub("", dati["titolo"]))
+        dati["estremi"] = leggibile(dati["estremi"])
         return dati
+
+
+# Segni di Normattiva per le parti modificate («((Diritto del minore ad una famiglia))»): nei titoli non servono.
+_SEGNI_MODIFICA = re.compile(r"\(\(\s*|\s*\)\)")
+# Parole attaccate nei testi estratti da SentenzeWeb e dalla Gazzetta: «dalConsigliere», «Farolfi.Numero».
+_ATTACCATE = re.compile(r"(?<=[a-zàèéìòù]{2})(?=[A-Z][a-zàèéìòù]{2,})")
+_PUNTO_ATTACCATO = re.compile(r"(?<=[a-zàèéìòù]{3}[.;:])(?=[A-Z][a-zàèéìòù]{2,})")
+
+
+def leggibile(testo: str) -> str:
+    """Testo pronto da leggere: accenti al posto degli apostrofi di Normattiva («modalita'» → «modalità»), uno spazio
+    fra le parole attaccate dall'estrazione («dalConsigliere» → «dal Consigliere»). Le parole non cambiano."""
+    if not testo:
+        return testo
+    from lex.normativa.presentazione_articolo import _accenti
+
+    testo = _PUNTO_ATTACCATO.sub(" ", _ATTACCATE.sub(" ", str(testo)))
+    return _accenti(testo)
 
 
 # Codice fiscale delle persone fisiche (DM 23/12/1976; omocodia: cifre sostituite da L M N P Q R S T U V), con

@@ -61,6 +61,18 @@ def _fonte_uguale(url, record):
     return a.scheme == "https" and not a.username and not a.password and (a.hostname, a.path, a.query) == (b.hostname, b.path, b.query)
 
 
+_TIPI_CHIAVE = {"legge": "legge", "decreto.legislativo": "dlgs", "decreto.del.presidente.della.repubblica": "dpr",
+                "decreto.legge": "dl", "regio.decreto": "rd", "legge.costituzionale": "lcost"}
+
+
+def _chiave_atto(urn):
+    """La chiave della biblioteca per l'atto dell'URN («urn:nir:stato:legge:1966-07-15;604» → «legge_604_1966»)."""
+    m = re.match(r"urn:nir:[^:]+:([a-z.]+):(\d{4})(?:-\d{2}-\d{2})?;(\d+)", _base_urn(urn or ""))
+    if not m or m[1] not in _TIPI_CHIAVE:
+        return ""
+    return f"{_TIPI_CHIAVE[m[1]]}_{m[3]}_{m[2]}"
+
+
 def risolvi(db, *, ident=0, atto="", articolo="", url="", sha=""):
     if len(str(url)) > 4000 or len(str(atto)) > 100:
         raise ValueError("Riferimento della fonte non valido.")
@@ -115,10 +127,19 @@ def risolvi(db, *, ident=0, atto="", articolo="", url="", sha=""):
         if sha and rows:
             raise ArticoloCambiato("Il testo è cambiato rispetto alla selezione: ricarica il modello prima di leggerlo o approvarlo.")
         raise LookupError("Articolo non presente nella biblioteca con questo riferimento: nessun altro testo è stato sostituito.")
-    import json
-    if len({(r['urn'], r['sha256'], r['updated_at'],json.dumps(r.get('source_provenance') or {},sort_keys=True,ensure_ascii=False)) for r in trovati}) != 1:
-        raise ArticoloCambiato("Il riferimento corrisponde a più testi distinti. Seleziona l'articolo preciso da Codici e leggi.")
-    item = trovati[0]
+    # Lo stesso atto (URN) con lo stesso testo (SHA-256) in più collezioni della biblioteca, per esempio l'edizione
+    # della Gazzetta e quella dell'atto acquisite in date diverse, è un solo articolo: si apre l'edizione aggiornata
+    # più di recente. Testi diversi restano distinti e non si sceglie fra loro.
+    # Se lo stesso atto compare anche in collezioni di altra provenienza (per esempio la raccolta della Gazzetta
+    # «gu_<data>_<codice>»), vale la collezione propria dell'atto, quella con la chiave della biblioteca dedotta
+    # dall'URN («legge_604_1966»): è l'edizione su cui la biblioteca applica le note di vigenza.
+    if len({(r['urn'], r['sha256']) for r in trovati}) != 1:
+        propri = [r for r in trovati if r.get('act_key') and r.get('act_key') == _chiave_atto(r.get('urn', ''))]
+        if len({r['sha256'] for r in propri}) == 1 and len({r['urn'] for r in trovati}) == 1:
+            trovati = propri
+        else:
+            raise ArticoloCambiato("Il riferimento corrisponde a più testi distinti. Seleziona l'articolo preciso da Codici e leggi.")
+    item = max(trovati, key=lambda r: (str(r.get('updated_at') or ''), r.get('id') or 0))
     if item.get('only_heading') or not item.get('text', '').strip():
         raise LookupError("La biblioteca contiene solo l'intestazione: il testo integrale non è disponibile.")
     item['article_url'] = '' if item.get('archived_import') else destinazione_ufficiale(item)

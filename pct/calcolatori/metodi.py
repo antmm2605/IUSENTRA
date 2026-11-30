@@ -87,6 +87,13 @@ TOOL_METHODS = {
     "regime_forfettario": "calcola_regime_forfettario",
     "fattura_agente": "calcola_fattura_agente",
     "prestazione_occasionale": "calcola_prestazione_occasionale",
+    "impugnazione_licenziamento": "calcola_impugnazione_licenziamento",
+    "revoca_dimissioni": "calcola_revoca_dimissioni",
+    "deposito_ricorso_cassazione": "calcola_deposito_ricorso_cassazione",
+    "controricorso_cassazione": "calcola_controricorso_cassazione",
+    "garanzia_vizi_vendita": "calcola_garanzia_vizi_vendita",
+    "indennita_occupazione": "calcola_indennita_occupazione",
+    "revocatoria_ordinaria": "calcola_revocatoria_ordinaria",
 }
 
 

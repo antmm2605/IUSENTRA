@@ -121,3 +121,29 @@ def test_lex_calcola_il_credito_di_valore_con_gli_interessi_compensativi():
     )
     assert esito is not None and esito.tipo == "calcolatore:maggior_danno"
     assert "€ 10.130,00" in esito.testo and "1224" in esito.testo
+
+
+def test_lex_calcola_la_revoca_delle_dimissioni_dalla_domanda():
+    from lex.risposte_certe import risposta_certa
+
+    esito = risposta_certa("Calcola il termine per revocare le dimissioni telematiche trasmesse il 16/11/2026.")
+    assert esito is not None
+    assert esito.tipo == "calcolatore:revoca_dimissioni"
+    assert "23/11/2026" in esito.testo
+
+
+def test_lex_distingue_deposito_del_ricorso_e_impugnazione():
+    from lex.risposte_certe import risposta_certa
+
+    esito = risposta_certa("Entro quando deposito il ricorso per cassazione notificato il 05/11/2026?")
+    assert esito is not None
+    assert esito.tipo == "calcolatore:deposito_ricorso_cassazione"
+    assert "25/11/2026" in esito.testo
+
+
+def test_lex_chiarisce_il_regime_della_garanzia():
+    from lex.risposte_certe import risposta_certa
+
+    esito = risposta_certa("Calcola la decadenza dell'azione di garanzia per vizi, consegna il 10/03/2026.")
+    assert esito is not None
+    assert esito.tipo == "calcolatore_dati_mancanti:garanzia_vizi_vendita"

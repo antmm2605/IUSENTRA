@@ -18,13 +18,14 @@ type SaggioLegale = { misura: string; dal: string; al: string; decreto: string; 
 type Pronuncia = { estremi: string; archivio: string; url?: string; massima?: string }
 type Sentenze = { citazione: string; fonte: string; stato: string; errori: string[]; pronunce: Pronuncia[]; avvertenza: string }
 /** Vigente oggi e abrogato da una data futura (lex/normativa/abrogazioni_differite.py). */
+type RefusoFonte = { comma: string; stampato: string; lettura: string; nota: string }
 type VigenzaNelTempo = { stato: 'vigente_fino_al' | 'abrogato'; testo: string; dal: string; fino_al: string; decorrenza: string; url: string }
 /** Parole vigenti prese dalle note di aggiornamento di Normattiva (lex/normativa/note_vigenti.py); data_atto già in gg/mm/aaaa. */
 type ModificaNota = { nota: string; atto: string; data_atto: string; tipo: string; stampate: string; vigenti: string; nel_testo_stampato?: boolean }
 type AggiornamentoNote = { etichetta: string; modifiche: ModificaNota[]; avvisi: { nota: string; testo: string }[] }
 /** «note»: le note di aggiornamento richiamate nel comma; il richiamo «(294)» è tolto dal testo e resta come rimando. */
 type Comma = { numero: string; testo: string; note?: string[] }
-type FullArticle = Article & { note_elenco?: { numero: string; testo: string }[]; note_richiamate?: string[]; commi?: Comma[]; commi_stampati?: Comma[]; intestazione_lettura_stampata?: string; text_lettura_stampato?: string; aggiornamento_note?: AggiornamentoNote | null; intestazione_lettura?: string; text_lettura?: string; note_aggiornamento?: string; saggio_legale_vigente?: SaggioLegale | null; text: string; act_label: string; updated_at: string; source_url: string; source_label?: string; only_heading?: boolean; consolidated_at?: string; text_quality?: string; source_requested_at?: string; version_date_scope?: string; verified_as_of?: string; temporal_evidence?: { data: string; nota: string }; vigenza_nel_tempo?: VigenzaNelTempo | null }
+type FullArticle = Article & { note_elenco?: { numero: string; testo: string }[]; note_richiamate?: string[]; commi?: Comma[]; commi_stampati?: Comma[]; intestazione_lettura_stampata?: string; text_lettura_stampato?: string; aggiornamento_note?: AggiornamentoNote | null; intestazione_lettura?: string; text_lettura?: string; note_aggiornamento?: string; saggio_legale_vigente?: SaggioLegale | null; text: string; act_label: string; updated_at: string; source_url: string; source_label?: string; only_heading?: boolean; consolidated_at?: string; text_quality?: string; source_requested_at?: string; version_date_scope?: string; verified_as_of?: string; temporal_evidence?: { data: string; nota: string }; vigenza_nel_tempo?: VigenzaNelTempo | null; refusi_fonte?: RefusoFonte[] }
 type Riscontro = { data: string; atti_richiesti: number; atti_esaminati?: number; atti_con_testo_verificato: number }
 type Vista = 'vigenti' | 'storico'
 type Results = { items: Article[]; total: number; act_id?: number; total_oltre?: boolean; avviso?: string }
@@ -86,6 +87,17 @@ export function CodiciLeggiPage() {
     ensureJson<{ ok: boolean; items: Act[]; riscontro?: Riscontro }>(`${base}/atti?vista=${vista}`, { signal: controller.signal }).then(data => { setActs(data.items); setRiscontro(data.riscontro ?? null) }).catch(e => { if (!controller.signal.aborted) setError(e.status === 403 ? 'Non hai il permesso per consultare le fonti.' : e.message === 'Il catalogo delle fonti si sta aggiornando.' ? e.message : 'Archivio non disponibile. Riprova fra poco.') }).finally(() => { if (!controller.signal.aborted) setCatalogueBusy(false) })
     return () => controller.abort()
   }, [retry, vista])
+  // Articolo chiesto nell'indirizzo («Apri in Codici e leggi» dalla ricerca: …&article=213): si apre da solo.
+  // Una volta per ricerca: chiuso l'articolo, non si riapre.
+  const apertoDaIndirizzo = useRef('')
+  useEffect(() => {
+    const ricerca = JSON.stringify(filters)
+    if (busy || selectedId || !filters.article || apertoDaIndirizzo.current === ricerca) return
+    const chiave = (numero: string) => numero.toLowerCase().replace(/[\s.-]/g, '').replace('nonies', 'novies')
+    const esatto = results.items.find(a => chiave(a.number) === chiave(filters.article))
+    apertoDaIndirizzo.current = ricerca
+    if (esatto) setSelectedId(esatto.id)
+  }, [busy, results, filters]) // eslint-disable-line react-hooks/exhaustive-deps -- solo all'arrivo dei risultati
   useEffect(() => {
     const controller = new AbortController()
     setBusy(true); setError(''); setSelected(null); setSelectedId(0)
@@ -180,6 +192,7 @@ export function CodiciLeggiPage() {
               <strong>{selected.vigenza_nel_tempo.testo}</strong>
               <p>Fonte: {selected.vigenza_nel_tempo.decorrenza}.{selected.vigenza_nel_tempo.url ? <> <a href={selected.vigenza_nel_tempo.url} target="_blank" rel="noreferrer">Testo unico su Normattiva</a></> : null} Per un termine che scade dopo il {dateIt(selected.vigenza_nel_tempo.fino_al)} verifica la disposizione del testo unico.</p>
             </aside> : null}
+            {selected.refusi_fonte?.map(r => <aside key={`${r.comma}-${r.stampato}`} aria-label="Refuso della fonte ufficiale" className="iu-li-warning"><strong>Refuso nella fonte ufficiale</strong><p>{r.nota}</p></aside>)}
             {selected.saggio_legale_vigente ? <aside aria-label="Saggio degli interessi legali in vigore">
               <strong>Saggio legale in vigore: {selected.saggio_legale_vigente.misura} dal {selected.saggio_legale_vigente.dal} al {selected.saggio_legale_vigente.al}</strong>
               <p>{selected.saggio_legale_vigente.decreto}{selected.saggio_legale_vigente.gazzetta ? ` · ${selected.saggio_legale_vigente.gazzetta}` : ''}. Il 5 per cento del primo comma è la misura di legge, modificata ogni anno dal decreto del Ministro.</p>

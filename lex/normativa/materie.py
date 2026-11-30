@@ -327,6 +327,8 @@ def tipo(category: str, key: str, urn: str) -> str:
         return 'Codice'
     if key.startswith('reg_ue_'):
         return 'Regolamento UE'
+    if 'unione.europea:trattato' in (urn or ''):
+        return 'Trattato UE'
     if key.startswith('codice_deontologico') or (urn or '').startswith('urn:cnf:'):
         return 'Codice deontologico'
     return next((label for marker, label in _TIPI_URN if marker in (urn or '')), 'Altro atto')

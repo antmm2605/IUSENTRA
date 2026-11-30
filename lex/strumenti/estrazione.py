@@ -249,18 +249,27 @@ def numero_di_ruolo(testo: str) -> str:
 
 # Il rito della domanda, prima di scegliere un calcolatore di termini: un termine si calcola con le regole del suo rito.
 _RITI = (
-    ("penale", r"\bpenal\w*|imputat\w*|\breato\b|condann\w* penal|querel\w*|procura della repubblica|\bgip\b|\bgup\b|"
+    ("penale", r"\bpenal\w*|imputat\w*|\breato\b|condann\w* penal|querel\w*\b(?! di falso)|procura della repubblica|\bgip\b|\bgup\b|"
                r"bancarotta|\btruffa\b|\bfurto\b|\brapina\b|omicidio|estorsion\w*|peculato|corruzion\w*|spaccio|riciclaggio|"
                r"stalking|atti persecutori|maltrattament\w*|motivazione (?:riservata|contestuale)|544 c\.?p\.?p|"
-               r"decreto penale|riesame|415-?bis|indagat\w*|c\.p\.p\.|codice di procedura penale|patteggi\w*|rito abbreviato"),
+               r"decreto penale|riesame|415-?bis|indagat\w*|c\.p\.p\.|\bc\.?p\.?p\b|codice di procedura penale|patteggi\w*|rito abbreviato|"
+               r"condann\w* (?:per|a \d+ (?:anni|mesi) (?:per|di)) (?:lesion\w*|minacc\w*|diffamazion\w*|guida in stato|evasion\w*|"
+               r"ricettazion\w*|appropriazion\w*|falso|violenz\w*|danneggiament\w*|omission\w*|spaccio|furto|truffa|rapina)|"
+               r"\breclusion\w*|violenza sessuale|ricettazion\w*|lesioni (?:personali|colpose|aggravate)|guida in stato di (?:ebbrezza|alterazione)"),
     ("sanzioni", r"\bmulta\b|\bmulte\b|verbale (?:di|del|della) (?:contestazione|polizia|vigili|codice della strada)|"
                  r"codice della strada|autovelox|eccesso di velocita|sanzion\w* amministrativ\w*|ordinanza[- ]ingiunzione|"
-                 r"verbale .{0,20}(?:vigili|polizia (?:locale|municipale|stradale))|contravvenzione stradale|\bprefetto\b"),
+                 r"verbale .{0,20}(?:vigili|polizia (?:locale|municipale|stradale))|contravvenzione stradale|\bprefetto\b|"
+                 # «opposizione al verbale davanti al giudice di pace», «contravvenzione notificata»: la sanzione
+                 r"\bcontravvenzion\w*|\bverbal\w*\b(?! (?:di|dell'|della|del) (?:udienza|assemblea|conciliazione|accordo|mediazione|causa|separazione|"
+                 r"consegna|sopralluogo|inventario|pignoramento|sequestro|perquisizione|arresto|interrogatorio|sommarie))"
+                 r"(?=.{0,80}(?:giudice di pace|\bgdp\b|prefett\w*|oppo\w*|ricors\w*|notificat\w*|contestat\w*))"),
     ("condominio", r"condomin\w*|delibera (?:dell'|condominiale|assembleare)|assemblea (?:di )?condomin\w*|1137"),
-    ("tributario", r"tributari\w*|cartell\w* (?:esattorial\w*|di pagamento)|avviso di accertamento|corte di giustizia tributaria|"
+    ("tributario", r"tributari\w*|cartell\w* (?:esattorial\w*|di pagamento)|\bcartell[ae]\b(?! (?:clinic|medic))|avviso di accertamento|corte di giustizia tributaria|"
                    r"commissione tributaria|agenzia (?:delle )?entrate|\bfisco\b|\bimposta\b.{0,40}(?:accertament|ricorso)"),
-    ("amministrativo", r"\btar\b|t\.a\.r\.|consiglio di stato|giudice amministrativo|provvedimento amministrativo|"
-                       r"bando|gara d'appalto|\bgara\b|appalt\w*|permesso di costruire|silenzio[- ]rifiuto|pubblica amministrazione"),
+    ("amministrativo", r"\btar\b|t\.a\.r\.|\bc\.p\.a\.?|codice del processo amministrativo|consiglio di stato|giudice amministrativo|provvedimento amministrativo|"
+                       # l'appalto privato (artt. 1655 ss. c.c.: appaltatore, committente, vizi dell'opera) resta civile
+                       r"bando|gara d'appalto|\bgara\b|^(?!.*(?:appaltator\w*|committent\w*|vizi dell'opera|difformita|\b1655\b|\b1667\b|\b1669\b)).*\bappalt\w*|"
+                       r"permesso di costruire|silenzio[- ]rifiuto|pubblica amministrazione"),
     ("lavoro", r"giudice del lavoro|rito del lavoro|controversi\w* di lavoro|causa di lavoro|\blicenziament\w*|"
                r"datore di lavoro|lavorator\w*|\b409 c\.?p\.?c|previdenzial\w*|\binps\b"),
 )
@@ -453,17 +462,65 @@ def _scelta(testo: str, campo: dict[str, Any], *, all_inizio: bool = False) -> s
 
 
 # ------------------------------------------------------------------------------------------------ filtri facoltativi
+_FORMA_SOCIETARIA = r"srl|spa|sas|snc|s\.r\.l\.|s\.p\.a\.|s\.a\.s\.|s\.n\.c\.|onlus|scarl"
+_NOME_DI_PRATICA = rf"[A-Z][\w'’]+(?:\s+(?:[A-Z][\w'’]+|{_FORMA_SOCIETARIA}|\d{{1,4}}(?![/\d])))*"
+# Titoli di cortesia: non fanno parte del nome da cercare.
+_CORTESIA = r"(?:(?:sig\.ra|sigg\.|sig\.|signor[aei]?|signori|coniugi|fratelli|sorelle|dott\.ssa|dott\.|avv\.|cliente|clienti|assistit[oaie]|societ[aà]|ditta|famiglia)\s+)"
+# Parole che descrivono la pratica e servono a trovarla (stanno nel titolo del fascicolo): restano nel nome cercato.
+_DESCRIZIONE = (r"(?:(?:condominio|sfratto|sinistro|fallimento|eredit[aà]|successione|separazione|divorzio|eredi|ricorso|"
+                r"opposizione|recupero crediti|licenziamento|pignoramento)\s+(?:d(?:i|el(?:la|lo|l')?|ei|egli|elle)\s+)?)")
+_LEGAME = (r"(?:(?:intestat[oaie] a(?:l(?:la|lo|l')?)?|a nome d(?:i|el(?:la|lo|l')?)|a carico d(?:i|el(?:la|lo|l')?)|nei confronti d(?:i|el(?:la|lo|l')?)|"
+           r"relativ[oaie] a(?:l(?:la|lo|l')?)?|promoss[oa] da(?:l(?:la|lo|l')?)?|contro(?:\s+(?:il|la|lo|l'|i|gli|le))?|"
+           r"d(?:i|el(?:la|lo|l')?|ei|egli|elle))\s*)")
+_PAROLA_DI_PRATICA = (r"(?:[Pp]ratica|[Cc]ausa|[Ff]ascicolo|[Pp]rocediment[oi](?:\s+(?:penale|civile|esecutivo|monitorio))?|[Vv]ertenza|[Cc]ontenzioso|"
+                      r"[Dd]ossier|[Ii]ncartamento|[Gg]iudizio)")
+_CONTRO = r"(?:contro|c\.|vs\.?|/)"
+# Una parola con la maiuscola che non è un nome di parte (inizio di frase, atti, uffici).
+_NON_NOME = frozenset("""ricorso opposizione appello causa azione reclamo querela denuncia sentenza decreto atto posso come quando
+    quanto cosa devo voglio vorrei dimmi leggi apri il la lo le gli un una per nel nella entro se mi fammi tribunale corte giudice cassazione
+    tar inps inail agenzia comune prefetto ministero procura stato regione codice art legge termine termini precetto pignoramento domanda
+    istanza diffida citazione comparsa memoria nota verbale ordinanza cartella avviso multa""".split())
+_NON_NOME_MINUSCOLO = frozenset("""aperto aperta corrente e ed o per di del della dello dei che in con su da al alla telematico cartaceo
+    completo completa intero intera telematica cartacea penale civile nuovo nuova pendente chiuso chiusa archiviato archiviata attuale stesso stessa giusto
+    giusta relativo relativa precedente odierno odierna tutto tutta principale intestato intestata contro tributario tributaria
+    amministrativo amministrativa esecutivo esecutiva cautelare dove quando come quali quale""".split())
+
+
 def pratica_indicata(testo: str) -> str:
-    """La pratica nominata nella domanda: numero di ruolo («RG 1234/2025») o nome («pratica Castagnoli», «causa Castagnoli contro
-    Pianigiani», «fascicolo Alfa srl»). Vuoto se la domanda non ne nomina una: allora vale il fascicolo aperto, se c'è.
-    Se più pratiche corrispondono al nome, lo strumento chiede quale."""
+    """La pratica nominata nella domanda: numero di ruolo («RG 1234/2025»), numero dello studio («pratica n. 2024/118») o
+    nome («pratica Castagnoli», «causa Castagnoli contro Pianigiani», «fascicolo dei signori Verdi», «fascicolo intestato a
+    Luca Ferrari», «causa contro la Beta spa», «fascicolo dello sfratto Marchetti», «la Rossi/Bianchi», «atti di Rossi
+    contro Bianchi», «leggi il fascicolo rossi»). Vuoto se la domanda non ne nomina una: allora vale il fascicolo aperto, se
+    c'è. Il nome si cerca poi fra i fascicoli dello studio (``lex.strumenti.fascicoli``): se più pratiche corrispondono,
+    Lex chiede quale."""
     ruolo = numero_di_ruolo(testo)
     if ruolo:
         return ruolo
-    m = re.search(r"\b(?:[Pp]ratica|[Cc]ausa|[Ff]ascicolo|[Pp]rocedimento|[Vv]ertenza|[Cc]ontenzioso|[Dd]ossier)\s+(?:del(?:la|lo|l')?\s+|di\s+)?"
-                  r"((?:sig\.?\s+|sig\.ra\s+|dott\.?\s+)?[A-Z][\w'’]+(?:\s+(?:[A-Z][\w'’]+|srl|spa|sas|snc|s\.r\.l\.|s\.p\.a\.))*"
-                  r"(?:\s+(?:contro|c\.|vs\.?|/)\s+[A-Z][\w'’]+(?:\s+[A-Z][\w'’]+)*)?)", testo)
-    return m.group(1).strip(" ?,.;") if m else ""
+    m = re.search(r"\b(?:[Pp]ratica|[Ff]ascicolo|[Ii]ncarico)\s+(?:n\.?|nr\.?|numero)\s*((?:19|20)\d{2}\s*/\s*\d{1,5})\b", testo)
+    if m:
+        return re.sub(r"\s+", "", m.group(1))
+    m = re.search(rf"\b{_PAROLA_DI_PRATICA}\s+{_LEGAME}?{_CORTESIA}*({_DESCRIZIONE}?{_CORTESIA}*{_NOME_DI_PRATICA}"
+                  rf"(?:\s+{_CONTRO}\s+(?:(?:il|la|lo|l'|i|gli|le)\s+)?{_NOME_DI_PRATICA})?)", testo)
+    if m and normalizza(m.group(1).split()[0]) not in _NON_NOME | _NON_NOME_MINUSCOLO:
+        return re.sub(rf"\b{_CORTESIA}", "", m.group(1)).strip(" ?,.;:")
+    # «la Rossi/Bianchi», «gli atti di Rossi contro Bianchi», «Rossi c. Bianchi»: due parti, senza la parola «pratica».
+    for m in re.finditer(rf"({_NOME_DI_PRATICA})\s*{_CONTRO}\s*(?:(?:il|la|lo|l'|i|gli|le)\s+)?({_NOME_DI_PRATICA})", testo):
+        primo = m.group(1).split()
+        while primo and normalizza(primo[0]) in _NON_NOME:
+            primo = primo[1:]
+        prima = testo[max(0, m.start() - 45):m.start()]
+        # «Tribunale di Bari contro Mario Neri», «Cass. 123/2020, Rossi c. Bianchi»: un ufficio o una pronuncia citata.
+        if re.search(r"(?:tribunale|corte d'appello|corte|giudice di pace|procura|comune|prefettura|questura|sede|tar)\s+(?:di|del|della|dell')\s*$|"
+                     r"\bcass\b|cassazione|corte cost|sentenza n|\bsent\.", prima, re.IGNORECASE):
+            continue
+        if primo and normalizza(m.group(2).split()[0]) not in _NON_NOME and not re.match(r"\d", m.group(2)):
+            return f"{' '.join(primo)} contro {m.group(2)}".strip(" ?,.;:")
+    # Scritto di fretta, tutto minuscolo, dopo un verbo di lettura: «leggi il fascicolo rossi», «apri la pratica bianchi».
+    m = re.search(r"\b(?:legg\w*|apri\w*|mostra\w*|guarda\w*|riassum\w*|vedi\w*|controlla\w*)\s+(?:tutt[oa]\s+)?(?:il|la)\s+(?:fascicolo|pratica|causa)\s+"
+                  r"([a-z][a-z'’]{2,})(?:\s+(?:contro|/)\s+([a-z][a-z'’]{2,}))?", testo)
+    if m and m.group(1) not in _NON_NOME_MINUSCOLO and not re.fullmatch(r"\w*(?:mente|ato|ata|ivo|iva)", m.group(1)):
+        return m.group(1).capitalize() + (f" contro {m.group(2).capitalize()}" if m.group(2) and m.group(2) not in _NON_NOME_MINUSCOLO else "")
+    return ""
 
 
 def sezione_cassazione(testo: str) -> str:

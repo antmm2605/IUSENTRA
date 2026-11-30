@@ -91,7 +91,8 @@ PIGNORAMENTO_TERZI = Scheda(
     regola="es_pignoramento_terzi", materia="esecuzione", nome="pignoramento presso terzi",
     segnali=(r"presso terzi|terzo pignorat|dichiarazione del terzo|pignor\w*[^.]{0,50}(?:stipendi|salari|\bpension|conto|banca|"
              r"crediti|quinto|fitti|canoni)|(?:stipendi|\bpension|conto)[^.]{0,50}pignor",),
-    esclusi=(r"opposizion", *_NON_ESEC), punteggio=6,
+    esclusi=(r"opposizion|come (?:fermo|blocco|fermare|bloccare)|riformat|esecuzione (?:e )?(?:gia )?iniziat",
+             *_NON_ESEC), punteggio=6,
     capito="Creditore che vuole pignorare crediti del debitore verso terzi (stipendio, pensione, conto corrente).",
     rimedio="atto di pignoramento presso terzi notificato al terzo e al debitore, con citazione davanti al giudice dell'esecuzione",
     conclusione=[
@@ -121,11 +122,11 @@ PIGNORAMENTO_TERZI = Scheda(
 
 OPPOSIZIONE_ESECUZIONE = Scheda(
     regola="es_opposizione_esecuzione", materia="esecuzione", nome="opposizione all'esecuzione già iniziata (art. 615, secondo comma)",
-    segnali=(r"oppo|contest|sospension\w* dell esecuzione|sospendere l esecuzione",
-             r"pignorament\w*[^.]{0,30}(?:gia|e stato|avvenut|eseguit|notificat)|esecuzione (?:gia )?iniziat|dopo il pignoramento|"
+    segnali=(r"oppo|contest|sospension\w* dell esecuzione|sospendere l esecuzione|come (?:fermo|blocco|fermare|bloccare)",
+             r"pignorament\w*[^.]{0,30}(?:gia|e stato|avvenut|eseguit|notificat)|esecuzione (?:e )?(?:gia )?iniziat|dopo il pignoramento|"
              r"beni pignorati|ci hanno pignorato|hanno pignorato|pignorat\w* (?:il|la|lo|i|le) |impignorabil|"
              r"sospension\w* dell esecuzione|titolo prescritto|procede con un titolo|diritto (?:del creditore )?a procedere"),
-    esclusi=(r"(?:\b(?:art\w*\.?|ex)\s*617\b|\b617\s*(?:c\.?\s?p\.?\s?c\b|c\.?\s?p\.?\s?p\b|c\.?\s?c\b|c\.?\s?p\b|cpc\b|cpp\b))|precett|vizi\w* (?:di forma|formal)|nullit|irregolar|atti esecutivi|di mia proprieta|non (?:e|sono) del debitore|"
+    esclusi=(r"(?:\b(?:art\w*\.?|ex)\s*617\b|\b617\s*(?:c\.?\s?p\.?\s?c\b|c\.?\s?p\.?\s?p\b|c\.?\s?c\b|c\.?\s?p\b|cpc\b|cpp\b))|precett|vizi\w* (?:di forma|formal)|nullit|irregolar|regolarita formale|errori nell|senza (?:gli |l )?avvertiment|atti esecutivi|di mia proprieta|non (?:e|sono) del debitore|"
              r"proprieta (?:di|del) terz|intestat\w* a|terzo proprietario|(?:\b(?:art\w*\.?|ex)\s*619\b|\b619\s*(?:c\.?\s?p\.?\s?c\b|c\.?\s?p\.?\s?p\b|c\.?\s?c\b|c\.?\s?p\b|cpc\b|cpp\b))|decreto ingiuntiv|ingiunzion|(?:\b(?:art\w*\.?|ex)\s*650\b|\b650\s*(?:c\.?\s?p\.?\s?c\b|c\.?\s?p\.?\s?p\b|c\.?\s?c\b|c\.?\s?p\b|cpc\b|cpp\b))|"
              r"vero proprietario", *_NON_ESEC),
     punteggio=7,
@@ -255,6 +256,7 @@ OPPOSIZIONE_TARDIVA = Scheda(
     regola="mon_opposizione_tardiva", materia="monitorio", nome="opposizione tardiva a decreto ingiuntivo (art. 650)",
     segnali=(r"decreto ingiuntiv|ingiunzion|\bdi\b notificat|opposizione tardiva|(?:\b(?:art\w*\.?|ex)\s*650\b|\b650\s*(?:c\.?\s?p\.?\s?c\b|c\.?\s?p\.?\s?p\b|c\.?\s?c\b|c\.?\s?p\b|cpc\b|cpp\b))",
              r"tardiv|(?:\b(?:art\w*\.?|ex)\s*650\b|\b650\s*(?:c\.?\s?p\.?\s?c\b|c\.?\s?p\.?\s?p\b|c\.?\s?c\b|c\.?\s?p\b|cpc\b|cpp\b))|(?:termine|giorni)[^.]{0,50}(?:scadut|decors)|oltre il termine|scopert\w* solo|vecchio indirizzo|altro indirizzo|ricoverat|"
+             r"scopert\w*[^.]{0,40}pignorament|saputo[^.]{0,40}(?:solo|pignor)|casa (?:che ho |che avevo )?vendut|non abito piu|"
              r"mai ricevut|mai notificat|notifica\w* (?:era |e )?(?:nulla|irregolar|inesistent)|(?:40|quaranta) giorni (?:sono )?(?:scadut|passat|decors)|non (?:ne )?(?:ho|abbiamo|ha) avuto conoscenza"),
     esclusi=(r"ordinanza.ingiunzione|\(creditore",), punteggio=6,
     capito="Ingiunto che ha saputo del decreto dopo la scadenza del termine per l'opposizione.",

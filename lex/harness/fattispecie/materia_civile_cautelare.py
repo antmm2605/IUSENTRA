@@ -10,7 +10,7 @@ from __future__ import annotations
 
 from .schede import R, Scadenza, Scheda, p
 
-_NON_CIVILE = r"lavorator|\blavoro\b|licenzia|contro la condanna|sentenza di condanna|per saltum|condannat\w* (?:penal|per )|penal|imputat|reato|tributar|\btar\b|amministrativ|cartella|agenzia delle entrate|\binps\b"
+_NON_CIVILE = r"lavorator|\blavoro\b|licenzia|contro la condanna|sentenza di condanna|per saltum|condannat\w* (?:penal|per )|penal|imputat|reato|reclusion|\bindagat|pubblico ministero|custodia cautelare|\bassolt|tributar|\btar\b|amministrativ|cartella|agenzia delle entrate|\binps\b"
 _FERIALE = p("I termini sono sospesi dal 1° al 31 agosto.", R("l742:1", "giurisdizioni ordinarie ed a quelle amministrative"))
 _NOTIFICA = r"(?:sentenza|decisione)[^0-9]{0,40}(?:notificat\w*|comunicat\w*)(?: il)?"
 _PUBBLICAZIONE = r"(?:pubblicat\w*|depositat\w*)(?: il)?"
@@ -20,7 +20,8 @@ CITAZIONE = Scheda(
     segnali=(r"atto di citazione|\bcitazione\b|citare in giudizio|atto introduttivo|termini? a comparire|fare causa|"
              r"prima udienza[^.]{0,40}notifica",),
     esclusi=(_NON_CIVILE, r"appell|opposizion|caparra|delibera|sfratt|decreto ingiuntiv|precett|separazion|divorzi|"
-             r"revocazion|cassazion|semplificat|281-?decies|comparsa|memori|(?:\b(?:art\w*\.?|ex)\s*2932\b|\b2932\s*(?:c\.?\s?p\.?\s?c\b|c\.?\s?p\.?\s?p\b|c\.?\s?c\b|c\.?\s?p\b|cpc\b|cpp\b))|forma specifica|responsabilit|amministrator|"
+             r"revocazion|cassazion|semplificat|281-?decies|comparsa|memori|(?:stat\w*|cliente|siamo|sono) citat\w* in giudizio|ricevut\w* (?:un |l )?atto di citazione|"
+             r"citazione (?:notificat|ricevut)\w* (?:il|al|alla|a noi)|riconvenzional|(?:\b(?:art\w*\.?|ex)\s*2932\b|\b2932\s*(?:c\.?\s?p\.?\s?c\b|c\.?\s?p\.?\s?p\b|c\.?\s?c\b|c\.?\s?p\b|cpc\b|cpp\b))|forma specifica|responsabilit|amministrator|"
              r"incidente|sinistro|risoluzion|nullit|annullament|usucap|divisione|riduzion|petizione|negatori|confessori|confin|"
              r"diffam|medic|ospedal|usur|anatocism|indebit|consumator"), punteggio=3,
     capito="Introduzione di una causa civile davanti al tribunale con atto di citazione.",
@@ -76,8 +77,11 @@ MEMORIE = Scheda(
 
 APPELLO = Scheda(
     regola="civ_appello", materia="civile ordinario", nome="appello civile",
-    segnali=(r"appell", r"sentenz|tribunale|giudice di pace|corte|motivi|inammissibil|atto di appello"),
-    esclusi=(_NON_CIVILE, r"cassazion|revocazion", r"\blavoro\b|lavorator|licenzia|retribu|giudice del lavoro"),
+    segnali=(r"appell|impugn\w*[^.?]{0,60}sentenz|sentenz\w*[^.?]{0,160}(?:si impugna|impugnar|impugnazion)|secondo grado",
+             r"sentenz|tribunale|giudice di pace|corte|motivi|inammissibil|atto di appello"),
+    esclusi=(_NON_CIVILE, r"cassazion|revocazion|passat\w* in giudicato|passaggio in giudicato|non era parte|opposizione di terzo|"
+             r"delibera|licenziament|verbale|multa|ordinanza|decreto ingiuntiv|lodo|testament",
+             r"\blavoro\b|lavorator|licenzia|retribu|giudice del lavoro"),
     punteggio=4,
     capito="Impugnazione con appello di una sentenza civile di primo grado.",
     rimedio="atto di citazione in appello con motivi specifici per capo",

@@ -7,6 +7,7 @@ from __future__ import annotations
 import re
 
 from collections.abc import Callable
+from dataclasses import dataclass
 
 from ..comprensione import Comprensione
 from ..fatti import Fatti
@@ -117,10 +118,32 @@ def _peso_della_richiesta(c: Comprensione, f: Fatti, punteggi, migliore: Regola)
     return migliore
 
 
-def scegli(c: Comprensione, f: Fatti) -> Regola | None:
-    from ..lato import RUOLI, famiglia, lato_della_parte, regole_del_lato
+@dataclass(frozen=True)
+class Scelta:
+    """La scelta dello strumento: la regola, oppure le 2-3 scelte da proporre all'avvocato (precisazione)."""
+    regola: Regola | None
+    precisazione: tuple[str, ...] = ()       # id delle regole fra cui scegliere, se la scelta non è certa
+    fonte: str = "regole"                    # chi ha deciso: "regole", "classificatore", "vicini", "schede", "voto", ... (+regole)
+    confidenza: float | None = None          # confidenza della variante che ha deciso, se non sono le sole regole
+    chiedi_fatti: bool = False               # nessuna regola e nessuna scelta da proporre: Lex chiede i fatti, non indovina
+    motivo: str = ""                         # perché Lex chiede (gemelli, disaccordo, domanda vaga)
+    materie: tuple[str, ...] = ()            # domanda vaga: le materie possibili («di che cosa si tratta?»)
 
-    punteggi = [(regola, regola[1](c, f)) for regola in REGOLE]
+
+def scegli(c: Comprensione, f: Fatti, variante: str | None = None) -> Regola | None:
+    """La regola della fattispecie (o None) con la variante di riconoscimento indicata (riconoscimento.py)."""
+    return scegli_scelta(c, f, variante).regola
+
+
+def scegli_scelta(c: Comprensione, f: Fatti, variante: str | None = None) -> Scelta:
+    """La scelta completa (regola o precisazione). Variante: argomento, altrimenti LEX_RICONOSCIMENTO, altrimenti la
+    predefinita di riconoscimento.py («S»: vicini con le regole di sicurezza; senza indice, le sole regole)."""
+    from ..riconoscimento import scegli as _scegli
+
+    return _scegli(c, f, variante)
+
+
+def _scegli_dalle_regole(c: Comprensione, f: Fatti, punteggi) -> Regola | None:
     migliore, punteggio = None, 0
     for regola, p in punteggi:
         if p > punteggio:
@@ -145,6 +168,12 @@ def scegli(c: Comprensione, f: Fatti) -> Regola | None:
         if vicini.get(migliore[0], 0.0) < 0.22 and vicini.get(primo[0], 0.0) >= 0.30:
             migliore = primo
     migliore = _peso_della_richiesta(c, f, punteggi, migliore)
+    return _lato_della_parte(migliore, punteggi, f)
+
+
+def _lato_della_parte(migliore: Regola, punteggi, f: Fatti) -> Regola:
+    from ..lato import RUOLI, famiglia, lato_della_parte, regole_del_lato
+
     # Il lato della parte assistita decide lo strumento dentro la stessa famiglia (decreto ingiuntivo o opposizione,
     # precetto o opposizione, pignoramento o difesa dell'esecutato, sfratto o difesa del conduttore).
     fam = famiglia(migliore[0])

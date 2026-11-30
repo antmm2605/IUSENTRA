@@ -21,7 +21,7 @@ from .comprensione import Comprensione, comprendi, e_richiesta_giuridica
 from .composizione import componi
 from .controllo import EsitoControllo, verifica_analisi, verifica_citazioni
 from .fatti import leggi_fatti
-from .fattispecie import scegli
+from .fattispecie import scegli_scelta
 from .modello import Punto
 from .norme import NORME, piano, testo_norma
 
@@ -98,7 +98,8 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
     if c.tipo == "norma":
         return risposta_norma(domanda)
     from .chiarimenti import (materia_da_chiarire, testo_chiarimento, testo_chiarimento_lato, testo_chiarimento_strumento,
-                              testo_dati_mancanti, testo_fuori_materia)
+                              testo_chiedi_fatti, testo_dati_mancanti, testo_di_che_si_tratta, testo_fuori_materia)
+    from . import querela
 
     scelte = materia_da_chiarire(domanda)
     if scelte:
@@ -111,7 +112,54 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
     from .significato import area, cerca, strumento_indicato
 
     indicata = strumento_indicato(domanda)
-    regola = next((r for r in REGOLE if r[0] == indicata), None) if indicata else scegli(c, f)
+    dal_classificatore, scelta = False, None
+    if indicata:
+        regola = next((r for r in REGOLE if r[0] == indicata), None)
+    else:
+        scelta = scegli_scelta(c, f)
+        regola, dal_classificatore = scelta.regola, scelta.fonte != "regole"
+        if regola is not None and scelta.fonte == "vicini" and c.tipo not in {"parere", "redazione"}:
+            # Domande di termine e di calcolo che le regole non riconoscono restano ai motori certi (calcolatori): i soli
+            # vicini non bastano a togliere la domanda al calcolo.
+            regola = None
+        nomi_scelte = [_nome_regola(x) for x in scelta.precisazione]
+        if regola is None and len(nomi_scelte) >= 2 and c.tipo in {"parere", "redazione", "termine"}:
+            # Riconoscimento incerto (classificatore, vicini, schede o voto): Lex chiede di scegliere fra le prime 2-3 scelte.
+            base = domanda.strip()
+            scelte = [f"{base} (strumento: {n})" for n in nomi_scelte]
+            chiarimento = testo_chiarimento_strumento(scelte, nomi_scelte, scelta.motivo, querela.nota(f.testo))
+            anteprima = None
+            if c.tipo == "parere" and strumento_indicato(scelte[0]) == scelta.precisazione[0]:
+                # Usa lo stesso flusso verificato della scelta manuale. Il suffisso riconosciuto evita
+                # di avviare una seconda ricerca di candidati; la risposta resta condizionata all'ipotesi.
+                proposta = rispondi(scelte[0], oggi=f.oggi, comprensione=c)
+                if (proposta is not None and proposta.regola == scelta.precisazione[0]
+                        and proposta.norme_verificate and not proposta.affermazioni_tolte
+                        and not proposta.citazioni_non_verificate):
+                    anteprima = proposta
+            if anteprima is not None:
+                chiarimento = (f"**Se il caso riguarda {nomi_scelte[0]}**\n\n{anteprima.testo}\n\n"
+                               f"**Alternative da verificare**\n\n{chiarimento}")
+            return RispostaHarness(chiarimento, "chiarimento", "chiarimento_strumento",
+                                   anteprima.affidabilita if anteprima else 1.0,
+                                   fonti=anteprima.fonti if anteprima else [],
+                                   norme_verificate=anteprima.norme_verificate if anteprima else [],
+                                   registro={"rule": "chiarimento_strumento", "scelte": scelte,
+                                             "riconoscimento": {"fonte": scelta.fonte, "candidati": list(scelta.precisazione),
+                                                                "confidenza": scelta.confidenza, "motivo": scelta.motivo}})
+        if regola is None and scelta.materie and (c.tipo in {"parere", "redazione"}
+                                                  or (c.tipo == "termine" and len(domanda.split()) <= 13)):
+            # Domanda vaga: Lex chiede di che cosa si tratta, con le materie possibili (non tace e non propone regole
+            # prese per vicinanza di parole). Le domande di termine con dei fatti restano ai motori certi.
+            return RispostaHarness(testo_di_che_si_tratta(list(scelta.materie)), "chiarimento", "chiarimento_materie", 1.0,
+                                   registro={"rule": "chiarimento_materie", "materie": list(scelta.materie),
+                                             "riconoscimento": {"fonte": scelta.fonte, "confidenza": scelta.confidenza,
+                                                                "motivo": scelta.motivo}})
+        if regola is None and scelta.chiedi_fatti and c.tipo in {"parere", "redazione"}:
+            # Domanda vaga per i vicini e nessuna scelta da proporre: Lex chiede i fatti, non sceglie per vicinanza di parole.
+            return RispostaHarness(testo_chiedi_fatti(), "chiarimento", "chiedi_fatti", 1.0,
+                                   registro={"rule": "chiedi_fatti", "riconoscimento": {"fonte": scelta.fonte,
+                                                                                         "confidenza": scelta.confidenza}})
     if regola is None:
         # Nessuna regola riconosce la fattispecie: la ricerca per significato propone gli strumenti più vicini, e
         # l'avvocato sceglie. Sotto la soglia la domanda non è materia delle regole di Lex.
@@ -166,7 +214,7 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
     try:
         analisi = regola[2](c, f)
     except (ValueError, KeyError, IndexError, TypeError, AttributeError):
-        if not indicata:
+        if not indicata and not dal_classificatore:
             raise
         # Strumento scelto dall'avvocato fra le proposte, ma i fatti non bastano alla regola: si chiedono i dati.
         return RispostaHarness(testo_dati_mancanti(_nome_regola(regola[0]), ["fatti essenziali: parti, date, importi e atti "
@@ -176,6 +224,8 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
     if scheda and scheda["stato"] == "da_riesaminare":
         analisi.dubbi.append("La scheda di istituto «" + scheda["titolo"] + "» è da riesaminare (" + "; ".join(scheda["motivi"])[:300]
                              + "): la risposta usa comunque solo norme verificate oggi sul testo vigente.")
+    # Fatto che è anche un reato procedibile a querela: la querela e il suo termine accanto all'azione civile.
+    querela.accanto(analisi, f.testo)
     from .coerenza import verifica as _coerenza
 
     analisi.dubbi += [d for d in _coerenza(analisi, f) if d not in analisi.dubbi]
@@ -197,7 +247,9 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
             fonti.append({"title": f"Normattiva — {NORME[chiave].citazione}", "url": t.url})
     return RispostaHarness(testo, c.tipo, analisi.regola, _affidabilita(esito, len(analisi.punti())), fonti,
                            esito.norme_verificate, esito.affermazioni_tolte, esito.citazioni_non_verificate, analisi.bozza,
-                           registro(c, f, analisi, esito))
+                           {**registro(c, f, analisi, esito),
+                            **({"0_scelta_strumento": {"fonte": scelta.fonte, "confidenza": scelta.confidenza}}
+                               if dal_classificatore else {})})
 
 
 def _scheda_istituto(regola: str) -> dict[str, Any] | None:

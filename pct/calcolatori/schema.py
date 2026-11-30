@@ -1447,6 +1447,106 @@ SCHEMI_CALCOLATORI: Dict[str, Dict[str, Any]] = {
             _si_no("occ_sostituto", "Committente sostituto d'imposta", aiuto="Se impresa o professionista: ritenuta 20%; se privato: nessuna ritenuta."),
         ],
     },
+    "impugnazione_licenziamento": {
+        "azione": "Calcola i termini",
+        "campi": [
+            _data("lic_imp_data_comunicazione", "Ricezione della comunicazione scritta del licenziamento",
+                  aiuto="Consegna della lettera o ricevuta di consegna della PEC: da qui decorrono i 60 giorni."),
+            _data("lic_imp_data_motivi", "Ricezione dei motivi, se comunicati dopo", aiuto="Lascia vuoto se i motivi erano nella lettera."),
+            _data("lic_imp_data_impugnazione", "Spedizione dell'impugnazione stragiudiziale",
+                  aiuto="Da qui i 180 giorni per il ricorso o la richiesta di conciliazione. Vuoto se non ancora impugnato."),
+            _data("lic_imp_data_rifiuto", "Rifiuto o mancato accordo sulla conciliazione", aiuto="Da qui i 60 giorni per depositare il ricorso."),
+            _si_no("lic_imp_incapacita", "Lavoratore incapace di intendere o di volere",
+                   aiuto="Alla ricezione o durante i 60 giorni: termine unico di 240 giorni (Corte cost. 111/2025)."),
+            _testo("lic_imp_riferimento", "Riferimento di pratica"),
+        ],
+    },
+    "revoca_dimissioni": {
+        "azione": "Calcola il termine",
+        "campi": [
+            _scelta("dim_atto", "Atto trasmesso", [("dimissioni", "Dimissioni"), ("risoluzione_consensuale", "Risoluzione consensuale")]),
+            _data("dim_data_trasmissione", "Trasmissione del modulo telematico", aiuto="Data indicata nella ricevuta del Ministero del lavoro."),
+            _scelta(
+                "dim_esclusione",
+                "Caso particolare",
+                [
+                    ("nessuna", "Nessuno: procedura telematica ordinaria"),
+                    ("lavoro_domestico", "Lavoro domestico"),
+                    ("sede_protetta", "Sede protetta o commissione di certificazione"),
+                    ("pubblica_amministrazione", "Dipendente pubblico"),
+                    ("genitore_convalida", "Gravidanza o figlio nei primi tre anni (convalida)"),
+                    ("assenza_ingiustificata", "Risoluzione per assenza ingiustificata"),
+                ],
+                aiuto="Nei casi particolari la revoca telematica dell'art. 26 non si applica.",
+            ),
+        ],
+    },
+    "deposito_ricorso_cassazione": {
+        "azione": "Calcola il termine",
+        "campi": [
+            _data("cass_dep_notifica_1", "Notificazione del ricorso", aiuto="Perfezionamento per il destinatario."),
+            _data("cass_dep_notifica_2", "Altra notificazione", aiuto="Se le parti intimate sono più di una."),
+            _data("cass_dep_notifica_3", "Altra notificazione"),
+            _scelta(
+                "cass_dep_sospensione_feriale",
+                "Sospensione feriale",
+                [("applica", "Si applica"), ("esclusa", "Esclusa (art. 3 L. 742/1969)")],
+                aiuto="Esclusa nelle controversie di lavoro e previdenza.",
+            ),
+        ],
+    },
+    "controricorso_cassazione": {
+        "azione": "Calcola il termine",
+        "campi": [
+            _data("cass_contr_notifica", "Notificazione del ricorso ricevuta", aiuto="Perfezionamento per il tuo assistito."),
+            _scelta(
+                "cass_contr_sospensione_feriale",
+                "Sospensione feriale",
+                [("applica", "Si applica"), ("esclusa", "Esclusa (art. 3 L. 742/1969)")],
+                aiuto="Esclusa nelle controversie di lavoro e previdenza.",
+            ),
+        ],
+    },
+    "garanzia_vizi_vendita": {
+        "azione": "Calcola i termini",
+        "campi": [
+            _scelta(
+                "gv_regime",
+                "Tipo di vendita",
+                [("codice_civile", "Fra privati o fra imprese (art. 1495 c.c.)"), ("consumatore", "Consumatore che compra da un professionista")],
+            ),
+            _data("gv_data_consegna", "Consegna del bene"),
+            _quando(_data("gv_data_scoperta", "Scoperta del vizio", aiuto="Da qui gli otto giorni per denunciarlo."), "gv_regime", "codice_civile"),
+            _quando(_intero("gv_giorni_denuncia_pattuiti", "Termine di denuncia diverso (giorni)", minimo=0, massimo=3650,
+                            aiuto="Solo se fissato dalle parti o da una legge speciale; vuoto = 8 giorni."), "gv_regime", "codice_civile"),
+            _quando(_data("gv_data_contratto", "Conclusione del contratto", aiuto="Decide il testo del codice del consumo applicabile."), "gv_regime", "consumatore"),
+            _quando(_si_no("gv_riparazione", "Il venditore ha riparato il bene", aiuto="Contratti dal 31/07/2026: responsabilità estesa di 12 mesi."), "gv_regime", "consumatore"),
+            _quando(_si_no("gv_bene_usato", "Bene usato"), "gv_regime", "consumatore"),
+            _quando(_intero("gv_mesi_responsabilita_pattuiti", "Responsabilità ridotta pattuita (mesi)", minimo=0, massimo=24,
+                            aiuto="Solo beni usati, minimo 12; vuoto = 24."), "gv_bene_usato", "1"),
+            _quando(_intero("gv_mesi_prescrizione_pattuiti", "Prescrizione ridotta pattuita (mesi)", minimo=0, massimo=26,
+                            aiuto="Solo beni usati, minimo 12; vuoto = 26."), "gv_bene_usato", "1"),
+        ],
+    },
+    "indennita_occupazione": {
+        "azione": "Calcola l'indennità",
+        "campi": [
+            _numero("locc_canone_mensile", "Corrispettivo mensile convenuto", aiuto="L'ultimo canone dovuto, con gli aggiornamenti."),
+            _data("locc_data_inizio_mora", "Inizio della mora nella restituzione", aiuto="Di regola il giorno dopo la cessazione del contratto."),
+            _data("locc_data_riconsegna", "Riconsegna dell'immobile", aiuto="Vuoto se non ancora restituito: il calcolo arriva a oggi."),
+            _numero("locc_importi_versati", "Somme già versate per l'occupazione"),
+        ],
+    },
+    "revocatoria_ordinaria": {
+        "azione": "Calcola la prescrizione",
+        "campi": [
+            _data("rev_data_atto", "Data dell'atto di disposizione"),
+            _data("rev_data_trascrizione", "Trascrizione dell'atto", aiuto="Per gli atti soggetti a pubblicità la prescrizione decorre da qui."),
+            _data("rev_data_notifica_domanda", "Notificazione della citazione in revocatoria", aiuto="Vuoto se la causa non è ancora iniziata."),
+            _si_no("rev_atto_gratuito_registrato", "Atto gratuito su beni registrati, successivo al credito",
+                   aiuto="Pignoramento diretto entro un anno dalla trascrizione (art. 2929-bis c.c.)."),
+        ],
+    },
 }
 
 

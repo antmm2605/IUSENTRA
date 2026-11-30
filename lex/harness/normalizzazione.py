@@ -20,12 +20,15 @@ SINONIMI: tuple[tuple[str, str], ...] = (
     (r"\baffitt(?:o|i|uario|uaria)\b(?! (?:d |di |dell )?(?:azienda|ramo))", "locazione"),
     (r"\binquilin[oaie]\b", "conduttore"),
     (r"\bpigione\b", "canone"),
-    (r"\bmulta\b|\bmulte\b|\bcontravvenzione\b", "verbale"),
+    # Multa o contravvenzione del codice della strada; non nel penale (contravvenzione punita con l'ammenda o l'arresto,
+    # multa inflitta con una condanna o con il decreto penale: art. 17 c.p.).
+    (r"^(?!.*(?:ammend|arrest|penal|\breat|denunc|querel|oblazion|procura|imputat|indagat|condann|processo))"
+     r".*(?:\bmulta\b|\bmulte\b|\bcontravvenzione\b)", "verbale"),
     (r"\bequitalia\b|\bagenzia (?:delle )?entrate riscossione\b|\bader\b", "agenzia delle entrate riscossione cartella"),
     (r"\bmi hanno licenziat\w*|\bsono stat[oa] licenziat\w*|\bci hanno licenziat\w*|\bl hanno licenziat\w*", "licenziamento"),
     (r"\bcacciat[oa] dal lavoro|\bmandat[oa] via dal lavoro", "licenziamento"),
     (r"\bmi hanno pignorat\w*|\bci hanno pignorat\w*|\bgli hanno pignorat\w*|\ble hanno pignorat\w*", "pignoramento subito debitore"),
-    (r"\bbusta paga\b", "retribuzione"),
+    (r"\bbust[ae] paga\b", "retribuzione"),
     (r"\bliquidazione di fine rapporto|\bliquidazione del lavoro", "tfr"),
     (r"\bcapo\b(?= (?:mi|ci|lo|la|gli|le|ha|non))", "datore di lavoro"),
     (r"\bex moglie\b|\bex marito\b", "ex coniuge"),
@@ -189,8 +192,24 @@ _ESCLUSA = re.compile(r"\b(senza|salvo|tranne|eccetto|escluso|esclusa|escludo|es
                       r"separazion\w*|divorzi\w*)", re.IGNORECASE)
 
 
+# Querela o denuncia esclusa: il segnaposto lo dice con un'etichetta che nessuna regola cerca («qd»), perché chi scrive
+# «non voglio denunciare» chiede il rimedio civile (querela.solo_civile), non la querela.
+SEGNAPOSTO_QUERELA = "[istituto escluso qd]"
+
+
+# La parola esclusa resta nel testo scritta al contrario dopo il prefisso «zq» («senza querela» -> «senza [istituto
+# escluso qd] zqaleareuq»): nessuna regola la riconosce, ma negazioni.py sa quale istituto è escluso.
+PREFISSO_ESCLUSA = "zq"
+
+
 def togli_negati(testo: str) -> str:
-    return _ESCLUSA.sub(lambda m: f"{m.group(1)} [istituto escluso]", testo)
+    def sost(m: re.Match) -> str:
+        penale = re.match(r"(?i)querel|denunc", m.group(2))
+        segnaposto = SEGNAPOSTO_QUERELA if penale else "[istituto escluso]"
+        rovescio = " ".join(PREFISSO_ESCLUSA + w[::-1] for w in re.findall(r"[a-z]+", m.group(2).lower()))
+        return f"{m.group(1)} {segnaposto} {rovescio}"
+
+    return _ESCLUSA.sub(sost, testo)
 
 
 def normalizza_richiesta(testo: str) -> str:

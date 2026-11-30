@@ -369,6 +369,12 @@ def riconosci_finita(c: Comprensione, f: Fatti) -> int:
     t = piano(f.testo)
     if f.ha("morosita") or difesa_del_conduttore(f) or not _finita(t) or riconosci_rilascio(c, f):
         return 0
+    # Il conduttore che vuole lasciare la casa prima della scadenza chiede il recesso (art. 27 l. 392/1978), non lo
+    # sfratto: la scadenza è il riferimento del preavviso, non un contratto finito.
+    if re.search(r"recess|recedere|(?:lasciare|liberare) (?:la casa|l immobile|l appartamento|il locale)[^.]{0,60}(?:prima|anticip)|"
+                 r"andar\w* via prima|gravi motivi|mi trasferisc|ci trasferiamo", t) and not re.search(
+                     r"sono (?:il|la) (?:locatore|proprietari)|il mio inquilino|l inquilino non|il conduttore non", t):
+        return 0
     return 6 if f.ha("locazione") or "finita locazione" in t else 0
 
 

@@ -36,7 +36,15 @@ REMISSIONE = Scheda(
 
 OPPOSIZIONE_ARCHIVIAZIONE = Scheda(
     regola="pen_opposizione_archiviazione", materia="penale", nome="opposizione alla richiesta di archiviazione",
-    segnali=(r"archiviazion|archiviat|archiviar",), alcuni=(r"oppo|richiesta|avviso|\bpm\b|pubblico ministero|gip|persona offesa|denuncia|querela",),
+    # Anche descritta a parole: la procura vuole chiudere il caso senza processo.
+    segnali=(r"archiviazion|archiviat|archiviar|"
+             r"(?:procura|\bpm\b|pubblico ministero|magistrat|giudice|carabinieri|polizia)[^.]{0,100}(?:chiuder|chiud\w* (?:il|la)|"
+             r"mettere da parte|non (?:procedere|andare avanti|fare (?:niente|nulla))|lasciar\w* cadere|finisc\w* (?:li|nel nulla|cosi))|"
+             r"(?:chiuder|chiud\w*|mettere da parte|lasciar\w* cadere)[^.]{0,40}(?:il caso|il fascicolo|la (?:mia )?denuncia|la (?:mia )?querela|"
+             r"le indagini|il procedimento)|(?:caso|fascicolo|denuncia|querela|indagini)[^.]{0,60}(?:non ha elementi|senza elementi|"
+             r"finisc\w* nel nulla|finisc\w* li|chius\w* senza)",),
+    alcuni=(r"oppo|richiesta|avviso|\bpm\b|pubblico ministero|gip|persona offesa|denuncia|querela|procura|magistrat|"
+            r"non sono d accordo|non ci sto|non e giusto|indagini|riaprire|andare avanti",),
     esclusi=(r"fascicol\w* (?:dello studio|archiviat)|pratica archiviata",), punteggio=6,
     capito="Persona offesa che riceve l'avviso della richiesta di archiviazione del pubblico ministero.",
     rimedio="opposizione motivata al GIP con indicazione delle investigazioni suppletive e dei relativi elementi di prova",
@@ -55,7 +63,7 @@ OPPOSIZIONE_ARCHIVIAZIONE = Scheda(
 
 PATTEGGIAMENTO = Scheda(
     regola="pen_patteggiamento", materia="penale", nome="applicazione della pena su richiesta (patteggiamento)",
-    segnali=(r"patteggi|applicazione della pena su richiesta|(?:\b(?:art\w*\.?|ex)\s*444\b|\b444\s*(?:c\.?\s?p\.?\s?c\b|c\.?\s?p\.?\s?p\b|c\.?\s?c\b|c\.?\s?p\b|cpc\b|cpp\b))",), punteggio=6,
+    segnali=(r"patteggi|applicazione della pena su richiesta|pena concordata|concordare la pena|accordo (?:con il (?:pm|pubblico ministero) )?sulla pena|(?:\b(?:art\w*\.?|ex)\s*444\b|\b444\s*(?:c\.?\s?p\.?\s?c\b|c\.?\s?p\.?\s?p\b|c\.?\s?c\b|c\.?\s?p\b|cpc\b|cpp\b))",), punteggio=6,
     capito="Definizione del processo con applicazione concordata della pena.",
     rimedio="richiesta di applicazione della pena con il consenso del pubblico ministero",
     conclusione=[
@@ -74,7 +82,7 @@ PATTEGGIAMENTO = Scheda(
 
 ABBREVIATO = Scheda(
     regola="pen_abbreviato", materia="penale", nome="giudizio abbreviato",
-    segnali=(r"abbreviato",), punteggio=6,
+    segnali=(r"abbreviato|giudicat\w* allo stato degli atti|(?:sconto|riduzione) di un terzo della pena",), punteggio=6,
     capito="Definizione del processo allo stato degli atti con la riduzione della pena.",
     rimedio="richiesta di giudizio abbreviato (semplice o condizionato)",
     conclusione=[
@@ -95,7 +103,14 @@ ABBREVIATO = Scheda(
 
 MESSA_ALLA_PROVA = Scheda(
     regola="pen_messa_alla_prova", materia="penale", nome="sospensione del procedimento con messa alla prova",
-    segnali=(r"messa alla prova|168-?bis|464-?bis|\bmap\b",), punteggio=7,
+    segnali=(r"messa alla prova|168-?bis|464-?bis|\bmap\b|sospend\w* il (?:processo|procedimento)[^.]{0,100}(?:programma|servizi sociali|"
+             r"uepe|estin\w* (?:il )?reato)|(?:lavor\w* (?:sociali|socialmente utili|di pubblica utilita|gratuit|utili per la "
+             r"comunita)|volontariato|servizi sociali|assistente sociale|qualcosa di utile per la comunita)[^.]{0,120}"
+             r"(?:processo|reato|condann|chiuder|estingu|cancell|evitar|uscirne)|(?:processo|denunciat|accusat|imputat|"
+             r"indagat|reato)[^.]{0,160}(?:lavor\w* (?:sociali|socialmente utili|di pubblica utilita|gratuit)|volontariato|"
+             r"servizi sociali)",),
+    # Dopo la condanna definitiva l'affidamento ai servizi sociali è una misura dell'esecuzione (art. 656 c.p.p.).
+    esclusi=(r"affidamento in prova|condanna definitiva|ordine di (?:esecuzione|carcerazione)|esecuzione della pena",), punteggio=7,
     capito="Sospensione del procedimento con messa alla prova dell'imputato.",
     rimedio="richiesta di sospensione con messa alla prova e programma predisposto con l'UEPE",
     conclusione=[

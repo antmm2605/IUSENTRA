@@ -391,6 +391,10 @@ def normativa_articoli():
             result = linked_articles(act, query=request.args.get("q", ""),
                                      article=request.args.get("article", ""), offset=offset, vigente=True,
                                      category=request.args.get("category", ""))
+            from lex.ricerca_unica.norme import completa_elenco_articoli
+
+            # Rubriche lette dal testo e nome d'uso dell'atto (collaudo a click del 29/11/2026).
+            completa_elenco_articoli(result.get("items") or [], act, current_app.config)
             return jsonify(ok=True, **result)
         if request.args.get("vista") == "storico" and not act:
             from lex.normativa.cerdef_biblioteca import ricerca_storica

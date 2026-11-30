@@ -249,7 +249,11 @@ LIQUIDAZIONE_CONTROLLATA = Scheda(
 
 RISTRUTTURAZIONE_CONSUMATORE = Scheda(
     regola="crisi_ristrutturazione_consumatore", materia="crisi d'impresa e sovraindebitamento", nome="ristrutturazione dei debiti del consumatore",
-    segnali=(r"ristrutturazione dei debiti|piano del consumatore|piano di ristrutturazione",), alcuni=(r"consumator|sovraindebit|\bocc\b|debit",),
+    # Anche a parole: debiti personali (prestiti, finanziarie, carte) e un reddito con cui pagarne una parte.
+    segnali=(r"ristrutturazione dei debiti|piano del consumatore|piano di ristrutturazione|"
+             r"debiti[^.]{0,80}(?:prestit|finanziari|carte|mutuo)[^.]{0,120}(?:stipendio|pensione|una parte|a rate|ogni mese|piano)|"
+             r"(?:stipendio|pensione)[^.]{0,80}(?:pagare|restituire) (?:una parte|solo una parte|quello che posso)[^.]{0,60}debiti",),
+    alcuni=(r"consumator|sovraindebit|\bocc\b|debit",),
     punteggio=7,
     capito="Consumatore sovraindebitato che propone un piano di ristrutturazione dei debiti con l'OCC.",
     rimedio="domanda di ristrutturazione dei debiti tramite l'OCC al tribunale",

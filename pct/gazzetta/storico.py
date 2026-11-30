@@ -121,6 +121,10 @@ def recupera_testi(
     """Testi completi degli atti utili allo studio che ancora non l'hanno, in ordine di priorità."""
     quando = _iso(adesso)
     esito = {"testi_nuovi": 0, "errori": 0, "completo": False}
+    # Serie Unione europea: il testo è su EUR-Lex, non sul sito della Gazzetta (collegamento, nessun tentativo).
+    eurlex = archivio.collega_eurlex(quando=quando)
+    if eurlex["collegati"] or eurlex["errori_tolti"]:
+        esito["eurlex"] = eurlex
     while time.monotonic() < scadenza:
         da_leggere = archivio.atti_senza_testo(limite=lotto, tentativi_massimi=TENTATIVI_TESTO)
         if not da_leggere:

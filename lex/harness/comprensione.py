@@ -84,7 +84,9 @@ _OGGETTI_GIURIDICI = (r"appell|cassazione|opposizion|ricors|querel|impugn|licenz
                       r"cartella|agenzia delle entrate|riscossione|imu|tari|irpef|\biva\b|eredi|coniuge|convivent|minori|"
                       r"inquilin|affitt|proprietari|immobile|danno|risarc|responsabilit|garanzia|difett|prestito|debit|stipendi|"
                       r"licenz|dimission|contributi|ferie|mansioni|caparra|preliminare|rogito|notaio|condanna|reato|denuncia|"
-                      r"esposto|furto|lesion|diffamazion|truffa|appropriazione|ricettazion")
+                      r"esposto|furto|lesion|diffamazion|truffa|appropriazione|ricettazion|"
+                      # Reato raccontato e punizione chiesta («mi perseguita: voglio che sia punito»): querela implicita.
+                      r"perseguit|stalk|atti persecutori|minacc|percoss|picchiat|molest|\bpunit|\bpunir|penalmente")
 # Richieste sui dati dello studio (restano al percorso operativo).
 _OPERATIVA = (r"\b(?:cosa|che cosa|quali|quante|mostra\w*|elenc\w*|dammi|dimmi)\b.{0,40}\b(?:scad\w*|pec|udienz\w*|appuntament\w*|"
               r"agenda|email|messagg\w*|notific\w*|fascicol\w*|client\w*|fattur\w*|preventiv\w*|depositi|ricevut\w*)|"
@@ -234,7 +236,9 @@ def _fattispecie_riconosciuta(testo: str, c: Comprensione) -> bool:
     from .fatti import leggi_fatti
     from .fattispecie import scegli
 
-    return scegli(c, leggi_fatti(testo)) is not None
+    # L'ingresso dell'harness si decide con le sole regole (variante R): nessuna chiamata a modelli o embedding per le
+    # domande operative dello studio, e lo stesso instradamento qualunque sia la variante di riconoscimento.
+    return scegli(c, leggi_fatti(testo), variante="R") is not None
 
 
 def e_richiesta_giuridica(testo: str) -> bool:

@@ -102,6 +102,14 @@ _SCHEMA = (
     )
     """,
     """
+    CREATE TABLE IF NOT EXISTS testi_eurlex (
+        id TEXT PRIMARY KEY,
+        celex TEXT NOT NULL,
+        url TEXT NOT NULL,
+        collegato_il TEXT NOT NULL
+    )
+    """,
+    """
     CREATE TABLE IF NOT EXISTS storico (
         serie TEXT NOT NULL,
         anno INTEGER NOT NULL,
@@ -319,7 +327,11 @@ class ArchivioGazzetta:
             righe = conn.execute(
                 f"SELECT interesse, interesse_categoria, COUNT(*), {con_testo} FROM atti GROUP BY interesse, interesse_categoria"
             ).fetchall()
-        cifre = {"disponibile": True, "atti_utili": 0, "atti_non_utili": 0, "testi_utili": 0, "testi_non_utili": 0, "categorie": {}}
+            eurlex = conn.execute(
+                "SELECT COUNT(*) FROM atti a JOIN testi_eurlex e ON e.id = a.id WHERE a.interesse = 1"
+            ).fetchone()[0] if conn.execute("SELECT 1 FROM sqlite_master WHERE name = 'testi_eurlex'").fetchone() else 0
+        cifre = {"disponibile": True, "atti_utili": 0, "atti_non_utili": 0, "testi_utili": 0, "testi_non_utili": 0, "categorie": {},
+                 "testi_eurlex_utili": int(eurlex or 0)}
         for utile, categoria, atti, con in righe:
             suffisso = "utili" if utile else "non_utili"
             cifre[f"atti_{suffisso}"] += int(atti)
@@ -414,6 +426,30 @@ class ArchivioGazzetta:
             )
             conn.commit()
 
+    def collega_eurlex(self, *, quando: str) -> dict[str, int]:
+        """Atti della 2ª Serie speciale (Unione europea) senza testo: collegamento al testo su EUR-Lex.
+
+        La pagina dell'atto sul sito della Gazzetta non pubblica il testo degli atti UE: il CELEX si ricava dagli
+        estremi della descrizione ufficiale (``pct/gazzetta/eurlex.py``). L'atto collegato esce dagli errori di
+        lettura e non si riprova a scaricarlo dal sito; quelli senza estremi UE leggibili restano come sono.
+        """
+        from pct.gazzetta.eurlex import celex_da_descrizione, url_eurlex
+
+        with closing(self._connetti()) as conn:
+            righe = conn.execute(
+                "SELECT a.id, a.descrizione FROM atti a WHERE a.serie = 'S2' AND a.id NOT IN (SELECT id FROM testi) "
+                "AND a.id NOT IN (SELECT id FROM testi_eurlex)").fetchall()
+            collegati = []
+            for riga in righe:
+                celex = celex_da_descrizione(riga["descrizione"])
+                if celex:
+                    collegati.append((riga["id"], celex, url_eurlex(celex), quando))
+            conn.executemany("INSERT OR REPLACE INTO testi_eurlex (id, celex, url, collegato_il) VALUES (?, ?, ?, ?)",
+                             collegati)
+            tolti = conn.execute("DELETE FROM testi_errori WHERE id IN (SELECT id FROM testi_eurlex)").rowcount
+            conn.commit()
+        return {"esaminati": len(righe), "collegati": len(collegati), "errori_tolti": int(tolti or 0)}
+
     def atti_senza_testo(self, *, limite: int = 50, tentativi_massimi: int = 3, dal: str = DATA_INIZIO_ARCHIVIO) -> list[dict[str, Any]]:
         """Gli atti utili allo studio ancora senza testo: prima Serie generale e Corte costituzionale, poi Unione
         europea e Regioni; dai più recenti. Degli atti non utili (``interesse = 0``) resta solo il sommario."""
@@ -421,6 +457,7 @@ class ArchivioGazzetta:
             righe = conn.execute(
                 f"""SELECT a.id, a.serie, a.data_gu, a.url FROM atti a
                     WHERE a.data_gu >= ? AND a.interesse = 1 AND a.id NOT IN (SELECT id FROM testi)
+                      AND a.id NOT IN (SELECT id FROM testi_eurlex)
                       AND a.id NOT IN (SELECT id FROM testi_errori WHERE tentativi >= ?)
                     ORDER BY CASE a.serie WHEN 'SG' THEN 0 WHEN 'S1' THEN 0 WHEN 'S2' THEN 1 WHEN 'S3' THEN 1 ELSE 2 END,
                              a.data_gu DESC, {_ORDINE_SERIE}, a.posizione LIMIT ?""",
@@ -432,9 +469,12 @@ class ArchivioGazzetta:
         with closing(self._connetti()) as conn:
             if not conn.execute("SELECT 1 FROM sqlite_master WHERE name = 'testi'").fetchone():
                 return None
+            eurlex = bool(conn.execute("SELECT 1 FROM sqlite_master WHERE name = 'testi_eurlex'").fetchone())
             riga = conn.execute(
-                "SELECT a.*, t.*, t.intestazione AS intestazione_testo, t.letto_il AS testo_letto_il, a.id AS id "
-                "FROM atti a LEFT JOIN testi t ON t.id = a.id WHERE a.id = ?", (atto_id,),
+                "SELECT a.*, t.*, t.intestazione AS intestazione_testo, t.letto_il AS testo_letto_il, a.id AS id"
+                + (", e.celex AS celex, e.url AS url_eurlex FROM atti a LEFT JOIN testi t ON t.id = a.id "
+                   "LEFT JOIN testi_eurlex e ON e.id = a.id" if eurlex else " FROM atti a LEFT JOIN testi t ON t.id = a.id")
+                + " WHERE a.id = ?", (atto_id,),
             ).fetchone()
         if riga is None:
             return None

@@ -2121,6 +2121,7 @@
       "conta_giorni",
       "contributi_cassa_forense",
       "contributo_unificato",
+      "controricorso_cassazione",
       "crediti_lavoro",
       "ctu",
       "custodia_cautelare",
@@ -2129,21 +2130,25 @@
       "danno_parentale",
       "danno_premorienza",
       "danno_terminale",
+      "deposito_ricorso_cassazione",
       "detrazione_canone",
       "detrazioni_familiari",
       "detrazioni_reddito",
       "diffamazione",
       "fattura_agente",
+      "garanzia_vizi_vendita",
       "grado_parentela",
       "imposta_registro",
       "imposte_compravendita",
       "imposte_successione",
       "improcedibilita_penale",
+      "impugnazione_licenziamento",
       "impugnazioni",
       "imu",
       "indagini_preliminari",
       "indennita_licenziamento",
       "indennita_mediazione",
+      "indennita_occupazione",
       "interessi",
       "interessi_acconti",
       "irpef",
@@ -2168,6 +2173,8 @@
       "regime_forfettario",
       "rendimento_bot",
       "reversibilita",
+      "revoca_dimissioni",
+      "revocatoria_ordinaria",
       "riparto_spese",
       "rivalutazione_istat",
       "rivalutazione_media",
@@ -3072,6 +3079,30 @@
     }
    }
   },
+  "controricorso_cassazione": {
+   "titolo": "Controricorso in cassazione",
+   "categoria": "Processo",
+   "metodo": "pct.strumenti_legali:GestioneStrumentiLegali.calcola_controricorso_cassazione",
+   "metodo_esiste": true,
+   "campi": {
+    "cass_contr_notifica": {
+     "tipo": "date",
+     "etichetta": "Notificazione del ricorso ricevuta"
+    },
+    "cass_contr_sospensione_feriale": {
+     "tipo": "select",
+     "etichetta": "Sospensione feriale",
+     "valori": [
+      "applica",
+      "esclusa"
+     ],
+     "etichette": {
+      "applica": "Si applica",
+      "esclusa": "Esclusa (art. 3 L. 742/1969)"
+     }
+    }
+   }
+  },
   "crediti_lavoro": {
    "titolo": "Crediti di lavoro: rivalutazione e interessi",
    "categoria": "Lavoro",
@@ -3498,6 +3529,38 @@
     }
    }
   },
+  "deposito_ricorso_cassazione": {
+   "titolo": "Deposito del ricorso per cassazione",
+   "categoria": "Processo",
+   "metodo": "pct.strumenti_legali:GestioneStrumentiLegali.calcola_deposito_ricorso_cassazione",
+   "metodo_esiste": true,
+   "campi": {
+    "cass_dep_notifica_1": {
+     "tipo": "date",
+     "etichetta": "Notificazione del ricorso"
+    },
+    "cass_dep_notifica_2": {
+     "tipo": "date",
+     "etichetta": "Altra notificazione"
+    },
+    "cass_dep_notifica_3": {
+     "tipo": "date",
+     "etichetta": "Altra notificazione"
+    },
+    "cass_dep_sospensione_feriale": {
+     "tipo": "select",
+     "etichetta": "Sospensione feriale",
+     "valori": [
+      "applica",
+      "esclusa"
+     ],
+     "etichette": {
+      "applica": "Si applica",
+      "esclusa": "Esclusa (art. 3 L. 742/1969)"
+     }
+    }
+   }
+  },
   "detrazione_canone": {
    "titolo": "Detrazione canoni di locazione",
    "categoria": "Fiscale",
@@ -3677,6 +3740,74 @@
       "0": "No",
       "1": "Sì"
      }
+    }
+   }
+  },
+  "garanzia_vizi_vendita": {
+   "titolo": "Garanzia per i vizi nella vendita",
+   "categoria": "Contratti",
+   "metodo": "pct.strumenti_legali:GestioneStrumentiLegali.calcola_garanzia_vizi_vendita",
+   "metodo_esiste": true,
+   "campi": {
+    "gv_regime": {
+     "tipo": "select",
+     "etichetta": "Tipo di vendita",
+     "valori": [
+      "codice_civile",
+      "consumatore"
+     ],
+     "etichette": {
+      "codice_civile": "Fra privati o fra imprese (art. 1495 c.c.)",
+      "consumatore": "Consumatore che compra da un professionista"
+     }
+    },
+    "gv_data_consegna": {
+     "tipo": "date",
+     "etichetta": "Consegna del bene"
+    },
+    "gv_data_scoperta": {
+     "tipo": "date",
+     "etichetta": "Scoperta del vizio"
+    },
+    "gv_giorni_denuncia_pattuiti": {
+     "tipo": "number",
+     "etichetta": "Termine di denuncia diverso (giorni)"
+    },
+    "gv_data_contratto": {
+     "tipo": "date",
+     "etichetta": "Conclusione del contratto"
+    },
+    "gv_riparazione": {
+     "tipo": "select",
+     "etichetta": "Il venditore ha riparato il bene",
+     "valori": [
+      "0",
+      "1"
+     ],
+     "etichette": {
+      "0": "No",
+      "1": "Sì"
+     }
+    },
+    "gv_bene_usato": {
+     "tipo": "select",
+     "etichetta": "Bene usato",
+     "valori": [
+      "0",
+      "1"
+     ],
+     "etichette": {
+      "0": "No",
+      "1": "Sì"
+     }
+    },
+    "gv_mesi_responsabilita_pattuiti": {
+     "tipo": "number",
+     "etichetta": "Responsabilità ridotta pattuita (mesi)"
+    },
+    "gv_mesi_prescrizione_pattuiti": {
+     "tipo": "number",
+     "etichetta": "Prescrizione ridotta pattuita (mesi)"
     }
    }
   },
@@ -3947,6 +4078,46 @@
     "imp_giorni_sospensione": {
      "tipo": "number",
      "etichetta": "Giorni di sospensione (art. 344-bis c. 6)"
+    }
+   }
+  },
+  "impugnazione_licenziamento": {
+   "titolo": "Impugnazione del licenziamento",
+   "categoria": "Lavoro",
+   "metodo": "pct.strumenti_legali:GestioneStrumentiLegali.calcola_impugnazione_licenziamento",
+   "metodo_esiste": true,
+   "campi": {
+    "lic_imp_data_comunicazione": {
+     "tipo": "date",
+     "etichetta": "Ricezione della comunicazione scritta del licenziamento"
+    },
+    "lic_imp_data_motivi": {
+     "tipo": "date",
+     "etichetta": "Ricezione dei motivi, se comunicati dopo"
+    },
+    "lic_imp_data_impugnazione": {
+     "tipo": "date",
+     "etichetta": "Spedizione dell'impugnazione stragiudiziale"
+    },
+    "lic_imp_data_rifiuto": {
+     "tipo": "date",
+     "etichetta": "Rifiuto o mancato accordo sulla conciliazione"
+    },
+    "lic_imp_incapacita": {
+     "tipo": "select",
+     "etichetta": "Lavoratore incapace di intendere o di volere",
+     "valori": [
+      "0",
+      "1"
+     ],
+     "etichette": {
+      "0": "No",
+      "1": "Sì"
+     }
+    },
+    "lic_imp_riferimento": {
+     "tipo": "text",
+     "etichetta": "Riferimento di pratica"
     }
    }
   },
@@ -4235,6 +4406,30 @@
       "0": "No",
       "1": "Sì"
      }
+    }
+   }
+  },
+  "indennita_occupazione": {
+   "titolo": "Indennità di occupazione dopo la locazione",
+   "categoria": "Locazioni",
+   "metodo": "pct.strumenti_legali:GestioneStrumentiLegali.calcola_indennita_occupazione",
+   "metodo_esiste": true,
+   "campi": {
+    "locc_canone_mensile": {
+     "tipo": "number",
+     "etichetta": "Corrispettivo mensile convenuto"
+    },
+    "locc_data_inizio_mora": {
+     "tipo": "date",
+     "etichetta": "Inizio della mora nella restituzione"
+    },
+    "locc_data_riconsegna": {
+     "tipo": "date",
+     "etichetta": "Riconsegna dell'immobile"
+    },
+    "locc_importi_versati": {
+     "tipo": "number",
+     "etichetta": "Somme già versate per l'occupazione"
     }
    }
   },
@@ -5763,6 +5958,82 @@
     }
    }
   },
+  "revoca_dimissioni": {
+   "titolo": "Revoca delle dimissioni telematiche",
+   "categoria": "Lavoro",
+   "metodo": "pct.strumenti_legali:GestioneStrumentiLegali.calcola_revoca_dimissioni",
+   "metodo_esiste": true,
+   "campi": {
+    "dim_atto": {
+     "tipo": "select",
+     "etichetta": "Atto trasmesso",
+     "valori": [
+      "dimissioni",
+      "risoluzione_consensuale"
+     ],
+     "etichette": {
+      "dimissioni": "Dimissioni",
+      "risoluzione_consensuale": "Risoluzione consensuale"
+     }
+    },
+    "dim_data_trasmissione": {
+     "tipo": "date",
+     "etichetta": "Trasmissione del modulo telematico"
+    },
+    "dim_esclusione": {
+     "tipo": "select",
+     "etichetta": "Caso particolare",
+     "valori": [
+      "nessuna",
+      "lavoro_domestico",
+      "sede_protetta",
+      "pubblica_amministrazione",
+      "genitore_convalida",
+      "assenza_ingiustificata"
+     ],
+     "etichette": {
+      "nessuna": "Nessuno: procedura telematica ordinaria",
+      "lavoro_domestico": "Lavoro domestico",
+      "sede_protetta": "Sede protetta o commissione di certificazione",
+      "pubblica_amministrazione": "Dipendente pubblico",
+      "genitore_convalida": "Gravidanza o figlio nei primi tre anni (convalida)",
+      "assenza_ingiustificata": "Risoluzione per assenza ingiustificata"
+     }
+    }
+   }
+  },
+  "revocatoria_ordinaria": {
+   "titolo": "Azione revocatoria ordinaria",
+   "categoria": "Credito",
+   "metodo": "pct.strumenti_legali:GestioneStrumentiLegali.calcola_revocatoria_ordinaria",
+   "metodo_esiste": true,
+   "campi": {
+    "rev_data_atto": {
+     "tipo": "date",
+     "etichetta": "Data dell'atto di disposizione"
+    },
+    "rev_data_trascrizione": {
+     "tipo": "date",
+     "etichetta": "Trascrizione dell'atto"
+    },
+    "rev_data_notifica_domanda": {
+     "tipo": "date",
+     "etichetta": "Notificazione della citazione in revocatoria"
+    },
+    "rev_atto_gratuito_registrato": {
+     "tipo": "select",
+     "etichetta": "Atto gratuito su beni registrati, successivo al credito",
+     "valori": [
+      "0",
+      "1"
+     ],
+     "etichette": {
+      "0": "No",
+      "1": "Sì"
+     }
+    }
+   }
+  },
   "riparto_spese": {
    "titolo": "Riparto spese e utenze",
    "categoria": "Immobili",
@@ -6806,8 +7077,8 @@
    "inesistenti": []
   },
   "calcolatori": {
-   "nel_codice": 77,
-   "in_mappa": 77,
+   "nel_codice": 84,
+   "in_mappa": 84,
    "fuori_mappa_dichiarati": 0,
    "mancanti": [],
    "inesistenti": []

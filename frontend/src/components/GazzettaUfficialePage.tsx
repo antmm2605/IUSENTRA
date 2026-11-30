@@ -79,7 +79,7 @@ function TestoAtto({ id }: { id: string }) {
   }, [id])
   if (errore) return <p className="iu-gazzetta-atto__testo-stato" role="alert"><AlertTriangle size={14} /> {errore}</p>
   if (!testoAtto) return <p className="iu-gazzetta-atto__testo-stato" role="status"><RefreshCw className="iu-spin" size={14} /> Carico il testo dell’atto…</p>
-  if (!testoAtto.available) return <p className="iu-gazzetta-atto__testo-stato">{testo(testoAtto.message)}</p>
+  if (!testoAtto.available) return <p className="iu-gazzetta-atto__testo-stato">{testo(testoAtto.message)}{testoAtto.eurlexUrl ? <> <a href={testoAtto.eurlexUrl} target="_blank" rel="noopener noreferrer">Leggi il testo su EUR-Lex <ExternalLink size={12} aria-hidden="true" /></a></> : null}</p>
   const fonte = collegamentoUfficiale(testoAtto.textUrl)
   return (
     <section className="iu-gazzetta-atto__testo" aria-label="Testo completo dell’atto">
@@ -104,6 +104,7 @@ function RiquadroInteresse({ interesse, tutti, cambia }: { interesse: GazzettaIn
           <span>
             {' '}su {interesse.usefulActs.toLocaleString('it-IT')} atti utili; degli altri {interesse.otherActs.toLocaleString('it-IT')} atti resta il sommario
             {interesse.otherTexts ? ` (${interesse.otherTexts.toLocaleString('it-IT')} testi già scaricati restano in archivio)` : ''}.
+            {interesse.usefulEurlexTexts ? ` Altri ${interesse.usefulEurlexTexts.toLocaleString('it-IT')} atti dell’Unione europea hanno il testo su EUR-Lex, perché la Gazzetta non lo pubblica.` : ''}
           </span>
         </p>
         <label className="iu-gazzetta-interesse__tutti">
@@ -405,7 +406,9 @@ export function GazzettaUfficialePage() {
                   {collegamentoUfficiale(dettaglio.atto.officialUrl) ? <a href={collegamentoUfficiale(dettaglio.atto.officialUrl)} target="_blank" rel="noopener noreferrer">Atto sul sito ufficiale <ExternalLink size={14} /></a> : null}
                   <button type="button" onClick={() => setDettaglio({ ...dettaglio, vista: 'sommario' })}>Sommario del fascicolo</button>
                 </div>
-                {dettaglio.atto.hasText ? <TestoAtto id={dettaglio.atto.id} /> : dettaglio.atto.ofInterest === false
+                {dettaglio.atto.hasText ? <TestoAtto id={dettaglio.atto.id} /> : dettaglio.atto.eurlexUrl
+                  ? <p>La Gazzetta Ufficiale non pubblica il testo degli atti dell’Unione europea: il testo ufficiale è su EUR-Lex. <a href={dettaglio.atto.eurlexUrl} target="_blank" rel="noopener noreferrer">Leggi il testo su EUR-Lex <ExternalLink size={14} /></a></p>
+                  : dettaglio.atto.ofInterest === false
                   ? <p>Di questo atto l’archivio conserva solo il sommario, perché non rientra fra gli atti utili allo studio. Il testo si legge sul sito ufficiale.</p>
                   : <p>Il testo originale è in acquisizione. Puoi consultare l’atto sul sito ufficiale.</p>}
               </>

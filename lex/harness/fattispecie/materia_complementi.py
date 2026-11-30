@@ -329,7 +329,8 @@ DISDETTA = Scheda(
 
 MOBILI_RILASCIO = Scheda(
     regola="loc_mobili_rilascio", materia="locazioni", nome="beni lasciati nell'immobile dopo il rilascio",
-    segnali=(r"(?:lasciato|lascia|rimast\w*)[^.]{0,60}(?:mobili|beni|oggetti|macchinari|arredi)|mobili estranei|preavviso di rilascio",), punteggio=5,
+    segnali=(r"(?:lasciato|lascia|rimast\w*)[^.]{0,60}(?:mobili|beni|oggetti|macchinari|arredi)|mobili estranei|preavviso di rilascio",),
+    esclusi=(r"eredit|defunt|\bmort[oa]\b|decedut|mancat[oa]\b|testament|\bdebiti\b",), punteggio=5,
     capito="Beni mobili rimasti nell'immobile al momento del rilascio.",
     rimedio="intimazione dell'ufficiale giudiziario all'asporto con termine; in mancanza, i beni sono trattati come abbandonati",
     conclusione=[p("Se nell'immobile si trovano beni che non vanno consegnati, l'ufficiale giudiziario intima alla parte tenuta "
@@ -428,7 +429,9 @@ SOSPENSIVA = Scheda(
 
 QUERELA = Scheda(
     regola="pen_querela", materia="penale", nome="querela",
-    segnali=(r"querel",), esclusi=(r"remission|ritirar|rimetter",), punteggio=2,
+    segnali=(r"querel|denunci\w*[^.]{0,60}diffam|diffam\w*[^.]{0,80}denunci|sporgere denuncia|procedere penalmente",),
+    esclusi=(r"remission|ritirar|rimetter|archiviazion|mi (?:ha|hanno) (?:querelat|denunciat)|ricevut\w* (?:una |la )?(?:querela|denuncia)",),
+    punteggio=2,
     capito="Persona offesa che vuole proporre querela.",
     rimedio="querela scritta o orale all'autorità giudiziaria o alla polizia giudiziaria entro tre mesi dalla notizia del fatto",
     conclusione=[

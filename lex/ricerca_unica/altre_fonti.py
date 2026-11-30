@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import logging
 import re
+from urllib.parse import urlencode
 import threading
 from typing import Any
 
@@ -32,6 +33,16 @@ def testo_di_ricerca(d: Domanda) -> str:
     return ""
 
 
+def _citazione_estremi(testo: str) -> re.Pattern[str] | None:
+    """«81/2008» → citazione della legge: «81/2008», «81/08», «n. 81 del 2008», «n. 81 del 9 aprile 2008»."""
+    m = re.fullmatch(r"(?:\d+[a-z-]*\s+)?(\d+)/(\d{4})", testo.strip())
+    if not m:
+        return None
+    numero, anno = m.group(1), m.group(2)
+    return re.compile(rf"(?<!\d){numero}\s*/\s*(?:{anno}|{anno[2:]})(?!\d)|\bn\.?\s*{numero}\s*(?:,\s*)?del\s+"
+                      rf"(?:\d{{1,2}}°?\s+[a-z]+\s+)?{anno}\b", re.IGNORECASE)
+
+
 def cerca_prassi(d: Domanda, *, limite: int = 12) -> list[Risultato]:
     from lex.retrieval.archivi_pubblici import cerca_prassi as leggi
 
@@ -40,10 +51,15 @@ def cerca_prassi(d: Domanda, *, limite: int = 12) -> list[Risultato]:
         return []
     ente = {"INPS": "inps", "Agenzia delle Entrate": "agenzia_entrate"}.get(d.ente, "")
     righe = leggi(testo, ente=ente, limite=limite * 2)
+    citazione = _citazione_estremi(testo) if not d.parole else None
     uscita = []
     for r in righe:
         anno = str(r.get("data") or "")[:4]
         if d.anno and anno != d.anno:
+            continue
+        if citazione is not None and not citazione.search(" ".join(str(r.get(k) or "") for k in ("oggetto", "brano"))):
+            # Cercando una legge per estremi vale solo la prassi che la cita («81/2008», «n. 81 del 2008»), non
+            # quella che ha «81» e «2008» in punti diversi («articolo 81 del TUIR … anno 2008»).
             continue
         estremi = f"{r.get('ente', '')}, {str(r.get('tipo', '')).lower()} n. {r.get('numero', '')} del {data_italiana(r.get('data'))}"
         uscita.append(Risultato(
@@ -91,7 +107,7 @@ def cerca_gazzetta(d: Domanda, *, limite: int = 10) -> list[Risultato]:
             titolo=(intestazione.capitalize() if intestazione.isupper() else intestazione) or descrizione[:160],
             estremi=gu, data=data_italiana(r.get("data_gu")), anno=str(r.get("data_gu") or "")[:4],
             brano=descrizione[:500], link_ufficiale=str(r.get("url") or ""),
-            link=f"/ricerca-legale/gazzetta-ufficiale?q={testo}",
+            link="/ricerca-legale/gazzetta-ufficiale?" + urlencode({"q": testo}),
             fonti=[Fonte("Gazzetta Ufficiale", str(r.get("url") or ""))],
             dettagli={"id_archivio": r.get("id"), "emittente": r.get("emittente") or ""}))
     return uscita
@@ -149,8 +165,14 @@ def cerca_modelli(d: Domanda, *, limite: int = 8) -> list[Risultato]:
         threading.Thread(target=_carica_modelli, name="ricerca-unica-modelli", daemon=True).start()
         raise ModelliInPreparazione()
     uscita = []
+    visti: set[tuple[str, str]] = set()
     for m, parole_testo in _MODELLI:
         if all(any(w.startswith(r) for w in parole_testo) for r in radici):
+            # Lo stesso modello presente nel catalogo con due codici compare una volta sola.
+            identita = (normalizza(str(m.get("titolo") or "")), normalizza(str(m.get("materia") or "")))
+            if identita in visti:
+                continue
+            visti.add(identita)
             link = str(m.get("compilazione_url") or f"/ricerca-legale/schede-atti?modello={m.get('codice', '')}")
             uscita.append(Risultato(
                 tipo="modelli", chiave=f"modello:{m.get('codice') or m.get('id')}", titolo=str(m.get("titolo") or ""),

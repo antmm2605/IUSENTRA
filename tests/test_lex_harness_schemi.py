@@ -35,5 +35,5 @@ def test_schemi_di_errore(domanda, regole):
 
 
 def test_la_parola_negata_non_resta():
-    assert "querel" not in togli_negati("vogliamo i danni senza querela").replace("[istituto escluso]", "")
+    assert "querel" not in togli_negati("vogliamo i danni senza querela").replace("[istituto escluso qd]", "")
     assert "causa" not in togli_negati("non vogliamo fare causa").replace("[istituto escluso]", "")

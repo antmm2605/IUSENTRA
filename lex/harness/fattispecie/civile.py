@@ -255,8 +255,25 @@ def analizza_pagamento(c: Comprensione, f: Fatti) -> Analisi:
 
 
 # --------------------------------------------------------------------------------------------- comparsa di risposta
+# Chi è stato citato in una causa civile ordinaria si difende con la comparsa di risposta (artt. 166 e 167 c.p.c.): il testo
+# racconta la citazione ricevuta, la costituzione, la riconvenzionale o la chiamata del terzo. Non è la comparsa: il decreto
+# ingiuntivo (opposizione), lo sfratto, il rito del lavoro, il processo penale.
+_CITATO = re.compile(
+    r"(?:sono|siamo|e|era) stat\w* citat\w* in (?:giudizio|causa|tribunale)|citat\w* in giudizio (?:da|dal|dalla|per)|"
+    r"(?:ricevut|notificat)\w* (?:al cliente |alla cliente |a noi )?(?:un |l )?atto di citazione|"
+    r"convenut\w*[^.]{0,120}(?:costituir|costituzion|difes|riconvenzional|chiama\w* in causa|chiamata (?:in causa|del terzo)|eccezion)|"
+    r"domanda riconvenzionale|riconvenzional\w*[^.]{0,60}convenut|"
+    r"chiama\w* in causa (?:la|il|l|un|una|del|della)\b[^.]{0,40}(?:assicura|terzo|garant|fornitor|venditor|subappalt)")
+_NON_COMPARSA = re.compile(
+    r"decreto ingiuntiv|ingiunzion|sfratt|convalida|precett|pignor|\blavoro\b|lavorator|licenzia|imputat|penal|\breato|"
+    r"tributar|\btar\b|appell|cassazion|separazion|divorzi|mediazion\w* obbligatori")
+
+
 def riconosci_comparsa(c: Comprensione, f: Fatti) -> int:
-    return 3 if c.atto == "comparsa di costituzione e risposta" else 0
+    if c.atto == "comparsa di costituzione e risposta":
+        return 3
+    t = piano(f.testo)
+    return 5 if _CITATO.search(t) and not _NON_COMPARSA.search(t) else 0
 
 
 def analizza_comparsa(c: Comprensione, f: Fatti) -> Analisi:

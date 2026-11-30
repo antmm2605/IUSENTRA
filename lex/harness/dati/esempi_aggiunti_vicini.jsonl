@@ -1,0 +1,213 @@
+{"testo": "Abbiamo perso in tribunale la causa contro l'impresa che ci doveva rifare il capannone: il giudice ha respinto la domanda di restituzione degli acconti. Voglio impugnare, come e in che tempi?", "regola": "civ_appello"}
+{"testo": "Sentenza del giudice di pace sfavorevole in una lite fra vicini per 2.800 euro di danni alla recinzione: davanti a chi si impugna?", "regola": "civ_appello"}
+{"testo": "Il tribunale ha condannato la mia cliente a pagare 46.000 euro al fornitore. La sentenza ci è stata notificata dieci giorni fa: quanto tempo abbiamo per l'appello?", "regola": "civ_appello"}
+{"testo": "Causa civile di primo grado persa, sentenza pubblicata otto mesi fa e mai notificata dalla controparte: posso ancora appellare?", "regola": "civ_appello"}
+{"testo": "Il giudice ha rigettato la domanda di risarcimento del mio assistito per l'incidente in bicicletta. Voglio portare la causa in corte d'appello: quali motivi devo indicare nell'atto?", "regola": "civ_appello"}
+{"testo": "Soccombenti in primo grado in una causa di usucapione: vogliamo appellare e chiedere che venga sospesa l'efficacia esecutiva della sentenza.", "regola": "civ_appello"}
+{"testo": "Sentenza del tribunale in una causa di divisione fra fratelli che non ci soddisfa: termini breve e lungo per impugnare.", "regola": "civ_appello"}
+{"testo": "La controparte ha proposto appello contro la sentenza civile che ci dava ragione: entro quando ci costituiamo e possiamo fare appello incidentale?", "regola": "civ_appello"}
+{"testo": "La corte d'appello ha ribaltato la sentenza del tribunale e ha condannato la mia cliente a restituire 120.000 euro all'ex socio. Ricorso per cassazione: termine e motivi ammessi.", "regola": "civ_cassazione"}
+{"testo": "Abbiamo perso anche in secondo grado la causa sul contratto di agenzia. Vorrei andare in Cassazione per violazione di norme di diritto: come si fa?", "regola": "civ_cassazione"}
+{"testo": "Sentenza della corte d'appello civile notificata il mese scorso: entro quando si deposita il ricorso in Cassazione?", "regola": "civ_cassazione"}
+{"testo": "Causa di risarcimento da responsabilità medica persa in appello con motivazione apparente: posso ricorrere in Cassazione per omesso esame di un fatto decisivo?", "regola": "civ_cassazione"}
+{"testo": "La controparte ha notificato ricorso per cassazione contro la sentenza d'appello sulla proprietà del terreno: come ci difendiamo, con controricorso?", "regola": "civ_cassazione"}
+{"testo": "La sentenza civile è passata in giudicato, ma ora è emerso che il testimone decisivo è stato condannato per falsa testimonianza. Esiste un rimedio?", "regola": "civ_revocazione"}
+{"testo": "Dopo la sentenza definitiva abbiamo ritrovato una quietanza che la controparte aveva nascosto: si può far riaprire la causa?", "regola": "civ_revocazione"}
+{"testo": "Una sentenza fra due società ha dichiarato che il magazzino è di una di loro, ma è del mio cliente che non ha mai partecipato a quella causa. Che rimedio ha?", "regola": "civ_opposizione_terzo"}
+{"testo": "Il mio assistito è stato condannato in primo grado a due anni di reclusione per ricettazione. Voglio fare appello: quali sono i termini?", "regola": "pen_appello"}
+{"testo": "Imputato condannato dal giudice monocratico per guida senza patente, motivazione riservata in novanta giorni: entro quando propongo l'appello?", "regola": "pen_appello"}
+{"testo": "Sentenza penale di condanna a sei mesi con pena sospesa per minacce: il cliente vuole impugnarla. Forma dell'atto e specificità dei motivi.", "regola": "pen_appello"}
+{"testo": "Il tribunale collegiale ha condannato l'imputato che difendo per bancarotta. Atto di appello: dove si deposita e in quanto tempo?", "regola": "pen_appello"}
+{"testo": "L'imputato che assisto è stato assolto, ma la parte civile ha impugnato la sentenza: come ci muoviamo in appello?", "regola": "pen_appello"}
+{"testo": "Condanna penale in primo grado del mio cliente per lesioni stradali: il pubblico ministero non ha impugnato, noi sì. Termini e rischio di una pena più alta.", "regola": "pen_appello"}
+{"testo": "La corte d'appello ha confermato la condanna dell'imputato a tre anni per rapina. Ricorso per cassazione penale: termini e motivi.", "regola": "pen_cassazione"}
+{"testo": "Condanna penale confermata in secondo grado per truffa aggravata: voglio ricorrere in Cassazione per mancanza e manifesta illogicità della motivazione.", "regola": "pen_cassazione"}
+{"testo": "Il mio assistito ha patteggiato, ma la pena applicata è illegale: si può ricorrere per cassazione contro la sentenza?", "regola": "pen_cassazione"}
+{"testo": "Imputato condannato in appello per peculato: entro quanti giorni dal deposito della motivazione va presentato il ricorso in Cassazione?", "regola": "pen_cassazione"}
+{"testo": "Ieri hanno arrestato il mio assistito e il giudice per le indagini preliminari ha disposto la custodia in carcere: come si impugna l'ordinanza?", "regola": "pen_riesame"}
+{"testo": "Arresti domiciliari applicati all'indagato che difendo: entro quanti giorni va chiesto il riesame e a quale tribunale?", "regola": "pen_riesame"}
+{"testo": "Hanno sequestrato in via preventiva il conto corrente della società del mio assistito, indagato per reati tributari: rimedio e termine.", "regola": "pen_riesame"}
+{"testo": "Sequestro preventivo del furgone dell'indagato disposto dal giudice per le indagini preliminari: come chiedo il riesame del decreto?", "regola": "pen_riesame"}
+{"testo": "Sequestro probatorio del telefono del mio cliente durante una perquisizione: posso impugnarlo davanti al tribunale del riesame?", "regola": "pen_riesame"}
+{"testo": "Mi è arrivato un precetto per 7.300 euro fondato su una sentenza che ho già pagato per intero: come lo contesto prima che pignorino?", "regola": "opposizione_precetto"}
+{"testo": "Precetto notificato al mio cliente per un credito ormai prescritto: opposizione prima dell'inizio dell'esecuzione, davanti a quale giudice?", "regola": "opposizione_precetto"}
+{"testo": "Atto di precetto ricevuto ieri per cambiali che non ho mai firmato: come mi oppongo e posso far sospendere l'efficacia del titolo?", "regola": "opposizione_precetto"}
+{"testo": "La banca ha intimato precetto per 60.000 euro, ma avevamo raggiunto una transazione e pagato il saldo: come blocchiamo l'esecuzione minacciata?", "regola": "opposizione_precetto"}
+{"testo": "Il pignoramento che mi hanno notificato non contiene l'ingiunzione al debitore e ha i dati catastali sbagliati: posso far valere questi vizi, e in quanto tempo?", "regola": "opposizione_atti_esecutivi"}
+{"testo": "Precetto senza la trascrizione del titolo e con una somma calcolata male negli interessi: è un vizio di forma dell'atto? Che termine ho?", "regola": "opposizione_atti_esecutivi"}
+{"testo": "L'ordinanza di vendita del giudice dell'esecuzione è stata emessa senza sentire le parti: come si contesta la regolarità dell'atto?", "regola": "opposizione_atti_esecutivi"}
+{"testo": "Atto di precetto notificato a un indirizzo sbagliato e conosciuto solo ora: contesto la nullità della notifica.", "regola": "opposizione_atti_esecutivi"}
+{"testo": "Mi stanno già pignorando un quinto dello stipendio, ma il debito era stato estinto con un accordo firmato: come contesto il diritto del creditore di procedere?", "regola": "es_opposizione_esecuzione"}
+{"testo": "Pignoramento del conto già eseguito in base a un decreto ingiuntivo poi revocato: come faccio dichiarare che l'esecuzione non può andare avanti?", "regola": "es_opposizione_esecuzione"}
+{"testo": "Il creditore ha pignorato la pensione di invalidità di mia madre, che non si può pignorare: come ci opponiamo a esecuzione iniziata?", "regola": "es_opposizione_esecuzione"}
+{"testo": "Esecuzione immobiliare in corso contro il mio cliente per un credito che nel frattempo si è prescritto: opposizione e sospensione davanti al giudice dell'esecuzione.", "regola": "es_opposizione_esecuzione"}
+{"testo": "L'ufficiale giudiziario ha pignorato in casa di mio figlio dei mobili che sono miei, e ho le fatture: come li faccio togliere dal pignoramento?", "regola": "es_opposizione_terzo"}
+{"testo": "Pignorato un macchinario che la mia società aveva solo dato in comodato al debitore: che rimedio ha il vero proprietario?", "regola": "es_opposizione_terzo"}
+{"testo": "Ho notificato il precetto tre mesi fa e non ho ancora iniziato l'esecuzione: è ancora buono o devo rifarlo?", "regola": "termini_precetto"}
+{"testo": "Dopo la notifica del precetto, quanti giorni devo aspettare prima di pignorare e entro quando perde efficacia?", "regola": "termini_precetto"}
+{"testo": "Il debitore ha solo una casa al mare: come si procede con il pignoramento dell'immobile e che cosa va depositato dopo la notifica?", "regola": "es_pignoramento_immobiliare"}
+{"testo": "Ho titolo e precetto contro un debitore proprietario di un capannone: passi e termini del pignoramento immobiliare fino all'istanza di vendita.", "regola": "es_pignoramento_immobiliare"}
+{"testo": "Il debitore non ha conti né stipendio ma ha un negozio pieno di merce: posso far pignorare i beni dall'ufficiale giudiziario?", "regola": "es_pignoramento_mobiliare"}
+{"testo": "Voglio far pignorare l'automobile e i mobili di casa del debitore: come si chiede e quali cose non si possono toccare?", "regola": "es_pignoramento_mobiliare"}
+{"testo": "Il mio debitore lavora come dipendente in una ditta di trasporti: come gli pignoro lo stipendio e quanto posso prendere?", "regola": "pignoramento_terzi"}
+{"testo": "Ho un decreto ingiuntivo esecutivo e so in quale banca il debitore ha il conto: come pignoro le somme depositate?", "regola": "pignoramento_terzi"}
+{"testo": "Ho una sentenza esecutiva contro un ex cliente ma non so dove lavori né se abbia conti: come faccio a sapere che cosa posso pignorare?", "regola": "ricerca_beni"}
+{"testo": "Titolo esecutivo e precetto notificati, ma del debitore non conosco alcun bene: posso chiedere di consultare le banche dati?", "regola": "ricerca_beni"}
+{"testo": "Al mio cliente è stato notificato un atto di citazione per 40.000 euro di danni da infiltrazioni, udienza a maggio: entro quando mi costituisco e che cosa rischio se arrivo tardi?", "regola": "comparsa_risposta"}
+{"testo": "Una società ci ha fatto causa davanti al tribunale per un presunto inadempimento: dobbiamo difenderci e vogliamo chiedere a nostra volta il pagamento delle fatture. Come e quando?", "regola": "comparsa_risposta"}
+{"testo": "Il mio assistito è convenuto in un giudizio ordinario per la restituzione di una somma: vuole chiamare in garanzia chi gli aveva venduto il bene. Dove e quando va chiesto?", "regola": "comparsa_risposta"}
+{"testo": "Ricevuta citazione dall'ex coinquilino che vuole 6.000 euro: quali eccezioni devo sollevare subito nella prima difesa per non decadere?", "regola": "comparsa_risposta"}
+{"testo": "Siamo i convenuti in una causa di risarcimento per un cantiere: l'assicurazione va chiamata in causa nel nostro primo atto difensivo?", "regola": "comparsa_risposta"}
+{"testo": "Mi hanno citato in tribunale per una fornitura che secondo loro non ho pagato: voglio costituirmi ed eccepire la prescrizione e l'incompetenza per territorio.", "regola": "comparsa_risposta"}
+{"testo": "Citazione notificata alla mia cliente dall'ex marito per la restituzione di un prestito: termine per depositare la difesa prima dell'udienza indicata nell'atto.", "regola": "comparsa_risposta"}
+{"testo": "La cliente è stata chiamata in causa come terza da uno dei convenuti: come e quando si costituisce?", "regola": "comparsa_risposta"}
+{"testo": "Ieri mi hanno notificato un decreto ingiuntivo di 14.000 euro per merce che ho restituito: che cosa devo fare e quanti giorni ho?", "regola": "opposizione_decreto_ingiuntivo"}
+{"testo": "Il mio cliente ha ricevuto un'ingiunzione di pagamento del tribunale per canoni di noleggio che contesta: come si difende?", "regola": "opposizione_decreto_ingiuntivo"}
+{"testo": "Decreto ingiuntivo provvisoriamente esecutivo notificato alla mia società per fatture gonfiate: voglio oppormi e far sospendere l'esecutorietà.", "regola": "opposizione_decreto_ingiuntivo"}
+{"testo": "Mi è arrivato dal giudice di pace un decreto ingiuntivo del condominio per spese che non devo: termine e forma della difesa.", "regola": "opposizione_decreto_ingiuntivo"}
+{"testo": "Ho saputo di un decreto ingiuntivo solo quando mi hanno pignorato il conto: la notifica era andata a un indirizzo dove non abito più da anni. Posso ancora oppormi?", "regola": "mon_opposizione_tardiva"}
+{"testo": "Il decreto ingiuntivo era stato notificato mentre ero ricoverato in ospedale e i quaranta giorni sono passati: c'è modo di oppormi fuori termine?", "regola": "mon_opposizione_tardiva"}
+{"testo": "Il giudice mi ha concesso il decreto ingiuntivo contro il cliente moroso: quanti giorni ho per notificarglielo prima che perda efficacia?", "regola": "notifica_decreto_ingiuntivo"}
+{"testo": "L'Agenzia delle entrate ha notificato al mio cliente un avviso di accertamento per maggior reddito d'impresa: vogliamo fare causa. Davanti a chi e entro quando?", "regola": "ricorso_tributario"}
+{"testo": "Cartella di pagamento per IRPEF di sei anni fa mai preceduta da un avviso: voglio impugnarla davanti al giudice tributario.", "regola": "ricorso_tributario"}
+{"testo": "Il Comune mi ha mandato un avviso di accertamento IMU per un terreno che considera edificabile: come lo contesto in giudizio?", "regola": "ricorso_tributario"}
+{"testo": "Diniego di rimborso IVA ricevuto dalla società cliente: termini e giudice per impugnarlo.", "regola": "ricorso_tributario"}
+{"testo": "Intimazione di pagamento dell'agente della riscossione per tributi che ritengo prescritti: ricorso alla corte di giustizia tributaria di primo grado.", "regola": "ricorso_tributario"}
+{"testo": "La corte di giustizia tributaria di primo grado ha dato ragione all'Agenzia delle entrate sull'accertamento del mio cliente: vogliamo impugnare la sentenza. Termini?", "regola": "appello_tributario"}
+{"testo": "Abbiamo perso in primo grado il ricorso contro la cartella esattoriale: come si propone il gravame davanti alla corte tributaria di secondo grado?", "regola": "appello_tributario"}
+{"testo": "Sentenza tributaria che respinge il ricorso del contribuente contro l'avviso IMU, notificata dal Comune: entro quanti giorni la impugniamo?", "regola": "appello_tributario"}
+{"testo": "Il giudice tributario di primo grado ha accolto solo in parte il nostro ricorso sull'IVA: possiamo impugnare per la parte in cui abbiamo perso?", "regola": "appello_tributario"}
+{"testo": "L'avviso di accertamento riguarda un immobile che ho venduto prima dell'anno accertato: posso chiedere direttamente all'ufficio di ritirarlo?", "regola": "trib_autotutela"}
+{"testo": "Cartella per un tributo che avevo già pagato, ho la ricevuta: come chiedo all'ente di cancellarla senza andare dal giudice?", "regola": "trib_autotutela"}
+{"testo": "L'Agenzia ha sbagliato persona, l'accertamento è intestato a un omonimo: istanza all'ufficio perché annulli l'atto.", "regola": "trib_autotutela"}
+{"testo": "Dopo l'avviso di accertamento vorrei sedermi al tavolo con l'ufficio per concordare un'imposta più bassa e sanzioni ridotte: come si avvia e che effetto ha sui termini per il ricorso?", "regola": "trib_adesione"}
+{"testo": "Il cliente ha ricevuto un invito al contraddittorio dall'Agenzia delle entrate: conviene definire in accordo con l'ufficio prima del giudizio?", "regola": "trib_adesione"}
+{"testo": "Abbiamo impugnato l'accertamento, ma l'agente della riscossione chiede già un terzo delle imposte: come otteniamo dal giudice tributario lo stop al pagamento?", "regola": "sospensione_tributaria"}
+{"testo": "Ricorso tributario pendente e fermo amministrativo sull'auto del contribuente: istanza per fermare la riscossione fino alla decisione.", "regola": "sospensione_tributaria"}
+{"testo": "Il contribuente che assisto ha debiti con l'agente della riscossione per 35.000 euro: può ottenere un piano di pagamento a rate e in quante rate?", "regola": "trib_rateizzazione"}
+{"testo": "Il mio cliente ha comprato un quadro che il gallerista garantiva autentico e che è risultato una copia: può far cadere la vendita per l'inganno subito?", "regola": "con_annullamento"}
+{"testo": "Mio padre, con l'Alzheimer, ha firmato la vendita del terreno a un vicino per pochi soldi: come facciamo invalidare l'atto?", "regola": "con_annullamento"}
+{"testo": "Ho firmato il contratto perché il venditore mi ha taciuto apposta che il locale non aveva l'agibilità: voglio che il contratto sia annullato per dolo.", "regola": "con_annullamento"}
+{"testo": "Contratto sottoscritto sotto la minaccia di licenziare mia moglie: entro quanto tempo posso chiederne l'annullamento per violenza?", "regola": "con_annullamento"}
+{"testo": "Ho acquistato il terreno credendolo edificabile per un errore sul piano regolatore, e il venditore lo sapeva: rimedio e prescrizione dell'azione.", "regola": "con_annullamento"}
+{"testo": "Il minorenne ha firmato da solo un contratto di finanziamento per una moto: i genitori possono farlo annullare?", "regola": "con_annullamento"}
+{"testo": "Venduta la casa della nonna, che era incapace di intendere al momento della firma: come si impugna la vendita e chi può farlo?", "regola": "con_annullamento"}
+{"testo": "La ditta ha finito di ristrutturare il bagno a marzo e adesso perde acqua dal piano doccia: entro quando devo contestare i difetti all'impresa?", "regola": "vizi_appalto"}
+{"testo": "Ho fatto costruire una tettoia e dopo quattro mesi la struttura si è imbarcata: che garanzia ho verso chi ha eseguito i lavori e in che termini?", "regola": "vizi_appalto"}
+{"testo": "L'impresa che ha rifatto la facciata del condominio ha usato un intonaco che si sta sgretolando: denuncia dei difetti e azione contro l'appaltatore.", "regola": "vizi_appalto"}
+{"testo": "Nel palazzo consegnato sei anni fa si sono aperte crepe nei pilastri e infiltrazioni dal tetto: possiamo ancora rivalerci su chi lo ha costruito?", "regola": "vizi_appalto"}
+{"testo": "L'idraulico ha montato l'impianto di riscaldamento e non ha mai funzionato bene; ho pagato tutto. Posso chiedere la riduzione del prezzo o che rifaccia il lavoro?", "regola": "vizi_appalto"}
+{"testo": "Opera finita e accettata senza riserve, ma ora emergono difetti che non si potevano vedere: la garanzia dell'appaltatore vale ancora?", "regola": "vizi_appalto"}
+{"testo": "Mia madre è inciampata in un tombino sporgente sulla strada comunale e si è rotta il femore: il Comune deve risarcirla?", "regola": "rc_cose_in_custodia"}
+{"testo": "Dal balcone del palazzo di fronte si è staccato un pezzo di cornicione che ha sfondato il parabrezza della mia macchina: chi paga?", "regola": "rc_cose_in_custodia"}
+{"testo": "Sono caduto sulle scale del condominio perché un gradino era rotto da mesi: posso chiedere i danni e a chi?", "regola": "rc_cose_in_custodia"}
+{"testo": "Un cliente è scivolato nel mio bar su una macchia d'olio e mi chiede 15.000 euro: ne rispondo come custode del locale?", "regola": "rc_cose_in_custodia"}
+{"testo": "La moto del mio assistito è finita su una macchia di gasolio lasciata sulla provinciale: l'ente proprietario della strada risponde dei danni?", "regola": "rc_cose_in_custodia"}
+{"testo": "Si è rotta una tubatura dell'appartamento di sopra e mi ha allagato la cucina: il proprietario risponde anche se non ha colpa?", "regola": "rc_cose_in_custodia"}
+{"testo": "Un call center mi chiama dieci volte al giorno anche se sono iscritto al registro delle opposizioni: come faccio intervenire l'autorità?", "regola": "priv_reclamo_garante"}
+{"testo": "Ho chiesto alla palestra di cancellare i miei dati e dopo due mesi non mi ha risposto: a chi posso segnalarlo?", "regola": "priv_reclamo_garante"}
+{"testo": "Il condominio ha messo una telecamera che riprende la porta di casa mia senza alcun cartello: posso rivolgermi al Garante?", "regola": "priv_reclamo_garante"}
+{"testo": "L'ospedale ha consegnato per errore i miei referti a un'altra persona: voglio essere risarcito per la violazione della riservatezza. Davanti a quale giudice?", "regola": "priv_ricorso_giudice"}
+{"testo": "Il Garante ha irrogato alla mia azienda una sanzione di 30.000 euro per le telecamere in negozio: come e in che termine impugniamo il provvedimento?", "regola": "priv_ricorso_giudice"}
+{"testo": "Una banca ha comunicato a mio cognato la mia situazione debitoria: azione in tribunale per il danno da trattamento illecito dei dati.", "regola": "priv_ricorso_giudice"}
+{"testo": "Devo recuperare 22.000 euro da un privato che non mi ha restituito un prestito: prima di citarlo devo invitarlo a una negoziazione assistita?", "regola": "negoziazione_obbligatoria"}
+{"testo": "Voglio chiedere 48.000 euro a un fornitore inadempiente: la causa è procedibile senza la convenzione di negoziazione?", "regola": "negoziazione_obbligatoria"}
+{"testo": "La controparte mi ha mandato un invito a stipulare una convenzione di negoziazione assistita: entro quando devo rispondere e che succede se rifiuto?", "regola": "str_negoziazione"}
+{"testo": "Come si scrive l'invito alla negoziazione assistita e quali avvertimenti deve contenere?", "regola": "str_negoziazione"}
+{"testo": "Marito e moglie d'accordo su casa, figli e assegno: possiamo separarci con un accordo fra avvocati senza comparire davanti al giudice?", "regola": "negoziazione_familiare"}
+{"testo": "Vogliamo divorziare in modo consensuale e abbiamo un figlio minorenne: si può fare con la negoziazione assistita e che cosa controlla il procuratore?", "regola": "negoziazione_familiare"}
+{"testo": "Il mio assistito, imputato per resistenza a pubblico ufficiale, vuole accordarsi con il pubblico ministero sulla pena per chiudere in fretta: fino a quale momento si può chiedere?", "regola": "pen_patteggiamento"}
+{"testo": "Indagato per furto in supermercato: conviene chiedere l'applicazione di una pena concordata già durante le indagini?", "regola": "pen_patteggiamento"}
+{"testo": "L'imputato vuole concordare la pena con la procura: qual è il limite massimo di pena e quali benefici ottiene?", "regola": "pen_patteggiamento"}
+{"testo": "Dopo l'accordo sulla pena con il pubblico ministero, la sentenza vale come condanna nel giudizio civile di danno?", "regola": "pen_patteggiamento"}
+{"testo": "L'imputato che difendo preferisce farsi giudicare sugli atti dell'indagine, senza dibattimento, per avere la pena ridotta di un terzo: entro quando va chiesto?", "regola": "pen_abbreviato"}
+{"testo": "Udienza preliminare la prossima settimana: voglio chiedere il rito sulle carte del pubblico ministero subordinandolo all'audizione di un testimone.", "regola": "pen_abbreviato"}
+{"testo": "Il mio cliente, incensurato e imputato per un reato punito fino a tre anni, vorrebbe evitare la condanna svolgendo lavori di pubblica utilità con un programma dell'ufficio di esecuzione penale esterna: come si chiede?", "regola": "pen_messa_alla_prova"}
+{"testo": "Un blog locale ha scritto che la mia impresa lavora in nero ed evade le tasse, ed è falso: voglio un risarcimento per il danno all'immagine.", "regola": "rc_diffamazione"}
+{"testo": "Un ex dipendente scrive su tutti i gruppi Facebook del paese che nel mio negozio truffiamo i clienti: posso fargli causa per i danni?", "regola": "rc_diffamazione"}
+{"testo": "Su un sito di recensioni un concorrente ha pubblicato giudizi inventati sul mio studio dentistico: come ottengo la rimozione e i danni?", "regola": "rc_diffamazione"}
+{"testo": "La vicina racconta a tutto il quartiere, e lo ha scritto anche nel gruppo WhatsApp della scuola, che maltratto i miei figli: voglio denunciarla.", "regola": "pen_querela"}
+{"testo": "Mi hanno venduto online un telefono che non è mai arrivato e il venditore è sparito con i miei 600 euro: come faccio la denuncia?", "regola": "pen_querela"}
+{"testo": "Il mio ex socio si è tenuto l'incasso di un mese che doveva versare in cassa: voglio procedere penalmente contro di lui.", "regola": "pen_querela"}
+{"testo": "Un collega mi ha dato un pugno in ufficio, sette giorni di prognosi: come sporgo querela?", "regola": "pen_querela"}
+{"testo": "Ho scoperto quattro mesi fa un post che mi diffama: posso ancora querelare l'autore?", "regola": "termine_querela"}
+{"testo": "Sono stato truffato a giugno ma ho capito il raggiro solo a ottobre: da quando decorre il tempo per la querela?", "regola": "termine_querela"}
+{"testo": "Io e mia sorella abbiamo ereditato l'appartamento dei nostri genitori: lei ci abita e rifiuta sia di venderlo sia di liquidarmi. Come ne esco?", "regola": "suc_divisione"}
+{"testo": "Tre fratelli comproprietari della casa di famiglia ereditata dalla mamma, uno la usa da solo e non vuole né vendere né comprare le quote degli altri: che azione c'è?", "regola": "suc_divisione"}
+{"testo": "Il contratto di affitto dell'appartamento scade fra otto mesi e non voglio rinnovarlo all'inquilino: con quanto preavviso devo comunicarglielo?", "regola": "loc_disdetta"}
+{"testo": "Sono il proprietario: alla prima scadenza del quattro più quattro posso negare il rinnovo perché la casa serve a mio figlio?", "regola": "loc_disdetta"}
+{"testo": "La mia cliente è arrivata seconda in una gara per il servizio mensa del Comune e ritiene che la prima andasse esclusa: termini per impugnare l'aggiudicazione.", "regola": "appalti_120"}
+{"testo": "Esclusione dalla procedura di affidamento comunicata dieci giorni fa dalla stazione appaltante: entro quando si ricorre e davanti a chi?", "regola": "appalti_120"}
+{"testo": "Devo iniziare una causa ordinaria in tribunale contro una società che non mi ha pagato una consulenza da 70.000 euro: che cosa deve contenere l'atto introduttivo e quali termini devo lasciare?", "regola": "civ_citazione"}
+{"testo": "Voglio presentare querela per diffamazione contro chi ha scritto sui social che la mia officina imbroglia i clienti.", "regola": "pen_querela"}
+{"testo": "Un ex amico mi ha diffamato in un video su TikTok: come si sporge querela e dove?", "regola": "pen_querela"}
+{"testo": "Devo redigere una querela per diffamazione a mezzo stampa per un mio assistito, offeso da un articolo di giornale.", "regola": "pen_querela"}
+{"testo": "Si può denunciare per diffamazione l'autore di un commento offensivo sotto un post pubblico?", "regola": "pen_querela"}
+{"testo": "La cliente è stata diffamata in una chat di gruppo e vuole querelare la responsabile: da dove partiamo?", "regola": "pen_querela"}
+{"testo": "Intendo querelare per diffamazione un consigliere comunale che mi ha accusato in assemblea di rubare soldi pubblici.", "regola": "pen_querela"}
+{"testo": "Diffamazione su un forum online: voglio fare denuncia alla polizia postale, come funziona la querela?", "regola": "pen_querela"}
+{"testo": "Querela per diffamazione aggravata dall'uso di Facebook: che cosa devo scrivere e a chi la consegno?", "regola": "pen_querela"}
+{"testo": "Voglio prima querelare chi mi ha diffamato sul web e poi, semmai, chiedergli anche i danni.", "regola": "pen_querela"}
+{"testo": "Il contribuente ha perso in primo grado davanti al giudice tributario sull'accertamento IRPEF e vuole il secondo grado: atto e termini.", "regola": "appello_tributario"}
+{"testo": "Corte di giustizia tributaria di primo grado: ricorso sull'IMU respinto. Come impugniamo la sentenza davanti alla corte di secondo grado?", "regola": "appello_tributario"}
+{"testo": "Sentenza tributaria sfavorevole notificata dall'Agenzia delle entrate: giorni a disposizione del contribuente per il gravame.", "regola": "appello_tributario"}
+{"testo": "La decisione di primo grado sulla cartella esattoriale ci dà torto: vogliamo portare la lite alla corte di giustizia tributaria regionale.", "regola": "appello_tributario"}
+{"testo": "Voglio chiedere all'Agenzia delle entrate di annullare in autotutela un accertamento intestato alla persona sbagliata.", "regola": "trib_autotutela"}
+{"testo": "Istanza di autotutela al Comune per un avviso TARI calcolato su metri quadrati errati: come si scrive?", "regola": "trib_autotutela"}
+{"testo": "L'ufficio non risponde alla mia istanza di autotutela sull'avviso di accertamento: che cosa posso fare?", "regola": "trib_autotutela"}
+{"testo": "Cartella per un tributo già versato: autotutela obbligatoria dell'ente, quando spetta al contribuente?", "regola": "trib_autotutela"}
+{"testo": "Per una lite fiscale da 20.000 euro serve ancora presentare il reclamo con la proposta di mediazione prima del ricorso?", "regola": "reclamo_mediazione_tributaria"}
+{"testo": "Avviso di accertamento sotto i cinquantamila euro: il contribuente deve passare dal reclamo-mediazione con l'ufficio?", "regola": "reclamo_mediazione_tributaria"}
+{"testo": "Reclamo e mediazione tributaria: per i ricorsi di oggi l'istituto è ancora in vigore?", "regola": "reclamo_mediazione_tributaria"}
+{"testo": "Il contribuente ha impugnato la cartella ma rischia il pignoramento del conto: istanza al giudice tributario per sospendere l'atto.", "regola": "sospensione_tributaria"}
+{"testo": "Ricorso tributario presentato: come chiedo la sospensione dell'esecuzione dell'avviso per danno grave e irreparabile?", "regola": "sospensione_tributaria"}
+{"testo": "Accertamento esecutivo impugnato dalla società: la riscossione parte lo stesso, voglio la sospensiva dalla corte di giustizia tributaria.", "regola": "sospensione_tributaria"}
+{"testo": "Sentenza tributaria di primo grado sfavorevole: il contribuente può chiedere al giudice d'appello di sospenderne l'esecuzione?", "regola": "sospensione_tributaria"}
+{"testo": "All'uscita del discount mi hanno fermato con due bottiglie di liquore nello zaino, non ho mai avuto guai: c'è un modo per evitare il processo facendo qualcosa per la comunità?", "regola": "pen_messa_alla_prova"}
+{"testo": "Mio figlio di vent'anni è stato denunciato per aver danneggiato una panchina in piazza, è incensurato: può fare un percorso con i servizi sociali al posto del processo?", "regola": "pen_messa_alla_prova"}
+{"testo": "Mi accusano di aver guidato senza patente perché revocata, è la prima volta: ho sentito che si può fare lavoro di pubblica utilità e chiudere tutto, è vero?", "regola": "pen_messa_alla_prova"}
+{"testo": "Il mio assistito è imputato per una truffa online da 600 euro, vuole risarcire e fare volontariato per evitare la condanna: che requisiti servono?", "regola": "pen_messa_alla_prova"}
+{"testo": "Sono stata presa al centro commerciale con dei vestiti non pagati, ho paura per il lavoro: posso chiedere di sospendere il processo e fare un programma?", "regola": "pen_messa_alla_prova"}
+{"testo": "La procura contesta al mio cliente una rissa fuori dal bar, lui vuole chiudere in fretta accettando una pena ridotta concordata con il pubblico ministero.", "regola": "pen_patteggiamento"}
+{"testo": "Mi hanno beccato con un po' di droga da spacciare, l'avvocato dice che conviene trovare un accordo sulla pena con il PM: come funziona e cosa resta sulla fedina?", "regola": "pen_patteggiamento"}
+{"testo": "Accusato di furto in un magazzino, vorrei evitare il dibattimento e mettermi d'accordo per una pena bassa con la sospensione: che sconto si ottiene?", "regola": "pen_patteggiamento"}
+{"testo": "Il cliente è sotto processo per ricettazione di un telefono: possiamo chiudere con una pena concordata invece di fare tutte le udienze?", "regola": "pen_patteggiamento"}
+{"testo": "Il mio cliente è imputato per lesioni dopo una lite al lavoro, le prove sono già tutte nel fascicolo: conviene farsi giudicare subito sugli atti con lo sconto?", "regola": "pen_abbreviato"}
+{"testo": "Mi hanno rinviato a giudizio per un incidente con feriti, non voglio testimoni e udienze lunghe: c'è un rito più veloce che riduce la pena di un terzo?", "regola": "pen_abbreviato"}
+{"testo": "Accusato di appropriazione di soldi dell'associazione, il materiale della procura è tutto documentale: decidere sulle carte che vantaggi dà?", "regola": "pen_abbreviato"}
+{"testo": "Sono imputato per evasione dai domiciliari di dieci minuti, vorrei che il giudice decidesse allo stato degli atti: quando va chiesto?", "regola": "pen_abbreviato"}
+{"testo": "I vigili mi hanno denunciato per aver bruciato sterpaglie in campagna, è una contravvenzione: posso pagare una somma e far estinguere il reato?", "regola": "pen_oblazione"}
+{"testo": "Contestato al mio cliente l'esercizio di un'attività senza la comunicazione richiesta, reato punito con arresto o ammenda: si può chiudere versando metà dell'ammenda?", "regola": "pen_oblazione"}
+{"testo": "Mi è arrivata una citazione per aver tenuto il cane in condizioni non adatte, è una contravvenzione: se pago prima dell'udienza finisce tutto?", "regola": "pen_oblazione"}
+{"testo": "Per dei calcinacci lasciati vicino al cassonetto mi hanno denunciato, è solo ammenda: quanto devo pagare per estinguere?", "regola": "pen_oblazione"}
+{"testo": "Il ristoratore è indagato per una violazione sull'igiene punita con l'ammenda: la domanda di pagamento va fatta prima del dibattimento?", "regola": "pen_oblazione"}
+{"testo": "Mi accusano di aver preso una confezione di caramelle da tre euro al supermercato, l'ho anche pagata dopo: rischio davvero una condanna per una cosa così piccola?", "regola": "pen_tenuita"}
+{"testo": "Il mio assistito è imputato per aver strappato un cartellone pubblicitario, danno di venti euro e nessun precedente: si può chiedere che il fatto non sia punibile perché lievissimo?", "regola": "pen_tenuita"}
+{"testo": "Denunciato per aver raccolto legna secca in un bosco comunale, valore irrisorio: c'è una norma che evita la condanna quando l'offesa è minima?", "regola": "pen_tenuita"}
+{"testo": "Mio padre anziano è stato fermato con un pacco di pasta non pagato, è la prima volta: il giudice può archiviare perché è una cosa da niente?", "regola": "pen_tenuita"}
+{"testo": "Sono indagato per aver rovinato la porta del garage del vicino durante una lite, il danno è piccolo e l'ho già sistemata: posso non essere punito?", "regola": "pen_tenuita"}
+{"testo": "Il vicino mi ha denunciato per avergli rigato la macchina, gli ho offerto di pagare tutta la carrozzeria: se risarcisco il reato si estingue anche se lui non ritira la denuncia?", "regola": "pen_condotte_riparatorie"}
+{"testo": "Imputato per appropriazione indebita di 2.000 euro dell'ex socio, il mio cliente vuole restituire tutto prima dell'udienza: il giudice può chiudere il processo?", "regola": "pen_condotte_riparatorie"}
+{"testo": "Mi hanno querelato per minacce al telefono, voglio rimborsare i danni e chiedere scusa: se pago tutto prima del dibattimento il reato cade?", "regola": "pen_condotte_riparatorie"}
+{"testo": "La persona offesa non accetta i soldi che le ho offerto per il danno: il giudice può comunque considerare il risarcimento e dichiarare estinto il reato?", "regola": "pen_condotte_riparatorie"}
+{"testo": "Accusata di aver danneggiato lo scooter della collega, ho pochi soldi: posso chiedere tempo per risarcire a rate e far estinguere il reato?", "regola": "pen_condotte_riparatorie"}
+{"testo": "La mia ex cognata mi ha querelata per delle frasi scritte in chat, a me pare tutto inventato: cosa devo fare adesso, nomino un avvocato?", "regola": "pen_difesa_querelato"}
+{"testo": "Mi è arrivato dai carabinieri un foglio che dice che sono indagato per diffamazione e posso nominare un difensore: cosa succede adesso?", "regola": "pen_difesa_querelato"}
+{"testo": "Il mio cliente è stato querelato per ingiurie e minacce dopo una lite di condominio di otto mesi fa: la querela è ancora valida dopo tanto tempo?", "regola": "pen_difesa_querelato"}
+{"testo": "Ho ricevuto l'avviso che le indagini sono finite per la denuncia del mio ex datore di lavoro: posso vedere cosa c'è nel fascicolo e rispondere?", "regola": "pen_difesa_querelato"}
+{"testo": "Il signore che mi ha querelato ora dice che ritira tutto, ma io non ho fatto niente e voglio che si chiarisca: devo per forza accettare?", "regola": "pen_difesa_querelato"}
+{"testo": "Un collega mi ha denunciato per aver parlato male di lui in ufficio, sono preoccupata: quali sono le prime cose da fare per difendermi?", "regola": "pen_difesa_querelato"}
+{"testo": "Mi hanno notificato una condanna a pagare 4.500 euro per guida in stato di ebbrezza, senza nessuna udienza: posso oppormi e in quanto tempo?", "regola": "pen_opposizione_decreto_penale"}
+{"testo": "Il cliente ha ricevuto per posta una sentenza di condanna a una pena pecuniaria per omessa custodia del cane, nessuno l'ha mai sentito: entro quando reagire?", "regola": "pen_opposizione_decreto_penale"}
+{"testo": "Mi è arrivato un decreto del giudice che mi condanna a una multa per una dichiarazione falsa: se faccio opposizione posso chiedere un rito alternativo?", "regola": "pen_opposizione_decreto_penale"}
+{"testo": "Condanna penale arrivata a casa senza processo per un assegno: quindici giorni bastano per opporsi e dove si deposita?", "regola": "pen_opposizione_decreto_penale"}
+{"testo": "Una pensionata ha trovato nella cassetta un provvedimento penale che le infligge una pena pecuniaria per un cartello abusivo davanti al negozio, mai stata sentita da un giudice: come si contesta?", "regola": "pen_opposizione_decreto_penale"}
+{"testo": "Mi hanno preso mentre uscivo dal negozio di elettronica con delle cuffie in tasca, adesso c'è un procedimento: cosa rischio e come mi difendo?", "regola": "pen_messa_alla_prova"}
+{"testo": "Il vicino dice che l'ho spintonato durante una discussione sul parcheggio e mi ha denunciato per lesioni lievi: come devo muovermi?", "regola": "pen_difesa_querelato"}
+{"testo": "Accusato di avere insultato e minacciato il vicino sulle scale, c'è la denuncia: posso risarcirlo e chiudere senza processo?", "regola": "pen_condotte_riparatorie"}
+{"testo": "La polizia municipale mi ha denunciato per lavori edili senza titolo nel giardino: posso chiudere il penale pagando?", "regola": "pen_oblazione"}
+{"testo": "Mio fratello è stato beccato a rubare della carne al supermercato, era disoccupato: cosa può fare per evitare guai seri?", "regola": "pen_messa_alla_prova"}
+{"testo": "Sotto processo per aver aggredito un controllore del treno, il mio assistito vuole una condanna bassa senza dibattimento: quale strada?", "regola": "pen_patteggiamento"}
+{"testo": "Il cliente è accusato di aver preso un monopattino lasciato in strada, l'ha restituito subito: la cosa è così lieve che il PM potrebbe chiedere di archiviare?", "regola": "pen_tenuita"}
+{"testo": "Ho litigato con la mia vicina, lei mi ha denunciata e ora io sono indagata: non voglio denunciarla a mia volta, voglio solo difendermi.", "regola": "pen_difesa_querelato"}
+{"testo": "Mi hanno contestato il reato e il PM mi ha mandato a casa una condanna con l'ammenda: è un decreto, devo opporlo?", "regola": "pen_opposizione_decreto_penale"}

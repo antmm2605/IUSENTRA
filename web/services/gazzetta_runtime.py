@@ -98,6 +98,14 @@ def filtri_richiesti(argomenti: Mapping[str, Any]) -> Filtri:
     )
 
 
+def _eurlex(atto: Mapping[str, Any]) -> str:
+    if str(atto.get("serie") or "") != "S2":
+        return ""
+    from pct.gazzetta.eurlex import celex_da_descrizione, url_eurlex
+
+    return url_eurlex(celex_da_descrizione(str(atto.get("descrizione") or "")))
+
+
 def voce(atto: Mapping[str, Any]) -> dict[str, Any]:
     serie = PER_CODICE.get(str(atto.get("serie") or ""))
     intestazione = leggibile(atto.get("intestazione"))
@@ -123,6 +131,8 @@ def voce(atto: Mapping[str, Any]) -> dict[str, Any]:
         "page": atto.get("pagina") or "",
         "officialUrl": atto["url"],
         "hasText": bool(atto.get("con_testo")),
+        # Serie UE: la Gazzetta non pubblica il testo, che è su EUR-Lex (CELEX dagli estremi ufficiali).
+        "eurlexUrl": _eurlex(atto),
         # Archivio non ancora aggiornato al criterio: l'atto si considera utile, come prima.
         "ofInterest": bool(atto.get("interesse", 1)),
         "interestLabel": criterio.CATEGORIE.get(str(atto.get("interesse_categoria") or ""), ("", True))[0],
@@ -139,6 +149,8 @@ def interesse_dello_studio(archivio: ArchivioGazzetta | None, filtri: Filtri, na
         "usefulActs": int(cifre.get("atti_utili") or 0),
         "otherActs": int(cifre.get("atti_non_utili") or 0),
         "usefulTexts": int(cifre.get("testi_utili") or 0),
+        # Atti della Serie UE con il testo su EUR-Lex (la Gazzetta non lo pubblica): pct/gazzetta/eurlex.py.
+        "usefulEurlexTexts": int(cifre.get("testi_eurlex_utili") or 0),
         "otherTexts": int(cifre.get("testi_non_utili") or 0),
         "criteria": {"included": list(criterio.CRITERIO_IN_BREVE["entrano"]),
                      "excluded": list(criterio.CRITERIO_IN_BREVE["restano_fuori"])},
@@ -165,7 +177,11 @@ def testo_dell_atto(archivio: ArchivioGazzetta | None, atto_id: str) -> dict[str
         "readAt": str(dati.get("testo_letto_il") or ""),
         # Da dove viene il testo: la pagina dell'atto sul sito della Gazzetta o la biblioteca Normattiva.
         "source": str(dati.get("fonte") or "Gazzetta Ufficiale, vista «originario»"),
+        "eurlexUrl": str(dati.get("url_eurlex") or ""),
+        "celex": str(dati.get("celex") or ""),
         "message": "" if testo else (
+            f"La Gazzetta Ufficiale non pubblica il testo degli atti dell'Unione europea: il testo ufficiale è su EUR-Lex "
+            f"(CELEX {dati.get('celex')})." if dati.get("url_eurlex") else
             "Il testo di questo atto non è ancora stato acquisito: si legge sul sito ufficiale." if dati.get("interesse", 1)
             else "Di questo atto l'archivio conserva solo il sommario, perché non rientra fra gli atti utili allo studio: "
                  "il testo si legge sul sito ufficiale."),

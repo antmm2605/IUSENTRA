@@ -88,7 +88,7 @@ export function indiceAtto(actId: number, signal?: AbortSignal) {
 }
 
 export type Comma = { numero: string; testo: string; note?: string[] }
-export type TestoArticolo = { id: number; number: string; title: string; act_label?: string; act_title: string; text: string; text_lettura?: string; intestazione_lettura?: string; commi?: Comma[]; note_aggiornamento?: string; source_url?: string; verified_as_of?: string; aggiornamento_note?: { etichetta: string } | null }
+export type TestoArticolo = { id: number; number: string; title: string; act_label?: string; act_title: string; text: string; text_lettura?: string; intestazione_lettura?: string; commi?: Comma[]; note_aggiornamento?: string; source_url?: string; verified_as_of?: string; aggiornamento_note?: { etichetta: string } | null; refusi_fonte?: { comma: string; stampato: string; lettura: string; nota: string }[] }
 export function testoArticolo(articleId: number, signal?: AbortSignal) {
   return ensureJson<{ item: TestoArticolo }>(`${base}/normativa/articoli/${articleId}`, { signal, activity: 'Apertura del testo…' }).then(d => d.item)
 }

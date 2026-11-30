@@ -287,6 +287,11 @@ def risposta_certa(
     testo = _norm(domanda)
     if not testo.strip():
         return None
+    from lex.calcoli_certi import nuovo_calcolo_richiesto, risposta_calcolatore
+
+    nuovo = nuovo_calcolo_richiesto(domanda)
+    if nuovo:
+        return risposta_calcolatore(domanda, strumenti or _gestore_strumenti, nuovo=nuovo)
     date_ = date_nella_domanda(domanda)
     for gestore in (_risposta_171_ter, _risposta_opposizione_di, _risposta_impugnazione):
         esito = gestore(testo, date_)
@@ -296,8 +301,6 @@ def risposta_certa(
     if esito is not None:
         return esito
     # Tutti gli altri calcolatori collaudati sulla norma (V37): il software calcola, non il modello.
-    from lex.calcoli_certi import risposta_calcolatore
-
     esito = risposta_calcolatore(domanda, strumenti or _gestore_strumenti)
     if esito is not None:
         return esito

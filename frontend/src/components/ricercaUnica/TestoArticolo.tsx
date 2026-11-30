@@ -22,6 +22,7 @@ export function TestoArticolo({ articleId, link, linkUfficiale }: { articleId: n
   const verificato = dataIt(testo.verified_as_of)
   return <div className="iu-ru-testo" aria-label={`Testo dell’articolo ${testo.number}`}>
     {testo.aggiornamento_note?.etichetta ? <p className="iu-ru-nota">{testo.aggiornamento_note.etichetta}</p> : null}
+    {testo.refusi_fonte?.map(r => <p key={`${r.comma}-${r.stampato}`} role="note" className="iu-ru-avviso"><strong>Refuso nella fonte ufficiale.</strong> {r.nota}</p>)}
     {testo.commi && testo.commi.length > 1 ? <>
       {testo.intestazione_lettura ? <p>{testo.intestazione_lettura}</p> : null}
       <ol className="iu-ru-commi">{testo.commi.map((comma, i) => <li key={`${i}-${comma.numero}`}><span className="iu-ru-comma">{comma.numero}.</span> {comma.testo}</li>)}</ol>

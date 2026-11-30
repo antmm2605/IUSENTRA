@@ -454,3 +454,18 @@ def test_termine_monitorio_decreto_non_identificato_chiede_il_tipo():
     p = payload_harness(q, risposta_certa=certa)
     assert p is not None
     assert "che tipo di decreto" in p["answer"]
+
+
+def test_termine_monitorio_precetto_per_estinzione_del_debito_per_pagamento():
+    q = ("Ho ricevuto solo il precetto. Contesto l'estinzione del debito per intervenuto pagamento, "
+         "senza sollevare vizi formali. È opposizione al precetto e chiedo quale forma.")
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert "art. 615 c.p.c." in p["answer"]
+    assert "con citazione" in p["answer"]
+
+
+def test_termine_monitorio_giudizio_pendente_non_chiede_un_nuovo_decreto():
+    from lex.harness.fattispecie.monitorio import chiede_termine_decreto_non_identificato
+    q = "Dopo il decreto, ho già proposto opposizione. Qual è il termine della prossima memoria?"
+    assert not chiede_termine_decreto_non_identificato(q)

@@ -208,7 +208,8 @@ def esito_fase_monitoria(testo: str) -> tuple[str, str] | None:
         r"(?:credito|debito|somma|pretesa|importo)(?: (?:e|era|e stat[oa]))? (?:gia |integralmente )?"
         r"(?:pagat[oa]|saldat[oa]|estint[oa]|versat[oa])|"
         r"(?:ho|ha|abbiamo|hanno) (?:gia |integralmente )?pagato|intervenuto pagamento|"
-        r"pagamento gia (?:avvenuto|eseguito|effettuato))\b", t,
+        r"pagamento gia (?:avvenuto|eseguito|effettuato)|estinzione (?:del debito|del credito|dell obbligazione)"
+        r"[^.;!?]{0,40}\bpagamento)\b", t,
     )
     vizi_formali = any(
         not re.search(r"\b(?:non|nessun[oa]|senza) (?:[a-z]+ ){0,5}$", t[:m.start()])
@@ -301,7 +302,8 @@ def chiede_termine_decreto_non_identificato(testo: str) -> bool:
     t = piano(testo)
     return bool(
         re.search(r"\bdecreto\b", t) and not _DECRETO_INGIUNTIVO.search(t)
-        and not _ATTO_CONCORRENTE.search(t)
+        and not (_ATTO_CONCORRENTE.search(t) or _OPPOSIZIONE_INTRODOTTA.search(t)
+                 or _GIUDIZIO_CONCLUSO.search(t) or re.search(r"\bnon (?:e |si tratta di )?(?:un )?decreto\b", t))
         and _TERMINE_DI_OPPOSIZIONE.search(t)
         and (_TERMINE_DOCUMENTALE_SPECIALE.search(t)
              or re.search(r"\btermine ordinario\b", t)

@@ -139,7 +139,8 @@ def analizza_notifica_di(c: Comprensione, f: Fatti) -> Analisi:
 # ------------------------------------------------------------------- opposizione a decreto ingiuntivo
 _DECRETO_INGIUNTIVO = re.compile(r"\b(?:decreto (?:d ingiunzione|ingiuntivo)|ingiunzione di pagamento)\b")
 _OPPOSIZIONE_INTRODOTTA = re.compile(
-    r"\b(?:opposizione[^.;!?]{0,55}?(?:gia )?(?:e stata |e )?(?:proposta|depositata|notificata|iscritta a ruolo)"
+    r"\b(?:opposizione(?: a decreto ingiuntivo| al decreto)? (?:e gia stata|e stata gia|e stata|gia|e gia) "
+    r"(?:proposta|depositata|notificata|iscritta a ruolo)"
     r"|(?:ho|abbiamo|ha|hanno) (?:gia )?(?:proposto|depositato|notificato|ricevuto) (?:l |un )?opposizione)\b"
 )
 
@@ -149,7 +150,7 @@ _TERMINE_DI_OPPOSIZIONE = re.compile(
 )
 _ATTO_CONCORRENTE = re.compile(
     r"\b(?:precetto|esecuzione forzata|pignoramento|opposizione all esecuzione|"
-    r"opposizione agli atti esecutivi|ingiunzione europea|revocazione|appello)\b"
+    r"opposizione agli atti esecutivi|ingiunzione europea|decreto penale(?: di condanna)?|revocazione|appello)\b"
 )
 
 
@@ -160,6 +161,7 @@ def chiede_termine_opposizione(testo: str) -> bool:
         and _TERMINE_DI_OPPOSIZIONE.search(t)
         and re.search(r"\b(?:opposizion\w*|oppors[ia])\b", t)
         and not _ATTO_CONCORRENTE.search(t)
+        and not re.search(r"\bnon (?:e |ho ricevuto |si tratta di )?(?:un |di un )?decreto ingiuntivo\b", t)
     )
 
 
@@ -220,6 +222,12 @@ _CLAUSOLA_DI_OPPOSIZIONE = re.compile(
 _DURATA_OPPOSIZIONE_NEL_DECRETO = re.compile(
     r"\b(?:nel|dal|sul) (?:decreto|provvedimento|dispositivo)[^.;!?]{0,48}?"
     r"(?:per (?:l )?opposizione|per opporsi)[^.;!?\d]{0,18}" + _DURATA_GIORNI
+)
+_TERMINE_OPPOSIZIONE_NEL_DISPOSITIVO = re.compile(
+    r"\b(?:decreto|provvedimento|dispositivo)[^.;!?]{0,65}"
+    r"\b(?:opposizione|opporre|oppors[ia])\b[^.;!?]{0,55}?"
+    r"\b(?:entro (?:il termine di )?|nel termine di |nel limite di )"
+    + _DURATA_GIORNI
 )
 _DUBBIO_TERMINE_DECRETO = re.compile(
     r"termine (?:e |e stato )?(?:ridott|aumentat|diverso|fissat|assegnat|indicat)|"
@@ -323,7 +331,8 @@ def giorni_opposizione(testo: str) -> tuple[int | None, bool]:
     ordinario, minimo, massimo = regole[area or "italia"]
     espressioni = [
         m.group(1)
-        for formula in (_TERMINE_DECRETO, _CLAUSOLA_DI_OPPOSIZIONE, _DURATA_OPPOSIZIONE_NEL_DECRETO)
+        for formula in (_TERMINE_DECRETO, _CLAUSOLA_DI_OPPOSIZIONE, _DURATA_OPPOSIZIONE_NEL_DECRETO,
+                        _TERMINE_OPPOSIZIONE_NEL_DISPOSITIVO)
         for m in formula.finditer(testo)
         if not re.search(r"\bnon\b", m.group())
     ]
@@ -341,29 +350,55 @@ _DATA_NOTIFICA_OPPOSIZIONE = (
     r"|\d{1,2} (?:gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|"
     r"settembre|ottobre|novembre|dicembre) \d{4})"
 )
+_OGGETTO_NOTIFICA_MONITORIA = r"(?:decreto(?: ingiuntivo)?|ingiunzione)(?: n\. ?[0-9]+(?:/[0-9]+)?)?"
 _NOTIFICA_OPPOSIZIONE = (
-    r"(?:decreto(?: ingiuntivo)?|ingiunzione)[^.;!?0-9]{0,60}notificat[a-z]*"
-    r"|notificat[a-z]*[^.;!?0-9]{0,80}(?:decreto ingiuntivo|ingiunzione)"
+    _OGGETTO_NOTIFICA_MONITORIA + r"[^.;!?0-9]{0,50}notificat[a-z]*"
+    r"|notificat[a-z]*[^.;!?0-9]{0,100}" + _OGGETTO_NOTIFICA_MONITORIA +
     r"|notific(?:a|azione) (?:del decreto(?: ingiuntivo)?|dell ingiunzione)"
-    r"(?: (?:si e |e stata )?perfezionat[a-z]*)?"
-    r"|notifica(?:zione)? (?:al destinatario|all intimato|al debitore) (?:si e |e )?(?:avvenuta|perfezionata)"
-    r"|notificat[a-z]*(?= il " + _DATA_NOTIFICA_OPPOSIZIONE + r" (?:il|un) decreto ingiuntivo)"
+    r"(?: (?:rituale|valida|(?:si e |e stata )?perfezionat[a-z]*))?"
+)
+_DESTINATARIO_NOTIFICA = (
+    r"(?:al destinatario|all intimat[oa]|al debitor[ea]|per il destinatario|"
+    r"per l intimat[oa]|per il debitore|per la debitrice)"
+)
+_NOTIFICA_DESTINATARIO = re.compile(
+    r"\b(?:notific(?:a|azione)(?: (?:rituale|valida))? " + _DESTINATARIO_NOTIFICA +
+    r"(?: (?:si e |e )?(?:avvenuta|perfezionata))?"
+    r"|notific(?:a|azione)(?: del decreto(?: ingiuntivo)?)? (?:si e |e )?perfezionata " + _DESTINATARIO_NOTIFICA +
+    r"|(?:mi|ci) e stat[oa] notificat[oa] (?:il|un|l )?" + _OGGETTO_NOTIFICA_MONITORIA +
+    r"|(?:ho|abbiamo) ricevuto (?:la notific(?:a|azione) (?:rituale |valida )?del |per notifica il )" + _OGGETTO_NOTIFICA_MONITORIA +
+    r")\s*(?::\s*)?(?:il |in data |del )?(" + _DATA_NOTIFICA_OPPOSIZIONE + r")\b"
+)
+_DATA_DOPO_NOTIFICA = re.compile(
+    r"\s*(?::\s*)?(?:(?:ritualmente|validamente|a mezzo pec|via pec|a mani|al destinatario|all intimato) )?"
+    r"(?:il |in data |del )?(" + _DATA_NOTIFICA_OPPOSIZIONE + r")\b"
+)
+_DATA_PRIMA_NOTIFICA = re.compile(
+    r"(?:^|\b(?:il|in data) )(" + _DATA_NOTIFICA_OPPOSIZIONE +
+    r")(?:\s*[-–:]\s*|[, ]+)(?:(?:mi|ci) (?:hanno |e stat[oa] )?|e stat[oa] |si e |viene )?$"
 )
 
 
 def data_notifica_opposizione(f: Fatti):
     from lex.risposte_certe import date_nella_domanda
-    from .strumenti import data_evento, frasi
+    from .strumenti import frasi
 
-    ordinaria = data_evento(f, _NOTIFICA_OPPOSIZIONE)
-    date = {ordinaria} if ordinaria else set()
+    esplicite, generiche = set(), set()
     for frase in frasi(f):
         t = piano(frase)
-        for m in re.finditer(r"(?:" + _NOTIFICA_OPPOSIZIONE + r")\s+(?:il |in data )?(" +
-                             _DATA_NOTIFICA_OPPOSIZIONE + r")\b", t):
-            if re.search(r"\bnon\b", m.group()) or re.search(r"\bnon (?:ancora |e |mai |stata |stato )*$", t[:m.start()]):
+        for m in _NOTIFICA_DESTINATARIO.finditer(t):
+            if not re.search(r"\bnon (?:ancora |e |mai |stata |stato )*$", t[:m.start()]):
+                esplicite.update(date_nella_domanda(m[1]))
+        for m in re.finditer(_NOTIFICA_OPPOSIZIONE, t):
+            prima, dopo = t[:m.start()], t[m.end():]
+            if (re.search(r"\bnon\b", m.group())
+                    or re.search(r"\bnon (?:ancora |e |mai |stata |stato )*$", prima)
+                    or re.match(r"\s+(?:non\b|(?:per il|al) notificante\b)", dopo)):
                 continue
-            date.update(date_nella_domanda(m[1]))
+            legame = _DATA_DOPO_NOTIFICA.match(dopo) or _DATA_PRIMA_NOTIFICA.search(prima)
+            if legame:
+                generiche.update(date_nella_domanda(legame[1]))
+    date = esplicite or generiche
     return next(iter(date)) if len(date) == 1 else None
 
 

@@ -116,3 +116,56 @@ def test_termine_monitorio_non_prevale_su_precetto():
     from lex.risposte_certe import risposta_termine_opposizione
     q = "Dopo un decreto ingiuntivo ho ricevuto il precetto. Qual è il termine per l'opposizione al precetto?"
     assert risposta_termine_opposizione(q) is None
+
+
+@pytest.mark.parametrize(("frase", "giorno"), [
+    ("Il 10 novembre 2026 mi hanno notificato il decreto ingiuntivo.", "2026-11-10"),
+    ("2026-11-10 - notificato il decreto ingiuntivo.", "2026-11-10"),
+    ("Decreto ingiuntivo n. 12/2026 notificato via PEC il 10/11/2026.", "2026-11-10"),
+    ("Opposizione a decreto ingiuntivo. Notifica del decreto per il notificante il 10/11/2026. "
+     "Notifica perfezionata per il destinatario il 12/11/2026.", "2026-11-12"),
+    ("Opposizione a decreto ingiuntivo. Notifica del decreto al destinatario il 10/11/2026. "
+     "Notifica del decreto al destinatario il 12/11/2026.", None),
+])
+def test_data_monitoria_ancorata_all_evento(frase, giorno):
+    from lex.harness.fatti import leggi_fatti
+    from lex.harness.fattispecie.monitorio import data_notifica_opposizione
+    data = data_notifica_opposizione(leggi_fatti(frase))
+    assert (data.isoformat() if data else None) == giorno
+
+
+def test_data_monitoria_copia_informale_non_e_notifica():
+    from lex.harness.fatti import leggi_fatti
+    from lex.harness.fattispecie.monitorio import data_notifica_opposizione
+    assert data_notifica_opposizione(leggi_fatti("Ho ricevuto il decreto ingiuntivo il 10/11/2026.")) is None
+
+
+def test_data_monitoria_e_durata_nel_dispositivo():
+    q = ("Il dispositivo del decreto ingiuntivo dispone che l'opposizione va proposta nel termine di ventisei giorni. "
+         "Il 10 novembre 2026 mi hanno notificato il decreto ingiuntivo. Entro quando oppormi?")
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert "07/12/2026" in p["answer"]
+    assert "21/12/2026" not in p["answer"]
+
+
+def test_termine_monitorio_non_aggancia_decreto_penale():
+    from lex.risposte_certe import risposta_termine_opposizione
+    q = "Entro quanti giorni si propone opposizione a un decreto penale di condanna, non a un decreto ingiuntivo?"
+    assert risposta_termine_opposizione(q) is None
+
+
+def test_termine_monitorio_giudizio_gia_pendente():
+    q = ("L'opposizione a decreto ingiuntivo è già stata depositata. Il decreto era stato notificato "
+         "il 10 novembre 2026. Qual è la prossima scadenza per il creditore opposto?")
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert "L'opposizione risulta già introdotta" in p["answer"]
+    assert "21/12/2026" not in p["answer"]
+
+
+def test_data_monitoria_cronologia_con_destinatario_interposto():
+    from lex.harness.fatti import leggi_fatti
+    from lex.harness.fattispecie.monitorio import data_notifica_opposizione
+    f = leggi_fatti("20/10/2026 - viene notificato al debitore presso la sua sede il decreto ingiuntivo.")
+    assert data_notifica_opposizione(f).isoformat() == "2026-10-20"

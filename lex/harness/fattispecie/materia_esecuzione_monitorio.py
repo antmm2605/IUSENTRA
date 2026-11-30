@@ -270,11 +270,13 @@ OPPOSIZIONE_TARDIVA = Scheda(
           R("cpc:650", "non e' piu' ammessa decorsi dieci giorni dal primo atto di esecuzione")),
     ],
     scadenze=[Scadenza("opposizione tardiva al più tardi entro", 10, "giorni",
-                       r"(?:primo atto di esecuzione|pignoramento|precetto)[^0-9]{0,30}(?:notificat\w*|eseguit\w*)?(?: il)?",
+                       r"(?:primo atto di esecuzione|pignoramento)(?:\s+(?:e stato )?(?:notificat\w*|eseguit\w*))?\s*(?::|il|in data)?",
                        (R("cpc:650", "non e' piu' ammessa decorsi dieci giorni dal primo atto di esecuzione"),))],
     inquadramento=[p("Il termine di dieci giorni dal primo atto di esecuzione è un limite finale: iniziata l'esecuzione, "
-                     "l'opposizione tardiva va proposta subito.",
-                     R("cpc:650", "non e' piu' ammessa decorsi dieci giorni dal primo atto di esecuzione"))],
+                     "l'opposizione tardiva va proposta subito. Il precetto precede l'esecuzione e, di regola, "
+                     "l'espropriazione inizia con il pignoramento.",
+                     R("cpc:650", "non e' piu' ammessa decorsi dieci giorni dal primo atto di esecuzione"),
+                     R("cpc:491", "l'espropriazione forzata si inizia col pignoramento"))],
     cosa_fare=["Ricostruire come e dove è stato notificato il decreto (relata) e quando se ne è avuta conoscenza.",
                "Raccogliere la prova dell'impedimento (certificati di ricovero, residenza diversa, vizio della notifica).",
                "Citazione in opposizione con istanza di sospensione dell'esecutorietà."],

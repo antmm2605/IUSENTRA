@@ -209,10 +209,17 @@ def _risposta_impugnazione(testo: str, date_: list[date]) -> RispostaCerta | Non
 def risposta_termine_opposizione(testo: str) -> RispostaCerta | None:
     from lex.harness.fattispecie.monitorio import (
         area_residenza_opposizione, chiede_costituzione_monitoria, chiede_termine_opposizione,
-        opposizione_gia_introdotta,
+        esito_fase_monitoria, opposizione_gia_introdotta,
         parametri_opposizione, testo_giudizio_opposizione,
     )
 
+    esito_fase = esito_fase_monitoria(testo)
+    if esito_fase is not None:
+        risposta, articolo = esito_fase
+        fonti = [{"title": f"Art. {articolo} c.p.c.", "url": collegamento_normattiva(
+            "urn:nir:stato:regio.decreto:1940-10-28;1443", articolo,
+        )}] if articolo else []
+        return RispostaCerta(risposta, fonti, "effetti_fase_monitoria")
     richiesta_termine = chiede_termine_opposizione(testo)
     richiesta_prossimo_passo = re.search(
         r"\b(?:come (?:devo |dobbiamo )?proced\w*|cosa (?:devo |dobbiamo )?far\w*|cosa succede|quali effetti)\b",

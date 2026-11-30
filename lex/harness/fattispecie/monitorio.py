@@ -159,11 +159,12 @@ _OPPOSIZIONE_INTRODOTTA = re.compile(
     r"(?:ricevut[oa]|notificat[oa]|depositat[oa])"
     r"|(?:ricevut[oa]|riceve|ricevo) (?:la |una )?(?:notifica della )?citazione"
     r"[^.;!?]{0,62}\b(?:opposizion\w*|645)"
+    r"|opposizione (?:e |risulta )?(?:gia )?(?:pendente|in corso)"
     r"|(?:causa|giudizio) di opposizione (?:e )?(?:gia )?(?:pendent[ea]|iscritt[oa] a ruolo))\b"
 )
 
 _TERMINE_DI_OPPOSIZIONE = re.compile(
-    r"\b(?:termin[ei]|scadenz[ae]|entro quando|quanto tempo|quanti giorni|fino a quando|"
+    r"\b(?:termin[ei]|scadenz[ae]|entro quando|entro quanto|quanto tempo|quanti giorni|fino a quando|"
     r"ultimo giorno|entro quanti giorni|entro (?:che|quale) data|quanto (?:mi|gli) resta|quando (?:devo |dobbiamo )?(?:costituir|depositar)\w*)\b"
 )
 _ATTO_CONCORRENTE = re.compile(
@@ -186,10 +187,75 @@ def _ambito_opposizione_monitoria(testo: str) -> bool:
                 and not _MONITORIO_NEGATO.search(testo))
 
 
+_SOSPENSIONE_GIA_DISPOSTA = re.compile(
+    r"\b(?:ha (?:gia )?sospeso|(?:e |gia )?stata sospesa|sospensione[^.;!?]{0,40}(?:gia disposta|disposta dal giudice)"
+    r"|(?:(?:ha |e stata )?dispost[oa]|(?:ha |e stata )?concess[oa]) (?:la )?sospensione)\b"
+)
+_NESSUNA_OPPOSIZIONE = re.compile(
+    r"\b(?:nessuna opposizione|senza (?:alcuna )?opposizione|non (?:e stata )?proposta opposizione|"
+    r"non (?:si e |ha )?oppost[oa]|non ha proposto opposizione)\b"
+)
+
+
+def esito_fase_monitoria(testo: str) -> tuple[str, str] | None:
+    """Riconosce gli effetti della sospensione o la richiesta di esecutorietà per mancata opposizione."""
+    t = piano(testo)
+    if not _ambito_opposizione_monitoria(t):
+        return None
+    numero, ancora, risposta = "", "", ""
+    if (re.search(r"\b(?:esecuzione provvisoria|provvisoria esecuzione|provvisoriamente esecutiv\w*)\b", t)
+            and re.search(r"\bopposizion\w*\b", t)
+            and any(_SOSPENSIONE_GIA_DISPOSTA.search(frase)
+                    and not re.search(r"\b(?:non|se|qualora|ipotizz\w*|potrebbe|sarebbe)\b", frase)
+                    for frase in re.split(r"[.;!?]", t))):
+        numero = "649"
+        ancora = "sospendere l esecuzione provvisoria del decreto"
+        risposta = (
+            "La sospensione incide sulla possibilità di procedere esecutivamente nei limiti del provvedimento. "
+            "Il giudizio di opposizione prosegue per decidere sul credito e sulla sorte del decreto. "
+            "Per capire se la sospensione è integrale o parziale, occorre leggere il dispositivo dell'ordinanza."
+        )
+    elif (_NESSUNA_OPPOSIZIONE.search(t)
+            and re.search(r"\b(?:esecutorieta|dichiar\w* esecutiv\w*|render\w* esecutiv\w*)\b", t)
+            and re.search(r"\b(?:scadut\w*|decors\w*|spirat\w*)\b", t)
+            and re.search(r"\bnotific(?:a|azione|at\w*)\b", t)):
+        numero = "647"
+        ancora = "il giudice che ha pronunciato il decreto"
+        risposta = (
+            "Il ricorrente può chiedere al giudice che ha pronunciato il decreto la dichiarazione di esecutorietà "
+            "ai sensi dell'art. 647 c.p.c., documentando la notificazione e la scadenza del termine. "
+            "Il giudice ordina di rinnovare la notificazione se risulta o appare probabile che l'intimato "
+            "non abbia avuto conoscenza del decreto."
+        )
+    if not numero:
+        return None
+    norma = testo_norma(f"cpc:{numero}")
+    if not norma or not norma.vigente or ancora not in piano(norma.testo):
+        return f"L'effetto va verificato nell'archivio IUSENTRA all'art. {numero} c.p.c.", ""
+    return risposta, numero
+
+
+_OPPOSIZIONE_ESECUTIVA_ESPLICITA = re.compile(
+    r"\b(?:opposizione (?:all esecuzione|agli atti esecutivi|al precetto|al pignoramento)"
+    r"|(?:art(?:icolo)?\.?\s*|ex )(?:615|617)\b)\b"
+)
+
+
+def regole_incompatibili_monitorio(testo: str) -> frozenset[str]:
+    """Esclude procedimenti diversi quando il quesito identifica quello pertinente."""
+    t = piano(testo)
+    if _OPPOSIZIONE_ESECUTIVA_ESPLICITA.search(t):
+        return frozenset({"mon_opposizione_di", "opposizione_decreto_ingiuntivo"})
+    if chiede_termine_opposizione(t) and not re.search(r"\b(?:rito abbreviato|giudizio abbreviato|decreto penale)\b", t):
+        return frozenset({"pen_abbreviato", "lav_ricorso_414", "decreto_ingiuntivo", "mon_ricorso_credito"})
+    return frozenset()
+
+
 def chiede_termine_opposizione(testo: str) -> bool:
     t = piano(testo)
     return bool(_ambito_opposizione_monitoria(t) and _TERMINE_DI_OPPOSIZIONE.search(t)
-                and re.search(r"\b(?:opposizion\w*|oppors[ia])\b", t))
+                and re.search(r"\b(?:opposizion\w*|oppors[ia])\b", t)
+                and not re.search(r"\b(?:opposizione tardiva|opposizione ex (?:art )?650)\b", t))
 
 
 _CREDITORE_OPPOSTO = re.compile(r"\b(?:creditore|creditrice) oppost[oa]\b")

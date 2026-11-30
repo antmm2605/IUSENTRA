@@ -62,9 +62,16 @@ def variante_attiva(indicata: str | None = None) -> str:
 
 def scegli(c: Comprensione, f: Fatti, indicata: str | None = None):
     from .fattispecie import REGOLE
+    from .fattispecie.monitorio import regole_incompatibili_monitorio
 
-    punteggi = [(regola, regola[1](c, f)) for regola in REGOLE]
-    return VARIANTI[variante_attiva(indicata)](c, f, punteggi)
+    escluse = _ESCLUSE.get() | regole_incompatibili_monitorio(f.testo)
+    segno = _ESCLUSE.set(escluse)
+    try:
+        punteggi = [(regola, regola[1](c, f)) for regola in REGOLE if regola[0] not in escluse]
+        return VARIANTI[variante_attiva(indicata)](c, f, punteggi)
+    finally:
+        _ESCLUSE.reset(segno)
+
 
 
 # Regole tolte dal riconoscimento per questa domanda (la querela negata dalla persona offesa): _per_nome e i vicini

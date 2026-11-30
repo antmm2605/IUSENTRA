@@ -365,3 +365,45 @@ def test_termine_monitorio_citazione_non_ricevuta_non_calcola_costituzione():
     p = payload_harness(q, risposta_certa=certa)
     assert p is not None
     assert "09/02/2027" not in p["answer"]
+
+
+def test_termine_monitorio_tardiva_precetto_non_fa_decorrere_diecigiorni():
+    from lex.harness.fattispecie.materia_esecuzione_monitorio import OPPOSIZIONE_TARDIVA
+    assert all("precetto" not in scadenza.evento for scadenza in OPPOSIZIONE_TARDIVA.scadenze)
+    q = "Opposizione tardiva a decreto ingiuntivo: il precetto è stato notificato il 10/11/2026. Entro quando?"
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert "20/11/2026" not in p["answer"]
+
+
+def test_termine_monitorio_sospensione_disposta_non_chiede_nuova_istanza():
+    q = ("Nel giudizio di opposizione a decreto ingiuntivo il giudice ha sospeso "
+         "l'esecuzione provvisoria. Quali effetti ha sul giudizio?")
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert "Il giudizio di opposizione prosegue" in p["answer"]
+    assert any("649" in f["title"] for f in p["sources"])
+
+
+def test_termine_monitorio_richiesta_esecutorieta_per_mancata_opposizione():
+    q = ("Il decreto ingiuntivo è stato notificato. È scaduto il termine senza alcuna opposizione. "
+         "Come chiedo l'esecutorietà?")
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert "art. 647 c.p.c." in p["answer"]
+    assert "giudice che ha pronunciato il decreto" in p["answer"]
+
+
+def test_termine_monitorio_scelte_incompatibili_non_proposte():
+    from lex.harness.fattispecie.monitorio import regole_incompatibili_monitorio
+    esecuzione = "Opposizione al precetto ex art. 615: il titolo è un decreto ingiuntivo."
+    assert "mon_opposizione_di" in regole_incompatibili_monitorio(esecuzione)
+    termine = "Rito del lavoro: entro quanto posso proporre opposizione al decreto ingiuntivo?"
+    escluse = regole_incompatibili_monitorio(termine)
+    assert {"pen_abbreviato", "lav_ricorso_414", "decreto_ingiuntivo"} <= escluse
+
+
+def test_termine_monitorio_sospensione_ipotetica_non_diventa_provvedimento():
+    from lex.harness.fattispecie.monitorio import esito_fase_monitoria
+    q = "Se il giudice ha sospeso l'esecuzione provvisoria in opposizione a decreto ingiuntivo, quali sarebbero gli effetti?"
+    assert esito_fase_monitoria(q) is None

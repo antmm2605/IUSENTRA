@@ -32,6 +32,30 @@ def _diffida(f: Fatti):
 
 
 def analizza_caparra(c: Comprensione, f: Fatti) -> Analisi:
+    if c.tipo != "redazione" and re.search(
+        r"\bquali (?:sono (?:i|le) )?(?:rimedi|alternative|opzioni)\b|"
+        r"\b(?:confronta|differenza tra)\b[^.?!]{0,80}\b(?:recesso|risoluzione|adempimento)\b",
+        piano(f.testo),
+    ):
+        return Analisi(
+            "caparra_confirmatoria", "civile — contratti",
+            forma="parere (consulenza)",
+            capito=["Confronto dei rimedi in caso di inadempimento con caparra confirmatoria."],
+            inquadramento=[
+                Punto("Recesso: se è inadempiente chi ha ricevuto la caparra, la parte adempiente che l'ha "
+                      "versata può esigerne il doppio. Se è inadempiente chi l'ha versata, la parte "
+                      "adempiente che l'ha ricevuta può trattenerla.",
+                      [Rif("cc:1385", "esigere il doppio della caparra", "2")]),
+                Punto("Adempimento oppure risoluzione: si può chiedere l'esecuzione del contratto oppure "
+                      "il suo scioglimento. Il risarcimento segue le regole ordinarie e il danno va provato. "
+                      "Il recesso con trattenimento o doppio della caparra è un rimedio alternativo.",
+                      [Rif("cc:1385", "il risarcimento del danno è regolato dalle norme generali", "3")]),
+            ],
+            conclusione=[Punto("La scelta dipende dall'obiettivo: ottenere la prestazione oppure sciogliere "
+                               "il contratto, valutando la prova e l'entità del danno.")],
+            dubbi=["Per valutare il caso concreto servono la clausola sulla caparra, la prestazione "
+                   "rimasta inadempiuta e l'eventuale danno documentabile."],
+        )
     a = Analisi("caparra_confirmatoria", "civile — contratti", modello="CIV_ORD_001",
                 forma="atto" if c.tipo == "redazione" else "parere (consulenza)",
                 rimedio=("atto di citazione (rito ordinario di cognizione, con valutazione motivata del procedimento "

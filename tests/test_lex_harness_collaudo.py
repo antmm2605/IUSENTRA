@@ -29,6 +29,18 @@ def _risposta(domanda: dict) -> tuple[str, bool]:
     return (str(payload.get("answer") or "") if payload else ""), payload is None
 
 
+def test_parere_caparra_confronta_i_rimedi_anche_senza_importo():
+    payload = payload_harness(
+        "Se ho versato una caparra confirmatoria e il venditore è inadempiente, quali rimedi posso scegliere?",
+        risposta_certa=_certa,
+    )
+    risposta = payload["answer"]
+    for espressione in ("Recesso", "doppio della caparra", "Adempimento", "risoluzione", "danno va provato", "1385"):
+        assert espressione in risposta
+    assert "Contratto preliminare di compravendita" not in risposta
+    assert "Azione consigliata:" not in risposta
+
+
 def test_batteria_almeno_90_per_cento_e_nessuna_norma_inventata():
     esiti = []
     for domanda in carica():

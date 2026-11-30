@@ -331,3 +331,12 @@ def test_termine_monitorio_citazione_con_rinvio_non_usa_data_originaria():
     p = payload_harness(q, risposta_certa=certa)
     assert p is not None
     assert "09/02/2027" not in p["answer"]
+
+
+def test_termine_monitorio_creditrice_nel_procedimento_ordinario():
+    q = ("Decreto ingiuntivo: sono la creditrice opposta e ho ricevuto la notifica della citazione in opposizione. "
+         "Il procedimento ordinario ha udienza indicata nella citazione il 21 aprile 2027. "
+         "Qual è la scadenza per depositare la comparsa di risposta?")
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert "09/02/2027" in p["answer"] and "10/02/2027" in p["answer"]

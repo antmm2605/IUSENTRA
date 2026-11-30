@@ -143,16 +143,18 @@ _OPPOSIZIONE_INTRODOTTA = re.compile(
     r"(?:proposta|depositata|notificata|promossa|introdotta|iscritta a ruolo)"
     r"|(?:ho|abbiamo|ha|hanno) (?:gia )?(?:proposto|depositato|notificato|ricevuto|promosso|introdotto) (?:l |un )?opposizione"
     r"|(?:ho|abbiamo|ha|hanno|mi hanno|ci hanno) (?:gia )?(?:ricevuto|notificato|depositato)"
-    r" (?:la |una |l |un )?(?:atto di )?(?:citazione|ricorso) (?:in |di |d )opposizione"
+    r" (?:la |una |l |un )?(?:notifica (?:della |del )|atto di )?(?:citazione|ricorso) (?:in |di |d )opposizione"
     r"|(?:ricevut[oa]|notificat[oa]|depositat[oa]) (?:la |una |l |un )?"
     r"(?:atto di )?(?:citazione|ricorso) (?:in |di |d )opposizione"
-    r"|(?:mi|ci) e stat[oa] notificat[oa] (?:la |una |l |un )?(?:atto di )?(?:citazione|ricorso) (?:in |di |d )opposizione"
+    r"|(?:mi|ci|gli|le) e stat[oa] notificat[oa] (?:(?:oggi|ieri|validamente|ritualmente|via pec) )?(?:la |una |l |un )?(?:notifica (?:della |del )|atto di )?(?:citazione|ricorso) (?:in |di |d )opposizione"
     r"|(?:si e|mi sono|ci siamo) (?:gia )?oppost[oaie] (?:al decreto|all ingiunzione)"
     r"|(?:ricevut[oa]|notificat[oa]|depositat[oa]) (?:l |un )?atto (?:di |d |introduttivo dell )opposizione"
     r"|(?:l )?atto (?:di |d |introduttivo dell )opposizione (?:mi |ci |gli |le )?(?:e gia stat[oa]|e stat[oa]|e gia)"
     r" (?:ricevut[oa]|notificat[oa]|depositat[oa])"
     r"|(?:citazione|ricorso) (?:in opposizione|per l opposizione) (?:mi |ci |gli |le )?"
     r"(?:e gia stat[oa]|e stat[oa]|e gia) (?:ricevut[oa]|notificat[oa]|depositat[oa])"
+    r"|(?:citazione|ricorso) (?:per|di|in) l? ?opposizione[^.;!?]{0,40}"
+    r"(?:ricevut[oa]|notificat[oa]|depositat[oa])"
     r"|(?:citazione|ricorso|atto introduttivo) dell opposizione[^.;!?]{0,40}"
     r"(?:ricevut[oa]|notificat[oa]|depositat[oa])"
     r"|(?:causa|giudizio) di opposizione (?:e )?(?:gia )?(?:pendent[ea]|iscritt[oa] a ruolo))\b"
@@ -223,7 +225,7 @@ def _costituzione_opposto(testo: str) -> str:
     ancora = "almeno settanta giorni prima dell udienza di comparizione fissata nell atto di citazione"
     if norma is None or not norma.vigente or ancora not in piano(norma.testo):
         return "Il termine di costituzione richiede la verifica dell'art. 166 c.p.c. nell'archivio IUSENTRA."
-    if not re.search(r"\b(?:rito ordinario|ordinario di cognizione)\b", testo):
+    if not re.search(r"\b(?:(?:rito|procedimento|giudizio) ordinario|ordinario di cognizione|cognizione ordinaria)\b", testo):
         return "Per il creditore opposto servono il rito e l'atto o provvedimento che fissa l'udienza."
     rinvii = re.sub(
         r"\bnon (?:e |risulta |sono |e stata |ha subito )?(?:stata )?(?:differit\w*|rinviat\w*|anticipat\w*|rinvi[oi]|differimento|anticipazione)\b",
@@ -264,7 +266,7 @@ def testo_giudizio_opposizione(testo: str) -> str:
     lato = lato_dichiarato(testo, "monitorio")
     t = piano(testo)
     if lato not in {ATTIVO, PASSIVO}:
-        if re.search(r"\b(?:creditor[ea] oppost[oa]|come creditor[ea])\b", t):
+        if re.search(r"\b(?:(?:creditore|creditrice) oppost[oa]|come (?:creditore|creditrice))\b", t):
             lato = ATTIVO
         elif re.search(r"\b(?:debitor[ea] opponent[ea]|intimat[oa] opponent[ea])\b", t):
             lato = PASSIVO
@@ -391,7 +393,7 @@ def parametri_opposizione() -> dict[str, tuple[int, int, int]] | None:
 
 
 _RESIDENZA_DICHIARATA = re.compile(
-    r"\b(?:(?P<soggetto>intimat[oa]|debit[oa]re|ingiunt[oa]|credit[oa]re|ricorrente) )?"
+    r"\b(?:(?P<soggetto>intimat[oa]|debitore|debitrice|ingiunt[oa]|creditore|creditrice|ricorrente) )?"
     r"(?:(?:e )?residente|risied[eo]|(?:ha )?residenza(?: e| stabilita)?|vivo)"
     r"(?:\s*[:=]\s*|\s+)(?:in |a |nel |nello |negli |nel territorio di )?"
 )

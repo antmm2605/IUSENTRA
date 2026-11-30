@@ -677,3 +677,47 @@ def test_verifica_web_cerca_inps_con_titolo_minimo_e_piano_esteso(monkeypatch):
     assert any(query == "Circolare numero 53 del 07-05-2026" for query, _source_ids in calls)
     assert any("inps_circolari" in source_ids for _query, source_ids in calls)
     assert any(source_ids == () for _query, source_ids in calls)
+
+
+def test_attachment_verified_read_once_full_text(tmp_path, monkeypatch):
+    from pct.document_intelligence import extraction
+    monkeypatch.setenv("PCT_DATA_ROOT", str(tmp_path))
+    calls = []
+    full_text = "Testo ufficiale pagina e allegati " * 10000
+    def extract(content, filename, file_type):
+        calls.append((content, filename, file_type))
+        return SimpleNamespace(ok=True, text=full_text)
+    monkeypatch.setattr(extraction, "extract_text_from_document", extract)
+    url = "https://www.gazzettaufficiale.it/sg/pdf"
+    expected = verification._clean_spaces(full_text)
+    assert verification._text_from_attachment(url, b"pdf-originale", "application/pdf") == expected
+    assert verification._text_from_attachment(url, b"pdf-originale", "application/pdf") == expected
+    assert len(calls) == 1
+    assert verification._text_from_attachment(url, b"pdf-cambiato", "application/pdf") == expected
+    assert len(calls) == 2
+    assert verification._text_from_attachment(url + "-altro", b"pdf-cambiato", "application/pdf") == expected
+    assert len(calls) == 3
+    from pct.registro_letture import lettori
+    monkeypatch.setitem(lettori._VERSIONI, "verifica_fonti_pubbliche", lambda: "motore-nuovo")
+    assert verification._text_from_attachment(url, b"pdf-originale", "application/pdf") == expected
+    assert len(calls) == 4
+    # Il registro pubblico non crea inventari o eventi nei fascicoli privati.
+    assert not (tmp_path / "intelligence" / "registro_letture.db").exists()
+    import sqlite3
+    with sqlite3.connect(tmp_path / "intelligence" / "letture_fonti_pubbliche.sqlite") as conn:
+        assert conn.execute("SELECT DISTINCT tenant_id FROM letture").fetchall() == [("__fonti_ufficiali__",)]
+
+
+def test_attachment_failed_read_is_not_reused(tmp_path, monkeypatch):
+    from pct.document_intelligence import extraction
+    monkeypatch.setenv("PCT_DATA_ROOT", str(tmp_path))
+    calls = []
+    def extract(*args):
+        calls.append(args)
+        return SimpleNamespace(ok=len(calls) > 1, text="Testo ufficiale" if len(calls) > 1 else "")
+    monkeypatch.setattr(extraction, "extract_text_from_document", extract)
+    args = ("https://www.gazzettaufficiale.it/sg/pdf", b"stesso PDF", "application/pdf")
+    assert verification._text_from_attachment(*args) == ""
+    assert verification._text_from_attachment(*args) == "Testo ufficiale"
+    assert verification._text_from_attachment(*args) == "Testo ufficiale"
+    assert len(calls) == 2

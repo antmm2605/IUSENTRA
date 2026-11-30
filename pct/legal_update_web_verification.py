@@ -848,6 +848,53 @@ def _text_from_html(html_text: str) -> str:
         return _clean_spaces(html_text)
 
 
+def _inspected_public_attachment(content: bytes, filename: str, file_type: str) -> str:
+    """Riusa solo una lettura integrale riuscita, a parità di byte e motore."""
+    from contextlib import closing
+    from pct.document_intelligence.extraction import extract_text_from_document
+    from pct.registro_letture import Oggetto, RegistroLetture
+    from pct.registro_letture.lettori import versione_lettore
+
+    reader = "verifica_fonti_pubbliche"
+    version = versione_lettore(reader)
+    digest = hashlib.sha256(content).hexdigest()
+    identity = hashlib.sha256(json.dumps(
+        [digest, filename, file_type], ensure_ascii=False,
+    ).encode("utf-8")).hexdigest()
+    owner = "__fonti_ufficiali__"
+    document = Oggetto(tipo="documento", oggetto_id=identity, nome=filename,
+                       sha256=digest, dimensione=len(content), origine="fonte_pubblica")
+    root = os.environ.get("PCT_DATA_ROOT", "").strip()
+    registry_path = Path(root) / "intelligence" / "letture_fonti_pubbliche.sqlite" if root else None
+    # Il registro pubblico è separato dagli inventari dei fascicoli privati.
+    if registry_path is not None:
+        try:
+            with closing(RegistroLetture(db_path=registry_path, postgres_dsn="")) as registry:
+                for reading in registry.letture(owner, identity, lettore=reader):
+                    if (reading.sha256 == digest and reading.versione_lettore == version
+                            and reading.stato == "letto" and isinstance(reading.esito.get("testo"), str)
+                            and reading.esito["testo"]):
+                        return reading.esito["testo"]
+        except Exception:
+            # Un registro indisponibile non sostituisce la lettura della fonte.
+            pass
+    started = time.monotonic()
+    result = extract_text_from_document(content, filename, file_type)
+    if not result.ok or not result.text:
+        return ""
+    text = _clean_spaces(result.text)
+    if registry_path is not None and text:
+        try:
+            with closing(RegistroLetture(db_path=registry_path, postgres_dsn="")) as registry:
+                registry.registra_inventario(owner, identity, [document])
+                registry.segna_letto(owner, identity, document, reader, versione=version,
+                                    esito={"testo": text, "tipo_file": file_type},
+                                    durata_ms=int((time.monotonic() - started) * 1000))
+        except Exception:
+            pass
+    return text
+
+
 def _text_from_attachment(url: str, content: bytes, content_type: str) -> str:
     file_type = _file_type_from_url(url, content_type)
     if not content:
@@ -860,13 +907,11 @@ def _text_from_attachment(url: str, content: bytes, content_type: str) -> str:
         return _text_from_html(text) if file_type == "html" else _clean_spaces(text)
     if file_type in {"pdf", "docx", "doc"}:
         try:
-            from pct.document_intelligence.extraction import extract_text_from_document
-
-            result = extract_text_from_document(content, urlparse(url).path.rsplit("/", 1)[-1] or f"allegato.{file_type}", file_type)
+            return _inspected_public_attachment(
+                content, urlparse(url).path.rsplit("/", 1)[-1] or f"allegato.{file_type}", file_type,
+            )
         except Exception:
             return ""
-        if result.ok and result.text:
-            return _clean_spaces(result.text)
     return ""
 
 

@@ -1,3 +1,7 @@
+## 2.490.21 — 30/11/2026
+
+- Verifica delle fonti ufficiali: riuso del testo integrale già ispezionato tramite RegistroLetture, con invalidazione per SHA, nome, formato e versione del lettore. Invariati controlli PDF, scadenze dei tentativi e requisiti di pubblicazione.
+
 ## 2.490.20 — 30/11/2026
 
 - Agenda del fascicolo: gli appuntamenti rinviati non sono proposti fra gli impegni attivi. Conservati data, stato e note nel repository e nello storico; invariati gli appuntamenti correnti.

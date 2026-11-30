@@ -43,6 +43,13 @@ LETTORI: dict[str, dict[str, Any]] = {
         "livello": "oggetto",
         "tipi": ("documento",),
     },
+    "verifica_fonti_pubbliche": {
+        "etichetta": "Lettura integrale delle fonti pubbliche",
+        "descrizione": "Testo verificato degli allegati ufficiali per gli aggiornamenti",
+        "livello": "oggetto",
+        "tipi": ("documento",),
+        "su_richiesta": True,
+    },
     "indice_documentale": {
         "etichetta": "Indice documentale",
         "descrizione": "Testo estratto per Lex, catalogo e presidi",
@@ -173,6 +180,7 @@ _VERSIONI: dict[str, Callable[[], str]] = {
     "proposta_definizione": lambda: __import__("pct.fascicolo_sentenza_archiviazione", fromlist=["VERSIONE_PROPOSTA"]).VERSIONE_PROPOSTA,
     "ocr": _versione_ocr,
     "indice_documentale": _versione_indice_documentale,
+    "verifica_fonti_pubbliche": lambda: "fonti-pubbliche:v1:" + _versione_indice_documentale(),
     "catalogo": _versione_catalogo,
     "rag_locale": lambda: "rag-locale.v3.sql-riscontri",
     "presidio_economico": _versione_presidio_economico,

@@ -139,14 +139,19 @@ def analizza_notifica_di(c: Comprensione, f: Fatti) -> Analisi:
 # ------------------------------------------------------------------- opposizione a decreto ingiuntivo
 _DECRETO_INGIUNTIVO = re.compile(r"\b(?:decreto (?:d ingiunzione|ingiuntivo)|ingiunzione di pagamento)\b")
 _OPPOSIZIONE_INTRODOTTA = re.compile(
-    r"\b(?:opposizione(?: a decreto ingiuntivo| al decreto)? (?:e gia stata|e stata gia|e stata|gia|e gia) "
+    r"\b(?:opposizione(?: a (?:un |quel )?decreto ingiuntivo| al decreto)? (?:e gia stata|e stata gia|e stata|gia|e gia) "
     r"(?:proposta|depositata|notificata|iscritta a ruolo)"
-    r"|(?:ho|abbiamo|ha|hanno) (?:gia )?(?:proposto|depositato|notificato|ricevuto) (?:l |un )?opposizione)\b"
+    r"|(?:ho|abbiamo|ha|hanno) (?:gia )?(?:proposto|depositato|notificato|ricevuto) (?:l |un )?opposizione"
+    r"|(?:ho|abbiamo|ha|hanno|mi hanno|ci hanno) (?:gia )?(?:ricevuto|notificato|depositato)"
+    r" (?:la |una |l |un )?(?:atto di )?(?:citazione|ricorso) in opposizione"
+    r"|(?:ricevut[oa]|notificat[oa]|depositat[oa]) (?:la |una |l |un )?"
+    r"(?:atto di )?(?:citazione|ricorso) in opposizione"
+    r"|(?:causa|giudizio) di opposizione (?:e )?(?:gia )?(?:pendent[ea]|iscritt[oa] a ruolo))\b"
 )
 
 _TERMINE_DI_OPPOSIZIONE = re.compile(
     r"\b(?:termine|scadenza|entro quando|quanto tempo|quanti giorni|fino a quando|"
-    r"ultimo giorno|entro quanti giorni|entro che data|quanto (?:mi|gli) resta)\b"
+    r"ultimo giorno|entro quanti giorni|entro che data|quanto (?:mi|gli) resta|quando (?:devo |dobbiamo )?(?:costituir|depositar)\w*)\b"
 )
 _ATTO_CONCORRENTE = re.compile(
     r"\b(?:precetto|esecuzione forzata|pignoramento|opposizione all esecuzione|"
@@ -169,7 +174,7 @@ def opposizione_gia_introdotta(testo: str) -> bool:
     t = piano(testo)
     return bool(_DECRETO_INGIUNTIVO.search(t) and any(
         not re.search(r"\bnon\b", m.group())
-        and not re.search(r"\bnon (?:mi |ci )?$", t[:m.start()])
+        and not re.search(r"\b(?:non|se|qualora) (?:mi |ci )?$", t[:m.start()])
         for m in _OPPOSIZIONE_INTRODOTTA.finditer(t)
     ))
 
@@ -178,6 +183,12 @@ def testo_giudizio_opposizione(testo: str) -> str:
     from ..lato import ATTIVO, PASSIVO, lato_dichiarato
 
     lato = lato_dichiarato(testo, "monitorio")
+    t = piano(testo)
+    if lato not in {ATTIVO, PASSIVO}:
+        if re.search(r"\b(?:creditor[ea] oppost[oa]|come creditor[ea])\b", t):
+            lato = ATTIVO
+        elif re.search(r"\b(?:debitor[ea] opponent[ea]|intimat[oa] opponent[ea])\b", t):
+            lato = PASSIVO
     parte = {
         ATTIVO: "Per il creditore opposto, controlla il termine per costituirsi in base al rito e all'atto ricevuto. ",
         PASSIVO: "Per il debitore opponente, controlla lo stato del giudizio e gli adempimenti successivi. ",

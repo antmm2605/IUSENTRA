@@ -247,3 +247,19 @@ def test_termine_monitorio_durata_non_attribuibile_niente_ordinario():
 
 def test_termine_monitorio_durata_del_pagamento_ingiunto():
     assert giorni_opposizione("Il decreto ingiunge il pagamento di €1.500, oltre spese, entro trenta giorni.") == (30, True)
+
+
+def test_termine_monitorio_creditore_ha_ricevuto_la_citazione():
+    q = ("Sul decreto ingiuntivo, come creditore opposto ho ricevuto la citazione in opposizione. "
+         "Quando devo costituirmi?")
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert "L'opposizione risulta già introdotta" in p["answer"]
+    assert "Per il creditore opposto" in p["answer"]
+
+
+def test_termine_monitorio_citazione_ipotetica_non_pendente():
+    from lex.harness.fattispecie.monitorio import opposizione_gia_introdotta
+    assert not opposizione_gia_introdotta(
+        "Ho un decreto ingiuntivo. Se ho ricevuto la citazione in opposizione, da quando decorre il termine?"
+    )

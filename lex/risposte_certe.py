@@ -207,6 +207,13 @@ def _risposta_impugnazione(testo: str, date_: list[date]) -> RispostaCerta | Non
 
 
 def _risposta_opposizione_di(testo: str, date_: list[date]) -> RispostaCerta | None:
+    from lex.harness.fattispecie.monitorio import opposizione_gia_introdotta, testo_giudizio_opposizione
+
+    if opposizione_gia_introdotta(testo):
+        fonte = {"title": "Art. 645 c.p.c.", "url": collegamento_normattiva(
+            "urn:nir:stato:regio.decreto:1940-10-28;1443", "645",
+        )}
+        return RispostaCerta(testo_giudizio_opposizione(testo), [fonte], "giudizio_opposizione_pendente")
     if not re.search(r"(oppo\w*).{0,40}decreto ingiuntivo|decreto ingiuntivo.{0,40}(oppo\w*)", testo):
         return None
     if not re.search(r"termin|entro|quando|scad|giorni|quanto tempo", testo):

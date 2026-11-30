@@ -7,7 +7,7 @@ Base normativa (testo vigente, istantanea dati/norme_vigenti_materie.json): vedi
 """
 from __future__ import annotations
 
-from .monitorio import aggiungi_scadenza_opposizione
+from .monitorio import _DECRETO_INGIUNTIVO, aggiungi_scadenza_opposizione
 from .schede import R, Scadenza, Scheda, p
 
 _MEDIAZIONE = p("La materia rientra fra quelle per cui la mediazione è condizione di procedibilità.",
@@ -51,7 +51,7 @@ RICORSO_CREDITO = Scheda(
 
 OPPOSIZIONE_DI = Scheda(
     regola="mon_opposizione_di", materia="monitorio", nome="opposizione a decreto ingiuntivo",
-    segnali=(r"decreto ingiuntiv|ingiunzion|\bdecreto\b", r"oppo|contest|non (?:dovut|dovev)|mediazione|difend|prescritt|gia pagat"),
+    segnali=(_DECRETO_INGIUNTIVO.pattern, r"oppo|contest|non (?:dovut|dovev)|mediazione|difend|prescritt|gia pagat"),
     esclusi=(r"tardiv|(?:\b(?:art\w*\.?|ex)\s*650\b|\b650\s*(?:c\.?\s?p\.?\s?c\b|c\.?\s?p\.?\s?p\b|c\.?\s?c\b|c\.?\s?p\b|cpc\b|cpp\b))|ordinanza.ingiunzione|\(creditore|provvisori|decreto (?:di|del) (?:espulsione|giudizio)|"
              r"decreto (?:del )?ministero|decreto cautelare"), punteggio=6,
     capito="Ingiunto che vuole contestare il decreto ingiuntivo notificato.",

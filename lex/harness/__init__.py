@@ -93,6 +93,17 @@ SOGLIA_SIGNIFICATO = 0.22   # somiglianza minima per proporre uno strumento: fuo
 
 def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensione | None = None) -> RispostaHarness | None:
     c = comprensione or comprendi(domanda)
+    from .fattispecie.monitorio import opposizione_gia_introdotta, testo_giudizio_opposizione
+
+    if c.tipo != "norma" and opposizione_gia_introdotta(domanda):
+        fonte = testo_norma("cpc:645")
+        if fonte and fonte.url and fonte.vigente:
+            return RispostaHarness(
+                testo_giudizio_opposizione(domanda), "chiarimento", "giudizio_opposizione_pendente", 0.9,
+                fonti=[{"title": "Normattiva — art. 645 c.p.c.", "url": fonte.url}],
+                norme_verificate=["cpc:645"],
+                registro={"rule": "giudizio_opposizione_pendente"},
+            )
     if not c.per_harness:
         return None
     if c.tipo == "norma":

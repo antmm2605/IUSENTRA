@@ -135,7 +135,38 @@ def analizza_notifica_di(c: Comprensione, f: Fatti) -> Analisi:
 
 
 # ------------------------------------------------------------------- opposizione a decreto ingiuntivo
+_DECRETO_INGIUNTIVO = re.compile(r"\b(?:decreto (?:d ingiunzione|ingiuntivo)|ingiunzione di pagamento)\b")
+_OPPOSIZIONE_INTRODOTTA = re.compile(
+    r"\b(?:opposizione[^.;!?]{0,55}?(?:gia )?(?:e stata |e )?(?:proposta|depositata|notificata|iscritta a ruolo)"
+    r"|(?:ho|abbiamo|ha|hanno) (?:gia )?(?:proposto|depositato|notificato|ricevuto) (?:l |un )?opposizione)\b"
+)
+
+
+def opposizione_gia_introdotta(testo: str) -> bool:
+    t = piano(testo)
+    return bool(_DECRETO_INGIUNTIVO.search(t) and any(
+        not re.search(r"\bnon\b", m.group())
+        and not re.search(r"\bnon (?:mi |ci )?$", t[:m.start()])
+        for m in _OPPOSIZIONE_INTRODOTTA.finditer(t)
+    ))
+
+
+def testo_giudizio_opposizione(testo: str) -> str:
+    from ..lato import ATTIVO, PASSIVO, lato_dichiarato
+
+    lato = lato_dichiarato(testo, "monitorio")
+    parte = {
+        ATTIVO: "Per il creditore opposto, controlla il termine per costituirsi in base al rito e all'atto ricevuto. ",
+        PASSIVO: "Per il debitore opponente, controlla lo stato del giudizio e gli adempimenti successivi. ",
+    }.get(lato, "Indica se assisti il creditore opposto o il debitore opponente. ")
+    return ("L'opposizione risulta già introdotta. Il giudizio prosegue secondo il rito applicabile "
+            "davanti al giudice adito (art. 645 c.p.c.). " + parte
+            + "Per individuare la prossima scadenza servono l'atto introduttivo, il rito e l'eventuale provvedimento che fissa l'udienza.")
+
+
 def riconosci_opposizione_di(c: Comprensione, f: Fatti) -> int:
+    if not _DECRETO_INGIUNTIVO.search(piano(f.testo)):
+        return 0
     return 5 if c.atto == "opposizione a decreto ingiuntivo" or (
         re.search(r"opposizion", piano(f.testo)) and re.search(r"decreto ingiuntivo n\.", piano(f.testo))) else 0
 
@@ -181,13 +212,20 @@ def giorni_opposizione(testo: str) -> tuple[int | None, bool]:
 
 
 def aggiungi_scadenza_opposizione(a: Analisi, _c: Comprensione, f: Fatti) -> None:
+    from ..lato import ATTIVO, lato_dichiarato
     from ..termini import data_breve, termine_giorni
     from .strumenti import data_evento
+
+    testo = piano(f.testo)
+    if lato_dichiarato(f.testo, "monitorio") == ATTIVO or re.search(r"\bcome creditor[a-z]*\b", testo):
+        a.capito = ["Richiesta sul termine di opposizione del debitore, dal lato del creditore."]
+        a.rimedio = ""
 
     notifica = data_evento(f, r"(?:decreto(?: ingiuntivo)?|ingiunzione)[^.;!?0-9]{0,60}notificat[a-z]*"
                               r"|notificat[a-z]*[^.;!?0-9]{0,80}(?:decreto ingiuntivo|ingiunzione)"
                               r"|notific(?:a|azione) (?:del decreto(?: ingiuntivo)?|dell ingiunzione)"
-                              r"(?: (?:si e |e stata )?perfezionat[a-z]*)?")
+                              r"(?: (?:si e |e stata )?perfezionat[a-z]*)?"
+                              r"|notificat[a-z]*(?= il \d{1,2}/\d{1,2}/\d{4} (?:il|un) decreto ingiuntivo)")
     giorni, esplicito = giorni_opposizione(f.testo)
     if giorni is None:
         a.dati_mancanti.append("numero di giorni esattamente indicato nel decreto e residenza dell'intimato")
@@ -267,17 +305,20 @@ def analizza_opposizione_di(c: Comprensione, f: Fatti) -> Analisi:
             f"{euro(pagato[0])} va imputato alla fattura n. {pagato[1]}, come da causale.", [Rif("cc:1193", "dichiarare")]))
     aggiungi_scadenza_opposizione(a, c, f)
     dovuto = ingiunto - sum(v for *_, v in prescritte) - (pagato[0] if pagato else 0)
-    a.conclusione = [Punto(f"Somma ingiunta {euro(ingiunto)}; non dovuti {euro(ingiunto - dovuto)}"
-                           + (" (fattura prescritta e pagamento)" if prescritte and pagato else "") +
-                           f"; somma effettivamente dovuta in linea capitale {euro(dovuto)}. Chiedere la revoca del decreto e "
-                           "l'accertamento della minor somma, senza contestare le forniture non contestabili.",
-                           [Rif("cpc:645", "ufficio giudiziario al quale appartiene il giudice")])]
+    if m_ing or fatture:
+        a.conclusione = [Punto(f"Somma ingiunta {euro(ingiunto)}; non dovuti {euro(ingiunto - dovuto)}"
+                               + (" (fattura prescritta e pagamento)" if prescritte and pagato else "") +
+                               f"; somma effettivamente dovuta in linea capitale {euro(dovuto)}. Chiedere la revoca del decreto e "
+                               "l'accertamento della minor somma, senza contestare le forniture non contestabili.",
+                               [Rif("cpc:645", "ufficio giudiziario al quale appartiene il giudice")])]
+    else:
+        a.dati_mancanti.append("importo risultante dal decreto e documentazione dei singoli crediti contestati")
     a.procedibilita = [Punto("La negoziazione assistita non si applica ai procedimenti per ingiunzione, inclusa "
                              "l'opposizione; la mediazione, se la materia la richiede, non si applica fino alla pronuncia sulle "
                              "istanze di provvisoria esecuzione.", [Rif("dl132:3", "procedimenti per ingiunzione, inclusa l'opposizione"),
                                                                    Rif("dlgs28:5", "procedimenti per ingiunzione, inclusa l'opposizione")])]
     a.dati_mancanti += ["codici fiscali e PEC delle parti", "data dell'udienza nel rispetto dei termini a comparire"]
-    if c.tipo == "redazione":
+    if c.tipo == "redazione" and (m_ing or fatture):
         from ..bozze import ricorso_generico
 
         a.bozza = ricorso_generico(

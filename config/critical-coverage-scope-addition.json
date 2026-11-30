@@ -1,6 +1,6 @@
 {
   "baseline_sha": "a789ccf6302820774ce372dba0da052dade09b12",
-  "reason": "Schede di istituto della 2.490.14 e ricerca legale unica della 2.490.15. Schede: contratti tipici, correzioni della revisione giuridica, norme non in vigore, schede penali (procedibilità, querela, competenza e rito dalla pena scritta), principi, nozione dal testo, struttura ufficiale degli atti e frasi esatte delle norme. Ricerca unica (lex/ricerca_unica): una casella per norme, sentenze, prassi, Gazzetta, schede e modelli, motore comune con Lex. I dodici shard misurano anche tests/test_conoscenza_struttura.py, tests/test_conoscenza_penale_competenza.py, tests/test_ricerca_unica.py, tests/test_ricerca_unica_lex.py, tests/test_ricerca_unica_rami.py e tests/test_ricerca_unica_collaudo_2490_15.py. La soglia accettata vale per il perimetro comune, per ciascun modulo aggiunto e per il totale.",
+  "reason": "Schede di istituto della 2.490.14 e ricerca legale unica della 2.490.15. Schede: contratti tipici, correzioni della revisione giuridica, norme non in vigore, schede penali (procedibilità, querela, competenza e rito dalla pena scritta), principi, nozione dal testo, struttura ufficiale degli atti e frasi esatte delle norme. Ricerca unica (lex/ricerca_unica): una casella per norme, sentenze, prassi, Gazzetta, schede e modelli, motore comune con Lex. I dodici shard misurano anche tests/test_conoscenza_struttura.py, tests/test_conoscenza_penale_competenza.py, tests/test_ricerca_unica.py, tests/test_ricerca_unica_lex.py, tests/test_ricerca_unica_rami.py e tests/test_ricerca_unica_collaudo_2490_15.py. La soglia accettata vale per il perimetro comune, per ciascun modulo aggiunto e per il totale. La correzione 2.490.17 aggiunge lex/tests/test_conoscenza_runtime_paths.py: cinque verifiche del percorso delle schede, misurato dai dodici shard anche come modulo sotto lex (26/26 istruzioni coperte). Si dichiara la sua impronta senza rimuovere moduli, cambiare baseline o ridurre alcuna soglia.",
   "files": {
     "lex/conoscenza/contratti.py": "86ab4314b199f4c994f9a9a27b73b3bd38725b5c57b77a7b65b80c43fe4b2461",
     "lex/conoscenza/correzioni.py": "e92e2e0ba3df18f60e2f0ee539b70283e17c3ed8a4265978a2a1e0444d8d3bac",
@@ -16,6 +16,7 @@
     "lex/ricerca_unica/nomi_atti.py": "5b99056d2ee41d914ea8493529dd0ddd709bacf6707a34085375a3eb6ccadcd9",
     "lex/ricerca_unica/norme.py": "f6b337b2d697a77b3a6ee7f1cde12d23960ec45c2e787e738cb392ca91ebba13",
     "lex/ricerca_unica/risultato.py": "51181cd06bc794615d46181e7b353e8536415892db1aa1a29585477866c67cc7",
-    "lex/ricerca_unica/sentenze.py": "d560536f49aa7f2242fc9e4459ac2064b44015829789906cc3ea243e69ed0824"
+    "lex/ricerca_unica/sentenze.py": "d560536f49aa7f2242fc9e4459ac2064b44015829789906cc3ea243e69ed0824",
+    "lex/tests/test_conoscenza_runtime_paths.py": "ed415b28c22aa152956a2b5b6fdadc70852e4c13ad5345867993e99a7e47e54b"
   }
 }

@@ -1,3 +1,7 @@
+## 2.490.22 — 30/11/2026
+
+- Lettura CNF: recupero delle pagine originali con il client di sistema dopo il rifiuto HTTP 403 del client ordinario, mantenendo HTTPS, verifica TLS, limiti e controllo dei reindirizzamenti.
+
 ## 2.490.21 — 30/11/2026
 
 - Verifica delle fonti ufficiali: riuso del testo integrale già ispezionato tramite RegistroLetture, con invalidazione per SHA, nome, formato e versione del lettore. Invariati controlli PDF, scadenze dei tentativi e requisiti di pubblicazione.

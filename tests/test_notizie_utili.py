@@ -133,3 +133,128 @@ def test_gazzetta_resta_una_fonte_diretta_e_non_un_elenco_in_cache():
     assert set(collectors) == set(AGGREGATED_SOURCE_IDS)
     assert "gazzetta_ufficiale" in DIRECT_SOURCE_IDS
     assert "gazzetta_ufficiale" not in collectors
+
+@pytest.fixture
+def cnf_transport(monkeypatch):
+    """CNF index inspected at https://www.consiglionazionaleforense.it/, 30/11/2026."""
+    import json
+    from pathlib import Path
+    import subprocess
+    from types import SimpleNamespace
+    import requests
+
+    state = {"calls": [], "http_calls": [], "body": b"<html>CNF completo</html>", "status": 200,
+             "redirect": "", "returncode": 0, "exception": None, "metadata": None}
+
+    def denied(url, **kwargs):
+        state["http_calls"].append(url)
+        response = requests.Response()
+        response.status_code = 403
+        response.url = url
+        response._content = b"CloudFront: Request blocked"
+        return response
+
+    def curl(command, **kwargs):
+        state["calls"].append(command)
+        assert command[1] == "--disable"
+        assert "--insecure" not in command and "-k" not in command
+        assert "--location" not in command and "-L" not in command
+        assert command[command.index("--proto") + 1] == "=https"
+        assert command[command.index("--max-filesize") + 1] == str(3 * 1024 * 1024)
+        assert kwargs["timeout"] <= 15
+        if state["exception"]:
+            raise state["exception"]
+        Path(command[command.index("--output") + 1]).write_bytes(state["body"])
+        metadata = state["metadata"]
+        if metadata is None:
+            metadata = json.dumps({"http_code": state["status"], "redirect_url": state["redirect"],
+                                   "content_type": "text/html; charset=utf-8"}).encode()
+        return SimpleNamespace(returncode=state["returncode"], stdout=metadata, stderr=b"")
+
+    monkeypatch.setattr(requests, "get", denied)
+    monkeypatch.setattr("shutil.which", lambda name: "/usr/bin/curl" if name == "curl" else None)
+    monkeypatch.setattr(subprocess, "run", curl)
+    return state
+
+
+def test_cnf_recupera_la_pagina_integrale_dopo_il_403(cnf_transport):
+    import requests
+    from pct.notizie_utili import CNF_URL
+
+    cnf_transport["body"] = b"<html>" + b"CNF " * 100000 + b"fine originale</html>"
+    result = _response(requests.get, CNF_URL)
+    assert result.status_code == 200
+    assert result.content == cnf_transport["body"]
+    assert cnf_transport["http_calls"] == [CNF_URL]
+    assert len(cnf_transport["calls"]) == 1
+    assert "IUSENTRA/1.0" in " ".join(cnf_transport["calls"][0])
+
+
+def test_cnf_redirect_esterno_bloccato_prima_di_contattarlo(cnf_transport):
+    import requests
+    from pct.notizie_utili import CNF_URL
+
+    cnf_transport.update(status=302, redirect="http://127.0.0.1/internal")
+    with pytest.raises(ValueError, match="reindirizzato"):
+        _response(requests.get, CNF_URL)
+    assert cnf_transport["http_calls"] == [CNF_URL]
+    assert len(cnf_transport["calls"]) == 1
+
+
+def test_cnf_non_trasforma_un_secondo_403_in_successo(cnf_transport):
+    import requests
+    from pct.notizie_utili import CNF_URL
+
+    cnf_transport["status"] = 403
+    with pytest.raises(requests.HTTPError):
+        _response(requests.get, CNF_URL)
+
+
+@pytest.mark.parametrize("failure", ["tls", "timeout", "oversized", "metadata", "oserror"])
+def test_cnf_errori_del_trasporto_restano_errori(cnf_transport, failure):
+    import requests
+    import subprocess
+    from pct.notizie_utili import CNF_URL
+
+    if failure == "tls":
+        cnf_transport["returncode"] = 60
+    elif failure == "timeout":
+        cnf_transport["exception"] = subprocess.TimeoutExpired("curl", 12)
+    elif failure == "oversized":
+        cnf_transport["body"] = b"x" * (3 * 1024 * 1024 + 1)
+    elif failure == "metadata":
+        cnf_transport["metadata"] = b"invalid metadata"
+    else:
+        cnf_transport["exception"] = OSError("unavailable")
+    with pytest.raises(requests.RequestException):
+        _response(requests.get, CNF_URL)
+
+
+def test_altre_fonti_non_usano_il_recupero_cnf(cnf_transport):
+    import requests
+
+    with pytest.raises(requests.HTTPError):
+        _response(requests.get, PST_GIUSTIZIA_URL)
+    assert not cnf_transport["calls"]
+
+
+def test_cnf_senza_curl_conserva_il_403(cnf_transport, monkeypatch):
+    import requests
+    from pct.notizie_utili import CNF_URL
+
+    monkeypatch.setattr("shutil.which", lambda _name: None)
+    with pytest.raises(requests.HTTPError):
+        _response(requests.get, CNF_URL)
+    assert not cnf_transport["calls"]
+
+
+def test_cnf_non_esegue_un_trasporto_reale_con_getter_iniettato(cnf_transport):
+    import requests
+    from pct.notizie_utili import CNF_URL
+
+    def injected(url, **kwargs):
+        return requests.get(url, **kwargs)
+
+    with pytest.raises(requests.HTTPError):
+        _response(injected, CNF_URL)
+    assert not cnf_transport["calls"]

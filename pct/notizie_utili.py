@@ -4,7 +4,12 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 import hashlib
 import html as html_module
+import json
+from pathlib import Path
 import re
+import shutil
+import subprocess
+import tempfile
 from typing import Any, Callable
 from urllib.parse import urljoin, urlparse
 
@@ -122,6 +127,46 @@ def _validate_source_url(url: str) -> str:
     return url
 
 
+def _cnf_compat_response(url: str, *, timeout: int):
+    """Recupero CNF dopo HTTP 403: stesso URL e identificazione, TLS verificato.
+
+    CloudFront rifiuta requests ma serve le pagine al client di sistema.
+    Nessun redirect automatico: resta responsabile il controllo degli host.
+    """
+    executable = shutil.which("curl")
+    if not executable:
+        return None
+    maximum = 3 * 1024 * 1024
+    try:
+        with tempfile.TemporaryDirectory(prefix="iusentra-cnf-") as directory:
+            body = Path(directory) / "body.html"
+            command = [
+                executable, "--disable", "--silent", "--show-error", "--proto", "=https",
+                "--connect-timeout", str(min(6, timeout)), "--max-time", str(timeout),
+                "--max-filesize", str(maximum), "--output", str(body), "--write-out", "%{json}",
+                "--user-agent", _HEADERS["User-Agent"],
+                "--header", "Accept: " + _HEADERS["Accept"],
+                "--header", "Accept-Language: " + _HEADERS["Accept-Language"], url,
+            ]
+            completed = subprocess.run(command, capture_output=True, timeout=timeout + 2, check=False)
+            if completed.returncode:
+                raise requests.RequestException("Il recupero della fonte CNF non è riuscito.")
+            metadata = json.loads(completed.stdout)
+            status = int(metadata.get("http_code") or 0)
+            if not 200 <= status <= 599 or body.stat().st_size > maximum:
+                raise requests.RequestException("La fonte CNF ha restituito una risposta non valida.")
+            response = requests.Response()
+            response.status_code = status
+            response.url = url
+            response._content = body.read_bytes()
+            response.headers["Content-Type"] = str(metadata.get("content_type") or "")
+            if metadata.get("redirect_url"):
+                response.headers["Location"] = str(metadata["redirect_url"])
+            return response
+    except (OSError, ValueError, TypeError, subprocess.SubprocessError) as exc:
+        raise requests.RequestException("Il recupero della fonte CNF non è disponibile.") from exc
+
+
 def _response(request_get: RequestGet, url: str, *, timeout: int = 12):
     current_url = _validate_source_url(url)
     for _hop in range(4):
@@ -136,6 +181,13 @@ def _response(request_get: RequestGet, url: str, *, timeout: int = 12):
             response = request_get(current_url)
 
         status_code = int(getattr(response, "status_code", 200) or 200)
+        if (status_code == 403 and request_get is requests.get
+                and (urlparse(current_url).hostname or "").lower()
+                in {"www.consiglionazionaleforense.it", "consiglionazionaleforense.it"}):
+            recovered = _cnf_compat_response(current_url, timeout=timeout)
+            if recovered is not None:
+                response = recovered
+                status_code = response.status_code
         location = str(getattr(response, "headers", {}).get("Location") or "").strip()
         if status_code in {301, 302, 303, 307, 308}:
             if not location:

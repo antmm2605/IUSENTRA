@@ -475,3 +475,10 @@ def test_termine_monitorio_esclude_abbreviato_penale_su_decreto_civile_esplicito
     from lex.harness.fattispecie.monitorio import regole_incompatibili_monitorio
     q = "Mi è arrivato un decreto ingiuntivo: il giudice ha abbreviato la finestra, cosa posso fare?"
     assert "pen_abbreviato" in regole_incompatibili_monitorio(q)
+
+
+def test_termine_monitorio_giudice_ha_abbreviato_la_finestra():
+    q = "Mi è arrivato un decreto ingiuntivo: il giudice ha abbreviato la finestra, cosa posso fare?"
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert "numero di giorni esattamente indicato nel decreto" in p["answer"]

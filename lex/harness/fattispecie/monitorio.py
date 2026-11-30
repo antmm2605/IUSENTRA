@@ -299,7 +299,9 @@ _RICHIESTA_OPPOSIZIONE = re.compile(r"\b(?:opposizion\w*|oppor(?:mi|ti|ci|vi|si|
 
 _TERMINE_DOCUMENTALE_SPECIALE = re.compile(
     r"\btermine(?: di opposizione)?(?: e | e stato | )?(?:abbreviat\w*|accorciat\w*|ridott\w*|"
-    r"aumentat\w*|divers\w*|fissat\w* nel decreto)\b"
+    r"aumentat\w*|divers\w*|fissat\w* nel decreto)\b|"
+    r"\b(?:giudice|decreto|provvedimento)[^.;!?]{0,72}\b(?:abbreviat\w*|accorciat\w*|ridott\w*)\b|"
+    r"\b(?:abbreviat\w*|accorciat\w*|ridott\w*)\b[^.;!?]{0,42}\bgiorni\b"
 )
 
 
@@ -320,9 +322,9 @@ def chiede_termine_decreto_non_identificato(testo: str) -> bool:
 
 def chiede_termine_opposizione(testo: str) -> bool:
     t = piano(testo)
-    return bool(_ambito_opposizione_monitoria(t) and _TERMINE_DI_OPPOSIZIONE.search(t)
+    return bool(_ambito_opposizione_monitoria(t)
                 and (_TERMINE_DOCUMENTALE_SPECIALE.search(t)
-                     or _RICHIESTA_OPPOSIZIONE.search(t))
+                     or (_TERMINE_DI_OPPOSIZIONE.search(t) and _RICHIESTA_OPPOSIZIONE.search(t)))
                 and not re.search(r"\b(?:opposizione tardiva|opposizione ex (?:art )?650)\b", t))
 
 
@@ -602,7 +604,8 @@ def giorni_opposizione(testo: str) -> tuple[int | None, bool]:
     valori = {_numero_giorni(v) for v in espressioni}
     if len(valori) == 1 and minimo <= (giorni := next(iter(valori))) <= massimo:
         return giorni, True
-    if (valori or re.search(_DURATA_GIORNI, testo) or _DUBBIO_TERMINE_DECRETO.search(testo)
+    if (valori or re.search(_DURATA_GIORNI, testo) or _TERMINE_DOCUMENTALE_SPECIALE.search(testo)
+            or _DUBBIO_TERMINE_DECRETO.search(testo)
             or (area is None and _RESIDENZA_INCERTA.search(testo))):
         return None, False
     return ordinario, False

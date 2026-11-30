@@ -142,12 +142,18 @@ def riconosci_opposizione_di(c: Comprensione, f: Fatti) -> int:
 
 _GIORNI_IN_LETTERE = {"dieci": 10, "venti": 20, "trenta": 30, "quaranta": 40,
                      "cinquanta": 50, "sessanta": 60, "centoventi": 120}
+_DURATA_GIORNI = r"(\d{1,3}|" + "|".join(_GIORNI_IN_LETTERE) + r")\s+giorni\b"
 _TERMINE_DECRETO = re.compile(
     r"\b(?:termine (?:per (?:l )?opposizione )?(?:fissato|assegnato|indicato|ridotto|aumentato)"
     r"(?: (?:nel|dal) decreto)?|(?:il )?decreto[^.;!?]{0,40}?(?:fissa|assegna|indica)"
-    r"(?: (?:un|il) termine)?|termine (?:nel|del) decreto)"
-    r"\s*(?:(?:e pari a|pari a|a|di|e)\s+|[:=]\s*)?"
-    r"(\d{1,3}|" + "|".join(_GIORNI_IN_LETTERE) + r")\s+giorni\b"
+    r"(?: (?:un|il) termine)?|termine (?:nel|del) decreto"
+    r"|giudice (?:ha )?(?:fissato|assegnato|indicato) (?:nel decreto )?(?:un|il) termine)"
+    r"\s*(?:(?:e pari a|pari a|a|di|e)\s+|[:=]\s*)?" + _DURATA_GIORNI
+)
+_CLAUSOLA_DI_OPPOSIZIONE = re.compile(
+    r"\b(?:nel|sul) (?:decreto|provvedimento)(?: (?:leggo|si legge|e scritto|e indicato))?"
+    r"\s*:?\s*[«\"']?entro " + _DURATA_GIORNI +
+    r"[^.;!?]{0,55}\bopposizione\b"
 )
 _DUBBIO_TERMINE_DECRETO = re.compile(
     r"termine (?:e |e stato )?(?:ridott|aumentat|diverso|fissat|assegnat|indicat)|"
@@ -160,7 +166,12 @@ _DUBBIO_TERMINE_DECRETO = re.compile(
 def giorni_opposizione(testo: str) -> tuple[int | None, bool]:
     """Legge un termine esplicitamente attribuito al decreto, oppure la sola ipotesi ordinaria."""
     testo = piano(testo)
-    espressioni = [m.group(1) for m in _TERMINE_DECRETO.finditer(testo) if not re.search(r"\bnon\b", m.group())]
+    espressioni = [
+        m.group(1)
+        for formula in (_TERMINE_DECRETO, _CLAUSOLA_DI_OPPOSIZIONE)
+        for m in formula.finditer(testo)
+        if not re.search(r"\bnon\b", m.group())
+    ]
     valori = {int(v) if v.isdigit() else _GIORNI_IN_LETTERE[v] for v in espressioni}
     if len(valori) == 1 and 10 <= (giorni := next(iter(valori))) <= 120:
         return giorni, True
@@ -174,7 +185,9 @@ def aggiungi_scadenza_opposizione(a: Analisi, _c: Comprensione, f: Fatti) -> Non
     from .strumenti import data_evento
 
     notifica = data_evento(f, r"(?:decreto(?: ingiuntivo)?|ingiunzione)[^.;!?0-9]{0,60}notificat[a-z]*"
-                              r"|notificat[a-z]*[^.;!?0-9]{0,80}(?:decreto ingiuntivo|ingiunzione)")
+                              r"|notificat[a-z]*[^.;!?0-9]{0,80}(?:decreto ingiuntivo|ingiunzione)"
+                              r"|notific(?:a|azione) (?:del decreto(?: ingiuntivo)?|dell ingiunzione)"
+                              r"(?: (?:si e |e stata )?perfezionat[a-z]*)?")
     giorni, esplicito = giorni_opposizione(f.testo)
     if giorni is None:
         a.dati_mancanti.append("numero di giorni esattamente indicato nel decreto e residenza dell'intimato")

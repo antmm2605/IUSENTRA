@@ -209,3 +209,18 @@ def test_memorie_usano_udienza_differita_anziche_data_della_comunicazione():
         assert "15/01/2027" not in risposta
     assert "data originaria" in certa
     assert "70 giorni prima" not in certa
+
+
+@pytest.mark.parametrize("domanda", [
+    "Opposizione a decreto ingiuntivo. La notifica del decreto si è perfezionata il 10/11/2026. "
+    "Il decreto fissa 20 giorni. Entro quando?",
+    "Opposizione a decreto ingiuntivo notificato il 10/11/2026. "
+    "Il giudice ha assegnato nel decreto un termine di 20 giorni. Entro quando?",
+    "Il decreto ingiuntivo mi è stato notificato il 10/11/2026 e nel provvedimento leggo: "
+    "«entro venti giorni può essere proposta opposizione». Qual è la scadenza?",
+])
+def test_termine_opposizione_riconosce_formulazioni_equivalenti(domanda):
+    risposta = payload_harness(domanda, risposta_certa=_certa)
+    assert risposta is not None
+    assert "30/11/2026" in risposta["answer"]
+    assert "21/12/2026" not in risposta["answer"]

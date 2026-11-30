@@ -130,9 +130,16 @@ def _risposta_da_rubrica(domanda: str, c) -> dict[str, Any] | None:
         return None
     if esito is None:
         return None
-    return _payload(domanda, esito.testo, 0.65, f"Riferimento trovato per rubrica nell’archivio normativo "
-                    f"({len(esito.norme)} articolo/i Normattiva).", esito.fonti, "norma_per_rubrica",
-                    {"rule": "norma_per_rubrica", "kind": c.tipo, "verified_norms": esito.norme, "deterministic": True})
+    riferimenti = "\n".join(f"- {fonte['title']}: {fonte['url']}" for fonte in esito.fonti)
+    if not riferimenti:
+        return None
+    testo = ("**Possibili riferimenti per la ricerca**\n"
+             "Questi articoli hanno una rubrica simile alla domanda. Per individuare la norma applicabile "
+             "indica il tipo di procedimento, l'atto o l'evento a cui ti riferisci.\n\n" + riferimenti)
+    return _payload(domanda, testo, 0.65, "Riferimenti di ricerca ricavati dalle rubriche archiviate.",
+                    esito.fonti, "norma_per_rubrica",
+                    {"rule": "norma_per_rubrica", "kind": "chiarimento", "candidate_norms": esito.norme,
+                     "deterministic": True})
 
 
 def _payload(domanda: str, testo: str, affidabilita: float, motivo: str, fonti: list[dict[str, str]], regola: str,

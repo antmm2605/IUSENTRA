@@ -99,4 +99,6 @@ def test_avvertenza_con_ancora_assente_dal_testo_vigente_passa_ai_dubbi():
                     "Consiglio operativo: resta."]
     esito = verifica_analisi(a)
     assert a.avvertenze == ["Consiglio operativo: resta."]
-    assert esito.affermazioni_tolte and any("Affermazione inventata" in d for d in a.dubbi)
+    assert esito.affermazioni_tolte
+    assert any("Avvertenza sospesa" in dubbio for dubbio in a.dubbi)
+    assert not any("Affermazione inventata" in dubbio for dubbio in a.dubbi)

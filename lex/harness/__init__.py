@@ -50,7 +50,7 @@ class RispostaHarness:
 
 
 def _affidabilita(esito: EsitoControllo, punti: int) -> float:
-    if punti == 0:
+    if punti == 0 or not esito.norme_verificate:
         return 0.3
     base = 0.92 - 0.12 * len(esito.affermazioni_tolte) - 0.08 * len(esito.citazioni_non_verificate)
     return round(max(0.3, min(0.95, base)), 2)
@@ -242,6 +242,11 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
 
     _vigenza_tributaria(analisi, f.oggi)
     esito = verifica_analisi(analisi)
+    if c.tipo == "parere" and analisi.rimedio and not any(
+        p.rif for p in [*analisi.conclusione, *analisi.inquadramento]
+    ):
+        analisi.rimedio = ""
+        analisi.dubbi.append("Per indicare un rimedio servono fatti sufficienti e una base normativa verificata.")
     _vigenza_alla_data_dei_fatti(analisi, f, esito)
     analisi.giurisprudenza = _giurisprudenza(c, analisi)
     testo = componi(c.tipo, analisi, esito, domanda)

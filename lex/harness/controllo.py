@@ -103,7 +103,7 @@ def verifica_analisi(a: Analisi) -> EsitoControllo:
                         esito.norme_verificate.append(r.chiave)
             else:
                 esito.affermazioni_tolte.append(p.motivo)
-                a.dubbi.append(f"Non affermato perché non verificato ({p.motivo}): {p.testo}")
+                a.dubbi.append(f"Indicazione sospesa per verifica della fonte ({p.motivo}).")
         lista[:] = tenuti
     # Le avvertenze con una norma si controllano come le altre affermazioni: senza ancora nel testo vigente passano ai dubbi.
     avvertenze = []
@@ -119,7 +119,7 @@ def verifica_analisi(a: Analisi) -> EsitoControllo:
                     esito.norme_verificate.append(r.chiave)
         else:
             esito.affermazioni_tolte.append(x.motivo)
-            a.dubbi.append(f"Non affermato perché non verificato ({x.motivo}): {x.testo}")
+            a.dubbi.append(f"Avvertenza sospesa per verifica della fonte ({x.motivo}).")
     a.avvertenze[:] = avvertenze
     return esito
 

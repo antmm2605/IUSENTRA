@@ -152,6 +152,7 @@ def cnf_transport(monkeypatch):
         response.status_code = 403
         response.url = url
         response._content = b"CloudFront: Request blocked"
+        response._content_consumed = True
         return response
 
     def curl(command, **kwargs):
@@ -160,7 +161,7 @@ def cnf_transport(monkeypatch):
         assert "--insecure" not in command and "-k" not in command
         assert "--location" not in command and "-L" not in command
         assert command[command.index("--proto") + 1] == "=https"
-        assert command[command.index("--max-filesize") + 1] == str(3 * 1024 * 1024)
+        assert command[command.index("--max-filesize") + 1] == str(state.get("expected_max", 3 * 1024 * 1024))
         assert kwargs["timeout"] <= 15
         if state["exception"]:
             raise state["exception"]
@@ -185,6 +186,7 @@ def test_cnf_recupera_la_pagina_integrale_dopo_il_403(cnf_transport):
     result = _response(requests.get, CNF_URL)
     assert result.status_code == 200
     assert result.content == cnf_transport["body"]
+    assert b"".join(result.iter_content(chunk_size=65536)) == cnf_transport["body"]
     assert cnf_transport["http_calls"] == [CNF_URL]
     assert len(cnf_transport["calls"]) == 1
     assert "IUSENTRA/1.0" in " ".join(cnf_transport["calls"][0])
@@ -258,3 +260,72 @@ def test_cnf_non_esegue_un_trasporto_reale_con_getter_iniettato(cnf_transport):
     with pytest.raises(requests.HTTPError):
         _response(injected, CNF_URL)
     assert not cnf_transport["calls"]
+
+@pytest.fixture
+def cnf_reader_cache(monkeypatch):
+    from pct import legal_update_web_verification as verification
+    monkeypatch.setattr(verification, '_load_cached_download', lambda *_a, **_kw: (b'', ''))
+    monkeypatch.setattr(verification, '_store_download_cache', lambda *_a, **_kw: None)
+    return verification
+
+
+def test_cnf_lettore_interno_legge_la_fonte_dopo_il_403(cnf_transport, cnf_reader_cache):
+    cnf_transport['body'] = ('<html><head><title>Centenario CNF</title></head><body><main>'
+        '<h1>Centenario del Consiglio Nazionale Forense</h1><p>26 novembre 2026</p>'
+        '<p>Comunicazione istituzionale pubblicata dal Consiglio Nazionale Forense.</p>'
+        '</main></body></html>').encode()
+    result = cnf_reader_cache.fetch_official_reader_content(
+        'https://www.consiglionazionaleforense.it/web/cnf-news/-/24697-449')
+    assert result['ok'] is True
+    assert result['source_name'] == 'Consiglio Nazionale Forense'
+    assert any('Comunicazione istituzionale' in block for block in result['blocks'])
+    assert len(cnf_transport['calls']) == 1
+
+
+def test_cnf_lettore_interno_non_segue_redirect_non_ammessi(cnf_transport, cnf_reader_cache):
+    cnf_transport.update(status=302, redirect='http://127.0.0.1/internal')
+    content, _kind = cnf_reader_cache._download_limited(
+        'https://www.consiglionazionaleforense.it/web/cnf-news/-/24697-449', timeout=8, max_bytes=3 * 1024 * 1024)
+    assert content == b''
+    assert len(cnf_transport['http_calls']) == 1
+    assert len(cnf_transport['calls']) == 1
+
+
+def test_cnf_lettore_interno_rispetta_il_budget_residuo(cnf_transport, cnf_reader_cache, monkeypatch):
+    limits = iter([8.0, 2.5])
+    monkeypatch.setattr(cnf_reader_cache, '_check_budget', lambda: next(limits, 2.5))
+    content, _kind = cnf_reader_cache._download_limited(
+        'https://www.consiglionazionaleforense.it/web/cnf-news/-/24697-449', timeout=8, max_bytes=3 * 1024 * 1024)
+    assert content == cnf_transport['body']
+    command = cnf_transport['calls'][0]
+    assert float(command[command.index('--max-time') + 1]) == 2.5
+
+
+def test_cnf_lettore_interno_non_supera_un_budget_esaurito(cnf_transport, cnf_reader_cache, monkeypatch):
+    limits = iter([8.0])
+    def budget():
+        try:
+            return next(limits)
+        except StopIteration:
+            raise cnf_reader_cache.VerificationBudgetExpired()
+    monkeypatch.setattr(cnf_reader_cache, '_check_budget', budget)
+    content, _kind = cnf_reader_cache._download_limited(
+        'https://www.consiglionazionaleforense.it/web/cnf-news/-/24697-449', timeout=8, max_bytes=3 * 1024 * 1024)
+    assert content == b''
+    assert not cnf_transport['calls']
+
+
+def test_cnf_lettore_preserva_il_limite_del_chiamante(cnf_transport, cnf_reader_cache):
+    cnf_transport['body'] = b'x' * (3 * 1024 * 1024 + 1)
+    cnf_transport['expected_max'] = 4 * 1024 * 1024
+    content, _kind = cnf_reader_cache._download_limited(
+        'https://www.consiglionazionaleforense.it/web/cnf-news/-/24697-449', timeout=8, max_bytes=4 * 1024 * 1024)
+    assert content == cnf_transport['body']
+
+
+def test_cnf_lettore_senza_trasporto_non_dichiara_successo(cnf_transport, cnf_reader_cache, monkeypatch):
+    monkeypatch.setattr('shutil.which', lambda _name: None)
+    result = cnf_reader_cache.fetch_official_reader_content(
+        'https://www.consiglionazionaleforense.it/web/cnf-news/-/24697-449')
+    assert result['ok'] is False
+    assert not cnf_transport['calls']

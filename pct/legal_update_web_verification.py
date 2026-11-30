@@ -796,6 +796,19 @@ def _download_limited(url: str, *, timeout: int, max_bytes: int, base_url: str =
                 headers={"User-Agent": "IUSENTRA-Legal-Verification/1.0"},
             )
             status_code = int(getattr(response, "status_code", 0) or 0)
+            if (status_code == 403 and (urlparse(current_url).hostname or "").lower()
+                    in {"www.consiglionazionaleforense.it", "consiglionazionaleforense.it"}):
+                from pct.notizie_utili import _cnf_compat_response
+
+                remaining = _check_budget()
+                recovery_timeout = min(float(timeout), remaining) if remaining is not None else float(timeout)
+                close = getattr(response, "close", None)
+                if callable(close):
+                    close()
+                recovered = _cnf_compat_response(current_url, timeout=recovery_timeout, max_bytes=max_bytes)
+                if recovered is not None:
+                    response = recovered
+                    status_code = response.status_code
             if status_code not in {301, 302, 303, 307, 308}:
                 break
             redirects += 1

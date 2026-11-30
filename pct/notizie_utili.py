@@ -127,7 +127,7 @@ def _validate_source_url(url: str) -> str:
     return url
 
 
-def _cnf_compat_response(url: str, *, timeout: int):
+def _cnf_compat_response(url: str, *, timeout: float, max_bytes: int = 3 * 1024 * 1024):
     """Recupero CNF dopo HTTP 403: stesso URL e identificazione, TLS verificato.
 
     CloudFront rifiuta requests ma serve le pagine al client di sistema.
@@ -136,7 +136,7 @@ def _cnf_compat_response(url: str, *, timeout: int):
     executable = shutil.which("curl")
     if not executable:
         return None
-    maximum = 3 * 1024 * 1024
+    maximum = max_bytes
     try:
         with tempfile.TemporaryDirectory(prefix="iusentra-cnf-") as directory:
             body = Path(directory) / "body.html"
@@ -159,6 +159,7 @@ def _cnf_compat_response(url: str, *, timeout: int):
             response.status_code = status
             response.url = url
             response._content = body.read_bytes()
+            response._content_consumed = True
             response.headers["Content-Type"] = str(metadata.get("content_type") or "")
             if metadata.get("redirect_url"):
                 response.headers["Location"] = str(metadata["redirect_url"])

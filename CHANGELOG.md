@@ -1,3 +1,7 @@
+## 2.490.23 — 30/11/2026
+
+- CNF: stesso recupero delle fonti originali per raccolta, lettore interno e verifica dei contenuti, mantenendo limiti di byte, budget residuo e controllo dei reindirizzamenti.
+
 ## 2.490.22 — 30/11/2026
 
 - Lettura CNF: recupero delle pagine originali con il client di sistema dopo il rifiuto HTTP 403 del client ordinario, mantenendo HTTPS, verifica TLS, limiti e controllo dei reindirizzamenti.

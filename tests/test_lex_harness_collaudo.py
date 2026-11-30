@@ -140,3 +140,15 @@ def test_data_breach_distingue_obblighi_di_titolare_e_responsabile():
     )["answer"]
     assert "informa il titolare senza ingiustificato ritardo" in responsabile
     assert "entro 72 ore" not in responsabile
+
+
+def test_contributo_unificato_lavoro_separa_reddito_e_valore_della_causa():
+    from lex.risposte_certe import risposta_certa
+
+    q = "Contributo unificato per causa di lavoro con valore della causa di 75.000 euro"
+    assert "€ 0,00" in risposta_certa(q + " e reddito imponibile di 25.000 euro").testo
+    assert "indica il reddito imponibile" in risposta_certa(q).testo
+    assert "€ 75.000,00" in risposta_certa(q + " e reddito imponibile di 50.000 euro").testo
+    assert "mi servono il valore della causa" in risposta_certa(
+        "Contributo unificato per causa di lavoro, il reddito imponibile è 50.000 euro"
+    ).testo

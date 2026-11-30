@@ -187,3 +187,11 @@ def test_configurazione_del_modello_lex_sul_server():
     workflow = (root / ".github/workflows/deploy-hetzner.yml").read_text(encoding="utf-8")
     assert "deploy/hetzner/lex_modello.json" in workflow
     assert "install_lex_modello.py" in workflow and "verify_lex_modello.py" in workflow
+
+
+def test_nome_atto_senza_richiesta_di_redazione_non_compila_un_modello():
+    from lex.http_bounded_bridge import _is_template_act_request
+
+    assert not _is_template_act_request("Quando posso proporre opposizione a decreto ingiuntivo?", {}, {})
+    assert not _is_template_act_request("Mi hanno notificato un atto di citazione. È valido?", {}, {})
+    assert _is_template_act_request("Compila una comparsa di costituzione", {}, {})

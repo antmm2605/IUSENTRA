@@ -225,23 +225,86 @@ def _risposta_opposizione_di(testo: str, date_: list[date]) -> RispostaCerta | N
     return RispostaCerta(testo_risposta, _FONTI_TERMINI, "termini_opposizione_di")
 
 
+_FONTE_CU_REDDITO = {
+    "title": "D.P.R. 115/2002, artt. 9 e 76",
+    "url": "https://www.normattiva.it/eli/id/2002/06/15/002G0139/CONSOLIDATED",
+}
+_CU_LAVORO = re.compile(r"\b(?:lavoro|pubblic[oa] impiego|previdenz\w*|assistenza obbligatoria)\b")
+_CU_VALORE = r"\b(?:valore (?:della causa|della controversia)|causa (?:vale|di valore)|domanda (?:vale|di valore))\b"
+_CU_REDDITO = (
+    r"\breddito(?: (?:personale|imponibile|irpef|annuo|annuale)){0,3}\b"
+    r"(?:\s+(?:risultante )?dall ultima dichiarazione)?"
+)
+
+
+def _importo_con_etichetta(testo: str, etichetta: str) -> float | None:
+    valori = {
+        float((m.group(1) or m.group(2)).replace(".", "").replace(",", "."))
+        for campo in re.finditer(etichetta + r"\s*[:=]?\s*(?:(?:e pari a|pari a|di|e)\s+)?", testo)
+        if (m := _IMPORTO.match(testo, campo.end())) is not None
+    }
+    return next(iter(valori)) if len(valori) == 1 else None
+
+
+def _contributo_lavoro(testo: str, strumenti: Callable[[], Any] | None) -> str:
+    """Verifica l'esenzione prima di usare il valore della causa per lo scaglione."""
+    reddito = _importo_con_etichetta(testo.replace("'", " ").replace("’", " "), _CU_REDDITO)
+    if reddito is None:
+        return ("Per verificare l'esenzione indica il reddito imponibile rilevante dell'ultima dichiarazione. "
+                "È un dato distinto dal valore della causa. L'art. 9, comma 1-bis, confronta il reddito con "
+                "tre volte il limite dell'art. 76 del D.P.R. 115/2002.")
+    gestore = (strumenti or _gestore_strumenti)()
+    tabella = gestore.verifica_patrocinio_spese_stato({
+        "pat_processo": "civile",
+        "pat_reddito_richiedente": reddito,
+        "pat_solo_reddito_personale": True,
+        "pat_data_riferimento": date.today().isoformat(),
+    })
+    limite = round(3 * tabella["limite_base"], 2)
+    if reddito <= limite:
+        return (f"Con il reddito imponibile indicato di {_euro(reddito)}, il contributo unificato "
+                f"è **€ 0,00** per esenzione reddituale: il reddito non supera la soglia attuale "
+                f"di {_euro(limite)} (art. 9, comma 1-bis, D.P.R. 115/2002).")
+    return ""
+
+
 def _risposta_contributo(testo: str, _date: list[date], strumenti: Callable[[], Any] | None) -> RispostaCerta | None:
     if "contributo unificato" not in testo:
         return None
-    valore = importo_nella_domanda(testo)
+    lavoro = bool(_CU_LAVORO.search(testo))
+    grado = "primo_grado"
+    if re.search(r"\bappell", testo):
+        grado = "appello"
+    if "cassazione" in testo:
+        grado = "cassazione"
+    if lavoro:
+        try:
+            esenzione = _contributo_lavoro(testo, strumenti)
+        except (AttributeError, KeyError, TypeError, ValueError):
+            esenzione = "La soglia reddituale vigente va verificata prima di quantificare il contributo."
+        if esenzione:
+            return RispostaCerta(esenzione, [_FONTE_CU_REDDITO], "contributo_unificato")
+        if grado != "cassazione" and re.search(r"previdenz|assistenza obbligatoria", testo):
+            return RispostaCerta(
+                "Il reddito indicato supera la soglia di esenzione. Per previdenza e assistenza "
+                "obbligatorie si applica la misura prevista dall'art. 13, comma 1, lettera a), "
+                "con gli eventuali aumenti per il grado di giudizio.",
+                [_FONTE_CU_REDDITO], "contributo_unificato",
+            )
+
+    valore = _importo_con_etichetta(testo, _CU_VALORE)
+    if valore is None and not lavoro and not re.search(r"\breddito\b", testo) and len(list(_IMPORTO.finditer(testo))) == 1:
+        valore = importo_nella_domanda(testo)
     if valore is None:
         return RispostaCerta(
             "Per calcolare il contributo unificato mi servono il valore della causa (es. «42.350 euro») e il tipo di "
             "procedimento (ordinario, decreto ingiuntivo, lavoro, appello, cassazione). Scaglioni: art. 13 D.P.R. 115/2002.",
-            [{"title": "D.P.R. 115/2002, art. 13", "url": "https://www.normattiva.it/eli/id/2002/06/15/002G0139/CONSOLIDATED"}],
+            [{"title": "D.P.R. 115/2002, art. 13", "url": _FONTE_CU_REDDITO["url"]}],
             "contributo_unificato",
         )
-    categoria = "civile_ordinario"
-    if re.search(r"decreto ingiuntivo|monitorio|ingiunzione", testo) and not re.search(r"opposizion", testo):
+    categoria = "lavoro" if lavoro and grado != "cassazione" else "civile_ordinario"
+    if not lavoro and re.search(r"decreto ingiuntivo|monitorio|ingiunzione", testo):
         categoria = "decreto_ingiuntivo"
-    elif re.search(r"lavoro|previdenz", testo):
-        categoria = "lavoro"
-    grado = "cassazione" if "cassazione" in testo else "appello" if re.search(r"\bappell", testo) else "primo_grado"
     try:
         gestore = strumenti() if strumenti else None
         if gestore is None:
@@ -257,7 +320,7 @@ def _risposta_contributo(testo: str, _date: list[date], strumenti: Callable[[], 
     etichette = {"civile_ordinario": "processo civile ordinario", "decreto_ingiuntivo": "ricorso per decreto ingiuntivo", "lavoro": "controversia di lavoro"}
     gradi = {"primo_grado": "primo grado", "appello": "appello (+50%)", "cassazione": "cassazione (doppio)"}
     righe = [
-        f"Contributo unificato per {etichette[categoria]}, {gradi[grado]}, valore {_euro(valore)}: **{_euro(float(totale))}**.",
+        f"Contributo unificato per {etichette['lavoro' if lavoro else categoria]}, {gradi[grado]}, valore {_euro(valore)}: **{_euro(float(totale))}**.",
     ]
     for nota in list(esito.get("notes") or esito.get("note") or [])[:3]:
         righe.append(f"- {nota}")

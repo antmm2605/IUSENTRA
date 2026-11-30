@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import os
+import re
 from functools import lru_cache
 from typing import Any
 
@@ -320,11 +321,20 @@ def _is_template_act_request(
         return True
     if _clean_spaces(active_context.get("model_code") or active_context.get("modelCode")):
         return True
-    # «Entro quanto si propone opposizione a decreto ingiuntivo?» e' una domanda di diritto:
-    # il nome dell'atto vale come richiesta di template solo con un verbo di redazione.
-    if profile_intent in _INTENTI_DOMANDA_DI_DIRITTO and not any(token in text for token in _VERBI_REDAZIONE):
+    # Il nome di un atto in un quesito di diritto non autorizza la compilazione.
+    # I comandi espliciti in apertura e le richieste di catalogo restano supportati.
+    if not any(token in text for token in _TEMPLATE_ACT_TERMS):
         return False
-    return any(token in text for token in _TEMPLATE_ACT_TERMS)
+    if profile_intent in _INTENTI_DOMANDA_DI_DIRITTO:
+        return False
+    if any(token in text for token in _TEMPLATE_ACT_LOOKUP_TERMS):
+        return True
+    return bool(re.match(
+        r"(?:(?:per favore|gentilmente)[, ]+)?"
+        r"(?:crea|prepara|compila|redigi|scrivi|scrivimi|usa|fammi|mostra|cerca|"
+        r"(?:puoi|potresti|vorrei) (?:creare|preparare|compilare|redigere|scrivere|usare))\b",
+        text,
+    ))
 
 
 def _should_route_attachments_as_document_request(

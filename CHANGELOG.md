@@ -1,3 +1,7 @@
+## 2.490.25 — 30/11/2026
+
+- Fonti CNF sul server: uscita IPv6 Docker persistente e isolata, con TLS e reti applicative preservati.
+
 ## 2.490.24 — 30/11/2026
 
 - Monitor CNF: riuso del trasporto istituzionale controllato anche nel controllo periodico delle fonti, mantenendo verifica TLS e compatibilità dei client esistenti.

@@ -258,6 +258,7 @@ services:
     networks:
       - default
       - audit-internal
+      - official-sources-egress
     depends_on:
       redis:
         condition: service_healthy
@@ -291,6 +292,7 @@ services:
     networks:
       - default
       - audit-internal
+      - official-sources-egress
     depends_on:
       app:
         condition: service_healthy
@@ -324,6 +326,7 @@ services:
     networks:
       - default
       - audit-internal
+      - official-sources-egress
     depends_on:
       app:
         condition: service_healthy
@@ -501,3 +504,7 @@ services:
 networks:
   audit-internal:
     internal: true
+
+  official-sources-egress:
+    external: true
+    name: iusentra-official-sources-egress

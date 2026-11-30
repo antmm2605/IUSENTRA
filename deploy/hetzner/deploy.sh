@@ -407,6 +407,8 @@ if previous_image="$(docker container inspect --format '{{.Config.Image}}' iusen
   fi
 fi
 
+python3 deploy/hetzner/ensure_official_sources_network.py
+
 if [ "${IUSENTRA_DEPLOY_DRIVER:-compose}" = "portainer" ]; then
   # Build once; app and workers use the same immutable release image.
   RELEASE_SHA="$(git rev-parse HEAD)"

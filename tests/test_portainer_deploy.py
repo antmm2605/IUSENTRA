@@ -217,3 +217,17 @@ def test_public_corpus_configuration_reaches_portainer_and_all_app_services():
         assert values[key] == "'" + value + "'"
         for service in ('app', 'scheduler-worker', 'ocr-worker'):
             assert parsed['services'][service]['environment'][key] == '${' + key + ':-}'
+
+
+@pytest.mark.parametrize("name,value", [
+    ("IUSENTRA_TRIBUTARIO_CA_BUNDLE", "/data/certificates/tributario-ca.pem"),
+    ("IUSENTRA_SENTENZA_LEX_INVENTORY_BUDGET_SECONDS", "600"),
+])
+def test_impostazioni_recupero_notturno_arrivano_al_git_stack(name, value):
+    compose = (Path(__file__).parents[1] / deploy.COMPOSE).read_text()
+    environment = {name: value, "UNRELATED_PRIVATE_VALUE": "must-stay-private"}
+    values = {item["name"]: item["value"] for item in deploy.stack_environment(
+        compose, environment, Path("/opt/iusentra/repo"), "a" * 40,
+    )}
+    assert values[name] == "'" + value + "'"
+    assert "UNRELATED_PRIVATE_VALUE" not in values

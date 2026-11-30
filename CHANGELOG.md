@@ -1,3 +1,7 @@
+## 2.490.19 — 30/11/2026
+
+- Compose Hetzner: inoltrate ai servizi applicativi le impostazioni persistenti per il certificato tributario e il turno di inventario delle sentenze. I valori configurati restano efficaci dopo il deploy.
+
 ## 2.490.18 — 30/11/2026
 
 - Catalogo aggiornato dopo una lettura: la riconvalida del guardiano aggiorna la conferma del ciclo anche con byte invariati. Le letture valide restano conservate; nessuna rilettura forzata dell'intero archivio.

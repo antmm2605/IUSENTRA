@@ -344,3 +344,25 @@ def test_ordine_di_calcolo_rispetta_le_dipendenze_del_catalogo():
     for pannello in PANNELLI:
         for fonte in pannello.dipende_da:
             assert _ORDINE[fonte] < _ORDINE[pannello.nome], (fonte, pannello.nome)
+
+
+def test_calculated_panels_do_not_restart_for_operational_bookkeeping(studio, tmp_path):
+    from web.services.pannelli_pronti_sfondo import copertura, da_ricalcolare
+    _profilo(studio)
+    _prepara_tutto(studio)
+    assert copertura(studio.archivio, studio.fonti) == []
+    _esegui(studio.registro_db, "CREATE TABLE letture_eventi(fascicolo_id TEXT,stato TEXT)")
+    prepara_database(studio.registro_db, backup_dir=tmp_path / "backup", applica=True)
+    _esegui(studio.registro_db, "INSERT INTO letture_eventi VALUES ('F1','pending')")
+    _esegui(studio.registro_db, "UPDATE letture_eventi SET stato='running' WHERE fascicolo_id='F1'")
+    _esegui(studio.registro_db, "UPDATE letture_sintesi_fascicolo SET aggiornato_il='2026-11-30' WHERE fascicolo_id='F2'")
+    for _ in range(2):
+        assert copertura(studio.archivio, studio.fonti) == []
+        assert da_ricalcolare(studio.archivio, studio.fonti, fascicolo_richiesto='F1') == []
+    _esegui(studio.registro_db, "INSERT INTO letture_fatti VALUES ('new-fact','F3','dato verificato nuovo')")
+    pending = copertura(studio.archivio, studio.fonti, limite=500)
+    assert pending and {v.fascicolo_id for v in pending} == {'F3'}
+    for voce in pending:
+        _salva(studio, voce, _attesa(studio, voce))
+    assert copertura(studio.archivio, studio.fonti) == []
+    assert copertura(studio.archivio, studio.fonti) == []

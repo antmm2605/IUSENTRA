@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import hashlib
 import re
+import sqlite3
 from typing import Iterable
 
 from pct.registro_letture.lettori import LETTORE_PERCORSO_CONCLUSO
@@ -27,13 +28,14 @@ _COLONNE_TECNICHE_PEC = frozenset({"original_mime", "tentativi", "updated_at"})
 
 # Tabelle derivate o di servizio: proiezioni ricalcolabili, code di consegna, indici di ricerca, cache. Una loro
 # scrittura non cambia i dati che un pannello mostra (le loro fonti hanno già i propri trigger).
+_DERIVATE_LETTURE = frozenset({"letture_eventi", "letture_eventi_esiti", "letture_sintesi_fascicolo"})
 _ESCLUSE_ESATTE = frozenset({
     "transactional_outbox", "operational_live_revisions", "operational_live_tenant_revisions",
     "operational_live_tenant_meta", "sqlite_sequence", "_meta",
     # registro delle letture: la vista dell'utente si ricompone a ogni apertura del pannello «Letture»;
     # la cache della Lettura e la coda degli eventi sono derivate dalle tabelle dei fatti e degli oggetti.
     "letture_viste", "letture_payload_cache",
-})
+}) | _DERIVATE_LETTURE
 _ESCLUSE_PREFISSI = (
     "fascicoli_list_", "pannelli_", "search_", "sqlite_", "calendar_query_", "email_mailbox_query_",
     "receipt_archive_query_", "controllo_",
@@ -202,17 +204,7 @@ def piano_trigger(
             # Salvarla non cambia le fonti della Lettura appena preparata.
             nuovo = f"(CASE WHEN NEW.lettore <> '{LETTORE_PERCORSO_CONCLUSO}' THEN {nuovo} END)"
             vecchio = f"(CASE WHEN OLD.lettore <> '{LETTORE_PERCORSO_CONCLUSO}' THEN {vecchio} END)"
-        variazione = ""
-        if t == "letture_eventi":
-            # Il rinnovo del lease può avvenire più volte nello stesso giro.
-            # Solo le variazioni di stato, generazione, errori e altri dati
-            # della coda invalidano i pannelli, come gli INSERT e i DELETE.
-            colonne = (
-                _nome_sicuro(riga[1]) for riga in conn.execute("PRAGMA table_info('letture_eventi')")
-                if riga[1] not in {"lease_until", "aggiornato_il"}
-            )
-            variazione = " OR ".join(f"NEW.{campo} IS NOT OLD.{campo}" for campo in colonne)
-        piano.update(_piano_per_fascicolo(t, nuovo, vecchio, variazione=variazione))
+        piano.update(_piano_per_fascicolo(t, nuovo, vecchio))
     for tabella in (() if sole_tabelle_condivise else tabelle_del_caso_di_notifica(conn)):
         t = _nome_sicuro(tabella)
 
@@ -265,7 +257,10 @@ def installa_schema(conn) -> None:
     conn.execute(f"CREATE TABLE IF NOT EXISTS {TABELLA_TABELLE} ("
                  "tabella TEXT PRIMARY KEY, revisione INTEGER NOT NULL DEFAULT 0)")
     conn.execute(f"CREATE TABLE IF NOT EXISTS {TABELLA_SCHEMA} ("
-                 "singleton INTEGER PRIMARY KEY CHECK (singleton = 1), firma TEXT NOT NULL, installato_il TEXT NOT NULL)")
+                 "singleton INTEGER PRIMARY KEY CHECK (singleton = 1), firma TEXT NOT NULL, installato_il TEXT NOT NULL, "
+                 "firma_fonti TEXT NOT NULL DEFAULT '')")
+    if "firma_fonti" not in _colonne(conn, TABELLA_SCHEMA):
+        conn.execute(f"ALTER TABLE {TABELLA_SCHEMA} ADD COLUMN firma_fonti TEXT NOT NULL DEFAULT ''")
 
 
 def installa(
@@ -282,20 +277,32 @@ def installa(
         "SELECT name FROM sqlite_master WHERE type='trigger' AND name LIKE ?", (PREFISSO_TRIGGER + "%",)).fetchall()}
     if attuale is not None and str(attuale[0]) == firma and presenti == set(piano):
         return {"cambiato": False, "trigger": len(piano), "firma": firma}
+    firma_precedente = stato(conn)
+    installati = {str(nome): (str(tabella), str(sql or "")) for nome, tabella, sql in conn.execute(
+        "SELECT name,tbl_name,sql FROM sqlite_master WHERE type='trigger' AND name LIKE ?",
+        (PREFISSO_TRIGGER + "%",)).fetchall()}
+    rimossi = set(installati) - set(piano)
+    # Togliere solo trigger di code/cache derivate non cambia una fonte giuridica.
+    # Conserva l'identità delle fonti: il deploy non rende superati i pannelli validi.
+    sole_derivate = bool(firma_precedente and rimossi) and all(
+        installati[nome][0] in _DERIVATE_LETTURE for nome in rimossi) and all(
+        nome in installati and installati[nome][1].strip().rstrip(";") == sql.strip().rstrip(";")
+        for nome, sql in piano.items())
+    firma_fonti = firma_precedente if sole_derivate else firma
     for nome in sorted(presenti):
         conn.execute(f"DROP TRIGGER IF EXISTS {_nome_sicuro(nome)}")
     for nome in sorted(piano):
         conn.execute(piano[nome])
     adesso = datetime.now(UTC).isoformat()
-    conn.execute(f"INSERT INTO {TABELLA_SCHEMA}(singleton,firma,installato_il) VALUES (1,?,?) "
-                 "ON CONFLICT(singleton) DO UPDATE SET firma=excluded.firma, installato_il=excluded.installato_il",
-                 (firma, adesso))
-    # Le revisioni ripartono con una nuova firma: un payload salvato prima dell'installazione non può coincidere.
+    conn.execute(f"INSERT INTO {TABELLA_SCHEMA}(singleton,firma,installato_il,firma_fonti) VALUES (1,?,?,?) "
+                 "ON CONFLICT(singleton) DO UPDATE SET firma=excluded.firma, installato_il=excluded.installato_il, "
+                 "firma_fonti=excluded.firma_fonti", (firma, adesso, firma_fonti))
+    # Le fonti nuove cambiano identità; la sola rimozione di trigger derivati conserva i pannelli validi.
     return {"cambiato": True, "trigger": len(piano), "firma": firma}
 
 
-def stato(conn) -> str:
-    """La firma dei trigger installati, o stringa vuota se la preparazione non è stata fatta."""
+def stato_piano(conn) -> str:
+    """Firma del piano installato, distinta dall'identità delle fonti dei pannelli."""
     try:
         riga = conn.execute(f"SELECT firma FROM {TABELLA_SCHEMA} WHERE singleton=1").fetchone()
     except Exception:
@@ -313,3 +320,14 @@ def leggi(conn, fascicolo_id: str) -> tuple[str, int, tuple[tuple[str, int], ...
     tabelle = tuple((str(r[0]), int(r[1])) for r in conn.execute(
         f"SELECT tabella, revisione FROM {TABELLA_TABELLE} ORDER BY tabella").fetchall())
     return firma, int(riga[0]) if riga else 0, tabelle
+
+
+def stato(conn) -> str:
+    """Identità delle fonti; compatibile anche con archivi precedenti alla separazione del piano."""
+    try:
+        cursor = conn.execute(f"SELECT * FROM {TABELLA_SCHEMA} WHERE singleton=1")
+        row = cursor.fetchone()
+        values = dict(zip((column[0] for column in cursor.description), row, strict=True)) if row else {}
+    except sqlite3.Error:
+        return ""
+    return str(values.get("firma_fonti") or values.get("firma") or "")

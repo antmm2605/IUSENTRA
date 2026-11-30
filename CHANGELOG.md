@@ -1,3 +1,7 @@
+## 2.490.26 — 30/11/2026
+
+- Pannelli del fascicolo: ricalcolo guidato dalle fonti effettive, senza invalidazioni dovute a code, tentativi, sintesi derivate o esiti identici. Migrazione compatibile con i pannelli già validi.
+
 ## 2.490.25 — 30/11/2026
 
 - Fonti CNF sul server: uscita IPv6 Docker persistente e isolata, con TLS e reti applicative preservati.

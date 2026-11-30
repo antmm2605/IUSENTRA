@@ -194,6 +194,9 @@ def aggiorna_proposte_definizione(fascicolo: Any, registro: Any, tenant: str, *,
     if not fascicolo_id:
         return report
     pendenti = _da_esaminare(registro, tenant, fascicolo_id)
+    if not pendenti and registro.fascicolo_invariato(
+            tenant, fascicolo_id, LETTORE, VERSIONE_PROPOSTA, versione=VERSIONE_PROPOSTA):
+        return report  # non riscrive il riepilogo di un lettore già completo
     precedenti = {(r.oggetto_id, r.sha256): r for r in registro.letture(tenant, fascicolo_id, lettore=LETTORE)}
     if pendenti:
         documenti = {_testo(getattr(d, "id", "")): d for d in getattr(fascicolo, "documenti", []) or []}

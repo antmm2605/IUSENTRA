@@ -28,7 +28,7 @@ def da_preparare(
     try:
         piano = revisioni.piano_trigger(conn, tabelle_senza_fascicolo, sole_tabelle_condivise=sole_tabelle_condivise)
         firma = revisioni.firma_piano(piano)
-        return revisioni.stato(conn) != firma
+        return revisioni.stato_piano(conn) != firma
     finally:
         conn.close()
 

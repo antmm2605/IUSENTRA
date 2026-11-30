@@ -137,7 +137,7 @@ def test_salvare_esperienza_conclusa_non_invalida_la_lettura(studio, tmp_path):
     assert _impronta(studio) != iniziale
 
 
-def test_rinnovo_della_prenotazione_non_invalida_i_pannelli(studio, tmp_path):
+def test_stato_e_prenotazione_della_coda_non_invalidano_i_pannelli(studio, tmp_path):
     _esegui(studio.registro_db, "CREATE TABLE letture_eventi(fascicolo_id TEXT, stato TEXT, "
             "generation INTEGER, last_error_code TEXT, lease_until TEXT, aggiornato_il TEXT)")
     prepara_database(studio.registro_db, backup_dir=tmp_path / "backup", applica=True)
@@ -147,7 +147,7 @@ def test_rinnovo_della_prenotazione_non_invalida_i_pannelli(studio, tmp_path):
     assert _impronta(studio) == iniziale
 
     _esegui(studio.registro_db, "UPDATE letture_eventi SET stato='pending', last_error_code='RuntimeError'")
-    assert _impronta(studio) != iniziale
+    assert _impronta(studio) == iniziale
     assert _impronta(studio, "F2") == altro
 
 

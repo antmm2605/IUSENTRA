@@ -767,9 +767,12 @@ class RegistroLetture(FattiMixin, ConsegneMixin, SintesiMixin):
         }
         with self.connection() as conn:
             esistente = conn.execute(
-                f"SELECT id FROM {self._tabella('letture_fascicoli')} WHERE {self._filtro('tenant_id = ? AND fascicolo_id = ? AND lettore = ?')}", (tenant, fascicolo, lettore)
+                f"SELECT * FROM {self._tabella('letture_fascicoli')} WHERE {self._filtro('tenant_id = ? AND fascicolo_id = ? AND lettore = ?')}", (tenant, fascicolo, lettore)
             ).fetchone()
             if esistente:
+                precedente = _riga(esistente)
+                if all(precedente.get(campo) == valore for campo, valore in valori.items() if campo != "aggiornato_il"):
+                    return  # stesso esito: nessuna scrittura o nuova revisione del fascicolo
                 self._aggiorna(conn, "letture_fascicoli", valori, "tenant_id = ? AND fascicolo_id = ? AND lettore = ?", (tenant, fascicolo, lettore))
             else:
                 self._inserisci(conn, "letture_fascicoli", {"id": _nuovo_id("lf"), "tenant_id": tenant, "fascicolo_id": fascicolo, "lettore": lettore, **valori})

@@ -206,23 +206,26 @@ def _risposta_opposizione_di(testo: str, date_: list[date]) -> RispostaCerta | N
     if not re.search(r"termin|entro|quando|scad|giorni|quanto tempo", testo):
         return None
     base = (
-        "Opposizione a decreto ingiuntivo: 40 giorni dalla notificazione del decreto (art. 641 c.p.c.); "
-        "50 giorni se l'intimato risiede in un altro Stato dell'Unione europea, 60 giorni se risiede in uno Stato extra UE. "
+        "Opposizione a decreto ingiuntivo: in via ordinaria 40 giorni dalla notificazione del decreto (art. 641 c.p.c.); "
+        "50 giorni se l'intimato risiede in un altro Stato dell'Unione europea, 60 giorni se risiede in uno Stato extra UE, salvo variazioni previste dall'art. 641. "
         "L'opposizione si propone davanti all'ufficio che ha emesso il decreto con l'atto introduttivo del rito applicabile: "
         "citazione nel rito ordinario; ricorso, da depositare entro lo stesso termine, nel rito del lavoro e delle locazioni "
         "(art. 645 c.p.c., testo dopo il d.lgs. 164/2024)."
     )
-    if not date_:
-        return RispostaCerta(base + " Indicami la data di notificazione e calcolo la scadenza.", _FONTI_TERMINI, "termini_opposizione_di")
-    esito = _calcola("CIV_OPPOSIZIONE_DI", date_[0])
-    testo_risposta = "\n".join([
-        f"Decreto notificato il {_it(date_[0])}: scadenza dell'opposizione **{_it(date.fromisoformat(esito['deadline']))}** (40 giorni, art. 641 c.p.c.).",
-        "",
-        base,
-        "",
-        _AVVERTENZA_TERMINI,
-    ])
-    return RispostaCerta(testo_risposta, _FONTI_TERMINI, "termini_opposizione_di")
+    from lex.harness.comprensione import comprendi
+    from lex.harness.fatti import leggi_fatti
+    from lex.harness.fattispecie.monitorio import aggiungi_scadenza_opposizione
+    from lex.harness.modello import Analisi
+
+    fatti = leggi_fatti(testo)
+    analisi = Analisi("opposizione_decreto_ingiuntivo", "monitorio")
+    aggiungi_scadenza_opposizione(analisi, comprendi(testo), fatti)
+    dettaglio = (
+        [punto.testo for punto in analisi.termini]
+        or ["Per il calcolo servono: " + "; ".join(analisi.dati_mancanti) + "."]
+    )
+    return RispostaCerta("\n\n".join([*dettaglio, base, _AVVERTENZA_TERMINI]),
+                         _FONTI_TERMINI, "termini_opposizione_di")
 
 
 _FONTE_CU_REDDITO = {

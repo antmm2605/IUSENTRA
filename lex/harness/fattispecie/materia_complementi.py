@@ -7,6 +7,7 @@ Base normativa (testo vigente, istantanea dati/norme_vigenti_materie.json): vedi
 """
 from __future__ import annotations
 
+from .monitorio import aggiungi_scadenza_opposizione
 from .schede import R, Scadenza, Scheda, p
 
 _MEDIAZIONE = p("La materia rientra fra quelle per cui la mediazione è condizione di procedibilità.",
@@ -55,7 +56,7 @@ OPPOSIZIONE_DI = Scheda(
              r"decreto (?:del )?ministero|decreto cautelare"), punteggio=6,
     capito="Ingiunto che vuole contestare il decreto ingiuntivo notificato.",
     # Art. 645 c.p.c. dopo il d.lgs. 164/2024: «atto introduttivo» del rito applicabile, non la citazione come forma unica.
-    rimedio=("opposizione davanti all'ufficio che ha emesso il decreto, entro quaranta giorni dalla notifica, con l'atto "
+    rimedio=("opposizione davanti all'ufficio che ha emesso il decreto, nel termine indicato nel decreto, con l'atto "
              "introduttivo del rito applicabile (citazione nel rito ordinario, ricorso nel rito del lavoro e delle locazioni)"),
     conclusione=[
         p("L'opposizione si propone davanti all'ufficio giudiziario al quale appartiene il giudice che ha emesso il decreto, nel "
@@ -68,8 +69,7 @@ OPPOSIZIONE_DI = Scheda(
         p("Nelle materie di mediazione obbligatoria l'onere di avviare la mediazione nel giudizio di opposizione grava su chi "
           "ha chiesto il decreto ingiuntivo.", R("dlgs28:5bis", "grava sulla parte che ha proposto ricorso per decreto ingiuntivo")),
     ],
-    scadenze=[Scadenza("opposizione entro", 40, "giorni", r"(?:decreto|ingiunzione)[^0-9]{0,60}notificat\w*(?: il)?",
-                       (R("cpc:641", "quaranta giorni"),), modello="CIV_OPPOSIZIONE_DI")],
+    extra=aggiungi_scadenza_opposizione,
     dati=["decreto e relata di notifica", "motivi (pagamento, prescrizione, inesistenza del credito)", "materia (mediazione)"],
 )
 

@@ -140,8 +140,67 @@ def riconosci_opposizione_di(c: Comprensione, f: Fatti) -> int:
         re.search(r"opposizion", piano(f.testo)) and re.search(r"decreto ingiuntivo n\.", piano(f.testo))) else 0
 
 
+_GIORNI_IN_LETTERE = {"dieci": 10, "venti": 20, "trenta": 30, "quaranta": 40,
+                     "cinquanta": 50, "sessanta": 60, "centoventi": 120}
+_TERMINE_DECRETO = re.compile(
+    r"\b(?:termine (?:per (?:l )?opposizione )?(?:fissato|assegnato|indicato|ridotto|aumentato)"
+    r"(?: (?:nel|dal) decreto)?|(?:il )?decreto[^.;!?]{0,40}?(?:fissa|assegna|indica)"
+    r"(?: (?:un|il) termine)?|termine (?:nel|del) decreto)"
+    r"\s*(?:(?:e pari a|pari a|a|di|e)\s+|[:=]\s*)?"
+    r"(\d{1,3}|" + "|".join(_GIORNI_IN_LETTERE) + r")\s+giorni\b"
+)
+_DUBBIO_TERMINE_DECRETO = re.compile(
+    r"termine (?:e |e stato )?(?:ridott|aumentat|diverso|fissat|assegnat|indicat)|"
+    r"decreto[^.;!?]{0,40}?(?:fissa|assegna|indica)|"
+    r"\b(?:all estero|extra ue|extraue|altro stato|fuori (?:dall ue|dall italia))\b|"
+    r"\b(?:risied|residenz)\w*"
+)
+
+
+def giorni_opposizione(testo: str) -> tuple[int | None, bool]:
+    """Legge un termine esplicitamente attribuito al decreto, oppure la sola ipotesi ordinaria."""
+    testo = piano(testo)
+    espressioni = [m.group(1) for m in _TERMINE_DECRETO.finditer(testo) if not re.search(r"\bnon\b", m.group())]
+    valori = {int(v) if v.isdigit() else _GIORNI_IN_LETTERE[v] for v in espressioni}
+    if len(valori) == 1 and 10 <= (giorni := next(iter(valori))) <= 120:
+        return giorni, True
+    if valori or _DUBBIO_TERMINE_DECRETO.search(testo):
+        return None, False
+    return 40, False
+
+
+def aggiungi_scadenza_opposizione(a: Analisi, _c: Comprensione, f: Fatti) -> None:
+    from ..termini import data_breve, termine_giorni
+    from .strumenti import data_evento
+
+    notifica = data_evento(f, r"(?:decreto(?: ingiuntivo)?|ingiunzione)[^.;!?0-9]{0,60}notificat[a-z]*"
+                              r"|notificat[a-z]*[^.;!?0-9]{0,80}(?:decreto ingiuntivo|ingiunzione)")
+    giorni, esplicito = giorni_opposizione(f.testo)
+    if giorni is None:
+        a.dati_mancanti.append("numero di giorni esattamente indicato nel decreto e residenza dell'intimato")
+    if notifica is None:
+        a.dati_mancanti.append("data univoca di perfezionamento della notificazione del decreto")
+    if notifica is None or giorni is None:
+        return
+    limite = termine_giorni(notifica, giorni, sospensione_feriale=not _CREDITO_DI_LAVORO_RE.search(piano(f.testo)))
+    base = "termine indicato nel decreto" if esplicito else "ipotesi del termine ordinario, da verificare sul decreto"
+    ancora = "nello stesso termine" if esplicito else "quaranta giorni"
+    a.termini.append(Punto(
+        f"Dal {data_breve(notifica)}, {giorni} giorni ({base}): {data_breve(limite)}.",
+        [Rif("cpc:641", ancora)],
+    ))
+    if limite >= f.oggi:
+        a.avvertenze.append(
+            "Se questa è la scadenza applicabile e il termine è ancora aperto, si usa l'opposizione ordinaria. "
+            "L'opposizione tardiva (art. 650 c.p.c.) presuppone che il termine ordinario sia trascorso."
+        )
+
+
+_CREDITO_DI_LAVORO_RE = re.compile(_CREDITO_DI_LAVORO + r"|previdenza|rito del lavoro")
+
+
 def analizza_opposizione_di(c: Comprensione, f: Fatti) -> Analisi:
-    from ..termini import data_breve, termine, termine_anni
+    from ..termini import termine_anni
     from .strumenti import date_in, forma
 
     t = piano(f.testo)
@@ -164,7 +223,7 @@ def analizza_opposizione_di(c: Comprensione, f: Fatti) -> Analisi:
                  "ricorso nel rito del lavoro e delle locazioni (artt. 641 e 645 c.p.c.)")
     a.giudice = ufficio
     a.inquadramento = [
-        Punto("L'opposizione si propone entro quaranta giorni dalla notificazione davanti all'ufficio giudiziario al quale "
+        Punto("L'opposizione si propone nel termine indicato nel decreto davanti all'ufficio giudiziario al quale "
               "appartiene il giudice che ha emesso il decreto, con l'atto introduttivo del rito che regola la causa: citazione "
               "nel rito ordinario; ricorso, da depositare entro lo stesso termine, nel rito del lavoro e in quello delle "
               "locazioni.",
@@ -193,12 +252,7 @@ def analizza_opposizione_di(c: Comprensione, f: Fatti) -> Analisi:
         a.inquadramento.append(Punto(
             f"Chi ha più debiti verso la stessa persona può dichiarare, quando paga, quale intende soddisfare: il pagamento di "
             f"{euro(pagato[0])} va imputato alla fattura n. {pagato[1]}, come da causale.", [Rif("cc:1193", "dichiarare")]))
-    if notifica:
-        lim = termine("CIV_OPPOSIZIONE_DI", notifica)
-        a.termini = [Punto(f"Decreto notificato il {data_breve(notifica)}: opposizione entro {data_breve(lim)} (quaranta "
-                           "giorni, termine processuale).", [Rif("cpc:641", "quaranta giorni")])]
-        if lim >= f.oggi:
-            a.avvertenze.append("Il termine è ancora aperto: l'opposizione tardiva (art. 650 c.p.c.) non serve.")
+    aggiungi_scadenza_opposizione(a, c, f)
     dovuto = ingiunto - sum(v for *_, v in prescritte) - (pagato[0] if pagato else 0)
     a.conclusione = [Punto(f"Somma ingiunta {euro(ingiunto)}; non dovuti {euro(ingiunto - dovuto)}"
                            + (" (fattura prescritta e pagamento)" if prescritte and pagato else "") +
@@ -209,14 +263,14 @@ def analizza_opposizione_di(c: Comprensione, f: Fatti) -> Analisi:
                              "l'opposizione; la mediazione, se la materia la richiede, non si applica fino alla pronuncia sulle "
                              "istanze di provvisoria esecuzione.", [Rif("dl132:3", "procedimenti per ingiunzione, inclusa l'opposizione"),
                                                                    Rif("dlgs28:5", "procedimenti per ingiunzione, inclusa l'opposizione")])]
-    a.dati_mancanti = ["codici fiscali e PEC delle parti", "data dell'udienza nel rispetto dei termini a comparire"]
+    a.dati_mancanti += ["codici fiscali e PEC delle parti", "data dell'udienza nel rispetto dei termini a comparire"]
     if c.tipo == "redazione":
         from ..bozze import ricorso_generico
 
         a.bozza = ricorso_generico(
             "Atto di citazione in opposizione a decreto ingiuntivo (artt. 641 e 645 c.p.c.)", ufficio.upper(), f,
             "revoca del decreto ingiuntivo e accertamento della minor somma dovuta",
-            ["Tempestività: opposizione proposta nei quaranta giorni davanti all'ufficio che ha emesso il decreto (artt. 641 e "
+            ["Tempestività da verificare sul termine indicato nel decreto e sulla notificazione. Opposizione davanti all'ufficio che ha emesso il decreto (artt. 641 e "
              "645 c.p.c.).", "Prescrizione decennale della fattura scaduta da oltre dieci anni (artt. 2935 e 2946 c.c.).",
              "Pagamento parziale imputato dal debitore alla fattura indicata in causale (art. 1193 c.c.).",
              f"Somma dovuta in linea capitale: {euro(dovuto)}."],

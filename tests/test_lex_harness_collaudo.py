@@ -172,3 +172,22 @@ def test_un_atto_raccontato_non_diventa_una_richiesta_di_redazione():
 
     assert comprendi("Il collega ha preparato una comparsa di costituzione. Entro quando va depositata?").tipo == "termine"
     assert comprendi("Ho un dubbio sul precetto. Puoi preparare un'opposizione?").tipo == "redazione"
+
+
+def test_opposizione_calcola_sul_termine_del_decreto():
+    from lex.risposte_certe import risposta_certa
+
+    q = ("Opposizione a decreto ingiuntivo notificato il 10/11/2026. "
+         "Il decreto fissa venti giorni. Entro quando?")
+    assert "30/11/2026" in risposta_certa(q).testo
+    assert "30/11/2026" in payload_harness(q, risposta_certa=_certa)["answer"]
+
+
+def test_opposizione_con_termine_ridotto_chiede_la_durata():
+    from lex.risposte_certe import risposta_certa
+
+    q = ("Opposizione a decreto ingiuntivo notificato il 10/11/2026. "
+         "Il termine è ridotto. Entro quando?")
+    for answer in (risposta_certa(q).testo, payload_harness(q, risposta_certa=_certa)["answer"]):
+        assert "numero di giorni esattamente indicato nel decreto" in answer
+        assert "21/12/2026" not in answer

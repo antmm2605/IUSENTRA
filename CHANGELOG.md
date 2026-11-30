@@ -1,3 +1,8 @@
+## 2.490.18 — 30/11/2026
+
+- Catalogo aggiornato dopo una lettura: la riconvalida del guardiano aggiorna la conferma del ciclo anche con byte invariati. Le letture valide restano conservate; nessuna rilettura forzata dell'intero archivio.
+- Conservate le correzioni 2.490.17 e la dichiarazione del perimetro di copertura senza modificare soglie o controlli di pubblicazione.
+
 ## 2.490.17 — 30/11/2026
 
 - Riconvalida notturna della conoscenza: riconosciuta la radice persistente `PCT_DATA_ROOT`, mantenendo la priorità delle configurazioni esplicite.

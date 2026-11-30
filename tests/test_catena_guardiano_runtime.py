@@ -139,3 +139,56 @@ def test_proposta_certa_confermata_e_doppione_scartato(studio):
         stati = sorted(str(get_scadenziario().get(i).stato.value) for i in ids)
         assert stati == ["ANNULLATO", "APERTO"], stati
         assert controlla_fascicolo(fid, origine="collaudo", lettura=lettura, oggi=OGGI)["incoerenze"] == []
+
+
+def test_catalogo_aggiornato_rinfresca_il_ciclo_senza_rileggere_fonti_valide(tmp_path, monkeypatch):
+    """Una decisione di catalogo successiva alla lettura chiude l'avviso attraverso la coda reale."""
+    from datetime import UTC, datetime, timedelta
+
+    import pct.registro_letture.repository as archivio
+    from tests.test_archivio_letture_runtime import _fascicolo, _seed
+    from web.services.archivio_letture_runtime import leggi_fascicolo
+    from web.services.catena_guardiano_raccolta import catalogo_dopo_letture
+    from web.services.catena_guardiano_runtime import _riconvalida_ciclo
+    from web.services.document_intelligence_runtime import (
+        build_document_ai_service, document_ai_tenant_id, override_document_catalog_assignment,
+    )
+    from web.services.registro_letture_runtime import registro_corrente, tenant_corrente
+
+    app = _app(tmp_path)
+    fid, did, _ = _seed(app)
+    adesso = datetime.now(UTC)
+    monkeypatch.setattr(archivio, "_adesso", lambda: (adesso - timedelta(days=1)).isoformat())
+    with app.test_request_context("/"):
+        registro, tenant = registro_corrente(), tenant_corrente()
+        leggi_fascicolo(_fascicolo(app, fid), registro=registro)
+        from pct.document_intelligence.models import DocumentCatalogAssignment
+
+        repository = build_document_ai_service().repository
+        repository.save_catalog_assignment(DocumentCatalogAssignment(
+            id="catalogo-collaudo", tenant_id=document_ai_tenant_id(), fascicolo_id=fid, document_id=did,
+            document_ai_id=None, document_version_id=None, document_sha256="", profile_id=None,
+            legal_area="civile", legal_branch=None, legal_subfamily=None, jurisdiction="ordinaria", rite=None,
+            proceeding_phase=None, document_nature="provvedimento", document_label="Decreto di fissazione udienza",
+            document_section="provvedimenti", deposit_role="fuori_busta", deposit_candidate=False, status="confirmed",
+            confidence=100, source_state="manual_override", resolver_version="collaudo", rule_set_id=None,
+            reason="Provvedimento del fascicolo", metadata={"filename": "decreto.pdf"},
+            created_at=adesso.isoformat(), updated_at=adesso.isoformat(),
+        ))
+        voce = repository.get_catalog_assignment(document_ai_tenant_id(), fid, did)
+        assert voce is not None
+        override_document_catalog_assignment(
+            fid, did, document_label=voce.document_label, document_section=voce.document_section,
+            document_nature=voce.document_nature, deposit_role=voce.deposit_role,
+            deposit_candidate=voce.deposit_candidate, note="Classificazione confermata dopo la lettura",
+            user_context={"user_id": "collaudo"},
+        )
+        assert catalogo_dopo_letture(fid)
+        monkeypatch.setattr(archivio, "_adesso", lambda: (adesso + timedelta(days=1)).isoformat())
+        _riconvalida_ciclo({"fascicolo_id": fid}, None)
+        evento = registro.reclama_evento(tenant, fid, "collaudo-catalogo")
+        assert evento is not None
+        esito = leggi_fascicolo(_fascicolo(app, fid), registro=registro, forza=bool(evento.get("forza")))
+        assert esito["documenti"]["letti"] == 0
+        assert catalogo_dopo_letture(fid) == []
+        assert leggi_fascicolo(_fascicolo(app, fid), registro=registro)["fermo"]

@@ -234,7 +234,9 @@ def _aggiorna_norma(contesto: dict[str, Any], voce: regole.Incoerenza) -> str:
 def _riconvalida_ciclo(contesto: dict[str, Any], voce: regole.Incoerenza) -> str:
     from web.services.registro_letture_runtime import registro_corrente as registro_letture, tenant_corrente
 
-    accodato = registro_letture().accoda_evento(tenant_corrente(), contesto["fascicolo_id"], presidi=True)
+    # La classificazione cambia anche a byte invariati: riconfermare il ciclo,
+    # senza rileggere le fonti che risultano gia valide.
+    accodato = registro_letture().accoda_evento(tenant_corrente(), contesto["fascicolo_id"], forza=True, presidi=True)
     return "riparata: ciclo delle letture rimesso in coda con la consegna ai presìdi" if accodato else \
         "riparata: il ciclo delle letture è già in coda"
 

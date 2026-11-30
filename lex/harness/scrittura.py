@@ -24,6 +24,11 @@ from .controllo import citazioni
 
 _DATA = re.compile(r"\b\d{2}/\d{2}/\d{4}\b")
 _IMPORTO = re.compile(r"€\s?\d{1,3}(?:\.\d{3})*(?:,\d{2})?")
+_ARTICOLO = re.compile(
+    r"\bart(?:icolo)?\.?\s*(\d+(?:\s*[-–]?\s*(?:bis|ter|quater|quinquies))?)\b",
+    re.I,
+)
+_SOGLIE_DI_RISCHIO = ("rischio elevato", "rischio basso")
 # Conclusione e Avvertenze restano quelle deterministiche, alla lettera: lo scrittore rende in prosa solo la motivazione
 # («Come e perché») e i termini. Una stesura accettata non può togliere una conclusione o un'avvertenza.
 _SEZIONI_RISCRITTE = ("**Come e perché**", "**Termini**")
@@ -37,7 +42,8 @@ _DECISIVI = ("non e obbligatori", "e obbligatori", "obbligatori", "condizione di
              "perentori", "ordinatori", "camera di consiglio", "camerale", "esecutiv", "provvisori",
              # Parole del testo di legge che fondano competenza e soglie: si citano alla lettera (artt. 7, 21 c.p.c.,
              # art. 33 cod. consumo, art. 3 d.l. 132/2014).
-             "supera", "residenza o domicilio elettivo", "dove e posto", "luogo dove")
+             "supera", "residenza o domicilio elettivo", "dove e posto", "luogo dove",
+             "improbabil", "rischio elevato")
 
 
 def _piano(t: str) -> str:
@@ -95,6 +101,15 @@ def controlla(schema: str, stesura: str) -> str:
     nuove = sorted({c for c, k in citazioni(stesura) if k not in norme_schema})
     if nuove:
         return "norme non presenti nello schema: " + ", ".join(nuove)
+    articoli_schema = {re.sub(r"\W+", "", ref.lower()) for ref in _ARTICOLO.findall(schema)}
+    articoli_stesura = {re.sub(r"\W+", "", ref.lower()) for ref in _ARTICOLO.findall(stesura)}
+    articoli_nuovi = sorted(articoli_stesura - articoli_schema)
+    if articoli_nuovi:
+        return "articoli non presenti nello schema: " + ", ".join(articoli_nuovi)
+    soglie_nuove = [soglia for soglia in _SOGLIE_DI_RISCHIO
+                   if soglia in _piano(stesura) and soglia not in _piano(schema)]
+    if soglie_nuove:
+        return "soglie di rischio non presenti nello schema: " + ", ".join(soglie_nuove)
     date_schema, date_stesura = set(_DATA.findall(schema)), set(_DATA.findall(stesura))
     if date_stesura - date_schema:
         return "date nuove o cambiate: " + ", ".join(sorted(date_stesura - date_schema))

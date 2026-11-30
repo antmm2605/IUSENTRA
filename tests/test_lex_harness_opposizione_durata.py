@@ -231,3 +231,15 @@ def test_termine_monitorio_fascicolo_usa_decreto_e_isola_date_discordanti():
     assert stato.notificato_il is None
     assert stato.opposizione_fino_al is None
     assert any("Verificare il termine" in passo["azione"] for passo in stato.passi)
+
+
+@pytest.mark.parametrize("formula", [
+    "Il giudice ha accordato diciassette giorni per proporre opposizione.",
+    "Nel decreto è riportato: «Entro diciassette giorni è ammessa opposizione».",
+])
+def test_termine_monitorio_scritto_nella_clausola_o_concesso_dal_giudice(formula):
+    assert giorni_opposizione(formula) == (17, True)
+
+
+def test_termine_monitorio_durata_non_attribuibile_niente_ordinario():
+    assert giorni_opposizione("Mi hanno indicato diciassette giorni, ma non ne ho il documento.") == (None, False)

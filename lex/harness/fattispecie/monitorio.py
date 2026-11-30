@@ -229,6 +229,17 @@ _TERMINE_OPPOSIZIONE_NEL_DISPOSITIVO = re.compile(
     r"\b(?:entro (?:il termine di )?|nel termine di |nel limite di )"
     + _DURATA_GIORNI
 )
+_TERMINE_ACCORDATO_DAL_GIUDICE = re.compile(
+    r"\b(?:il )?giudice (?:ha )?(?:concesso|assegnato|fissato|accordato|stabilito|"
+    r"concede|assegna|fissa|accorda|stabilisce)(?: (?:all intimat[oa]|al debitore))?"
+    r"(?: (?:un|il) termine (?:di|pari a))?\s+" + _DURATA_GIORNI +
+    r" (?:per|ai fini di) (?:proporre (?:l )?opposizione|oppors[ia]|l opposizione)\b"
+)
+_CLAUSOLA_TRASCRITTA_DI_OPPOSIZIONE = re.compile(
+    r"\b(?:decreto|provvedimento|dispositivo)[^.;!?]{0,80}"
+    r"[«\"](?:[^.;!?]{0,45})?\bentro (?:il termine di )?" + _DURATA_GIORNI +
+    r"[^.;!?]{0,75}\b(?:opposizione|oppors[ia])\b"
+)
 _DUBBIO_TERMINE_DECRETO = re.compile(
     r"termine (?:e |e stato )?(?:ridott|aumentat|diverso|fissat|assegnat|indicat)|"
     r"(?:decreto|provvedimento|dispositivo)[^.;!?]{0,40}?(?:fissa|assegna|indica|stabilisce|concede|prescrive|prevede|riduce|aumenta|accorda|attribuisce)|"
@@ -333,14 +344,15 @@ def giorni_opposizione(testo: str) -> tuple[int | None, bool]:
     espressioni = [
         m.group(1)
         for formula in (_TERMINE_DECRETO, _CLAUSOLA_DI_OPPOSIZIONE, _DURATA_OPPOSIZIONE_NEL_DECRETO,
-                        _TERMINE_OPPOSIZIONE_NEL_DISPOSITIVO)
+                        _TERMINE_OPPOSIZIONE_NEL_DISPOSITIVO, _TERMINE_ACCORDATO_DAL_GIUDICE,
+                        _CLAUSOLA_TRASCRITTA_DI_OPPOSIZIONE)
         for m in formula.finditer(testo)
         if not re.search(r"\bnon\b", m.group())
     ]
     valori = {_numero_giorni(v) for v in espressioni}
     if len(valori) == 1 and minimo <= (giorni := next(iter(valori))) <= massimo:
         return giorni, True
-    if (valori or _DUBBIO_TERMINE_DECRETO.search(testo)
+    if (valori or re.search(_DURATA_GIORNI, testo) or _DUBBIO_TERMINE_DECRETO.search(testo)
             or (area is None and _RESIDENZA_INCERTA.search(testo))):
         return None, False
     return ordinario, False

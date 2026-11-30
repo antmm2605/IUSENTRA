@@ -226,3 +226,89 @@ def test_termine_dalla_comunicazione_richiede_la_data_di_consegna():
     assert esito.stato == "dubbio"
     assert esito.termine is None
     assert esito.dubbi[0].codice == "comunicazione_non_trovata"
+
+
+@pytest.mark.parametrize("formula", ["sino al", "fino al", "entro il"])
+def test_note_con_data_espressa_distinte_dall_opposizione_127ter(formula):
+    # Civile/lavoro, art. 127-ter c.p.c.; testo vigente consultato il 30/11/2026:
+    # https://www.giustizia.it/giustizia/it/mg_1_8_1.page?contentId=SDC1406116
+    testo = (
+        "SOSTITUISCE l'udienza con il deposito di note scritte. "
+        f"ASSEGNA alle parti termine perentorio {formula} 22/04/2027 ore 8,30 "
+        "per il deposito telematico delle note scritte. "
+        "AVVERTE che ciascuna parte puo opporsi alla trattazione scritta nel termine di 5 giorni "
+        "dalla comunicazione; ai sensi dell'art. 127-ter c.p.c., se nessuna parte deposita le note "
+        "il giudice assegna un nuovo termine per il deposito delle note scritte."
+    )
+    atto = Atto("DEC", "Decreto.pdf", "provvedimento", "Decreto", autore="giudice",
+                data="2026-11-22", testo=testo)
+    termini = leggi_provvedimento(atto, "111/2026").termini
+    note = [t for t in termini if t.adempimento.startswith("Depositare le note")]
+    assert [(t.scadenza, t.ora, t.formula) for t in note] == [("2027-04-22", "08:30", "data")]
+
+
+def test_termine_relativo_per_depositare_note_resta_riconosciuto():
+    atto = Atto("DEC", "Decreto.pdf", "provvedimento", "Decreto", autore="giudice",
+                data="2026-11-22", testo="Assegna termine di dieci giorni dalla comunicazione per il deposito di note scritte.")
+    note = leggi_provvedimento(atto, "111/2026").termini
+    assert len(note) == 1
+    assert note[0].formula == "da_comunicazione:10"
+
+
+def test_rinvii_espressi_superano_l_unica_udienza_precedente_con_la_prova():
+    from pct.ragionamento.modello import Fonte, Udienza
+    from pct.ragionamento.udienze_attuali import udienze_attuali
+
+    prima = Udienza("2027-04-20", fonte=Fonte("A", "Decreto", "Fissa l'udienza del 20/04/2027", "2025-12-06"))
+    seconda = Udienza("2026-11-24", fonte=Fonte("B", "Anticipazione", "ANTICIPA la data dell'udienza gia fissata al giorno 24/11/2026", "2026-04-16"))
+    terza = Udienza("2026-12-01", fonte=Fonte("C", "Rinvio", "DIFFERISCE l'udienza gia fissata al giorno 01/12/2026", "2026-11-13"))
+    attuali, passaggi = udienze_attuali([terza, prima, seconda], [])
+    assert [u.data for u in attuali] == ["2026-12-01"]
+    assert [p.fonte.oggetto_id for p in passaggi] == ["B", "C"]
+    assert all(p.sciolta for p in passaggi)
+    assert prima.data == "2027-04-20"
+
+
+def test_due_udienze_precedenti_non_sono_superate_per_deduzione():
+    from pct.ragionamento.modello import Fonte, Udienza
+    from pct.ragionamento.udienze_attuali import udienze_attuali
+
+    udienze = [Udienza(data, fonte=Fonte(str(i), data="2026-01-01"))
+               for i, data in enumerate(["2027-04-20", "2027-05-20"])]
+    udienze.append(Udienza("2026-12-01", fonte=Fonte("NUOVA", brano="Differisce l'udienza gia fissata al giorno 01/12/2026", data="2026-11-13")))
+    attuali, passaggi = udienze_attuali(udienze, [])
+    assert len(attuali) == 3
+    assert passaggi == []
+
+
+def test_un_nuovo_provvedimento_senza_rinvio_non_cancella_udienze():
+    from pct.ragionamento.modello import Fonte, Udienza
+    from pct.ragionamento.udienze_attuali import udienze_attuali
+
+    udienze = [Udienza("2027-04-20", fonte=Fonte("A", data="2025-12-06")),
+               Udienza("2026-12-01", fonte=Fonte("B", brano="Fissa una nuova udienza", data="2026-11-13"))]
+    assert len(udienze_attuali(udienze, [])[0]) == 2
+
+
+def test_termine_note_calcolato_vale_come_udienza_e_conserva_la_data_sostituita():
+    from pct.ragionamento.modello import Conclusione, Fonte, Termine, Udienza
+    from pct.ragionamento.udienze_attuali import udienze_attuali
+
+    fonte = Fonte("DEC", "Decreto", "Rinvia al 21/12/2026, sostituisce con note entro il 16/12/2026", "2026-11-02")
+    udienza = Udienza("2026-12-21", modalita="note_scritte", fonte=fonte)
+    conclusione = Conclusione("note_127ter", "Depositare note", fonte, [], "", "", "da_fare",
+                             termine=Termine(scadenza="2026-12-16"))
+    attuali, passaggi = udienze_attuali([udienza], [conclusione])
+    assert [(u.data, u.data_effettiva) for u in attuali] == [("2026-12-21", "2026-12-16")]
+    assert passaggi[0].fonte == fonte
+    assert udienza.data == "2026-12-21"
+
+
+def test_note_di_un_altro_provvedimento_non_spostano_l_udienza():
+    from pct.ragionamento.modello import Conclusione, Fonte, Termine, Udienza
+    from pct.ragionamento.udienze_attuali import udienze_attuali
+
+    udienza = Udienza("2026-12-21", modalita="note_scritte", fonte=Fonte("A"))
+    conclusione = Conclusione("note_127ter", "Depositare note", Fonte("B"), [], "", "", "da_fare",
+                             termine=Termine(scadenza="2026-12-16"))
+    assert udienze_attuali([udienza], [conclusione])[0][0].data == "2026-12-21"

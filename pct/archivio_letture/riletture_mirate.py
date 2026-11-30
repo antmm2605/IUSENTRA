@@ -32,6 +32,7 @@ REGOLA_PREMESSE_127_TER = "premesse-127ter:v1"
 REGOLA_IDENTITA_LIQUIDAZIONE = "identita-liquidazione:v1"
 #: le date dell'atto introduttivo (date_campi_modello, 24/11/2026)
 REGOLA_ATTO_INTRODUTTIVO = "atto-introduttivo:v1"
+REGOLA_RICEVUTA_XML = "ricevuta-xml:v1"
 
 _RE_127_TER = re.compile(r"127\W{0,3}ter|trattazione\s+scritta|note\s+(?:scritte|in\s+sost)", re.I)
 _RE_ELENCO_RUOLI = re.compile(r"\d{1,6}\s*/\s*\d{2,4}(?:\s*\+\s*sub\.?\s*\d+)?\s*[;,]\s*(?:n\.?\s*)?\d{1,6}\s*/\s*\d{2,4}", re.I)
@@ -101,6 +102,12 @@ def oggetti_da_rileggere(
             and _RE_ATTO_INTRODUTTIVO.search(str(f.contesto or "")) for f in elenco
         ):
             motivo = "data dell'atto introduttivo: leggere deposito del ricorso, iscrizione a ruolo o notifica della citazione"
+        if not motivo and REGOLA_RICEVUTA_XML not in versione and any(
+            f.categoria == "data" and f.campo in _CAMPI
+            and "</oggetto>" in str(f.contesto or "").lower() and "<dati" in str(f.contesto or "").lower()
+            for f in elenco
+        ):
+            motivo = "certificazione PEC: distinguere la data citata nell'oggetto dal termine assegnato dal giudice"
         if motivo:
             esito[chiave] = motivo
     return esito

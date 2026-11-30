@@ -24,7 +24,7 @@ def determina_fase(ctx: Contesto, conclusioni: list[Conclusione]) -> dict[str, A
     causa = ctx.della_causa()
     prove: list[str] = []
     rito = ctx.rito.codice
-    future = sorted(u.data for u in ctx.udienze if u.data >= ctx.oggi.isoformat())
+    future = sorted((u.data_effettiva or u.data) for u in ctx.udienze if (u.data_effettiva or u.data) >= ctx.oggi.isoformat())
     if rito == "monitorio":
         if _stato(conclusioni, "precetto") == "fatto":
             return {"codice": "precetto_notificato", "descrizione": "precetto notificato: si procede al pignoramento", "prove": prove}
@@ -55,10 +55,10 @@ def determina_fase(ctx: Contesto, conclusioni: list[Conclusione]) -> dict[str, A
         if future:
             descrizione += f", prossima udienza il {data_it(future[0])}"
         return {"codice": "esecutiva", "descrizione": descrizione, "prove": [a.nome for a in causa if "pignoramento" in semplice(a.etichetta)][:1]}
-    udienze_fissate = [u for u in ctx.udienze if u.fonte and u.data >= ctx.oggi.isoformat()]
+    udienze_fissate = [u for u in ctx.udienze if u.fonte and (u.data_effettiva or u.data) >= ctx.oggi.isoformat()]
     if udienze_fissate:
-        udienza = min(udienze_fissate, key=lambda u: u.data)
-        return {"codice": "udienza_fissata", "descrizione": f"udienza fissata per il {data_it(udienza.data)}",
+        udienza = min(udienze_fissate, key=lambda u: (u.data_effettiva or u.data))
+        return {"codice": "udienza_fissata", "descrizione": f"udienza fissata per il {data_it(udienza.data_effettiva or udienza.data)}",
                 "prove": [udienza.fonte.nome]}
     provvedimenti = [a for a in causa if a.autore == "giudice"]
     if provvedimenti:

@@ -127,7 +127,7 @@ def vista(causa: dict[str, Any]) -> dict[str, Any]:
         "fase": causa.get("fase") or {},
         "percorso": causa.get("percorso") or [],
         "stile_ricorsi": causa.get("stile_ricorsi") or [],
-        "udienze": [{"data": data_it(u["data"]), "ora": u.get("ora") or "",
+        "udienze": [{"data": data_it(u.get("data_effettiva") or u["data"]), "data_sostituita": data_it(u["data"]) if u.get("data_effettiva") else "", "ora": u.get("ora") or "",
                      "modalita": {"note_scritte": MODALITA_NOTE, "remota": "da remoto (art. 127-bis c.p.c.)",
                                   "presenza": "in presenza"}.get(u.get("modalita"), u.get("modalita")),
                      "documento": (u.get("fonte") or {}).get("nome", ""),
@@ -151,7 +151,7 @@ def vista(causa: dict[str, Any]) -> dict[str, Any]:
         "atti": [{k: a.get(k) for k in ("id", "nome", "natura", "etichetta", "autore", "data", "appartenenza",
                                          "motivo_appartenenza", "sentenza", "dello_studio", "copie")}
                  for a in causa.get("atti") or []],
-        "udienze_modello": [{"data": u.get("data"), "modalita": u.get("modalita"),
+        "udienze_modello": [{"data": u.get("data_effettiva") or u.get("data"), "modalita": u.get("modalita"),
                              "fonte": {"oggetto_id": (u.get("fonte") or {}).get("oggetto_id", "")}} for u in causa.get("udienze") or []],
         "oggi": causa.get("oggi", ""),
         "parti": dict(causa.get("parti") or {}),

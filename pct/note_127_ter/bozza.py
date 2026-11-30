@@ -77,7 +77,7 @@ def proposte_note(lettura: dict[str, Any] | None, oggi: date) -> list[dict[str, 
         if termine < oggi:
             continue
         udienze = {
-            u["data"] for u in quadro.get("udienze") or ()
+            (u.get("data_sostituita") or u["data"]) for u in quadro.get("udienze") or ()
             if u.get("documento_id") == fonte["documento_id"]
             and u.get("modalita") == MODALITA_NOTE and u.get("data")
         }

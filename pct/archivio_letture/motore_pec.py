@@ -19,6 +19,7 @@ from pct.registro_letture.fatti_repository import Fatto
 from .ancoraggio import VERSIONE_DATE_PROCESSUALI
 from .collaudo import Contesto, collauda_tutti
 from .motore_documenti import leggi_testo
+from .riletture_mirate import REGOLA_RICEVUTA_XML, REGOLA_RUOLO_ALLEGATO
 from .riletture_mirate import (
     REGOLA_ATTO_INTRODUTTIVO, REGOLA_IDENTITA_LIQUIDAZIONE, REGOLA_NOTE_ANTECEDENTI, REGOLA_PREMESSE_127_TER,
     REGOLE_TERMINE_SCRITTO,
@@ -45,6 +46,9 @@ VERSIONE_MOTORE_PEC_LOCALE_SENZA_PREMESSE = VERSIONE_MOTORE_PEC_PRE_PREMESSE_127
 # contengono si rileggono una volta (riletture_mirate, regola «atto-introduttivo»).
 VERSIONE_MOTORE_PEC_PRE_ATTO_INTRODUTTIVO = VERSIONE_MOTORE_PEC
 VERSIONE_MOTORE_PEC += "+" + REGOLA_ATTO_INTRODUTTIVO
+# Conserva la compatibilita storica e marca le riletture mirate anche per gli allegati PEC.
+VERSIONE_MOTORE_PEC_PRE_RICEVUTA_XML = VERSIONE_MOTORE_PEC
+VERSIONE_MOTORE_PEC += "+" + REGOLA_RUOLO_ALLEGATO + "+" + REGOLA_RICEVUTA_XML
 _RICEVUTE = (
     ("rac", "accettazione", re.compile(r"^\s*(?:accettazione|posta certificata:\s*accettazione)\b", re.IGNORECASE)),
     ("rdac", "consegna", re.compile(r"^\s*(?:consegna|avvenuta consegna|posta certificata:\s*(?:avvenuta )?consegna)\b", re.IGNORECASE)),

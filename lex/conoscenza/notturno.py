@@ -7,7 +7,7 @@ Ogni passaggio entra nel registro della conoscenza (eventi append-only), insieme
 wiki (``lint``).
 
 Il codice del prodotto non si scrive di notte: i record riconvalidati stanno nella cartella dei dati
-(``IUSENTRA_CONOSCENZA_DIR`` o ``PCT_DATA_DIR/conoscenza``). Sono la stessa raccolta del prodotto, ripresa dalla sua
+(``IUSENTRA_CONOSCENZA_DIR``, ``PCT_DATA_DIR/conoscenza`` o ``PCT_DATA_ROOT/conoscenza``). Sono la stessa raccolta del prodotto, ripresa dalla sua
 copia: la cartella ricorda l'impronta dei record del prodotto da cui parte e, se un rilascio porta record nuovi,
 riparte da quelli invece di nasconderli.
 """
@@ -29,7 +29,7 @@ def cartella_runtime() -> Path | None:
     esplicita = os.environ.get("IUSENTRA_CONOSCENZA_DIR", "").strip()
     if esplicita:
         return Path(esplicita)
-    dati = os.environ.get("PCT_DATA_DIR", "").strip()
+    dati = os.environ.get("PCT_DATA_DIR", "").strip() or os.environ.get("PCT_DATA_ROOT", "").strip()
     return Path(dati) / "conoscenza" if dati else None
 
 
@@ -73,7 +73,7 @@ def riconvalida_notturna(cartella: Path | None = None, *, ora: str | None = None
     cartella = cartella or cartella_runtime()
     if cartella is None:
         return {"ok": False, "job": "conoscenza_schede_riconvalida",
-                "error": "cartella dei dati non configurata (IUSENTRA_CONOSCENZA_DIR o PCT_DATA_DIR)"}
+                "error": "cartella dei dati non configurata (IUSENTRA_CONOSCENZA_DIR, PCT_DATA_DIR o PCT_DATA_ROOT)"}
     archivio, registro, ripartita = _prepara(cartella)
     _, istituti = carica()
     per_id = {i.id_scheda: i for i in istituti}

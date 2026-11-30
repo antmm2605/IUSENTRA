@@ -9,9 +9,10 @@ from __future__ import annotations
 
 import re
 import unicodedata
+from collections.abc import Iterable
 from dataclasses import dataclass, replace
 from types import SimpleNamespace
-from typing import Any, Iterable
+from typing import Any
 
 from pct.fascicoli import TipoDocumento
 from pct.fascicolo_document_catalog import (
@@ -25,13 +26,13 @@ from pct.fascicolo_document_catalog import (
 )
 from pct.presidio_processuale_ruleset import presidio_rule_hits
 from pct.template_atti_legal_sources import REGISTRY_VERSION, TEMPLATE_ATTI_LEGAL_SOURCES
+
+from .catalog_context import enrich_official_context
+from .catalog_fields import document_fields
 from .catalog_identita_personale import documento_identita_dal_nome, documento_identita_personale
 from .catalog_identity import structural_identity
-from .catalog_titoli import identita_dal_titolo
-from .catalog_fields import document_fields
-from .catalog_context import enrich_official_context
 from .catalog_sources import CATALOG_SOURCES, catalog_source_row, document_source_ids
-
+from .catalog_titoli import identita_dal_titolo
 from .models import (
     DocumentCatalogCandidate,
     DocumentCatalogEvidence,
@@ -40,12 +41,11 @@ from .models import (
     utc_now,
 )
 
-
 # Incrementato quando cambia l'evidenza persistita: il refresh deve sostituire
 # le prove automatiche precedenti senza toccare le correzioni manuali.
 # v33 (10/11/2026): le regole del 01-06/11 non erano mai arrivate al catalogo salvato perché la versione era ferma
 # alla v32; con la v33 il giro automatico ricataloga dai testi salvati, a lotti (catalogo_archivio_runtime).
-RESOLVER_VERSION = "2026.11.20.catalogo-fascicolo.v39-provvedimento-del-giudice"
+RESOLVER_VERSION = "2026.11.30.catalogo-fascicolo.v40-registro-ricorsi"
 
 # Triadi versionate nell'audit del 24/08/2026. I riferimenti ``snapshot:`` e
 # ``browser:`` sono prove archiviate/manuali, mai chiamate HTTP dal runtime.
@@ -208,7 +208,7 @@ def _fonte_messaggio(etichetta: str) -> str:
     return ""
 
 
-def _con_fonte_messaggio(identita: "ContentIdentity") -> "ContentIdentity":
+def _con_fonte_messaggio(identita: ContentIdentity) -> ContentIdentity:
     """Il messaggio riconosciuto dall'oggetto porta la norma che lo definisce."""
     fonte = _fonte_messaggio(identita.classification.label)
     if identita.classification.label == ETICHETTA_MESSAGGIO_DEPOSITO:

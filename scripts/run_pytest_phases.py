@@ -353,6 +353,7 @@ CI_TEST_SUITES: dict[str, tuple[Path, ...]] = {
         REPO_ROOT / "tests" / "test_local_signer_ai_cache.py",
         REPO_ROOT / "tests" / "test_estrazione_parti.py",
         REPO_ROOT / "tests" / "test_archivio_letture.py",
+        REPO_ROOT / "tests" / "test_atto_della_causa_registro_ricorsi.py",
         REPO_ROOT / "tests" / "test_discordanze_letture.py",
         REPO_ROOT / "tests" / "test_giudice_da_provvedimento.py",
         REPO_ROOT / "tests" / "test_timesheet_canonical_sql.py",

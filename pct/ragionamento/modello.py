@@ -68,6 +68,7 @@ class Udienza:
     modalita: str = "presenza"  # presenza, note_scritte, remota, ignota
     fonte: Fonte | None = None
     norme: list[str] = field(default_factory=list)
+    data_effettiva: str = ""  # Termine delle note che vale come udienza; data conserva il giorno sostituito.
 
 
 @dataclass

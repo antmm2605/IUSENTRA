@@ -18,7 +18,7 @@ com'era. Modulo puro (collaudo 10/11/2026, difetto G-8).
 from __future__ import annotations
 
 import re
-from typing import Iterable
+from collections.abc import Iterable
 
 CARATTERI_INTESTAZIONE = 1500
 
@@ -28,7 +28,11 @@ _RG_DOPO = re.compile(
     r"(?P<numero>0*[0-9X]{1,7})\s*[/-]\s*(?P<anno>(?:19|20)\d{2})",
     re.IGNORECASE,
 )
-_RG_PRIMA = re.compile(r"\bn\.?\s*(?P<numero>0*[0-9X]{1,7})\s*/\s*(?P<anno>(?:19|20)\d{2})\s*R\.?\s*G\b", re.IGNORECASE)
+_RG_PRIMA = re.compile(
+    r"\bn\.?\s*(?P<numero>0*[0-9X]{1,7})\s*/\s*(?P<anno>(?:19|20)\d{2})\s*"
+    r"(?:R\.?\s*G\b|REG\.\s*RIC\b)",
+    re.IGNORECASE,
+)
 
 
 def stesso_numero_ruolo(primo: str, secondo: str) -> bool:

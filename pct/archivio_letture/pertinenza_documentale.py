@@ -1,7 +1,10 @@
 """Distingue la natura della fonte e il procedimento prima di proporre termini."""
 from __future__ import annotations
+
 import re
-from typing import Any, Iterable
+from collections.abc import Iterable
+from typing import Any
+
 from pct.atto_della_causa import CARATTERI_INTESTAZIONE, ruoli_in_intestazione
 from pct.ragionamento.testo import rg_normale
 from pct.registro_letture.fatti_repository import Fatto
@@ -253,7 +256,10 @@ def natura_documentale(testo: str, numero_rg: str = "", anno_rg: str = "", uffic
         # del fascicolo, e' giurisprudenza prodotta, non un provvedimento della causa.
         citta = _citta_dell_ufficio(ufficio)
         intestazione = re.sub(r"[^a-z0-9àèéìòù]+", " ", head[:1500].casefold())
-        ruolo_del_fascicolo = re.search(rf"(?<!\d){int(numero_rg)}\s*/\s*{anno_rg}\b", head) if str(numero_rg).isdigit() else None
+        ruolo_del_fascicolo = atteso in ruoli or (
+            re.search(rf"(?<!\d){int(numero_rg)}\s*/\s*{anno_rg}\b", head)
+            if str(numero_rg).isdigit() else None
+        )
         if citta and f" {citta} " not in f" {intestazione} " and not ruolo_del_fascicolo and re.search(r"\b(?:tribunale|corte)\b", intestazione[:700]):
             return "precedente_giurisprudenziale", f"L'intestazione indica un ufficio giudiziario diverso da quello del fascicolo ({ufficio.strip()})."
     elif judicial and str(ufficio or "").strip():
@@ -324,6 +330,16 @@ def applica_pertinenza(fatti: list[Fatto], testo: str, *, contesto, origine: str
                     ),
                     "modalita": "note_scritte",
                     "ora_termine": ora,
+                }]
+    from .copie_atti import ricevuta_pec_xml
+
+    if ricevuta_pec_xml(testo):
+        for fatto in fatti:
+            if fatto.categoria == "data" and fatto.campo in {"termine", "udienza", "costituzione"}:
+                fatto.verifica = "respinta"
+                fatto.prove = list(fatto.prove) + [{
+                    "codice": "ricevuta_pec_non_provvedimento", "esito": "respinta",
+                    "dettaglio": "La data compare nella certificazione del trasporto PEC: il titolo dell'atto trasmesso non assegna un termine giudiziale.",
                 }]
     natura, motivo = natura_documentale(testo, contesto.numero_rg, contesto.anno_rg, contesto.ufficio_giudiziario)
     if not natura:

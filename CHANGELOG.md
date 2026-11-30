@@ -1,3 +1,13 @@
+## 2.490.17 — 30/11/2026
+
+- Riconvalida notturna della conoscenza: riconosciuta la radice persistente `PCT_DATA_ROOT`, mantenendo la priorità delle configurazioni esplicite.
+- Registro ricorsi TAR: riconosciuto `REG.RIC.` con zeri iniziali, distinto dal numero del provvedimento. Le sentenze della stessa causa restano nel catalogo; preservate le conferme manuali.
+- Note scritte: riconosciuta la formula «sino al»; il termine di opposizione resta distinto da quello di deposito delle note.
+- Udienze: ricostruiti i rinvii espressi quando la fonte identifica un unico antecedente. Conservati provvedimento e motivazione; il termine delle note vale come giorno effettivo di udienza, distinto da quello sostituito.
+- Ricevute PEC XML: la certificazione del trasporto non assegna il termine citato nel titolo. Conservate le prove, con rilettura mirata delle sole fonti coinvolte e compatibilità delle letture storiche.
+- Fonte storica della mora commerciale: collegata la copia ministeriale verificata del decreto del 2002; valori e decorrenze invariati.
+- Aggiunte prove sui percorsi persistenti, sul registro TAR, sui termini distinti e sulla catena dei rinvii. Verifiche reali e stato della notte nel registro di produzione.
+
 ## 2.490.3 — Presidio economico stabile, date di instaurazione, Lex per materia e schede di istituto
 
 - Presidio dei fascicoli e dell'economia non più saltato: Gazzetta Ufficiale in corsia propria con giro a tempo e collegamento incrementale alla biblioteca Normattiva (cursore e tempo massimo); registro delle letture con transazioni brevi; connessioni ai database chiuse; calcolatore dei pannelli raccolto senza processi «defunct».

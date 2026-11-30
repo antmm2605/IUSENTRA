@@ -604,3 +604,15 @@ Verifica sugli originali e sul testo SQL di tre fascicoli. Il titolo della memor
 - Il Piano del giorno aggiorna le attività di notifica dal registro al momento della materializzazione. Un’attività annullata non occupa più una fascia oraria. L’acquisizione dell’originale pertinente è indicata con la stessa azione nel Registro, nel Piano e nelle Priorità dello studio.
 - Per dichiarare depositata la prova si richiedono la correlazione dello stesso atto e della relata, l’invio e le relative ricevute per i destinatari attesi, e un deposito riferito a quella stessa notifica. L’apertura del dettaglio non esegue la riconciliazione delle prove. Verifiche mirate sul repository delle notifiche, il Piano e la proiezione dei termini passate. TypeScript e build completati. Stato della correzione locale e collaudo delle superfici nel verbale esterno al repository. Produzione da verificare.
 
+
+
+### Verifica scheduler e fonti del 30 novembre 2026 — rilascio 2.490.17 in verifica
+
+- Sequenza del 29/11 conclusa: 43 passi, con 20 completati, 4 falliti, 8 rinviati, 7 saltati e 4 spenti. Gli esiti storici non sono stati riscritti.
+- Recuperi reali sul server: sincronizzazione delle caselle operative senza errori; controllo RAG senza documenti fuori misura o mancanti; 16 agenti Lex senza errori; riconvalida esplicita di 781 schede di conoscenza senza anomalie. I rapporti privati di manutenzione conservano prima/dopo e provenienza.
+- Cause corrette nei sorgenti: radice dati persistente della conoscenza; riconoscimento REG.RIC.; distinzione fra termine delle note e opposizione; rinvii espressi con antecedente unico; data effettiva delle note distinta dall'udienza sostituita. Le stesse modifiche sono presenti nella copia locale di lavoro.
+- Fonte della maggiorazione storica di sette punti: copia ministeriale MASAF letta e verificata, SHA-256 d5e8e66abce8932c0511590342e586d4283ddde4d7fe95a68d3e7f5a66f8fd7d2. I valori della tabella restano invariati.
+- Prove numeriche: 77 calcolatori, 274 casi di riferimento riusciti sia sul server sia in locale; controllati separatamente i valori ufficiali 2026 e il computo di cinque giorni con scadenza festiva. Questo non certifica automaticamente ogni tabella o ogni materia.
+- Restano aperti: completamento delle riletture e ricalcolo del guardiano, acquisizioni esterne non riuscite, verifica delle otto tabelle segnalate, campagna reale sul nuovo codice, gate completi e rilascio sul medesimo commit. Nessuna conclusione di funzionamento finale prima di queste prove.
+
+- Prova reale del 30/11 sul server: nella pratica esecutiva il controllo della catena risulta verificato; il modello conserva la data sostituita e usa il termine delle note. Rilevato e corretto anche un impegno generato dal titolo in `daticert.xml`: originale verificato tramite impronta, fatti giudiziali respinti con prova, scadenza superata annullata con storico. Rilettura mirata della sentenza TAR: 13 fatti estratti, 11 verificati; eliminata la natura automatica errata di precedente. Restano da completare le verifiche visive successive e locali.

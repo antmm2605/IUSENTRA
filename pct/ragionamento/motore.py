@@ -38,12 +38,12 @@ from .regole.sentenza import conclusioni_sentenza, termini_lunghi_prudenziali
 from .regole.termini_assegnati import conclusioni_termini
 from .regole.titolo import conclusioni_titolo
 from .udienze_esito import esiti_udienze
+from .udienze_attuali import udienze_attuali
 from .rito import determina_rito
 from .testo import pulito, rg_normale, semplice
 
-# v42 (20/11/2026): unisce la v41 della catena (note, ritroso, art. 644, posizione), la v41 della coerenza
-# (scopo raggiunto, parti) e gli effetti delle notifiche PEC storiche provate dalle ricevute del gestore.
-VERSIONE = "2026.11.20.ragionamento.v42-catena-note-ritroso-644-posizione-coerenza-scopo-raggiunto-parti-pec-storiche"
+# v43 (30/11/2026): distingue note e opposizione, collega i rinvii espressi e conserva la data sostituita.
+VERSIONE = "2026.11.30.ragionamento.v43-note-opposizione-distinte"
 ROMA = ZoneInfo("Europe/Rome")
 
 
@@ -202,8 +202,10 @@ def ragiona(fonti: FontiCausa) -> Causa:
     contributo = conclusione_contributo(ctx, fonti.fatti, fonti.pagamenti, stato_condiviso=fonti.contributo)
     if contributo:
         conclusioni.append(contributo)
+    ctx.udienze, passaggi_udienze = udienze_attuali(ctx.udienze, conclusioni)
     contraddizioni, dubbi = controlla(ctx, conclusioni, errori, pagamenti=fonti.pagamenti, parcelle=fonti.parcelle, scadenze=fonti.scadenze,
                                         fatti=fonti.fatti)
+    contraddizioni.extend(passaggi_udienze)
     depositi_collegati = {oid for d in depositi if d.accettato for oid in d.documenti_ids}
     for deposito in depositi:
         if deposito.stato_registro or not deposito.fonte_id or deposito.fonte_id in depositi_collegati:
@@ -233,7 +235,7 @@ def ragiona(fonti: FontiCausa) -> Causa:
         contraddizioni=contraddizioni, dubbi=dubbi, economia={"origine_rg": origine_rg, "contributo_unificato": fonti.contributo, **economia}, oggi=oggi,
         impronta=fonti.impronta(), versione=VERSIONE, percorso=ricostruisci_percorso(ctx),
         esiti_udienze=esiti_udienze(
-            [u.data for u in ctx.udienze] + [str(a.get("data") or "")[:10] for a in fonti.appuntamenti
+            [u.data_effettiva or u.data for u in ctx.udienze] + [str(a.get("data") or "")[:10] for a in fonti.appuntamenti
                                              if pulito(a.get("tipo")).upper() == "UDIENZA"],
             atti, ctx.udienze, oggi),
         collegati=ctx.collegamenti_trovati,

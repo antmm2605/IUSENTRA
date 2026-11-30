@@ -35,7 +35,16 @@ def identita_dispositivo_sentenza(testo: str) -> tuple[str, str]:
     return hashlib.sha256(normalizzato.encode("utf-8")).hexdigest(), next(iter(numeri), "")
 
 
+def ricevuta_pec_xml(testo: str) -> bool:
+    """Daticert del gestore: certifica il trasporto, non fissa termini giudiziali."""
+    head = str(testo or "").lstrip("\ufeff")[:6000]
+    return bool(re.match(r"\s*(?:<\?xml[^?]*\?>\s*)?<postacert\b", head, re.I)
+                and re.search(r"<intestazione\b", head, re.I) and re.search(r"<dati\b", head, re.I))
+
+
 def messaggio_strutturato(testo: str) -> bool:
+    if ricevuta_pec_xml(testo):
+        return True
     head = str(testo or '')[:2000]
     # L'estrattore MIME nativo conserva un'intestazione esplicita prima del
     # corpo decodificato. Non è una citazione contenuta in un atto PDF.

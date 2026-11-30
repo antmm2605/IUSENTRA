@@ -26,7 +26,7 @@ _NON_DEFINITIVA = re.compile(r"\b(?:non\s+definitivament[eo]|sentenza\s+non\s+de
 
 def esito_udienza(data_udienza: date, atti: Iterable[Atto], udienze: Iterable[Udienza]) -> Fonte | None:
     """Il provvedimento del giudice che dà l'esito dell'udienza del giorno indicato, o None."""
-    note_scritte = any(giorno(u.data) == data_udienza and u.modalita == "note_scritte" for u in udienze)
+    note_scritte = any(giorno(u.data_effettiva or u.data) == data_udienza and u.modalita == "note_scritte" for u in udienze)
     candidati = sorted((a for a in atti if a.autore == "giudice" and a.appartenenza == "causa" and a.testo
                         and (d := giorno(a.data)) and d >= data_udienza), key=lambda a: a.data)
     for atto in candidati:

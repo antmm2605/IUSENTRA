@@ -450,3 +450,48 @@ def test_diserzione_scritta_senza_accenti_e_riconosciuta():
     assert rischio_estinzione(testo).norma == "art. 631 c.p.c."
     assert rischio_estinzione("Nessuna delle parti e' comparsa. Il G.E. rinvia ex art. 631 c.p.c.").norma == "art. 631 c.p.c."
     assert rischio_estinzione("Il giudice rinvia la causa per la precisazione delle conclusioni.") is None
+
+
+def test_xml_di_certificazione_pec_non_assegna_il_termine_del_titolo_trasmesso():
+    from pct.archivio_letture.motore_pec import fatti_da_allegato
+
+    # D.P.R. 68/2005 art. 6: certificazione del trasporto, non provvedimento del giudice.
+    testo = ("<?xml version='1.0' encoding='UTF-8'?>"
+             "<postacert tipo='avvenuta-consegna'><intestazione>"
+             "<oggetto>DEPOSITO TELEMATICO: Note scritte in sostituzione dell'udienza "
+             "- udienza 21.12.2026.pdf RG: 111/2025</oggetto></intestazione>"
+             "<dati><gestore-emittente>Gestore PEC</gestore-emittente></dati></postacert>")
+    fatti = fatti_da_allegato(testo, nome="daticert.xml", contesto=_contesto())
+    giudiziali = [f for f in fatti if f.categoria == "data" and f.campo in {"termine", "udienza"}]
+    assert giudiziali
+    assert all(f.verifica == "respinta" for f in giudiziali)
+    assert all(any(p.get("codice") == "ricevuta_pec_non_provvedimento" for p in f.prove) for f in giudiziali)
+    assert any(f.campo == "natura_documentale" and f.valore == "messaggio_pec" for f in fatti)
+
+
+def test_allegato_pec_con_provvedimento_conserva_il_termine_del_giudice():
+    from pct.archivio_letture.motore_pec import fatti_da_allegato
+
+    fatti = fatti_da_allegato(VERBALE_631, nome="Verbale.pdf", contesto=_contesto())
+    assert any(f.campo == "termine" and f.valore[:10] == "2026-12-16"
+               and f.verifica == "verificata" for f in fatti)
+
+
+def test_rilettura_xml_puntuale_una_volta_senza_inventario_generale():
+    from pct.archivio_letture.riletture_mirate import REGOLA_RICEVUTA_XML
+
+    fatto = Fatto(categoria="data", campo="termine", valore="2026-12-21",
+                  contesto="Note in sostituzione udienza 21.12.2026</oggetto></intestazione><dati>",
+                  tipo="allegato_pec", oggetto_id="CERT")
+    from pct.archivio_letture.motore_pec import VERSIONE_MOTORE_PEC_PRE_RICEVUTA_XML
+    prima = oggetti_da_rileggere([fatto], {("allegato_pec", "CERT"): VERSIONE_MOTORE_PEC_PRE_RICEVUTA_XML})
+    assert ("allegato_pec", "CERT") in prima
+    dopo = oggetti_da_rileggere([fatto], {("allegato_pec", "CERT"): VERSIONE_MOTORE_PEC_PRE_RICEVUTA_XML + "+" + REGOLA_RICEVUTA_XML})
+    assert dopo == {}
+
+
+def test_versioni_pre_xml_restano_compatibili_senza_rilettura_massiva():
+    from pct.archivio_letture.motore_pec import VERSIONE_MOTORE_PEC_PRE_RICEVUTA_XML
+    from pct.registro_letture.lettori import versione_compatibile_lettore
+
+    assert versione_compatibile_lettore("motore_pec", VERSIONE_MOTORE_PEC_PRE_RICEVUTA_XML)

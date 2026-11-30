@@ -191,7 +191,7 @@ def _scadenze(frase: str, udienze: list[tuple[date, str]], codice: str = "") -> 
     s = semplice(frase)
     for inizio, _fine, valore in date_nel_testo(frase):
         prima = semplice(frase[max(0, inizio - 50):inizio])
-        if re.search(r"(entro(?: e non oltre)?(?: il)?|termine(?: perentorio)?(?: del| di| fino al| al)?|fino al|nel giorno)\s*$", prima):
+        if re.search(r"(entro(?: e non oltre)?(?: il)?|termine(?: perentorio)?(?: del| di| fino al| al)?|fino al|sino al|nel giorno)\s*$", prima):
             esito.append((valore, _ora(frase[inizio:inizio + 40]), "data scritta nel provvedimento"))
     if re.search(r"termine perentorio del giorno dell'udienza", s) and udienze:
         esito.append((udienze[0][0], _ora(frase) or udienze[0][1], "giorno dell'udienza fissata"))
@@ -210,6 +210,9 @@ def _relativo(frase: str) -> str:
     """«termine di (ulteriori) dieci giorni, dalla comunicazione, per …»: la formula «da_comunicazione:N»."""
     m = re.search(r"termine di\s+(?:ulteriori\s+)?(\w+)\s+giorni(?:[^.;]{0,40}?dall?a?\s+(?:data di\s+)?(comunicazione|notific\w*))?", semplice(frase))
     if not m or not _numero(m.group(1)):
+        return ""
+    # Il termine per opporsi alla trattazione scritta non assegna il deposito delle note.
+    if re.search(r"\b(?:opporsi|opposizione)\b[^.;]{0,100}\b(?:nel|entro il)\s*$", semplice(frase)[:m.start()]):
         return ""
     return f"da_{'notifica' if (m.group(2) or '').startswith('notific') else 'comunicazione'}:{_numero(m.group(1))}"
 

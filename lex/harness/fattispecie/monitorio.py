@@ -157,12 +157,14 @@ _OPPOSIZIONE_INTRODOTTA = re.compile(
     r"(?:ricevut[oa]|notificat[oa]|depositat[oa])"
     r"|(?:citazione|ricorso|atto introduttivo) dell opposizione[^.;!?]{0,40}"
     r"(?:ricevut[oa]|notificat[oa]|depositat[oa])"
+    r"|(?:ricevut[oa]|riceve|ricevo) (?:la |una )?(?:notifica della )?citazione"
+    r"[^.;!?]{0,62}\b(?:opposizion\w*|645)"
     r"|(?:causa|giudizio) di opposizione (?:e )?(?:gia )?(?:pendent[ea]|iscritt[oa] a ruolo))\b"
 )
 
 _TERMINE_DI_OPPOSIZIONE = re.compile(
     r"\b(?:termin[ei]|scadenz[ae]|entro quando|quanto tempo|quanti giorni|fino a quando|"
-    r"ultimo giorno|entro quanti giorni|entro che data|quanto (?:mi|gli) resta|quando (?:devo |dobbiamo )?(?:costituir|depositar)\w*)\b"
+    r"ultimo giorno|entro quanti giorni|entro (?:che|quale) data|quanto (?:mi|gli) resta|quando (?:devo |dobbiamo )?(?:costituir|depositar)\w*)\b"
 )
 _ATTO_CONCORRENTE = re.compile(
     r"\b(?:precetto|esecuzione forzata|pignoramento|opposizione all esecuzione|"
@@ -200,7 +202,7 @@ def opposizione_gia_introdotta(testo: str) -> bool:
 
 
 _RICHIESTA_COSTITUZIONE = re.compile(
-    r"\b(?:costituir[a-z]*|costituzione|comparsa di risposta|memoria di costituzione)\b"
+    r"\b(?:costituir[a-z]*|costituit[oaie]|costituzione|comparsa di risposta|memoria di costituzione)\b"
 )
 _COSTITUZIONE_ESEGUITA = re.compile(
     r"\b(?:(?:sono|si e|siamo) (?:gia )?costituit[oaie]|gia costituit[oaie]|"
@@ -225,7 +227,7 @@ def _costituzione_opposto(testo: str) -> str:
     ancora = "almeno settanta giorni prima dell udienza di comparizione fissata nell atto di citazione"
     if norma is None or not norma.vigente or ancora not in piano(norma.testo):
         return "Il termine di costituzione richiede la verifica dell'art. 166 c.p.c. nell'archivio IUSENTRA."
-    if not re.search(r"\b(?:(?:rito|procedimento|giudizio) ordinario|ordinario di cognizione|cognizione ordinaria)\b", testo):
+    if not re.search(r"\b(?:(?:rito|procedimento|giudizio)(?: e(?: quello)?| segue il)?(?: civile)? ordinario|ordinario di cognizione|cognizione ordinaria)\b", testo):
         return "Per il creditore opposto servono il rito e l'atto o provvedimento che fissa l'udienza."
     rinvii = re.sub(
         r"\bnon (?:e |risulta |sono |e stata |ha subito )?(?:stata )?(?:differit\w*|rinviat\w*|anticipat\w*|rinvi[oi]|differimento|anticipazione)\b",

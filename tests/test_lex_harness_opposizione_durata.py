@@ -340,3 +340,12 @@ def test_termine_monitorio_creditrice_nel_procedimento_ordinario():
     p = payload_harness(q, risposta_certa=certa)
     assert p is not None
     assert "09/02/2027" in p["answer"] and "10/02/2027" in p["answer"]
+
+
+def test_termine_monitorio_procedimento_con_copula_e_costituzione_al_passivo():
+    q = ("Decreto ingiuntivo: creditrice opposta, ricevuta la citazione proposta dal debitore in opposizione. "
+         "Il procedimento è ordinario. La citazione indica come udienza il 21 aprile 2027. "
+         "Entro quale data deve essere costituita la parte opposta?")
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert "09/02/2027" in p["answer"] and "10/02/2027" in p["answer"]

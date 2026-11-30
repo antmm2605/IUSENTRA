@@ -143,16 +143,18 @@ _OPPOSIZIONE_INTRODOTTA = re.compile(
     r"(?:proposta|depositata|notificata|promossa|introdotta|iscritta a ruolo)"
     r"|(?:ho|abbiamo|ha|hanno) (?:gia )?(?:proposto|depositato|notificato|ricevuto|promosso|introdotto) (?:l |un )?opposizione"
     r"|(?:ho|abbiamo|ha|hanno|mi hanno|ci hanno) (?:gia )?(?:ricevuto|notificato|depositato)"
-    r" (?:la |una |l |un )?(?:atto di )?(?:citazione|ricorso) in opposizione"
+    r" (?:la |una |l |un )?(?:atto di )?(?:citazione|ricorso) (?:in |di |d )opposizione"
     r"|(?:ricevut[oa]|notificat[oa]|depositat[oa]) (?:la |una |l |un )?"
-    r"(?:atto di )?(?:citazione|ricorso) in opposizione"
-    r"|(?:mi|ci) e stat[oa] notificat[oa] (?:la |una |l |un )?(?:atto di )?(?:citazione|ricorso) in opposizione"
+    r"(?:atto di )?(?:citazione|ricorso) (?:in |di |d )opposizione"
+    r"|(?:mi|ci) e stat[oa] notificat[oa] (?:la |una |l |un )?(?:atto di )?(?:citazione|ricorso) (?:in |di |d )opposizione"
     r"|(?:si e|mi sono|ci siamo) (?:gia )?oppost[oaie] (?:al decreto|all ingiunzione)"
-    r"|(?:ricevut[oa]|notificat[oa]|depositat[oa]) (?:l |un )?atto (?:di |d )opposizione"
-    r"|(?:l )?atto (?:di |d )opposizione (?:mi |ci |gli |le )?(?:e gia stat[oa]|e stat[oa]|e gia)"
+    r"|(?:ricevut[oa]|notificat[oa]|depositat[oa]) (?:l |un )?atto (?:di |d |introduttivo dell )opposizione"
+    r"|(?:l )?atto (?:di |d |introduttivo dell )opposizione (?:mi |ci |gli |le )?(?:e gia stat[oa]|e stat[oa]|e gia)"
     r" (?:ricevut[oa]|notificat[oa]|depositat[oa])"
     r"|(?:citazione|ricorso) (?:in opposizione|per l opposizione) (?:mi |ci |gli |le )?"
     r"(?:e gia stat[oa]|e stat[oa]|e gia) (?:ricevut[oa]|notificat[oa]|depositat[oa])"
+    r"|(?:citazione|ricorso|atto introduttivo) dell opposizione[^.;!?]{0,40}"
+    r"(?:ricevut[oa]|notificat[oa]|depositat[oa])"
     r"|(?:causa|giudizio) di opposizione (?:e )?(?:gia )?(?:pendent[ea]|iscritt[oa] a ruolo))\b"
 )
 
@@ -221,15 +223,28 @@ def _costituzione_opposto(testo: str) -> str:
     ancora = "almeno settanta giorni prima dell udienza di comparizione fissata nell atto di citazione"
     if norma is None or not norma.vigente or ancora not in piano(norma.testo):
         return "Il termine di costituzione richiede la verifica dell'art. 166 c.p.c. nell'archivio IUSENTRA."
-    if (not re.search(r"\brito ordinario\b", testo)
-            or re.search(r"\b(?:rito del lavoro|locazione|semplificat\w*|differit\w*|rinviat\w*|anticipat\w*)\b", testo)):
+    if not re.search(r"\b(?:rito ordinario|ordinario di cognizione)\b", testo):
+        return "Per il creditore opposto servono il rito e l'atto o provvedimento che fissa l'udienza."
+    rinvii = re.sub(
+        r"\bnon (?:e |risulta |sono |e stata |ha subito )?(?:stata )?(?:differit\w*|rinviat\w*|anticipat\w*|rinvi[oi]|differimento|anticipazione)\b",
+        "", testo,
+    )
+    rinvii = re.sub(r"\bnessun (?:provvedimento di )?(?:rinvio|differimento|anticipo)\b", "", rinvii)
+    if re.search(r"\b(?:rito del lavoro|locazione|semplificat\w*|differit\w*|rinviat\w*|anticipat\w*|rinvio|differimento|anticipo)\b", rinvii):
         return "Per il creditore opposto servono il rito e l'atto o provvedimento che fissa l'udienza."
     udienze = set()
-    for m in re.finditer(
-        r"\budienza(?: di (?:prima )?comparizione)? (?:fissata |indicata )?(?:nell atto di |nella )citazione"
-        r"\s*[:=]?\s*(?:per il |del |il )?(" + _DATA_NOTIFICA_OPPOSIZIONE + r")\b", testo,
-    ):
-        udienze.update(date_nella_domanda(m[1]))
+    for frase in re.split(r"[;!?]|\.(?!\d)", testo):
+        if not re.search(r"\bcitazione\b", frase) or not re.search(r"\budienza\b", frase):
+            continue
+        valori = date_nella_domanda(frase)
+        if len(valori) == 1 and not re.search(r"\b(?:notificat\w*|ricevut\w*|redatt\w*)\s+(?:il|del|in data)\b", frase):
+            udienze.add(valori[0])
+            continue
+        for m in re.finditer(
+            r"\budienza(?: di (?:prima )?comparizione)? (?:fissata |indicata )?(?:(?:nell atto di |nella )citazione )?"
+            r"(?:per il |del |il |in data )?(" + _DATA_NOTIFICA_OPPOSIZIONE + r")\b", frase,
+        ):
+            udienze.update(date_nella_domanda(m[1]))
     if len(udienze) != 1:
         return "Nel rito ordinario l'art. 166 c.p.c. prevede almeno 70 giorni prima dell'udienza indicata nella citazione. Serve quella data univoca."
     udienza = next(iter(udienze))

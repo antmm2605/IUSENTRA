@@ -314,3 +314,20 @@ def test_termine_monitorio_comparsa_gia_depositata_non_ricalcola_costituzione():
     p = payload_harness(q, risposta_certa=certa)
     assert p is not None
     assert "09/02/2027" not in p["answer"]
+
+
+def test_termine_monitorio_citazione_con_udienza_anteposta_e_assente_rinvio():
+    q = ("Decreto ingiuntivo: sono il creditore opposto e ho ricevuto l'atto introduttivo dell'opposizione. "
+         "Il procedimento segue l'ordinario di cognizione. Nella citazione è indicata per il 21 aprile 2027 l'udienza. "
+         "Non è stata differita. Entro quando devo costituirmi?")
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert "09/02/2027" in p["answer"] and "10/02/2027" in p["answer"]
+
+
+def test_termine_monitorio_citazione_con_rinvio_non_usa_data_originaria():
+    q = ("Decreto ingiuntivo: il creditore opposto ha ricevuto la citazione in opposizione. Rito ordinario. "
+         "Udienza nella citazione il 21 aprile 2027. C'è un rinvio dell'udienza. Entro quando devo costituirmi?")
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert "09/02/2027" not in p["answer"]

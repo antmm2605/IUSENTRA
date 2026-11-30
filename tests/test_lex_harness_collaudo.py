@@ -58,6 +58,25 @@ def test_querela_di_falso_chiesta_come_termine_nella_chat():
     assert "stato e grado" in payload["answer"] and "221" in payload["answer"]
 
 
+def test_valore_domanda_distinto_dal_reddito_della_parte():
+    payload = payload_harness(
+        "La controparte ha un reddito di 75.000 euro. Voglio recuperare un credito di 9.000 euro. Quale giudice è competente?",
+        risposta_certa=_certa,
+    )
+    risposta = payload["answer"]
+    assert "9.000" in risposta
+    assert "pagamento di 75.000" not in risposta
+
+
+def test_reddito_senza_importo_chiesto_non_determina_competenza():
+    payload = payload_harness(
+        "La controparte dichiara un reddito di 75.000 euro. Quale giudice è competente per il mio credito?",
+        risposta_certa=_certa,
+    )
+    assert payload["lex_harness"]["rule"] == "chiarimento_dati"
+    assert "valore della causa" in payload["answer"]
+
+
 def test_batteria_almeno_90_per_cento_e_nessuna_norma_inventata():
     esiti = []
     for domanda in carica():

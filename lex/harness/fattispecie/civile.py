@@ -264,7 +264,9 @@ def riconosci_pagamento(c: Comprensione, f: Fatti) -> int:
 
 def analizza_pagamento(c: Comprensione, f: Fatti) -> Analisi:
     a = Analisi("competenza_pagamento", "civile — competenza")
-    valore = max(i.valore for i in f.importi)
+    valore = f.valore_domanda()
+    if valore is None:
+        raise ValueError("Valore della domanda non identificato")
     circ = f.ha("circolazione")
     a.valore = valore
     a.capito = [f"Domanda di {'risarcimento del danno da circolazione' if circ else 'pagamento'} di {euro(valore)}."]

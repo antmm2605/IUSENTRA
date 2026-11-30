@@ -16,6 +16,8 @@ calcolatore nelle sue fonti; regola delle fonti certe (AGENTS.md).
 """
 from __future__ import annotations
 
+import re
+
 from collections.abc import Callable
 from typing import Any
 from urllib.parse import quote
@@ -66,7 +68,18 @@ def nuovo_calcolo_richiesto(domanda: str) -> str:
     from lex.strumenti.scelta_calcoli import DATE_DEI_NUOVI_CALCOLI
 
     scelte = [c.parametri.get("strumento") for c in scegli(domanda) if c.nome == "calcolo"]
-    return scelte[0] if len(scelte) == 1 and scelte[0] in DATE_DEI_NUOVI_CALCOLI else ""
+    if len(scelte) != 1:
+        return ""
+    strumento = scelte[0]
+    if strumento in DATE_DEI_NUOVI_CALCOLI:
+        return strumento
+    if strumento == "impugnazioni":
+        from lex.strumenti.estrazione import normalizza
+
+        testo = normalizza(domanda)
+        if re.search(r"\bsentenza civile\b", testo) and re.search(r"\b(?:appello|ricorso per cassazione)\b", testo):
+            return strumento
+    return ""
 
 
 def risposta_calcolatore(domanda: str, gestore_factory: Callable[[], Any], *, nuovo: str = "") -> RispostaCerta | None:

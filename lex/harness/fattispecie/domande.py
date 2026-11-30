@@ -37,7 +37,9 @@ def riconosci_negoziazione(c: Comprensione, f: Fatti) -> int:
 
 
 def analizza_negoziazione(c: Comprensione, f: Fatti) -> Analisi:
-    valore = max(i.valore for i in f.importi)
+    valore = f.valore_domanda()
+    if valore is None:
+        raise ValueError("Valore della domanda non identificato")
     a = Analisi("negoziazione_obbligatoria", "procedibilità", valore=valore)
     consumatore = f.ha("consumatore")
     a.capito = [f"Domanda di pagamento di {euro(valore)}: serve la negoziazione assistita prima della causa?"]
@@ -209,7 +211,9 @@ def riconosci_consumatore(c: Comprensione, f: Fatti) -> int:
 
 
 def analizza_consumatore(c: Comprensione, f: Fatti) -> Analisi:
-    valore = max(i.valore for i in f.importi)
+    valore = f.valore_domanda()
+    if valore is None:
+        raise ValueError("Valore della domanda non identificato")
     a = Analisi("consumatore", "consumatori", valore=valore)
     giudice, punti = P.giudice_per_valore(valore)
     a.competenza = punti + [Punto("Foro del consumatore: nei contratti fra professionista e consumatore è vessatoria la "
@@ -330,7 +334,9 @@ def riconosci_tar(c: Comprensione, f: Fatti) -> int:
     t = _t(f)
     atto_amministrativo = re.search(r"\btar\b|tribunale amministrativo|diniego|permesso di costruire|ordinanza (?:sindacale|di demolizione)|"
                                     r"aggiudicazion|esclusione dalla gara|provvedimento (?:amministrativo|del comune|della regione)|"
-                                    r"revoca dell autorizzazione|annullamento d ufficio", t)
+                                    r"revoca dell autorizzazione|annullamento d ufficio|"
+                                    r"\b(?:comune|regione) di [^.!?]{1,55} ha (?:negato|rifiutato)[^.!?]{0,80}"
+                                    r"\bautorizzazione\b", t)
     if re.search(r"ricorso straordinario|presidente della repubblica|capo dello stato", t):
         return 0
     # Provvedimenti che non vanno al TAR: protezione internazionale, unità familiare, prestazioni previdenziali.

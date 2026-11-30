@@ -173,6 +173,12 @@ def _risposta_impugnazione(testo: str, date_: list[date]) -> RispostaCerta | Non
             "Indicami la data di notificazione o di pubblicazione e calcolo la scadenza.",
             _FONTI_TERMINI, "termini_impugnazione",
         )
+    if len(date_) != 1 or not (notificata or pubblicata):
+        return RispostaCerta(
+            "Quale data indica la notificazione della sentenza? Se la sentenza non è stata notificata, "
+            "indicami la data di pubblicazione. Il termine cambia a seconda dell'evento.",
+            _FONTI_TERMINI, "impugnazione_data_da_chiarire",
+        )
     dal = date_[0]
     if pubblicata:
         from pct.termini_processuali import ItalianDeadlineCalculator
@@ -290,7 +296,7 @@ def risposta_certa(
     from lex.calcoli_certi import nuovo_calcolo_richiesto, risposta_calcolatore
 
     nuovo = nuovo_calcolo_richiesto(domanda)
-    if nuovo:
+    if nuovo and nuovo != "impugnazioni":
         return risposta_calcolatore(domanda, strumenti or _gestore_strumenti, nuovo=nuovo)
     date_ = date_nella_domanda(domanda)
     for gestore in (_risposta_171_ter, _risposta_opposizione_di, _risposta_impugnazione):

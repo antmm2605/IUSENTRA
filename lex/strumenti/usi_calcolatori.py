@@ -118,7 +118,7 @@ USI: tuple[tuple[str, int, str], ...] = (
     ("impugnazione_licenziamento", 3, r"licenziat\w*.{0,80}(?:entro quando|quanto tempo ho|in tempo|termine per)"),
     # art. 26 D.Lgs. 151/2015: revoca delle dimissioni telematiche entro sette giorni
     ("revoca_dimissioni", 4, r"(?:revoc\w*|ritira\w*|ritirar\w*|ripensa\w*|annullar\w*)\b.{0,50}(?:dimission\w*|risoluzione consensuale)|"
-                             r"(?:dimission\w*|risoluzione consensuale).{0,80}(?:revoc\w*|ritira\w*|ripensa\w*|sette giorni|7 giorni)"),
+                             r"(?:dimission\w*|risoluzione consensuale).{0,110}(?:revoc\w*|ritira\w*|ripensa\w*|sette giorni|7 giorni)"),
     ("revoca_dimissioni", 3, r"dimission\w*.{0,60}(?:entro quando|quando scade|\btermine\b|contest\w*)|(?:entro quando|contest\w*).{0,40}dimission\w*"),
     # art. 369 c.p.c.: deposito del ricorso per cassazione dall'ultima notificazione
     ("deposito_ricorso_cassazione", 4, r"deposit\w* (?:telematicamente )?(?:del |il |di un )?\bricors\w* (?:per|in) cassazione|"
@@ -128,7 +128,8 @@ USI: tuple[tuple[str, int, str], ...] = (
     ("controricorso_cassazione", 4, r"\bcontroricors\w*|\b370 c\.?p\.?c"),
     # art. 1495 c.c. e artt. 128 ss. codice del consumo
     ("garanzia_vizi_vendita", 4, r"garanzia (?:per (?:i )?vizi|legale di conformita|legale (?:sul|del) (?:bene|prodotto))|difett\w* di conformita|"
-                                 r"\b1495\b|vizi (?:della cosa|occulti)|denunci\w* (?:dei |del )?(?:vizi\w*|difett\w*)"),
+                                 r"\b1495\b|vizi (?:della cosa|occulti)|denunci\w* (?:dei |del |i |il )?(?:vizi\w*|difett\w*)|"
+                                 r"\bviz(?:io|i)\b.{0,60}\bscopert\w*[^?]{0,80}\bdenunci\w*"),
     ("garanzia_vizi_vendita", 3, r"(?:vizi\w*|difett\w*|non funziona|rott\w*|guast\w*).{0,80}(?:vendit\w*|compravendit\w*|acquist\w*|comprat\w*|venditore|consegn\w*)|"
                                  r"(?:vendit\w*|acquist\w*|comprat\w*|venditore).{0,80}(?:vizi\w*|difett\w*|non funziona\w*|guast\w*|rott[oaie]\b)"),
     # art. 1591 c.c.: indennità di occupazione dopo la cessazione della locazione
@@ -716,7 +717,7 @@ NOMI_SOLO_SENZA: dict[str, str] = {
     # la revocatoria concorsuale ha termini propri, che il calcolatore della revocatoria ordinaria non copre
     "revocatoria_ordinaria": r"fallimentar\w*|concorsual\w*|liquidazione giudiziale|\bcuratore\b",
     # la prescrizione della revocatoria o della garanzia per vizi ha il suo calcolatore (decorrenza propria)
-    "prescrizione": r"revocatori[ao]\b(?! (?:fallimentar|concorsual))|\bpauliana\b|garanzia per (?:i )?vizi|difett\w* di conformita|\b1495\b",
+    "prescrizione": r"revocatori[ao]\b(?! (?:fallimentar|concorsual))|\bpauliana\b|garanzia per (?:i )?vizi|difett\w* di conformita|\b1495\b|\bviz(?:io|i)\b.{0,60}\bscopert\w*[^?]{0,80}\bdenunci\w*",
     # il termine per impugnare il licenziamento non è l'indennità (art. 6 L. 604/1966), salvo che si chieda quanto spetta
     "indennita_licenziamento": r"^(?!.*(?:quanto (?!tempo)|indennita|mensilita|risarc\w*|spett\w*)).*(?:entro quando|quando scade|"
                                r"termin\w* (?:per |di )?(?:impugn|contest)\w*|quanto tempo ho|in tempo per)",

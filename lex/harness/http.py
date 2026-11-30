@@ -41,8 +41,6 @@ def payload_harness(domanda: str, *, risposta_certa: Callable[[str], str] | None
     except Exception:
         _log.exception("harness: comprensione della domanda non riuscita")
         return None
-    if not c.per_harness and not (fascicolo_id and _domanda_sul_fascicolo(domanda)):
-        return None
     if not fascicolo_id and c.tipo in {"termine", "calcolo", "parere"}:
         from lex.strumenti.calcolatori_mancanti import spiegazione_senza_termine
 
@@ -50,7 +48,7 @@ def payload_harness(domanda: str, *, risposta_certa: Callable[[str], str] | None
         if spiegazione:
             return _payload(domanda, spiegazione, 0.9, "Regola sul termine tratta dalla norma vigente.",
                             [], "istituto_senza_termine")
-    if risposta_certa is not None and not fascicolo_id and c.tipo in {"termine", "calcolo", "parere"}:
+    if risposta_certa is not None and not fascicolo_id and c.tipo in {"termine", "calcolo", "parere", "altro"}:
         from lex.calcoli_certi import nuovo_calcolo_richiesto
 
         if nuovo_calcolo_richiesto(domanda):
@@ -58,6 +56,8 @@ def payload_harness(domanda: str, *, risposta_certa: Callable[[str], str] | None
             if risposta:
                 return _payload(domanda, risposta, 0.9,
                                 "Calcolo tramite gli Strumenti legali di IUSENTRA.", [], "motori_certi")
+    if not c.per_harness and not (fascicolo_id and _domanda_sul_fascicolo(domanda)):
+        return None
     try:
         esito = rispondi(domanda, comprensione=c)
     except Exception as exc:
@@ -130,7 +130,7 @@ def _risposta_da_rubrica(domanda: str, c) -> dict[str, Any] | None:
         return None
     if esito is None:
         return None
-    return _payload(domanda, esito.testo, 0.9, f"Norma trovata dalla rubrica ufficiale e letta nel testo vigente "
+    return _payload(domanda, esito.testo, 0.65, f"Riferimento trovato per rubrica e verificato nel testo vigente "
                     f"({len(esito.norme)} articolo/i dall'archivio Normattiva).", esito.fonti, "norma_per_rubrica",
                     {"rule": "norma_per_rubrica", "kind": c.tipo, "verified_norms": esito.norme, "deterministic": True})
 

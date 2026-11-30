@@ -143,12 +143,15 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
                 # di avviare una seconda ricerca di candidati; la risposta resta condizionata all'ipotesi.
                 proposta = rispondi(scelte[0], oggi=f.oggi, comprensione=c)
                 if (proposta is not None and proposta.regola == scelta.precisazione[0]
-                        and proposta.norme_verificate and not proposta.affermazioni_tolte
+                        and proposta.norme_verificate and proposta.fonti and not proposta.affermazioni_tolte
                         and not proposta.citazioni_non_verificate):
                     anteprima = proposta
             if anteprima is not None:
-                chiarimento = (f"**Se il caso riguarda {nomi_scelte[0]}**\n\n{anteprima.testo}\n\n"
-                               f"**Alternative da verificare**\n\n{chiarimento}")
+                riferimenti = "\n".join(f"- {fonte['title']}: {fonte['url']}" for fonte in anteprima.fonti)
+                chiarimento = (f"**Se il caso riguarda {nomi_scelte[0]}**\n\n"
+                               "Questi riferimenti sono pertinenti all'ipotesi. La scelta del rimedio "
+                               "richiede la conferma della fattispecie.\n" + riferimenti
+                               + f"\n\n**Alternative da verificare**\n\n{chiarimento}")
             return RispostaHarness(chiarimento, "chiarimento", "chiarimento_strumento",
                                    anteprima.affidabilita if anteprima else 1.0,
                                    fonti=anteprima.fonti if anteprima else [],
@@ -195,11 +198,7 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
         if len(proposte) == 1 and vaga:
             return RispostaHarness(testo_fuori_materia(), "chiarimento", "fuori_materia", 1.0,
                                    registro={"rule": "fuori_materia", "vicine": [proposte[0].regola]})
-        if len(proposte) == 1:
-            # Una sola proposta vicina: si risponde con quella regola, chiedendo i dati se i fatti non bastano.
-            regola = next(r for r in REGOLE if r[0] == proposte[0].regola)
-            indicata = regola[0]
-        elif not proposte:
+        if not proposte:
             return RispostaHarness(testo_fuori_materia(), "chiarimento", "fuori_materia", 1.0,
                                    registro={"rule": "fuori_materia"})
     if regola is None:
@@ -214,7 +213,7 @@ def rispondi(domanda: str, *, oggi: date | None = None, comprensione: Comprensio
         return RispostaHarness(testo_chiarimento_lato(scelte_lato), "chiarimento", "chiarimento_lato", 1.0,
                                registro={"rule": "chiarimento_lato", "scelte": scelte_lato})
     # Regole che calcolano sul valore della causa: senza un importo nei fatti si chiede il dato invece di fallire.
-    if regola[0] in _SERVE_IMPORTO and not f.importi:
+    if regola[0] in _SERVE_IMPORTO and f.valore_domanda() is None:
         return RispostaHarness(testo_dati_mancanti(_nome_regola(regola[0]), ["valore della causa (l'importo chiesto o "
                                "contestato)"]), "chiarimento", "chiarimento_dati", 1.0,
                                registro={"rule": "chiarimento_dati", "regola_scelta": regola[0]})

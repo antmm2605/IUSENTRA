@@ -398,7 +398,11 @@ DATE_DEI_NUOVI_CALCOLI = {
         "lic_imp_data_impugnazione": r"impugnat\w*|impugnazione (?:stragiudiziale )?spedita",
         "lic_imp_data_rifiuto": r"rifiut\w*|mancato accordo",
     },
-    "revoca_dimissioni": {"dim_data_trasmissione": r"trasmess\w*|trasmissione|inviat\w*"},
+    "revoca_dimissioni": {
+        "dim_data_trasmissione": (r"(?:trasmess\w*|trasmissione|inviat\w*)"
+                                   r"(?: (?:le |delle )?dimissioni(?: telematiche)?)?"
+                                   r"(?: (?:lunedi|martedi|mercoledi|giovedi|venerdi|sabato|domenica))?"),
+    },
     "deposito_ricorso_cassazione": {"cass_dep_notifica_1": r"notificat\w*|notifica(?:zione)?"},
     "controricorso_cassazione": {
         "cass_contr_notifica": (r"(?:notificat\w*|notifica(?:zione)?)"
@@ -433,6 +437,11 @@ def campi(ident: str, domanda: str) -> dict[str, object]:
         m = re.search(r"(?:" + segnale + r")\s*(?:(?:il|del|dal|in data)\s+)?" + _DATA_ITALIANA, t)
         if m:
             uscita[campo] = m[1]
+    if ident == "garanzia_vizi_vendita" and "gv_regime" not in uscita and re.search(
+        r"\btra (?:due )?(?:privati|imprese|professionisti)\b|"
+        r"\bper l.attivita da un.altra impresa\b", t,
+    ):
+        uscita["gv_regime"] = "codice_civile"
     if ident == "deposito_ricorso_cassazione":
         # Una notifica ulteriore va identificata prima di usare un termine unico.
         for campo in ("cass_dep_notifica_2", "cass_dep_notifica_3"):

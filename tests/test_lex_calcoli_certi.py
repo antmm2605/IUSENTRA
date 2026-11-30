@@ -160,3 +160,27 @@ def test_lex_chiarisce_il_regime_della_garanzia():
     esito = risposta_certa("Calcola la decadenza dell'azione di garanzia per vizi, consegna il 10/03/2026.")
     assert esito is not None
     assert esito.tipo == "calcolatore_dati_mancanti:garanzia_vizi_vendita"
+
+@pytest.mark.parametrize("domanda", [
+    "Sentenza civile del 05/11/2026. Entro quando propongo appello?",
+    "Sentenza civile pubblicata il 02/11/2026; il 05/11/2026 ho ricevuto una PEC. Qual è la scadenza per ricorso in Cassazione?",
+])
+def test_termine_impugnazione_non_usa_date_senza_evento_univoco(domanda):
+    risposta = risposta_certa(domanda)
+    assert risposta is not None
+    assert risposta.tipo == "impugnazione_data_da_chiarire"
+    assert "Quale data indica la notificazione" in risposta.testo
+    assert "Scadenza" not in risposta.testo
+
+@pytest.mark.parametrize(("domanda", "strumento", "scadenza"), [
+    ("Ho trasmesso le dimissioni telematiche lunedì 23/11/2026 in un rapporto privato ordinario. "
+     "Ultimo giorno per revocarle?", "revoca_dimissioni", "30/11/2026"),
+    ("La macchina è stata acquistata per l'attività da un'altra impresa. È stata consegnata il 09/11/2026; "
+     "il vizio è stato scoperto il 16/11/2026. Entro quando denunciare in via ordinaria?",
+     "garanzia_vizi_vendita", "24/11/2026"),
+])
+def test_lex_collega_date_a_eventi_espressi_in_linguaggio_naturale(domanda, strumento, scadenza):
+    risposta = risposta_certa(domanda)
+    assert risposta is not None
+    assert risposta.tipo == "calcolatore:" + strumento
+    assert scadenza in risposta.testo

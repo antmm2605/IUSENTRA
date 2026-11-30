@@ -192,8 +192,8 @@ def rispondi_da_rubrica(domanda: str, tipo: str) -> RispostaRubrica | None:
     corpo = disposizione(riga["testo"])
     agg = f", aggiornamento dell'archivio {riga['aggiornamento']}" if riga.get("aggiornamento") else ""
     righe = ["**Cosa ho capito**",
-             f"- Domanda di diritto senza fatti del caso: rispondo con la norma vigente che la disciplina, "
-             f"trovata dalla rubrica ufficiale («{principale.rubrica}»).", ""]
+             f"- La rubrica ufficiale più vicina è «{principale.rubrica}». "
+             "Per applicare il testo a un caso concreto occorre verificare rito, atti e date.", ""]
     frase = _frase_del_termine(corpo) if tipo == "termine" or re.search(r"\btermin|\bentro\b|quando", piano(domanda)) else ""
     if len(letti) == 1:
         righe += ["**Risposta**", f"- {principale.citazione} ({principale.rubrica}): «{frase or corpo[:600]}»", ""]
@@ -205,7 +205,9 @@ def rispondi_da_rubrica(domanda: str, tipo: str) -> RispostaRubrica | None:
         righe.append(f"- {c.citazione} ({c.rubrica}): «{disposizione(r['testo'])[:400]}»")
     if len(letti) > 1:
         righe.append("")
-    if re.search(r"d\.\s*lgs\.?\s*(?:10 ottobre 2022, n\.\s*)?149", str(riga["testo"]), re.I):
+    if principale.chiave == "cpc:166" and re.search(
+        r"d\.\s*lgs\.?\s*(?:10 ottobre 2022, n\.\s*)?149", str(riga["testo"]), re.I,
+    ):
         righe.append("_Nota di vigenza: il testo è quello introdotto dal d.lgs. 149/2022, che si applica ai "
                      "procedimenti instaurati dal 28/02/2023; per quelli pendenti a quella data valgono le "
                      "disposizioni anteriori (art. 35 d.lgs. 149/2022)._")

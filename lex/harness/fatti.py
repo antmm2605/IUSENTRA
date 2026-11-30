@@ -75,6 +75,24 @@ class Fatti:
     def importo(self, qualifica: str) -> Importo | None:
         return next((i for i in self.importi if i.qualifica == qualifica), None)
 
+    def valore_domanda(self) -> float | None:
+        """Importo associato alla domanda o al credito, solo se univoco."""
+        testo = piano(self.testo)
+        valori = set()
+        for m in _IMPORTO.finditer(testo):
+            prima = testo[max(0, m.start() - 70):m.start()]
+            dopo = testo[m.end():m.end() + 42]
+            riferito = re.search(
+                r"\b(?:valore (?:della causa|della domanda|della controversia)|controversia|causa|"
+                r"credit\w*|debit\w*|fattur\w*|pagamento|restituzione|risarcimento|prestito|"
+                r"mi deve|gli devo|mi devono|chiedo|reclamo|domando)"
+                r"(?: (?:residuo|contestato|richiesto|insolut\w*|complessivo|non pagato))?"
+                r"(?: (?:di|da|per|e di|pari a|ammonta a))?\s*[:=]?\s*$", prima,
+            ) or re.match(r"\s+(?:chiest\w*|contestat\w*|non pagat\w*|di credito)\b", dopo)
+            if riferito:
+                valori.add(float((m.group(1) or m.group(2)).replace(".", "").replace(",", ".")))
+        return next(iter(valori)) if len(valori) == 1 else None
+
     def ha(self, segnale: str) -> bool:
         return segnale in self.segnali
 

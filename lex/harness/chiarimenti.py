@@ -32,12 +32,17 @@ _PENALE = (r"\bc\.p\.(?!c)|\bc\.p\b(?!\.c)|\bcp\b|\bcpp\b|codice penale|penal|im
 
 def impugnazione_generica(domanda: str) -> bool:
     """Una decisione senza estremi o materia non identifica un rimedio processuale."""
+    t = piano(domanda).strip()
+    if re.search(r"\bmi e arrivat[oa] (?:una decisione|una sentenza|un provvedimento)\b", t) and re.search(
+        r"\b(?:che|quale) ricorso posso fare\b", t,
+    ) and not re.search(r"\b(?:civile|penale|tributari\w*|amministrativ\w*|disciplinar\w*|licenziament\w*)\b", t):
+        return True
     return re.fullmatch(
         r"(?:(?:ho|abbiamo) ricevuto (?:una decisione|una sentenza|un provvedimento)[,;:]? "
         r"(?:(?:e )?(?:vorrei|vogliamo) impugnarl[oa]|(?:come|quando|entro quando) (?:posso )?impugnarl[oa])"
         r"(?:[,:;] (?:quali possibilita ho|che cosa posso fare|cosa posso fare|entro quando))?|"
         r"(?:come|entro quando) (?:posso )?impugnare (?:una decisione|una sentenza|un provvedimento))[?.!]*",
-        piano(domanda).strip(),
+        t,
     ) is not None
 
 

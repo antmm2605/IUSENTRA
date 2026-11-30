@@ -429,3 +429,28 @@ def test_termine_monitorio_diritto_di_procedere_e_opposizione_615():
     assert p is not None
     assert "art. 615 c.p.c." in p["answer"]
     assert "venti giorni" not in p["answer"]
+
+
+def test_termine_monitorio_precetto_per_credito_pagato_non_vizio_formale():
+    q = ("Titolo decreto ingiuntivo. Ho ricevuto solo il precetto. Il debito era già pagato e non deduco vizi formali. "
+         "Voglio proporre opposizione al precetto: qual è la forma?")
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert "art. 615 c.p.c." in p["answer"]
+    assert "con citazione" in p["answer"]
+    assert "venti giorni" not in p["answer"]
+
+
+def test_termine_monitorio_abbreviato_senza_durata_non_diventa_ordinario():
+    q = "Mi hanno notificato il decreto ingiuntivo il 10 novembre 2026. C'è un termine abbreviato: qual è la scadenza?"
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert "numero di giorni esattamente indicato nel decreto" in p["answer"]
+    assert "21/12/2026" not in p["answer"]
+
+
+def test_termine_monitorio_decreto_non_identificato_chiede_il_tipo():
+    q = "Il decreto è stato notificato. Entro quando posso oppormi?"
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert "che tipo di decreto" in p["answer"]

@@ -208,7 +208,8 @@ def _risposta_impugnazione(testo: str, date_: list[date]) -> RispostaCerta | Non
 
 def risposta_termine_opposizione(testo: str) -> RispostaCerta | None:
     from lex.harness.fattispecie.monitorio import (
-        area_residenza_opposizione, chiede_costituzione_monitoria, chiede_termine_opposizione,
+        area_residenza_opposizione, chiede_costituzione_monitoria, chiede_termine_decreto_non_identificato,
+        chiede_termine_opposizione,
         esito_fase_monitoria, opposizione_gia_introdotta,
         parametri_opposizione, testo_giudizio_opposizione,
     )
@@ -243,6 +244,12 @@ def risposta_termine_opposizione(testo: str) -> RispostaCerta | None:
             [], "costituzione_monitoria_fase_da_verificare",
         )
     if not richiesta_termine:
+        if chiede_termine_decreto_non_identificato(testo):
+            return RispostaCerta(
+                "Per individuare la scadenza, indica che tipo di decreto hai ricevuto, la data della notifica "
+                "e la clausola dell'atto che fissa il termine.",
+                [], "termine_decreto_da_identificare",
+            )
         return None
     regole = parametri_opposizione()
     if regole is None:

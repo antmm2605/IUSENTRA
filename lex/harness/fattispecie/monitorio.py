@@ -204,17 +204,29 @@ def esito_fase_monitoria(testo: str) -> tuple[str, str] | None:
     opposizione_esecutiva = _OPPOSIZIONE_ESECUTIVA_ESPLICITA.search(t)
     contestazione_diritto = re.search(
         r"\b(?:diritto (?:del creditore |della parte istante )?(?:a|di) procedere|opposizione all esecuzione|"
-        r"(?:art(?:icolo)?\.?\s*|ex )615)\b", t,
+        r"(?:art(?:icolo)?\.?\s*|ex )615|"
+        r"(?:credito|debito|somma|pretesa|importo)(?: (?:e|era|e stat[oa]))? (?:gia |integralmente )?"
+        r"(?:pagat[oa]|saldat[oa]|estint[oa]|versat[oa])|"
+        r"(?:ho|ha|abbiamo|hanno) (?:gia |integralmente )?pagato|intervenuto pagamento|"
+        r"pagamento gia (?:avvenuto|eseguito|effettuato))\b", t,
     )
-    vizi_formali = re.search(r"\b(?:opposizione agli atti esecutivi|vizi formali|(?:art(?:icolo)?\.?\s*|ex )617)\b", t)
+    vizi_formali = any(
+        not re.search(r"\b(?:non|nessun[oa]|senza) (?:[a-z]+ ){0,5}$", t[:m.start()])
+        for m in re.finditer(r"\b(?:opposizione agli atti esecutivi|vizi formali|(?:art(?:icolo)?\.?\s*|ex )617)\b", t)
+    )
     if opposizione_esecutiva and contestazione_diritto and not vizi_formali:
         numero = "615"
         ancora = "si contesta il diritto della parte istante a procedere ad esecuzione forzata"
+        prima = "Prima dell'inizio dell'esecuzione si propone opposizione al precetto con citazione davanti al giudice competente."
+        dopo = "A esecuzione iniziata si ricorre al giudice dell'esecuzione, che fissa l'udienza e il termine di notifica."
+        if re.search(r"\b(?:solo il precetto|soltanto il precetto|non (?:c e|vi e) (?:ancora )?pignoramento|nessun pignoramento)\b", t):
+            fase = prima
+        else:
+            fase = (f"{prima} {dopo} Per individuare il passaggio applicabile serve sapere "
+                    "se il pignoramento è già stato eseguito.")
         risposta = (
-            "La contestazione del diritto del creditore a procedere rientra nell'opposizione all'esecuzione (art. 615 c.p.c.). "
-            "Prima dell'inizio dell'esecuzione si propone opposizione al precetto con citazione davanti al giudice competente. "
-            "A esecuzione iniziata si ricorre al giudice dell'esecuzione, che fissa l'udienza e il termine di notifica. "
-            "Per individuare il passaggio applicabile serve sapere se il pignoramento è già stato eseguito."
+            "La contestazione del diritto del creditore a procedere rientra nell'opposizione all'esecuzione "
+            f"(art. 615 c.p.c.). {fase}"
         )
     elif _ATTO_CONCORRENTE.search(t) or _MONITORIO_NEGATO.search(t):
         return None
@@ -277,10 +289,31 @@ def regole_incompatibili_monitorio(testo: str) -> frozenset[str]:
     return frozenset()
 
 
+_RICHIESTA_OPPOSIZIONE = re.compile(r"\b(?:opposizion\w*|oppor(?:mi|ti|ci|vi|si|re|lo))\b")
+
+_TERMINE_DOCUMENTALE_SPECIALE = re.compile(
+    r"\btermine(?: di opposizione)?(?: e | e stato | )?(?:abbreviat\w*|accorciat\w*|ridott\w*|"
+    r"aumentat\w*|divers\w*|fissat\w* nel decreto)\b"
+)
+
+
+def chiede_termine_decreto_non_identificato(testo: str) -> bool:
+    t = piano(testo)
+    return bool(
+        re.search(r"\bdecreto\b", t) and not _DECRETO_INGIUNTIVO.search(t)
+        and not _ATTO_CONCORRENTE.search(t)
+        and _TERMINE_DI_OPPOSIZIONE.search(t)
+        and (_TERMINE_DOCUMENTALE_SPECIALE.search(t)
+             or re.search(r"\btermine ordinario\b", t)
+             or _RICHIESTA_OPPOSIZIONE.search(t))
+    )
+
+
 def chiede_termine_opposizione(testo: str) -> bool:
     t = piano(testo)
     return bool(_ambito_opposizione_monitoria(t) and _TERMINE_DI_OPPOSIZIONE.search(t)
-                and re.search(r"\b(?:opposizion\w*|oppors[ia])\b", t)
+                and (_TERMINE_DOCUMENTALE_SPECIALE.search(t)
+                     or _RICHIESTA_OPPOSIZIONE.search(t))
                 and not re.search(r"\b(?:opposizione tardiva|opposizione ex (?:art )?650)\b", t))
 
 
@@ -449,7 +482,7 @@ _TERMINE_DI_PAGAMENTO_INGIUNTO = re.compile(
     r"(?:[^.;!?]|\.(?=\d)){0,135}?\bentro (?:il termine di )?" + _DURATA_GIORNI
 )
 _DUBBIO_TERMINE_DECRETO = re.compile(
-    r"termine (?:e |e stato )?(?:ridott|aumentat|diverso|fissat|assegnat|indicat)|"
+    r"termine (?:e |e stato )?(?:abbreviat|accorciat|ridott|aumentat|diverso|fissat|assegnat|indicat)|"
     r"(?:decreto|provvedimento|dispositivo)[^.;!?]{0,40}?(?:fissa|assegna|indica|stabilisce|concede|prescrive|prevede|riduce|aumenta|accorda|attribuisce)|"
     r"\b(?:termine|opposizione|opporsi)[^.;!?]{0,28}?\b(?:entro|di|in) (?:\d{1,3}|[a-z]{3,20}) giorni\b|"
     r"\b(?:decreto|provvedimento|dispositivo)[^.;!?]{0,70}\b(?:termine|opposizione|opporsi)[^.;!?]{0,70}\bgiorni\b|"

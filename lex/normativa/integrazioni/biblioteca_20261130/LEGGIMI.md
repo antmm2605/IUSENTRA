@@ -1,4 +1,4 @@
-# Biblioteca «Codici e leggi» — trattati dell'Unione europea (30/11/2026)
+# Biblioteca «Codici e leggi» — trattati UE e d.lgs. 151/2015 (30/11/2026)
 
 3 atti, versioni consolidate pubblicate nella Gazzetta ufficiale dell'Unione europea C 202 del 7 giugno 2016
 (ultima versione consolidata ufficiale), testo italiano scaricato il 30/11/2026 dall'Ufficio delle pubblicazioni
@@ -17,7 +17,25 @@ I regolamenti UE (GDPR, Bruxelles I-bis, Roma I e II, notificazione 2020/1784, s
 II-ter, ingiunzione europea, controversie di modesta entità, insolvenza 2015/848, AI Act e altri) sono già nella
 biblioteca dalla 2.436.11 (`lex/normativa/ue_regolamenti.py`, `tools/ue_regolamenti_scarica.py`).
 
+Il d.lgs. 151/2015 comprende 43 articoli dal testo Normattiva acquisito il 30/11/2026.
+Serve anche al collegamento dall’omonimo calcolatore di revoca delle dimissioni (art. 26).
+
 Importazione (crea da sola un backup del database prima di scrivere):
 
     python -m lex.normativa.consultazione --source lex/normativa/integrazioni/biblioteca_20261130 \
         --db /data/normativa/codici_leggi.sqlite --updated-at 2026-11-30
+
+Per il rilascio Hetzner, eseguire l'importazione nella biblioteca persistente montata dal
+container applicativo. La destinazione è quella restituita da
+`lex.retrieval.normativa_catalog.consultation_path()`. Prima di procedere, verificare che
+sia il file esistente della biblioteca «Codici e leggi» e che il volume abbia spazio per
+una copia SQLite completa più l'indice. Usare il pacchetto incluso nella stessa immagine:
+
+    sudo docker exec iusentra-app /venv/bin/python -m lex.normativa.consultazione \
+        --source /app/lex/normativa/integrazioni/biblioteca_20261130 \
+        --db PERCORSO_DELLA_BIBLIOTECA_PERSISTENTE --updated-at 2026-11-30
+
+Conservare il percorso di backup restituito e verificare nel catalogo Carta (54), TUE
+(55), TFUE (358) e d.lgs. 151/2015 (43), poi aprire l'articolo 267 TFUE e il collegamento
+all'articolo 26 dal calcolatore. Non rilanciare il comando se tutte e quattro le raccolte
+sono già complete. Un secondo passaggio sullo stesso pacchetto non aggiunge articoli.

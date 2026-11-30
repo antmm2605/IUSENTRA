@@ -39,6 +39,7 @@ setup(
             "strumenti/mappa.json",
             "normativa/integrazioni/biblioteca_20261130/LEGGIMI.md",
             "normativa/integrazioni/biblioteca_20261130/atti/*.jsonl",
+            "normativa/integrazioni/biblioteca_20261130/prove/*.xml",
             "research/source_policy/*.yaml",
             "legal_skills/seed_packs/*/*.json",
             "legal_skills/seed_packs/*/*.md",

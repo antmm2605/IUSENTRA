@@ -56,3 +56,43 @@ def test_opposizione_blocca_calcolo_senza_fonte_locale(monkeypatch):
     assert "non è verificabile nell'archivio locale" in diretta.testo
     assert "40 giorni" not in diretta.testo
     assert "21/12/2026" not in diretta.testo
+
+
+@pytest.mark.parametrize(("residenza", "tempo", "atteso"), [
+    ("in Italia", "", (40, False)),
+    ("in un altro Stato UE", "", (50, False)),
+    ("fuori dall'UE", "", (60, False)),
+    ("in un altro Stato UE", "Il decreto fissa 25 giorni.", (25, True)),
+    ("fuori dall'UE", "Il decreto fissa 90 giorni.", (90, True)),
+    ("in Italia", "Il decreto fissa 90 giorni.", (None, False)),
+    ("in un altro Stato UE", "Il decreto fissa 15 giorni.", (None, False)),
+    ("fuori dall'UE", "Il decreto fissa 20 giorni.", (None, False)),
+    ("all'estero", "", (None, False)),
+    ("in Italia o risiede fuori dall'UE", "", (None, False)),
+    ("in un altro Stato UE", "Il decreto ha indicato un termine diverso.", (None, False)),
+])
+def test_termine_per_residenza(residenza, tempo, atteso):
+    assert giorni_opposizione(f"L'intimato risiede {residenza}. {tempo}") == atteso
+
+
+def test_residenza_creditore_non_applicata_al_debitore():
+    assert giorni_opposizione("Il creditore risiede in Germania. L'intimato risiede in Italia.") == (40, False)
+    assert giorni_opposizione("Come creditore, risiedo in Germania. Quando scade per il debitore?") == (None, False)
+
+
+def test_clausola_non_decifrata_non_diventa_termine_ordinario():
+    q = "Il decreto, quanto alla possibilità di opporsi, riporta una frase che contiene quindici giorni."
+    assert giorni_opposizione(q) == (None, False)
+
+
+@pytest.mark.parametrize(("residenza", "scadenza"), [
+    ("in un altro Stato UE", "30/12/2026"),
+    ("fuori dall'UE", "11/01/2027"),
+])
+def test_calcolo_usa_residenza_dell_intimato(residenza, scadenza):
+    q = ("Opposizione a decreto ingiuntivo: il decreto è stato notificato il 10 novembre 2026. "
+         f"L'intimato risiede {residenza}. Entro quando?")
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert scadenza in p["answer"]
+    assert "21/12/2026" not in p["answer"]

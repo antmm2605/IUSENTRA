@@ -204,8 +204,8 @@ _DUBBIO_TERMINE_DECRETO = re.compile(
     r"termine (?:e |e stato )?(?:ridott|aumentat|diverso|fissat|assegnat|indicat)|"
     r"(?:decreto|provvedimento)[^.;!?]{0,40}?(?:fissa|assegna|indica|stabilisce|concede|prescrive|prevede|riduce|aumenta)|"
     r"\b(?:termine|opposizione|opporsi)[^.;!?]{0,28}?\b(?:entro|di|in) (?:\d{1,3}|[a-z]{3,20}) giorni\b|"
-    r"\b(?:all estero|extra ue|extraue|altro stato|fuori (?:dall ue|dall italia))\b|"
-    r"\b(?:risied|residenz)\w*"
+    r"\b(?:decreto|provvedimento)[^.;!?]{0,70}\b(?:termine|opposizione|opporsi)[^.;!?]{0,70}\bgiorni\b|"
+    r"\b(?:decreto|provvedimento)[^.;!?]{0,70}\bgiorni\b[^.;!?]{0,45}\b(?:opposizione|opporsi)\b"
 )
 
 
@@ -213,28 +213,93 @@ def _numero_giorni(valore: str) -> int:
     return int(valore) if valore.isdigit() else _GIORNI_IN_LETTERE[valore]
 
 
-def parametri_opposizione() -> tuple[int, int, int] | None:
-    """Termine ordinario e limiti esterni letti dall'art. 641 nell'archivio IUSENTRA."""
+def parametri_opposizione() -> dict[str, tuple[int, int, int]] | None:
+    """Termini ordinari e limiti per residenza letti dall'art. 641 archiviato."""
     norma = testo_norma("cpc:641")
     if norma is None or not norma.vigente:
         return None
     testo = piano(norma.testo)
-    ordinario = re.search(r"nel termine di " + _DURATA_GIORNI + r"[^.]{0,95}nello stesso termine", testo)
-    minimo = re.search(r"ridotto sino a " + _DURATA_GIORNI, testo)
-    massimo = re.search(r"ne (?:superare |superiore a )(\d{1,3}|" + "|".join(_GIORNI_IN_LETTERE) + r")\b", testo)
-    if not (ordinario and minimo and massimo):
-        return None
-    regola = _numero_giorni(ordinario[1]), _numero_giorni(minimo[1]), _numero_giorni(massimo[1])
-    return regola if 0 < regola[1] <= regola[0] <= regola[2] else None
+    numero = _DURATA_GIORNI.removesuffix(r"\s+giorni\b") + r"\b"
+    formule = {
+        "italia": (
+            r"nel termine di " + _DURATA_GIORNI + r"[^.]{0,95}nello stesso termine",
+            r"ridotto sino a " + _DURATA_GIORNI + r" oppure aumentato a " + numero,
+        ),
+        "ue": (
+            r"altri stati dell unione europea,? il termine e di " + _DURATA_GIORNI,
+            r"puo essere ridotto fino a " + _DURATA_GIORNI,
+        ),
+        "extra_ue": (
+            r"risiede in altri stati,? il termine e di " + _DURATA_GIORNI,
+            r",? comunque,? non puo essere inferiore a " + numero + r" ne superiore a " + numero,
+        ),
+    }
+    regole = {}
+    for area, (base, limiti) in formule.items():
+        corrispondenza = re.search(base, testo)
+        if corrispondenza is None:
+            return None
+        if area == "italia":
+            intervallo = re.search(limiti, testo)
+        else:
+            intervallo = re.match(r" e\s*" + limiti, testo[corrispondenza.end():])
+        if intervallo is None:
+            return None
+        ordinario = _numero_giorni(corrispondenza[1])
+        minimo = _numero_giorni(intervallo[1])
+        massimo = _numero_giorni(intervallo[2]) if intervallo.lastindex == 2 else ordinario
+        if not 0 < minimo <= ordinario <= massimo:
+            return None
+        regole[area] = ordinario, minimo, massimo
+    return regole
+
+
+_RESIDENZA_DICHIARATA = re.compile(
+    r"\b(?:(?P<soggetto>intimat[oa]|debit[oa]re|ingiunt[oa]|credit[oa]re|ricorrente) )?"
+    r"(?P<verbo>risied[eo]|residente|residenza (?:e|stabilita)|vivo)\s+"
+    r"(?:in |a |nel |nello |negli )?"
+)
+_RESIDENZA_INCERTA = re.compile(
+    r"\b(?:all estero|extra ue|extraue|altro stato|fuori (?:dall ue|dall italia))\b|"
+    r"\b(?:risied|residenz)\w*"
+)
+_AREA_RESIDENZA = {
+    "italia": r"italia\b",
+    "ue": r"(?:un altro stato (?:dell unione europea|ue)|(?:unione europea|ue)|"
+          r"un paese (?:dell unione europea|ue)|austria|belgio|bulgaria|cipro|croazia|"
+          r"danimarca|estonia|finlandia|francia|germania|grecia|irlanda|lettonia|"
+          r"lituania|lussemburgo|malta|paesi bassi|polonia|portogallo|repubblica ceca|"
+          r"cechia|romania|slovacchia|slovenia|spagna|svezia|ungheria)\b",
+    "extra_ue": r"(?:un (?:paese|altro stato|paese al) )?(?:extra ?ue|fuori dall (?:unione europea|ue)|"
+                r"regno unito|svizzera|stati uniti|canada)\b",
+}
+
+
+def area_residenza_opposizione(testo: str) -> str | None:
+    from ..lato import ATTIVO, lato_dichiarato
+
+    creditore = lato_dichiarato(testo, "monitorio") == ATTIVO or bool(re.search(r"\bcome creditor[a-z]*\b", testo))
+    aree = set()
+    for match in _RESIDENZA_DICHIARATA.finditer(testo):
+        soggetto = match["soggetto"] or ""
+        if soggetto.startswith("credit") or soggetto == "ricorrente":
+            continue
+        if not soggetto and creditore:
+            continue
+        luogo = testo[match.end():]
+        area = next((area for area, formula in _AREA_RESIDENZA.items() if re.match(formula, luogo)), None)
+        aree.add(area)
+    return next(iter(aree)) if len(aree) == 1 else None
 
 
 def giorni_opposizione(testo: str) -> tuple[int | None, bool]:
-    """Legge un termine esplicitamente attribuito al decreto, oppure la sola ipotesi ordinaria."""
-    regola = parametri_opposizione()
-    if regola is None:
+    """Usa il decreto o il termine ordinario applicabile alla residenza indicata."""
+    regole = parametri_opposizione()
+    if regole is None:
         return None, False
-    ordinario, minimo, massimo = regola
     testo = piano(testo)
+    area = area_residenza_opposizione(testo)
+    ordinario, minimo, massimo = regole[area or "italia"]
     espressioni = [
         m.group(1)
         for formula in (_TERMINE_DECRETO, _CLAUSOLA_DI_OPPOSIZIONE, _DURATA_OPPOSIZIONE_NEL_DECRETO)
@@ -244,7 +309,8 @@ def giorni_opposizione(testo: str) -> tuple[int | None, bool]:
     valori = {_numero_giorni(v) for v in espressioni}
     if len(valori) == 1 and minimo <= (giorni := next(iter(valori))) <= massimo:
         return giorni, True
-    if valori or _DUBBIO_TERMINE_DECRETO.search(testo):
+    if (valori or _DUBBIO_TERMINE_DECRETO.search(testo)
+            or (area is None and _RESIDENZA_INCERTA.search(testo))):
         return None, False
     return ordinario, False
 
@@ -300,7 +366,14 @@ def aggiungi_scadenza_opposizione(a: Analisi, _c: Comprensione, f: Fatti) -> Non
     if notifica is None or giorni is None:
         return
     limite = termine_giorni(notifica, giorni, sospensione_feriale=not _CREDITO_DI_LAVORO_RE.search(piano(f.testo)))
-    base = "termine indicato nel decreto" if esplicito else "ipotesi del termine ordinario, da verificare sul decreto"
+    area = area_residenza_opposizione(testo)
+    descrizione = {"italia": "in Italia", "ue": "in un altro Stato UE", "extra_ue": "fuori dall’UE"}
+    if esplicito:
+        base = "termine indicato nel decreto"
+    elif area:
+        base = f"termine ordinario per residenza {descrizione[area]}, da verificare sul decreto"
+    else:
+        base = "ipotesi di residenza in Italia e termine ordinario, da verificare sul decreto"
     a.termini.append(Punto(
         f"Dal {data_breve(notifica)}, {giorni} giorni ({base}): {data_breve(limite)}.",
         [Rif("cpc:641", "nello stesso termine")],

@@ -226,9 +226,9 @@ def _risposta_opposizione_di(testo: str, date_: list[date]) -> RispostaCerta | N
             "Il termine non è calcolabile perché l'art. 641 c.p.c. non è verificabile nell'archivio locale.",
             [], "termini_opposizione_di",
         )
-    ordinario, _, _ = regola
+    ordinario, _, _ = regola["italia"]
     base = (
-        f"Termine ordinario di opposizione: {ordinario} giorni dalla notificazione (art. 641 c.p.c.). "
+        f"Termine ordinario per l’intimato residente in Italia: {ordinario} giorni dalla notificazione (art. 641 c.p.c.). "
         "Verifica il termine fissato nel decreto e la residenza dell'intimato, che possono incidere sulla durata. "
         "L'opposizione si propone davanti all'ufficio che ha emesso il decreto con l'atto introduttivo del rito applicabile: "
         "citazione nel rito ordinario; ricorso, da depositare entro lo stesso termine, nel rito del lavoro e delle locazioni "

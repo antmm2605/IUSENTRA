@@ -1,3 +1,7 @@
+## 2.490.28 — 30/11/2026
+
+- Preservata l’Agenda in memoria usata dagli esiti d’udienza durante la deduplicazione delle scritture SQL; conserva il criterio di ricalcolo delle sole pratiche coinvolte. Candidata 2.490.27 non attivata.
+
 ## 2.490.27 — 30/11/2026
 
 - Ricalcolo dei pannelli solo per le pratiche coinvolte da nuove fonti di Agenda e PEC; la casella generale non invalida più tutte le pratiche. Stesso matcher nativo, controllo di concorrenza e migrazione compatibile con i pannelli già validi.

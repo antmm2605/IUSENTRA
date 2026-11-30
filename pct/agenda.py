@@ -316,7 +316,7 @@ class Agenda:
         if "data_ora" in campi:
             _dt_utc(campi["data_ora"], validate_local=True)
         effettivi = {key: value for key, value in campi.items() if hasattr(app, key)}
-        if self._studio_db is not None and all(getattr(app, key) == value for key, value in effettivi.items()):
+        if getattr(self, "_studio_db", None) is not None and all(getattr(app, key) == value for key, value in effettivi.items()):
             from pct.agenda_sql_writer import AgendaConflict, encode_model
 
             # Il modello può essere stato modificato direttamente dal chiamante.

@@ -329,3 +329,41 @@ def test_cnf_lettore_senza_trasporto_non_dichiara_successo(cnf_transport, cnf_re
         'https://www.consiglionazionaleforense.it/web/cnf-news/-/24697-449')
     assert result['ok'] is False
     assert not cnf_transport['calls']
+
+
+def test_cnf_monitor_registra_la_disponibilita_della_fonte_originale(cnf_transport, tmp_path):
+    from pct.legal_intelligence import GestioneLegalIntelligence
+    manager = GestioneLegalIntelligence(str(tmp_path / 'monitor.json'), timeout=8)
+    result = manager.monitor_source('cnf', aggiorna_cataloghi=False)
+    assert result['ok'] is True
+    assert result['run']['status_code'] == 200
+    assert result['run']['official_url'] == 'https://www.consiglionazionaleforense.it/'
+    assert 'TLS ridotta' not in result['run']['warning']
+    assert len(cnf_transport['calls']) == 1
+
+
+def test_cnf_monitor_con_client_iniettato_non_usa_la_rete_reale(cnf_transport, tmp_path):
+    import requests
+    from pct.legal_intelligence import GestioneLegalIntelligence
+    manager = GestioneLegalIntelligence(str(tmp_path / 'monitor.json'), timeout=8)
+    def injected(url, **kwargs):
+        return requests.get(url, **kwargs)
+    result = manager.monitor_source('cnf', request_get=injected, aggiorna_cataloghi=False)
+    assert result['ok'] is False
+    assert result['run']['status_code'] == 403
+    assert not cnf_transport['calls']
+
+
+def test_cnf_monitor_non_riduce_la_verifica_tls(cnf_transport, tmp_path, monkeypatch):
+    import requests
+    from pct.legal_intelligence import GestioneLegalIntelligence
+    calls = []
+    def invalid_certificate(url, **kwargs):
+        calls.append(kwargs)
+        raise requests.exceptions.SSLError('certificate invalid')
+    monkeypatch.setattr(requests, 'get', invalid_certificate)
+    manager = GestioneLegalIntelligence(str(tmp_path / 'monitor.json'), timeout=8)
+    result = manager.monitor_source('cnf', aggiorna_cataloghi=False)
+    assert result['ok'] is False
+    assert calls and all(call.get('verify', True) is True for call in calls)
+    assert not cnf_transport['calls']

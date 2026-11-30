@@ -1,3 +1,7 @@
+## 2.490.24 — 30/11/2026
+
+- Monitor CNF: riuso del trasporto istituzionale controllato anche nel controllo periodico delle fonti, mantenendo verifica TLS e compatibilità dei client esistenti.
+
 ## 2.490.23 — 30/11/2026
 
 - CNF: stesso recupero delle fonti originali per raccolta, lettore interno e verifica dei contenuti, mantenendo limiti di byte, budget residuo e controllo dei reindirizzamenti.

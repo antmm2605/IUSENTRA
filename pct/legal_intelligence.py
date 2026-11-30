@@ -1639,6 +1639,12 @@ class GestioneLegalIntelligence:
                 return fetch(url, **kwargs)
 
         try:
+            if (fetch is requests.get and not request_kwargs
+                    and (urlparse(url).hostname or "").lower()
+                    in {"www.consiglionazionaleforense.it", "consiglionazionaleforense.it"}):
+                from pct.notizie_utili import _response as read_cnf_source
+
+                return read_cnf_source(fetch, url, timeout=self.timeout), False
             return _call(), False
         except requests.exceptions.SSLError:
             if not _requires_tls_fallback(url):

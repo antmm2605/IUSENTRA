@@ -240,6 +240,10 @@ _CLAUSOLA_TRASCRITTA_DI_OPPOSIZIONE = re.compile(
     r"[«\"](?:[^.;!?]{0,45})?\bentro (?:il termine di )?" + _DURATA_GIORNI +
     r"[^.;!?]{0,75}\b(?:opposizione|oppors[ia])\b"
 )
+_TERMINE_DI_PAGAMENTO_INGIUNTO = re.compile(
+    r"\bingiunge (?:il pagamento|di pagare|di consegnare)"
+    r"(?:[^.;!?]|\.(?=\d)){0,135}?\bentro (?:il termine di )?" + _DURATA_GIORNI
+)
 _DUBBIO_TERMINE_DECRETO = re.compile(
     r"termine (?:e |e stato )?(?:ridott|aumentat|diverso|fissat|assegnat|indicat)|"
     r"(?:decreto|provvedimento|dispositivo)[^.;!?]{0,40}?(?:fissa|assegna|indica|stabilisce|concede|prescrive|prevede|riduce|aumenta|accorda|attribuisce)|"
@@ -345,7 +349,7 @@ def giorni_opposizione(testo: str) -> tuple[int | None, bool]:
         m.group(1)
         for formula in (_TERMINE_DECRETO, _CLAUSOLA_DI_OPPOSIZIONE, _DURATA_OPPOSIZIONE_NEL_DECRETO,
                         _TERMINE_OPPOSIZIONE_NEL_DISPOSITIVO, _TERMINE_ACCORDATO_DAL_GIUDICE,
-                        _CLAUSOLA_TRASCRITTA_DI_OPPOSIZIONE)
+                        _CLAUSOLA_TRASCRITTA_DI_OPPOSIZIONE, _TERMINE_DI_PAGAMENTO_INGIUNTO)
         for m in formula.finditer(testo)
         if not re.search(r"\bnon\b", m.group())
     ]

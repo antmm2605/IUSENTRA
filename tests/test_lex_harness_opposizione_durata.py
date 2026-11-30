@@ -243,3 +243,7 @@ def test_termine_monitorio_scritto_nella_clausola_o_concesso_dal_giudice(formula
 
 def test_termine_monitorio_durata_non_attribuibile_niente_ordinario():
     assert giorni_opposizione("Mi hanno indicato diciassette giorni, ma non ne ho il documento.") == (None, False)
+
+
+def test_termine_monitorio_durata_del_pagamento_ingiunto():
+    assert giorni_opposizione("Il decreto ingiunge il pagamento di €1.500, oltre spese, entro trenta giorni.") == (30, True)

@@ -176,3 +176,25 @@ def test_data_monitoria_destinatario_indicato_prima_della_data():
     from lex.harness.fattispecie.monitorio import data_notifica_opposizione
     f = leggi_fatti("Il decreto ingiuntivo è stato notificato a Mario Rossi il 10/11/2026, con consegna attestata via PEC.")
     assert data_notifica_opposizione(f).isoformat() == "2026-11-10"
+
+
+@pytest.mark.parametrize("formula", [
+    "La notifica rituale del decreto ingiuntivo è avvenuta il 10/11/2026.",
+    "La notifica valida del decreto si perfeziona per l'intimata il 10/11/2026.",
+    "Il debitore ha ricevuto la notifica valida del decreto ingiuntivo il 10/11/2026.",
+    "Il decreto ingiuntivo è stato notificato validamente via PEC al destinatario il 10/11/2026.",
+])
+def test_data_monitoria_qualificazioni_di_ritualita(formula):
+    from lex.harness.fatti import leggi_fatti
+    from lex.harness.fattispecie.monitorio import data_notifica_opposizione
+    data = data_notifica_opposizione(leggi_fatti(formula))
+    assert data is not None
+    assert data.isoformat() == "2026-11-10"
+
+
+def test_termine_monitorio_residenza_fuori_ue_con_apostrofo():
+    q = "Opposizione a decreto ingiuntivo: qual è il termine? Residenza: fuori dall'UE."
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert "60 giorni (Stato extra UE)" in p["answer"]
+    assert "40 giorni (Italia)" not in p["answer"]

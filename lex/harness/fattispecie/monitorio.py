@@ -285,8 +285,8 @@ def parametri_opposizione() -> dict[str, tuple[int, int, int]] | None:
 
 _RESIDENZA_DICHIARATA = re.compile(
     r"\b(?:(?P<soggetto>intimat[oa]|debit[oa]re|ingiunt[oa]|credit[oa]re|ricorrente) )?"
-    r"(?P<verbo>(?:e )?residente|risied[eo]|(?:ha )?residenza(?: e| stabilita)?|vivo)\s+"
-    r"(?:in |a |nel |nello |negli |nel territorio di )?"
+    r"(?:(?:e )?residente|risied[eo]|(?:ha )?residenza(?: e| stabilita)?|vivo)"
+    r"(?:\s*[:=]\s*|\s+)(?:in |a |nel |nello |negli |nel territorio di )?"
 )
 _RESIDENZA_INCERTA = re.compile(
     r"\b(?:all estero|extra ue|extraue|altro stato|fuori (?:dall ue|dall italia))\b|"
@@ -307,6 +307,7 @@ _AREA_RESIDENZA = {
 def area_residenza_opposizione(testo: str) -> str | None:
     from ..lato import ATTIVO, lato_dichiarato
 
+    testo = piano(testo)
     creditore = lato_dichiarato(testo, "monitorio") == ATTIVO or bool(re.search(r"\bcome creditor[a-z]*\b", testo))
     aree = set()
     for match in _RESIDENZA_DICHIARATA.finditer(testo):
@@ -351,27 +352,34 @@ _DATA_NOTIFICA_OPPOSIZIONE = (
     r"settembre|ottobre|novembre|dicembre) \d{4})"
 )
 _OGGETTO_NOTIFICA_MONITORIA = r"(?:decreto(?: ingiuntivo)?|ingiunzione)(?: n\. ?[0-9]+(?:/[0-9]+)?)?"
+_QUALIFICA_NOTIFICA = r"(?:rituale|valida|validamente|ritualmente)"
+_DESTINATARIO_NOTIFICA = (
+    r"(?:al destinatario|all intimat[oa]|al debitore|alla debitrice|per il destinatario|"
+    r"per l intimat[oa]|per il debitore|per la debitrice)"
+)
+_PERFEZIONAMENTO = r"(?:(?:si e |e (?:stata )?)?(?:avvenuta|perfezionata|eseguita)|si perfeziona)"
+_OGGETTO_DELLA_NOTIFICA = (
+    r"(?:del (?:ricorso e del )?decreto(?: ingiuntivo)?|dell ingiunzione)"
+)
 _NOTIFICA_OPPOSIZIONE = (
     _OGGETTO_NOTIFICA_MONITORIA + r"[^.;!?0-9]{0,50}notificat[a-z]*"
     r"|notificat[a-z]*[^.;!?0-9]{0,100}" + _OGGETTO_NOTIFICA_MONITORIA +
-    r"|notific(?:a|azione) (?:del decreto(?: ingiuntivo)?|dell ingiunzione)"
-    r"(?: (?:rituale|valida|(?:si e |e stata )?perfezionat[a-z]*))?"
-)
-_DESTINATARIO_NOTIFICA = (
-    r"(?:al destinatario|all intimat[oa]|al debitor[ea]|per il destinatario|"
-    r"per l intimat[oa]|per il debitore|per la debitrice)"
+    r"|notific(?:a|azione)(?: " + _QUALIFICA_NOTIFICA + r")? " + _OGGETTO_DELLA_NOTIFICA
+    + r"(?:(?: " + _QUALIFICA_NOTIFICA + r")?(?: " + _PERFEZIONAMENTO + r")?)"
 )
 _NOTIFICA_DESTINATARIO = re.compile(
-    r"\b(?:notific(?:a|azione)(?: (?:rituale|valida))? " + _DESTINATARIO_NOTIFICA +
-    r"(?: (?:si e |e )?(?:avvenuta|perfezionata))?"
-    r"|notific(?:a|azione)(?: del decreto(?: ingiuntivo)?)? (?:si e |e )?perfezionata " + _DESTINATARIO_NOTIFICA +
+    r"\b(?:notific(?:a|azione)(?: " + _QUALIFICA_NOTIFICA + r")?(?: " + _OGGETTO_DELLA_NOTIFICA + r")? "
+    + _DESTINATARIO_NOTIFICA + r"(?: " + _PERFEZIONAMENTO + r")?"
+    r"|notific(?:a|azione)(?: " + _OGGETTO_DELLA_NOTIFICA + r")? " + _PERFEZIONAMENTO + r" "
+    + _DESTINATARIO_NOTIFICA +
     r"|(?:mi|ci) e stat[oa] notificat[oa] (?:il|un|l )?" + _OGGETTO_NOTIFICA_MONITORIA +
-    r"|(?:ho|abbiamo) ricevuto (?:la notific(?:a|azione) (?:rituale |valida )?del |per notifica il )" + _OGGETTO_NOTIFICA_MONITORIA +
-    r")\s*(?::\s*)?(?:il |in data |del )?(" + _DATA_NOTIFICA_OPPOSIZIONE + r")\b"
+    r"|(?:ho|abbiamo|ha|hanno) ricevuto (?:la notific(?:a|azione)(?: " + _QUALIFICA_NOTIFICA + r")? del "
+    r"|per notifica il )" + _OGGETTO_NOTIFICA_MONITORIA +
+    r")\s*(?::\s*)?(?:il |in data |del |in data del )?(" + _DATA_NOTIFICA_OPPOSIZIONE + r")\b"
 )
 _DATA_DOPO_NOTIFICA = re.compile(
-    r"\s*(?::\s*)?(?:(?:ritualmente|validamente|a mezzo pec|via pec|a mani|al destinatario|all intimato) )?"
-    r"(?:il |in data |del )?(" + _DATA_NOTIFICA_OPPOSIZIONE + r")\b"
+    r"\s*(?::\s*)?(?:(?:" + _QUALIFICA_NOTIFICA + r"|a mezzo pec|via pec|a mani|"
+    + _DESTINATARIO_NOTIFICA + r") ){0,3}(?:il |in data |del )?(" + _DATA_NOTIFICA_OPPOSIZIONE + r")\b"
 )
 _DATA_AL_DESTINATARIO = re.compile(
     r"\s+(?:a |al |alla |all |ai |alle )[^0-9.;!?:]{1,48}?\s+(?:il |in data |del )("
@@ -418,17 +426,19 @@ def aggiungi_scadenza_opposizione(a: Analisi, _c: Comprensione, f: Fatti) -> Non
 
     notifica = data_notifica_opposizione(f)
     giorni, esplicito = giorni_opposizione(f.testo)
+    area = area_residenza_opposizione(testo)
     if giorni is None:
         if parametri_opposizione() is None:
             a.dubbi.append("Il termine non è calcolabile perché l'art. 641 c.p.c. non è verificabile nell'archivio locale.")
             return
-        a.dati_mancanti.append("numero di giorni esattamente indicato nel decreto e residenza dell'intimato")
+        a.dati_mancanti.append("numero di giorni esattamente indicato nel decreto")
+        if area is None:
+            a.dati_mancanti.append("residenza dell'intimato")
     if notifica is None:
-        a.dati_mancanti.append("data univoca di perfezionamento della notificazione del decreto")
+        a.dati_mancanti.append("data univoca di perfezionamento della notificazione del decreto per il destinatario")
     if notifica is None or giorni is None:
         return
-    limite = termine_giorni(notifica, giorni, sospensione_feriale=not _CREDITO_DI_LAVORO_RE.search(piano(f.testo)))
-    area = area_residenza_opposizione(testo)
+    limite = termine_giorni(notifica, giorni, sospensione_feriale=not _CREDITO_DI_LAVORO_RE.search(testo))
     descrizione = {"italia": "in Italia", "ue": "in un altro Stato UE", "extra_ue": "fuori dall’UE"}
     if esplicito:
         base = "termine indicato nel decreto"

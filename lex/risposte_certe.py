@@ -225,7 +225,7 @@ def risposta_termine_opposizione(testo: str) -> RispostaCerta | None:
             "Il termine non è calcolabile perché l'art. 641 c.p.c. non è verificabile nell'archivio locale.",
             [], "termini_opposizione_di",
         )
-    area = area_residenza_opposizione(_norm(testo))
+    area = area_residenza_opposizione(testo)
     etichette = {"italia": "Italia", "ue": "altro Stato UE", "extra_ue": "Stato extra UE"}
     regimi = ", ".join(
         f"{regole[zona][0]} giorni ({etichette[zona]})" for zona in ([area] if area else regole)

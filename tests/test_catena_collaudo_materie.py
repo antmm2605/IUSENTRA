@@ -39,7 +39,7 @@ def studio(tmp_path_factory):
 
 def catena_chiusa(pratica: Pratica, foto: Fotografia) -> None:
     """Le invarianti della catena dopo ogni passo."""
-    from pct.catena.guardiano import termine_certo_dello_studio
+    from pct.catena.guardiano import automatica, codice_scadenza, iso, termine_certo_dello_studio
 
     assert foto.lettura and foto.ragionamento.get("impronta"), "la Lettura non contiene il modello della causa"
     assert foto.guardiano.get("esito") == "controllato", foto.guardiano
@@ -56,11 +56,15 @@ def catena_chiusa(pratica: Pratica, foto: Fotografia) -> None:
         if giorno:
             assert giorno in aperte, f"termine certo «{voce['cosa']}» del {giorno} senza scadenza aperta: {foto.scadenze}"
     for udienza in foto.ragionamento.get("udienze") or []:
-        from pct.catena.guardiano import iso
-
-        if iso(udienza["data"]) >= oggi.isoformat():
-            assert any(a["data"] == iso(udienza["data"]) for a in foto.udienze()), (udienza, foto.agenda)
-    from pct.catena.guardiano import automatica, codice_scadenza
+        giorno = iso(udienza["data"])
+        if giorno < oggi.isoformat():
+            continue
+        appuntamenti = [a for a in foto.udienze() if a["data"] == giorno]
+        if "note scritte" in udienza["modalita"]:
+            note = [s for s in foto.scadenza_il(giorno) if codice_scadenza(s) == "note_127ter"]
+            assert note or any(a["modalita"] == "note_scritte" for a in appuntamenti), (udienza, foto)
+        else:
+            assert appuntamenti, (udienza, foto.agenda)
 
     for voce in foto.ragionamento.get("conclusioni") or []:
         giorno = ((voce.get("termine") or {}).get("scadenza_iso") or "")[:10]

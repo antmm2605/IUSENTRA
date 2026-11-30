@@ -238,11 +238,10 @@ def _cognizione_note(foto):
     assert note["termine"]["scadenza_iso"] == "2027-02-05" and note["termine"]["natura"] == "perentorio", note["termine"]
     assert note["stato"] == "da_fare" and note["onerato_codice"] in {"noi", "tutte_le_parti"}, note
     assert foto.scadenza_il("2027-02-05"), foto.scadenze
-    # L'udienza del 15/02/2027 è sostituita: in agenda con la modalità della trattazione scritta.
-    udienze = [u for u in foto.ragionamento.get("udienze") or [] if u["data"] == "15/02/2027"]
-    if udienze:
-        assert "note" in udienze[0]["modalita"], udienze
-        assert all(a["modalita"] == "note_scritte" for a in foto.udienze() if a["data"] == "2027-02-15"), foto.agenda
+    udienze = foto.ragionamento.get("udienze") or []
+    assert any(u["data"] == "05/02/2027" and u.get("data_sostituita") == "15/02/2027"
+               and "note scritte" in u["modalita"] for u in udienze), udienze
+    assert not any(a["data"] == "2027-02-15" for a in foto.udienze()), foto.agenda
 
 
 def _avviso_contributo_non_e_termine(foto):

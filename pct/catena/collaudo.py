@@ -18,7 +18,7 @@ from zoneinfo import ZoneInfo
 
 from . import guardiano
 
-VERSIONE_COLLAUDO = "2026.11.19.collaudo-catena.v1"
+VERSIONE_COLLAUDO = "2026.11.30.collaudo-catena.v2"
 ROMA = ZoneInfo("Europe/Rome")
 STUDIO = {"avvocati": ["Avv. Mario Rossi"]}
 
@@ -77,9 +77,9 @@ PROPOSTA_COSTITUZIONE = {"id": "P1", "titolo": "Costituzione del convenuto con m
 
 CASI: tuple[Caso, ...] = (
     Caso("esecuzione_631", "Rinvio per diserzione con note scritte: termine perentorio del 16/12/2026 nello scadenziario, "
-         "udienza sostituita del 21/12/2026 in agenda (artt. 127-ter e 631 c.p.c.)", ESECUZIONE, (PIGNORAMENTO, VERBALE_631),
+         "il deposito del 16/12/2026 vale come udienza (artt. 127-ter e 631 c.p.c.)", ESECUZIONE, (PIGNORAMENTO, VERBALE_631),
          date(2026, 11, 10), (("termine_certo_senza_scadenza", guardiano.CREA_SCADENZA, "2026-12-16"),
-                              ("udienza_non_in_agenda", guardiano.CREA_UDIENZA, "2026-12-21"))),
+                              ("udienza_non_in_agenda", guardiano.CREA_UDIENZA, "2026-12-16"))),
     Caso("lavoro_415", "Rito del lavoro contro la P.A.: la proposta di costituzione del convenuto è un termine della "
          "controparte e si scarta (art. 416 c.p.c.)", LAVORO, (RICORSO_LAVORO, DECRETO_415), date(2026, 11, 10),
          # Notifica di ricorso e decreto all'Avvocatura dello Stato almeno trenta giorni prima dell'udienza (art. 415,
@@ -93,9 +93,9 @@ CASI: tuple[Caso, ...] = (
          "termine certo anche senza conoscere il luogo della notifica (art. 644 c.p.c.)", MONITORIO, (RICORSO_DI, DECRETO_DI),
          date(2026, 11, 25), (("termine_certo_senza_scadenza", guardiano.CREA_SCADENZA, "2027-01-19"),)),
     Caso("studio_senza_avvocati", "Senza il nome dell'avvocato nelle Impostazioni la parte onerata non è certa: nessuna "
-         "scrittura, un avviso", ESECUZIONE, (PIGNORAMENTO, VERBALE_631), date(2026, 11, 10),
-         # L'udienza fissata non dipende dalla parte onerata: resta da mettere in agenda.
-         (("studio_senza_avvocati", "", ""), ("udienza_non_in_agenda", guardiano.CREA_UDIENZA, "2026-12-21")),
+         "scrittura di scadenze, un avviso e la trattazione scritta in agenda", ESECUZIONE, (PIGNORAMENTO, VERBALE_631), date(2026, 11, 10),
+         # La data della trattazione scritta resta quella delle note anche se l'onerato è incerto.
+         (("studio_senza_avvocati", "", ""), ("udienza_non_in_agenda", guardiano.CREA_UDIENZA, "2026-12-16")),
          studio={"avvocati": []}),
 )
 

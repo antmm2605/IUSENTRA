@@ -212,13 +212,18 @@ def risposta_termine_opposizione(testo: str) -> RispostaCerta | None:
         parametri_opposizione, testo_giudizio_opposizione,
     )
 
-    if not chiede_termine_opposizione(testo):
-        return None
-    if opposizione_gia_introdotta(testo):
+    richiesta_termine = chiede_termine_opposizione(testo)
+    richiesta_prossimo_passo = re.search(
+        r"\b(?:come (?:devo |dobbiamo )?proced\w*|cosa (?:devo |dobbiamo )?far\w*|cosa succede|quali effetti)\b",
+        _norm(testo),
+    )
+    if (richiesta_termine or richiesta_prossimo_passo) and opposizione_gia_introdotta(testo):
         fonte = {"title": "Art. 645 c.p.c.", "url": collegamento_normattiva(
             "urn:nir:stato:regio.decreto:1940-10-28;1443", "645",
         )}
         return RispostaCerta(testo_giudizio_opposizione(testo), [fonte], "giudizio_opposizione_pendente")
+    if not richiesta_termine:
+        return None
     regole = parametri_opposizione()
     if regole is None:
         return RispostaCerta(

@@ -140,39 +140,55 @@ def analizza_notifica_di(c: Comprensione, f: Fatti) -> Analisi:
 _DECRETO_INGIUNTIVO = re.compile(r"\b(?:decreto (?:d ingiunzione|ingiuntivo)|ingiunzione di pagamento)\b")
 _OPPOSIZIONE_INTRODOTTA = re.compile(
     r"\b(?:opposizione(?: a (?:un |quel )?decreto ingiuntivo| al decreto)? (?:e gia stata|e stata gia|e stata|gia|e gia) "
-    r"(?:proposta|depositata|notificata|iscritta a ruolo)"
-    r"|(?:ho|abbiamo|ha|hanno) (?:gia )?(?:proposto|depositato|notificato|ricevuto) (?:l |un )?opposizione"
+    r"(?:proposta|depositata|notificata|promossa|introdotta|iscritta a ruolo)"
+    r"|(?:ho|abbiamo|ha|hanno) (?:gia )?(?:proposto|depositato|notificato|ricevuto|promosso|introdotto) (?:l |un )?opposizione"
     r"|(?:ho|abbiamo|ha|hanno|mi hanno|ci hanno) (?:gia )?(?:ricevuto|notificato|depositato)"
     r" (?:la |una |l |un )?(?:atto di )?(?:citazione|ricorso) in opposizione"
     r"|(?:ricevut[oa]|notificat[oa]|depositat[oa]) (?:la |una |l |un )?"
     r"(?:atto di )?(?:citazione|ricorso) in opposizione"
+    r"|(?:mi|ci) e stat[oa] notificat[oa] (?:la |una |l |un )?(?:atto di )?(?:citazione|ricorso) in opposizione"
+    r"|(?:si e|mi sono|ci siamo) (?:gia )?oppost[oaie] (?:al decreto|all ingiunzione)"
+    r"|(?:ricevut[oa]|notificat[oa]|depositat[oa]) (?:l |un )?atto (?:di |d )opposizione"
+    r"|(?:l )?atto (?:di |d )opposizione (?:mi |ci |gli |le )?(?:e gia stat[oa]|e stat[oa]|e gia)"
+    r" (?:ricevut[oa]|notificat[oa]|depositat[oa])"
+    r"|(?:citazione|ricorso) (?:in opposizione|per l opposizione) (?:mi |ci |gli |le )?"
+    r"(?:e gia stat[oa]|e stat[oa]|e gia) (?:ricevut[oa]|notificat[oa]|depositat[oa])"
     r"|(?:causa|giudizio) di opposizione (?:e )?(?:gia )?(?:pendent[ea]|iscritt[oa] a ruolo))\b"
 )
 
 _TERMINE_DI_OPPOSIZIONE = re.compile(
-    r"\b(?:termine|scadenza|entro quando|quanto tempo|quanti giorni|fino a quando|"
+    r"\b(?:termin[ei]|scadenz[ae]|entro quando|quanto tempo|quanti giorni|fino a quando|"
     r"ultimo giorno|entro quanti giorni|entro che data|quanto (?:mi|gli) resta|quando (?:devo |dobbiamo )?(?:costituir|depositar)\w*)\b"
 )
 _ATTO_CONCORRENTE = re.compile(
     r"\b(?:precetto|esecuzione forzata|pignoramento|opposizione all esecuzione|"
-    r"opposizione agli atti esecutivi|ingiunzione europea|decreto penale(?: di condanna)?|revocazione|appello)\b"
+    r"opposizione agli atti esecutivi|ingiunzione europea|decreto penale(?: di condanna)?|"
+    r"ordinanza[ -]ingiunzione|ingiunzione fiscale|cartella di pagamento|revocazione|appello)\b"
 )
+_MONITORIO_NEGATO = re.compile(
+    r"\bnon (?:e |ho ricevuto |si tratta di |riguarda |(?:a |di )un )?(?:un )?decreto ingiuntivo\b"
+)
+_GIUDIZIO_CONCLUSO = re.compile(
+    r"\b(?:opposizione (?:e |e stata )?(?:accolta|rigettata|respinta|definita) in via definitiva|"
+    r"sentenza (?:definitiva|passata in giudicato))\b"
+)
+
+
+def _ambito_opposizione_monitoria(testo: str) -> bool:
+    return bool(_DECRETO_INGIUNTIVO.search(testo)
+                and not _ATTO_CONCORRENTE.search(testo)
+                and not _MONITORIO_NEGATO.search(testo))
 
 
 def chiede_termine_opposizione(testo: str) -> bool:
     t = piano(testo)
-    return bool(
-        _DECRETO_INGIUNTIVO.search(t)
-        and _TERMINE_DI_OPPOSIZIONE.search(t)
-        and re.search(r"\b(?:opposizion\w*|oppors[ia])\b", t)
-        and not _ATTO_CONCORRENTE.search(t)
-        and not re.search(r"\bnon (?:e |ho ricevuto |si tratta di )?(?:un |di un )?decreto ingiuntivo\b", t)
-    )
+    return bool(_ambito_opposizione_monitoria(t) and _TERMINE_DI_OPPOSIZIONE.search(t)
+                and re.search(r"\b(?:opposizion\w*|oppors[ia])\b", t))
 
 
 def opposizione_gia_introdotta(testo: str) -> bool:
     t = piano(testo)
-    return bool(_DECRETO_INGIUNTIVO.search(t) and any(
+    return bool(_ambito_opposizione_monitoria(t) and not _GIUDIZIO_CONCLUSO.search(t) and any(
         not re.search(r"\bnon\b", m.group())
         and not re.search(r"\b(?:non|se|qualora) (?:mi |ci )?$", t[:m.start()])
         for m in _OPPOSIZIONE_INTRODOTTA.finditer(t)
@@ -199,7 +215,7 @@ def testo_giudizio_opposizione(testo: str) -> str:
 
 
 def riconosci_opposizione_di(c: Comprensione, f: Fatti) -> int:
-    if not _DECRETO_INGIUNTIVO.search(piano(f.testo)):
+    if not _ambito_opposizione_monitoria(piano(f.testo)):
         return 0
     return 5 if c.atto == "opposizione a decreto ingiuntivo" or (
         re.search(r"opposizion", piano(f.testo)) and re.search(r"decreto ingiuntivo n\.", piano(f.testo))) else 0

@@ -263,3 +263,26 @@ def test_termine_monitorio_citazione_ipotetica_non_pendente():
     assert not opposizione_gia_introdotta(
         "Ho un decreto ingiuntivo. Se ho ricevuto la citazione in opposizione, da quando decorre il termine?"
     )
+
+
+def test_termine_monitorio_richiesta_al_plurale_su_giudizio_introdotto():
+    q = "Il debitore ha promosso opposizione al decreto ingiuntivo. Quali sono i termini per costituirmi?"
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert "L'opposizione risulta già introdotta" in p["answer"]
+
+
+@pytest.mark.parametrize("atto", ["decreto penale di condanna", "ordinanza-ingiunzione sanzionatoria"])
+def test_termine_monitorio_opposizione_concorrente_non_pendente(atto):
+    from lex.harness.fattispecie.monitorio import opposizione_gia_introdotta
+    q = f"Ho già proposto opposizione a {atto}, non a un decreto ingiuntivo. Qual è la prossima scadenza?"
+    assert not opposizione_gia_introdotta(q)
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is None or "L'opposizione risulta già introdotta" not in p["answer"]
+
+
+def test_termine_monitorio_soggetto_passivo_atto_ricevuto():
+    q = "Decreto ingiuntivo: l'atto di opposizione mi è stato notificato. Come devo procedere?"
+    p = payload_harness(q, risposta_certa=certa)
+    assert p is not None
+    assert "L'opposizione risulta già introdotta" in p["answer"]

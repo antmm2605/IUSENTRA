@@ -86,14 +86,17 @@ def riconosci_licenziamento(c: Comprensione, f: Fatti) -> int:
 
 
 def _data_ricezione_licenziamento(f: Fatti):
-    from .strumenti import data_dopo, date_in, frase
+    from .strumenti import data_dopo, data_evento, date_in, frase
 
+    ricevuta = data_evento(f, r"(?:per ricevuta|consegnat\w*) dal lavoratore")
+    if ricevuta:
+        return ricevuta
     diretta = data_dopo(f, r"(?:lettera|licenziamento|recesso)[^0-9.]{0,30}?(?:ricevut\w*|consegnat\w*|comunicat\w*)(?: il)?")
     if diretta:
         return diretta
     x = frase(f, r"licenzia\w*[^.]{0,200}(?:consegnat|ricev|comunicat|sottoscritt)|(?:consegnat|ricev)\w*[^.]{0,80}licenzia")
     d = date_in(x)
-    return d[-1] if d else (f.eventi[0].data if f.eventi else None)
+    return d[0] if len(set(d)) == 1 else None
 
 
 def analizza_licenziamento(c: Comprensione, f: Fatti) -> Analisi:

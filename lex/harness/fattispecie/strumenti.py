@@ -73,6 +73,27 @@ def data_dopo(f: Fatti, espr: str) -> date | None:
     return d[0] if d else None
 
 
+def data_evento(f: Fatti, espr: str) -> date | None:
+    """Data esplicitamente associata all'evento, se l'associazione è univoca."""
+    date_rilevate = set()
+    for frase in frasi(f):
+        testo = piano(frase)
+        for evento in re.finditer(espr, testo):
+            prima = testo[:evento.start()]
+            if re.search(r"\bnon (?:ancora |e |mai |stata |stato |sono )*$", prima):
+                continue
+            dopo = testo[evento.end():]
+            if re.search(r"\bnon\b", evento.group()) or re.match(r"\s+non\b", dopo):
+                continue
+            diretta = re.match(r"[^0-9.;!?]{0,30}(\d{1,2}/\d{1,2}/\d{4})", dopo)
+            cronologia = (re.match(r"(\d{1,2}/\d{1,2}/\d{4})\s*[-–:]", prima)
+                          if len(date_in(prima)) == 1 else None)
+            legame = diretta or cronologia
+            if legame:
+                date_rilevate.update(date_in(legame.group(1)))
+    return next(iter(date_rilevate)) if len(date_rilevate) == 1 else None
+
+
 def importo_di(f: Fatti, espr: str) -> float | None:
     x = frase(f, espr)
     v = importi_in(x)

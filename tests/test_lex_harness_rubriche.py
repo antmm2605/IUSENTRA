@@ -66,3 +66,6 @@ def test_url_normattiva_come_nell_istantanea():
 
     assert url_normattiva("cpc", "473bis12").endswith("1443~art473bis.12")
     assert url_normattiva("cpc", "163bis").endswith("1443~art163bis")
+
+def test_la_rubrica_non_rimpiazza_il_codice_del_rito():
+    assert candidati("Termine di costituzione del convenuto nel processo amministrativo davanti al TAR?") == []

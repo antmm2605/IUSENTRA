@@ -77,6 +77,21 @@ def test_reddito_senza_importo_chiesto_non_determina_competenza():
     assert "valore della causa" in payload["answer"]
 
 
+@pytest.mark.parametrize(("domanda", "attesa", "prima_data"), [
+    ("L'assemblea condominiale ha approvato la delibera il 10/11/2026. Ero assente. "
+     "La delibera mi è stata comunicata il 16/11/2026. Entro quando posso impugnarla?",
+     "16/12/2026", "10/12/2026"),
+    ("Il Comune ha adottato un diniego amministrativo il 05/11/2026. "
+     "Il provvedimento è stato notificato il 12/11/2026. Entro quando posso impugnarlo al TAR?",
+     "11/01/2027", "04/01/2027"),
+])
+def test_il_termine_decorre_dal_fatto_rilevante(domanda, attesa, prima_data):
+    payload = payload_harness(domanda, risposta_certa=_certa)
+    assert payload is not None
+    assert attesa in payload["answer"], payload["answer"]
+    assert prima_data not in payload["answer"]
+
+
 def test_batteria_almeno_90_per_cento_e_nessuna_norma_inventata():
     esiti = []
     for domanda in carica():

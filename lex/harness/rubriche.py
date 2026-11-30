@@ -86,6 +86,10 @@ def _codici_della_domanda(t: str) -> tuple[str, ...]:
         return ("cc",)
     if re.search(r"\bc\s*\.?\s*p\b|codice penale", t):
         return ("cp",)
+    # Questo indice copre soltanto i quattro codici ordinari.
+    if re.search(r"\btar\b|consiglio di stato|giustizia amministrativa|rito amministrativo|processo amministrativo|"
+                 r"corte di giustizia tributaria|ricorso tributario|rito tributario|accertamento fiscale", t):
+        return ()
     if re.search(r"penal|reato|imputat|indagat|querel|pubblico ministero", t):
         return ("cpp", "cp")
     if re.search(r"\b(?:rito|udienz|convenut|attor|citazion|comparsa|giudizi|processo|sentenz|appell|ricors|"
@@ -190,6 +194,8 @@ def rispondi_da_rubrica(domanda: str, tipo: str) -> RispostaRubrica | None:
         return None
     principale, riga = letti[0]
     corpo = disposizione(riga["testo"])
+    if not corpo or re.search(r"^art\.\s*[^.]{1,20}\.\s*\(?articolo abrogato\b", piano(corpo)):
+        return None
     agg = f", aggiornamento dell'archivio {riga['aggiornamento']}" if riga.get("aggiornamento") else ""
     righe = ["**Cosa ho capito**",
              f"- La rubrica ufficiale più vicina è «{principale.rubrica}». "
@@ -199,8 +205,9 @@ def rispondi_da_rubrica(domanda: str, tipo: str) -> RispostaRubrica | None:
         righe += ["**Risposta**", f"- {principale.citazione} ({principale.rubrica}): «{frase or corpo[:600]}»", ""]
     else:
         righe += ["**Risposta**", f"- La rubrica «{principale.rubrica}» compare in più articoli: indica il contratto, "
-                  "il rito o l'istituto per scegliere quello giusto. Li riporto tutti, nel testo vigente.", ""]
-    righe += [f"**Testo vigente di {principale.citazione}** (archivio Normattiva di IUSENTRA{agg})", "", f"> {corpo}", ""]
+                  "il rito o l'istituto per scegliere quello giusto. Riporto i riferimenti disponibili.", ""]
+    righe += [f"**Testo archiviato di {principale.citazione}** (Normattiva, archivio di IUSENTRA{agg})",
+              "", f"> {corpo}", ""]
     for c, r in letti[1:]:
         righe.append(f"- {c.citazione} ({c.rubrica}): «{disposizione(r['testo'])[:400]}»")
     if len(letti) > 1:

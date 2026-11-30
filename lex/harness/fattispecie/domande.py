@@ -10,14 +10,11 @@ from ..modello import Analisi, Punto, Rif
 from ..norme import piano
 from .. import procedura as P
 from ..termini import data_breve, termine, termine_giorni, termine_mesi, tocca_agosto
+from .strumenti import data_evento
 
 
 def _t(f: Fatti) -> str:
     return piano(f.testo)
-
-
-def _prima_data(f: Fatti):
-    return f.eventi[0].data if f.eventi else None
 
 
 # ---------------------------------------------------------------------------------- negoziazione / mediazione puntuali
@@ -124,7 +121,7 @@ def riconosci_appello_lavoro(c: Comprensione, f: Fatti) -> int:
 
 def analizza_appello_lavoro(c: Comprensione, f: Fatti) -> Analisi:
     a = Analisi("appello_lavoro", "lavoro")
-    d = _prima_data(f)
+    d = data_evento(f, r"sentenz\w*[^.;!?0-9]{0,38}notificat\w*|notificat\w* (?:la )?sentenz\w*")
     a.conclusione = [Punto("Nel rito del lavoro l'appello si deposita entro trenta giorni dalla notificazione della "
                            "sentenza (termine breve).", [Rif("cpc:434", "trenta giorni dalla notificazione della sentenza")])]
     a.termini = [Punto("La sospensione feriale dei termini non si applica alle controversie di lavoro.",
@@ -153,7 +150,7 @@ def analizza_opposizione_atti(c: Comprensione, f: Fatti) -> Analisi:
     a.conclusione = [Punto("L'opposizione agli atti esecutivi si propone entro venti giorni dalla notificazione del titolo "
                            "o del precetto, oppure dal compimento dell'atto esecutivo contestato o dalla sua conoscenza.",
                            [Rif("cpc:617", "venti giorni")])]
-    d = _prima_data(f)
+    d = data_evento(f, r"(?:precetto|titolo esecutivo)[^.;!?0-9]{0,40}notificat\w*|notificat\w*[^.;!?0-9]{0,25}(?:precetto|titolo esecutivo)|atto esecutivo[^.;!?0-9]{0,30}(?:compiut\w*|conosciut\w*)")
     if d:
         a.conclusione.append(Punto(f"Dal {data_breve(d)}: scadenza {data_breve(termine('ESE_OPPOSIZIONE_ATTI_617', d))}, "
                                    "senza sospensione feriale: l'art. 92 ord. giud. esclude le cause di opposizione "
@@ -176,7 +173,11 @@ def analizza_delibera(c: Comprensione, f: Fatti) -> Analisi:
                            "dissenzienti o astenuti e dalla data di comunicazione per gli assenti.",
                            [Rif("cc:1137", "termine perentorio di trenta giorni"), Rif("cc:1137", "comunicazione")])]
     a.procedibilita = P.mediazione_obbligatoria("condominio")
-    d = _prima_data(f)
+    d = None
+    if re.search(r"\bassent\w*\b|non (?:ero|era|eravamo) present\w*", _t(f)):
+        d = data_evento(f, r"(?:deliber\w*|verbale)[^.;!?0-9]{0,30}comunicat\w*|comunicat\w*[^.;!?0-9]{0,25}(?:deliber\w*|verbale)")
+    elif re.search(r"\b(?:dissenzient\w*|astenut\w*)\b|votat\w* contro", _t(f)):
+        d = data_evento(f, r"(?:deliber\w*|approvat\w*|assemblea (?:tenuta)?)")
     if d:
         con = termine("CIV_IMPUGNAZIONE_DELIBERA_1137", d)
         senza = termine_giorni(d, 30, sostanziale=True)
@@ -271,7 +272,7 @@ def analizza_querela(c: Comprensione, f: Fatti) -> Analisi:
     a = Analisi("termine_querela", "penale", modello="PEN_009")
     a.conclusione = [Punto("Salvo che la legge disponga altrimenti, il diritto di querela si esercita entro tre mesi dal "
                            "giorno della notizia del fatto che costituisce il reato.", [Rif("cp:124", "tre mesi")])]
-    d = _prima_data(f)
+    d = data_evento(f, r"(?:ha |ho )?saputo (?:del fatto|dell.offesa)|notizia del fatto|(?:ha |ho )?appres\w* (?:il fatto|dell.offesa)")
     if d:
         a.conclusione.append(Punto(f"Notizia del fatto il {data_breve(d)}: querela entro {data_breve(termine("PEN_QUERELA_124", d))}.",
                                    [Rif("cp:124", "tre mesi")]))
@@ -279,9 +280,7 @@ def analizza_querela(c: Comprensione, f: Fatti) -> Analisi:
                               "termini diversi, da verificare sulla norma del reato specifico.",
                               [Rif("cp:124", "Salvo che la legge disponga altrimenti")]))
     t = _t(f)
-    from .strumenti import data_di
-
-    notizia = data_di(f, r"apprende|viene a sapere|ha saputo|notizia")
+    notizia = data_evento(f, r"apprende|viene a sapere|ha saputo|ho saputo|notizia del fatto")
     if notizia:
         lim = termine("PEN_QUERELA_124", notizia)
         a.conclusione = [Punto(f"Il termine decorre dalla notizia del fatto ({notizia.strftime('%d/%m/%Y')}), non dalla "
@@ -348,7 +347,7 @@ def riconosci_tar(c: Comprensione, f: Fatti) -> int:
 
 def analizza_tar(c: Comprensione, f: Fatti) -> Analisi:
     a = Analisi("ricorso_tar", "amministrativo", modello="AMM_001")
-    a.conclusione = [Punto("L'azione di annullamento davanti al TAR si propone nel termine di decadenza di sessanta giorni, "
+    a.conclusione = [Punto("Nel rito amministrativo ordinario l'azione di annullamento si propone nel termine di decadenza di sessanta giorni, "
                            "che decorre dalla notificazione, comunicazione o piena conoscenza del provvedimento.",
                            [Rif("cpa:29", "termine di decadenza di sessanta giorni"),
                             Rif("cpa:41", "piena conoscenza")])]
@@ -361,9 +360,9 @@ def analizza_tar(c: Comprensione, f: Fatti) -> Analisi:
                            [Rif("cpa:54", "non si applica al procedimento cautelare"),
                             Rif("cpa:62", "nel termine di trenta giorni dalla notificazione dell'ordinanza, ovvero di sessanta "
                                           "giorni dalla sua pubblicazione")]))
-    from .strumenti import data_di as _data_di
-
-    d = _data_di(f, r"notificat|comunicat") or _prima_data(f)
+    d = data_evento(f, r"notificat\w*|comunicat\w*|piena conoscenza")
+    if re.search(r"aggiudicazion|esclusione dalla gara|accesso (?:agli atti|ai documenti)|silenzio", _t(f)):
+        d = None
     if d:
         a.conclusione.append(Punto(f"Provvedimento notificato il {data_breve(d)}: ricorso da notificare entro "
                                    f"{data_breve(termine('AMM_RICORSO_29', d))} (sessanta giorni con la sospensione feriale).",
@@ -447,9 +446,7 @@ def analizza_tributario(c: Comprensione, f: Fatti) -> Analisi:
                            "inammissibilità, entro sessanta giorni dalla notificazione dell'atto impugnato.",
                            [Rif("dlgs546:21", "entro sessanta giorni dalla data di notificazione")])]
     a.termini = [Punto("Il termine è sospeso dal 1° al 31 agosto.", [Rif("l742:1", "31 agosto")])]
-    from .strumenti import data_di as _data_di
-
-    d = _data_di(f, r"notifica\w*[^.]{0,80}avviso|avviso[^.]{0,40}notificat") or _prima_data(f)
+    d = data_evento(f, r"avviso[^.;!?0-9]{0,35}notific\w*|notific\w*[^.;!?0-9]{0,28}avviso")
     if d:
         cost = termine("TRIB_COSTITUZIONE_22", termine("TRIB_RICORSO_21", d))
         a.termini.append(Punto(f"Costituzione in giudizio entro trenta giorni dalla notifica del ricorso: se il ricorso è "

@@ -130,8 +130,8 @@ def _risposta_da_rubrica(domanda: str, c) -> dict[str, Any] | None:
         return None
     if esito is None:
         return None
-    return _payload(domanda, esito.testo, 0.65, f"Riferimento trovato per rubrica e verificato nel testo vigente "
-                    f"({len(esito.norme)} articolo/i dall'archivio Normattiva).", esito.fonti, "norma_per_rubrica",
+    return _payload(domanda, esito.testo, 0.65, f"Riferimento trovato per rubrica nell’archivio normativo "
+                    f"({len(esito.norme)} articolo/i Normattiva).", esito.fonti, "norma_per_rubrica",
                     {"rule": "norma_per_rubrica", "kind": c.tipo, "verified_norms": esito.norme, "deterministic": True})
 
 

@@ -373,6 +373,10 @@ _DATA_DOPO_NOTIFICA = re.compile(
     r"\s*(?::\s*)?(?:(?:ritualmente|validamente|a mezzo pec|via pec|a mani|al destinatario|all intimato) )?"
     r"(?:il |in data |del )?(" + _DATA_NOTIFICA_OPPOSIZIONE + r")\b"
 )
+_DATA_AL_DESTINATARIO = re.compile(
+    r"\s+(?:a |al |alla |all |ai |alle )[^0-9.;!?:]{1,48}?\s+(?:il |in data |del )("
+    + _DATA_NOTIFICA_OPPOSIZIONE + r")\b"
+)
 _DATA_PRIMA_NOTIFICA = re.compile(
     r"(?:^|\b(?:il|in data) )(" + _DATA_NOTIFICA_OPPOSIZIONE +
     r")(?:\s*[-–:]\s*|[, ]+)(?:(?:mi|ci) (?:hanno |e stat[oa] )?|e stat[oa] |si e |viene )?$"
@@ -387,15 +391,16 @@ def data_notifica_opposizione(f: Fatti):
     for frase in frasi(f):
         t = piano(frase)
         for m in _NOTIFICA_DESTINATARIO.finditer(t):
-            if not re.search(r"\bnon (?:ancora |e |mai |stata |stato )*$", t[:m.start()]):
+            if not re.search(r"\bnon (?:ancora |e |mai |stata |stato |risulta |risultava |pare )*$", t[:m.start()]):
                 esplicite.update(date_nella_domanda(m[1]))
         for m in re.finditer(_NOTIFICA_OPPOSIZIONE, t):
             prima, dopo = t[:m.start()], t[m.end():]
             if (re.search(r"\bnon\b", m.group())
-                    or re.search(r"\bnon (?:ancora |e |mai |stata |stato )*$", prima)
+                    or re.search(r"\bnon (?:ancora |e |mai |stata |stato |risulta |risultava |pare )*$", prima)
                     or re.match(r"\s+(?:non\b|(?:per il|al) notificante\b)", dopo)):
                 continue
-            legame = _DATA_DOPO_NOTIFICA.match(dopo) or _DATA_PRIMA_NOTIFICA.search(prima)
+            legame = (_DATA_DOPO_NOTIFICA.match(dopo) or _DATA_AL_DESTINATARIO.match(dopo)
+                      or _DATA_PRIMA_NOTIFICA.search(prima))
             if legame:
                 generiche.update(date_nella_domanda(legame[1]))
     date = esplicite or generiche

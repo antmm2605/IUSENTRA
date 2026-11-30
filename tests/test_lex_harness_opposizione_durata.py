@@ -169,3 +169,10 @@ def test_data_monitoria_cronologia_con_destinatario_interposto():
     from lex.harness.fattispecie.monitorio import data_notifica_opposizione
     f = leggi_fatti("20/10/2026 - viene notificato al debitore presso la sua sede il decreto ingiuntivo.")
     assert data_notifica_opposizione(f).isoformat() == "2026-10-20"
+
+
+def test_data_monitoria_destinatario_indicato_prima_della_data():
+    from lex.harness.fatti import leggi_fatti
+    from lex.harness.fattispecie.monitorio import data_notifica_opposizione
+    f = leggi_fatti("Il decreto ingiuntivo è stato notificato a Mario Rossi il 10/11/2026, con consegna attestata via PEC.")
+    assert data_notifica_opposizione(f).isoformat() == "2026-11-10"

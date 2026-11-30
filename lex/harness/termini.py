@@ -65,6 +65,7 @@ def calcolo_termine(codice: str, dal: date) -> dict:
 
 
 def termine(codice: str, dal: date) -> date:
+    """Scadenza con il modello indicato (motore dei termini di IUSENTRA)."""
     return date.fromisoformat(calcolo_termine(codice, dal)["deadline"])
 
 

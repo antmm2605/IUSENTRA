@@ -32,10 +32,22 @@ def _diffida(f: Fatti):
 
 
 def analizza_caparra(c: Comprensione, f: Fatti) -> Analisi:
+    testo = piano(f.testo)
     if c.tipo != "redazione" and re.search(
-        r"\bquali (?:sono (?:i|le) )?(?:rimedi|alternative|opzioni)\b|"
+        r"\b(?:contratto|prestazion\w*) (?:e |sono )?stat[oaie] (?:regolarmente |integralmente )?"
+        r"(?:eseguit\w*|adempiut\w*)\b", testo,
+    ) and not re.search(r"\binademp\w*|\bnon (?:e |sono )?stat[oaie] (?:regolarmente |integralmente )?(?:eseguit|adempiut)", testo):
+        return Analisi(
+            "caparra_confirmatoria", "civile — contratti",
+            forma="parere (consulenza)",
+            conclusione=[Punto("In caso di adempimento, la caparra confirmatoria si restituisce a chi l'ha "
+                               "versata oppure si imputa alla prestazione dovuta, ad esempio al prezzo.",
+                               [Rif("cc:1385", "restituita o imputata alla prestazione dovuta", "1")])],
+        )
+    if c.tipo != "redazione" and re.search(
+        r"\b(?:quali|che) (?:sono (?:i|le) )?(?:rimedi|alternative|opzioni)\b|"
         r"\b(?:confronta|differenza tra)\b[^.?!]{0,80}\b(?:recesso|risoluzione|adempimento)\b",
-        piano(f.testo),
+        testo,
     ):
         return Analisi(
             "caparra_confirmatoria", "civile — contratti",

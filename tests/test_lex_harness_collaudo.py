@@ -41,6 +41,23 @@ def test_parere_caparra_confronta_i_rimedi_anche_senza_importo():
     assert "Azione consigliata:" not in risposta
 
 
+def test_caparra_confirmatoria_con_contratto_eseguito():
+    payload = payload_harness(
+        "C'è una caparra confirmatoria e il contratto è stato regolarmente eseguito. Che fine fa la caparra?",
+        risposta_certa=_certa,
+    )
+    risposta = payload["answer"]
+    assert "si restituisce" in risposta
+    assert "si imputa" in risposta
+    assert "condanna al pagamento del doppio" not in risposta
+
+
+def test_querela_di_falso_chiesta_come_termine_nella_chat():
+    payload = payload_harness("Entro quando posso proporre querela di falso nel giudizio civile?", risposta_certa=_certa)
+    assert payload["lex_harness"]["rule"] == "istituto_senza_termine"
+    assert "stato e grado" in payload["answer"] and "221" in payload["answer"]
+
+
 def test_batteria_almeno_90_per_cento_e_nessuna_norma_inventata():
     esiti = []
     for domanda in carica():

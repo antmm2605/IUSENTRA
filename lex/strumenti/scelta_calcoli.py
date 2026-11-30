@@ -17,7 +17,7 @@ from .negazioni import senza_negati
 from .usi_calcolatori import CAMPI_DA_USO, GEMELLI, INSIEME_SI_CHIEDE, NOMI_PROPRI, NOMI_SOLO_SENZA, PERIFRASI_CEDOLARE_NUDA, USI
 
 RICHIESTA_DI_CALCOLO = re.compile(
-    r"\be prescritt\w*|\bsi e prescritt\w*|\bsono (?:gia )?prescritt\w*|\bsi sono prescritt\w*|caduto in prescrizione|ancora in tempo|(?:si puo|posso|possiamo|puo) ancora|\bcalcol\w*|\bquant[oaie]\b|a quanto ammont\w*|entro quando|(?:ultimo )?giorno utile|termine ultimo|\btermine (?:per|di)\b|\btermine\s*\?|quanto tempo|entro che (?:data|giorno)|fino a quando|quando scade|"
+    r"\be prescritt\w*|\bsi e prescritt\w*|\bsono (?:gia )?prescritt\w*|\bsi sono prescritt\w*|caduto in prescrizione|ancora in tempo|(?:si puo|posso|possiamo|puo) ancora|\bcalcol\w*|\bquant[oaie]\b|a quanto ammont\w*|entro quando|(?:ultimo )?giorno utile|\bultimo giorno per\b|termine ultimo|\btermine (?:per|di)\b|\btermine\s*\?|quanto tempo|entro che (?:data|giorno)|fino a quando|quando scade|"
     r"quando (?:si )?(?:prescrive|perfeziona|matura)|\bscade\b|\bscadono\b|\bspett\w*\b|devo pagare|\bcosta\b|\bcostano\b|"
     r"\bverific\w*|\bstima\w*|\bdetermin\w*|\brivaluta\w*|\bscorpor\w*|in tempo per|sono ancora in tempo|e usurari\w*|"
     r"supera la soglia|che grado|chi eredita|\bcompetent\w*|\be obbligatori\w*|serve (?:la|il) (?:mediazione|negoziazione)|"
@@ -393,14 +393,18 @@ def calcolo_per_evento(domanda: str) -> str:
 # Per questi calcoli una data appartiene all'evento dichiarato, non alla posizione nel modulo.
 DATE_DEI_NUOVI_CALCOLI = {
     "impugnazione_licenziamento": {
-        "lic_imp_data_comunicazione": r"comunicat\w*|ricevut\w*|licenziat\w*",
+        "lic_imp_data_comunicazione": r"(?:comunicat\w*|ricevut\w*|licenziat\w*)(?: al(?:la)? (?:lavorator\w*|lavoratrice|dipendent\w*))?",
         "lic_imp_data_motivi": r"motivi (?:ricevuti|comunicati)",
         "lic_imp_data_impugnazione": r"impugnat\w*|impugnazione (?:stragiudiziale )?spedita",
         "lic_imp_data_rifiuto": r"rifiut\w*|mancato accordo",
     },
     "revoca_dimissioni": {"dim_data_trasmissione": r"trasmess\w*|trasmissione|inviat\w*"},
     "deposito_ricorso_cassazione": {"cass_dep_notifica_1": r"notificat\w*|notifica(?:zione)?"},
-    "controricorso_cassazione": {"cass_contr_notifica": r"notificat\w*|notifica(?:zione)?"},
+    "controricorso_cassazione": {
+        "cass_contr_notifica": (r"(?:notificat\w*|notifica(?:zione)?)"
+                               r"(?: (?:al(?:la)? |a |all')(?:(?:mi[oa]|tu[oa]|su[oa]) )?"
+                               r"(?:assistit\w*|intimat\w*|ricorrent\w*|resistent\w*|controparte))?"),
+    },
     "garanzia_vizi_vendita": {
         "gv_data_consegna": r"consegnat\w*|consegna",
         "gv_data_scoperta": r"scopert\w*|scopert[oa] il vizio",

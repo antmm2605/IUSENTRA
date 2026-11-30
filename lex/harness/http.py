@@ -43,6 +43,13 @@ def payload_harness(domanda: str, *, risposta_certa: Callable[[str], str] | None
         return None
     if not c.per_harness and not (fascicolo_id and _domanda_sul_fascicolo(domanda)):
         return None
+    if not fascicolo_id and c.tipo in {"termine", "calcolo", "parere"}:
+        from lex.strumenti.calcolatori_mancanti import spiegazione_senza_termine
+
+        spiegazione = spiegazione_senza_termine(domanda)
+        if spiegazione:
+            return _payload(domanda, spiegazione, 0.9, "Regola sul termine tratta dalla norma vigente.",
+                            [], "istituto_senza_termine")
     if risposta_certa is not None and not fascicolo_id and c.tipo in {"termine", "calcolo", "parere"}:
         from lex.calcoli_certi import nuovo_calcolo_richiesto
 

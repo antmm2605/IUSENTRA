@@ -144,6 +144,7 @@ def test_lex_distingue_deposito_del_ricorso_e_impugnazione():
 @pytest.mark.parametrize("domanda", [
     "Entro quando deposito il controricorso in Cassazione per ricorso notificato il 05/11/2026?",
     "Entro quando deposito il controricorso al ricorso per Cassazione notificato il 05/11/2026?",
+    "Il ricorso civile è stato notificato alla mia assistita il 05/11/2026. Entro quando va depositato il controricorso?",
 ])
 def test_lex_distingue_controricorso_da_ricorso_e_deposito(domanda):
     esito = risposta_certa(domanda)

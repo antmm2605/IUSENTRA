@@ -218,9 +218,18 @@ def _risposta_opposizione_di(testo: str, date_: list[date]) -> RispostaCerta | N
         return None
     if not re.search(r"termin|entro|quando|scad|giorni|quanto tempo", testo):
         return None
+    from lex.harness.fattispecie.monitorio import parametri_opposizione
+
+    regola = parametri_opposizione()
+    if regola is None:
+        return RispostaCerta(
+            "Il termine non è calcolabile perché l'art. 641 c.p.c. non è verificabile nell'archivio locale.",
+            [], "termini_opposizione_di",
+        )
+    ordinario, _, _ = regola
     base = (
-        "Opposizione a decreto ingiuntivo: in via ordinaria 40 giorni dalla notificazione del decreto (art. 641 c.p.c.); "
-        "50 giorni se l'intimato risiede in un altro Stato dell'Unione europea, 60 giorni se risiede in uno Stato extra UE, salvo variazioni previste dall'art. 641. "
+        f"Termine ordinario di opposizione: {ordinario} giorni dalla notificazione (art. 641 c.p.c.). "
+        "Verifica il termine fissato nel decreto e la residenza dell'intimato, che possono incidere sulla durata. "
         "L'opposizione si propone davanti all'ufficio che ha emesso il decreto con l'atto introduttivo del rito applicabile: "
         "citazione nel rito ordinario; ricorso, da depositare entro lo stesso termine, nel rito del lavoro e delle locazioni "
         "(art. 645 c.p.c., testo dopo il d.lgs. 164/2024)."

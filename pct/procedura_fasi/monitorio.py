@@ -40,7 +40,8 @@ _RE_OPPOSIZIONE = re.compile(r"opposizione\s+a(?:l)?\s+decreto\s+ingiuntivo|cita
 _RE_DICHIARA_ESECUTIVO = re.compile(r"\bdichiara\s+(?:provvisoriamente\s+)?esecutiv|\bdichiara\s+(?:la\s+)?esecutoriet|decreto\s+di\s+esecutoriet", re.I)
 _RE_PROVVISORIA = re.compile(r"provvisoriamente\s+esecutiv|provvisoria\s+esecuzione|ingiuntivo\s*esecutivo(?!\w)", re.I)
 _RE_NOME_ESECUTIVO = re.compile(r"accoglimentodecretoingiuntivoesecutivo", re.I)
-_RE_NOTIFICA_DECRETO = re.compile(r"decret|ingiunt|notificat", re.I)
+_RE_NOTIFICA_DECRETO = re.compile(r"\b(?:decreto|ingiunzione|decreti)\b", re.I)
+_RE_ATTO_SUCCESSIVO = re.compile(r"\b(?:precetto|pignoramento|decreto penale)\b", re.I)
 UTILI = {"verificata", "corretta"}
 
 
@@ -79,12 +80,15 @@ def _it(giorno: date) -> str:
     return giorno.strftime("%d/%m/%Y")
 
 
-def termine_opposizione(notificato_il: date, *, lavoro: bool = False) -> date:
-    """Quaranta giorni dalla notificazione (art. 641 c.p.c.), sospensione feriale salvo lavoro, proroga art. 155 c.p.c."""
-    from pct.scadenziario import _aggiungi_giorni_processuali, prossimo_giorno_lavorativo
+def termine_opposizione(notificato_il: date, *, lavoro: bool = False, testo_decreto: str = "") -> date | None:
+    """Computa il termine in base al decreto e alla regola vigente nell'archivio IUSENTRA."""
+    from lex.harness.fattispecie.monitorio import giorni_opposizione
+    from lex.harness.termini import termine_giorni
 
-    scadenza = _aggiungi_giorni_processuali(notificato_il, 40, sospensione_feriale=not lavoro)
-    return prossimo_giorno_lavorativo(scadenza, sospensione_feriale=False)
+    giorni, _ = giorni_opposizione(testo_decreto)
+    if giorni is None:
+        return None
+    return termine_giorni(notificato_il, giorni, sospensione_feriale=not lavoro)
 
 
 def _fatti_di(fonti: Iterable[dict[str, Any]], oggetto_id: str) -> list[dict[str, Any]]:
@@ -129,9 +133,20 @@ def stato_monitorio(documenti: Iterable[dict[str, Any]], fonti: Iterable[dict[st
         quando = f" il {_it(stato.emesso_il)}" if stato.emesso_il else ""
         stato.descrizione = f"decreto ingiuntivo emesso{quando}: da notificare entro sessanta giorni dalla pronuncia (art. 644 c.p.c.)"
         stato.prove.append(f"decreto ingiuntivo{quando}")
-    notifiche = sorted(g for f in fonti if f.get("verifica") in UTILI and f.get("campo") == "notifica" and _RE_NOTIFICA_DECRETO.search(str(f.get("contesto") or ""))
-                       and (g := _giorno(f.get("valore"))) and (stato.emesso_il is None or g >= stato.emesso_il))
-    stato.notificato_il = notifiche[0] if notifiche else None
+    ids_decreti = {str(d["id"]) for d in decreti if d.get("id")}
+    notifiche = set()
+    for fatto in fonti:
+        if fatto.get("verifica") not in UTILI or fatto.get("campo") != "notifica":
+            continue
+        contesto = str(fatto.get("contesto") or "")
+        if _RE_ATTO_SUCCESSIVO.search(contesto):
+            continue
+        if str(fatto.get("oggetto_id") or "") not in ids_decreti and not _RE_NOTIFICA_DECRETO.search(contesto):
+            continue
+        giorno = _giorno(fatto.get("valore"))
+        if giorno and (stato.emesso_il is None or giorno >= stato.emesso_il):
+            notifiche.add(giorno)
+    stato.notificato_il = next(iter(notifiche)) if len(notifiche) == 1 else None
     esecutorieta = []
     for d in documenti:
         fatti = _fatti_di(fonti, str(d.get("id") or ""))
@@ -142,10 +157,15 @@ def stato_monitorio(documenti: Iterable[dict[str, Any]], fonti: Iterable[dict[st
                 esecutorieta.append(g)
     stato.esecutivo_il = min(esecutorieta) if esecutorieta else None
     if stato.notificato_il:
-        stato.opposizione_fino_al = termine_opposizione(stato.notificato_il, lavoro=lavoro)
+        testo_decreto = ". ".join(str(f.get("contesto") or "") for d in decreti
+                                  for f in _fatti_di(fonti, str(d.get("id") or "")))
+        stato.opposizione_fino_al = termine_opposizione(stato.notificato_il, lavoro=lavoro, testo_decreto=testo_decreto)
         stato.prove.append(f"notificato il {_it(stato.notificato_il)}")
         if stato.esecutivo_il is None:
-            if oggi <= stato.opposizione_fino_al:
+            if stato.opposizione_fino_al is None:
+                stato.codice = FASE_OPPOSIZIONE
+                stato.descrizione = "decreto ingiuntivo notificato: verificare il termine applicabile dal decreto e dalla residenza"
+            elif oggi <= stato.opposizione_fino_al:
                 stato.codice = FASE_OPPOSIZIONE
                 stato.descrizione = (f"decreto ingiuntivo notificato il {_it(stato.notificato_il)}: termine per l'opposizione fino al "
                                      f"{_it(stato.opposizione_fino_al)} (art. 641 c.p.c.)")
@@ -153,6 +173,9 @@ def stato_monitorio(documenti: Iterable[dict[str, Any]], fonti: Iterable[dict[st
                 stato.codice = FASE_ESECUTORIETA
                 stato.descrizione = (f"termine per l'opposizione scaduto il {_it(stato.opposizione_fino_al)} senza opposizione agli atti: "
                                      "chiedere la dichiarazione di esecutorietà (art. 647 c.p.c.)")
+    elif notifiche:
+        stato.codice = FASE_OPPOSIZIONE
+        stato.descrizione = "date di notifica discordanti: verificare il perfezionamento per il destinatario"
     if stato.esecutivo_il or stato.provvisoriamente_esecutivo:
         stato.codice = FASE_ESECUTIVO
         if stato.esecutivo_il:
@@ -167,10 +190,13 @@ def stato_monitorio(documenti: Iterable[dict[str, Any]], fonti: Iterable[dict[st
 
 def _passi(stato: StatoMonitorio, *, cliente_ricorrente: bool | None, oggi: date) -> list[dict[str, Any]]:
     """Il passo successivo per lo studio, secondo la parte assistita."""
+    if stato.codice == FASE_OPPOSIZIONE and stato.opposizione_fino_al is None:
+        return [{"urgenza": 1, "azione": "Verificare il termine di opposizione al decreto ingiuntivo",
+                 "motivo": stato.descrizione, "entro": "", "fonti": ("cpc_641",)}]
     if cliente_ricorrente is False:
         if stato.codice in {FASE_NOTIFICA, FASE_OPPOSIZIONE} and stato.opposizione_fino_al:
             return [{"urgenza": 1, "azione": f"Valutare l'opposizione al decreto ingiuntivo entro il {_it(stato.opposizione_fino_al)}",
-                     "motivo": "quaranta giorni dalla notificazione; con l'opposizione il giudizio segue le norme della cognizione",
+                     "motivo": "termine calcolato dalla notificazione secondo l'art. 641 c.p.c.",
                      "entro": _it(stato.opposizione_fino_al), "fonti": ("cpc_641", "cpc_645")}]
         return []
     if stato.codice == FASE_NOTIFICA:

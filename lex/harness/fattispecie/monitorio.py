@@ -391,13 +391,41 @@ _DATA_PRIMA_NOTIFICA = re.compile(
 )
 
 
+_NOTIFICA_QUALIFICATA = re.compile(
+    r"\b(?:notific(?:a|azione|at[a-z]*)|ricevut[oa])\b[^.;!?]{0,85}"
+    r"\b(?:ritual\w*|valid\w*|perfezionat[ao]|destinatario|a me|al debitore)\b"
+    r"|\b(?:ritual\w*|valid\w*|perfezionat[ao])\b[^.;!?]{0,42}\bnotific(?:a|azione|at[a-z]*)\b"
+)
+_ATTI_E_DATE_CONCORRENTI = re.compile(
+    r"\b(?:emess\w*|deposit\w*|pronunciat\w*|pubblicat\w*|non|mai|forse|"
+    r"ipotizz\w*|quando|se|notificante|mittente|precetto|pignoramento|udienza|opposizione notificata|"
+    r"ricorso per decreto)\b"
+)
+
+
+def _data_di_notifica_qualificata(frase: str):
+    """Collega una data unica a una notifica descritta nella stessa clausola."""
+    from lex.risposte_certe import date_nella_domanda
+
+    date = set()
+    for clausola in re.split(r"[;!?]|\.(?!\d)", frase):
+        if (not _DECRETO_INGIUNTIVO.search(clausola) or not _NOTIFICA_QUALIFICATA.search(clausola)
+                or _ATTI_E_DATE_CONCORRENTI.search(clausola)):
+            continue
+        valori = date_nella_domanda(clausola)
+        if len(valori) == 1:
+            date.add(valori[0])
+    return date
+
+
 def data_notifica_opposizione(f: Fatti):
     from lex.risposte_certe import date_nella_domanda
     from .strumenti import frasi
 
-    esplicite, generiche = set(), set()
+    esplicite, generiche, qualificate = set(), set(), set()
     for frase in frasi(f):
         t = piano(frase)
+        qualificate.update(_data_di_notifica_qualificata(t))
         for m in _NOTIFICA_DESTINATARIO.finditer(t):
             if not re.search(r"\bnon (?:ancora |e |mai |stata |stato |risulta |risultava |pare )*$", t[:m.start()]):
                 esplicite.update(date_nella_domanda(m[1]))
@@ -411,7 +439,7 @@ def data_notifica_opposizione(f: Fatti):
                       or _DATA_PRIMA_NOTIFICA.search(prima))
             if legame:
                 generiche.update(date_nella_domanda(legame[1]))
-    date = esplicite or generiche
+    date = esplicite or (generiche | qualificate)
     return next(iter(date)) if len(date) == 1 else None
 
 

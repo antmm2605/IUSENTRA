@@ -198,3 +198,36 @@ def test_termine_monitorio_residenza_fuori_ue_con_apostrofo():
     assert p is not None
     assert "60 giorni (Stato extra UE)" in p["answer"]
     assert "40 giorni (Italia)" not in p["answer"]
+
+
+@pytest.mark.parametrize(("formula", "attesa"), [
+    ("Notifica del decreto ingiuntivo (rituale e provata): per la destinataria, 10 novembre 2026.", "2026-11-10"),
+    ("Decreto ingiuntivo notificato a me personalmente: 10 novembre 2026.", "2026-11-10"),
+    ("Il decreto ingiuntivo non risulta notificato al destinatario il 10 novembre 2026.", None),
+    ("Decreto ingiuntivo emesso il 10 novembre 2026. La notifica rituale non risulta documentata.", None),
+])
+def test_data_monitoria_clausola_con_data_unica(formula, attesa):
+    from lex.harness.fatti import leggi_fatti
+    from lex.harness.fattispecie.monitorio import data_notifica_opposizione
+    data = data_notifica_opposizione(leggi_fatti(formula))
+    assert (data.isoformat() if data else None) == attesa
+
+
+def test_termine_monitorio_fascicolo_usa_decreto_e_isola_date_discordanti():
+    from datetime import date
+    from pct.procedura_fasi.monitorio import stato_monitorio
+    documenti = [{"id": "D", "nome": "decreto.pdf", "etichetta": "Decreto ingiuntivo"}]
+    contesto = {"oggetto_id": "D", "verifica": "verificata"}
+    notifica = {**contesto, "campo": "notifica", "contesto": "decreto ingiuntivo notificato al debitore"}
+    fonti = [
+        {**contesto, "campo": "provvedimento", "valore": "2026-11-05", "contesto": "Il decreto fissa venti giorni per opporsi."},
+        {**notifica, "valore": "2026-11-10"},
+        {**notifica, "valore": "2026-11-11", "contesto": "Notificato un precetto"},
+    ]
+    stato = stato_monitorio(documenti, fonti, oggi=date(2026, 11, 12), cliente_ricorrente=False)
+    assert stato.opposizione_fino_al == date(2026, 11, 30)
+    fonti.append({**notifica, "valore": "2026-11-12"})
+    stato = stato_monitorio(documenti, fonti, oggi=date(2026, 11, 12), cliente_ricorrente=False)
+    assert stato.notificato_il is None
+    assert stato.opposizione_fino_al is None
+    assert any("Verificare il termine" in passo["azione"] for passo in stato.passi)
